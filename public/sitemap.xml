@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/about/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
+      <image:title>黒田清友・東京大学卒業式にて</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/university-exam/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
@@ -786,14 +794,6 @@
     <image:image>
       <image:loc>https://kurodaschool.jp/assets/consultation-strategy-kit-preview.webp</image:loc>
       <image:title>面談後特典の90日受験戦略キット</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/about/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
-      <image:title>黒田清友・東京大学卒業式にて</image:title>
     </image:image>
   </url>
   <url>

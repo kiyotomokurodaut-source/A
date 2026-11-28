@@ -181,7 +181,7 @@ LINEで無料相談・登録1分
 このページの内容と関係の深い記事です。登録なしで読めます。
 
 - [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)
-- [志望校を下げるべきか迷ったとき](https://kurodaschool.jp/study-guides/shiboukou-sageru/)
+- [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)
 - [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)
 - [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)
 - [ケアレスミスの減らし方](https://kurodaschool.jp/study-guides/careless-mistake/)

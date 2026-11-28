@@ -473,7 +473,7 @@ def table_html(spec: dict) -> str:
         for row in spec["rows"]
     )
     return (
-        '<div class="table-scroll"><table>'
+        '<div class="table-scroll"><table class="guide-table">'
         f"<caption>{esc(spec['caption'])}</caption>"
         f"<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>"
     )
