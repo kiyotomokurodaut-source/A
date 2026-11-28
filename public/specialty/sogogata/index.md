@@ -1,7 +1,7 @@
 ---
-title: "総合型選抜の専門対策｜志望理由書・小論文・面接の個別指導｜黒田塾"
+title: "総合型選抜のオンライン塾｜志望理由書・小論文・面接を添削｜黒田塾"
 url: "https://kurodaschool.jp/specialty/sogogata/"
-description: "総合型選抜（旧AO入試）の対策は、志望理由書・小論文・面接を一貫した軸で仕上げることが中心です。活動実績の言語化から面接の受け答えまで、東大卒講師が個別に添削・設計します。一般選抜との両立も含めて計画します。"
+description: "総合型選抜をオンラインで対策します。志望理由書・活動報告書・小論文・面接を、東大卒が一人で添削と設計を担当。単発添削1答案3,000円、スポット相談60分12,000円、LINE無料相談から。"
 updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -171,7 +171,6 @@ LINEで無料相談・登録1分
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)
 - [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

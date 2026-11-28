@@ -91,6 +91,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 学年別の週間ルーティン例、塾のタイプ別に見る点、費用の考え方は「 [中学受験の集団塾フォロー（塾のテキストで復習を回す）](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)」にまとめました。
 
+お子さまが高校受験（中3）に進む場合の塾選びは [高校受験のオンライン塾の選び方](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)に、学校別の対策・答案の見方・授業のない日の復習の確認順をまとめています。
+
 ## 無料相談でうかがうこと
 
 - 学年と志望校。まだ決まっていない場合は、その状況。
