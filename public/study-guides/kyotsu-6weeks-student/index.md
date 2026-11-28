@@ -128,7 +128,7 @@ LINEで無料相談・登録1分
 
 ## 関連する専門対策ページ
 
-直前1週間の過ごし方は [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)で、保護者向けの支え方は [共通テストまで残り6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)で整理しています。あわせて、 [簡易AI診断](https://kurodaschool.jp/shindan/)で現在の状況に合う対策の方向も確認できます。
+学校が止まる冬休みの使い方は [共通テスト冬休みの過ごし方（本番の時間割での演習と解き直し）](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)で、直前1週間の過ごし方は [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)で、保護者向けの支え方は [共通テストまで残り6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)で整理しています。あわせて、 [簡易AI診断](https://kurodaschool.jp/shindan/)で現在の状況に合う対策の方向も確認できます。
 
 ## この記事の著者
 

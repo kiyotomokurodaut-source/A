@@ -1,8 +1,8 @@
 {
   "label": "",
   "generated_at": "2026-11-29",
-  "total_pages": 279,
-  "indexable_pages": 278,
+  "total_pages": 280,
+  "indexable_pages": 279,
   "total_checks": 62,
   "summary": {
     "PASS": 62
@@ -72,7 +72,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/279（）",
+      "detail": "未使用CSSのあるページ 0/280（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -198,7 +198,7 @@
       "id": 118,
       "name": "公的・学術ドメイン（go.jp/ac.jp）への一次情報参照",
       "status": "PASS",
-      "detail": "10ドメイン: juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.dnc.ac.jp, www.hit-u.ac.jp, www.keio.ac.jp, www.kyoto-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.s.u-tokyo.ac.jp, www.u-tokyo.ac.jp",
+      "detail": "11ドメイン: juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.dnc.ac.jp, www.hit-u.ac.jp, www.keio.ac.jp, www.kyoto-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.osaka-u.ac.jp, www.s.u-tokyo.ac.jp, www.u-tokyo.ac.jp",
       "samples": [
         "juken.hit-u.ac.jp",
         "nyushi.hosei.ac.jp",
@@ -208,6 +208,7 @@
         "www.kyoto-u.ac.jp",
         "www.meiji.ac.jp",
         "www.mext.go.jp",
+        "www.osaka-u.ac.jp",
         "www.s.u-tokyo.ac.jp",
         "www.u-tokyo.ac.jp"
       ],
@@ -227,7 +228,7 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "PASS",
-      "detail": "2本未満 0/278",
+      "detail": "2本未満 0/279",
       "samples": [],
       "note": ""
     },
@@ -272,7 +273,7 @@
       "id": 125,
       "name": "学習ガイド本文 3,000字以上",
       "status": "PASS",
-      "detail": "不足 0/101",
+      "detail": "不足 0/102",
       "samples": [],
       "note": ""
     },
@@ -281,7 +282,7 @@
       "id": 126,
       "name": "ガイドに執筆者・公開日・更新日が画面上で読める（E-E-A-T）",
       "status": "PASS",
-      "detail": "不足 0/101",
+      "detail": "不足 0/102",
       "samples": [],
       "note": ""
     },
@@ -290,7 +291,7 @@
       "id": 127,
       "name": "ガイドに外部の出典リンクがある",
       "status": "PASS",
-      "detail": "出典なし 0/101本",
+      "detail": "出典なし 0/102本",
       "samples": [],
       "note": ""
     },
@@ -299,7 +300,7 @@
       "id": 1271,
       "name": "公的・学術の一次情報を引くガイドが10本以上",
       "status": "PASS",
-      "detail": "公式参照あり 38/101本",
+      "detail": "公式参照あり 39/102本",
       "samples": [
         "/study-guides/chireki-ronjutsu-tensaku/",
         "/study-guides/chugaku-juku-follow/",
@@ -386,7 +387,7 @@
       "id": 136,
       "name": "Article の必須6プロパティ",
       "status": "PASS",
-      "detail": "106記事中 不足 0件",
+      "detail": "107記事中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -431,7 +432,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "277行中 説明なし 0件",
+      "detail": "278行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -440,7 +441,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/278",
+      "detail": "未収録 0/279",
       "samples": [],
       "note": ""
     },
@@ -449,7 +450,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "58問中 不達 0件",
+      "detail": "62問中 不達 0件",
       "samples": [],
       "note": ""
     },
@@ -494,7 +495,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "278/278ページ",
+      "detail": "279/279ページ",
       "samples": [],
       "note": ""
     },

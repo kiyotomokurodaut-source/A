@@ -156,7 +156,7 @@ LINEで無料相談・登録1分
 
 ## あわせて読みたいガイド
 
-本番直前の動きは [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)に時系列でまとめています。共通テストが終わったあとの切り替えは [共通テスト後の切り替え方](https://kurodaschool.jp/study-guides/kyotsu-after-switch/)で、自己採点後の出願判断と分けて整理しています。
+冬休みに入ってからの1日の組み立ては [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)に、本番直前の動きは [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)に時系列でまとめています。共通テストが終わったあとの切り替えは [共通テスト後の切り替え方](https://kurodaschool.jp/study-guides/kyotsu-after-switch/)で、自己採点後の出願判断と分けて整理しています。
 
 ## この記事の著者
 
