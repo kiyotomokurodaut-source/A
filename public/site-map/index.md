@@ -133,6 +133,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 無料の学習ガイド
 
+- [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)
+- [数学の記述答案の書き方と添削（東大・京大・早慶）](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)
 - [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/)
 - [英単語は分かるのに長文が読めないときの確認法](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
 - [小論文の書き方（テーマ→構成→根拠→推敲の4段階）](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)

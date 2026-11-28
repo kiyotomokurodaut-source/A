@@ -2,12 +2,12 @@
 title: "数学の数列が苦手な人へ｜漸化式の型から克服｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/math-suretsu/"
 description: "文系数学・共通テストで頻出の数列が苦手な人向けに、等差・等比の土台、和の公式の使い方、漸化式の型の見分け方を整理します。解法の丸暗記ではなく、型を見分けて処理する克服手順を解説します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 数列が苦手な原因は「漸化式の型」が見分けられていないこと
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 「等差数列・等比数列は分かるのに、漸化式が出ると手が止まる」「和の公式は覚えたのに、問題で使い分けられない」という声は、文系数学の受験生からよく聞かれます。数列は、漸化式の形を見分けて、対応する処理の型を当てはめる単元であり、型の整理ができているかで差がつきます。この記事では、等差・等比の土台から、和の考え方、漸化式の頻出の型まで、克服の順番を整理します。
 
@@ -122,8 +122,8 @@ LINEで無料相談・登録1分
 
 - [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 - [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
+- [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（数学）
 - [共通テスト数学Ⅱ・B・C](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)（数学）
-- [共通テスト数学Ⅰ・Aの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)（数学）
 
 ## 関連する専門対策ページ
 

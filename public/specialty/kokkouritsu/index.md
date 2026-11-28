@@ -89,6 +89,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 添削は、面談＋授業（週1回）で月4通まで、週2回・週3回は回数無制限です。1通だけ見たい場合は単発添削（1答案3,000円・税込）を使えます。記述の作り方そのものは [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)、地方からの対策の組み方は「 [地方から東大・京大・早慶を目指すオンライン学習戦略](https://kurodaschool.jp/study-guides/chihou-online-strategy/)」にまとめました。
 
+国公立二次の国語と数学の答案は、それぞれ [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)と [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)で、設問の条件分解と5段階の基準から整理しています。
+
 LINEで無料相談・登録1分
 
 ## 国公立大学の対策を、現在地から組み直す

@@ -2,12 +2,12 @@
 title: "二次試験直前期の過ごし方｜過去問と記述の最終調整｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/nijishiken-final-stage/"
 description: "二次試験の直前期は、知識の量ではなく、答案の完成度と時間配分を仕上げる時期です。志望校の過去問の回し方、記述答案の添削と書き直し、科目ごとの最終確認、本番の時間配分の固定までを整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 二次試験直前期は、知識を増やす時期ではなく「答案を仕上げる」時期
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 国公立大学の二次試験や私立大学の個別試験が近づくと、「まだ解いていない範囲がある」という焦りが出てきます。しかし直前期の得点を左右するのは、新しい知識の量ではなく、答案の完成度です。知っているのに書き切れない、部分点を取り切れていない、時間配分で崩れる。直前期の課題はこの3つに集約されます。この記事では、過去問の回し方、記述の最終調整、科目ごとの確認の絞り方、本番の動きの固定までを整理します。
 
@@ -3433,10 +3433,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述）
+- [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)（記述）
 - [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（過去問）
 - [共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)（過去問）
-- [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（国語）
-- [漢文句法の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho/)（国語）
 
 ## 関連する専門対策ページ
 

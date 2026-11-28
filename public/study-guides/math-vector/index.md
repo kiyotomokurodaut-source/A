@@ -2,12 +2,12 @@
 title: "数学のベクトルが苦手な人へ｜図形との接続から克服｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/math-vector/"
 description: "文系数学・共通テストで頻出のベクトルが苦手な人向けに、成分表示と図形の対応、内積の意味、位置ベクトルと係数の条件の読み方を整理します。式変形の暗記ではなく、図と式を行き来する克服手順を解説します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # ベクトルが苦手な原因は「図」と「式」がつながっていないこと
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 「ベクトルの式変形は追えるのに、図形の問題になると何をすればいいか分からない」「内積の計算はできるが、使う場面が判断できない」という声は、文系数学の受験生からよく聞かれます。ベクトルは、図形の位置関係を式で表す道具であり、図と式を行き来できるかどうかで差がつく単元です。この記事では、成分表示と図形の対応から、内積の意味、位置ベクトルの条件の読み方まで、克服の順番を整理します。
 
@@ -123,7 +123,7 @@ LINEで無料相談・登録1分
 - [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 - [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
 - [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
-- [数学の微分・積分が苦手な人へ](https://kurodaschool.jp/study-guides/math-bisekibun/)（数学）
+- [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（数学）
 
 ## 関連する専門対策ページ
 

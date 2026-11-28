@@ -2,7 +2,7 @@
 title: "東大英語の自由英作文の書き方｜型と72語の答案例｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/todai-english-writing/"
 description: "東大英語の自由英作文（60〜80語）は、主張を一文で決め、理由と具体例で支える型で書けます。自作課題・72語の答案例と全文和訳、文法と論理の誤答例、見直しの順序まで、答案を改善する手順を解説します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大英語の英作文を、自作答案・和訳・誤答例で練習する
@@ -100,6 +100,8 @@ So を加えるだけでは、前の文から結論が導けるようにはな�
 類題として、「授業中のタブレット利用を、教師が課題を指定した場合に限ることに賛成か」を60～80語で書いてみてください。スマートフォンという語だけを置き換えるのではなく、設問が最初から限定使用を前提としている点を構想へ反映します。
 
 [日本語で答える要約問題](https://kurodaschool.jp/study-guides/todai-english-summary/)とは出力言語と目的を区別します。復習全体は [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)、試験中の作業配分は [120分の時間配分例](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)で確認できます。
+
+書き上げた英作文は、問題文と答案を1組にして添削に出すと、要素の過不足と語数の配分を確認できます。答案の出し方は [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)の「答案の出し方」の節が参考になります。単発添削は1答案3,000円（税込）で、志望校と答案が決まっていれば1通から試せます。
 
 ## 相談したいことを、短いメモにする
 

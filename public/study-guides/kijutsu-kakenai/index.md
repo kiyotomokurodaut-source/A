@@ -87,6 +87,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 配点や採点基準は大学・学部・年度で異なるため、添削では点数の断定はせず、設問の要求に対して何が足りないかを答案の該当箇所と一緒に示します。二次試験の4科目を同じ順番で見る表は [二次試験・記述対策](https://kurodaschool.jp/specialty/nijishiken/)にまとめています。
 
+科目ごとの詳しい見方は、国語が [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)、数学が [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)にまとまっています。
+
 ## 答案は、どう添削に出すか
 
 添削は答案1通から出せます。出す前にそろえておくものを決めておくと、返ってきた指摘が自分の答案のどこを指しているか分かりやすくなります。
