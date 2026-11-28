@@ -1114,4 +1114,6 @@ kakomon-score-stuck）は大学別・中学受験を含む総論として残し�
 2026-11-29 00:38 JST（muse巡回）にトップの HTTP 200 復旧を確認した後、本節をリモート `main` へ push し、
 本番のライブ確認と IndexNow 送信を実施した。確認したURL・HTTPステータスとIndexNowの応答は
 `repos/add-2/status.md` および `repos/add-2/seo-kyotsu-war-room.md` に記録する。
-（この追記は公開作業と同一の1回のpushに含める。Netlify のビルド消費を増やさないため、公開後の追加pushはしない。）
+公開後のライブ目視（PC幅）で、新設7ページの表が `class` 未指定のため罫線・ヘッダー色が出ず、ハブ（guide-table）と見た目が揃わないことを確認した。
+新設7ページの全19表に `class="guide-table"` を付け、生成ツール `tools/kyotsu_r33.py` も同じ出力に直した（本文・数値は変更なし）。
+この修正で1回だけ追加のpush（再デプロイ）を行った。他の既存ページには class 未指定の表が通算82ページ分残っており、サイト全体の統一は別作業。
