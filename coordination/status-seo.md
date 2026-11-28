@@ -1314,3 +1314,89 @@ MARCH比較表の大学名、京大の併用表も同じ方法で整えた。ス
 カリキュラムの中身・優劣は書いていない。英検等の入試制度は、早稲田大学・明治大学の2027年度
 入学試験要項／一般選抜要項と法政大学の入試情報で確認した範囲だけを書き、未確認のスコア基準や
 年度変更は書いていない。
+
+# 第16弾（2026-11-29 01:55〜02:20 JST・Pickle）
+
+依頼: 「作業を俺が止めるまで回し続けて」。第15弾の続き。第15弾の申し送り（英検利用ページのCTA位置）を
+処理し、**小論文・総合型選抜・学校推薦型選抜・高1高2**の導線を実測から作り直した。
+公開は **1回のpush** にまとめた。
+
+## 1. インデックス実測（作業前の現状）
+
+`web_search`（米国リージョンの検索API。Google日本の結果とは一致しない）で、次を確認した。
+
+| クエリ | 返ってきた主なURL | 読み取り |
+| --- | --- | --- |
+| `site:kurodaschool.jp` | /study-guides/shutsugan-tetsuzuki/・math-suretsu・gendaibun-yomikata・nihonshi-nagare・sekaishi-yoko・math-bisekibun・parents-mock-exam-hantei・taicho-suimin-mental、/・/university-exam/・/materials/ | 学習ガイドの主要なものは拾われている |
+| `site:kurodaschool.jp 総合型選抜 小論文` | /specialty/sogogata/・/specialty/shoronbun/・/specialty/・/specialty/keio/・/about/・/study-guides/mensetsu-taisaku/・/shibou-riyusho/ | 選抜種別・小論文の主要ページはインデックス済み |
+| `"黒田塾" 共通テスト` | /specialty/kyotsu-test/・/study-guides/kyotsu-test-final-stage/・kyotsu-6weeks-student・/materials/・/・/university-exam/ | 共通テストクラスタは拾われている |
+| `site:kurodaschool.jp 高1 高2 難関大 早期` | /specialty/kou1-kou2/・/study-guides/todai-study-plan/・winter-kou1・eigo-gaibu-kentei-nyushi | 高1・高2の専門ページは拾われている |
+| `"黒田塾" 小論文 添削 3,000円` | /pricing/・/faq/・/contact/・/specialty/shoronbun/・/legal/ | 「添削だけ」の受け皿が料金・FAQ・フォームに限られ、小論文の専門ページは単発添削の語で出ていない → **今回の強化対象** |
+| `site:kurodaschool.jp/data/todai-bunkei-math-50years/` | 0件 | sitemap に含まれ HTTP 200 だが、11/28公開のデータページは未インデックス |
+| `site:kurodaschool.jp 仮面浪人 OR 中学受験 集団塾フォロー` | /study-guides/junior-high-online-tutoring/・/specialty/ronin/ | 第15弾で新設した /study-guides/chugaku-juku-follow/・/specialty/kamen-ronin/ は直接ヒットせず |
+
+作業前のライブは `/`・`/specialty/shoronbun/`・`/data/todai-bunkei-math-50years/`・`/robots.txt` が
+いずれも HTTP 200（Netlify 503 は継続していない）。
+
+## 2. 小論文・総合型選抜・学校推薦型選抜の導線
+
+- **新設: `/study-guides/shoronbun-kakikata/`（小論文の書き方｜テーマ→構成→根拠→推敲の4段階）**
+  本文 約7,400字・H2 9本・表7つ。4段階の分解（止まったときの症状と直す単位）、テーマ（問い・条件・型）、
+  構成（課題文型／資料型／テーマ型の段落構成と字数配分）、根拠（資料・具体例・数値・反論の1文）、
+  推敲（一文一義・主述・接続詞・指示語・字数）、時間配分（60分800字・90分1,200字）、同じ1本を3回書き直す回し方、
+  添削で見る順番と単発メニューの比較表、FAQ 7問。単発添削3,000円・スポット相談12,000円の入口を1ページ内で完結させた。
+- `/specialty/shoronbun/`: `#single-menu`（単発添削3,000円／スポット相談12,000円／面談のみ24,000円／
+  面談＋授業54,990円の4行比較表・添削の回数と含まれない範囲を明記）と `#grading-flow`（4段階の添削基準の表）。
+  FAQ 2問追加（1答案だけ／見る順番）。既存FAQ「添削だけでも頼めますか？」の回答が
+  「面談のみのプランで添削も担当」となっていたが、料金ページでは面談のみは「学習計画と進捗確認のみ」で
+  添削を含まないため、**料金ページの範囲に合わせて修正**した。
+- `/specialty/sogogata/`: `#single-menu`（3行比較表）、代筆しない線引きと文部科学省の実施要項の根拠、
+  志望理由書の書き方・小論文ガイドへの導線。FAQ 1問追加。既存FAQ「志望理由書の添削だけでも」の
+  同じ不整合（面談のみに添削が含まれるように読める）を同様に修正。
+- `/specialty/suisen/`: `#single-menu`（3行比較表）、単発添削・スポット相談の使い分け。FAQ 2問。
+- `/study-guides/shibou-riyusho/`: `#single-grading`（材料→構成→根拠→推敲の表と、1本だけ添削に出すときの
+  受け方）。FAQ 1問。
+- `/study-guides/eigo-gaibu-kentei-nyushi/`: 第15弾の申し送りどおり、2027年度実例表の直後に
+  LINE導線（`table-eigo-2027`）を追加。
+- `/study-guides/` のカードと `/site-map/` に新ガイドの項目を追加。
+
+## 3. 高1・高2
+
+- `/specialty/kou1-kou2/`: `#early-start`（高1後半〜高2末の組み方表4行：主目的・やること・決めること）と
+  費用の入口の表（スポット相談12,000円／単発添削3,000円／面談のみ24,000円／面談＋授業54,990円／
+  年間一括は10か月分の額）。評定を後から動かせないため、探究の記録と定期テストを優先しつつ
+  総合型・推薦の選択肢を残す導線。FAQ 2問（年間の総額／高1・高2からの小論文）。
+
+## 4. AIO
+
+- `facts.json` の引用用Q&Aを **30→34問**（総合型・推薦の小論文添削の範囲／高1・高2の年間一括と面談のみの
+  使い分け／志望理由書の添削方針／オンラインでの答案のやり取り）。出典URLはすべて実在ページ。
+- `llms.txt`・`llms-full.txt` は build.py の同一の正本から同期。`.md` は273本。
+
+## 5. 検証（すべてローカルPASS、push前）
+
+- `python3 build.py --check` → SEO checks passed（273 URL・274ページ・273 Markdown・feed 101）
+- `tools/seo_guard_r17.py` → errors 0（274 HTML / 273 sitemap）
+- `tools/validate_release_r23.py` → 274 HTML 通過
+- `tools/seo_aio_meo_audit.py` → **PASS 82 / WARN 0 / FAIL 0**
+- `tools/seo_deep_audit_r32.py` → **PASS 62 / WARN 0 / FAIL 0**
+- `tools/table_class_r34.py --check` → 0ページ / 0箇所
+- `related_links_r31` 96本（新ガイドは3本にOVERRIDES追加）・`guides_itemlist_r31` 96件・`md_export_r26` 273本。
+  `line_cro_r28` は新設ページと変更ページにだけ適用（全ページ再適用はしていない）。
+
+## 6. 線引き
+
+料金5プラン・単価・年間一括・購入条件・`/legal/`・`/privacy/`・オンライン専業（住所・電話の非表示）は不変。
+架空の実績・口コミ・`Review`・合格保証は入れていない。他塾・予備校の評価や「やめるよう勧める」表現は書いていない。
+小論文・志望理由書は「本人の経験と一次情報をもとに構成・論理を整える（代筆はしない）」と明記し、
+その根拠として文部科学省「令和9年度大学入学者選抜実施要項」（総合型選抜では志願者本人が記載する資料を
+評価に活用し、面接による評価を必ず行う）だけを引用した。確認していない割引・特典・返却日数は書いていない。
+
+## 7. 申し送り
+
+- Search Console / Bing Webmaster Tools の所有権確認タグは依然未設定。インデックスの実測は
+  検索APIの断片（米国リージョン）でしか見られないため、GSC導入が次の実測精度の前提。
+- 未インデックスが確認できた `/data/todai-bunkei-math-50years/` と、第15弾の新設2ページ
+  （`chugaku-juku-follow`・`kamen-ronin`）、今回の新設 `shoronbun-kakikata` をIndexNowで再送する。
+- 総合型・推薦の**書類**（志望理由書・活動報告書）を単発添削3,000円の対象にするかは、運用の判断が必要。
+  今回は「申込み時に確認」と表記し、断定していない。本人の指示があれば文言を確定する。
