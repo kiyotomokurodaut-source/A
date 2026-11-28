@@ -150,18 +150,25 @@ T1_ROWS.append([td("計", True), td(f"{BOSHU_TOTAL[0]}人", True),
                 td(f"{BOSHU_TOTAL[3]}人", True)])
 T1 = tbl(["学部", "入学定員", "前期日程", "後期日程", "学校推薦型"], [36, 16, 16, 16, 16], T1_ROWS)
 
-# --- 表2: 配点（共通テスト・第2次試験） ---------------------------------- #
+# --- 表2: 配点（項目×学部の6列。9列だと本文幅で横にはみ出すため） ---------- #
+# 項目名, 商, 経済, 法, 社会, SDS
+T2_ROWS_DATA = [
+    ("共通テスト計", 300, 210, 250, 180, 250),
+    ("第2次・国語", 110, 110, 120, 180, 100),
+    ("第2次・地理歴史", 125, 160, 170, 230, None),
+    ("第2次・数学", 230, 260, 180, 130, 330),
+    ("第2次・英語", 235, 260, 280, 280, 230),
+    ("第2次・総合問題", None, None, None, None, 90),
+    ("第2次計", 700, 790, 750, 820, 750),
+    ("総点", 1000, 1000, 1000, 1000, 1000),
+]
 T2_ROWS = []
-for name, kyotsu, kokugo, chireki, sugaku, gaikokugo, sougou, niji in TENSU:
-    T2_ROWS.append([
-        td(name, True), td(f"{kyotsu}点", True), td(f"{kokugo}点", True),
-        td(f"{chireki}点", True) if chireki else td("—", True),
-        td(f"{sugaku}点", True), td(f"{gaikokugo}点", True),
-        td(f"{sougou}点", True) if sougou else td("—", True),
-        td(f"{niji}点", True), td(f"{kyotsu + niji}点", True)])
-T2 = tbl(["学部", "共通テスト計", "国語", "地理歴史", "数学", "外国語", "総合問題",
-          "第2次計", "総点"], [28, 11, 8, 9, 8, 9, 9, 9, 9], T2_ROWS,
-         caption="2027年度 一般選抜（前期日程）の配点")
+for label, *vals in T2_ROWS_DATA:
+    cells = [td(label, True)] + [
+        td(f"{v:,}点", True) if v else td("—", True) for v in vals]
+    T2_ROWS.append(cells)
+T2 = tbl(["配点（点）", "商学部", "経済学部", "法学部", "社会学部", "SDS"], [30, 14, 14, 14, 14, 14],
+         T2_ROWS, caption="2027年度 一般選抜（前期日程）の配点")
 
 # --- 表3: 共通テストと第2次試験の科目 ------------------------------------ #
 T3 = tbl(["学部", "大学入学共通テスト", "第2次試験"], [24, 42, 34], [
@@ -413,6 +420,17 @@ def main() -> int:
         parts = [kokugo, chireki, sugaku, gaikoku, sougou]
         assert sum(v for v in parts if v) == niji, (name, parts, niji)
         assert kyotsu + niji == 1000, (name, kyotsu, niji)
+    # 表2（項目×学部）と TENSU の一致
+    lookup = dict(zip([r[0] for r in T2_ROWS_DATA], [r[1:] for r in T2_ROWS_DATA]))
+    for i, (name, kyotsu, kokugo, chireki, sugaku, gaikoku, sougou, niji) in enumerate(TENSU):
+        assert lookup["共通テスト計"][i] == kyotsu, name
+        assert lookup["第2次・国語"][i] == kokugo, name
+        assert lookup["第2次・地理歴史"][i] == chireki, name
+        assert lookup["第2次・数学"][i] == sugaku, name
+        assert lookup["第2次・英語"][i] == gaikoku, name
+        assert lookup["第2次・総合問題"][i] == sougou, name
+        assert lookup["第2次計"][i] == niji, name
+        assert lookup["総点"][i] == 1000, name
     # 募集人員の合計
     assert [sum(row[i] or 0 for row in BOSHU) for i in (1, 2, 3, 4)] == list(BOSHU_TOTAL)
     assert len(QA) == 6
