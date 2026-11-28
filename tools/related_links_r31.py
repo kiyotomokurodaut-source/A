@@ -567,7 +567,7 @@ CLUSTERS = [
         "/specialty/shinjuku/", "/specialty/chiyoda/",
     ]),
     ("関西の大学対策", [
-        "/specialty/kobe/", "/specialty/osaka/", "/specialty/kyoto/",
+        "/specialty/kyodai/", "/specialty/kobe/", "/specialty/osaka/", "/specialty/kyoto/",
         "/specialty/osaka-fu/", "/specialty/kansai/", "/specialty/kankandoritsu/",
         "/specialty/doshisha/", "/specialty/ritsumeikan/", "/specialty/kwansei-gakuin/",
     ]),

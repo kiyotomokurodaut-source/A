@@ -92,6 +92,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [5プランを比較する](https://kurodaschool.jp/pricing/)
 
+月額に何が含まれるか、追加費用をどこで見抜くかは「 [オンライン個別指導の料金の見方](https://kurodaschool.jp/study-guides/online-tutoring-fees/)」で項目ごとに確認できます。
+
 ## 入塾前に、30分の無料受験戦略診断を使えます
 
 無料診断では「入るかどうか」を先に決めるのではなく、現在の勉強のどこが詰まっているかを整理します。模試や答案がなくても相談できます。

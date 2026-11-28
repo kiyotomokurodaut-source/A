@@ -2,7 +2,7 @@
 title: "大学受験の個別指導の料金相場｜月謝の内訳と比較のしかた｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/private-tutoring-fees/"
 description: "大学受験の個別指導の料金は、コマ制か月額制か、面談や質問対応が含まれるかで大きく変わり、単純な相場比較はできません。料金の内訳、90分1回あたりへの換算と比較のしかた、契約前の確認項目を整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の個別指導の料金相場と、月謝の内訳の見方
@@ -154,6 +154,10 @@ LINEで無料相談・登録1分
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
 - [オンライン家庭教師の個人契約と会社経由の違い](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)（塾選び）
+
+## 月額の内訳を、項目ごとに確かめる
+
+この記事の料金の見方は、 [オンライン個別指導の料金の見方](https://kurodaschool.jp/study-guides/online-tutoring-fees/)で、入会金・諸経費・教材費・季節講習・オプションの5項目に分けて整理しています。
 
 ## 関連する専門対策ページ
 

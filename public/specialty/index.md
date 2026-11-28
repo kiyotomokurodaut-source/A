@@ -2,7 +2,7 @@
 title: "大学受験の専門対策｜東大・早慶・MARCH特化の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/"
 description: "志望校が決まったら、対策は大学ごとに分かれます。東大・早稲田・慶應・MARCHの専門対策を、東大教育学部卒の講師が個別指導。出題傾向から逆算した計画と答案添削で得点を取ります。30分の無料相談あり。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の専門対策。
@@ -425,6 +425,10 @@ A方式・B方式の選択から、論文テストまで含めて設計する専
 ### [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)
 
 学部・方式ごとの配分を確認し、文系科目と計画で合計点を設計する神戸大学対策です。
+
+### [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
+
+前期日程のみの配点を学部ごとに確認し、記述・論述の答案から科目配分を設計する京都大学対策です。
 
 ### [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
 

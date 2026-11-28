@@ -2,7 +2,7 @@
 title: "ページ一覧｜指導案内・無料の例題と学習シート｜黒田塾"
 url: "https://kurodaschool.jp/site-map/"
 description: "黒田塾のオンライン家庭教師、中学受験、大学受験、講師紹介、学習ガイドの一覧。英語・数学の例題、学習計画・宿題管理・模試の復習シートへ進めます。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # ページ一覧
@@ -112,6 +112,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中高一貫校生の大学受験専門対策](https://kurodaschool.jp/specialty/chukou-ikkan/)
 - [獨協大学専門対策](https://kurodaschool.jp/specialty/dokkyo/)
 - [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)
+- [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
 - [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
 - [お茶の水女子大学専門対策](https://kurodaschool.jp/specialty/ochanomizu/)
 - [東京学芸大学専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)
@@ -145,6 +146,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東大数学の復習法：解法暗記ではなく「方針を選ぶ理由」を残す](https://kurodaschool.jp/study-guides/todai-math-review/)
 - [東大受験の勉強計画：高1・高2・高3で何を優先するか](https://kurodaschool.jp/study-guides/todai-study-plan/)
 - [過去問はいつから解き始めるか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)
+- [オンライン個別指導の料金の見方](https://kurodaschool.jp/study-guides/online-tutoring-fees/)
 - [オンライン家庭教師の個人契約と会社経由の違い](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)
 - [大学受験の学習計画の立て方と、無料の週間計画表](https://kurodaschool.jp/study-guides/weekly-study-plan/)
 - [塾をやめたいと思ったときの判断（大学受験）](https://kurodaschool.jp/study-guides/juku-yametai/)
