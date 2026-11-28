@@ -20,7 +20,7 @@
 * 記事内ですでにリンクしている記事は後回しにし、重複リンクを作らない。
 * 関係の薄い記事しか残らない一部の記事は OVERRIDES で手当てする。
 * 何度実行しても同じ結果になる（マーカー間だけを差し替える）。
-* 本文を変えたページは last-modified と dateModified を 2026-11-28 にそろえる。
+* 本文を変えたページは last-modified と dateModified を TODAY にそろえる。
 """
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
-TODAY = "2026-11-28"
+TODAY = "2026-11-29"
 
 START = "<!-- r31:related-guides:start -->"
 END = "<!-- r31:related-guides:end -->"
@@ -688,7 +688,8 @@ def bump_date(raw: str) -> str:
     raw = re.sub(r'("dateModified"\s*:\s*")[0-9]{4}-[0-9]{2}-[0-9]{2}(")',
                  lambda m: m.group(1) + TODAY + m.group(2), raw)
     raw = re.sub(r'(更新日：<time datetime=")[0-9]{4}-[0-9]{2}-[0-9]{2}(">)[0-9]{4}年[0-9]{1,2}月[0-9]{1,2}日',
-                 lambda m: m.group(1) + TODAY + m.group(2) + "2026年11月28日", raw)
+                 lambda m: m.group(1) + TODAY + m.group(2)
+                             + f"{int(TODAY[:4])}年{int(TODAY[5:7])}月{int(TODAY[8:10])}日", raw)
     return raw
 
 
@@ -709,7 +710,8 @@ def apply_once(args) -> int:
             if not chunk:
                 continue
             raw = path.read_text(encoding="utf-8")
-            new = bump_date(insert_cluster(raw, chunk))
+            inserted = insert_cluster(raw, chunk)
+            new = bump_date(inserted) if inserted != raw else inserted
             if new != raw:
                 cluster_changed += 1
                 if not args.dry and not args.check:
@@ -724,7 +726,8 @@ def apply_once(args) -> int:
         if not chunk:
             continue
         raw = path.read_text(encoding="utf-8")
-        new = bump_date(insert_hub(raw, chunk))
+        inserted = insert_hub(raw, chunk)
+        new = bump_date(inserted) if inserted != raw else inserted
         if new != raw:
             hub_changed += 1
             if not args.dry and not args.check:
@@ -743,7 +746,8 @@ def apply_once(args) -> int:
         if args.dry:
             print(url, "->", picked)
             continue
-        new = bump_date(insert(info["raw"], chunk))
+        inserted = insert(info["raw"], chunk)
+        new = bump_date(inserted) if inserted != info["raw"] else inserted
         if new != info["raw"]:
             changed += 1
             if not args.check:

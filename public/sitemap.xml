@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/todai-juku/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyotsu-listening/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/online-tutoring/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/juku/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/about/</loc>
     <lastmod>2026-11-29</lastmod>
     <image:image>
@@ -10,10 +26,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/university-exam/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/todai-juku/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
@@ -266,10 +278,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/kyotsu-math-1a/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/kyotsu-listening/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
@@ -749,10 +757,6 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/online-tutoring/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/materials/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
@@ -762,10 +766,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/junior-high-exam/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/juku/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
