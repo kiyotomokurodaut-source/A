@@ -157,7 +157,7 @@ LINEで無料相談・登録1分
 
 - [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
 - [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（保護者）
-- [模試の結果が悪かったら？ 保護者がやるべきこと・やってはいけないこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（保護者）
+- [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（保護者）
 - [受験生への声かけ](https://kurodaschool.jp/study-guides/parents-koekake/)（保護者）
 
 ## 関連する専門対策ページ

@@ -123,7 +123,7 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
-- [共通テストまで残り6週間、保護者ができること・やってはいけないこと](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
+- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
 - [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)（共通テスト）
 - [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)（共通テスト）
 

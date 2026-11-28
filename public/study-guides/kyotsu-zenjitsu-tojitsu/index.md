@@ -123,10 +123,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共通テストまで残り6週間、保護者ができること・やってはいけないこと](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
+- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
 - [共通テストまで残り2ヶ月](https://kurodaschool.jp/study-guides/kyotsu-test-final-stage/)（共通テスト）
+- [共通テスト社会（地歴公民）の対策](https://kurodaschool.jp/study-guides/kyotsu-shakai/)（共通テスト）
 - [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（共通テスト）
-- [共通テスト利用入試の仕組みと併願戦略](https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/)（共通テスト）
 
 ## 関連するガイドと専門対策ページ
 

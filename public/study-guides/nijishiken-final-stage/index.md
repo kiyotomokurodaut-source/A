@@ -3433,10 +3433,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（過去問）
+- [共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)（過去問）
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（国語）
 - [漢文句法の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho/)（国語）
-- [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)（過去問）
-- [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)（国語）
 
 ## 関連する専門対策ページ
 

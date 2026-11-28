@@ -1017,3 +1017,101 @@ Content-Type）、モバイルCRO（拡大禁止・追従バーの余白・タ�
 - **サイトの503障害からの復旧を確認**：本巡回（00:38 JST）のライブ確認で https://kurodaschool.jp/ が HTTP 200 に復帰し、sitemap.xml も HTTP 200・261 URL を確認した。20:38・22:38巡回で記録した Netlify usage_exceeded による全ページ503は解消している。復旧の契機（本人のNetlify操作の内容等）はボード側では未確認。
 - 本巡回ではサイト変更は行っていない（public/ には触れていない）。サイト規模は 261ページ。
 - 残キュー：プロンプトバッテリーの実測、Search Console／Bing Webmaster の所有権確認、GBPのオーナー確認は不変。共通テストKWマップ（未公開キューの材料）は復旧に伴い公開バッチ化の前提が整ったが、公開はスプリント側の担当で本巡回では行っていない。スプリントは終了日なしの常時運用中。
+---
+
+# 第12弾（2026-11-28 22:50 JST・共通テストSEO/AIO最強化・82/82・62/62 PASS・ローカルコミットのみ）
+
+黒田さんからX投稿（`@chocoschools` が「共通テスト 英語 過去問」で1位を取った画像）を受け、
+「共通テストの検索されそうなワードを予測し、SEO・AIOを最強にしてLINEから相談されるように」との指示。
+共通テスト領域を、ハブ1本＋科目別ガイド7本＋既存2本の強化で作り直した。
+
+## 1. 予測した検索語（ページの役割と対応）
+
+| 検索語のまとまり | 受けるページ |
+| --- | --- |
+| 共通テスト 過去問／何年分／いつから／やり方／解く順番 | /study-guides/kyotsu-kakomon/（新規） |
+| 共通テスト 2027 予想／新課程／日程／平均点 | /study-guides/kyotsu-2027-yoso/（新規） |
+| 共通テスト 国語 時間配分／解く順／現代文・古文・漢文 | /study-guides/kyotsu-kokugo/（新規） |
+| 共通テスト 数学 1A 時間配分／図形の性質／確率 | /study-guides/kyotsu-math-1a/（新規） |
+| 共通テスト 数学 2BC／選択問題／ベクトル・数列 | /study-guides/kyotsu-math-2bc/（新規） |
+| 共通テスト 理科／物理・化学・生物・地学／基礎科目 | /study-guides/kyotsu-rika/（新規） |
+| 共通テスト 社会／日本史・世界史・地理／公共・倫理・政経／歴史総合 | /study-guides/kyotsu-shakai/（新規） |
+| 共通テスト 英語 時間配分／リーディング | /study-guides/kyotsu-english-time/（既存を強化） |
+| 共通テスト リスニング | /study-guides/kyotsu-listening/（既存・変更なし） |
+| 共通テスト 情報I／サンプル問題 | /study-guides/joho-1-taisaku/（既存を強化） |
+| 共通テスト 対策（総合） | /specialty/kyotsu-test/（ハブを強化） |
+
+カニバリ防止のため、既存の「共通テスト英語の時間配分」「リスニング」「情報I」は新規作成せず、
+配点表・過去問での計測・2027年度予想を追記する形にした。過去問一般（kakomon-start-timing /
+kakomon-score-stuck）は大学別・中学受験を含む総論として残し、共通テスト専用の活用法だけを新設した。
+
+## 2. 新設ページ（7本）
+
+| URL | タイトル |
+| --- | --- |
+| /study-guides/kyotsu-kakomon/ | 共通テスト過去問の使い方｜何年分・いつから・解く順｜黒田塾 |
+| /study-guides/kyotsu-2027-yoso/ | 共通テスト2027年度の予想と新課程のポイント｜科目別の狙い目｜黒田塾 |
+| /study-guides/kyotsu-kokugo/ | 共通テスト国語の時間配分｜90分5大問の解く順と過去問分析｜黒田塾 |
+| /study-guides/kyotsu-math-1a/ | 共通テスト数学Ⅰ・Aの時間配分｜70分の解く順と失点防止｜黒田塾 |
+| /study-guides/kyotsu-math-2bc/ | 共通テスト数学Ⅱ・B・C｜70分の配分と選択3項目の見極め｜黒田塾 |
+| /study-guides/kyotsu-rika/ | 共通テスト理科の対策｜物理・化学・生物の配点と時間配分｜黒田塾 |
+| /study-guides/kyotsu-shakai/ | 共通テスト社会（地歴公民）の対策｜7科目の配点と選択ルール｜黒田塾 |
+
+各ページは、大問別の配点・目標時間表、2026年度平均点（大学入試センター公表値・得点調整前）、
+2027年度の狙い目、失点防止の手順、FAQ 4問、一次情報（dnc.ac.jp）へのリンクを持つ。
+共通テスト特化のプリフィル文（oaMessage）付きLINE CTAを記事中盤と表の直後に置き、
+スマホ追従バー・/contact/・/shindan/ への導線を入れた。
+
+## 3. 既存ページの強化
+
+- **/specialty/kyotsu-test/**（ハブ）: タイトルを「共通テスト対策｜科目別の時間配分と2027年度予想｜黒田塾」に変更し、
+  「2027年度の全体像（日程・時間割・配点・選択ルール）」「科目別の対策ガイド（9本の表）」
+  「過去問は何年分をいつから使うか」「2027年度に狙われる単元」の4節を追加。FAQを4問→8問に増やし、
+  FAQPage JSON-LDも8問に同期（画面と一致）。
+- **/study-guides/kyotsu-english-time/**: 2026年度の大問別配点（6/12/9/12/16/12/16/17）と目標時間の表、
+  前半4大問26分・後半52分・見直し2分の設計、過去問での計測手順を追記。
+- **/study-guides/joho-1-taisaku/**: 2027年度の予想（平均56.59点・前年比−12.67）、4大問の配点20/30/25/25、
+  60分の配分、サンプル問題への公式リンクを追記。
+- **/study-guides/**（一覧）: 分類「共通テスト」を新設し、新規7本のカードを先頭に追加（掲載86→93件）。
+
+## 4. 一次コンテンツ（黒田塾模試 第5回）の活用
+
+`kuroda-moshi/05-kyotsu/` の2027年度共通テスト予想問題から、科目ごとの大問構成・配点・目標時間・
+狙われる単元・失点防止の要点を各ページに反映した。問題文そのものは掲載していない。
+「出題予想は黒田塾の編集判断で、的中を保証しない」と全ページに明記し、賭けではなく
+時間配分と失点防止の設計に使う形にした。無料の戦略診断で予想問題を使った失点分類・時間配分の
+診断ができる旨をCTAに記載（料金・契約条件は変更していない）。
+
+## 5. AIO・構造化データ
+
+- `facts.json`: `kyotsuTest`（日程・8科目の時間と配点・2026年度平均点15科目・予想7項目・ガイドURL）を追加。
+  引用用Q&Aを11問→15問に増やした（2027年度日程／過去問は何年分／2026年度平均点／共通テストで何をするか）。
+- `llms-full.txt`: 「2027年度（令和9年度）大学入学共通テストの配点と予想」節を追加（表・平均点・予想・出典）。
+- `llms.txt`・`sitemap.xml`（261→268 URL）・全ページの`.md`版・`feed.xml`（91→98件）に新規7本を反映。
+- `build.py` に kyotsuTest と llms-full 節の検査を追加（数値の二重管理を避け、1か所から生成）。
+
+## 6. 検証（ローカル）
+
+- `python3 build.py --check` → SEO checks passed（268 URL・269ページ・268 Markdown・FAQ 54件一致）
+- `python3 tools/seo_guard_r17.py` → errors 0（269 HTML / 268 sitemap、アセット指紋一致）
+- `python3 tools/validate_release_r23.py` → 269ページ通過
+- `python3 tools/seo_aio_meo_audit.py` → **82観点 PASS 82 / WARN 0 / FAIL 0**
+- `python3 tools/seo_deep_audit_r32.py` → **62観点 PASS 62 / WARN 0 / FAIL 0**
+- `tools/related_links_r31.py`・`tools/guides_itemlist_r31.py`（93件）・`tools/ga4_r28.py --check`・
+  `tools/line_cro_r28.py --check`・`tools/faq_schema_r28.py --check` はいずれも差分0（冪等）
+
+## 7. 触っていないもの（線引き）
+
+料金5プラン・単価・年間一括・購入条件・`/legal/`・`/privacy/`・`/materials/terms/`・オンライン専業
+（詳細住所・電話の非表示）は変更していない。過去問の本文・設問・公式PDFは転載せず、
+大学入試センターの公開ページへのリンクで案内している。架空の実績・口コミ・Review、コメント指示、
+リンク購入は入れていない。追加した外部リンクは公的機関（dnc.ac.jp）のみ。
+
+## 8. 公開状態
+
+2026-11-28 22:40時点では `https://kurodaschool.jp/` が Netlify の `503 usage_exceeded` で停止していたため、
+エラーページへのIndexNow送信を避けて push・ライブ確認・IndexNow を保留していた。
+2026-11-29 00:38 JST（muse巡回）にトップの HTTP 200 復旧を確認した後、本節をリモート `main` へ push し、
+本番のライブ確認と IndexNow 送信を実施した。確認したURL・HTTPステータスとIndexNowの応答は
+`repos/add-2/status.md` および `repos/add-2/seo-kyotsu-war-room.md` に記録する。
+（この追記は公開作業と同一の1回のpushに含める。Netlify のビルド消費を増やさないため、公開後の追加pushはしない。）

@@ -237,6 +237,83 @@ ANALYTICS_JS_PREFIX = "/assets/analytics-r28"
 # facts.json に書く一次情報。料金は PRICING と同じ値を使う（二重管理をしない）。
 SUBJECTS_COVERED = ["英語", "数学（算数）", "国語", "社会", "小論文", "面接"]
 SUBJECTS_LIMITED = "理科は中学受験・高校受験・共通テストのレベルまで（大学二次試験レベルは対象外）"
+
+# 2027年度（令和9年度）大学入学共通テスト。日程・時間・配点は大学入試センターの
+# 公表資料、平均点は2026年度本試験の公表値。出題予想だけが黒田塾の編集判断で、
+# facts.json と llms-full.txt はこの1か所から書く（数値の二重管理をしない）。
+KYOTSU_2027 = {
+    "year": 2027,
+    "name": "2027年度（令和9年度）大学入学共通テスト",
+    "dates": {
+        "main": "2027年1月16日（土）・17日（日）",
+        "retake": "2027年1月23日（土）・24日（日）",
+        "application": "Web出願",
+    },
+    "curriculum": "新課程3年目（2025年度開始）。制度変更なし。国語は90分・5大問、数学Ⅰ・Aは70分。",
+    "subjects": [
+        {"name": "国語", "time": "90分", "points": 200},
+        {"name": "地理歴史・公民（最大2科目）", "time": "60分（2科目130分）", "points": 100},
+        {"name": "数学Ⅰ・数学A", "time": "70分", "points": 100},
+        {"name": "数学Ⅱ・数学B・数学C", "time": "70分", "points": 100},
+        {"name": "理科（最大2科目）", "time": "60分（2科目130分）", "points": 100},
+        {"name": "英語リーディング", "time": "80分", "points": 100},
+        {"name": "英語リスニング", "time": "60分（解答30分）", "points": 100},
+        {"name": "情報Ⅰ", "time": "60分", "points": 100},
+    ],
+    "averages2026": {
+        "国語": 116.37,
+        "英語リーディング": 62.81,
+        "英語リスニング": 54.65,
+        "数学Ⅰ・数学A": 47.20,
+        "数学Ⅱ・数学B・数学C": 54.52,
+        "物理": 45.55,
+        "化学": 56.86,
+        "生物": 55.01,
+        "地学": 44.29,
+        "歴史総合・日本史探究": 62.29,
+        "歴史総合・世界史探究": 60.88,
+        "地理総合・地理探究": 61.87,
+        "公共・倫理": 64.24,
+        "公共・政治経済": 63.59,
+        "情報Ⅰ": 56.59,
+        "理科基礎2範囲": 64.48,
+    },
+    "prediction": {
+        "note": (
+            "出題予想は黒田塾の編集判断で、的中を保証しない。単元を絞って賭けるのではなく、"
+            "時間配分と失点防止の設計に使う。"
+        ),
+        "points": [
+            "国語：第3問の複数資料の照合。第3問を10分で切り抜け、古典に35分残す",
+            "英語リーディング：前半4大問を26分で通過し、第8問を白紙にしない",
+            "数学Ⅰ・A：図形の性質と場合の数・確率。標準問題の完答と見直し5分",
+            "数学Ⅱ・B・C：最初の3分で選択3項目を決める",
+            "情報Ⅰ：第1問（20点）を落とさず、第3問のトレースに20分",
+            "理科：単位換算と有効数字を先に確認し、知識問題を前半で処理する",
+            "地理歴史・公民：歴史総合と資料・年表の照合。選択ルールの確認を先に",
+        ],
+        "modelExam": (
+            "黒田塾模試 第5回（2027年度 共通テスト予想）。本番と同じ配点・大問構成で作り、"
+            "2日間の時間割どおりに解ける。無料の戦略診断で答案の失点分類と時間配分を診断する。"
+        ),
+    },
+    "guides": {
+        "hub": f"{SITE}/specialty/kyotsu-test/",
+        "kakomon": f"{SITE}/study-guides/kyotsu-kakomon/",
+        "2027": f"{SITE}/study-guides/kyotsu-2027-yoso/",
+        "kokugo": f"{SITE}/study-guides/kyotsu-kokugo/",
+        "math1a": f"{SITE}/study-guides/kyotsu-math-1a/",
+        "math2bc": f"{SITE}/study-guides/kyotsu-math-2bc/",
+        "rika": f"{SITE}/study-guides/kyotsu-rika/",
+        "shakai": f"{SITE}/study-guides/kyotsu-shakai/",
+        "english": f"{SITE}/study-guides/kyotsu-english-time/",
+        "listening": f"{SITE}/study-guides/kyotsu-listening/",
+        "joho1": f"{SITE}/study-guides/joho-1-taisaku/",
+    },
+    "copyright": "過去問の本文・設問は転載せず、大学入試センターの公開ページへリンクする。",
+    "source": "https://www.dnc.ac.jp/kyotsu/",
+    "pastQuestions": "https://www.dnc.ac.jp/kyotsu/kakomondai/",
+}
 TRACK_RECORD = {
     "studentsTaught": "累計50人以上",
     "admissions": "東京大学、慶應義塾大学、医学部、難関中学、外国語大学など多数",
@@ -679,6 +756,43 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/about/#naming",
         },
+        {
+            "question": "2027年度の大学入学共通テストはいつですか？",
+            "answer": (
+                "本試験は2027年1月16日（土）・17日（日）、追試験・再試験は1月23日（土）・24日（日）です。"
+                "7教科21科目で、国語は90分・200点、数学Ⅰ・数学Aと数学Ⅱ・数学B・数学Cは各70分・100点、"
+                "情報Ⅰは60分・100点、英語はリーディング80分・リスニング60分（解答30分）で各100点です。"
+            ),
+            "source": f"{SITE}/study-guides/kyotsu-2027-yoso/",
+        },
+        {
+            "question": "共通テストの過去問は何年分やればいいですか？",
+            "answer": (
+                "新課程の2025年度・2026年度の2年分を軸に、合計3年分が目安です。"
+                "2024年度以前は時間と大問構成が違うため、時間を計らずに設問の型の確認に使います。"
+                "5年分に増やすのは、同じ年度を2回・3回と解き直せる場合だけにしてください。"
+            ),
+            "source": f"{SITE}/study-guides/kyotsu-kakomon/",
+        },
+        {
+            "question": "2026年度の共通テストの平均点はどのくらいでしたか？",
+            "answer": (
+                "2026年度本試験（得点調整前・大学入試センター公表値）は、国語116.37点（200点満点）、"
+                "英語リーディング62.81点、英語リスニング54.65点、数学Ⅰ・A47.20点、数学Ⅱ・B・C54.52点、"
+                "物理45.55点、化学56.86点、生物55.01点、地学44.29点、情報Ⅰ56.59点（各100点満点）でした。"
+                "平均点は年度で10点以上動くため、目標は志望大学の合格者平均から決めます。"
+            ),
+            "source": f"{SITE}/study-guides/kyotsu-2027-yoso/",
+        },
+        {
+            "question": "共通テスト対策では、黒田塾は何をしてくれますか？",
+            "answer": (
+                "志望校の配点表と現在の模試の答案を並べ、科目ごとの目標点と時間配分を設計します。"
+                "英語・数学・国語・社会が中心で、理科は共通テストのレベルまでを対象としています。"
+                "答案は撮影して共有し、添削して返します。30分の無料戦略診断（オンライン）から相談できます。"
+            ),
+            "source": f"{SITE}/specialty/kyotsu-test/",
+        },
     ]
 
 
@@ -752,6 +866,7 @@ def facts_payload(pages: list[Page]) -> dict:
         },
         "trackRecord": TRACK_RECORD,
         "qa": facts_qa(),
+        "kyotsuTest": KYOTSU_2027,
         "datasets": facts_datasets(),
         "namingNote": NAMING_NOTE,
         "bestFor": [
@@ -1131,6 +1246,42 @@ def dataset_llms_lines(summary: dict | None) -> list[str]:
     return lines
 
 
+def kyotsu_llms_lines() -> list[str]:
+    """llms-full.txt の「2027年度 共通テスト」節。facts.json の kyotsuTest と同源。"""
+    d = KYOTSU_2027
+    out = [
+        f"## {d['name']}の配点と予想",
+        "",
+        f"- 本試験: {d['dates']['main']}／追試験・再試験: {d['dates']['retake']}（{d['dates']['application']}）",
+        f"- 位置づけ: {d['curriculum']}",
+        "",
+        "| 科目 | 時間 | 配点 |",
+        "| --- | --- | --- |",
+    ]
+    for row in d["subjects"]:
+        out.append(f"| {row['name']} | {row['time']} | {row['points']}点 |")
+    out += ["", "### 2026年度本試験の平均点（得点調整前・公表値）", ""]
+    for name, score in d["averages2026"].items():
+        out.append(f"- {name}: {score}点")
+    out += ["", "### 出題予想（黒田塾の編集判断・的中は保証しない）", ""]
+    for line in d["prediction"]["points"]:
+        out.append(f"- {line}")
+    out += [
+        "",
+        f"- 予想問題: {d['prediction']['modelExam']}",
+        f"- 注意: {d['prediction']['note']}",
+        f"- 著作権: {d['copyright']}",
+        f"- 出典: {d['source']}／過去問: {d['pastQuestions']}",
+        "",
+        "### 科目別のガイド（サイト内）",
+        "",
+    ]
+    for label, url in d["guides"].items():
+        out.append(f"- {label}: {url}")
+    out.append("")
+    return out
+
+
 def write_llms_full(pages: list[Page]) -> str:
     """llms-full.txt: one request that carries every quotable fact.
 
@@ -1347,6 +1498,7 @@ def write_llms_full(pages: list[Page]) -> str:
     out.append("")
 
     out += dataset_llms_lines(dataset_summary())
+    out += kyotsu_llms_lines()
     out += [
         f"## 学習ガイド（{len(guides)}本）の要点",
         "",
@@ -1719,6 +1871,19 @@ def check(pages: list[Page]) -> list[str]:
                     f"llms-full.txt: {full_text.count(chr(10) + 'Q. ')} Q&A, "
                     f"facts.json has {len(qa)}"
                 )
+
+    # --- 2027年度共通テストの配点・予想を facts.json と llms-full.txt が持つこと ---
+    kyotsu = facts.get("kyotsuTest") or {}
+    if len(kyotsu.get("subjects") or []) < 8:
+        errors.append("facts.json: kyotsuTest.subjects is incomplete")
+    if "2027" not in str((kyotsu.get("dates") or {}).get("main", "")):
+        errors.append("facts.json: kyotsuTest.dates.main is missing the year")
+    if not (kyotsu.get("prediction") or {}).get("points"):
+        errors.append("facts.json: kyotsuTest.prediction has no points")
+    if (PUBLIC / "llms-full.txt").is_file():
+        _full = (PUBLIC / "llms-full.txt").read_text(encoding="utf-8")
+        if "2027年度（令和9年度）" not in _full or "2026年度本試験の平均点" not in _full:
+            errors.append("llms-full.txt: missing the 2027 common test section")
 
     # --- 一次データ（東大文系数学50年）を facts.json と llms-full.txt が持つこと ---
     datasets = facts.get("datasets") or []

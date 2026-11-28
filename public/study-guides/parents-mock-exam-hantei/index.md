@@ -134,7 +134,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [志望校を下げるべきか迷ったとき](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
+- [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
 - [大学受験で親ができること](https://kurodaschool.jp/study-guides/parents-university-exam/)（保護者）
 - [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（保護者）

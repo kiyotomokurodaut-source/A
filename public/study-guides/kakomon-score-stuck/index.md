@@ -125,7 +125,8 @@ LINEで無料相談・登録1分
 
 - [東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/)（過去問）
 - [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（過去問）
-- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（過去問）
+- [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（過去問）
+- [共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)（過去問）
 
 ## 関連する専門対策ページ
 
