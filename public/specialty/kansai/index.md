@@ -121,7 +121,7 @@ LINEで無料相談・登録1分
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
 - [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
-- [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)
+- [神戸大学の専門対策](https://kurodaschool.jp/specialty/kobe/)
 - [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
 - [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
 

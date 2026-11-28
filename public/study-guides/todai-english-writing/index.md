@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 東大英語の英作文を、自作答案・和訳・誤答例で練習する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年11月29日
 
 解説制作：黒田塾（AI補助）｜指導担当： [黒田清友](https://kurodaschool.jp/about/)｜更新：2026年11月26日
 
@@ -166,7 +166,7 @@ LINEで無料相談・登録1分
 - [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
 - [東大英語対策の全体像](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・東大）
 - [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)（英語）
-- [共通テスト英語で時間が足りない](https://kurodaschool.jp/study-guides/kyotsu-english-time/)（英語）
+- [共テ英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)（英語）
 
 ## 関連する専門対策ページ
 

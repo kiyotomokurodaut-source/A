@@ -220,7 +220,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 大阪大学への合格実績はありますか？
 
-黒田塾では、合格した大学名と人数の一覧は掲載していません。公開できる指導内容は [指導事例](https://kurodaschool.jp/cases/)で紹介しており、大阪大学への合格実績を個別にうたうことはしていません。対策は、現在の答案と志望学部の配点から設計します。掲載事例から合格率を計算したり、同じ結果を保証したりすることはできません。
+黒田塾全体では、累計50人以上の指導実績があり、合格実績は東京大学・慶應義塾大学・医学部・難関中学・外国語大学など多数です。大阪大学への合格実績を個別に謳うことはしていません。対策は現在の答案と志望学部の配分から設計します。
 
 添削や相談だけを頼めますか？
 
@@ -262,5 +262,14 @@ LINEで無料相談・登録1分
 [無料の阪大・配点診断へ](https://kurodaschool.jp/contact/?topic=specialty-osaka-strategy&source=site#consultation-flow)
 
 [単発添削（1答案3,000円）・スポット相談（60分12,000円）の料金を見る](https://kurodaschool.jp/pricing/)
+
+## 関西の大学対策
+
+同じ系列のページです。志望校・環境が近いものを選んでください。
+
+- [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
+- [大阪府の大学受験対策](https://kurodaschool.jp/specialty/osaka-fu/)
+- [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

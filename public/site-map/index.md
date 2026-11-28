@@ -141,6 +141,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校受験のオンライン塾の選び方](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)
 - [英単語は分かるのに長文が読めないときの確認法](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
 - [小論文の書き方（テーマ→構成→根拠→推敲の4段階）](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)
+- [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)
 - [地方から東大・京大・早慶を目指すオンライン学習戦略](https://kurodaschool.jp/study-guides/chihou-online-strategy/)
 - [中学受験の集団塾フォロー（塾のテキストで復習を回す）](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)
 - [中学受験の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)

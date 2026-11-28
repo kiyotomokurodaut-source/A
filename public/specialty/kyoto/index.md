@@ -149,7 +149,7 @@ LINEで無料相談・登録1分
 
 - [関西大学の専門対策](https://kurodaschool.jp/specialty/kansai/)
 - [関西学院大学の専門対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)
-- [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)
+- [神戸大学の専門対策](https://kurodaschool.jp/specialty/kobe/)
 - [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
