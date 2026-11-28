@@ -2,7 +2,7 @@
 title: "国公立大学の専門対策｜二次試験と共通テストの個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kokkouritsu/"
 description: "国公立大学の入試は、共通テストの配点と二次試験の記述の比重を大学ごとに読み分けることが出発点です。千葉大・横浜国立大・東京都立大・埼玉大・筑波大など、志望校の配点から逆算した計画と記述添削を東大卒講師が担当します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 国公立専門対策。
@@ -121,7 +121,7 @@ LINEで無料相談・登録1分
 - [医学部受験の分担型対策](https://kurodaschool.jp/specialty/igakubu-buntan/)
 - [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)
 - [再受験・社会人の大学受験専門対策](https://kurodaschool.jp/specialty/saijuken/)
-- [二次試験・記述対策](https://kurodaschool.jp/specialty/nijishiken/)
+- [仮面浪人・在学中の再受験](https://kurodaschool.jp/specialty/kamen-ronin/)
 
 ## あわせて読む学習ガイド（無料）
 

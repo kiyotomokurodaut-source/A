@@ -55,6 +55,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [浪人生専門対策](https://kurodaschool.jp/specialty/ronin/)
 - [部活引退後の受験専門対策](https://kurodaschool.jp/specialty/bukatsu-intai/)
 - [帰国生・海外在住の受験専門対策](https://kurodaschool.jp/specialty/kikokusei/)
+- [仮面浪人・在学中の再受験](https://kurodaschool.jp/specialty/kamen-ronin/)
 - [再受験・社会人の受験専門対策](https://kurodaschool.jp/specialty/saijuken/)
 - [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)
 - [不登校・通信制専門対策](https://kurodaschool.jp/specialty/futoukou-tsushin/)
@@ -134,6 +135,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/)
 - [英単語は分かるのに長文が読めないときの確認法](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
+- [中学受験の集団塾フォロー（塾のテキストで復習を回す）](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)
 - [中学受験の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)
 - [無料の学習シートと例題を、困っていることから選ぶ](https://kurodaschool.jp/study-guides/)
 - [共通テスト英語で時間が足りないとき：読む速さの前に、止まる作業を分ける](https://kurodaschool.jp/study-guides/kyotsu-english-time/)

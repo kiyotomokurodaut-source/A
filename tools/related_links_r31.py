@@ -383,7 +383,7 @@ HUBS = {
         "gokaku-happyo-tetsuzuki",
     ],
     "/junior-high-exam/": [
-        "homework-priorities", "kakomon-start-timing",
+        "chugaku-juku-follow", "homework-priorities", "kakomon-start-timing",
         "chugaku-juken-12gatsu-shutsugan", "parents-koekake",
         "junior-high-online-tutoring", "teiki-test-juken-ryoritsu",
         "winter-chugakusei", "summer-break-study-plan", "winter-break-study-plan",
@@ -590,7 +590,7 @@ CLUSTERS = [
     ]),
     ("二次試験・記述の対策", [
         "/specialty/nijishiken/", "/specialty/kokkouritsu/", "/specialty/igakubu-buntan/",
-        "/specialty/ronin/", "/specialty/saijuken/",
+        "/specialty/ronin/", "/specialty/saijuken/", "/specialty/kamen-ronin/",
     ]),
     ("東大の科目別対策", [
         "/specialty/todai-bunkei/", "/specialty/todai-kokugo/", "/specialty/sugaku/",

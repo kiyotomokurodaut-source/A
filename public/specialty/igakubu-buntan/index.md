@@ -2,7 +2,7 @@
 title: "医学部受験の分担型対策｜文系科目と面接｜黒田塾"
 url: "https://kurodaschool.jp/specialty/igakubu-buntan/"
 description: "医学部受験を目指す受験生向けに、黒田塾が担当できる文系科目・共通テスト・小論文・面接と学習計画の分担型対策をまとめました。理科は指導対象外のため、他科目との役割分担を正直に整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 医学部受験の分担型対策。
@@ -122,8 +122,8 @@ LINEで無料相談・登録1分
 
 - [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)
 - [再受験・社会人の大学受験専門対策](https://kurodaschool.jp/specialty/saijuken/)
+- [仮面浪人・在学中の再受験](https://kurodaschool.jp/specialty/kamen-ronin/)
 - [二次試験・記述対策](https://kurodaschool.jp/specialty/nijishiken/)
-- [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)
 
 ## あわせて読む学習ガイド（無料）
 
