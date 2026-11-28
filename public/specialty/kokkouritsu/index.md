@@ -93,6 +93,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 国公立二次の英語（自由英作文・和文英訳・英文和訳・要約）は [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)で、設問の型ごとに直す場所を整理しています。
 
+国公立二次の地歴論述（日本史・世界史）は [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)で、読む・選ぶ・配るの3段階と、字数帯ごとの要素の絞り方から整理しています。
+
 LINEで無料相談・登録1分
 
 ## 国公立大学の対策を、現在地から組み直す

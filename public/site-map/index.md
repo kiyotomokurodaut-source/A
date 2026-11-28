@@ -133,6 +133,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 無料の学習ガイド
 
+- [地歴論述の添削（日本史・世界史）](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)
 - [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)
 - [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)
 - [数学の記述答案の書き方と添削（東大・京大・早慶）](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)
