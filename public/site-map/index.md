@@ -118,6 +118,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [お茶の水女子大学専門対策](https://kurodaschool.jp/specialty/ochanomizu/)
 - [東京学芸大学専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)
 - [名古屋大学専門対策](https://kurodaschool.jp/specialty/nagoya/)
+- [東北大学専門対策](https://kurodaschool.jp/specialty/tohoku/)
+- [九州大学専門対策](https://kurodaschool.jp/specialty/kyushu/)
 - [ICU（国際基督教大学）専門対策](https://kurodaschool.jp/specialty/icu/)
 - [東大前駅周辺の大学受験対策](https://kurodaschool.jp/specialty/todaimae/)
 - [本郷三丁目駅周辺の大学受験対策](https://kurodaschool.jp/specialty/hongo-sanchome/)

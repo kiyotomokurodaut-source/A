@@ -1,7 +1,7 @@
 # 黒田塾 深掘りSEO/AIO診断（第11弾・新観点）
 
 - 実行日: 2026-11-29
-- 対象: インデックス対象 281ページ（総HTML 282）
+- 対象: インデックス対象 283ページ（総HTML 284）
 - 観点: 62（既存82観点とは重複しない新観点。PASS 62 / WARN 0 / FAIL 0）
 
 ## カテゴリ別
@@ -30,7 +30,7 @@
 | 102 | Delivery | LCP画像の preload（トップのヒーロー画像） | PASS | preload あり |
 | 103 | Delivery | 大きい画像の srcset（モバイルへの過大配信を避ける） | PASS | srcset なし 0件 |
 | 104 | Delivery | 1ページの参照CSS合計 ≤ 70KB | PASS | 超過 0件（中央値 58KB） |
-| 1051 | Delivery | 未使用スタイルシートを読み込まない（安全に外せるもの） | PASS | 未使用CSSのあるページ 0/282（） |
+| 1051 | Delivery | 未使用スタイルシートを読み込まない（安全に外せるもの） | PASS | 未使用CSSのあるページ 0/284（） |
 | 105 | Delivery | インラインCSS ≤ 6KB/ページ | PASS | 超過 0件 |
 | 106 | Delivery | インラインJS（JSON-LD以外）≤ 1KB/ページ | PASS | 超過 0件 |
 | 107 | Delivery | 参照アセット全てに Cache-Control 規則 | PASS | 規則なし 0件 |
@@ -44,9 +44,9 @@
 | 115 | Crawl | 更新日の三重一致（last-modified・sitemap・dateModified） | PASS | 不一致 0件 |
 | 116 | Crawl | sitemap の lastmod が ISO 形式・未来日なし | PASS | 不備 0件 |
 | 117 | Crawl | target=_blank の外部リンクに rel=noopener | PASS | noopener なし 0件 |
-| 118 | Crawl | 公的・学術ドメイン（go.jp/ac.jp）への一次情報参照 | PASS | 14ドメイン: juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.dnc.ac.jp, www.hit-u.ac.jp, www.keio.ac.jp, www.kobe-u.ac.jp, www.kyoto-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.nagoya-u.ac.jp, www.office.kobe-u.ac.jp, www.osaka-u.ac.jp, www.s.u-tokyo.ac.jp, www.u-tokyo.ac.jp |
+| 118 | Crawl | 公的・学術ドメイン（go.jp/ac.jp）への一次情報参照 | PASS | 17ドメイン: admissions.tohoku.ac.jp, juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.dnc.ac.jp, www.hit-u.ac.jp, www.keio.ac.jp, www.kobe-u.ac.jp, www.kyoto-u.ac.jp, www.kyushu-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.nagoya-u.ac.jp, www.office.kobe-u.ac.jp, www.osaka-u.ac.jp, www.s.u-tokyo.ac.jp, www.tohoku.ac.jp, www.u-tokyo.ac.jp |
 | 119 | Crawl | 404ページの noindex と回遊リンク（20本以上） | PASS | noindex=あり / 内部リンク 54本 |
-| 120 | Crawl | 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消） | PASS | 2本未満 0/281 |
+| 120 | Crawl | 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消） | PASS | 2本未満 0/283 |
 | 121 | On-Page | title の表示幅 ≤ 66（SERPで切れない） | PASS | 66超 0件（最大 0） |
 | 122 | On-Page | description ≤ 120字（読み切れる長さ） | PASS | 120字超 0件（最大 0字） |
 | 123 | On-Page | H1 が title の主題語（3文字n-gram）を含む | PASS | 不一致 0件 |
@@ -64,18 +64,18 @@
 | 134 | Schema | FAQPage の質問が画面上にも表示されている | PASS | 非表示 0件 |
 | 135 | Schema | FAQ回答が30字以上（AIが引用できる完結した文） | PASS | 30字未満 0件（40字未満は 37件） |
 | 136 | Schema | Article の必須6プロパティ | PASS | 109記事中 不足 0件 |
-| 137 | Schema | Service に serviceType / provider / areaServed | PASS | 158件中 不足 0件 |
+| 137 | Schema | Service に serviceType / provider / areaServed | PASS | 160件中 不足 0件 |
 | 138 | Schema | Course の offers に price / priceCurrency | PASS | 14件中 不足 0件 |
 | 139 | Schema | 構造化データの料金が料金ページの本文と一致 | PASS | Offer価格 5種 / 本文にない額 0件 |
 | 140 | Schema | 全JSON-LDがパースでき @context を持つ | PASS | @context欠 0件 / パース不能 0件 |
-| 141 | AIO | llms.txt の各リンク行に説明文 | PASS | 280行中 説明なし 0件 |
-| 142 | AIO | llms-full.txt が全ページのURLを網羅 | PASS | 未収録 0/281 |
-| 143 | AIO | facts.json のQ&A 出典URLが実在ページ | PASS | 70問中 不達 0件 |
+| 141 | AIO | llms.txt の各リンク行に説明文 | PASS | 282行中 説明なし 0件 |
+| 142 | AIO | llms-full.txt が全ページのURLを網羅 | PASS | 未収録 0/283 |
+| 143 | AIO | facts.json のQ&A 出典URLが実在ページ | PASS | 74問中 不達 0件 |
 | 144 | AIO | facts.json の料金が料金ページと一致 | PASS | facts 5件 / 料金ページにない額 0件 |
 | 145 | AIO | 全ページの .md があり見出し数が一致（±2） | PASS | 不備 0件 |
 | 146 | AIO | .md に title / description / updated のフロントマター | PASS | 不足 0件 |
 | 147 | AIO | .md・facts.json・llms-full.txt の Content-Type 明示 | PASS | 未設定 0件 |
-| 148 | AIO | Markdown版のカバレッジ（全インデックス対象ページ） | PASS | 281/281ページ |
+| 148 | AIO | Markdown版のカバレッジ（全インデックス対象ページ） | PASS | 283/283ページ |
 | 149 | CRO | viewport でピンチズームを禁止していない | PASS | 禁止 0件 |
 | 150 | CRO | スマホ追従バーと本文の重なりを回避（bodyの下余白） | PASS | body padding-bottom あり |
 | 151 | CRO | 主要CTAのタップ領域44px以上（CSS） | PASS | min-height 44px以上の宣言 55件 |
