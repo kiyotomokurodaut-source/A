@@ -56,6 +56,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 東大の英語にはリスニングも含まれ、読む・書く・聞くを一つの試験の中で行き来します。普段の学習でも、長文読解とリスニングを切り離さず、同じ題材で確認する進め方が有効です。こうした科目内の配分も、答案と音声教材の取り組み状況を見ながら調整します。
 
+東大文系の記述答案は、科目ごとの添削ガイドで直し方を確認できます。 [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削（日本史・世界史）](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。東大は設問ごとに字数が分かれるため、短い設問ほど因果を省かないことを先に確かめてください。
+
 ## 文系数学の教材と学習ガイド
 
 東大文系数学の対策教材は、BOOTH「東大黒田塾」で公開しています。自学の教材として使うほか、受講中は進捗に合わせて組み合わせることもできます。

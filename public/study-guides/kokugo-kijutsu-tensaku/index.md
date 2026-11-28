@@ -185,6 +185,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（古文）
 - [漢文句法の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho/)（漢文）
 
+## 同じ順番で見る、他の教科の添削ガイド
+
+答案の直し方は、科目が変わっても順番は同じです。設問の要求を読み、要素を拾い、並べ、字数に収める。この順番のどこで崩れているかを見て、次に直す一点を決めます。他の教科のガイドも、同じ順番で見る点を科目ごとに整理しています。
+
+- [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)
+- [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)
+- [地歴論述の添削（日本史・世界史）](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)
+
 ## 関連する専門対策ページ
 
 この記事の内容とあわせて、 [国語の専門対策](https://kurodaschool.jp/specialty/kokugo/)・ [二次試験・記述対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/) で対策の進め方を整理しています。自分の状況に近いページからご覧ください。

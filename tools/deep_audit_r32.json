@@ -198,8 +198,9 @@
       "id": 118,
       "name": "公的・学術ドメイン（go.jp/ac.jp）への一次情報参照",
       "status": "PASS",
-      "detail": "9ドメイン: nyushi.hosei.ac.jp, www.dnc.ac.jp, www.hit-u.ac.jp, www.keio.ac.jp, www.kyoto-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.s.u-tokyo.ac.jp, www.u-tokyo.ac.jp",
+      "detail": "10ドメイン: juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.dnc.ac.jp, www.hit-u.ac.jp, www.keio.ac.jp, www.kyoto-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.s.u-tokyo.ac.jp, www.u-tokyo.ac.jp",
       "samples": [
+        "juken.hit-u.ac.jp",
         "nyushi.hosei.ac.jp",
         "www.dnc.ac.jp",
         "www.hit-u.ac.jp",
@@ -448,7 +449,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "54問中 不達 0件",
+      "detail": "58問中 不達 0件",
       "samples": [],
       "note": ""
     },

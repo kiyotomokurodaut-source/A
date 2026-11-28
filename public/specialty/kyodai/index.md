@@ -52,6 +52,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 京大の国語は、現代文・古文・漢文のいずれも記述が中心で、字数や設問の指示に沿って根拠を書く力が問われます。答案の組み立て方は「 [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)」、直前期の仕上げ方は「 [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)」にまとめました。
 
+京都大学の記述・論述の答案は、科目ごとの添削ガイドで直し方を確認できます。 [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削（日本史・世界史）](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。国語・数学・英語・地歴のどれも、設問の要求を読み、要素を拾い、並べ、字数に収める順番で見ます。
+
 ## 京都大学の入試方式と、学部別の配点（2026年度）
 
 *京都大学 一般選抜（前期日程）の配点。令和8年度学生募集要項の記載による*

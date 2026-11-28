@@ -199,6 +199,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（記述）
 
+## 同じ順番で見る、他の教科の添削ガイド
+
+答案の直し方は、科目が変わっても順番は同じです。設問の要求を読み、要素を拾い、並べ、字数に収める。この順番のどこで崩れているかを見て、次に直す一点を決めます。他の教科のガイドも、同じ順番で見る点を科目ごとに整理しています。
+
+- [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)
+- [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)
+- [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)
+
 ## 関連する専門対策ページ
 
 この記事の内容とあわせて、 [社会の専門対策](https://kurodaschool.jp/specialty/shakai/)・ [二次試験・記述対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/) で対策の進め方を整理しています。志望校に近いページからご覧ください。

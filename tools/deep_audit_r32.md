@@ -44,7 +44,7 @@
 | 115 | Crawl | 更新日の三重一致（last-modified・sitemap・dateModified） | PASS | 不一致 0件 |
 | 116 | Crawl | sitemap の lastmod が ISO 形式・未来日なし | PASS | 不備 0件 |
 | 117 | Crawl | target=_blank の外部リンクに rel=noopener | PASS | noopener なし 0件 |
-| 118 | Crawl | 公的・学術ドメイン（go.jp/ac.jp）への一次情報参照 | PASS | 9ドメイン: nyushi.hosei.ac.jp, www.dnc.ac.jp, www.hit-u.ac.jp, www.keio.ac.jp, www.kyoto-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.s.u-tokyo.ac.jp, www.u-tokyo.ac.jp |
+| 118 | Crawl | 公的・学術ドメイン（go.jp/ac.jp）への一次情報参照 | PASS | 10ドメイン: juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.dnc.ac.jp, www.hit-u.ac.jp, www.keio.ac.jp, www.kyoto-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.s.u-tokyo.ac.jp, www.u-tokyo.ac.jp |
 | 119 | Crawl | 404ページの noindex と回遊リンク（20本以上） | PASS | noindex=あり / 内部リンク 54本 |
 | 120 | Crawl | 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消） | PASS | 2本未満 0/278 |
 | 121 | On-Page | title の表示幅 ≤ 66（SERPで切れない） | PASS | 66超 0件（最大 0） |
@@ -70,7 +70,7 @@
 | 140 | Schema | 全JSON-LDがパースでき @context を持つ | PASS | @context欠 0件 / パース不能 0件 |
 | 141 | AIO | llms.txt の各リンク行に説明文 | PASS | 277行中 説明なし 0件 |
 | 142 | AIO | llms-full.txt が全ページのURLを網羅 | PASS | 未収録 0/278 |
-| 143 | AIO | facts.json のQ&A 出典URLが実在ページ | PASS | 54問中 不達 0件 |
+| 143 | AIO | facts.json のQ&A 出典URLが実在ページ | PASS | 58問中 不達 0件 |
 | 144 | AIO | facts.json の料金が料金ページと一致 | PASS | facts 5件 / 料金ページにない額 0件 |
 | 145 | AIO | 全ページの .md があり見出し数が一致（±2） | PASS | 不備 0件 |
 | 146 | AIO | .md に title / description / updated のフロントマター | PASS | 不足 0件 |

@@ -52,6 +52,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 また、慶應は学部ごとに試験日や科目が分散しているため、併願の組み立て次第で直前期の負担が大きく変わります。第一志望の学部の過去問に集中できるよう、出願と受験の日程も含めて早めに全体像を決めておくことが、仕上げの質を左右します。
 
+慶應義塾大学の記述・論述・小論文の答案は、科目ごとの添削ガイドで直し方を確認できます。 [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削（日本史・世界史）](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。設問の条件を答案の外に書き出し、要素の過不足を確かめるところから始めます。
+
 ## 対策の進め方
 
 | 段階 | 主な目的 | 終了条件の例 |

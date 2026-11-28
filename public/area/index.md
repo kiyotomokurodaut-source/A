@@ -36,6 +36,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 通塾の移動がないぶん、その時間を演習と復習に回せます。進め方の詳細は [オンライン個別指導のページ](https://kurodaschool.jp/online-tutoring/)にまとめました。
 
+答案の添削は、住んでいる地域にかかわらず同じ内容です。科目ごとの直し方は [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削（日本史・世界史）](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)に、設問の条件分解から書き直しの単位まで整理しています。答案は撮影して送れるため、通話が難しい日も進められます。
+
 地方から東大・京大・早慶を目指す場合に、都市部との差が出やすい受験情報・答案添削の機会・過去問演習のペース管理をどう埋めるかは、「 [地方から東大・京大・早慶を目指すオンライン学習戦略](https://kurodaschool.jp/study-guides/chihou-online-strategy/)」にまとめました。
 
 ## 全国47都道府県の地域ページ
