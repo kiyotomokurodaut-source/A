@@ -93,6 +93,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 科目ごとの答案の作り方は、国語が [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)、数学が [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)にまとまっています。設問の条件分解と5段階の基準まで、科目ごとに踏み込んでいます。
 
+英語の自由英作文・和文英訳・英文和訳・要約の答案は [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)に、設問タイプ別の観点と書き直しの単位まで整理しています。
+
 LINEで無料相談・登録1分
 
 ## 「二次試験・記述対策」の対策を、現在地から組み直す

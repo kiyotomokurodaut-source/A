@@ -84,6 +84,12 @@ OVERRIDES = {
         ("/study-guides/nijishiken-final-stage/", "記述"),
         ("/study-guides/math-kakuritsu/", "数学"),
     ],
+    "/study-guides/eigo-kijutsu-tensaku/": [
+        ("/study-guides/todai-english-writing/", "英語・英作文"),
+        ("/study-guides/todai-english-summary/", "英語・要約"),
+        ("/study-guides/todai-english-review/", "英語・復習"),
+        ("/study-guides/kijutsu-kakenai/", "記述"),
+    ],
     "/study-guides/chihou-online-strategy/": [
         ("/study-guides/parents-university-exam/", "保護者・大学受験"),
         ("/study-guides/kijutsu-kakenai/", "記述"),

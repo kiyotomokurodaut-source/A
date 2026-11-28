@@ -3435,8 +3435,8 @@ LINEで無料相談・登録1分
 
 - [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述）
 - [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)（記述）
+- [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)（記述）
 - [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（過去問）
-- [共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)（過去問）
 
 ## 関連する専門対策ページ
 

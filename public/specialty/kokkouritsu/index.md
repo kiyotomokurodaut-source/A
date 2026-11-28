@@ -91,6 +91,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 国公立二次の国語と数学の答案は、それぞれ [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)と [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)で、設問の条件分解と5段階の基準から整理しています。
 
+国公立二次の英語（自由英作文・和文英訳・英文和訳・要約）は [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)で、設問の型ごとに直す場所を整理しています。
+
 LINEで無料相談・登録1分
 
 ## 国公立大学の対策を、現在地から組み直す
