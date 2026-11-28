@@ -2,12 +2,12 @@
 title: "共通テスト2027年度の予想と新課程のポイント｜科目別の狙い目｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/"
 description: "2027年度（令和9年度）共通テストの日程・時間割・科目編成を確認し、2026年度の平均点から科目別の狙われる単元と時間配分を整理します。新課程3年目の位置づけと、予想問題の使い方までまとめました。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 2027年度の共通テストは、新課程3年目。日程と科目編成を先に押さえ、科目別の狙い目を決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月29日
 
 2027年度（令和9年度）の大学入学共通テストは、新課程になって3年目の実施です。制度の変更はありませんが、2026年度は物理・情報Ⅰが大きく難化し、国語も平均点が10点以上下がるなど、科目ごとの振れが大きい年でした。この記事では、確定している日程・時間割・科目編成を確認したうえで、2026年度の結果から読める科目別の狙い目と、2027年度の予想問題を使った直前の確認方法を整理します。
 
@@ -163,7 +163,7 @@ LINEで無料相談・登録1分
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
 - [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)（共通テスト）
-- [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)（共通テスト）
+- [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト）
 
 ## 関連する学習ガイド
 

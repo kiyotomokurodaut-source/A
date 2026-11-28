@@ -2,12 +2,12 @@
 title: "共通テストまで6週間、保護者ができること｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/"
 description: "共通テスト本番まで残り6週間。保護者ができることと、やってはいけないことを整理します。生活リズムと体調の支え方、出願・併願の実務の引き受け方、残り6週間の週ごとの目安、本番形式の演習を支える環境づくりまで、家庭でできることをまとめました。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストまで残り6週間、保護者ができること・やってはいけないこと
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 12月に入ると、大学入学共通テスト本番まで残り6週間ほどになります。過去問や予想問題の点数に一喜一憂しやすい時期で、本人だけでなく保護者の側にも焦りが出てきます。
 
@@ -169,10 +169,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト・計画）
 - [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)（共通テスト・計画）
 - [共通テスト理科の対策](https://kurodaschool.jp/study-guides/kyotsu-rika/)（共通テスト・計画）
 - [共通テスト数学Ⅰ・Aの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)（共通テスト・計画）
-- [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（共通テスト・計画）
 
 ## 関連する専門対策ページ
 

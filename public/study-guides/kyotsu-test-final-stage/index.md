@@ -2,12 +2,12 @@
 title: "共通テストまで残り2ヶ月｜直前期の過ごし方と得点の考え方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-test-final-stage/"
 description: "共通テスト本番まで残り約2ヶ月。直前期は新しい教材に手を広げず、形式演習と解き直し、時間配分の確認に絞る時期です。得点調整や自己採点の扱いも含めて、やること・やらないことを整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストまで残り2ヶ月でやること、やらないこと
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月18日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月18日 ｜ 更新日：2026年11月29日
 
 共通テスト本番（1月中旬）まで残り約2ヶ月を切ると、「まだ手を付けていない参考書」「終わっていない苦手単元」が急に目に付くようになります。不安から勉強の範囲を広げたくなる時期ですが、直前期の役割は範囲の拡大ではありません。今まで積み上げてきた力を、本番の得点に変えるための仕上げの時期です。やることを絞るために、まず「やらないこと」から確認します。
 
@@ -143,8 +143,8 @@ LINEで無料相談・登録1分
 
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
+- [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト）
 - [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)（共通テスト）
-- [共通テスト社会（地歴公民）の対策](https://kurodaschool.jp/study-guides/kyotsu-shakai/)（共通テスト）
 
 ## 関連する専門対策ページ
 

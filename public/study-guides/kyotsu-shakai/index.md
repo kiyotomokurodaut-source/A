@@ -2,12 +2,12 @@
 title: "共通テスト社会（地歴公民）の対策｜7科目の配点と選択ルール｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-shakai/"
 description: "共通テスト地理歴史・公民の7科目を、配点・時間・2026年度平均点で整理します。歴史総合の位置づけ、選べない組み合わせ、60分の時間配分、2027年度の狙い目、資料問題の失点防止までまとめました。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストの社会は、科目選択のルールを先に確かめ、60分の配分を決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月29日
 
 共通テストの地理歴史・公民は、地理総合・地理探究、歴史総合・日本史探究、歴史総合・世界史探究、公共・倫理、公共・政治経済、地理総合／歴史総合／公共の6科目から最大2科目を選びます。2026年度の平均点は62〜64点台で、英語や数学より高い水準ですが、資料問題の読み取りで差がつきます。この記事では、選択ルール、科目別の平均点、60分の時間配分、2027年度の狙い目、失点の防ぎ方を整理します。
 
@@ -147,7 +147,7 @@ LINEで無料相談・登録1分
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
 - [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)（共通テスト）
-- [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)（共通テスト）
+- [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト）
 
 ## 関連する学習ガイド
 

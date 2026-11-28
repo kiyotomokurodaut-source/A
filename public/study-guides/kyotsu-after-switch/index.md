@@ -2,12 +2,12 @@
 title: "共通テスト後の切り替え方｜二次対策への移行手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-after-switch/"
 description: "共通テストが終わった後の切り替え方を整理します。自己採点と出願判断を先に終わらせる手順、気持ちの整理の仕方、二次試験の記述形式へ戻す移行方法、出願と日程の実務までをまとめました。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト後は「結果を引きずらない仕組み」で二次対策へ切り替える
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 共通テストが終わると、自己採点の結果に気持ちが引っ張られ、「もう二次どころではない」「出願をどうするかで頭がいっぱい」という状態になりやすい時期です。しかし国公立の二次試験や私立の個別試験までは、まだ数週間あります。切り替えが早い人ほど、この期間で記述の勘を取り戻し、得点を積み増せます。
 
@@ -125,7 +125,7 @@ LINEで無料相談・登録1分
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
 - [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)（共通テスト）
-- [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)（共通テスト）
+- [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト）
 
 ## 関連するガイドと専門対策ページ
 

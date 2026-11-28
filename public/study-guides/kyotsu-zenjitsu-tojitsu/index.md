@@ -2,12 +2,12 @@
 title: "共通テスト前日・当日の過ごし方｜受験生向け｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/"
 description: "共通テスト前日と当日の過ごし方を受験生本人向けに整理します。前日の勉強の切り上げ方、持ち物と会場の確認、睡眠と食事、当日の時間の使い方、1日目の夜の過ごし方までをまとめました。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト前日・当日は、新しいことをせず「いつも通り」を守る
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 共通テストの前日になると、「まだできることがあるはず」と焦って新しい問題集を開いたり、夜遅くまで詰め込んだりしがちです。しかし前日と当日に伸びる得点は、新しい知識ではなく、当日のコンディションと、いつも通りの手順を守れるかどうかで決まります。前日は「確認と準備の日」、当日は「いつもの演習と同じ手順で解く日」と決めてください。
 
@@ -124,9 +124,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
+- [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト）
 - [共通テストまで残り2ヶ月](https://kurodaschool.jp/study-guides/kyotsu-test-final-stage/)（共通テスト）
 - [共通テスト社会（地歴公民）の対策](https://kurodaschool.jp/study-guides/kyotsu-shakai/)（共通テスト）
-- [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（共通テスト）
 
 ## 関連するガイドと専門対策ページ
 
