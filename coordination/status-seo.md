@@ -1478,3 +1478,95 @@ MARCH比較表の大学名、京大の併用表も同じ方法で整えた。ス
   検索APIの断片（米国リージョン）に限られる。
 - 47都道府県ページは1本あたり本文 3,100〜3,300字・H2 11〜12本で、薄いページは見当たらなかった。
   地方向けの共通の受け皿を新設したので、次弾は県別ページから新ガイドへのリンクを数県だけ試す余地がある。
+
+# 第18弾（2026-11-29 02:15〜 JST・Pickle）
+
+依頼: 「作業を俺が止めるまで回し続けて」。第17弾の申し送り（47県からの導線・
+`/data/todai-bunkei-math-50years/` の押し上げ・記述の科目別強化・facts 42問）を実行した。
+公開は **1回のpush** にまとめた（クレジット節約: 1回push徹底）。
+
+## 1. インデックス実測（作業前・`web_search`／米国リージョンの検索API）
+
+| クエリ | 返ってきた主なURL | 読み取り |
+| --- | --- | --- |
+| `site:kurodaschool.jp/data/todai-bunkei-math-50years/` | 該当なし（0件） | 11/28公開の50年データは**依然未インデックス**（第17弾から変化なし） |
+| `"東大文系数学" 1977 2026 200問 分野別 一覧 無料` | 聖文新社『東京大学数学入試問題50年』・数強塾（12分野303件）・Evolton（1981〜2026）・大学別数学研究室（8年32題）・林俊介（10年40問） | 50年分を扱うのは書籍と当サイトだけ。ただし当サイトは**1本も返らない** |
+| `東大文系数学 50年 出題 分野別 データ` | 同上＋電数図書館（東大文系の年度別一覧） | 他社は8〜35年分。200問・12分野の一覧は競合が薄い領域 |
+| `site:kurodaschool.jp 記述 添削` | kijutsu-kakenai・specialty/nijishiken・nijishiken-final-stage・specialty/kokugo・specialty/chuo・pricing・gendaibun-yomikata | 記述系の主要ページはインデックス済み。**数学・英語の記述専用の見方は返らない** |
+| `"記述" "添削" オンライン 個別指導 国語 答案` | 国語先生.COM・国強塾・LOGIQUE・国語専科オンライン・マナリンク・ココナラ等 | 指名なしでは**黒田塾0本**。他社は「記述答案の毎回添削」を前面に出す |
+| `"数学" 記述 答案 添削 東大 オンライン` | イエナアカデミー・マナリンク・林俊介・臨海セミナー（オンデマンド添削）・マスゼミ等 | 同上。数学の記述添削は他社が強い |
+| `site:kurodaschool.jp 地方 東大 京大 早慶 オンライン 学習戦略` | todai-juku・specialty/・todai-study-plan・university-study-plan・online-tutoring・contact・faq・specialty/todai-bunkei | 第17弾の `chihou-online-strategy` は**直接は返らない**（被リンク4→6では足りない） |
+| `site:kurodaschool.jp`（一般） | shutsugan-tetsuzuki・math-suretsu・gendaibun-yomikata・parents-mock-exam-hantei・nihonshi-nagare・math-bisekibun・sekaishi-yoko・taicho-suimin-mental | 学習ガイド本体はインデックス済み |
+| `"黒田塾" 東大 オンライン 個別指導 添削` | 自社の todai-juku・/・specialty/todai-bunkei・pricing・university-exam・faq・online-tutoring・specialty/ | 指名検索では主要ページが返る |
+
+**読み取り**: ①50年データは未インデックスで、検索語でも拾われていない → トップと数学ページから
+強いリンクを足す。②「記述・添削」の一般語では他社のみ → 記述3ページに採点観点と添削の出し方を足す。
+③地方ガイドは被リンク不足 → 47県すべてから文脈リンクを張る（第17弾の申し送り）。
+
+## 2. 47都道府県ページからの導線（47本）
+
+- `/specialty/<pref>/` の47ページすべてで、`#access`（オンライン受講の進め方）の末尾に
+  「〈県名〉から東大・京大・早慶を目指す場合に…」の一文と `/study-guides/chihou-online-strategy/`
+  への文脈リンクを追加（県名を入れてページごとに文が変わる）。`/specialty/tokyo/` は `#access` を
+  持たないため、FAQの直後・`cta-box` の前に置いた。47/47ページで追加を確認。
+- 新ガイドの被リンクは 6 → **53**（47県＋/area/・nijishiken・for-parents・kokkouritsu 等）。
+
+## 3. 50年データの押し上げ
+
+- トップ `/` の文系数学教材（BOOTH）の節に、`/data/todai-bunkei-math-50years/`（1977〜2026年・
+  200問・無料）へのリンクを追加。
+- `/math-support/` の自作例題の節にも同じリンクを追加（数学の入口から方針の傾向データへ）。
+- 既存の被リンク10本（site-map・materials・university-exam・/data/・specialty/sugaku・
+  specialty/todai-bunkei・todai-juku・todai-kakomon-review・todai-bunkei-math-strategy・
+  todai-math-review）に、トップと/math-support/を加えて **12本**に。
+
+## 4. 記述・添削の3ページ強化
+
+- **`/study-guides/kijutsu-kakenai/`**
+  - `#kijutsu-grading`：科目別の採点観点表（5科目×「答案で見る点（上から順に）／減点になりやすい
+    書き方／書き直しの単位」）。配点・採点基準は大学・学部・年度で異なるため点数は断定しない。
+  - `#kijutsu-submit`：答案の出し方5手順（問題と答案をそろえる→自己採点→添削→書き直す→
+    書き直しを見てもらう）と、単発添削1答案3,000円・週1回は月4通・週2/3回は無制限、LINE導線。
+  - `#kijutsu-rewrite-example`：自作例（実在の入試問題ではないと明記）で、直す前／直した後を
+    「根拠・設問の要求・字数」の3点で並べた表。
+  - FAQ 2問（添削で何を指摘するか／答案は何通まで）。目次にも3項目を追記。
+- **`/study-guides/todai-bunkei-math-strategy/`**
+  - `#math-kijutsu-grading`：数学の答案で減点になりやすい5段階（方針・条件の使用・場合分け・
+    論証・結論）の表と直し方。途中答案も対象であること、添削の回数、50年データ（図形と方程式49問・
+    微積分42問・確率31問）へのリンク。FAQ 1問（途中答案の添削）。
+- **`/study-guides/nihonshi-nagare/`**
+  - `#nihonshi-ronjutsu`：地歴の論述を問いの型（原因・影響・比較・変化）で書く表（拾う要素／
+    答案の型／減点になりやすい書き方）、添削の回数、世界史ガイドへのリンク。FAQ 1問。目次に追記。
+
+## 5. AIO
+
+- `facts.json` の引用用Q&Aを **38→42問**（47都道府県からの受講／数学の記述で見る5段階／
+  現代文・古文の記述で見る点／東大文系数学50年データの使い方）。出典URLはすべて実在ページ。
+- `llms.txt`・`llms-full.txt` は build.py の同一正本から同期（Q&A 42問・`.md` 274本）。
+
+## 6. 検証（すべてローカルPASS、push前）
+
+- `python3 build.py --check` → SEO checks passed（274 URL・275ページ・274 Markdown・feed 102）
+- `tools/seo_guard_r17.py` → errors 0（275 HTML / 274 sitemap）
+- `tools/validate_release_r23.py` → 275ページ通過
+- `tools/seo_aio_meo_audit.py` → **PASS 82 / WARN 0 / FAIL 0**
+- `tools/seo_deep_audit_r32.py` → **PASS 62 / WARN 0 / FAIL 0**
+  （初回は #115 更新日の三重一致で、トップの `<meta name="last-modified">` の属性順が
+  `name`→`content` のため置換から漏れ FAIL 1 → 手で 2026-11-29 にそろえて解消）
+- `tools/table_class_r34.py --check` → 0ページ / 0箇所。新しい表はすべて `guide-table`＋`colgroup`
+  （列幅の合計100%）で、金額・数値の列は `white-space:nowrap`。
+- `related_links_r31` 97本・`guides_itemlist_r31` 97件は変更なし（本文追記のみで選定は不変）。
+
+## 7. 線引き
+
+料金5プラン・単価・年間一括・購入条件・`/legal/`・`/privacy/`・オンライン専業（住所・電話の非表示）は
+不変。配点・採点基準・合格や得点の保証は書いていない。記述の例は自作例と明記し、実在の入試問題や
+模範解答を転載していない。他塾・予備校の評価や比較優位の断定も書いていない。
+
+## 8. 申し送り
+
+- 50年データと地方ガイドは、今回の被リンク増（12本・53本）でクロールされやすくなった。
+  次弾はSearch Consoleの所有権確認が入り次第、`/data/todai-bunkei-math-50years/` の
+  インデックス状況を実測で確認する。
+- 記述の一般語（「記述 添削 オンライン」）は他社が強い。次弾は「国公立二次 国語 記述 添削」
+  「東大 数学 答案 書き方」など、科目×形式の複合語での記事を1本ずつ増やす余地がある。

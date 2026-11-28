@@ -2,7 +2,7 @@
 title: "大学受験・中学受験のオンライン個別指導｜東大卒が全回担当｜黒田塾"
 url: "https://kurodaschool.jp/"
 description: "東京大学教育学部卒の代表・黒田清友が、授業も学習管理も最初から最後まで一人で担当する大学受験の個別指導塾。無理な勧誘はせず、相談だけでも歓迎します。簡易AI診断・LINE相談は無料。継続受講は月額24,000円（税込）から。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 大学受験の個別指導塾 · オンライン専業・全国47都道府県対応
@@ -298,6 +298,8 @@ BOOTHで見る ↗](https://kurodajuku.booth.pm/items/9212696) [
 BOOTHで見る ↗](https://kurodajuku.booth.pm/items/9212713)
 
 試し読み（各PDF・冒頭5ページ）： [MARCH文系数学 最短突破](https://kurodaschool.jp/samples/bunkei-march.pdf)／ [早慶文系数学 最短突破](https://kurodaschool.jp/samples/bunkei-sokei.pdf)／ [東大文系数学 最短突破](https://kurodaschool.jp/samples/bunkei-todai.pdf)
+
+[東大文系数学50年データ（1977〜2026年・200問の分野別一覧、無料）を見る →](https://kurodaschool.jp/data/todai-bunkei-math-50years/)
 
 [BOOTHショップ「東大黒田塾」を見る ↗](https://kurodajuku.booth.pm/)
 
