@@ -65,6 +65,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/chihou-online-strategy/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -185,7 +189,19 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/for-parents/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
+      <image:title>担当講師・黒田清友</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/faq/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -793,14 +809,6 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/for-parents/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
-      <image:title>担当講師・黒田清友</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/data/todai-bunkei-math-50years/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
@@ -1126,10 +1134,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/cases/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
 </urlset>

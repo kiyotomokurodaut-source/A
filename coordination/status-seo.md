@@ -1400,3 +1400,81 @@ MARCH比較表の大学名、京大の併用表も同じ方法で整えた。ス
   （`chugaku-juku-follow`・`kamen-ronin`）、今回の新設 `shoronbun-kakikata` をIndexNowで再送する。
 - 総合型・推薦の**書類**（志望理由書・活動報告書）を単発添削3,000円の対象にするかは、運用の判断が必要。
   今回は「申込み時に確認」と表記し、断定していない。本人の指示があれば文言を確定する。
+
+# 第17弾（2026-11-29 02:07〜 JST・Pickle）
+
+依頼: 「作業を俺が止めるまで回し続けて」。第16弾の残件を回収し、**地方・保護者・国公立二次記述**の
+導線を実測から補強した。公開は **1回のpush** にまとめた（クレジット節約: 1回push徹底）。
+
+## 1. インデックス実測（作業前の現状）
+
+`web_search`（米国リージョンの検索API。Google日本の結果とは一致しない）で確認した。
+
+| クエリ | 返ってきた主なURL | 読み取り |
+| --- | --- | --- |
+| `site:kurodaschool.jp/data/todai-bunkei-math-50years/` | 該当URLなし（/ と /downloads/learning-check-4.pdf が返る） | 11/28公開のデータページは依然未インデックス |
+| `site:kurodaschool.jp 小論文の書き方 テーマ 構成 根拠 推敲` | /specialty/shoronbun/・/specialty/sogogata/・/study-guides/ 一覧・kijutsu-kakenai・shibou-riyusho | 第16弾の新設 `shoronbun-kakikata` は一覧経由で本文が拾われる。URL単体は未確認 |
+| `"地方" "オンライン個別指導" 東大 塾` | 他社（赤門アカデミー・Alternative Study・Z会・東大先生・東大ONELINE・MeTULAB・比較記事）のみ | **黒田塾のページが1本も返らない**。地方×難関大の受け皿が薄い → 今回の新設根拠 |
+| `"黒田塾" 保護者 進捗 オンライン個別指導` | /faq/・/for-parents/・/study-coaching/・/online-tutoring/・/about/・/juku/・/pricing/ | 保護者向けの主要ページはインデックス済み。進捗共有・費用の項目は本文に薄い |
+| `"黒田塾" 国公立 二次試験 記述 添削` | /specialty/kokkouritsu/・/specialty/nijishiken/・/study-guides/nijishiken-final-stage/・/kijutsu-kakenai/・/specialty/ | 国公立・二次記述は主要ページが拾われている。科目別の添削基準は未整理 |
+| `site:kurodaschool.jp 仮面浪人 中学受験 集団塾フォロー` | /junior-high-exam/・/specialty/ronin/・/study-guides/ 一覧・junior-high-online-tutoring・/faq/・parents-ronin-handan | 第15弾の新設2ページ（chugaku-juku-follow・kamen-ronin）は直接ヒットせず、親ページが返る |
+| `site:kurodaschool.jp 国公立 二次 記述 添削 保護者 費用` | /specialty/nijishiken/・kokkouritsu・/pricing/・/faq/・nijishiken-final-stage | 記述の専門2ページはインデックス済み |
+
+作業前のライブは `/`・`/for-parents/`・`/specialty/kokkouritsu/`・`/robots.txt` すべて 200
+（Netlify 503 の再発なし）。
+
+## 2. 第16弾の残件回収（目次）
+
+`/specialty/shoronbun/`・`/specialty/sogogata/`・`/specialty/suisen/`・`/specialty/kou1-kou2/` の
+`r7-toc` に、第16弾で追加したセクションの項目を追記した（単発添削・スポット相談／添削の4段階／
+高1後半〜高2末の組み方）。アンカーは各ページの実在IDで、順序は本文の並びに合わせた。
+
+## 3. 「地方から難関大」「保護者の進捗と費用」「国公立二次の記述」
+
+- **新設: `/study-guides/chihou-online-strategy/`（地方から東大・京大・早慶を目指すオンライン学習戦略）**
+  本文 約7,600字（タグ込み30,201字）・H2 13本・表6つ・FAQ 7問・執筆者/公開日/更新日・外部出典なし。
+  差が出やすい場面の整理表（受験情報／添削の機会／過去問のペース／生活と予定）、差を3つに分けた埋め方表、
+  高2・部活ありの週次運用例（架空の一例と明記）、国公立二次の記述4科目（英語・国語・数学・地歴）の
+  見る点と書き直しの単位、保護者が確かめられる進捗表と年間費用表、併用、向かない場合、FAQ 7問、LINE CTA。
+  事実は公開済みの料金表とサイト内の指導方針のみ。地域の優劣や他塾の評価は書いていない。
+- `/for-parents/`：`#progress-sharing`（毎週・添削返却時・月1回の保護者面談で何が分かるかの表）と
+  `#cost-plan`（月額5プラン×12か月と年間一括＝10か月分の額）を追加。FAQ 2問。
+- `/specialty/kokkouritsu/`・`/specialty/nijishiken/`：`#kijutsu-shitai`（二次の記述4科目の見る点と
+  書き直しの単位の表、添削回数＝週1回は月4通・週2回/週3回は無制限・単発3,000円）を追加。
+  目次にも項目を追記し、FAQ 1問ずつ。
+- `/area/`・`/specialty/nijishiken/` から新ガイドへ内部リンク（被リンク4→6）。
+
+## 4. AIO
+
+- `facts.json` の引用用Q&Aを **34→38問**（地方から東大・京大・早慶の対策／保護者による進捗確認／
+  国公立二次の記述の科目範囲／年間の費用）。出典URLはすべて実在ページ（新設ページを含む）。
+- `llms.txt`・`llms-full.txt` は build.py の同一正本から同期。`.md` は274本。
+
+## 5. 検証（すべてローカルPASS、push前）
+
+- `python3 build.py --check` → SEO checks passed（274 URL・275ページ・274 Markdown・feed 102）
+- `tools/seo_guard_r17.py` → errors 0（275 HTML / 274 sitemap）
+- `tools/validate_release_r23.py` → 275ページ通過
+- `tools/seo_aio_meo_audit.py` → **PASS 82 / WARN 0 / FAIL 0**
+  （初回は新ページの質問見出しなし・被リンク4本で WARN 2 → 見出しを質問形にし、/area/ と nijishiken から
+  リンクを追加して解消）
+- `tools/seo_deep_audit_r32.py` → **PASS 62 / WARN 0 / FAIL 0**
+- `tools/table_class_r34.py --check` → 0ページ / 0箇所
+- `related_links_r31` 97本（新ページは OVERRIDES で保護者・記述・過去問・料金の4本）・
+  `guides_itemlist_r31` 97件。`line_cro_r28` は新設ページと変更ページにだけ適用（全ページ再適用はしない）。
+
+## 6. 線引き
+
+料金5プラン・単価・年間一括・購入条件・`/legal/`・`/privacy/`・オンライン専業（住所・電話の非表示）は不変。
+架空の実績・口コミ・`Review`・合格保証は入れていない。地域や学校の優劣、他塾・予備校の評価や
+「やめるよう勧める」表現は書いていない。年間費用の表は公開済み月額の単純計算（12か月・10か月分）で、
+実施回数による調整があることを明記した。確認していない割引・特典・返却日数は書いていない。
+
+## 7. 申し送り
+
+- `/data/todai-bunkei-math-50years/` と第15弾の新設2ページ（`chugaku-juku-follow`・`kamen-ronin`）、
+  今回の `chihou-online-strategy` をIndexNowで送信する（今回送信済み）。
+- Search Console / Bing Webmaster Tools の所有権確認タグは依然未設定で、インデックス実測は
+  検索APIの断片（米国リージョン）に限られる。
+- 47都道府県ページは1本あたり本文 3,100〜3,300字・H2 11〜12本で、薄いページは見当たらなかった。
+  地方向けの共通の受け皿を新設したので、次弾は県別ページから新ガイドへのリンクを数県だけ試す余地がある。
