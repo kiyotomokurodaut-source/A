@@ -18,6 +18,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料受験戦略診断の内容を見る](https://kurodaschool.jp/contact/?topic=juku&source=site#consultation-flow)
 
+大学受験のオンライン塾を比べるなら、料金のほかに、毎回誰が教えるか、答案をどこまで添削するか、授業のない日に何をするかまで確認してください。黒田塾の具体例は [指導実績と合格事例](https://kurodaschool.jp/cases/)、自宅からの受講方法は [オンライン個別指導の案内](https://kurodaschool.jp/online-tutoring/)、志望校別の進め方は [大学受験対策](https://kurodaschool.jp/university-exam/)にまとめています。
+
 ## 個別指導の時間だけでなく、その外側まで設計する
 
 受験勉強の大半は、授業を受けていない時間です。授業中に理解できても、翌日に自力で解けなければ得点にはつながりません。そこで黒田塾では、面談を含むプランの場合、毎週の課題を「教材名・範囲・期限・終了条件」まで具体化します。

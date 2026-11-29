@@ -86,11 +86,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト・計画）
-- [共通テスト理科の対策](https://kurodaschool.jp/study-guides/kyotsu-rika/)（共通テスト・計画）
-- [共通テスト数学Ⅰ・Aの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)（共通テスト・計画）
-- [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（共通テスト・計画）
-- [模試E判定からの巻き返し方](https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/)（模試・判定）
+- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
+- [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
+- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
+- [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)（共通テスト）
 
 ## 関連する学習ガイド
 
@@ -120,7 +119,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、優先順位を整理
 
-[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%BE%E3%81%A7%E3%81%82%E3%81%A81%E3%83%B6%E6%9C%88%E3%81%A7%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-1month-left&source=r27#consultation-flow)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%BE%E3%81%A7%E3%81%82%E3%81%A81%E3%83%B6%E6%9C%88%E3%81%A7%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-1month-left&source=r27#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／東大卒の黒田が直接返信（原則24時間以内）
 
@@ -128,12 +127,12 @@ LINEで無料相談・登録1分
 
 ## この記事を読んで、残った不安を先に解消する
 
-「共通テストまであと1ヶ月でやること」を読んで、当てはまる進め方か迷う場合の3点です。記事の内容は一般的な整理で、当てはめるかどうかは現在地で変わります。
+「共通テスト あと1ヶ月 やること」を読んで、当てはまる進め方か迷う場合の3点です。記事の内容は一般的な整理で、当てはめるかどうかは現在地で変わります。
 
 - **今の塾や教材を変えて、かえって遅れないか**面談では、いま使っている教材・進度・宿題量を先に確認します。乗り換えを前提にした提案はしません。併用のまま進め方を整える相談もできます。
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%BE%E3%81%A7%E3%81%82%E3%81%A81%E3%83%B6%E6%9C%88%E3%81%A7%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-1month-left&source=r28anx#consultation-flow)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%20%E3%81%82%E3%81%A81%E3%83%B6%E6%9C%88%20%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-1month-left&source=r28anx#consultation-flow)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／東大教育学部卒の黒田が直接返信（原則24時間以内）／無理な勧誘はしません
+無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません

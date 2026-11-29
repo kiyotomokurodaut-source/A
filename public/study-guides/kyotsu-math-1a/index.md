@@ -2,12 +2,12 @@
 title: "共通テスト数学Ⅰ・Aの時間配分｜70分の解く順と失点防止｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-math-1a/"
 description: "共通テスト数学Ⅰ・数学A（70分・100点・4大問）の時間配分を、大問別の配点と目標時間で整理します。2026年度平均47.20点の結果から見える弱点、2027年度の狙い目、計算ミスを減らす手順までまとめました。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト数学Ⅰ・Aは、取る大問を決めて70分の配分を固定する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月29日
 
 共通テスト数学Ⅰ・数学Aは70分・100点・4大問です。2026年度の平均点は47.20点で、前年より6.31点下がりました。特に第3問（図形の性質）の得点率は32.42%と低く、ここで止まる人が多い年度でした。数学が苦手でも、取る大問と各問の目標時間を先に決めておけば、70点台までは届きます。この記事では、大問別の配点と目標時間、解く順番、2027年度の狙い目、計算ミスの減らし方を整理します。
 
@@ -142,10 +142,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [共通テスト数学の時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-time/)（数学・共通テスト）
+- [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
+- [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
 - [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
-- [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
-- [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
-- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト・計画）
 
 ## 関連する学習ガイド
 

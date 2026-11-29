@@ -160,8 +160,8 @@ LINEで無料相談・登録1分
 
 - [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学・東大）
 - [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（数学・東大）
-- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（東大・復習）
-- [数学のベクトルが苦手な人へ](https://kurodaschool.jp/study-guides/math-vector/)（数学）
+- [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
+- [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
 
 ## 関連する専門対策ページ
 

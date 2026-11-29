@@ -190,8 +190,8 @@ PとQの座標を別々に置く前に、重心の条件からRのz座標を先�
 
 - [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学・東大）
 - [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（数学・東大）
-- [数学のベクトルが苦手な人へ](https://kurodaschool.jp/study-guides/math-vector/)（数学）
-- [数学の数列が苦手な人へ](https://kurodaschool.jp/study-guides/math-suretsu/)（数学）
+- [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
+- [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
 
 ## 関連する専門対策ページ
 

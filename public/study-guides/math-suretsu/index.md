@@ -120,10 +120,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
+- [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
 - [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 - [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
-- [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（数学）
-- [共通テスト数学Ⅱ・B・C](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)（数学）
 
 ## 関連する専門対策ページ
 

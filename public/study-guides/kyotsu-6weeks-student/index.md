@@ -121,8 +121,8 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト・計画）
 - [共通テスト理科の対策](https://kurodaschool.jp/study-guides/kyotsu-rika/)（共通テスト・計画）
+- [共通テスト数学の時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-time/)（共通テスト・計画）
 - [共通テスト数学Ⅰ・Aの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)（共通テスト・計画）
 - [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（共通テスト・計画）
 

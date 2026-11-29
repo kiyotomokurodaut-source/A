@@ -2,12 +2,12 @@
 title: "模試E判定からの巻き返し方｜共通テスト模試の判定と12月の組み直し｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/"
 description: "模試でE判定が出たときの巻き返し方を解説します。判定は「科目ごとの距離」として読み直し、失点原因の分類、優先順位の決め方、週単位の計画への落とし込みに加え、共通テスト模試でE判定だった場合の12月からの組み直しまで整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試のE判定は「終わり」ではなく、距離の内訳を示す数字
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 模試でE判定が出ると、志望校を下げるべきか、このまま勉強を続けて意味があるのかと、不安になる受験生は少なくありません。しかし判定は、現時点の得点と合格ラインとの距離を、科目ごとに合計した結果にすぎません。大切なのは、判定の文字に一喜一憂することではなく、「どの科目の、どの失点を、あと何点分取り戻せば届くのか」を内訳として読み直すことです。この記事では、E判定から巻き返すための考え方と、具体的な手順を整理します。
 
@@ -147,10 +147,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト・模試）
 - [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
-- [浪人生の勉強計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（模試）
-- [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
-- [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（模試）
+- [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
+- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
 
 ## 関連する専門対策ページ
 

@@ -2,12 +2,12 @@
 title: "共通テスト過去問の使い方｜何年分・いつから・解く順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-kakomon/"
 description: "共通テストの過去問を何年分、いつから、どの順で解くかを整理します。新課程の2年分を軸にした3〜5年分の使い分け、時間を計る手順、失点の記録法、公式サイトからの入手先までをまとめました。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストの過去問は、何年分を・いつから・どの順で解くかで決まる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月29日
 
 共通テストの対策で最初に迷うのが、過去問を何年分そろえるか、いつから解き始めるか、どの順番で使うかです。2027年度は新課程になって3年目で、国語90分・数学①70分という時間と大問構成が2025年度から変わっています。古い年度を同じやり方で解くと、本番の時間感覚とずれます。この記事では、年度ごとの位置づけ、始める時期、解いた後の記録の取り方、公式の入手先を順に整理します。
 
@@ -177,9 +177,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/)（過去問）
+- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
-- [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（過去問）
 
 ## 関連する学習ガイド
 

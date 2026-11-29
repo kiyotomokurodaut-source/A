@@ -263,4 +263,13 @@ LINEで無料相談・登録1分
 
 [単発添削（1答案3,000円）・スポット相談（60分12,000円）の料金を見る](https://kurodaschool.jp/pricing/)
 
+## 関西の大学対策
+
+同じ系列のページです。志望校・環境が近いものを選んでください。
+
+- [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
+- [大阪府の大学受験対策](https://kurodaschool.jp/specialty/osaka-fu/)
+- [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

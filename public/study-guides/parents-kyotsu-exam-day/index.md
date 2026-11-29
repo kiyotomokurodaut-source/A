@@ -2,12 +2,12 @@
 title: "共通テスト前日・当日、保護者ができること｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/"
 description: "共通テストの前日と当日に、保護者ができることと避けたい関わりを整理します。前日の持ち物・会場の確認と声かけ、当日の送り出し方、1日目の夜の接し方、2日目と体調不良への備えまで、家庭でできることをまとめました。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト前日・当日、保護者ができること｜送り出し方と声かけの基本
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 大学入学共通テストの前日は、本人だけでなく保護者も落ち着かない一日です。やるべき勉強はほぼ終えていると分かっていても、「何かしてあげられることはないか」と考えてしまうものです。
 
@@ -155,10 +155,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
 - [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
 - [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（保護者）
 - [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（保護者）
-- [受験生への声かけ](https://kurodaschool.jp/study-guides/parents-koekake/)（保護者）
 
 ## 関連する専門対策ページ
 
