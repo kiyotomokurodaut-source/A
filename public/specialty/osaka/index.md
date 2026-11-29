@@ -239,7 +239,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## あわせて確認したい専門対策
 
-国語・数学・英語・地歴の記述は、それぞれの添削ガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [社会の専門対策](https://kurodaschool.jp/specialty/shakai/)・ [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)・ [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)・ [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)です。
+国語・数学・英語・地歴の記述は、それぞれの添削ガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [社会の専門対策](https://kurodaschool.jp/specialty/shakai/)・ [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)・ [大阪公立大学専門対策](https://kurodaschool.jp/specialty/osaka-kouritsu/)・ [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)・ [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)です。
 
 LINEで無料相談・登録1分
 
