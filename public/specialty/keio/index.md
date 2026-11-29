@@ -225,7 +225,7 @@ FIT入試の論述試験と口頭試問、文学部の総合考査Ⅰ・Ⅱ、SF
 | 法学部 | FIT入試 A・B方式 | あり | 各学科最大80名。Aは実績、Bは指定5教科と全体4.0以上。9月19日・20日に2次。 |
 | 経済学部 | なし | あり | 日本語の総合型なし。指定校推薦か一般選抜（A・B方式）。 |
 | 商学部 | なし | あり | 日本語の総合型なし。指定校推薦か一般選抜（A・B方式・論文テスト）。 |
-| 医学部 | なし | なし | 一般選抜と、帰国生・IB・外国人留学生の枠。 |
+| 医学部 | なし | なし | 一般選抜と、帰国生・外国人留学生の枠（IB入試は法学部のみ）。 |
 | 理工学部 | 分野志向型入試 | あり | 電気情報・数理科学は各最大10名程度、化学は最大4名程度。全体4.1以上。 |
 | 総合政策学部 | AO入試 | なし | 150名（4月・9月入学の合計）。書類と面接。 |
 | 環境情報学部 | AO入試 | なし | 150名（4月・9月入学の合計）。書類と面接。 |
@@ -242,9 +242,9 @@ FIT入試の論述試験と口頭試問、文学部の総合考査Ⅰ・Ⅱ、SF
 
 ### 医学部・薬学部には、日本語の総合型がない
 
-医学部と薬学部は、日本語で出願できる総合型選抜を実施していません。医学部は一般選抜のほかに、帰国生入試・国際バカロレア（IB）入試・外国人留学生入試の枠があります。薬学部は薬学科で指定校推薦を実施しています。どちらも、推薦や総合型を考えている場合は、まず在籍校が指定校かどうかを進路指導で確認してください。薬学部の募集人員・配点・出題範囲は [慶應義塾大学薬学部専門対策](https://kurodaschool.jp/specialty/keio-yakugaku/)にまとめました。
+医学部と薬学部は、日本語で出願できる総合型選抜を実施していません。医学部は一般選抜のほかに、帰国生対象入学試験と外国人留学生対象入学試験の枠があります（国際バカロレア（IB）入試は法学部のみの実施です）。医学部の募集人員・配点・日程は [慶應義塾大学医学部専門対策](https://kurodaschool.jp/specialty/keio-igaku/)にまとめました。薬学部は薬学科で指定校推薦を実施しています。どちらも、推薦や総合型を考えている場合は、まず在籍校が指定校かどうかを進路指導で確認してください。薬学部の募集人員・配点・出題範囲は [慶應義塾大学薬学部専門対策](https://kurodaschool.jp/specialty/keio-yakugaku/)にまとめました。
 
-各学部の詳しい対策は、 [法学部](https://kurodaschool.jp/specialty/keio-hogaku/)・ [文学部](https://kurodaschool.jp/specialty/keio-bungaku/)・ [SFC（総合政策・環境情報）](https://kurodaschool.jp/specialty/keio-sfc/)・ [経済学部](https://kurodaschool.jp/specialty/keio-keizai/)・ [商学部](https://kurodaschool.jp/specialty/keio-shogaku/)・ [理工学部](https://kurodaschool.jp/specialty/keio-rikou/)・ [看護医療学部](https://kurodaschool.jp/specialty/keio-kango/)・ [薬学部](https://kurodaschool.jp/specialty/keio-yakugaku/)のページにまとめています。
+各学部の詳しい対策は、 [法学部](https://kurodaschool.jp/specialty/keio-hogaku/)・ [文学部](https://kurodaschool.jp/specialty/keio-bungaku/)・ [SFC（総合政策・環境情報）](https://kurodaschool.jp/specialty/keio-sfc/)・ [経済学部](https://kurodaschool.jp/specialty/keio-keizai/)・ [商学部](https://kurodaschool.jp/specialty/keio-shogaku/)・ [理工学部](https://kurodaschool.jp/specialty/keio-rikou/)・ [看護医療学部](https://kurodaschool.jp/specialty/keio-kango/)・ [医学部](https://kurodaschool.jp/specialty/keio-igaku/)・ [薬学部](https://kurodaschool.jp/specialty/keio-yakugaku/)のページにまとめています。
 
 ## 推薦・総合型での受験も考える場合
 
@@ -256,4 +256,4 @@ FIT入試の論述試験と口頭試問、文学部の総合考査Ⅰ・Ⅱ、SF
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。](https://kurodaschool.jp/specialty/waseda/)・ [MARCH専門対策。5大学の傾向に合わせ、併願まで設計する。](https://kurodaschool.jp/specialty/march/)・ [東大文系専門対策。記述と論述を、答案から鍛える。](https://kurodaschool.jp/specialty/todai-bunkei/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)・ [慶應義塾大学小論文専門対策](https://kurodaschool.jp/specialty/keio-shoronbun/)
 
-学部別ページ： [慶應義塾大学経済学部の専門対策。方式を決め、英語と数学・地歴、小論文の配分を設計する専門対策です。](https://kurodaschool.jp/specialty/keio-keizai/)・ [慶應義塾大学法学部の専門対策。英語と地歴を固め、論述力の型を仕上げる専門対策です。](https://kurodaschool.jp/specialty/keio-hogaku/)・ [慶應義塾大学商学部の専門対策。A方式・B方式の選択から、論文テストまで含めて設計する専門対策です。](https://kurodaschool.jp/specialty/keio-shogaku/)・ [慶應義塾大学文学部の専門対策。英語と地歴の土台の上に、小論文を積む専門対策です。](https://kurodaschool.jp/specialty/keio-bungaku/)・ [慶應義塾大学SFC（総合政策・環境情報）の専門対策。小論文を軸に、問題発見から設計する専門対策です。](https://kurodaschool.jp/specialty/keio-sfc/)
+学部別ページ： [慶應義塾大学医学部の専門対策。第1次500点と第2次の小論文・面接を、日程から逆算する専門対策です。](https://kurodaschool.jp/specialty/keio-igaku/)・ [慶應義塾大学経済学部の専門対策。方式を決め、英語と数学・地歴、小論文の配分を設計する専門対策です。](https://kurodaschool.jp/specialty/keio-keizai/)・ [慶應義塾大学法学部の専門対策。英語と地歴を固め、論述力の型を仕上げる専門対策です。](https://kurodaschool.jp/specialty/keio-hogaku/)・ [慶應義塾大学商学部の専門対策。A方式・B方式の選択から、論文テストまで含めて設計する専門対策です。](https://kurodaschool.jp/specialty/keio-shogaku/)・ [慶應義塾大学文学部の専門対策。英語と地歴の土台の上に、小論文を積む専門対策です。](https://kurodaschool.jp/specialty/keio-bungaku/)・ [慶應義塾大学SFC（総合政策・環境情報）の専門対策。小論文を軸に、問題発見から設計する専門対策です。](https://kurodaschool.jp/specialty/keio-sfc/)
