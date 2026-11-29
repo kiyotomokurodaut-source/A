@@ -238,13 +238,13 @@ FIT入試の論述試験と口頭試問、文学部の総合考査Ⅰ・Ⅱ、SF
 
 ### 看護医療学部 AO入試 A方式・B方式
 
-看護医療学部のAO入試は、募集人員が若干名で、A方式とB方式があります。A方式は評定の数値基準がなく、看護・医療・保健・福祉に関する活動などの実績を活動報告書で示します。B方式は全体の学習成績の状況が4.5以上であることが条件で、志望理由書と学習計画書を提出します。A方式とB方式の併願はできません。出願期間は2026年9月15日（火）〜9月17日（木）（消印有効）、第1次選考（書類）の合格発表が10月16日（金）、第2次選考（面接）が10月24日（土）で、会場は湘南藤沢キャンパス、合格発表は11月2日（月）です。
+看護医療学部のAO入試は、募集人員が若干名で、A方式とB方式があります。A方式は評定の数値基準がなく、看護・医療・保健・福祉に関する活動などの実績を活動報告書で示します。B方式は全体の学習成績の状況が4.5以上であることが条件で、志望理由書と学習計画書を提出します。A方式とB方式の併願はできません。出願期間は2026年9月15日（火）〜9月17日（木）（消印有効）、第1次選考（書類）の合格発表が10月16日（金）、第2次選考（面接）が10月24日（土）で、会場は湘南藤沢キャンパス、合格発表は11月2日です。A方式・B方式の出願資格と書類の違いは [慶應義塾大学看護医療学部専門対策](https://kurodaschool.jp/specialty/keio-kango/)にまとめました。
 
 ### 医学部・薬学部には、日本語の総合型がない
 
 医学部と薬学部は、日本語で出願できる総合型選抜を実施していません。医学部は一般選抜のほかに、帰国生入試・国際バカロレア（IB）入試・外国人留学生入試の枠があります。薬学部は薬学科で指定校推薦を実施しています。どちらも、推薦や総合型を考えている場合は、まず在籍校が指定校かどうかを進路指導で確認してください。
 
-各学部の詳しい対策は、 [法学部](https://kurodaschool.jp/specialty/keio-hogaku/)・ [文学部](https://kurodaschool.jp/specialty/keio-bungaku/)・ [SFC（総合政策・環境情報）](https://kurodaschool.jp/specialty/keio-sfc/)・ [経済学部](https://kurodaschool.jp/specialty/keio-keizai/)・ [商学部](https://kurodaschool.jp/specialty/keio-shogaku/)・ [理工学部](https://kurodaschool.jp/specialty/keio-rikou/)のページにまとめています。
+各学部の詳しい対策は、 [法学部](https://kurodaschool.jp/specialty/keio-hogaku/)・ [文学部](https://kurodaschool.jp/specialty/keio-bungaku/)・ [SFC（総合政策・環境情報）](https://kurodaschool.jp/specialty/keio-sfc/)・ [経済学部](https://kurodaschool.jp/specialty/keio-keizai/)・ [商学部](https://kurodaschool.jp/specialty/keio-shogaku/)・ [理工学部](https://kurodaschool.jp/specialty/keio-rikou/)・ [看護医療学部](https://kurodaschool.jp/specialty/keio-kango/)のページにまとめています。
 
 ## 推薦・総合型での受験も考える場合
 
