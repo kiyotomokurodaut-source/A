@@ -2,12 +2,12 @@
 title: "受験生への声かけ｜保護者ができる支え方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/parents-koekake/"
 description: "受験生への声かけで悩む保護者向けに、言ってはいけない言葉ではなく「伝え方」を整理します。模試の結果が悪いとき、勉強しないとき、直前期など場面別の声かけと、家庭でできる支え方を解説します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 受験生への声かけは、言葉選びより「何を見ているか」を伝えること
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 模試の結果が悪かった日や、勉強に手がついていない様子を見ると、保護者としてはつい一言かけたくなります。しかし受験生本人は、保護者が思う以上に結果を気にしています。この記事では、受験生への声かけを「励ます・注意する」の二択ではなく、場面ごとに何を伝えると支えになるのかという視点で整理します。
 
@@ -122,10 +122,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [子どもが推薦を希望したら](https://kurodaschool.jp/study-guides/suisen-hogosha/)（保護者）
 - [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
 - [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（保護者）
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（保護者）
-- [大学受験で親ができること](https://kurodaschool.jp/study-guides/parents-university-exam/)（保護者）
 
 ## 関連する専門対策ページ
 

@@ -255,6 +255,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 落ちた後の切り替え、専願の辞退ルール、合格取消になる3つの条件。
 
+推薦・総合型
+
+### [推薦・総合型を子どもが希望したとき](https://kurodaschool.jp/study-guides/suisen-hogosha/)
+
+保護者が確かめる5点。制度の違い、費用、専願の同意、指定校の判断。
+
 計画・復習
 
 ### [古文単語・文法の覚え方｜読解につなげる定着法｜黒田塾](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)

@@ -150,6 +150,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)
 - [推薦に塾は必要か、費用の相場](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)
 - [不合格・辞退・合格取消の条件](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)
+- [推薦・総合型を子どもが希望したとき（保護者向け）](https://kurodaschool.jp/study-guides/suisen-hogosha/)
 - [地方から東大・京大・早慶を目指すオンライン学習戦略](https://kurodaschool.jp/study-guides/chihou-online-strategy/)
 - [中学受験の集団塾フォロー（塾のテキストで復習を回す）](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)
 - [中学受験の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)

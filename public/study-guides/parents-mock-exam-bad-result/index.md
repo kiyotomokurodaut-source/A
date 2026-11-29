@@ -2,12 +2,12 @@
 title: "模試の結果が悪いとき、保護者がやるべきこと｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/"
 description: "模試の結果が悪かったとき、保護者がやってはいけない関わり方と、やるべきことを整理します。科目別に「あと何点」を見る方法、失点原因の4つの分け方、次の模試までの重点の決め方をまとめました。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試の結果が悪かったら？ 保護者がやるべきこと・やってはいけないこと
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 模試の成績表が返ってきた日、お子さまの表情が暗い。偏差値も志望校判定も、前回より下がっている。保護者としては心配になる場面ですが、このときの関わり方ひとつで、次の模試までの過ごし方が大きく変わります。
 
@@ -153,10 +153,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [子どもが推薦を希望したら](https://kurodaschool.jp/study-guides/suisen-hogosha/)（保護者）
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
 - [大学受験で親ができること](https://kurodaschool.jp/study-guides/parents-university-exam/)（保護者）
 - [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
-- [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（保護者）
 
 ## 関連する専門対策ページ
 

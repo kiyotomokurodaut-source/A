@@ -2,12 +2,12 @@
 title: "浪人をさせるかの判断｜保護者が整理すべき点｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/parents-ronin-handan/"
 description: "子どもに浪人をさせるか迷う保護者向けに、判断の材料となる現在の成績と志望校との距離、本人の意思、費用と期間、予備校と個別指導の違い、決めた後の進め方を整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 浪人をさせるかの判断は、感情ではなく「距離・意思・条件」の3点で整理する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 第一志望に届かなかったとき、浪人をさせるべきか、進学先で頑張らせるべきか——保護者にとって重い判断です。本人の悔しさ、費用や1年という時間への不安、周囲の目など、考える材料が多く、家庭だけで結論を出すのが難しいテーマでもあります。この記事では、浪人の判断を感情論にしないために、保護者が整理すべき「志望校との距離」「本人の意思」「費用と期間の条件」の3点を順に解説します。
 
@@ -122,10 +122,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [子どもが推薦を希望したら](https://kurodaschool.jp/study-guides/suisen-hogosha/)（保護者）
 - [大学受験で親ができること](https://kurodaschool.jp/study-guides/parents-university-exam/)（保護者）
 - [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（保護者）
 - [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（保護者）
-- [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（保護者）
 
 ## 関連する専門対策ページ
 
