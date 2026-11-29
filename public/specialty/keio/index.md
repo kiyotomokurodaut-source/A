@@ -242,9 +242,9 @@ FIT入試の論述試験と口頭試問、文学部の総合考査Ⅰ・Ⅱ、SF
 
 ### 医学部・薬学部には、日本語の総合型がない
 
-医学部と薬学部は、日本語で出願できる総合型選抜を実施していません。医学部は一般選抜のほかに、帰国生入試・国際バカロレア（IB）入試・外国人留学生入試の枠があります。薬学部は薬学科で指定校推薦を実施しています。どちらも、推薦や総合型を考えている場合は、まず在籍校が指定校かどうかを進路指導で確認してください。
+医学部と薬学部は、日本語で出願できる総合型選抜を実施していません。医学部は一般選抜のほかに、帰国生入試・国際バカロレア（IB）入試・外国人留学生入試の枠があります。薬学部は薬学科で指定校推薦を実施しています。薬学部の募集人員・配点・出題範囲は [慶應義塾大学薬学部専門対策](https://kurodaschool.jp/specialty/keio-yakugaku/)にまとめました。どちらも、推薦や総合型を考えている場合は、まず在籍校が指定校かどうかを進路指導で確認してください。
 
-各学部の詳しい対策は、 [法学部](https://kurodaschool.jp/specialty/keio-hogaku/)・ [文学部](https://kurodaschool.jp/specialty/keio-bungaku/)・ [SFC（総合政策・環境情報）](https://kurodaschool.jp/specialty/keio-sfc/)・ [経済学部](https://kurodaschool.jp/specialty/keio-keizai/)・ [商学部](https://kurodaschool.jp/specialty/keio-shogaku/)・ [理工学部](https://kurodaschool.jp/specialty/keio-rikou/)・ [看護医療学部](https://kurodaschool.jp/specialty/keio-kango/)のページにまとめています。
+各学部の詳しい対策は、 [法学部](https://kurodaschool.jp/specialty/keio-hogaku/)・ [文学部](https://kurodaschool.jp/specialty/keio-bungaku/)・ [SFC（総合政策・環境情報）](https://kurodaschool.jp/specialty/keio-sfc/)・ [経済学部](https://kurodaschool.jp/specialty/keio-keizai/)・ [商学部](https://kurodaschool.jp/specialty/keio-shogaku/)・ [理工学部](https://kurodaschool.jp/specialty/keio-rikou/)・ [看護医療学部](https://kurodaschool.jp/specialty/keio-kango/)・ [薬学部](https://kurodaschool.jp/specialty/keio-yakugaku/)のページにまとめています。
 
 ## 推薦・総合型での受験も考える場合
 

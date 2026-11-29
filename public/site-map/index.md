@@ -104,6 +104,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [慶應義塾大学文学部の専門対策](https://kurodaschool.jp/specialty/keio-bungaku/)
 - [慶應義塾大学SFCの専門対策](https://kurodaschool.jp/specialty/keio-sfc/)
 - [慶應義塾大学看護医療学部の専門対策](https://kurodaschool.jp/specialty/keio-kango/)
+- [慶應義塾大学薬学部の専門対策](https://kurodaschool.jp/specialty/keio-yakugaku/)
 - [茗荷谷駅周辺の専門対策](https://kurodaschool.jp/specialty/myogadani/)
 - [護国寺駅周辺の専門対策](https://kurodaschool.jp/specialty/gokokuji/)
 - [江戸川橋駅周辺の専門対策](https://kurodaschool.jp/specialty/edogawabashi/)
