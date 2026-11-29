@@ -126,6 +126,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大阪公立大学専門対策](https://kurodaschool.jp/specialty/osaka-kouritsu/)
 - [広島大学専門対策](https://kurodaschool.jp/specialty/hiroshima-daigaku/)
 - [岡山大学専門対策](https://kurodaschool.jp/specialty/okayama-daigaku/)
+- [金沢大学専門対策](https://kurodaschool.jp/specialty/kanazawa-daigaku/)
+- [法人向けAI研修（生成AI・定着支援）](https://kurodaschool.jp/ai-training/)
 - [お茶の水女子大学専門対策](https://kurodaschool.jp/specialty/ochanomizu/)
 - [東京学芸大学専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)
 - [名古屋大学専門対策](https://kurodaschool.jp/specialty/nagoya/)

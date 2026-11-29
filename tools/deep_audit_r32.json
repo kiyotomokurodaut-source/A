@@ -1,8 +1,8 @@
 {
   "label": "",
   "generated_at": "2026-11-29",
-  "total_pages": 304,
-  "indexable_pages": 303,
+  "total_pages": 306,
+  "indexable_pages": 305,
   "total_checks": 62,
   "summary": {
     "PASS": 62
@@ -72,7 +72,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/304（）",
+      "detail": "未使用CSSのあるページ 0/306（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -198,7 +198,7 @@
       "id": 118,
       "name": "公的・学術ドメイン（go.jp/ac.jp）への一次情報参照",
       "status": "PASS",
-      "detail": "30ドメイン: adm.sophia.ac.jp, admission.ritsumei.ac.jp, admissions.isct.ac.jp, admissions.tohoku.ac.jp, gakubunyushi.doshisha.ac.jp, juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.dnc.ac.jp, www.doshisha.ac.jp, www.hiroshima-u.ac.jp, www.hit-u.ac.jp, www.keio.ac.jp, www.kobe-u.ac.jp, www.kwansei.ac.jp, www.kyoto-u.ac.jp, www.kyushu-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.nagoya-u.ac.jp, www.nyusi.kansai-u.ac.jp, www.office.kobe-u.ac.jp, www.okayama-u.ac.jp, www.omu.ac.jp, www.osaka-u.ac.jp, www.s.u-tokyo.ac.jp, www.tmu.ac.jp, www.tohoku.ac.jp, www.tus.ac.jp, www.u-tokyo.ac.jp, www.univ.gakushuin.ac.jp",
+      "detail": "31ドメイン: adm.sophia.ac.jp, admission.ritsumei.ac.jp, admissions.isct.ac.jp, admissions.tohoku.ac.jp, gakubunyushi.doshisha.ac.jp, juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.dnc.ac.jp, www.doshisha.ac.jp, www.hiroshima-u.ac.jp, www.hit-u.ac.jp, www.kanazawa-u.ac.jp, www.keio.ac.jp, www.kobe-u.ac.jp, www.kwansei.ac.jp, www.kyoto-u.ac.jp, www.kyushu-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.nagoya-u.ac.jp, www.nyusi.kansai-u.ac.jp, www.office.kobe-u.ac.jp, www.okayama-u.ac.jp, www.omu.ac.jp, www.osaka-u.ac.jp, www.s.u-tokyo.ac.jp, www.tmu.ac.jp, www.tohoku.ac.jp, www.tus.ac.jp, www.u-tokyo.ac.jp, www.univ.gakushuin.ac.jp",
       "samples": [
         "adm.sophia.ac.jp",
         "admission.ritsumei.ac.jp",
@@ -211,6 +211,7 @@
         "www.doshisha.ac.jp",
         "www.hiroshima-u.ac.jp",
         "www.hit-u.ac.jp",
+        "www.kanazawa-u.ac.jp",
         "www.keio.ac.jp",
         "www.kobe-u.ac.jp",
         "www.kwansei.ac.jp",
@@ -247,7 +248,7 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "PASS",
-      "detail": "2本未満 0/303",
+      "detail": "2本未満 0/305",
       "samples": [],
       "note": ""
     },
@@ -415,7 +416,7 @@
       "id": 137,
       "name": "Service に serviceType / provider / areaServed",
       "status": "PASS",
-      "detail": "172件中 不足 0件",
+      "detail": "174件中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -424,7 +425,7 @@
       "id": 138,
       "name": "Course の offers に price / priceCurrency",
       "status": "PASS",
-      "detail": "14件中 不足 0件",
+      "detail": "19件中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -451,7 +452,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "302行中 説明なし 0件",
+      "detail": "304行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -460,7 +461,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/303",
+      "detail": "未収録 0/305",
       "samples": [],
       "note": ""
     },
@@ -469,7 +470,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "144問中 不達 0件",
+      "detail": "148問中 不達 0件",
       "samples": [],
       "note": ""
     },
@@ -514,7 +515,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "303/303ページ",
+      "detail": "305/305ページ",
       "samples": [],
       "note": ""
     },
