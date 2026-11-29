@@ -302,4 +302,4 @@ A方式（2教科＋英語資格検定）とA方式（理学部第二部）は�
 
 ## あわせて確認したい専門対策
 
-志望校のグループや科目が近いページもあわせてご覧ください。 [上智専門対策。英語と学部独自問題を、方式選択から設計する。](https://kurodaschool.jp/specialty/sophia/)・ [大東亜帝国専門対策。教科書レベルの基礎を、確実に点に変える。](https://kurodaschool.jp/specialty/daitoa-teikoku/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+志望校のグループや科目が近いページもあわせてご覧ください。 [上智専門対策。英語と学部独自問題を、方式選択から設計する。](https://kurodaschool.jp/specialty/sophia/)・ [大東亜帝国専門対策。教科書レベルの基礎を、確実に点に変える。](https://kurodaschool.jp/specialty/daitoa-teikoku/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)・ [東京科学大学専門対策。理工学系750点と医歯学系の2段階を分けて準備する。](https://kurodaschool.jp/specialty/tokyo-kagaku/)
