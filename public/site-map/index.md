@@ -27,6 +27,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [早稲田大学社会科学部専門対策](https://kurodaschool.jp/specialty/waseda-shakai-kagaku/)
 - [早稲田大学文化構想学部専門対策](https://kurodaschool.jp/specialty/waseda-bunka-koso/)
 - [早稲田大学教育学部専門対策](https://kurodaschool.jp/specialty/waseda-kyoiku/)
+- [早稲田大学人間科学部専門対策](https://kurodaschool.jp/specialty/waseda-ningen-kagaku/)
+- [早稲田大学スポーツ科学部専門対策](https://kurodaschool.jp/specialty/waseda-sports/)
 - [慶應義塾大学小論文専門対策](https://kurodaschool.jp/specialty/keio-shoronbun/)
 - [早稲田大学英語専門対策](https://kurodaschool.jp/specialty/waseda-eigo/)
 - [MARCH英語専門対策](https://kurodaschool.jp/specialty/march-eigo/)

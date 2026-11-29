@@ -1,8 +1,8 @@
 {
   "label": "",
   "generated_at": "2026-11-29",
-  "total_pages": 293,
-  "indexable_pages": 292,
+  "total_pages": 295,
+  "indexable_pages": 294,
   "total_checks": 62,
   "summary": {
     "PASS": 62
@@ -72,7 +72,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/293（）",
+      "detail": "未使用CSSのあるページ 0/295（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -126,7 +126,7 @@
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
       "status": "PASS",
-      "detail": "超過 0件（最大 204KB / /study-guides/、中央値 110KB）",
+      "detail": "超過 0件（最大 204KB / /study-guides/、中央値 111KB）",
       "samples": [],
       "note": ""
     },
@@ -234,7 +234,7 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "PASS",
-      "detail": "2本未満 0/292",
+      "detail": "2本未満 0/294",
       "samples": [],
       "note": ""
     },
@@ -402,7 +402,7 @@
       "id": 137,
       "name": "Service に serviceType / provider / areaServed",
       "status": "PASS",
-      "detail": "161件中 不足 0件",
+      "detail": "163件中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -438,7 +438,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "291行中 説明なし 0件",
+      "detail": "293行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -447,7 +447,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/292",
+      "detail": "未収録 0/294",
       "samples": [],
       "note": ""
     },
@@ -456,7 +456,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "108問中 不達 0件",
+      "detail": "112問中 不達 0件",
       "samples": [],
       "note": ""
     },
@@ -501,7 +501,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "292/292ページ",
+      "detail": "294/294ページ",
       "samples": [],
       "note": ""
     },

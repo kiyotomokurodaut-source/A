@@ -126,6 +126,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 学科ごとの形式を確認し、英語・国語を軸に設計する教育学部の対策です。
 
+### [早稲田大学人間科学部専門対策](https://kurodaschool.jp/specialty/waseda-ningen-kagaku/)
+
+国英型・数英型・数学選抜・共テ利用と、FACT選抜・地域探究・指定校推薦。2027年度の配点から方式の選び方を設計する人間科学部の対策です。
+
+### [早稲田大学スポーツ科学部専門対策](https://kurodaschool.jp/specialty/waseda-sports/)
+
+共通テスト200点と総合問題100点の一般選抜、共テ利用2方式、総合型Ⅰ〜Ⅲ群とスポーツサポート歴入試を分けて設計するスポーツ科学部の対策です。
+
 ## 対策の進め方
 
 | 段階 | 主な目的 | 終了条件の例 |
@@ -260,6 +268,8 @@ LINEで無料相談・登録1分
 課題レポートの構成、総合試験の論理的な書き方、面接・小論文のある方式（社会・創造理工・国際教養など）の答案を担当します。書いた活動を、面接で深掘りされても説明できる状態まで仕上げるのが目標です。
 
 推薦・総合型の準備は、次の5本のガイドで確認できます。 [評定平均の計算式](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)・ [校内選考の基準と時期](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)・ [対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)・ [塾の費用の相場](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)・ [不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)。保護者が判断するときの整理は [推薦・総合型を子どもが希望したとき](https://kurodaschool.jp/study-guides/suisen-hogosha/)にまとめました。
+
+人間科学部のFACT選抜とスポーツ科学部の総合型Ⅰ〜Ⅲ群・スポーツサポート歴入試は、出願資格も日程も別の方式です。学部ごとの配点と準備の順番は、 [人間科学部専門対策](https://kurodaschool.jp/specialty/waseda-ningen-kagaku/)と [スポーツ科学部専門対策](https://kurodaschool.jp/specialty/waseda-sports/)にまとめました。
 
 ## 推薦・総合型での受験も考える場合
 
