@@ -358,8 +358,18 @@ def build_db_page(rs: list[dict]) -> str:
             "temporalCoverage": "1977/2026",
             "spatialCoverage": "日本",
             "inLanguage": "ja",
-            "creator": {"@id": f"{SITE}/#organization"},
-            "publisher": {"@id": f"{SITE}/#organization"},
+            "creator": {
+                "@type": "Organization",
+                "@id": f"{SITE}/#organization",
+                "name": "黒田塾",
+                "url": f"{SITE}/",
+            },
+            "publisher": {
+                "@type": "Organization",
+                "@id": f"{SITE}/#organization",
+                "name": "黒田塾",
+                "url": f"{SITE}/",
+            },
             "isAccessibleForFree": True,
             "dateModified": TODAY,
             "keywords": [
