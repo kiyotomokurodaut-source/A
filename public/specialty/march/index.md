@@ -118,6 +118,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+各校の赤本の選び方は [赤本の使い方](https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/)、1年の流れは [高3の年間スケジュール](https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/)で確認できます。
+
 ## MARCH対策についてよくある質問
 
 第一志望がまだ決まっていなくても相談できますか？

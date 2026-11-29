@@ -255,6 +255,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 落ちた後の切り替え、専願の辞退ルール、合格取消になる3つの条件。
 
+過去問・赤本
+
+### [赤本の使い方｜何年分・年度の順番・復習ノート](https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/)
+
+赤本の版と収録年度の確かめ方、何年分をどの順で解くか、復習ノートの4欄、添削に回す答案の選び方までを整理します。
+
+年間計画
+
+### [高3の年間スケジュール｜4月から3月まで](https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/)
+
+共通テストの出願、国公立の出願と前期・後期、入学手続の締切という制度日程を軸に、月ごとに何を決め、何をやめるかを整理します。
+
 推薦・総合型
 
 ### [推薦・総合型を子どもが希望したとき](https://kurodaschool.jp/study-guides/suisen-hogosha/)
