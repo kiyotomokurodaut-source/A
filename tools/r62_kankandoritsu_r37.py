@@ -728,6 +728,19 @@ def add_online_link(raw: str) -> str:
         1)
 
 
+def update_specialty_card(raw: str) -> str:
+    old = ('<article class="r9-card"><h3><a href="/specialty/kankandoritsu/">'
+           "関関同立専門対策</a></h3><p>関西大学・関西学院大学・同志社大学・立命館大学。"
+           "大学ごとに異なる英語の形式への対応と、標準問題の精度の作り方をまとめます。</p></article>")
+    new = ('<article class="r9-card"><h3><a href="/specialty/kankandoritsu/">'
+           "関関同立専門対策</a></h3><p>4大学の一般選抜の方式・日程・配点を2027年度の"
+           "要項で並べ、同志社の英語80点基準、立命館の320点、関西学院の600点、"
+           "関西大学の450点と、地方からのオンライン対策、推薦・総合型までを整理します。</p></article>")
+    if old not in raw:
+        return raw
+    return raw.replace(old, new, 1)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
@@ -757,6 +770,7 @@ def main() -> int:
         print(f"wrote {path.relative_to(PUBLIC)} ({len(html)} chars)")
 
     edits = [
+        ("specialty/index.html", update_specialty_card),
         ("online-tutoring/index.html", add_online_link),
     ]
     for rel, fn in edits:
