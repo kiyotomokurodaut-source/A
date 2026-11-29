@@ -2792,3 +2792,13 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 3. **ついでに直した既存の綻び**: `tools/generate_region_pages_r24.py` が古いコピーの `r17-components-7643958526ba.js`（内容は現行と同一・ファイル名のハッシュだけ不一致＝`_headers` が must-revalidate）を出力しており、データページを再生成すると deep audit #108 が WARN になっていた。現行ハッシュの `r17-components-57293ff87914.js` に更新。あわせて、公開済みHTMLにだけ入っていた「（副タグのみで64問）」の一文を生成側にも戻した（再生成で欠落しないように）。
 4. **検査**: `build.py --check`（305 URL・306ページ・305 MD・feed 117）、`seo_aio_meo_audit` **82/82**、`seo_deep_audit_r32` **62/62**、`generate_todai_math_r30.py --check` ok、`ga4_r28` / `line_cro_r27` / `line_cro_r28` / `faq_schema_r28` の `--check` 差分0。
 5. **制約**: 第44弾と同じく push・IndexNow はしていない。ローカル `main` にコミットして停止。Search Console の再検査（修正の検証リクエスト）は push 後でないと実行できない。
+
+## 検索ワード台帳（2026-11-29）: 依頼文354語の3分類
+
+黒田さんから届いた14カテゴリ354語を `coordination/seo-keyword-source-2026-11-29.txt` に原本として保存し、`coordination/seo-keyword-ledger-data.json` に仕分けを書き、`python3 tools/seo_keyword_ledger_all.py` で `coordination/seo-keyword-ledger-all.md`（1056行）を生成する。
+
+- 集計: 354語 / 即ページ化30ページ・92語 / 既存ページへH2組み込み225語 / 台帳のみ37語。
+- 既存でtitle・H1が受ける語39、既存H2が14、未対応301。自動照合の誤検出（「北大 対策」が東北大学、「塾 少人数」が津田塾、「医学部 塾」が慶應医学部など6語）は `false_positives` で未対応に戻した。
+- 最大の穴は「地方国公立」12語（既存ページに一言も出てこない唯一のクラスタ）。
+- 30ページの想定URLは `/specialty/` に8本（地方国公立・旧帝大・MARCH塾・早慶塾・医学部塾・足切り・MARCH合格最低点・早慶合格最低点）、`/study-guides/` に22本。
+- ページ生成は次の指示（承認）後。今回は選定までで、記事本文は書いていない。
