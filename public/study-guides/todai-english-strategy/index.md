@@ -112,7 +112,7 @@ LINEで無料相談・登録1分
 - [共テ英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)（英語・計画）
 - [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・計画）
 - [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)（英語）
-- [英語長文が読めない原因3つ](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)（英語）
+- [共通テスト英語の長文が読めない](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)（英語）
 
 ## 関連する専門対策ページ
 

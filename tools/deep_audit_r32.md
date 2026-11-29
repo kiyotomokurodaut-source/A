@@ -36,7 +36,7 @@
 | 107 | Delivery | 参照アセット全てに Cache-Control 規則 | PASS | 規則なし 0件 |
 | 108 | Delivery | ハッシュ付きCSS/JSは immutable キャッシュ | PASS | immutable でない 0件 |
 | 109 | Delivery | レンダリングを止める外部JSがない（defer/async） | PASS | ブロッキング 0件 |
-| 110 | Delivery | モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り） | PASS | 超過 0件（最大 198KB / /study-guides/、中央値 107KB） |
+| 110 | Delivery | モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り） | PASS | 超過 0件（最大 198KB / /study-guides/、中央値 109KB） |
 | 111 | Crawl | トップから3クリック以内に全ページ | PASS | 4クリック以上 0件 / 到達不能 0件 （最大深度 3） |
 | 112 | Crawl | ページ内アンカー（#id）の到達性 | PASS | 行き先なし 0件 |
 | 113 | Crawl | canonical = og:url（厳密一致） | PASS | 不一致 0件 |
@@ -70,7 +70,7 @@
 | 140 | Schema | 全JSON-LDがパースでき @context を持つ | PASS | @context欠 0件 / パース不能 0件 |
 | 141 | AIO | llms.txt の各リンク行に説明文 | PASS | 283行中 説明なし 0件 |
 | 142 | AIO | llms-full.txt が全ページのURLを網羅 | PASS | 未収録 0/284 |
-| 143 | AIO | facts.json のQ&A 出典URLが実在ページ | PASS | 82問中 不達 0件 |
+| 143 | AIO | facts.json のQ&A 出典URLが実在ページ | PASS | 86問中 不達 0件 |
 | 144 | AIO | facts.json の料金が料金ページと一致 | PASS | facts 5件 / 料金ページにない額 0件 |
 | 145 | AIO | 全ページの .md があり見出し数が一致（±2） | PASS | 不備 0件 |
 | 146 | AIO | .md に title / description / updated のフロントマター | PASS | 不足 0件 |

@@ -128,7 +128,7 @@ LINEで無料相談・登録1分
 このページの内容と関係の深い記事です。登録なしで読めます。
 
 - [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
-- [英語長文が読めない原因3つ](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
+- [共通テスト英語の長文が読めない](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
 - [英語外部検定利用入試の仕組み](https://kurodaschool.jp/study-guides/eigo-gaibu-kentei-nyushi/)
 - [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)
 - [共テ英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)

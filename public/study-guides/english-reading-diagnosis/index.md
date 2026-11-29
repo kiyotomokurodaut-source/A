@@ -382,10 +382,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)（英語・共通テスト）
 - [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
 - [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
-- [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）
 
 ## 関連する専門対策ページ
 
