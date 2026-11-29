@@ -61,6 +61,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 小論文は文学部100点（90分）、法学部100点（60分）に対し、総合政策学部・環境情報学部は200点（120分）です。総合政策学部と環境情報学部は第1時限の200点と合わせて400点で判定するため、小論文が総点の半分を占めます。文学部は外国語150点・地理歴史100点・小論文100点の350点で、小論文は約29％です。同じ「慶應の小論文対策」でも、必要な練習量と時間は学部で変わります。2027年度から経済学部の小論文は休止され、外国語と数学または地理歴史の2科目（各200点・各100分）に変わります。
 
+理工学部の学門別の募集人員・500点の配点・2年次の学科配属は、 [慶應義塾大学理工学部専門対策](https://kurodaschool.jp/specialty/keio-rikou/)にまとめました。
+
 ## 黒田塾の慶應対策は、小論文と英語を軸に組み立てる
 
 ### 小論文の添削
@@ -242,7 +244,7 @@ FIT入試の論述試験と口頭試問、文学部の総合考査Ⅰ・Ⅱ、SF
 
 医学部と薬学部は、日本語で出願できる総合型選抜を実施していません。医学部は一般選抜のほかに、帰国生入試・国際バカロレア（IB）入試・外国人留学生入試の枠があります。薬学部は薬学科で指定校推薦を実施しています。どちらも、推薦や総合型を考えている場合は、まず在籍校が指定校かどうかを進路指導で確認してください。
 
-各学部の詳しい対策は、 [法学部](https://kurodaschool.jp/specialty/keio-hogaku/)・ [文学部](https://kurodaschool.jp/specialty/keio-bungaku/)・ [SFC（総合政策・環境情報）](https://kurodaschool.jp/specialty/keio-sfc/)・ [経済学部](https://kurodaschool.jp/specialty/keio-keizai/)・ [商学部](https://kurodaschool.jp/specialty/keio-shogaku/)のページにまとめています。
+各学部の詳しい対策は、 [法学部](https://kurodaschool.jp/specialty/keio-hogaku/)・ [文学部](https://kurodaschool.jp/specialty/keio-bungaku/)・ [SFC（総合政策・環境情報）](https://kurodaschool.jp/specialty/keio-sfc/)・ [経済学部](https://kurodaschool.jp/specialty/keio-keizai/)・ [商学部](https://kurodaschool.jp/specialty/keio-shogaku/)・ [理工学部](https://kurodaschool.jp/specialty/keio-rikou/)のページにまとめています。
 
 ## 推薦・総合型での受験も考える場合
 
