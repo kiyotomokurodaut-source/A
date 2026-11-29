@@ -162,6 +162,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+小6の秋に伸びないときの原因の分け方は [小6の秋に伸びないとき](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)、塾を始める時期は [中学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)にまとめています。
+
 ## よくある質問
 
 集団塾に通ったまま、フォローだけを頼めますか？
@@ -204,10 +206,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)（中学受験・塾選び）
 - [中学受験2027](https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/)（中学受験）
 - [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験・塾選び）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験・塾選び）
-- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
 
 ## 中学受験の指導ページ
 

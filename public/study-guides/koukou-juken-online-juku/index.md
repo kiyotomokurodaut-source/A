@@ -153,6 +153,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／単発添削は1答案3,000円（税込）／スポット相談は60分12,000円（税込）
 
+高校受験の費用は [高校受験の塾の費用](https://kurodaschool.jp/study-guides/koukou-juku-hiyo/)、内申の計算と上げ方は [高校受験の内申が足りないとき](https://kurodaschool.jp/study-guides/koukou-naishin/)、中3の秋の立て直しは [中3の秋に伸びないとき](https://kurodaschool.jp/study-guides/koukou-chu3-aki/)にまとめています。
+
 ## よくある質問
 
 高校受験のオンライン塾は、集団塾と併用できますか？

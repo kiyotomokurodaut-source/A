@@ -155,8 +155,8 @@ LINEで無料相談・登録1分
 
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
 - [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
-- [中学受験の集団塾フォロー](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)（中学受験）
-- [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験）
+- [中学受験で小6の秋に伸びない](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)（中学受験）
+- [中学受験の塾はいつから](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)（中学受験）
 
 ## 関連するページ
 

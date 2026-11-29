@@ -159,10 +159,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [中学受験の塾はいつから](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)（中学受験・塾選び）
+- [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)（中学受験・塾選び）
 - [中学受験の集団塾フォロー](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)（中学受験・塾選び）
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
-- [中学受験2027](https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/)（中学受験）
-- [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験・塾選び）
 
 ## 関連する専門対策ページ
 

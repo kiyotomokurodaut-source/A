@@ -120,6 +120,8 @@ LINEで無料相談・登録1分
 
 各校の赤本の選び方は [赤本の使い方](https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/)、1年の流れは [高3の年間スケジュール](https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/)で確認できます。
 
+MARCH志望で塾を探している場合は、 [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)に、頼む範囲の絞り方、集団・個別・オンラインの違い、費用と始める時期を整理しています。
+
 ## MARCH対策についてよくある質問
 
 第一志望がまだ決まっていなくても相談できますか？

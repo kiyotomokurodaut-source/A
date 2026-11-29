@@ -79,6 +79,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 志望校の出題傾向と残り期間から、取り組む単元と演習の順序を決めます。苦手分野をすべて一度に並べるのではなく、一週間で実行できる課題に分け、翌週の進捗を見て調整します。
 
+塾を始める時期は [中学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)、費用は [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)、小6の秋の立て直しは [小6の秋に伸びないとき](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)にまとめています。
+
 ## 集団塾のフォローを、週1〜2回で組み立てる
 
 集団塾に通っている場合、黒田塾の役割は塾の代わりになることではなく、家庭での復習の順序を決めることです。塾のテキスト・宿題・テストをそのまま使い、解き直しの順番と量を調整します。塾をやめる前提の話はせず、併用のまま整える形を基本にしています。

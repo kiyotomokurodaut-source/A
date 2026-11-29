@@ -13,13 +13,73 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 絞り込みはこの端末のブラウザ内で行います。検索語をこの機能から外部へ送信しません。「要約」「summary」「模試」「計画」など、別の言い方でも探せます。
 
-93件のガイドを掲載しています。
+121件のガイドを掲載しています。
 
 **条件に合うガイドが見つかりませんでした。**キーワードを短くする（例：「東大 英作文」→「英作文」）か、分類を「すべての分野」に戻して、もう一度お試しください。
 
 探している内容をそのままLINEで送っていただければ、該当するガイドを返信します。 [LINEで記事を聞く（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E6%8E%A2%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E8%A8%98%E4%BA%8B%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%81%A7%E3%81%99)
 
 ## テーマ別の学習ガイド一覧
+
+塾選び
+
+### [大学受験の塾はいつから｜学年別の判断基準｜黒田塾](https://kurodaschool.jp/study-guides/juku-itsukara/)
+
+始める時期を、失点の種類と学年から整理します。
+
+塾選び
+
+### [中学受験の塾はいつから｜小4・小5・小6の判断｜黒田塾](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)
+
+新小4・小5・小6の始め方と範囲の絞り方。
+
+塾選び
+
+### [塾の費用相場｜文部科学省の調査から読み方｜黒田塾](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)
+
+平均の読み方と、月謝の比べ方。
+
+塾選び
+
+### [中学受験の塾の費用｜内訳と総額の出し方｜黒田塾](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)
+
+月謝・講習・教材・受験料の総額の出し方。
+
+塾選び
+
+### [高校受験の塾の費用｜平均と払えないときの選択｜黒田塾](https://kurodaschool.jp/study-guides/koukou-juku-hiyo/)
+
+中3で増える費用と、助成・見直しの順番。
+
+計画・復習
+
+### [大学受験を12月から始める｜6週間の組み方｜黒田塾](https://kurodaschool.jp/study-guides/12gatsu-kara/)
+
+共通テストまでの6週間で、点になる順に絞る。
+
+計画・復習
+
+### [高3の秋から間に合うか｜9〜11月の判断基準｜黒田塾](https://kurodaschool.jp/study-guides/kou3-aki-maniau/)
+
+判定ではなく、失点の種類で決める手順。
+
+計画・復習
+
+### [小6の秋に伸びない｜原因と手順｜黒田塾](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)
+
+原因を5つに分け、直す順番を決める。
+
+受験戦略
+
+### [高校受験の内申が足りない｜計算と上げ方｜黒田塾](https://kurodaschool.jp/study-guides/koukou-naishin/)
+
+45点満点の計算と、上げやすい順。
+
+計画・復習
+
+### [中3の秋に伸びない｜間に合わないと感じたら｜黒田塾](https://kurodaschool.jp/study-guides/koukou-chu3-aki/)
+
+定期テストと模試を分け、11月までに決める。
 
 共通テスト
 

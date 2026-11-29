@@ -113,6 +113,10 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+始める時期は [大学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/juku-itsukara/)・ [中学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)、費用は [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)・ [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)・ [高校受験の塾の費用](https://kurodaschool.jp/study-guides/koukou-juku-hiyo/)で整理しています。
+
+大学受験で塾を探す場合の、頼む範囲と費用は [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)・ [早慶の塾](https://kurodaschool.jp/specialty/soukei-juku/)・ [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)に、志望校別の考え方として整理しています。国公立は [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokuritsu/)・ [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyuteidai/)をご覧ください。
+
 ## よくある質問
 
 ### 塾選びで、最初に確認すべきことは何ですか？

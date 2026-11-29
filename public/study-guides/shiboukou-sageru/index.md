@@ -2,12 +2,12 @@
 title: "志望校を下げるべきか｜判定ではなく数字で決める順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shiboukou-sageru/"
 description: "志望校を下げるか迷ったとき、模試の判定ではなく配点・失点の内訳・残り時間の3つで判断します。下げる前に試す3つの方法、下げるときに決めること、下げないと決めた場合の計画までを整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 志望校を下げるかどうかは、判定の文字ではなく、3つの数字で決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月29日
 
 模試の判定が思わしくないと、志望校を下げるべきかが頭をよぎります。ただ、判定は母集団と実施時期で動く数字で、そのまま進路の判断には使えません。この記事では、下げるかどうかを決める前に見る3つの数字、下げる前に試せる3つの方法、下げると決めた場合に決めることを順に整理します。
 
@@ -139,8 +139,8 @@ E判定だけで下げる必要はありません。志望校の配点、失点�
 
 - [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
 - [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（模試）
+- [高3の秋から間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-maniau/)（模試）
 - [浪人生の勉強計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（模試）
-- [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（模試）
 
 ## 関連する学習ガイド
 

@@ -121,6 +121,8 @@ LINEで無料相談・登録1分
 
 赤本（大学別の過去問集）の選び方と、何年分をどの順で解くかは [赤本の使い方](https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/)で整理しています。
 
+秋からの過去問の使い方は [高3の秋から間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-maniau/)、中3の秋の進め方は [中3の秋に伸びないとき](https://kurodaschool.jp/study-guides/koukou-chu3-aki/)にまとめています。
+
 ## よくある質問
 
 ### 過去問は、何月から始めるのが正解ですか？
@@ -145,8 +147,8 @@ LINEで無料相談・登録1分
 
 - [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験）
-- [中学受験の集団塾フォロー](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)（中学受験）
-- [中学受験2027](https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/)（中学受験）
+- [中学受験で小6の秋に伸びない](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)（中学受験）
+- [中学受験の塾はいつから](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)（中学受験）
 
 ## 関連する専門対策ページ
 
