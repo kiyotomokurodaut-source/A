@@ -2802,3 +2802,15 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 - 最大の穴は「地方国公立」12語（既存ページに一言も出てこない唯一のクラスタ）。
 - 30ページの想定URLは `/specialty/` に8本（地方国公立・旧帝大・MARCH塾・早慶塾・医学部塾・足切り・MARCH合格最低点・早慶合格最低点）、`/study-guides/` に22本。
 - ページ生成は次の指示（承認）後。今回は選定までで、記事本文は書いていない。
+
+## 第46弾 記録（2026-11-29・ローカルコミット・push待機）
+
+依頼（計画 `handoffs/🚀-第46弾-即ページ化前半15ページの一括生成-ローカル完結/plan.md`）：「即ページ化30件」の前半15ページ（台帳 #1〜#15）を `repos/A` で一括生成し、内部リンク・`facts.json`・`llms-full.txt`・全SEO/AIO検査PASSまでローカル完結で仕上げる。Netlifyクレジット節約のため**push・IndexNowはしない**。
+
+1. **作ったページ（15本・本文合計71,433字）**: `/specialty/chihou-kokuritsu/`（配分4類型・共テ何割の逆算・記述の科目別観点・前期後期と私立の併願・推薦・浪人・就職）、`/specialty/kyuteidai/`（7大学の二次の性格＋足切り＋科目構成での併願）、`/specialty/march-juku/`（5大学の方式差・頼む範囲の絞り方・形態比較・費用・併願）、`/specialty/soukei-juku/`（学部単位・慶應小論文100/200点・英語の土台と処理）、`/specialty/igakubu-juku/`（指導範囲の明示・理科の分担3型・面接小論文・浪人費用・地域枠）、`/study-guides/juku-itsukara/`・`chugaku-juku-itsukara/`・`juku-hiyo-souba/`・`chugaku-juku-hiyo/`・`koukou-juku-hiyo/`・`12gatsu-kara/`・`kou3-aki-maniau/`・`chugaku-shou6-aki-nobinai/`・`koukou-naishin/`・`koukou-chu3-aki/`。ツールは `tools/generate_ledger_pages_r46.py`（本文 `tools/ledger_r46_pages_a/b/c.py`、組み立て `tools/ledger_r46_common.py`、テンプレートは r37_pages.py の共通部品）。
+2. **数値の線引き**: 料金5プラン・単発3,000円・スポット12,000円・年間一括549,900円のみ。塾費用の平均は文科省「令和5年度子供の学習費調査」（公立小75,194／中230,385／中3 341,220／高147,140円、支出家庭 約193,000／349,000／381,000円）を出典リンク付き。大学配点・内申の配点・自治体助成の金額は断定せず要項・窓口へ。合格実績・合格最低点は書いていない。高校受験系3本は「中学生の学習管理・基礎固めとして対応」と明記。
+3. **導線**: 47都道府県ページ全て＋旧帝大7大学・東大文系・国公立・MARCH・早稲田・慶應・医学部分担・慶應医学部・高1高2・高3スケジュール・塾選び系から文脈リンク。被リンクは chihou 59・kyuteidai 59・march-juku 5・soukei 6・igakubu 5、ガイド6〜11本（すべてmain内）。`/specialty/` カード5枚＋ItemList **113→118**、`/study-guides/` カード10枚（件数表示121）、`/site-map/` 15行。
+4. **AIO**: `build.py` の `facts_qa()` に8問追加で facts **148→156問**。`llms.txt`・`llms-full.txt`（**290,403バイト**）・`.md` **320本**・sitemap **320URL**・feed 127件。
+5. **検査（ローカルPASS）**: `build.py --check`（320 URL・321ページ・320 MD・feed 127）、`seo_guard_r17` errors 0、`validate_release_r23` 321ページ、`seo_aio_meo_audit` **82/82**、`seo_deep_audit_r32` **62/62**、`table_class` 0件、`line_cro_r27/r28 --check` 0件、`related_links_r31 --check` 0件、`guides_itemlist` 122本、`ga4_r28`/`faq_schema_r28` 差分0。
+6. **作業上の修正（記録）**: (1) `line_cro_r27.py` の一括実行で全ページの本文中CTA見出しが共通文言に上書きされる事故を起こし、`git checkout -- public/` で戻して「新設15ページにだけ r27→r28 の apply_page」に変更した。第44弾までの運用（新設ページにだけ当てる）に合わせた形。(2) `/study-guides/` の初期表示重量が220KBを345バイト超過（deep #110）。カード説明の短縮で解消。(3) 「前期・後期で合計2校まで」は中期日程を設ける公立大学で3校になり得るため、「それぞれ1校ずつ（中期を設ける公立大学もある）」に修正。(4) 未作成の `/study-guides/gakuhi/` を関連リンクに入れて `build.py` が dead link で停止。`/study-guides/suisen-hogosha/` に差し替え。
+7. **申し送り**: ローカル `main` は本コミット **`b25038c`**（第45弾準備 `f26917c` の上、**push待ち**）。残り15ページ（#16〜#30）は未着手。次は塾の移行・比較5本（辞めたい伝え方・辞めるタイミング・転塾デメリット・オンライン対面比較・ついていけない）、指定校評定・公募推薦・志望理由書例文・高校受験面接、足切り・MARCH/早慶合格最低点、学費。
