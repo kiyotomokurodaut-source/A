@@ -158,7 +158,7 @@ LINEで無料相談・登録1分
 
 ## 関連する専門対策ページ
 
-この記事の内容とあわせて、 [総合型選抜の専門対策](https://kurodaschool.jp/specialty/sogogata/)・ [学校推薦型選抜の専門対策](https://kurodaschool.jp/specialty/suisen/) で対策の進め方を整理しています。自分の状況に近いページからご覧ください。
+この記事の内容とあわせて、 [推薦で不合格になったら、その後の進め方](https://kurodaschool.jp/study-guides/suisen-fugoukaku/) [総合型選抜の専門対策](https://kurodaschool.jp/specialty/sogogata/)・ [学校推薦型選抜の専門対策](https://kurodaschool.jp/specialty/suisen/) で対策の進め方を整理しています。自分の状況に近いページからご覧ください。
 
 ## この記事の著者
 
