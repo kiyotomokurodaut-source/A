@@ -2,7 +2,7 @@
 title: "大学受験の個別指導｜東大卒講師が直接担当、月額24,000円〜｜黒田塾"
 url: "https://kurodaschool.jp/university-exam/"
 description: "大学受験の個別指導なら黒田塾。東大卒の黒田清友が、志望校から逆算した学習計画と、英語・数学・国語・社会・小論文・面接の指導、答案添削を一人で担当。月額24,000円〜、全国対応、30分の無料相談あり。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の個別指導。志望校から逆算した学習計画と受験コーチング。
@@ -30,6 +30,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 「英語の長文を頑張る」では、終えたかどうかが曖昧です。「指定した文章を読み、根拠を示して設問に答え、誤答の理由を説明する」と分ければ、正答しただけの問題と、読み方まで身についた問題を区別できます。
 
 実際の課題量と教材は、学力・志望校・使える時間に合わせて調整します。
+
+大学別の募集単位・配点は、 [北海道大学専門対策](https://kurodaschool.jp/specialty/hokudai/)・ [筑波大学専門対策](https://kurodaschool.jp/specialty/tsukuba/)・ [早稲田大学専門対策](https://kurodaschool.jp/specialty/waseda/)・ [慶應義塾大学専門対策](https://kurodaschool.jp/specialty/keio/)に、2027年度の公式要項から整理しています。
 
 ## 一週間の自習14時間を、どう配分するか
 

@@ -102,6 +102,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学入試センター 過去問（問題・正解・平均点）](https://www.dnc.ac.jp/kyotsu/kakomondai/)
 - [大学入試センター 大学入学共通テスト](https://www.dnc.ac.jp/kyotsu/)
 
+予想問題を本番の時刻で解く前に、科目ごとの時間配分を決めておきます。数学Ⅰ・Aは [70分の時間配分と撤退ライン](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)、数学Ⅱ・B・Cは [70分の時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)、英語の長文は [読むスピード（語/分）の測り方](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)を基準にしてください。
+
 ## まとめ
 
 - 本試験は2027年1月16日・17日。1日目は国語→英語R→英語Lの3連続

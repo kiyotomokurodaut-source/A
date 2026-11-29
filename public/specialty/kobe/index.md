@@ -137,6 +137,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 出典は [神戸大学 令和9年度 入学者選抜要項（公式）](https://www.office.kobe-u.ac.jp/stdnt-examinavi/documents/senbatsu_youkou/index.html)、 [神戸大学 入試の種類と入学定員（募集人員）](https://www.kobe-u.ac.jp/ja/admissions/undergraduate/quotas/)、 [神戸大学 入試日程（令和9年度入試）](https://www.office.kobe-u.ac.jp/stdnt-examinavi/juken/nittei/index.html)です。掲載内容に変更が出た場合は、 [神戸大学 公式サイト](https://www.kobe-u.ac.jp/)のお知らせで確認してください。
 
+旧帝大の募集単位と配点は、 [北海道大学専門対策](https://kurodaschool.jp/specialty/hokudai/)（総合入試と学部別入試の2本立て）・ [東北大学専門対策](https://kurodaschool.jp/specialty/tohoku/)・ [九州大学専門対策](https://kurodaschool.jp/specialty/kyushu/)にまとめました。国公立全体の併願設計は [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)をご覧ください。
+
 ## 黒田塾の神戸大学対策は、配点と答案から組み立てる
 
 ### 配点からの逆算
