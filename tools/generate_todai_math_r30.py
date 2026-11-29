@@ -358,8 +358,21 @@ def build_db_page(rs: list[dict]) -> str:
             "temporalCoverage": "1977/2026",
             "spatialCoverage": "日本",
             "inLanguage": "ja",
-            "creator": {"@id": f"{SITE}/#organization"},
-            "publisher": {"@id": f"{SITE}/#organization"},
+            # GoogleのDataset検査は creator / publisher を型付きのオブジェクトとして読む。
+            # @id だけの参照だと「オブジェクト タイプが無効」になるため、@type と name を明示する。
+            "creator": {
+                "@type": "Organization",
+                "@id": f"{SITE}/#organization",
+                "name": "黒田塾",
+                "url": f"{SITE}/",
+            },
+            "publisher": {
+                "@type": "Organization",
+                "@id": f"{SITE}/#organization",
+                "name": "黒田塾",
+                "url": f"{SITE}/",
+            },
+            "license": f"{HUB_URL}#citation",
             "isAccessibleForFree": True,
             "dateModified": TODAY,
             "keywords": [
@@ -463,7 +476,8 @@ def build_db_page(rs: list[dict]) -> str:
         + "、".join(f"{name} {n}問（{pct(n, total)}）" for name, n in sys_counts)
         + "となります。座標平面と図形の扱いが最も多く、次に微分・積分を中心とする解析、"
         "その次に確率・整数・数列の離散領域が続きます。</p>"
-        "<p>「関数・方程式」は主分野としては13問ですが、副タグまで含めると77問で最多になります。"
+        "<p>「関数・方程式」は主分野としては13問ですが、副タグまで含めると77問で、"
+        "他の分野の問題に前提として最も多く添えられています（副タグのみで64問）。"
         "座標や確率の問題の中で、2次関数や不等式の処理が前提として問われているためです。"
         "分野を「出題の看板」だけで判断すると、実際に必要な処理を見落とします。</p>"
         f"<p>直近10年だけを見ると、{recent.most_common(1)[0][0]}が"

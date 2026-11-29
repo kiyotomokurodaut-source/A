@@ -156,9 +156,22 @@ def facts_datasets() -> list[dict]:
                 "文理共通の別",
             ],
             "isAccessibleForFree": True,
-            "creator": {"@id": f"{SITE}/#organization"},
-            "publisher": {"@id": f"{SITE}/#organization"},
+            # GoogleのDataset検査は creator / publisher を型付きのオブジェクトとして読む。
+            # @id だけの参照だと「オブジェクト タイプが無効」になるため、@type と name を明示する。
+            "creator": {
+                "@type": "Organization",
+                "@id": f"{SITE}/#organization",
+                "name": "黒田塾",
+                "url": f"{SITE}/",
+            },
+            "publisher": {
+                "@type": "Organization",
+                "@id": f"{SITE}/#organization",
+                "name": "黒田塾",
+                "url": f"{SITE}/",
+            },
             "license": DATASET_LICENSE,
+            "usageInfo": DATASET_LICENSE_NOTE,
             "citation": DATASET_CITATION,
             "dateModified": summary["updated"],
             "distribution": [
@@ -177,8 +190,7 @@ def facts_datasets() -> list[dict]:
             "caveats": [
                 "難易度は黒田塾の編集上の目安で、正答率・配点・平均点のデータではない。",
                 "分野分類は黒田塾の整理で、東京大学が公表した分類ではない。",
-                "問題文・解答は転載していない。",
-            ],
+                "問題文・解答は転載していない。",            ],
         }
     ]
 
@@ -211,7 +223,8 @@ DATASET_CITATION = (
     "黒田塾「東大文系数学 過去問データベース（1977〜2026年）」"
     f"{SITE}/data/todai-bunkei-math-50years/"
 )
-DATASET_LICENSE = (
+DATASET_LICENSE = f"{SITE}/data/#citation"
+DATASET_LICENSE_NOTE = (
     "出題内容の事実は東京大学の入試問題に基づく。分野分類と難易度の目安は黒田塾の整理。"
     "問題文は収録していない。"
 )

@@ -1135,12 +1135,19 @@
       ],
       "isAccessibleForFree": true,
       "creator": {
-        "@id": "https://kurodaschool.jp/#organization"
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
       },
       "publisher": {
-        "@id": "https://kurodaschool.jp/#organization"
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
       },
-      "license": "出題内容の事実は東京大学の入試問題に基づく。分野分類と難易度の目安は黒田塾の整理。問題文は収録していない。",
+      "license": "https://kurodaschool.jp/data/#citation",
+      "usageInfo": "出題内容の事実は東京大学の入試問題に基づく。分野分類と難易度の目安は黒田塾の整理。問題文は収録していない。",
       "citation": "黒田塾「東大文系数学 過去問データベース（1977〜2026年）」https://kurodaschool.jp/data/todai-bunkei-math-50years/",
       "dateModified": "2026-11-28",
       "distribution": [

@@ -87,7 +87,7 @@ STYLE_LINKS = (
     '<script defer="True" src="/assets/line-navigation-r15-bcf937681291.js"></script>'
     '<link href="/assets/search-guide-r15-07e09aa80f72.css" rel="stylesheet"/>'
     '<link rel="stylesheet" href="/assets/r17-components-3ce7c136239f.css"/>'
-    '<script defer src="/assets/r17-components-7643958526ba.js"></script>'
+    '<script defer src="/assets/r17-components-57293ff87914.js"></script>'
     '<link rel="stylesheet" href="/assets/growth-r20-669164207105.css"/>'
     + C.CSS_LINK
 )

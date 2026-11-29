@@ -2780,3 +2780,15 @@ MARCH比較表の大学名、京大の併用表も同じ方法で整えた。ス
 7. **作業上の修正（記録）**: 出典URLの定数 `K_BOSHU` と本文の募集人員セクション `K_BOSHU` に同じ名前を付け、後から定義した本文が出典リンクの href に混入した（第42・43弾と同じ型）。`validate_release` の「missing target <section id=」で検知し、URL側を `K_BOSHU_URL` に改名。看護学専攻・医療検査技術学専攻の個別テストを「国語400…」と書き始めたが、要項の配点は数学・理科・外国語で、国語は共通テストのみ。表を要項の値に直した。総合型Ⅱ型の対象を「15学類」と書いたが16学類（医学類の特別枠2人を含む）なので修正。
 8. **線引き**: 料金5プラン・単価3,000円/12,000円・年間一括・特商法・プライバシー・オンライン専業・合格実績の標準表記は不変。要項の記載だけを転記し、合格最低点・得点率・倍率・合格保証は書いていない。他塾の評価もしない。法人研修の実績・年数・社名は書いていない（「これから作る段階」と明記）。自宅住所・電話は法人ページにも書かず、請求に応じて開示する形にした。
 9. **申し送り**: ローカル `main` は本コミット（第43弾 `98099f6` の上、**push待ち**）。`git ls-remote` は実行環境の403で確認できないため、第39弾時点の `origin/main` = `b28dded`（第24弾）を維持。黒田さんの承認後に第25〜44弾を1回でpushし、代表URL（`/ai-training/`・`/specialty/kanazawa-daigaku/`・`/specialty/`・`/facts.json`）のHTTP 200とfacts 148を確認する。次弾は金沢大学の2028年度予告、薬学類・医薬科学類の個別理科の科目指定、法人ページのフォーム化（Netlify Forms を使うか、メールのままにするか）、関西学院・関西大学の学部別ページ。
+
+---
+
+## 第45弾準備（2026-11-29 17:5x）: GSC「Dataset」構造化データ警告の修正（ローカル完結・pushなし）
+
+Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset 構造化データについて3件の警告（重大ではない問題）を通知: 「項目 creator のオブジェクト タイプが無効」「項目 publisher のオブジェクト タイプが無効」「項目 license がありません」。
+
+1. **原因**: Dataset ノードは `/data/todai-bunkei-math-50years/` の1ページだけが出力している（サイト内で `"@type": "Dataset"` は他にない。GSCの通知URLはプロパティのルート表示）。`tools/generate_todai_math_r30.py` と `build.py` の `facts_datasets()` が、`creator` / `publisher` を `{"@id": ".../#organization"}` の参照だけにしており、`@type` のないオブジェクトとして読まれていた。`facts_datasets()` の `license` は説明文で、URLではなかった。
+2. **修正**: 両方で `creator` / `publisher` を `Organization`（`@type`・`@id`・`name`「黒田塾」・`url`）に明示。`license` を `https://kurodaschool.jp/data/#citation`（`/data/` の「引用のしかた」節）に変更し、従来の説明文は `usageInfo` に移した。`facts.json` の `datasets` も同じ形。
+3. **ついでに直した既存の綻び**: `tools/generate_region_pages_r24.py` が古いコピーの `r17-components-7643958526ba.js`（内容は現行と同一・ファイル名のハッシュだけ不一致＝`_headers` が must-revalidate）を出力しており、データページを再生成すると deep audit #108 が WARN になっていた。現行ハッシュの `r17-components-57293ff87914.js` に更新。あわせて、公開済みHTMLにだけ入っていた「（副タグのみで64問）」の一文を生成側にも戻した（再生成で欠落しないように）。
+4. **検査**: `build.py --check`（305 URL・306ページ・305 MD・feed 117）、`seo_aio_meo_audit` **82/82**、`seo_deep_audit_r32` **62/62**、`generate_todai_math_r30.py --check` ok、`ga4_r28` / `line_cro_r27` / `line_cro_r28` / `faq_schema_r28` の `--check` 差分0。
+5. **制約**: 第44弾と同じく push・IndexNow はしていない。ローカル `main` にコミットして停止。Search Console の再検査（修正の検証リクエスト）は push 後でないと実行できない。
