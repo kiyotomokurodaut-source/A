@@ -511,17 +511,17 @@ def add_keio_link(raw: str) -> str:
 
 
 def add_keio_suisen_link(raw: str) -> str:
-    if 'href="/specialty/keio-yakugaku/"' in raw:
+    """薬学部の指定校推薦の段落末に、薬学部ページへの導線を置く（冪等）。"""
+    sent = ('薬学部の募集人員・配点・出題範囲は'
+            '<a href="/specialty/keio-yakugaku/">慶應義塾大学薬学部専門対策</a>'
+            "にまとめました。")
+    raw = raw.replace("。" + sent, "。", 1)  # 段落途中に入っていた場合は戻す
+    anchor = "まず在籍校が指定校かどうかを進路指導で確認してください。</p>"
+    if anchor not in raw:
         return raw
-    if "薬学部は薬学科で指定校推薦を実施しています" not in raw:
+    if anchor.replace("</p>", "") + sent in raw:
         return raw
-    return raw.replace(
-        "薬学部は薬学科で指定校推薦を実施しています。",
-        "薬学部は薬学科で指定校推薦を実施しています。薬学部の募集人員・配点・"
-        "出題範囲は"
-        '<a href="/specialty/keio-yakugaku/">慶應義塾大学薬学部専門対策</a>'
-        "にまとめました。",
-        1)
+    return raw.replace(anchor, anchor[:-4] + sent + "</p>", 1)
 
 
 def add_sitemap(raw: str) -> str:
