@@ -225,6 +225,36 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 総合型・学校推薦型と一般選抜の両立を、専願か併願かの確認、制度上の日程、国公立の入学手続のルール、月別の時間配分、共通の練習にできる記述と小論文の順で整理します。
 
+推薦・総合型
+
+### [評定平均の計算式と、足りないときの3択](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)
+
+出願資格の中心になる数字。計算のしかたと、届かないときの選び方。
+
+推薦・総合型
+
+### [校内選考の基準と時期](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)
+
+指定校の枠を決める学校内の選考。見られる項目と6〜9月の流れ。
+
+推薦・総合型
+
+### [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)
+
+高1から高3までの学年別カレンダーと、高3からの逆算。
+
+推薦・総合型
+
+### [推薦に塾は必要か、費用の相場](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)
+
+要る人・要らない人、形態別の月額の目安、比較するときの4点。
+
+推薦・総合型
+
+### [不合格・辞退・合格取消の条件](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)
+
+落ちた後の切り替え、専願の辞退ルール、合格取消になる3つの条件。
+
 計画・復習
 
 ### [古文単語・文法の覚え方｜読解につなげる定着法｜黒田塾](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)

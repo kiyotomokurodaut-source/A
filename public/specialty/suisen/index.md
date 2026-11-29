@@ -191,6 +191,18 @@ LINEで無料相談・登録1分
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-suisen-strategy&source=site#consultation-flow)
 
+## 評定・校内選考・時期・費用から探す
+
+推薦・総合型の準備で詰まりやすい順に、5本のガイドを用意しました。志望校の方式が決まっている場合は、必要な1本から読んでください。出願資格と書類の定義は、**評定平均＝（各科目の評定の合計）÷（科目数）、志望理由書800字＝結論100字・具体経験250字・大学の学び250字・進路200字**として、各ガイドと [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)に固定表記でまとめています。
+
+- [評定平均の計算式と、足りないときの3択](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)：出願資格の中心になる数字。計算のしかたと、届かないときの選び方
+- [校内選考の基準と時期](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)：指定校の枠を決める学校内の選考。見られる項目と6〜9月の流れ
+- [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)：高1から高3までの学年別カレンダーと、高3からの逆算
+- [推薦に塾は必要か、費用の相場](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)：要る人・要らない人、形態別の月額の目安、比較するときの4点
+- [不合格・辞退・合格取消の条件](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)：落ちた後の切り替え、専願の辞退ルール、合格取消になる3つの条件
+
+制度上の日程と併願の組み方は [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)、書類と面接の手順は [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)・ [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)にまとめています。
+
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。

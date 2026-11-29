@@ -163,6 +163,10 @@ LINEで無料相談・登録1分
 - [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)
 - [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)
 
+## 推薦・総合型での受験も考える場合
+
+京都大学を第一志望にしたまま、推薦・総合型でも出願する場合は、評定の確認と書類の締切が先に来ます。 [学校推薦型選抜の専門対策](https://kurodaschool.jp/specialty/suisen/)・ [総合型選抜の専門対策](https://kurodaschool.jp/specialty/sogogata/)で選考の形式を確認し、 [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)で月ごとの配分を決めてください。特色入試など総合型の方式は、募集要項で選考の形式を確認してください。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## あわせて確認したい専門対策

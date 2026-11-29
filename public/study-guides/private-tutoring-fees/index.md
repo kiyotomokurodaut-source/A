@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 大学受験の個別指導の料金相場と、月謝の内訳の見方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月18日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月18日 ｜ 更新日：2026年11月29日
 
 大学受験の個別指導の料金を調べると、塾ごとに金額が大きく違っていて戸惑うことがあります。実は、個別指導の料金は授業の時間と回数だけで決まっているわけではありません。面談による学習管理や質問対応、教材の作成まで含むかどうかで、同じ月額でも中身がまったく変わります。金額だけを並べても比較にならないのは、そのためです。この記事では、料金の内訳と、条件をそろえて比較するための換算のしかたを整理します。
 
@@ -152,8 +152,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
-- [オンライン家庭教師の個人契約と会社経由の違い](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)（塾選び）
 
 ## 月額の内訳を、項目ごとに確かめる
 

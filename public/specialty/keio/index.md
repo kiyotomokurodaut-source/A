@@ -177,6 +177,10 @@ SFC（総合政策学部・環境情報学部）の対策もできますか？
 - [共通テスト英語の長文が読めない](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
 - [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 
+## 推薦・総合型での受験も考える場合
+
+慶應義塾大学を第一志望にしたまま、推薦・総合型でも出願する場合は、評定の確認と書類の締切が先に来ます。 [学校推薦型選抜の専門対策](https://kurodaschool.jp/specialty/suisen/)・ [総合型選抜の専門対策](https://kurodaschool.jp/specialty/sogogata/)で選考の形式を確認し、 [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)で月ごとの配分を決めてください。小論文と面接を課す方式があり、書類の準備時期が早まります。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## あわせて確認したい専門対策

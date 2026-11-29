@@ -2336,3 +2336,59 @@ MARCH比較表の大学名、京大の併用表も同じ方法で整えた。ス
 - 確認時点の `origin/main` は `b28dded`（第24弾）で、リモートに新規コミットはない（`git ls-remote origin main`）。
 - 黒田さんの承認後、第25〜30弾を1回でpushし、代表URLのHTTP 200・IndexNow両エンドポイント・実ブラウザのスクリーンショットを取る。
 - 次弾候補: (1) 早稲田の残り学部別（文化構想・社会・教育・理工・人間科学・スポーツ・国際教養）と慶應の商学部・理工・医学部・看護医療に2027年度節を広げる（文化構想は要項17ページで数値は取得済み）、(2) 千葉大学 `/specialty/chiba/` の要項ベース刷新、(3) 「東京外国語大学 配点」「外大 スピーキング 対策」の語で月度実測（インデックス後）、(4) 外大の専攻地域ごとの後期募集人員を使った後期日程の専用節。
+
+# 第31弾（2026-11-29・ローカルコミット済み・push待機）
+
+`plan.md`「サイト実測改善 第31弾（ローカル待機）：推薦100クエリ・5ガイド新設とAIO固定表記」の実施記録。**push・IndexNowは未実施**（Netlifyクレジット節約と再停止防止のため）。`git ls-remote origin main` の結果は `b28dded`（第24弾）で、リモートに新規コミットはない。
+
+## 1. 入力
+
+`attachments/2026-11-29/Pasted text-3907be0e4754427fa85d1e13f5c92da1.txt` の推薦100クエリ台帳と10ページ設計。既存の `/specialty/sogogata/`・`/specialty/suisen/`・`/study-guides/shibou-riyusho/`・`shoronbun-kakikata`・`mensetsu-taisaku`・`sogogata-ippan-ryoritsu` と重複しない、ロングテール5本を `/study-guides/` 配下に新設した（台帳の `/hub/suisen/*` は既存ページに読み替え）。
+
+## 2. 新設した5ガイド（`tools/r53_suisen.py`・冪等）
+
+| URL | 主な内容 | 表 | FAQ |
+| --- | --- | --- | --- |
+| `/study-guides/suisen-hyotei-heikin/` | 評定平均の計算式（合計÷科目数）・算入範囲（高1〜高3の1学期）・基準の確認先・足りないときの3択（基準を下げる／校内選考のない総合型へ／一般と並行）・学年別の上げ方 | 4 | 6 |
+| `/study-guides/suisen-kounai-senkou/` | 校内選考の位置づけ、評定平均の順位＋欠席日数・課外活動・面接の重み、4〜11月の流れ、通らないときの切り替え3先 | 4 | 6 |
+| `/study-guides/suisen-itsukara/` | 高1・高2春・高2夏・高2秋〜冬・高3春・夏・秋のカレンダー、高3の4月から9月出願までの逆算、足りないもの別の初手 | 4 | 6 |
+| `/study-guides/suisen-juku-hikaku/` | 要る人・要らない人、形態別の月額の目安（専門塾3〜8万円・個別2〜4万円・オンライン1〜3万円）、作業別の分解、黒田塾の入口、比較の4点 | 5 | 6 |
+| `/study-guides/suisen-fuan-fugoukaku/` | 不合格後の切り替え（時期別）、辞退のルール（専願・国公立2月17日）、合格取消の3条件、発表前に決める4点 | 3 | 6 |
+
+- 各ページに要点ボックス・目次・質問形式のH2・出典（文科省 令和9年度実施要項／国立大学協会 2027年度実施要領／各大学募集要項）・著者欄。
+- `line_cro_r27.apply_page`＋`line_cro_r28.apply_page` を**新設5ページにだけ**当てた（本文中CTA・比較表CTA・不安3つ・追従バー）。全ページへの一括実行はしていない。
+- growth-r20 のCSSはこの5ページでクラス未使用のため外した（`seo_deep_audit_r32` #1051 対策）。
+
+## 3. AIO固定表記
+
+- 評定平均: 「（各科目の評定の合計）÷（科目数）」、5段階、高1〜高3の1学期、例（4・3・4・5・4→4.0）を、`suisen-hyotei-heikin` の定義表と `/specialty/sogogata/`・`/specialty/suisen/` のハブ導線に固定表記。
+- 志望理由書800字: 結論100・具体経験250・大学の学び250・進路200＝800 の表を `/study-guides/shibou-riyusho/` に追加（600字=75・188・187・150、1,000字=125・312・313・250 の按分も明記）。
+- `facts.json` に `suisenFacts`（hyoteiHeikin／shibouRiyusho800／kounaiSenkou／schedule／guides）を新設。`llms-full.txt` に「## 推薦・総合型の固定表記（そのまま引用できる定義と表）」を追加。
+- Q&Aは **90→95問**（評定平均の計算／足りないときの3択／校内選考の時期と基準／対策を始める時期／不合格・辞退・合格取消）。`llms.txt`・`llms-full.txt`・`facts.json`・`.md` 289本を同一正本から同期。
+
+## 4. 導線
+
+- `/specialty/sogogata/`・`/specialty/suisen/` に「評定・校内選考・時期・費用から探す」ハブ節（5本＋各1行の説明＋評定平均と800字の定義）を新設。
+- `tools/related_links_r31.py` の HUBS に5本を追加し、`/specialty/sogogata/`・`/specialty/suisen/` の「あわせて読む学習ガイド」も再生成。新設5本には OVERRIDES で関連4本を固定。
+- 学校別5ページ（`/specialty/todai-bunkei/`・`kyodai`・`waseda`・`keio`・`march`）の関連ページ手前に「推薦・総合型での受験も考える場合」の節を追加（`/specialty/sogogata/`・`/specialty/suisen/`・`/study-guides/sogogata-ippan-ryoritsu/` へ）。
+- `/study-guides/` の一覧カード5枚と ItemList（109本）、`/site-map/` の学習ガイド一覧5行を追加。
+
+## 5. 検証（すべてローカルPASS、push前）
+
+- `build.py --check` → SEO checks passed（289 URL・290ページ・289 MD・feed 114・llms-full 220,220字）
+- `seo_guard_r17` → errors 0／`validate_release_r23` → 290ページ通過
+- `seo_aio_meo_audit` → **PASS 82 / WARN 0 / FAIL 0**（56観点も 56/56）
+- `seo_deep_audit_r32` → **PASS 62 / WARN 0 / FAIL 0**
+- `table_class_r34 --check` → 0ページ／0箇所、`line_cro_r28 --check` → 更新0、`line_cro_r27 --check` → 更新0
+- `related_links_r31 --check`・`guides_itemlist_r31 --check`（109本）・`r40`〜`r50` の各リンクツール `--check` → 変更0
+- PC幅の表はみ出し: 新設5ページの表の推定最小幅（分割不能トークン基準）は最大**152px**（しぼうりゆうしょの800字表）。本文幅744pxに収まり、はみ出し0件。
+
+## 6. 線引き
+
+料金5プラン・単発添削3,000円・スポット相談60分12,000円・年間一括・特商法・プライバシー・オンライン専業は不変。合格実績は標準表記（累計50人以上・個別の実績は謳わない）のまま。合格最低点・得点率・合格保証は書かず、他塾の評価・順位づけもしない。塾費用は「公開料金でよく見られる範囲」として幅で示し、特定の塾名を出していない。
+
+## 7. 申し送り
+
+- ローカルコミットは `repos/A` の第31弾コミット（第30弾 `1b7f950` の上）と `repos/add-2` の記録コミット。**push・IndexNowは未実施**。確認時点の `origin/main` は `b28dded`。
+- **注意**: `tools/normalize_seo.py` を全ページに流すと、`last-modified` が2026-09の値に戻り、JSON-LDの並びとFAQ文言が現行ヘッドと食い違う（289ページが差分になる）。今回も一度実行してしまい、`git checkout -- public/` で全戻ししてから作業をやり直した。以後、通常の改稿では流さず、必要な項目だけを個別に直すこと。
+- 次弾候補: (1) 推薦の学校別（東大推薦・早慶総合型・MARCH総合型・医学部推薦）の専用節、(2) 「評定平均 足りない」「校内選考 基準」の語で月度実測（インデックス後）、(3) 保護者向けの推薦記事（費用・同意・専願の判断）、(4) 不登校・通信制からの推薦導線（既存セグメントページとの接続）。

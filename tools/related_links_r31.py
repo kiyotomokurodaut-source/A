@@ -72,6 +72,36 @@ LABEL_KIND = {label: kind for label, _p, _g, kind in TAGS}
 
 # 題名だけでは同じ科目・テーマの記事が見つからない場合の手当て（内容を確認して指定）。
 OVERRIDES = {
+    "/study-guides/suisen-hyotei-heikin/": [
+        ("/study-guides/suisen-kounai-senkou/", "評定・校内選考"),
+        ("/study-guides/suisen-itsukara/", "評定・計画"),
+        ("/study-guides/shibou-riyusho/", "志望理由書"),
+        ("/study-guides/sogogata-ippan-ryoritsu/", "出願・併願"),
+    ],
+    "/study-guides/suisen-kounai-senkou/": [
+        ("/study-guides/suisen-hyotei-heikin/", "評定"),
+        ("/study-guides/suisen-fuan-fugoukaku/", "出願・不合格"),
+        ("/study-guides/shibou-riyusho/", "志望理由書"),
+        ("/study-guides/mensetsu-taisaku/", "面接"),
+    ],
+    "/study-guides/suisen-itsukara/": [
+        ("/study-guides/suisen-hyotei-heikin/", "評定"),
+        ("/study-guides/suisen-kounai-senkou/", "校内選考"),
+        ("/study-guides/shibou-riyusho/", "志望理由書"),
+        ("/study-guides/shoronbun-kakikata/", "小論文"),
+    ],
+    "/study-guides/suisen-juku-hikaku/": [
+        ("/study-guides/suisen-itsukara/", "計画"),
+        ("/study-guides/suisen-hyotei-heikin/", "評定"),
+        ("/study-guides/shibou-riyusho/", "志望理由書"),
+        ("/study-guides/online-tutoring-fees/", "塾選び・料金"),
+    ],
+    "/study-guides/suisen-fuan-fugoukaku/": [
+        ("/study-guides/sogogata-ippan-ryoritsu/", "出願・併願"),
+        ("/study-guides/gokaku-happyo-tetsuzuki/", "出願・手続き"),
+        ("/study-guides/suisen-kounai-senkou/", "校内選考"),
+        ("/study-guides/kyotsu-6weeks-student/", "共通テスト"),
+    ],
     "/study-guides/kokugo-kijutsu-tensaku/": [
         ("/study-guides/kijutsu-kakenai/", "記述"),
         ("/study-guides/gendaibun-yomikata/", "現代文"),
@@ -485,10 +515,14 @@ HUBS = {
     ],
     "/specialty/sogogata/": [
         "shibou-riyusho", "mensetsu-taisaku", "kijutsu-kakenai",
+        "suisen-hyotei-heikin", "suisen-kounai-senkou", "suisen-itsukara",
+        "suisen-juku-hikaku", "suisen-fuan-fugoukaku",
     ],
     "/specialty/suisen/": [
         "shibou-riyusho", "mensetsu-taisaku", "kijutsu-kakenai",
         "eigo-gaibu-kentei-nyushi",
+        "suisen-hyotei-heikin", "suisen-kounai-senkou", "suisen-itsukara",
+        "suisen-juku-hikaku", "suisen-fuan-fugoukaku",
     ],
     "/specialty/ronin/": [
         "gap-year-study-plan", "dokugaku-susumekata", "yaruki-tatenaoshi",

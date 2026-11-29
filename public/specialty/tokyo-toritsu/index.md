@@ -2,7 +2,7 @@
 title: "東京都立大学の専門対策｜学部ごとの配分と二次対策｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tokyo-toritsu/"
 description: "東京都立大学の受験対策は、学部ごとに異なる共通テストと二次試験の配分を確認し、科目ごとの目標点を逆算して設計することが中心です。東大卒講師が現在の答案から個別に指導します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東京都立大学専門対策。
@@ -117,7 +117,7 @@ LINEで無料相談・登録1分
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
 - [東京学芸大学専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)
-- [東京外国語大学の大学受験対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)
+- [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)
 - [お茶の水女子大学専門対策](https://kurodaschool.jp/specialty/ochanomizu/)
 - [東京理科大学の専門対策](https://kurodaschool.jp/specialty/tokyo-rika/)
 
