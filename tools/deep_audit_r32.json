@@ -198,8 +198,9 @@
       "id": 118,
       "name": "公的・学術ドメイン（go.jp/ac.jp）への一次情報参照",
       "status": "PASS",
-      "detail": "22ドメイン: admission.ritsumei.ac.jp, admissions.tohoku.ac.jp, gakubunyushi.doshisha.ac.jp, juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.dnc.ac.jp, www.doshisha.ac.jp, www.hit-u.ac.jp, www.keio.ac.jp, www.kobe-u.ac.jp, www.kwansei.ac.jp, www.kyoto-u.ac.jp, www.kyushu-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.nagoya-u.ac.jp, www.nyusi.kansai-u.ac.jp, www.office.kobe-u.ac.jp, www.osaka-u.ac.jp, www.s.u-tokyo.ac.jp, www.tohoku.ac.jp, www.u-tokyo.ac.jp",
+      "detail": "24ドメイン: adm.sophia.ac.jp, admission.ritsumei.ac.jp, admissions.tohoku.ac.jp, gakubunyushi.doshisha.ac.jp, juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.dnc.ac.jp, www.doshisha.ac.jp, www.hit-u.ac.jp, www.keio.ac.jp, www.kobe-u.ac.jp, www.kwansei.ac.jp, www.kyoto-u.ac.jp, www.kyushu-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.nagoya-u.ac.jp, www.nyusi.kansai-u.ac.jp, www.office.kobe-u.ac.jp, www.osaka-u.ac.jp, www.s.u-tokyo.ac.jp, www.tohoku.ac.jp, www.tus.ac.jp, www.u-tokyo.ac.jp",
       "samples": [
+        "adm.sophia.ac.jp",
         "admission.ritsumei.ac.jp",
         "admissions.tohoku.ac.jp",
         "gakubunyushi.doshisha.ac.jp",
@@ -221,6 +222,7 @@
         "www.osaka-u.ac.jp",
         "www.s.u-tokyo.ac.jp",
         "www.tohoku.ac.jp",
+        "www.tus.ac.jp",
         "www.u-tokyo.ac.jp"
       ],
       "note": ""
@@ -461,7 +463,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "128問中 不達 0件",
+      "detail": "132問中 不達 0件",
       "samples": [],
       "note": ""
     },
