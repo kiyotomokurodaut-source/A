@@ -52,7 +52,7 @@
 | 39 | Linking | feed.xml（RSS/Atom）配信 | PASS | - | feed.xml あり |
 | 40 | AIO | robots.txt での主要AIクローラ許可 | PASS | - | 未記載 0種 |
 | 41 | AIO | llms.txt 設置 | PASS | - | 51482 chars |
-| 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 99550 chars |
+| 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 103221 chars |
 | 43 | AIO | llms.txt の全ページ網羅率 | PASS | - | 未掲載 0/290ページ |
 | 44 | AIO | FAQPage JSON-LD 展開率 | PASS | - | 実装 276/290ページ |
 | 45 | AIO | 組織 sameAs（外部媒体・SNS・書籍・連載リンク） | PASS | - | sameAs 9件 |
@@ -67,7 +67,7 @@
 | 54 | MEO | hasMap（GoogleマップURL）を載せない（オンライン専業） | PASS | - | 非掲載（方針どおり） |
 | 55 | MEO | 全国47都道府県の地域別ページ網羅率 | PASS | - | 現在 47/47都道府県 (hokkaido, aomori, iwate, miyagi, akita, yamagata, fukushima, ibaraki, tochigi, gunma...) |
 | 56 | MEO | 地図・GBPリンクに頼らず、外部サイテーションで信頼を補う | PASS | - | 地図リンクなし・sameAs 9件 |
-| 57 | AIO | llms-full.txt の必須セクション（料金・47都道府県・FAQ） | PASS | - | 99550 chars に主要情報あり |
+| 57 | AIO | llms-full.txt の必須セクション（料金・47都道府県・FAQ） | PASS | - | 103221 chars に主要情報あり |
 | 58 | AIO | 全ページの EducationalOrganization 定義が同一 | PASS | - | 1種の定義 |
 | 59 | MEO | 47都道府県ページの固有コンテンツ量（1,500字・見出し8以上） | PASS | - | 不足 0/47ページ |
 | 60 | MEO | 47都道府県ページの被リンク3本以上 | PASS | - | 3本未満 0/47ページ |
@@ -88,11 +88,11 @@
 | 75 | Linking | 学習ガイドの被リンク5本以上（発見性・評価の分散） | PASS | - | 5本未満 0/110本 |
 | 76 | Linking | 主要ハブから学習ガイドへの文脈導線（ハブごとに3本以上） | PASS | - | 3本未満 0/9ページ |
 | 77 | AIO | 学習ガイド同士の関連リンク（記事末3本以上・テーマで接続） | PASS | - | 3本未満 0/110本 |
-| 78 | AIO | facts.json の引用用Q&A（8問以上・出典つき） | PASS | - | 100問 |
+| 78 | AIO | facts.json の引用用Q&A（8問以上・出典つき） | PASS | - | 104問 |
 | 79 | AIO | 学習ガイド一覧の ItemList 構造化（全記事・件数一致） | PASS | - | ItemList 110件 / 記事 110本 |
 | 80 | On-Page | 主要な集客ページの説明文に行動喚起（無料・相談・診断など） | PASS | - | 未記載 0/12ページ |
 | 81 | Linking | 内部リンクのアンカーテキストが具体的（「こちら」等の0件） | PASS | - | 汎用アンカー 0件 |
-| 82 | AIO | llms-full.txt の引用用Q&A節（facts.json と同件数） | PASS | - | Q&A 100問 / facts.json 100問 |
+| 82 | AIO | llms-full.txt の引用用Q&A節（facts.json と同件数） | PASS | - | Q&A 104問 / facts.json 104問 |
 
 ## 直し方の目安
 
