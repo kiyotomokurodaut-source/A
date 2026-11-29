@@ -124,6 +124,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
 - [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
 - [大阪公立大学専門対策](https://kurodaschool.jp/specialty/osaka-kouritsu/)
+- [広島大学専門対策](https://kurodaschool.jp/specialty/hiroshima-daigaku/)
+- [岡山大学専門対策](https://kurodaschool.jp/specialty/okayama-daigaku/)
 - [お茶の水女子大学専門対策](https://kurodaschool.jp/specialty/ochanomizu/)
 - [東京学芸大学専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)
 - [名古屋大学専門対策](https://kurodaschool.jp/specialty/nagoya/)
