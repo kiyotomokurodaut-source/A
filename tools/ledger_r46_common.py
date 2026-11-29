@@ -76,7 +76,7 @@ def faq_html(qas: list[tuple[str, str]]) -> str:
 # <main> の組み立て
 # --------------------------------------------------------------------------- #
 def byline(verb: str) -> str:
-    return (f'<p class="byline">{verb}・執筆：<a href="/about/">黒田清友</a>'
+    return (f'<p class="byline">{verb}：<a href="/about/">黒田清友</a>'
             "（東京大学教育学部卒・黒田塾代表）｜公開日："
             f'<time datetime="{TODAY}">2026年11月29日</time> ｜ 更新日：'
             f'<time datetime="{TODAY}">2026年11月29日</time></p>')
