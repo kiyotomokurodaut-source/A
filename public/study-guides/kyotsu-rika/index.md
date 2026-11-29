@@ -152,7 +152,7 @@ LINEで無料相談・登録1分
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト・計画）
 - [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト・計画）
 - [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)（共通テスト・計画）
-- [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（共通テスト・計画）
+- [共通テスト数学Ⅱ・B・C](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)（共通テスト・計画）
 
 ## 関連する学習ガイド
 

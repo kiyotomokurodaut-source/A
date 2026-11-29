@@ -320,7 +320,7 @@ class Fixer:
         "/study-guides/ima-kara-maniau/": "今から受験勉強を始めても間に合うか｜学年別の始め方｜黒田塾",
         "/study-guides/todai-english-review/": "東大英語の復習法｜読解・要約・英作文を次の1題へ｜黒田塾",
         "/study-guides/todai-math-review/": "東大数学の復習法｜白紙で方針を再現するやり直し｜黒田塾",
-        "/study-guides/english-reading-diagnosis/": "英語長文が読めない原因3つ｜診断法と例題6問｜黒田塾",
+        "/study-guides/english-reading-diagnosis/": "共通テスト英語の長文が読めない｜読むスピードの測り方と原因｜黒田塾",
         "/study-guides/todai-math-2026-3/": "東大理系数学2026第3問｜球面・重心・弦の通過範囲｜黒田塾",
     }
     DESCRIPTIONS = {
