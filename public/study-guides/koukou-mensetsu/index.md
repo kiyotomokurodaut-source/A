@@ -238,10 +238,12 @@ LINEで無料相談・登録1分
 
 ## あわせて読みたい学習ガイド
 
-- [高校受験の内申が足りないとき](https://kurodaschool.jp/study-guides/koukou-naishin/)
-- [面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)
-- [小論文の書き方](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)
-- [高校受験のオンライン塾](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [公募推薦の対策](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)（面接）
+- [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（小論文）
+- [志望理由書の例文](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)（小論文）
+- [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)（小論文）
 
 ## 面接と作文を、1回の練習で形にする。
 

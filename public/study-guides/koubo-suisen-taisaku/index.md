@@ -260,10 +260,12 @@ LINEで無料相談・登録1分
 
 ## あわせて読みたい学習ガイド
 
-- [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)
-- [志望理由書の例文](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)
-- [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)
-- [指定校推薦の評定が足りないとき](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（面接）
+- [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（面接）
+- [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)（小論文）
+- [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
 
 ## 書類・面接・小論文を、1つの材料でそろえる。
 

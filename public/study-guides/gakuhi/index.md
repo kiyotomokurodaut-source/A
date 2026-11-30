@@ -248,10 +248,11 @@ LINEで無料相談・登録1分
 
 ## あわせて読みたい学習ガイド
 
-- [塾の費用相場](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)
-- [個別指導・家庭教師の費用](https://kurodaschool.jp/study-guides/gakuhi/)
-- [オンライン家庭教師の費用](https://kurodaschool.jp/study-guides/online-tutoring-fees/)
-- [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)（）
+- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
+- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
 
 ## 学費と塾費用を、1枚の表に並べる。
 

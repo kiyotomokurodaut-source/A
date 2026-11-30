@@ -198,6 +198,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+合わないと感じたときに、塾を辞める前に変えられるものは [塾を変えるべきタイミング](https://kurodaschool.jp/nantonaku/kaeru/)に整理しています。
+
 ## 塾が合わないサインについてよくある質問
 
 塾が合わないサインは、どこを見れば分かりますか？
@@ -236,10 +238,12 @@ LINEで無料相談・登録1分
 
 ## あわせて読みたい学習ガイド
 
-- [塾を辞めたいと考えたときの判断](https://kurodaschool.jp/study-guides/juku-yametai/)
-- [塾を辞めるタイミング](https://kurodaschool.jp/study-guides/juku-yameru-timing/)
-- [塾を辞めたいときの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)
-- [塾についていけないとき](https://kurodaschool.jp/study-guides/juku-tsuiteikenai/)
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
+- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
+- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
 
 ## 合わない原因を、相性と設計に分ける。
 

@@ -150,6 +150,12 @@
 /assets/line-cro-r27.css
   Cache-Control: public, max-age=0, must-revalidate
 
+/assets/line-cta-s48.css
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/line-cta-s48.js
+  Cache-Control: public, max-age=0, must-revalidate
+
 /assets/line-navigation-r15-0f6366e96fae.js
   Cache-Control: public, max-age=0, must-revalidate
 

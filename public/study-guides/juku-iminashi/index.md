@@ -202,6 +202,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+通っているのに成果が見えない場合は、 [塾に行っているのに成績が上がらない3つの点検](https://kurodaschool.jp/nantonaku/seiseki/)と、 [なんとなく塾に通う意味](https://kurodaschool.jp/nantonaku/)で原因を分けてください。
+
 ## 塾は意味ないと言われる理由についてよくある質問
 
 塾に行っても意味がないと言われるのは、なぜですか？
@@ -240,10 +242,12 @@ LINEで無料相談・登録1分
 
 ## あわせて読みたい学習ガイド
 
-- [成績が上がらないときの原因](https://kurodaschool.jp/study-guides/seiseki-agaranai/)
-- [塾についていけないとき](https://kurodaschool.jp/study-guides/juku-tsuiteikenai/)
-- [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)
-- [塾を辞めるタイミング](https://kurodaschool.jp/study-guides/juku-yameru-timing/)
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
+- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
+- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
 
 ## 通う意味を、4つの指標で確かめる。
 

@@ -188,6 +188,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+辞めるかどうかを「なんとなく」で決めないために、 [目的・演習・答案の3点で見るタイミング判断](https://kurodaschool.jp/nantonaku/yameru-timing/)と、 [なんとなく塾に通う意味（4類型）](https://kurodaschool.jp/nantonaku/)もあわせて読んでください。
+
 ## 塾を辞めるタイミングについてよくある質問
 
 塾を辞めるなら、学年の変わり目まで待つべきですか？
@@ -226,10 +228,12 @@ LINEで無料相談・登録1分
 
 ## あわせて読みたい学習ガイド
 
-- [塾を辞めたいと考えたときの判断](https://kurodaschool.jp/study-guides/juku-yametai/)
-- [塾を辞めたいときの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)
-- [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)
-- [転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
+- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
+- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
 
 ## 続けるか変えるかを、事実から決める。
 

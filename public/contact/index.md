@@ -38,7 +38,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 入力はこのページ内で処理します。自動送信や保存はしません。相談文はLINEで内容を確認して送信してください。
 
-[入塾後の料金を見る](https://kurodaschool.jp/pricing/) [担当講師を確認する](https://kurodaschool.jp/about/)
+[入塾後の料金を見る](https://kurodaschool.jp/pricing/) [担当講師を確認する](https://kurodaschool.jp/about/) [同名の塾・法人との違いを確認する](https://kurodaschool.jp/about/naming/)
 
 ## 面談だけでも利用できます
 

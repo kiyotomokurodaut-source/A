@@ -151,9 +151,27 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学受験](https://kurodaschool.jp/junior-high-exam/)
 - [料金](https://kurodaschool.jp/pricing/)
 - [講師紹介](https://kurodaschool.jp/about/)
+- [同名の塾・法人の見分け方](https://kurodaschool.jp/about/naming/)
 - [指導事例](https://kurodaschool.jp/cases/)
 - [よくある質問](https://kurodaschool.jp/faq/)：料金・対応科目・受講方法の確認
 - [無料相談](https://kurodaschool.jp/contact/)
+
+## なんとなく塾に通う（塾の見直し）
+
+- [塾に「なんとなく」通う意味（4類型と判断表）](https://kurodaschool.jp/nantonaku/)
+- [塾に行っているのに成績が上がらない](https://kurodaschool.jp/nantonaku/seiseki/)
+- [塾を辞めたいときのタイミング](https://kurodaschool.jp/nantonaku/yameru-timing/)
+- [塾を辞める伝え方](https://kurodaschool.jp/nantonaku/tsutaekata/)
+- [塾がもったいないと感じたとき](https://kurodaschool.jp/nantonaku/mottainai/)
+- [塾が週1で意味ないと言われる理由](https://kurodaschool.jp/nantonaku/shu1/)
+- [塾に通わせる意味](https://kurodaschool.jp/nantonaku/imi/)
+- [中学生が塾を辞めるタイミング](https://kurodaschool.jp/nantonaku/chuugakusei/)
+- [塾を変えるべきタイミング](https://kurodaschool.jp/nantonaku/kaeru/)
+- [塾の費用対効果の計算](https://kurodaschool.jp/nantonaku/hiyoutaikouka/)
+- [塾のやめどきと手続き](https://kurodaschool.jp/nantonaku/yamedoki/)
+- [塾に通う目的がないとき](https://kurodaschool.jp/nantonaku/mokuteki/)
+- [とりあえず塾に入る前に](https://kurodaschool.jp/nantonaku/toriaezu/)
+- [なんとなく塾に通っている人へ](https://kurodaschool.jp/nantonaku/nantonaku/)
 
 ## 無料の学習ガイド
 

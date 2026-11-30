@@ -1,17 +1,17 @@
 {
   "label": "",
   "generated_at": "2026-12-01",
-  "total_pages": 336,
-  "indexable_pages": 335,
+  "total_pages": 351,
+  "indexable_pages": 350,
   "total_checks": 62,
   "summary": {
-    "PASS": 60,
-    "WARN": 2
+    "PASS": 59,
+    "WARN": 3
   },
   "by_category": {
     "Delivery": {
-      "PASS": 9,
-      "WARN": 2
+      "PASS": 8,
+      "WARN": 3
     },
     "Crawl": {
       "PASS": 10
@@ -64,9 +64,11 @@
       "cat": "Delivery",
       "id": 104,
       "name": "1ページの参照CSS合計 ≤ 70KB",
-      "status": "PASS",
-      "detail": "超過 0件（中央値 58KB）",
-      "samples": [],
+      "status": "WARN",
+      "detail": "超過 1件（中央値 61KB）",
+      "samples": [
+        "/contact/ (68KB)"
+      ],
       "note": ""
     },
     {
@@ -74,7 +76,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/336（）",
+      "detail": "未使用CSSのあるページ 0/351（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -130,9 +132,9 @@
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
       "status": "WARN",
-      "detail": "超過 1件（最大 220KB / /study-guides/、中央値 112KB）",
+      "detail": "超過 1件（最大 230KB / /study-guides/、中央値 121KB）",
       "samples": [
-        "/study-guides/ (220KB)"
+        "/study-guides/ (230KB)"
       ],
       "note": ""
     },
@@ -254,7 +256,7 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "PASS",
-      "detail": "2本未満 0/335",
+      "detail": "2本未満 0/350",
       "samples": [],
       "note": ""
     },
@@ -413,7 +415,7 @@
       "id": 136,
       "name": "Article の必須6プロパティ",
       "status": "PASS",
-      "detail": "142記事中 不足 0件",
+      "detail": "157記事中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -458,7 +460,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "334行中 説明なし 0件",
+      "detail": "349行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -467,7 +469,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/335",
+      "detail": "未収録 0/350",
       "samples": [],
       "note": ""
     },
@@ -476,7 +478,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "163問中 不達 0件",
+      "detail": "168問中 不達 0件",
       "samples": [],
       "note": ""
     },
@@ -521,7 +523,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "335/335ページ",
+      "detail": "350/350ページ",
       "samples": [],
       "note": ""
     },
@@ -548,7 +550,7 @@
       "id": 151,
       "name": "主要CTAのタップ領域44px以上（CSS）",
       "status": "PASS",
-      "detail": "min-height 44px以上の宣言 55件",
+      "detail": "min-height 44px以上の宣言 56件",
       "samples": [],
       "note": ""
     },

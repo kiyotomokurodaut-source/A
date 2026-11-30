@@ -262,10 +262,12 @@ LINEで無料相談・登録1分
 
 ## あわせて読みたい学習ガイド
 
-- [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)
-- [推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)
-- [公募推薦の対策](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)
-- [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [中3の秋に伸びない](https://kurodaschool.jp/study-guides/koukou-chu3-aki/)（内申）
+- [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
+- [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)（内申）
+- [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（内申）
 
 ## 推薦に残すか、一般に切り替えるかを、早めに決める。
 

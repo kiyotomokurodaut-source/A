@@ -238,10 +238,12 @@ LINEで無料相談・登録1分
 
 ## あわせて読みたい学習ガイド
 
-- [オンライン家庭教師の費用](https://kurodaschool.jp/study-guides/online-tutoring-fees/)
-- [個別指導・家庭教師の費用](https://kurodaschool.jp/study-guides/online-vs-taimen/)
-- [個別指導と集団指導の違い](https://kurodaschool.jp/study-guides/kobetsu-vs-shudan/)
-- [オンライン指導と派遣会社の違い](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
+- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
+- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
 
 ## オンラインで足りるかを、1回で確かめる。
 
