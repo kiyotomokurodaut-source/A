@@ -139,6 +139,8 @@ LINEで無料相談・登録1分
 
 小論文を含めた合格最低点の読み方は [早慶の合格最低点](https://kurodaschool.jp/specialty/soukei-gokakusaiteiten/)にまとめています。
 
+学部ごとに違う英語の形式と時間配分は [慶應英語の時間配分](https://kurodaschool.jp/school/keio-eigo/)で、学部カルテの作り方から扱っています。
+
 ## 慶應対策についてよくある質問
 
 小論文の添削だけを集中的にお願いできますか？

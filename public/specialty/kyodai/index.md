@@ -120,6 +120,8 @@ LINEで無料相談・登録1分
 
 同じ旧帝大の中での併願や、共通テストの足切りの考え方は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)で7大学を並べて整理しています。あわせて、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もご覧ください。
 
+科目ごとの通し時間配分は [京大英語](https://kurodaschool.jp/school/kyodai-eigo/)・ [京大数学](https://kurodaschool.jp/school/kyodai-sugaku/)・ [京大国語](https://kurodaschool.jp/school/kyodai-kokugo/)で、大問カルテの作り方から扱っています。
+
 ## 京都大学専門対策についてよくある質問
 
 京都大学は、後期日程を受験できますか？

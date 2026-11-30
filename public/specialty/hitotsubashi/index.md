@@ -195,6 +195,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+科目を1つに絞った通しの時間配分は [一橋英語](https://kurodaschool.jp/school/hitotsubashi-eigo/)と [一橋数学](https://kurodaschool.jp/school/hitotsubashi-sugaku/)にまとめています。数学の戻り方は、こちらの専門対策からも確認できます。
+
 ## 一橋大学対策についてよくある質問
 
 一橋大学は、何学部ありますか？

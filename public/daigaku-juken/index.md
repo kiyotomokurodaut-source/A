@@ -197,14 +197,20 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験の塾の費用](https://kurodaschool.jp/daigaku-juken/juku-hiyou/)
 - [大学受験の予備校はいつから始めるか](https://kurodaschool.jp/daigaku-juken/itsukara/)
 
-### 志望校別の数学（科目を絞った対策）
+### 志望校×科目の対策（通しの時間配分）
 
-- [東大文系数学の対策（50年・200問の出題分野から）](https://kurodaschool.jp/school/todai-bunkei-sugaku/)
-- [早稲田の文系数学の対策](https://kurodaschool.jp/school/waseda-bunkei-sugaku/)
-- [MARCHの文系数学の対策](https://kurodaschool.jp/school/march-bunkei-sugaku/)
-- [医学部の数学の対策](https://kurodaschool.jp/school/igakubu-sugaku/)
+- [東大文系数学（50年・200問の出題分野から）](https://kurodaschool.jp/school/todai-bunkei-sugaku/)
+- [早稲田の文系数学（学部ごとの方式差から）](https://kurodaschool.jp/school/waseda-bunkei-sugaku/)
+- [MARCHの文系数学（併願の設計から）](https://kurodaschool.jp/school/march-bunkei-sugaku/)
+- [医学部の数学（計算量と部分点から）](https://kurodaschool.jp/school/igakubu-sugaku/)
+- [京大英語（和訳・説明・英作文の通し配分）](https://kurodaschool.jp/school/kyodai-eigo/)
+- [京大数学（完答と部分点の線引き）](https://kurodaschool.jp/school/kyodai-sugaku/)
+- [京大国語（記述の字数から要素数を決める）](https://kurodaschool.jp/school/kyodai-kokugo/)
+- [一橋英語（自由英作文を先に確保する順番）](https://kurodaschool.jp/school/hitotsubashi-eigo/)
+- [一橋数学（文系でも必須の数学を部分点で積む）](https://kurodaschool.jp/school/hitotsubashi-sugaku/)
+- [慶應英語（学部ごとに違う形式を1枚の表にする）](https://kurodaschool.jp/school/keio-eigo/)
 
-志望校が決まっている場合の数学は、出題の傾向と時間配分から逆算します。4本の記事は [志望校別の数学の一覧](https://kurodaschool.jp/school/)にまとめています。
+志望校が決まっている場合の科目別の対策は、出題の型と通しの時間配分から逆算します。10本の記事は [志望校×科目の一覧](https://kurodaschool.jp/school/)にまとめています。
 
 ### あわせて読みたい（既存のページ）
 

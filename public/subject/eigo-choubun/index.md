@@ -141,6 +141,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+大学ごとの通しの時間配分は [京大英語](https://kurodaschool.jp/school/kyodai-eigo/)・ [一橋英語](https://kurodaschool.jp/school/hitotsubashi-eigo/)・ [慶應英語](https://kurodaschool.jp/school/keio-eigo/)にあります。
+
 ## 英語長文についてよくある質問
 
 英語長文は、精読と速読のどちらから始めればよいですか？

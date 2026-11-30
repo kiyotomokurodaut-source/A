@@ -121,6 +121,8 @@ LINEで無料相談・登録1分
 
 長文を精読から速読へ移す順序は [英語長文の読み進め方](https://kurodaschool.jp/subject/eigo-choubun/)で扱っています。
 
+他大学の通しの時間配分は [京大英語](https://kurodaschool.jp/school/kyodai-eigo/)・ [一橋英語](https://kurodaschool.jp/school/hitotsubashi-eigo/)・ [慶應英語](https://kurodaschool.jp/school/keio-eigo/)にあります。記録の形式は同じものを使えます。
+
 ## よくある質問
 
 ### 東大英語120分の配分は、どう決めればよいですか？

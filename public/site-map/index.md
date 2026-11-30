@@ -243,6 +243,20 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [ベクトルが苦手なとき（図形との接続）](https://kurodaschool.jp/study-guides/math-vector/)
 - [数列が苦手なとき（漸化式の型）](https://kurodaschool.jp/study-guides/math-suretsu/)
 
+## 志望校×科目の対策（通しの時間配分・捨てる問題・過去問10年）
+
+- [志望校×科目の記事一覧（ハブ）](https://kurodaschool.jp/school/)
+- [東大文系数学（50年・200問の出題分野から）](https://kurodaschool.jp/school/todai-bunkei-sugaku/)
+- [早稲田の文系数学（学部ごとの方式差から）](https://kurodaschool.jp/school/waseda-bunkei-sugaku/)
+- [MARCHの文系数学（併願の設計から）](https://kurodaschool.jp/school/march-bunkei-sugaku/)
+- [医学部の数学（計算量と部分点から）](https://kurodaschool.jp/school/igakubu-sugaku/)
+- [京大英語（和訳・説明・英作文の通し配分）](https://kurodaschool.jp/school/kyodai-eigo/)
+- [京大数学（完答と部分点の線引き）](https://kurodaschool.jp/school/kyodai-sugaku/)
+- [京大国語（記述の字数から要素数を決める）](https://kurodaschool.jp/school/kyodai-kokugo/)
+- [一橋英語（自由英作文を先に確保する順番）](https://kurodaschool.jp/school/hitotsubashi-eigo/)
+- [一橋数学（文系でも必須の数学を部分点で積む）](https://kurodaschool.jp/school/hitotsubashi-sugaku/)
+- [慶應英語（学部ごとに違う形式を1枚の表にする）](https://kurodaschool.jp/school/keio-eigo/)
+
 ## 中学受験（塾・受験の進め方）
 
 - [中学受験の塾と週の設計（ピラー）](https://kurodaschool.jp/chugaku-juken/)
