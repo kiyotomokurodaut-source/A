@@ -254,8 +254,7 @@ def wire_xlinks() -> list[str]:
             continue
         anchor = next((a for a in ('<section id="faq">',
                                    "<h2>よくある質問</h2>",
-                                   'id="related-guides"',
-                                   'id="hub-guides"',
+                                   '<!-- r31:hub-guides:start -->',
                                    'id="r13-related"') if a in raw), None)
         if anchor is None:
             raise SystemExit(f"{url}: anchor not found")
