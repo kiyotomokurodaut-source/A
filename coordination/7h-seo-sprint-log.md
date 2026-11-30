@@ -159,3 +159,87 @@
 4. `#110`（`/study-guides/` 230KB）は、次の改善でCSS/JSの読み込み整理（r27/r28/s48のCSS統合、`analytics` の整理）まで踏み込む余地がある。今回は FAIL ではないため据え置き。
 5. `/about/naming/` は英語表記・別名（Kuroda School 等）でも引けるよう、必要なら `alternateName` の拡充を検討。現在は Organization の `disambiguatingDescription` に同名5つを列挙済み。
 6. **公開判断は黒田さん**。Netlifyクレジットの残量を見て、push するか決める。
+
+---
+
+# 第3走者（第49弾）: 旧帝大重複の一本化＋C01中学受験ピラーと前半12本
+
+- 作業ディレクトリ: `repos/A`（ローカル `main`）。**pushなし・IndexNowなし。**
+- 計画: `handoffs/🚀-第49弾-旧帝大重複統合とc01中学受験ピラー-前半12本-7時間seo強化/plan.md`
+- 設計書: `attachments/2026-12-01/Pasted text-2ece8f93bd1143e5a932163c2c4f3a6e.txt`
+- コミット: **`50fbc6d`**（記録コミットは次段）
+
+## 1. 旧帝大の重複URLを一本化（`/specialty/kyutei/` → `/specialty/kyutei-juku/`）
+
+- `origin/main` には `/specialty/kyutei/`（26KB・FAQ4問）と `/specialty/kyutei-juku/` が並存。ローカル `main` は第47弾で `kyutei-juku` を正規として厚くしており（38KB・FAQ10問）、`/specialty/kyutei/` は**ローカルには存在しない**（origin 側にのみ残る）。
+- `git show origin/main:public/specialty/kyutei/index.html` の見出しを正規ページと突き合わせ、**章（h2）8件すべてが正規側で受けている**ことを確認（対応表は `tools/merge_dup_kyutei_r49.py` の `TOPIC_MAP` に固定）。
+  - 旧帝大の対策で、つまずきやすい点 → 同名の節（配点を感度で決める／記述が「合っているつもり」／過去問の消化、を正規側は3項目で詳述）
+  - 試験と方式の確認手順・大学ごとの確認手順 → 正規「共通テストの配分と、足切りの確認」
+  - オンライン専業だからできること／黒田塾の旧帝大対策／料金について／確認しておきたいこと／FAQ → すべて正規側にあり（FAQは4問→10問）
+  - 固有の情報はなく、重複側を残す理由がないため削除方向で統合。
+- ツール `tools/merge_dup_kyutei_r49.py`（冪等・`--check` あり）: 対応表の検査 → 作業ツリーの重複ディレクトリ削除 → `public/` の内部参照 `/specialty/kyutei/` を正規URLへ差し替え（更新日を 2026-12-01 にそろえる）→ 台帳のURL修正 → `_redirects` に301を2行（末尾スラッシュあり・なし）。
+  - **origin をマージした後に実行すると、そのとき入ってくる重複ディレクトリを削除し、origin 側だけが持つ11ファイルの参照（`specialty/index`・`study-guides/kyodai-tokushoku`・`kyutei-ashikiri`・`todai-ashikiri`・`chihou-kokkouritsu-juku` 等）も正規URLへ直す。**
+  - 現在のローカルでは重複ディレクトリ0・参照0件・301あり（check済み）。
+
+## 2. C01 中学受験ピラー＋前半12本（13本）
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `/chugaku-juken/` | 中学受験 オンライン個別指導 | 6,840字 | 7 | 14 |
+| 2 | `/chugaku-juken/juku-nashi/` | 中学受験 塾なし | 5,461字 | 6 | 10 |
+| 3 | `/chugaku-juken/tekisei-kensa/` | 公立中高一貫 適性検査 対策 | 4,974字 | 6 | 12 |
+| 4 | `/chugaku-juken/mensetsu/` | 中学受験 面接 対策 | 5,144字 | 6 | 12 |
+| 5 | `/chugaku-juken/kobetsu/` | 中学受験 塾 個別指導 | 5,137字 | 6 | 12 |
+| 6 | `/chugaku-juken/online/` | 中学受験 オンライン塾 | 4,861字 | 6 | 12 |
+| 7 | `/chugaku-juken/sho4/` | 中学受験 塾 小4 | 4,697字 | 6 | 12 |
+| 8 | `/chugaku-juken/sho5/` | 中学受験 小5 から 塾 | 4,525字 | 6 | 12 |
+| 9 | `/chugaku-juken/sho6-maniau/` | 中学受験 小6 塾 間に合う | 4,846字 | 6 | 12 |
+| 10 | `/chugaku-juken/sansu-nigate/` | 中学受験 算数 苦手 | 4,762字 | 6 | 12 |
+| 11 | `/chugaku-juken/shukudai/` | 中学受験 宿題 終わらない | 4,673字 | 6 | 12 |
+| 12 | `/chugaku-juken/kakomon/` | 中学受験 過去問 いつから | 4,537字 | 6 | 12 |
+| 13 | `/chugaku-juken/iminasi/` | 中学受験 塾 意味ない | 4,678字 | 6 | 12 |
+
+- 合計 **65,135字・FAQ 79問**。設計書の基準（本文1,200字以上・固有データ・FAQ5問以上＋JSON-LD一致・結論ボックス・内部リンク8〜14本・`line-cta-s48`・著者ボックス＋更新日2026-12-01）は `s49_common.audit()` で全13ページPASS。
+- **ピラーの型**: ①塾の3層（授業・宿題・直し）②学年別の目的と週の時間（小4 6〜8h／小5 10〜12h／小6 15〜20h、塾の授業込み）③塾4形態（集団・個別・オンライン・家庭教師）の向き不向き④1週間の型と直しノート3列⑤受験方式（私立4科・公立中高一貫・面接作文）⑥公開料金表⑦失敗3型。**配下12本へのハブ一覧はFAQの後・まとめの前に置き**、本文の内部リンクは8〜14本に保った（本文中に13本並べると本数超過になるため）。一覧には既存7ページも並べ、`CollectionPage` の `hasPart` は配下12本。
+- **既存ページとの棲み分け**（残したうえで相互リンク）:
+  - `/study-guides/chugaku-juku-itsukara/`（開始時期）↔ 新 sho4/sho5/sho6（**その学年の1年の組み立て**。sho4の冒頭で「このページは小4の1年をどう使うかに絞る」と明記）
+  - `/study-guides/chugaku-juku-hiyo/`（費用）↔ `iminasi`（**直せた問題数での費用対効果**）
+  - `/study-guides/chugaku-shou6-aki-nobinai/`（小6秋の原因）↔ `sho6-maniau`（**小6から始める場合の月別分岐と捨てる判断**）↔ `kakomon`（**過去問の運用**）
+  - `/study-guides/chugaku-juku-follow/`（集団塾の週1〜2回フォロー）↔ `shukudai`（**宿題が終わらない原因と順番**）
+  - `/study-guides/kakomon-start-timing/`（中学・大学をまたぐ「いつから」の判断）↔ `kakomon`（**中学受験専用の9月開始・3年分2周・失点4分類**。新ページ冒頭で既存ページを明示）
+  - `/study-guides/juku-iminashi/`・`/nantonaku/`（全学年）↔ `iminasi`（**中学受験に絞った5点検点**）
+  - `/junior-high-exam/`・`/junior-homework-support/`（サービスページ）↔ ピラー・`shukudai`
+- **固有データ**: 黒田塾の公開料金のみ（面談のみ24,000円・授業のみ30,000円・週1 54,990円・週2 79,990円・週3 104,990円、単発添削1答案3,000円、スポット相談60分12,000円、年間一括は2か月分無料、入塾金なし）。1時間あたり換算（12,000／5,000／6,874／5,714／5,250円）、1週間の時間割、移動時間の計算（週2回・往復60分＝月480分）、宿題の時間配分（解く40%・直す40%・読む20%）、1問の制限時間、失点の4分類など、一次情報と論理で作ったデータのみ。**中学受験の費用相場・偏差値・合格実績・合格最低点・入試日程の個別校の日付は書いていない**（1月の埼玉・千葉→2月1日に東京・神奈川が集中、という一般論の範囲に留めた）。
+- ツール: `tools/s49_generate.py`（生成・導線）、`tools/s49_common.py`（ハブ一覧・組み立て・監査）、`tools/s49_chugaku_a/b/c/d.py`。
+
+## 3. 導線・AIO
+
+- `/site-map/` に「中学受験（塾・受験の進め方）」節（ピラー＋12本＋既存7本＝20行）。
+- トップの学習ガイド導線に1本、`/study-guides/` 冒頭に案内。
+- 既存7ページのFAQ直前に文脈リンク（`junior-high-exam` は `section-5` の前）。
+- `build.py` の `facts_qa()` に7問追加（**168→175問**）、`llms.txt` にグループ、`llms-full.txt` に「中学受験（塾・受験の進め方）」節（13本の要約＋見出し）。
+- 台帳: sitemap **350→363URL**・HTML **351→364ページ**・`.md` **350→363本**・feed **157→170件**。
+
+## 4. 検査（ローカル）
+
+| 検査 | 結果 |
+| --- | --- |
+| `build.py --check` | PASS（sitemap 363URL・364ページ・MD 363本・feed 170件・facts 175問） |
+| `seo_guard_r17` | errors 0（html 364 / sitemap 363） |
+| `validate_release_r23` | 364ページ PASS |
+| `seo_aio_meo_audit` | **82/82 PASS**（WARN 0・FAIL 0） |
+| `seo_deep_audit_r32` | 59 PASS / 3 WARN / **0 FAIL**（#104 /contact/ 69KB・#108 immutable・#110 /study-guides/ 231KB。いずれも第48弾からの既存WARNで、新規ページは該当なし） |
+| `related_links_r31` | 差分0（fewer than 3 links: 0） |
+| `faq_schema_r28` | JSON-LD更新0（本文と一致） |
+| `guides_itemlist_r31` | 134件で一致 |
+| `s48_line_cta --check` | 更新0・固定バー360ページ（法務3ページは対象外） |
+| `merge_dup_kyutei_r49 --check` | 対応表8件OK・重複ディレクトリ0・参照0件・301あり |
+
+## 5. 申し送り（第50弾へ）
+
+1. **pushは禁止のまま。** ローカル `main` は `50fbc6d`（第48弾 `0344aa8` の上）。`origin/main` との分岐は残っており、公開時にマージが必要。**マージ後に `python3 tools/merge_dup_kyutei_r49.py` を1回実行**すると、origin 側の `/specialty/kyutei/` と、そこへ張られた11ファイルの参照が消える（実行し忘れると重複が復活する）。
+2. **第50弾の担当**: C01後半9本（`juku-yasui`・`ganzho`（願書）・`kokugo-kijutsu`・`tsuiteikenai`・`yametai`・`oya-support`・`stress`・`tenshuku`・`hensachi`）＋C02 高校受験ピラー `/koko-juken/` 前半。C01後半は `s49_common.CHILDREN` に追記し、ピラーの一覧と `build.py` の `CHUGAKU_PATHS` に足す（`PLANNED` に名前だけ置いてある）。
+3. **カニバリ監視**: `kakomon`（新）と `/study-guides/kakomon-start-timing/` は「中学受験 過去問 いつから」で接点がある。GSCで両方の表示が出た段階で、既存側を「大学受験の過去問」に寄せる改題を検討する（今は新ページを運用・記録の側に寄せ、冒頭で相互リンク）。同様に `sho4/sho5/sho6` と `chugaku-juku-itsukara` は、開始時期（既存）と学年の設計（新規）で分けている。
+4. `#110`（`/study-guides/` 231KB）は第48弾から+1KB。新規13ページはいずれも中央値122KBの範囲内で、追加のWARNは出ていない。次の改善はCSS/JSの読み込み整理。
+5. `/chugaku-juken/` のOG画像は `/og/study-guides.png` を共用している。ピラーだけ専用カードを作る場合は `tools/make_og_card.py` を使う（今回は作っていない）。
+6. **公開判断は黒田さん。** Netlifyクレジットの残量を見て push するか決める。

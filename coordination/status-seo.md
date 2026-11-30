@@ -2837,3 +2837,15 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 5. **導線・AIO**: `/site-map/` に14行の節＋naming行、`/about/#naming`・`/contact/`・`/legal/`・トップ・`/study-guides/` からリンク、既存7ページに文脈リンク。`facts_qa()` 163→**168問**、sitemap **350URL**・`.md` 350本・feed 157件。
 6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 351ページ、`seo_aio_meo_audit` **82/82 PASS**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（#110 `/study-guides/` 230KBは既存の境界値WARNが+10KB。新規CSS/JSの分）。
 7. **申し送り**: コミット `57636fd`（push待ち）。第49弾はC01中学受験ピラー `/chugaku-juken/`＋主要23本と、`/specialty/kyutei/` と `/specialty/kyutei-juku/` の重複統合。詳細は `coordination/7h-seo-sprint-log.md`。
+
+## 第49弾 記録（2026-12-01・ローカルコミット・push待機）
+
+依頼（`handoffs/🚀-第49弾-旧帝大重複統合とc01中学受験ピラー-前半12本-7時間seo強化/plan.md`）: 7時間SEO強化マラソン（00:07〜07:07）の第3走者。旧帝大の重複URLを一本化し、C01中学受験ピラーと前半12本を新設。**push・IndexNowはしない。**
+
+1. **旧帝大の重複統合**: `origin/main` の `/specialty/kyutei/`（26KB・FAQ4問）と `/specialty/kyutei-juku/`（ローカル正規・38KB・FAQ10問）を突き合わせ、章（h2）8件すべてが正規側で受けていることを確認して重複側を削除方向で一本化。`tools/merge_dup_kyutei_r49.py`（冪等・`--check`）で、見出し対応表の検査→重複ディレクトリ削除→`public/` の参照差し替え（更新日2026-12-01）→台帳修正→`_redirects` に301（`/specialty/kyutei/`・`/specialty/kyutei`）。**origin をマージした後に1回実行する必要がある**（origin側の11ファイルが `/specialty/kyutei/` を参照している）。
+2. **C01 `/chugaku-juken/` ピラー＋前半12本（13本）**: juku-nashi（塾なしの4条件）・tekisei-kensa（適性検査の3つの力と記述5ステップ）・mensetsu（5系統＋志望理由3段）・kobetsu（向く条件と90分の組み方）・online（成立3条件と体験で見る5点）・sho4（3つの型）・sho5（戻す単元を3つに絞る）・sho6-maniau（月別分岐と捨てる判断）・sansu-nigate（苦手の3層）・shukudai（解く・直す・読むの3分類）・kakomon（9月開始・3年分2周・失点4分類）・iminasi（やめる前の5点検）。本文 **65,135字**（最小4,525字）・FAQ **79問**・内部リンク各10〜14本。`s49_common.audit()` で13本すべてPASS。
+3. **棲み分け**: 既存の `chugaku-juku-itsukara`（開始時期）・`chugaku-juku-hiyo`（費用）・`chugaku-shou6-aki-nobinai`（小6秋の原因）・`chugaku-juku-follow`（集団フォロー）・`kakomon-start-timing`（中学・大学共通のいつから）・`juku-iminashi`・`nantonaku/` は残し、軸足を分けて双方向リンク。ピラーの配下一覧はFAQの後・まとめの前に置き、本文リンクは8〜14本を維持。
+4. **数値の線引き**: 黒田塾の公開料金（5プラン・単発添削3,000円・スポット12,000円・年間一括2か月分無料）と、そこから計算した時間単価・総額・時間割のみ。中学受験の費用相場・偏差値・合格実績・合格最低点・学校別の入試日は書いていない。
+5. **導線・AIO**: `/site-map/` 節20行・トップ1本・`/study-guides/` 案内・既存7ページに文脈リンク。`facts_qa()` **168→175問**、`llms.txt` グループ、`llms-full.txt` に中学受験の節。sitemap **350→363URL**・`.md` 350→363本・feed 157→170件。
+6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 364ページ、`seo_aio_meo_audit` **82/82 PASS**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（既存WARNのみ）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`line_cta --check` 差分0。
+7. **申し送り**: コミット `50fbc6d`（push待ち）。第50弾はC01後半9本＋C02高校受験ピラー前半、およびマージ後の `merge_dup_kyutei_r49.py` 実行。詳細は `coordination/7h-seo-sprint-log.md`。
