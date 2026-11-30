@@ -134,6 +134,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 点数が伸びない原因を数字で見る場合は [中学受験の偏差値が上がらないとき](https://kurodaschool.jp/chugaku-juken/hensachi/)（失点の4分類）をあわせて読んでください。
 
+単元の優先順と、1問あたりの時間は [中学受験の算数の単元の優先順](https://kurodaschool.jp/subject/sansu/)にまとめています。
+
 ## 中学受験の算数が苦手なときによくある質問
 
 中学受験の算数が苦手な原因は、どう見分ければよいですか？

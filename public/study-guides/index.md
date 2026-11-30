@@ -33,6 +33,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 計画表・週間スケジュール・模試の復習・記録・過去問の回し方は [受験の学習計画](https://kurodaschool.jp/plan/)に、不登校・通信制からの受験は [不登校から大学受験](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)・ [通信制から大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)、保護者の関わり方は [受験で親ができること](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)にまとめています。
 
+単元の優先順・1問あたりの時間・復習の手順から科目ごとに組み直す場合は [科目別の勉強法](https://kurodaschool.jp/subject/)に、数学Ⅰ・Aの単元の順番は [数学Ⅰ・Aの優先順位](https://kurodaschool.jp/subject/math-1a/)、英語長文は [英語長文の読み進め方](https://kurodaschool.jp/subject/eigo-choubun/)にまとめています。
+
 ## テーマ別の学習ガイド一覧
 
 計画・復習

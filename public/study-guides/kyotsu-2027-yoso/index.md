@@ -142,6 +142,8 @@ LINEで無料相談・登録1分
 
 共通テストのあとの私立・国公立の日程は [高3の年間スケジュール](https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/)にまとめています。
 
+科目をまたいだ優先順位と、週の時間配分は [科目別の勉強法](https://kurodaschool.jp/subject/)で扱っています。
+
 ## よくある質問
 
 ### 2027年度の共通テストはいつですか？

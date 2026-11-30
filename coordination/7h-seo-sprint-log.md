@@ -657,3 +657,85 @@
 ## 8. コミット
 
 - `SEO第54弾: C14学習計画ピラー /plan/ 7本とC15/C17の学習ガイド8本を新設し、疑問形H3と全検査PASS（ローカル完結・pushなし）`
+
+---
+
+# 第9走者（第55弾）: C13科目別ピラー `/subject/` と前半10本
+
+- 作業ディレクトリ: `repos/A`（ローカル `main`）。**pushなし・IndexNowなし。**
+- 計画: `handoffs/🚀-第55弾-c13科目別ピラー-subject-前半10本-7時間seo強化/plan.md`
+- 設計書: `attachments/2026-12-01/Pasted text-2ece8f93bd1143e5a932163c2c4f3a6e.txt`（C13）
+- 生成: `tools/s55_generate.py`／共通部品 `tools/s55_common.py`／ページ定義 `s55_pages_{a,b,c}.py`
+
+## 1. 11ページ（`/subject/` ピラー＋前半10本）
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク | 被リンク |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | `/subject/`（ピラー） | 科目別 勉強法／単元 優先順 | 6,246字 | 6 | 12 | 35 |
+| 2 | `/subject/sansu/` | 中学受験 算数 単元／時間配分 | 4,952字 | 6 | 12 | 5 |
+| 3 | `/subject/math-1a/` | 数学ⅠA 単元 優先順／時間配分 | 5,071字 | 6 | 12 | 10 |
+| 4 | `/subject/math-2b/` | 数学ⅡB 演習順／数列 ベクトル 微積 | 5,156字 | 6 | 10 | 9 |
+| 5 | `/subject/math-3c/` | 数学ⅢC 計算練習／入試標準題 | 4,597字 | 6 | 12 | 5 |
+| 6 | `/subject/eigo-choubun/` | 英語長文 精読 速読 順序 | 4,517字 | 6 | 12 | 13 |
+| 7 | `/subject/eisakubun/` | 英作文 型／和文英訳 自由英作文 | 4,384字 | 6 | 11 | 8 |
+| 8 | `/subject/listening/` | リスニング 先読み シャドーイング | 4,496字 | 6 | 12 | 6 |
+| 9 | `/subject/gendaibun/` | 現代文 読み順／記述 根拠 | 4,276字 | 6 | 12 | 7 |
+| 10 | `/subject/kobun/` | 古文 助動詞 敬語 順序 | 4,348字 | 6 | 12 | 9 |
+| 11 | `/subject/kanbun/` | 漢文 句法 返り点 再読文字 | 4,167字 | 6 | 12 | 7 |
+
+- 11本の合計 **52,210字・FAQ 66問**。`s55_generate.py` の `s49_common.audit()` で全11本PASS（本文1,200字以上・FAQ5問以上・本文内リンク8〜14本・結論ボックス・3導線・FAQ本文とJSON-LDの一致・h1が1つ）。
+- 全11ページに疑問形H3を2つずつ、表の直前に置いた（例「科目は、何で並べればよい？」「数学Ⅰ・Aは、どの単元から固める？」「精読と速読は、どちらから始める？」「古文は、何から覚える？」「句法は、どう整理して覚える？」）。**ピラーは「科目を絞る順番・配点・文理別21時間・1問の時間・復習3周・添削の出し方・科目をまたぐ順番」の7節**で、後半10科目（日本史・世界史・地理・政経・倫理・物理・化学・情報Ⅰ・小論文・面接）を `SUBJECT_PLANNED` に持たせて第56弾で同じ形に足せる。
+
+## 2. 棲み分け（既存は残して双方向リンク）
+
+- 軸足: `/plan/` は「いつ・どれだけ」、`/subject/` は「どの単元から・1問に何分・どう直すか」。数字は共通テストの公表値と自前データ、ページ間で重複させない。
+- 既存18本＋`/chugaku-juken/sansu-nigate/` は「読み方・覚え方・つまずきの原因」担当として残し、`/subject/` から記事一覧で接続（記事一覧はFAQの後・まとめの前）。各科目ページの冒頭で役割の違いを明記。
+- 既存28ページから文脈リンク（`s55:xlink`）: `kyotsu-math-1a`・`kyotsu-math-2bc`・`math-kakuritsu`・`math-vector`・`math-suretsu`・`math-bisekibun`・`math-kijutsu-tensaku`・`math-self-solve`・`eitango-teichaku`・`english-reading-diagnosis`・`kyotsu-english-time`・`kyotsu-listening`・`eigo-kijutsu-tensaku`・`gendaibun-yomikata`・`kijutsu-kakenai`・`kobun-tango-bunpo`・`kanbun-kuho`・`kyotsu-kokugo`・`/chugaku-juken/sansu-nigate/`・`/chugaku-juken/kakomon/`・`/chugaku-juken/`・`kyotsu-2027-yoso`・`todai-bunkei-math-strategy`・`todai-english-time-allocation`・`todai-english-writing`・`todai-listening`・`/daigaku-juken/tensaku/`。
+
+## 3. 数値の線引き
+
+- 共通テストは2027年度の日程・時間・配点と2026年度本試験の平均点（国語116.37／数学ⅠA 47.20／数学ⅡBC 54.52／英語R 62.81／英語L 54.65／情報Ⅰ 56.59）だけ。出所は大学入試センターの公表資料。
+- 自前データは `/data/todai-bunkei-math-50years/`（1977〜2026年・200題）の主分野別の出題数（図形と方程式49題24.5%・微積42題21.0%・確率31題15.5%・整数20題10.0%・ベクトル10題5.0%・数列5題2.5%など）。「東大文系の傾向で他大には当てはまらない」と明記。
+- 科目の内容は文部科学省「高等学校学習指導要領解説 数学編」（数学Ⅲ＝極限・微分法・積分法、数学C＝ベクトル・平面上の曲線と複素数平面）に外部リンク。
+- 料金は黒田塾の公開5プランと単発添削3,000円・月4通（週1回）／回数無制限（週2・3回）だけ。他塾の偏差値・合格実績・合格最低点・大学別配点・入試日程は書かない。全11ページに「合格を保証するものではありません」。
+
+## 4. 導線・AIO
+
+- `/site-map/` に「科目別の学習法（単元の優先順・時間配分・復習）」節（`s55:subject-site-map`）。
+- `/study-guides/` に科目別ページへの案内（`s55:guides-note`）。カードは増やさないため ItemList は **150件のまま**。
+- `build.py` に `SUBJECT_PATHS`（11）・`CLUSTER_SECTIONS`・llms.txt のグループ、`facts_qa()` を **226→237問**（11問）。
+- 台帳: sitemap **440→451URL**・HTML **441→452ページ**・`.md` **451本**・feed **247→258件**・facts Q&A **237問**。
+
+## 5. 検査（ローカル）
+
+| 検査 | 結果 |
+| --- | --- |
+| `build.py --check` | PASS（sitemap 451URL・452ページ・MD 451本・feed 258件・facts 237問） |
+| `seo_guard_r17` | errors 0（html 452 / sitemap 451） |
+| `validate_release_r23` | 452ページ PASS |
+| `seo_aio_meo_audit` | **82/82 PASS**（WARN 0・FAIL 0） |
+| `seo_deep_audit_r32` | 59 PASS / 3 WARN / **0 FAIL**（#104 `/contact/` 69KB・#108 immutable・#110 `/study-guides/` 243KB＝いずれも既存WARN） |
+| `related_links_r31` / `faq_schema_r28` / `guides_itemlist_r31` | 差分0（fewer than 3 links 0・FAQ更新0・ItemList 150） |
+| `s48_line_cta --check` | 更新0・固定バー448ページ |
+| `s55_generate.py` | 11ページ生成・問題0件（本文 52,210字） |
+
+## 6. 仕上げで直した点
+
+1. **H1とtitleの主題語の不一致（deep #123 WARN 2本）**: `/subject/kobun/`・`/subject/kanbun/` のH1が「古文は、…」「漢文は、…」で、titleの「古文の勉強法」「漢文の勉強法」と3文字n-gramが重ならなかった。「古文の勉強法は、…」「漢文の勉強法は、…」に直して解消。
+2. **本文中の `<` がHTMLタグとして食われた**: 数学ⅠAの記述例「a<0、a=0、a>0 で分ける」が「a 0 で分ける」と表示された（`tbl()` はセルをエスケープしない）。「a が負、0、正で分ける」に変更。生成元の`s55_pages_*.py`に生の`<`が残っていないことを正規表現で確認済み。
+3. `/subject/sansu/` のチェック項目の日本語（「指でさせますか」）を「指し示せますか」に修正。
+4. **疑問形H3が0本だった**: s48監査は疑問形を見ないため初回生成では全11ページで0本。設計書の基準に合わせ、各ページ2つ（表の直前）を追加した。
+
+## 7. 申し送り（第56弾へ）
+
+1. **pushは禁止のまま。** ローカル `main` は本コミットまで。`origin/main` との分岐は残っており、公開時にマージが必要。**マージ後に `python3 tools/merge_dup_kyutei_r49.py` を1回実行**。
+2. **第56弾の担当: C13後半10科目**（日本史・世界史・地理・政治・経済・倫理・物理・化学・情報Ⅰ・小論文・面接）。`s55_common.SUBJECT_CHILDREN` に10本を足し、`SUBJECT_PLANNED` を空にして `s55_generate.py` を再実行すれば、ピラーの記事一覧・`hasPart`・`/site-map/`・`/llms.txt`（`build.py` の `SUBJECT_PATHS` は手で追記）が同時に更新される。ページ定義は `s55_pages_{a,b,c}.py` の形をそのまま複製する。
+3. **既存ガイドとの棲み分けを継続**: 日本史は `nihonshi-nagare`、世界史は `sekaishi-yoko`、情報Ⅰは `joho-1-taisaku`、小論文は `shoronbun-kakikata`／`/daigaku-juken/shouronbun/` が「流れ・書き方」を担当しているため、新ページは「頻出単元の優先順・1問の時間・復習」に限定する。物理・化学は大学二次レベルが指導範囲外（`facts.json` の `subjectsLimited`）なので、ページ内で「範囲外」と明示する。
+4. **数値の線引きを継承**: 他塾の偏差値・合格実績・配点・入試日程は書かない。共通テストの公表値と自前データだけ。
+5. **カニバリ監視**: `/subject/math-1a/` と `kyotsu-math-1a`／`/subject/math-2b/` と `kyotsu-math-2bc`／`/subject/eigo-choubun/` と `english-reading-diagnosis`・`kyotsu-english-time`／`/subject/gendaibun/` と `gendaibun-yomikata`／`/subject/kobun/` と `kobun-tango-bunpo`／`/subject/kanbun/` と `kanbun-kuho`／`/subject/sansu/` と `/chugaku-juken/sansu-nigate/`。GSCで表示が出たら改題を検討。
+6. `#110` は `/study-guides/` 243KB（案内1行分）。次の改善はCSS/JSの読み込み整理。
+7. **公開判断は黒田さん。** Netlifyクレジットの残量を見て push するか決める。
+
+## 8. コミット
+
+- `SEO第55弾: C13科目別ピラー /subject/ と前半10本を新設し、単元の優先順・1問の時間・復習で既存18本と棲み分け（ローカル完結・pushなし）`

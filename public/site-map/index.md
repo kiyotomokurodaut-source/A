@@ -212,6 +212,26 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)
 - [大学受験の計画の4階層（年→月→週→日）](https://kurodaschool.jp/daigaku-juken/keikaku/)
 
+## 科目別の学習法（単元の優先順・時間配分・復習）
+
+- [科目別の勉強法（ピラー）](https://kurodaschool.jp/subject/)
+- [中学受験・小学生の算数（文章題・図形・計算の回し方）](https://kurodaschool.jp/subject/sansu/)
+- [数学Ⅰ・A（単元の優先順と70分の配分）](https://kurodaschool.jp/subject/math-1a/)
+- [数学Ⅱ・B・C（数列・ベクトル・微積の演習順）](https://kurodaschool.jp/subject/math-2b/)
+- [数学Ⅲ・C（計算練習から入試標準題へ）](https://kurodaschool.jp/subject/math-3c/)
+- [英語長文（精読から速読への順序）](https://kurodaschool.jp/subject/eigo-choubun/)
+- [英作文（和文英訳・自由英作文の型と減点）](https://kurodaschool.jp/subject/eisakubun/)
+- [英語リスニング（先読みと復習の手順）](https://kurodaschool.jp/subject/listening/)
+- [現代文（評論文・小説の読み順と根拠取り）](https://kurodaschool.jp/subject/gendaibun/)
+- [古文（助動詞・敬語・主語補いの順序）](https://kurodaschool.jp/subject/kobun/)
+- [漢文（句法・返り点・再読文字の習得順）](https://kurodaschool.jp/subject/kanbun/)
+- [英単語が定着しない原因と覚え方（反復の設計）](https://kurodaschool.jp/study-guides/eitango-teichaku/)
+- [英単語は分かるのに長文が読めないときの確認法](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
+- [共通テスト数学Ⅰ・Aの時間配分と撤退ライン](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)
+- [共通テスト数学Ⅱ・B・Cの時間配分と選択](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)
+- [ベクトルが苦手なとき（図形との接続）](https://kurodaschool.jp/study-guides/math-vector/)
+- [数列が苦手なとき（漸化式の型）](https://kurodaschool.jp/study-guides/math-suretsu/)
+
 ## 中学受験（塾・受験の進め方）
 
 - [中学受験の塾と週の設計（ピラー）](https://kurodaschool.jp/chugaku-juken/)

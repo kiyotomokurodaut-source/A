@@ -102,6 +102,8 @@ LINEで無料相談・登録1分
 
 単語の復習をどの間隔で回すかは [復習ができない子](https://kurodaschool.jp/study-guides/fukushuu-dekinai/)で扱っています。
 
+語彙を長文の練習と分けて置く週の組み方は [英語長文の読み進め方](https://kurodaschool.jp/subject/eigo-choubun/)で扱っています。
+
 ## よくある質問
 
 ### 英単語は、1日に何語ずつ覚えればよいですか？

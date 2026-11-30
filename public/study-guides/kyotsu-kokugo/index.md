@@ -129,6 +129,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+現代文・古文・漢文それぞれの1問あたりの時間と読み順は [現代文](https://kurodaschool.jp/subject/gendaibun/)・ [古文](https://kurodaschool.jp/subject/kobun/)・ [漢文](https://kurodaschool.jp/subject/kanbun/)の科目ページにまとめています。
+
 ## よくある質問
 
 ### 共通テスト国語は何分で解けばいいですか？

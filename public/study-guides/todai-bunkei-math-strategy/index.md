@@ -177,6 +177,8 @@ LINEで無料相談・登録1分
 
 50年・200問の出題分野から優先単元を決める手順は [東大文系数学の対策](https://kurodaschool.jp/school/todai-bunkei-sugaku/)で扱っています。
 
+出題分野の内訳と、単元の演習順は [数学Ⅱ・B・Cの演習順](https://kurodaschool.jp/subject/math-2b/)にまとめています。
+
 ## よくある質問
 
 ### 東大文系数学は、計算を始める前に何を決めますか？

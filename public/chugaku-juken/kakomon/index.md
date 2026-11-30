@@ -138,6 +138,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 過去問を何年分、何周するかの目安は [過去問は何年分やるか](https://kurodaschool.jp/plan/kakomon-nannen/)で扱っています。
 
+単元の優先順と、テスト中の時間配分は [中学受験の算数の単元の優先順](https://kurodaschool.jp/subject/sansu/)で扱っています。
+
 ## 中学受験の過去問についてよくある質問
 
 中学受験の過去問は、いつから解けばよいですか？

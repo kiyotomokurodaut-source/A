@@ -148,6 +148,8 @@ LINEで無料相談・登録1分
 
 目標時間どおりに進んだかは、過去問を80分で解き、大問ごとの終了時刻を記録して確かめます。年度ごとの使い分けと失点の記録法は [共通テスト過去問の使い方（何年分・いつから）](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)、リスニングは [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)、2027年度の狙いは [2027年度の予想と新課程のポイント](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/)にまとめています。
 
+精読・設問・再読の順序と、1本の長文の使い方は [英語長文の読み進め方](https://kurodaschool.jp/subject/eigo-choubun/)で扱っています。
+
 ## よくある質問
 
 ### 共通テスト英語で時間が足りないのは、読む速さだけの問題ですか？
