@@ -200,7 +200,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
-同じ旧帝大の中での併願や、共通テストの足切りの考え方は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyuteidai/)で7大学を並べて整理しています。あわせて、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokuritsu/)もご覧ください。
+同じ旧帝大の中での併願や、共通テストの足切りの考え方は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)で7大学を並べて整理しています。あわせて、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もご覧ください。
 
 ## 大阪大学対策についてよくある質問
 

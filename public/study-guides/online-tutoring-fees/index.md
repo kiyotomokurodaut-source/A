@@ -165,6 +165,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+費用を比べる順番は [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)で、卒業までの総額に直してから検討すると分かりやすくなります。
+
 ## オンライン個別指導の料金についてよくある質問
 
 オンライン個別指導の料金相場は、月額いくらですか？
@@ -197,8 +199,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
 - [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
 
 ## 関連する専門対策ページ
 

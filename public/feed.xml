@@ -7,8 +7,17 @@
     <language>ja</language>
     <copyright>© 2026 黒田塾（黒田清友）</copyright>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kurodaschool.jp/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>塾の転塾のデメリット｜費用・進度・人間関係の3つ｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/tenjuku-demerit/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/tenjuku-demerit/</guid>
+      <description>転塾のデメリットを、費用の二重・教材と進度のリセット・人間関係の作り直しの3つに分けて整理します。失敗する型、転塾の手順、転塾しないで改善する方法までまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[転塾は、合わない塾から離れるための有効な手段です。ただし、費用も時間も一度失う買い物で、「移ったのに同じ理由で伸びない」という失敗が起こります。原因は多くが、移る前の準備にあります。]]></content:encoded>
+    </item>
     <item>
       <title>指定校推薦の校内選考｜基準・時期と通らないとき｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/suisen-kounai-senkou/</link>
@@ -82,6 +91,33 @@
       <content:encoded><![CDATA[小論文が書けない、と感じるとき、原因はひとつではありません。テーマを読み違えているのか、段落の順序が決まっていないのか、主張を支える材料が出てこないのか、書いた文が読みにくいのか。この4つは直し方が違い、まとめて直そうとすると、どの段階も中途半端になります。この記事では、小論文をテーマ→構成→根拠→推敲の4段階に分け、各段階で決めること、時間配分の例、書き直しと添削の回し方を順に整理します。総合型選抜・学校推薦型選抜の小論文と、一般選抜の後期で課される小論文のどちらにも使える形です。]]></content:encoded>
     </item>
     <item>
+      <title>指定校推薦の評定が足りない｜計算と立て直し｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/</guid>
+      <description>指定校推薦の評定が足りないとき、まず評定平均の計算を確かめ、上げられる科目と時期を特定します。校内選考の仕組み、あと何が必要かの逆算、公募推薦・総合型・一般への切り替えまでまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[指定校推薦で評定が足りないと分かったとき、最初にすべきは諦めることでも、評定を上げることでもありません。計算が正しいかを確かめることです。評定平均は、どの科目を、いつまでの成績で計算するかで変わります。]]></content:encoded>
+    </item>
+    <item>
+      <title>志望理由書の例文｜そのまま使わない型と字数配分｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/</guid>
+      <description>志望理由書の例文を、使える型と字数配分の形で示します。400字・800字の構成例、よくあるNG例と直し方、学部別の材料の作り方、書き出せないときの質問リストまでまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[志望理由書の例文を探すと、立派な文章がたくさん見つかります。ただし、その文章をそのまま使うと、面接で崩れます。理由は、経験と志望理由が本人のものではないからです。]]></content:encoded>
+    </item>
+    <item>
+      <title>塾のオンラインと対面の比較｜6つの軸と向き不向き｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/online-vs-taimen/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/online-vs-taimen/</guid>
+      <description>塾のオンラインと対面を、通塾時間・質問のしやすさ・演習量・費用・成績の見え方・集中の6軸で比較します。向き不向きのチェックリスト、評判の読み方、併用という選択までまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[オンラインと対面のどちらが良いかは、成績の上がり方では決められません。決め手になるのは、通塾にかかる時間、質問のしやすさ、演習量、費用、成績の見え方、集中の6つです。この6つは、家庭の事情と子どもの性格で重みが変わります。]]></content:encoded>
+    </item>
+    <item>
       <title>オンライン個別指導の料金｜月額の仕組みと追加費用の見抜き方｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/online-tutoring-fees/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/online-tutoring-fees/</guid>
@@ -118,6 +154,15 @@
       <content:encoded><![CDATA[高校受験では、調査書の評定（内申）と入試の得点を合わせて合否が決まります。内申が足りないと感じたら、まず自分の内申を計算し、どの教科で上げられるかを確かめてください。感覚で「足りない」と決めると、上げられない教科に時間を使います。]]></content:encoded>
     </item>
     <item>
+      <title>高校受験の面接対策｜質問例と作文の書き方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/koukou-mensetsu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/koukou-mensetsu/</guid>
+      <description>高校受験の面接対策を、都道府県で違う実施形式と配点、よく聞かれる質問、志望理由の組み立て、作文の型、練習の順番まで整理します。当日の入退室と時間の注意もまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[高校受験の面接は、大学入試の面接とも、中学受験の面接とも違います。多くの都道府県で、志望理由・中学校で頑張ったこと・高校でやりたいことの3つが中心になります。実施するかどうか、配点がどうかは都道府県と学校で違います。]]></content:encoded>
+    </item>
+    <item>
       <title>高校受験の塾の費用｜平均と払えないときの選択｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/koukou-juku-hiyo/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/koukou-juku-hiyo/</guid>
@@ -143,6 +188,15 @@
       <category>学習ガイド</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[中3の秋は、定期テストと模試が重なり、どちらを見ればよいか分からなくなります。高校受験は、調査書の評定（内申）と当日点の両方で決まるため、「伸びない」と感じたときに、どちらが足りないのかを分ける必要があります。]]></content:encoded>
+    </item>
+    <item>
+      <title>公募推薦の対策｜出願条件から面接・小論文まで｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/</guid>
+      <description>公募制推薦の対策を、出願条件の確認、選考の型、書類、面接・小論文の準備、併願と入学手続の順に整理します。指定校推薦との違いと、9月から始める準備日程もまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[公募制推薦は、指定校推薦と違って自分で出願でき、高校の推薦枠に縛られません。そのぶん、出願条件・選考の型・書類の内容を、自分で確認して準備する必要があります。]]></content:encoded>
     </item>
     <item>
       <title>高3の年間スケジュール｜4月から3月まで｜黒田塾</title>
@@ -172,6 +226,33 @@
       <content:encoded><![CDATA[国語の記述で点数が動かないとき、原因は「読めていない」とは限りません。本文は分かっているのに、設問の条件を答案の形に変える段階で崩れていることが多くあります。傍線部が何を問い、何字で、どの根拠を使うのか。この3つを書く前に決められれば、答案は安定します。この記事では、設問の条件分解、現代文・古文・漢文それぞれの採点観点、減点パターン別の直し方、自作例のビフォーアフター、答案の出し方と返却後の解き直しサイクルまでを順に整理します。]]></content:encoded>
     </item>
     <item>
+      <title>塾を辞めたいときの伝え方｜親と先生への例文｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/</guid>
+      <description>塾を辞めたいと思ったときの、親・塾の先生・担任への伝え方を例文つきで整理します。伝える前に決める3つ、引き止めへの返事、退塾届と授業料の締め日、辞めた後の3週間の過ごし方まで、契約の確認点とあわせてまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[塾を辞めたいと思ったとき、いちばん難しいのは勉強の見通しより「どう言うか」です。言い方が強いと、親は反発し、塾は引き止め、話が毎回同じところで止まります。逆に、理由と辞めた後の予定が1つずつ決まっていれば、話は驚くほど短く終わります。]]></content:encoded>
+    </item>
+    <item>
+      <title>塾を辞めるタイミング｜判断の3軸と学年別の区切り｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/juku-yameru-timing/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-yameru-timing/</guid>
+      <description>塾を辞めるタイミングを、目的・成果の見え方・費用の3軸と、学年別の区切りから整理します。辞める前に試す3つ、親が辞めさせたい場合の進め方、辞めた後の選択肢までまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[「辞めるなら学年の変わり目」とよく言われますが、実際に判断すべきなのは時期ではなく状態です。目的が言えない、答案が返ってこない、費用に見合う変化がない。この3つが重なったときが、辞めるタイミングです。]]></content:encoded>
+    </item>
+    <item>
+      <title>塾についていけない｜原因4つと立て直しの順番｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/juku-tsuiteikenai/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-tsuiteikenai/</guid>
+      <description>塾の授業についていけない原因を、前提知識の穴・進度・宿題量・質問できない環境の4つに分け、見分け方と立て直しの順番を整理します。コース変更、質問の作り方、宿題の優先順位までまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[塾の授業が分からなくなったとき、いちばん多い対応は「授業を増やす」です。しかし、ついていけない原因が前提知識の穴なら、授業を増やしても穴は埋まりません。原因を分けないまま足すと、時間と費用だけが増えます。]]></content:encoded>
+    </item>
+    <item>
       <title>大学受験の塾はいつから｜学年別の判断基準｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/juku-itsukara/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-itsukara/</guid>
@@ -181,6 +262,15 @@
       <content:encoded><![CDATA[「大学受験の塾はいつから始めればよいか」という質問には、学年だけでは答えられません。同じ高2でも、英単語が入っていない人と、長文は読めるが時間が足りない人では、必要な支援が違います。時期を決める前に、いまの失点の種類を見るほうが、費用も時間も無駄になりません。]]></content:encoded>
     </item>
     <item>
+      <title>塾は意味ないと言われる理由｜通う意味の作り方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/juku-iminashi/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-iminashi/</guid>
+      <description>塾は意味ないと言われる理由を、目的がない・復習がない・答案が返らない・費用対効果が見えないの4つに分け、通う意味を作る条件、塾なしで足りる場合、費用対効果の測り方まで整理します。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[「塾に行っても意味がない」という言葉は、塾そのものへの評価ではありません。目的がない、復習がない、答案が返らない、費用に見合う変化が見えない。この4つのどれかが起きているとき、同じ言葉が出ます。]]></content:encoded>
+    </item>
+    <item>
       <title>塾の費用相場｜文部科学省の調査から読み方｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/juku-hiyo-souba/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-hiyo-souba/</guid>
@@ -188,6 +278,24 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[塾の費用を調べると、月謝の数字が先に出てきます。ただ、月謝だけを見ても、年間の総額は分かりません。講習会費、教材費、模試代、入会金、交通費が加わり、学年が上がるほど支出は増えます。]]></content:encoded>
+    </item>
+    <item>
+      <title>塾が合わないサイン｜学年別の現れ方と見極め｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/juku-awanai-sign/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-awanai-sign/</guid>
+      <description>塾が合わないサインを、行く前の様子・授業の話・答案・目的の4つから整理します。学年別の現れ方、相性の3つの層、親がやりがちな逆効果、見極めの期間までまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[塾が合わないとき、最初に現れるのは成績の変化ではありません。行く前の様子、授業の話、答案の返り方、目的の有無。この4つは、点数より早く、はっきりと変化します。]]></content:encoded>
+    </item>
+    <item>
+      <title>大学受験の学費｜国公立と私立の総額の出し方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/gakuhi/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/gakuhi/</guid>
+      <description>大学受験の学費を、国公立の標準額、私立の内訳、医学部の6年制、高校・中学の私立まで整理します。4年間の総額を出す計算シートと、奨学金・減免の確認先、塾費用との並べ方もまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[学費は、月々の授業料だけを見ると判断を誤ります。入学料は最初の1回、授業料は毎年、施設設備費や実験実習費は大学ごとに上乗せされます。比べるべきは、卒業までの総額です。]]></content:encoded>
     </item>
     <item>
       <title>英語記述の添削｜自由英作文・和文英訳・和訳・要約の直し方｜黒田塾</title>
@@ -269,6 +377,33 @@
       <category>学習ガイド</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[12月から大学受験の勉強を始める場合、共通テストまで約6週間、国公立の二次試験まで約3か月です。新しい参考書を最初から始める時間はありませんが、点になる範囲に絞れば、順位を上げられる余地は残っています。]]></content:encoded>
+    </item>
+    <item>
+      <title>早慶対策の塾なら｜学部別・方式別に設計する個別指導｜黒田塾</title>
+      <link>https://kurodaschool.jp/specialty/sokei-juku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/specialty/sokei-juku/</guid>
+      <description>早慶受験の塾・専門対策として、早稲田・慶應を目指す受験生向けに、学部と方式ごとに異なる試験への対策を個別指導で設計します。英語と小論文・論述を軸に、過去問の答案添削まで東大教育学部卒の代表が直接担当します。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[早稲田大学と慶應義塾大学は、同じ「早慶」でも学部ごとに試験の形が大きく違います。英語の比重が高い学部、数学を選べる学部、小論文や論述が合否を分ける学部。志望学部と受験方式を先に決めないと、勉強の配分が定まりません。黒田塾はオンライン専業の個別指導で、学部・方式ごとの設計から答案の添削までを代表が一人で担当します。]]></content:encoded>
+    </item>
+    <item>
+      <title>旧帝大対策の塾なら｜二次記述を軸に設計する個別指導｜黒田塾</title>
+      <link>https://kurodaschool.jp/specialty/kyutei-juku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/specialty/kyutei-juku/</guid>
+      <description>旧帝大を目指す受験生向けに、共通テストと二次試験の配分を大学ごとに設計し、記述答案の添削を中心に進める個別指導です。地方在住でもオンラインで同じ条件で受講できます。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[旧帝大の入試は、共通テストと二次試験の配分が大学ごとに違い、二次は記述式が中心です。塾選びで見るべきは、志望大学の配点に合わせて計画を作れることと、記述答案を継続して添削してもらえることの2点です。黒田塾はオンライン専業の個別指導で、東大教育学部卒の代表が計画から添削までを直接担当します。]]></content:encoded>
+    </item>
+    <item>
+      <title>地方国公立対策の塾なら｜地元国公立に絞る個別指導｜黒田塾</title>
+      <link>https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/</guid>
+      <description>地元の国公立大学を目指す受験生向けに、共通テストと二次試験の配分を大学ごとに設計する個別指導です。地元に専門塾がなくても、オンラインで志望大学に合わせた計画と答案添削を受けられます。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[地方国公立大学の入試は、大学ごとに共通テストと二次試験の配点比率が大きく違い、前期・後期の日程の使い方でも戦略が変わります。地元に志望大学専門の塾がない場合でも、配点と形式は大学の公表資料で確認できます。黒田塾はオンライン専業の個別指導で、志望大学の配点から逆算した計画と記述答案の添削を担当します。]]></content:encoded>
     </item>
     <item>
       <title>定期テストと受験勉強の両立｜内申と受験、どちらを先に取るか｜黒田塾</title>

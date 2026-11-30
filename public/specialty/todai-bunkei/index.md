@@ -114,7 +114,7 @@ LINEで無料相談・登録1分
 
 東大文科の赤本の年数と使い方は [赤本の使い方](https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/)にまとめています。
 
-東大を含む旧帝大7大学の二次の違いと、共通テストの足切り、併願の組み方は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyuteidai/)にまとめています。
+東大を含む旧帝大7大学の二次の違いと、共通テストの足切り、併願の組み方は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)にまとめています。
 
 ## 東大文系対策についてよくある質問
 

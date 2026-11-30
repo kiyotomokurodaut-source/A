@@ -172,6 +172,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+高校卒業後の学費は [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)で、国公立と私立の総額、奨学金と減免をまとめています。
+
 ## 高校受験の塾の費用についてよくある質問
 
 高校受験の塾の費用は、年間でどのくらいですか？
@@ -216,8 +218,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
 - [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
 
 ## このページの作成者
 

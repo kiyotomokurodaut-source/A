@@ -288,7 +288,7 @@ def main() -> int:
         "検索需要が確認できたら、データを整えてから起こす。",
         "",
         "- 30ページは、`/specialty/`（目標校クラスタ）と `/study-guides/`（判断記事）に分けて置く。"
-        "目標校クラスタのハブ（`/specialty/chihou-kokuritsu/`・`/specialty/kyuteidai/`）は"
+        "目標校クラスタのハブ（`/specialty/chihou-kokkouritsu-juku/`・`/specialty/kyutei-juku/`）は"
         "配下の大学ページと県ページから内部リンクを集める。",
         "",
         "- 組み込みのうち `塾 契約 注意`・`塾 クーリングオフ`・`塾 途中解約 返金` は、特定商取引法の"

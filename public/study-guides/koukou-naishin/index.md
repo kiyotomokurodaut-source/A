@@ -198,7 +198,7 @@ LINEで無料相談・登録1分
 - [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
 - [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)（内申）
 - [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（内申）
-- [中3の秋に伸びない](https://kurodaschool.jp/study-guides/koukou-chu3-aki/)（内申）
+- [指定校推薦の評定が足りない](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)（内申）
 
 ## このページの作成者
 

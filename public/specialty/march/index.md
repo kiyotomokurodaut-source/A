@@ -122,6 +122,8 @@ LINEで無料相談・登録1分
 
 MARCH志望で塾を探している場合は、 [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)に、頼む範囲の絞り方、集団・個別・オンラインの違い、費用と始める時期を整理しています。
 
+志望学部の合格最低点は [MARCHの合格最低点](https://kurodaschool.jp/specialty/march-gokakusaiteiten/)で、公表資料の読み方と目標点への変換をまとめています。
+
 ## MARCH対策についてよくある質問
 
 第一志望がまだ決まっていなくても相談できますか？

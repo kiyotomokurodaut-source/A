@@ -78,11 +78,23 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 
 志望校ごとに、受験生がつまずきやすい課題と、黒田塾での対策の進め方をまとめました。まずは志望校のページで、自分の課題に近いものがあるか確認してください。
 
+### [早慶の合格最低点](https://kurodaschool.jp/specialty/soukei-gokakusaiteiten/)
+
+早稲田・慶應の合格最低点を学部・方式別に読む方法。小論文がある学部の配点、得点調整と補欠、目標点への変換を整理します。
+
+### [MARCHの合格最低点](https://kurodaschool.jp/specialty/march-gokakusaiteiten/)
+
+明治・青山学院・立教・中央・法政の合格最低点を、どこで確認し、どう目標点に変えるか。方式ごとの違いと得点調整の読み方もまとめます。
+
+### [共通テストの足切り対策](https://kurodaschool.jp/specialty/ashikiri/)
+
+第1段階選抜の仕組み、要項での確認先、基準の公表状況、医学部の足切り、目標点の決め方と自己採点後の動きを整理します。
+
 ### [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)
 
 医学部で頼める範囲と対象外の範囲、理科の分担の組み方、面接・小論文、浪人を前提にした費用、国公立・私立・地域枠の併願を整理します。
 
-### [早慶の塾](https://kurodaschool.jp/specialty/soukei-juku/)
+### [早慶の塾](https://kurodaschool.jp/specialty/sokei-juku/)
 
 早稲田13学部・慶應11学部の形式差、英語の比重、慶應の小論文、塾で頼む範囲、MARCH・上智との併願までを整理します。学部別ページへの導線つき。
 
@@ -90,11 +102,11 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 
 明治・青山学院・立教・中央・法政の方式差から、塾で頼む範囲を1つに絞る考え方、集団・個別・オンラインの違い、始める時期、費用、併願設計をまとめます。
 
-### [旧帝大専門対策](https://kurodaschool.jp/specialty/kyuteidai/)
+### [旧帝大専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)
 
 東大・京大・阪大・名大・北大・東北大・九大の二次の性格を並べ、共通テストの足切り、記述の直し方、旧帝大の中での併願、浪人の判断を整理します。
 
-### [地方国公立大学専門対策](https://kurodaschool.jp/specialty/chihou-kokuritsu/)
+### [地方国公立大学専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)
 
 共通テストと二次の配分の型、何割必要かの考え方、記述の直し方、前期・後期と私立の併願、推薦、浪人、就職までを整理します。47都道府県から同じ料金で受講できます。
 

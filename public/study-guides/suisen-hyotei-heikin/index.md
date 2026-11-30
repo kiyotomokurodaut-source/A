@@ -132,6 +132,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+評定が足りない場合の立て直しは [指定校推薦の評定が足りないとき](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)、公募推薦の準備は [公募推薦の対策](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)にまとめています。
+
 ## よくある質問
 
 評定平均の出し方を教えてください。

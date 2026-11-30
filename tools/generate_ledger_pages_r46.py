@@ -7,10 +7,10 @@
 
 作るページ（`coordination/seo-keyword-ledger-data.json` の #1〜#15）:
 
-    /specialty/chihou-kokuritsu/     地方国公立 塾
-    /specialty/kyuteidai/            旧帝大 塾
+    /specialty/chihou-kokkouritsu-juku/     地方国公立 塾
+    /specialty/kyutei-juku/            旧帝大 塾
     /specialty/march-juku/           MARCH 受験 塾
-    /specialty/soukei-juku/          早慶 塾
+    /specialty/sokei-juku/          早慶 塾
     /specialty/igakubu-juku/         医学部 塾
     /study-guides/juku-itsukara/     大学受験 塾 いつから
     /study-guides/chugaku-juku-itsukara/  中学受験 塾 いつから
@@ -26,8 +26,8 @@
 導線（既にあるものは触らない）:
 
 * /specialty/ のカードと ItemList、/study-guides/ のカード、/site-map/ の一覧
-* 47都道府県ページ → /specialty/chihou-kokuritsu/
-* 旧帝大の大学別ページ → /specialty/kyuteidai/
+* 47都道府県ページ → /specialty/chihou-kokkouritsu-juku/
+* 旧帝大の大学別ページ → /specialty/kyutei-juku/
 * MARCH・早慶・医学部の関連ページ → 各塾ページ
 * 学習ガイド同士の文脈リンク
 
@@ -71,11 +71,11 @@ KYUTEI_UNIVERSITIES = [
 
 # /specialty/ のカード（既存の r9-card に合わせる）
 SPECIALTY_CARDS = {
-    "/specialty/chihou-kokuritsu/": (
+    "/specialty/chihou-kokkouritsu-juku/": (
         "地方国公立大学専門対策",
         "共通テストと二次の配分の型、何割必要かの考え方、記述の直し方、前期・後期と私立の併願、"
         "推薦、浪人、就職までを整理します。47都道府県から同じ料金で受講できます。"),
-    "/specialty/kyuteidai/": (
+    "/specialty/kyutei-juku/": (
         "旧帝大専門対策",
         "東大・京大・阪大・名大・北大・東北大・九大の二次の性格を並べ、共通テストの足切り、"
         "記述の直し方、旧帝大の中での併願、浪人の判断を整理します。"),
@@ -83,7 +83,7 @@ SPECIALTY_CARDS = {
         "MARCH受験の塾",
         "明治・青山学院・立教・中央・法政の方式差から、塾で頼む範囲を1つに絞る考え方、"
         "集団・個別・オンラインの違い、始める時期、費用、併願設計をまとめます。"),
-    "/specialty/soukei-juku/": (
+    "/specialty/sokei-juku/": (
         "早慶の塾",
         "早稲田13学部・慶應11学部の形式差、英語の比重、慶應の小論文、塾で頼む範囲、"
         "MARCH・上智との併願までを整理します。学部別ページへの導線つき。"),
@@ -96,14 +96,14 @@ SPECIALTY_CARDS = {
 # /site-map/ の行（分野ごとの並びに合わせて置く）
 SITEMAP_ANCHORS = [
     ("/specialty/kokkouritsu/", [
-        ("/specialty/chihou-kokuritsu/", "地方国公立大学専門対策"),
-        ("/specialty/kyuteidai/", "旧帝大専門対策"),
+        ("/specialty/chihou-kokkouritsu-juku/", "地方国公立大学専門対策"),
+        ("/specialty/kyutei-juku/", "旧帝大専門対策"),
     ]),
     ("/specialty/march/", [
         ("/specialty/march-juku/", "MARCH受験の塾"),
     ]),
     ("/specialty/waseda/", [
-        ("/specialty/soukei-juku/", "早慶の塾"),
+        ("/specialty/sokei-juku/", "早慶の塾"),
     ]),
     ("/specialty/igakubu-buntan/", [
         ("/specialty/igakubu-juku/", "医学部の塾"),
@@ -131,10 +131,10 @@ SITEMAP_ANCHORS = [
 # 文脈リンク（相手ページ, 差し込む位置の目印, 段落）。目印の直前に <p> を1つ置く。
 REGION_INSERT = (
     "<p>地方の国公立大学を第一志望にする場合は、"
-    '<a href="/specialty/chihou-kokuritsu/">地方国公立大学の専門対策</a>'
+    '<a href="/specialty/chihou-kokkouritsu-juku/">地方国公立大学の専門対策</a>'
     "で、共通テストと二次の配分の型、前期・後期と私立の併願、推薦、就職までを見てください。"
     "旧帝大を視野に入れる場合は"
-    '<a href="/specialty/kyuteidai/">旧帝大の専門対策</a>'
+    '<a href="/specialty/kyutei-juku/">旧帝大の専門対策</a>'
     "で、7大学の二次の違いと足切りの確認を整理しています。</p>"
 )
 
@@ -142,14 +142,14 @@ INSERTS = [
     # --- 旧帝大 ---------------------------------------------------------
     *(("specialty/%s/index.html" % slug, '<section id="faq">',
        "<p>同じ旧帝大の中での併願や、共通テストの足切りの考え方は"
-       '<a href="/specialty/kyuteidai/">旧帝大の専門対策</a>'
+       '<a href="/specialty/kyutei-juku/">旧帝大の専門対策</a>'
        "で7大学を並べて整理しています。あわせて、"
-       '<a href="/specialty/chihou-kokuritsu/">地方国公立大学の専門対策</a>'
+       '<a href="/specialty/chihou-kokkouritsu-juku/">地方国公立大学の専門対策</a>'
        "もご覧ください。</p>")
       for slug, _ in KYUTEI_UNIVERSITIES),
     ("specialty/todai-bunkei/index.html", '<section id="faq">',
      "<p>東大を含む旧帝大7大学の二次の違いと、共通テストの足切り、併願の組み方は"
-     '<a href="/specialty/kyuteidai/">旧帝大の専門対策</a>にまとめています。</p>'),
+     '<a href="/specialty/kyutei-juku/">旧帝大の専門対策</a>にまとめています。</p>'),
     # --- MARCH・早慶・医学部 ---------------------------------------------
     ("specialty/march/index.html", '<section id="faq">',
      "<p>MARCH志望で塾を探している場合は、"
@@ -157,11 +157,11 @@ INSERTS = [
      "に、頼む範囲の絞り方、集団・個別・オンラインの違い、費用と始める時期を整理しています。</p>"),
     ("specialty/waseda/index.html", '<section id="faq">',
      "<p>早慶で塾を探している場合は、"
-     '<a href="/specialty/soukei-juku/">早慶の塾</a>'
+     '<a href="/specialty/sokei-juku/">早慶の塾</a>'
      "に、学部ごとの形式差、英語の比重、慶應の小論文、MARCHとの併願を整理しています。</p>"),
     ("specialty/keio/index.html", '<section id="faq">',
      "<p>慶應の小論文と英語を、塾でどう見てもらうかは"
-     '<a href="/specialty/soukei-juku/">早慶の塾</a>'
+     '<a href="/specialty/sokei-juku/">早慶の塾</a>'
      "にまとめています。学部ごとの形式差と、併願の組み方もあわせてご覧ください。</p>"),
     ("specialty/igakubu-buntan/index.html", '<section id="faq">',
      "<p>医学部で塾を探す場合の、頼める範囲と対象外の範囲、理科の分担、浪人を前提にした費用は"
@@ -172,18 +172,18 @@ INSERTS = [
     # --- 国公立の受け皿 ---------------------------------------------------
     ("specialty/kokkouritsu/index.html", '<section id="faq">',
      "<p>地方の国公立大学を第一志望にする場合の配分と併願は"
-     '<a href="/specialty/chihou-kokuritsu/">地方国公立大学の専門対策</a>に、'
+     '<a href="/specialty/chihou-kokkouritsu-juku/">地方国公立大学の専門対策</a>に、'
      "旧帝大7大学の二次の違いは"
-     '<a href="/specialty/kyuteidai/">旧帝大の専門対策</a>にまとめています。</p>'),
+     '<a href="/specialty/kyutei-juku/">旧帝大の専門対策</a>にまとめています。</p>'),
     # --- 塾選びのガイドから、塾ページへ -----------------------------------
     ("study-guides/choosing-a-juku/index.html", '<section id="faq">',
      "<p>大学受験で塾を探す場合の、頼む範囲と費用は"
      '<a href="/specialty/march-juku/">MARCH受験の塾</a>・'
-     '<a href="/specialty/soukei-juku/">早慶の塾</a>・'
+     '<a href="/specialty/sokei-juku/">早慶の塾</a>・'
      '<a href="/specialty/igakubu-juku/">医学部の塾</a>'
      "に、志望校別の考え方として整理しています。国公立は"
-     '<a href="/specialty/chihou-kokuritsu/">地方国公立大学の専門対策</a>・'
-     '<a href="/specialty/kyuteidai/">旧帝大の専門対策</a>をご覧ください。</p>'),
+     '<a href="/specialty/chihou-kokkouritsu-juku/">地方国公立大学の専門対策</a>・'
+     '<a href="/specialty/kyutei-juku/">旧帝大の専門対策</a>をご覧ください。</p>'),
     # --- 学習ガイド（大学受験） -------------------------------------------
     ("specialty/kou1-kou2/index.html", '<section id="faq">',
      "<p>塾を始める時期を学年で決めず、失点の種類で決める考え方は"
@@ -423,9 +423,14 @@ def main() -> int:
         assert width <= 66, (width, spec["title"])
 
     # 1) ページ本体
+    # ※ 第47弾で /specialty/sokei-juku/・/kyutei-juku/・/chihou-kokkouritsu-juku/ の
+    #   正規ページへ統合済み。統合済みマーカーがあるページは上書きしない。
     for spec in PAGES:
         html = C.render(spec)
         target = PUBLIC / spec["path"].strip("/") / "index.html"
+        if target.exists() and "r47:merged" in target.read_text(encoding="utf-8"):
+            print(f"skip（第47弾で統合済み）: {spec['path']}")
+            continue
         target.parent.mkdir(parents=True, exist_ok=True)
         if args.check:
             print(f"{spec['path']}: {len(html)} chars (not written)")
@@ -480,7 +485,7 @@ def main() -> int:
     for pref in PREFECTURES:
         p = PUBLIC / "specialty" / pref / "index.html"
         raw = p.read_text(encoding="utf-8")
-        if "/specialty/chihou-kokuritsu/" in raw:
+        if "/specialty/chihou-kokkouritsu-juku/" in raw:
             continue
         anchor = "</section><!-- r27:uni-links:end -->"
         if anchor not in raw:

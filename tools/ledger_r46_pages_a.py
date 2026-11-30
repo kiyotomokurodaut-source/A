@@ -2,10 +2,10 @@
 # -*- coding: utf-8 -*-
 """第46弾（前半15ページ）のうち、/specialty/ に新設する5ページの本文。
 
-1. /specialty/chihou-kokuritsu/  地方国公立 塾
-2. /specialty/kyuteidai/         旧帝大 塾
+1. /specialty/chihou-kokkouritsu-juku/  地方国公立 塾
+2. /specialty/kyutei-juku/         旧帝大 塾
 3. /specialty/march-juku/        MARCH 受験 塾
-4. /specialty/soukei-juku/       早慶 塾
+4. /specialty/sokei-juku/       早慶 塾
 5. /specialty/igakubu-juku/      医学部 塾
 
 数値は、公開済みの料金（月額5プラン・単発添削3,000円・スポット相談12,000円）と、
@@ -39,7 +39,7 @@ def sections(parts: list[tuple[str, str, str]]) -> str:
 CHIHOU = {
     "section": SPECIALTY_SECTION,
     "section_label": "専門対策",
-    "path": "/specialty/chihou-kokuritsu/",
+    "path": "/specialty/chihou-kokkouritsu-juku/",
     "crumb": "地方国公立大学の専門対策",
     "title": "地方国公立大学の塾｜共通テストと二次の配分から設計｜黒田塾",
     "desc": ("地方国公立大学を第一志望にする人向けに、共通テストと二次の配分の読み方、"
@@ -258,7 +258,7 @@ CHIHOU = {
             "無料の受験戦略診断へ"),
     "related": [
         ("/specialty/kokkouritsu/", "国公立大学の専門対策"),
-        ("/specialty/kyuteidai/", "旧帝大の塾"),
+        ("/specialty/kyutei-juku/", "旧帝大の塾"),
         ("/specialty/nijishiken/", "二次試験の専門対策"),
         ("/specialty/kyotsu-test/", "共通テストの専門対策"),
         ("/study-guides/12gatsu-kara/", "大学受験を12月から始める"),
@@ -272,7 +272,7 @@ CHIHOU = {
 KYUTEI = {
     "section": SPECIALTY_SECTION,
     "section_label": "専門対策",
-    "path": "/specialty/kyuteidai/",
+    "path": "/specialty/kyutei-juku/",
     "crumb": "旧帝大の専門対策",
     "title": "旧帝大の塾｜7大学の二次と併願を配点から整理｜黒田塾",
     "desc": ("旧帝大7大学（東大・京大・阪大・名大・北大・東北大・九大）の二次の特徴と、"
@@ -392,7 +392,7 @@ KYUTEI = {
                  "私立の手続期限が国公立の発表より先に来る場合がある"],
             ])
             + "<p>地方国公立との併願は"
-            '<a href="/specialty/chihou-kokuritsu/">地方国公立大学の専門対策</a>に、'
+            '<a href="/specialty/chihou-kokkouritsu-juku/">地方国公立大学の専門対策</a>に、'
             "私立との併願は各大学のページにまとめています。</p>")),
         ("sec-6", "いつから始めるか", (
             "<p>旧帝大を第一志望にする場合、高2の冬から高3の春に、二次の科目構成を確定させておくと、"
@@ -610,7 +610,7 @@ MARCH_JUKU = {
                  "基礎・標準問題の取りこぼしを減らす演習を共通化できる"],
             ])
             + "<p>早慶の対策は"
-            '<a href="/specialty/soukei-juku/">早慶の塾</a>、'
+            '<a href="/specialty/sokei-juku/">早慶の塾</a>、'
             "関西の併願は"
             '<a href="/specialty/kankandoritsu/">関関同立の専門対策</a>をご覧ください。</p>')),
         ("sec-8", "確認しておきたいこと", (
@@ -673,7 +673,7 @@ MARCH_JUKU = {
 SOUKEI = {
     "section": SPECIALTY_SECTION,
     "section_label": "専門対策",
-    "path": "/specialty/soukei-juku/",
+    "path": "/specialty/sokei-juku/",
     "crumb": "早慶の塾",
     "title": "早慶の塾｜学部ごとの形式と英語の比重から選ぶ｜黒田塾",
     "desc": ("早稲田・慶應志望で塾を探す人向けに、学部ごとの形式差、英語の比重、慶應の小論文、"
@@ -956,7 +956,7 @@ IGAKU = {
                  "一般枠と試験科目が違う場合がある"],
             ])
             + "<p>国公立の併願の考え方は"
-            '<a href="/specialty/chihou-kokuritsu/">地方国公立大学の専門対策</a>、'
+            '<a href="/specialty/chihou-kokkouritsu-juku/">地方国公立大学の専門対策</a>、'
             "私立医学部の対策は"
             '<a href="/specialty/keio-igaku/">慶應医学部の専門対策</a>など各大学のページを'
             "ご覧ください。</p>")),

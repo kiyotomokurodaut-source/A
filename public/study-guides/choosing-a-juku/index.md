@@ -115,7 +115,11 @@ LINEで無料相談・登録1分
 
 始める時期は [大学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/juku-itsukara/)・ [中学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)、費用は [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)・ [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)・ [高校受験の塾の費用](https://kurodaschool.jp/study-guides/koukou-juku-hiyo/)で整理しています。
 
-大学受験で塾を探す場合の、頼む範囲と費用は [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)・ [早慶の塾](https://kurodaschool.jp/specialty/soukei-juku/)・ [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)に、志望校別の考え方として整理しています。国公立は [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokuritsu/)・ [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyuteidai/)をご覧ください。
+大学受験で塾を探す場合の、頼む範囲と費用は [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)・ [早慶の塾](https://kurodaschool.jp/specialty/sokei-juku/)・ [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)に、志望校別の考え方として整理しています。国公立は [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)・ [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)をご覧ください。
+
+通う形式で迷う場合は [オンラインと対面の比較](https://kurodaschool.jp/study-guides/online-vs-taimen/)、合うかどうかの見極めは [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)をあわせてご覧ください。
+
+学費まで含めて比べる場合は [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)で、国公立と私立の総額、奨学金と減免を整理しています。あわせて [塾は意味ないと言われる理由](https://kurodaschool.jp/study-guides/juku-iminashi/)で、通う意味の確かめ方もご覧ください。
 
 ## よくある質問
 

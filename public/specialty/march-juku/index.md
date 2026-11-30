@@ -150,7 +150,7 @@ MARCH志望の多くは、早慶・上智・成成明学・日東駒専も併願
 
 MARCHが本命、日東駒専を安全校に基礎・標準問題の取りこぼしを減らす演習を共通化できる
 
-早慶の対策は [早慶の塾](https://kurodaschool.jp/specialty/soukei-juku/)、関西の併願は [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)をご覧ください。
+早慶の対策は [早慶の塾](https://kurodaschool.jp/specialty/sokei-juku/)、関西の併願は [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)をご覧ください。
 
 ## 確認しておきたいこと
 
@@ -173,6 +173,8 @@ LINEで無料相談・登録1分
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8CMARCH%E5%8F%97%E9%A8%93%E3%81%AE%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-march-juku&source=r27#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+合格最低点の読み方と目標点への変換は [MARCHの合格最低点](https://kurodaschool.jp/specialty/march-gokakusaiteiten/)にまとめています。
 
 ## MARCH受験の塾についてよくある質問
 

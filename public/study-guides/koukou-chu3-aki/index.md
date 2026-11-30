@@ -137,6 +137,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+推薦を視野に入れる場合は [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)で、志望理由と作文の準備をあわせて進めてください。
+
 ## 中3の秋に伸びないときのよくある質問
 
 中3の秋からでも、高校受験に間に合いますか？
@@ -182,7 +184,7 @@ LINEで無料相談・登録1分
 - [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
 - [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)（内申）
 - [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（内申）
-- [高校受験の内申が足りない](https://kurodaschool.jp/study-guides/koukou-naishin/)（内申）
+- [指定校推薦の評定が足りない](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)（内申）
 
 ## このページの作成者
 

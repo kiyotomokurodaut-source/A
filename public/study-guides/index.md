@@ -13,13 +13,85 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 絞り込みはこの端末のブラウザ内で行います。検索語をこの機能から外部へ送信しません。「要約」「summary」「模試」「計画」など、別の言い方でも探せます。
 
-121件のガイドを掲載しています。
+133件のガイドを掲載しています。
 
 **条件に合うガイドが見つかりませんでした。**キーワードを短くする（例：「東大 英作文」→「英作文」）か、分類を「すべての分野」に戻して、もう一度お試しください。
 
 探している内容をそのままLINEで送っていただければ、該当するガイドを返信します。 [LINEで記事を聞く（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E6%8E%A2%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E8%A8%98%E4%BA%8B%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%81%A7%E3%81%99)
 
 ## テーマ別の学習ガイド一覧
+
+塾選び
+
+### [塾を辞めたいときの伝え方｜黒田塾](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)
+
+親と先生への例文、退塾届、費用の確認。
+
+塾選び
+
+### [塾を辞めるタイミング｜黒田塾](https://kurodaschool.jp/study-guides/juku-yameru-timing/)
+
+判断の3軸と学年別の区切り、辞める前に試すこと。
+
+塾選び
+
+### [転塾のデメリット｜黒田塾](https://kurodaschool.jp/study-guides/tenjuku-demerit/)
+
+費用・進度・人間関係の3つと、失敗しない手順。
+
+塾選び
+
+### [オンラインと対面の比較｜黒田塾](https://kurodaschool.jp/study-guides/online-vs-taimen/)
+
+6つの軸と向き不向き、評判の読み方と併用。
+
+塾選び
+
+### [塾についていけないとき｜黒田塾](https://kurodaschool.jp/study-guides/juku-tsuiteikenai/)
+
+原因4つと、立て直しの順番。
+
+推薦・総合型
+
+### [指定校推薦の評定が足りないとき｜黒田塾](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)
+
+計算の確かめ方と、選択肢の並べ方。
+
+推薦・総合型
+
+### [公募推薦の対策｜黒田塾](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)
+
+出願条件・選考の型・書類・面接の順番。
+
+推薦・総合型
+
+### [志望理由書の例文｜黒田塾](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)
+
+4段落の型と字数配分、NG例と直し方。
+
+推薦・総合型
+
+### [高校受験の面接対策｜黒田塾](https://kurodaschool.jp/study-guides/koukou-mensetsu/)
+
+質問の型、志望理由、作文の書き方。
+
+保護者・学習支援
+
+### [大学受験の学費｜黒田塾](https://kurodaschool.jp/study-guides/gakuhi/)
+
+国公立と私立の総額の出し方、奨学金と減免。
+
+塾選び
+
+### [塾が合わないサイン｜黒田塾](https://kurodaschool.jp/study-guides/juku-awanai-sign/)
+
+4つのサイン、相性の3層、見極めの期間。
+
+塾選び
+
+### [塾は意味ないと言われる理由｜黒田塾](https://kurodaschool.jp/study-guides/juku-iminashi/)
+
+通う意味の作り方と費用対効果の測り方。
 
 塾選び
 

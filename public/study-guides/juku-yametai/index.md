@@ -135,6 +135,8 @@ LINEで無料相談・登録1分
 
 小6の秋に伸びないときの原因と直す順番は [小6の秋に伸びないとき](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)にまとめています。
 
+辞める意思が固まってきたら、伝え方と手順は [塾を辞めたいときの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、時期の判断は [塾を辞めるタイミング](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、移る前の注意は [転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)にまとめています。
+
 ## よくある質問
 
 ### 塾をやめたいと思ったら、まず何をすればいいですか？

@@ -155,6 +155,8 @@ LINEで無料相談・登録1分
 
 高校受験の費用は [高校受験の塾の費用](https://kurodaschool.jp/study-guides/koukou-juku-hiyo/)、内申の計算と上げ方は [高校受験の内申が足りないとき](https://kurodaschool.jp/study-guides/koukou-naishin/)、中3の秋の立て直しは [中3の秋に伸びないとき](https://kurodaschool.jp/study-guides/koukou-chu3-aki/)にまとめています。
 
+面接と作文の準備は [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)、授業についていけないときは [塾についていけないとき](https://kurodaschool.jp/study-guides/juku-tsuiteikenai/)をあわせてご覧ください。
+
 ## よくある質問
 
 高校受験のオンライン塾は、集団塾と併用できますか？
@@ -195,8 +197,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
 - [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
 
 ## この記事の著者
 

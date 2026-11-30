@@ -134,6 +134,10 @@ LINEで無料相談・登録1分
 
 塾全体の費用相場と、支出した家庭の平均の読み方は [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)にまとめています。
 
+通塾とオンラインの費用差は [オンラインと対面の比較](https://kurodaschool.jp/study-guides/online-vs-taimen/)で、交通費と時間を含めた比べ方を整理しています。
+
+家庭教師や個別指導の費用と、大学の学費を同じ表で見る場合は [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)をご覧ください。
+
 ## よくある質問
 
 ### 大学受験の個別指導の料金相場はいくらですか？
@@ -154,8 +158,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
 - [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
 
 ## 月額の内訳を、項目ごとに確かめる
 

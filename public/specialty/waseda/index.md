@@ -194,7 +194,9 @@ LINEで無料相談・登録1分
 
 過去問の進め方は [赤本の使い方](https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/)、出願から入学手続までの流れは [高3の年間スケジュール](https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/)で確認できます。
 
-早慶で塾を探している場合は、 [早慶の塾](https://kurodaschool.jp/specialty/soukei-juku/)に、学部ごとの形式差、英語の比重、慶應の小論文、MARCHとの併願を整理しています。
+早慶で塾を探している場合は、 [早慶の塾](https://kurodaschool.jp/specialty/sokei-juku/)に、学部ごとの形式差、英語の比重、慶應の小論文、MARCHとの併願を整理しています。
+
+学部・方式ごとの合格最低点は [早慶の合格最低点](https://kurodaschool.jp/specialty/soukei-gokakusaiteiten/)に整理しています。
 
 ## 早稲田対策についてよくある質問
 

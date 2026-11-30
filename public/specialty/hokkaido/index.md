@@ -107,7 +107,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [大学受験の専門対策トップ（全ページ一覧）](https://kurodaschool.jp/specialty/)
 
-地方の国公立大学を第一志望にする場合は、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokuritsu/)で、共通テストと二次の配分の型、前期・後期と私立の併願、推薦、就職までを見てください。旧帝大を視野に入れる場合は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyuteidai/)で、7大学の二次の違いと足切りの確認を整理しています。
+地方の国公立大学を第一志望にする場合は、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)で、共通テストと二次の配分の型、前期・後期と私立の併願、推薦、就職までを見てください。旧帝大を視野に入れる場合は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)で、7大学の二次の違いと足切りの確認を整理しています。
 
 LINEで無料相談・登録1分
 
