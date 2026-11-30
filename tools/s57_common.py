@@ -42,7 +42,7 @@ SCHOOL_EXISTING = [
 SCHOOL_NEW = [
     ("/school/kyodai-eigo/", "京大英語（和訳・説明・英作文の通し配分）", "eigo"),
     ("/school/kyodai-sugaku/", "京大数学（完答と部分点の線引き）", "math"),
-    ("/school/kyodai-kokugo/", "京大国語（記述の字数から要素数を決める）", "kokugo"),
+    ("/school/kyodai-kokugo/", "京大国語（字数指定のない記述を解答欄から設計）", "kokugo"),
     ("/school/hitotsubashi-eigo/", "一橋英語（自由英作文を先に確保する順番）", "eigo"),
     ("/school/hitotsubashi-sugaku/", "一橋数学（文系でも必須の数学を部分点で積む）", "math"),
     ("/school/keio-eigo/", "慶應英語（学部ごとに違う形式を1枚の表にする）", "eigo"),

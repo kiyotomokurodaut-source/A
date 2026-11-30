@@ -252,7 +252,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [医学部の数学（計算量と部分点から）](https://kurodaschool.jp/school/igakubu-sugaku/)
 - [京大英語（和訳・説明・英作文の通し配分）](https://kurodaschool.jp/school/kyodai-eigo/)
 - [京大数学（完答と部分点の線引き）](https://kurodaschool.jp/school/kyodai-sugaku/)
-- [京大国語（記述の字数から要素数を決める）](https://kurodaschool.jp/school/kyodai-kokugo/)
+- [京大国語（字数指定のない記述を解答欄から設計）](https://kurodaschool.jp/school/kyodai-kokugo/)
 - [一橋英語（自由英作文を先に確保する順番）](https://kurodaschool.jp/school/hitotsubashi-eigo/)
 - [一橋数学（文系でも必須の数学を部分点で積む）](https://kurodaschool.jp/school/hitotsubashi-sugaku/)
 - [慶應英語（学部ごとに違う形式を1枚の表にする）](https://kurodaschool.jp/school/keio-eigo/)
