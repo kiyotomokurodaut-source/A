@@ -188,6 +188,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾の宿題が終わらないとき](https://kurodaschool.jp/chugaku-juken/shukudai/)
 - [中学受験の過去問の使い方](https://kurodaschool.jp/chugaku-juken/kakomon/)
 - [中学受験の塾が意味ないと言われるとき](https://kurodaschool.jp/chugaku-juken/iminasi/)
+- [中学受験の塾は安いほど良いのか](https://kurodaschool.jp/chugaku-juken/juku-yasui/)
+- [中学受験の転塾](https://kurodaschool.jp/chugaku-juken/tenshuku/)
+- [中学受験で塾についていけないとき](https://kurodaschool.jp/chugaku-juken/tsuiteikenai/)
+- [中学受験の塾を辞めたいと言われたとき](https://kurodaschool.jp/chugaku-juken/yametai/)
+- [中学受験の親のサポート](https://kurodaschool.jp/chugaku-juken/oya-support/)
+- [中学受験のストレス](https://kurodaschool.jp/chugaku-juken/stress/)
+- [中学受験の国語の記述](https://kurodaschool.jp/chugaku-juken/kokugo-kijutsu/)
+- [中学受験の偏差値が上がらないとき](https://kurodaschool.jp/chugaku-juken/hensachi/)
+- [中学受験の願書の書き方](https://kurodaschool.jp/chugaku-juken/ganzho/)
 
 ### あわせて読みたい（既存のページ）
 

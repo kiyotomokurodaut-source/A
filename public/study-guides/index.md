@@ -23,6 +23,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 中学受験の塾の使い方（3層・学年別の時間・塾4形態の比較）は [中学受験の塾と週の設計](https://kurodaschool.jp/chugaku-juken/)にまとめています。
 
+高校受験の3層（内申・当日点・制度）と学年別のカレンダーは [高校受験の3年間の設計](https://kurodaschool.jp/koko-juken/)にまとめています。
+
 ## テーマ別の学習ガイド一覧
 
 塾選び

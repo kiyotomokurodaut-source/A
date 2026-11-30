@@ -75,7 +75,10 @@ def tbl(caption: str, head: list[str], widths: list[int],
     assert sum(widths) == 100, (sum(widths), head)
     cols = "".join(f'<col style="width:{w}%"/>' for w in widths)
     th = "".join(f"<th>{h}</th>" for h in head)
-    body = "".join("<tr>" + "".join(cells) + "</tr>" for cells in rows)
+    body = "".join(
+        "<tr>" + "".join(
+            c if c.startswith("<td") else f"<td>{c}</td>" for c in cells) + "</tr>"
+        for cells in rows)
     return (f'<div class="table-scroll"><table class="guide-table">'
             f"<caption>{caption}</caption><colgroup>{cols}</colgroup>"
             f"<thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>")

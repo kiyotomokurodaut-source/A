@@ -42,6 +42,16 @@ CHILDREN = [
     ("/chugaku-juken/shukudai/", "塾の宿題が終わらないとき"),
     ("/chugaku-juken/kakomon/", "中学受験の過去問の使い方"),
     ("/chugaku-juken/iminasi/", "中学受験の塾が意味ないと言われるとき"),
+    # 第50弾で追加（後半9本）
+    ("/chugaku-juken/juku-yasui/", "中学受験の塾は安いほど良いのか"),
+    ("/chugaku-juken/tenshuku/", "中学受験の転塾"),
+    ("/chugaku-juken/tsuiteikenai/", "中学受験で塾についていけないとき"),
+    ("/chugaku-juken/yametai/", "中学受験の塾を辞めたいと言われたとき"),
+    ("/chugaku-juken/oya-support/", "中学受験の親のサポート"),
+    ("/chugaku-juken/stress/", "中学受験のストレス"),
+    ("/chugaku-juken/kokugo-kijutsu/", "中学受験の国語の記述"),
+    ("/chugaku-juken/hensachi/", "中学受験の偏差値が上がらないとき"),
+    ("/chugaku-juken/ganzho/", "中学受験の願書の書き方"),
 ]
 
 # すでにある中学受験のページ（残して、ピラーから文脈リンクでつなぐ）
@@ -55,11 +65,8 @@ EXISTING = [
     ("/study-guides/chugaku-juken-12gatsu-shutsugan/", "12月に出願が始まる学校の一覧"),
 ]
 
-# 第50弾でつくる後半（ピラーに置く「準備中」の枠。リンクにはしない）
-PLANNED = [
-    "中学受験の塾 安い", "願書の書き方", "国語の記述", "塾についていけない",
-    "塾を辞めたい", "親のサポート", "ストレス", "転塾", "偏差値が上がらない",
-]
+# 第50弾で後半9本を CHILDREN に足した（PLANNED は空）。
+PLANNED: list[str] = []
 
 
 def index_block(spec: dict) -> str:

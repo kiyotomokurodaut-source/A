@@ -139,6 +139,8 @@ LINEで無料相談・登録1分
 
 推薦を視野に入れる場合は [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)で、志望理由と作文の準備をあわせて進めてください。
 
+9月以降の立て直しは [中3の夏からでも間に合う条件](https://kurodaschool.jp/koko-juken/chu3-natsu/)、志望校の見直しと併願は [併願パターンの組み方](https://kurodaschool.jp/koko-juken/heigan/)をあわせて読んでください。
+
 ## 中3の秋に伸びないときのよくある質問
 
 中3の秋からでも、高校受験に間に合いますか？

@@ -153,6 +153,8 @@ LINEで無料相談・登録1分
 
 中3の秋の進め方は [中3の秋に伸びないとき](https://kurodaschool.jp/study-guides/koukou-chu3-aki/)、費用は [高校受験の塾の費用](https://kurodaschool.jp/study-guides/koukou-juku-hiyo/)にまとめています。
 
+内申が足りないときに志望校をどう選ぶかは [志望校の決め方](https://kurodaschool.jp/koko-juken/shibouko/)、推薦の条件は [推薦・特色選抜の対策](https://kurodaschool.jp/koko-juken/suisen/)で整理しています。
+
 ## 高校受験の内申についてよくある質問
 
 内申は、どうやって計算しますか？

@@ -53,6 +53,44 @@ CHUGAKU_PATHS = [
     "/chugaku-juken/kobetsu/",
     "/chugaku-juken/online/",
     "/chugaku-juken/iminasi/",
+    "/chugaku-juken/juku-yasui/",
+    "/chugaku-juken/tenshuku/",
+    "/chugaku-juken/tsuiteikenai/",
+    "/chugaku-juken/yametai/",
+    "/chugaku-juken/oya-support/",
+    "/chugaku-juken/stress/",
+    "/chugaku-juken/kokugo-kijutsu/",
+    "/chugaku-juken/hensachi/",
+    "/chugaku-juken/ganzho/",
+]
+
+# 高校受験（C02）のピラーと配下。第50弾で前半8本、第51弾で後半6本を足す。
+KOKO_PATHS = [
+    "/koko-juken/",
+    "/koko-juken/juku-itsukara/",
+    "/koko-juken/chu3-natsu/",
+    "/koko-juken/kobetsu/",
+    "/koko-juken/online/",
+    "/koko-juken/shibouko/",
+    "/koko-juken/heigan/",
+    "/koko-juken/suisen/",
+    "/koko-juken/iminasi/",
+]
+
+# llms-full.txt の節（見出し・導入文・URLの並び）
+CLUSTER_SECTIONS = [
+    (
+        "中学受験（塾・受験の進め方）",
+        "中学受験の塾の使い方（授業・宿題・直しの3層、学年別の時間の目安、塾4形態の比較）と、"
+        "課題別のページです。",
+        CHUGAKU_PATHS,
+    ),
+    (
+        "高校受験（塾・受験の進め方）",
+        "高校受験の3層（内申・当日点・制度）、学年別のカレンダー、塾4形態の使い分けと、"
+        "開始時期・中3の夏・志望校・併願・推薦の課題別ページです。",
+        KOKO_PATHS,
+    ),
 ]
 
 # 料金の正本（月額・税込・月4セット）。llms.txt / llms-full.txt もこの値から書く。
@@ -2665,6 +2703,70 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/chugaku-juken/iminasi/",
         },
+        {
+            "question": "中学受験の塾の費用は、どう比べればよいですか？",
+            "answer": (
+                "月謝だけでなく、年間総額と1時間あたりの2つで比べます。"
+                "季節講習・教材費・テスト代・模試代・受験料を12か月分合計し、"
+                "指導時間（分に直して合計）で割ってください。黒田塾は月額・税込・月4セットで、"
+                "面談のみ24,000円から、入塾金はありません。"
+            ),
+            "source": f"{SITE}/chugaku-juken/juku-yasui/",
+        },
+        {
+            "question": "中学受験の願書は、いつから書けばよいですか？",
+            "answer": (
+                "出願の1か月前、遅くとも12月上旬に清書できるように進めます。"
+                "11月中に説明会や授業見学で材料を集めて下書きを作り、写真と調査書は"
+                "11月末までに用意してください。志望理由は事実・理由・入学後の3層で書きます。"
+            ),
+            "source": f"{SITE}/chugaku-juken/ganzho/",
+        },
+        {
+            "question": "中学受験の国語の記述が書けないときは、どうすればよいですか？",
+            "answer": (
+                "書く前の2つの作業を固定します。設問の条件（字数・問われ方・要素の数）に"
+                "丸をつけ、傍線の前後3文から要素を箇条書きにします。字数別の型は、20字で"
+                "1要素、40字で2要素、60字で3要素が目安です。"
+            ),
+            "source": f"{SITE}/chugaku-juken/kokugo-kijutsu/",
+        },
+        {
+            "question": "中学受験で偏差値が上がらないときは、何を見ればよいですか？",
+            "answer": (
+                "偏差値は模試の母集団で動くため、失点の種類（計算・読み違い・考え方・"
+                "時間切れ）、解ける問題の範囲、直した問題数の3つを記録します。"
+                "上げる順番は計算と漢字の毎日10分、1単元の完成、過去問の形式です。"
+            ),
+            "source": f"{SITE}/chugaku-juken/hensachi/",
+        },
+        {
+            "question": "高校受験の塾は、いつから通えばよいですか？",
+            "answer": (
+                "目的で変わります。内申を固めるなら中2の後半、苦手科目を作らないなら"
+                "中2の春、入試対策を詰めるなら中3の春です。中1から通う必要はありませんが、"
+                "提出物と定期テストの型は中1で作ります。"
+            ),
+            "source": f"{SITE}/koko-juken/juku-itsukara/",
+        },
+        {
+            "question": "高校受験の併願は、何校くらいが目安ですか？",
+            "answer": (
+                "3〜4校が扱いやすい範囲です。私立は2月、公立は前期・後期または3月という"
+                "地域が多いため、第一志望の日程を置いてから前後に併願を組きます。"
+                "滑り止めは、合格後の入学金の期限を先に確認してください。"
+            ),
+            "source": f"{SITE}/koko-juken/heigan/",
+        },
+        {
+            "question": "高校受験の推薦は、いつから対策を始めればよいですか？",
+            "answer": (
+                "内申は中1から動いているため、提出物と定期テストは中1からです。"
+                "志望理由と面接は中3の9月から始め、夏休みに説明会で材料を集めます。"
+                "指定校・公募・特色で仕組みが違うため、校内選考の有無を募集要項で確認してください。"
+            ),
+            "source": f"{SITE}/koko-juken/suisen/",
+        },
     ]
 
 
@@ -2971,6 +3073,7 @@ def write_llms(pages: list[Page]) -> str:
             ],
         ),
         ("中学受験（塾・受験の進め方）", CHUGAKU_PATHS),
+        ("高校受験（塾・受験の進め方）", KOKO_PATHS),
         ("講師・相談・よくある質問", ["/about/", "/contact/", "/faq/"]),
         (
             "全国47都道府県の地域ページ（指導はオンライン）",
@@ -3661,23 +3764,18 @@ def write_llms_full(pages: list[Page]) -> str:
 
     out += dataset_llms_lines(dataset_summary())
     out += kyotsu_llms_lines()
-    out += [
-        "## 中学受験（塾・受験の進め方）",
-        "",
-        "中学受験の塾の使い方（授業・宿題・直しの3層、学年別の時間の目安、塾4形態の比較）と、"
-        "課題別のページです。",
-        "",
-    ]
-    for path in CHUGAKU_PATHS:
-        page = by_path.get(path)
-        if page:
-            out.append(f"### {page.title.split('｜')[0]}")
-            out.append(f"- URL: {page.url}")
-            out.append(f"- 要約: {page.description}")
-            heads = page.h2s[:5]
-            if heads:
-                out.append("- 見出し: " + " / ".join(heads))
-            out.append("")
+    for heading, lead, paths in CLUSTER_SECTIONS:
+        out += [f"## {heading}", "", lead, ""]
+        for path in paths:
+            page = by_path.get(path)
+            if page:
+                out.append(f"### {page.title.split('｜')[0]}")
+                out.append(f"- URL: {page.url}")
+                out.append(f"- 要約: {page.description}")
+                heads = page.h2s[:5]
+                if heads:
+                    out.append("- 見出し: " + " / ".join(heads))
+                out.append("")
 
     out += [
         f"## 学習ガイド（{len(guides)}本）の要点",

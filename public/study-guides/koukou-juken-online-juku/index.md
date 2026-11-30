@@ -157,6 +157,8 @@ LINEで無料相談・登録1分
 
 面接と作文の準備は [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)、授業についていけないときは [塾についていけないとき](https://kurodaschool.jp/study-guides/juku-tsuiteikenai/)をあわせてご覧ください。
 
+オンラインで1年を回す週の設計は [高校受験をオンラインで完結させる](https://kurodaschool.jp/koko-juken/online/)で扱っています。
+
 ## よくある質問
 
 高校受験のオンライン塾は、集団塾と併用できますか？

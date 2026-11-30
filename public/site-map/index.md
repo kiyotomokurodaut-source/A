@@ -188,6 +188,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾の宿題が終わらないとき](https://kurodaschool.jp/chugaku-juken/shukudai/)
 - [中学受験の過去問の使い方](https://kurodaschool.jp/chugaku-juken/kakomon/)
 - [中学受験の塾が意味ないと言われるとき](https://kurodaschool.jp/chugaku-juken/iminasi/)
+- [中学受験の塾は安いほど良いのか](https://kurodaschool.jp/chugaku-juken/juku-yasui/)
+- [中学受験の転塾](https://kurodaschool.jp/chugaku-juken/tenshuku/)
+- [中学受験で塾についていけないとき](https://kurodaschool.jp/chugaku-juken/tsuiteikenai/)
+- [中学受験の塾を辞めたいと言われたとき](https://kurodaschool.jp/chugaku-juken/yametai/)
+- [中学受験の親のサポート](https://kurodaschool.jp/chugaku-juken/oya-support/)
+- [中学受験のストレス](https://kurodaschool.jp/chugaku-juken/stress/)
+- [中学受験の国語の記述](https://kurodaschool.jp/chugaku-juken/kokugo-kijutsu/)
+- [中学受験の偏差値が上がらないとき](https://kurodaschool.jp/chugaku-juken/hensachi/)
+- [中学受験の願書の書き方](https://kurodaschool.jp/chugaku-juken/ganzho/)
 - [中学受験の家庭教師・学習管理（塾との併用）](https://kurodaschool.jp/junior-high-exam/)
 - [中学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)
 - [中学受験の塾の費用と総額の出し方](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)
@@ -195,6 +204,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [小6の秋に伸びないときの直し方](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)
 - [過去問はいつから解くか（中学・大学共通）](https://kurodaschool.jp/study-guides/kakomon-start-timing/)
 - [12月に出願が始まる学校の一覧](https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/)
+
+## 高校受験（塾・受験の進め方）
+
+- [高校受験の3年間の設計（ピラー）](https://kurodaschool.jp/koko-juken/)
+- [高校受験の塾はいつから始めるか](https://kurodaschool.jp/koko-juken/juku-itsukara/)
+- [中3の夏からでも間に合う条件](https://kurodaschool.jp/koko-juken/chu3-natsu/)
+- [高校受験の個別指導の選び方](https://kurodaschool.jp/koko-juken/kobetsu/)
+- [高校受験をオンラインで完結させる](https://kurodaschool.jp/koko-juken/online/)
+- [志望校の決め方（5つの順番）](https://kurodaschool.jp/koko-juken/shibouko/)
+- [併願パターンの組み方](https://kurodaschool.jp/koko-juken/heigan/)
+- [推薦・特色選抜の対策](https://kurodaschool.jp/koko-juken/suisen/)
+- [高校受験の塾が意味ないと言われるとき](https://kurodaschool.jp/koko-juken/iminasi/)
+- [高校受験の内申が足りないとき](https://kurodaschool.jp/study-guides/koukou-naishin/)
+- [中3の秋に伸びないとき](https://kurodaschool.jp/study-guides/koukou-chu3-aki/)
+- [高校受験の塾の費用](https://kurodaschool.jp/study-guides/koukou-juku-hiyo/)
+- [高校受験のオンライン塾の選び方](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)
+- [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)
+- [併願校の決め方（日程・費用・レベル）](https://kurodaschool.jp/study-guides/heiganko-kimekata/)
 
 ## 無料の学習ガイド
 

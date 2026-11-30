@@ -243,3 +243,79 @@
 4. `#110`（`/study-guides/` 231KB）は第48弾から+1KB。新規13ページはいずれも中央値122KBの範囲内で、追加のWARNは出ていない。次の改善はCSS/JSの読み込み整理。
 5. `/chugaku-juken/` のOG画像は `/og/study-guides.png` を共用している。ピラーだけ専用カードを作る場合は `tools/make_og_card.py` を使う（今回は作っていない）。
 6. **公開判断は黒田さん。** Netlifyクレジットの残量を見て push するか決める。
+
+---
+
+# 第4走者（第50弾）: C01中学受験の後半9本＋C02高校受験ピラーと前半8本
+
+- 作業ディレクトリ: `repos/A`（ローカル `main`）。**pushなし・IndexNowなし。**
+- 計画: `handoffs/🚀-第50弾-c01中学受験後半9本-c02高校受験ピラー-前半8本-7時間se/plan.md`
+- 設計書: `attachments/2026-12-01/Pasted text-2ece8f93bd1143e5a932163c2c4f3a6e.txt`
+
+## 1. C01 中学受験の後半9本（ピラー `/chugaku-juken/` の完成）
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `/chugaku-juken/juku-yasui/` | 中学受験 塾 安い | 4,862字 | 6 | 10 |
+| 2 | `/chugaku-juken/ganzho/` | 中学受験 願書 書き方 | 4,487字 | 6 | 12 |
+| 3 | `/chugaku-juken/kokugo-kijutsu/` | 中学受験 国語 記述 | 4,357字 | 6 | 12 |
+| 4 | `/chugaku-juken/tsuiteikenai/` | 中学受験 塾 ついていけない | 4,401字 | 6 | 12 |
+| 5 | `/chugaku-juken/yametai/` | 中学受験 塾 辞めたい | 4,365字 | 6 | 12 |
+| 6 | `/chugaku-juken/oya-support/` | 中学受験 親 サポート | 4,103字 | 6 | 12 |
+| 7 | `/chugaku-juken/stress/` | 中学受験 ストレス | 4,098字 | 6 | 12 |
+| 8 | `/chugaku-juken/tenshuku/` | 中学受験 転塾 | 3,964字 | 6 | 12 |
+| 9 | `/chugaku-juken/hensachi/` | 中学受験 偏差値 上がらない | 4,102字 | 6 | 10 |
+
+- 合計 **38,739字・FAQ 54問**。`s49_common.audit()` で全9ページPASS。
+- ピラーは `s49_common.CHILDREN` に9本を追記して作り直し、配下一覧 **21本**・`CollectionPage.hasPart` 21件・本文リンク14本（上限内）。
+- **固有データ**: 黒田塾の公開料金（5プラン・単発添削3,000円・スポット12,000円・年間一括2か月分無料・入塾金なし）と、そこから作った時間単価・年間総額（例：週1 659,880円／年間一括549,900円）、夏の40日×6時間＝240時間、往復2時間×年間200日＝約1,100時間、睡眠9時間前後、願書の12項目チェック、失点の4分類、字数別の記述の型など、一次情報と論理で作った数だけ。**他塾の月謝相場・偏差値・合格実績・合格最低点・学校別入試日は書いていない**（入試日程は「都道府県で違う／教育委員会の発表で確認」に統一）。
+
+## 2. C02 高校受験ピラー `/koko-juken/` と前半8本（9本）
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `/koko-juken/` | 高校受験 オンライン学習管理 | 5,194字 | 6 | 11 |
+| 2 | `/koko-juken/juku-itsukara/` | 高校受験 塾 いつから | 4,179字 | 6 | 10 |
+| 3 | `/koko-juken/chu3-natsu/` | 高校受験 中3 夏から 間に合う | 3,971字 | 6 | 12 |
+| 4 | `/koko-juken/kobetsu/` | 高校受験 個別指導 | 3,934字 | 6 | 12 |
+| 5 | `/koko-juken/shibouko/` | 高校受験 志望校 決め方 | 3,881字 | 6 | 12 |
+| 6 | `/koko-juken/iminasi/` | 高校受験 塾 意味ない | 4,150字 | 6 | 12 |
+| 7 | `/koko-juken/heigan/` | 高校受験 併願 パターン | 3,871字 | 6 | 12 |
+| 8 | `/koko-juken/online/` | 高校受験 オンライン塾 | 3,809字 | 6 | 12 |
+| 9 | `/koko-juken/suisen/` | 高校受験 推薦 対策 | 3,724字 | 6 | 12 |
+
+- 合計 **36,713字・FAQ 54問**。ピラーの型は①内申・当日点・制度の3層 ②学年別カレンダー ③塾4形態 ④1週間の型と定期テスト前2週間 ⑤内申の3作業 ⑥黒田塾の受け方と料金 ⑦失敗3型。`CollectionPage.hasPart` 8件。
+- **棲み分け（既存は残して双方向リンク）**: `koukou-naishin`（内申の計算・上げ方）↔ `shibouko`・`suisen`／`koukou-chu3-aki`（9〜12月の原因）↔ `chu3-natsu`（夏からの設計）・`heigan`／`koukou-juken-online-juku`（選び方・苦手科目だけ頼む）↔ `online`（自宅で完結させる週の設計と家庭に残る3つ）／`koukou-mensetsu`（質問例・作文の型）↔ `suisen`（校内選考・出願・一般への切り替え）／`heiganko-kimekata`（大学の併願校）↔ `heigan`（高校入試の日程から組む5型）。既存5ページのFAQ直前に `s50:xlink` で文脈リンクを追加。
+- 「黒田塾は中学生を学習管理・オンライン指導・作文面接・内申の相談として受ける（集団塾をやめさせる前提はない）」形で統一。
+
+## 3. 導線・AIO
+
+- `/site-map/` の中学受験の節を21本に更新し、「高校受験（塾・受験の進め方）」節（ピラー＋8本＋既存6本＝15行）を追加。
+- トップの学習ガイド導線に1本（中学受験の隣）、`/study-guides/` 冒頭に案内。
+- 被リンク3本未満のWARNを消すため、`sansu-nigate`・`kakomon`→`hensachi`、`juku-itsukara`→`iminasi` に文脈リンク。
+- `build.py` に `KOKO_PATHS` と `CLUSTER_SECTIONS` を追加し、`llms.txt` のグループと `llms-full.txt` の「高校受験（塾・受験の進め方）」節を出す。
+- `facts_qa()` **175→182問**。台帳: sitemap **363→381URL**・HTML **364→382ページ**・`.md` **363→381本**・feed **170→188件**。
+
+## 4. 検査（ローカル）
+
+| 検査 | 結果 |
+| --- | --- |
+| `build.py --check` | PASS（sitemap 381URL・382ページ・MD 381本・feed 188件・facts 182問） |
+| `seo_guard_r17` | errors 0（html 382 / sitemap 381） |
+| `validate_release_r23` | 382ページ PASS |
+| `seo_aio_meo_audit` | **82/82 PASS**（WARN 0・FAIL 0。#35 被リンク3本未満2件は文脈リンク追加で解消） |
+| `seo_deep_audit_r32` | 59 PASS / 3 WARN / **0 FAIL**（#104 `/contact/` 69KB・#108 immutable 1件・#110 `/study-guides/` 232KB＝いずれも既存WARN） |
+| `related_links_r31` / `guides_itemlist_r31` / `faq_schema_r28` | 差分0（134ガイド・ItemList 134・FAQ更新0） |
+| `s48_line_cta --check` | 更新0・固定バー378ページ（法務3ページと404は対象外） |
+| `s50_generate.py` | 19ページ生成・問題0件 |
+
+- 途中で気づいた点: `s48_common.tbl()` が素の文字列セルを `<td>` で包んでいなかったため、折り返し行で `</td>1周を終える` のようにタグが欠ける表が出た。`tbl()` で文字列を自動的に `<td>` に包むよう直し（`td()` 済みのセルはそのまま）、全29の中学・高校受験ページで行のセル数と見出し数を突き合わせて不一致0を確認した。
+
+## 5. 申し送り（第51弾へ）
+
+1. **pushは禁止のまま。** ローカル `main` は第50弾のコミットの上。`origin/main` との分岐（ahead 50超・behind 6）は残っており、公開時にマージが必要。**マージ後に `python3 tools/merge_dup_kyutei_r49.py` を1回実行**（実行し忘れると `/specialty/kyutei/` の重複が復活する）。
+2. **第51弾の担当**: C02後半6本（`shouronbun`・`futoko`・`chu2`・`chu1`・`suberidome`・`yametai`）＋C03大学受験ピラー `/daigaku-juken/` の展開。C02後半は `s50_common.KOKO_CHILDREN` に追記し、`build.py` の `KOKO_PATHS`・`/site-map/` の `s50:koko-site-map` ブロック（`s50_generate.s50_section()` で再生成）に足す。
+3. **カニバリ監視**: `online`（新）と `koukou-juken-online-juku`（既存）は「オンライン塾」で接点。GSCで両方の表示が出たら、既存側を「塾の選び方・体験で聞くこと」に寄せる改題を検討。`heigan`（新）と `heiganko-kimekata`（既存・大学）は入試種別で分けている。`iminasi`（新・高校）と `juku-iminashi`（既存・全学年）も同じ扱い。
+4. `#110`（`/study-guides/` 232KB）は第49弾から+1KB。新規18ページはいずれも中央値122KBの範囲内で、追加のWARNは出ていない。次の改善はCSS/JSの読み込み整理。
+5. ピラーのOG画像は `/og/study-guides.png` を共用。専用カードを作る場合は `tools/make_og_card.py`。
+6. **公開判断は黒田さん。** Netlifyクレジットの残量を見て push するか決める。
