@@ -97,6 +97,8 @@ LINEで無料相談・登録1分
 
 予備校に入る時期の判断は [大学受験の予備校はいつから](https://kurodaschool.jp/daigaku-juken/itsukara/)にまとめています。
 
+家庭教師と塾を、費用の作り方と受験情報の持ち方で比べたものは [家庭教師と塾の比較](https://kurodaschool.jp/hikaku/kateikyoshi-juku/)にまとめています。
+
 ## よくある質問
 
 大手予備校と個人塾は、どちらが合格に有利ですか？
@@ -126,10 +128,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
 - [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
 - [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
-- [大学受験の個別指導の料金相場](https://kurodaschool.jp/study-guides/private-tutoring-fees/)（塾選び）
 
 ## 関連する専門対策ページ
 

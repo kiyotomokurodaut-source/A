@@ -220,6 +220,8 @@ LINEで無料相談・登録1分
 
 伝える順番と、子どもから親・親から子ども・保護者から塾への3方向の例は、 [塾を辞める伝え方](https://kurodaschool.jp/nantonaku/tsutaekata/)にまとめています。
 
+移る時期と、転塾先に渡す情報は [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)にまとめています。
+
 ## 塾を辞めたいときの伝え方についてよくある質問
 
 塾を辞めたいと親に言えないときは、どうすればいいですか？

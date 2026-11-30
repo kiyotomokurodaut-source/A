@@ -168,6 +168,8 @@ LINEで無料相談・登録1分
 
 大学受験の12・24・36か月の総額は [大学受験の塾の費用](https://kurodaschool.jp/daigaku-juken/juku-hiyou/)で計算しています。
 
+文部科学省の学習塾費を月あたりに直す計算と、月謝の内訳5項目は [個別指導塾の月額相場](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)で扱っています。
+
 ## 塾の費用についてよくある質問
 
 塾の費用の平均は、いくらですか？
@@ -212,8 +214,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
 - [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
 
 ## このページの作成者
 

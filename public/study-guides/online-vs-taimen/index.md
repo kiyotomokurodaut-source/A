@@ -202,6 +202,8 @@ LINEで無料相談・登録1分
 
 大学受験をオンラインで完結させる週の型は [大学受験をオンラインで完結させる](https://kurodaschool.jp/daigaku-juken/online/)で扱っています。
 
+オンラインのデメリットを5つの領域に分け、契約前に確かめる7項目は [オンライン塾のデメリット](https://kurodaschool.jp/hikaku/online-demerit/)で扱っています。
+
 ## 塾のオンラインと対面の比較についてよくある質問
 
 オンライン塾は、対面より成績が上がりにくいですか？
@@ -244,8 +246,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
 - [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
 
 ## オンラインで足りるかを、1回で確かめる。
 

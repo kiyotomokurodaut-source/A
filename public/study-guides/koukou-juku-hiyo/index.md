@@ -178,6 +178,8 @@ LINEで無料相談・登録1分
 
 中1から始めた場合の35か月・中2からの23か月の総額は [中1から塾に通う場合の設計](https://kurodaschool.jp/koko-juken/chu1/)と [中2から塾に通う場合の設計](https://kurodaschool.jp/koko-juken/chu2/)で計算しています。
 
+中学生の月謝を自分で積む計算と、1回あたりに換算して比べる方法は [個別指導塾の月額相場](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)にまとめています。
+
 ## 高校受験の塾の費用についてよくある質問
 
 高校受験の塾の費用は、年間でどのくらいですか？
@@ -222,8 +224,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
 - [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
 
 ## このページの作成者
 

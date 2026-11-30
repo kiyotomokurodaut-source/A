@@ -124,10 +124,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（保護者）
 - [子どもが推薦を希望したら](https://kurodaschool.jp/study-guides/suisen-hogosha/)（保護者）
 - [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
 - [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（保護者）
-- [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（保護者）
 
 ## 関連する専門対策ページ
 

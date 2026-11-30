@@ -148,6 +148,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+個別指導で効果が出ないとき、5つの数字で測る手順は [塾に行っても成績が上がらないとき](https://kurodaschool.jp/study-guides/juku-ittemo-nobinai/)、中学生の見直しは [中学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)にまとめています。
+
 ## 個別指導で成績が上がらないときについてよくある質問
 
 個別指導で成績が上がらないのは、なぜですか？

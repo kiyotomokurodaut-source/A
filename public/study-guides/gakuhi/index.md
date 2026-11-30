@@ -212,6 +212,8 @@ LINEで無料相談・登録1分
 
 塾の費用だけを年間の総額で見る場合は [大学受験の塾の費用](https://kurodaschool.jp/daigaku-juken/juku-hiyou/)を参照してください。
 
+塾代に使える制度の種類と、自治体の窓口で確かめる手順は [塾の助成金と兄弟割引](https://kurodaschool.jp/hikaku/joseikin/)にまとめています。
+
 ## 大学受験の学費についてよくある質問
 
 国公立大学の学費は、4年間でいくらですか？

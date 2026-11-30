@@ -152,6 +152,8 @@ LINEで無料相談・登録1分
 
 通う目的が決まらないまま塾を選びそうな場合は、 [塾に通う目的がないとき](https://kurodaschool.jp/nantonaku/mokuteki/)と [とりあえず塾に入る前に確かめる5つ](https://kurodaschool.jp/nantonaku/toriaezu/)を先に読んでください。
 
+個別指導・集団・オンライン・家庭教師の4形態を同じ軸で並べた比較は [塾の形態比較](https://kurodaschool.jp/hikaku/)、費用の総額の出し方は [オンライン個別指導の料金](https://kurodaschool.jp/hikaku/online-ryoukin/)にまとめています。
+
 ## 個別指導塾についてよくある質問
 
 個別指導塾と集団塾は、どう選べばよいですか？

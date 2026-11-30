@@ -200,6 +200,8 @@ LINEで無料相談・登録1分
 
 合わないと感じたときに、塾を辞める前に変えられるものは [塾を変えるべきタイミング](https://kurodaschool.jp/nantonaku/kaeru/)に整理しています。
 
+サインが2つ以上続いたときに、いつ移るかの判断は [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)で扱っています。
+
 ## 塾が合わないサインについてよくある質問
 
 塾が合わないサインは、どこを見れば分かりますか？

@@ -1,8 +1,8 @@
 {
   "label": "",
   "generated_at": "2026-12-01",
-  "total_pages": 414,
-  "indexable_pages": 413,
+  "total_pages": 426,
+  "indexable_pages": 425,
   "total_checks": 62,
   "summary": {
     "PASS": 59,
@@ -76,7 +76,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/414（）",
+      "detail": "未使用CSSのあるページ 0/426（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -132,9 +132,9 @@
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
       "status": "WARN",
-      "detail": "超過 1件（最大 234KB / /study-guides/、中央値 122KB）",
+      "detail": "超過 1件（最大 236KB / /study-guides/、中央値 122KB）",
       "samples": [
-        "/study-guides/ (234KB)"
+        "/study-guides/ (236KB)"
       ],
       "note": ""
     },
@@ -256,7 +256,7 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "PASS",
-      "detail": "2本未満 0/413",
+      "detail": "2本未満 0/425",
       "samples": [],
       "note": ""
     },
@@ -301,7 +301,7 @@
       "id": 125,
       "name": "学習ガイド本文 3,000字以上",
       "status": "PASS",
-      "detail": "不足 0/139",
+      "detail": "不足 0/142",
       "samples": [],
       "note": ""
     },
@@ -310,7 +310,7 @@
       "id": 126,
       "name": "ガイドに執筆者・公開日・更新日が画面上で読める（E-E-A-T）",
       "status": "PASS",
-      "detail": "不足 0/139",
+      "detail": "不足 0/142",
       "samples": [],
       "note": ""
     },
@@ -319,7 +319,7 @@
       "id": 127,
       "name": "ガイドに外部の出典リンクがある",
       "status": "PASS",
-      "detail": "出典なし 0/139本",
+      "detail": "出典なし 0/142本",
       "samples": [],
       "note": ""
     },
@@ -328,7 +328,7 @@
       "id": 1271,
       "name": "公的・学術の一次情報を引くガイドが10本以上",
       "status": "PASS",
-      "detail": "公式参照あり 53/139本",
+      "detail": "公式参照あり 56/142本",
       "samples": [
         "/study-guides/chireki-ronjutsu-tensaku/",
         "/study-guides/chugaku-juku-follow/",
@@ -415,7 +415,7 @@
       "id": 136,
       "name": "Article の必須6プロパティ",
       "status": "PASS",
-      "detail": "220記事中 不足 0件",
+      "detail": "232記事中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -460,7 +460,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "412行中 説明なし 0件",
+      "detail": "424行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -469,7 +469,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/413",
+      "detail": "未収録 0/425",
       "samples": [],
       "note": ""
     },
@@ -478,7 +478,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "199問中 不達 0件",
+      "detail": "211問中 不達 0件",
       "samples": [],
       "note": ""
     },
@@ -523,7 +523,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "413/413ページ",
+      "detail": "425/425ページ",
       "samples": [],
       "note": ""
     },

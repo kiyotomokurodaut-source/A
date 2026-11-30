@@ -208,6 +208,8 @@ LINEで無料相談・登録1分
 
 大学受験に絞った判定（4つの数字と、辞める・変える・残す）は [大学受験の塾が意味ないと言われるとき](https://kurodaschool.jp/daigaku-juken/iminasi/)に整理しています。
 
+効果が出ているかを数字で確かめ、形を変える順番は [塾に行っても成績が上がらないとき](https://kurodaschool.jp/study-guides/juku-ittemo-nobinai/)で扱っています。
+
 ## 塾は意味ないと言われる理由についてよくある質問
 
 塾に行っても意味がないと言われるのは、なぜですか？
@@ -250,8 +252,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
 - [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
 
 ## 通う意味を、4つの指標で確かめる。
 

@@ -173,6 +173,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [とりあえず塾に入る前に](https://kurodaschool.jp/nantonaku/toriaezu/)
 - [なんとなく塾に通っている人へ](https://kurodaschool.jp/nantonaku/nantonaku/)
 
+## 塾の形態比較・費用（個別・集団・オンライン・家庭教師）
+
+- [塾の形態比較（ピラー）](https://kurodaschool.jp/hikaku/)
+- [オンライン塾のデメリットと「怖い」の正解](https://kurodaschool.jp/hikaku/online-demerit/)
+- [家庭教師と塾の比較](https://kurodaschool.jp/hikaku/kateikyoshi-juku/)
+- [オンライン個別指導の料金と総額の出し方](https://kurodaschool.jp/hikaku/online-ryoukin/)
+- [中学生の塾の選び方](https://kurodaschool.jp/hikaku/erabikata-chugakusei/)
+- [体験授業で聞くこと・面談の服装](https://kurodaschool.jp/hikaku/taiken-jugyo/)
+- [個別指導塾の月額相場と月謝の平均](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)
+- [安いオンライン塾と費用を抑える順番](https://kurodaschool.jp/hikaku/yasui-online/)
+- [塾の助成金と兄弟割引の調べ方](https://kurodaschool.jp/hikaku/joseikin/)
+
 ## 中学受験（塾・受験の進め方）
 
 - [中学受験の塾と週の設計（ピラー）](https://kurodaschool.jp/chugaku-juken/)

@@ -167,6 +167,8 @@ LINEで無料相談・登録1分
 
 費用を比べる順番は [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)で、卒業までの総額に直してから検討すると分かりやすくなります。
 
+学年・回数・期間から初年度の総額を出す計算と、形態別に同じ条件で並べる表は [オンライン個別指導の料金](https://kurodaschool.jp/hikaku/online-ryoukin/)で扱っています。
+
 ## オンライン個別指導の料金についてよくある質問
 
 オンライン個別指導の料金相場は、月額いくらですか？
@@ -199,8 +201,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
 - [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
 
 ## 関連する専門対策ページ
 

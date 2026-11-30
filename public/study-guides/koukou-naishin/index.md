@@ -157,6 +157,8 @@ LINEで無料相談・登録1分
 
 不登校の状態で内申と調査書を確認する順番は [不登校から高校受験するとき](https://kurodaschool.jp/koko-juken/futoko/)にまとめています。
 
+内申が動かないときに、塾のテスト対策とのずれを確かめる手順は [中学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)にまとめています。
+
 ## 高校受験の内申についてよくある質問
 
 内申は、どうやって計算しますか？

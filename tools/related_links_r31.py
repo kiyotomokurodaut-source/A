@@ -72,6 +72,24 @@ LABEL_KIND = {label: kind for label, _p, _g, kind in TAGS}
 
 # 題名だけでは同じ科目・テーマの記事が見つからない場合の手当て（内容を確認して指定）。
 OVERRIDES = {
+    "/study-guides/chuugakusei-juku-seiseki/": [
+        ("/study-guides/juku-ittemo-nobinai/", "成績"),
+        ("/study-guides/shogakusei-juku-seiseki/", "成績"),
+        ("/study-guides/koukou-naishin/", "内申"),
+        ("/hikaku/erabikata-chugakusei/", "塾選び"),
+    ],
+    "/study-guides/juku-ittemo-nobinai/": [
+        ("/study-guides/seiseki-agaranai/", "成績"),
+        ("/study-guides/juku-iminashi/", "塾選び"),
+        ("/study-guides/chuugakusei-juku-seiseki/", "成績"),
+        ("/hikaku/", "塾選び"),
+    ],
+    "/study-guides/tenjuku-timing/": [
+        ("/study-guides/tenjuku-demerit/", "塾選び"),
+        ("/study-guides/juku-yameru-timing/", "塾選び"),
+        ("/study-guides/juku-yametai-tsutaekata/", "塾選び"),
+        ("/hikaku/erabikata-chugakusei/", "塾選び"),
+    ],
     "/study-guides/shogakusei-juku-seiseki/": [
         ("/study-guides/seiseki-agaranai/", "成績"),
         ("/study-guides/homework-priorities/", "宿題・習慣"),

@@ -190,6 +190,8 @@ LINEで無料相談・登録1分
 
 辞めるかどうかを「なんとなく」で決めないために、 [目的・演習・答案の3点で見るタイミング判断](https://kurodaschool.jp/nantonaku/yameru-timing/)と、 [なんとなく塾に通う意味（4類型）](https://kurodaschool.jp/nantonaku/)もあわせて読んでください。
 
+辞めるのではなく移る場合の時期と手順は [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)にまとめています。
+
 ## 塾を辞めるタイミングについてよくある質問
 
 塾を辞めるなら、学年の変わり目まで待つべきですか？

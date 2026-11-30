@@ -97,6 +97,8 @@ LINEで無料相談・登録1分
 
 個別指導で上がらないときの5つの数字は [個別指導で成績が上がらないとき](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)にまとめています。
 
+4形態（個別・集団・オンライン・家庭教師）を同じ5つの軸で並べた表と、任せる範囲からの絞り方は [塾の形態比較](https://kurodaschool.jp/hikaku/)にまとめています。
+
 ## よくある質問
 
 個別指導の方が集団塾より成績が伸びますか？
@@ -127,9 +129,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
 - [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
 - [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
 
 ## 関連する専門対策ページ
 

@@ -195,6 +195,8 @@ LINEで無料相談・登録1分
 
 移った先でも同じ理由で伸びない場合は [塾は意味ないと言われる理由](https://kurodaschool.jp/study-guides/juku-iminashi/)と [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)で、目的・復習・相性の3つから確かめてください。
 
+いつ移るか（学期の区切りと費用の二重）は [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)で扱っています。
+
 ## 転塾のデメリットについてよくある質問
 
 転塾すると、費用はどのくらい重なりますか？

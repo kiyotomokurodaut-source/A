@@ -101,6 +101,8 @@ LINEで無料相談・登録1分
 
 小学生の場合の見分け方は [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)、個別指導で上がらない場合の点検は [個別指導で成績が上がらないとき](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)で扱っています。
 
+塾に通っている前提で、効果を5つの数字で測る方法は [塾に行っても成績が上がらないとき](https://kurodaschool.jp/study-guides/juku-ittemo-nobinai/)にまとめています。
+
 ## よくある質問
 
 勉強時間は十分なのに成績が上がりません。なぜですか？
@@ -132,8 +134,8 @@ LINEで無料相談・登録1分
 
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（習慣）
 - [新高3の春休みの勉強法](https://kurodaschool.jp/study-guides/spring-break-shin-kou3/)（習慣）
+- [塾の成績が上がらない中学生](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)（習慣）
 - [ケアレスミスの減らし方](https://kurodaschool.jp/study-guides/careless-mistake/)（習慣）
-- [勉強の習慣がつかないとき](https://kurodaschool.jp/study-guides/benkyou-shuukan/)（習慣）
 
 ## 関連する専門対策ページ
 

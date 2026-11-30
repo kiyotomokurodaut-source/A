@@ -29,6 +29,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 成績が上がらない・やる気が出ない・習慣がつかない場合は、原因の切り分けを [小学生](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)・ [中学生](https://kurodaschool.jp/study-guides/chuugakusei-yaruki/)・ [個別指導](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)の3本で扱っています。
 
+塾の形態選びと費用の読み方は [塾の形態比較](https://kurodaschool.jp/hikaku/)に、成績が上がらない・伸びないの切り分けは [中学生の成績](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)・ [塾に行っても上がらない](https://kurodaschool.jp/study-guides/juku-ittemo-nobinai/)の2本にまとめています。
+
 ## テーマ別の学習ガイド一覧
 
 塾選び

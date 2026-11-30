@@ -123,6 +123,8 @@ LINEで無料相談・登録1分
 
 個別指導で上がらないときの点検は [個別指導で成績が上がらないとき](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)にまとめています。
 
+体験授業で聞く12の質問と、面談の服装・断り方の例文は [体験授業で聞くこと](https://kurodaschool.jp/hikaku/taiken-jugyo/)、中学生の選び方は [中学生の塾の選び方](https://kurodaschool.jp/hikaku/erabikata-chugakusei/)にまとめています。
+
 ## よくある質問
 
 ### 塾選びで、最初に確認すべきことは何ですか？

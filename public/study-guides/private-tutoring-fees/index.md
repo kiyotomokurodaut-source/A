@@ -138,6 +138,8 @@ LINEで無料相談・登録1分
 
 家庭教師や個別指導の費用と、大学の学費を同じ表で見る場合は [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)をご覧ください。
 
+月謝を5つの項目に分けた内訳と、1回あたりへの換算は [個別指導塾の月額相場](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)にまとめています。
+
 ## よくある質問
 
 ### 大学受験の個別指導の料金相場はいくらですか？
@@ -158,8 +160,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
 - [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
 
 ## 月額の内訳を、項目ごとに確かめる
 
