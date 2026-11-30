@@ -510,11 +510,11 @@
 | 1 | `/hikaku/`（ピラー） | 塾 形態 比較 | 6,081字 | 6 | 13 |
 | 2 | `/hikaku/online-demerit/` | オンライン塾 デメリット／怖い | 4,973字 | 6 | 12 |
 | 3 | `/hikaku/kateikyoshi-juku/` | 家庭教師 塾 比較 | 4,704字 | 6 | 12 |
-| 4 | `/hikaku/online-ryoukin/` | オンライン個別指導 料金 | 5,211字 | 6 | 12 |
+| 4 | `/hikaku/online-ryoukin/` | オンライン個別指導 料金 | 5,203字 | 6 | 12 |
 | 5 | `/hikaku/erabikata-chugakusei/` | 塾 選び方 中学生 | 4,119字 | 6 | 12 |
-| 6 | `/hikaku/taiken-jugyo/` | 塾 体験授業 聞くこと／面談 服装 | 4,318字 | 6 | 12 |
-| 7 | `/hikaku/kobetsu-getsu-souba/` | 個別指導塾 月額 相場／塾 月謝 平均 中学生 | 4,877字 | 6 | 11 |
-| 8 | `/hikaku/yasui-online/` | 塾 安い オンライン／費用 抑える | 4,320字 | 6 | 12 |
+| 6 | `/hikaku/taiken-jugyo/` | 塾 体験授業 聞くこと／面談 服装 | 4,317字 | 6 | 12 |
+| 7 | `/hikaku/kobetsu-getsu-souba/` | 個別指導塾 月額 相場／塾 月謝 平均 中学生 | 4,862字 | 6 | 10 |
+| 8 | `/hikaku/yasui-online/` | 塾 安い オンライン／費用 抑える | 4,326字 | 6 | 12 |
 | 9 | `/hikaku/joseikin/` | 塾 助成金 自治体／兄弟割引 | 4,340字 | 6 | 11 |
 
 - ピラーは4形態を「進度を決める人・質問・計画と進捗・費用の作り方」の5軸で並べ、**「授業・計画・添削のどれを外に任せるか」から形態を絞る**構成。`CollectionPage.hasPart` 8。記事一覧（配下8本＋既存比較7本）はFAQの後・まとめの前に置き、本文リンクは13本に保った。
@@ -529,7 +529,7 @@
 | 11 | `/study-guides/juku-ittemo-nobinai/` | 塾 行っても 成績 上がらない／効果 ない | 4,482字 | 6 | 12 |
 | 12 | `/study-guides/tenjuku-timing/` | 転塾 タイミング／辞めさせたい 親 | 4,356字 | 6 | 12 |
 
-- 12本の合計 **56,645字・FAQ 72問**。全ページに「合格を保証するものではありません」を統一して入れ、著者ボックス＋更新日2026-12-01を自動付与（`s48` の組み立て）。
+- 12本の合計 **56,644字・FAQ 72問**。全ページに「合格を保証するものではありません」を統一して入れ、著者ボックス＋更新日2026-12-01を自動付与（`s48` の組み立て）。
 - `chuugakusei-juku-seiseki` は「定期テスト／実力テスト／内申」の3分岐＋5教科の学年別配分＋内申の材料4つ。`shogakusei-juku-seiseki`（小学生）と `seiseki-agaranai`（原因の切り分け）は残して双方向リンク。
 - `juku-ittemo-nobinai` は**効果を5つの数字で測る**（自分で解いた問題数・解き直しの正答率・提出率・単元別正答率・得点帯）＋原因を量・質・時期に分ける＋塾に伝える3つ。`juku-iminashi`（通う意味）とは別軸。
 - `tenjuku-timing` は**5つのサイン（2つ以上が3か月続く）＋学期の区切り（3月・7月・12月）＋費用の二重（入会金・教材・講習）**。`tenjuku-demerit`（デメリット）・`juku-yameru-timing`（辞める判断）・`juku-yametai-tsutaekata`（伝え方）へ分岐。
@@ -553,7 +553,7 @@
 | `seo_deep_audit_r32` | 59 PASS / 3 WARN / **0 FAIL**（#104 `/contact/` 69KB・#108 immutable・#110 `/study-guides/` 236KB＝いずれも既存WARN） |
 | `related_links_r31` / `faq_schema_r28` / `guides_itemlist_r31` | 差分0（fewer than 3 links 0・FAQ更新0・ItemList 142） |
 | `s48_line_cta --check` | 更新0・固定バー422ページ（法務3ページと404は対象外） |
-| `s53_generate.py` | 12ページ生成・問題0件（本文 56,645字） |
+| `s53_generate.py` | 12ページ生成・問題0件（本文 56,644字） |
 
 - 途中で直した点: ①`s48_common.render` が `cta_old="private-tutoring-fees"` を slug に置換するため、本文・関連リンクに `/study-guides/private-tutoring-fees/` を書くと `/study-guides/<slug>/` に化けて dead link になる（2ページで発生→`/pricing/` に差し替え）。②ページ定義の `sections` は `+ tbl(...),` のあとにカンマを置くとタプルになるため、`s53_generate._norm_spec` で連結して1本の文字列にそろえた。③`/hikaku/yasui-online/` のH1がtitleの主題語を含まず deep #123 のWARNが出たため、「塾は安いオンラインが得か。費用を抑えるなら『削る順番』で決める」に修正。④学習ガイド3本に「？」付きH3を各1つ追加（#26）。⑤`juku-ittemo-nobinai`・`tenjuku-timing` に文部科学省の出典リンクを追加（#127の外部出典）。
 - **副作用として記録**: `related_links_r31` を回した結果、既存26ガイドの「あわせて読みたい学習ガイド」の選定が入れ替わった（新規ページの被リンクをならす仕様）。本文・日付の変更はなし。
