@@ -2907,3 +2907,26 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 5. **導線・AIO**: `/site-map/` に2節（`s54:plan-site-map`・`s54:guide-site-map`）、`/study-guides/` にカード8本と案内、既存20ページに文脈リンク（`s54:xlink`）、ItemList **142→150件**、`facts_qa()` **211→226問**、`build.py` に `PLAN_PATHS`・`GUIDE54_PATHS` と llms の節2つ。sitemap **425→440URL**・HTML **441ページ**・`.md` **440本**・feed **247件**。
 6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 441ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（#104・#108・#110はいずれも既存WARN）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` 差分0。
 7. **申し送り**: 第55弾はC13科目別（設計書84ページ）の入口として `/subject/` ピラー＋主要科目。既存の科目別学習ガイド18本は残し、「頻出単元の順番と1問あたりの時間」で軸足を分ける。マージ後に `merge_dup_kyutei_r49.py` を1回実行。詳細は `coordination/7h-seo-sprint-log.md` の「第8走者（第54弾）」。
+
+## 第55弾 記録（2026-12-01・ローカルコミット・push待機）
+
+依頼（`handoffs/🚀-第55弾-c13科目別ピラー-subject-前半10本-7時間seo強化/plan.md`）: 7時間SEO強化マラソンの第9走者。C13科目別の入口として `/subject/` ピラーと前半10本（算数・数学ⅠA・ⅡB・ⅢC・英語長文・英作文・リスニング・現代文・古文・漢文）を新設。**push・IndexNowはしない。** 当時の詳細は `coordination/7h-seo-sprint-log.md` の「第9走者（第55弾）」。
+
+1. **`/subject/` ピラー＋10本**: ピラーは「科目を絞る順番・配点・文理別21時間・1問の時間・復習3周・添削の出し方・科目をまたぐ順番」の7節。配下10本は「単元の優先順・1問あたりの時間・復習」の同じ形。11本で本文 **52,210字・FAQ 66問**。
+2. **棲み分け**: 既存の科目別ガイド18本は「読み方・覚え方・つまずきの原因」担当として残し、`/subject/` は「どの順番で、1問に何分、どう直すか」に限定。既存28ページに文脈リンク（`s55:xlink`）。
+3. **数値**: 共通テスト2027年度の時間・配点と2026年度平均点、自前の東大文系数学50年・200題の分野別集計、黒田塾の公開料金のみ。
+4. **導線・AIO**: `/site-map/` に科目別の節、`/study-guides/` に案内、`build.py` に `SUBJECT_PATHS`（11）、`facts_qa()` **226→237問**。sitemap **440→451URL**・HTML 452ページ・feed 258件。
+5. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 452ページ、`seo_aio_meo_audit` **82/82 PASS**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（既存WARNのみ）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` 差分0。
+6. **コミット**: `83e9606`。
+
+## 第56弾 記録（2026-12-01・ローカルコミット・push待機）
+
+依頼（`handoffs/🚀-第56弾-c13科目別後半10本完成-指導スタイル比較ページ-7時間seo強/plan.md`）: 7時間SEO強化マラソンの第10走者。C13科目別の後半10本（日本史・世界史・地理・政治経済・倫理・物理・化学・情報Ⅰ・小論文・面接）で `/subject/` を21ページに完成させ、スタディコーチ・塾選などの比較メディアに対抗する比較ページを1本追加。**push・IndexNowはしない。**
+
+1. **C13 後半10本**: 各ページ「①単元の優先順②1問あたりの時間と60分の配分③復習の手順」の同じ形。10本で本文 **41,388字・FAQ 60問**（`/subject/` 全体 93,743字・FAQ 126問）。ピラーは配下20本・`hasPart` 20件に更新（本文6,391字）、`SUBJECT_PLANNED` を空にした。
+2. **理科・情報Ⅰの範囲を正直に明示**: 物理・化学は「共通テスト・基礎〜標準まで。大学二次の難関レベルは範囲外」を表で示し、範囲外は参考書の選び方と計画の相談までと区切った。情報Ⅰは「学習の順番・時間配分・失点の分類まで。プログラミングの個別指導が対象かは相談時に確認」とした。
+3. **比較ページ `/hikaku/coach-vs-kobetsu/`**: 本文 **4,813字・FAQ 6問**。学習コーチング型（学生コーチ中心）と塾長直接指導型を、講師の質・添削の回数・総額・自習管理・向き不向きの5軸で比較。**他社名・他社料金・他社評価は書かず**、優劣を決めない中立の構成。総額の式（月額×12＋初期費用＋オプション）と文部科学省の学習費調査を一次情報リンク付きで併記。契約前の7項目チェック付き。ピラー再生成で配下9本・`hasPart` 9件。
+4. **既存との棲み分け**: 日本史は `nihonshi-nagare`、世界史は `sekaishi-yoko`、地理・政経・倫理は `kyotsu-shakai`、物理・化学は `kyotsu-rika`、情報Ⅰは `joho-1-taisaku`、小論文は `shoronbun-kakikata`・`/daigaku-juken/shouronbun/`、面接は `mensetsu-taisaku` が「読み方・書き方・範囲」を担当し、新ページは「単元の順番・1問の時間・復習」に限定。既存12ページに文脈リンク（`s56:xlink`）。
+5. **導線・AIO**: `/site-map/` の科目別の節を21本に再生成、`/study-guides/` の案内に比較ページを追加、`build.py` に `SUBJECT_PATHS`（21）・`HIKAKU_PATHS`（10）、`facts_qa()` **237→247問**。sitemap **451→462URL**・HTML 463ページ・`.md` 462本・feed **269件**。
+6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 463ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（#104・#108・#110はいずれも既存WARN）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` 差分0。
+7. **申し送り**: 第57弾は志望校×科目のクロスページ、`/subject/` の増補（化学基礎・物理基礎・生物基礎、テーマ史など）、`/hikaku/` の拡充。`/subject/` は `s55_common.SUBJECT_CHILDREN` に追記して `s55_generate.py` を再実行すれば一覧・`hasPart`・サイトマップが同時に更新される。マージ後に `merge_dup_kyutei_r49.py` を1回実行。詳細は `coordination/7h-seo-sprint-log.md` の「第10走者（第56弾）」。

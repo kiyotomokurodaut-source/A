@@ -203,6 +203,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [個別指導塾の月額相場と月謝の平均](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)
 - [安いオンライン塾と費用を抑える順番](https://kurodaschool.jp/hikaku/yasui-online/)
 - [塾の助成金と兄弟割引の調べ方](https://kurodaschool.jp/hikaku/joseikin/)
+- [学習コーチング塾と塾長直接指導の個別塾の選び方](https://kurodaschool.jp/hikaku/coach-vs-kobetsu/)
 
 ### あわせて読みたい（既存の比較ページ）
 

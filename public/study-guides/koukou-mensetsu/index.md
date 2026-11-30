@@ -204,6 +204,8 @@ LINEで無料相談・登録1分
 
 面接と作文が組み合わさる推薦の対策は [高校受験の小論文の書き方](https://kurodaschool.jp/koko-juken/shouronbun/)もあわせて読んでください。
 
+志望理由書との整合と60秒の型は [面接の勉強法](https://kurodaschool.jp/subject/mensetsu/)で扱っています。
+
 ## 高校受験の面接対策についてよくある質問
 
 高校受験の面接は、どのくらい配点がありますか？

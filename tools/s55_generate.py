@@ -31,10 +31,16 @@ import s55_common as S55  # noqa: E402
 import s55_pages_a as A  # noqa: E402
 import s55_pages_b as B  # noqa: E402
 import s55_pages_c as C  # noqa: E402
+import s55_pages_d as D  # noqa: E402
+import s55_pages_e as E  # noqa: E402
+import s55_pages_f as F  # noqa: E402
 
 PILLARS = [A.SUBJECT_PILLAR_SPEC]
 PAGES = [A.SANS, A.MATH_1A, A.MATH_2B, B.MATH_3C, B.EIGO_CHOUBUN,
-         B.EISAKUBUN, B.LISTENING, C.GENDAIBUN, C.KOBUN, C.KANBUN]
+         B.EISAKUBUN, B.LISTENING, C.GENDAIBUN, C.KOBUN, C.KANBUN,
+         # 第56弾: C13 後半10科目
+         D.NIHONSHI, D.SEKAISHI, D.CHIRI, E.SEIKEI, E.RINRI, E.BUTSURI,
+         F.KAGAKU, F.JOHO1, F.SHOURONBUN, F.MENSETSU]
 
 MAP_START = "<!-- s55:subject-site-map:start -->"
 MAP_END = "<!-- s55:subject-site-map:end -->"

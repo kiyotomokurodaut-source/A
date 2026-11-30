@@ -201,6 +201,8 @@ LINEで無料相談・登録1分
 
 時間配分と練習量の設計は [大学受験の小論文対策](https://kurodaschool.jp/daigaku-juken/shouronbun/)で扱っています。
 
+同じ1本を3周で直す添削の回し方と、字数別の要素配分は [小論文の勉強法](https://kurodaschool.jp/subject/shouronbun/)で扱っています。
+
 ## よくある質問
 
 小論文を書いたことがありません。何から始めればよいですか？

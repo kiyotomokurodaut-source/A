@@ -184,6 +184,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [個別指導塾の月額相場と月謝の平均](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)
 - [安いオンライン塾と費用を抑える順番](https://kurodaschool.jp/hikaku/yasui-online/)
 - [塾の助成金と兄弟割引の調べ方](https://kurodaschool.jp/hikaku/joseikin/)
+- [学習コーチング塾と塾長直接指導の個別塾の選び方](https://kurodaschool.jp/hikaku/coach-vs-kobetsu/)
 
 ## 不登校・通信制・保護者の学習ガイド
 
@@ -225,6 +226,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [現代文（評論文・小説の読み順と根拠取り）](https://kurodaschool.jp/subject/gendaibun/)
 - [古文（助動詞・敬語・主語補いの順序）](https://kurodaschool.jp/subject/kobun/)
 - [漢文（句法・返り点・再読文字の習得順）](https://kurodaschool.jp/subject/kanbun/)
+- [日本史（時代区分・史料問題・論述の優先順）](https://kurodaschool.jp/subject/nihonshi/)
+- [世界史（地域×時代のタテヨコ整理と論述）](https://kurodaschool.jp/subject/sekaishi/)
+- [地理（統計・地形図・系統地理から地誌へ）](https://kurodaschool.jp/subject/chiri/)
+- [政治・経済（制度比較と計算問題の回し方）](https://kurodaschool.jp/subject/seikei/)
+- [倫理（思想の対比表と読解の優先順）](https://kurodaschool.jp/subject/rinri/)
+- [物理（力学・電磁気の立式手順と扱える範囲）](https://kurodaschool.jp/subject/butsuri/)
+- [化学（理論計算・無機・有機の演習順）](https://kurodaschool.jp/subject/kagaku/)
+- [情報Ⅰ（プログラミング・データ分析の得点順）](https://kurodaschool.jp/subject/joho-1/)
+- [小論文（課題文読解・構成メモ・添削3周）](https://kurodaschool.jp/subject/shouronbun/)
+- [面接（志望理由との整合・想定問答・60秒の型）](https://kurodaschool.jp/subject/mensetsu/)
 - [英単語が定着しない原因と覚え方（反復の設計）](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 - [英単語は分かるのに長文が読めないときの確認法](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
 - [共通テスト数学Ⅰ・Aの時間配分と撤退ライン](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)

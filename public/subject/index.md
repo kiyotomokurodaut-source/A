@@ -190,6 +190,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [現代文（評論文・小説の読み順と根拠取り）](https://kurodaschool.jp/subject/gendaibun/)
 - [古文（助動詞・敬語・主語補いの順序）](https://kurodaschool.jp/subject/kobun/)
 - [漢文（句法・返り点・再読文字の習得順）](https://kurodaschool.jp/subject/kanbun/)
+- [日本史（時代区分・史料問題・論述の優先順）](https://kurodaschool.jp/subject/nihonshi/)
+- [世界史（地域×時代のタテヨコ整理と論述）](https://kurodaschool.jp/subject/sekaishi/)
+- [地理（統計・地形図・系統地理から地誌へ）](https://kurodaschool.jp/subject/chiri/)
+- [政治・経済（制度比較と計算問題の回し方）](https://kurodaschool.jp/subject/seikei/)
+- [倫理（思想の対比表と読解の優先順）](https://kurodaschool.jp/subject/rinri/)
+- [物理（力学・電磁気の立式手順と扱える範囲）](https://kurodaschool.jp/subject/butsuri/)
+- [化学（理論計算・無機・有機の演習順）](https://kurodaschool.jp/subject/kagaku/)
+- [情報Ⅰ（プログラミング・データ分析の得点順）](https://kurodaschool.jp/subject/joho-1/)
+- [小論文（課題文読解・構成メモ・添削3周）](https://kurodaschool.jp/subject/shouronbun/)
+- [面接（志望理由との整合・想定問答・60秒の型）](https://kurodaschool.jp/subject/mensetsu/)
 
 ### あわせて読みたい（既存の科目別ガイド）
 
@@ -215,8 +225,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学受験の算数が苦手なとき（原因別の戻り方）](https://kurodaschool.jp/chugaku-juken/sansu-nigate/)
 
 単語の覚え方、読み方の診断、つまずきの原因別の戻り方は、既存の学習ガイドで詳しく扱っています。このピラーと配下の記事は「どの順番で、1問に何分かけて、どう直すか」を決める部分を担当します。
-
-日本史・世界史・地理・政治・経済・倫理・物理・化学・情報Ⅰ・小論文・面接は、次の更新で同じ形のページを追加します。
 
 ## まとめ
 

@@ -108,6 +108,8 @@ LINEで無料相談・登録1分
 
 高校受験の面接と作文は [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)にまとめています。公立高校の実施形式と配点の確認から始めてください。
 
+志望理由書との整合と60秒回答の型、想定問答20問の作り方は [面接の勉強法](https://kurodaschool.jp/subject/mensetsu/)にまとめています。
+
 ## よくある質問
 
 面接の練習はいつから始めるべきですか？

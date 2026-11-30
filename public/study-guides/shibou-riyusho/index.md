@@ -137,6 +137,8 @@ LINEで無料相談・登録1分
 
 構成の例と字数配分は [志望理由書の例文](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)にまとめています。学部別の材料の作り方もあわせてご覧ください。
 
+書いた志望理由を面接で言える形にする手順は [面接の勉強法](https://kurodaschool.jp/subject/mensetsu/)にまとめています。
+
 ## よくある質問
 
 志望理由書は、何文字くらい書けばいいですか？

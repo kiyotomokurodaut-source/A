@@ -1,7 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/subject/shouronbun/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/subject/sekaishi/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/subject/seikei/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/subject/sansu/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/subject/rinri/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/subject/nihonshi/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/subject/mensetsu/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
@@ -29,6 +53,14 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/subject/kagaku/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/subject/joho-1/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/subject/gendaibun/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -38,6 +70,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/subject/eigo-choubun/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/subject/chiri/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/subject/butsuri/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
@@ -282,6 +322,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/hikaku/erabikata-chugakusei/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/hikaku/coach-vs-kobetsu/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>

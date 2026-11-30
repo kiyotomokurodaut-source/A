@@ -112,6 +112,8 @@ LINEで無料相談・登録1分
 
 情報Ⅰは過去問が新課程の2年分しかないため、大学入試センターが公開しているサンプル問題も使います（[大学入試センター 過去問・サンプル問題](https://www.dnc.ac.jp/kyotsu/kakomondai/)）。何年分をどの順で解くかは [共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)、他科目との時間配分は [2027年度の予想と新課程のポイント](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/)にまとめています。
 
+4領域の得点順とトレース表の書き方、60分の配分は [情報Ⅰの勉強法](https://kurodaschool.jp/subject/joho-1/)にまとめています。
+
 ## よくある質問
 
 情報Iは学校の授業だけで足りますか？

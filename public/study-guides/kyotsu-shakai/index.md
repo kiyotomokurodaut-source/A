@@ -122,6 +122,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+科目ごとの単元の優先順と60分の配分は [日本史](https://kurodaschool.jp/subject/nihonshi/)・ [世界史](https://kurodaschool.jp/subject/sekaishi/)・ [地理](https://kurodaschool.jp/subject/chiri/)・ [政治・経済](https://kurodaschool.jp/subject/seikei/)・ [倫理](https://kurodaschool.jp/subject/rinri/)のページにまとめています。
+
 ## よくある質問
 
 ### 共通テスト社会は何科目受ければいいですか？
