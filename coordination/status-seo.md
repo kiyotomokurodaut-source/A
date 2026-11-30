@@ -2825,3 +2825,15 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 4. **導線・AIO**: `/study-guides/` カード12枚（121→134件）・`/specialty/` カード3枚＋ItemList 118→121・`/site-map/` 19行・既存ページからの文脈リンク18か所。`facts_qa()` に7問追加（156→163問）。
 5. **検査**: `build.py --check` PASS（sitemap 335URL・336ページ・MD 335本・feed 142件・facts 163問・llms-full 302,223バイト）、`seo_guard_r17` errors 0、`validate_release_r23` 336ページ、`seo_aio_meo_audit` **82/82**、`seo_deep_audit_r32` 61 PASS/1 WARN（#110 `/study-guides/` 220KB境界。第46弾の5件超過から1件へ）。
 6. **申し送り**: `origin/main` には `/specialty/kyutei/` と `/specialty/kyutei-juku/` など、今回の3組以外にも旧帝大系の重複候補が残る。設計書C04（`/nantonaku/`14本）とC18（`/about/naming/`）は第48弾で着手。記録は `coordination/7h-seo-sprint-log.md`。
+
+## 第48弾 記録（2026-12-01・ローカルコミット・push待機）
+
+依頼（`handoffs/🚀-第48弾-同名判別-about-naming-nantonaku-14本-プ/plan.md`）: 7時間SEO強化マラソン（00:07〜07:07）の第2走者。C04「なんとなく塾に通う」14本とC18「同名塾の判別」を新設し、LINEプリフィル導線を全ページに配線。**push・IndexNowはしない。**
+
+1. **`/nantonaku/` ピラー＋配下13本**: ピラーは「なんとなく」を4類型（親が決めた／友達が行く／成績が怖い／行かないと不安）に分解し、8問チェック、類型別の処方表、目的3点・演習量3点・答案2点・生活2点の**10点満点**で「辞める／続ける／変える」を判断する表を掲載。配下は seiseki（3点検）・yameru-timing（3状態）・tsutaekata（3方向の伝え方）・mottainai（もったいないの3種）・shu1（週1＝月6時間）・imi（役割3層）・chuugakusei（内申と学期の区切り）・kaeru（変える対象の分解）・hiyoutaikouka（時間単価・総額・添削単価）・yamedoki（4つの区切りと手続き）・mokuteki（1行の目的）・toriaezu（入塾前5つ）・nantonaku（当事者向け8問）。第47弾の `/study-guides/juku-yameru-timing/` 等とは「目的がないまま通う状態の診断・週1・費用対効果・中学生・4類型」に軸足を分け、相互リンクで補完。
+2. **`/about/naming/`（C18・最優先）**: 同名の塾・法人（行政書士講座 kurodajuku.com／水戸の黒田学習塾・オンライン黒田塾／福岡の株式会社総合医療コンサルタント黒田塾／大阪の黒田進学ゼミ）との違いを、URL・代表名・指導形態・問い合わせ先の4項目で判別。**所在地は書かない**（`/legal/` が「請求に応じ提供」のため。計画の「東京都文京区」は公開情報ではないので採用しなかった）。`/about/#naming` は残し、詳細ページへリンク。
+3. **品質**: 15ページの本文合計 **60,200字**（平均4,013字、最小3,074字）、FAQ **77問**（本文とJSON-LDを同一配列から生成）、内部リンク各8〜14本、結論ボックス・著者ボックス・更新日2026-12-01。ツール `tools/s48_generate.py`・`s48_common.py`・`s48_nantonaku_a/b/c/d.py`・`s48_naming.py`、`audit()` で全15ページPASS。
+4. **LINEプリフィル導線**: `/assets/line-cta-s48.js`・`.css` を全350ページに配線（`tools/s48_line_cta.py`）。初期hrefは `lin.ee/VKV65IQ` のまま、JSで `oaMessage/%40670gzfpd/?`＋ページ別文面（`#seo:{cluster}`・`#page:{slug}`）へ差し替え。`[data-prefill]` に「この文面が入力済みで開きます」のプレビュー、5つの安心要素（通話なし／勧誘なし／24時間以内／文面入力済み／相談だけでもOK）。固定バーは既存 `.r27-sticky` を統合して二重に作らず、閉じたらsessionStorageで再表示しない。`/shindan/` の `.ks-line-fixed` との二重バーを解消し、診断結果の oaMessage を固定バーへ引き継ぐ。GA4は `line_click` を送るが、`analytics-r28.js` があるページでは二重計上を避けて既存計測に任せる。
+5. **導線・AIO**: `/site-map/` に14行の節＋naming行、`/about/#naming`・`/contact/`・`/legal/`・トップ・`/study-guides/` からリンク、既存7ページに文脈リンク。`facts_qa()` 163→**168問**、sitemap **350URL**・`.md` 350本・feed 157件。
+6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 351ページ、`seo_aio_meo_audit` **82/82 PASS**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（#110 `/study-guides/` 230KBは既存の境界値WARNが+10KB。新規CSS/JSの分）。
+7. **申し送り**: コミット `57636fd`（push待ち）。第49弾はC01中学受験ピラー `/chugaku-juken/`＋主要23本と、`/specialty/kyutei/` と `/specialty/kyutei-juku/` の重複統合。詳細は `coordination/7h-seo-sprint-log.md`。

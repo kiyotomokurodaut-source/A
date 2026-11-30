@@ -83,3 +83,79 @@
 - `6afff2a` SEO第47弾: 本番既存3URLへの統合＋後半15ページ新設（ローカル完結・pushなし）
 - 作業前のローカル `main` は `4d4719c`（第46弾）。`origin/main` へは push していない（`ahead` のまま）。
 - `origin/main` とは6コミット分の分岐が残る（本番側の r48〜r57 の成果物）。push 時にマージが必要になるため、黒田さんの判断で公開する段階で `origin/main` との差分を確認する。
+
+---
+
+# 第2走者（第48弾）: 「なんとなく塾に通う」14本＋同名塾の判別
+
+- 作業ディレクトリ: `repos/A`（ローカル `main`）。**pushなし・IndexNowなし。**
+- 計画: `handoffs/🚀-第48弾-同名判別-about-naming-nantonaku-14本-プ/plan.md`
+- 対象: 設計書 C04（`/nantonaku/` 14本）と C18（`/about/naming/`）、および LINE導線設計（プリフィル・プレビュー・5つの安心要素・固定バー・`/shindan/` 連携）
+
+## 1. C04 `/nantonaku/` ピラー＋配下13本
+
+| ページ | 主キーワード | 本文 | FAQ |
+| --- | --- | --- | --- |
+| `/nantonaku/` | 塾 なんとなく 通う 意味 | 5,686字 | 6 |
+| `/nantonaku/seiseki/` | 塾 行ってる のに 成績 | 4,615字 | 5 |
+| `/nantonaku/yameru-timing/` | 塾 辞めたい タイミング | 4,272字 | 5 |
+| `/nantonaku/tsutaekata/` | 塾 辞める 伝え方 | 4,055字 | 5 |
+| `/nantonaku/mottainai/` | 塾 意味ない お金 もったいない | 4,155字 | 5 |
+| `/nantonaku/shu1/` | 塾 週1 意味ない | 3,929字 | 5 |
+| `/nantonaku/imi/` | 塾 通わせる 意味 | 3,876字 | 5 |
+| `/nantonaku/chuugakusei/` | 塾 辞める タイミング 中学生 | 3,955字 | 5 |
+| `/nantonaku/kaeru/` | 塾 変える べき タイミング | 3,485字 | 5 |
+| `/nantonaku/hiyoutaikouka/` | 塾 費用対効果 | 3,828字 | 5 |
+| `/nantonaku/yamedoki/` | 塾 やめどき | 3,522字 | 5 |
+| `/nantonaku/mokuteki/` | 塾 目的 がない | 3,471字 | 5 |
+| `/nantonaku/toriaezu/` | とりあえず 塾 | 3,336字 | 5 |
+| `/nantonaku/nantonaku/` | なんとなく塾に通っている | 3,358字 | 5 |
+| `/about/naming/` | 黒田塾 どれ／黒田塾 水戸 違い | 4,648字 | 6 |
+
+- **ピラーの型（設計書どおり）**: ①4類型（親が決めた／友達が行く／成績が怖い／行かないと不安）②8問チェック ③類型別の処方表 ④「辞める／続ける／変える」の**10点満点**（目的3・演習量3・答案2・生活2。7点以上続ける／4〜6点変える／0〜3点は1か月試して再採点）⑤相談CTA。
+- **重複回避**: 第47弾の `/study-guides/juku-yameru-timing/`・`juku-yametai-tsutaekata/`・`juku-awanai-sign/`・`juku-iminashi/` とは、学年別の区切り（既存）に対する「目的がない状態の診断・週1・費用対効果・中学生・4類型」（新規）で軸足を分け、双方向にリンクした。`yameru-timing`＝状態判断、`yamedoki`＝季節と手続き、`kaeru`＝変える対象の分解、と3本も切り分けた。
+- **固有データ**: 黒田塾の公開料金だけを使い、時間単価を計算（面談のみ12,000円、授業のみ週1 5,000円、面談＋授業 週1 約6,874円・週2 約5,714円・週3 約5,250円）、12か月総額（288,000〜1,259,880円）、週1＝月6時間（面談込み8時間）、授業90分に対する演習45分の比率。外部統計の捏造はしていない。
+- ツール: `tools/s48_generate.py`（生成・導線）、`tools/s48_common.py`（組み立て・audit）、`tools/s48_nantonaku_a/b/c/d.py`、`tools/s48_naming.py`。全15ページで `audit()` PASS（本文1,200字以上・FAQ5問以上・本文内リンク8〜14本・結論ボックス・JSON-LD一致）。
+
+## 2. C18 `/about/naming/`
+
+- 同名の塾・法人5つ（このサイト／行政書士実務講座 kurodajuku.com／水戸の黒田学習塾・オンライン黒田塾 kuroda-juku-mito.jp・kuroda-juku.jp／福岡の株式会社総合医療コンサルタント黒田塾 kuroda.tv（代表 黒田亮太）／大阪市生野区の黒田進学ゼミ）を、分野と所在地だけ並べた。評価・優劣は書いていない。
+- 判別の4項目（URL・代表名・指導形態・問い合わせ先）と、「水戸」「行政書士」「福岡」「大阪」で探している人向けの節を用意。
+- **所在地は書いていない**: `/legal/` は「ご請求に応じ提供」としており、計画にあった「東京都文京区」は公開情報ではないため採用しなかった（プライバシーの線引き）。特定商取引法の事実は `/legal/` を正本としてリンク。
+- 既存 `/about/#naming` は残し、節末から詳細ページへリンク。`/site-map/`・`/legal/`・`/contact/`・トップ・`/study-guides/` からも配線（被リンク3件以上を確保）。
+
+## 3. LINEプリフィル導線（`/assets/line-cta-s48.js`・`.css`）
+
+- **初期href＝`https://lin.ee/VKV65IQ`**。JSが動けば `https://line.me/R/oaMessage/%40670gzfpd/?` ＋ ページ別文面（「黒田塾の『◯◯』を読みました。…」＋`#seo:{cluster}`＋`#page:{slug}`）へ差し替え。JS失敗時もLINEには飛べる。
+- `[data-prefill]` に「**この文面が入力済みで開きます**」のプレビューを静的HTMLでも表示（JSは同じ文面を再生成して確認）。**5つの安心要素**（通話なし／勧誘なし／24時間以内に返信／文面は入力済み／相談だけでもOK）を各ページに明記。
+- **固定バー**: 既存 `.r27-sticky`（高さ56px・`env(safe-area-inset-bottom)`）をそのまま使い、閉じるボタンだけを足す。二重バーは作らない。閉じたら `sessionStorage`（`s48-line-bar-closed`）でそのセッションは再表示しない。法務・プライバシー・教材条件の3ページは r27 と同じくバーを置かない。
+- **`/shindan/` 連携**: 既存の診断結果は `oaMessage` に結果文面を入れて出す実装だったので壊さず、結果が出たらその href を固定バーへ引き継ぐ処理を足した。`/shindan/` に残っていた `.ks-line-fixed` との二重バーは解消。
+- **GA4**: `line_click` を送るフックを持つが、`analytics-r28.js` が同じ `line_click` を送るページでは**二重計上を避けて既存計測に任せ**、リンクに `data-cta-cluster`・`data-cta-slug` を付けるだけにした。GTM/GA4での確認は公開後に行う。
+- 適用: `tools/s48_line_cta.py`（350ページ、冪等、`--check` あり）。新規ページはテンプレート経由で自動的に入る。
+
+## 4. 導線・AIO
+
+- `/site-map/` に「なんとなく塾に通う（塾の見直し）」節14行＋naming行。
+- トップの学習ガイド導線に1本、`/study-guides/` 冒頭に案内、`/about/#naming`・`/contact/`・`/legal/` からリンク。
+- 既存7ページ（juku-yameru-timing・juku-yametai-tsutaekata・juku-iminashi・juku-awanai-sign・juku-hiyo-souba・juku-yametai・`/juku/`）のFAQ直前に文脈リンク。
+- `build.py` の `facts_qa()` に5問追加（**163→168問**）。sitemap **350URL**・HTML 351・`.md` **350本**・feed 157件・llms-full に14URL反映。
+
+## 5. 検査（ローカル）
+
+| 検査 | 結果 |
+| --- | --- |
+| `build.py --check` | PASS（sitemap 350URL・351ページ・MD 350本・feed 157件） |
+| `seo_guard_r17` | errors 0（html 351 / sitemap 350） |
+| `validate_release_r23` | 351ページ PASS |
+| `seo_aio_meo_audit` | **82/82 PASS**（WARN 0・FAIL 0。途中の#70 FAIL 15件は中盤CTAの追加で、#72 WARN 15件はoaMessageテンプレの明示で解消） |
+| `seo_deep_audit_r32` | 59 PASS / 3 WARN / **0 FAIL**（#104 既存1件、#108 既存1件、#110 `/study-guides/` 230KB＝既存の境界値WARNが新規CSS/JSで+10KB） |
+| `related_links_r31` / `guides_itemlist_r31` / `faq_schema_r28` | 差分0（ItemList 134・FAQ更新0） |
+
+## 6. 申し送り（第49弾へ）
+
+1. **pushは禁止のまま**。ローカル `main` は `57636fd`（第47弾 `779f857` の上）。`origin/main` との分岐は残ったままで、公開時にマージが必要。
+2. **第49弾の担当（計画どおり）**: C01 中学受験ピラー `/chugaku-juken/` と主要23本（`juku-itsukara` 等の既存ページとの重複に注意。既存 `/junior-high-exam/`・`/study-guides/chugaku-*` と統合か棲み分けを先に決める）。あわせて `/specialty/kyutei/` と `/specialty/kyutei-juku/` の重複を `tools/merge_dup_specialty_r47.py` を雛形に統合。
+3. LINE導線モジュールは全ページに入ったので、**新規ページはテンプレート（`study-guides/private-tutoring-fees`）から作れば自動で付く**。テンプレートを変えた場合は `s48_line_cta.py --check` を通す。
+4. `#110`（`/study-guides/` 230KB）は、次の改善でCSS/JSの読み込み整理（r27/r28/s48のCSS統合、`analytics` の整理）まで踏み込む余地がある。今回は FAIL ではないため据え置き。
+5. `/about/naming/` は英語表記・別名（Kuroda School 等）でも引けるよう、必要なら `alternateName` の拡充を検討。現在は Organization の `disambiguatingDescription` に同名5つを列挙済み。
+6. **公開判断は黒田さん**。Netlifyクレジットの残量を見て、push するか決める。
