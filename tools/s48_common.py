@@ -199,6 +199,11 @@ def main_html(spec: dict) -> str:
         "きました。教室を持たないオンライン専業の個別指導として、全国47都道府県から"
         '相談を受けています。詳しい経歴は<a href="/about/">講師紹介</a>をご覧ください。')
     related = "".join(f'<a href="{u}">{label}</a>' for u, label in spec["related"])
+    extras = [(u, label) for u, label in (("/study-guides/", "学習ガイド一覧"),
+                                           ("/pricing/", "料金"),
+                                           ("/faq/", "よくある質問"))
+              if u not in {x for x, _ in spec["related"]}]
+    related += "".join(f'<a href="{u}">{label}</a>' for u, label in extras)
     return (
         '<main class="detail" id="main-content">'
         + breadcrumb_html(spec)
@@ -218,9 +223,7 @@ def main_html(spec: dict) -> str:
         + f'<section id="summary"><h2>まとめ</h2>{spec["summary"]}</section>'
         + f'<section id="author-profile"><h2>このページの作成者</h2><p>{author}</p></section>'
         + line_module(spec, position="end", heading=spec["cta_heading"])
-        + f'<nav aria-label="関連ページ" class="jump-links">{related}'
-          '<a href="/study-guides/">学習ガイド一覧</a><a href="/pricing/">料金</a>'
-          '<a href="/faq/">よくある質問</a></nav>'
+        + f'<nav aria-label="関連ページ" class="jump-links">{related}</nav>'
         + '<p class="editor-note"><a href="/about/#editorial-policy">'
           "教材の編集方針・誤りの連絡窓口</a></p>"
         + "</main>")
