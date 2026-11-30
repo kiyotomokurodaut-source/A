@@ -95,6 +95,8 @@ LINEで無料相談・登録1分
 
 大学受験での個別指導の選び方（5つの基準と90分の使い方）は [大学受験の個別指導の選び方](https://kurodaschool.jp/daigaku-juken/kobetsu/)にまとめています。
 
+個別指導で上がらないときの5つの数字は [個別指導で成績が上がらないとき](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)にまとめています。
+
 ## よくある質問
 
 個別指導の方が集団塾より成績が伸びますか？

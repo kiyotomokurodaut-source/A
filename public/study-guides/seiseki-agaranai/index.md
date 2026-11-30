@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 勉強しても成績が上がらないときは、量ではなく原因の切り分けから始める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 毎日机に向かっているのに模試の点数が動かない、参考書は進んでいるのにテストで解けない——そんな状態が続くと、「自分には才能がないのでは」と感じてしまう受験生や保護者の方は少なくありません。しかし多くの場合、原因は努力の量ではなく、学習のどこかで起きているずれにあります。この記事では、成績が上がらない理由を原因別に切り分け、科目ごとに何を見直すかを整理します。
 
@@ -99,6 +99,8 @@ LINEで無料相談・登録1分
 
 塾に通っているのに上がらない場合の、塾の3機能と4つの数字は [塾に通っても成績が上がらないとき](https://kurodaschool.jp/daigaku-juken/seiseki-agaranai/)で扱っています。
 
+小学生の場合の見分け方は [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)、個別指導で上がらない場合の点検は [個別指導で成績が上がらないとき](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)で扱っています。
+
 ## よくある質問
 
 勉強時間は十分なのに成績が上がりません。なぜですか？
@@ -131,6 +133,7 @@ LINEで無料相談・登録1分
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（習慣）
 - [新高3の春休みの勉強法](https://kurodaschool.jp/study-guides/spring-break-shin-kou3/)（習慣）
 - [ケアレスミスの減らし方](https://kurodaschool.jp/study-guides/careless-mistake/)（習慣）
+- [勉強の習慣がつかないとき](https://kurodaschool.jp/study-guides/benkyou-shuukan/)（習慣）
 
 ## 関連する専門対策ページ
 

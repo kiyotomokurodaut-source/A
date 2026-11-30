@@ -83,7 +83,7 @@ KOKO_PATHS = [
     "/koko-juken/futoko/",
 ]
 
-# 大学受験（C03）のピラーと配下10本（第51弾）。第52弾で残り5本と /school/ 4本を足す。
+# 大学受験（C03）のピラーと配下15本（第51弾の10本＋第52弾の5本）。
 DAIGAKU_PATHS = [
     "/daigaku-juken/",
     "/daigaku-juken/keikaku/",
@@ -96,6 +96,20 @@ DAIGAKU_PATHS = [
     "/daigaku-juken/seiseki-agaranai/",
     "/daigaku-juken/ronin/",
     "/daigaku-juken/iminasi/",
+    "/daigaku-juken/kyotsu-test/",
+    "/daigaku-juken/shouronbun/",
+    "/daigaku-juken/sogogata/",
+    "/daigaku-juken/juku-hiyou/",
+    "/daigaku-juken/itsukara/",
+]
+
+# 志望校別の数学（第52弾）。/school/ はハブ。
+SCHOOL_PATHS = [
+    "/school/",
+    "/school/todai-bunkei-sugaku/",
+    "/school/waseda-bunkei-sugaku/",
+    "/school/march-bunkei-sugaku/",
+    "/school/igakubu-sugaku/",
 ]
 
 # llms-full.txt の節（見出し・導入文・URLの並び）
@@ -115,9 +129,15 @@ CLUSTER_SECTIONS = [
     (
         "大学受験（塾・受験の進め方）",
         "大学受験の3層（入試方式と配点・科目・時間）、志望校からの逆算、塾4形態の使い分け、"
-        "学習計画・参考書ルート・個別指導・オンライン・独学・添削・高3の夏・浪人の"
-        "課題別ページです。",
+        "学習計画・参考書ルート・個別指導・オンライン・独学・添削・高3の夏・浪人・"
+        "共通テスト・小論文・総合型・塾の費用・予備校の開始時期の課題別ページです。",
         DAIGAKU_PATHS,
+    ),
+    (
+        "志望校別の数学（大学受験）",
+        "東大文系・早稲田・MARCH・医学部の数学を、出題の型と時間配分から組み立てる"
+        "志望校別のページです。",
+        SCHOOL_PATHS,
     ),
 ]
 
@@ -2884,6 +2904,80 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/koko-juken/futoko/",
         },
+        {
+            "question": "共通テスト対策は、何から始めればよいですか？",
+            "answer": (
+                "志望校の共通テストの配点と、2次・私大の配点を並べ、科目ごとに"
+                "「満点−現在地」の差を出してください。差が大きく配点も高い科目から"
+                "順に置き、形式に慣れる期間は9月からの1〜2か月に収めます。"
+            ),
+            "source": f"{SITE}/daigaku-juken/kyotsu-test/",
+        },
+        {
+            "question": "大学受験の小論文は、どう対策すればよいですか？",
+            "answer": (
+                "評価の4観点（問いへの答え・根拠・構成・字数）を決め、"
+                "60分なら設問読み5分・構成5分・執筆40分・見直し5分に固定します。"
+                "週1本を12週続け、4〜6本を添削に出して書き直します。"
+            ),
+            "source": f"{SITE}/daigaku-juken/shouronbun/",
+        },
+        {
+            "question": "総合型選抜は、いつから何を準備すればよいですか？",
+            "answer": (
+                "高3の4月に募集要項で出願資格と選考材料を確認し、7〜8月に"
+                "志望理由書・活動報告書・学習計画の下書き、9月に推敲、"
+                "10〜11月に出願と面接・小論文の練習という順番です。"
+            ),
+            "source": f"{SITE}/daigaku-juken/sogogata/",
+        },
+        {
+            "question": "大学受験の塾の費用は、年間でどのくらいですか？",
+            "answer": (
+                "文部科学省「令和5年度子供の学習費調査」では、学習塾費の年額は"
+                "公立高校（全日制）で147,140円、塾に支出した家庭の平均で約381,000円です。"
+                "黒田塾は交通費0円で、面談＋授業（週1回）が年659,880円、"
+                "年間一括（12か月前払い）で549,900円です。"
+            ),
+            "source": f"{SITE}/daigaku-juken/juku-hiyou/",
+        },
+        {
+            "question": "大学受験の予備校は、いつから通えばよいですか？",
+            "answer": (
+                "学年ではなく、予備校の進度に追いつけるかと、失点の種類で決まります。"
+                "高1・高2は学校との進度差、高3は配点と現在地の差が大きい科目、"
+                "浪人は不合格の原因を1つに絞ってから講座を選びます。"
+            ),
+            "source": f"{SITE}/daigaku-juken/itsukara/",
+        },
+        {
+            "question": "東大文系数学は、どの単元から対策すればよいですか？",
+            "answer": (
+                "黒田塾の東大文系数学50年・200問の出題データでは、主分野は"
+                "図形と方程式49問・微積分42問・確率と場合の数31問で、この3つが"
+                "6割を占めます。直近10年（40問）でも微積分10・確率9・"
+                "図形と方程式7で65%です。この3分野から固めてください。"
+            ),
+            "source": f"{SITE}/school/todai-bunkei-sugaku/",
+        },
+        {
+            "question": "医学部の数学は、完答を狙うべきですか？",
+            "answer": (
+                "完答を狙い続けると時間が足りなくなります。4問のうち3問で7割を取り、"
+                "残り1問で部分点を拾う設計が安定します。求める値・場合分け・"
+                "立式の根拠・途中式の4点を書くと、部分点が残ります。"
+            ),
+            "source": f"{SITE}/school/igakubu-sugaku/",
+        },
+        {
+            "question": "小学生で塾の成績が上がらないときは、何を見ればよいですか？",
+            "answer": (
+                "まず学校の成績か塾のテストかを分け、次に読む・計算・書くの土台を"
+                "点検してください。宿題は量ではなく、翌日の解き直しで正解できるかで"
+                "見ます。土台が足りないまま宿題を増やすと、時間だけが増えます。"
+            ),
+            "source": f"{SITE}/study-guides/shogakusei-juku-seiseki/",
+        },
     ]
 
 
@@ -3191,6 +3285,8 @@ def write_llms(pages: list[Page]) -> str:
         ),
         ("中学受験（塾・受験の進め方）", CHUGAKU_PATHS),
         ("高校受験（塾・受験の進め方）", KOKO_PATHS),
+        ("大学受験（塾・受験の進め方）", DAIGAKU_PATHS),
+        ("志望校別の数学（大学受験）", SCHOOL_PATHS),
         ("講師・相談・よくある質問", ["/about/", "/contact/", "/faq/"]),
         (
             "全国47都道府県の地域ページ（指導はオンライン）",

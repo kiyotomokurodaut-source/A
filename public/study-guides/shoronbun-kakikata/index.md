@@ -199,6 +199,8 @@ LINEで無料相談・登録1分
 
 答案の出し方と、返却後の書き直しは [答案添削の受け方](https://kurodaschool.jp/daigaku-juken/tensaku/)にまとめています。
 
+時間配分と練習量の設計は [大学受験の小論文対策](https://kurodaschool.jp/daigaku-juken/shouronbun/)で扱っています。
+
 ## よくある質問
 
 小論文を書いたことがありません。何から始めればよいですか？

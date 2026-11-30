@@ -242,6 +242,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾に通っても成績が上がらないとき](https://kurodaschool.jp/daigaku-juken/seiseki-agaranai/)
 - [浪人と予備校の選び方](https://kurodaschool.jp/daigaku-juken/ronin/)
 - [大学受験の塾が意味ないと言われるとき](https://kurodaschool.jp/daigaku-juken/iminasi/)
+- [共通テスト対策の年間設計](https://kurodaschool.jp/daigaku-juken/kyotsu-test/)
+- [大学受験の小論文対策](https://kurodaschool.jp/daigaku-juken/shouronbun/)
+- [総合型選抜の対策](https://kurodaschool.jp/daigaku-juken/sogogata/)
+- [大学受験の塾の費用](https://kurodaschool.jp/daigaku-juken/juku-hiyou/)
+- [大学受験の予備校はいつから始めるか](https://kurodaschool.jp/daigaku-juken/itsukara/)
 - [大学受験の個別指導（サービス）](https://kurodaschool.jp/university-exam/)
 - [大学受験の専門対策（志望校別）](https://kurodaschool.jp/specialty/)
 - [大学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/juku-itsukara/)
@@ -255,6 +260,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [勉強しても成績が上がらない理由](https://kurodaschool.jp/study-guides/seiseki-agaranai/)
 - [塾は意味ないと言われる理由](https://kurodaschool.jp/study-guides/juku-iminashi/)
 - [小論文の書き方](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)
+
+### 志望校別の数学
+
+- [志望校別の数学の一覧](https://kurodaschool.jp/school/)
+- [東大文系数学の対策（50年・200問の出題分野から）](https://kurodaschool.jp/school/todai-bunkei-sugaku/)
+- [早稲田の文系数学の対策](https://kurodaschool.jp/school/waseda-bunkei-sugaku/)
+- [MARCHの文系数学の対策](https://kurodaschool.jp/school/march-bunkei-sugaku/)
+- [医学部の数学の対策](https://kurodaschool.jp/school/igakubu-sugaku/)
 
 ## 無料の学習ガイド
 

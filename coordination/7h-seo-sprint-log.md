@@ -403,3 +403,93 @@
 
 - `4d18041` SEO第51弾: C02高校受験の後半6本でピラーを完成し、C03大学受験ピラー /daigaku-juken/ と前半10本を新設（ローカル完結・pushなし）
 - `4bd2029` 第51弾 追補: `/university-exam/` の文脈リンクを正しい位置（r31ハブ直前）に置き、生成側のアンカーを安全なものに修正（`id="hub-guides"` はタグ内の属性で、そのまま差し込むとタグが壊れるため）
+
+---
+
+# 第6走者（第52弾）: C03大学受験の残り5本＋志望校別の数学 `/school/` 5本＋C05/C06の5本
+
+- 作業ディレクトリ: `repos/A`（ローカル `main`）。**pushなし・IndexNowなし。**
+- 計画: `handoffs/🚀-第52弾-c03大学受験残り5本-school-数学4本-c05-c06成績/plan.md`
+- 設計書: `attachments/2026-12-01/Pasted text-2ece8f93bd1143e5a932163c2c4f3a6e.txt`
+
+## 1. C03 大学受験の残り5本（ピラー配下15本に）
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `/daigaku-juken/kyotsu-test/` | 共通テスト 対策 | 4,731字 | 6 | 10 |
+| 2 | `/daigaku-juken/shouronbun/` | 小論文 対策 | 4,508字 | 6 | 12 |
+| 3 | `/daigaku-juken/sogogata/` | 総合型選抜 対策 | 4,455字 | 6 | 12 |
+| 4 | `/daigaku-juken/juku-hiyou/` | 大学受験 塾 費用 | 4,774字 | 6 | 12 |
+| 5 | `/daigaku-juken/itsukara/` | 大学受験 予備校 いつから | 4,544字 | 6 | 11 |
+
+- ピラー `/daigaku-juken/` は配下15本＋志望校別4本の一覧で作り直し（`hasPart` 15・本文5,189字）。一覧末尾の「次の更新で追加します」は削除し、「志望校別の数学」の小見出しを追加。
+- 軸足の切り分け（既存は残して双方向リンク）: `specialty/kyotsu-test`（科目別の時間配分と2027年度予想）↔ `kyotsu-test`（配点と現在地からの年間設計・形式に慣れる期間）／`study-guides/shoronbun-kakikata`（テーマ→構成→根拠→推敲の型）↔ `daigaku-juken/shouronbun`（評価4観点・時間配分・12本の練習量・添削の回し方）／`study-guides/koubo-suisen-taisaku`・`suisen-itsukara`・`sogogata-ippan-ryoritsu`（公募推薦・開始時期・両立）↔ `sogogata`（書類3種類・面接・小論文・一般との時間配分）／`study-guides/juku-hiyo-souba`・`gakuhi`（相場の読み方・学費全体）↔ `juku-hiyou`（12・24・36か月の総額、5項目の年間総額、抑える順番）／`study-guides/juku-itsukara`（塾はいつから・失点の種類で決める）↔ `itsukara`（予備校の進度・季節講習・入塾前の4点）。
+- 固有データは黒田塾の公開料金、そこから計算した総額（12か月288,000〜1,259,880円／年間一括240,000〜1,049,900円／24か月1,319,760円・1,919,760円／36か月1,979,640円）、単発添削の本数別金額（4本12,000円・6本18,000円・24本72,000円）、文部科学省「令和5年度子供の学習費調査」の学習塾費（公立高全日制147,140円・支出した家庭約381,000円）、時間配分の計算例のみ。**他塾の月謝・偏差値・合格最低点・合格実績・入試日程・配点は書かない**（各大学の募集要項で確認に統一）。
+
+## 2. 志望校別の数学 `/school/`（ハブ＋4本）
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `/school/`（ハブ） | 志望校別 数学 対策 | 4,665字 | 6 | 12 |
+| 2 | `/school/todai-bunkei-sugaku/` | 東大 文系 数学 対策 | 5,414字 | 6 | 10 |
+| 3 | `/school/waseda-bunkei-sugaku/` | 早稲田 文系数学 | 4,455字 | 6 | 12 |
+| 4 | `/school/march-bunkei-sugaku/` | MARCH 文系数学 | 4,461字 | 6 | 12 |
+| 5 | `/school/igakubu-sugaku/` | 医学部 数学 対策 | 4,734字 | 6 | 11 |
+
+- `/school/` は設計書の「志望校別」セクションのハブとして新設（`CollectionPage.hasPart` 4）。`/daigaku-juken/` の記事一覧・`/specialty/`・`/site-map/`・パンくずから導線を確保し、孤立ページなし。
+- **東大文系数学は自前データを本文に使った**（`tools/todai_bunkei_math_data.py` の1977〜2026年・200問。毎年4問、主分野は図形と方程式49・微積分42・確率と場合の数31＝61%、直近10年40問では微積分10・確率9・図形と方程式7＝65%、難易度の目安は標準124・やや難68・難8、文理共通39問、複数分野タグ175問）。`/data/todai-bunkei-math-50years/` と双方向リンク。
+- 棲み分け: `specialty/todai-bunkei`（国語・数学・英語・社会の総合）↔ `todai-bunkei-sugaku`（数学1科目・50年データ）／`study-guides/todai-bunkei-math-strategy`（方針と場合分けの自作例題）↔ 同（出題分野と時間配分の設計）／`specialty/waseda`・`waseda-*`（学部別の傾向）↔ `waseda-bunkei-sugaku`（学部ごとの方式を1枚の表にする・併願6:3:1）／`specialty/march`・`march-juku` ↔ `march-bunkei-sugaku`（5大学を絞る・過去問9〜15回）／`specialty/igakubu-juku`・`igakubu-buntan` ↔ `igakubu-sugaku`（完答を狙わない目標点と順番）。
+- **書いていないこと**: 早稲田・MARCH・医学部の配点・出題数・試験時間・偏差値・合格最低点。すべて「募集要項・過去問の表紙で確認」に統一し、時間配分は「例」と明記して計算方法だけを示した。
+
+## 3. C05「成績が上がらない」・C06「辞める・転塾」の5本
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `/study-guides/shogakusei-juku-seiseki/` | 塾 成績 上がらない 小学生 | 4,513字 | 6 | 12 |
+| 2 | `/study-guides/chuugakusei-yaruki/` | 勉強 やる気 出ない 中学生 | 4,275字 | 6 | 10 |
+| 3 | `/study-guides/benkyou-shuukan/` | 勉強 習慣 つかない | 3,951字 | 6 | 10 |
+| 4 | `/study-guides/fukushuu-dekinai/` | 復習 できない 子 | 3,957字 | 6 | 11 |
+| 5 | `/study-guides/kobetsu-seiseki-agaranai/` | 個別指導 成績 上がらない（＋塾をやめた後） | 4,260字 | 6 | 13 |
+
+- 新規15本の合計 **67,775字・FAQ 90問**（ピラーを含む16ページで **72,964字**）。
+- `/study-guides/` のカード一覧に5本を追加し、冒頭に C05/C06 の案内（`s52:guides-note`）。`guides_itemlist_r31` で ItemList を 134→139件に更新。
+- 「塾 やめた その後」は独立ページにせず、`kobetsu-seiseki-agaranai` の「やめた後の設計」（固定点3つ・問題数で量を決める・添削だけ外注・1か月後に5つの数字を数え直す）で扱い、`juku-yameru-timing`・`juku-yametai-tsutaekata`・`tenjuku-demerit` へ導線を置いた（C06の残り語は第53弾）。
+- 数値は黒田塾の公開料金と、文部科学省の学習塾費（公立小75,194円・第6学年145,161円・支出した家庭約193,000円）だけ。**塾の効果・成績の伸びを保証する表現は使わず**、全15ページに「合格を保証するものではありません」を統一して入れた。
+
+## 4. 導線・AIO
+
+- `/site-map/` の大学受験の節を15本＋既存13本に作り直し、「志望校別の数学」の小見出しで5本を追加。
+- `/specialty/` の試験種別節の直前に志望校別の数学の案内（`s52:school-link`）、`/study-guides/` にカード5本と案内。
+- 既存23ページに文脈リンク（`s52:xlink`）: 共通テスト・小論文・推薦・費用・予備校・東大数学・学部別・成績/習慣系。被リンク3本未満・5本未満を解消するため、`careless-mistake`・`eitango-teichaku`・`taicho-suimin-mental`・`weekly-study-plan`・`choosing-a-juku`・`juku-tsuiteikenai`・`nantonaku/tsutaekata` に1本ずつ追加。
+- `build.py` に `DAIGAKU_PATHS`（15）と `SCHOOL_PATHS`（5）、`CLUSTER_SECTIONS` に「志望校別の数学（大学受験）」、`llms.txt` のグループ、`llms-full.txt` の節を追加。`facts_qa()` **191→199問**。
+- 台帳: sitemap **398→413URL**・HTML **399→414ページ**・`.md` **398→413本**・feed **205→220件**。
+
+## 5. 検査（ローカル）
+
+| 検査 | 結果 |
+| --- | --- |
+| `build.py --check` | PASS（sitemap 413URL・414ページ・MD 413本・feed 220件・facts 199問） |
+| `seo_guard_r17` | errors 0（html 414 / sitemap 413） |
+| `validate_release_r23` | 414ページ PASS |
+| `seo_aio_meo_audit` | **82/82 PASS**（WARN 0・FAIL 0。途中 #35 被リンク3未満1件・#79 ItemList 134/139 は解消） |
+| `seo_deep_audit_r32` | 59 PASS / 3 WARN / **0 FAIL**（#104 `/contact/` 69KB・#108 immutable・#110 `/study-guides/` 234KB＝いずれも既存WARN） |
+| `related_links_r31` / `faq_schema_r28` / `guides_itemlist_r31` | 差分0（fewer than 3 links 0・FAQ更新0・ItemList 139） |
+| `s48_line_cta --check` | 更新0・固定バー410ページ（法務3ページと404は対象外） |
+| `s52_generate.py` | 16ページ生成・問題0件（本文 72,964字） |
+
+- 途中で直した点: 仕様ファイルの文字列連結の閉じ忘れ3件（`s52_school_a` / `s52_guides_b`）。表の行で文字列セルに `)` が混ざっていた1表（`/school/` の大学群表）。新規5本に「？」付きH3がなく #26 のWARNが出たため、各1つ追加（「宿題をやっているのに、なぜ上がらないのか？」「5分だけで足りるのか？」など）。`related_links_r31` に新規5本の OVERRIDES を追加（記事末の関連3〜4本を固定）。
+- **副作用として記録**: `related_links_r31` を回した結果、既存14ガイドの「あわせて読みたい学習ガイド」の選定が入れ替わった（新規ページの被リンクをならす仕様）。本文・日付の変更はなし。
+
+## 6. 申し送り（第53弾へ）
+
+1. **pushは禁止のまま。** ローカル `main` は本コミットまで。`origin/main` との分岐は残っており、公開時にマージが必要。**マージ後に `python3 tools/merge_dup_kyutei_r49.py` を1回実行**（実行し忘れると `/specialty/kyutei/` の重複が復活する）。
+2. **第53弾の担当（設計書の残り）**: C07形態比較（`/hikaku/` 相当・8語）・C08費用（6語）・C14学習計画（6語）・C15不登校/独学/通信（6語）・C17保護者（4語）の抜本強化。C03は本弾で完了（ピラー＋15本＋志望校別5本）。C05/C06は「塾 成績 上がらない 中学生(1,400)」「塾 行っても 成績 上がらない(900)」「塾 効果 ない(400)」「転塾 タイミング(500)」「塾 辞めさせたい 親(300)」が未着手。
+3. **カニバリ監視（GSCで表示が出たら改題を検討）**: `kyotsu-test`（新）と `specialty/kyotsu-test`・`study-guides/kyotsu-*` 17本（「共通テスト」）／`daigaku-juken/shouronbun` と `study-guides/shoronbun-kakikata`・`koko-juken/shouronbun`／`sogogata` と `koubo-suisen-taisaku`・`suisen-itsukara`・`sogogata-ippan-ryoritsu`／`juku-hiyou` と `juku-hiyo-souba`・`koukou-juku-hiyo`・`chugaku-juku-hiyo`／`itsukara` と `study-guides/juku-itsukara`／`school/todai-bunkei-sugaku` と `specialty/todai-bunkei`・`study-guides/todai-bunkei-math-strategy`・`/data/todai-bunkei-math-50years/`／`school/waseda-bunkei-sugaku`・`march-bunkei-sugaku` と `specialty/waseda*`・`specialty/march*`／`kobetsu-seiseki-agaranai` と `daigaku-juken/seiseki-agaranai`・`study-guides/seiseki-agaranai`。
+4. **`/school/` の拡張**: 設計書C10は大学50・中学30・高校30の志望校別を想定。ハブ `/school/` は `SCHOOL_CHILDREN`（`tools/s52_common.py`）に追記して `s52_generate.py` を再実行すれば、一覧・`hasPart`・サイトマップが同時に更新される。中学・高校の志望校別を足す場合はハブの見出しを「志望校別の数学」から広げる必要がある。
+5. `#110`（`/study-guides/` 232→234KB）はカード5本と案内の分。新規15ページは中央値122KBの範囲内で、追加WARNはない。次の改善はCSS/JSの読み込み整理。
+6. ピラーのOG画像は `/og/study-guides.png` を共用（`/school/` も同じ）。専用カードを作る場合は `tools/make_og_card.py`。
+7. **公開判断は黒田さん。** Netlifyクレジットの残量を見て push するか決める。
+
+## 7. コミット
+
+- `SEO第52弾: C03大学受験の残り5本でピラーを完成し、志望校別の数学 /school/ 5本とC05/C06の学習ガイド5本を新設（ローカル完結・pushなし）`

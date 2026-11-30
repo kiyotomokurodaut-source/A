@@ -178,6 +178,8 @@ LINEで無料相談・登録1分
 
 大学受験の全体設計（方式・配点・科目の順番）は [大学受験の塾と学習設計](https://kurodaschool.jp/daigaku-juken/)にまとめています。浪人を考える場合は [浪人と予備校の選び方](https://kurodaschool.jp/daigaku-juken/ronin/)もあわせて読んでください。
 
+予備校（集団）の開始時期は [大学受験の予備校はいつから](https://kurodaschool.jp/daigaku-juken/itsukara/)で、進度と季節講習から判断する形を扱っています。
+
 ## 大学受験の塾についてよくある質問
 
 塾は高1から通うべきですか？

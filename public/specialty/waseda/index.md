@@ -198,6 +198,8 @@ LINEで無料相談・登録1分
 
 学部・方式ごとの合格最低点は [早慶の合格最低点](https://kurodaschool.jp/specialty/soukei-gokakusaiteiten/)に整理しています。
 
+文系数学の学部別の方式と併願設計は [早稲田の文系数学の対策](https://kurodaschool.jp/school/waseda-bunkei-sugaku/)で扱っています。
+
 ## 早稲田対策についてよくある質問
 
 併願する学部が複数あります。すべてに対応できますか？

@@ -72,6 +72,36 @@ LABEL_KIND = {label: kind for label, _p, _g, kind in TAGS}
 
 # 題名だけでは同じ科目・テーマの記事が見つからない場合の手当て（内容を確認して指定）。
 OVERRIDES = {
+    "/study-guides/shogakusei-juku-seiseki/": [
+        ("/study-guides/seiseki-agaranai/", "成績"),
+        ("/study-guides/homework-priorities/", "宿題・習慣"),
+        ("/study-guides/fukushuu-dekinai/", "復習"),
+        ("/study-guides/juku-yameru-timing/", "塾選び"),
+    ],
+    "/study-guides/chuugakusei-yaruki/": [
+        ("/study-guides/yaruki-tatenaoshi/", "メンタル・やる気"),
+        ("/study-guides/benkyou-shuukan/", "習慣"),
+        ("/study-guides/taicho-suimin-mental/", "メンタル"),
+        ("/study-guides/teiki-test-juken-ryoritsu/", "定期テスト"),
+    ],
+    "/study-guides/benkyou-shuukan/": [
+        ("/study-guides/chuugakusei-yaruki/", "やる気"),
+        ("/study-guides/weekly-study-plan/", "計画"),
+        ("/study-guides/fukushuu-dekinai/", "復習"),
+        ("/study-guides/homework-priorities/", "宿題"),
+    ],
+    "/study-guides/fukushuu-dekinai/": [
+        ("/study-guides/careless-mistake/", "復習・ミス"),
+        ("/study-guides/mock-exam-review/", "模試・復習"),
+        ("/study-guides/eitango-teichaku/", "復習"),
+        ("/study-guides/akabon-kakomon-tsukaikata/", "過去問"),
+    ],
+    "/study-guides/kobetsu-seiseki-agaranai/": [
+        ("/study-guides/kobetsu-vs-shudan/", "塾選び"),
+        ("/study-guides/juku-yameru-timing/", "塾選び"),
+        ("/study-guides/seiseki-agaranai/", "成績"),
+        ("/study-guides/tenjuku-demerit/", "塾選び"),
+    ],
     "/study-guides/suisen-hyotei-heikin/": [
         ("/study-guides/suisen-kounai-senkou/", "評定・校内選考"),
         ("/study-guides/suisen-itsukara/", "評定・計画"),

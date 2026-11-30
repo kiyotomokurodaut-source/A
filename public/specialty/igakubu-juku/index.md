@@ -180,6 +180,8 @@ LINEで無料相談・登録1分
 
 医学部の共通テスト足切りの考え方は [共通テストの足切り対策](https://kurodaschool.jp/specialty/ashikiri/)にまとめています。
 
+数学の完答を狙わない設計と時間配分は [医学部の数学の対策](https://kurodaschool.jp/school/igakubu-sugaku/)で扱っています。
+
 ## 医学部の塾についてよくある質問
 
 医学部の理科も教えてもらえますか？

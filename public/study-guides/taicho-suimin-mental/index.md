@@ -93,6 +93,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+生活から立て直す順番は [中学生の勉強のやる気が出ないとき](https://kurodaschool.jp/study-guides/chuugakusei-yaruki/)、毎日の型は [勉強の習慣がつかないとき](https://kurodaschool.jp/study-guides/benkyou-shuukan/)にまとめています。
+
 ## よくある質問
 
 緊張で本番に実力が出せないのが心配です。

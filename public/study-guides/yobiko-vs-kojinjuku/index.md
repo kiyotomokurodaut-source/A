@@ -95,6 +95,8 @@ LINEで無料相談・登録1分
 
 浪人1年の組み立てと、自宅浪人の条件は [浪人と予備校の選び方](https://kurodaschool.jp/daigaku-juken/ronin/)にまとめています。
 
+予備校に入る時期の判断は [大学受験の予備校はいつから](https://kurodaschool.jp/daigaku-juken/itsukara/)にまとめています。
+
 ## よくある質問
 
 大手予備校と個人塾は、どちらが合格に有利ですか？

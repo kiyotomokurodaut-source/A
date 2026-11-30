@@ -137,6 +137,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+解き直しの型は [復習ができない子](https://kurodaschool.jp/study-guides/fukushuu-dekinai/)、毎日の型は [勉強の習慣がつかないとき](https://kurodaschool.jp/study-guides/benkyou-shuukan/)にまとめています。
+
 ## よくある質問
 
 ### 宿題が終わらないのは、量の問題ですか？
@@ -159,10 +161,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験・塾選び）
 - [中学受験の塾はいつから](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)（中学受験・塾選び）
 - [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)（中学受験・塾選び）
 - [中学受験の集団塾フォロー](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)（中学受験・塾選び）
-- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
 
 ## 関連する専門対策ページ
 

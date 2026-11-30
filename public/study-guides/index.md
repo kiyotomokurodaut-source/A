@@ -27,6 +27,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 大学受験の3層（方式・科目・時間）と、塾4形態・週の型は [大学受験の塾と学習設計](https://kurodaschool.jp/daigaku-juken/)にまとめています。
 
+成績が上がらない・やる気が出ない・習慣がつかない場合は、原因の切り分けを [小学生](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)・ [中学生](https://kurodaschool.jp/study-guides/chuugakusei-yaruki/)・ [個別指導](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)の3本で扱っています。
+
 ## テーマ別の学習ガイド一覧
 
 塾選び

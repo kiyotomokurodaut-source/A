@@ -139,6 +139,8 @@ LINEで無料相談・登録1分
 
 塾を辞めたい中学生・高校生本人向けの確かめ方は [なんとなく塾に通っている人へ](https://kurodaschool.jp/nantonaku/nantonaku/)にあります。
 
+個別指導で上がらないまま、辞めるか迷っている場合は [個別指導で成績が上がらないとき](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)が、5つの数字での点検と判断の順番を扱っています。
+
 ## よくある質問
 
 ### 塾をやめたいと思ったら、まず何をすればいいですか？

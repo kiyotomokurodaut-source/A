@@ -166,6 +166,8 @@ LINEで無料相談・登録1分
 
 月謝を指導時間で割った単価と、12か月の総額の計算は [塾の費用対効果の計算](https://kurodaschool.jp/nantonaku/hiyoutaikouka/)にまとめています。
 
+大学受験の12・24・36か月の総額は [大学受験の塾の費用](https://kurodaschool.jp/daigaku-juken/juku-hiyou/)で計算しています。
+
 ## 塾の費用についてよくある質問
 
 塾の費用の平均は、いくらですか？

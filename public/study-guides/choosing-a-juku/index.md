@@ -121,6 +121,8 @@ LINEで無料相談・登録1分
 
 学費まで含めて比べる場合は [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)で、国公立と私立の総額、奨学金と減免を整理しています。あわせて [塾は意味ないと言われる理由](https://kurodaschool.jp/study-guides/juku-iminashi/)で、通う意味の確かめ方もご覧ください。
 
+個別指導で上がらないときの点検は [個別指導で成績が上がらないとき](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)にまとめています。
+
 ## よくある質問
 
 ### 塾選びで、最初に確認すべきことは何ですか？

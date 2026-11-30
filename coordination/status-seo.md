@@ -2872,3 +2872,15 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 5. **導線・AIO**: `/site-map/` に大学受験の節24行（高校受験は14本に更新）、トップ1本、`/study-guides/` 案内、既存14ページに文脈リンク、被リンク3本未満3件を解消。`build.py` に `DAIGAKU_PATHS` と大学受験の節、`facts_qa()` **182→191問**、`llms.txt`・`llms-full.txt` に大学受験の節。sitemap **381→398URL**・`.md` 398本・feed 205件。
 6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 399ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（既存WARNのみ）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`line_cta --check` 差分0。
 7. **申し送り**: コミット `4d18041`（push待ち）。第52弾はC03残り5本（kyotsu-test・shouronbun・sogogata・juku-hiyou・itsukara）＋`/school/` 4本＋C05/C06強化。マージ後に `merge_dup_kyutei_r49.py` を1回実行。詳細は `coordination/7h-seo-sprint-log.md`。
+
+## 第52弾 記録（2026-12-01・ローカルコミット・push待機）
+
+依頼（`handoffs/🚀-第52弾-c03大学受験残り5本-school-数学4本-c05-c06成績/plan.md`）: 7時間SEO強化マラソン（00:07〜07:07）の第6走者。C03大学受験の残り5本でピラーを完成させ、志望校別の数学 `/school/` 5本とC05/C06の学習ガイド5本を新設。**push・IndexNowはしない。**
+
+1. **C03 残り5本**: kyotsu-test（配点と現在地からの年間設計・形式に慣れる期間）・shouronbun（評価4観点・時間配分・12本の練習量）・sogogata（書類3種類・面接・一般との配分）・juku-hiyou（5項目の年間総額と12/24/36か月）・itsukara（予備校の進度・季節講習・入塾前4点）。本文 **23,012字**・FAQ 30問。ピラーは配下15本＋志望校別4本の一覧で作り直し（`hasPart` 15・本文5,189字）。
+2. **志望校別の数学 `/school/`（ハブ＋4本）**: todai-bunkei-sugaku は自前の東大文系数学50年・200問データ（主分野は図形と方程式49・微積分42・確率31＝61%、直近10年40問で65%、標準124・やや難68・難8、文理共通39）を本文に使い、`/data/todai-bunkei-math-50years/` と双方向リンク。waseda は学部ごとの方式を1枚の表に、march は5大学を絞って過去問9〜15回、igakubu は完答を狙わず4問中3問で7割。本文 **23,186字**・FAQ 30問。
+3. **C05/C06 の5本**: shogakusei-juku-seiseki（学校か塾か・土台3つ・宿題の解き直し）・chuugakusei-yaruki（睡眠・部活・スマホ・5分の設計・声かけの型）・benkyou-shuukan（きっかけ→行動→記録・週15分の見直し）・fukushuu-dekinai（印3種類・復習3層・解き直しノート）・kobetsu-seiseki-agaranai（5つの数字・90分の配分・やめた後の設計）。本文 **20,956字**・FAQ 30問。`/study-guides/` のカード5本と案内、ItemList 134→139件。
+4. **数値の線引き**: 黒田塾の公開料金と計算した総額（12か月288,000〜1,259,880円／年間一括240,000〜1,049,900円／24か月1,319,760円）、単発添削の本数別金額、文部科学省「令和5年度子供の学習費調査」（公立小75,194円・公立中230,385円・公立高全日制147,140円、支出した家庭 約193,000／約349,000／約381,000円）、自前データの集計だけ。他塾の月謝・偏差値・合格最低点・合格実績・入試日程・配点は書かず、「募集要項で確認」に統一。全15ページに「合格を保証するものではありません」。
+5. **導線・AIO**: `/site-map/` の大学受験の節を15本＋志望校別5本に更新、`/specialty/` に志望校別の案内、既存23ページに文脈リンク、被リンク不足7件を解消。`build.py` に `DAIGAKU_PATHS`（15）と `SCHOOL_PATHS`（5）、llms の節2つ、`facts_qa()` **191→199問**。sitemap **398→413URL**・`.md` 413本・feed 220件。
+6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 414ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（既存WARNのみ）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`line_cta --check` 差分0。
+7. **申し送り**: 第53弾はC07形態比較（8語）・C08費用（6語）・C14学習計画（6語）・C15不登校/独学/通信（6語）・C17保護者（4語）の抜本強化と、C05/C06の未着手語（塾 成績 上がらない 中学生、塾 行っても 成績 上がらない、転塾 タイミング、塾 辞めさせたい 親）。`/school/` は `tools/s52_common.py` の `SCHOOL_CHILDREN` に追記して `s52_generate.py` を再実行すれば一覧・hasPart・サイトマップが同時に更新される。マージ後に `merge_dup_kyutei_r49.py` を1回実行。詳細は `coordination/7h-seo-sprint-log.md`。

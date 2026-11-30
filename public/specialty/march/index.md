@@ -124,6 +124,8 @@ MARCH志望で塾を探している場合は、 [MARCH受験の塾](https://kuro
 
 志望学部の合格最低点は [MARCHの合格最低点](https://kurodaschool.jp/specialty/march-gokakusaiteiten/)で、公表資料の読み方と目標点への変換をまとめています。
 
+5大学の方式を並べた数学の対策は [MARCHの文系数学の対策](https://kurodaschool.jp/school/march-bunkei-sugaku/)にまとめています。
+
 ## MARCH対策についてよくある質問
 
 第一志望がまだ決まっていなくても相談できますか？

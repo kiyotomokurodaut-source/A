@@ -191,6 +191,20 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾に通っても成績が上がらないとき](https://kurodaschool.jp/daigaku-juken/seiseki-agaranai/)
 - [浪人と予備校の選び方](https://kurodaschool.jp/daigaku-juken/ronin/)
 - [大学受験の塾が意味ないと言われるとき](https://kurodaschool.jp/daigaku-juken/iminasi/)
+- [共通テスト対策の年間設計](https://kurodaschool.jp/daigaku-juken/kyotsu-test/)
+- [大学受験の小論文対策](https://kurodaschool.jp/daigaku-juken/shouronbun/)
+- [総合型選抜の対策](https://kurodaschool.jp/daigaku-juken/sogogata/)
+- [大学受験の塾の費用](https://kurodaschool.jp/daigaku-juken/juku-hiyou/)
+- [大学受験の予備校はいつから始めるか](https://kurodaschool.jp/daigaku-juken/itsukara/)
+
+### 志望校別の数学（科目を絞った対策）
+
+- [東大文系数学の対策（50年・200問の出題分野から）](https://kurodaschool.jp/school/todai-bunkei-sugaku/)
+- [早稲田の文系数学の対策](https://kurodaschool.jp/school/waseda-bunkei-sugaku/)
+- [MARCHの文系数学の対策](https://kurodaschool.jp/school/march-bunkei-sugaku/)
+- [医学部の数学の対策](https://kurodaschool.jp/school/igakubu-sugaku/)
+
+志望校が決まっている場合の数学は、出題の傾向と時間配分から逆算します。4本の記事は [志望校別の数学の一覧](https://kurodaschool.jp/school/)にまとめています。
 
 ### あわせて読みたい（既存のページ）
 
@@ -208,7 +222,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾は意味ないと言われる理由](https://kurodaschool.jp/study-guides/juku-iminashi/)
 - [小論文の書き方](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)
 
-共通テスト対策・小論文・総合型選抜・塾の費用・予備校の開始時期は、次の更新で追加します。志望校別の対策は [大学受験の専門対策](https://kurodaschool.jp/specialty/)にそろっています。
+共通テスト・小論文・総合型選抜・塾の費用・予備校の開始時期は、このピラー配下の記事で扱っています。志望校別の配点と対策は [大学受験の専門対策](https://kurodaschool.jp/specialty/)にそろっています。
 
 ## まとめ
 
