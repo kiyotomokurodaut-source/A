@@ -2,7 +2,7 @@
 title: "高校受験のオンライン塾の選び方｜苦手科目だけ頼む確認項目｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-juken-online-juku/"
 description: "高校受験のオンライン塾を、志望校・苦手科目・体験授業・教材・復習・料金の順に確認する項目を整理。苦手科目だけ頼むときの設計と、3行で相談する書き方もまとめました。"
-updated: "2026-11-29"
+updated: "2026-11-30"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校受験のオンライン塾の選び方｜苦手科目だけ頼むときの確認項目

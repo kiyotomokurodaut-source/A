@@ -2,7 +2,7 @@
 title: "志望理由書の例文と直し方｜モデル文で学ぶ書き方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/"
 description: "志望理由書の書き方を、黒田塾が作成したモデル例文（架空の志望者）で解説します。例文の良い点と弱い点、弱い表現の直し方、自分の素材への置き換え手順を整理しました。"
-updated: "2026-11-29"
+updated: "2026-11-30"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 志望理由書の例文は、写すためではなく型を学ぶために読む

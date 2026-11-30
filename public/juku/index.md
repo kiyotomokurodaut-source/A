@@ -56,7 +56,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 解説を読めば自力で解けるのに復習が続かないなら、授業を増やす前に学習計画を見直す手があります。解説を読んでも解き始められない問題が続くなら、その科目だけ個別指導を比較してみてください。今の塾に通っている方は、何を足すのかを決めるだけでも相談できます。
 
-黒田塾はオンライン専業で、教室・校舎を持ちません。入塾するか未定なら、 [相談ページ](https://kurodaschool.jp/contact/)から「学年・科目・困っていること」をお知らせください。相談した時点で契約になるわけではありません。無理な勧誘もしていません。高校受験の塾選びは [高校受験のオンライン塾の選び方](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)、中学受験は [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)で確認項目を整理しています。
+黒田塾はオンライン専業で、教室・校舎を持ちません。入塾するか未定なら、 [相談ページ](https://kurodaschool.jp/contact/)から「学年・科目・困っていること」をお知らせください。相談した時点で契約になるわけではありません。無理な勧誘もしていません。高校受験の塾選びは [高校受験のオンライン塾の選び方](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)、中学受験は [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)で確認項目を整理しています。大学受験で「とりあえず」から探し始める場合は、 [「とりあえず塾」を探し始めたときの確認項目と順番](https://kurodaschool.jp/study-guides/juku-toriaezu/)もあわせてご覧ください。
 
 ## 向いている生徒・向いていない生徒を、表で確かめる
 

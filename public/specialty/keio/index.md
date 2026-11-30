@@ -164,6 +164,6 @@ SFC（総合政策学部・環境情報学部）の対策もできますか？
 
 ## あわせて確認したい専門対策
 
-志望校のグループや科目が近いページもあわせてご覧ください。 [早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。](https://kurodaschool.jp/specialty/waseda/)・ [MARCH専門対策。5大学の傾向に合わせ、併願まで設計する。](https://kurodaschool.jp/specialty/march/)・ [東大文系専門対策。記述と論述を、答案から鍛える。](https://kurodaschool.jp/specialty/todai-bunkei/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)・ [慶應義塾大学小論文専門対策](https://kurodaschool.jp/specialty/keio-shoronbun/)
+志望校のグループや科目が近いページもあわせてご覧ください。 [早慶対策の塾。早稲田と慶應を、学部と方式ごとに設計する。](https://kurodaschool.jp/specialty/sokei-juku/)・ [早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。](https://kurodaschool.jp/specialty/waseda/)・ [MARCH専門対策。5大学の傾向に合わせ、併願まで設計する。](https://kurodaschool.jp/specialty/march/)・ [東大文系専門対策。記述と論述を、答案から鍛える。](https://kurodaschool.jp/specialty/todai-bunkei/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)・ [慶應義塾大学小論文専門対策](https://kurodaschool.jp/specialty/keio-shoronbun/)
 
 学部別ページ： [慶應義塾大学経済学部の専門対策。方式を決め、英語と数学・地歴、小論文の配分を設計する専門対策です。](https://kurodaschool.jp/specialty/keio-keizai/)・ [慶應義塾大学法学部の専門対策。英語と地歴を固め、論述力の型を仕上げる専門対策です。](https://kurodaschool.jp/specialty/keio-hogaku/)・ [慶應義塾大学商学部の専門対策。A方式・B方式の選択から、論文テストまで含めて設計する専門対策です。](https://kurodaschool.jp/specialty/keio-shogaku/)・ [慶應義塾大学文学部の専門対策。英語と地歴の土台の上に、小論文を積む専門対策です。](https://kurodaschool.jp/specialty/keio-bungaku/)・ [慶應義塾大学SFC（総合政策・環境情報）の専門対策。小論文を軸に、問題発見から設計する専門対策です。](https://kurodaschool.jp/specialty/keio-sfc/)
