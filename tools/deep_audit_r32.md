@@ -21,9 +21,9 @@
 
 ## P1 — WARN（改善余地）（3件）
 
-- **#104 [Delivery] 1ページの参照CSS合計 ≤ 70KB** — 超過 1件（中央値 61KB）（例: /contact/ (68KB)）
+- **#104 [Delivery] 1ページの参照CSS合計 ≤ 70KB** — 超過 1件（中央値 61KB）（例: /contact/ (69KB)）
 - **#108 [Delivery] ハッシュ付きCSS/JSは immutable キャッシュ** — immutable でない 1件（例: /assets/r17-components-7643958526ba.js）
-- **#110 [Delivery] モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）** — 超過 1件（最大 230KB / /study-guides/、中央値 121KB）（例: /study-guides/ (230KB)）
+- **#110 [Delivery] モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）** — 超過 1件（最大 231KB / /study-guides/、中央値 122KB）（例: /study-guides/ (231KB)）
 
 ## 全項目
 
@@ -39,7 +39,7 @@
 | 107 | Delivery | 参照アセット全てに Cache-Control 規則 | PASS | 規則なし 0件 |
 | 108 | Delivery | ハッシュ付きCSS/JSは immutable キャッシュ | WARN | immutable でない 1件 |
 | 109 | Delivery | レンダリングを止める外部JSがない（defer/async） | PASS | ブロッキング 0件 |
-| 110 | Delivery | モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り） | WARN | 超過 1件（最大 230KB / /study-guides/、中央値 121KB） |
+| 110 | Delivery | モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り） | WARN | 超過 1件（最大 231KB / /study-guides/、中央値 122KB） |
 | 111 | Crawl | トップから3クリック以内に全ページ | PASS | 4クリック以上 0件 / 到達不能 0件 （最大深度 3） |
 | 112 | Crawl | ページ内アンカー（#id）の到達性 | PASS | 行き先なし 0件 |
 | 113 | Crawl | canonical = og:url（厳密一致） | PASS | 不一致 0件 |

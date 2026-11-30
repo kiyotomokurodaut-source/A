@@ -67,7 +67,7 @@
       "status": "WARN",
       "detail": "超過 1件（中央値 61KB）",
       "samples": [
-        "/contact/ (68KB)"
+        "/contact/ (69KB)"
       ],
       "note": ""
     },
@@ -132,9 +132,9 @@
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
       "status": "WARN",
-      "detail": "超過 1件（最大 230KB / /study-guides/、中央値 121KB）",
+      "detail": "超過 1件（最大 231KB / /study-guides/、中央値 122KB）",
       "samples": [
-        "/study-guides/ (230KB)"
+        "/study-guides/ (231KB)"
       ],
       "note": ""
     },
