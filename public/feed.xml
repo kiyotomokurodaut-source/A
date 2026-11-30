@@ -7,8 +7,26 @@
     <language>ja</language>
     <copyright>© 2026 黒田塾（黒田清友）</copyright>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kurodaschool.jp/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>塾や学校の授業についていけないときの立て直し方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/juku-tsuiteikenai/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-tsuiteikenai/</guid>
+      <description>学校や塾の授業についていけなくなったとき、原因は能力ではなく、ある単元からの「ずれ」の積み重なりです。置いていかれた場所の見つけ方、戻る範囲の決め方、2週間の立て直し計画、塾の使い方の見直しまでを順に整理します。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[授業中は分かった気がするのに、家で問題を解くと手が止まる。ある単元を境に、急に授業の話が分からなくなった。大学受験の勉強では、こうした「ついていけない」状態がよく起きます。これは能力の問題ではなく、前の単元の抜けと進度のずれが積み重なった状態です。立て直しの第一歩は「もっと頑張る」ことではなく、「どこで置いていかれたか」を特定することです。この記事では、原因の切り分け、戻る範囲の決め方、2週間の立て直し計画、塾の使い方の見直しを順に整理します。]]></content:encoded>
+    </item>
+    <item>
+      <title>東大文系数学50年データ｜1977〜2026年200問の分野別一覧｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/todai-bunkei-math-50years/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/todai-bunkei-math-50years/</guid>
+      <description>1977〜2026年の東大文系数学200問を、年度・大問番号・出題分野・難易度の目安で整理したデータベースです。分野別の出題頻度ランキング、年次別の推移表、確認した出典を掲載します。</description>
+      <category>東大受験</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[1977〜2026年の東大文系数学200問を、年度・大問番号・出題分野で整理しました。主分野として数えると、最も多いのは図形と方程式の49問（24.5%）、次いで微積分の42問（21.0%）、確率・場合の数の31問（15.5%）です。この3分野で全体の61.0%を占め、残りが整数・数列・ベクトル・図形と計量などに分かれます。データは年度ごとに出典を照合し、確認できた出題だけを載せています。]]></content:encoded>
+    </item>
     <item>
       <title>早稲田商学部の数学対策｜選択の判断と勉強の順番｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/waseda-sho-math/</link>
@@ -568,15 +586,6 @@
       <content:encoded><![CDATA[不登校や保健室登校の状態から大学受験を目指すとき、最初に必要なのは「学校に通えるようになること」ではなく、いまの状態のまま始められる学習の形です。1日30分、家で、テキストだけで始められます。学校への出席や単位の扱いは学校ごとに条件が違うため、制度の確認と学習の設計を分けて進めます。黒田塾は教室を持たないオンライン専業で、通話が難しい時期は文章だけで継続できます。]]></content:encoded>
     </item>
     <item>
-      <title>東大文系数学50年データ｜1977〜2026年200問の分野別一覧｜黒田塾</title>
-      <link>https://kurodaschool.jp/data/todai-bunkei-math-50years/</link>
-      <guid isPermaLink="true">https://kurodaschool.jp/data/todai-bunkei-math-50years/</guid>
-      <description>1977〜2026年の東大文系数学200問を、年度・大問番号・出題分野・難易度の目安で整理したデータベースです。分野別の出題頻度ランキング、年次別の推移表、確認した出典を掲載します。</description>
-      <category>東大受験</category>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <content:encoded><![CDATA[1977〜2026年の東大文系数学200問を、年度・大問番号・出題分野で整理しました。主分野として数えると、最も多いのは図形と方程式の49問（24.5%）、次いで微積分の42問（21.0%）、確率・場合の数の31問（15.5%）です。この3分野で全体の61.0%を占め、残りが整数・数列・ベクトル・図形と計量などに分かれます。データは年度ごとに出典を照合し、確認できた出題だけを載せています。]]></content:encoded>
-    </item>
-    <item>
       <title>中学受験2027｜12月出願の学校一覧とチェックリスト｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/</guid>
@@ -1099,10 +1108,10 @@
       <content:encoded><![CDATA[大学受験の計画は、教材名を並べるだけでは実行できません。「目標との差」「取り組む課題」「使える時間」「終えたと判定する条件」の四つを結び付けます。以下の時間・正答率は計画の組み方を説明する架空例で、合格を保証する基準ではありません。]]></content:encoded>
     </item>
     <item>
-      <title>東大英語リスニング対策｜聞こえない原因4つと聞き直し復習法｜黒田塾</title>
+      <title>東大リスニング対策｜先読みとメモの型・聞こえない原因4つの直し方｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/todai-listening/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/todai-listening/</guid>
-      <description>東大英語のリスニング（約30分）で「聞こえない」原因を、音の認識・意味理解・情報保持・選択肢処理の4種類に分解。スクリプトで原因を特定し、失点した位置だけを短く聞き直す復習手順と、本番までの対策の進め方を解説します。</description>
+      <description>東大英語のリスニング（約30分）対策を、先読みとメモの型、「聞こえない」原因4種類の分解、失点した位置だけを聞き直す復習手順、週1回の練習サイクルまで解説します。</description>
       <category>東大受験</category>
       <pubDate>Sat, 26 Sep 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[「リスニングが苦手」という一言では、次の練習が決まりません。同じ誤答でも、音が聞こえなかったのか、意味は分かったが保持できなかったのかで、復習は変わります。]]></content:encoded>

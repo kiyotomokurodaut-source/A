@@ -2,7 +2,7 @@
 title: "関関同立の専門対策｜関西の難関私大受験の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kankandoritsu/"
 description: "関関同立（関西大学・関西学院大学・同志社大学・立命館大学）は、大学ごとに英語の形式も配点も異なります。オンラインで全国から対応し、志望大学の形式に合わせた計画と添削を東大卒講師が担当します。"
-updated: "2026-11-29"
+updated: "2026-11-27"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立専門対策。

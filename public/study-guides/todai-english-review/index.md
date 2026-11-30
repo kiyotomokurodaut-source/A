@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 東大英語の復習法：間違えた設問ではなく、間違えた判断を直す
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年11月29日
 
 過去問や模試を解いた後に、和訳と正解を読むだけでは、次の問題で同じ判断を再現できません。復習では「どこで何を根拠に判断したか」を残します。
 
@@ -149,7 +149,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
+- [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
 - [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)（英語・復習）
 - [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)（英語）

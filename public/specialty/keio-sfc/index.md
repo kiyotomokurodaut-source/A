@@ -2,7 +2,7 @@
 title: "慶應義塾大学SFCの大学受験対策｜小論文と英語・数学｜黒田塾"
 url: "https://kurodaschool.jp/specialty/keio-sfc/"
 description: "慶應義塾大学SFC（総合政策学部・環境情報学部）を目指す受験生向けに、小論文を軸にした対策と、英語・数学の選択の考え方をまとめました。東大卒講師がオンラインで計画から指導まで直接担当します。"
-updated: "2026-11-28"
+updated: "2026-11-27"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應義塾大学SFCの専門対策。

@@ -15,7 +15,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 得点・時間・失点の種類を記録し、自分の答案を完成させる
 - 条件を変えた問題で再現し、数日後に何も見ずに再テストする
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年11月29日
 
 ## STEP 1 得点だけでなく、時間の使い方を記録する
 
@@ -143,7 +143,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（東大・復習）
+- [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（東大・復習）
 - [冬期講習後の復習法](https://kurodaschool.jp/study-guides/touki-koshu-fukushu/)（復習）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（東大）
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（東大）

@@ -372,6 +372,13 @@ def build_db_page(rs: list[dict]) -> str:
             },
             "isAccessibleForFree": True,
             "dateModified": TODAY,
+            "version": TODAY,
+            "isBasedOn": {
+                "@type": "CreativeWork",
+                "name": "東京大学前期日程 文系数学 過去問（1977〜2026年）",
+                "description": "出題分野・大問番号・難易度の整理の元資料。問題文自体は本データに含まない。",
+            },
+            "citation": "東京大学前期日程 文系数学 過去問（1977〜2026年）の出題を黒田塾が独自に整理",
             "keywords": [
                 "東大文系数学", "東京大学", "過去問", "出題分野", "大学受験", "数学",
             ],

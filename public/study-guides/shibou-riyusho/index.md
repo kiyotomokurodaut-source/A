@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 志望理由書は「書きたいこと」ではなく「大学に伝わる順番」で書く
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
 
 志望理由書を前にすると、「何から書けばいいのか分からない」「ありきたりな文章になってしまう」と手が止まる受験生は少なくありません。志望理由書は、大学に対して「なぜこの大学・学部で学びたいのか」「入学後に何を学び、将来どうつなげるのか」を、根拠とともに伝える書類です。この記事では、書き始める前の材料集めから、構成の作り方、推敲と添削の進め方までを順番に整理します。
 
@@ -132,7 +132,7 @@ NGの多くは「どの大学にも出せる文」と「具体例のない抽象
 | スポット相談 | 60分 12,000円 | 志望校と書類を持ち込み、直近1か月の順番まで決めたい | 60分の相談（通話またはテキスト）と優先順位 |
 | [LINEの無料相談](https://lin.ee/VKV65IQ) | 無料 | 書類の種類と締切だけ送って、何から直すかを聞きたい | 原則24時間以内の返信と、次の1手の整理 |
 
-選考の形式と要項の確認は「 [総合型選抜のオンライン塾](https://kurodaschool.jp/specialty/sogogata/)」、指定校・公募の違いは「 [学校推薦型選抜のオンライン塾](https://kurodaschool.jp/specialty/suisen/)」、面接の練習は「 [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)」、小論文の手順は「 [小論文の書き方（4段階）](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)」にまとめています。
+単発メニューの全体は [料金ページ](https://kurodaschool.jp/pricing/)、単発だけの利用条件は [よくある質問](https://kurodaschool.jp/faq/)でも確認できます。選考の形式と要項の確認は「 [総合型選抜のオンライン塾](https://kurodaschool.jp/specialty/sogogata/)」、指定校・公募の違いは「 [学校推薦型選抜のオンライン塾](https://kurodaschool.jp/specialty/suisen/)」、面接の練習は「 [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)」、小論文の手順は「 [小論文の書き方（4段階）](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)」にまとめています。
 
 LINEで無料相談・登録1分
 

@@ -2,7 +2,7 @@
 title: "早稲田大学商学部の専門対策｜学部別の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda-shogaku/"
 description: "早稲田大学商学部の受験対策は、英語を軸にしながら国語と選択科目のバランスを崩さない科目配分が中心です。東大卒講師が答案と計画を直接確認し、社会か数学かの選択を含めて個別に設計します。"
-updated: "2026-11-28"
+updated: "2026-11-27"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田大学商学部専門対策。

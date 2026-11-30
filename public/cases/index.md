@@ -2,7 +2,7 @@
 title: "黒田塾の指導実績・合格事例｜東大・医学部の受験指導と大学合格例"
 url: "https://kurodaschool.jp/cases/"
 description: "黒田塾の実際の指導事例。東大文科一類・医学部は受験対策の例、不登校から関西の外国語大学に合格したケースは結果を確認できた例として、区別して紹介します。"
-updated: "2026-11-27"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 TEACHING CASES

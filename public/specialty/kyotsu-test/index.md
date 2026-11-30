@@ -2,7 +2,7 @@
 title: "共通テスト対策｜科目別の時間配分と2027年度予想｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kyotsu-test/"
 description: "共通テスト対策を、科目別の時間配分と2027年度の予想から設計します。過去問の使い方、公式問題へのリンク、狙われる単元、無料の戦略診断まで、東大卒講師が志望校の配点に合わせて整理します。"
-updated: "2026-11-28"
+updated: "2026-11-30"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト対策は、科目別の時間配分と2027年度の予想から設計する。
@@ -54,13 +54,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 英語 | [共通テスト英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)／[リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/) | 読む速さより先に、止まる作業を分ける。リスニングの先読みと原因別練習 |
 | 数学Ⅰ・A | [数学Ⅰ・Aの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-1a/) | 70分の配分、取る大問の決め方、図形と確率の失点防止 |
 | 数学Ⅱ・B・C | [数学Ⅱ・B・Cの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/) | 4項目から3つの選び方、必答と選択の時間配分 |
+| 数学（配分の総論） | [共通テスト数学の時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-time/) | Ⅰ・AとⅡ・B・Cを通した配分の決め方、解いた直後の記録の取り方 |
 | 国語 | [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/) | 90分5大問の解く順、実用文10分・古典35分の作り方 |
 | 理科 | [共通テスト理科の対策](https://kurodaschool.jp/study-guides/kyotsu-rika/) | 物理・化学・生物・地学と基礎4科目の配点、60分の解く順 |
 | 地理歴史・公民 | [共通テスト社会の対策](https://kurodaschool.jp/study-guides/kyotsu-shakai/) | 7科目の配点と平均点、選べない組み合わせ、歴史総合の扱い |
 | 情報Ⅰ | [情報Iの対策](https://kurodaschool.jp/study-guides/joho-1-taisaku/) | 出題の性格、擬似言語の読み方、他科目との時間配分 |
 | 2027年度 | [2027年度の予想と新課程のポイント](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/) | 日程・科目編成、平均点の推移、科目別の狙い目 |
 
-直前期の進め方は「 [共通テスト直前期の対策](https://kurodaschool.jp/study-guides/kyotsu-test-final-stage/)」、残り6週間の使い方は「 [共通テストまで残り6週間でやること](https://kurodaschool.jp/study-guides/kyotsu-6weeks-student/)」にまとめています。
+直前期の進め方は「 [共通テスト直前期の対策](https://kurodaschool.jp/study-guides/kyotsu-test-final-stage/)」、残り1ヶ月の進め方は「 [共通テストまであと1ヶ月でやること](https://kurodaschool.jp/study-guides/kyotsu-1month-left/)」、残り6週間の使い方は「 [共通テストまで残り6週間でやること](https://kurodaschool.jp/study-guides/kyotsu-6weeks-student/)」にまとめています。
 
 ## 過去問は、何年分を・いつから使うか
 

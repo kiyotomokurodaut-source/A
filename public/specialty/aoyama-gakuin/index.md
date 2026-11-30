@@ -2,7 +2,7 @@
 title: "青山学院大学の専門対策｜学部・方式別の設計｜黒田塾"
 url: "https://kurodaschool.jp/specialty/aoyama-gakuin/"
 description: "青山学院大学の受験対策は、学部と入試方式ごとに異なる科目と形式を確認し、合計点から科目配分を設計することが中心です。東大卒講師が現在の答案と形式の差を分け、優先順位を個別に指導します。"
-updated: "2026-11-28"
+updated: "2026-11-27"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 青山学院大学専門対策。

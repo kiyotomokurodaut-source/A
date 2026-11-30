@@ -30,7 +30,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-UPDATED = "2026-11-28"
+UPDATED = "2026-11-30"
 
 # 分野タグ（正規化後の語）。順序はランキングの同点処理にだけ使う。
 DOMAINS = [

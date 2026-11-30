@@ -75,7 +75,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [慶應経済A方式の対策](https://kurodaschool.jp/study-guides/keio-keizai-a/)（英語・小論文）
-- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
+- [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
 - [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
 

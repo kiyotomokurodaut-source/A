@@ -582,6 +582,11 @@
         "文理共通の別"
       ],
       "isAccessibleForFree": true,
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "name": "東京大学前期日程 文系数学 過去問（1977〜2026年）",
+        "description": "出題分野・大問番号・難易度の整理の元資料。問題文自体は本データに含まない。"
+      },
       "creator": {
         "@type": "Organization",
         "@id": "https://kurodaschool.jp/#organization",
@@ -596,7 +601,7 @@
       },
       "license": "出題内容の事実は東京大学の入試問題に基づく。分野分類と難易度の目安は黒田塾の整理。問題文は収録していない。",
       "citation": "黒田塾「東大文系数学 過去問データベース（1977〜2026年）」https://kurodaschool.jp/data/todai-bunkei-math-50years/",
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-11-30",
       "distribution": [
         {
           "@type": "DataDownload",
@@ -815,6 +820,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 317,
-  "updated": "2026-11-29"
+  "pageCount": 318,
+  "updated": "2026-11-30",
+  "lastVerified": "2026-11-30"
 }

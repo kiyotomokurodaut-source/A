@@ -2,7 +2,7 @@
 title: "早稲田大学文学部の専門対策｜学部別の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda-bungaku/"
 description: "早稲田大学文学部の受験対策は、国語の精読を軸に、現代文・古文・漢文の土台と英語の配分を整えることが中心です。東大卒講師が答案と計画を直接確認し、合計点からの逆算で個別に設計します。"
-updated: "2026-11-28"
+updated: "2026-11-27"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田大学文学部専門対策。

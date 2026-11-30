@@ -2,7 +2,7 @@
 title: "MARCHの英語対策｜大学別の形式と長文対策｜黒田塾"
 url: "https://kurodaschool.jp/specialty/march-eigo/"
 description: "MARCHの英語対策は、明治・青山学院・立教・中央・法政それぞれの長文の形式と時間の厳しさを確認し、語彙・文法の土台から逆算することが中心です。東大卒講師が答案を直接確認し、志望大学の形式に合わせた演習を個別に設計します。"
-updated: "2026-11-28"
+updated: "2026-11-27"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCHの英語専門対策。

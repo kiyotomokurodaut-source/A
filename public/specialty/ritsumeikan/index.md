@@ -2,7 +2,7 @@
 title: "立命館大学の専門対策｜方式の選び方と科目配分｜黒田塾"
 url: "https://kurodaschool.jp/specialty/ritsumeikan/"
 description: "立命館大学の受験対策は、複数ある入試方式の中から自分に合う方式を選び、学部ごとの配分に合わせて科目の目標点を設計することが中心です。東大卒講師が個別に指導します。"
-updated: "2026-11-29"
+updated: "2026-11-27"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 立命館大学専門対策。

@@ -203,7 +203,7 @@ LINEで無料相談・登録1分
 
 - [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語・計画）
 - [東大英語対策の全体像](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・計画）
-- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
+- [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
 
 ## 関連する専門対策ページ
