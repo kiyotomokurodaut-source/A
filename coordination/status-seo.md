@@ -2884,3 +2884,26 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 5. **導線・AIO**: `/site-map/` の大学受験の節を15本＋志望校別5本に更新、`/specialty/` に志望校別の案内、既存23ページに文脈リンク、被リンク不足7件を解消。`build.py` に `DAIGAKU_PATHS`（15）と `SCHOOL_PATHS`（5）、llms の節2つ、`facts_qa()` **191→199問**。sitemap **398→413URL**・`.md` 413本・feed 220件。
 6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 414ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（既存WARNのみ）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`line_cta --check` 差分0。
 7. **申し送り**: 第53弾はC07形態比較（8語）・C08費用（6語）・C14学習計画（6語）・C15不登校/独学/通信（6語）・C17保護者（4語）の抜本強化と、C05/C06の未着手語（塾 成績 上がらない 中学生、塾 行っても 成績 上がらない、転塾 タイミング、塾 辞めさせたい 親）。`/school/` は `tools/s52_common.py` の `SCHOOL_CHILDREN` に追記して `s52_generate.py` を再実行すれば一覧・hasPart・サイトマップが同時に更新される。マージ後に `merge_dup_kyutei_r49.py` を1回実行。詳細は `coordination/7h-seo-sprint-log.md`。
+
+## 第53弾 記録（2026-12-01・ローカルコミット・push待機）
+
+依頼（`handoffs/🚀-第53弾-p5形態比較-hikaku-c07-c08費用-c05-c06残り/plan.md`）: 7時間SEO強化マラソン（00:07〜07:07）の第7走者。P5形態比較ピラー `/hikaku/` とC07/C08の8本、C05/C06の学習ガイド3本の計12本を新設。**push・IndexNowはしない。** 当時の詳細は `coordination/7h-seo-sprint-log.md` の「第7走者（第53弾）」に記録（status への転記が第54弾の時点まで漏れていたため、ここに要約を補う）。
+
+1. **`/hikaku/` ピラー＋8本**: 4形態を「進度を決める人・質問・計画と進捗・費用の作り方」の5軸で並べ、任せる範囲から形態を絞る。配下は `online-demerit`・`kateikyoshi-juku`・`online-ryoukin`・`erabikata-chugakusei`・`taiken-jugyo`・`kobetsu-getsu-souba`・`yasui-online`・`joseikin`。本文6,081字＋各4,119〜5,203字・FAQ 54問。
+2. **C05/C06 の3本**: `chuugakusei-juku-seiseki`（定期テスト／実力テスト／内申の3分岐）・`juku-ittemo-nobinai`（効果を5つの数字で測る）・`tenjuku-timing`（5つのサイン＋学期の区切り＋費用の二重）。本文 12本合計 **56,644字・FAQ 72問**。
+3. **数値の線引き**: 黒田塾の公開料金と文部科学省「令和5年度子供の学習費調査」の学習塾費のみ。他塾の月謝・合格実績・偏差値・自治体助成の額と要件は書かない。
+4. **導線・AIO**: `/site-map/` に形態比較の節（`s53:hikaku-site-map`）、`/study-guides/` カード3本と案内、既存23ページに文脈リンク、ItemList **139→142件**、`facts_qa()` **199→211問**。sitemap **413→425URL**・feed **232件**。
+5. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 426ページ、`seo_aio_meo_audit` **82/82 PASS**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（既存WARNのみ）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` 差分0。
+6. **コミット**: `79608b2`（12本新設）・`979bb60`（`/hikaku/taiken-jugyo/` の質問文と服装の例を修正）・`8cc636e`（スプリントログ追記）。
+
+## 第54弾 記録（2026-12-01・ローカルコミット・push待機）
+
+依頼（`handoffs/🔧-第54弾仕上げ-疑問形h3追加-全検査pass-ローカルコミット/plan.md`）: 7時間SEO強化マラソンの第8走者。C14学習計画ピラー `/plan/` と配下6本、C15不登校・通信制／C17保護者の学習ガイド8本の計15本を仕上げ、疑問形H3の追加と全検査PASSまで持っていった。**push・IndexNowはしない。**
+
+1. **C14 学習計画（`/plan/` 7本）**: ピラーは「期間・単位・記録の3層」を軸に、年間カレンダーの逆算・週へ落とす5手順・模試復習の組み込み・崩れたときの直し方。配下は `keikakuhyou`（計画表を3枚に分ける）・`1week-chuugakusei`（中1 週9時間／中2 13.5時間／中3 18時間と平日90分の内訳）・`moshi-fukushuu`（自己採点60分＋直し120分＋類題90分＋再テスト30分）・`hensachi-ageru`（正答率帯で解く問題を変える）・`kiroku`（時間・問題数・正答率の3つ）・`kakomon-nannen`（目的別の年数と1年分の所要時間）。
+2. **C15/C17 の8本**: `futoko-daigaku-juken`（出願資格3ルート・調査書）・`juku-ikenai-online`（行けない理由5つとオンラインで埋められる範囲）・`tsushinsei-daigaku-juken`（通信制3型・単位・出願書類）・`juku-awanai-ko`（合わない子の5類型と調整）・`juken-oya-dekirukoto`（親ができること4つ・不安の3分類）・`moshi-kekka-mikata`（結果票の5つの数字）・`kodomo-yaruki-koekake`（やる気の3段階と声かけ4型）・`juku-dai-takai-tomobataraki`（「高い」の3つの意味・送迎時間のコスト換算）。合計 **65,352字・FAQ 90問**・本文内リンク10〜12本・全15本PASS。
+3. **数値の線引き**: 黒田塾の公開料金（5プラン・12か月と年間一括・単発3,000円・スポット12,000円）と文部科学省「令和5年度子供の学習費調査」の学習塾費（公立小75,194円／公立中230,385円／公立高全日制147,140円）のみ。他塾の月謝・偏差値・合格実績・合格最低点・入試日程・不登校の出席扱いの要件は書かない。
+4. **仕上げで直した点**: ①`/plan/` 配下6本のパンくずが `crumbs` の順序逆で内部リンク切れ14件（#12 FAIL）→ `s54_generate.py` 再実行で解消。②「？」付きH3が0本（#26 WARN）→ 15ページに各2つ、表の直前に追加。③学習ガイド同士の関連リンク3本未満（#77 WARN 8本）→ `related_links_r31.py` の `OVERRIDES` に新8本を内容指定で追加し、同ツールの `TODAY` を 2026-12-01 に更新。
+5. **導線・AIO**: `/site-map/` に2節（`s54:plan-site-map`・`s54:guide-site-map`）、`/study-guides/` にカード8本と案内、既存20ページに文脈リンク（`s54:xlink`）、ItemList **142→150件**、`facts_qa()` **211→226問**、`build.py` に `PLAN_PATHS`・`GUIDE54_PATHS` と llms の節2つ。sitemap **425→440URL**・HTML **441ページ**・`.md` **440本**・feed **247件**。
+6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 441ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（#104・#108・#110はいずれも既存WARN）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` 差分0。
+7. **申し送り**: 第55弾はC13科目別（設計書84ページ）の入口として `/subject/` ピラー＋主要科目。既存の科目別学習ガイド18本は残し、「頻出単元の順番と1問あたりの時間」で軸足を分ける。マージ後に `merge_dup_kyutei_r49.py` を1回実行。詳細は `coordination/7h-seo-sprint-log.md` の「第8走者（第54弾）」。

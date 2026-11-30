@@ -136,6 +136,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 過去問の得点が動かないときは、 [偏差値が上がらないときの見方](https://kurodaschool.jp/chugaku-juken/hensachi/)で失点の種類を分けてください。
 
+過去問を何年分、何周するかの目安は [過去問は何年分やるか](https://kurodaschool.jp/plan/kakomon-nannen/)で扱っています。
+
 ## 中学受験の過去問についてよくある質問
 
 中学受験の過去問は、いつから解けばよいですか？

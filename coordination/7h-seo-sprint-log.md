@@ -572,3 +572,88 @@
 
 - `SEO第53弾: P5形態比較ピラー /hikaku/ とC07/C08の8本、C05/C06の学習ガイド3本を新設（ローカル完結・pushなし）`
 - `第53弾 追補: /hikaku/taiken-jugyo/ の質問文と服装の例を修正（本文56,644字に微調整）`
+
+---
+
+# 第8走者（第54弾）: C14学習計画ピラー `/plan/` 7本＋C15/C17の学習ガイド8本
+
+- 作業ディレクトリ: `repos/A`（ローカル `main`）。**pushなし・IndexNowなし。**
+- 計画: `handoffs/🔧-第54弾仕上げ-疑問形h3追加-全検査pass-ローカルコミット/plan.md`
+- 設計書: `attachments/2026-12-01/Pasted text-2ece8f93bd1143e5a932163c2c4f3a6e.txt`（C14・C15・C17）
+- 生成: `tools/s54_generate.py`（`--check` で仕様のみ確認）／共通部品 `tools/s54_common.py`／ページ定義 `s54_plan_{a,b,c}.py`・`s54_guides_{a,b,c}.py`
+
+## 1. 15ページ（`/plan/` 7本＋学習ガイド8本）
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク | 被リンク |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | `/plan/`（ピラー） | 受験 学習計画 立て方 | 5,295字 | 6 | 11 | 10 |
+| 2 | `/plan/keikakuhyou/` | 受験 計画表 作り方 | 4,347字 | 6 | 12 | 6 |
+| 3 | `/plan/1week-chuugakusei/` | 1週間 勉強 スケジュール 中学生 | 4,164字 | 6 | 10 | 6 |
+| 4 | `/plan/moshi-fukushuu/` | 模試 復習 方法 | 4,211字 | 6 | 12 | 7 |
+| 5 | `/plan/hensachi-ageru/` | 偏差値 上げる 勉強法 | 4,537字 | 6 | 12 | 7 |
+| 6 | `/plan/kiroku/` | 勉強 記録 つけ方 | 3,952字 | 6 | 12 | 11 |
+| 7 | `/plan/kakomon-nannen/` | 過去問 何年分 | 4,087字 | 6 | 12 | 4 |
+| 8 | `/study-guides/futoko-daigaku-juken/` | 不登校 大学受験 | 4,578字 | 6 | 12 | 5 |
+| 9 | `/study-guides/juku-ikenai-online/` | 塾 行けない オンライン | 4,507字 | 6 | 10 | 7 |
+| 10 | `/study-guides/tsushinsei-daigaku-juken/` | 通信制 大学受験 | 4,383字 | 6 | 12 | 13 |
+| 11 | `/study-guides/juku-awanai-ko/` | 塾 合わない 子 | 4,198字 | 6 | 12 | 6 |
+| 12 | `/study-guides/juken-oya-dekirukoto/` | 受験 親 できること／受験 親 ストレス | 4,393字 | 6 | 12 | 6 |
+| 13 | `/study-guides/moshi-kekka-mikata/` | 模試 結果 見方 | 3,847字 | 6 | 12 | 9 |
+| 14 | `/study-guides/kodomo-yaruki-koekake/` | 子ども やる気 声かけ | 4,268字 | 6 | 12 | 8 |
+| 15 | `/study-guides/juku-dai-takai-tomobataraki/` | 塾 代 高い 共働き | 4,585字 | 6 | 12 | 5 |
+
+- 15本の合計 **65,352字・FAQ 90問**。`s54_generate.py` の `s49_common.audit()` で全15本PASS（本文1,200字以上・FAQ5問以上・本文内リンク8〜14本・結論ボックス・3導線・FAQ本文とJSON-LDの一致・h1が1つ）。
+- ピラーは「期間（年→月→週→日）・単位（1日に何問）・記録（時間・問題数・正答率）の3層」を軸に、年間カレンダーの逆算、週への落とし方5手順、模試復習の組み込み、崩れたときの直し方、計画だけを外注する場合まで。配下6本＋既存6本の記事一覧をFAQの後・まとめの前に置き、本文リンクは8〜14本に保った。
+- 8本は冒頭で既存ページとの棲み分けを明記（`futoko-daigaku-juken` は `/koko-juken/futoko/` の大学受験版、`tsushinsei-daigaku-juken` は `/specialty/futoukou-tsushin/`・`/specialty/tsushin-kou/` の出願手続き版など）。
+
+## 2. 棲み分け（既存は残して双方向リンク）
+
+- `/plan/` ↔ `weekly-study-plan`（計画表のテンプレ）・`university-study-plan`（24時間の週間例）・`mock-exam-review`（失点原因の整理）・`kou3-nenkan-schedule`・`kakomon-start-timing`・`/daigaku-juken/keikaku/`（4階層）。
+- `futoko-daigaku-juken` ↔ `/koko-juken/futoko/`（高校受験段階）／`juku-ikenai-online` ↔ `/hikaku/online-demerit/`・`/koko-juken/online/`・`/daigaku-juken/online/`／`tsushinsei-daigaku-juken` ↔ `/specialty/tsushin-kou/`・`/specialty/futoukou-tsushin/`／`juku-awanai-ko` ↔ `juku-awanai-sign`・`tenjuku-demerit`・`juku-tsuiteikenai`／`juken-oya-dekirukoto`・`kodomo-yaruki-koekake` ↔ `/for-parents/`・`parents-koekake`・`parents-university-exam`・`chuugakusei-yaruki`／`moshi-kekka-mikata` ↔ `mock-exam-review`・`parents-mock-exam-bad-result`・`mock-e-hantei-recovery`／`juku-dai-takai-tomobataraki` ↔ `/hikaku/kobetsu-getsu-souba/`・`juku-hiyo-souba`。
+- 設計書のC15「不登校 高校受験」「独学 大学受験 可能」は既存の `/koko-juken/futoko/`・`/daigaku-juken/dokugaku/` が受けているため、新規は大学受験の制度・出願と独学の代替（オンライン）に絞った。
+
+## 3. 数値の線引き
+
+- 黒田塾の公開料金（月額5プラン・税込・月4セット、12か月と年間一括10か月分の換算、単発添削3,000円・スポット相談60分12,000円）だけ。
+- 外部統計は文部科学省「令和5年度子供の学習費調査」の学習塾費（公立小75,194円／公立中230,385円＝中1 133,647・中2 213,759・中3 341,220／公立高全日制147,140円、支出した家庭の平均 約193,000／約349,000／約381,000円）のみ。
+- 他塾の月謝・偏差値・合格実績・合格最低点・入試日程・不登校の出席扱いの要件は書かない（「募集要項・在籍校・教育委員会で確認」に統一）。全15ページに「合格を保証するものではありません」。
+
+## 4. 導線・AIO
+
+- `/site-map/` に「受験の学習計画・模試の復習・記録」「不登校・通信制・保護者の学習ガイド」の2節（`s54:plan-site-map`／`s54:guide-site-map`）。
+- `/study-guides/` にカード8本と案内（`s54:guides-note`）。`guides_itemlist_r31` で ItemList **142→150件**。
+- 既存20ページに文脈リンク（`s54:xlink`）: `/koko-juken/futoko/`・`/specialty/futoukou-tsushin/`・`/specialty/tsushin-kou/`・`/hikaku/online-demerit/`・`/koko-juken/online/`・`/daigaku-juken/online/`・`juku-awanai-sign`・`tenjuku-demerit`・`juku-tsuiteikenai`・`/for-parents/`・`parents-koekake`・`parents-university-exam`・`mock-exam-review`・`parents-mock-exam-bad-result`・`chuugakusei-yaruki`・`/hikaku/kobetsu-getsu-souba/`・`juku-hiyo-souba`・`weekly-study-plan`・`mock-e-hantei-recovery`・`/chugaku-juken/kakomon/`。
+- `build.py` に `PLAN_PATHS`（7）・`GUIDE54_PATHS`（8）と llms-full.txt の節2つ、`facts_qa()` **211→226問**（15問）。台帳: sitemap **425→440URL**・HTML **426→441ページ**・`.md` **440本**・feed **232→247件**。
+
+## 5. 検査（ローカル）
+
+| 検査 | 結果 |
+| --- | --- |
+| `build.py --check` | PASS（sitemap 440URL・441ページ・MD 440本・feed 247件・facts 226問） |
+| `seo_guard_r17` | errors 0（html 441 / sitemap 440） |
+| `validate_release_r23` | 441ページ PASS |
+| `seo_aio_meo_audit` | **82/82 PASS**（WARN 0・FAIL 0） |
+| `seo_deep_audit_r32` | 59 PASS / 3 WARN / **0 FAIL**（#104 `/contact/` 69KB・#108 immutable・#110 `/study-guides/` 242KB＝いずれも既存WARN） |
+| `related_links_r31` / `faq_schema_r28` / `guides_itemlist_r31` | 差分0（fewer than 3 links 0・FAQ更新0・ItemList 150） |
+| `s48_line_cta --check` | 更新0・固定バー437ページ |
+| `s54_generate.py` | 15ページ生成・問題0件（本文 65,352字） |
+
+## 6. 仕上げで直した点
+
+1. **内部リンク切れ14件（#12 FAIL）**: `/plan/` 配下6本のパンくずで、`crumbs` の要素順が逆になっていた（`<a href="受験の学習計画">/plan/</a>`・JSON-LDの `item` が `https://kurodaschool.jp受験の学習計画`）。ページ定義は正しく、生成済みHTMLが修正前のものだったため、`s54_generate.py` の再実行で解消。
+2. **「？」付きH3が0本（#26 WARN 8本）**: 15ページに各2つ、表の直前に疑問形H3を追加（例「学習計画は、何層に分けると崩れにくい？」「過去問は、何年分やればいい？」「塾に行けない理由は、どこで分ける？」）。目次とアンカーは変更なし。
+3. **学習ガイド同士の関連リンク3本未満（#77 WARN 8本）**: `related_links_r31.py` の `OVERRIDES` に新8本の組み合わせを内容で指定（例 `juku-awanai-ko` → `juku-awanai-sign`・`juku-tsuiteikenai`・`tenjuku-demerit`・`tenjuku-timing`）。あわせて同ツールの `TODAY` を 2026-11-29 → **2026-12-01** に更新（新規ページの公開日と揃えるため）。
+4. **副作用として記録**: `related_links_r31` を回した結果、既存ページの選定は変わらず（`--check` で would update 8/150 のみ）。`/study-guides/` の初期表示重量は 236→242KB（新カード8本分、#110の既存WARN内）。
+
+## 7. 申し送り（第55弾へ）
+
+1. **pushは禁止のまま。** ローカル `main` は本コミットまで。`origin/main` との分岐は残っており、公開時にマージが必要。**マージ後に `python3 tools/merge_dup_kyutei_r49.py` を1回実行**。
+2. **第55弾の担当: C13 科目別（設計書84ページ）の入口**。`/subject/` ピラー＋主要科目（英語長文・英作文・リスニング／数学ⅠA・ⅡB・ⅢC／現代文・古文・漢文／日本史・世界史／物理・化学／情報Ⅰ／小論文・面接）を `s55_generate.py` で作る。既存の科目別ガイド（`eitango-teichaku`・`english-reading-diagnosis`・`kyotsu-math-1a`・`kyotsu-math-2bc`・`math-vector`・`math-suretsu`・`math-kakuritsu`・`math-bisekibun`・`math-kijutsu-tensaku`・`gendaibun-yomikata`・`kobun-tango-bunpo`・`kanbun-kuho`・`kijutsu-kakenai`・`kokugo-kijutsu-tensaku`・`nihonshi-nagare`・`sekaishi-yoko`・`joho-1-taisaku`・`eigo-kijutsu-tensaku`）は残し、**「頻出単元の順番と1問あたりの時間」で軸足を分ける**。`/study-guides/` の科目別記事は本文内リンクで往復させる。
+3. **数値の線引きを継承**: 科目ページでも他塾の偏差値・合格実績・配点・入試日程は書かない。黒田塾の公開料金と自前データ（`/data/todai-bunkei-math-50years/` の集計）だけを使う。
+4. **カニバリ監視**: `/plan/1week-chuugakusei/` と `weekly-study-plan`・`koukou-naishin`／`moshi-fukushuu` と `mock-exam-review`・`moshi-kekka-mikata`／`hensachi-ageru` と `seiseki-agaranai`・`shiboukou-sageru`／`juku-dai-takai-tomobataraki` と `juku-hiyo-souba`・`/hikaku/kobetsu-getsu-souba/`。GSCで表示が出たら改題を検討。
+5. `#110` は `/study-guides/` のカード増（141枚）。次の改善はCSS/JSの読み込み整理（既存の `site-r13`・`conversion-r14`・`growth-r20` の統合）。
+6. **公開判断は黒田さん。** Netlifyクレジットの残量を見て push するか決める。
+
+## 8. コミット
+
+- `SEO第54弾: C14学習計画ピラー /plan/ 7本とC15/C17の学習ガイド8本を新設し、疑問形H3と全検査PASS（ローカル完結・pushなし）`

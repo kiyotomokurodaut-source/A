@@ -1188,6 +1188,81 @@
       "question": "転塾のタイミングは、いつがよいですか？",
       "answer": "進度が合わない・担当が毎回変わる・答案が返らないなどのサインが2つ以上3か月続いたときに、学期の区切り（3月・7月・12月）で移ります。受験まで3か月を切る場合は、教材と進度のリセットが不利になります。",
       "source": "https://kurodaschool.jp/study-guides/tenjuku-timing/"
+    },
+    {
+      "question": "受験の学習計画は、何から作ればよいですか？",
+      "answer": "1週間に使える時間の分数から作ります。平日と休日に分けて出し、塾や部活の固定の予定を引いた残りの7割を、その週の課題に割り当てます。計画は、期間・単位・記録の3層に分けると崩れにくくなります。",
+      "source": "https://kurodaschool.jp/plan/"
+    },
+    {
+      "question": "受験の計画表は、何枚に分ければよいですか？",
+      "answer": "年間カレンダー・週間表・当日3行の3枚です。年間は入試日・模試・定期テストの日付だけ、週間は使える時間と課題、当日は3行に絞ります。書く順番は、使える時間→固定の予定→やることです。",
+      "source": "https://kurodaschool.jp/plan/keikakuhyou/"
+    },
+    {
+      "question": "中学生の1週間の勉強時間は、どのくらいが目安ですか？",
+      "answer": "自分で机に向かう時間で、中1は週9時間（平日60分・休日120分）、中2は13.5時間、中3は18時間が一つの目安です。塾の授業時間は含めず、平日90分は宿題・暗記・演習・直しに分けます。",
+      "source": "https://kurodaschool.jp/plan/1week-chuugakusei/"
+    },
+    {
+      "question": "模試の復習は、どれくらい時間がかかりますか？",
+      "answer": "自己採点60分・直し120分・類題90分・1か月後の再テスト30分で、1回あたり約5時間です。直す問題は、志望者の中での正答率が5〜7割の問題から30問までに絞ります。",
+      "source": "https://kurodaschool.jp/plan/moshi-fukushuu/"
+    },
+    {
+      "question": "偏差値は、どうやって上げればよいですか？",
+      "answer": "いまの偏差値帯で落としている問題を取れるようにします。40台なら用語と基本例題、50台なら典型問題の2周、60台なら応用と時間配分です。解けなかった問題を1週間後に白紙で解き直すのが、最も効きます。",
+      "source": "https://kurodaschool.jp/plan/hensachi-ageru/"
+    },
+    {
+      "question": "勉強の記録は、何を書けばよいですか？",
+      "answer": "時間（分）・問題数・正答率（％）の3つです。毎日1行、週に1回15分で集計し、翌週の量と難易度を決めます。続かない週は、○×だけに縮めます。",
+      "source": "https://kurodaschool.jp/plan/kiroku/"
+    },
+    {
+      "question": "過去問は、何年分やればよいですか？",
+      "answer": "第一志望は10年分を3周、併願校は3〜5年分を2周、共通テストは3年分＋予想問題が目安です。1年分は試験時間＋その2倍の直しで見積もり、配点の高い科目から年数を決めます。",
+      "source": "https://kurodaschool.jp/plan/kakomon-nannen/"
+    },
+    {
+      "question": "不登校から大学受験するには、何を確認すればよいですか？",
+      "answer": "①在籍校の卒業見込み②調査書に書かれる内容（出席日数・評定）③推薦を使うか、の3つです。出願資格は、在籍校の卒業見込み・高卒認定試験・通信制への転校の3ルートがあります。",
+      "source": "https://kurodaschool.jp/study-guides/futoko-daigaku-juken/"
+    },
+    {
+      "question": "塾に行けないとき、オンラインで代わりになりますか？",
+      "answer": "理由によります。距離・送迎と時間が理由なら、オンラインでほぼ解決します。体調が理由の場合は医師の指示を優先し、1回90分を5・10・20・40・15分に分けて、画面を見続ける時間を短くします。",
+      "source": "https://kurodaschool.jp/study-guides/juku-ikenai-online/"
+    },
+    {
+      "question": "通信制高校から大学受験するとき、何を確認しますか？",
+      "answer": "①卒業に必要な単位数と、レポート・スクーリング・試験の年間の流れ②調査書の記載③推薦を使う場合の校内選考です。計画は、レポートの締切を先に置き、その間に受験勉強を差し込みます。",
+      "source": "https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/"
+    },
+    {
+      "question": "塾が合わない子は、どう合わせればよいですか？",
+      "answer": "大人数・競争・マイペース・質問・先生の相性の5類型に分け、まず塾の中で席・科目数・曜日・担当の4つを調整します。1か月で変わらず3か月続くなら、オンライン個別・家庭教師・自学＋添削へ切り替えます。",
+      "source": "https://kurodaschool.jp/study-guides/juku-awanai-ko/"
+    },
+    {
+      "question": "受験で、親ができることは何ですか？",
+      "answer": "環境・情報・お金・生活の4つです。勉強の中身には口を出さず、不安は事実・推測・願望に分け、分担は情報・お金・生活・声かけで決めます。模試の結果は、返ってきた日に話さず3日置きます。",
+      "source": "https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/"
+    },
+    {
+      "question": "模試の結果票は、どこから見ればよいですか？",
+      "answer": "領域別（大問・分野別）から見ます。次に得点と順位、判定は最後です。判定の記号は模試ごとに定義が違うため、必ず結果票の凡例で合格可能性の幅を確かめてください。",
+      "source": "https://kurodaschool.jp/study-guides/moshi-kekka-mikata/"
+    },
+    {
+      "question": "やる気がない子に、どう声をかければよいですか？",
+      "answer": "始める・続ける・立て直すの3つの段階に分けます。始めるときは「10分だけ」と量を小さく、続けるときは「どこまで進んだ？」と事実を聞き、立て直すときは「次はどうする？」と判断を渡します。",
+      "source": "https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/"
+    },
+    {
+      "question": "共働きで塾代が高いと感じたら、何から見直しますか？",
+      "answer": "月額・年間総額・在籍年数の3つに分け、月謝・教材・講習・交通・入会金の5項目で総額を出します。週2回・往復60分の送迎は年96時間になり、時間もコストとして数えます。",
+      "source": "https://kurodaschool.jp/study-guides/juku-dai-takai-tomobataraki/"
     }
   ],
   "suisenFacts": {
@@ -1683,6 +1758,6 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 425,
+  "pageCount": 440,
   "updated": "2026-12-01"
 }

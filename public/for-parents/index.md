@@ -149,6 +149,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+受験期に親ができることの整理は [受験で親ができること](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)、声かけの型は [子どものやる気を引き出す声かけ](https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/)にまとめています。
+
 ## 保護者の方からよくある質問
 
 今の塾をやめずに、併用できますか？

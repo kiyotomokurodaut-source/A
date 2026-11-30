@@ -122,10 +122,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
 - [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)（出願）
 - [共通テスト利用入試の仕組みと併願戦略](https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/)（出願）
-- [公募推薦の対策](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)（出願）
 
 ## 関連する専門対策ページ
 

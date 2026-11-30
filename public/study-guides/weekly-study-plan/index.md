@@ -181,6 +181,8 @@ LINEで無料相談・登録1分
 
 計画を続けるための記録と見直しは [勉強の習慣がつかないとき](https://kurodaschool.jp/study-guides/benkyou-shuukan/)で扱っています。
 
+計画表を3枚に分ける作り方と、記入の7手順は [受験の計画表の作り方](https://kurodaschool.jp/plan/keikakuhyou/)、学習計画の全体は [受験の学習計画](https://kurodaschool.jp/plan/)にまとめています。
+
 ## よくある質問
 
 ### 週間計画は、まず何から作ればよいですか？

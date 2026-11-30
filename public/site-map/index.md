@@ -185,6 +185,33 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [安いオンライン塾と費用を抑える順番](https://kurodaschool.jp/hikaku/yasui-online/)
 - [塾の助成金と兄弟割引の調べ方](https://kurodaschool.jp/hikaku/joseikin/)
 
+## 不登校・通信制・保護者の学習ガイド
+
+- [不登校から大学受験するときの制度と出願](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)
+- [塾に行けないときのオンラインの使い方](https://kurodaschool.jp/study-guides/juku-ikenai-online/)
+- [通信制高校から大学受験するときの手続き](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)
+- [塾が合わない子のタイプ別の合わせ方](https://kurodaschool.jp/study-guides/juku-awanai-ko/)
+- [受験で親ができること・親のストレス](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)
+- [模試の結果の見方（結果票の読み方）](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)
+- [子どものやる気を引き出す声かけ](https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/)
+- [塾代が高いと感じたとき（共働きの家計）](https://kurodaschool.jp/study-guides/juku-dai-takai-tomobataraki/)
+
+## 受験の学習計画・模試の復習・記録
+
+- [受験の学習計画（ピラー）](https://kurodaschool.jp/plan/)
+- [受験の計画表の作り方（1枚にまとめる）](https://kurodaschool.jp/plan/keikakuhyou/)
+- [中学生の1週間の勉強スケジュール](https://kurodaschool.jp/plan/1week-chuugakusei/)
+- [模試の復習の方法（日程と量の設計）](https://kurodaschool.jp/plan/moshi-fukushuu/)
+- [偏差値を上げる勉強法（正答率帯で決める）](https://kurodaschool.jp/plan/hensachi-ageru/)
+- [勉強の記録のつけ方（3種類だけで足りる）](https://kurodaschool.jp/plan/kiroku/)
+- [過去問は何年分やるか](https://kurodaschool.jp/plan/kakomon-nannen/)
+- [学習計画表の作り方と週間計画（テンプレート）](https://kurodaschool.jp/study-guides/weekly-study-plan/)
+- [大学受験の勉強計画（24時間の週間例）](https://kurodaschool.jp/study-guides/university-study-plan/)
+- [模試の復習（失点原因の整理とシート）](https://kurodaschool.jp/study-guides/mock-exam-review/)
+- [高3の年間スケジュール](https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/)
+- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)
+- [大学受験の計画の4階層（年→月→週→日）](https://kurodaschool.jp/daigaku-juken/keikaku/)
+
 ## 中学受験（塾・受験の進め方）
 
 - [中学受験の塾と週の設計（ピラー）](https://kurodaschool.jp/chugaku-juken/)

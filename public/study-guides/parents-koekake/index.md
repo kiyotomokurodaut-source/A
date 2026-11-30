@@ -95,6 +95,8 @@ LINEで無料相談・登録1分
 
 小6の秋に伸びないときの家庭の役割分担は [小6の秋に伸びないとき](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)にまとめています。
 
+やる気の段階別の声かけと、学年による違いは [子どものやる気を引き出す声かけ](https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/)、親ができることの整理は [受験で親ができること](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)にまとめています。
+
 ## よくある質問
 
 模試の結果が悪かったとき、最初にかける言葉は何がいいですか？

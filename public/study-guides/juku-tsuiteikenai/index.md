@@ -199,6 +199,8 @@ LINEで無料相談・登録1分
 
 個別指導で上がらない場合の5つの数字は [個別指導で成績が上がらないとき](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)で扱っています。
 
+合わない原因がタイプにある場合の調整は [塾が合わない子のタイプ別の合わせ方](https://kurodaschool.jp/study-guides/juku-awanai-ko/)で扱っています。
+
 ## 塾についていけないときについてよくある質問
 
 塾についていけないとき、授業を増やせば解決しますか？

@@ -136,6 +136,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 学校に通いにくい状態での受験の進め方は [不登校から高校受験するとき](https://kurodaschool.jp/koko-juken/futoko/)にまとめています。
 
+通えない理由から形態を選ぶ手順は [塾に行けないときのオンライン](https://kurodaschool.jp/study-guides/juku-ikenai-online/)で扱っています。
+
 ## 高校受験のオンライン塾についてよくある質問
 
 高校受験をオンライン塾だけで乗り切れますか？

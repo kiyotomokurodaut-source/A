@@ -204,7 +204,7 @@ LINEで無料相談・登録1分
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
 - [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（模試）
 - [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
-- [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（模試）
+- [模試の結果の見方](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)（模試）
 
 ## このページの作成者
 

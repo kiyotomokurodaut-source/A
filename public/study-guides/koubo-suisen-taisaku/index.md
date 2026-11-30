@@ -265,7 +265,7 @@ LINEで無料相談・登録1分
 - [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（面接）
 - [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（面接）
 - [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)（小論文）
-- [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
+- [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
 
 ## 書類・面接・小論文を、1つの材料でそろえる。
 

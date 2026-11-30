@@ -33,7 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
-TODAY = "2026-11-29"
+TODAY = "2026-12-01"
 
 START = "<!-- r31:related-guides:start -->"
 END = "<!-- r31:related-guides:end -->"
@@ -291,6 +291,55 @@ OVERRIDES = {
         ("/study-guides/eitango-teichaku/", "英語"),
         ("/study-guides/math-self-solve/", "数学"),
         ("/study-guides/kijutsu-kakenai/", "記述"),
+    ],
+    # 第54弾で新設した8本（題名だけでは近い記事が拾えないため、内容で指定）
+    "/study-guides/futoko-daigaku-juken/": [
+        ("/study-guides/shutsugan-tetsuzuki/", "出願"),
+        ("/study-guides/gokaku-happyo-tetsuzuki/", "出願"),
+        ("/study-guides/suisen-fuan-fugoukaku/", "推薦"),
+        ("/study-guides/tsushinsei-daigaku-juken/", "通信制"),
+    ],
+    "/study-guides/tsushinsei-daigaku-juken/": [
+        ("/study-guides/futoko-daigaku-juken/", "不登校"),
+        ("/study-guides/shutsugan-tetsuzuki/", "出願"),
+        ("/study-guides/suisen-fuan-fugoukaku/", "推薦"),
+        ("/study-guides/sogogata-ippan-ryoritsu/", "総合型"),
+    ],
+    "/study-guides/juku-ikenai-online/": [
+        ("/study-guides/dokugaku-susumekata/", "塾なし"),
+        ("/study-guides/koukou-juken-online-juku/", "オンライン"),
+        ("/study-guides/juku-awanai-ko/", "塾選び"),
+        ("/study-guides/tsushinsei-daigaku-juken/", "通信制"),
+    ],
+    "/study-guides/juku-awanai-ko/": [
+        ("/study-guides/juku-awanai-sign/", "サイン"),
+        ("/study-guides/juku-tsuiteikenai/", "塾選び"),
+        ("/study-guides/tenjuku-demerit/", "転塾"),
+        ("/study-guides/tenjuku-timing/", "転塾"),
+    ],
+    "/study-guides/juken-oya-dekirukoto/": [
+        ("/study-guides/parents-university-exam/", "保護者"),
+        ("/study-guides/parents-koekake/", "保護者"),
+        ("/study-guides/parents-mock-exam-bad-result/", "保護者"),
+        ("/study-guides/kodomo-yaruki-koekake/", "保護者"),
+    ],
+    "/study-guides/moshi-kekka-mikata/": [
+        ("/study-guides/mock-exam-review/", "模試"),
+        ("/study-guides/parents-mock-exam-bad-result/", "模試"),
+        ("/study-guides/parents-mock-exam-hantei/", "模試"),
+        ("/study-guides/shiboukou-sageru/", "模試"),
+    ],
+    "/study-guides/kodomo-yaruki-koekake/": [
+        ("/study-guides/parents-koekake/", "保護者"),
+        ("/study-guides/chuugakusei-yaruki/", "メンタル"),
+        ("/study-guides/yaruki-tatenaoshi/", "メンタル"),
+        ("/study-guides/juken-oya-dekirukoto/", "保護者"),
+    ],
+    "/study-guides/juku-dai-takai-tomobataraki/": [
+        ("/study-guides/juku-hiyo-souba/", "費用"),
+        ("/study-guides/koukou-juku-hiyo/", "費用"),
+        ("/study-guides/chugaku-juku-hiyo/", "費用"),
+        ("/study-guides/yobiko-vs-kojinjuku/", "塾選び"),
     ],
 }
 

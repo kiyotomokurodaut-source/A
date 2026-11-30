@@ -119,6 +119,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+結果票の5つの数字の読み方は [模試の結果の見方](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)、復習を1週間で回す日程は [模試の復習の方法](https://kurodaschool.jp/plan/moshi-fukushuu/)にまとめています。
+
 ## よくある質問
 
 ### 模試の復習は、どこから始めればよいですか？

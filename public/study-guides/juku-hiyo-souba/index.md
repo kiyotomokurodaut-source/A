@@ -170,6 +170,8 @@ LINEで無料相談・登録1分
 
 文部科学省の学習塾費を月あたりに直す計算と、月謝の内訳5項目は [個別指導塾の月額相場](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)で扱っています。
 
+送迎の時間をコストとして数え、家計の線を決める手順は [塾代が高いと感じたとき](https://kurodaschool.jp/study-guides/juku-dai-takai-tomobataraki/)で扱っています。
+
 ## 塾の費用についてよくある質問
 
 塾の費用の平均は、いくらですか？

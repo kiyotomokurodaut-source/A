@@ -202,6 +202,8 @@ LINEで無料相談・登録1分
 
 サインが2つ以上続いたときに、いつ移るかの判断は [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)で扱っています。
 
+サインが出たあと、タイプ別にどう合わせるかは [塾が合わない子のタイプ別の合わせ方](https://kurodaschool.jp/study-guides/juku-awanai-ko/)で扱っています。
+
 ## 塾が合わないサインについてよくある質問
 
 塾が合わないサインは、どこを見れば分かりますか？

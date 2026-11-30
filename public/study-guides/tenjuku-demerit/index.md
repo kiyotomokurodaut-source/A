@@ -197,6 +197,8 @@ LINEで無料相談・登録1分
 
 いつ移るか（学期の区切りと費用の二重）は [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)で扱っています。
 
+移る前に、タイプを確かめて調整する手順は [塾が合わない子のタイプ別の合わせ方](https://kurodaschool.jp/study-guides/juku-awanai-ko/)にまとめています。
+
 ## 転塾のデメリットについてよくある質問
 
 転塾すると、費用はどのくらい重なりますか？

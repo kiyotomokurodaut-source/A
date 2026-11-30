@@ -31,7 +31,57 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 塾の形態選びと費用の読み方は [塾の形態比較](https://kurodaschool.jp/hikaku/)に、成績が上がらない・伸びないの切り分けは [中学生の成績](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)・ [塾に行っても上がらない](https://kurodaschool.jp/study-guides/juku-ittemo-nobinai/)の2本にまとめています。
 
+計画表・週間スケジュール・模試の復習・記録・過去問の回し方は [受験の学習計画](https://kurodaschool.jp/plan/)に、不登校・通信制からの受験は [不登校から大学受験](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)・ [通信制から大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)、保護者の関わり方は [受験で親ができること](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)にまとめています。
+
 ## テーマ別の学習ガイド一覧
+
+計画・復習
+
+### [模試の結果の見方｜黒田塾](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)
+
+結果票の5つの数字と、判定の読み方。
+
+保護者・学習支援
+
+### [不登校から大学受験するとき｜黒田塾](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)
+
+出願資格・調査書・学習の組み方。
+
+塾選び
+
+### [塾に行けないときのオンライン｜黒田塾](https://kurodaschool.jp/study-guides/juku-ikenai-online/)
+
+理由別に、オンラインで埋められること。
+
+保護者・学習支援
+
+### [通信制高校から大学受験するとき｜黒田塾](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)
+
+単位・レポート・調査書の確認。
+
+塾選び
+
+### [塾が合わない子のタイプ別の合わせ方｜黒田塾](https://kurodaschool.jp/study-guides/juku-awanai-ko/)
+
+5類型と、調整と代わりの選び方。
+
+保護者・学習支援
+
+### [受験で親ができること｜黒田塾](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)
+
+できること4つと、親のストレスの分け方。
+
+保護者・学習支援
+
+### [子どものやる気を引き出す声かけ｜黒田塾](https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/)
+
+3つの段階と、場面別の言い換え。
+
+塾選び
+
+### [塾代が高いと感じるとき（共働き）｜黒田塾](https://kurodaschool.jp/study-guides/juku-dai-takai-tomobataraki/)
+
+月額・年間・年数と、送迎の時間。
 
 塾選び
 
