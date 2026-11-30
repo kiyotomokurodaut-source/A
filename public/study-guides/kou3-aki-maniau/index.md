@@ -88,7 +88,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
 - [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)（）
 - [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
-- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
+- [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)（）
 
 ## 関連する学習ガイド
 

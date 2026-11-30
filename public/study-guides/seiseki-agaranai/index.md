@@ -126,6 +126,7 @@ LINEで無料相談・登録1分
 
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（習慣）
 - [新高3の春休みの勉強法](https://kurodaschool.jp/study-guides/spring-break-shin-kou3/)（習慣）
+- [高校受験の定期テスト対策](https://kurodaschool.jp/study-guides/koukou-teiki-test/)（習慣）
 - [ケアレスミスの減らし方](https://kurodaschool.jp/study-guides/careless-mistake/)（習慣）
 
 ## 関連する専門対策ページ

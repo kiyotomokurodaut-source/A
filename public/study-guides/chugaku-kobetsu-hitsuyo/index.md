@@ -84,7 +84,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験・塾選び）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験・塾選び）
 - [中学受験の集団塾フォロー](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)（中学受験・塾選び）
-- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
+- [中学受験で塾と家庭教師を併用するときの役割分担](https://kurodaschool.jp/study-guides/chugaku-heiyo/)（中学受験・塾選び）
 
 ## 関連する学習ガイド
 

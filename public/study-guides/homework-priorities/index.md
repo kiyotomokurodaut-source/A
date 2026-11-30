@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 中学受験の宿題が終わらないとき
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月15日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月15日 ｜ 更新日：2026年11月29日
 
 宿題が残ると、「もっと速く」「集中して」と言いたくなります。しかし、課題量が時間に収まらないのか、理解の段階で止まっているのかによって、必要な対応は違います。最初に、どこで時間を使っているかを確かめます。
 
@@ -161,8 +161,8 @@ LINEで無料相談・登録1分
 
 - [中学受験に個別指導は必要か](https://kurodaschool.jp/study-guides/chugaku-kobetsu-hitsuyo/)（中学受験・塾選び）
 - [中学受験の集団塾フォロー](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)（中学受験・塾選び）
+- [中学受験で塾と家庭教師を併用するときの役割分担](https://kurodaschool.jp/study-guides/chugaku-heiyo/)（中学受験・塾選び）
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
-- [中学受験は小5からで間に合うか](https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/)（中学受験）
 
 ## 関連する専門対策ページ
 

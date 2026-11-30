@@ -79,7 +79,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
 - [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験）
-- [中学受験2027](https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/)（中学受験）
+- [中学受験の算数の計算ミスと単元のつまずきを減らす方法](https://kurodaschool.jp/study-guides/chugaku-sansu-miss/)（中学受験）
 
 ## 関連する学習ガイド
 

@@ -89,7 +89,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
 - [MARCHの受験科目](https://kurodaschool.jp/study-guides/march-exam-subjects/)（）
-- [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
 - [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
 
 ## 関連する学習ガイド

@@ -184,7 +184,7 @@ LINEで無料相談・登録1分
 - [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験）
 - [中学受験は小5からで間に合うか](https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/)（中学受験）
-- [中学受験に個別指導は必要か](https://kurodaschool.jp/study-guides/chugaku-kobetsu-hitsuyo/)（中学受験）
+- [中学受験の算数の計算ミスと単元のつまずきを減らす方法](https://kurodaschool.jp/study-guides/chugaku-sansu-miss/)（中学受験）
 
 ## 関連する専門対策ページ
 

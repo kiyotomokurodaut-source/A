@@ -84,10 +84,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [高校受験の定期テスト対策](https://kurodaschool.jp/study-guides/koukou-teiki-test/)（内申）
+- [高校受験は中1・中2から何をするか](https://kurodaschool.jp/study-guides/koukou-chu1-chu2/)（内申）
 - [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
 - [高校受験で内申が足りないときの対策と判断手順](https://kurodaschool.jp/study-guides/naishin-tarinai/)（内申）
-- [内申の計算方法](https://kurodaschool.jp/study-guides/naishin-keisan/)（内申）
-- [評定平均の計算方法と足りない時の対策](https://kurodaschool.jp/study-guides/hyotei-heikin/)（内申）
 
 ## 関連する学習ガイド
 
