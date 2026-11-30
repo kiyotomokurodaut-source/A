@@ -132,3 +132,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E3%81%AA%E3%82%93%E3%81%A8%E3%81%AA%E3%81%8F%E5%A1%BE%E3%81%AB%E9%80%9A%E3%81%84%E7%B6%9A%E3%81%91%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%81%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-juku-nantonaku&source=r28anx#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+
+## 「なんとなく」の点検をまとめたハブページ
+
+4類型への分解、見分け方チェックリスト、辞める・続ける・変えるの判断基準は、ハブページ [なんとなく塾に通っている方へ](https://kurodaschool.jp/nantonaku/)にまとめています。あわせて確認してください。
