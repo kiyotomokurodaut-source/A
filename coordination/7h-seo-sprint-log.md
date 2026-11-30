@@ -493,3 +493,81 @@
 ## 7. コミット
 
 - `SEO第52弾: C03大学受験の残り5本でピラーを完成し、志望校別の数学 /school/ 5本とC05/C06の学習ガイド5本を新設（ローカル完結・pushなし）`
+
+---
+
+# 第7走者（第53弾）: P5形態比較ピラー `/hikaku/` 9本＋C05/C06の学習ガイド3本
+
+- 作業ディレクトリ: `repos/A`（ローカル `main`）。**pushなし・IndexNowなし。**
+- 計画: `handoffs/🚀-第53弾-p5形態比較-hikaku-c07-c08費用-c05-c06残り/plan.md`
+- 設計書: `attachments/2026-12-01/Pasted text-2ece8f93bd1143e5a932163c2c4f3a6e.txt`
+- 生成: `tools/s53_generate.py`（`--check` で仕様のみ確認）／共通部品 `tools/s53_common.py`／ページ定義 `s53_hikaku_{a,b,c}.py`・`s53_guides_{a,b}.py`
+
+## 1. P5 形態比較ピラー `/hikaku/` と配下8本（C07/C08）
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `/hikaku/`（ピラー） | 塾 形態 比較 | 6,081字 | 6 | 13 |
+| 2 | `/hikaku/online-demerit/` | オンライン塾 デメリット／怖い | 4,973字 | 6 | 12 |
+| 3 | `/hikaku/kateikyoshi-juku/` | 家庭教師 塾 比較 | 4,704字 | 6 | 12 |
+| 4 | `/hikaku/online-ryoukin/` | オンライン個別指導 料金 | 5,211字 | 6 | 12 |
+| 5 | `/hikaku/erabikata-chugakusei/` | 塾 選び方 中学生 | 4,119字 | 6 | 12 |
+| 6 | `/hikaku/taiken-jugyo/` | 塾 体験授業 聞くこと／面談 服装 | 4,318字 | 6 | 12 |
+| 7 | `/hikaku/kobetsu-getsu-souba/` | 個別指導塾 月額 相場／塾 月謝 平均 中学生 | 4,877字 | 6 | 11 |
+| 8 | `/hikaku/yasui-online/` | 塾 安い オンライン／費用 抑える | 4,320字 | 6 | 12 |
+| 9 | `/hikaku/joseikin/` | 塾 助成金 自治体／兄弟割引 | 4,340字 | 6 | 11 |
+
+- ピラーは4形態を「進度を決める人・質問・計画と進捗・費用の作り方」の5軸で並べ、**「授業・計画・添削のどれを外に任せるか」から形態を絞る**構成。`CollectionPage.hasPart` 8。記事一覧（配下8本＋既存比較7本）はFAQの後・まとめの前に置き、本文リンクは13本に保った。
+- 棲み分け（既存は残して双方向リンク）: `kobetsu-vs-shudan`（個別vs集団の向き不向き）↔ `/hikaku/`（4形態×5軸と任せる範囲）／`online-vs-taimen`（6軸の比較）↔ `online-demerit`（デメリット5領域と契約前7項目）／`yobiko-vs-kojinjuku`（予備校vs個人塾）↔ `kateikyoshi-juku`（時給型と月謝型の費用換算・受験情報の持ち方）／`choosing-a-juku`（4形態の選び方・体験の質問）↔ `erabikata-chugakusei`（中学生の目標別）・`taiken-jugyo`（12の質問・服装・断り方）／`online-tutoring-fees`（月額の内訳と追加費用）↔ `online-ryoukin`（学年×回数×期間の総額計算・形態横断）／`juku-hiyo-souba`・`private-tutoring-fees`（相場の読み方）↔ `kobetsu-getsu-souba`（月謝5項目と1回あたり換算）／`juku-iminashi`・各費用ページ ↔ `yasui-online`（削る7順番・削らない3つ）／`gakuhi` ↔ `joseikin`（制度の種類と窓口確認手順）。
+- 数値は**黒田塾の公開料金**（5プラン・1回あたり換算・12か月・年間一括10か月分）と**文部科学省「令和5年度子供の学習費調査」の学習塾費**（公立小75,194円／中230,385円・中1 133,647・中2 213,759・中3 341,220／公立高全日制147,140円、支出した家庭の平均）だけ。**他塾の月謝・時給・合格実績・偏差値、自治体助成の額・要件は一切書いていない**（助成は「自治体サイト→教育委員会→電話→申請時期」の4ステップと窓口で聞く5質問、必要書類、兄弟割引の見方4点まで）。黒田塾は**入塾金なし・年間一括2か月分無料・兄弟割引は設けていない**と明記。
+
+## 2. C05/C06 の学習ガイド3本
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
+| --- | --- | --- | --- | --- | --- |
+| 10 | `/study-guides/chuugakusei-juku-seiseki/` | 塾 成績 上がらない 中学生 | 4,881字 | 6 | 10 |
+| 11 | `/study-guides/juku-ittemo-nobinai/` | 塾 行っても 成績 上がらない／効果 ない | 4,482字 | 6 | 12 |
+| 12 | `/study-guides/tenjuku-timing/` | 転塾 タイミング／辞めさせたい 親 | 4,356字 | 6 | 12 |
+
+- 12本の合計 **56,645字・FAQ 72問**。全ページに「合格を保証するものではありません」を統一して入れ、著者ボックス＋更新日2026-12-01を自動付与（`s48` の組み立て）。
+- `chuugakusei-juku-seiseki` は「定期テスト／実力テスト／内申」の3分岐＋5教科の学年別配分＋内申の材料4つ。`shogakusei-juku-seiseki`（小学生）と `seiseki-agaranai`（原因の切り分け）は残して双方向リンク。
+- `juku-ittemo-nobinai` は**効果を5つの数字で測る**（自分で解いた問題数・解き直しの正答率・提出率・単元別正答率・得点帯）＋原因を量・質・時期に分ける＋塾に伝える3つ。`juku-iminashi`（通う意味）とは別軸。
+- `tenjuku-timing` は**5つのサイン（2つ以上が3か月続く）＋学期の区切り（3月・7月・12月）＋費用の二重（入会金・教材・講習）**。`tenjuku-demerit`（デメリット）・`juku-yameru-timing`（辞める判断）・`juku-yametai-tsutaekata`（伝え方）へ分岐。
+
+## 3. 導線・AIO
+
+- `/site-map/` に「塾の形態比較・費用」の節（ピラー＋8本、`s53:hikaku-site-map`）を追加。
+- `/study-guides/` にカード3本とC05/C06の案内（`s53:guides-note`）。`guides_itemlist_r31` で ItemList を **139→142件**。
+- 既存23ページに文脈リンク（`s53:xlink`）: `kobetsu-vs-shudan`・`online-vs-taimen`・`yobiko-vs-kojinjuku`・`choosing-a-juku`・`online-tutoring-fees`・`private-tutoring-fees`・`juku-hiyo-souba`・`koukou-juku-hiyo`・`online-tutoring-vs-agency`・`gakuhi`・`/chugaku-juken/juku-yasui/`・`seiseki-agaranai`・`juku-iminashi`・`kobetsu-seiseki-agaranai`・`shogakusei-juku-seiseki`・`teiki-test-juken-ryoritsu`・`koukou-naishin`・`tenjuku-demerit`・`juku-yameru-timing`・`juku-awanai-sign`・`juku-yametai-tsutaekata`・`/nantonaku/kaeru/`・`/juku/`。
+- `build.py` に `HIKAKU_PATHS`（9）、`CLUSTER_SECTIONS` と `llms.txt` のグループに「塾の形態比較・費用」、`facts_qa()` を **199→211問**（piller・デメリット・家庭教師・料金換算・中学生の選び方・体験・月謝平均・費用を抑える・助成金・中学生の成績・効果測定・転塾の12問）。
+- 台帳: sitemap **413→425URL**・HTML **414→426ページ**・`.md` **413→425本**・feed **220→232件**・facts Q&A **211問**。
+
+## 4. 検査（ローカル）
+
+| 検査 | 結果 |
+| --- | --- |
+| `build.py --check` | PASS（sitemap 425URL・426ページ・MD 425本・feed 232件・facts 211問） |
+| `seo_guard_r17` | errors 0（html 426 / sitemap 425） |
+| `validate_release_r23` | 426ページ PASS |
+| `seo_aio_meo_audit` | **82/82 PASS**（WARN 0・FAIL 0） |
+| `seo_deep_audit_r32` | 59 PASS / 3 WARN / **0 FAIL**（#104 `/contact/` 69KB・#108 immutable・#110 `/study-guides/` 236KB＝いずれも既存WARN） |
+| `related_links_r31` / `faq_schema_r28` / `guides_itemlist_r31` | 差分0（fewer than 3 links 0・FAQ更新0・ItemList 142） |
+| `s48_line_cta --check` | 更新0・固定バー422ページ（法務3ページと404は対象外） |
+| `s53_generate.py` | 12ページ生成・問題0件（本文 56,645字） |
+
+- 途中で直した点: ①`s48_common.render` が `cta_old="private-tutoring-fees"` を slug に置換するため、本文・関連リンクに `/study-guides/private-tutoring-fees/` を書くと `/study-guides/<slug>/` に化けて dead link になる（2ページで発生→`/pricing/` に差し替え）。②ページ定義の `sections` は `+ tbl(...),` のあとにカンマを置くとタプルになるため、`s53_generate._norm_spec` で連結して1本の文字列にそろえた。③`/hikaku/yasui-online/` のH1がtitleの主題語を含まず deep #123 のWARNが出たため、「塾は安いオンラインが得か。費用を抑えるなら『削る順番』で決める」に修正。④学習ガイド3本に「？」付きH3を各1つ追加（#26）。⑤`juku-ittemo-nobinai`・`tenjuku-timing` に文部科学省の出典リンクを追加（#127の外部出典）。
+- **副作用として記録**: `related_links_r31` を回した結果、既存26ガイドの「あわせて読みたい学習ガイド」の選定が入れ替わった（新規ページの被リンクをならす仕様）。本文・日付の変更はなし。
+
+## 5. 申し送り（第54弾へ）
+
+1. **pushは禁止のまま。** ローカル `main` は本コミットまで。`origin/main` との分岐は残っており、公開時にマージが必要。**マージ後に `python3 tools/merge_dup_kyutei_r49.py` を1回実行**（忘れると `/specialty/kyutei/` の重複が復活）。
+2. **第54弾の担当（設計書の残り）**: C14学習計画6語（`受験 計画表 作り方`・`1週間 勉強 スケジュール 中学生`・`模試 復習 方法`・`偏差値 上げる 勉強法`・`勉強 記録 つけ方`・`過去問 何年分`）、C15不登校/独学/通信6語（`不登校 高校受験`・`不登校 大学受験`・`塾 行けない オンライン`・`独学 大学受験 可能`・`通信制 大学受験`・`塾 合わない 子`）、C17保護者4語（`受験 親 できること`・`受験 親 ストレス`・`模試 結果 見方`・`子ども やる気 声かけ`）。C05/C06・C07・C08は本弾で完了。
+3. **カニバリ監視（GSCで表示が出たら改題を検討）**: `/hikaku/online-ryoukin/` と `study-guides/online-tutoring-fees`／`/hikaku/kobetsu-getsu-souba/` と `juku-hiyo-souba`・`private-tutoring-fees`・`koukou-juku-hiyo`／`/hikaku/erabikata-chugakusei/`・`taiken-jugyo` と `choosing-a-juku`／`/hikaku/` と `kobetsu-vs-shudan`・`online-vs-taimen`／`juku-ittemo-nobinai` と `juku-iminashi`・`seiseki-agaranai`／`chuugakusei-juku-seiseki` と `seiseki-agaranai`・`shogakusei-juku-seiseki`／`tenjuku-timing` と `tenjuku-demerit`・`juku-yameru-timing`・`nantonaku/yameru-timing`。
+4. **`/hikaku/` の拡張**: 設計書のC07は8語で完了。形態別の追加（集団塾の選び方・予備校の費用など）は `s53_common.HIKAKU_CHILDREN` に追記して `python3 tools/s53_generate.py` を再実行すると、記事一覧・`hasPart`・`/site-map/`・`/llms.txt`（`build.py` の `HIKAKU_PATHS` は手で追記）が同時に更新される。
+5. `#110`（`/study-guides/` 234→236KB）はカード3本と案内の分。新規12ページは中央値122KBの範囲内で、追加WARNはない。次の改善はCSS/JSの読み込み整理。
+6. 新規ページもOG画像は `/og/study-guides.png` を共用。専用カードは `tools/make_og_card.py`。
+7. **公開判断は黒田さん。** Netlifyクレジットの残量を見て push するか決める。
+
+## 6. コミット
+
+- `SEO第53弾: P5形態比較ピラー /hikaku/ とC07/C08の8本、C05/C06の学習ガイド3本を新設（ローカル完結・pushなし）`
