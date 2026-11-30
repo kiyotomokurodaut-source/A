@@ -959,3 +959,52 @@
 8. GSCで次のカニバリを監視し、表示が競合したら改題: `/school/kyodai-*` と `/specialty/kyodai/`（総合）／`/school/hitotsubashi-*` と `/specialty/hitotsubashi/`／`/school/keio-eigo/` と `/specialty/keio/`・`/specialty/waseda-eigo/`／`/school/kyodai-kokugo/` と `/subject/{gendaibun,kobun,kanbun}/`／`/school/kyodai-eigo/` と `/study-guides/todai-english-*`（時間配分の記録法を共用しているため）。
 9. 新ページのOG画像は `/og/study-guides.png` を共用中。専用カードを作る場合は `tools/make_og_card.py`。
 10. `/study-guides/` の初期表示重量（#110・243KB）は据え置き。次の改善はCSS/JSの読み込み整理（`site-r13`・`conversion-r14`・`growth-r20` の統合）。
+
+---
+
+# 第58弾（追加走者）: 大学別の推薦・総合型 10大学ページ＋AIO強化
+
+日付: 2026-12-01（7時間マラソン終了後の追加走者）。**ローカル完結・pushなし。**
+
+## 1. 作ったもの
+
+| ページ | 本文 | FAQ | リンク |
+| --- | --- | --- | --- |
+| `/suisen/`（ハブ） | 5,913字 | 6 | 12 |
+| `/suisen/waseda/` | 6,712字 | 6 | 10 |
+| `/suisen/keio/` | 6,671字 | 6 | 12 |
+| `/suisen/meiji/` | 6,317字 | 6 | 12 |
+| `/suisen/chuo/` | 6,312字 | 6 | 12 |
+| `/suisen/aoyama-gakuin/` | 6,303字 | 6 | 12 |
+| `/suisen/rikkyo/` | 6,225字 | 6 | 12 |
+| `/suisen/tokyo-rika/` | 6,123字 | 6 | 12 |
+| `/suisen/sophia/` | 6,114字 | 6 | 12 |
+| `/suisen/tsukuba/` | 6,003字 | 6 | 12 |
+| `/suisen/hosei/` | 5,813字 | 6 | 12 |
+
+合計 **68,506字・FAQ 66問**。
+
+## 2. 設計（7節の共通構成）
+
+①方式名と出願時期の表 → ②出願から逆算したカレンダー → ③書類（課題レポート・自己推薦書・探究課題レポート）→ ④2次選考（小論文・学科試問・口頭試問・面接）→ ⑤併願・専願 → ⑥黒田塾での進め方と料金 → ⑦失敗パターン。各H2直下に40〜60字の Answer Island。
+
+## 3. 数値の線引き
+
+公式入試情報ページと2027年度募集要項で確認できる「方式名・出願時期・選考要素・併願の可否」だけを書いた。必要評定の具体値・合格最低点・確定出願日は要項の記載を超えない。各ページに大学公式リンクと「最新の募集要項を必ずご確認ください」「合格を保証するものではありません」。
+
+## 4. AIO
+
+- Answer Island: 新11ページ＋`/specialty/suisen/`・`/specialty/sogogata/`（各9か所）。`tools/s58_audit.py` でFAIL 0。
+- robots.txt: GPTBot／OAI-SearchBot／ClaudeBot／PerplexityBot／Google-Extended はすべて許可済み（変更なし）。
+- llms.txt: 11ページ掲載＋`build.py` に節「大学別の推薦・総合型（10大学）」と `SUISEN_PATHS`。
+- 対応科目: 56ページの「理科は指導対象外です」を「理科は中学受験・高校受験・共通テストのレベルまでで、大学二次試験レベルは指導対象外」に統一（生成元 `generate_region_pages_r24.py` も修正）。9ページの無条件表記も二次レベルの限定つきに修正。/pricing/ は正本のため変更なし。
+
+## 5. 検査
+
+`build.py --check` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 480ページ／`seo_aio_meo_audit` 82/82 PASS／`seo_deep_audit_r32` 59 PASS・3 WARN・0 FAIL（既存WARNのみ）／`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` 差分0／`s58_audit` FAIL 0。sitemap 468→479URL。
+
+## 6. 追加・変更したファイル
+
+- 新規ツール: `tools/s58_common.py`・`s58_pages_a.py`・`s58_pages_b.py`・`s58_generate.py`・`s58_aio.py`・`s58_audit.py`
+- `build.py`: `SUISEN_PATHS`・llms/llms-full の節・`facts.json` の `schoolSuisen`（8大学追加・`univPages`）
+- 生成元修正: `tools/generate_region_pages_r24.py`（対応科目の文）

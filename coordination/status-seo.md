@@ -2944,3 +2944,20 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 469ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（既存WARNのみ）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` 差分0。
 7. **コミット**: `fce8bef`。
 8. **公開前後**: マージ → `merge_dup_kyutei_r49.py` → `s57_school_cross.py` → `s48_line_cta.py` → `build.py` → 全検査 → push後 IndexNow。カニバリ監視は `/school/kyodai-*` と `/specialty/kyodai/` ほか（総括の10項目）。
+
+## 第58弾 記録（2026-12-01・ローカルコミット・push待機）
+
+依頼（`handoffs/🚀-第58弾-大学別-推薦対策10大学ページ-aio強化-answer-isla/plan.md`）: 4層の堀戦略のP1-9。大学別の推薦・総合型対策10ページと `/suisen/` ハブを新設し、AIO（Answer Island・対応科目表記・AIクローラ）を点検した。**push・IndexNowはしない。**
+
+1. **`/suisen/` ハブ＋10大学**: `waseda`（6,712字）・`keio`（6,671字）・`sophia`（6,114字）・`meiji`（6,317字）・`aoyama-gakuin`（6,303字）・`rikkyo`（6,225字）・`chuo`（6,312字）・`hosei`（5,813字）・`tokyo-rika`（6,123字）・`tsukuba`（6,003字）。ハブ5,913字。11ページ合計 **68,506字・FAQ 66問**（各6問、JSON-LDと同一配列から生成）。
+2. **軸足**: 各大学「①方式名と出願時期（表）②出願から逆算したカレンダー③書類④2次選考（小論文・学科試問・口頭試問・面接）⑤併願・専願⑥黒田塾での進め方と料金⑦失敗パターン」。既存の `/specialty/suisen/`（サービス・評定と選考の両立）・`/specialty/sogogata/`（軸作り）・`/specialty/<大学>/`（配点・学部別）とは双方向リンクで分けた。
+3. **数値の線引き（重要）**: 方式名・出願時期・選考要素・併願の可否は、各大学の公式入試情報ページと2027年度（令和9年度）募集要項で確認できる範囲だけ。**必要評定の具体値・合格最低点・今年度の確定出願日は要項に書かれている範囲を超えて書いていない**。各ページに大学公式ページへの外部リンク（`rel="noopener"`・2026-12-01に到達確認）と「最新の募集要項を必ずご確認ください」「合格を保証するものではありません」を明記。主な一次情報: 早稲田「地域探究・貢献入試 2027年度入学試験要項」（出願9/1〜10、1次10/9、2次10/25 12:00–14:00の120分、共通テスト300点中240点以上、専願でない・学部併願不可）・慶應「法学部FIT入試2027年度募集要項」（8/3〜9/3出願、A方式9/19・B方式9/20、各学科最大80名）・同「文学部自主応募制」（120名、10/1〜20、11/22）・上智「推薦入学試験（公募制）」（11/1〜5、11/28、12/10）・明治「文学部／理工学部 自己推薦特別入学試験要項」・中央「文学部8_1.pdf／理工3学部7_1.pdf」・法政「GIS入試ガイド2027」・東京理科「2027年度総合型選抜募集要項」・筑波「令和9年度推薦入試学生募集要項」。
+4. **AIO強化**:
+   - **Answer Island**: 新10ページ＋ハブの全本文H2直下に40〜60字の結論言い切り（`<p class="s58-island">`）。主要推薦ピラー `/specialty/suisen/`・`/specialty/sogogata/` にも各9か所を追加。CTA・記事一覧・FAQ見出し・まとめ見出しは「答えを書く節ではない」ため対象外として明示（`tools/s58_audit.py` が点検、FAIL 0）。
+   - **AIクローラ**: `robots.txt` の GPTBot・OAI-SearchBot・ClaudeBot・PerplexityBot・Google-Extended はすべて `Allow: /` 済み（`build.py` の `AI_CRAWLERS` 由来、変更不要）。`llms.txt` に11ページを掲載し、`build.py` に `SUISEN_PATHS`（11）と llms の節「大学別の推薦・総合型（10大学）」を追加。
+   - **Courseスキーマ**: 新ページは WebPage／Article／BreadcrumbList／FAQPage（ハブは＋CollectionPage・`hasPart` 10件）で、記事ページに Service／Course は付けない方針のまま。Course/Offer は主要サービス7ページに実装済み（診断#47 PASS）。
+5. **対応科目表記の統一**: 地域・駅ページ56ページの「英語・数学・国語・社会・小論文が担当科目です。理科は指導対象外です。」（46ページ）と「〜社会が担当科目です。理科は指導対象外です。」（10ページ）が、`/pricing/`・`/faq/`・`facts.json` の「理科は中学受験・高校受験・共通テストのレベルまで」と矛盾していたため、**「理科は中学受験・高校受験・共通テストのレベルまでで、大学二次試験レベルは指導対象外」**に修正。生成元 `tools/generate_region_pages_r24.py` も同じ文に修正。さらに9ページ（icu・keio-keizai・miyagi・ochanomizu・saitama・tokyo-gakugei・toyama・igakubu-buntan・shizuoka）の無条件「理科は指導対象外です」を「大学二次試験レベルの理科は指導対象外です」に限定（FAQ JSON-LDも同時に更新）。**公開中の `/pricing/` の文言は正しいため変更していない。**
+6. **`facts.json`**: `schoolSuisen` に sophia・meiji・aoyama・rikkyo・chuo・hosei・tokyoRika・tsukuba の8件を追加し、waseda・keio の `source` を新ページに更新、`march.calls` を正式名称に、`univPages`（11）を追加。waseda の「2028年度以降は募集停止」はスポーツ科学部の話と明示。
+7. **導線**: `/site-map/`（`s58:site-map`）・`/specialty/suisen/`・`/specialty/sogogata/`（`s58:pillar-link`）・`/daigaku-juken/`（`s58:daigaku-link`）・各 `/specialty/<大学>/`（`s58:xlink`・10ページ）。
+8. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 480ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（#104・#108・#110はいずれも既存WARN）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` 差分0、`s58_audit` FAIL 0。sitemap **468→479URL**・HTML 480ページ・`.md` 479本・feed **286件**。
+9. **申し送り**: ①残り大学は `/suisen/<slug>/` に同じ7節構成で追加できる（`s58_pages_a/b.py` の辞書を1件足して `tools/s58_generate.py` を再実行。`s58_common.UNIVS` に追記するとハブ・サイトマップ・llms・facts が同時に更新）。②早稲田の課題レポート5項目は要項別紙の様式に沿うが、様式の改訂があれば本文も直す。③`/specialty/korakuen/` など駅ページ10枚は生成元ツールが残っていないため、文言はHTML直接修正（再生成時は上書きに注意）。

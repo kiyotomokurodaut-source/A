@@ -141,6 +141,8 @@ LINEで無料相談・登録1分
 
 学部ごとに違う英語の形式と時間配分は [慶應英語の時間配分](https://kurodaschool.jp/school/keio-eigo/)で、学部カルテの作り方から扱っています。
 
+この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [慶應義塾大学の推薦・総合型対策](https://kurodaschool.jp/suisen/keio/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)・ [明治大学](https://kurodaschool.jp/suisen/meiji/)もあわせてご覧ください。
+
 ## 慶應対策についてよくある質問
 
 小論文の添削だけを集中的にお願いできますか？

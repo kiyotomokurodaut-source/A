@@ -457,3 +457,17 @@ LINEで無料相談・登録1分
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=site-map&source=r27#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 大学別の推薦・総合型対策（10大学の方式と出願時期）
+
+- [大学別の推薦・総合型対策（ハブ）](https://kurodaschool.jp/suisen/)
+- [早稲田大学の推薦・総合型対策](https://kurodaschool.jp/suisen/waseda/)
+- [慶應義塾大学の推薦・総合型対策](https://kurodaschool.jp/suisen/keio/)
+- [上智大学の推薦・総合型対策](https://kurodaschool.jp/suisen/sophia/)
+- [明治大学の推薦・総合型対策](https://kurodaschool.jp/suisen/meiji/)
+- [青山学院大学の推薦・総合型対策](https://kurodaschool.jp/suisen/aoyama-gakuin/)
+- [立教大学の推薦・総合型対策](https://kurodaschool.jp/suisen/rikkyo/)
+- [中央大学の推薦・総合型対策](https://kurodaschool.jp/suisen/chuo/)
+- [法政大学の推薦・総合型対策](https://kurodaschool.jp/suisen/hosei/)
+- [東京理科大学の推薦・総合型対策](https://kurodaschool.jp/suisen/tokyo-rika/)
+- [筑波大学の推薦・総合型対策](https://kurodaschool.jp/suisen/tsukuba/)

@@ -120,6 +120,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [法政大学の推薦・総合型対策](https://kurodaschool.jp/suisen/hosei/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/suisen/keio/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)もあわせてご覧ください。
+
 ## 法政大学専門対策についてよくある質問
 
 入試方式はどう選べばよいですか？

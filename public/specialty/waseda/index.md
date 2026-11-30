@@ -200,6 +200,8 @@ LINEで無料相談・登録1分
 
 文系数学の学部別の方式と併願設計は [早稲田の文系数学の対策](https://kurodaschool.jp/school/waseda-bunkei-sugaku/)で扱っています。
 
+この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [早稲田大学の推薦・総合型対策](https://kurodaschool.jp/suisen/waseda/)にまとめています。他の大学と比べる場合は [慶應義塾大学](https://kurodaschool.jp/suisen/keio/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)・ [明治大学](https://kurodaschool.jp/suisen/meiji/)もあわせてご覧ください。
+
 ## 早稲田対策についてよくある質問
 
 併願する学部が複数あります。すべてに対応できますか？
