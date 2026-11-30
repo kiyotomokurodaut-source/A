@@ -95,6 +95,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 お子さまが高校受験（中3）に進む場合の塾選びは [高校受験のオンライン塾の選び方](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)に、学校別の対策・答案の見方・授業のない日の復習の確認順をまとめています。
 
+学年別の組み立て（小4の型作り、小5からの追い上げ、小6からの設計）は [中学受験の塾と週の設計](https://kurodaschool.jp/chugaku-juken/)にまとめています。
+
 ## 無料相談でうかがうこと
 
 - 学年と志望校。まだ決まっていない場合は、その状況。

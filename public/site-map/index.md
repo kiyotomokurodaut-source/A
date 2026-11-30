@@ -173,6 +173,29 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [とりあえず塾に入る前に](https://kurodaschool.jp/nantonaku/toriaezu/)
 - [なんとなく塾に通っている人へ](https://kurodaschool.jp/nantonaku/nantonaku/)
 
+## 中学受験（塾・受験の進め方）
+
+- [中学受験の塾と週の設計（ピラー）](https://kurodaschool.jp/chugaku-juken/)
+- [中学受験を塾なしで進める条件](https://kurodaschool.jp/chugaku-juken/juku-nashi/)
+- [公立中高一貫の適性検査対策](https://kurodaschool.jp/chugaku-juken/tekisei-kensa/)
+- [中学受験の面接対策](https://kurodaschool.jp/chugaku-juken/mensetsu/)
+- [中学受験の個別指導の選び方](https://kurodaschool.jp/chugaku-juken/kobetsu/)
+- [中学受験のオンライン塾](https://kurodaschool.jp/chugaku-juken/online/)
+- [小学4年生の塾と1年の組み立て](https://kurodaschool.jp/chugaku-juken/sho4/)
+- [小学5年から塾に入る場合](https://kurodaschool.jp/chugaku-juken/sho5/)
+- [小学6年からでも間に合う条件](https://kurodaschool.jp/chugaku-juken/sho6-maniau/)
+- [中学受験の算数が苦手なとき](https://kurodaschool.jp/chugaku-juken/sansu-nigate/)
+- [塾の宿題が終わらないとき](https://kurodaschool.jp/chugaku-juken/shukudai/)
+- [中学受験の過去問の使い方](https://kurodaschool.jp/chugaku-juken/kakomon/)
+- [中学受験の塾が意味ないと言われるとき](https://kurodaschool.jp/chugaku-juken/iminasi/)
+- [中学受験の家庭教師・学習管理（塾との併用）](https://kurodaschool.jp/junior-high-exam/)
+- [中学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)
+- [中学受験の塾の費用と総額の出し方](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)
+- [集団塾のフォローを週1〜2回で組む](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)
+- [小6の秋に伸びないときの直し方](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)
+- [過去問はいつから解くか（中学・大学共通）](https://kurodaschool.jp/study-guides/kakomon-start-timing/)
+- [12月に出願が始まる学校の一覧](https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/)
+
 ## 無料の学習ガイド
 
 - [地歴論述の添削（日本史・世界史）](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)

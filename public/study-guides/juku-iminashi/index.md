@@ -204,6 +204,8 @@ LINEで無料相談・登録1分
 
 通っているのに成果が見えない場合は、 [塾に行っているのに成績が上がらない3つの点検](https://kurodaschool.jp/nantonaku/seiseki/)と、 [なんとなく塾に通う意味](https://kurodaschool.jp/nantonaku/)で原因を分けてください。
 
+中学受験に絞った判断は [中学受験の塾が意味ないと言われるとき](https://kurodaschool.jp/chugaku-juken/iminasi/)で、5点の点検表としてまとめています。
+
 ## 塾は意味ないと言われる理由についてよくある質問
 
 塾に行っても意味がないと言われるのは、なぜですか？

@@ -21,6 +21,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 塾を続けるか辞めるか、目的が分からないときは [なんとなく塾に通う](https://kurodaschool.jp/nantonaku/)に、4類型の診断と10点満点の判断表をまとめています。
 
+中学受験の塾の使い方（3層・学年別の時間・塾4形態の比較）は [中学受験の塾と週の設計](https://kurodaschool.jp/chugaku-juken/)にまとめています。
+
 ## テーマ別の学習ガイド一覧
 
 塾選び

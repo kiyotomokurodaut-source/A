@@ -123,6 +123,8 @@ LINEで無料相談・登録1分
 
 秋からの過去問の使い方は [高3の秋から間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-maniau/)、中3の秋の進め方は [中3の秋に伸びないとき](https://kurodaschool.jp/study-guides/koukou-chu3-aki/)にまとめています。
 
+中学受験に絞った過去問の運用（9月開始・3年分2周・失点の4分類）は [中学受験の過去問の使い方](https://kurodaschool.jp/chugaku-juken/kakomon/)にまとめています。
+
 ## よくある質問
 
 ### 過去問は、何月から始めるのが正解ですか？

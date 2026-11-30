@@ -16,3 +16,7 @@
 /coaching/*      /study-coaching/       301
 /todai           /todai-juku/           301
 /kakomon         /study-guides/kakomon-start-timing/  301
+
+# 第49弾: 旧帝大の重複URLを正規ページへ一本化
+/specialty/kyutei/  /specialty/kyutei-juku/  301
+/specialty/kyutei  /specialty/kyutei-juku/  301

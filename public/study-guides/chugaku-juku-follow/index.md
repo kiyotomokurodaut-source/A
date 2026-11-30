@@ -164,6 +164,8 @@ LINEで無料相談・登録1分
 
 小6の秋に伸びないときの原因の分け方は [小6の秋に伸びないとき](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)、塾を始める時期は [中学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)にまとめています。
 
+宿題が回らない場合は [塾の宿題が終わらないとき](https://kurodaschool.jp/chugaku-juken/shukudai/)、苦手1科目を個別で見る場合は [中学受験の個別指導の選び方](https://kurodaschool.jp/chugaku-juken/kobetsu/)を参照してください。
+
 ## よくある質問
 
 集団塾に通ったまま、フォローだけを頼めますか？

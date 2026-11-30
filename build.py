@@ -38,6 +38,23 @@ SITE_TAGLINE = (
     "東大卒・黒田清友による、中学受験・大学受験のオンライン家庭教師と学習管理（受験コーチング）。"
 )
 
+# 中学受験（C01）のピラーと配下。llms.txt の一覧と llms-full.txt の節で同じ並びを使う。
+CHUGAKU_PATHS = [
+    "/chugaku-juken/",
+    "/chugaku-juken/juku-nashi/",
+    "/chugaku-juken/sho4/",
+    "/chugaku-juken/sho5/",
+    "/chugaku-juken/sho6-maniau/",
+    "/chugaku-juken/kakomon/",
+    "/chugaku-juken/sansu-nigate/",
+    "/chugaku-juken/shukudai/",
+    "/chugaku-juken/tekisei-kensa/",
+    "/chugaku-juken/mensetsu/",
+    "/chugaku-juken/kobetsu/",
+    "/chugaku-juken/online/",
+    "/chugaku-juken/iminasi/",
+]
+
 # 料金の正本（月額・税込・月4セット）。llms.txt / llms-full.txt もこの値から書く。
 # 表示順は上位プランから（r30）。回数が多いプランを先に置くと、授業1回あたりの
 # 換算額が下がることが伝わり、中位プランの位置づけが決まる。金額・内容は変えない。
@@ -2578,6 +2595,76 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/about/naming/",
         },
+        {
+            "question": "中学受験の塾は、いつから通うのが一般的ですか？",
+            "answer": (
+                "大手の進学塾は小学3年の2月（新小4）を本科カリキュラムの起点にしている"
+                "ことが一般的です。ただし開始時期より、授業・宿題・直しの3層を回せているかが"
+                "結果を分けます。黒田塾の相談で使う週の学習時間の目安は、塾の授業を含めて"
+                "小4で6〜8時間、小5で10〜12時間、小6で15〜20時間です。"
+            ),
+            "source": f"{SITE}/chugaku-juken/",
+        },
+        {
+            "question": "中学受験を塾なしで進めることはできますか？",
+            "answer": (
+                "できます。条件は、教材の選定・模試の申し込み・記述答案の添削・出願の"
+                "締切管理の4つを家庭の誰かが持つことです。4つのうち記述の添削だけは"
+                "外部に出す形が現実的で、黒田塾では継続契約なしで1答案3,000円（税込）から"
+                "添削を受けられます。"
+            ),
+            "source": f"{SITE}/chugaku-juken/juku-nashi/",
+        },
+        {
+            "question": "中学受験の算数が苦手なときは、どこから戻せばよいですか？",
+            "answer": (
+                "原因を計算・意味理解・解法暗記の3層に分け、手前で止まっている層から"
+                "戻します。戻す順番は計算（分数・小数の四則を毎日10分）、割合の意味"
+                "（もとにする量を線分図で丸囲み）、単元の解法です。1問にかける時間は"
+                "小4で基本3分、小5で5分、小6で7分が目安です。"
+            ),
+            "source": f"{SITE}/chugaku-juken/sansu-nigate/",
+        },
+        {
+            "question": "中学受験の過去問は、いつから何年分解けばよいですか？",
+            "answer": (
+                "小6の9月からが標準です。第一志望は3年分を2周、余裕があれば5年分を1周、"
+                "併願校は2年分、滑り止めは1年分で形式を確認します。1周目は点数ではなく、"
+                "時間配分・失点の単元・記述の部分点を記録するために解き、失点は計算・"
+                "読み違い・考え方・時間切れの4種類に分けます。"
+            ),
+            "source": f"{SITE}/chugaku-juken/kakomon/",
+        },
+        {
+            "question": "公立中高一貫校の適性検査は、何を見られる試験ですか？",
+            "answer": (
+                "知識の量ではなく、資料読解・記述・教科横断の思考を見られます。"
+                "記述は条件（字数・視点・理由）と要素と字数の3点で採点されるため、"
+                "設問の条件に丸をつけ、要素を箇条書きしてから書く手順を固定します。"
+                "検査の構成と日程は自治体・学校ごとに違うため、募集要項で確認してください。"
+            ),
+            "source": f"{SITE}/chugaku-juken/tekisei-kensa/",
+        },
+        {
+            "question": "中学受験の塾の宿題が終わらないときは、どうすればよいですか？",
+            "answer": (
+                "量を減らす前に順番を変えます。直しを15分先に置き、1問5分で区切り、"
+                "宿題を解く・直す・読むに分けて直す時間を40%確保します。それでも回らない"
+                "場合は、1週間の実測時間を持って塾に相談し、優先順位をつけて減らす"
+                "調整をしてください。"
+            ),
+            "source": f"{SITE}/chugaku-juken/shukudai/",
+        },
+        {
+            "question": "中学受験の塾が意味ないと感じたとき、やめる前に何を確かめますか？",
+            "answer": (
+                "目的を本人が言えるか、直しが回っているか、宿題の量が合っているか、"
+                "講師に質問できているか、家庭の負担が続けられるかの5点を点検します。"
+                "5つのうち「はい」が3つ以下なら、塾を替えるより使い方を変えるほうが"
+                "早い段階です。"
+            ),
+            "source": f"{SITE}/chugaku-juken/iminasi/",
+        },
     ]
 
 
@@ -2883,6 +2970,7 @@ def write_llms(pages: list[Page]) -> str:
                 "/cases/",
             ],
         ),
+        ("中学受験（塾・受験の進め方）", CHUGAKU_PATHS),
         ("講師・相談・よくある質問", ["/about/", "/contact/", "/faq/"]),
         (
             "全国47都道府県の地域ページ（指導はオンライン）",
@@ -3573,6 +3661,24 @@ def write_llms_full(pages: list[Page]) -> str:
 
     out += dataset_llms_lines(dataset_summary())
     out += kyotsu_llms_lines()
+    out += [
+        "## 中学受験（塾・受験の進め方）",
+        "",
+        "中学受験の塾の使い方（授業・宿題・直しの3層、学年別の時間の目安、塾4形態の比較）と、"
+        "課題別のページです。",
+        "",
+    ]
+    for path in CHUGAKU_PATHS:
+        page = by_path.get(path)
+        if page:
+            out.append(f"### {page.title.split('｜')[0]}")
+            out.append(f"- URL: {page.url}")
+            out.append(f"- 要約: {page.description}")
+            heads = page.h2s[:5]
+            if heads:
+                out.append("- 見出し: " + " / ".join(heads))
+            out.append("")
+
     out += [
         f"## 学習ガイド（{len(guides)}本）の要点",
         "",

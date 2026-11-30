@@ -156,6 +156,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+開始時期を決めたあとの1年の使い方は、 [小4の型作り](https://kurodaschool.jp/chugaku-juken/sho4/)・ [小5からの追い上げ](https://kurodaschool.jp/chugaku-juken/sho5/)・ [小6からの設計](https://kurodaschool.jp/chugaku-juken/sho6-maniau/)で学年別にまとめています。
+
 ## 中学受験の塾についてよくある質問
 
 中学受験の塾は、何年生から通うのが一般的ですか？
