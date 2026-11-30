@@ -854,14 +854,14 @@
 
 | # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
 | --- | --- | --- | --- | --- | --- |
-| 1 | `/school/kyodai-eigo/` | 京大 英語 時間配分／120分 4大問 | 5,966字 | 6 | 12 |
+| 1 | `/school/kyodai-eigo/` | 京大 英語 時間配分／120分 4大問 | 5,946字 | 6 | 12 |
 | 2 | `/school/kyodai-sugaku/` | 京大 数学 対策／完答 部分点 | 5,386字 | 6 | 12 |
 | 3 | `/school/kyodai-kokugo/` | 京大 国語 対策／字数指定なし 解答欄 | 5,730字 | 6 | 12 |
 | 4 | `/school/hitotsubashi-eigo/` | 一橋 英語 時間配分／自由英作文 | 5,331字 | 6 | 12 |
 | 5 | `/school/hitotsubashi-sugaku/` | 一橋 数学 対策／文系 必須 120分5問 | 5,320字 | 6 | 12 |
 | 6 | `/school/keio-eigo/` | 慶應 英語 時間配分／学部 違い | 5,258字 | 6 | 12 |
 
-- 6本の合計 **32,991字・FAQ 36問**。ハブ `/school/` を再生成し、**10本（5,444字・FAQ 6問）** に。7ページ合計 **38,435字**。`s49_common.audit()` で全7ページPASS（本文1,200字以上・FAQ5問以上・本文内リンク8〜14本・結論ボックス・3導線・FAQ本文とJSON-LDの一致・h1が1つ）。
+- 6本の合計 **32,971字・FAQ 36問**。ハブ `/school/` を再生成し、**10本（5,444字・FAQ 6問）** に。7ページ合計 **38,415字**。`s49_common.audit()` で全7ページPASS（本文1,200字以上・FAQ5問以上・本文内リンク8〜14本・結論ボックス・3導線・FAQ本文とJSON-LDの一致・h1が1つ）。
 - **軸足は設計書どおり「①全大問の通し時間配分②捨てる問題と取る問題の線引き③過去問10年分の回し方」**。各ページは「失点の種類 → 大問カルテ（記入式）→ 配分の作り方 → 見切りの3条件 → 10年分の3周 → 黒田塾 → 失敗3つ」の同じ形で、表5〜6枚＋チェックリスト＋疑問形H3で構成した。
 - **URL・内容の重複回避（着手前に全件確認）**: 既存 `/specialty/{march-eigo,waseda-eigo,todai-kokugo,eigo,sugaku,kokugo,hitotsubashi,kyodai,keio*}`、`/study-guides/todai-english-*`（time-allocation・writing・listening・summary・strategy・review）、`/school/{todai-bunkei-sugaku,waseda-bunkei-sugaku,march-bunkei-sugaku,igakubu-sugaku}` と突き合わせ、**`/school/march-eigo/`（＝`/specialty/march-eigo/` と衝突）と `/school/todai-eigo/`（東大英語6本と衝突）、`/school/todai-kokugo/`（`/specialty/todai-kokugo/` と衝突）、`/school/waseda-eigo/`（`/specialty/waseda-eigo/` と衝突）は作らない**判断にした。代わりに京大3科目・一橋2科目・慶應英語を選び、大学全体の配点は `/specialty/` に、読み方・型は `/subject/` に譲る棲み分けにした。
 
@@ -912,7 +912,7 @@
 - `/school/kyodai-eigo/` を改稿: 120分・4大問（長文2・和文英訳・自由英作文）を明記し、配分を**見直し12分＋長文33分×2＋和文英訳20分＋自由英作文22分**に作り直した。字数指定がないため、大問カルテの列を「解答字数」から**「解答欄の大きさ（行数・マス数）」**に変更。
 - `/school/hitotsubashi-sugaku/` に公開情報を追記: **文系4学部（商・経済・法・社会）すべてで数学が必須**、**120分・大問5問**という近年の構成を明記し、1問の内訳を21分（方針2・計算12・書き4・見直し3）に直した。
 - ハブの見出し・記事一覧、`build.py` の `facts_qa()` の京大国語のQ&Aも同じ内容にそろえた。
-- 訂正後も全検査は FAIL 0（AIO 82/82・deep 59 PASS/3 WARN/0 FAIL）。字数は6本 **32,991字**、7ページ **38,435字**。
+- 訂正後も全検査は FAIL 0（AIO 82/82・deep 59 PASS/3 WARN/0 FAIL）。字数は6本 **32,971字**、7ページ **38,415字**。
 
 ## 7. コミット
 
