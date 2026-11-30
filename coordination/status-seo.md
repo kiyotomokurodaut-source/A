@@ -2860,3 +2860,15 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 4. **導線・AIO**: `/site-map/` に高校受験の節15行（中学受験の節は21本に更新）、トップ1本、`/study-guides/` 案内、既存5ページに文脈リンク、被リンク3本未満の解消2件。`facts_qa()` **175→182問**、`llms.txt`・`llms-full.txt` に高校受験の節。sitemap **363→381URL**・`.md` 363→381本・feed 170→188件。
 5. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 382ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（既存WARNのみ）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`line_cta --check` 差分0。
 6. **申し送り**: 第51弾はC02後半6本（`shouronbun`・`futoko`・`chu2`・`chu1`・`suberidome`・`yametai`）＋C03大学受験ピラー `/daigaku-juken/`。マージ後に `merge_dup_kyutei_r49.py` を1回実行。詳細は `coordination/7h-seo-sprint-log.md`。
+
+## 第51弾 記録（2026-12-01・ローカルコミット・push待機）
+
+依頼（`handoffs/🚀-第51弾-c02高校受験後半6本-c03大学受験ピラー-前半10本-7時間s/plan.md`）: 7時間SEO強化マラソン（00:07〜07:07）の第5走者。C02高校受験の後半6本でピラーを完成させ、C03大学受験ピラー `/daigaku-juken/` と前半10本を新設。**push・IndexNowはしない。**
+
+1. **C02 後半6本**: shouronbun（3段落の型と字数別の要素数）・futoko（確認する3つと全日制以外の類型）・chu2（苦手の特定と23か月の費用）・chu1（塾が必要な3条件と35か月の費用）・suberidome（合格しても通う学校か・入学金の期限）・yametai（辞めたい理由4類型と学年別の判断）。本文 **26,351字**・FAQ 36問・全6本PASS。ピラーは配下14本の一覧で作り直し（`hasPart` 14・本文5,276字）。
+2. **C03 ピラー＋前半10本（11本）**: 3層（方式・科目・時間）・逆算4ステップ・学年別カレンダー・塾4形態・週の型・料金・失敗3型。配下は keikaku・sankosho-route・kobetsu・online・dokugaku・tensaku・ko3-natsu・seiseki-agaranai・ronin・iminasi。本文 **40,367字**・FAQ 66問・全11本PASS。新規17本の合計は **66,718字・FAQ 102問**。
+3. **棲み分け**: 既存の `/university-exam/`（サービス）・`/specialty/`（志望校別）・`/study-guides/` の14本（juku-itsukara・dokugaku-susumekata・kou3-aki-maniau・12gatsu-kara・university-study-plan・yobiko-vs-kojinjuku・kobetsu-vs-shudan・seiseki-agaranai・juku-iminashi・online-vs-taimen・eizo-jugyo-tsukiaikata・小論文・科目別添削）は残し、軸足を分けて双方向リンク。高校受験も `chugaku-juken/yametai`・`study-guides/juku-yametai`・`heigan`・`juku-itsukara` と分けた。
+4. **数値の線引き**: 黒田塾の公開料金と、そこから計算した時間単価・総額（12か月288,000〜1,259,880円、年間一括799,900円＝週2、中1から35か月2,799,650円など）、300ページ3周＝48日、夏400時間の内訳だけ。他塾の相場・偏差値・合格実績・合格最低点・入試日程・不登校の出席扱いの条件は書かない（募集要項・教育委員会・学校で確認に統一）。
+5. **導線・AIO**: `/site-map/` に大学受験の節24行（高校受験は14本に更新）、トップ1本、`/study-guides/` 案内、既存14ページに文脈リンク、被リンク3本未満3件を解消。`build.py` に `DAIGAKU_PATHS` と大学受験の節、`facts_qa()` **182→191問**、`llms.txt`・`llms-full.txt` に大学受験の節。sitemap **381→398URL**・`.md` 398本・feed 205件。
+6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 399ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（既存WARNのみ）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`line_cta --check` 差分0。
+7. **申し送り**: コミット `4d18041`（push待ち）。第52弾はC03残り5本（kyotsu-test・shouronbun・sogogata・juku-hiyou・itsukara）＋`/school/` 4本＋C05/C06強化。マージ後に `merge_dup_kyutei_r49.py` を1回実行。詳細は `coordination/7h-seo-sprint-log.md`。

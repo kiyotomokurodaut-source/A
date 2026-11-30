@@ -319,3 +319,86 @@
 4. `#110`（`/study-guides/` 232KB）は第49弾から+1KB。新規18ページはいずれも中央値122KBの範囲内で、追加のWARNは出ていない。次の改善はCSS/JSの読み込み整理。
 5. ピラーのOG画像は `/og/study-guides.png` を共用。専用カードを作る場合は `tools/make_og_card.py`。
 6. **公開判断は黒田さん。** Netlifyクレジットの残量を見て push するか決める。
+
+---
+
+# 第5走者（第51弾）: C02高校受験の後半6本（ピラー完成）＋C03大学受験ピラーと前半10本
+
+- 作業ディレクトリ: `repos/A`（ローカル `main`）。**pushなし・IndexNowなし。**
+- 計画: `handoffs/🚀-第51弾-c02高校受験後半6本-c03大学受験ピラー-前半10本-7時間s/plan.md`
+- 設計書: `attachments/2026-12-01/Pasted text-2ece8f93bd1143e5a932163c2c4f3a6e.txt`
+
+## 1. C02 高校受験の後半6本（`/koko-juken/` ピラー完成）
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `/koko-juken/shouronbun/` | 高校受験 小論文 | 4,554字 | 6 | 10 |
+| 2 | `/koko-juken/futoko/` | 高校受験 不登校 | 4,535字 | 6 | 11 |
+| 3 | `/koko-juken/chu2/` | 高校受験 中2 塾 | 4,290字 | 6 | 13 |
+| 4 | `/koko-juken/chu1/` | 高校受験 中1 塾 | 4,401字 | 6 | 12 |
+| 5 | `/koko-juken/suberidome/` | 高校受験 滑り止め | 4,273字 | 6 | 12 |
+| 6 | `/koko-juken/yametai/` | 高校受験 塾 辞めたい | 4,298字 | 6 | 11 |
+
+- 合計 **26,351字・FAQ 36問**。ピラーは `s50_common.KOKO_CHILDREN` を14本に拡張した一覧で作り直し（配下一覧14本＋既存6本・`CollectionPage.hasPart` 14件・本文 5,276字）。
+- **固有データ**: 黒田塾の公開料金（5プラン・単発添削3,000円・年間一括2か月分無料・入塾金なし）と、そこから計算した総額（中1の4月から中3の2月まで35か月＝840,000〜2,799,650円、中2の4月から23か月＝552,000〜1,839,770円、中3の9月から6か月＝144,000〜479,940円）、週2→週1で月25,000円減（年約30万円）、1日4時間の型、字数別の要素数など、一次情報と論理で作った数のみ。
+- **書いていないこと**: 都道府県別の入試日程・配点、内申の計算式の地域差、不登校の出席扱いの条件、他塾の相場。いずれも「教育委員会・募集要項・学校で確認」に統一。不登校ページは医師・スクールカウンセラー等の相談先と並行する形にし、勉強計画を体調管理の代わりにしない旨を明記。
+- 既存との棲み分け（残して双方向リンク）: `chugaku-juken/yametai`（小学生）↔ `koko-juken/yametai`（中学生・高校受験期）／`study-guides/juku-yametai`・`nantonaku/yameru-timing`（全学年の判断）／`koko-juken/heigan`（併願パターン）↔ `suberidome`（合格しても通う学校か・入学金の期限）／`koko-juken/juku-itsukara`（開始時期）↔ `chu1`・`chu2`（学年の1年の設計）／`study-guides/koukou-mensetsu`（面接）↔ `shouronbun`（小論文の型）。
+
+## 2. C03 大学受験ピラー `/daigaku-juken/` と前半10本（11本）
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `/daigaku-juken/`（ピラー） | 大学受験 塾 | 4,989字 | 6 | 13 |
+| 2 | `/daigaku-juken/sankosho-route/` | 大学受験 参考書 ルート | 4,250字 | 6 | 12 |
+| 3 | `/daigaku-juken/ronin/` | 浪人 予備校 | 4,245字 | 6 | 11 |
+| 4 | `/daigaku-juken/dokugaku/` | 大学受験 独学 | 4,273字 | 6 | 10 |
+| 5 | `/daigaku-juken/ko3-natsu/` | 高3 夏から 間に合う | 4,094字 | 6 | 12 |
+| 6 | `/daigaku-juken/seiseki-agaranai/` | 塾 成績 上がらない 高校生 | 4,052字 | 6 | 12 |
+| 7 | `/daigaku-juken/online/` | 大学受験 オンライン塾 | 4,043字 | 6 | 11 |
+| 8 | `/daigaku-juken/kobetsu/` | 大学受験 個別指導 | 3,808字 | 6 | 10 |
+| 9 | `/daigaku-juken/keikaku/` | 学習計画 立て方 受験 | 3,859字 | 6 | 12 |
+| 10 | `/daigaku-juken/tensaku/` | 答案 添削 大学受験 | 3,761字 | 6 | 10 |
+| 11 | `/daigaku-juken/iminasi/` | 大学受験 塾 意味ない | 3,982字 | 6 | 13 |
+
+- 合計 **40,367字・FAQ 66問**（新規17本の合計 **66,718字・FAQ 102問**、ピラー2本を含む18ページで **76,939字**）。
+- **ピラーの型**: ①入試方式と配点・科目・時間の3層 ②志望校から逆算する4ステップ ③学年別カレンダー（高1〜浪人）④塾4形態 ⑤週の型と1日の自習 ⑥料金 ⑦失敗3型。配下10本の一覧はFAQの後・まとめの前に置き、`CollectionPage.hasPart` 10件。第52弾で足す5本（共通テスト・小論文・総合型・塾の費用・予備校はいつから）は一覧の末尾で予告のみ（リンクは張らない）。
+- **固有データ**: 黒田塾の公開料金（月24,000〜104,990円）と、そこから計算した時間単価（12,000／5,000／6,874／5,714／5,250円）、12か月（288,000〜1,259,880円）・年間一括（240,000〜1,049,900円）・7か月（168,000〜559,930円）、300ページ3周＝48日（1日10→20ページ→印3日）、1冊1.5か月で年8冊、夏40日×10時間＝400時間の内訳、90分授業の配分（10/20/45/15分）など。**他塾の相場・偏差値・合格実績・合格最低点・入試日程は書かない**（日程は「募集要項・大学の公表資料で確認」）。
+- **カニバリ対策（既存は残す）**: `/university-exam/`（サービス）↔ ピラー（情報のハブ）／`study-guides/dokugaku-susumekata`（進め方と限界）↔ `dokugaku`（1年の自習管理と添削の外注）／`kou3-aki-maniau`（9〜11月の判断）↔ `ko3-natsu`（7〜8月の設計）↔ `12gatsu-kara`（12月から）／`juku-iminashi`・`nantonaku`（全学年）↔ `iminasi`（大学受験の4つの数字）／`university-study-plan`（週間例）↔ `keikaku`（4階層と崩れたときの直し）／`yobiko-vs-kojinjuku`・`parents-ronin-handan`（比較・判断）↔ `ronin`（1年の組み立てと自宅浪人の条件）／`kobetsu-vs-shudan`（形態比較）↔ `kobetsu`（5つの基準と90分の使い方）／`online-vs-taimen`・`eizo-jugyo-tsukiaikata` ↔ `online`（週の型と検知）／`kokugo/eigo/math-kijutsu-tensaku`（科目別）↔ `tensaku`（出し方と書き直し）／`seiseki-agaranai`（原因の切り分け）↔ `daigaku-juken/seiseki-agaranai`（塾の3機能と4つの数字）。
+- **ツール**: `tools/s51_common.py`（配下一覧・ハブ）、`s51_koko_d/e.py`、`s51_daigaku_a/b/c/d.py`、`s51_generate.py`（生成・導線・冪等）。**注意**: ピラーの記事一覧は `s49_common.render()` が差し込むため、生成時に `s48_common.render()` を使うと一覧が落ちる（今回これで一度作り直した）。
+
+## 3. 導線・AIO
+
+- `/site-map/` の高校受験の節を14本＋既存6本に作り直し、「大学受験（塾・受験の進め方）」節（ピラー＋10本＋既存13本＝24行）を追加。
+- トップの学習ガイド導線に大学受験を1本（高校受験の隣）、`/study-guides/` 冒頭に大学受験の案内。
+- 既存14ページのFAQ直前に文脈リンク（大学受験9・高校受験5）。被リンク3本未満の解消のため、`koko-juken/heigan`・`shibouko`・`iminasi`・`chu2`・`online`・`juku-itsukara` に1本ずつ追加（`s51:inbound`）。
+- `build.py` に `DAIGAKU_PATHS`（11）と `CLUSTER_SECTIONS` の大学受験節を追加、`KOKO_PATHS` を14本に更新。`llms.txt`・`llms-full.txt` に大学受験の節（18箇所）。`facts_qa()` **182→191問**。
+- 台帳: sitemap **381→398URL**・HTML **382→399ページ**・`.md` **381→398本**・feed **188→205件**。
+
+## 4. 検査（ローカル）
+
+| 検査 | 結果 |
+| --- | --- |
+| `build.py --check` | PASS（sitemap 398URL・399ページ・MD 398本・feed 205件・facts 191問） |
+| `seo_guard_r17` | errors 0（html 399 / sitemap 398） |
+| `validate_release_r23` | 399ページ PASS |
+| `seo_aio_meo_audit` | **82/82 PASS**（WARN 0・FAIL 0。途中 #35 被リンク3本未満3件は文脈リンクで解消） |
+| `seo_deep_audit_r32` | 59 PASS / 3 WARN / **0 FAIL**（#104 `/contact/` 69KB・#108 immutable・#110 `/study-guides/` 232KB。いずれも既存WARN） |
+| `related_links_r31` / `faq_schema_r28` / `guides_itemlist_r31` | 差分0（fewer than 3 links 0・FAQ更新0・ItemList 134） |
+| `s48_line_cta --check` | 更新0・固定バー395ページ（法務3ページと404は対象外） |
+| `s51_generate.py` | 18ページ生成・問題0件（本文 76,939字） |
+
+- 途中で直した点: `tbl()` のセルを `td("x", "y")` と書いて2列目に文字が入る誤りが3表（オンライン5・計画6・添削1）にあったため、3列に修正。`/daigaku-juken/ronin/` のH1がtitleの主題語を含まず deep #123 のWARNが出たため、H1を「浪人と予備校の選び方は…」に修正。`/koko-juken/futoko/` から存在しない `/study-guides/ganzho/` へリンクしていたため、`/study-guides/shutsugan-tetsuzuki/` に差し替え。
+
+## 5. 申し送り（第52弾へ）
+
+1. **pushは禁止のまま。** ローカル `main` は本コミットまで。`origin/main` との分岐は残っており、公開時にマージが必要。**マージ後に `python3 tools/merge_dup_kyutei_r49.py` を1回実行**（実行し忘れると `/specialty/kyutei/` の重複が復活する）。
+2. **第52弾の担当**: C03の残り5本（`/daigaku-juken/kyotsu-test/`・`shouronbun`・`sogogata`・`juku-hiyou`・`itsukara`）＋`/school/` 4本（東大文系数学・早稲田文系数学・MARCH文系数学・医学部数学）＋ C05「成績が上がらない」/C06「辞める・転塾」の強化。C03の一覧は `s51_common.DAIGAKU_CHILDREN` に追記し、`build.py` の `DAIGAKU_PATHS` と `/site-map/` の `s51:daigaku-site-map`（`s51_generate.s51_section()` で再生成）に足す。ピラーの一覧末尾の「次の更新で追加します」も、追記後に更新する。
+3. **カニバリ監視（GSCで表示が出たら改題を検討）**: `/daigaku-juken/` と `/university-exam/`（「大学受験 塾」）／`ko3-natsu` と `kou3-aki-maniau`（「高3 間に合う」）／`dokugaku` と `dokugaku-susumekata`／`keikaku` と `university-study-plan`・`weekly-study-plan`／`iminasi` と `juku-iminashi`／`kobetsu` と `kobetsu-vs-shudan`／`online` と `online-vs-taimen`／`tensaku` と科目別添削3本／`suberidome` と `heigan`・`heiganko-kimekata`／`futoko` と `/specialty/futoukou-hokenshitsu/`・`/specialty/futoukou-tsushin/`／`shouronbun`（高校）と `shoronbun-kakikata`（大学）。
+4. **第52弾で足すと効く導線**: ピラーから `/school/` 4本と `/specialty/` への横断リンクは、志望校別ページの増加に合わせてピラー末尾に「志望校別」の小見出しを1つ足す形がよい（本文リンク8〜14本の制約があるため、記事一覧ブロックの中に置く）。
+5. `#110`（`/study-guides/` 232KB）は第50弾から横ばい。新規17ページはいずれも中央値122KBの範囲内で、追加WARNはない。次の改善はCSS/JSの読み込み整理。
+6. ピラーのOG画像は `/og/study-guides.png` を共用。`/daigaku-juken/` 専用カードを作る場合は `tools/make_og_card.py`。
+7. **公開判断は黒田さん。** Netlifyクレジットの残量を見て push するか決める。
+
+## 6. コミット
+
+- `4d18041` SEO第51弾: C02高校受験の後半6本でピラーを完成し、C03大学受験ピラー /daigaku-juken/ と前半10本を新設（ローカル完結・pushなし）
