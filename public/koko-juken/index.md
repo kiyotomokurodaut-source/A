@@ -185,16 +185,22 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 高校受験の記事一覧（塾・受験の進め方）
 
-このページは全体の設計です。課題が決まっている場合は、該当する記事に直接進んでください。
+このページは中学3年間の全体の設計です。課題が決まっている場合は、該当する記事に直接進んでください。
 
 - [高校受験の塾はいつから始めるか](https://kurodaschool.jp/koko-juken/juku-itsukara/)
+- [中1から塾に通う場合の設計](https://kurodaschool.jp/koko-juken/chu1/)
+- [中2から塾に通う場合の設計](https://kurodaschool.jp/koko-juken/chu2/)
 - [中3の夏からでも間に合う条件](https://kurodaschool.jp/koko-juken/chu3-natsu/)
 - [高校受験の個別指導の選び方](https://kurodaschool.jp/koko-juken/kobetsu/)
 - [高校受験をオンラインで完結させる](https://kurodaschool.jp/koko-juken/online/)
 - [志望校の決め方（5つの順番）](https://kurodaschool.jp/koko-juken/shibouko/)
 - [併願パターンの組み方](https://kurodaschool.jp/koko-juken/heigan/)
+- [滑り止め校の選び方](https://kurodaschool.jp/koko-juken/suberidome/)
 - [推薦・特色選抜の対策](https://kurodaschool.jp/koko-juken/suisen/)
+- [高校受験の小論文の書き方](https://kurodaschool.jp/koko-juken/shouronbun/)
 - [高校受験の塾が意味ないと言われるとき](https://kurodaschool.jp/koko-juken/iminasi/)
+- [中学生が塾を辞めたいと言ったとき](https://kurodaschool.jp/koko-juken/yametai/)
+- [不登校から高校受験するとき](https://kurodaschool.jp/koko-juken/futoko/)
 
 ### あわせて読みたい（既存のページ）
 

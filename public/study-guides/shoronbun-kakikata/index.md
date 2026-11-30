@@ -197,6 +197,8 @@ LINEで無料相談・登録1分
 
 両立の順番（専願か併願か、共通テストを課すか、入学手続の期日）と、月別の配分は [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)にまとめています。国語の記述は [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)、志望理由書は [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)、面接は [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)をご覧ください。
 
+答案の出し方と、返却後の書き直しは [答案添削の受け方](https://kurodaschool.jp/daigaku-juken/tensaku/)にまとめています。
+
 ## よくある質問
 
 小論文を書いたことがありません。何から始めればよいですか？

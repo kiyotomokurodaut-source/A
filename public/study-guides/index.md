@@ -25,6 +25,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 高校受験の3層（内申・当日点・制度）と学年別のカレンダーは [高校受験の3年間の設計](https://kurodaschool.jp/koko-juken/)にまとめています。
 
+大学受験の3層（方式・科目・時間）と、塾4形態・週の型は [大学受験の塾と学習設計](https://kurodaschool.jp/daigaku-juken/)にまとめています。
+
 ## テーマ別の学習ガイド一覧
 
 塾選び

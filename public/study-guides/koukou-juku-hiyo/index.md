@@ -176,6 +176,8 @@ LINEで無料相談・登録1分
 
 費用を残り月数で見る考え方は [高校受験の塾はいつから始めるか](https://kurodaschool.jp/koko-juken/juku-itsukara/)で、開始時期と総額を並べて整理しています。
 
+中1から始めた場合の35か月・中2からの23か月の総額は [中1から塾に通う場合の設計](https://kurodaschool.jp/koko-juken/chu1/)と [中2から塾に通う場合の設計](https://kurodaschool.jp/koko-juken/chu2/)で計算しています。
+
 ## 高校受験の塾の費用についてよくある質問
 
 高校受験の塾の費用は、年間でどのくらいですか？

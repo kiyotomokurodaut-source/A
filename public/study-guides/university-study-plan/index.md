@@ -139,6 +139,8 @@ LINEで無料相談・登録1分
 
 1年を月で区切った計画は [高3の年間スケジュール](https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/)で確認できます。
 
+年→月→週→日の4階層と、崩れたときの直し方は [大学受験の学習計画の立て方](https://kurodaschool.jp/daigaku-juken/keikaku/)で扱っています。
+
 ## よくある質問
 
 ### 勉強計画は、1日単位で細かく決めるべきですか？

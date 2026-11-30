@@ -1,8 +1,8 @@
 {
   "label": "",
   "generated_at": "2026-12-01",
-  "total_pages": 382,
-  "indexable_pages": 381,
+  "total_pages": 399,
+  "indexable_pages": 398,
   "total_checks": 62,
   "summary": {
     "PASS": 59,
@@ -76,7 +76,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/382（）",
+      "detail": "未使用CSSのあるページ 0/399（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -256,7 +256,7 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "PASS",
-      "detail": "2本未満 0/381",
+      "detail": "2本未満 0/398",
       "samples": [],
       "note": ""
     },
@@ -415,7 +415,7 @@
       "id": 136,
       "name": "Article の必須6プロパティ",
       "status": "PASS",
-      "detail": "188記事中 不足 0件",
+      "detail": "205記事中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -460,7 +460,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "380行中 説明なし 0件",
+      "detail": "397行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -469,7 +469,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/381",
+      "detail": "未収録 0/398",
       "samples": [],
       "note": ""
     },
@@ -478,7 +478,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "182問中 不達 0件",
+      "detail": "191問中 不達 0件",
       "samples": [],
       "note": ""
     },
@@ -523,7 +523,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "381/381ページ",
+      "detail": "398/398ページ",
       "samples": [],
       "note": ""
     },

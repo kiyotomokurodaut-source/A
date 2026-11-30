@@ -97,6 +97,8 @@ LINEで無料相談・登録1分
 
 塾に通っているのに変化が出ない場合は、 [塾は意味ないと言われる理由](https://kurodaschool.jp/study-guides/juku-iminashi/)と [塾についていけないとき](https://kurodaschool.jp/study-guides/juku-tsuiteikenai/)で、目的・復習・答案の3つから確かめてください。
 
+塾に通っているのに上がらない場合の、塾の3機能と4つの数字は [塾に通っても成績が上がらないとき](https://kurodaschool.jp/daigaku-juken/seiseki-agaranai/)で扱っています。
+
 ## よくある質問
 
 勉強時間は十分なのに成績が上がりません。なぜですか？

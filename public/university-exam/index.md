@@ -178,6 +178,10 @@ LINEで無料相談・登録1分
 
 [東大対策の個別指導塾](https://kurodaschool.jp/todai-juku/) ／ [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/) ／ [東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/) ／ [東大文系数学50年の出題データ](https://kurodaschool.jp/data/todai-bunkei-math-50years/)
 
+志望校から逆算する学習設計と、塾4形態の使い分けは [大学受験の塾と学習設計](https://kurodaschool.jp/daigaku-juken/)にまとめています。
+
+id="hub-guides">
+
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。

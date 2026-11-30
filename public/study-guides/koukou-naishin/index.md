@@ -155,6 +155,8 @@ LINEで無料相談・登録1分
 
 内申が足りないときに志望校をどう選ぶかは [志望校の決め方](https://kurodaschool.jp/koko-juken/shibouko/)、推薦の条件は [推薦・特色選抜の対策](https://kurodaschool.jp/koko-juken/suisen/)で整理しています。
 
+不登校の状態で内申と調査書を確認する順番は [不登校から高校受験するとき](https://kurodaschool.jp/koko-juken/futoko/)にまとめています。
+
 ## 高校受験の内申についてよくある質問
 
 内申は、どうやって計算しますか？
