@@ -2930,3 +2930,16 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 5. **導線・AIO**: `/site-map/` の科目別の節を21本に再生成、`/study-guides/` の案内に比較ページを追加、`build.py` に `SUBJECT_PATHS`（21）・`HIKAKU_PATHS`（10）、`facts_qa()` **237→247問**。sitemap **451→462URL**・HTML 463ページ・`.md` 462本・feed **269件**。
 6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 463ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（#104・#108・#110はいずれも既存WARN）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` 差分0。
 7. **申し送り**: 第57弾は志望校×科目のクロスページ、`/subject/` の増補（化学基礎・物理基礎・生物基礎、テーマ史など）、`/hikaku/` の拡充。`/subject/` は `s55_common.SUBJECT_CHILDREN` に追記して `s55_generate.py` を再実行すれば一覧・`hasPart`・サイトマップが同時に更新される。マージ後に `merge_dup_kyutei_r49.py` を1回実行。詳細は `coordination/7h-seo-sprint-log.md` の「第10走者（第56弾）」。
+
+## 第57弾 記録（2026-12-01・ローカルコミット・push待機）
+
+依頼（`handoffs/🚀-第57弾-志望校-科目クロスページ5本新設-7時間seo強化/plan.md`）: 7時間SEO強化マラソンの第11走者（仕上げ）。志望校×科目のクロスページ6本を `/school/` 配下に新設し、ハブを「志望校別の科目対策」（10本）に広げた。**push・IndexNowはしない。** 詳細は `coordination/7h-seo-sprint-log.md` の「第11走者（第57弾）」と総括。
+
+1. **新設6本**: `/school/kyodai-eigo/`（5,843字）・`kyodai-sugaku/`（5,387字）・`kyodai-kokugo/`（5,318字）・`hitotsubashi-eigo/`（5,331字）・`hitotsubashi-sugaku/`（5,072字）・`keio-eigo/`（5,258字）。各FAQ6問・本文内リンク10〜12本。合計 **32,209字・FAQ 36問**。ハブ再生成で7ページ合計 **37,643字**。
+2. **軸足**: 「全大問の通し時間配分」「捨てる問題と取る問題の線引き」「過去問10年分の回し方」。既存の `/specialty/`（配点・方式）と `/subject/`（読み方・型）に譲り、双方向リンクで接続。
+3. **重複回避**: `/school/march-eigo/`（`/specialty/march-eigo/` と衝突）・`/school/todai-eigo/`（東大英語6本と衝突）・`/school/todai-kokugo/`・`/school/waseda-eigo/` は作らず、京大3科目・一橋2科目・慶應英語を選定。
+4. **数値の線引き**: 未確認の配点・合格最低点・日程・大問構成は書かず、試験時間は変数Tで扱って計算例だけを提示。固有データは黒田塾の公開料金、共通テストの公表値、大学公式の入試情報への外部リンクのみ。
+5. **導線・AIO**: `/school/` ハブ（`hasPart` 10）・`/daigaku-juken/` ピラー・`/site-map/`（`s57:school-cross-site-map`）・`/specialty/` の案内・既存10ページの文脈リンク（`s57:xlink`）。`build.py` の `SCHOOL_PATHS`（11）と節名、`facts_qa()` **247→253問**。sitemap **462→468URL**・HTML 469ページ・`.md` 468本・feed **275件**。
+6. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 469ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（既存WARNのみ）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` 差分0。
+7. **コミット**: `fce8bef`。
+8. **公開前後**: マージ → `merge_dup_kyutei_r49.py` → `s57_school_cross.py` → `s48_line_cta.py` → `build.py` → 全検査 → push後 IndexNow。カニバリ監視は `/school/kyodai-*` と `/specialty/kyodai/` ほか（総括の10項目）。

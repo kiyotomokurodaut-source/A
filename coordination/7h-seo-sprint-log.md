@@ -841,3 +841,110 @@
 4. **カニバリ監視（GSCで表示が出たら改題を検討）**: `/subject/shouronbun/` と `shoronbun-kakikata`・`/daigaku-juken/shouronbun/`・`/koko-juken/shouronbun/`／`/subject/mensetsu/` と `mensetsu-taisaku`・`koukou-mensetsu`／`/subject/joho-1/` と `joho-1-taisaku`／`/subject/butsuri/`・`kagaku` と `kyotsu-rika`／`/hikaku/coach-vs-kobetsu/` と `/study-guides/coaching-vs-private-tutoring/`・`/study-coaching/`。
 5. **理科・情報Ⅰの範囲**: 物理・化学は「共通テスト・基礎〜標準まで」、情報Ⅰは「学習計画と失点分類まで」で統一した。範囲を広げる判断は黒田さんに確認する（`facts.json` の `subjects` を変える場合は全ページの表記に波及する）。
 6. **公開判断は黒田さん。** Netlifyクレジットの残量を見て push するか決める。
+
+---
+
+# 第11走者（第57弾）: 志望校×科目のクロスページ6本（`/school/` を10本に）
+
+- 作業ディレクトリ: `repos/A`（ローカル `main`）。**pushなし・IndexNowなし。**
+- 計画: `handoffs/🚀-第57弾-志望校-科目クロスページ5本新設-7時間seo強化/plan.md`
+- 生成: `tools/s57_school_cross.py`／共通部品 `tools/s57_common.py`／ページ定義 `s57_pages_{a,b}.py`
+
+## 1. 新設6本（`/school/` はハブ＋9本＝10ページ）
+
+| # | ページ | 主キーワード | 本文 | FAQ | 本文内リンク |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `/school/kyodai-eigo/` | 京大 英語 時間配分／和訳 説明 英作文 | 5,843字 | 6 | 12 |
+| 2 | `/school/kyodai-sugaku/` | 京大 数学 対策／完答 部分点 | 5,387字 | 6 | 12 |
+| 3 | `/school/kyodai-kokugo/` | 京大 国語 対策／記述 字数 | 5,318字 | 6 | 10 |
+| 4 | `/school/hitotsubashi-eigo/` | 一橋 英語 時間配分／自由英作文 | 5,331字 | 6 | 12 |
+| 5 | `/school/hitotsubashi-sugaku/` | 一橋 数学 対策／文系 必須 | 5,072字 | 6 | 12 |
+| 6 | `/school/keio-eigo/` | 慶應 英語 時間配分／学部 違い | 5,258字 | 6 | 12 |
+
+- 6本の合計 **32,209字・FAQ 36問**。ハブ `/school/` を再生成し、**10本（5,434字・FAQ 6問）** に。7ページ合計 **37,643字**。`s49_common.audit()` で全7ページPASS（本文1,200字以上・FAQ5問以上・本文内リンク8〜14本・結論ボックス・3導線・FAQ本文とJSON-LDの一致・h1が1つ）。
+- **軸足は設計書どおり「①全大問の通し時間配分②捨てる問題と取る問題の線引き③過去問10年分の回し方」**。各ページは「失点の種類 → 大問カルテ（記入式）→ 配分の作り方 → 見切りの3条件 → 10年分の3周 → 黒田塾 → 失敗3つ」の同じ形で、表5〜6枚＋チェックリスト＋疑問形H3で構成した。
+- **URL・内容の重複回避（着手前に全件確認）**: 既存 `/specialty/{march-eigo,waseda-eigo,todai-kokugo,eigo,sugaku,kokugo,hitotsubashi,kyodai,keio*}`、`/study-guides/todai-english-*`（time-allocation・writing・listening・summary・strategy・review）、`/school/{todai-bunkei-sugaku,waseda-bunkei-sugaku,march-bunkei-sugaku,igakubu-sugaku}` と突き合わせ、**`/school/march-eigo/`（＝`/specialty/march-eigo/` と衝突）と `/school/todai-eigo/`（東大英語6本と衝突）、`/school/todai-kokugo/`（`/specialty/todai-kokugo/` と衝突）、`/school/waseda-eigo/`（`/specialty/waseda-eigo/` と衝突）は作らない**判断にした。代わりに京大3科目・一橋2科目・慶應英語を選び、大学全体の配点は `/specialty/` に、読み方・型は `/subject/` に譲る棲み分けにした。
+
+## 2. 数値の線引き
+
+- 未確認の大学別配点・合格最低点・入試日程・大問構成は**書いていない**。試験時間は「T（自分の受ける学部の募集要項で確認）」と変数で扱い、配分の計算例だけを数値で示した（T=90分・3大問なら予備9分を引いて1問27分、T=100分なら1問30分、など。**計算例であることを本文に明記**）。
+- 使った固有データは、①黒田塾の公開料金（5プラン・単発添削3,000円・スポット相談12,000円・年間一括2か月分無料・入塾金なし）②共通テスト2027年度の時間・配点と2026年度平均点（大学入試センター公表値。`s57_common.KYOTSU_TABLE`。京大・一橋のページに掲載）③黒田塾の数え方（40字で1要素、見切りは配分時間の1割など）④大学公式の入試情報への外部リンク（京大 `kyoto-u.ac.jp/ja/admissions`、一橋 `juken.hit-u.ac.jp` の募集要項、慶應 `keio.ac.jp/ja/admissions`。2026-12-01に到達確認済み）。
+- 全7ページに「合格を保証するものではありません」を統一。京大数学は「文系と理系で出題が別」、一橋数学は「文系でも数学が必須（方式は募集要項で確認）」、慶應英語は「学部ごとに形式が違う」という**公知の構造だけ**を書き、数値は入れていない。
+
+## 3. 導線・AIO
+
+- `/school/` ハブを第52弾の「志望校別の数学」から**「志望校別の科目対策」**に広げ、`CollectionPage.hasPart` を10件に。記事一覧は数学6・英語3・国語1に分けた。
+- 既存の数学4本は、パンくずの親だけ「志望校別の科目対策」にそろえて再生成（本文・日付の変更なし）。
+- `/daigaku-juken/` ピラーを再生成し、記事一覧の「志望校別」を10本に（`s49_article-list`）。本文の他の箇所は変更なし。
+- `/site-map/` に「志望校×科目の対策」の節（`s57:school-cross-site-map`）、`/specialty/` の `s52:school-link` の案内を10本に更新。
+- 既存10ページに文脈リンク（`s57:xlink`）: `/specialty/{kyodai,hitotsubashi,keio}/`・`/subject/{eigo-choubun,eisakubun,gendaibun,kobun,math-1a,math-2b}/`・`/study-guides/todai-english-time-allocation/`。
+- `build.py` に `SCHOOL_PATHS`（5→11）、`CLUSTER_SECTIONS` と llms.txt の節名を「志望校×科目の対策」に変更、`facts_qa()` を **247→253問**（6問）。
+- 台帳: sitemap **462→468URL**・HTML **463→469ページ**・`.md` **468本**・feed **269→275件**・facts Q&A **253問**。
+
+## 4. 検査（ローカル）
+
+| 検査 | 結果 |
+| --- | --- |
+| `build.py --check` | PASS（sitemap 468URL・469ページ・MD 468本・feed 275件） |
+| `seo_guard_r17` | errors 0（html 469 / sitemap 468） |
+| `validate_release_r23` | 469ページ PASS |
+| `seo_aio_meo_audit` | **82/82 PASS**（WARN 0・FAIL 0） |
+| `seo_deep_audit_r32` | 59 PASS / 3 WARN / **0 FAIL**（#104 `/contact/` 69KB・#108 immutable・#110 `/study-guides/` 243KB＝いずれも既存WARN） |
+| `related_links_r31` | 差分0（would update 0/150・fewer than 3 links 0） |
+| `faq_schema_r28` | JSON-LD更新0（本文と一致） |
+| `guides_itemlist_r31` | 150件で一致（カードは増やしていない） |
+| `s48_line_cta --check` | 更新0・固定バー465ページ |
+| `s57_school_cross.py` | 7ページ生成・問題0件（本文 37,643字） |
+
+## 5. 仕上げで直した点
+
+1. **ハブの本文内リンク21本**（8〜14本の上限超え）: 見取り図の表から「記事」列のリンクを外し、3列の表に。記事一覧（FAQの後）と `/site-map/` が実リンクを担保する形にした（11本に）。
+2. **計算例の整合**: 京大英語の表が「T=90分・1問27分」なのに本文が「T=100分・27分（90÷3）」になっていたため、表の見出しと本文をT=90分（予備9分→81÷3）に統一し、T=100分の場合は1問30分（12・6・12）と書き分けた。慶應の記述1設問の内訳も「要素4分＋書き10分＋見直し1分＝15分」にそろえた。
+3. **内部用語の露出**: ハブ本文に「第52弾／第57弾」と書いていたのを「数学6本・英語3本・国語1本」に修正。免責文の重複（同じ確認事項を2回）も解消。
+4. **慶應の年数の説明**: 見出しは「過去問10年分」なのに本文が「学部ごとに3年分」と食い違っていたため、「第1志望5年＋併願3年ずつ＝合計10年分を学部ごとに配分」に統一（FAQ・まとめも同じ表現に）。
+5. `tbl()` のセルに生の `<` は不使用。widths合計100を全表で確認。
+
+## 6. コミット
+
+- `fce8bef` SEO第57弾: 志望校×科目のクロスページ6本を `/school/` に新設し、ハブを「志望校別の科目対策」に広げた（ローカル完結・pushなし）
+
+---
+
+# 7時間SEO強化マラソン 総括（2026-12-01 00:07〜07:07・第47〜57弾／11走者）
+
+## 1. 成果（数字）
+
+| 項目 | 第47弾の開始時 | 第57弾の終了時 | 増減 |
+| --- | --- | --- | --- |
+| sitemap URL | 335 | **468** | +133 |
+| HTMLページ | 336 | **469** | +133 |
+| `.md` ミラー | 335 | **468** | +133 |
+| feed 項目 | 142 | **275** | +133 |
+| `facts_qa()` のQ&A | 163 | **253** | +90 |
+
+- 11走者で、設計書（`attachments/2026-12-01/Pasted text-…txt`）のクラスタを次の順に埋めた: C04 なんとなく塾（14）＋C18 同名判別 → C01 中学受験（ピラー＋21） → C02 高校受験（ピラー＋14） → C03 大学受験（ピラー＋15）＋志望校別の数学（5） → P5 形態比較 `/hikaku/`（10） → C14 学習計画 `/plan/`（7）＋C15/C17（8） → C13 科目別 `/subject/`（21） → 志望校×科目 `/school/`（10）。
+- 既存ページは削らず、新ページは「軸足」を分けて双方向リンクで接続した（例: `/plan/`＝いつ・どれだけ、`/subject/`＝どの単元から・1問に何分、`/school/`＝志望校の型と通しの時間配分）。
+- 全期間を通じて **push・IndexNowはしていない**。ローカル `main` に11コミット（＋記録コミット）を積んだ状態。
+
+## 2. 守り続けた線引き
+
+- **数値**: 黒田塾の公開料金、共通テストの公表値（2027年度の日程・時間・配点／2026年度平均点）、文部科学省「令和5年度子供の学習費調査」の学習塾費、自前の東大文系数学50年データ（`/data/todai-bunkei-math-50years/`）だけ。**他塾の月謝・偏差値・合格実績・合格最低点・大学別配点・入試日程・自治体助成の額は書いていない**。
+- **範囲**: 理科は「中学受験・高校受験・共通テストのレベルまで。大学二次の難関レベルは範囲外」、情報Ⅰは「学習計画と失点分類まで」と正直に区切った（`facts.json` の `subjects` と一致）。
+- **表現**: 全ページに「合格を保証するものではありません」。比較ページ（`/hikaku/coach-vs-kobetsu/`）は他社名・他社料金を出さず、優劣を決めない構成。
+- **プライバシー**: `/about/naming/` は同名塾の分野・所在地のみで、当塾の所在地は書かない（`/legal/` の「請求に応じ提供」を正本のまま）。
+
+## 3. 公開（push）前後の残タスク
+
+**push前（黒田さんの判断）**
+1. **Netlifyのクレジット残量を確認**してから push するか決める（第31弾以降、残量を見てローカル待機を続けている）。
+2. `git fetch origin` → `git merge origin/main`。**`origin/main` には本マラソンのクラスタ（`/school/`・`/subject/`・`/plan/`・`/hikaku/`・`/nantonaku/`・`/chugaku-juken/`・`/koko-juken/`・`/daigaku-juken/`）が存在しない**ため、新規追加として入る。衝突が見込まれるのは `build.py`・`public/site-map/index.html`・`public/sitemap.xml`・`public/llms.txt`・`public/llms-full.txt`・`public/feed.xml`・`public/facts.json`・トップページ・`public/specialty/*`（本番側に r48〜r57 の成果物がある）。
+3. マージ直後に **`python3 tools/merge_dup_kyutei_r49.py` を1回**（`/specialty/kyutei/` の重複を301に。忘れると重複が復活）。
+4. 続けて **`python3 tools/s57_school_cross.py`**（ハブ・`/site-map/`・`/specialty/`・`/daigaku-juken/`・文脈リンクを再適用。冪等）、**`python3 tools/s48_line_cta.py`**。
+5. **`python3 build.py`** → `build.py --check` → `seo_guard_r17`・`validate_release_r23`・`seo_aio_meo_audit`・`seo_deep_audit_r32`・`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` を通す。
+6. **対応科目の表記統一を確認**: 「数学Ⅱ・B・C」「数学Ⅲ・C」の表記、`facts.json` の `subjects`（英語・数学（算数）・国語・社会・小論文・面接／理科は共通テストまで）と各ページの表、大学名（京大＝京都大学、一橋＝一橋大学、慶應＝慶應義塾大学）の初出時の併記。
+
+**push後**
+7. `python3 tools/indexnow_submit.py`（検索エンジンへの通知）と、Netlifyのデプロイ確認。
+8. GSCで次のカニバリを監視し、表示が競合したら改題: `/school/kyodai-*` と `/specialty/kyodai/`（総合）／`/school/hitotsubashi-*` と `/specialty/hitotsubashi/`／`/school/keio-eigo/` と `/specialty/keio/`・`/specialty/waseda-eigo/`／`/school/kyodai-kokugo/` と `/subject/{gendaibun,kobun,kanbun}/`／`/school/kyodai-eigo/` と `/study-guides/todai-english-*`（時間配分の記録法を共用しているため）。
+9. 新ページのOG画像は `/og/study-guides.png` を共用中。専用カードを作る場合は `tools/make_og_card.py`。
+10. `/study-guides/` の初期表示重量（#110・243KB）は据え置き。次の改善はCSS/JSの読み込み整理（`site-r13`・`conversion-r14`・`growth-r20` の統合）。
