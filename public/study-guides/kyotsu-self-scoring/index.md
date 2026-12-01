@@ -138,9 +138,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
-- [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
+- [模試E判定からの巻き返し方](https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/)（共通テスト）
 
 ## 関連する専門対策ページ
 

@@ -216,3 +216,9 @@ LINEで無料相談・登録1分
 30分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=study-guides-chihou-online-strategy&source=site#consultation-flow)
+
+## 近くに塾がない場合、選択肢は「通える範囲」から「オンラインで受けられる範囲」に広がる
+
+近くに塾がない・田舎で塾が少ない場合の結論は、通学できる範囲だけで探すのをやめ、オンラインで受けられる指導まで含めて比べることです。志望校が難関大学でなくても、定期テスト対策や学校の授業の立て直し（補習）もオンラインで扱えます。地元の学校の進度に合わせた計画と、週ごとの点検があるかどうかが選ぶ基準になります。
+
+オンライン塾の選び方は [オンライン個別指導のページ](https://kurodaschool.jp/online-tutoring/)、学校の授業の立て直しは [補習塾のガイド](https://kurodaschool.jp/study-guides/hoshu-juku/)、地方国公立を目指す場合は [地方国公立の専門対策ページ](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もあわせて確認してください。

@@ -205,3 +205,9 @@ MARCH対策で塾を選ぶ結論は、志望する1校だけではなく、併�
 比較の観点は、①担当が変わらず併願全体の計画を一貫して見られるか、②過去問の添削で大学ごとの出題形式に合わせた直し方まで示されるか、③料金と指導形態（オンライン／対面）が事前に明示されているか、の3点です。他塾の料金や合格実績の数値は各塾の公式案内で確認してください。
 
 黒田塾は代表1人が最初から最後まで担当し、オンラインで全国対応、文京区では対面も可能です。継続受講は面談のみ月額24,000円からで、料金の正本は料金ページです。大学別の対策は、 [明治大学](https://kurodaschool.jp/specialty/meiji/)、 [青山学院大学](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [立教大学](https://kurodaschool.jp/specialty/rikkyo/)、 [中央大学](https://kurodaschool.jp/specialty/chuo/)、 [法政大学](https://kurodaschool.jp/specialty/hosei/)の各ページで確認できます。英語に絞った対策は [MARCH×英語のページ](https://kurodaschool.jp/specialty/march-eigo/)もあわせてご覧ください。
+
+## MARCH対策は、いつ始めても同じではなく、学年ごとにやることが違う
+
+MARCH対策を始める時期の結論は、始める学年によって最初の一手が違うという点です。高1・高2は英語と学校の定期テストの土台を先に固め、高3の春は志望学部の出題形式の確認と過去問の開始時期を決め、高3の秋以降は併願5大学の過去問を同じ計画で回す段階に入ります。時期の判断は、模試の判定ではなく現在地の科目別の状態から行います。
+
+高1・高2の進め方は [高1・高2の専門対策ページ](https://kurodaschool.jp/specialty/kou1-kou2/)、英語の底上げは [MARCH×英語のページ](https://kurodaschool.jp/specialty/march-eigo/)で確認できます。
