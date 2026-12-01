@@ -2,7 +2,7 @@
 title: "塾なし独学の進め方と限界｜大学受験｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/dokugaku-susumekata/"
 description: "塾なし独学で大学受験を進める方法を、計画・教材・復習・模試の使い方と、独学が難しくなる場面・部分的な支援の使い方まで整理します。東大卒講師が解説します。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾なし独学で大学受験を進めるには、計画と確認の仕組みを自分で持つことが鍵になる
@@ -139,10 +139,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [自習の管理を塾に任せるとは](https://kurodaschool.jp/study-guides/jishu-kanri/)（計画・塾選び）
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
 - [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
-- [冬休みの勉強計画の立て方](https://kurodaschool.jp/study-guides/winter-break-study-plan/)（計画）
 
 ## 関連する専門対策ページ
 
