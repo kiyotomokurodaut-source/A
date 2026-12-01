@@ -152,3 +152,7 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [共通テスト専門対策。科目ごとの目標点から、得点を設計する。](https://kurodaschool.jp/specialty/kyotsu-test/)・ [総合型選抜専門対策。志望理由書・小論文・面接を、一つの軸で仕上げる。](https://kurodaschool.jp/specialty/sogogata/)・ [学校推薦型専門対策。評定と小論文・面接を、両立させて仕上げる。](https://kurodaschool.jp/specialty/suisen/)・ [高1・高2専門対策。志望校の形式を知り、基礎を正しく固める。](https://kurodaschool.jp/specialty/kou1-kou2/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 記述が書けない場合は、原因の切り分けから始める
+
+二次試験の記述で手が止まる場合は、 [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)で「条件を拾う・要素を並べる・文章にする」の3段階に分けて原因を確認してください。科目別の添削ガイドへの入口も同記事にまとめています。

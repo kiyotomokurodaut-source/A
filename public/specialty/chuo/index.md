@@ -127,3 +127,9 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [MARCH専門対策。5大学の傾向に合わせ、併願まで設計する。](https://kurodaschool.jp/specialty/march/)・ [明治大学専門対策。学部ごとの違いを分け、合計点から逆算する。](https://kurodaschool.jp/specialty/meiji/)・ [立教大学専門対策。学部と方式を確定させ、英語を軸に設計する。](https://kurodaschool.jp/specialty/rikkyo/)・ [青山学院大学専門対策。学部と方式を確認し、合計点から配分する。](https://kurodaschool.jp/specialty/aoyama-gakuin/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 中央大学対策で塾を使う場合は、方式の確定と併願全体の計画から始める
+
+中央大学を目指して塾を使う場合の結論は、過去問演習に入る前に、志望学部の試験方式を確定させ、併願校まで含めた計画を作ることです。学部数が多く方式も学部ごとに異なるため、志望学部の方式を先に確定させることが重要になるためです。
+
+進め方は、①募集要項で志望学部の方式・科目・日程を確認する、②模試や過去問で科目ごとの基礎の抜けを洗い出す、③週単位で計画を点検し併願校との配分を直す、の3点です。方式・科目・日程は年度で変わるため、募集要項が正本です。MARCH全体の選び方と比較の観点は [MARCH対策ページの選び方の節](https://kurodaschool.jp/specialty/march/#r73-march-erabikata)にまとめています。

@@ -140,3 +140,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%BF%97%E6%9C%9B%E7%90%86%E7%94%B1%E6%9B%B8%E3%81%AE%E6%B7%BB%E5%89%8A%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-shibou-riyusho-tensaku&source=r28anx#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+
+## 志望理由書の添削は、書き方を確認してから例文で型を固め、最後に第三者の目で直す順番で受ける
+
+志望理由書の添削を頼むときの結論は、いきなり完成文を直してもらうのではなく、書き方の型を確認し、例文で構成を固めてから、第三者の目で表現と論理の飛躍を点検する順番で進めることです。この順番なら、直された箇所を次の大学の書類にも移せます。
+
+進め方は、 [志望理由書の書き方ガイド](https://kurodaschool.jp/study-guides/shibou-riyusho/)で構成を確認し、 [例文のページ](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)で型を比べたうえで添削を受けてください。推薦全体の入口は [学校推薦型選抜のページ](https://kurodaschool.jp/specialty/suisen/)と [総合型選抜のページ](https://kurodaschool.jp/specialty/sogogata/)です。単発添削は1答案3,000円で、料金の正本は [料金ページ](https://kurodaschool.jp/pricing/)です。出願条件と日程は各大学の募集要項が正本です。

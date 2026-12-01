@@ -120,3 +120,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%B8%AD3%E3%81%8B%E3%82%89%E9%AB%98%E6%A0%A1%E5%8F%97%E9%A8%93%E3%81%AF%E9%96%93%E3%81%AB%E5%90%88%E3%81%86%E3%81%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-koukou-maniawanai&source=r28anx#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+
+## 中3で間に合わないと感じたら、冬期講習を増やす前に既習範囲の失点を科目ごとに回収する
+
+高校受験まで残りが少ない中3の結論は、新しい講習や教材を増やすことではなく、既に習った範囲で落としている問題を科目ごとに分類し、解き直しで回収できるものから先に固めることです。12月は範囲を広げる時期ではなく、取れる問題を確実に取る時期です。
+
+冬の進め方は [冬期講習の判断ガイド](https://kurodaschool.jp/study-guides/touki-koshu-yarubeki/)と [高校受験のオンライン塾ガイド](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)もあわせて確認してください。入試の日程と方式は都道府県と各学校の案内が正本です。

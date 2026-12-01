@@ -147,3 +147,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%8F%97%E9%A8%93%E3%82%B3%E3%83%BC%E3%83%81%E3%83%B3%E3%82%B0%E5%A1%BE%E3%81%AE%E9%81%B8%E3%81%B3%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-coaching-juku-erabikata&source=r28anx#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+
+## コーチング塾は、計画を立てるだけでなく週ごとの点検と直しまで同じ担当が見るかで選ぶ
+
+学習管理型のコーチング塾を選ぶ場合の結論は、計画表を作って渡すだけの塾ではなく、週ごとに進み具合を点検し、できなかった分を次の週の計画へ入れ直す運用まで同じ担当が行う塾を選ぶことです。管理の中心は計画そのものではなく、崩れた計画を戻す仕組みにあります。
+
+自分で管理を試す手順は [自習管理のガイド](https://kurodaschool.jp/study-guides/jishu-kanri/)、黒田塾の学習コーチングの形は [学習コーチングのページ](https://kurodaschool.jp/study-coaching/)で確認できます。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。

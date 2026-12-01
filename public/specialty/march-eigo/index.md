@@ -127,3 +127,9 @@ MARCHの中でも大学によって英語の対策は変わりますか？
 ## あわせて確認したい専門対策
 
 MARCH英語とあわせて、関連する専門対策ページもご覧ください。 [英語専門対策](https://kurodaschool.jp/specialty/eigo/)・ [MARCH専門対策](https://kurodaschool.jp/specialty/march/)・ [明治大学専門対策](https://kurodaschool.jp/specialty/meiji/)・ [立教大学専門対策](https://kurodaschool.jp/specialty/rikkyo/)・ [早稲田大学の英語専門対策](https://kurodaschool.jp/specialty/waseda-eigo/)
+
+## MARCHの英語対策は、大学ごとの形式に合わせて過去問で仕上げる
+
+MARCHの英語対策の結論は、単語と文法の基礎を固めたうえで、志望大学ごとの出題形式に合わせた過去問演習で時間配分まで仕上げることです。大学ごとに長文・文法・英作文などの比重が異なるため、形式に合わせない演習では本番の得点に結びつきにくいためです。
+
+大学別の英語の扱いは、 [明治大学](https://kurodaschool.jp/specialty/meiji/)、 [青山学院大学](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [立教大学](https://kurodaschool.jp/specialty/rikkyo/)、 [中央大学](https://kurodaschool.jp/specialty/chuo/)、 [法政大学](https://kurodaschool.jp/specialty/hosei/)の各ページと、 [MARCH対策ページの選び方の節](https://kurodaschool.jp/specialty/march/#r73-march-erabikata)で確認できます。形式と配点は年度で変わるため、各大学の募集要項と公表問題が正本です。

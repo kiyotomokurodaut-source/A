@@ -197,3 +197,11 @@ MARCH対策の料金はどれくらいですか？
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。](https://kurodaschool.jp/specialty/waseda/)・ [慶應専門対策。小論文と英語を、学部別に仕上げる。](https://kurodaschool.jp/specialty/keio/)・ [東大文系専門対策。記述と論述を、答案から鍛える。](https://kurodaschool.jp/specialty/todai-bunkei/)・ [明治大学専門対策。学部ごとの違いを分け、合計点から逆算する。](https://kurodaschool.jp/specialty/meiji/)・ [中央大学専門対策。学部ごとの形式を確認し、記述の型と科目配分を設計する。](https://kurodaschool.jp/specialty/chuo/)・ [法政大学専門対策。入試方式の選び方から、科目配分を合計点で設計する。](https://kurodaschool.jp/specialty/hosei/)・ [立教大学専門対策。学部と入試方式を確定させ、英語を軸に配分を決める。](https://kurodaschool.jp/specialty/rikkyo/)・ [青山学院大学専門対策。学部・方式ごとの科目と形式を確認し、配分を設計する。](https://kurodaschool.jp/specialty/aoyama-gakuin/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)・ [MARCH英語専門対策](https://kurodaschool.jp/specialty/march-eigo/)
+
+## MARCH対策の塾は、併願5大学を同じ計画で見られるかで選ぶ
+
+MARCH対策で塾を選ぶ結論は、志望する1校だけではなく、併願する大学まで含めて出題傾向と日程を1つの計画で管理できるかです。MARCHは大学・学部ごとに問題の傾向と難易度が異なり、1校分の対策だけでは併願校で取りこぼしやすいためです。
+
+比較の観点は、①担当が変わらず併願全体の計画を一貫して見られるか、②過去問の添削で大学ごとの出題形式に合わせた直し方まで示されるか、③料金と指導形態（オンライン／対面）が事前に明示されているか、の3点です。他塾の料金や合格実績の数値は各塾の公式案内で確認してください。
+
+黒田塾は代表1人が最初から最後まで担当し、オンラインで全国対応、文京区では対面も可能です。継続受講は面談のみ月額24,000円からで、料金の正本は料金ページです。大学別の対策は、 [明治大学](https://kurodaschool.jp/specialty/meiji/)、 [青山学院大学](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [立教大学](https://kurodaschool.jp/specialty/rikkyo/)、 [中央大学](https://kurodaschool.jp/specialty/chuo/)、 [法政大学](https://kurodaschool.jp/specialty/hosei/)の各ページで確認できます。英語に絞った対策は [MARCH×英語のページ](https://kurodaschool.jp/specialty/march-eigo/)もあわせてご覧ください。

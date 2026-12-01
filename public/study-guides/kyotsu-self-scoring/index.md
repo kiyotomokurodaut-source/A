@@ -167,3 +167,9 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 共通テストの自己採点後は、合計点だけで決めず科目ごとの配点換算と出願先の方式を確認してから決める
+
+共通テスト後の出願判断の結論は、自己採点の合計点だけで出願先を決めず、志望大学の配点換算で科目ごとの得点を置き換え、出願方式と日程を確認したうえで、強気・標準・安全の3区分で出願先を並べ直すことです。換算の仕方は大学ごとに異なります。
+
+切り替えの進め方は [共通テスト後の切り替えガイド](https://kurodaschool.jp/study-guides/kyotsu-after-switch/)と [出願手続きのガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)で確認できます。配点・方式・日程は各大学の募集要項と大学入試センターの公表資料が正本です。個別の合格ラインは断定しません。
