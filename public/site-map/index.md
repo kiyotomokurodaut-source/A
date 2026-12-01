@@ -128,6 +128,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [料金](https://kurodaschool.jp/pricing/)
 - [講師紹介](https://kurodaschool.jp/about/)
 - [指導事例](https://kurodaschool.jp/cases/)
+- [黒田塾の評判（良い点と悪い点）](https://kurodaschool.jp/review/)
+- [学校の授業の補習（オンライン個別指導）](https://kurodaschool.jp/hoshu/)
+- [近くに塾がない・田舎で塾が少ない方へ](https://kurodaschool.jp/chiho-juku/)
 - [よくある質問](https://kurodaschool.jp/faq/)：料金・対応科目・受講方法の確認
 - [無料相談](https://kurodaschool.jp/contact/)
 

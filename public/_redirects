@@ -16,3 +16,9 @@
 /coaching/*      /study-coaching/       301
 /todai           /todai-juku/           301
 /kakomon         /study-guides/kakomon-start-timing/  301
+
+# 指令書PH-2の想定URL（1クエリ1URLのため実ページへ寄せる・2026-12-02）
+/results         /cases/                301
+/staff           /about/                301
+/reviews         /review/               301
+/hyoban          /review/               301

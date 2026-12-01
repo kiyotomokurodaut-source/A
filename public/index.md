@@ -76,7 +76,7 @@ AT A GLANCE
 
 **料金**月額24,000円（面談のみ）〜104,990円（面談＋授業・週3回）。税込・月4セットです
 
-**実績**累計50人以上を指導。難関大・医学部の受験対策や、関西の外国語大学への合格事例を掲載
+**実績**累計50人以上を指導。合格実績は東京大学・慶應義塾大学・医学部・難関中学・外国語大学など多数
 
 **向いている生徒**復習の優先順位と週次の計画を整理したい、答案を継続して添削してほしい、通塾の時間を確保しにくい
 
@@ -340,6 +340,25 @@ CONTINUING SUPPORT
 面談のみ月額24,000円、授業のみ月額30,000円から。いずれも税込・月4セット分。
 
 [継続受講の内容と月額料金 →](https://kurodaschool.jp/pricing/) [志望校別の専門対策（東大文系・早稲田・慶應・MARCH） →](https://kurodaschool.jp/specialty/) [授業・学習計画の無料相談 →](https://kurodaschool.jp/contact/)
+
+FIND BY GOAL
+
+## 目的から、
+必要なページへ。
+
+志望校の対策、中学受験、学校の補習、近くに塾がない地域からの受講まで、目的ごとに案内をまとめています。どれも講師は黒田清友1人で、全国どこからでもオンラインで受けられます。
+
+### 大学受験の対策塾を探す
+
+志望校の出題に合わせて、計画と答案添削を組み立てます。
+
+[東大対策塾 →](https://kurodaschool.jp/todai-juku/) [早慶対策塾 →](https://kurodaschool.jp/specialty/sokei-juku/) [MARCH対策塾 →](https://kurodaschool.jp/specialty/march/)
+
+### 中学受験・補習・塾探し
+
+保護者の方だけの相談もできます。体験授業は1時間3,000円です。
+
+[中学受験の個別指導 →](https://kurodaschool.jp/junior-high-exam/) [学校の授業の補習 →](https://kurodaschool.jp/hoshu/) [近くに塾がない方へ →](https://kurodaschool.jp/chiho-juku/) [なんとなく塾を探している方へ →](https://kurodaschool.jp/juku/) [黒田塾の評判（良い点と悪い点） →](https://kurodaschool.jp/review/)
 
 QUESTIONS
 

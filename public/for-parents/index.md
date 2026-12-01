@@ -185,7 +185,7 @@ LINEで無料相談・登録1分
 
 冬期講習や新年度からの通塾を検討する際は、料金だけでなく「誰が担当し、家庭とどう連携するか」まで確認しておくと安心です。短期講習から始める場合は [冬期講習の選び方](https://kurodaschool.jp/study-guides/touki-koshu-erabikata/)を、学年の切り替わりで探す場合は [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)をあわせてご覧ください。
 
-関連： [受験生への声かけ](https://kurodaschool.jp/study-guides/parents-koekake/)・ [対応エリア（全国47都道府県・オンライン）](https://kurodaschool.jp/area/)
+関連： [学校の授業の補習](https://kurodaschool.jp/hoshu/)・ [近くに塾がない地域からの受講](https://kurodaschool.jp/chiho-juku/)・ [受験生への声かけ](https://kurodaschool.jp/study-guides/parents-koekake/)・ [対応エリア（全国47都道府県・オンライン）](https://kurodaschool.jp/area/)
 
 ## LINEで相談する（文面は入力済みです）
 
