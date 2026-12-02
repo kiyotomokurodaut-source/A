@@ -126,6 +126,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験](https://kurodaschool.jp/university-exam/)
 - [中学受験](https://kurodaschool.jp/junior-high-exam/)
 - [料金](https://kurodaschool.jp/pricing/)
+- [紹介プログラム](https://kurodaschool.jp/referral/)
 - [講師紹介](https://kurodaschool.jp/about/)
 - [指導事例](https://kurodaschool.jp/cases/)
 - [黒田塾の評判（良い点と悪い点）](https://kurodaschool.jp/review/)
