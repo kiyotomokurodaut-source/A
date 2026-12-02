@@ -2,7 +2,7 @@
 title: "志望理由書の書き方｜構成・文字数配分とNG表現｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shibou-riyusho/"
 description: "志望理由書の書き方を、構成の作り方・文字数の配分例（800字・1,000字・2,000字）・やってはいけないNG表現と直し方・添削の進め方まで整理します。総合型選抜・学校推薦型選抜で、自分の言葉で志望動機を伝えるための手順を解説します。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 志望理由書は「書きたいこと」ではなく「大学に伝わる順番」で書く
@@ -190,7 +190,7 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（志望理由書）
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
 
 ## 関連する専門対策ページ

@@ -241,10 +241,6 @@
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/shibou-riyusho/</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/kyotsu-math-time/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
@@ -309,15 +305,7 @@
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/suisen/</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/sokei-juku/</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/sogogata/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
@@ -338,10 +326,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kou1-kou2/</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/keio/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
@@ -421,11 +405,23 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/weekly-study-plan/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/assets/weekly-example-0e8357a075c0.webp</image:loc>
+      <image:title>架空の記入例。課題は週600分で上限648分以内だが、水曜は自習枠90分に数学100分を入れ10分超過している</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/waseda-sho-math/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/waseda-seikei/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/university-study-plan/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -441,11 +437,23 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/todai-study-plan/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/todai-math-review/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/todai-math-2026-3/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/todai-kakomon-review/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/todai-juku-choosing/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -462,6 +470,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/todai-english-strategy/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/todai-english-review/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -513,6 +525,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/shibou-riyusho/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -561,6 +577,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/online-tutoring-fees/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -589,6 +609,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/mock-exam-review/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -602,6 +626,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/math-suretsu/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/math-self-solve/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -813,6 +841,14 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/english-reading-diagnosis/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/assets/english-handout-preview-ea4eb66dc61e.webp</image:loc>
+      <image:title>無料PDFの問題1ページ目。基本の例題1・2と解答記入欄の見本</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/eizo-jugyo-tsukiaikata/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -929,7 +965,15 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/suisen/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/sugaku/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/sogogata/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -962,6 +1006,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/ronin/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/ritsumeikan/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1029,6 +1077,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/kwansei-gakuin/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/kumamoto/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -1046,6 +1098,22 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kobo-suisen/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kobe/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/keio/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kansai/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kankandoritsu/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1074,6 +1142,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/ishikawa/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/igakubu-buntan/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1129,6 +1201,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/doshisha/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/chiba-ken/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -1177,56 +1253,12 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/weekly-study-plan/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/assets/weekly-example-0e8357a075c0.webp</image:loc>
-      <image:title>架空の記入例。課題は週600分で上限648分以内だが、水曜は自習枠90分に数学100分を入れ10分超過している</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/university-study-plan/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/todai-study-plan/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/todai-kakomon-review/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/todai-juku-choosing/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/todai-english-review/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/mock-exam-review/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/math-self-solve/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/homework-priorities/</loc>
     <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/english-reading-diagnosis/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/assets/english-handout-preview-ea4eb66dc61e.webp</image:loc>
-      <image:title>無料PDFの問題1ページ目。基本の例題1・2と解答記入欄の見本</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/coaching-vs-private-tutoring/</loc>
@@ -1254,10 +1286,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/myogadani/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kobe/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
@@ -1433,10 +1461,6 @@
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/ritsumeikan/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/rikkyo/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
@@ -1462,10 +1486,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/march-eigo/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kwansei-gakuin/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
@@ -1505,19 +1525,7 @@
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/kansai/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kankandoritsu/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/joshi/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/igakubu-buntan/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
@@ -1530,10 +1538,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/gakushuin/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/doshisha/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>

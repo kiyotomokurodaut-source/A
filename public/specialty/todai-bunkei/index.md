@@ -148,7 +148,7 @@ LINEで無料相談・登録1分
 
 - [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)
 - [東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/)
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)
 
 ## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）

@@ -2,12 +2,12 @@
 title: "模試の復習のやり方｜失点原因の整理・集計・印刷シート｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/mock-exam-review/"
 description: "模試の復習を、答案の確認・失点原因の整理・次の課題・解き直しに分けて解説。配点と得点を入力して原因別に集計できる無料シート付き。入力内容は外部送信せず、テキスト保存と印刷ができます。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試の復習のやり方：失点原因を整理して、次の課題を決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月15日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月15日 ｜ 更新日：2026年11月29日
 
 模試を受けた後、解説を読んで終わっていませんか。復習では「何点だったか」に加えて、「どの設問で、何が足りず、次に何をするか」を決めます。ここでは、失点を五つの観点で整理し、一週間の課題へ変える手順を示します。
 
@@ -142,7 +142,7 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [模試E判定からの巻き返し方](https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/)（模試）
-- [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
+- [模試の結果が悪いとき親がすべきこと・NGな声かけ](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
 - [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)（過去問）
 

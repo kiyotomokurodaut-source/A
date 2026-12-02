@@ -2,7 +2,7 @@
 title: "英語長文が読めない原因3つ｜診断法と例題6問｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/english-reading-diagnosis/"
 description: "単語は分かるのに英語長文が読めない原因は、構文・指示語・段落の論理の3つに分けられます。例題6問（基本3問＋再確認3問）と全文和訳、誤読の解説で自分のつまずきを診断し、次にやる復習を選ぶ方法を解説。無料PDFつき。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 英単語は分かるのに長文が読めないときの確認法
@@ -328,7 +328,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
+- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
 - [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
 - [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）

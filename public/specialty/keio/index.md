@@ -2,7 +2,7 @@
 title: "慶應対策の塾｜小論文と英語を学部別に仕上げる個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/keio/"
 description: "慶應義塾大学の一般選抜は、学部独自の問題と小論文が中心です。英語の長文読解と、小論文の構成・発想を個別に添削。学部ごとに異なる出題に合わせ、東大卒講師が学習計画から答案の仕上げまで専門対策を行います。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應対策の個別指導塾。
@@ -62,7 +62,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 型の習得 | 小論文の構成の型と、英語の読み方を固める | 制限時間内に、構成メモから答案を書き切れる |
 | 過去問と仕上げ | 学部別過去問での反復と時間配分の調整 | 失点原因を分類し、次の演習を自分で決められる |
 
-この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%85%B6%E6%87%89%E5%AF%BE%E7%AD%96%E3%81%AE%E5%A1%BE%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
 
 過去問を始める時期の考え方は「 [過去問はいつから解き始めるか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)」、塾の選び方で迷っている場合は「 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/)」もあわせて確認してください。
 
@@ -158,7 +158,7 @@ SFC（総合政策学部・環境情報学部）の対策もできますか？
 
 - [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 - [英語長文が読めない原因3つ](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 
 ## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
 

@@ -2,7 +2,7 @@
 title: "東大受験の勉強計画｜高1・高2・高3で何を優先するか｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/todai-study-plan/"
 description: "東大受験の勉強計画を、高1・高2・高3の段階別に整理。科目ごとの勉強量を足すのではなく、総合点・過去問・記述答案・週の学習時間から逆算して計画を作る方法を解説します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大受験の勉強計画：高1・高2・高3で何を優先するか
@@ -15,7 +15,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 高1・高2・高3で主目的を変え、週では「終了条件」を書く
 - 使える時間を先に決め、科目配分と予備時間に分ける
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年11月29日
 
 ## 東大対策は「総合点」から逆算する
 
@@ -139,7 +139,7 @@ LINEで無料相談・登録1分
 - [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（東大・計画）
 - [東大英語対策の全体像](https://kurodaschool.jp/study-guides/todai-english-strategy/)（東大・計画）
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
+- [冬休みの勉強法【中学生】中1・中2・中3の優先順位](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
 
 ## 関連する専門対策ページ
 

@@ -2,7 +2,7 @@
 title: "神戸大学専門対策｜文系科目と計画で合計点を設計｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kobe/"
 description: "神戸大学を目指す受験生向けに、学部・方式ごとの募集要項の確認から、英語・数学・国語・社会など文系科目と学習計画で合計点を設計する進め方を整理します。東大卒講師が一人で担当します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 神戸大学専門対策。
@@ -117,7 +117,7 @@ LINEで無料相談・登録1分
 - [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
 - [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
 - [大阪府の大学受験対策](https://kurodaschool.jp/specialty/osaka-fu/)
-- [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)
 
 ## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
 

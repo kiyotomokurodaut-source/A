@@ -103,7 +103,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
+- [冬休みの勉強法【中学生】中1・中2・中3の優先順位](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
 - [冬休みの勉強計画の立て方](https://kurodaschool.jp/study-guides/winter-break-study-plan/)（計画）
 
 ## 関連する学習ガイド

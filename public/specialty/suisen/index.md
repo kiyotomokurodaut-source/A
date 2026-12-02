@@ -2,7 +2,7 @@
 title: "学校推薦型選抜のオンライン塾｜指定校・公募の小論文と面接｜黒田塾"
 url: "https://kurodaschool.jp/specialty/suisen/"
 description: "学校推薦型選抜（指定校・公募）をオンラインで対策します。評定の確認から志望理由書・小論文・面接の練習まで東大卒が個別に担当。合格実績は早稲田・慶應・明治・法政など。単発添削1答案3,000円、スポット相談60分12,000円。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 学校推薦型専門対策。
@@ -217,7 +217,7 @@ LINEで無料相談・登録1分
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 - [英語外部検定利用入試の仕組み](https://kurodaschool.jp/study-guides/eigo-gaibu-kentei-nyushi/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

@@ -145,7 +145,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [世界史の横のつながり](https://kurodaschool.jp/study-guides/sekaishi-yoko/)（社会）
+- [世界史の横のつながりの覚え方](https://kurodaschool.jp/study-guides/sekaishi-yoko/)（社会）
 - [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)（過去問）
 - [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（復習）
 

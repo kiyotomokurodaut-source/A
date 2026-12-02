@@ -145,10 +145,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
+- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
+- [大人の英語学び直し](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)（英語）
 - [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)（英語）
-- [共テ英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)（英語）
 
 ## 関連する専門対策ページ
 

@@ -142,7 +142,7 @@ LINEで無料相談・登録1分
 - [自習の管理を塾に任せるとは](https://kurodaschool.jp/study-guides/jishu-kanri/)（計画・塾選び）
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
+- [冬休みの勉強法【中学生】中1・中2・中3の優先順位](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
 
 ## 関連する専門対策ページ
 

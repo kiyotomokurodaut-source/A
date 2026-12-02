@@ -89,7 +89,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
-- [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)（共通テスト）
+- [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト）
 
 ## 関連する学習ガイド
 
@@ -152,3 +152,9 @@ LINEで無料相談・登録1分
 [無料相談を申し込む](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%BE%E3%81%A7%E3%81%82%E3%81%A81%E3%83%B6%E6%9C%88%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%81%E7%8F%BE%E5%9C%A8%E3%81%AE%E6%BC%94%E7%BF%92%E7%8A%B6%E6%B3%81%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82)
 
 通話なしでOK／無理な勧誘なし／返信は原則24時間以内／送信文面は入力済みです／相談だけでもOKです。
+
+## 共通テストまであと1ヶ月でやることは、新しい教材を増やさず直前クラスタを順に使うこと
+
+共通テストまであと1ヶ月の結論は、新しい教材や解法を増やすのではなく、残り期間を週単位に割り、演習で出た失点を科目ごとに回収することに絞ることです。直前期は「あと1ヶ月の計画」「直前1週間の過ごし方」「前日と当日の確認」を別の問題として順に整えると、当日の動きまで含めて準備できます。
+
+直前1週間の過ごし方は [共通テスト直前1週間のガイド](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)、総仕上げの進め方は [共通テスト直前期のガイド](https://kurodaschool.jp/study-guides/kyotsu-test-final-stage/)、前日と当日の確認は [共通テスト前日・当日のガイド](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)で確認できます。時間配分は [共通テスト英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)と [共通テスト数学の時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-time/)をあわせて点検してください。試験の形式と日程は大学入試センターの公式案内が正本です。

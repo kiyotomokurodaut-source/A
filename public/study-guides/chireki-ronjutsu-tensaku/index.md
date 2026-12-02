@@ -195,8 +195,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [日本史の流れのつかみ方](https://kurodaschool.jp/study-guides/nihonshi-nagare/)（日本史）
-- [世界史の横のつながり](https://kurodaschool.jp/study-guides/sekaishi-yoko/)（世界史）
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [世界史の横のつながりの覚え方](https://kurodaschool.jp/study-guides/sekaishi-yoko/)（世界史）
+- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（記述）
 
 ## 同じ順番で見る、他の教科の添削ガイド

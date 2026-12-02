@@ -2,7 +2,7 @@
 title: "東大英語の復習法｜読解・要約・英作文を次の1題へ｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/todai-english-review/"
 description: "東大英語の過去問や模試を解いた後、読解・要約・英作文の誤答をどう分析し、次の教材・課題に戻すかを解説。点数だけで終わらず、根拠・表現・時間配分を再現可能な学習に変える方法。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大英語の復習法：間違えた設問ではなく、間違えた判断を直す
@@ -151,10 +151,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
+- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
 - [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)（英語・復習）
-- [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)（英語）
+- [大人の英語学び直し](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)（英語）
 
 ## 関連する専門対策ページ
 

@@ -1,7 +1,7 @@
 ---
 title: "東大英語の時間配分【配分表】120分の使い方と大問別の目安｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/todai-english-time-allocation/"
-description: "東大英語120分の時間配分を、試験開始からの経過時刻つきの配分表で示します。リスニング30分の枠を先に確保し、英作文15分・要約12分・和訳10分・長文18分・見直し5分の例と、自分の演習記録で直す手順まで解説。"
+description: "東大英語の時間配分を、試験開始からの経過時刻つきの配表で示します。全体確認3分・英作文15分・要約12分・和訳10分・リスニング30分・長文18分。大問ごとに次へ進む時刻を決める手順まで解説。"
 updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -145,7 +145,7 @@ LINEで無料相談・登録1分
 
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
 - [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・東大）
-- [共テ英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)（英語・計画）
+- [共通テスト英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)（英語・計画）
 - [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・計画）
 
 ## 関連する専門対策ページ

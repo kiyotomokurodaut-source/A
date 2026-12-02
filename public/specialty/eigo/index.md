@@ -139,7 +139,7 @@ LINEで無料相談・登録1分
 - [英語長文が読めない原因3つ](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
 - [英語外部検定利用入試の仕組み](https://kurodaschool.jp/study-guides/eigo-gaibu-kentei-nyushi/)
 - [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)
-- [共テ英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)
+- [共通テスト英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)
 - [東大英語対策の全体像](https://kurodaschool.jp/study-guides/todai-english-strategy/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

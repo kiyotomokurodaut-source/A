@@ -128,7 +128,7 @@ LINEで無料相談・登録1分
 
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（国語）
 - [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)（国語）
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 
 ## 関連する専門対策ページ
 

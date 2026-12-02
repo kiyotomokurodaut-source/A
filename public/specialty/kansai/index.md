@@ -2,7 +2,7 @@
 title: "関西大学の専門対策｜方式別の個別指導と受験計画｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kansai/"
 description: "関西大学の受験対策は、学部と入試方式ごとに異なる科目と配点を確認し、英語を軸に目標点を逆算することが中心です。東大卒講師が答案と計画を直接確認し、併願校との両立まで個別に設計します。"
-updated: "2026-11-27"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関西大学専門対策。
@@ -120,10 +120,10 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)
 - [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)
 - [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
 - [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
+- [大阪府の大学受験対策](https://kurodaschool.jp/specialty/osaka-fu/)
 
 ## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
 
