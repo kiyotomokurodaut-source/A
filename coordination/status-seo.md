@@ -2974,3 +2974,12 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 6. **build.py**: `SCHOOL_PATHS`（11→15）・`SUISEN_PATHS`（11→16）・llms節名（10大学→15大学）・`facts.json` の `schoolSuisen` に5大学と `univPages`（16）。
 7. **検査**: `build.py --check` PASS、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（#104・#108・#110は既存WARN）、`s58_audit` FAIL 0、`s59_audit` FAIL 0。sitemap **479→490URL**・HTML 491ページ・`.md` 490本・feed **297件**。`/suisen/kyodai/` の被リンクは2→3本になり診断#35のWARNも解消。
 8. **申し送り**: ①公開は1回のpushにまとめる（Netlify Pro・クレジット制約は解消済みだが本人承認待ち）。マージ後は `merge_dup_kyutei_r49.py` → `s57_school_cross.py` → `s48_line_cta.py` → `build.py` → 全検査 → push後 `indexnow_submit.py`。②立命館・関西学院の推薦は方式名の粒度を要項公開範囲に合わせているため、2027年度要項の詳細が入手できれば追記。③Answer Island は第58弾と同じ `s58-island` クラスで共通CSS未定義。デザインを当てるなら非ハッシュのCSSを1本追加する。
+
+## 日次メンテ 2026-12-03（/plan 301解除とAIO補強・ローカル待機・pushなし）
+
+1. **判明した事故**: 本番 `https://kurodaschool.jp/plan/` が `301 → /pricing/` を返すことを実測（`curl -I` で `location: /pricing/`。`/plan` も同じ）。原因は `public/_redirects` の `/plan  /pricing/  301`。Netlify は `/plan` のルールを `/plan/` 配下にも当てるため、第54弾の学習計画7ページ（`/plan/` と子6ページ）が配下ごと転送され、検索対象にならない状態だった。`public/_redirects` は `build.py` の生成物ではなく静的ファイル（生成元ツールなし）。
+2. **修正**: 当該1行を削除（`/plan` は pretty URL で `/plan/` が配信される）。打ち間違い受けの `/price → /pricing/` は残した。コメントで経緯を残した。
+3. **再発防止**: `build.py --check` に `_redirects` 検査を追加。実在ページ/ディレクトリを `from` に持つルール（ワイルドカード・プレースホルダを除く）は失敗にする。旧行を戻すと `_redirects:25: /plan shadows 7 live page(s) (/plan/)` で FAIL することを確認済み。
+4. **AIO補強**: 第59弾11ページのうち `facts.json` の `qa` に未収録だった7ページへ8問を追加（関関同立の塾2・京大の塾1・京大特色入試1・同志社英語1・立命館英語1・関西学院英語1・関西大学英語1）。`qa` 253→261。数値は各ページ本文（2027年度要項・入試ガイドで確認した範囲）と同一。`llms.txt`／`llms-full.txt` は第59弾11ページすべて専用節に掲載済みで欠けなし（`schoolSuisen` 5大学と `univPages` 16 も既存）。
+5. **検査**: `build.py --check` PASS・`seo_guard_r17` errors 0・`validate_release_r23` 491ページ・`seo_aio_meo_audit` 82/82 PASS（WARN 0・FAIL 0）・`s58_audit`／`s59_audit` FAIL 0。sitemap 490URL・HTML 491ページ・`.md` 490本は変わらず（新規ページなし）。
+6. **申し送り**: ①**未push**。公開（1回のpush）後に `/plan/` と子6ページが 200 になること、`/plan` が `/plan/` へ正常化することを実測する。②`origin/main` は behind 33 に広がっている（前回 behind 15）。merge 時に `public/_redirects` の `/plan` 行が origin 側で復活していないか確認する。

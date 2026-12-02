@@ -8,7 +8,8 @@
 /study-guide/*   /study-guides/:splat   301
 /guides/*        /study-guides/:splat   301
 /price           /pricing/              301
-/plan            /pricing/              301
+# /plan は第54弾で /plan/ 以下7ページ（学習計画）を新設したため、/pricing/ への301を外した。
+# 実在ディレクトリを指す301は配下ページごと潰すので、build.py --check が再発を検出する。
 /profile         /about/                301
 /teacher         /about/                301
 /faq.html        /faq/                  301
