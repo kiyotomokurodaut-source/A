@@ -1,11 +1,11 @@
 ---
-title: "MARCH専門対策の塾｜明治・青学・立教・中央・法政の個別指導｜黒田塾"
+title: "MARCH対策の塾｜明治・青学・立教・中央・法政の専門個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/march/"
-description: "MARCH対策の塾・専門対策です。MARCH（明治・青山学院・立教・中央・法政）は、大学・学部ごとに出題傾向が異なり、基礎から標準問題の取りこぼしが合否を分けます。5大学の併願設計から各校の過去問対策まで、東大卒講師が個別指導で専門対策を行います。"
+description: "MARCH対策の塾なら黒田塾。明治・青山学院・立教・中央・法政の傾向の違いと併願日程を1つの計画で管理し、過去問の添削まで東大卒の代表が直接担当します。オンラインで全国対応、継続受講は月額24,000円〜。"
 updated: "2026-11-30"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# MARCH専門対策。
+# MARCH対策の個別指導塾。
 5大学の傾向に合わせ、併願まで設計する。
 
 MARCH（明治大学・青山学院大学・立教大学・中央大学・法政大学）の入試は、難問の出来よりも、基礎から標準レベルの問題をどれだけ落とさずに取れるかで合否が分かれます。一方で、大学ごと・学部ごとに出題傾向は異なり、併願校も多くなりやすいため、「なんとなくの総量勉強」では得点が安定しません。
@@ -191,6 +191,18 @@ MARCH対策の料金はどれくらいですか？
 - [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 - [英語長文が読めない原因3つ](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)
+
+## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
+
+黒田塾は、志望する大学群ごとに出題形式に合わせた対策ページを用意しています。どのページも、東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
+
+- [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
+- [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。
+- [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
+- **MARCH対策の塾**（このページ）：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。
+- [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)：関大・関学・同志社・立命館の形式の違いから逆算します。
+
+いずれもオンラインで全国から受講できます。30分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

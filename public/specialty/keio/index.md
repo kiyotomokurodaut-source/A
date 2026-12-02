@@ -1,11 +1,11 @@
 ---
-title: "慶應義塾大学の専門対策｜小論文と英語の個別指導｜黒田塾"
+title: "慶應対策の塾｜小論文と英語を学部別に仕上げる個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/keio/"
 description: "慶應義塾大学の一般選抜は、学部独自の問題と小論文が中心です。英語の長文読解と、小論文の構成・発想を個別に添削。学部ごとに異なる出題に合わせ、東大卒講師が学習計画から答案の仕上げまで専門対策を行います。"
 updated: "2026-11-30"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 慶應専門対策。
+# 慶應対策の個別指導塾。
 小論文と英語を、学部別に仕上げる。
 
 慶應義塾大学の一般選抜は、共通テストに頼らない学部独自の入試です。多くの学部で小論文が課され、英語は長文の読解力が正面から問われます。「英語と小論文をどう仕上げるか」が対策の中心になる点で、他の大学とは準備の進め方が変わります。
@@ -159,6 +159,18 @@ SFC（総合政策学部・環境情報学部）の対策もできますか？
 - [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 - [英語長文が読めない原因3つ](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
 - [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+
+## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
+
+黒田塾は、志望する大学群ごとに出題形式に合わせた対策ページを用意しています。どのページも、東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
+
+- [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
+- [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。
+- [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
+- [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。
+- [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)：関大・関学・同志社・立命館の形式の違いから逆算します。
+
+いずれもオンラインで全国から受講できます。30分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

@@ -1,11 +1,11 @@
 ---
-title: "早稲田大学の専門対策｜早稲田受験の個別指導塾｜黒田塾"
+title: "早稲田対策の塾｜学部別の出題傾向に合わせる個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda/"
 description: "早稲田大学は学部ごとに入試科目も出題傾向も大きく異なります。英語の比重が高い学部、国語の記述が鍵になる学部など、志望学部に絞った対策を東大卒講師が個別指導。過去問の使い方から学習計画まで一貫して設計します。"
 updated: "2026-11-30"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 早稲田専門対策。
+# 早稲田対策の個別指導塾。
 学部ごとの出題傾向に合わせて仕上げる。
 
 早稲田大学の入試対策で最初にぶつかるのは、「早稲田の入試」という一括りの対策が存在しないことです。学部ごとに受験科目も、科目ごとの配点も、出題形式も大きく異なります。だからこそ、志望学部を決めた時点から、その学部の形式に合わせた専門対策に切り替える必要があります。
@@ -195,6 +195,18 @@ LINEで無料相談・登録1分
 - [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 - [英語長文が読めない原因3つ](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
 - [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)
+
+## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
+
+黒田塾は、志望する大学群ごとに出題形式に合わせた対策ページを用意しています。どのページも、東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
+
+- [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
+- [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。
+- [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
+- [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。
+- [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)：関大・関学・同志社・立命館の形式の違いから逆算します。
+
+いずれもオンラインで全国から受講できます。30分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
