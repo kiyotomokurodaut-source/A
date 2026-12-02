@@ -224,3 +224,7 @@ LINEで無料相談・登録1分
 オンライン塾の選び方は [オンライン個別指導のページ](https://kurodaschool.jp/online-tutoring/)、学校の授業の立て直しは [補習塾のガイド](https://kurodaschool.jp/study-guides/hoshu-juku/)、地方国公立を目指す場合は [地方国公立の専門対策ページ](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もあわせて確認してください。
 
 志望校ごとに塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)・ [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)・ [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)の各ページにまとめています。
+
+## 志望校が決まってきたら、大学別の対策ページで形式を確認する
+
+地方からの受験では、志望校の形式や方式の情報も地元で得にくくなります。志望校の方向性が見えてきたら、大学別の専門対策ページで、形式の確認手順と配分の考え方を先に押さえてください。2024年に東京工業大学から名称が変わった [東京科学大対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)、 [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [上智専門対策](https://kurodaschool.jp/specialty/sophia/)、 [成成明学専門対策](https://kurodaschool.jp/specialty/seisei-meigaku/)、 [医学部対策の塾](https://kurodaschool.jp/specialty/igakubu-juku/)も、オンラインで同じ条件で確認できます。

@@ -189,3 +189,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 高1・高2の進め方は [高1・高2の専門対策ページ](https://kurodaschool.jp/specialty/kou1-kou2/)、高校受験は [高校受験のオンライン塾ガイド](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)、中学受験は [中学受験の案内ページ](https://kurodaschool.jp/junior-high-exam/)で確認できます。自分の状態を先に整理したい場合は [簡易AI診断](https://kurodaschool.jp/shindan/)も使えます。
 
 すでに塾に通っていて、別の塾を足すか変えるか迷っている方は「 [今の塾と併用するか乗り換えるか](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)」をご覧ください。
+
+## 志望校の方向性が見えてきたら、大学群別の対策ページへ
+
+「とりあえず」で比べ始めたあと、志望校の方向性が見えてきたら、大学群ごとに分かれた専門対策のページで、形式と配分の確認に進めます。黒田塾の専門対策はすべてオンラインで、住んでいる場所による条件の違いはありません。
+
+国公立は [東大対策の塾](https://kurodaschool.jp/todai-juku/)・ [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)・ [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)・ [東京科学大対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)、私立は [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)・ [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)・ [上智専門対策](https://kurodaschool.jp/specialty/sophia/)・ [成成明学専門対策](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)、医学部は [医学部対策の塾](https://kurodaschool.jp/specialty/igakubu-juku/)を、それぞれ確認できます。全体の一覧は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)です。

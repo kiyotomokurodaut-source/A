@@ -89,3 +89,9 @@ NO JUKU NEARBY
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 このページは黒田塾の代表・黒田清友が書いています。料金と受講条件は料金ページ・よくある質問の記載に合わせています。内容確認日：2026年12月2日。
+
+## 地方から目指す場合も、志望校別の対策は同じ条件で受けられます
+
+黒田塾は教室を持たない完全オンラインのため、志望校別の専門対策は、住んでいる場所にかかわらず同じ内容・同じ料金で受けられます。地元に志望校向けの講座がない場合でも、計画と添削の条件は変わりません。
+
+志望校別では、国公立は [東大対策の塾](https://kurodaschool.jp/todai-juku/)・ [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)・ [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)・ [東京科学大対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)、私立は [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)・ [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)・ [上智専門対策](https://kurodaschool.jp/specialty/sophia/)・ [成成明学専門対策](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)、医学部は [医学部対策の塾](https://kurodaschool.jp/specialty/igakubu-juku/)があります。お住まいの地域のページは [地域別の案内](https://kurodaschool.jp/area/)と [専門対策の一覧](https://kurodaschool.jp/specialty/)から確認できます。
