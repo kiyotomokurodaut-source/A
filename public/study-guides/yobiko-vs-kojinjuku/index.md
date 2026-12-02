@@ -144,3 +144,5 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+すでに塾に通っていて、別の塾を足すか変えるか迷っている方は「 [今の塾と併用するか乗り換えるか](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)」をご覧ください。

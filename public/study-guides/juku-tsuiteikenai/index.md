@@ -131,3 +131,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 志望校のグループが決まっている場合は、大学群別の対策ページで配分を確認する
 
 ついていけない原因が、自分の理解不足ではなく「志望校の形式と、今の学習の配分がずれていること」にある場合は、塾の使い方の見直しとあわせて、志望校群ごとの形式と配分を確認してください。黒田塾は大学群別の対策ページを用意しています： [東大対策の塾](https://kurodaschool.jp/todai-juku/)、 [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)、 [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)。どのページも、担当は東京大学教育学部卒の代表・黒田清友が一人で務めます。まずは無料相談で、相談だけでも歓迎します（無理な勧誘はしません。原則24時間以内に返信します）。
+
+すでに塾に通っていて、別の塾を足すか変えるか迷っている方は「 [今の塾と併用するか乗り換えるか](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)」をご覧ください。

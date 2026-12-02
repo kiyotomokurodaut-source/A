@@ -187,3 +187,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 とりあえず塾を探し始めた段階の結論は、学年によって最初にやることが違うという点です。高1・高2は学校の定期テストと基礎の穴を先に確認し、高3は志望校と残り期間から科目を絞り、中学生は内申と学校の授業の定着、小学生の保護者は計算と読解の土台を先に見る、という順番で始めると迷いが減ります。
 
 高1・高2の進め方は [高1・高2の専門対策ページ](https://kurodaschool.jp/specialty/kou1-kou2/)、高校受験は [高校受験のオンライン塾ガイド](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)、中学受験は [中学受験の案内ページ](https://kurodaschool.jp/junior-high-exam/)で確認できます。自分の状態を先に整理したい場合は [簡易AI診断](https://kurodaschool.jp/shindan/)も使えます。
+
+すでに塾に通っていて、別の塾を足すか変えるか迷っている方は「 [今の塾と併用するか乗り換えるか](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)」をご覧ください。

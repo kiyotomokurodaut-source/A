@@ -387,6 +387,8 @@ UNIVERSITY
 
 [専門対策をすべて見る →](https://kurodaschool.jp/specialty/)
 
+地方別に探す： [北海道](https://kurodaschool.jp/specialty/hokkaido/)、 [東北地方](https://kurodaschool.jp/specialty/tohoku-chiho/)、 [関東地方](https://kurodaschool.jp/specialty/kanto-chiho/)、 [中部地方](https://kurodaschool.jp/specialty/chubu-chiho/)、 [近畿地方](https://kurodaschool.jp/specialty/kinki-chiho/)、 [中国地方](https://kurodaschool.jp/specialty/chugoku-chiho/)、 [四国地方](https://kurodaschool.jp/specialty/shikoku-chiho/)、 [九州・沖縄](https://kurodaschool.jp/specialty/kyushu-okinawa/)
+
 STUDY GUIDES
 
 ## 勉強を進めるための、

@@ -1,5 +1,5 @@
 ---
-title: "高知県の大学受験対策｜高知大と県内公立の対策｜黒田塾"
+title: "高知県の大学受験の塾｜高知大と県内公立の対策｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kochi/"
 description: "高知県で大学受験を目指す受験生向けに、高知大学・高知県立大学など県内国公立の対策と、東西に長い県内事情を踏まえた学習計画の作り方をまとめました。東大卒講師がオンラインで担当します。"
 updated: "2026-11-29"
@@ -116,6 +116,8 @@ LINEで無料相談・登録1分
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E9%AB%98%E7%9F%A5%E7%9C%8C%E3%81%8B%E3%82%89%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%8F%97%E8%AC%9B%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E6%93%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-kochi&source=r27#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+四国地方のほかの県と、地方全体の大学受験の事情は「 [四国地方の塾（オンライン）](https://kurodaschool.jp/specialty/shikoku-chiho/)」にまとめています。
 
 ## 高知県の大学受験対策についてよくある質問
 

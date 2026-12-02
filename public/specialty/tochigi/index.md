@@ -1,5 +1,5 @@
 ---
-title: "栃木県の大学受験対策｜宇都宮大と医学部志望の設計｜黒田塾"
+title: "栃木県の大学受験の塾｜宇都宮大と医学部志望の設計｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tochigi/"
 description: "栃木県で大学受験を目指す受験生向けに、宇都宮大学など県内国公立の対策と、医学部・私立志望それぞれの配点から逆算する学習計画をまとめました。東大卒講師がオンラインで直接指導します。"
 updated: "2026-11-29"
@@ -116,6 +116,8 @@ LINEで無料相談・登録1分
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E6%A0%83%E6%9C%A8%E7%9C%8C%E3%81%8B%E3%82%89%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%8F%97%E8%AC%9B%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E6%93%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-tochigi&source=r27#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+関東地方のほかの県と、地方全体の大学受験の事情は「 [関東地方の塾（オンライン）](https://kurodaschool.jp/specialty/kanto-chiho/)」にまとめています。
 
 ## 栃木県の大学受験対策についてよくある質問
 

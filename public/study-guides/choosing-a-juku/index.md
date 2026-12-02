@@ -171,3 +171,5 @@ LINEで無料相談・登録1分
 黒田塾の授業・学習管理・答案添削をまとめた案内は「 [個別指導塾を探している方へ](https://kurodaschool.jp/juku/)」に整理しました。東大志望の場合は「 [東大対策の個別指導塾](https://kurodaschool.jp/todai-juku/)」も確認できます。
 
 高校受験でオンライン塾を比べる場合の確認項目は [高校受験のオンライン塾の選び方](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)にまとめています。苦手な1科目だけ頼むときの設計と、料金・契約の見方から整理しています。
+
+すでに塾に通っていて、別の塾を足すか変えるか迷っている方は「 [今の塾と併用するか乗り換えるか](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)」をご覧ください。

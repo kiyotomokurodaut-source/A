@@ -267,8 +267,8 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
-- [大阪府の大学受験対策](https://kurodaschool.jp/specialty/osaka-fu/)
+- [京都府の大学受験の塾](https://kurodaschool.jp/specialty/kyoto/)
+- [大阪府の大学受験の塾](https://kurodaschool.jp/specialty/osaka-fu/)
 - [同志社大学対策の塾](https://kurodaschool.jp/specialty/doshisha/)
 - [立命館大学対策の塾](https://kurodaschool.jp/specialty/ritsumeikan/)
 
