@@ -116,3 +116,12 @@ for slug, _ in links:
     assert k > 0, slug
     s = s[:k] + f'<p class="r87-choose-all">ほかの大学群の塾の選び方：{others}</p>' + s[k:]
     f.write_text(s); print("choose-all", slug)
+
+# 新ガイドの更新日を公開日にそろえる（テンプレート由来の 2026-11-29 を置換）
+for slug in ("sokei-juku-choosing", "march-juku-choosing", "kyodai-juku-choosing", "kankandoritsu-juku-choosing"):
+    f = P / "study-guides" / slug / "index.html"; s = f.read_text()
+    t = (s.replace('更新日：<time datetime="2026-11-29">2026年11月29日', '更新日：<time datetime="2026-12-02">2026年12月2日')
+          .replace('"dateModified":"2026-11-29"', '"dateModified":"2026-12-02"')
+          .replace('"dateModified": "2026-11-29"', '"dateModified": "2026-12-02"')
+          .replace('<meta content="2026-11-29" name="last-modified"/>', '<meta content="2026-12-02" name="last-modified"/>'))
+    if t != s: f.write_text(t); print("date", slug)
