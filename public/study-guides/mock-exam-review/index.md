@@ -142,7 +142,7 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [模試E判定からの巻き返し方](https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/)（模試）
-- [模試の結果が悪いとき親がすべきこと・NGな声かけ](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
+- [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
 - [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)（過去問）
 

@@ -158,7 +158,7 @@ LINEで無料相談・登録1分
 - [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
 - [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
 - [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（保護者）
-- [模試の結果が悪いとき親がすべきこと・NGな声かけ](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（保護者）
+- [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（保護者）
 
 ## 関連する専門対策ページ
 

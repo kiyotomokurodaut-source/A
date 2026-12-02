@@ -204,10 +204,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [中学受験に個別指導は必要か](https://kurodaschool.jp/study-guides/chugaku-kobetsu-hitsuyo/)（中学受験・塾選び）
 - [中学受験で塾と家庭教師を併用するときの役割分担](https://kurodaschool.jp/study-guides/chugaku-heiyo/)（中学受験・塾選び）
-- [中学受験は小5からで間に合うか](https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/)（中学受験）
 - [中学受験の算数の計算ミスと単元のつまずきを減らす方法](https://kurodaschool.jp/study-guides/chugaku-sansu-miss/)（中学受験）
+- [中学受験2027](https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/)（中学受験）
+- [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験・塾選び）
 
 ## 中学受験の指導ページ
 
@@ -216,3 +216,9 @@ LINEで無料相談・登録1分
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、中学受験・大学受験の指導を続けてきました。教室を持たないオンライン専業の個別指導として、集団塾に通いながら家庭で復習を回す相談を受けてきた経験をもとに書いています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
+
+## 中学受験で集団塾についていけない場合は、置いていかれている単元を特定してから補い方を決める
+
+集団塾についていけない場合の結論は、すぐに塾を変えるかどうかの前に、どの単元で置いていかれているのかをテストと宿題のつまずきから特定することです。原因が一部の単元なら、その単元だけを戻って補う方法が取れますが、授業の進度そのものが合っていない場合は、個別に進度を調整できる形への切り替えも含めて検討してください。塾を変える場合も、特定した単元の記録を引き継ぐと新しい環境で同じ確認を繰り返さずに済みます。
+
+個別指導が必要な条件は [中学受験の個別指導ガイド](https://kurodaschool.jp/study-guides/chugaku-kobetsu-hitsuyo/)、小5からの開始は [小5からの中学受験ガイド](https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/)、中学受験全体の進め方は [中学受験のハブページ](https://kurodaschool.jp/junior-high-exam/)で確認できます。黒田塾はオンラインで全国対応し、代表が一人で担当します。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。相談だけでも歓迎します。無理な勧誘はしません。返信は原則24時間以内です。

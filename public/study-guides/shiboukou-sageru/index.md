@@ -138,7 +138,7 @@ E判定だけで下げる必要はありません。志望校の配点、失点�
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（模試）
-- [模試の結果が悪いとき親がすべきこと・NGな声かけ](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
+- [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
 - [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（模試）
 - [浪人生の勉強計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（模試）
 
