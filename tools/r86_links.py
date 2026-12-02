@@ -38,3 +38,11 @@ for rel, txt in ADD.items():
     i = s.find('<section id="faq"')
     if i < 0: i = s.find("</main>")
     s = s[:i] + p + s[i:]; f.write_text(s); print("guide links", rel)
+
+# 新ガイド3本の更新日を公開日（2026-12-02）にそろえる（テンプレート由来で11/29になるため）
+for slug in ("kankandoritsu-exam-subjects", "kankandoritsu-heigan", "kyodai-nijishiken-taisaku"):
+    f = P / "study-guides" / slug / "index.html"; s = f.read_text()
+    t = (s.replace('更新日：<time datetime="2026-11-29">2026年11月29日', '更新日：<time datetime="2026-12-02">2026年12月2日')
+          .replace('"dateModified":"2026-11-29"', '"dateModified":"2026-12-02"')
+          .replace('"dateModified": "2026-11-29"', '"dateModified": "2026-12-02"'))
+    if t != s: f.write_text(t); print("date", slug)
