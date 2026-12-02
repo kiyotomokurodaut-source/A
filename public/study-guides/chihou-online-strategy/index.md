@@ -222,3 +222,5 @@ LINEで無料相談・登録1分
 近くに塾がない・田舎で塾が少ない場合の結論は、通学できる範囲だけで探すのをやめ、オンラインで受けられる指導まで含めて比べることです。志望校が難関大学でなくても、定期テスト対策や学校の授業の立て直し（補習）もオンラインで扱えます。地元の学校の進度に合わせた計画と、週ごとの点検があるかどうかが選ぶ基準になります。
 
 オンライン塾の選び方は [オンライン個別指導のページ](https://kurodaschool.jp/online-tutoring/)、学校の授業の立て直しは [補習塾のガイド](https://kurodaschool.jp/study-guides/hoshu-juku/)、地方国公立を目指す場合は [地方国公立の専門対策ページ](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もあわせて確認してください。
+
+志望校ごとに塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)・ [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)・ [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)の各ページにまとめています。

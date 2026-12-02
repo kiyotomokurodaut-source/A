@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 国語・社会・数学について、配点と得点率から優先順位を付け、合計点で合格点に届く設計にします。
 
-同志社大学の入試方式や配分は学部・年度によって異なるため、実際の出願では最新の募集要項の確認が前提です。関関同立全体の比較は「 [関関同立専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)」、英語の進め方は既存の英語指導ページもあわせてご覧ください。
+同志社大学の入試方式や配分は学部・年度によって異なるため、実際の出願では最新の募集要項の確認が前提です。関関同立全体の比較は「 [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)」、英語の進め方は既存の英語指導ページもあわせてご覧ください。
 
 どの大学の対策でも共通する出発点は、「志望先の形式と配分」と「現在の答案」の差を言語化することです。面談と授業の中でこの差を定期的に確認し、計画を更新していきます。
 
@@ -116,7 +116,7 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
+- [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)
 - [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)
 - [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
 - [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)

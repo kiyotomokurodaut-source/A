@@ -38,7 +38,7 @@ NO JUKU NEARBY
 3. **答案を写真で送って添削を受ける**：記述・英作文・小論文は、答案を見てもらう回数で伸び方が変わります。写真で送れば距離は関係ありません。
 4. **模試と共通テストの会場・日程を早めに押さえる**：会場が遠い場合は、移動や宿泊の段取りを含めて早めに予定に入れます。
 
-志望校別の対策は [東大受験](https://kurodaschool.jp/todai-juku/)・ [早慶対策](https://kurodaschool.jp/specialty/sokei-juku/)・ [MARCH対策](https://kurodaschool.jp/specialty/march/)のページで、地方からの進め方は [地方から東大・京大・早慶を目指すオンライン学習戦略](https://kurodaschool.jp/study-guides/chihou-online-strategy/)で詳しく説明しています。
+志望校別の対策は [東大受験の塾](https://kurodaschool.jp/todai-juku/)・ [早慶対策](https://kurodaschool.jp/specialty/sokei-juku/)・ [MARCH対策](https://kurodaschool.jp/specialty/march/)のページで、地方からの進め方は [地方から東大・京大・早慶を目指すオンライン学習戦略](https://kurodaschool.jp/study-guides/chihou-online-strategy/)で詳しく説明しています。
 
 ## オンライン塾を始めるのに何が必要ですか？
 

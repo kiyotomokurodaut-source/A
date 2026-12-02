@@ -151,7 +151,7 @@ LINEで無料相談・登録1分
 - [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)
 - [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)
 - [関西学院大学の専門対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)
-- [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
+- [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

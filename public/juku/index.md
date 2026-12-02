@@ -269,7 +269,7 @@ LINEで無料相談・登録1分
 
 黒田塾では、大学群・大学別・科目別・試験種別ごとに進め方を整理した専門対策ページを用意しています。 [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/)から、 [早稲田大学](https://kurodaschool.jp/specialty/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/specialty/keio/)・ [MARCH](https://kurodaschool.jp/specialty/march/)・ [共通テスト対策](https://kurodaschool.jp/specialty/kyotsu-test/)・ [総合型選抜](https://kurodaschool.jp/specialty/sogogata/)・ [英語の科目別対策](https://kurodaschool.jp/specialty/eigo/)など、状況に近いページをご覧ください。
 
-志望校の群ごとの対策は、 [東大受験](https://kurodaschool.jp/todai-juku/)・ [早慶](https://kurodaschool.jp/specialty/sokei-juku/)・ [旧帝大](https://kurodaschool.jp/specialty/kyutei-juku/)・ [地方国公立](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)・ [医学部](https://kurodaschool.jp/specialty/igakubu-juku/)のページで、推薦系は [学校推薦型選抜](https://kurodaschool.jp/specialty/suisen/)・ [公募推薦](https://kurodaschool.jp/specialty/kobo-suisen/)のページで整理しています。
+志望校の群ごとの対策は、 [東大受験の塾](https://kurodaschool.jp/todai-juku/)・ [早慶](https://kurodaschool.jp/specialty/sokei-juku/)・ [旧帝大](https://kurodaschool.jp/specialty/kyutei-juku/)・ [地方国公立](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)・ [医学部](https://kurodaschool.jp/specialty/igakubu-juku/)のページで、推薦系は [学校推薦型選抜](https://kurodaschool.jp/specialty/suisen/)・ [公募推薦](https://kurodaschool.jp/specialty/kobo-suisen/)のページで整理しています。
 
 ## 時期に合わせた塾選びのガイド
 

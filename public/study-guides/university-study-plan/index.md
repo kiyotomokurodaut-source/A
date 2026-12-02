@@ -164,7 +164,7 @@ LINEで無料相談・登録1分
 
 ## 関連する専門対策ページ
 
-この記事の内容とあわせて、志望校や科目に合わせた進め方を [高1・高2の対策](https://kurodaschool.jp/specialty/kou1-kou2/)・ [MARCHの専門対策](https://kurodaschool.jp/specialty/march/) で整理しています。自分の状況に近いページからご覧ください。
+この記事の内容とあわせて、志望校や科目に合わせた進め方を [高1・高2の対策](https://kurodaschool.jp/specialty/kou1-kou2/)・ [MARCH対策の塾](https://kurodaschool.jp/specialty/march/) で整理しています。自分の状況に近いページからご覧ください。
 
 ## この記事の著者
 

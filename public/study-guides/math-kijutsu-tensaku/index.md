@@ -215,3 +215,5 @@ LINEで無料相談・登録1分
 [無料の記述答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-math-kijutsu-tensaku&source=site#consultation-flow)
 
 [単発添削（1答案3,000円）と継続受講の料金を見る](https://kurodaschool.jp/pricing/)
+
+志望校ごとに塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)・ [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)・ [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)の各ページにまとめています。

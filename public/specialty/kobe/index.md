@@ -117,7 +117,7 @@ LINEで無料相談・登録1分
 - [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
 - [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
 - [大阪府の大学受験対策](https://kurodaschool.jp/specialty/osaka-fu/)
-- [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)
 
 ## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
 

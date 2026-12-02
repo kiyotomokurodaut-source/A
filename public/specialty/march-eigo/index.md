@@ -10,7 +10,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 MARCHの英語は、大学ごと、さらに学部・方式ごとに長文の量も設問の形式も異なります。「MARCHレベルの長文」という一括りの対策のままでは、志望大学の形式で落とす型の失点が残りがちです。まず志望大学と方式の形式を確認し、語彙・文法の土台の問題か、読み方の問題か、時間配分の問題かを分けることが出発点です。
 
-MARCH英語専門対策は、志望先の募集要項と現在の答案を並べ、科目ごとの課題を分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。全体の考え方は「 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)」もあわせてご覧ください。
+MARCH英語専門対策は、志望先の募集要項と現在の答案を並べ、科目ごとの課題を分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。全体の考え方は「 [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)」もあわせてご覧ください。
 
 指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒
 
@@ -48,7 +48,7 @@ MARCH英語専門対策は、志望先の募集要項と現在の答案を並べ
 
 大問ごとの時間配分を過去問演習で調整します。学部をまたいで併願する場合は、形式の共通部分と個別部分を分けて演習を配分します。
 
-英語全体の土台作りは「 [英語専門対策](https://kurodaschool.jp/specialty/eigo/)」もあわせてご覧ください。MARCH全体の考え方は「 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)」、大学別のページ（明治大学・立教大学・青山学院大学・中央大学・法政大学）もあわせて確認してください。担当科目は英語・数学（文系）・国語・社会です。
+英語全体の土台作りは「 [英語専門対策](https://kurodaschool.jp/specialty/eigo/)」もあわせてご覧ください。MARCH全体の考え方は「 [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)」、大学別のページ（明治大学・立教大学・青山学院大学・中央大学・法政大学）もあわせて確認してください。担当科目は英語・数学（文系）・国語・社会です。
 
 対策は一度決めて終わりではありません。演習の記録と答案の変化を見ながら、面談ごとに「伸びた部分」と「まだ残っている課題」を分け、次の一週間の課題を更新します。模試や学校のテストで結果が動いたときも、計画全体を作り直すのではなく、優先順位の入れ替えで対応します。こうした小さな修正の積み重ねが、直前期に慌てない学習のリズムを作ります。
 
@@ -126,7 +126,7 @@ MARCHの中でも大学によって英語の対策は変わりますか？
 
 ## あわせて確認したい専門対策
 
-MARCH英語とあわせて、関連する専門対策ページもご覧ください。 [英語専門対策](https://kurodaschool.jp/specialty/eigo/)・ [MARCH専門対策](https://kurodaschool.jp/specialty/march/)・ [明治大学専門対策](https://kurodaschool.jp/specialty/meiji/)・ [立教大学専門対策](https://kurodaschool.jp/specialty/rikkyo/)・ [早稲田大学の英語専門対策](https://kurodaschool.jp/specialty/waseda-eigo/)
+MARCH英語とあわせて、関連する専門対策ページもご覧ください。 [英語専門対策](https://kurodaschool.jp/specialty/eigo/)・ [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)・ [明治大学専門対策](https://kurodaschool.jp/specialty/meiji/)・ [立教大学専門対策](https://kurodaschool.jp/specialty/rikkyo/)・ [早稲田大学の英語専門対策](https://kurodaschool.jp/specialty/waseda-eigo/)
 
 ## MARCHの英語対策は、大学ごとの形式に合わせて過去問で仕上げる
 

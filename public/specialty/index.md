@@ -86,7 +86,7 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 
 学部独自問題と小論文が中心の慶應義塾大学。英語の長文読解と、小論文の構成・発想の鍛え方をまとめます。
 
-### [MARCH専門対策](https://kurodaschool.jp/specialty/march/)
+### [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)
 
 明治・青山学院・立教・中央・法政の5大学。標準問題の取りこぼしを減らす精度の作り方と、併願設計の考え方です。
 
@@ -102,7 +102,7 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 
 千葉大・横浜国立大・東京都立大など国公立大学。共通テストと二次試験の配点比率から逆算する設計と、記述添削の進め方です。
 
-### [関関同立専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+### [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)
 
 関西大学・関西学院大学・同志社大学・立命館大学。大学ごとに異なる英語の形式への対応と、標準問題の精度の作り方をまとめます。
 
@@ -452,7 +452,7 @@ A方式・B方式の選択から、論文テストまで含めて設計する専
 
 学部・方式ごとの配分を確認し、文系科目と計画で合計点を設計する神戸大学対策です。
 
-### [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
+### [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)
 
 前期日程のみの配点を学部ごとに確認し、記述・論述の答案から科目配分を設計する京都大学対策です。
 
@@ -612,4 +612,4 @@ LINEで無料相談・登録1分
 
 志望校の対策を掲げる塾を選ぶときの結論は、看板の大学名ではなく、その大学・学部の出題形式に合わせて過去問の使い方と添削の観点を組み替え、週の計画まで同じ担当が見られるかで判断することです。出題が大学ごとに違う以上、対策の中身も大学ごとに違わなければ、専門対策とは言えません。
 
-黒田塾の専門対策は、 [東大受験の対策ページ](https://kurodaschool.jp/todai-juku/)、 [早慶受験の対策ページ](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH受験の対策ページ](https://kurodaschool.jp/specialty/march/)から、志望校ごとに確認できます。
+黒田塾の専門対策は、 [東大受験の対策ページ](https://kurodaschool.jp/todai-juku/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)から、志望校ごとに確認できます。
