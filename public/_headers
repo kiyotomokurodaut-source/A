@@ -40,6 +40,7 @@
 /feed.xml
   Cache-Control: public, max-age=0, must-revalidate
   Content-Type: application/rss+xml; charset=utf-8
+  X-Robots-Tag: noindex
 
 /llms.txt
   Cache-Control: public, max-age=0, must-revalidate
