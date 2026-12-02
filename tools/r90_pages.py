@@ -360,6 +360,73 @@ def links() -> None:
         print("univ link", rel)
 
 
+JUKU_GUIDES = [
+    ("/study-guides/juku-sagashikata/", "塾の探し方と決め方"),
+    ("/study-guides/juku-nani-kara/", "塾で受験勉強を始めるなら何から"),
+    ("/study-guides/juku-heiyou-norikae/", "今の塾と併用するか乗り換えるか"),
+    ("/study-guides/hoshu-juku/", "補習塾とは（進学塾との違い）"),
+    ("/study-guides/coaching-juku-erabikata/", "受験コーチング塾の選び方"),
+    ("/study-guides/daigaku-12gatsu-kara/", "大学受験を12月から始める場合"),
+]
+
+# (リンク元, リンク先, 文)
+TOPIC_LINKS = [
+    ("specialty/igakubu-juku", "/study-guides/igakubu-mensetsu/", "医学部面接の対策"),
+    ("specialty/igakubu-buntan", "/study-guides/igakubu-mensetsu/", "医学部面接の対策"),
+    ("specialty/tokyo-kagaku", "/study-guides/igakubu-mensetsu/", "医学部面接の対策"),
+    ("specialty/march", "/study-guides/march-bunkei-math/", "MARCH文系数学の対策"),
+    ("specialty/keio", "/study-guides/keio-sho-a/", "慶應商学部A方式の対策"),
+    ("specialty/keio-shogaku", "/study-guides/keio-sho-a/", "慶應商学部A方式の対策"),
+    ("specialty/chihou-kokkouritsu-juku", "/study-guides/chihou-kokkouritsu-border/", "地方国公立の共通テストは何割必要か"),
+    ("specialty/kokkouritsu", "/study-guides/chihou-kokkouritsu-border/", "地方国公立の共通テストは何割必要か"),
+]
+
+
+def guide_links() -> None:
+    for rel in ("juku", "nantonaku", "chiho-juku", "hoshu"):
+        f = PUBLIC / rel / "index.html"
+        s = f.read_text(encoding="utf-8")
+        if "r90-juku-guides" in s:
+            continue
+        items = [(h, t) for h, t in JUKU_GUIDES if f'href="{h}"' not in s]
+        if not items:
+            continue
+        block = ('<section class="r90-juku-guides" id="r90-juku-guides"><h2>塾を探し始めた方へ：あわせて読みたいガイド</h2>'
+                 "<p>塾選びで迷ったときに、判断の順番を整理したガイドです。</p>"
+                 '<nav aria-label="塾選びのガイド" class="jump-links">'
+                 + "".join(f'<a href="{h}">{t}</a>' for h, t in items) + "</nav></section>")
+        i = s.find('<div class="case-cta">')
+        if i < 0:
+            i = s.find("</main>")
+        f.write_text(s[:i] + block + s[i:], encoding="utf-8")
+        print("juku guides", rel, len(items))
+    for rel, href, text in TOPIC_LINKS:
+        f = PUBLIC / rel / "index.html"
+        if not f.exists():
+            print("missing", rel)
+            continue
+        s = f.read_text(encoding="utf-8")
+        if f'href="{href}"' in s:
+            continue
+        i = s.find('<section id="pricing-note">')
+        if i < 0:
+            print("marker missing", rel)
+            continue
+        p = f'<p class="r90-topic">あわせて読みたい：「<a href="{href}">{text}</a>」</p>'
+        f.write_text(s[:i] + p + s[i:], encoding="utf-8")
+        print("topic link", rel)
+    # トップの大学群ナビに旧帝3校
+    f = PUBLIC / "index.html"
+    s = f.read_text(encoding="utf-8")
+    anchor = '<a class="r89-home" href="/specialty/igakubu-juku/">'
+    if "r90-home" not in s and anchor in s:
+        add = "".join(f'<a class="r89-home r90-home" href="{h}"><span>{t.replace("大学対策の塾", "大")}</span>{t}（オンライン個別指導）'
+                      '<span aria-hidden="true">↗</span></a>' for h, t in NEW_LINKS)
+        s = s.replace(anchor, add + anchor, 1)
+        f.write_text(s, encoding="utf-8")
+        print("home univ links")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--links-only", action="store_true")
@@ -375,6 +442,7 @@ def main() -> int:
             print("wrote", path.relative_to(ROOT))
     add_body()
     links()
+    guide_links()
     return 0
 
 
