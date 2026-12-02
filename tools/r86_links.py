@@ -44,5 +44,6 @@ for slug in ("kankandoritsu-exam-subjects", "kankandoritsu-heigan", "kyodai-niji
     f = P / "study-guides" / slug / "index.html"; s = f.read_text()
     t = (s.replace('更新日：<time datetime="2026-11-29">2026年11月29日', '更新日：<time datetime="2026-12-02">2026年12月2日')
           .replace('"dateModified":"2026-11-29"', '"dateModified":"2026-12-02"')
-          .replace('"dateModified": "2026-11-29"', '"dateModified": "2026-12-02"'))
+          .replace('"dateModified": "2026-11-29"', '"dateModified": "2026-12-02"')
+          .replace('<meta content="2026-11-29" name="last-modified"/>', '<meta content="2026-12-02" name="last-modified"/>'))
     if t != s: f.write_text(t); print("date", slug)

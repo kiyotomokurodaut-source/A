@@ -2,7 +2,7 @@
 title: "京大二次試験の対策｜記述答案を科目別に直す｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/"
 description: "京都大学の二次試験（個別学力検査）の対策を、学部別の配点の確認、国語・数学・英語の記述答案の直し方、共通テストとの時間配分、過去問の使い方の順に整理します。"
-updated: "2026-11-29"
+updated: "2026-12-02"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大の二次試験は、学部の配点を確かめてから記述答案を科目別に直す

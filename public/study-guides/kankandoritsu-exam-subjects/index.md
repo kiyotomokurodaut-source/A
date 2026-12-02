@@ -2,7 +2,7 @@
 title: "関関同立の受験科目と入試方式｜確認の手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/"
 description: "関関同立（関西大学・関西学院大学・同志社大学・立命館大学）の受験科目と入試方式を、日程・方式の違い、共通テスト利用方式、募集要項での確認手順の順に整理します。"
-updated: "2026-11-29"
+updated: "2026-12-02"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立の受験科目は、大学ごとの日程・方式の名前から確かめる

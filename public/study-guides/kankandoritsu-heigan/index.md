@@ -2,7 +2,7 @@
 title: "関関同立の併願の組み方｜日程と形式から逆算｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kankandoritsu-heigan/"
 description: "関関同立の併願を、第一志望の形式、試験日の重なり、大学ごとの出題形式の違い、国公立や産近甲龍との組み合わせの順に決める手順を整理します。過去問の配分までまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-02"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立の併願は、第一志望の形式を軸に日程と形式の差から組む
