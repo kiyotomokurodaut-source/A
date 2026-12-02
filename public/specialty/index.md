@@ -76,6 +76,8 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 
 ## 志望校別の専門対策ページ
 
+旧帝大のうち東北大学・九州大学・北海道大学の対策は、 [東北大学対策の塾](https://kurodaschool.jp/specialty/tohoku-dai/)・ [九州大学対策の塾](https://kurodaschool.jp/specialty/kyushu-dai/)・ [北海道大学対策の塾](https://kurodaschool.jp/specialty/hokudai/)にまとめています。
+
 東京科学大学（旧東京工業大学・旧東京医科歯科大学）を目指す方は、 [東京科学大学対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)をご覧ください。
 
 志望校ごとに、受験生がつまずきやすい課題と、黒田塾での対策の進め方をまとめました。まずは志望校のページで、自分の課題に近いものがあるか確認してください。
