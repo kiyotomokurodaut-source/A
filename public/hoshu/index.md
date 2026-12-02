@@ -84,3 +84,11 @@ SUPPLEMENTARY LESSONS
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 このページは黒田塾の代表・黒田清友が書いています。料金と対応科目は料金ページ・よくある質問の記載に合わせています。内容確認日：2026年12月2日。
+
+## 冬休みに、学校の内容の遅れを取り戻すには
+
+冬休みは、2学期に分からないまま進んだ単元を固め直すのに向いた時期です。学年ごとの優先順位と計画の立て方は、次のガイドにまとめています。
+
+- [冬休みの勉強法【中学生】中1・中2・中3の優先順位](https://kurodaschool.jp/study-guides/winter-chugakusei/)
+- [高1の冬休みの勉強法｜基礎固めと習慣づくり](https://kurodaschool.jp/study-guides/winter-kou1/)
+- [冬休みの勉強計画の立て方（高2・高3）](https://kurodaschool.jp/study-guides/winter-break-study-plan/)

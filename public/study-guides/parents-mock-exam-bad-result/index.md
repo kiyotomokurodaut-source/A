@@ -1,5 +1,5 @@
 ---
-title: "模試の結果が悪いとき、保護者がやるべきこと｜黒田塾"
+title: "模試の結果が悪いとき親がすべきこと・NGな声かけ｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/"
 description: "模試の結果が悪かったとき、保護者がやってはいけない関わり方と、やるべきことを整理します。科目別に「あと何点」を見る方法、失点原因の4つの分け方、次の模試までの重点の決め方をまとめました。"
 updated: "2026-11-29"
