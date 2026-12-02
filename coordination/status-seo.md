@@ -2961,3 +2961,16 @@ Search Console が 2026-11-29 16:08 に `https://kurodaschool.jp/` の Dataset �
 7. **導線**: `/site-map/`（`s58:site-map`）・`/specialty/suisen/`・`/specialty/sogogata/`（`s58:pillar-link`）・`/daigaku-juken/`（`s58:daigaku-link`）・各 `/specialty/<大学>/`（`s58:xlink`・10ページ）。
 8. **検査**: `build.py --check` PASS、`seo_guard_r17` errors 0、`validate_release_r23` 480ページ、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（#104・#108・#110はいずれも既存WARN）、`related_links_r31`・`faq_schema_r28`・`guides_itemlist_r31`・`s48_line_cta --check` 差分0、`s58_audit` FAIL 0。sitemap **468→479URL**・HTML 480ページ・`.md` 479本・feed **286件**。
 9. **申し送り**: ①残り大学は `/suisen/<slug>/` に同じ7節構成で追加できる（`s58_pages_a/b.py` の辞書を1件足して `tools/s58_generate.py` を再実行。`s58_common.UNIVS` に追記するとハブ・サイトマップ・llms・facts が同時に更新）。②早稲田の課題レポート5項目は要項別紙の様式に沿うが、様式の改訂があれば本文も直す。③`/specialty/korakuen/` など駅ページ10枚は生成元ツールが残っていないため、文言はHTML直接修正（再生成時は上書きに注意）。
+
+## 第59弾 記録（2026-12-02・ローカルコミット・push待機）
+
+依頼（`handoffs/🚀-第59弾-東大-京大-早慶-march-関関同立-塾-seo集中強化-ローカ/plan.md`）: 本人の「最低でもMARCH関連、早慶関連、東大関連、京大関連、関関同立関連で塾を検索したとき1位付近に出るように」を受け、5大学群の「〇〇 塾」受け皿を厚くした。**push・IndexNowはしない。**
+
+1. **新設11本（56,075字・FAQ 66問・Island 66か所）**: `/specialty/kankandoritsu-juku/`（5,720字・関関同立の塾・ピラー）・`/specialty/kyodai-juku/`（5,326字）・`/school/{doshisha,ritsumeikan,kwansei-gakuin,kansai}-eigo/`（各5,113〜5,190字）・`/suisen/{doshisha,ritsumeikan,kwansei-gakuin,kansai}/`（各4,804〜5,131字）・`/suisen/kyodai/`（4,807字・京都大学の特色入試）。各6節＋H2直下40〜60字のAnswer Island＋FAQ 6問（JSON-LDと同一配列）＋LINE導線＋パンくず。
+2. **看板5ページの強化（Island 49か所）**: `/todai-juku/`（7）・`/specialty/sokei-juku/`（15）・`/specialty/march-juku/`（8）・`/specialty/kyodai/`（7）・`/specialty/kankandoritsu/`（12）。各ページに「〇〇の塾は、どこで選べばよいですか？」系のFAQを1問追加。`/todai-juku/` は title「東大受験の塾」・description・H1を「塾」の検索意図に合わせ、FAQPageの順序ずれ（本文と1問目が入れ替わり）も修正。`/specialty/kankandoritsu/` は title/description に「黒田塾」「塾」を足したが「専門対策」は残し、`/specialty/kankandoritsu-juku/`（関関同立の塾）とクエリを分けた。
+3. **棲み分け**: 配点・日程・出題傾向は既存の `/specialty/<大学>/` と `/specialty/kankandoritsu/`、新ページは「塾に頼む範囲・費用・併用」。`/school/*-eigo/` は時間配分・基準点・資格利用、`/suisen/*` は方式名・出願時期・選考要素・書類。
+4. **数値の線引き**: 2027年度要項・入試ガイドで確認できる配点・日程・基準点・資格利用のみ（同志社の英語80点基準、立命館の320/370点、関西学院の550/600点・傾斜200〜300点、関西大学の450点2日程と2教科型の30/15点加点、京大の前期のみ・学部別配点、特色入試の3層）。合格最低点・偏差値・他塾相場・架空の実績は書かず、各ページに大学公式リンクと「合格を保証するものではありません」。
+5. **導線**: `/school/`・`/suisen/`・`/specialty/`・`/daigaku-juken/`・`/university-exam/` の5ハブ＋`/specialty/kyodai/`→`/suisen/kyodai/`。孤立0。
+6. **build.py**: `SCHOOL_PATHS`（11→15）・`SUISEN_PATHS`（11→16）・llms節名（10大学→15大学）・`facts.json` の `schoolSuisen` に5大学と `univPages`（16）。
+7. **検査**: `build.py --check` PASS、`seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**、`seo_deep_audit_r32` 59 PASS/3 WARN/0 FAIL（#104・#108・#110は既存WARN）、`s58_audit` FAIL 0、`s59_audit` FAIL 0。sitemap **479→490URL**・HTML 491ページ・`.md` 490本・feed **297件**。`/suisen/kyodai/` の被リンクは2→3本になり診断#35のWARNも解消。
+8. **申し送り**: ①公開は1回のpushにまとめる（Netlify Pro・クレジット制約は解消済みだが本人承認待ち）。マージ後は `merge_dup_kyutei_r49.py` → `s57_school_cross.py` → `s48_line_cta.py` → `build.py` → 全検査 → push後 `indexnow_submit.py`。②立命館・関西学院の推薦は方式名の粒度を要項公開範囲に合わせているため、2027年度要項の詳細が入手できれば追記。③Answer Island は第58弾と同じ `s58-island` クラスで共通CSS未定義。デザインを当てるなら非ハッシュのCSSを1本追加する。

@@ -1008,3 +1008,84 @@
 - 新規ツール: `tools/s58_common.py`・`s58_pages_a.py`・`s58_pages_b.py`・`s58_generate.py`・`s58_aio.py`・`s58_audit.py`
 - `build.py`: `SUISEN_PATHS`・llms/llms-full の節・`facts.json` の `schoolSuisen`（8大学追加・`univPages`）
 - 生成元修正: `tools/generate_region_pages_r24.py`（対応科目の文）
+
+---
+
+# 第59弾: 東大・京大・早慶・MARCH・関関同立「塾」SEO集中強化
+
+日付: 2026-12-02。**ローカル完結・pushなし。**
+
+依頼（`handoffs/🚀-第59弾-東大-京大-早慶-march-関関同立-塾-seo集中強化-ローカ/plan.md`）:
+「最低でもMARCH関連、早慶関連、東大関連、京大関連、関関同立関連で塾を検索したとき1位付近に出るように」
+という本人の指示に対し、5大学群の「〇〇 塾」受け皿を厚くする。
+
+## 1. 新設したページ（11本・本文合計56,075字・FAQ 66問）
+
+| ページ | 本文 | FAQ | リンク |
+| --- | --- | --- | --- |
+| `/specialty/kankandoritsu-juku/`（関関同立の塾・ピラー） | 5,720字 | 6 | 14 |
+| `/specialty/kyodai-juku/`（京大の塾） | 5,326字 | 6 | 12 |
+| `/school/doshisha-eigo/` | 5,115字 | 6 | 12 |
+| `/school/ritsumeikan-eigo/` | 5,113字 | 6 | 12 |
+| `/school/kwansei-gakuin-eigo/` | 5,190字 | 6 | 12 |
+| `/school/kansai-eigo/` | 5,118字 | 6 | 12 |
+| `/suisen/doshisha/` | 5,131字 | 6 | 12 |
+| `/suisen/ritsumeikan/` | 4,804字 | 6 | 12 |
+| `/suisen/kwansei-gakuin/` | 4,809字 | 6 | 12 |
+| `/suisen/kansai/` | 4,942字 | 6 | 12 |
+| `/suisen/kyodai/`（京都大学の特色入試） | 4,807字 | 6 | 12 |
+
+各ページ6節＋Answer Island（各節のH2直下40〜60字）＋FAQ 6問（JSON-LDと同一配列から生成）＋まとめ＋著者＋LINE導線（`line-cta-s48.js/.css`）＋パンくず。
+
+## 2. 5大学群の看板ページの点検・強化（49か所のAnswer Island）
+
+| ページ | Island | 加えたこと |
+| --- | --- | --- |
+| `/todai-juku/` | 7 | title「東大受験の塾」・description・H1を「塾」の検索意図に合わせ、FAQを1問追加 |
+| `/specialty/sokei-juku/` | 15 | Island＋「早慶対策の塾は、どこで選べばよいですか？」を追加 |
+| `/specialty/march-juku/` | 8 | Island＋「MARCH受験の塾は…」を追加 |
+| `/specialty/kyodai/` | 7 | Island＋「京大の塾は、高3の秋からでも…」を追加、`/suisen/kyodai/` への導線 |
+| `/specialty/kankandoritsu/` | 12 | title・descriptionに「黒田塾」「塾」を追加、Island＋「関関同立の塾は、4大学をまとめて…」を追加 |
+
+- CTA・FAQ見出し・まとめ・記事一覧・出典は「答えを書く節ではない」ため対象外（`tools/s59_audit.py` の `ISLAND_SKIP`）。
+- `/todai-juku/` の FAQPage は本文と1問目の順序が入れ替わっていた（第58弾以前からのずれ）ため、画面の順に合わせた。
+
+## 3. 棲み分け（カニバリ対策）
+
+- 「配点・日程・出題傾向」は既存の `/specialty/kankandoritsu/`・`/specialty/{doshisha,ritsumeikan,kwansei-gakuin,kansai}`・`/specialty/kyodai/` が持ち、新ページは「塾に何を頼むか・費用・併用」に限定。
+- `/specialty/kankandoritsu/` の title は「専門対策」を残したまま「｜黒田塾」を足し、`/specialty/kankandoritsu-juku/` が「関関同立の塾」を取る形にした（同一クエリの二重取りを避ける）。
+- `/school/*-eigo/` は「時間配分・基準点・資格利用」、`/suisen/*` は「方式名・出願時期・選考要素・書類」に軸足を置いた。
+
+## 4. 数値の線引き
+
+2027年度（令和9年度）の各大学の入試要項・入試ガイドで確認できる範囲だけを使用:
+同志社＝全学部（文系2/5・理系2/4）・学部個別2/6〜10、英語200点100分、国語・選択各150点、法学部・経済学部は英語80点基準（79点以下は不合格）、選択科目は偏差値換算、出願12/21〜1/7、AOは商学部フレックス複合コース10名で9/1〜7出願・2次10/24・発表11/5。
+立命館＝全学統一文系320点（英語120点80分）・学部個別配点370点・IR方式・共テ換算、基準点なし、総募集8,194名の約40%が一般選抜以外。
+関西学院＝全学部550点、学部個別600点（傾斜配点型は英語200〜300点）、英数日程、併願減額、共テ資格利用3教科型。
+関西大学＝全学日程1 450点（英語200点90分）・全学日程2 各150点、2教科型の加点30/15/0、発表2/16・入学金2/24。
+京都大学＝前期日程のみ、2026年度配点（文学部250/500、法学部285/600 ほか）、特色入試は全学部・学科で書類＋共通テスト＋考査。
+合格最低点・偏差値・他塾の相場・架空の実績は書いていない。各ページに大学公式リンクと「合格を保証するものではありません」。
+
+## 5. 導線
+
+`/school/`（関関同立の英語4本）・`/suisen/`（関関同立＋京大の5本）・`/specialty/`（5大学群の塾）・`/daigaku-juken/`（5大学群の塾）・`/university-exam/`（大学群ごとの塾の選び方）に加え、`/specialty/kyodai/` から `/suisen/kyodai/` へ文脈リンク。孤立ページ0。
+
+## 6. 検査
+
+- `build.py --check` PASS（sitemap **479→490URL**・HTML 491ページ・`.md` 490本・feed **297件**）
+- `seo_aio_meo_audit` **82/82 PASS（WARN 0・FAIL 0）**
+- `seo_deep_audit_r32` 59 PASS / 3 WARN / 0 FAIL（#104・#108・#110 は既存WARN）
+- `s58_audit` FAIL 0（`/suisen/` の新しい節にもIslandを置いた）
+- `s59_audit` FAIL 0（看板49か所＋新11ページ66か所のIsland、FAQ件数とJSON-LD一致、本文量）
+
+## 7. 追加・変更したファイル
+
+- 新規: `tools/s59_common.py`・`s59_pages_a.py`・`s59_pages_b.py`・`s59_pages_c.py`・`s59_generate.py`・`s59_audit.py`
+- `build.py`: `SCHOOL_PATHS`（11→15）・`SUISEN_PATHS`（11→16）・llms/llms-full の節名（10大学→15大学）・`facts.json` の `schoolSuisen` に5大学（doshisha/ritsumeikan/kwansei/kansai/kyodai）と `univPages`（11→16）
+- 再生成で更新: `public/sitemap.xml`・`llms.txt`・`llms-full.txt`・`facts.json`・`feed.xml`・各ページの `index.md`
+
+## 8. 申し送り
+
+- 再実行は `python3 tools/s59_generate.py`（冪等）→ `python3 build.py` → `python3 tools/s59_audit.py`。
+- 関関同立の推薦ページは、立命館の方式名と関西学院の出願時期が要項の公開範囲で確認しきれていないため、方式名は「総合型選抜・学校推薦型選抜」の粒度で書き、要項確認を明記している。2027年度要項の詳細が手に入れば追記できる。
+- Answer Island は第58弾と同じ `<p class="s58-island">` で、共通CSSは未定義（本文と同じ見た目）。デザインを当てる場合は、ハッシュ付きCSSではなく新規の非ハッシュCSSを1本足すのが安全。

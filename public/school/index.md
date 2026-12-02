@@ -155,6 +155,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+### 関関同立の英語（4大学）
+
+関関同立は英語の配点と試験時間が大学で違います。同志社は100分200点、立命館は80分120点、関西学院は方式により200〜300点、関西大学は90分200点です。同じ「英語の対策」でも、時間配分から作り直す必要があります。
+
+- [同志社大学の英語対策](https://kurodaschool.jp/school/doshisha-eigo/)
+- [立命館大学の英語対策](https://kurodaschool.jp/school/ritsumeikan-eigo/)
+- [関西学院大学の英語対策](https://kurodaschool.jp/school/kwansei-gakuin-eigo/)
+- [関西大学の英語対策](https://kurodaschool.jp/school/kansai-eigo/)
+
 ## 志望校別の科目対策についてよくある質問
 
 志望校が決まっていない場合、どの記事から読めばよいですか？

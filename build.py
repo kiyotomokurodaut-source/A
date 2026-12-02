@@ -116,6 +116,11 @@ SCHOOL_PATHS = [
     "/school/hitotsubashi-eigo/",
     "/school/hitotsubashi-sugaku/",
     "/school/keio-eigo/",
+    # 第59弾: 関関同立4大学の英語（配点と時間が大学で違う）
+    "/school/doshisha-eigo/",
+    "/school/ritsumeikan-eigo/",
+    "/school/kwansei-gakuin-eigo/",
+    "/school/kansai-eigo/",
 ]
 
 # 大学別の推薦・総合型（第58弾）。/suisen/ はハブ、配下は10大学。
@@ -131,6 +136,12 @@ SUISEN_PATHS = [
     "/suisen/hosei/",
     "/suisen/tokyo-rika/",
     "/suisen/tsukuba/",
+    # 第59弾: 関関同立4大学と京都大学の特色入試
+    "/suisen/doshisha/",
+    "/suisen/ritsumeikan/",
+    "/suisen/kwansei-gakuin/",
+    "/suisen/kansai/",
+    "/suisen/kyodai/",
 ]
 
 # 塾の形態比較・費用（P5・第53弾）。/hikaku/ は個別・集団・オンライン・家庭教師のハブ。
@@ -219,14 +230,15 @@ CLUSTER_SECTIONS = [
     (
         "志望校×科目の対策（大学受験）",
         "東大文系・早稲田・MARCH・医学部の数学、京大の英語・数学・国語、"
-        "一橋の英語・数学、慶應の英語を、大問の型・通しの時間配分・"
-        "捨てる問題の線引き・過去問10年分の回し方から組み立てるページです。",
+        "一橋の英語・数学、慶應の英語、関関同立4大学の英語を、大問の型・"
+        "通しの時間配分・捨てる問題の線引き・過去問の回し方から組み立てるページです。",
         SCHOOL_PATHS,
     ),
     (
-        "大学別の推薦・総合型（10大学の方式と出願時期）",
-        "早稲田・慶應・上智・明治・青山学院・立教・中央・法政・東京理科・筑波の推薦・"
-        "総合型を、方式名・出願時期・選考要素・併願の可否で並べ、書類と2次選考の"
+        "大学別の推薦・総合型（15大学の方式と出願時期）",
+        "早稲田・慶應・上智・明治・青山学院・立教・中央・法政・東京理科・筑波・"
+        "同志社・立命館・関西学院・関西・京都大学の推薦・総合型・特色入試を、"
+        "方式名・出願時期・選考要素・併願の可否で並べ、書類と2次選考の"
         "準備の順番を扱うページです。",
         SUISEN_PATHS,
     ),
@@ -3827,6 +3839,49 @@ def facts_payload(pages: list[Page]) -> dict:
                     "note": "評定平均と英語外部検定の要件は方式・学科ごとに違う",
                     "source": f"{SITE}/specialty/march/",
                 },
+                "doshisha": {
+                    "name": "同志社大学 AO入試（総合型選抜）",
+                    "boshu": "商学部 商学科フレックス複合コース 10人",
+                    "steps": ["出願9月1日〜7日", "1次（書類）10月5日発表",
+                              "2次（小論文・面接。プレゼンテーションを含む）10月24日",
+                              "合格発表11月5日"],
+                    "note": "2027年度から生命医科学部医情報学科とスポーツ健康科学部はAOを廃止し自己推薦へ。グローバル地域文化学部は推薦選抜の出願資格・選考方法を変更",
+                    "source": f"{SITE}/suisen/doshisha/",
+                },
+                "ritsumeikan": {
+                    "name": "立命館大学 総合型選抜・学校推薦型選抜",
+                    "boshu": "2027年度の総募集8,194人のうち一般選抜が約60%、総合型・学校推薦型・その他が約40%",
+                    "steps": ["方式名・出願資格・選考方法は学部・方式ごとに定める",
+                              "小論文・面接・書類を課す方式がある",
+                              "出願時期は学部で異なる"],
+                    "note": "3月にも入学試験を実施するため、2月の結果を受けてからの受験も組み込める",
+                    "source": f"{SITE}/suisen/ritsumeikan/",
+                },
+                "kwansei": {
+                    "name": "関西学院大学 総合型選抜・学校推薦型選抜",
+                    "boshu": "探究評価型入学試験（全学部）・グローバル選抜・スポーツ選抜・学校推薦型",
+                    "steps": ["方式名と出願時期は学部・方式ごとに異なる",
+                              "書類と、学部が定める選考",
+                              "一般入試の出願は1月4日〜22日"],
+                    "note": "推薦・総合型は9月〜12月に出願が散らばるため、先に予定を埋める",
+                    "source": f"{SITE}/suisen/kwansei-gakuin/",
+                },
+                "kansai": {
+                    "name": "関西大学 AO入試（総合型選抜）",
+                    "boshu": "全14学部",
+                    "steps": ["出願9月1日〜7日（消印有効）", "1次合格発表10月8日",
+                              "2次選考10月18日（政策創造学部は10月17日）", "合格発表11月2日"],
+                    "note": "AO入試で出願できるのは1学部・学科のみ。公募制推薦は商学部と理工系3学部で出願11月2日〜6日・試験11月29日・発表12月4日",
+                    "source": f"{SITE}/suisen/kansai/",
+                },
+                "kyodai": {
+                    "name": "京都大学 特色入試",
+                    "boshu": "全学部・学科",
+                    "steps": ["書類審査", "大学入学共通テストの成績",
+                              "学部ごとの考査（論文・面接・口頭試問等）"],
+                    "note": "一般選抜は前期日程のみで後期日程はない。共通テストは全学部で情報Ⅰを含む受験が必要",
+                    "source": f"{SITE}/suisen/kyodai/",
+                },
                 "univPages": [
                     f"{SITE}/suisen/",
                     f"{SITE}/suisen/waseda/",
@@ -3839,6 +3894,11 @@ def facts_payload(pages: list[Page]) -> dict:
                     f"{SITE}/suisen/hosei/",
                     f"{SITE}/suisen/tokyo-rika/",
                     f"{SITE}/suisen/tsukuba/",
+                    f"{SITE}/suisen/doshisha/",
+                    f"{SITE}/suisen/ritsumeikan/",
+                    f"{SITE}/suisen/kwansei-gakuin/",
+                    f"{SITE}/suisen/kansai/",
+                    f"{SITE}/suisen/kyodai/",
                 ],
             },
             "hogosha": {
@@ -3979,7 +4039,7 @@ def write_llms(pages: list[Page]) -> str:
         ("高校受験（塾・受験の進め方）", KOKO_PATHS),
         ("大学受験（塾・受験の進め方）", DAIGAKU_PATHS),
         ("志望校×科目の対策（大学受験）", SCHOOL_PATHS),
-        ("大学別の推薦・総合型（10大学）", SUISEN_PATHS),
+        ("大学別の推薦・総合型（15大学）", SUISEN_PATHS),
         ("塾の形態比較・費用（個別・集団・オンライン・家庭教師）", HIKAKU_PATHS),
         ("科目別の学習法（単元の優先順・時間配分・復習）", SUBJECT_PATHS),
         ("講師・相談・よくある質問", ["/about/", "/contact/", "/faq/"]),

@@ -214,6 +214,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 推薦・総合型の方式は大学ごとに違います。早稲田・慶應・上智・明治・青学・立教・中央・法政・東京理科・筑波の10大学の方式名と出願時期は [大学別の推薦・総合型対策](https://kurodaschool.jp/suisen/)にまとめています。
 
+### 5大学群（東大・京大・早慶・MARCH・関関同立）の塾選び
+
+志望校の配点と日程を並べたうえで、塾に頼む範囲を決める手順を大学群ごとにまとめています。
+
+- [東大受験の塾](https://kurodaschool.jp/todai-juku/)
+- [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)
+- [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)
+- [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)
+- [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)
+
 ### あわせて読みたい（既存のページ）
 
 - [大学受験の個別指導（サービス）](https://kurodaschool.jp/university-exam/)

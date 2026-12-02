@@ -207,6 +207,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 評定・校内選考・時期・費用の考え方は [学校推薦型選抜の対策](https://kurodaschool.jp/specialty/suisen/)と [総合型選抜の対策](https://kurodaschool.jp/specialty/sogogata/)に、書類の書き方は [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)にまとめています。このハブは、大学ごとの方式の違いを担当します。
 
+## 関関同立と京都大学の推薦・総合型（5大学）
+
+関関同立4大学は9月〜11月、京都大学は書類・共通テスト・考査の3層で選ばれます。
+
+関関同立は方式の名前も出願時期も大学で違います。同志社と関西大学は9月上旬に出願し、10月に2次選考、11月に発表という流れです。京都大学は全学部・学科で特色入試を実施し、書類審査に共通テストと学部ごとの考査を組み合わせます。
+
+- [同志社大学の推薦・総合型対策](https://kurodaschool.jp/suisen/doshisha/)
+- [立命館大学の推薦・総合型対策](https://kurodaschool.jp/suisen/ritsumeikan/)
+- [関西学院大学の推薦・総合型対策](https://kurodaschool.jp/suisen/kwansei-gakuin/)
+- [関西大学の推薦・総合型対策](https://kurodaschool.jp/suisen/kansai/)
+- [京都大学の特色入試対策](https://kurodaschool.jp/suisen/kyodai/)
+
 ## まとめ
 
 推薦・総合型は、大学ごとに方式の名前も選考の組み合わせも違います。指定校推薦・公募制推薦・総合型の3つの型を押さえ、自分の学部の方式名を要項で確認するところから始めてください。

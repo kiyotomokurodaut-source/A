@@ -168,6 +168,16 @@ LINEで無料相談・登録1分
 
 [指導事例を確認する](https://kurodaschool.jp/cases/)
 
+## 大学群ごとの塾の選び方
+
+東大・京大・早慶・MARCH・関関同立は、配点も日程も塾に頼む範囲も変わります。志望校の大学群から、塾に何を頼むかを確認してください。
+
+- [東大受験の塾](https://kurodaschool.jp/todai-juku/)
+- [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)
+- [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)
+- [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)
+- [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)
+
 ## 東大受験を考えている方へ
 
 東大受験では、科目別授業と全体の時間配分をつなげる必要があります。 [東大受験の塾・個別指導ページ](https://kurodaschool.jp/todai-juku/)と、 [90日学習計画](https://kurodaschool.jp/study-guides/todai-study-plan/)も確認できます。

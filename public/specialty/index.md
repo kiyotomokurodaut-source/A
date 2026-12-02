@@ -172,6 +172,16 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 
 東大受験全般の考え方は「 [東大受験の個別指導](https://kurodaschool.jp/todai-juku/)」、大学受験全体の進め方は「 [大学受験の個別指導](https://kurodaschool.jp/university-exam/)」のページにもまとめています。
 
+## 5大学群の塾選び（東大・京大・早慶・MARCH・関関同立）
+
+出題傾向と配点は大学別の専門対策ページ、塾に何を頼むかはこちらの5ページで確認できます。志望校が決まっている場合は、その大学群のページから読んでください。
+
+- [東大受験の塾](https://kurodaschool.jp/todai-juku/)
+- [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)
+- [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)
+- [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)
+- [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)
+
 科目を1つに絞った志望校別の対策（東大文系・早稲田・MARCH・医学部の数学、京大の英語・数学・国語、一橋の英語・数学、慶應の英語）は [志望校×科目の対策](https://kurodaschool.jp/school/)にまとめています。大学全体の配点・方式は、このページの一覧から選んでください。
 
 ## 試験種別・学年別の専門対策ページ

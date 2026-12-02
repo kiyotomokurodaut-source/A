@@ -1614,6 +1614,63 @@
         "note": "評定平均と英語外部検定の要件は方式・学科ごとに違う",
         "source": "https://kurodaschool.jp/specialty/march/"
       },
+      "doshisha": {
+        "name": "同志社大学 AO入試（総合型選抜）",
+        "boshu": "商学部 商学科フレックス複合コース 10人",
+        "steps": [
+          "出願9月1日〜7日",
+          "1次（書類）10月5日発表",
+          "2次（小論文・面接。プレゼンテーションを含む）10月24日",
+          "合格発表11月5日"
+        ],
+        "note": "2027年度から生命医科学部医情報学科とスポーツ健康科学部はAOを廃止し自己推薦へ。グローバル地域文化学部は推薦選抜の出願資格・選考方法を変更",
+        "source": "https://kurodaschool.jp/suisen/doshisha/"
+      },
+      "ritsumeikan": {
+        "name": "立命館大学 総合型選抜・学校推薦型選抜",
+        "boshu": "2027年度の総募集8,194人のうち一般選抜が約60%、総合型・学校推薦型・その他が約40%",
+        "steps": [
+          "方式名・出願資格・選考方法は学部・方式ごとに定める",
+          "小論文・面接・書類を課す方式がある",
+          "出願時期は学部で異なる"
+        ],
+        "note": "3月にも入学試験を実施するため、2月の結果を受けてからの受験も組み込める",
+        "source": "https://kurodaschool.jp/suisen/ritsumeikan/"
+      },
+      "kwansei": {
+        "name": "関西学院大学 総合型選抜・学校推薦型選抜",
+        "boshu": "探究評価型入学試験（全学部）・グローバル選抜・スポーツ選抜・学校推薦型",
+        "steps": [
+          "方式名と出願時期は学部・方式ごとに異なる",
+          "書類と、学部が定める選考",
+          "一般入試の出願は1月4日〜22日"
+        ],
+        "note": "推薦・総合型は9月〜12月に出願が散らばるため、先に予定を埋める",
+        "source": "https://kurodaschool.jp/suisen/kwansei-gakuin/"
+      },
+      "kansai": {
+        "name": "関西大学 AO入試（総合型選抜）",
+        "boshu": "全14学部",
+        "steps": [
+          "出願9月1日〜7日（消印有効）",
+          "1次合格発表10月8日",
+          "2次選考10月18日（政策創造学部は10月17日）",
+          "合格発表11月2日"
+        ],
+        "note": "AO入試で出願できるのは1学部・学科のみ。公募制推薦は商学部と理工系3学部で出願11月2日〜6日・試験11月29日・発表12月4日",
+        "source": "https://kurodaschool.jp/suisen/kansai/"
+      },
+      "kyodai": {
+        "name": "京都大学 特色入試",
+        "boshu": "全学部・学科",
+        "steps": [
+          "書類審査",
+          "大学入学共通テストの成績",
+          "学部ごとの考査（論文・面接・口頭試問等）"
+        ],
+        "note": "一般選抜は前期日程のみで後期日程はない。共通テストは全学部で情報Ⅰを含む受験が必要",
+        "source": "https://kurodaschool.jp/suisen/kyodai/"
+      },
       "univPages": [
         "https://kurodaschool.jp/suisen/",
         "https://kurodaschool.jp/suisen/waseda/",
@@ -1625,7 +1682,12 @@
         "https://kurodaschool.jp/suisen/chuo/",
         "https://kurodaschool.jp/suisen/hosei/",
         "https://kurodaschool.jp/suisen/tokyo-rika/",
-        "https://kurodaschool.jp/suisen/tsukuba/"
+        "https://kurodaschool.jp/suisen/tsukuba/",
+        "https://kurodaschool.jp/suisen/doshisha/",
+        "https://kurodaschool.jp/suisen/ritsumeikan/",
+        "https://kurodaschool.jp/suisen/kwansei-gakuin/",
+        "https://kurodaschool.jp/suisen/kansai/",
+        "https://kurodaschool.jp/suisen/kyodai/"
       ]
     },
     "hogosha": {
@@ -1991,6 +2053,6 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 479,
-  "updated": "2026-12-01"
+  "pageCount": 490,
+  "updated": "2026-12-02"
 }
