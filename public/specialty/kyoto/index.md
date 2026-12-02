@@ -149,10 +149,10 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [関西大学の専門対策](https://kurodaschool.jp/specialty/kansai/)
-- [関西学院大学の専門対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)
-- [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)
-- [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
+- [関西大学対策の塾](https://kurodaschool.jp/specialty/kansai/)
+- [関西学院大学対策の塾](https://kurodaschool.jp/specialty/kwansei-gakuin/)
+- [神戸大学対策の塾](https://kurodaschool.jp/specialty/kobe/)
+- [大阪大学対策の塾](https://kurodaschool.jp/specialty/osaka/)
 
 ## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
 

@@ -247,3 +247,5 @@ LINEで無料相談・登録1分
 [無料の英語答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-eigo-kijutsu-tensaku&source=site#consultation-flow)
 
 [単発添削（1答案3,000円）と継続受講の料金を見る](https://kurodaschool.jp/pricing/)
+
+京都大学の英語に絞った和訳と英作文の手順は「 [京大英語の対策](https://kurodaschool.jp/study-guides/kyodai-english/)」にまとめています。

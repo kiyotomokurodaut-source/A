@@ -2,7 +2,7 @@
 title: "東京理科大学対策の塾｜英語・数学と学習計画の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tokyo-rika/"
 description: "東京理科大学の受験では、数学の完成度と英語の得点の両立、そして理科の学習配分の設計が鍵になります。黒田塾は英語・数学の指導と全体の学習計画に特化し、理科は学校や予備校と分担する形で志望学部の対策を設計します。"
-updated: "2026-11-27"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東京理科大専門対策。
@@ -60,7 +60,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 基礎と形式への接続 | 学部の頻出形式に絞った英数の演習 | 頻出形式の問題で、時間内に根拠を持って解答できる |
 | 過去問と仕上げ | 学部別過去問の反復と3科目の配分調整 | 失点原因を分類し、次の演習を自分で決められる |
 
-この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6%E5%AF%BE%E7%AD%96%E3%81%AE%E5%A1%BE%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
 
 過去問を始める時期の考え方は「 [過去問はいつから解き始めるか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)」、大学受験全体の計画の立て方は「 [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)」にまとめました。
 
@@ -118,10 +118,10 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)
-- [東京学芸大学専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)
-- [東京外国語大学の大学受験対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)
-- [お茶の水女子大学専門対策](https://kurodaschool.jp/specialty/ochanomizu/)
+- [東京都立大学対策の塾](https://kurodaschool.jp/specialty/tokyo-toritsu/)
+- [東京学芸大学対策の塾](https://kurodaschool.jp/specialty/tokyo-gakugei/)
+- [東京外国語大学対策の塾](https://kurodaschool.jp/specialty/tokyo-gaigo/)
+- [お茶の水女子大学対策の塾](https://kurodaschool.jp/specialty/ochanomizu/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

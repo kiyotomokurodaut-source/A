@@ -2,7 +2,7 @@
 title: "早稲田大学政治経済学部対策の塾｜学部別の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda-seikei/"
 description: "早稲田大学政治経済学部の受験対策は、英語の長文読解を軸に、国語と選択科目の目標点を合計点から逆算することが中心です。東大卒講師が答案と計画を直接確認し、科目選択の判断から個別に設計します。"
-updated: "2026-11-27"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田大学政治経済学部専門対策。
@@ -62,7 +62,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 土台と演習 | 科目別の土台作りと形式に沿った演習の反復 | 時間内に、根拠を持って解答できる |
 | 形式への仕上げ | 志望学部の過去問での時間配分の調整 | 失点原因を分類し、次の演習を自分で決められる |
 
-この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6%E6%94%BF%E6%B2%BB%E7%B5%8C%E6%B8%88%E5%AD%A6%E9%83%A8%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6%E6%94%BF%E6%B2%BB%E7%B5%8C%E6%B8%88%E5%AD%A6%E9%83%A8%E5%AF%BE%E7%AD%96%E3%81%AE%E5%A1%BE%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
 
 過去問を始める時期の考え方は「 [過去問はいつから解き始めるか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)」、大学受験全体の計画の立て方は「 [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)」にまとめました。
 
@@ -121,8 +121,8 @@ LINEで無料相談・登録1分
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
 - [早稲田大学の英語対策](https://kurodaschool.jp/specialty/waseda-eigo/)
-- [早稲田大学文化構想学部の専門対策](https://kurodaschool.jp/specialty/waseda-bunka-koso/)
-- [早稲田大学教育学部の専門対策](https://kurodaschool.jp/specialty/waseda-kyoiku/)
+- [早稲田大学文化構想学部対策の塾](https://kurodaschool.jp/specialty/waseda-bunka-koso/)
+- [早稲田大学教育学部対策の塾](https://kurodaschool.jp/specialty/waseda-kyoiku/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

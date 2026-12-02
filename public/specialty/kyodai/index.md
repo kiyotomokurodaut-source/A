@@ -2,7 +2,7 @@
 title: "京大対策の塾｜京都大学専門のオンライン個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kyodai/"
 description: "京大対策の塾なら黒田塾。前期日程のみ・記述中心の京都大学の二次試験に合わせ、学部別の配点確認から答案添削まで東大教育学部卒の代表が直接担当します。オンラインで全国対応、継続受講は月額24,000円〜。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大対策の個別指導塾。
@@ -136,6 +136,8 @@ LINEで無料相談・登録1分
 
 ほかの塾と比べるときに確かめる項目は、 [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)にまとめています。
 
+科目別の答案の作り方は「 [京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)」「 [京大英語の対策](https://kurodaschool.jp/study-guides/kyodai-english/)」に分け、手順からまとめています。
+
 ## 京都大学専門対策についてよくある質問
 
 京都大学は、後期日程を受験できますか？
@@ -185,9 +187,9 @@ LINEで無料相談・登録1分
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
 - [大阪府の大学受験対策](https://kurodaschool.jp/specialty/osaka-fu/)
-- [関西大学の専門対策](https://kurodaschool.jp/specialty/kansai/)
-- [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)
-- [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)
+- [関西大学対策の塾](https://kurodaschool.jp/specialty/kansai/)
+- [同志社大学対策の塾](https://kurodaschool.jp/specialty/doshisha/)
+- [立命館大学対策の塾](https://kurodaschool.jp/specialty/ritsumeikan/)
 
 ## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
 

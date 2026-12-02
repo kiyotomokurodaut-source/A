@@ -66,7 +66,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 基礎工学部 | 4学科 | 397人 | 462人 |
 | 計 | — | 2,911人 | 3,295人 |
 
-この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E5%AF%BE%E7%AD%96%E3%81%AE%E5%A1%BE%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
 
 医学部医学科は、入学定員を95人から98人に増員することが認められました（2026年11月2日公表）。前期日程の募集人員が変更される可能性があるため、出願前に大学サイトの最新の案内で確認してください。
 
@@ -269,8 +269,8 @@ LINEで無料相談・登録1分
 
 - [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
 - [大阪府の大学受験対策](https://kurodaschool.jp/specialty/osaka-fu/)
-- [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)
-- [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)
+- [同志社大学対策の塾](https://kurodaschool.jp/specialty/doshisha/)
+- [立命館大学対策の塾](https://kurodaschool.jp/specialty/ritsumeikan/)
 
 ## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
 

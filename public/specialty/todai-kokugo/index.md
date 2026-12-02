@@ -2,7 +2,7 @@
 title: "東大文系の国語対策｜記述・古文漢文の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/todai-kokugo/"
 description: "東大文系の国語対策は、現代文の記述の型と古文・漢文の土台を分け、制限時間の中で根拠を示して書く力を仕上げることが中心です。東大卒講師が答案を直接確認し、設問ごとの配点意識を持った答案の作り方を個別に設計します。"
-updated: "2026-11-27"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大文系の国語専門対策。
@@ -118,8 +118,8 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [数学の専門対策](https://kurodaschool.jp/specialty/sugaku/)
-- [英語の専門対策](https://kurodaschool.jp/specialty/eigo/)
+- [数学対策の塾](https://kurodaschool.jp/specialty/sugaku/)
+- [英語対策の塾](https://kurodaschool.jp/specialty/eigo/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

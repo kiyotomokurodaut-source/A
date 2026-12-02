@@ -2,7 +2,7 @@
 title: "東京学芸大学対策の塾｜教育系の志望を計画で支える｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tokyo-gakugei/"
 description: "東京学芸大学を目指す受験生向けに、専攻・方式ごとの募集要項の確認から、英語・数学・国語・社会など文系科目と学習計画、小論文・面接の準備までを整理します。東大卒講師が一人で担当します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東京学芸大学専門対策。
@@ -60,7 +60,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 基礎と形式の接続 | 文系科目の基礎を固めながら志望先の形式に触れる | 過去問で失点原因を分類できる |
 | 仕上げ | 過去問演習と、必要な場合は小論文・面接の準備を仕上げる | 本番形式で安定して対応できる状態を作る |
 
-この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%9D%B1%E4%BA%AC%E5%AD%A6%E8%8A%B8%E5%A4%A7%E5%AD%A6%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%9D%B1%E4%BA%AC%E5%AD%A6%E8%8A%B8%E5%A4%A7%E5%AD%A6%E5%AF%BE%E7%AD%96%E3%81%AE%E5%A1%BE%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
 
 ## 学校・予備校の勉強とどうつなぐか
 
@@ -114,9 +114,9 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [お茶の水女子大学専門対策](https://kurodaschool.jp/specialty/ochanomizu/)
-- [東京理科大学の専門対策](https://kurodaschool.jp/specialty/tokyo-rika/)
-- [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)
+- [お茶の水女子大学対策の塾](https://kurodaschool.jp/specialty/ochanomizu/)
+- [東京理科大学対策の塾](https://kurodaschool.jp/specialty/tokyo-rika/)
+- [東京都立大学対策の塾](https://kurodaschool.jp/specialty/tokyo-toritsu/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

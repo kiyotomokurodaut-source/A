@@ -145,7 +145,7 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [名古屋大学の専門対策](https://kurodaschool.jp/specialty/nagoya/)
+- [名古屋大学対策の塾](https://kurodaschool.jp/specialty/nagoya/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

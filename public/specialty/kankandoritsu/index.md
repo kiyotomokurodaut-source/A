@@ -110,6 +110,8 @@ LINEで無料相談・登録1分
 
 ほかの塾と比べるときに確かめる項目は、 [関関同立対策の塾の選び方](https://kurodaschool.jp/study-guides/kankandoritsu-juku-choosing/)にまとめています。
 
+英語の形式の確かめ方と配分の決め方は「 [関関同立の英語対策](https://kurodaschool.jp/study-guides/kankandoritsu-eigo/)」にまとめています。
+
 ## 関関同立対策についてよくある質問
 
 関西在住でなくても受講できますか？
@@ -154,8 +156,8 @@ MARCHなど関東の私大との併願もできますか？
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)
-- [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
+- [神戸大学対策の塾](https://kurodaschool.jp/specialty/kobe/)
+- [大阪大学対策の塾](https://kurodaschool.jp/specialty/osaka/)
 - [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
 - [大阪府の大学受験対策](https://kurodaschool.jp/specialty/osaka-fu/)
 

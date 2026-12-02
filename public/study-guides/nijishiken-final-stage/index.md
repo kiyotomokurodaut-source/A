@@ -3435,8 +3435,8 @@ LINEで無料相談・登録1分
 
 - [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述）
 - [京大二次試験の対策](https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/)（記述）
+- [京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（記述）
 - [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)（記述）
-- [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)（記述）
 
 ## 関連する専門対策ページ
 
