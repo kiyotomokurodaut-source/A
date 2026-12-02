@@ -212,7 +212,7 @@ def mid_cta(url: str, raw: str) -> str:
     cat = category(url)
     label = page_label(raw, url)
     title, lead = head_lead(cat, label)
-    slug = url.strip("/").replace("/", "-") or "home"
+    slug = url.replace("https://kurodaschool.jp", "").strip("/").replace("/", "-") or "home"
     href = OA_BASE + quote(prompt_text(cat, label), safe="")
     return (
         f'{MID_START}<section aria-labelledby="r27-cta-title" class="r27-cta">'
@@ -238,7 +238,7 @@ def mid_cta(url: str, raw: str) -> str:
 
 def sticky(url: str) -> str:
     cat = category(url)
-    slug = url.strip("/").replace("/", "-") or "home"
+    slug = url.replace("https://kurodaschool.jp", "").strip("/").replace("/", "-") or "home"
     return (
         f'<a class="r27-sticky" href="{LINE_ADD}" target="_blank" rel="noopener" '
         f'data-line-cta="sticky-{slug}">'

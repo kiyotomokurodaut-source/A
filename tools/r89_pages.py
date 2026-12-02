@@ -746,6 +746,17 @@ def links() -> None:
             i = s.find("</main>")
         f.write_text(s[:i] + p + s[i:], encoding="utf-8")
     print("heiyou links done")
+    # 新規ガイドは related_links_r31 が更新日を 2026-11-29 に戻すため、公開日にそろえる
+    g = PUBLIC / "study-guides" / GUIDE["slug"] / "index.html"
+    if g.exists():
+        t = g.read_text(encoding="utf-8")
+        t2 = (t.replace('更新日：<time datetime="2026-11-29">2026年11月29日', '更新日：<time datetime="2026-12-02">2026年12月2日')
+               .replace('"dateModified":"2026-11-29"', '"dateModified":"2026-12-02"')
+               .replace('"dateModified": "2026-11-29"', '"dateModified": "2026-12-02"')
+               .replace('<meta content="2026-11-29" name="last-modified"/>', '<meta content="2026-12-02" name="last-modified"/>'))
+        if t2 != t:
+            g.write_text(t2, encoding="utf-8")
+            print("guide date fixed")
 
 
 def main() -> int:
