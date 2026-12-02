@@ -114,7 +114,7 @@ def article_body(art: dict) -> str:
 {chr(10).join(parts)}
 <section id="faq"><h2>よくある質問</h2>{faq_html}</section>
 <section id="related-specialty"><h2>関連する学習ガイド</h2><p>この記事の内容とあわせて、次のガイドも参考にしてください。</p><nav class="jump-links">{related}</nav></section>
-<section id="author-profile"><h2>この記事の著者</h2><p>黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・慶應義塾大学・医学部・難関中学・外国語大学など多数です。教育メディア「<a href="https://np-schools.com/news/29554/" rel="noopener" target="_blank">みんなの学校新聞</a>」で学習コラムを連載しています。詳しい経歴は<a href="/about/">講師紹介</a>をご覧ください。</p></section>
+<section id="author-profile"><h2>この記事の著者</h2><p>黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・難関中学・外国語大学など多数です。教育メディア「<a href="https://np-schools.com/news/29554/" rel="noopener" target="_blank">みんなの学校新聞</a>」で学習コラムを連載しています。詳しい経歴は<a href="/about/">講師紹介</a>をご覧ください。</p></section>
 <div class="cta-box"><h2>{esc(art['cta_title'])}</h2><p>{esc(art['cta_body'])}</p><a class="btn btn-line" data-line-cta="study-guides/{art['slug']}-line-2" href="https://lin.ee/VKV65IQ" rel="noopener" target="_blank">無料相談を申し込む</a><p><a href="/contact/">無料受験戦略診断の申し込み方法を見る</a></p></div>
 <nav aria-label="関連ページ" class="jump-links"><a href="/study-guides/">学習ガイド一覧</a>{related}<a href="/pricing/">料金・プラン</a></nav>
 <p class="editor-note"><a href="/about/#editorial-policy">教材の編集方針・誤りの連絡窓口</a></p></main>"""

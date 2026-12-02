@@ -132,6 +132,8 @@ LINEで無料相談・登録1分
 
 黒田塾は代表1人が最初から最後まで担当し、オンラインで全国から受講できます。継続受講は面談のみ月額24,000円からです。大学二次レベルの理科は指導対象外のため、理系学部では国語・数学・英語の記述と計画の管理を分担します。併願校の対策は [大阪大学](https://kurodaschool.jp/specialty/osaka/)、 [神戸大学](https://kurodaschool.jp/specialty/kobe/)、 [関関同立](https://kurodaschool.jp/specialty/kankandoritsu/)の各ページ、記述の直し方は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)で確認できます。
 
+記述答案を科目別に直す手順は「 [京大二次試験の対策](https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/)」に、併願校の組み方は「 [関関同立の併願の組み方](https://kurodaschool.jp/study-guides/kankandoritsu-heigan/)」にまとめています。
+
 ## 京都大学専門対策についてよくある質問
 
 京都大学は、後期日程を受験できますか？

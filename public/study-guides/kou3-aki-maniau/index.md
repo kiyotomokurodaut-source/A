@@ -86,9 +86,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
-- [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)（）
+- [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)（）
 - [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
-- [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)（）
+- [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)（）
 
 ## 関連する学習ガイド
 

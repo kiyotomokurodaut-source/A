@@ -79,7 +79,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
 - [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（出願）
 - [共通テスト利用入試の仕組みと併願戦略](https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/)（出願）
-- [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)（出願）
+- [関関同立の併願の組み方](https://kurodaschool.jp/study-guides/kankandoritsu-heigan/)（出願）
 
 ## 関連する学習ガイド
 

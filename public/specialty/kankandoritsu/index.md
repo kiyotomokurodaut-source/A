@@ -106,6 +106,8 @@ LINEで無料相談・登録1分
 
 黒田塾は代表1人が最初から最後まで担当し、オンラインで関西以外からも受講できます。継続受講は面談のみ月額24,000円からです。大学別の対策は [関西大学](https://kurodaschool.jp/specialty/kansai/)、 [関西学院大学](https://kurodaschool.jp/specialty/kwansei-gakuin/)、 [同志社大学](https://kurodaschool.jp/specialty/doshisha/)、 [立命館大学](https://kurodaschool.jp/specialty/ritsumeikan/)の各ページ、関東の私大との併願は [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)のページで確認できます。
 
+4大学の日程・方式と科目の確かめ方は「 [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)」、併願の決め方は「 [関関同立の併願の組み方](https://kurodaschool.jp/study-guides/kankandoritsu-heigan/)」にまとめています。
+
 ## 関関同立対策についてよくある質問
 
 関西在住でなくても受講できますか？

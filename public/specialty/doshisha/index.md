@@ -88,6 +88,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+関関同立4大学の日程・方式と科目の確かめ方は「 [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)」、併願の決め方は「 [関関同立の併願の組み方](https://kurodaschool.jp/study-guides/kankandoritsu-heigan/)」にまとめています。
+
 ## 同志社大学対策についてよくある質問
 
 同志社大学は方式によって対策が違いますか？
