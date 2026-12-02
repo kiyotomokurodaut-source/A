@@ -2,7 +2,7 @@
 title: "塾や学校の授業についていけないときの立て直し方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-tsuiteikenai/"
 description: "学校や塾の授業についていけなくなったとき、原因は能力ではなく、ある単元からの「ずれ」の積み重なりです。置いていかれた場所の見つけ方、戻る範囲の決め方、2週間の立て直し計画、塾の使い方の見直しまでを順に整理します。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 授業についていけないのは、置いていかれた場所が分からないから
@@ -93,8 +93,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
-- [大学受験の個別指導の料金相場](https://kurodaschool.jp/study-guides/private-tutoring-fees/)（塾選び）
 
 ## 関連する学習ガイド
 

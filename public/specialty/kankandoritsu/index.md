@@ -108,6 +108,8 @@ LINEで無料相談・登録1分
 
 4大学の日程・方式と科目の確かめ方は「 [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)」、併願の決め方は「 [関関同立の併願の組み方](https://kurodaschool.jp/study-guides/kankandoritsu-heigan/)」にまとめています。
 
+ほかの塾と比べるときに確かめる項目は、 [関関同立対策の塾の選び方](https://kurodaschool.jp/study-guides/kankandoritsu-juku-choosing/)にまとめています。
+
 ## 関関同立対策についてよくある質問
 
 関西在住でなくても受講できますか？

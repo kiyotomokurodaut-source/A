@@ -122,10 +122,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
 - [大学受験の個別指導の料金相場](https://kurodaschool.jp/study-guides/private-tutoring-fees/)（塾選び）
 - [オンライン家庭教師の個人契約と会社経由の違い](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)（塾選び）
-- [オンライン個別指導の料金](https://kurodaschool.jp/study-guides/online-tutoring-fees/)（塾選び）
 
 ## 関連する専門対策ページ
 

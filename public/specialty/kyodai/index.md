@@ -134,6 +134,8 @@ LINEで無料相談・登録1分
 
 記述答案を科目別に直す手順は「 [京大二次試験の対策](https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/)」に、併願校の組み方は「 [関関同立の併願の組み方](https://kurodaschool.jp/study-guides/kankandoritsu-heigan/)」にまとめています。
 
+ほかの塾と比べるときに確かめる項目は、 [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)にまとめています。
+
 ## 京都大学専門対策についてよくある質問
 
 京都大学は、後期日程を受験できますか？

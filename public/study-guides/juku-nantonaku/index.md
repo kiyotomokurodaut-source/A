@@ -2,7 +2,7 @@
 title: "なんとなく塾に通い続けていないか｜惰性の点検と見直し方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-nantonaku/"
 description: "塾に通っているのに成績が変わらない、なんとなく惰性で続けている。そんな状態を点検する項目、続ける・変える・やめるの判断の仕方、やめたら成績が下がる不安への向き合い方を整理します。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 「なんとなく通っている」は、点検すれば判断できる
@@ -98,8 +98,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
-- [大学受験の個別指導の料金相場](https://kurodaschool.jp/study-guides/private-tutoring-fees/)（塾選び）
 
 ## 関連する学習ガイド
 

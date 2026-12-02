@@ -123,6 +123,8 @@ LINEで無料相談・登録1分
 
 東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
 
+ほかの大学群の塾の選び方： [京大](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)・ [早慶](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)・ [MARCH](https://kurodaschool.jp/study-guides/march-juku-choosing/)・ [関関同立](https://kurodaschool.jp/study-guides/kankandoritsu-juku-choosing/)
+
 ## よくある質問
 
 ### 東大受験の塾選びで、最初に確認すべきことは何ですか？

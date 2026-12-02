@@ -2,7 +2,7 @@
 title: "塾はとりあえず何をすればいい？探し始めの確認項目と順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-toriaezu/"
 description: "「とりあえず塾」と探し始めた段階で決めることは3つだけです。目的・科目・予算の順に確認する項目、形式の違い、相談や体験で見るべき点を整理します。決めきれないまま時間だけ過ぎる失敗の避け方もまとめました。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 「とりあえず塾」を探し始めたら、決めることは3つだけ
@@ -143,8 +143,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
-- [大学受験の個別指導の料金相場](https://kurodaschool.jp/study-guides/private-tutoring-fees/)（塾選び）
 
 ## 関連する学習ガイド
 

@@ -87,9 +87,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（記述）
+- [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)（記述）
 - [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)（記述）
-- [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（国語）
 
 ## 関連する学習ガイド
 

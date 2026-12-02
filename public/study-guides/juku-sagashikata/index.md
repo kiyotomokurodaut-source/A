@@ -2,7 +2,7 @@
 title: "塾の探し方と決め方｜決められないときの絞り込み手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-sagashikata/"
 description: "塾を探し始めたものの、候補が多くて決められない。探し方の順番、体験の回数の目安、比べるときの決め手、よくある後悔のパターンまで、迷いを減らす絞り込みの手順を整理します。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾探しは、比べる前に『決め方』を決める
@@ -102,8 +102,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
-- [大学受験の個別指導の料金相場](https://kurodaschool.jp/study-guides/private-tutoring-fees/)（塾選び）
 
 ## 関連する学習ガイド
 

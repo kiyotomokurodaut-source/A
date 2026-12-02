@@ -2,7 +2,7 @@
 title: "東大受験の塾・個別指導｜東大卒の代表が全回を直接担当｜黒田塾"
 url: "https://kurodaschool.jp/todai-juku/"
 description: "東大受験の個別指導なら黒田塾。東大の合格実績あり。東京大学教育学部卒の黒田清友が、授業・学習計画・答案添削を全回一人で担当します。オンライン専業で全国47都道府県から受講可能。継続受講は月額24,000円〜（税込・月4セット）、30分の無料相談もあります。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大対策の個別指導塾。
@@ -137,6 +137,8 @@ LINEで無料相談・登録1分
 
 合格者の人数と年次の内訳は公表していません。合格を保証するものではなく、対策は現在の答案と志望学部の配点から設計します。
 
+ほかの塾と比べるときに確かめる項目は、 [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)にまとめています。
+
 ## 東大対策についてよくある質問
 
 高1・高2から相談できますか？
@@ -189,7 +191,6 @@ LINEで無料相談・登録1分
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)
 - [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)
 - [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)
 

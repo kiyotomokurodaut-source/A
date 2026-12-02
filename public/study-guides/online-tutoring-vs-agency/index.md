@@ -2,12 +2,12 @@
 title: "オンライン家庭教師の個人契約と会社経由の違い｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/"
 description: "オンライン家庭教師を個人契約で頼む場合と、仲介会社を通す場合の違いを、料金の内訳・担当者の決まり方・交代・日程調整・トラブル時の窓口で比較し、契約前に確認する項目を整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン家庭教師の個人契約と会社経由の違い
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年11月29日
 
 画面越しに授業を受ける点は同じでも、契約相手が変わると料金の内訳、担当者の決まり方、交代の可否、トラブル時の窓口が変わります。項目ごとの違いと、契約前に確認する8項目を整理します。
 
@@ -143,8 +143,8 @@ LINEで無料相談・登録1分
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
+- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
-- [オンライン個別指導の料金](https://kurodaschool.jp/study-guides/online-tutoring-fees/)（塾選び）
 
 ## 関連する専門対策ページ
 

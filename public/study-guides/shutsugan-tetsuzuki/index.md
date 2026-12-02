@@ -123,10 +123,10 @@ Web出願で登録しただけでは出願完了になりませんか？
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [MARCH対策の塾の選び方](https://kurodaschool.jp/study-guides/march-juku-choosing/)（出願）
 - [共通テスト利用入試の仕組みと併願戦略](https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/)（出願）
 - [関関同立の併願の組み方](https://kurodaschool.jp/study-guides/kankandoritsu-heigan/)（出願）
 - [医学部の足切り（二段階選抜）の仕組みと出願判断](https://kurodaschool.jp/study-guides/igakubu-ashikiri/)（出願）
-- [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)（出願）
 
 ## 関連する専門対策ページ
 
