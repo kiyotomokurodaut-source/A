@@ -135,3 +135,12 @@ if Q not in s:
     s = s[:me] + q + "," + s[me:]
     f.write_text(s); print("faq kankandoritsu")
 else: print("skip (already) faq")
+
+# ---- 4. トップの「大学受験の対策塾を探す」に京大・関関同立を追加 ----
+f = P / "index.html"; s = f.read_text()
+a = '<a class="text-link" href="/specialty/march/">MARCH対策塾 →</a>'
+if '>京大対策塾 →</a>' not in s and a in s:
+    s = s.replace(a, a + '<a class="text-link" href="/specialty/kyodai/">京大対策塾 →</a><a class="text-link" href="/specialty/kankandoritsu/">関関同立対策塾 →</a>', 1)
+    s = s.replace('志望校別の専門対策（東大文系・早稲田・慶應・MARCH）', '志望校別の専門対策（東大・京大・早慶・MARCH・関関同立）')
+    f.write_text(s); print("home find-by-goal")
+else: print("skip (already) home find-by-goal")

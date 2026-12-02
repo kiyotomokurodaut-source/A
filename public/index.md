@@ -339,7 +339,7 @@ CONTINUING SUPPORT
 
 面談のみ月額24,000円、授業のみ月額30,000円から。いずれも税込・月4セット分。
 
-[継続受講の内容と月額料金 →](https://kurodaschool.jp/pricing/) [志望校別の専門対策（東大文系・早稲田・慶應・MARCH） →](https://kurodaschool.jp/specialty/) [授業・学習計画の無料相談 →](https://kurodaschool.jp/contact/)
+[継続受講の内容と月額料金 →](https://kurodaschool.jp/pricing/) [志望校別の専門対策（東大・京大・早慶・MARCH・関関同立） →](https://kurodaschool.jp/specialty/) [授業・学習計画の無料相談 →](https://kurodaschool.jp/contact/)
 
 FIND BY GOAL
 
@@ -352,7 +352,7 @@ FIND BY GOAL
 
 志望校の出題に合わせて、計画と答案添削を組み立てます。
 
-[東大対策塾 →](https://kurodaschool.jp/todai-juku/) [早慶対策塾 →](https://kurodaschool.jp/specialty/sokei-juku/) [MARCH対策塾 →](https://kurodaschool.jp/specialty/march/)
+[東大対策塾 →](https://kurodaschool.jp/todai-juku/) [早慶対策塾 →](https://kurodaschool.jp/specialty/sokei-juku/) [MARCH対策塾 →](https://kurodaschool.jp/specialty/march/) [京大対策塾 →](https://kurodaschool.jp/specialty/kyodai/) [関関同立対策塾 →](https://kurodaschool.jp/specialty/kankandoritsu/)
 
 ### 中学受験・補習・塾探し
 
