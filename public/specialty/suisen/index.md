@@ -202,6 +202,23 @@ LINEで無料相談・登録1分
 - [東京女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-joshi-suisen/)：文系の学びのテーマの絞り込み。
 - [日本女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/)：学科ごとの学びと自分の関心の接続。
 
+## 大学別の推薦・総合型対策（国立・東京理科・ICU・産近甲龍）
+
+志望大学が決まっている場合は、大学別のページで区分と条件の確認手順を確認してください。方式は学部ごとに異なるため、大学単位のページから志望学部の要項へ進む形にしています。
+
+- [東北大の推薦・総合型対策](https://kurodaschool.jp/specialty/tohoku-suisen/)：AO入試の段階選考と共通テストの配分設計。
+- [北大の推薦・総合型対策](https://kurodaschool.jp/specialty/hokudai-suisen/)：フロンティア入試と学校推薦型の使い分け。
+- [神戸大の推薦・総合型対策](https://kurodaschool.jp/specialty/kobe-suisen/)：「志」特別選抜の書類と学力の配分設計。
+- [お茶の水女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/ochanomizu-suisen/)：新フンボルト入試の探究の言語化。
+- [東京学芸大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/)：教員志望の理由と専攻の学びの接続。
+- [東京理科大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-rika-suisen/)：学力試験と書類の配分設計。
+- [ICUの推薦・総合型対策](https://kurodaschool.jp/specialty/icu-suisen/)：リベラルアーツで深める問いの言語化。
+- [獨協大の推薦・総合型対策](https://kurodaschool.jp/specialty/dokkyo-suisen/)：語学の学びへの関心の言語化。
+- [京都産業大の推薦・総合型対策](https://kurodaschool.jp/specialty/kyoto-sangyo-suisen/)：学部ごとの方式確認と校内選考の準備。
+- [近畿大の推薦・総合型対策](https://kurodaschool.jp/specialty/kindai-suisen/)：学部ごとの方式確認と校内選考の準備。
+- [甲南大の推薦・総合型対策](https://kurodaschool.jp/specialty/konan-suisen/)：学部の学びと自分の関心の接続の言語化。
+- [龍谷大の推薦・総合型対策](https://kurodaschool.jp/specialty/ryukoku-suisen/)：学部の学びと自分の関心の接続の言語化。
+
 ## 学校推薦型対策についてよくある質問
 
 指定校推薦と公募推薦で対策はどう違いますか？

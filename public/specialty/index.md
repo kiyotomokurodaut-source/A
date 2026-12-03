@@ -266,6 +266,58 @@ AO選抜入試の学部ごとの違いと出願条件の確認手順。
 
 学科ごとの学びと自分の関心の接続。
 
+## 大学別の推薦・総合型対策（国立・東京理科・ICU・産近甲龍）
+
+国立大学・東京理科大学・ICU・産近甲龍の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。志望大学のページで、区分の確認手順と書類・小論文・面接の準備を整理しています。
+
+### [東北大の推薦・総合型対策](https://kurodaschool.jp/specialty/tohoku-suisen/)
+
+AO入試の段階選考と共通テストの配分設計。
+
+### [北大の推薦・総合型対策](https://kurodaschool.jp/specialty/hokudai-suisen/)
+
+フロンティア入試と学校推薦型の使い分け。
+
+### [神戸大の推薦・総合型対策](https://kurodaschool.jp/specialty/kobe-suisen/)
+
+「志」特別選抜の書類と学力の配分設計。
+
+### [お茶の水女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/ochanomizu-suisen/)
+
+新フンボルト入試の探究の言語化。
+
+### [東京学芸大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/)
+
+教員志望の理由と専攻の学びの接続。
+
+### [東京理科大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-rika-suisen/)
+
+学力試験と書類の配分設計。
+
+### [ICUの推薦・総合型対策](https://kurodaschool.jp/specialty/icu-suisen/)
+
+リベラルアーツで深める問いの言語化。
+
+### [獨協大の推薦・総合型対策](https://kurodaschool.jp/specialty/dokkyo-suisen/)
+
+語学の学びへの関心の言語化。
+
+### [京都産業大の推薦・総合型対策](https://kurodaschool.jp/specialty/kyoto-sangyo-suisen/)
+
+学部ごとの方式確認と校内選考の準備。
+
+### [近畿大の推薦・総合型対策](https://kurodaschool.jp/specialty/kindai-suisen/)
+
+学部ごとの方式確認と校内選考の準備。
+
+### [甲南大の推薦・総合型対策](https://kurodaschool.jp/specialty/konan-suisen/)
+
+学部の学びと自分の関心の接続の言語化。
+
+### [龍谷大の推薦・総合型対策](https://kurodaschool.jp/specialty/ryukoku-suisen/)
+
+学部の学びと自分の関心の接続の言語化。
+
 ## 試験種別・学年別の専門対策ページ
 
 志望校が同じでも、受験する選抜の種別や学年によって、対策の中身は変わります。共通テスト・総合型選抜・学校推薦型といった試験種別と、高1・高2・浪人生という段階別の進め方をまとめました。
