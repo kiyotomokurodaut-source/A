@@ -174,6 +174,34 @@ LINEで無料相談・登録1分
 - [同志社の推薦・総合型対策](https://kurodaschool.jp/specialty/doshisha-suisen/)：自己推薦入試など学部ごとの方式確認と書類の準備。
 - [立命館の推薦・総合型対策](https://kurodaschool.jp/specialty/ritsumeikan-suisen/)：AO選抜入試の学部ごとの違いと出願条件の確認手順。
 
+## 大学別の推薦・総合型対策（国公立・学習院）
+
+志望大学が決まっている場合は、大学別のページで区分と条件の確認手順を確認してください。方式は学部ごとに異なるため、大学単位のページから志望学部の要項へ進む形にしています。
+
+- [千葉大の推薦・総合型対策](https://kurodaschool.jp/specialty/chiba-suisen/)：学部ごとの学校推薦型・総合型の確認手順と共通テストの要否。
+- [筑波大の推薦・総合型対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)：学群・学類ごとの方式確認と活動材料の言語化。
+- [横国大の推薦・総合型対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)：学部ごとの方式確認と共通テストの要否で変わる学力配分。
+- [都立大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)：学部ごとの方式確認と出願資格の範囲の確認手順。
+- [埼玉大の推薦・総合型対策](https://kurodaschool.jp/specialty/saitama-suisen/)：学部ごとの方式確認と一般選抜との両立配分。
+- [一橋大の推薦・総合型対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)：学校推薦型選抜の確認手順と社会科学を学ぶ理由の言語化。
+- [東京外大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/)：方式確認と専攻言語・地域への関心の言語化。
+- [学習院の推薦・総合型対策](https://kurodaschool.jp/specialty/gakushuin-suisen/)：指定校推薦の校内選考と学部ごとの総合型の確認手順。
+
+## 大学別の推薦・総合型対策（日東駒専・成成明学・女子大）
+
+志望大学が決まっている場合は、大学別のページで区分と条件の確認手順を確認してください。方式は学部ごとに異なるため、大学単位のページから志望学部の要項へ進む形にしています。
+
+- [日本大の推薦・総合型対策](https://kurodaschool.jp/specialty/nihon-suisen/)：学部・学科ごとの方式確認と校内選考の準備。
+- [東洋大の推薦・総合型対策](https://kurodaschool.jp/specialty/toyo-suisen/)：社会課題と学部の学びの接続の言語化。
+- [駒澤大の推薦・総合型対策](https://kurodaschool.jp/specialty/komazawa-suisen/)：学部の学びと自分の関心の接続の言語化。
+- [専修大の推薦・総合型対策](https://kurodaschool.jp/specialty/senshu-suisen/)：実社会の出来事と学部の学びの接続の言語化。
+- [成蹊大の推薦・総合型対策](https://kurodaschool.jp/specialty/seikei-suisen/)：学部ごとの方式確認と校内選考の準備。
+- [成城大の推薦・総合型対策](https://kurodaschool.jp/specialty/seijo-suisen/)：文系学部の学びのテーマの言語化。
+- [明治学院大の推薦・総合型対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/)：学びたい分野と社会への関わり方の言語化。
+- [津田塾大の推薦・総合型対策](https://kurodaschool.jp/specialty/tsuda-suisen/)：英語と国際的な学びへの関心の言語化。
+- [東京女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-joshi-suisen/)：文系の学びのテーマの絞り込み。
+- [日本女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/)：学科ごとの学びと自分の関心の接続。
+
 ## 学校推薦型対策についてよくある質問
 
 指定校推薦と公募推薦で対策はどう違いますか？
