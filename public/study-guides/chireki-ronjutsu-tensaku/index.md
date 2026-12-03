@@ -250,3 +250,5 @@ LINEで無料相談・登録1分
 [無料の地歴論述の答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-chireki-ronjutsu-tensaku&source=site#consultation-flow)
 
 [単発添削（1答案3,000円）・スポット相談（60分12,000円）の料金を見る](https://kurodaschool.jp/pricing/)
+
+論述の考え方は小論文にも通じます。形式の違いは「 [小論文の対策](https://kurodaschool.jp/specialty/shoronbun/)」、国語の記述答案の作り方は「 [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)」で確認できます。

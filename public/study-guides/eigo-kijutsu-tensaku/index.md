@@ -249,3 +249,5 @@ LINEで無料相談・登録1分
 [単発添削（1答案3,000円）と継続受講の料金を見る](https://kurodaschool.jp/pricing/)
 
 京都大学の英語に絞った和訳と英作文の手順は「 [京大英語の対策](https://kurodaschool.jp/study-guides/kyodai-english/)」にまとめています。
+
+記述の型は科目をまたいで共通します。論述形式の小論文は「 [小論文の対策](https://kurodaschool.jp/specialty/shoronbun/)」、国語の記述答案の作り方は「 [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)」もあわせて確認してください。

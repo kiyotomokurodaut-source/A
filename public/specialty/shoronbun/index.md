@@ -120,6 +120,8 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+小論文と一般の記述問題は、根拠の示し方や構成の型が共通します。まず「 [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)」「 [国語記述の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)」「 [地歴論述の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)」で科目別の型を確認し、二次試験全体の進め方は「 [二次試験・記述の対策](https://kurodaschool.jp/specialty/nijishiken/)」、京大志望者は「 [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)」もあわせて読んでください。
+
 ## 小論文対策についてよくある質問
 
 小論文を書いたことがありません。大丈夫ですか？

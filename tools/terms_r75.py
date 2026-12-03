@@ -30,7 +30,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import r48_build as R48  # noqa: E402
 
 SITE = R48.SITE
-TODAY = "2026-12-02"
+TODAY = "2026-12-03"
 R48.TODAY = TODAY
 
 CLUSTERS = {
@@ -46,7 +46,9 @@ CLUSTERS = {
 def load_terms() -> list[dict]:
     terms: list[dict] = []
     for name in ("terms_r75_data_a.json", "terms_r75_data_b.json", "terms_r75_data_c.json",
-                 "terms_r75_data_d.json", "terms_r75_data_e.json", "terms_r75_data_f.json"):
+                 "terms_r75_data_d.json", "terms_r75_data_e.json", "terms_r75_data_f.json",
+                 "terms_r75_data_g.json",
+                 "terms_r75_data_h.json"):
         data = json.loads((ROOT / "tools" / name).read_text(encoding="utf-8"))
         terms += data["terms"]
     return terms
@@ -361,8 +363,8 @@ def validate() -> list:
             problems.append(f"{t['slug']}: FAQ {len(t['faq'])}問")
         if t["cluster"] not in CLUSTERS:
             problems.append(f"{t['slug']}: 未知クラスタ {t['cluster']}")
-    if len(TERMS) != 50:
-        problems.append(f"用語数が {len(TERMS)}（50でない）")
+    if len(TERMS) < 50:
+        problems.append(f"用語数が {len(TERMS)}（50未満）")
     slugs = [t["slug"] for t in TERMS]
     if len(slugs) != len(set(slugs)):
         problems.append("slug重複")

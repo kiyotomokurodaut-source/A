@@ -2,12 +2,12 @@
 title: "受験用語辞典｜推薦・評定・総合型・不登校の用語集｜黒田塾"
 url: "https://kurodaschool.jp/terms/"
 description: "大学受験の推薦・総合型選抜、評定・調査書、不登校・通信制まわりの用語を、定義・注意点・塾の見解つきで解説する用語辞典です。募集要項や学校の説明で出てくる言葉の意味を、正確に確認できます。"
-updated: "2026-12-02"
+updated: "2026-12-03"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 受験用語辞典：推薦・評定・不登校まわりの言葉を正確に
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月3日
 
 募集要項、学校の進路説明、塾の面談では、評定平均・調査書・総合型選抜のように、意味を取り違えると判断を誤る言葉が多く出てきます。この辞典では、大学受験で実際に使われる用語を、定義、詳しい説明、よくある誤解、黒田塾の見解の順で解説します。数値の基準は大学・年度で異なるため、最終確認は各大学の募集要項で行ってください。
 
@@ -39,6 +39,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [**指定校枠の解除**](https://kurodaschool.jp/terms/shiteiko-waku-kaijo/)：指定校枠の解除とは、大学が特定の高校に割り当てていた指定校推薦の出願枠を、翌年度以降に取りやめることです。
 
+[**帰国生入試**](https://kurodaschool.jp/terms/kikokusei-nyushi/)：帰国生入試とは、保護者の勤務などに伴う海外在住経験のある生徒を対象に、大学が一般選抜とは別に設ける入試方式です。
+
+[**社会人入試**](https://kurodaschool.jp/terms/shakaijin-nyushi/)：社会人入試とは、一定の社会人経験や年齢などの条件を満たす人を対象に、大学が一般選抜とは別に設ける入試方式です。
+
+[**学校長推薦書**](https://kurodaschool.jp/terms/gakkocho-suisen-sho/)：学校長推薦書とは、学校推薦型選抜などで、在籍する学校の学校長が生徒を大学へ推薦するために作成する書類です。
+
+[**単願**](https://kurodaschool.jp/terms/tangan/)：単願とは、志望する学校を第一志望とし、合格したら入学することを前提に受験する形です。
+
+[**書類選考**](https://kurodaschool.jp/terms/shorui-senko/)：書類選考とは、志望理由書・調査書・活動実績などの提出書類をもとに、大学が合否や次段階への進出を判断する選考方法です。
+
 対策の進め方は [学校推薦型選抜の対策](https://kurodaschool.jp/specialty/suisen/)もあわせてご覧ください。
 
 ## 評定・調査書
@@ -59,6 +69,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [**探究学習**](https://kurodaschool.jp/terms/tankyu-gakushu/)：探究学習とは、生徒が自ら課題を設定し、情報の収集・整理・分析を経て、考えをまとめ表現する一連の学習活動です。
 
+[**指導要録**](https://kurodaschool.jp/terms/shido-yoroku/)：指導要録とは、生徒一人ひとりの学習の記録や指導の経過を、学校が作成して保管する公的な記録です。
+
+[**主体性評価**](https://kurodaschool.jp/terms/shutaisei-hyoka/)：主体性評価とは、生徒が主体的に学習に取り組む態度を評価することです。
+
+[**成績証明書**](https://kurodaschool.jp/terms/seiseki-shomeisho/)：成績証明書とは、在籍した学校が、生徒の成績を公式に証明するために発行する書類です。
+
+[**JAPAN e-Portfolio**](https://kurodaschool.jp/terms/japan-e-portfolio/)：JAPAN e-Portfolioとは、高校生活での活動や学びの成果を記録し、大学入試の資料として活用するために設計された記録の仕組みです。
+
 対策の進め方は [評定平均の上げ方](https://kurodaschool.jp/study-guides/hyotei-heikin/)もあわせてご覧ください。
 
 ## 面接・小論文などの選考形式
@@ -78,6 +96,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [**模擬面接**](https://kurodaschool.jp/terms/mogi-mensetsu/)：模擬面接とは、本番の面接と同じ形式・質問で練習し、回答の内容と伝え方を点検・改善するための模擬的な面接です。
 
 [**逆質問**](https://kurodaschool.jp/terms/gyakushitsumon/)：逆質問とは、面接の終わりに面接官から促され、出願者が大学側へ質問する機会のことで、志望度や学びへの関心を示す場面です。
+
+[**課題小論文**](https://kurodaschool.jp/terms/kadai-shoronbun/)：課題小論文とは、大学から示されたテーマや資料について、期限までに自宅などで書いて提出する小論文の形式です。
+
+[**適性検査**](https://kurodaschool.jp/terms/tekisei-kensa/)：適性検査とは、知識の量だけでなく、資料を読み取り考えを組み立てる力など、大学での学びへの適性をみる検査です。
+
+[**面接指導**](https://kurodaschool.jp/terms/mensetsu-shido/)：面接指導とは、大学入試の面接で自分の考えを落ち着いて伝えられるよう、回答内容と伝え方を練習する指導です。
 
 対策の進め方は [面接対策ガイド](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)もあわせてご覧ください。
 
@@ -101,6 +125,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [**五月雨登校**](https://kurodaschool.jp/terms/satsukiame-toko/)：五月雨登校とは、登校できる日とできない日が不規則に入れ替わり、断続的に学校へ通う状態を指す言葉です。
 
+[**フリースクール**](https://kurodaschool.jp/terms/free-school/)：フリースクールとは、不登校など学校に行きづらさを感じる子どもの学びや居場所として、民間などが運営する施設の総称です。
+
 対策の進め方は [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)もあわせてご覧ください。
 
 ## 一般選抜・合格・手続き
@@ -116,6 +142,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [**出願書類一式**](https://kurodaschool.jp/terms/shutsugan-shorui/)：出願書類一式とは、入試方式ごとに大学が指定する提出書類の総称で、入学願書・調査書・推薦書・志望理由書などが含まれます。
 
 [**現役と既卒の区別**](https://kurodaschool.jp/terms/geneki-kisotsu/)：現役とは高等学校に在学している受験生を指し、既卒とは高等学校を卒業した後の受験生を指す、入試における区分です。
+
+[**正規合格**](https://kurodaschool.jp/terms/seiki-gokaku/)：正規合格とは、大学の合格発表の時点で、正規の合格者として合格が発表されることです。
+
+[**併願優遇**](https://kurodaschool.jp/terms/heigan-yugu/)：併願優遇とは、私立高校の入試で、他の高校を第一志望とする受験生が、一定の基準を満たす場合に受けられる優遇の仕組みです。
+
+[**第一志望**](https://kurodaschool.jp/terms/daiichi-shibo/)：第一志望とは、受験する学校の中で、最も入学したい学校のことです。
+
+[**学力検査**](https://kurodaschool.jp/terms/gakuryoku-kensa/)：学力検査とは、大学入試において受験生の学力を測るために実施される筆記試験などの検査を指す総称です。
+
+[**共通テスト利用入試**](https://kurodaschool.jp/terms/kyotsu-riyo/)：共通テスト利用入試とは、大学入学共通テストの成績をもとに大学が合否を判断する入試方式で、私立大学を中心に実施されます。
+
+[**傾斜配点**](https://kurodaschool.jp/terms/keisha-haiten/)：傾斜配点とは、合計点を計算する際に、教科や科目ごとに配点の比重を意図的に変える方式を指します。
+
+[**仮面浪人**](https://kurodaschool.jp/terms/kamen-ronin-term/)：仮面浪人とは、大学に在籍し授業を受けながら、別の大学への再受験に向けた勉強を並行する状態を指す通称です。
+
+[**スカラシップ入試**](https://kurodaschool.jp/terms/scholarship-nyushi/)：スカラシップ入試とは、成績などの条件に応じて入学後の奨学金給付や学費減免が受けられる仕組みと結びついた入試方式の総称です。
+
+[**特待生制度**](https://kurodaschool.jp/terms/tokutaisei-seido/)：特待生制度とは、入学試験や在学中の成績などの条件を満たした学生に対し、大学が奨学金の給付や学費の減免を行う制度です。
 
 対策の進め方は [大学受験の全体像](https://kurodaschool.jp/university-exam/)もあわせてご覧ください。
 
@@ -137,7 +181,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## この辞典の著者
 
-黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
+黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・慶應義塾大学・医学部・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 ## 用語の意味が分かっても、進め方に迷うときは
 

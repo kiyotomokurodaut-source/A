@@ -236,3 +236,5 @@ LINEで無料相談・登録1分
 [無料の記述答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-kokugo-kijutsu-tensaku&source=site#consultation-flow)
 
 [単発添削（1答案3,000円）と継続受講の料金を見る](https://kurodaschool.jp/pricing/)
+
+同じ記述でも、科目ごとに求められる型は異なります。小論文の書き方は「 [小論文の対策](https://kurodaschool.jp/specialty/shoronbun/)」、京大の国語に絞った答案の手順は「 [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)」にまとめています。

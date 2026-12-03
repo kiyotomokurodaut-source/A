@@ -89,7 +89,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（記述）
 - [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述）
 - [京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（記述）
-- [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)（記述）
+- [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)（記述）
 
 ## 関連する学習ガイド
 

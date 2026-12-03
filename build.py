@@ -1529,7 +1529,7 @@ def write_llms(pages: list[Page]) -> str:
     """llms.txt: concise map (<=100 lines). Full detail lives in llms-full.txt.
 
     H (2026-11-30 external-diagnosis adoption): keep only the definition,
-    pricing, the 20 main URLs and the citation rules here so answer engines
+    pricing, the main URLs and the citation rules here so answer engines
     reach the primary facts in one short file. Every page remains listed in
     llms-full.txt, which build.py generates from the same sources.
     """
@@ -1561,8 +1561,9 @@ def write_llms(pages: list[Page]) -> str:
         "/", "/about/", "/pricing/", "/university-exam/", "/juku/",
         "/online-tutoring/", "/study-coaching/", "/junior-high-exam/",
         "/todai-juku/", "/specialty/sokei-juku/", "/specialty/march/",
+        "/specialty/kyodai/", "/specialty/tokyo-kagaku/",
         "/specialty/kyotsu-test/", "/specialty/sogogata/", "/specialty/suisen/",
-        "/shindan/", "/contact/", "/faq/",
+        "/shindan/", "/contact/", "/faq/", "/referral/",
         "/study-guides/todai-english-time-allocation/",
         "/study-guides/kyotsu-1month-left/", "/data/todai-bunkei-math-50years/",
     ]
@@ -1586,7 +1587,7 @@ def write_llms(pages: list[Page]) -> str:
         *price_lines,
         "- 入会金はありません（/legal/ の記載）。市販教材の購入費は実費です。",
         "",
-        "## 主要URL（20本）",
+        "## 主要URL（23本）",
         "",
         *main_rows,
         "",

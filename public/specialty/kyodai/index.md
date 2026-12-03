@@ -138,6 +138,8 @@ LINEで無料相談・登録1分
 
 科目別の答案の作り方は「 [京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)」「 [京大英語の対策](https://kurodaschool.jp/study-guides/kyodai-english/)」に分け、手順からまとめています。
 
+科目別の答案の作り方は、数学・英語に加えて「 [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)」も手順からまとめています。
+
 ## 京都大学専門対策についてよくある質問
 
 京都大学は、後期日程を受験できますか？
