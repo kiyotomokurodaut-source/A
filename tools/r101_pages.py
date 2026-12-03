@@ -813,6 +813,25 @@ def links() -> None:
         print("linked", rel)
 
 
+def fix_dates_and_empty_themes() -> None:
+    """更新日が公開日より前になっているページを公開日にそろえ、理由の空欄（（））を消す。"""
+    jp = lambda d: f"{int(d[:4])}年{int(d[5:7])}月{int(d[8:10])}日"
+    for f in PUBLIC.rglob("index.html"):
+        t = f.read_text(encoding="utf-8")
+        new = t.replace('<span class="r31-theme">（）</span>', "")
+        p = re.search(r'公開日：<time datetime="(\d{4}-\d\d-\d\d)"', new)
+        u = re.search(r'更新日：<time datetime="(\d{4}-\d\d-\d\d)">[^<]*</time>', new)
+        if p and u and u.group(1) < p.group(1):
+            d = p.group(1)
+            new = new[:u.start()] + f'更新日：<time datetime="{d}">{jp(d)}</time>' + new[u.end():]
+        dp = re.search(r'"datePublished":\s*"(\d{4}-\d\d-\d\d)"', new)
+        dm = re.search(r'"dateModified":\s*"(\d{4}-\d\d-\d\d)"', new)
+        if dp and dm and dm.group(1) < dp.group(1):
+            new = new[:dm.start()] + f'"dateModified":"{dp.group(1)}"' + new[dm.end():]
+        if new != t:
+            f.write_text(new, encoding="utf-8")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
@@ -827,6 +846,7 @@ def main() -> int:
         retitle()
     links()
     fix_rika()
+    fix_dates_and_empty_themes()
     return 0
 
 

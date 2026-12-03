@@ -90,10 +90,10 @@ MARCH受験を塾で対策する場合の指導内容・料金・塾の選び方
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)（）
-- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
-- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)（）
+- [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)
+- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)
+- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
+- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
 
 ## 関連する学習ガイド
 

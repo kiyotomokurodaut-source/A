@@ -88,10 +88,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [高3の秋から大学受験は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-maniau/)（）
-- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)（）
-- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
-- [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)（）
+- [高3の秋から大学受験は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-maniau/)
+- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)
+- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)
+- [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)
 
 ## 関連する学習ガイド
 

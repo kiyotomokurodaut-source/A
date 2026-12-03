@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 活動実績がないのではなく、言語化されていないだけのことが多い
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年11月30日
 
 総合型選抜を考え始めた生徒から最も多い相談が、『活動実績が何もない』です。しかし、面談で高校生活を聞いていくと、部活動での工夫、委員会、探究の授業、家庭の事情の中での取り組みなど、材料はほとんどの場合に見つかります。不足しているのは実績そのものより、それを大学の学びにつながる言葉にする作業です。この記事では、経験の棚卸しの方法と、志望理由へのつなげ方を整理します。
 
@@ -85,10 +85,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
-- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
-- [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)（）
+- [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)
+- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)
+- [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)
 
 ## 関連する学習ガイド
 

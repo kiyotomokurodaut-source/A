@@ -89,10 +89,10 @@ MARCH受験を塾で対策する場合の指導内容・料金・塾の選び方
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
-- [MARCHの受験科目](https://kurodaschool.jp/study-guides/march-exam-subjects/)（）
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
-- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
+- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
+- [MARCHの受験科目](https://kurodaschool.jp/study-guides/march-exam-subjects/)
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
+- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)
 
 ## 関連する学習ガイド
 

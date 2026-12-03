@@ -72,6 +72,12 @@ LABEL_KIND = {label: kind for label, _p, _g, kind in TAGS}
 
 # 題名だけでは同じ科目・テーマの記事が見つからない場合の手当て（内容を確認して指定）。
 OVERRIDES = {
+    "/study-guides/kakikudashi/": [
+        ("/study-guides/kanbun-kuho/", "漢文"),
+        ("/study-guides/kobun-tango-bunpo/", "古典"),
+        ("/study-guides/kyotsu-kokugo/", "共通テスト国語"),
+        ("/study-guides/kokugo-kijutsu-tensaku/", "国語の記述"),
+    ],
     "/study-guides/kokugo-kijutsu-tensaku/": [
         ("/study-guides/kijutsu-kakenai/", "記述"),
         ("/study-guides/gendaibun-yomikata/", "現代文"),

@@ -90,10 +90,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [MARCHの受験科目](https://kurodaschool.jp/study-guides/march-exam-subjects/)（）
-- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)（）
-- [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)（）
-- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
+- [MARCHの受験科目](https://kurodaschool.jp/study-guides/march-exam-subjects/)
+- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
+- [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)
+- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)
 
 ## 関連する学習ガイド
 
