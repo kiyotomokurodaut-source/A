@@ -134,6 +134,58 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 
 東大受験全般の考え方は「 [東大受験の個別指導](https://kurodaschool.jp/todai-juku/)」、大学受験全体の進め方は「 [大学受験の個別指導](https://kurodaschool.jp/university-exam/)」のページにもまとめています。
 
+## 大学別の推薦・総合型対策
+
+推薦・総合型選抜は、大学が同じでも学部ごとに方式と条件が異なります。志望大学のページで、区分の確認手順と書類・小論文・面接の準備を整理しています。
+
+### [早稲田の推薦・総合型対策](https://kurodaschool.jp/specialty/waseda-suisen/)
+
+指定校推薦と学部ごとの総合型選抜。方式の確認手順から書類・面接まで。
+
+### [慶應の推薦・総合型対策](https://kurodaschool.jp/specialty/keio-suisen/)
+
+FIT入試・SFCのAO入試など学部で異なる方式の確認と書類・論述の準備。
+
+### [上智の推薦・総合型対策](https://kurodaschool.jp/specialty/sophia-suisen/)
+
+公募制推薦入試の評定・外国語検定の基準確認と学科試問の準備。
+
+### [明治の推薦・総合型対策](https://kurodaschool.jp/specialty/meiji-suisen/)
+
+自己推薦特別入試など学部ごとの方式確認と活動材料の言語化。
+
+### [青山学院の推薦・総合型対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)
+
+学科ごとの自己推薦入試の条件確認と検定計画。
+
+### [立教の推薦・総合型対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)
+
+自由選抜入試の資格・活動の条件確認と書類の準備。
+
+### [中央の推薦・総合型対策](https://kurodaschool.jp/specialty/chuo-suisen/)
+
+英語運用能力の特別入試など学部で多様な方式の確認手順。
+
+### [法政の推薦・総合型対策](https://kurodaschool.jp/specialty/hosei-suisen/)
+
+自己推薦入試の条件確認と書類・小論文・面接の準備。
+
+### [関西大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kansai-suisen/)
+
+AO入試と特別選抜の確認手順と活動材料の整理。
+
+### [関西学院の推薦・総合型対策](https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/)
+
+総合型選抜・スポーツ選抜・指定校推薦の使い分けと条件確認。
+
+### [同志社の推薦・総合型対策](https://kurodaschool.jp/specialty/doshisha-suisen/)
+
+自己推薦入試など学部ごとの方式確認と書類の準備。
+
+### [立命館の推薦・総合型対策](https://kurodaschool.jp/specialty/ritsumeikan-suisen/)
+
+AO選抜入試の学部ごとの違いと出願条件の確認手順。
+
 ## 試験種別・学年別の専門対策ページ
 
 志望校が同じでも、受験する選抜の種別や学年によって、対策の中身は変わります。共通テスト・総合型選抜・学校推薦型といった試験種別と、高1・高2・浪人生という段階別の進め方をまとめました。
