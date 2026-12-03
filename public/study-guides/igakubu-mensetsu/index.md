@@ -90,10 +90,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（面接）
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（小論文）
 - [志望理由書の添削の進め方](https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/)（小論文）
 - [志望理由書の例文と直し方](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)（小論文）
-- [慶應法学部の対策](https://kurodaschool.jp/study-guides/keio-law/)（小論文）
 
 ## 関連する学習ガイド
 

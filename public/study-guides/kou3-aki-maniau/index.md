@@ -88,7 +88,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
 - [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)（）
 - [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
-- [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)（）
+- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)（）
 
 ## 関連する学習ガイド
 

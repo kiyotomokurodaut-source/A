@@ -207,7 +207,7 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大学受験で親ができること](https://kurodaschool.jp/study-guides/parents-university-exam/)（保護者・大学受験）
-- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（過去問）
 - [オンライン個別指導の料金](https://kurodaschool.jp/study-guides/online-tutoring-fees/)（料金）
 

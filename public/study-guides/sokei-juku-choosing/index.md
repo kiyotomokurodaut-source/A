@@ -2,12 +2,12 @@
 title: "早慶対策の塾の選び方｜比べる5つの項目｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/sokei-juku-choosing/"
 description: "早稲田・慶應対策の塾をどう選ぶかを、学部ごとの出題形式への対応、答案添削、併願計画、授業形態、料金の5項目で整理します。体験授業で確かめることもまとめます。"
-updated: "2026-12-02"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早慶対策の塾は、学部ごとの形式と答案を見てくれるかで選ぶ
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年11月29日
 
 「早慶に強い塾」と一口に言っても、早稲田と慶應では学部ごとに試験の形が大きく違います。塾の名前や合格者数の印象だけで決めると、自分の志望学部の対策が手薄なまま受験期を迎えることがあります。この記事では、早慶対策の塾を比べるときに見る項目と、体験授業で確かめることを順に整理します。
 
@@ -89,7 +89,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
 - [大学受験の個別指導の料金相場](https://kurodaschool.jp/study-guides/private-tutoring-fees/)（塾選び）
-- [オンライン家庭教師の個人契約と会社経由の違い](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)（塾選び）
+- [オンライン家庭教師の個人契約](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)（塾選び）
 
 ## 関連する学習ガイド
 

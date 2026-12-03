@@ -1,7 +1,7 @@
 ---
-title: "漢文句法の覚え方｜返り点と書き下しを読み解く手順｜黒田塾"
+title: "漢文句法の覚え方｜句形の整理と書き下し文・返り点の手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kanbun-kuho/"
-description: "漢文の句法の覚え方を、返り点と書き下しの手順、否定・受身・使役などの基本句形の整理、古文とのつながり、白文への応用まで解説します。共通テストで漢文を得点源にするための土台の作り方を整理します。"
+description: "漢文の句法の覚え方を、否定・受身・使役などの基本句形の整理、返り点と書き下し文の手順、古文とのつながり、白文への応用まで解説します。共通テストで漢文を得点源にするための土台の作り方を整理します。"
 updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -122,13 +122,15 @@ LINEで無料相談・登録1分
 - 返り点は読む順番を確認する練習と意味を取る練習を分けて手順化する
 - 仕上げは間違えた句形と語の記録を繰り返し確認し、得点を安定させる
 
+書き下し文の書き方（ひらがなに直す字・置き字・再読文字）は「 [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)」に例文つきでまとめています。
+
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（国語）
 - [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)（国語）
-- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 
 ## 関連する専門対策ページ
 

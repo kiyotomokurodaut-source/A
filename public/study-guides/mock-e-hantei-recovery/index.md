@@ -1,5 +1,5 @@
 ---
-title: "模試E判定からの巻き返し方｜共通テスト模試の判定と12月の組み直し｜黒田塾"
+title: "模試E判定から逆転するには｜判定の読み方と12月の組み直し｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/"
 description: "模試でE判定が出たときの巻き返し方を解説します。判定は「科目ごとの距離」として読み直し、失点原因の分類、優先順位の決め方、週単位の計画への落とし込みに加え、共通テスト模試でE判定だった場合の12月からの組み直しまで整理します。"
 updated: "2026-11-29"
@@ -85,7 +85,7 @@ E判定が続く場合でも、すぐに志望校を下げる必要はありま�
 | 記述・論証の不足 | 時間はかかるが配点が大きい | 部分点の取りこぼし、答案の構成 | 二次・個別試験がある場合は早めに着手 |
 | 時間配分 | 演習の設計で戻る | 解けたはずの問題に着手できず | 本番形式の演習を週1回入れて検証 |
 
-この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%A8%A1%E8%A9%A6E%E5%88%A4%E5%AE%9A%E3%81%8B%E3%82%89%E3%81%AE%E5%B7%BB%E3%81%8D%E8%BF%94%E3%81%97%E6%96%B9%E3%80%8D%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/mock-e-hantei-recovery/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%A8%A1%E8%A9%A6E%E5%88%A4%E5%AE%9A%E3%81%8B%E3%82%89%E9%80%86%E8%BB%A2%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%E3%80%8D%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/mock-e-hantei-recovery/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
 
 距離の読み方は [模試の判定と偏差値の読み方](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)、取り戻す順番を週の計画に落とす方法は [二次試験直前期の仕上げ方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)で扱っています。
 
@@ -93,13 +93,13 @@ E判定が続く場合でも、すぐに志望校を下げる必要はありま�
 
 ## この記事を読んで、残った不安を先に解消する
 
-「模試E判定からの巻き返し方」を読んで、当てはまる進め方か迷う場合の3点です。記事の内容は一般的な整理で、当てはめるかどうかは現在地で変わります。
+「模試E判定から逆転するには」を読んで、当てはまる進め方か迷う場合の3点です。記事の内容は一般的な整理で、当てはめるかどうかは現在地で変わります。
 
 - **今の塾や教材を変えて、かえって遅れないか**面談では、いま使っている教材・進度・宿題量を先に確認します。乗り換えを前提にした提案はしません。併用のまま進め方を整える相談もできます。
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%A8%A1%E8%A9%A6E%E5%88%A4%E5%AE%9A%E3%81%8B%E3%82%89%E3%81%AE%E5%B7%BB%E3%81%8D%E8%BF%94%E3%81%97%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/mock-e-hantei-recovery/%EF%BC%BD) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-mock-e-hantei-recovery&source=r28anx#consultation-flow)
+[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%A8%A1%E8%A9%A6E%E5%88%A4%E5%AE%9A%E3%81%8B%E3%82%89%E9%80%86%E8%BB%A2%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/mock-e-hantei-recovery/%EF%BC%BD) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-mock-e-hantei-recovery&source=r28anx#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
@@ -147,10 +147,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト・模試）
+- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（模試）
 - [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
-- [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
-- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
+- [模試の結果が悪いときにやること](https://kurodaschool.jp/study-guides/moshi-kekka-warui/)（模試）
+- [高校受験の模試でE判定](https://kurodaschool.jp/study-guides/koukou-e-hantei/)（模試）
 
 ## 関連する専門対策ページ
 

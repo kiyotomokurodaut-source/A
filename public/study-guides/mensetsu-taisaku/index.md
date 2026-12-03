@@ -173,12 +173,14 @@ LINEで無料相談・登録1分
 - 深掘り質問には、具体例と学んだことを手元に用意して備える
 - 模擬面接と録音で声に出して確認し、1回ごとに直す一点を決める
 
+よく聞かれる質問を系統別に20個並べ、答えの型と深掘りへの備えをまとめた「 [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)」もあわせて使ってください。
+
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（志望理由書）
-- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
 
 ## 関連する専門対策ページ

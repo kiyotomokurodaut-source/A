@@ -180,7 +180,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)（現代文）
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（古文）
 - [漢文句法の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho/)（漢文）

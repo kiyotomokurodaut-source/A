@@ -134,7 +134,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト・計画）
 - [共通テスト理科の対策](https://kurodaschool.jp/study-guides/kyotsu-rika/)（共通テスト・計画）
 - [共通テスト数学の時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-time/)（共通テスト・計画）
-- [共通テスト数学Ⅰ・Aの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)（共通テスト・計画）
+- [共通テスト数学ⅡBCの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)（共通テスト・計画）
 
 ## 関連する学習ガイド
 

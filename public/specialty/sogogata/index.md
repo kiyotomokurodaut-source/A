@@ -249,11 +249,13 @@ LINEで無料相談・登録1分
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-sogogata-strategy&source=site#consultation-flow)
 
+よく聞かれる質問を系統別に20個並べ、答えの型と深掘りへの備えをまとめた「 [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)」もあわせて使ってください。
+
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

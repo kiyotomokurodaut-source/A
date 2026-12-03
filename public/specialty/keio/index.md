@@ -174,7 +174,7 @@ SFC（総合政策学部・環境情報学部）の対策もできますか？
 
 - [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 - [英語長文が読めない原因3つ](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
-- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 
 ## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
 

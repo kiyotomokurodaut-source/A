@@ -126,7 +126,7 @@ LINEで無料相談・登録1分
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
 - [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
-- [オンライン家庭教師の個人契約と会社経由の違い](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)（塾選び）
+- [オンライン家庭教師の個人契約](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)（塾選び）
 
 ## 関連する専門対策ページ
 

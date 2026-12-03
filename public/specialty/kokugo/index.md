@@ -123,6 +123,8 @@ LINEで無料相談・登録1分
 - [東大文系対策の塾](https://kurodaschool.jp/specialty/todai-bunkei/)
 - [東大文系の国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)
 
+書き下し文の書き方（ひらがなに直す字・置き字・再読文字）は「 [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)」に例文つきでまとめています。
+
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。
@@ -130,7 +132,7 @@ LINEで無料相談・登録1分
 - [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)
 - [漢文句法の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho/)
-- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 - [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

@@ -120,13 +120,15 @@ LINEで無料相談・登録1分
 - 文法は助動詞・敬語・識別を、本文で判別し根拠を言語化することで使える知識にする
 - 読解演習と単語・文法への往復を繰り返し、形式ごとの仕上げは過去問で調整する
 
+書き下し文の書き方（ひらがなに直す字・置き字・再読文字）は「 [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)」に例文つきでまとめています。
+
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)（国語）
 - [漢文句法の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho/)（国語）
-- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 
 ## 関連する専門対策ページ
 

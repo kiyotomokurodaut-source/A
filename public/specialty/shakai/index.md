@@ -122,7 +122,7 @@ LINEで無料相談・登録1分
 
 - [日本史の流れのつかみ方](https://kurodaschool.jp/study-guides/nihonshi-nagare/)
 - [世界史の横のつながりの覚え方](https://kurodaschool.jp/study-guides/sekaishi-yoko/)
-- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

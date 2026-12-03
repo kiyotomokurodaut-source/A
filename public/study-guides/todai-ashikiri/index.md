@@ -87,10 +87,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [模試E判定からの巻き返し方](https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/)（共通テスト・模試）
 - [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大）
 - [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（東大）
 - [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（東大）
+- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（東大）
 
 ## 関連する学習ガイド
 

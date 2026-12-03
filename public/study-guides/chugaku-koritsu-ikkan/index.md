@@ -93,7 +93,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)（）
 - [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
-- [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)（）
+- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)（）
 - [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
 
 ## 関連する学習ガイド

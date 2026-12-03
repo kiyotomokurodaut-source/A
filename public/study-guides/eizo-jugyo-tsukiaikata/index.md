@@ -124,7 +124,7 @@ LINEで無料相談・登録1分
 
 - [塾なし独学の進め方と限界](https://kurodaschool.jp/study-guides/dokugaku-susumekata/)（塾選び）
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [オンライン家庭教師の個人契約と会社経由の違い](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)（塾選び）
+- [オンライン家庭教師の個人契約](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)（塾選び）
 - [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
 
 ## 関連する専門対策ページ

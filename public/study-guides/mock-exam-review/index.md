@@ -137,11 +137,13 @@ LINEで無料相談・登録1分
 
 解き直しで答えを覚えたことと、初めて見る問題で判断できることは別です。条件や文章を変えた問題で、同じ理由づけが使えるかまで確認してください。原因の切り分けが難しい場合は、自分の答案と解き直しの結果を持って相談すると整理が進みます。黒田塾では [無料相談](https://kurodaschool.jp/contact/)で失点原因の整理を一緒に行っています。
 
+結果を受け取ってから3日以内にやる見直しの順番は「 [模試の結果が悪いときにやること](https://kurodaschool.jp/study-guides/moshi-kekka-warui/)」にまとめています。
+
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [模試E判定からの巻き返し方](https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/)（模試）
+- [模試E判定から逆転するには](https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/)（模試）
 - [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
 - [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)（過去問）

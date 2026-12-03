@@ -96,8 +96,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（志望理由書）
 - [小論文の書き方](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)（小論文）
+- [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（小論文）
 - [慶應法学部の対策](https://kurodaschool.jp/study-guides/keio-law/)（小論文）
-- [慶應経済A方式の対策](https://kurodaschool.jp/study-guides/keio-keizai-a/)（小論文）
 
 ## 関連する学習ガイド
 

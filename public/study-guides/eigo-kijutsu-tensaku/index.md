@@ -194,7 +194,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・英作文）
 - [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語・要約）
 - [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・復習）
-- [記述問題のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 
 ## 同じ順番で見る、他の教科の添削ガイド
 
