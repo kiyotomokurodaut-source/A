@@ -76,6 +76,8 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 
 ## 志望校別の専門対策ページ
 
+関西の私大群と地方国立大学群の対策は、 [産近甲龍対策の塾](https://kurodaschool.jp/specialty/sankinkoryu/)・ [金岡千広対策の塾](https://kurodaschool.jp/specialty/kinoka-senko/)にまとめています。
+
 旧帝大のうち東北大学・九州大学・北海道大学の対策は、 [東北大学対策の塾](https://kurodaschool.jp/specialty/tohoku-dai/)・ [九州大学対策の塾](https://kurodaschool.jp/specialty/kyushu-dai/)・ [北海道大学対策の塾](https://kurodaschool.jp/specialty/hokudai/)にまとめています。
 
 東京科学大学（旧東京工業大学・旧東京医科歯科大学）を目指す方は、 [東京科学大学対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)をご覧ください。
