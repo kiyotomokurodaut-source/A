@@ -30,7 +30,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 備え方は、過去問で形式を知る、答案を書いて添削を受ける、資料から根拠を拾う手順を固定する、の3つです。書き慣れていない受験生ほど、開始時期の差がそのまま差になります。
 
-論述力は書き始める時期で差がつきます。過去問の答案を送ってもらえれば、現在の書き方の位置を確認できます。 [LINEで相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%85%B6%E6%87%89%E6%B3%95%E5%AD%A6%E9%83%A8%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%9C%B0%E6%AD%B4%E3%81%AE%E7%A7%91%E7%9B%AE%E3%83%BB%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+論述力は書き始める時期で差がつきます。過去問の答案を送ってもらえれば、現在の書き方の位置を確認できます。 [LINEで相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%85%B6%E6%87%89%E6%B3%95%E5%AD%A6%E9%83%A8%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%9C%B0%E6%AD%B4%E3%81%AE%E7%A7%91%E7%9B%AE%E3%83%BB%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/keio-law/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
 
 ## 地歴の完成度の作り方
 
@@ -109,6 +109,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%85%B6%E6%87%89%E6%B3%95%E5%AD%A6%E9%83%A8%E3%81%AE%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-keio-law&source=r28anx#consultation-flow)
+[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%85%B6%E6%87%89%E6%B3%95%E5%AD%A6%E9%83%A8%E3%81%AE%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/keio-law/%EF%BC%BD) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-keio-law&source=r28anx#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
