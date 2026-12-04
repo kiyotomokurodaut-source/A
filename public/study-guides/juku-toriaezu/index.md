@@ -2,7 +2,7 @@
 title: "塾はとりあえず何をすればいい？探し始めの確認項目と順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-toriaezu/"
 description: "「とりあえず塾」と探し始めた段階で決めることは3つだけです。目的・科目・予算の順に確認する項目、形式の違い、相談や体験で見るべき点を整理します。決めきれないまま時間だけ過ぎる失敗の避け方もまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 「とりあえず塾」を探し始めたら、決めることは3つだけ
@@ -124,6 +124,12 @@ LINEで無料相談・登録1分
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=juku-toriaezu&source=r27#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 塾に入る時期と、進路が決まっていない場合の関連ガイド
+
+塾をとりあえず探し始めた段階では、入る時期の目安と、進路別の入口を先に押さえることが結論です。時期を逃すと選択肢が狭まるため、志望校が固まる前でも目安だけは確認してください。
+
+入る時期の目安は「 [大学受験の塾はいつから入るか](https://kurodaschool.jp/study-guides/juku-itsukara-daigaku/)」、高卒認定から進む場合は「 [高認からの大学受験](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/)」、共通テストだけが目標の場合は「 [共通テスト対策に塾は必要か](https://kurodaschool.jp/study-guides/kyotsu-juku-hitsuyo/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## よくある質問
 

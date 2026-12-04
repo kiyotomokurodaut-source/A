@@ -45,6 +45,10 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/shibou-riyusho/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
@@ -105,11 +109,19 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/kounin-daigaku-juken/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/kijutsu-kakenai/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/kakomon-score-stuck/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/juku-toriaezu/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
@@ -145,8 +157,40 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/tsushin-kou/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/suisen/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/sogogata/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/kikokusei/</loc>
     <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/futoukou-tsushin/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/math-support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
+      <image:title>担当講師・黒田清友</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/english-support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
+      <image:title>担当講師・黒田清友</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/tsushinsei-koko/</loc>
@@ -1933,10 +1977,6 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/shibou-riyusho/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -2105,10 +2145,6 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/kounin-daigaku-juken/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/kounai-senko/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -2198,10 +2234,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/juku-tsuiteikenai/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/juku-toriaezu/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -2405,10 +2437,6 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/tsushin-kou/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/tsukuba/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -2449,10 +2477,6 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/suisen/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/sugaku/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -2462,10 +2486,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/sophia/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/sogogata/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -2669,14 +2689,6 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/math-support/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
-      <image:title>担当講師・黒田清友</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/for-parents/</loc>
     <lastmod>2026-11-29</lastmod>
     <image:image>
@@ -2729,10 +2741,6 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/futoukou-tsushin/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/edogawabashi/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
@@ -2754,14 +2762,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/junior-homework-support/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
-      <image:title>担当講師・黒田清友</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/english-support/</loc>
     <lastmod>2026-11-28</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
