@@ -811,7 +811,7 @@ A. できます。書類や小論文の答案1通なら単発添削（1答案3,0
 - listening: https://kurodaschool.jp/study-guides/kyotsu-listening/
 - joho1: https://kurodaschool.jp/study-guides/joho-1-taisaku/
 
-## 学習ガイド（168本）の要点
+## 学習ガイド（171本）の要点
 
 各ガイドの見出しを並べています。本文はリンク先が一次情報です。
 

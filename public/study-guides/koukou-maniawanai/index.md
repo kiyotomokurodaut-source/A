@@ -88,7 +88,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)
 - [高3の秋から大学受験は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-maniau/)
-- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
+- [高卒認定（高認）から大学受験を目指す方法と進め方](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/)
 - [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)
 
 ## 関連する学習ガイド

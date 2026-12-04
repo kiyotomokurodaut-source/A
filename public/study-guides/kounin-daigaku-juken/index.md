@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 高卒認定（高認）から大学受験を目指すには
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月4日
 
 高校を離れたあと、「大学受験はもう無理かもしれない」と感じて検索している人へ。高卒認定試験（高認）に合格すれば、高校を卒業していなくても大学の入学試験を受ける資格が得られます。この記事では、高認の仕組みと、合格後に受験勉強をどう組み立てるかを順に整理します。
 
@@ -53,7 +53,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 生活リズムや調子の波がある場合は、調子のよい時間帯に核となる勉強を置くなど、続けられる量の設計が先に必要です。この点は不登校・通信制の対策ページで扱っている考え方と同じです。
 
-高認の取得状況と現在の学力を送ってもらえれば、戻る単元と順番を一緒に決めます。 [LINEで相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E9%AB%98%E5%8D%92%E8%AA%8D%E5%AE%9A%E3%81%8B%E3%82%89%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E7%8F%BE%E5%9C%A8%E3%81%AE%E7%8A%B6%E6%B3%81%E3%81%A8%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%9F%E3%81%84%E5%A4%A7%E5%AD%A6%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+高認の取得状況と現在の学力を送ってもらえれば、戻る単元と順番を一緒に決めます。 [LINEで相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E9%AB%98%E5%8D%92%E8%AA%8D%E5%AE%9A%E3%81%8B%E3%82%89%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E7%8F%BE%E5%9C%A8%E3%81%AE%E7%8A%B6%E6%B3%81%E3%81%A8%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%9F%E3%81%84%E5%A4%A7%E5%AD%A6%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/kounin-daigaku-juken/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
 
 ## 塾を使う場合の形：1対1で、現在地から設計する
 
@@ -91,10 +91,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)（）
-- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
-- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
-- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
+- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
+- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)
+- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)
+- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)
 
 ## 関連する学習ガイド
 
@@ -102,7 +102,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## この記事の著者
 
-黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・慶應義塾大学・医学部・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
+黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 ## 高認からの進め方は、現在の状況から一緒に決めます
 
@@ -124,6 +124,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E9%AB%98%E5%8D%92%E8%AA%8D%E5%AE%9A%EF%BC%88%E9%AB%98%E8%AA%8D%EF%BC%89%E3%81%8B%E3%82%89%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%E6%96%B9%E6%B3%95%E3%81%A8%E9%80%B2%E3%82%81%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-kounin-daigaku-juken&source=r28anx#consultation-flow)
+[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E9%AB%98%E5%8D%92%E8%AA%8D%E5%AE%9A%EF%BC%88%E9%AB%98%E8%AA%8D%EF%BC%89%E3%81%8B%E3%82%89%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%E6%96%B9%E6%B3%95%E3%81%A8%E9%80%B2%E3%82%81%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/kounin-daigaku-juken/%EF%BC%BD) [通話なしのフォームで相談する](https://kurodaschool.jp/contact/?topic=study-guides-kounin-daigaku-juken&source=r28anx#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません

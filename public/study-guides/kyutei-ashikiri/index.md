@@ -95,7 +95,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [MARCHの受験科目](https://kurodaschool.jp/study-guides/march-exam-subjects/)
 - [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
 - [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)
-- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)
+- [高卒認定（高認）から大学受験を目指す方法と進め方](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/)
 
 ## 関連する学習ガイド
 
