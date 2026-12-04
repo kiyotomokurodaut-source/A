@@ -111,6 +111,7 @@ LINEで無料相談・登録1分
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験・塾選び）
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
 - [中学受験は小5からで間に合うか](https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/)（中学受験）
+- [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)
 
 ## 関連する学習ガイド
 

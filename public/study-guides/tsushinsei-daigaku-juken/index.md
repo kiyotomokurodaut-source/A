@@ -2,12 +2,12 @@
 title: "通信制高校から大学受験するとき｜単位と出願｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/"
 description: "通信制高校から大学受験するときは、卒業要件の単位・レポート・スクーリング、調査書、推薦の校内選考を先に確認します。両立のカレンダーと出願の手順をまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 通信制高校から大学受験するときは、単位と出願を先に確かめる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月4日
 
 **この記事の結論**：通信制高校から大学受験するときは、①卒業に必要な単位数と、レポート・スクーリング・試験の年間の流れ②調査書に書かれる内容③推薦を使う場合の校内選考、の3つを在籍校で確認してください。単位が足りないと、受験以前に卒業見込みが立ちません。学習計画は、レポートの締切を先に置き、その間に受験勉強を差し込む順番で組みます。
 
@@ -181,6 +181,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（推薦）
 - [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)（総合型）
+- [高卒認定（高認）から大学受験を目指す方法と進め方](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/)
 
 ## このページの作成者
 

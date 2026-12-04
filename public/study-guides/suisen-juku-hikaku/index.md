@@ -2,12 +2,12 @@
 title: "推薦に塾は必要か｜費用の相場と要る人・要らない人｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/suisen-juku-hikaku/"
 description: "推薦・総合型に塾は必要かを、必要な人と不要な人、費用の相場（専門塾・個別指導・オンライン）、比較の軸で整理します。書類1本3,000円の添削から試せます。"
-updated: "2026-11-29"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 推薦に塾は必要か。要るのは授業ではなく、書類を見る第三者。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
 
 推薦・総合型の対策で塾が必要かどうかは、志望校の選考形式と、身近に添削してくれる人がいるかで決まります。全科目の授業を受け直す必要は、多くの場合ありません。この記事では、塾が要る人・要らない人、費用の相場、黒田塾の入口と料金、比較するときに見る4点を整理します。
 
@@ -182,6 +182,7 @@ LINEで無料相談・登録1分
 - [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（評定）
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（志望理由書）
 - [オンライン個別指導の料金](https://kurodaschool.jp/study-guides/online-tutoring-fees/)（塾選び・料金）
+- [共通テスト対策に塾は必要か](https://kurodaschool.jp/study-guides/kyotsu-juku-hitsuyo/)
 
 ## 関連する専門対策
 
