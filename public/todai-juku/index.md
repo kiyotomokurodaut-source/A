@@ -16,7 +16,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 現在の成績、科目別の課題、過去問の進み方を整理し、次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
-[東大受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=todai-strategy&source=site#consultation-flow)
+[東大受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=todai-strategy&source=seo-todai#consultation-flow)
 
 ## 東大受験の塾選びの結論：添削と計画を同じ担当者が見られるかで選ぶ
 
@@ -185,7 +185,7 @@ LINEで無料相談・登録1分
 
 30分で現在地・科目配分・次の7日を整理します。
 
-[無料の東大受験戦略診断へ](https://kurodaschool.jp/contact/?topic=todai-strategy&source=site#consultation-flow)
+[無料の東大受験戦略診断へ](https://kurodaschool.jp/contact/?topic=todai-strategy&source=seo-todai#consultation-flow)
 
 ## あわせて読む学習ガイド（無料）
 

@@ -22,7 +22,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 志望校と現在の答案を持ち寄り、情報・添削・ペース管理のどこから整えるかを決めます。答案がまだ無い場合は、使う予定の過去問1題で構いません。
 
-[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-chihou-online-strategy&source=site#consultation-flow)
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-chihou-online-strategy&source=seo-guides#consultation-flow)
 
 ## 地方と都市部で、何が違うのか
 
@@ -215,7 +215,7 @@ LINEで無料相談・登録1分
 
 30分で現在地・科目配分・次の7日を整理します。
 
-[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=study-guides-chihou-online-strategy&source=site#consultation-flow)
+[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=study-guides-chihou-online-strategy&source=seo-guides#consultation-flow)
 
 ## 近くに塾がない場合、選択肢は「通える範囲」から「オンラインで受けられる範囲」に広がる
 

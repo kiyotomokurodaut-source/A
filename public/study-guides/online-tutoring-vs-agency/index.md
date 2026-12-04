@@ -85,7 +85,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 検討中の他社と条件をそろえて比べたい場合も相談できます。必要な科目、受けたい回数、決めきれていない点を分かる範囲でお知らせください。
 
-[無料受験戦略診断へ](https://kurodaschool.jp/contact/?topic=contract-compare&source=site#consultation-flow) [5プランの料金を比較する](https://kurodaschool.jp/pricing/)
+[無料受験戦略診断へ](https://kurodaschool.jp/contact/?topic=contract-compare&source=seo-guides#consultation-flow) [5プランの料金を比較する](https://kurodaschool.jp/pricing/)
 
 オンラインで30分程度。入塾は必須ではありません。面談実施後、希望者に「90日学習ロードマップ設計キット」をLINEでお送りします。
 

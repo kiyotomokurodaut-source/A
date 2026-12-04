@@ -22,7 +22,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 答案1通と志望校が決まっていれば、4つの型のどこで止まっているかを一緒に特定します。英作文がまだ書けていなくても、和文英訳の1文からで構いません。
 
-[英語答案診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-eigo-kijutsu-tensaku&source=site#consultation-flow)
+[英語答案診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-eigo-kijutsu-tensaku&source=seo-guides#consultation-flow)
 
 ## 英語の記述で点が動かないとき、どこで止まっているか
 
@@ -244,7 +244,7 @@ LINEで無料相談・登録1分
 
 30分の無料相談で、設問タイプの見分けから、音読と書き直しまでの順番を一緒に決めます。英作文・和文英訳・和訳・要約のどれでも構いません。
 
-[無料の英語答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-eigo-kijutsu-tensaku&source=site#consultation-flow)
+[無料の英語答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-eigo-kijutsu-tensaku&source=seo-guides#consultation-flow)
 
 [単発添削（1答案3,000円）と継続受講の料金を見る](https://kurodaschool.jp/pricing/)
 

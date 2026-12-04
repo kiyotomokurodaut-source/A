@@ -96,6 +96,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 不登校・通信制の対策は、近い状況のページと並べて決める
+
+不登校や通信制からの受験は、登校形態だけでなく学年・生活リズム・現在の学習位置で始め方が変わります。近い状況の進め方を並べて確認すると、最初の一歩が決めやすくなります。
+
+保健室登校の場合は「 [保健室登校からの大学受験](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)」、通信制の課程そのものは「 [通信制高校からの大学受験](https://kurodaschool.jp/specialty/tsushin-kou/)」、高1・高2の時期は「 [高1・高2の専門対策](https://kurodaschool.jp/specialty/kou1-kou2/)」、帰国・海外の事情は「 [帰国生・海外在住の専門対策](https://kurodaschool.jp/specialty/kikokusei/)」と「 [海外在住のまま受ける大学受験](https://kurodaschool.jp/specialty/kaigai/)」、大学在学中の再挑戦は「 [仮面浪人の進め方](https://kurodaschool.jp/specialty/kamen-ronin/)」、部活との両立明けは「 [部活引退後の専門対策](https://kurodaschool.jp/specialty/bukatsu-intai/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 不登校・通信制対策についてよくある質問
 
 勉強から長く離れていても大丈夫ですか？

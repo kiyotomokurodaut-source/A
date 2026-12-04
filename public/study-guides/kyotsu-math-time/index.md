@@ -104,6 +104,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 2回分たまると、計算で止まるのか、方針選びで迷うのか、自分の詰まり方の傾向が見えてきます。配分の見直しは2回に1回程度で十分です。記録をもとに直した配分でもう一度通しで解き、差が縮んだかを確認してください。
 
+## 数学の時間配分は、直前の残り期間とセットで決める
+
+数学の時間配分は、大問ごとの上限を決めるだけでなく、本番までの残り期間で演習を何回回すかまで決めると本番で崩れません。
+
+残り期間の全体像は「 [共通テストまであと1か月でやること](https://kurodaschool.jp/study-guides/kyotsu-1month-left/)」、英語との配分バランスは「 [共通テスト英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)」、直前1週間の過ごし方は「 [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)」、前日・当日は「 [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)」で確認してください。配分が合っているか不安な場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## よくある質問
 
 ### 共通テスト数学の時間配分は、科目ごとに違いますか？

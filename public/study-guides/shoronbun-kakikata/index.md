@@ -22,7 +22,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 いま書いた1本と志望校・学部の出題形式を持ち寄り、4段階のどこで止まっているかを分けます。答案がまだ無い場合は、使う予定の問題で構いません。
 
-[答案診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-shoronbun-kakikata&source=site#consultation-flow)
+[答案診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-shoronbun-kakikata&source=seo-guides#consultation-flow)
 
 ## 4段階に分けると、直す場所が決まる
 
@@ -239,7 +239,7 @@ LINEで無料相談・登録1分
 
 志望校・学部の形式と、いまの答案を並べて、次に直す1点を決めます。
 
-[無料の答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-shoronbun-kakikata&source=site#consultation-flow)
+[無料の答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-shoronbun-kakikata&source=seo-guides#consultation-flow)
 
 ## あわせて読みたい学習ガイド
 

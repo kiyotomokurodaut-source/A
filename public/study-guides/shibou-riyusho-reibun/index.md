@@ -78,6 +78,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 添削で見る4段階（テーマ・構成・根拠・推敲）と受け方の詳細は「 [志望理由書の添削を頼む入口](https://kurodaschool.jp/study-guides/shibou-riyusho/#single-grading)」、単発だけの利用条件は「 [よくある質問](https://kurodaschool.jp/faq/)」にまとめています。相談だけでも歓迎です。無理な勧誘はしません。
 
+## 例文は、評定・校内選考・不合格時の進め方と並べて読む
+
+例文の型だけを真似ても、評定平均の条件や校内選考の基準を満たさなければ出願まで進みません。条件側を先に確認してから例文を使うと、手戻りが減ります。
+
+評定は「 [評定平均の上げ方と計算](https://kurodaschool.jp/study-guides/hyotei-heikin/)」、校内選考は「 [校内選考の基準と通らない場合](https://kurodaschool.jp/study-guides/kounai-senko/)」、結果が合わなかった場合は「 [推薦で不合格だった場合の進め方](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)」で確認し、例文の使い方を自分の条件に合わせてください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## よくある質問
 
 ### 志望理由書の例文をそのまま使ってもいいですか？

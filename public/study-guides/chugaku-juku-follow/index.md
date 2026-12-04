@@ -22,7 +22,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 通っている塾、使用教材、直近のテストを持ち寄って、家庭でどこを回すかを決めます。通話が難しい場合はテキストだけでも相談できます。
 
-[無料相談を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-juku-follow&source=site#consultation-flow)
+[無料相談を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-juku-follow&source=seo-guides#consultation-flow)
 
 ## 集団塾に通っていても起きる3つのずれ
 
@@ -198,7 +198,7 @@ LINEで無料相談・登録1分
 
 通っている塾・使用教材・直近のテストから、次の1週間で回すことを決めます。
 
-[無料の学習相談へ](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-juku-follow&source=site#consultation-flow)
+[無料の学習相談へ](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-juku-follow&source=seo-guides#consultation-flow)
 
 ## あわせて読みたい学習ガイド
 

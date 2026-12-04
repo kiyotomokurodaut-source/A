@@ -121,6 +121,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 高1・高2の対策は、不登校・通信制など状況別の進め方も早めに知る
+
+高1・高2のうちに状況別の進め方を知っておくと、登校や課程の変化があっても受験計画を組み直しやすくなります。
+
+不登校・通信制は「 [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)」、保健室登校は「 [保健室登校からの大学受験](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)」、通信制は「 [通信制高校からの大学受験](https://kurodaschool.jp/specialty/tsushin-kou/)」、帰国・海外は「 [帰国生・海外在住の専門対策](https://kurodaschool.jp/specialty/kikokusei/)」と「 [海外在住のまま受ける大学受験](https://kurodaschool.jp/specialty/kaigai/)」、再挑戦の考え方は「 [仮面浪人の進め方](https://kurodaschool.jp/specialty/kamen-ronin/)」、部活引退後は「 [部活引退後の専門対策](https://kurodaschool.jp/specialty/bukatsu-intai/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 高1・高2対策についてよくある質問
 
 高1・高2から塾を始める意味はありますか？

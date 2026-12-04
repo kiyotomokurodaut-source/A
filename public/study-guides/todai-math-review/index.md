@@ -138,6 +138,12 @@ LINEで無料相談・登録1分
 
 東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
 
+## 数学の見直しは、英語と国語の時間配分とセットで決める
+
+数学の見直し時間を先に固定すると、英語と国語の上限時刻も決めやすくなり、科目間の取り合いがなくなります。
+
+英語は「 [東大英語の時間配分](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)」と「 [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)」と「 [東大英語の対策戦略](https://kurodaschool.jp/study-guides/todai-english-strategy/)」、国語は「 [東大文系×国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)」で配分を確認し、見直し時間を含めた全体像を揃えてください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## よくある質問
 
 ### 東大数学の復習は、解説を読むだけでよいですか？

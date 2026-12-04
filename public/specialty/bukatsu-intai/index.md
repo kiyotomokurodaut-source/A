@@ -92,6 +92,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 部活引退後の対策は、学年別・状況別の進め方と並べて決める
+
+部活引退後の巻き返しは、残り期間と現在の学年で優先順位が決まります。高1・高2の計画の立て方や、状況が変わった場合の進め方も合わせて知っておくと切り替えが速くなります。
+
+学年別は「 [高1・高2の専門対策](https://kurodaschool.jp/specialty/kou1-kou2/)」、不登校・通信制は「 [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)」、保健室登校は「 [保健室登校からの大学受験](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)」、通信制は「 [通信制高校からの大学受験](https://kurodaschool.jp/specialty/tsushin-kou/)」、帰国・海外は「 [帰国生・海外在住の専門対策](https://kurodaschool.jp/specialty/kikokusei/)」と「 [海外在住のまま受ける大学受験](https://kurodaschool.jp/specialty/kaigai/)」、再挑戦は「 [仮面浪人の進め方](https://kurodaschool.jp/specialty/kamen-ronin/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 部活引退後の対策についてよくある質問
 
 高3の夏に引退しました。今からでも間に合いますか？

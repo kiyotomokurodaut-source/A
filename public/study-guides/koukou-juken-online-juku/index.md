@@ -254,7 +254,7 @@ LINEで無料相談・登録1分
 
 学年・苦手科目・時期の3行で、次に確かめることを整理します。答案1通があれば、どの種類の失点かまで分かります。
 
-[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=study-guides-koukou-juken-online-juku&source=site#consultation-flow)
+[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=study-guides-koukou-juken-online-juku&source=seo-guides#consultation-flow)
 
 [料金（単発添削3,000円・スポット相談12,000円）を見る](https://kurodaschool.jp/pricing/)
 

@@ -18,7 +18,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 志望科類と現在の成績、科目別の課題を整理し、東大文系対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
-[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-todai-bunkei-strategy&source=site#consultation-flow)
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-todai-bunkei-strategy&source=seo-todai#consultation-flow)
 
 ## 東大文系を目指す受験生の課題
 
@@ -112,6 +112,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 東大文系対策は、英語の配分と全体計画から逆算する
+
+東大文系は科目ごとの対策を積む前に、英語の時間配分と年間の勉強計画を先に固定すると、直前期の迷いが減ります。
+
+英語は「 [東大英語の時間配分](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)」と「 [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)」、計画は「 [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)」で確認し、文系全体の配分を揃えてください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 東大文系対策についてよくある質問
 
 文系数学が苦手です。今からでも間に合いますか？
@@ -134,7 +140,7 @@ LINEで無料相談・登録1分
 
 30分で現在地・科目配分・次の7日を整理します。
 
-[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-todai-bunkei-strategy&source=site#consultation-flow)
+[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-todai-bunkei-strategy&source=seo-todai#consultation-flow)
 
 ## 東大の科目別対策
 

@@ -100,6 +100,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 保健室登校の対策は、不登校・通信制の全体像と並べて決める
+
+保健室登校からの受験は、出席扱いや学習の遅れへの対応を、通信制への転籍も含めた全体像の中で決めると判断を誤りません。
+
+全体像は「 [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)」、通信制の進め方は「 [通信制高校からの大学受験](https://kurodaschool.jp/specialty/tsushin-kou/)」、学年別の時期は「 [高1・高2の専門対策](https://kurodaschool.jp/specialty/kou1-kou2/)」、帰国・海外の事情は「 [帰国生・海外在住の専門対策](https://kurodaschool.jp/specialty/kikokusei/)」と「 [海外在住のまま受ける大学受験](https://kurodaschool.jp/specialty/kaigai/)」、再挑戦は「 [仮面浪人の進め方](https://kurodaschool.jp/specialty/kamen-ronin/)」、部活明けの巻き返しは「 [部活引退後の専門対策](https://kurodaschool.jp/specialty/bukatsu-intai/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 不登校・保健室登校の大学受験についてよくある質問
 
 保健室登校や別室登校の状態でも相談できますか？

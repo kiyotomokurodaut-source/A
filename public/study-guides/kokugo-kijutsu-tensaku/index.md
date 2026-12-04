@@ -22,7 +22,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 答案1通と志望校が決まっていれば、どの段階で止まっているかを一緒に特定します。答案がまだ無い場合は、使う予定の過去問1題で構いません。
 
-[記述答案診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-kokugo-kijutsu-tensaku&source=site#consultation-flow)
+[記述答案診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-kokugo-kijutsu-tensaku&source=seo-guides#consultation-flow)
 
 ## 国語の記述で点が動かないとき、どこで止まっているか
 
@@ -233,7 +233,7 @@ LINEで無料相談・登録1分
 
 30分の無料相談で、設問の条件分解から書き直しまでの順番を一緒に決めます。答案がまだ無い場合は、使う予定の過去問1題で構いません。
 
-[無料の記述答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-kokugo-kijutsu-tensaku&source=site#consultation-flow)
+[無料の記述答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-kokugo-kijutsu-tensaku&source=seo-guides#consultation-flow)
 
 [単発添削（1答案3,000円）と継続受講の料金を見る](https://kurodaschool.jp/pricing/)
 

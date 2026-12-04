@@ -212,7 +212,7 @@ LINEで無料相談・登録1分
 
 無料の受験戦略診断（30分・オンライン）では、今の学習状況をもとに、授業だけのプランで足りるのか、面談による学習管理まで必要なのかを整理します。診断を受けたからといって、申し込みが決まるわけではありません。
 
-[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=study-guides-online-tutoring-fees&source=site#consultation-flow)
+[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=study-guides-online-tutoring-fees&source=seo-guides#consultation-flow)
 
 [継続受講の月額料金とプランの比較を見る](https://kurodaschool.jp/pricing/)
 

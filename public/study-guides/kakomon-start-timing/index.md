@@ -109,7 +109,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 残っている年度数、科目ごとの進み方、使える時間を照らし合わせて、いつ何を解くかを決めます。現在の教材と進度を分かる範囲でお知らせください。
 
-[無料受験戦略診断へ](https://kurodaschool.jp/contact/?topic=kakomon-timing&source=site#consultation-flow) [無料の学習ガイド一覧](https://kurodaschool.jp/study-guides/)
+[無料受験戦略診断へ](https://kurodaschool.jp/contact/?topic=kakomon-timing&source=seo-guides#consultation-flow) [無料の学習ガイド一覧](https://kurodaschool.jp/study-guides/)
 
 オンラインで30分程度。入塾は必須ではありません。面談実施後、希望者に「90日学習ロードマップ設計キット」をLINEでお送りします。
 
@@ -154,6 +154,12 @@ LINEで無料相談・登録1分
 | 古い年度 | 傾向の把握と素材演習に使う（出題範囲・形式の変更に注意） | 大学ごとの出題の癖を知る |
 
 赤本（過去問題集）の使い方は、解いて終わりにしないことが要点です。時間を計って解く、自己採点する、誤りを「知識不足・読み方・時間配分」に分ける、解説は自分の解答の過程と照らして読む、記録を残して次の1年分に進む。この5つがそろって、1年分を「やった」ことになります。解説を読んだだけの復習は、次に同じ形式で出たときに再現できません。
+
+## 過去問の点が伸びないときは、判定ではなく原因から分ける
+
+過去問は始める時期だけでなく、解いた後に原因を分けて直す順番まで決めると得点に変わります。
+
+模試の判定が気になる場合は「 [模試でE判定だったときの巻き返し方](https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/)」で残り期間の優先順位を確認し、週単位の組み直しは「 [受験勉強の週間計画の立て方](https://kurodaschool.jp/study-guides/weekly-study-plan/)」に落としてください。一人で判断が難しい場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## よくある質問
 

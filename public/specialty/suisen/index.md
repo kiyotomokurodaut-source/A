@@ -18,7 +18,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 志望大学と現在の評定、準備状況を整理し、学校推薦型対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
-[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-suisen-strategy&source=site#consultation-flow)
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-suisen-strategy&source=seo-suisen#consultation-flow)
 
 ## 学校推薦型選抜を目指す受験生の課題
 
@@ -219,6 +219,12 @@ LINEで無料相談・登録1分
 - [甲南大の推薦・総合型対策](https://kurodaschool.jp/specialty/konan-suisen/)：学部の学びと自分の関心の接続の言語化。
 - [龍谷大の推薦・総合型対策](https://kurodaschool.jp/specialty/ryukoku-suisen/)：学部の学びと自分の関心の接続の言語化。
 
+## 学校推薦型選抜は、例文と添削を校内選考の前に揃える
+
+学校推薦型選抜では校内選考の後に書類を慌てて作ると、添削を受ける時間が残りません。例文の読み方と添削の流れを先に把握しておくと、選考通過後すぐに提出準備に入れます。
+
+準備は「 [志望理由書の例文の読み方](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)」と「 [志望理由書の添削](https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/)」で確認し、推薦の進め方と並べて進めてください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 学校推薦型対策についてよくある質問
 
 指定校推薦と公募推薦で対策はどう違いますか？
@@ -273,7 +279,7 @@ LINEで無料相談・登録1分
 
 30分で現在地・科目配分・次の7日を整理します。
 
-[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-suisen-strategy&source=site#consultation-flow)
+[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-suisen-strategy&source=seo-suisen#consultation-flow)
 
 よく聞かれる質問を系統別に20個並べ、答えの型と深掘りへの備えをまとめた「 [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)」もあわせて使ってください。
 

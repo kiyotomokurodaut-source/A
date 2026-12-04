@@ -17,7 +17,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 志望校の配点と現在の成績、科目別の課題を整理し、共通テスト対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
-[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-kyotsu-test-strategy&source=site#consultation-flow)
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-kyotsu-test-strategy&source=seo-kyotsu#consultation-flow)
 
 ## 共通テストの全体像（2027年度）
 
@@ -200,7 +200,7 @@ LINEで無料相談・登録1分
 
 30分で現在地・科目配分・次の7日を整理します。
 
-[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-kyotsu-test-strategy&source=site#consultation-flow)
+[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-kyotsu-test-strategy&source=seo-kyotsu#consultation-flow)
 
 ## あわせて読む学習ガイド（無料）
 

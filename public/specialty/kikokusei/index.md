@@ -96,6 +96,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 帰国生の対策は、海外在住・不登校など近い状況と並べて決める
+
+帰国生の受験は、帰国時期と日本の学習範囲のずれをどう埋めるかが中心で、海外在住のまま準備する場合と不登校が重なる場合では順番が変わります。
+
+海外在住のまま進める場合は「 [海外在住のまま受ける大学受験](https://kurodaschool.jp/specialty/kaigai/)」、不登校・通信制は「 [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)」、保健室登校は「 [保健室登校からの大学受験](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)」、通信制は「 [通信制高校からの大学受験](https://kurodaschool.jp/specialty/tsushin-kou/)」、学年別の時期は「 [高1・高2の専門対策](https://kurodaschool.jp/specialty/kou1-kou2/)」、再挑戦は「 [仮面浪人の進め方](https://kurodaschool.jp/specialty/kamen-ronin/)」、部活明けは「 [部活引退後の専門対策](https://kurodaschool.jp/specialty/bukatsu-intai/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 帰国生・海外在住の対策についてよくある質問
 
 海外在住のまま受講できますか？

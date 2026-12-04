@@ -105,6 +105,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 仮面浪人の対策は、状況別の進め方と並べてリスクを減らす
+
+仮面浪人は、大学の授業と受験勉強の両立が崩れるとどちらも中途半端になります。部活引退後の巻き返しや学年別の計画の考え方を借りると、時間配分を現実的に組めます。
+
+部活明けの巻き返しは「 [部活引退後の専門対策](https://kurodaschool.jp/specialty/bukatsu-intai/)」、学年別の計画は「 [高1・高2の専門対策](https://kurodaschool.jp/specialty/kou1-kou2/)」、不登校・通信制は「 [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)」、保健室登校は「 [保健室登校からの大学受験](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)」、通信制は「 [通信制高校からの大学受験](https://kurodaschool.jp/specialty/tsushin-kou/)」、帰国・海外は「 [帰国生・海外在住の専門対策](https://kurodaschool.jp/specialty/kikokusei/)」と「 [海外在住のまま受ける大学受験](https://kurodaschool.jp/specialty/kaigai/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 仮面浪人についてよくある質問
 
 仮面浪人でも受講できますか？

@@ -18,7 +18,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 志望大学・学部と現在の準備状況、活動実績を整理し、総合型選抜対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
-[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-sogogata-strategy&source=site#consultation-flow)
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-sogogata-strategy&source=seo-suisen#consultation-flow)
 
 ## 総合型選抜を目指す受験生の課題
 
@@ -209,6 +209,12 @@ LINEで無料相談・登録1分
 - [甲南大の推薦・総合型対策](https://kurodaschool.jp/specialty/konan-suisen/)：学部の学びと自分の関心の接続の言語化。
 - [龍谷大の推薦・総合型対策](https://kurodaschool.jp/specialty/ryukoku-suisen/)：学部の学びと自分の関心の接続の言語化。
 
+## 総合型選抜は、例文の読み方と添削の順番で差がつく
+
+総合型選抜の志望理由書は、例文を写すのではなく自分の活動に合わせて直す過程で完成度が上がります。添削を受ける順番を先に決めると、期限前の混み合いを避けられます。
+
+進め方は「 [志望理由書の例文の読み方](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)」と「 [志望理由書の添削](https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/)」で確認し、総合型の準備に組み込んでください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 総合型選抜対策についてよくある質問
 
 目立った活動実績がなくても対策できますか？
@@ -247,7 +253,7 @@ LINEで無料相談・登録1分
 
 30分で現在地・科目配分・次の7日を整理します。
 
-[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-sogogata-strategy&source=site#consultation-flow)
+[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-sogogata-strategy&source=seo-suisen#consultation-flow)
 
 よく聞かれる質問を系統別に20個並べ、答えの型と深掘りへの備えをまとめた「 [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)」もあわせて使ってください。
 

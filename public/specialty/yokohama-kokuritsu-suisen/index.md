@@ -22,7 +22,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 志望校と現在の成績から、方式の確認と次に優先することを整理します。相談だけでも歓迎で、無理な勧誘はしません。
 
-[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-yokohama-kokuritsu-suisen-strategy&source=site#consultation-flow)
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-yokohama-kokuritsu-suisen-strategy&source=seo-suisen#consultation-flow)
 
 ## 横浜国立の対策で、つまずきやすい点
 
@@ -138,7 +138,7 @@ LINEで無料相談・登録1分
 
 30分で、志望校の方式・現在の成績・次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
-[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-yokohama-kokuritsu-suisen-strategy&source=site#consultation-flow)
+[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-yokohama-kokuritsu-suisen-strategy&source=seo-suisen#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

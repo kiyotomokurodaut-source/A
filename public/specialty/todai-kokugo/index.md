@@ -18,7 +18,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 志望学部の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
-[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-todai-kokugo-strategy&source=site#consultation-flow)
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-todai-kokugo-strategy&source=seo-todai#consultation-flow)
 
 ## 東大文系国語を目指す受験生の課題
 
@@ -90,6 +90,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 国語対策は、英語・数学の配分と全体計画に接続する
+
+東大文系の国語は記述の型だけで決まらず、英語・数学に残す時間との兼ね合いで得点の安定度が変わります。
+
+英語は「 [東大英語の時間配分](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)」と「 [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)」と「 [東大英語の対策戦略](https://kurodaschool.jp/study-guides/todai-english-strategy/)」、数学は「 [東大数学の見直し方](https://kurodaschool.jp/study-guides/todai-math-review/)」、全体計画は「 [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)」で確認し、国語に充てる時間を先に決めてください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 東大文系国語専門対策についてよくある質問
 
 現代文の記述はどうすれば点が取れるようになりますか？
@@ -112,7 +118,7 @@ LINEで無料相談・登録1分
 
 30分で現在地・科目配分・次の7日を整理します。
 
-[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-todai-kokugo-strategy&source=site#consultation-flow)
+[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-todai-kokugo-strategy&source=seo-todai#consultation-flow)
 
 ## 東大の科目別対策
 

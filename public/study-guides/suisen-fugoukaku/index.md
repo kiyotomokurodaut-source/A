@@ -66,6 +66,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 一人で判断が難しい場合は、現在の成績と志望校をもとに、残りの方式と優先順位を無料相談で一緒に整理できます。
 
+## 推薦で進めなかった場合は、例文・添削・評定の弱点から切り替える
+
+不合格の原因を書類・評定・選考のどこかに切り分けてから一般選抜へ切り替えると、同じ弱点を次の出願に持ち込まずに済みます。
+
+書類は「 [志望理由書の例文の読み方](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)」と「 [志望理由書の添削](https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/)」、評定は「 [評定平均の上げ方と計算](https://kurodaschool.jp/study-guides/hyotei-heikin/)」、選考は「 [校内選考の基準と通らない場合](https://kurodaschool.jp/study-guides/kounai-senko/)」で振り返り、切り替えの順番を決めてください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## よくある質問
 
 ### 推薦で不合格になったら、もうその大学は受けられませんか？

@@ -164,4 +164,4 @@ LINEで無料相談・登録1分
 
 無料受験戦略診断では、答案があれば失点原因を一緒に分類します。答案がなくても相談できます。
 
-[30分の無料受験戦略診断へ](https://kurodaschool.jp/contact/?topic=todai-strategy&source=site#consultation-flow)
+[30分の無料受験戦略診断へ](https://kurodaschool.jp/contact/?topic=todai-strategy&source=seo-todai#consultation-flow)

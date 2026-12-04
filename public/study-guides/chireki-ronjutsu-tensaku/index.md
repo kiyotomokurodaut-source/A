@@ -22,7 +22,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 答案1通と志望校が決まっていれば、読む・選ぶ・配るのどこで止まっているかを一緒に特定します。短い設問1問からで構いません。
 
-[地歴論述の答案診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-chireki-ronjutsu-tensaku&source=site#consultation-flow)
+[地歴論述の答案診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-chireki-ronjutsu-tensaku&source=seo-guides#consultation-flow)
 
 ## 論述で点が止まるのは、知識の量ではなく3つの段階
 
@@ -247,7 +247,7 @@ LINEで無料相談・登録1分
 
 30分の無料相談で、読む・選ぶ・配るのどこで止まっているかと、字数帯ごとの直し方を一緒に決めます。日本史・世界史のどちらでも構いません。
 
-[無料の地歴論述の答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-chireki-ronjutsu-tensaku&source=site#consultation-flow)
+[無料の地歴論述の答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-chireki-ronjutsu-tensaku&source=seo-guides#consultation-flow)
 
 [単発添削（1答案3,000円）・スポット相談（60分12,000円）の料金を見る](https://kurodaschool.jp/pricing/)
 

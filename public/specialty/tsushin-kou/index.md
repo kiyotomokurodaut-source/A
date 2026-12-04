@@ -100,6 +100,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 通信制高校の対策は、不登校・保健室登校のページと並べて決める
+
+通信制高校からの受験は、レポートとスクーリングの合間に一般選抜の学習を積む設計が要で、不登校経験がある場合は体調面の進め方も合わせて決める必要があります。
+
+不登校全体は「 [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)」、保健室登校は「 [保健室登校からの大学受験](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)」、学年別の時期は「 [高1・高2の専門対策](https://kurodaschool.jp/specialty/kou1-kou2/)」、帰国・海外の事情は「 [帰国生・海外在住の専門対策](https://kurodaschool.jp/specialty/kikokusei/)」と「 [海外在住のまま受ける大学受験](https://kurodaschool.jp/specialty/kaigai/)」、再挑戦は「 [仮面浪人の進め方](https://kurodaschool.jp/specialty/kamen-ronin/)」、部活明けは「 [部活引退後の専門対策](https://kurodaschool.jp/specialty/bukatsu-intai/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 通信制高校の大学受験についてよくある質問
 
 通信制高校から東大や難関大学を受けられますか？

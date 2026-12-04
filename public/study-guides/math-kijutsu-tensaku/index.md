@@ -22,7 +22,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 答案1通と志望校が決まっていれば、5段階のどこで崩れているかを一緒に特定します。途中答案・方針だけの答案でも構いません。
 
-[記述答案診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-math-kijutsu-tensaku&source=site#consultation-flow)
+[記述答案診断を申し込む](https://kurodaschool.jp/contact/?topic=study-guides-math-kijutsu-tensaku&source=seo-guides#consultation-flow)
 
 ## 同じ答えでも、点が変わる2つの答案
 
@@ -212,7 +212,7 @@ LINEで無料相談・登録1分
 
 30分の無料相談で、5段階のどこから直すかを一緒に決めます。途中答案・方針だけの答案でも構いません。
 
-[無料の記述答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-math-kijutsu-tensaku&source=site#consultation-flow)
+[無料の記述答案診断へ](https://kurodaschool.jp/contact/?topic=study-guides-math-kijutsu-tensaku&source=seo-guides#consultation-flow)
 
 [単発添削（1答案3,000円）と継続受講の料金を見る](https://kurodaschool.jp/pricing/)
 

@@ -132,6 +132,12 @@ LINEで無料相談・登録1分
 
 東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
 
+## リスニング対策は、数学・国語・全体計画と切り離さない
+
+リスニングは英語内部の配点対策にとどめず、他科目の見直し時間と全体計画の中に置くと、直前期でも崩れません。
+
+数学は「 [東大数学の見直し方](https://kurodaschool.jp/study-guides/todai-math-review/)」、国語は「 [東大文系×国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)」、全体の配分は「 [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)」で確認し、リスニングの練習枠を固定してください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 東大英語のリスニング対策についてよくある質問
 
 東大のリスニング対策は、いつから始めるべきですか？
