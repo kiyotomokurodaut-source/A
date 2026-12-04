@@ -1,8 +1,8 @@
 {
   "label": "",
   "generated_at": "2026-12-04",
-  "total_pages": 685,
-  "indexable_pages": 684,
+  "total_pages": 688,
+  "indexable_pages": 687,
   "total_checks": 62,
   "summary": {
     "PASS": 55,
@@ -78,7 +78,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/685（）",
+      "detail": "未使用CSSのあるページ 0/688（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -132,9 +132,9 @@
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
       "status": "WARN",
-      "detail": "超過 1件（最大 297KB / /study-guides/、中央値 123KB）",
+      "detail": "超過 1件（最大 298KB / /study-guides/、中央値 123KB）",
       "samples": [
-        "/study-guides/ (297KB)"
+        "/study-guides/ (298KB)"
       ],
       "note": ""
     },
@@ -267,7 +267,7 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "WARN",
-      "detail": "2本未満 67/684",
+      "detail": "2本未満 69/687",
       "samples": [
         "/hoshu/ (0)",
         "/naming/ (1)",
@@ -324,7 +324,7 @@
       "id": 125,
       "name": "学習ガイド本文 3,000字以上",
       "status": "WARN",
-      "detail": "不足 2/211",
+      "detail": "不足 2/214",
       "samples": [
         "/study-guides/keio-keizai-a/ (2990字)",
         "/study-guides/keio-sho-a/ (2903字)"
@@ -336,7 +336,7 @@
       "id": 126,
       "name": "ガイドに執筆者・公開日・更新日が画面上で読める（E-E-A-T）",
       "status": "PASS",
-      "detail": "不足 0/211",
+      "detail": "不足 0/214",
       "samples": [],
       "note": ""
     },
@@ -345,7 +345,7 @@
       "id": 127,
       "name": "ガイドに外部の出典リンクがある",
       "status": "PASS",
-      "detail": "出典なし 0/211本",
+      "detail": "出典なし 0/214本",
       "samples": [],
       "note": ""
     },
@@ -354,7 +354,7 @@
       "id": 1271,
       "name": "公的・学術の一次情報を引くガイドが10本以上",
       "status": "PASS",
-      "detail": "公式参照あり 62/211本",
+      "detail": "公式参照あり 63/214本",
       "samples": [
         "/study-guides/chireki-ronjutsu-tensaku/",
         "/study-guides/chugaku-juku-follow/",
@@ -441,7 +441,7 @@
       "id": 136,
       "name": "Article の必須6プロパティ",
       "status": "PASS",
-      "detail": "413記事中 不足 0件",
+      "detail": "416記事中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -486,7 +486,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "683行中 説明なし 0件",
+      "detail": "686行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -495,7 +495,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/684",
+      "detail": "未収録 0/687",
       "samples": [],
       "note": ""
     },
@@ -549,7 +549,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "684/684ページ",
+      "detail": "687/687ページ",
       "samples": [],
       "note": ""
     },
