@@ -2,12 +2,12 @@
 title: "共通テスト自己採点後の出願判断｜国公立・私大の決め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-self-scoring/"
 description: "共通テストの自己採点後は、結果に一喜一憂する時間ではなく、出願先を冷静に決める時間です。自己採点のずれの扱い、ボーダーとの距離の見方、国公立の前期・中期・後期と私大利用の組み立て方、二次試験への切り替え方を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト自己採点後の出願判断は、点数ではなく「距離と残り時間」で決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月4日
 
 共通テストが終わると、自己採点の結果を見て一喜一憂する時間が始まります。しかし、自己採点後の数日間は、受験全体の中で最も判断の質が結果を左右する期間です。点数そのものに感情を動かされるのではなく、「志望校のボーダーとの距離」と「二次試験までに残された時間」の2つで出願を判断してください。この記事では、自己採点の扱い方から、国公立・私立の出願の組み立て、二次試験への切り替えまでを順番に整理します。
 
@@ -3624,6 +3624,7 @@ LINEで無料相談・登録1分
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
 - [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)（出願）
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
+- [地方国公立の共通テストは何割必要か](https://kurodaschool.jp/study-guides/chihou-kokkouritsu-border/)
 
 ## 関連する専門対策ページ
 

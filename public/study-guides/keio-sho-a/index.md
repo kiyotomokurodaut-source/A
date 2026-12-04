@@ -2,12 +2,12 @@
 title: "慶應商学部A方式の対策｜数学と地歴の組み立て方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/keio-sho-a/"
 description: "慶應義塾大学商学部のA方式（英語・数学・地理歴史）の対策を整理します。B方式の論文テストとの違い、数学の出題の性格、地歴の選択、配分の決め方です。"
-updated: "2026-11-29"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應商学部A方式は、数学と地歴の完成度で組み立てる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
 
 慶應義塾大学商学部にはA方式とB方式があります。A方式は外国語・数学・地理歴史、B方式は外国語・地理歴史・論文テストという構成です。A方式は数学と地歴の両方を使うため、2科目の完成度のバランスが設計の中心になります。この記事では、方式の違い、数学と地歴の進め方、配分を整理します。
 
@@ -90,6 +90,7 @@ A方式は英語・数学・地理歴史、B方式は英語・地理歴史・論
 - [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
 - [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 - [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
+- [慶應法学部の対策](https://kurodaschool.jp/study-guides/keio-law/)
 
 ## 関連する学習ガイド
 

@@ -2019,3 +2019,12 @@ MARCH比較表の大学名、京大の併用表も同じ方法で整えた。ス
 4. **統合後の補修**: 194ページに第61弾の制作体制表記・JSON-LDを適用（`s61_editorial.py`）、130ページに静的追従バー（`r27-sticky`）、140ページに記事中盤のLINE相談カードを補い、旧帝大・MARCH・関関同立のパンくず名称を画面表示に合わせた。資産は `fingerprint_assets_r17.py` で再採番し `_headers` を作り直した。
 5. **検査（すべてPASS）**: `build.py --check`（sitemap 684URL・HTML 685ページ・.md 684本・feed 413件）・`seo_guard_r17` errors 0・`validate_release_r23` 685ページ・`seo_aio_meo_audit` 82/82（FAIL 0・WARN 3）・`s58_audit` FAIL 0・`s59_audit` FAIL 0・`s61_editorial --check` 未適用0・`s61_pages --check` 未適用0・`seo_deep_audit_r32` 55 PASS/7 WARN/0 FAIL。
 6. **申し送り**: ①`/referral/`（originの紹介プログラム）は `/site-map/` から導線を追加して孤立を解消したが、`/pricing/` や `/faq/` からの文脈リンクは未設置。②`/specialty/kyutei/` と `/specialty/kyutei-juku/` が併存するため、どちらを正規にするか（統合 or canonical整理）は次の判断事項。③originのページのうち、記事中盤CTAを当てた140ページは文面が汎用（`mid-generic`）なので、必要ならページ別のプリフィル文面に置き換える。
+5. **検査（すべてPASS）**: `build.py --check`（sitemap 684URL・HTML 685ページ・.md 684本・feed 413件）・`seo_guard_r17` errors 0・`validate_release_r23` 685ページ・`seo_aio_meo_audit` 82/82（FAIL 0・WARN 3）・`s58_audit` FAIL 0・`s59_audit` FAIL 0・`s61_editorial --check` 未適用0・`s61_pages --check` 未適用0・`seo_deep_audit_r32` 55 PASS/7 WARN/0 FAIL。
+6. **申し送り**: ①`/referral/`（originの紹介プログラム）は `/site-map/` から導線を追加して孤立を解消したが、`/pricing/` や `/faq/` からの文脈リンクは未設置。②`/specialty/kyutei/` と `/specialty/kyutei-juku/` が併存するため、どちらを正規にするか（統合 or canonical整理）は次の判断事項。③originのページのうち、記事中盤CTAを当てた140ページは文面が汎用（`mid-generic`）なので、必要ならページ別のプリフィル文面に置き換える。
+
+## 2026-12-04 22:30 JST d114（Duet・点検82観点と修正、未公開・本人の公開了承待ち）
+- 点検: `python3 tools/d114_audit.py --md OUT.md`（82観点・実測のみ）。適用: `python3 tools/d114_fix.py`（冪等、`--check` あり）。
+- 実測: 強い 66・弱い 16 → 強い 78・弱い 4（origin/main dc29c1ab 基準）。
+- 変更: 理科の範囲表記（103ページ・build.py の llms/facts 文面・生成元3本、r101 の規則を再利用）／共食い題名6件の改題（東京科学大に「対策の塾選び」）／都道府県46ページの title を「〇〇の大学受験オンライン塾｜…」へ（prefecture_data_r24.py も）／/study-guides/ の重複 ItemList を外し 236KB・未掲載7本をカード化／被リンク不足ガイドへ関連記事から追加・/referral/・/naming/ を料金とFAQの本文から案内／online-juku-demerit に r31 関連記事・r27 カードと追従バー・r101 目印／FAQ の構造化データにだけあった3問を画面に表示／HSTS を netlify_headers_base_r17.txt に追加／中身が同じで印の合う資産へ参照を移す（2本）。
+- 既存の FAIL（s58 10件・s59 2件・s61 各1件）は origin/main と同じで、今回は増やしていない。
+- 残る弱い4: GBP の URL（本人のみ）／問い合わせページの電話・メール（方針の確認待ち）／llms.txt 249KB（全ページ列挙の設計を維持）／一次情報リンクのない学習ガイド 150本（長期）。
