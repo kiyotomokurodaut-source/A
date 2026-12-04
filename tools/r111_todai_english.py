@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""r110（2026-12-04）: 東大英語のハブ記事（/study-guides/todai-english-strategy/）を組み直す。
+"""r111（2026-12-04）: 東大英語のハブ記事（/study-guides/todai-english-strategy/）を組み直す。
 
 本人の依頼「東大英語について、今のままでは弱すぎる。読んで有用な記事になるよう組み直して」に対応。
 参考に挙がった外部記事は論点の網羅の確認にだけ使い、文章・表・例はすべて黒田塾の言葉で書く。
@@ -11,8 +11,8 @@
   - 既存の「失点の分け方」「1週間の復習ループ」の節は残す。
 数値の実績・統計・架空の事例は書かない。
 
-    python3 tools/r110_todai_english.py          # 冪等
-    python3 tools/r110_todai_english.py --check
+    python3 tools/r111_todai_english.py          # 冪等
+    python3 tools/r111_todai_english.py --check
 """
 from __future__ import annotations
 
@@ -277,14 +277,14 @@ def main() -> int:
     s = F.read_text(encoding="utf-8")
     if args.check:
         e = check(s)
-        print("r110 check:", "OK" if not e else e)
+        print("r111 check:", "OK" if not e else e)
         return 1 if e else 0
     new = apply(s)
     if new != s:
         F.write_text(new, encoding="utf-8")
-        print("r110: rebuilt todai-english-strategy")
+        print("r111: rebuilt todai-english-strategy")
     else:
-        print("r110: no change")
+        print("r111: no change")
     return 0
 
 
