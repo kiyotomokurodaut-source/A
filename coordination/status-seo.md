@@ -2019,3 +2019,72 @@ MARCH比較表の大学名、京大の併用表も同じ方法で整えた。ス
 4. **統合後の補修**: 194ページに第61弾の制作体制表記・JSON-LDを適用（`s61_editorial.py`）、130ページに静的追従バー（`r27-sticky`）、140ページに記事中盤のLINE相談カードを補い、旧帝大・MARCH・関関同立のパンくず名称を画面表示に合わせた。資産は `fingerprint_assets_r17.py` で再採番し `_headers` を作り直した。
 5. **検査（すべてPASS）**: `build.py --check`（sitemap 684URL・HTML 685ページ・.md 684本・feed 413件）・`seo_guard_r17` errors 0・`validate_release_r23` 685ページ・`seo_aio_meo_audit` 82/82（FAIL 0・WARN 3）・`s58_audit` FAIL 0・`s59_audit` FAIL 0・`s61_editorial --check` 未適用0・`s61_pages --check` 未適用0・`seo_deep_audit_r32` 55 PASS/7 WARN/0 FAIL。
 6. **申し送り**: ①`/referral/`（originの紹介プログラム）は `/site-map/` から導線を追加して孤立を解消したが、`/pricing/` や `/faq/` からの文脈リンクは未設置。②`/specialty/kyutei/` と `/specialty/kyutei-juku/` が併存するため、どちらを正規にするか（統合 or canonical整理）は次の判断事項。③originのページのうち、記事中盤CTAを当てた140ページは文面が汎用（`mid-generic`）なので、必要ならページ別のプリフィル文面に置き換える。
+
+# 第62弾（2026-12-05 03:00〜・Pickle・ローカル待機／pushなし）
+
+依頼: `scheduled-actions/🚀-黒田塾サイト継続改善` の日次枠。手順2のキーワード実測（`seo-5steps-keyword-plan.md`）で
+最大の穴とされた**大学受験「塾なし」**の受け皿を新設した（中学受験用の `/chugaku-juken/juku-nashi/` に
+誤マッチしていた15語以上の受け皿）。
+
+## 1. 新規 `/daigaku-juken/juku-nashi/`（本文7,627字）
+
+- title: 「大学受験を塾なしで進める｜7類型の判断と独学の限界｜黒田塾」（31字）／descriptionは実測語「塾なし」「塾なし 割合」を含む。
+- 構成: 結論ボックス（約180字）＋要点5＋目次。H2は8節。
+  ①塾なしで合格する人の割合は、公的統計では分からない／②塾なしで足りなくなるのは「判断」と「添削」／
+  ③東大・京大は、塾なしで届くか／④早慶・MARCH・関関同立は、併願の設計が要る／⑤医学部は、理科の分担を決める／
+  ⑥共通テスト利用なら、塾なしでも足りる場合／⑦独学の限界を確かめる3つの記録／⑧塾なしに足すなら、単発の添削とスポット相談から。
+- 比較表4本: 「塾なし」で分かること・分からないこと／独学でできること・あいまいになりやすいこと／
+  東大・京大の確認点／関関同立4大学の文系3教科の総点と英語配点（第59弾の2027年度要項ベースの表を再利用、新しい数値の主張は足していない）。
+- 一次情報 `#genba`（`div.jp-scene`。第61弾の体裁）: 「塾なし 東大」で参考書を10冊そろえて2周目に入らない／判定だけで失点を分類しない／
+  自分で丸付けして部分点を甘く数える、の3つ。
+- Answer Island 8か所（各H2直下・40〜60字）、FAQ 7問（本文とFAQPageが同一配列）、LINE CTA 3か所（ヘッダー・記事中盤・追従バー）＋
+  「2分のAI診断」、制作・監修フッターとJSON-LD（Article / WebPage / BreadcrumbList / FAQPage、`publishingPrinciples`・`reviewedBy`）。
+- 内部リンク14本（8〜14本の枠内）: /daigaku-juken/・/daigaku-juken/tensaku/・/todai-juku/・/specialty/kyodai-juku/・
+  /specialty/sokei-juku/・/specialty/march-juku/・/specialty/kankandoritsu-juku/・/specialty/igakubu-juku/・
+  /daigaku-juken/kyotsu-test/・/daigaku-juken/ronin/・/study-guides/dokugaku-susumekata/・/daigaku-juken/keikaku/・/shindan/・/contact/。
+
+## 2. 数値の扱い
+
+「塾なしで合格する割合」は**数値を出さず**、学校基本調査＝進学者数、子供の学習費調査＝学習費の平均で、
+塾の有無と合否のクロスは公表されていないと明記。塾の合格者数は母数が異なるため割合に使わない、と表にした。
+関関同立の配点は既存ページと同じ2027年度要項・入試ガイドで確認した範囲のみ（合格最低点・偏差値・他塾の相場は書いていない）。
+
+## 3. 内部リンク（新ページへ）
+
+- 文脈段落（FAQ直前に `s62:juku-nashi-link`、9ページ）: /chugaku-juken/juku-nashi/・/todai-juku/・/specialty/sokei-juku/・
+  /specialty/march-juku/・/specialty/kankandoritsu-juku/・/specialty/igakubu-juku/・/daigaku-juken/ronin/・/juku/・
+  /study-guides/dokugaku-susumekata/（大学群のページは `#sec-3`〜`#sec-5` へ直リンク）。
+- 一覧: /daigaku-juken/ の記事一覧（`s62:hub`）と /site-map/ の大学受験セクション（`s62:sitemap`）に1行ずつ。
+
+## 4. 生成物・AIO
+
+- `build.py`: `DAIGAKU_PATHS` に `/daigaku-juken/juku-nashi/` を追加。`facts.json` のQ&Aを 261→**264問**
+  （塾なしで合格できるか／割合は公的統計で分かるか／塾を足す判断は何で決めるか）。
+- sitemap 687→**688 URL**、feed 417件、llms.txt の「大学受験」群に1行、llms-full.txt、`.md` 688本（新ページのMarkdown版を含む）。
+
+## 5. 検証（すべてローカル・PASS）
+
+- `python3 build.py --check` → SEO checks passed（688URL・689ページ・688MD・feed 417）
+- `python3 tools/seo_guard_r17.py` → html_pages 689 / sitemap_urls 688 / errors 0
+- `python3 tools/validate_release_r23.py` → 689ページ通過
+- `python3 tools/seo_aio_meo_audit.py` → **PASS 78 / WARN 4 / FAIL 0**（WARNは既存: #35 被リンク3未満6件、#15 /study-guides/、#64 /terms/、#75 学習ガイド12本）
+- `python3 tools/seo_deep_audit_r32.py` → **PASS 54 / WARN 8 / FAIL 0**（WARNは既存の配信・被リンク・title幅）
+- `s58_audit` FAIL 0・`s59_audit` FAIL 0・`s61_editorial --check` 未適用0・`s61_pages --check` 未適用0・`s48_line_cta --check` 更新0（固定バー685）・
+  `table_class_r34 --check` 0ページ/0箇所・`line_cro_r28 --check` 更新0・`ga4_r28 --check` 不足0
+
+## 6. 副産物（既存ページの表崩れ）
+
+`table_class_r34.py` の初回実行で、/specialty/sophia/ と /specialty/seisei-meigaku/ の表が1つずつ `.table-scroll` の外にあったため、
+同ツールの修正（`div.table-scroll` の付与のみ・内容変更なし）を適用した。両ページとも検査は0件になった。
+
+## 7. 線引き
+
+料金5プラン（24,000／30,000／54,990／79,990／104,990円）・単発3,000円・スポット12,000円は不変。
+住所・電話非表示（オンライン専業）、虚偽実績・架空の口コミ・ランキングなし、大学二次試験レベルの理科は指導対象外を本文に明記。
+
+## 8. 申し送り
+
+- **push していない**。ローカル `main` に第62弾の1コミットを積んだだけ（`origin/main` は cb6242c のまま）。
+- `r46_links.py --check` が `study-guides/index.html` のカード1件を「未追加」と報告する（origin の r110 ガイド由来。今回の変更とは無関係）。
+- 住み分け: `/study-guides/dokugaku-susumekata/` は「独学の進め方」、本ページは「類型ごとに塾なしで届くかと限界の確かめ方」。本ページからガイドへリンクし、ガイドからも逆リンクを張った。
+- 次弾候補: 手順2の新規候補2〜4（`/study-guides/kou3-jukudai/`・`/chugaku-juken/kobetsu-dake/`・赤本のH2追記）。

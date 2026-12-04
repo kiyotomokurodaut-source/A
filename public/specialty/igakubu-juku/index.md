@@ -182,6 +182,8 @@ LINEで無料相談・登録1分
 
 数学の完答を狙わない設計と時間配分は [医学部の数学の対策](https://kurodaschool.jp/school/igakubu-sugaku/)で扱っています。
 
+医学部を塾なしで進める場合は、理科の演習量と英語・数学の答案の確認を分けて考えます。分担の決め方は [大学受験を塾なしで進める](https://kurodaschool.jp/daigaku-juken/juku-nashi/#sec-5)にまとめています。
+
 ## 医学部の塾についてよくある質問
 
 医学部の理科も教えてもらえますか？

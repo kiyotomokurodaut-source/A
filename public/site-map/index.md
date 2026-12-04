@@ -331,6 +331,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [総合型選抜の対策](https://kurodaschool.jp/daigaku-juken/sogogata/)
 - [大学受験の塾の費用](https://kurodaschool.jp/daigaku-juken/juku-hiyou/)
 - [大学受験の予備校はいつから始めるか](https://kurodaschool.jp/daigaku-juken/itsukara/)
+- [大学受験を塾なしで進める（7類型の判断）](https://kurodaschool.jp/daigaku-juken/juku-nashi/)
 - [大学受験の個別指導（サービス）](https://kurodaschool.jp/university-exam/)
 - [大学受験の専門対策（志望校別）](https://kurodaschool.jp/specialty/)
 - [大学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/juku-itsukara/)

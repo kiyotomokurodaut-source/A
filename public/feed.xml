@@ -7,8 +7,17 @@
     <language>ja</language>
     <copyright>© 2026 黒田塾（黒田清友）</copyright>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kurodaschool.jp/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>大学受験を塾なしで進める｜7類型の判断と独学の限界｜黒田塾</title>
+      <link>https://kurodaschool.jp/daigaku-juken/juku-nashi/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/daigaku-juken/juku-nashi/</guid>
+      <description>大学受験を塾なしで進める判断を、東大・京大・早慶・MARCH・関関同立・医学部・共通テスト利用の7類型ごとに整理。塾なし合格の割合が公的統計で分からない理由、独学で足りなくなる判断と添削、限界を確かめる3つの記録を示します。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[大学受験を塾なしで進めると決めたとき、最初に知りたいのは「自分でも届くのか」だと思います。このページは、塾なしで進めるかどうかを志望校の型ごとに判断できるように、東大・京大・早慶・MARCH・関関同立・医学部・共通テスト利用の7つに分けて整理します。]]></content:encoded>
+    </item>
     <item>
       <title>浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/</link>

@@ -196,6 +196,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [総合型選抜の対策](https://kurodaschool.jp/daigaku-juken/sogogata/)
 - [大学受験の塾の費用](https://kurodaschool.jp/daigaku-juken/juku-hiyou/)
 - [大学受験の予備校はいつから始めるか](https://kurodaschool.jp/daigaku-juken/itsukara/)
+- [大学受験を塾なしで進める（7類型の判断）](https://kurodaschool.jp/daigaku-juken/juku-nashi/)
 
 ### 志望校×科目の対策（通しの時間配分）
 

@@ -274,6 +274,8 @@ LINEで無料相談・登録1分
 
 個別指導・集団・オンライン・家庭教師の4形態を同じ軸で並べた比較は [塾の形態比較](https://kurodaschool.jp/hikaku/)、費用の総額の出し方は [オンライン個別指導の料金](https://kurodaschool.jp/hikaku/online-ryoukin/)にまとめています。
 
+塾に通わずに進めるかどうかの判断は、志望校の型で変わります。大学受験の7類型ごとの条件は [大学受験を塾なしで進める](https://kurodaschool.jp/daigaku-juken/juku-nashi/)に整理しています。
+
 ## 個別指導塾についてよくある質問
 
 個別指導塾と集団塾は、どう選べばよいですか？

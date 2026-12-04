@@ -105,6 +105,9 @@ Google公式の「SEO 5手順」のうち、**手順2（4テーマ×非指名キ
 ## 3. 新規ページ候補（優先順）
 
 1. **`/daigaku-juken/juku-nashi/`（大学受験を塾なしで進める）** — 実測15語以上。中学受験用しかない最大の穴。
+   → **第62弾（2026-12-05）で新設済み。** 本文7,627字・H2 8節（下記の①〜⑦＋費用節）・比較表4本・FAQ 7問・AIOのQ&A 3問。
+   外部からの文脈リンクは /chugaku-juken/juku-nashi/・/todai-juku/・/specialty/sokei-juku/・march-juku・kankandoritsu-juku・igakubu-juku・
+   /daigaku-juken/ronin/・/juku/・/study-guides/dokugaku-susumekata/ に設置。
    H2案：①塾なしで合格する人の割合は公的統計では分からない（分かること・分からないこと）／②塾なしで足りなくなるのは「判断」と「添削」／
    ③東大・京大は塾なしで届くか／④早慶・MARCH・関関同立は併願の設計が要る／⑤医学部は理科の分担を決める／
    ⑥共通テスト利用なら塾なしでも足りる場合／⑦独学の限界を確かめる3つの記録。
