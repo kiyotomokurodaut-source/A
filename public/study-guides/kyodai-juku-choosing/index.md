@@ -2,7 +2,7 @@
 title: "京大対策の塾の選び方｜比べる5つの項目｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyodai-juku-choosing/"
 description: "京都大学対策の塾をどう選ぶかを、記述中心の二次試験への対応、答案添削の細かさ、共通テストとの配分、授業形態、料金の5項目で整理します。体験授業での確認点もまとめます。"
-updated: "2026-11-29"
+updated: "2026-12-02"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大対策の塾は、記述答案をどこまで細かく見るかで選ぶ

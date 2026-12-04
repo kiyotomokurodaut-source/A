@@ -2,7 +2,7 @@
 title: "京大国語の対策｜記述答案の作り方と進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyodai-kokugo/"
 description: "京都大学の国語対策を、記述答案を作成する手順、現代文・古文・漢文それぞれの進め方、字数への収め方、過去問と添削の回し方の順に整理します。"
-updated: "2026-11-29"
+updated: "2026-12-03"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大国語は、読解力より先に「記述答案の作り方」を決める

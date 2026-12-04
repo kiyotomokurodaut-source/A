@@ -90,6 +90,12 @@ OVERRIDES = {
         ("/study-guides/parents-ronin-handan/", "浪人"),
         ("/study-guides/taicho-suimin-mental/", "生活リズム"),
     ],
+    "/study-guides/online-juku-demerit/": [
+        ("/study-guides/choosing-a-juku/", "塾の選び方"),
+        ("/study-guides/online-tutoring-fees/", "オンライン塾の料金"),
+        ("/study-guides/koukou-juken-online-juku/", "オンライン塾"),
+        ("/study-guides/online-tutoring-vs-agency/", "オンライン家庭教師"),
+    ],
     "/study-guides/kakikudashi/": [
         ("/study-guides/kanbun-kuho/", "漢文"),
         ("/study-guides/kobun-tango-bunpo/", "古典"),
