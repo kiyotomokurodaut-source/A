@@ -212,6 +212,8 @@ LINEで無料相談・登録1分
 
 [3件の指導事例を見る](https://kurodaschool.jp/cases/)
 
+オンライン塾のデメリットと、向かない子の特徴・始める前に確かめる5つは「 [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)」にまとめています。
+
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。

@@ -114,6 +114,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 関西学院の推薦は、関関同立の他大学の対策と並べて決める
+
+関西学院の推薦を考える場合は、関関同立の他大学の推薦と一般対策も並べて確認すると、方式ごとの準備を整理できます。
+
+あわせて「 [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)」「 [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)」「 [関西大学の専門対策](https://kurodaschool.jp/specialty/kansai/)」「 [同志社大学の推薦対策](https://kurodaschool.jp/specialty/doshisha-suisen/)」「 [立命館大学の推薦対策](https://kurodaschool.jp/specialty/ritsumeikan-suisen/)」「 [関西大学の推薦対策](https://kurodaschool.jp/specialty/kansai-suisen/)」も確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 関西学院の対策についてよくある質問
 
 関西学院の総合型選抜と指定校推薦はどう違いますか？

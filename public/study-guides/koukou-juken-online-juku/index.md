@@ -265,6 +265,8 @@ LINEで無料相談・登録1分
 
 出典：高等学校の入学者選抜は、各都道府県の教育委員会が公表する選抜実施要項と、志望校の募集要項で確認してください（[文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)・ [東京都教育委員会 都立高校入試（公式）](https://www.kyoiku.metro.tokyo.lg.jp/admission/high_school/)）。
 
+オンライン塾のデメリットと、向かない子の特徴・始める前に確かめる5つは「 [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)」にまとめています。
+
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。

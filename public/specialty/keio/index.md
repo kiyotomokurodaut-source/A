@@ -196,6 +196,12 @@ LINEで無料相談・登録1分
 
 この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [慶應義塾大学の推薦・総合型対策](https://kurodaschool.jp/suisen/keio/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)・ [明治大学](https://kurodaschool.jp/suisen/meiji/)もあわせてご覧ください。
 
+## 慶應の対策は、早稲田・MARCHの併願先と並べて決める
+
+慶應は学部ごとに小論文や英語の比重が異なるため、早稲田やMARCHの併願先と並べて、どの科目に時間を割くかを先に決めることが大切です。
+
+早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、早慶全体の選び方は「 [早慶対策の塾選び](https://kurodaschool.jp/specialty/sokei-juku/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」、個別では「 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)」「 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)」「 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)」「 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)」「 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 慶應対策についてよくある質問
 
 小論文の添削だけを集中的にお願いできますか？

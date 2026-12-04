@@ -131,6 +131,12 @@ LINEで無料相談・登録1分
 
 独学を1年で回す運用（記録・修了判定・添削の外注）は [大学受験を独学で進める自習管理](https://kurodaschool.jp/daigaku-juken/dokugaku/)で扱っています。
 
+## 塾なしの独学が合うかどうかは、計画と添削の2点で判断する
+
+大学受験を塾なしの独学で進められるかは、週間計画を自分で回し続けられるかと、記述・小論文など第三者の添削が必要な部分をどう補うかの2点で判断できます。どちらか一方が崩れたら、その部分だけ外部の助けを使う形が現実的です。
+
+計画の立て方は「 [週間計画の立て方](https://kurodaschool.jp/study-guides/weekly-study-plan/)」、塾を使う場合との違いは「 [個別指導と集団塾の違い](https://kurodaschool.jp/study-guides/kobetsu-vs-shudan/)」、共通テストに限る場合は「 [共通テスト対策に塾は必要か](https://kurodaschool.jp/study-guides/kyotsu-juku-hitsuyo/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## よくある質問
 
 塾なし独学でも難関大学に合格できますか？

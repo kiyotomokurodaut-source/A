@@ -327,6 +327,12 @@ LINEで無料相談・登録1分
 
 面談では、第一志望の配点から逆算し、併願校の過去問をどの順で使うかを決めます。日程と配点が分かると、直前の1か月でやることが絞れます。
 
+## 関関同立は、一般対策と推薦対策を大学ごとに分けて確認する
+
+関関同立は大学ごとに推薦の方式と一般選抜の傾向が異なるため、一般と推薦を分けて確認すると、併願の優先順位を間違えません。
+
+あわせて「 [同志社大学の推薦対策](https://kurodaschool.jp/specialty/doshisha-suisen/)」「 [立命館大学の推薦対策](https://kurodaschool.jp/specialty/ritsumeikan-suisen/)」「 [関西大学の推薦対策](https://kurodaschool.jp/specialty/kansai-suisen/)」「 [関西学院大学の推薦対策](https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/)」も確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 関関同立の対策についてよくある質問
 
 関関同立は、4大学を同じ勉強で回せますか？

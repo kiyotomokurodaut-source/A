@@ -220,6 +220,12 @@ MARCH志望で塾を探している場合は、 [MARCH受験の塾](https://kuro
 
 5大学の方式を並べた数学の対策は [MARCHの文系数学の対策](https://kurodaschool.jp/school/march-bunkei-sugaku/)にまとめています。
 
+## MARCHの対策は、早慶の併願先とも並べて決める
+
+MARCHの対策は大学ごとの傾向差が大きいため、早慶を併願する場合も含めて、科目ごとの優先順位を早めに固めることが大切です。
+
+早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、慶應は「 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)」、早慶全体は「 [早慶対策の塾選び](https://kurodaschool.jp/specialty/sokei-juku/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## MARCH対策についてよくある質問
 
 第一志望がまだ決まっていなくても相談できますか？

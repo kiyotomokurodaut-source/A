@@ -117,7 +117,7 @@ LINEで無料相談・登録1分
 - [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（志望理由書）
 - [小論文の書き方](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)（小論文）
 - [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（小論文）
-- [慶應法学部の対策](https://kurodaschool.jp/study-guides/keio-law/)（小論文）
+- [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（小論文）
 
 ## 関連する学習ガイド
 

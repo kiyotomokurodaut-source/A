@@ -325,6 +325,12 @@ LINEで無料相談・登録1分
 
 面談では、志望学部の方式と配点を先に並べ、同じ過去問をどの順で使うかを決めます。方式が変われば、必要な練習も変わります。
 
+## 早慶対策は、MARCHの併願先まで含めて計画する
+
+早慶だけを見て計画を立てると、MARCHの併願日程や過去問の量で直前に崩れやすくなります。早慶とMARCHを一つの計画で管理すると、優先順位がぶれません。
+
+早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、慶應は「 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」、個別では「 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)」「 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)」「 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)」「 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)」「 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 早慶の対策についてよくある質問
 
 早慶対策はいつから始めるべきですか？

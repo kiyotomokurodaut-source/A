@@ -157,6 +157,12 @@ LINEで無料相談・登録1分
 
 この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [明治大学の推薦・総合型対策](https://kurodaschool.jp/suisen/meiji/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/suisen/keio/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)もあわせてご覧ください。
 
+## 明治の対策は、早慶の併願先と並べて決める
+
+明治を軸にしながら早慶も狙う場合は、英語と社会・国語の仕上げ時期が重なるため、早慶の傾向を早めに知っておくと過去問の順番を決めやすくなります。
+
+早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、慶應は「 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)」、早慶全体は「 [早慶対策の塾選び](https://kurodaschool.jp/specialty/sokei-juku/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 明治大学専門対策についてよくある質問
 
 学部がまだ決まっていません。大丈夫ですか？

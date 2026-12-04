@@ -154,6 +154,12 @@ LINEで無料相談・登録1分
 
 この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [法政大学の推薦・総合型対策](https://kurodaschool.jp/suisen/hosei/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/suisen/keio/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)もあわせてご覧ください。
 
+## 法政の対策は、早慶の併願先と並べて決める
+
+法政は方式が多く併願しやすい反面、方式ごとに必要な対策が異なるため、早慶の併願先と並べて方式を絞ることが大切です。
+
+早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、慶應は「 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)」、早慶全体は「 [早慶対策の塾選び](https://kurodaschool.jp/specialty/sokei-juku/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 法政大学専門対策についてよくある質問
 
 入試方式はどう選べばよいですか？
