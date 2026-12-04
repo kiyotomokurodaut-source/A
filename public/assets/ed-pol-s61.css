@@ -1,0 +1,6 @@
+/* 第61弾: 制作・監修と編集方針（全ページ共通フッター） */
+.ed-pol { margin: 18px 0 4px; padding: 12px 14px; border: 1px solid #e2dcc9; border-radius: 6px; background: #fdfcf8; }
+.ed-pol p { margin: 0; font-size: 12.5px; line-height: 1.8; color: #4a4638; }
+.ed-pol strong { color: #3c3728; }
+.ed-pol a { color: #7a6320; text-decoration: underline; }
+@media print { .ed-pol { border-color: #bbb; } }
