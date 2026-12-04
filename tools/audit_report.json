@@ -296,13 +296,13 @@
       "id": 35,
       "name": "被リンク3本以上（孤立ページ防止）",
       "status": "WARN",
-      "detail": "被リンク3未満 5件",
+      "detail": "被リンク3未満 6件",
       "samples": [
         "/naming/ (2)",
         "/referral/ (1)",
         "/study-guides/juku-itsukara-daigaku/ (2)",
-        "/study-guides/kounin-daigaku-juken/ (1)",
-        "/study-guides/kyotsu-juku-hitsuyo/ (1)"
+        "/study-guides/kankandoritsu-eigo/ (1)",
+        "/study-guides/kounin-daigaku-juken/ (1)"
       ]
     },
     {
@@ -634,13 +634,13 @@
       "id": 75,
       "name": "学習ガイドの被リンク5本以上（発見性・評価の分散）",
       "status": "WARN",
-      "detail": "5本未満 9/214本",
+      "detail": "5本未満 12/214本",
       "samples": [
         "/study-guides/chihou-kokkouritsu-border/ (4)",
         "/study-guides/chugaku-koritsu-ikkan/ (3)",
+        "/study-guides/igakubu-mensetsu/ (4)",
         "/study-guides/juku-itsukara-daigaku/ (2)",
-        "/study-guides/juku-nantonaku/ (4)",
-        "/study-guides/keio-keizai-a/ (3)"
+        "/study-guides/juku-nantonaku/ (4)"
       ]
     },
     {

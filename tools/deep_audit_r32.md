@@ -2,7 +2,7 @@
 
 - 実行日: 2026-12-04
 - 対象: インデックス対象 687ページ（総HTML 688）
-- 観点: 62（既存82観点とは重複しない新観点。PASS 53 / WARN 9 / FAIL 0）
+- 観点: 62（既存82観点とは重複しない新観点。PASS 54 / WARN 8 / FAIL 0）
 
 ## カテゴリ別
 
@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | Delivery | 8 | 3 | 0 |
 | Crawl | 8 | 2 | 0 |
-| On-Page | 7 | 4 | 0 |
+| On-Page | 8 | 3 | 0 |
 | Schema | 10 | 0 | 0 |
 | AIO | 8 | 0 | 0 |
 | CRO | 6 | 0 | 0 |
@@ -19,16 +19,15 @@
 ## P0 — FAIL（検索・AI検索への流入に直結）（0件）
 
 
-## P1 — WARN（改善余地）（9件）
+## P1 — WARN（改善余地）（8件）
 
 - **#104 [Delivery] 1ページの参照CSS合計 ≤ 70KB** — 超過 1件（中央値 61KB）（例: /contact/ (69KB)）
 - **#108 [Delivery] ハッシュ付きCSS/JSは immutable キャッシュ** — immutable でない 2件（例: /assets/r17-components-7643958526ba.js／/assets/shindan-diagnosis-r32-1117687acf29.js）
 - **#110 [Delivery] モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）** — 超過 2件（最大 340KB / /study-guides/、中央値 123KB）（例: /about/ (249KB)／/study-guides/ (340KB)）
 - **#111 [Crawl] トップから3クリック以内に全ページ** — 4クリック以上 1件 / 到達不能 0件 （最大深度 4）（例: /study-guides/juku-itsukara-daigaku/ (depth 4)）
-- **#120 [Crawl] 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）** — 2本未満 5/687（例: /referral/ (1)／/study-guides/chugaku-koritsu-ikkan/ (1)／/study-guides/kounin-daigaku-juken/ (1)）
+- **#120 [Crawl] 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）** — 2本未満 7/687（例: /referral/ (1)／/study-guides/chugaku-koritsu-ikkan/ (1)／/study-guides/kankandoritsu-eigo/ (1)）
 - **#121 [On-Page] title の表示幅 ≤ 66（SERPで切れない）** — 66超 3件（最大 74）（例: /chiho-juku/ (74) 近くに塾がない・田舎で塾が少ない人のオンライン塾｜東大卒が全回担当｜／/study-guides/kyotsu-1month-left/ (71) 共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方｜／/study-guides/naishin-tarinai/ (68) 内申点が足りないときの高校受験対策｜当日点で届くかの判断手順｜黒田塾）
 - **#123 [On-Page] H1 が title の主題語（3文字n-gram）を含む** — 不一致 1件（例: /study-guides/chugaku-heiyo/ (中学受験で塾と家庭教師を併用する / 併用は、役割を分けないと負担だけ)）
-- **#124 [On-Page] 1ページ内で H2 が重複しない** — 重複 1件（例: /specialty/sogogata/: LINEで相談する（文面は入力済みです））
 - **#125 [On-Page] 学習ガイド本文 3,000字以上** — 不足 2/214（例: /study-guides/keio-keizai-a/ (2990字)／/study-guides/keio-sho-a/ (2903字)）
 
 ## 全項目
@@ -55,11 +54,11 @@
 | 117 | Crawl | target=_blank の外部リンクに rel=noopener | PASS | noopener なし 0件 |
 | 118 | Crawl | 公的・学術ドメイン（go.jp/ac.jp）への一次情報参照 | PASS | 36ドメイン: ac.tsukuba.ac.jp, adm.sophia.ac.jp, admission.ritsumei.ac.jp, admissions.isct.ac.jp, admissions.tohoku.ac.jp, gakubunyushi.doshisha.ac.jp, juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.aoyama.ac.jp, www.chuo-u.ac.jp, www.dnc.ac.jp, www.doshisha.ac.jp, www.hiroshima-u.ac.jp, www.hit-u.ac.jp, www.hosei.ac.jp, www.kanazawa-u.ac.jp, www.keio.ac.jp, www.kobe-u.ac.jp, www.kwansei.ac.jp, www.kyoto-u.ac.jp, www.kyushu-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.nagoya-u.ac.jp, www.nyusi.kansai-u.ac.jp, www.office.kobe-u.ac.jp, www.okayama-u.ac.jp, www.omu.ac.jp, www.osaka-u.ac.jp, www.rikkyo.ac.jp, www.s.u-tokyo.ac.jp, www.tmu.ac.jp, www.tohoku.ac.jp, www.tus.ac.jp, www.u-tokyo.ac.jp, www.univ.gakushuin.ac.jp |
 | 119 | Crawl | 404ページの noindex と回遊リンク（20本以上） | PASS | noindex=あり / 内部リンク 54本 |
-| 120 | Crawl | 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消） | WARN | 2本未満 5/687 |
+| 120 | Crawl | 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消） | WARN | 2本未満 7/687 |
 | 121 | On-Page | title の表示幅 ≤ 66（SERPで切れない） | WARN | 66超 3件（最大 74） |
 | 122 | On-Page | description ≤ 120字（読み切れる長さ） | PASS | 120字超 0件（最大 0字） |
 | 123 | On-Page | H1 が title の主題語（3文字n-gram）を含む | WARN | 不一致 1件 |
-| 124 | On-Page | 1ページ内で H2 が重複しない | WARN | 重複 1件 |
+| 124 | On-Page | 1ページ内で H2 が重複しない | PASS | 重複 0件 |
 | 125 | On-Page | 学習ガイド本文 3,000字以上 | WARN | 不足 2/214 |
 | 126 | On-Page | ガイドに執筆者・公開日・更新日が画面上で読める（E-E-A-T） | PASS | 不足 0/214 |
 | 127 | On-Page | ガイドに外部の出典リンクがある | PASS | 出典なし 0/214本 |
@@ -71,7 +70,7 @@
 | 132 | Schema | JSON-LD の @id 参照が同一ページ内で解決する | PASS | 未解決 0件 |
 | 133 | Schema | JSON-LD の @id が重複しない | PASS | 重複 0件 |
 | 134 | Schema | FAQPage の質問が画面上にも表示されている | PASS | 非表示 0件 |
-| 135 | Schema | FAQ回答が30字以上（AIが引用できる完結した文） | PASS | 30字未満 0件（40字未満は 41件） |
+| 135 | Schema | FAQ回答が30字以上（AIが引用できる完結した文） | PASS | 30字未満 0件（40字未満は 39件） |
 | 136 | Schema | Article の必須6プロパティ | PASS | 416記事中 不足 0件 |
 | 137 | Schema | Service に serviceType / provider / areaServed | PASS | 239件中 不足 0件 |
 | 138 | Schema | Course の offers に price / priceCurrency | PASS | 19件中 不足 0件 |

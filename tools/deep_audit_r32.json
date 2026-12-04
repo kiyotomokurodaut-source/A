@@ -5,8 +5,8 @@
   "indexable_pages": 687,
   "total_checks": 62,
   "summary": {
-    "PASS": 53,
-    "WARN": 9
+    "PASS": 54,
+    "WARN": 8
   },
   "by_category": {
     "Delivery": {
@@ -18,8 +18,8 @@
       "PASS": 8
     },
     "On-Page": {
-      "WARN": 4,
-      "PASS": 7
+      "WARN": 3,
+      "PASS": 8
     },
     "Schema": {
       "PASS": 10
@@ -267,13 +267,13 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "WARN",
-      "detail": "2本未満 5/687",
+      "detail": "2本未満 7/687",
       "samples": [
         "/referral/ (1)",
         "/study-guides/chugaku-koritsu-ikkan/ (1)",
-        "/study-guides/kounin-daigaku-juken/ (1)",
-        "/study-guides/kyotsu-juku-hitsuyo/ (1)",
-        "/study-guides/sogogata-jisseki-nai/ (1)"
+        "/study-guides/kankandoritsu-eigo/ (1)",
+        "/study-guides/keio-law/ (1)",
+        "/study-guides/kounin-daigaku-juken/ (1)"
       ],
       "note": ""
     },
@@ -314,11 +314,9 @@
       "cat": "On-Page",
       "id": 124,
       "name": "1ページ内で H2 が重複しない",
-      "status": "WARN",
-      "detail": "重複 1件",
-      "samples": [
-        "/specialty/sogogata/: LINEで相談する（文面は入力済みです）"
-      ],
+      "status": "PASS",
+      "detail": "重複 0件",
+      "samples": [],
       "note": ""
     },
     {
@@ -434,7 +432,7 @@
       "id": 135,
       "name": "FAQ回答が30字以上（AIが引用できる完結した文）",
       "status": "PASS",
-      "detail": "30字未満 0件（40字未満は 41件）",
+      "detail": "30字未満 0件（40字未満は 39件）",
       "samples": [],
       "note": ""
     },
