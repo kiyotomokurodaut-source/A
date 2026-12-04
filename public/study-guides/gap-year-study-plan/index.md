@@ -2,7 +2,7 @@
 title: "浪人生の勉強計画｜1日を埋めずに合格点から逆算する方法｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/gap-year-study-plan/"
 description: "浪人生の勉強計画を、朝から夜まで埋める時間割ではなく、週ごとに成果を判定できる形へ変える方法を解説。復習日・過去問・基礎反復を両立させる設計例を示します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 浪人生の勉強計画は、長い勉強時間より「判定できる週」を作る

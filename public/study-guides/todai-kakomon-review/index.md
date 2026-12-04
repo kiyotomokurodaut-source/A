@@ -2,7 +2,7 @@
 title: "東大過去問の復習法｜解きっぱなしにしない5段階｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/todai-kakomon-review/"
 description: "東大過去問を解いた後の復習を、時間記録・失点分類・答案修正・条件変更・再テストの5段階で解説。年度数を増やすだけでなく、同じ失点を繰り返さないための記録方法を紹介します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大過去問の復習法：解きっぱなしにしない5段階

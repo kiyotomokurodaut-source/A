@@ -2,7 +2,7 @@
 title: "公開データ｜東大文系数学50年の出題記録と機械可読ファイル｜黒田塾"
 url: "https://kurodaschool.jp/data/"
 description: "黒田塾が公開しているデータの一覧です。東大文系数学1977〜2026年の200問を整理した出題データベースと、AI・検索エンジン向けのJSON・CSV・llms.txtの場所をまとめています。"
-updated: "2026-11-28"
+updated: "2026-11-30"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 公開データ。

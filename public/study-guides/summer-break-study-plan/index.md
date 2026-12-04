@@ -2,7 +2,7 @@
 title: "夏休みの勉強計画｜夏期講習の選び方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/summer-break-study-plan/"
 description: "夏休みの勉強計画の立て方を、目標設定・科目配分・週単位の進め方・夏期講習の選び方まで整理します。高3・高2が夏にやるべきことと、計画が崩れたときの立て直し方を解説します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 夏休みの勉強計画は「量」ではなく「終わらせる順番」で決める

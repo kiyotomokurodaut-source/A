@@ -105,10 +105,22 @@
 /assets/conversion-r14.css
   Cache-Control: public, max-age=0, must-revalidate
 
+/assets/ed-pol-s61-4c2592dbc517.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/ed-pol-s61.css
+  Cache-Control: public, max-age=0, must-revalidate
+
 /assets/english-handout-preview-ea4eb66dc61e-540w.webp
   Cache-Control: public, max-age=0, must-revalidate
 
 /assets/english-handout-preview-ea4eb66dc61e.webp
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/genba-s61-e396ea283b4c.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/genba-s61.css
   Cache-Control: public, max-age=0, must-revalidate
 
 /assets/growth-r19-0518e4706ba9.js
@@ -149,6 +161,12 @@
 
 /assets/line-cro-r27.css
   Cache-Control: public, max-age=0, must-revalidate
+
+/assets/line-cta-s48-0def98406d83.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/line-cta-s48-69d301b6c47c.js
+  Cache-Control: public, max-age=31536000, immutable
 
 /assets/line-cta-s48.css
   Cache-Control: public, max-age=0, must-revalidate
@@ -217,6 +235,9 @@
   Cache-Control: public, max-age=31536000, immutable
 
 /assets/shindan-diagnosis-r32-1117687acf29.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/shindan-diagnosis-r32-2a53c17bd5f7.js
   Cache-Control: public, max-age=31536000, immutable
 
 /assets/shindan-diagnosis-r32.js

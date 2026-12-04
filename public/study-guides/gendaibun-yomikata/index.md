@@ -2,7 +2,7 @@
 title: "現代文の読み方｜根拠を持って選択肢を選ぶ手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/gendaibun-yomikata/"
 description: "現代文の読み方を、本文の構造のつかみ方、傍線部の根拠の探し方、選択肢の比べ方、記述答案の組み立て方まで整理します。感覚で解く状態から、根拠を持って答える状態へ進める手順を解説します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 現代文は「感覚で読む」から「根拠で選ぶ」へ進める

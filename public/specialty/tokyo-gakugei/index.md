@@ -2,7 +2,7 @@
 title: "東京学芸大学専門対策｜教育系の志望を計画で支える｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tokyo-gakugei/"
 description: "東京学芸大学を目指す受験生向けに、専攻・方式ごとの募集要項の確認から、英語・数学・国語・社会など文系科目と学習計画、小論文・面接の準備までを整理します。東大卒講師が一人で担当します。"
-updated: "2026-11-28"
+updated: "2026-12-03"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東京学芸大学専門対策。

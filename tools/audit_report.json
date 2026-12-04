@@ -1,12 +1,14 @@
 {
-  "total_pages": 491,
-  "indexable_pages": 490,
+  "total_pages": 685,
+  "indexable_pages": 684,
   "total_checks": 82,
   "summary": {
-    "PASS": 56
+    "PASS": 55,
+    "WARN": 1
   },
   "summary_all": {
-    "PASS": 82
+    "PASS": 79,
+    "WARN": 3
   },
   "checks": [
     {
@@ -22,7 +24,7 @@
       "id": 2,
       "name": "sitemap.xml 妥当性",
       "status": "PASS",
-      "detail": "490 URLs",
+      "detail": "684 URLs",
       "samples": []
     },
     {
@@ -214,7 +216,7 @@
       "id": 26,
       "name": "記事見出しへの質問形式（？付きH2/H3）導入",
       "status": "PASS",
-      "detail": "質問見出しなし 0/150本",
+      "detail": "質問見出しなし 0/211本",
       "samples": []
     },
     {
@@ -222,8 +224,14 @@
       "id": 27,
       "name": "学習ガイドへの比較表（table）設置",
       "status": "PASS",
-      "detail": "tableなし 0/150本",
-      "samples": []
+      "detail": "tableなし 25/211本",
+      "samples": [
+        "/study-guides/chugaku-kobetsu-hitsuyo/",
+        "/study-guides/chugaku-sho5-maniau/",
+        "/study-guides/coaching-juku-erabikata/",
+        "/study-guides/daigaku-12gatsu-kara/",
+        "/study-guides/hyotei-heikin/"
+      ]
     },
     {
       "cat": "On-Page",
@@ -285,9 +293,15 @@
       "cat": "Linking",
       "id": 35,
       "name": "被リンク3本以上（孤立ページ防止）",
-      "status": "PASS",
-      "detail": "被リンク3未満 0件",
-      "samples": []
+      "status": "WARN",
+      "detail": "被リンク3未満 66件",
+      "samples": [
+        "/naming/ (1)",
+        "/referral/ (1)",
+        "/review/ (2)",
+        "/specialty/aoyama-gakuin-suisen/ (1)",
+        "/specialty/chiba-suisen/ (1)"
+      ]
     },
     {
       "cat": "Linking",
@@ -310,7 +324,7 @@
       "id": 38,
       "name": "学習ガイドの datePublished/dateModified 明示",
       "status": "PASS",
-      "detail": "日付なし 0/150本",
+      "detail": "日付なし 0/211本",
       "samples": []
     },
     {
@@ -334,7 +348,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "82581 chars",
+      "detail": "112684 chars",
       "samples": []
     },
     {
@@ -342,7 +356,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "189867 chars",
+      "detail": "227920 chars",
       "samples": []
     },
     {
@@ -350,7 +364,7 @@
       "id": 43,
       "name": "llms.txt の全ページ網羅率",
       "status": "PASS",
-      "detail": "未掲載 0/490ページ",
+      "detail": "未掲載 0/684ページ",
       "samples": []
     },
     {
@@ -358,7 +372,7 @@
       "id": 44,
       "name": "FAQPage JSON-LD 展開率",
       "status": "PASS",
-      "detail": "実装 476/490ページ",
+      "detail": "実装 669/684ページ",
       "samples": []
     },
     {
@@ -400,7 +414,7 @@
       "id": 48,
       "name": "記事冒頭の結論・要点ブロック（AI引用向け）",
       "status": "PASS",
-      "detail": "冒頭要点なし 0/150本",
+      "detail": "冒頭要点なし 0/211本",
       "samples": []
     },
     {
@@ -472,7 +486,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "189867 chars に主要情報あり",
+      "detail": "227920 chars に主要情報あり",
       "samples": []
     },
     {
@@ -520,16 +534,18 @@
       "id": 63,
       "name": "facts.json（AI向け一次情報のJSON）",
       "status": "PASS",
-      "detail": "項目 29・料金5プラン",
+      "detail": "項目 30・料金5プラン",
       "samples": []
     },
     {
       "cat": "AIO",
       "id": 64,
       "name": "全ページの SpeakableSpecification（h1・要点ボックス）",
-      "status": "PASS",
-      "detail": "未実装 0/490件",
-      "samples": []
+      "status": "WARN",
+      "detail": "未実装 1/684件",
+      "samples": [
+        "/terms/"
+      ]
     },
     {
       "cat": "AIO",
@@ -552,7 +568,7 @@
       "id": 67,
       "name": "各ページのMarkdown版（.md）と head の alternate リンク",
       "status": "PASS",
-      "detail": "未整備 0/490件",
+      "detail": "未整備 0/684件",
       "samples": []
     },
     {
@@ -560,7 +576,7 @@
       "id": 68,
       "name": "全ページにLINE相談リンク（1本以上・法務ページを除く）",
       "status": "PASS",
-      "detail": "LINEリンクなし 0/490件",
+      "detail": "LINEリンクなし 0/684件",
       "samples": []
     },
     {
@@ -568,7 +584,7 @@
       "id": 69,
       "name": "1ページ内のLINE接点3本以上（ヘッダー・本文中・固定バー）",
       "status": "PASS",
-      "detail": "3本未満 0/490件",
+      "detail": "3本未満 0/684件",
       "samples": []
     },
     {
@@ -576,7 +592,7 @@
       "id": 70,
       "name": "記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策）",
       "status": "PASS",
-      "detail": "未設置 0/485件",
+      "detail": "未設置 0/679件",
       "samples": []
     },
     {
@@ -584,7 +600,7 @@
       "id": 71,
       "name": "スマホ追従バーがHTMLに静的設置（JS無効でも表示・初回表示から押せる）",
       "status": "PASS",
-      "detail": "未設置 0/487件",
+      "detail": "未設置 0/681件",
       "samples": []
     },
     {
@@ -592,7 +608,7 @@
       "id": 72,
       "name": "カテゴリ別の相談テンプレ（oaMessageで文言プリフィル）",
       "status": "PASS",
-      "detail": "プリフィルなし 0/490件",
+      "detail": "プリフィルなし 0/684件",
       "samples": []
     },
     {
@@ -608,16 +624,22 @@
       "id": 74,
       "name": "心理的ハードルを下げる事実ベースのマイクロコピー（勧誘なし・直接返信・返信目安）",
       "status": "PASS",
-      "detail": "明示なし 0/490件",
+      "detail": "明示なし 0/684件",
       "samples": []
     },
     {
       "cat": "Linking",
       "id": 75,
       "name": "学習ガイドの被リンク5本以上（発見性・評価の分散）",
-      "status": "PASS",
-      "detail": "5本未満 0/150本",
-      "samples": []
+      "status": "WARN",
+      "detail": "5本未満 38/211本",
+      "samples": [
+        "/study-guides/bunkei-math-hani/ (2)",
+        "/study-guides/chihou-kokkouritsu-border/ (2)",
+        "/study-guides/chugaku-heiyo/ (2)",
+        "/study-guides/chugaku-kobetsu-hitsuyo/ (4)",
+        "/study-guides/chugaku-koritsu-ikkan/ (2)"
+      ]
     },
     {
       "cat": "Linking",
@@ -632,7 +654,7 @@
       "id": 77,
       "name": "学習ガイド同士の関連リンク（記事末3本以上・テーマで接続）",
       "status": "PASS",
-      "detail": "3本未満 0/150本",
+      "detail": "3本未満 0/211本",
       "samples": []
     },
     {
@@ -648,7 +670,7 @@
       "id": 79,
       "name": "学習ガイド一覧の ItemList 構造化（全記事・件数一致）",
       "status": "PASS",
-      "detail": "ItemList 150件 / 記事 150本",
+      "detail": "ItemList 211件 / 記事 211本",
       "samples": []
     },
     {

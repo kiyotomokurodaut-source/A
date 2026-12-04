@@ -2,7 +2,7 @@
 title: "MARCH専門対策｜明治・青学・立教・中央・法政の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/march/"
 description: "MARCH（明治・青山学院・立教・中央・法政）は、大学・学部ごとに出題傾向が異なり、基礎から標準問題の取りこぼしが合否を分けます。5大学の併願設計から各校の過去問対策まで、東大卒講師が個別指導で専門対策を行います。"
-updated: "2026-11-29"
+updated: "2026-11-30"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCH専門対策。

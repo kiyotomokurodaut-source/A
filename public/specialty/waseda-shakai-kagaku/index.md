@@ -2,7 +2,7 @@
 title: "早稲田大学社会科学部の専門対策｜学部別の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda-shakai-kagaku/"
 description: "早稲田大学社会科学部の受験対策は、英語と国語の読解を軸に、選択科目を含めた合計点の取り方を設計することが中心です。東大卒講師が答案と計画を直接確認し、併願校との両立まで個別に設計します。"
-updated: "2026-11-28"
+updated: "2026-12-03"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田大学社会科学部専門対策。

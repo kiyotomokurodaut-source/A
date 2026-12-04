@@ -2,7 +2,7 @@
 title: "オンライン家庭教師の個人契約と会社経由の違い｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/"
 description: "オンライン家庭教師を個人契約で頼む場合と、仲介会社を通す場合の違いを、料金の内訳・担当者の決まり方・交代・日程調整・トラブル時の窓口で比較し、契約前に確認する項目を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-03"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン家庭教師の個人契約と会社経由の違い

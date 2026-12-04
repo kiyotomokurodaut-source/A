@@ -2,7 +2,7 @@
 title: "東大受験の塾の選び方｜集団・個別・オンラインの7項目｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/todai-juku-choosing/"
 description: "東大受験の塾選びで確認したい7項目を、授業・答案添削・過去問・学習計画・科目間の時間配分・質問対応・料金の観点から整理。集団塾、個別指導、オンライン塾を役割で比較します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大受験の塾の選び方：名前より「何を誰が見るか」で選ぶ

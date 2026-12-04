@@ -2,7 +2,7 @@
 title: "東大英語の復習法｜読解・要約・英作文を次の1題へ｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/todai-english-review/"
 description: "東大英語の過去問や模試を解いた後、読解・要約・英作文の誤答をどう分析し、次の教材・課題に戻すかを解説。点数だけで終わらず、根拠・表現・時間配分を再現可能な学習に変える方法。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大英語の復習法：間違えた設問ではなく、間違えた判断を直す

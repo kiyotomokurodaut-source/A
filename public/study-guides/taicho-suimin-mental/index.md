@@ -2,7 +2,7 @@
 title: "受験期の体調管理・睡眠・本番メンタル｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/taicho-suimin-mental/"
 description: "受験期の体調管理と睡眠、本番で緊張したときのメンタルへの向き合い方を、生活リズムの整え方、直前期に変えてはいけないこと、当日の立て直し方まで整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 受験期の体調とメンタルは「特別な対策」より、生活リズムを崩さないことが土台になる

@@ -2,7 +2,7 @@
 title: "指導事例｜東大文Ⅰ・医学部受験・不登校から大学合格｜黒田塾"
 url: "https://kurodaschool.jp/cases/"
 description: "黒田塾の匿名指導事例。東大文科一類の生徒への日本史・数学の高難度指導、医学部受験の数学・英語、不登校から関西の外国語大学合格まで、確認できる事実だけを掲載します。"
-updated: "2026-11-27"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 TEACHING CASES

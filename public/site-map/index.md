@@ -150,6 +150,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験](https://kurodaschool.jp/university-exam/)
 - [中学受験](https://kurodaschool.jp/junior-high-exam/)
 - [料金](https://kurodaschool.jp/pricing/)
+- [紹介プログラム](https://kurodaschool.jp/referral/)
 - [講師紹介](https://kurodaschool.jp/about/)
 - [同名の塾・法人の見分け方](https://kurodaschool.jp/about/naming/)
 - [指導事例](https://kurodaschool.jp/cases/)
@@ -443,6 +444,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 教材販売の条件と個人情報
 
 [教材の購入条件](https://kurodaschool.jp/materials/terms/) ／ [特定商取引法に基づく表記](https://kurodaschool.jp/legal/) ／ [プライバシーポリシー](https://kurodaschool.jp/privacy/)
+
+[なんとなく塾に通っている方へ](https://kurodaschool.jp/nantonaku/) [同名の塾との違い](https://kurodaschool.jp/naming/)
 
 LINEで無料相談・登録1分
 

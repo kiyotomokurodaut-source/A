@@ -2,7 +2,7 @@
 title: "一橋大学の専門対策｜配点表と記述答案から設計｜黒田塾"
 url: "https://kurodaschool.jp/specialty/hitotsubashi/"
 description: "一橋大学の一般選抜は、共通テストと第2次試験の配点が学部で異なります。2027年度募集要項の配点表、第2次試験の科目と時間、4教科の記述で見る点、他塾併用3型、FAQ 6問をまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-03"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 一橋大学専門対策。

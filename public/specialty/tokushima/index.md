@@ -2,7 +2,7 @@
 title: "徳島県の大学受験対策｜徳島大と県内国公立｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tokushima/"
 description: "徳島県で大学受験を目指す受験生向けに、徳島大学・鳴門教育大学など県内国公立の対策と、国公立中心の志望構成に合わせた学習計画をまとめました。東大卒講師がオンラインで担当します。"
-updated: "2026-11-29"
+updated: "2026-12-03"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 徳島県の大学受験対策。

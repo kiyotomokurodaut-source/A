@@ -2,7 +2,7 @@
 title: "映像授業との付き合い方｜見ただけにしない使い方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/eizo-jugyo-tsukiaikata/"
 description: "映像授業を大学受験で使うときの付き合い方を、見る前の準備・視聴後の確認問題・復習への組み込み方と、映像だけでは不足する添削や計画管理の補い方まで整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 映像授業は「見る」だけでは点数にならない：確認と復習を組み合わせて初めて力になる

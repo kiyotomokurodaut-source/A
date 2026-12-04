@@ -2,7 +2,7 @@
 title: "ICU（国際基督教大学）専門対策｜英語と小論文を軸に設計｜黒田塾"
 url: "https://kurodaschool.jp/specialty/icu/"
 description: "ICU（国際基督教大学）を目指す受験生向けに、募集要項の確認から、英語の運用力と小論文・面接につながる思考の整理、学習計画の作り方をまとめます。東大卒講師が一人で担当します。"
-updated: "2026-11-27"
+updated: "2026-12-03"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # ICU（国際基督教大学）専門対策。

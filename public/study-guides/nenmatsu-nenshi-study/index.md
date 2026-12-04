@@ -2,7 +2,7 @@
 title: "年末年始の勉強計画｜帰省と両立する進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/nenmatsu-nenshi-study/"
 description: "年末年始の勉強計画の立て方を整理します。帰省や家族の予定で崩れやすい時期に、最低限続ける学習の決め方、まとまった時間の使い方、年明けの立て直し方まで、無理なく続く計画の作り方をまとめました。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 年末年始の勉強は「毎日少しでも続ける仕組み」を先に作る

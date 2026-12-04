@@ -240,11 +240,9 @@ function showResult(){
   html+='<div class="sd-next'+(primary===k?' rec':'')+'">'+(primary===k?'<span class="sd-rec-badge">あなたへのおすすめ</span>':'')+'<h3>'+c.title+'</h3><p>'+c.body+'</p><p>'+c.links+'</p></div>';
  });
  html+='</div>';
- if(primary==='line'){
-  var names=state.subjects.map(function(id){return SUBJECT_NAME[id];}).join('・');
-  var msg='簡易AI診断を受けました。タイプは「'+t.type+'」、困っているのは '+names+' です。相談したいです。';
-  html+='<p>LINEで相談するときは、診断結果をそのまま送ると話が早くなります。<a href="https://line.me/R/oaMessage/%40670gzfpd/?'+encodeURIComponent(msg)+'" target="_blank" rel="noopener">無料相談を申し込む</a>（内容を確認してから送信してください）</p>';
- }
+ var names=state.subjects.map(function(id){return SUBJECT_NAME[id];}).join('・');
+ var msg='簡易AI診断を受けました。タイプは「'+t.type+'」、困っているのは '+names+' です。相談したいです。';
+ html+='<div class="cta-box r63-line-card"><h3>診断結果を文面に入れて、LINEで相談する</h3><p>押すと、次の文面が入力された状態でLINEが開きます。内容を確認してから送信してください。結果をコピーして貼る必要はありません。</p><p class="r63-line-msg">送信される文面：「'+esc(msg)+'」</p><p><a class="btn btn-line" href="https://line.me/R/oaMessage/%40670gzfpd/?'+encodeURIComponent(msg)+'" target="_blank" rel="noopener">無料相談を申し込む</a></p><p>通話なしでOK／無理な勧誘なし／返信は原則24時間以内／送信文面は入力済みです／相談だけでもOKです。</p></div>';
  var recap=[];
  recap.push('学年：'+(GRADE_LABEL[state.grade]||''));
  recap.push('志望校：'+(TARGET_LABEL[state.target]||''));

@@ -1,6 +1,894 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/naishin-tarinai/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyutei-towa/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/bunkei-math-hani/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/tsushinsei-koko/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/tokutaisei-seido/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/toki-koshu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/ten-nyugaku/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/tekisei-kensa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/teijisei-koko/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/tankyu-gakushu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/tanisei/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/tangan/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/tamenteki-hyoka/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/support-ko/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/sogogata-senbatsu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shutsugan-yoken/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shutsugan-shorui/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shutaisei-hyoka/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shorui-senko/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shoronbun/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shiteiko-waku-kaijo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shiteiko-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shido-yoroku/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shibou-riyusho/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shakaijin-nyushi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/sengan/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/seiseki-shomeisho/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/seiki-gokaku/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/schooling/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/scholarship-nyushi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/satsukiame-toko/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/rubric/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/presentation/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/portfolio/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/nyuugaku-tetsuzuki/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/nijidankai-senbatsu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/naishin-ten/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/moshi-hantei/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/mogi-mensetsu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/mensetsu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/mensetsu-shido/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/mensetsu-card/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/kyotsu-riyo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/kuriage-gokaku/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/kounai-senko/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/koto-shimon/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/kosotsu-nintei/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/kobosei-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/kikokusei-nyushi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/keisha-haiten/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/katsudo-jisseki/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/kanten-betsu-hyoka/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/kamen-ronin-term/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/kadai-shoronbun/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/jishu-shitsu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/jiko-suisen-sho/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/japan-e-portfolio/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/hyotei-heikin/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/hoketsu-gokaku/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/heisetsu-shingaku/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/heigan/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/heigan-yugu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/gyakushitsumon/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/group-discussion/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/geneki-kisotsu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/gakushu-coaching/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/gakuryoku-kensa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/gakkocho-suisen-sho/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/gakko-suisen-gata/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/futoko/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/free-school/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/enshu-ryo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/daiichi-shibo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/chosasho/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/ao-nyushi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/moshi-kekka-warui/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/mensetsu-shitsumon/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyotsu-rika/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyodai-kokugo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/koukou-e-hantei/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kijutsu-kakenai/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kakikudashi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/yamanashi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/yamaguchi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/yamagata/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/waseda-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/waseda-shakai-kagaku/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/waseda-kyoiku/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/waseda-bunka-koso/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/wakayama/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tsukuba-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tsuda/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tsuda-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/toyo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/toyo-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/toyama/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tottori/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokyo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokyo-rika-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokyo-joshi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokyo-joshi-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokyo-gakugei/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokushima/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tohoku-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tohoku-dai/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/todaimae/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tochigi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/sophia-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/shizuoka/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/shinjuku/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/shimane/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/shiga/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/senshu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/senshu-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/seikei/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/seikei-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/seijo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/seijo-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/sankinkoryu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/saitama/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/saitama-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/saitama-ken/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/saga/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/ryukoku-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/ritsumeikan-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/rikkyo-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/osaka/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/osaka-fu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/okinawa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/okayama/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/oita/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/ochanomizu-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/niigata/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nihon/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nihon-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nihon-joshi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nihon-joshi-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nara/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nagoya/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nagasaki/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nagano/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/miyazaki/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/miyagi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/mie/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/meiji/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/meiji-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/meiji-gakuin/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/meiji-gakuin-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyushu-dai/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyoto/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyoto-sangyo-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kwansei-gakuin/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kumamoto/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/korakuen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/konan-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/komazawa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/komazawa-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kochi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kobe-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kinoka-senko/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kindai-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/keio-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/keio-shoronbun/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kasuga/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kansai/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kansai-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kanagawa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kagoshima/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kagawa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/iwate/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/ishikawa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/icu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/icu-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/ibaraki/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/hyogo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/hosei/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/hosei-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/hongo-sanchome/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/hokudai-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/hokkaido/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/hitotsubashi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/hitotsubashi-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/hiroshima/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/gunma/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/gifu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/gakushuin-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/fukushima/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/fukuoka/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/fukui/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/ehime/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/doshisha-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/dokkyo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/dokkyo-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chuo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chuo-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chukou-ikkan/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chiyoda/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chiba-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chiba-ken/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/bunkyo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/aomori/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/akita/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/aichi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/review/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/pricing/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/online-tutoring/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/juku/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/hoshu/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/faq/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/about/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
+      <image:title>黒田清友・東京大学卒業式にて</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/suisen/ritsumeikan/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -21,11 +909,95 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/sokei-juku-choosing/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/march-juku-choosing/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyodai-math/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyodai-juku-choosing/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyodai-english/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kankandoritsu-juku-choosing/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kankandoritsu-heigan/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kankandoritsu-eigo/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/juku-heiyou-norikae/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/hoshu-juku/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tohoku-chiho/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/shikoku-chiho/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/seisei-meigaku/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyushu-okinawa/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/kyodai-juku/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/kinki-chiho/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kanto-chiho/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/kankandoritsu-juku/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chugoku-chiho/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chubu-chiho/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -42,6 +1014,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/school/doshisha-eigo/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/referral/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/chiho-juku/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -177,6 +1157,10 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/moshi-kekka-mikata/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -201,7 +1185,15 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/jishu-kanri/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/futoko-daigaku-juken/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/coaching-juku-erabikata/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
@@ -342,6 +1334,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/nantonaku/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/naming/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
@@ -601,6 +1597,86 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/todai-listening/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/koukou-teiki-test/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/koukou-chu1-chu2/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kakomon-start-timing/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/juku-sagashikata/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/juku-nantonaku/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/chugaku-sansu-miss/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/chugaku-heiyo/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-coaching/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/waseda/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/march/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/junior-high-exam/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/data/todai-bunkei-math-50years/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/data/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/images/kuroda-hero.webp</image:loc>
+      <image:title>黒田塾 代表 黒田清友（東京大学の卒業式にて）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
+      <image:title>黒田塾の講師・黒田清友。東京大学卒業式での写真</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/university-exam/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -613,7 +1689,55 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/winter-kou1/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/winter-chugakusei/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/winter-break-study-plan/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/weekly-study-plan/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/assets/weekly-example-0e8357a075c0.webp</image:loc>
+      <image:title>架空の記入例。課題は週600分で上限648分以内だが、水曜は自習枠90分に数学100分を入れ10分超過している</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/waseda-sho-math/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/waseda-seikei/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/university-study-plan/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/touki-koshu-yarubeki/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/touki-koshu-fukushu/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/touki-koshu-erabikata/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/todai-study-plan/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -622,6 +1746,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/todai-math-2026-3/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/todai-kakomon-review/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/todai-juku-choosing/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -641,7 +1773,15 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/todai-english-review/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/todai-ashikiri/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -650,6 +1790,18 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/tenjuku-demerit/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/taicho-suimin-mental/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/summer-break-study-plan/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -673,7 +1825,19 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/suisen-fugoukaku/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/spring-break-shin-kou3/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/sokei-passing-score/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -757,10 +1921,6 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/online-tutoring-fees/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -770,6 +1930,22 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/nihonshi-nagare/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/nenmatsu-nenshi-study/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/naishin-keisan/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/naishin-agekata/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/mock-exam-review/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -794,6 +1970,34 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/math-kakuritsu/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/math-bisekibun/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/materials-catalog/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/march-passing-score/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/march-exam-subjects/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/march-bunkei-math/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyutei-ashikiri/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -825,7 +2029,7 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/kyotsu-rika/</loc>
+    <loc>https://kurodaschool.jp/study-guides/kyotsu-math-time/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -865,11 +2069,27 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/kyotsu-1month-left/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyodai-tokushoku/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kounai-senko/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/koukou-naishin/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/koukou-mensetsu/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/koukou-maniawanai/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -901,6 +2121,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/kobun-tango-bunpo/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/kobetsu-vs-shudan/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -909,11 +2133,23 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/kijutsu-kakenai/</loc>
+    <loc>https://kurodaschool.jp/study-guides/keio-sho-a/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/kakomon-start-timing/</loc>
+    <loc>https://kurodaschool.jp/study-guides/keio-law/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/keio-keizai-a/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kanbun-kuho/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kakomon-score-stuck/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -934,6 +2170,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/juku-tsuiteikenai/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/juku-toriaezu/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/juku-nani-kara/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -965,6 +2209,18 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/igakubu-mensetsu/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/igakubu-ashikiri/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/hyotei-heikin/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/homework-priorities/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -974,6 +2230,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/gokaku-happyo-tetsuzuki/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/gendaibun-yomikata/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/gap-year-study-plan/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -993,11 +2257,27 @@
     </image:image>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/eizo-jugyo-tsukiaikata/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/eitango-teichaku/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/eigo-gaibu-kentei-nyushi/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/dokugaku-susumekata/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/daigaku-12gatsu-kara/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1014,6 +2294,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/chugaku-kobetsu-hitsuyo/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1045,6 +2333,14 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/chihou-kokkouritsu-border/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/careless-mistake/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/benkyou-shuukan/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -1057,31 +2353,7 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-coaching/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/yokohama-kokuritsu/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/yamanashi/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/yamaguchi/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/yamagata/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/waseda/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1109,27 +2381,19 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/waseda-eigo/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/waseda-bungaku/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/wakayama/</loc>
+    <loc>https://kurodaschool.jp/specialty/tsushin-kou/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/tsukuba/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/toyama/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/tottori/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/tokyo/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1149,11 +2413,11 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/tokushima/</loc>
+    <loc>https://kurodaschool.jp/specialty/tohoku/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/tohoku/</loc>
+    <loc>https://kurodaschool.jp/specialty/todai-kokugo/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1161,7 +2425,7 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/tochigi/</loc>
+    <loc>https://kurodaschool.jp/specialty/tenjuku/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1193,31 +2457,11 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/shizuoka/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/shimane/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/shiga/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/shakai/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/saitama-ken/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/saijuken/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/saga/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1229,7 +2473,7 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/osaka/</loc>
+    <loc>https://kurodaschool.jp/specialty/rikkyo/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1237,23 +2481,7 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/osaka-fu/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/okinawa/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/okayama/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/okayama-daigaku/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/oita/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1265,47 +2493,15 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/niigata/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/nara/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/nagoya/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/nagasaki/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/nagano/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/miyazaki/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/miyagi/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/mie/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/march/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/march-juku/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/march-gokakusaiteiten/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyutei/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1317,19 +2513,7 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/kyoto/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/kyodai/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kwansei-gakuin/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kumamoto/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1349,7 +2533,7 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/kochi/</loc>
+    <loc>https://kurodaschool.jp/specialty/kobo-suisen/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1397,10 +2581,6 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/kansai/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/kankandoritsu/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -1409,27 +2589,11 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/kanagawa/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/kamen-ronin/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/kagoshima/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kagawa/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/iwate/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/ishikawa/</loc>
+    <loc>https://kurodaschool.jp/specialty/kaigai/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1441,27 +2605,7 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/ibaraki/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/hyogo/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/hokudai/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/hokkaido/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/hitotsubashi/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/hiroshima/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1469,35 +2613,15 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/gunma/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/gifu/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/gakushuin/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/fukushima/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/fukuoka/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/fukui/</loc>
+    <loc>https://kurodaschool.jp/specialty/futoukou-hokenshitsu/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/eigo/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/ehime/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1509,39 +2633,15 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/chiba-ken/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/ashikiri/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/aomori/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/akita/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/aichi/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/</loc>
+    <loc>https://kurodaschool.jp/specialty/aoyama-gakuin/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/site-map/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/pricing/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/online-tutoring/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1553,14 +2653,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/junior-high-exam/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/juku/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/for-parents/</loc>
     <lastmod>2026-11-29</lastmod>
     <image:image>
@@ -1569,7 +2661,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/faq/</loc>
+    <loc>https://kurodaschool.jp/cases/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -1581,203 +2673,7 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/about/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
-      <image:title>黒田清友・東京大学卒業式にて</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/images/kuroda-hero.webp</image:loc>
-      <image:title>黒田塾 代表 黒田清友（東京大学の卒業式にて）</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
-      <image:title>黒田塾の講師・黒田清友。東京大学卒業式での写真</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/winter-kou1/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/winter-chugakusei/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/winter-break-study-plan/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/weekly-study-plan/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/assets/weekly-example-0e8357a075c0.webp</image:loc>
-      <image:title>架空の記入例。課題は週600分で上限648分以内だが、水曜は自習枠90分に数学100分を入れ10分超過している</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/touki-koshu-yarubeki/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/touki-koshu-fukushu/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/touki-koshu-erabikata/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/todai-study-plan/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/todai-listening/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/todai-kakomon-review/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/todai-juku-choosing/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/todai-english-review/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/taicho-suimin-mental/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/summer-break-study-plan/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/spring-break-shin-kou3/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/nenmatsu-nenshi-study/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/mock-exam-review/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/math-kakuritsu/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/math-bisekibun/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/materials-catalog/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/kobun-tango-bunpo/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/kanbun-kuho/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/kakomon-score-stuck/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/gendaibun-yomikata/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/gap-year-study-plan/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/eizo-jugyo-tsukiaikata/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/eitango-teichaku/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/dokugaku-susumekata/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/careless-mistake/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/yushima/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/waseda-shakai-kagaku/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/waseda-kyoiku/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/waseda-eigo/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/waseda-bunka-koso/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/tsushin-kou/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/tokyo-gakugei/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/todaimae/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/todai-kokugo/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/tenjuku/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/shinjuku/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/rikkyo/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
@@ -1793,27 +2689,11 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/meiji/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/march-eigo/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/korakuen/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/keio-shoronbun/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kasuga/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kaigai/</loc>
+    <loc>https://kurodaschool.jp/specialty/kikokusei/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
@@ -1825,14 +2705,6 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/hosei/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/hongo-sanchome/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/gokokuji/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
@@ -1841,31 +2713,7 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/futoukou-hokenshitsu/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/edogawabashi/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/chuo/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/chukou-ikkan/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/chiyoda/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/bunkyo/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/aoyama-gakuin/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
@@ -1877,16 +2725,28 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/legal/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/learning-check/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/data/todai-bunkei-math-50years/</loc>
+    <loc>https://kurodaschool.jp/junior-homework-support/</loc>
     <lastmod>2026-11-28</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
+      <image:title>担当講師・黒田清友</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/data/</loc>
+    <loc>https://kurodaschool.jp/english-support/</loc>
     <lastmod>2026-11-28</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
+      <image:title>担当講師・黒田清友</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/contact/</loc>
@@ -1897,67 +2757,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/tsuda/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/toyo/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/tokyo-joshi/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/senshu/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/seisei-meigaku/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/seikei/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/seijo/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/saitama/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/nitto-komasen/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/nihon/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/nihon-joshi/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/meiji-gakuin/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/komazawa/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kikokusei/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/icu/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/dokkyo/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
@@ -1974,30 +2774,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/materials/terms/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/legal/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/junior-homework-support/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
-      <image:title>担当講師・黒田清友</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/english-support/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
-      <image:title>担当講師・黒田清友</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/cases/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
 </urlset>

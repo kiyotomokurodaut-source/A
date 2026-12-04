@@ -2,7 +2,7 @@
 title: "定期テストと受験勉強の両立｜内申と受験、どちらを先に取るか｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/"
 description: "定期テストと受験勉強の両立を、期限の違う2つの試験として分けて考えます。2週間前からの計画、内申が必要な人と不要な人の分け方、テスト後に受験へ持ち替える手順を整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 定期テストと受験勉強は、期限の違う2つの試験として分ける

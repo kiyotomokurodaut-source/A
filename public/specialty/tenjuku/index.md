@@ -2,7 +2,7 @@
 title: "転塾の専門対策｜塾を変える判断と移行設計｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tenjuku/"
 description: "大学受験の転塾は、合わない理由の特定から始まります。いまの塾で足りている部分と不足を分け、変えるべきか残るべきか、移行の進め方まで東大卒講師が個別に整理します。"
-updated: "2026-11-28"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 転塾専門対策。

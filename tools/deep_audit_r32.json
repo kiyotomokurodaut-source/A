@@ -1,23 +1,25 @@
 {
   "label": "",
-  "generated_at": "2026-12-02",
-  "total_pages": 491,
-  "indexable_pages": 490,
+  "generated_at": "2026-12-04",
+  "total_pages": 685,
+  "indexable_pages": 684,
   "total_checks": 62,
   "summary": {
-    "PASS": 59,
-    "WARN": 3
+    "PASS": 55,
+    "WARN": 7
   },
   "by_category": {
     "Delivery": {
-      "PASS": 8,
-      "WARN": 3
+      "PASS": 9,
+      "WARN": 2
     },
     "Crawl": {
-      "PASS": 10
+      "WARN": 2,
+      "PASS": 8
     },
     "On-Page": {
-      "PASS": 11
+      "WARN": 3,
+      "PASS": 8
     },
     "Schema": {
       "PASS": 10
@@ -76,7 +78,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/491（）",
+      "detail": "未使用CSSのあるページ 0/685（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -111,11 +113,9 @@
       "cat": "Delivery",
       "id": 108,
       "name": "ハッシュ付きCSS/JSは immutable キャッシュ",
-      "status": "WARN",
-      "detail": "immutable でない 1件",
-      "samples": [
-        "/assets/r17-components-7643958526ba.js"
-      ],
+      "status": "PASS",
+      "detail": "immutable でない 0件",
+      "samples": [],
       "note": ""
     },
     {
@@ -132,9 +132,9 @@
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
       "status": "WARN",
-      "detail": "超過 1件（最大 243KB / /study-guides/、中央値 122KB）",
+      "detail": "超過 1件（最大 297KB / /study-guides/、中央値 123KB）",
       "samples": [
-        "/study-guides/ (243KB)"
+        "/study-guides/ (297KB)"
       ],
       "note": ""
     },
@@ -142,9 +142,15 @@
       "cat": "Crawl",
       "id": 111,
       "name": "トップから3クリック以内に全ページ",
-      "status": "PASS",
-      "detail": "4クリック以上 0件 / 到達不能 0件 （最大深度 3）",
-      "samples": [],
+      "status": "WARN",
+      "detail": "4クリック以上 157件 / 到達不能 0件 （最大深度 8）",
+      "samples": [
+        "/specialty/aoyama-gakuin-suisen/ (depth 5)",
+        "/specialty/chiba-suisen/ (depth 5)",
+        "/specialty/chuo-suisen/ (depth 5)",
+        "/specialty/dokkyo-suisen/ (depth 5)",
+        "/specialty/doshisha-suisen/ (depth 5)"
+      ],
       "note": ""
     },
     {
@@ -260,18 +266,28 @@
       "cat": "Crawl",
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
-      "status": "PASS",
-      "detail": "2本未満 0/490",
-      "samples": [],
+      "status": "WARN",
+      "detail": "2本未満 67/684",
+      "samples": [
+        "/hoshu/ (0)",
+        "/naming/ (1)",
+        "/referral/ (1)",
+        "/specialty/aoyama-gakuin-suisen/ (1)",
+        "/specialty/chiba-suisen/ (1)"
+      ],
       "note": ""
     },
     {
       "cat": "On-Page",
       "id": 121,
       "name": "title の表示幅 ≤ 66（SERPで切れない）",
-      "status": "PASS",
-      "detail": "66超 0件（最大 0）",
-      "samples": [],
+      "status": "WARN",
+      "detail": "66超 3件（最大 74）",
+      "samples": [
+        "/chiho-juku/ (74) 近くに塾がない・田舎で塾が少ない人のオンライン塾｜東大卒が全回担当｜",
+        "/study-guides/kyotsu-1month-left/ (71) 共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方｜",
+        "/study-guides/naishin-tarinai/ (68) 内申点が足りないときの高校受験対策｜当日点で届くかの判断手順｜黒田塾"
+      ],
       "note": ""
     },
     {
@@ -287,9 +303,11 @@
       "cat": "On-Page",
       "id": 123,
       "name": "H1 が title の主題語（3文字n-gram）を含む",
-      "status": "PASS",
-      "detail": "不一致 0件",
-      "samples": [],
+      "status": "WARN",
+      "detail": "不一致 1件",
+      "samples": [
+        "/study-guides/chugaku-heiyo/ (中学受験で塾と家庭教師を併用する / 併用は、役割を分けないと負担だけ)"
+      ],
       "note": ""
     },
     {
@@ -305,9 +323,12 @@
       "cat": "On-Page",
       "id": 125,
       "name": "学習ガイド本文 3,000字以上",
-      "status": "PASS",
-      "detail": "不足 0/150",
-      "samples": [],
+      "status": "WARN",
+      "detail": "不足 2/211",
+      "samples": [
+        "/study-guides/keio-keizai-a/ (2990字)",
+        "/study-guides/keio-sho-a/ (2903字)"
+      ],
       "note": ""
     },
     {
@@ -315,7 +336,7 @@
       "id": 126,
       "name": "ガイドに執筆者・公開日・更新日が画面上で読める（E-E-A-T）",
       "status": "PASS",
-      "detail": "不足 0/150",
+      "detail": "不足 0/211",
       "samples": [],
       "note": ""
     },
@@ -324,7 +345,7 @@
       "id": 127,
       "name": "ガイドに外部の出典リンクがある",
       "status": "PASS",
-      "detail": "出典なし 0/150本",
+      "detail": "出典なし 0/211本",
       "samples": [],
       "note": ""
     },
@@ -333,7 +354,7 @@
       "id": 1271,
       "name": "公的・学術の一次情報を引くガイドが10本以上",
       "status": "PASS",
-      "detail": "公式参照あり 62/150本",
+      "detail": "公式参照あり 62/211本",
       "samples": [
         "/study-guides/chireki-ronjutsu-tensaku/",
         "/study-guides/chugaku-juku-follow/",
@@ -411,7 +432,7 @@
       "id": 135,
       "name": "FAQ回答が30字以上（AIが引用できる完結した文）",
       "status": "PASS",
-      "detail": "30字未満 0件（40字未満は 35件）",
+      "detail": "30字未満 0件（40字未満は 39件）",
       "samples": [],
       "note": ""
     },
@@ -420,7 +441,7 @@
       "id": 136,
       "name": "Article の必須6プロパティ",
       "status": "PASS",
-      "detail": "297記事中 不足 0件",
+      "detail": "413記事中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -429,7 +450,7 @@
       "id": 137,
       "name": "Service に serviceType / provider / areaServed",
       "status": "PASS",
-      "detail": "182件中 不足 0件",
+      "detail": "239件中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -465,7 +486,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "489行中 説明なし 0件",
+      "detail": "683行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -474,7 +495,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/490",
+      "detail": "未収録 0/684",
       "samples": [],
       "note": ""
     },
@@ -483,7 +504,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "253問中 不達 0件",
+      "detail": "261問中 不達 0件",
       "samples": [],
       "note": ""
     },
@@ -528,7 +549,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "490/490ページ",
+      "detail": "684/684ページ",
       "samples": [],
       "note": ""
     },
@@ -555,7 +576,7 @@
       "id": 151,
       "name": "主要CTAのタップ領域44px以上（CSS）",
       "status": "PASS",
-      "detail": "min-height 44px以上の宣言 56件",
+      "detail": "min-height 44px以上の宣言 57件",
       "samples": [],
       "note": ""
     },

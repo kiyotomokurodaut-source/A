@@ -2,7 +2,7 @@
 title: "広島県の大学受験対策｜広島大と県内私立の設計｜黒田塾"
 url: "https://kurodaschool.jp/specialty/hiroshima/"
 description: "広島県で大学受験を目指す受験生向けに、広島大学など県内国公立の対策と、広島修道大学ほか私立の併願を整理する学習計画の作り方をまとめました。東大卒講師がオンラインで担当します。"
-updated: "2026-11-29"
+updated: "2026-12-03"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 広島県の大学受験対策。

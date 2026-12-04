@@ -2,7 +2,7 @@
 title: "埼玉県の大学受験対策｜埼玉大と都内併願の設計｜黒田塾"
 url: "https://kurodaschool.jp/specialty/saitama-ken/"
 description: "埼玉県で大学受験を目指す受験生向けに、埼玉大学など県内国公立の対策と、都内私立との併願を一本の計画にまとめる方法を整理しました。東大卒講師がオンラインで答案確認まで担当します。"
-updated: "2026-11-29"
+updated: "2026-12-03"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 埼玉県の大学受験対策。
