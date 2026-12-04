@@ -129,6 +129,12 @@ LINEで無料相談・登録1分
 
 地方の国公立大学を第一志望にする場合の配分と併願は [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)に、旧帝大7大学の二次の違いは [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)にまとめています。
 
+## 国公立大学の対策は、志望校どうしを並べて比べる
+
+国公立大学の対策は、志望校ごとの配点と共通テスト・二次試験の比重を見てから組み立てることが結論です。大学ごとに必要な対策が違うため、まず全体像を押さえ、次に志望校別のページで具体策を確認してください。
+
+関連する対策ページは [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/) です。各大学の配点や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 国公立対策についてよくある質問
 
 共通テストと二次対策は、どの時期に切り替えますか？

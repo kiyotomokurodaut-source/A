@@ -251,6 +251,12 @@ LINEで無料相談・登録1分
 
 確認する場所は、大学の公式サイトにある就職・進路のページ、学部のカリキュラム、公開されている就職先の一覧です。オープンキャンパスや進路相談で、「地元就職の割合」「公務員試験の支援」を聞くと、学部選びの判断材料になります。
 
+## 国公立大学の対策は、志望校どうしを並べて比べる
+
+地方国公立大学の対策は、地元大学の配点に絞って設計することが結論です。そのうえで、首都圏の国公立大学の対策ページも併願設計の参考として並べて確認してください。
+
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/) です。各大学の配点や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 地方国公立の対策についてよくある質問
 
 地元の塾に国公立コースがありません。オンラインでも対策できますか？

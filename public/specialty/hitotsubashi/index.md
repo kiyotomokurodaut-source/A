@@ -197,6 +197,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 科目を1つに絞った通しの時間配分は [一橋英語](https://kurodaschool.jp/school/hitotsubashi-eigo/)と [一橋数学](https://kurodaschool.jp/school/hitotsubashi-sugaku/)にまとめています。数学の戻り方は、こちらの専門対策からも確認できます。
 
+## 国公立大学の対策は、志望校どうしを並べて比べる
+
+一橋大学を目指す場合も、対策の出発点は国公立全体の配点の考え方と、文系科目の比重の確認です。一橋大学だけを孤立して考えず、他の国公立大学の対策と並べて確認すると計画が立てやすくなります。
+
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/) です。各大学の配点や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 一橋大学対策についてよくある質問
 
 一橋大学は、何学部ありますか？
