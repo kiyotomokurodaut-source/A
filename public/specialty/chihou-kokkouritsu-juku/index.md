@@ -100,6 +100,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 対応科目は英語・数学・国語・社会・小論文・面接です。大学二次試験レベルの理科は指導対象外のため、理系学部は学校・予備校との分担を前提に相談してください。
 - ボーダーや合格最低点の具体的な数値は、このページでは扱いません。大学の公表資料で確認してください。
 
+金沢・岡山・千葉・広島の4大学を目指す場合は、 [金岡千広対策の塾](https://kurodaschool.jp/specialty/kinoka-senko/)にまとめています。
+
+[旧帝大対策の全体像](https://kurodaschool.jp/specialty/kyutei/)
+
+## 地方で国立大学対策の塾が近くにない場合は、オンライン前提で計画と添削を見てもらう
+
+地方在住で国立大学を目指す場合、近くの塾の有無ではなく、共通テストと二次試験の計画を同じ担当が見て、記述の添削まで受けられるかで選ぶことが結論です。通学時間が限られる地方では、移動に使っていた時間を演習と復習に回せるオンライン指導が、計画の継続という面で相性が良い場合があります。
+
+地域別の情報は都道府県ページ（[北海道](https://kurodaschool.jp/specialty/hokkaido/)／ [愛知県](https://kurodaschool.jp/specialty/aichi/)／ [福岡県](https://kurodaschool.jp/specialty/fukuoka/)／ [広島県](https://kurodaschool.jp/specialty/hiroshima/)ほか）から、大学群全体の対策は [国公立大学の専門対策ページ](https://kurodaschool.jp/specialty/kokkouritsu/)から確認できます。出願の判断に必要な数値の見方は、各大学の募集要項と公表資料が正本です。
+
 LINEで無料相談・登録1分
 
 ## 無料相談（30分）で、次の7日を決める

@@ -78,6 +78,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+- [共通テスト数学の時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-time/)（共通テスト・計画）
+- [共通テスト数学ⅡBCの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)（共通テスト・計画）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

@@ -86,6 +86,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 一般選抜の試験は日本国内の会場で行われる大学がほとんどです。受験のための一時帰国が必要になるかを、早めに確認しておきます。
 - 海外の学校の卒業資格で出願する場合は、出願資格の審査が個別に行われます。
 
+## 海外在住の対策は、帰国生の進め方と並べて決める
+
+海外在住のまま受験する場合は、帰国生として出願する場合との違いを先に押さえると、出願と学習の順番を間違えません。
+
+帰国生は「 [帰国生・海外在住の専門対策](https://kurodaschool.jp/specialty/kikokusei/)」、不登校・通信制は「 [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)」、保健室登校は「 [保健室登校からの大学受験](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)」、通信制は「 [通信制高校からの大学受験](https://kurodaschool.jp/specialty/tsushin-kou/)」、学年別の時期は「 [高1・高2の専門対策](https://kurodaschool.jp/specialty/kou1-kou2/)」、再挑戦は「 [仮面浪人の進め方](https://kurodaschool.jp/specialty/kamen-ronin/)」、部活明けは「 [部活引退後の専門対策](https://kurodaschool.jp/specialty/bukatsu-intai/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 LINEで無料相談・登録1分
 
 ## 無料相談（30分）で、次の7日を決める

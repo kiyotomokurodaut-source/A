@@ -228,6 +228,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+
+京都大学の英語に絞った和訳と英作文の手順は「 [京大英語の対策](https://kurodaschool.jp/study-guides/kyodai-english/)」にまとめています。
+
+記述の型は科目をまたいで共通します。論述形式の小論文は「 [小論文の対策](https://kurodaschool.jp/specialty/shoronbun/)」、国語の記述答案の作り方は「 [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)」もあわせて確認してください。
+
 LINEで無料相談・登録1分
 
 ## 英語の答案を、設問の型から見直す

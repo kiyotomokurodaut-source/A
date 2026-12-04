@@ -3,12 +3,12 @@
   "indexable_pages": 687,
   "total_checks": 82,
   "summary": {
-    "PASS": 55,
-    "WARN": 1
+    "PASS": 54,
+    "WARN": 2
   },
   "summary_all": {
-    "PASS": 79,
-    "WARN": 3
+    "PASS": 78,
+    "WARN": 4
   },
   "checks": [
     {
@@ -127,9 +127,11 @@
       "cat": "Technical",
       "id": 15,
       "name": "HTMLサイズ肥大化なし（250KB未満）",
-      "status": "PASS",
-      "detail": "超過 0件",
-      "samples": []
+      "status": "WARN",
+      "detail": "超過 1件",
+      "samples": [
+        "/study-guides/"
+      ]
     },
     {
       "cat": "On-Page",
@@ -294,13 +296,13 @@
       "id": 35,
       "name": "被リンク3本以上（孤立ページ防止）",
       "status": "WARN",
-      "detail": "被リンク3未満 68件",
+      "detail": "被リンク3未満 5件",
       "samples": [
-        "/naming/ (1)",
+        "/naming/ (2)",
         "/referral/ (1)",
-        "/review/ (2)",
-        "/specialty/aoyama-gakuin-suisen/ (1)",
-        "/specialty/chiba-suisen/ (1)"
+        "/study-guides/juku-itsukara-daigaku/ (2)",
+        "/study-guides/kounin-daigaku-juken/ (1)",
+        "/study-guides/kyotsu-juku-hitsuyo/ (1)"
       ]
     },
     {
@@ -632,13 +634,13 @@
       "id": 75,
       "name": "学習ガイドの被リンク5本以上（発見性・評価の分散）",
       "status": "WARN",
-      "detail": "5本未満 41/214本",
+      "detail": "5本未満 9/214本",
       "samples": [
-        "/study-guides/bunkei-math-hani/ (2)",
-        "/study-guides/chihou-kokkouritsu-border/ (2)",
-        "/study-guides/chugaku-heiyo/ (2)",
-        "/study-guides/chugaku-kobetsu-hitsuyo/ (4)",
-        "/study-guides/chugaku-koritsu-ikkan/ (2)"
+        "/study-guides/chihou-kokkouritsu-border/ (4)",
+        "/study-guides/chugaku-koritsu-ikkan/ (3)",
+        "/study-guides/juku-itsukara-daigaku/ (2)",
+        "/study-guides/juku-nantonaku/ (4)",
+        "/study-guides/keio-keizai-a/ (3)"
       ]
     },
     {

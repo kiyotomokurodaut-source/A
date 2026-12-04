@@ -79,6 +79,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+1日の時間割の例と、勉強時間を中身から決める方法は「 [浪人生の勉強時間](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)」にまとめています。
+
+- [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（保護者）
+- [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（保護者）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

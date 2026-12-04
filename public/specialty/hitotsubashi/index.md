@@ -237,6 +237,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 国語・数学・英語・地歴の記述は、それぞれの添削ガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [社会の専門対策](https://kurodaschool.jp/specialty/shakai/)・ [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)・ [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)・ [数学専門対策](https://kurodaschool.jp/specialty/sugaku/)・ [英語専門対策](https://kurodaschool.jp/specialty/eigo/)です。
 
+## 一橋受験の塾選びの結論：配点表から逆算し、記述答案の添削を続けられるかで選ぶ
+
+結論として、一橋受験の塾は、学部ごとの配点表を確認したうえで、国語・数学・英語・地歴の記述答案の添削と週単位の計画を、同じ担当者が一貫して見られるかで選ぶのが要点です。一橋の第2次試験は記述・論述が中心で、配点の比重は学部ごとに違うため、配分の設計なしに始めた演習は力の置き方を誤ります。
+
+黒田塾は、東京大学教育学部卒の黒田清友が代表として一人で担当するオンライン個別指導です。累計指導人数は50人以上、合格実績は東大・早慶・明治・法政・医学部・難関中学などです。料金は継続受講5プラン（面談＋授業・週1回は月額54,990円など）で、入塾金はいただいていません。まずは無料相談で、相談だけでも歓迎します（無理な勧誘はしません。原則24時間以内に返信します）。
+
+他の志望校グループの対策は、 [東大受験の塾](https://kurodaschool.jp/todai-juku/)、 [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)、 [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)もあわせて確認できます。全体像は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)、入試用語の確認は [受験用語辞典](https://kurodaschool.jp/terms/)が使えます。
+
+## 一橋大の推薦・総合型選抜を目指す方へ
+
+一橋大の学校推薦型選抜・総合型選抜は、学部ごとに方式と出願条件が異なります。区分の確認手順、評定の見方、書類・小論文・面接の準備は [一橋大の推薦・総合型対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)で整理しています。一般選抜の対策と合わせて、使える選抜を先に確定させることが配分を決める前提です。
+
+## 大手予備校や映像授業で、一橋の記述対策に不安がある方へ
+
+一橋の第2次試験は、国語の要約、数学の論証、英語の記述、地歴の論述と、書く比重が全科目に及びます。映像授業や参考書中心の学習では知識は増えても、自分の答案を第三者に直される往復が起きにくく、記述の穴に気づくのが遅れます。集団指導でも、添削が任意提出の形だと、忙しい時期ほど答案を出す本数が減っていきます。
+
+黒田塾では、配点表から科目配分を決め、答案の添削と週単位の計画を同じ担当者で往復させます。担当は、東京大学教育学部卒の代表・黒田清友が最初から最後まで一人で務めます。映像授業で補いにくい部分は [映像授業の活用ガイド](https://kurodaschool.jp/study-guides/eizo-jugyo-tsukiaikata/)も確認できます。料金は継続受講5プラン（面談＋授業・週1回は月額54,990円・税込）で、入塾金はいただいていません。まずは無料相談で、相談だけでも歓迎します（無理な勧誘はしません。原則24時間以内に返信します）。
+
 LINEで無料相談・登録1分
 
 ## 一橋大学の配点を、答案と並べて確かめる

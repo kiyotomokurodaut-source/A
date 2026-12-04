@@ -81,6 +81,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+- [高校受験の定期テスト対策](https://kurodaschool.jp/study-guides/koukou-teiki-test/)（習慣）
+
+[授業についていけないときの立て直し方](https://kurodaschool.jp/study-guides/juku-tsuiteikenai/)
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

@@ -3397,6 +3397,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+- [旧帝大とは？7大学の一覧と入試の共通点・目指し方](https://kurodaschool.jp/study-guides/kyutei-towa/)（記述）
+- [京大二次試験の対策](https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/)（記述）
+- [京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（記述）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

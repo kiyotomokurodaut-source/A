@@ -117,6 +117,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+- [中学受験は小5からで間に合うか](https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/)（中学受験）
+- [中学受験の算数の計算ミスと単元のつまずきを減らす方法](https://kurodaschool.jp/study-guides/chugaku-sansu-miss/)（中学受験）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

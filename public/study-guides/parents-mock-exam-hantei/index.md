@@ -98,6 +98,13 @@ E判定からの立て直しは [E判定の内訳の読み方](https://kurodasch
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+結果を受け取ってから3日以内にやる見直しの順番は「 [模試の結果が悪いときにやること](https://kurodaschool.jp/study-guides/moshi-kekka-warui/)」にまとめています。
+
+高校受験の模試でE判定が出た場合に、内申と当日点のどちらに差があるかを確かめる手順は「 [高校受験の模試でE判定が出たとき](https://kurodaschool.jp/study-guides/koukou-e-hantei/)」にまとめています。
+
+- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（模試）
+- [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

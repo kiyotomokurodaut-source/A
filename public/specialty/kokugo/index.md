@@ -78,6 +78,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+- [東大文系対策の塾](https://kurodaschool.jp/specialty/todai-bunkei/)
+
+書き下し文の書き方（ひらがなに直す字・置き字・再読文字）は「 [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)」に例文つきでまとめています。
+
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+
 LINEで無料相談・登録1分
 
 ## 「国語」の対策を、現在地から組み直す

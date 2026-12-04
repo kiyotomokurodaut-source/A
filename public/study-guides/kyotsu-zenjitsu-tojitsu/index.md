@@ -80,6 +80,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+## 前日・当日の不安は、時間配分の確認で先に潰す
+
+前日・当日に新しいことを増やすより、科目ごとの時間配分を最終確認しておく方が、当日の失点を減らせます。
+
+英語は「 [共通テスト英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)」、数学は「 [共通テスト数学の時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-time/)」で上限時刻を再確認し、残り期間の優先順位は「 [共通テストまであと1か月でやること](https://kurodaschool.jp/study-guides/kyotsu-1month-left/)」に戻って揃えてください。当日の進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
+- [旧帝大とは？7大学の一覧と入試の共通点・目指し方](https://kurodaschool.jp/study-guides/kyutei-towa/)（共通テスト）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

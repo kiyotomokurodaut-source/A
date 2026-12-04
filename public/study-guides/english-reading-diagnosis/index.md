@@ -338,6 +338,13 @@ Bを選んだだけで終わらず、「提出の遅れ」と「理解」の二�
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+作成：黒田塾｜公開：2026年9月15日／内容更新：2026年11月27日｜ [指導担当：黒田清友](https://kurodaschool.jp/about/)
+
+読み方の確認後は、 [共通テスト英語の時間不足対策](https://kurodaschool.jp/study-guides/kyotsu-english-time/)で、時刻・条件・差額の探し分けと、時間を追加した後の正答の変化を確認してください。
+
+- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
+- [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

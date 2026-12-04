@@ -215,6 +215,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+
+同じ記述でも、科目ごとに求められる型は異なります。小論文の書き方は「 [小論文の対策](https://kurodaschool.jp/specialty/shoronbun/)」、京大の国語に絞った答案の手順は「 [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)」にまとめています。
+
 LINEで無料相談・登録1分
 
 ## 国語の答案を、設問の条件から見直す

@@ -147,6 +147,132 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 書類は、本人の経験と本人の言葉が前提です。経験そのものを創作したり、文章を代わりに書いたりはしません。総合型選抜では、文部科学省の令和9年度大学入学者選抜実施要項で、志願者本人が記載する資料（活動報告書・大学入学希望理由書・学修計画書など）を評価に活用することが示されています。本人が説明できる文章に仕上げることを優先します。書き方は「 [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)」、小論文の手順は「 [小論文の書き方（4段階）](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)」にまとめました。
 
+評定平均が届かない場合の考え方は「 [評定平均の計算方法と足りない時の対策](https://kurodaschool.jp/study-guides/hyotei-heikin/)」、学校推薦型の校内選考については「 [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)」、推薦で不合格になった場合の切り替えは「 [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)」にまとめています。
+
+## 総合型選抜は併願できるか：募集要項が正本です
+
+総合型の併願可否は大学・方式ごとに違い、志望先の募集要項の出願資格欄が正本になります。
+
+総合型選抜で他の大学や他の方式と併願できるかは、大学・学部ごとに決められていて、一律ではありません。専願を条件にする大学もあれば、併願を認める大学もあります。出願の可否は、志望先の募集要項の出願資格と併願の扱いの欄が正本です。塾や情報サイトの一般論で判断せず、受ける大学ごとに確認してください。
+
+確認の順番は、①併願が認められるか、②認められる場合の手続きと期限（入学手続きの締切・辞退の扱い）、③一般選抜との日程の重なり、の3点です。特に、合格後の入学手続き締切が一般選抜の結果発表より前に来る場合は、費用と判断の期限を先に家族で共有しておく必要があります。
+
+併願の組み立ては、第一志望の対策の軸を崩さないことが前提です。書類と面接の準備が複数校に分散すると、どの大学にも一貫した軸が届かなくなることがあります。校数を増やす前に、各大学が求める人物像と自分の軸の重なりを確認し、準備の総量が回る範囲で組み立てます。
+
+## 総合型選抜の塾の選び方
+
+総合型の塾は、要項に沿った書類設計と、添削の継続、一般選抜との両立計画の3点で選びます。
+
+総合型選抜は、大学・学部ごとに選考の形が違うため、「総合型に強い」という評判だけでは選べません。見るべき点は、1つ目に志望校の募集要項に沿って書類の軸を設計できるか、2つ目に志望理由書・小論文の添削が継続的に受けられるか、3つ目に一般選抜との両立を含めた計画を作れるか、の3点です。
+
+黒田塾は、代表が一人で軸作りから添削までを担当します。書類1本の単発添削（1答案3,000円・税込）から試せます。
+
+志望大学が決まっている場合は、大学別のページで区分と条件の確認手順を確認してください。方式は学部ごとに異なるため、大学単位のページから志望学部の要項へ進む形にしています。
+
+- [早稲田の推薦・総合型対策](https://kurodaschool.jp/specialty/waseda-suisen/)：指定校推薦と学部ごとの総合型選抜。方式の確認手順から書類・面接まで。
+- [慶應の推薦・総合型対策](https://kurodaschool.jp/specialty/keio-suisen/)：FIT入試・SFCのAO入試など学部で異なる方式の確認と書類・論述の準備。
+- [上智の推薦・総合型対策](https://kurodaschool.jp/specialty/sophia-suisen/)：公募制推薦入試の評定・外国語検定の基準確認と学科試問の準備。
+- [明治の推薦・総合型対策](https://kurodaschool.jp/specialty/meiji-suisen/)：自己推薦特別入試など学部ごとの方式確認と活動材料の言語化。
+- [青山学院の推薦・総合型対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)：学科ごとの自己推薦入試の条件確認と検定計画。
+- [立教の推薦・総合型対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)：自由選抜入試の資格・活動の条件確認と書類の準備。
+- [中央の推薦・総合型対策](https://kurodaschool.jp/specialty/chuo-suisen/)：英語運用能力の特別入試など学部で多様な方式の確認手順。
+- [法政の推薦・総合型対策](https://kurodaschool.jp/specialty/hosei-suisen/)：自己推薦入試の条件確認と書類・小論文・面接の準備。
+- [関西大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kansai-suisen/)：AO入試と特別選抜の確認手順と活動材料の整理。
+- [関西学院の推薦・総合型対策](https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/)：総合型選抜・スポーツ選抜・指定校推薦の使い分けと条件確認。
+- [同志社の推薦・総合型対策](https://kurodaschool.jp/specialty/doshisha-suisen/)：自己推薦入試など学部ごとの方式確認と書類の準備。
+- [立命館の推薦・総合型対策](https://kurodaschool.jp/specialty/ritsumeikan-suisen/)：AO選抜入試の学部ごとの違いと出願条件の確認手順。
+
+志望大学が決まっている場合は、大学別のページで区分と条件の確認手順を確認してください。方式は学部ごとに異なるため、大学単位のページから志望学部の要項へ進む形にしています。
+
+- [千葉大の推薦・総合型対策](https://kurodaschool.jp/specialty/chiba-suisen/)：学部ごとの学校推薦型・総合型の確認手順と共通テストの要否。
+- [筑波大の推薦・総合型対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)：学群・学類ごとの方式確認と活動材料の言語化。
+- [横国大の推薦・総合型対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)：学部ごとの方式確認と共通テストの要否で変わる学力配分。
+- [都立大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)：学部ごとの方式確認と出願資格の範囲の確認手順。
+- [埼玉大の推薦・総合型対策](https://kurodaschool.jp/specialty/saitama-suisen/)：学部ごとの方式確認と一般選抜との両立配分。
+- [一橋大の推薦・総合型対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)：学校推薦型選抜の確認手順と社会科学を学ぶ理由の言語化。
+- [東京外大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/)：方式確認と専攻言語・地域への関心の言語化。
+- [学習院の推薦・総合型対策](https://kurodaschool.jp/specialty/gakushuin-suisen/)：指定校推薦の校内選考と学部ごとの総合型の確認手順。
+
+## 大学別の推薦・総合型対策（日東駒専・成成明学・女子大）
+
+志望大学が決まっている場合は、大学別のページで区分と条件の確認手順を確認してください。方式は学部ごとに異なるため、大学単位のページから志望学部の要項へ進む形にしています。
+
+- [日本大の推薦・総合型対策](https://kurodaschool.jp/specialty/nihon-suisen/)：学部・学科ごとの方式確認と校内選考の準備。
+- [東洋大の推薦・総合型対策](https://kurodaschool.jp/specialty/toyo-suisen/)：社会課題と学部の学びの接続の言語化。
+- [駒澤大の推薦・総合型対策](https://kurodaschool.jp/specialty/komazawa-suisen/)：学部の学びと自分の関心の接続の言語化。
+- [専修大の推薦・総合型対策](https://kurodaschool.jp/specialty/senshu-suisen/)：実社会の出来事と学部の学びの接続の言語化。
+- [成蹊大の推薦・総合型対策](https://kurodaschool.jp/specialty/seikei-suisen/)：学部ごとの方式確認と校内選考の準備。
+- [成城大の推薦・総合型対策](https://kurodaschool.jp/specialty/seijo-suisen/)：文系学部の学びのテーマの言語化。
+- [明治学院大の推薦・総合型対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/)：学びたい分野と社会への関わり方の言語化。
+- [津田塾大の推薦・総合型対策](https://kurodaschool.jp/specialty/tsuda-suisen/)：英語と国際的な学びへの関心の言語化。
+- [東京女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-joshi-suisen/)：文系の学びのテーマの絞り込み。
+- [日本女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/)：学科ごとの学びと自分の関心の接続。
+
+## 大学別の推薦・総合型対策（国立・東京理科・ICU・産近甲龍）
+
+志望大学が決まっている場合は、大学別のページで区分と条件の確認手順を確認してください。方式は学部ごとに異なるため、大学単位のページから志望学部の要項へ進む形にしています。
+
+- [東北大の推薦・総合型対策](https://kurodaschool.jp/specialty/tohoku-suisen/)：AO入試の段階選考と共通テストの配分設計。
+- [北大の推薦・総合型対策](https://kurodaschool.jp/specialty/hokudai-suisen/)：フロンティア入試と学校推薦型の使い分け。
+- [神戸大の推薦・総合型対策](https://kurodaschool.jp/specialty/kobe-suisen/)：「志」特別選抜の書類と学力の配分設計。
+- [お茶の水女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/ochanomizu-suisen/)：新フンボルト入試の探究の言語化。
+- [東京学芸大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/)：教員志望の理由と専攻の学びの接続。
+- [東京理科大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-rika-suisen/)：学力試験と書類の配分設計。
+- [ICUの推薦・総合型対策](https://kurodaschool.jp/specialty/icu-suisen/)：リベラルアーツで深める問いの言語化。
+- [獨協大の推薦・総合型対策](https://kurodaschool.jp/specialty/dokkyo-suisen/)：語学の学びへの関心の言語化。
+- [京都産業大の推薦・総合型対策](https://kurodaschool.jp/specialty/kyoto-sangyo-suisen/)：学部ごとの方式確認と校内選考の準備。
+- [近畿大の推薦・総合型対策](https://kurodaschool.jp/specialty/kindai-suisen/)：学部ごとの方式確認と校内選考の準備。
+- [甲南大の推薦・総合型対策](https://kurodaschool.jp/specialty/konan-suisen/)：学部の学びと自分の関心の接続の言語化。
+- [龍谷大の推薦・総合型対策](https://kurodaschool.jp/specialty/ryukoku-suisen/)：学部の学びと自分の関心の接続の言語化。
+
+## 総合型選抜は、例文の読み方と添削の順番で差がつく
+
+志望理由書は例文を写さず自分の活動に合わせ、添削の順番を先に決めると仕上がりが安定します。
+
+総合型選抜の志望理由書は、例文を写すのではなく自分の活動に合わせて直す過程で完成度が上がります。添削を受ける順番を先に決めると、期限前の混み合いを避けられます。
+
+進め方は「 [志望理由書の例文の読み方](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)」と「 [志望理由書の添削](https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/)」で確認し、総合型の準備に組み込んでください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+総合型選抜の塾は、いつから通うべきですか？
+
+書類の軸作りと活動の整理に時間がかかるため、高2のうちに相談を始めるのが理想です。高3からでも、志望校の要項を確認し、書類・小論文・面接の配分を決めれば設計は可能です。一般選抜との両立を含めて計画してください。
+
+よく聞かれる質問を系統別に20個並べ、答えの型と深掘りへの備えをまとめた「 [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)」もあわせて使ってください。
+
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+
+## LINEで相談する（文面は入力済みです）
+
+押すと、次の文面が入力された状態でLINEが開きます。内容を確認してから送信してください。
+
+送信される文面：「推薦・総合型選抜を考えています。学年と評定・活動の状況を送るので、出願までの進め方を相談したいです。」
+
+[無料相談を申し込む](https://line.me/R/oaMessage/%40670gzfpd/?%E6%8E%A8%E8%96%A6%E3%83%BB%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E8%A9%95%E5%AE%9A%E3%83%BB%E6%B4%BB%E5%8B%95%E3%81%AE%E7%8A%B6%E6%B3%81%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%87%BA%E9%A1%98%E3%81%BE%E3%81%A7%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/sogogata/%EF%BC%BD)
+
+通話なしでOK／無理な勧誘なし／返信は原則24時間以内／送信文面は入力済みです／相談だけでもOKです。
+
+## 総合型選抜の塾は、書類・小論文・面接を同じ担当が一貫して見られるかで選ぶ
+
+総合型の塾は、書類・小論文・面接を同じ担当が一貫して見られるかで選ぶのが結論です。
+
+総合型選抜で塾を選ぶ場合は、書類作成、小論文、面接練習を別々に外注するのではなく、志望理由と活動の整理から一貫して同じ担当が見られるかが結論です。活動実績の見せ方だけを整えても、書類・小論文・面接で語る内容がずれると一貫性が崩れるためです。
+
+確認の順序は、①志望校の募集要項で出願条件・選抜方法・日程を確認する、②自分の活動と学びたい内容をつなぐ材料を洗い出す、③書類・小論文・面接の準備を逆算で配分する、の3点です。選抜方法と日程は大学・学部ごとに異なるため、募集要項が正本です。
+
+## LINEで相談する（文面は入力済みです）
+
+押すと、次の文面が入力された状態でLINEが開きます。内容を確認してから送信してください。
+
+送信される文面：「無料相談を希望します。総合型選抜の書類・小論文・面接の準備について、志望校と現在の状況を送るので相談したいです。」
+
+[無料相談を申し込む](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C%E3%81%AE%E6%9B%B8%E9%A1%9E%E3%83%BB%E5%B0%8F%E8%AB%96%E6%96%87%E3%83%BB%E9%9D%A2%E6%8E%A5%E3%81%AE%E6%BA%96%E5%82%99%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%81%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E7%8F%BE%E5%9C%A8%E3%81%AE%E7%8A%B6%E6%B3%81%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/sogogata/%EF%BC%BD)
+
+通話なしでOK／無理な勧誘なし／返信は原則24時間以内／送信文面は入力済みです／相談だけでもOKです。
+
+## 受験用語辞典で言葉の意味を確認する
+
+このページに出てくる入試用語は、受験用語辞典で定義と注意点をまとめています。募集要項を読む前に、言葉の意味を正確にそろえておくと判断を誤りません。
+
 LINEで無料相談・登録1分
 
 ## 「総合型選抜」の対策を、現在地から組み直す

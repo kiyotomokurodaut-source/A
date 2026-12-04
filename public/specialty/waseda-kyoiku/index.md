@@ -76,6 +76,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+- [早稲田大学政治経済学部対策の塾](https://kurodaschool.jp/specialty/waseda-seikei/)
+- [早稲田大学社会科学部対策の塾](https://kurodaschool.jp/specialty/waseda-shakai-kagaku/)
+- [早稲田大学商学部対策の塾](https://kurodaschool.jp/specialty/waseda-shogaku/)
+
 LINEで無料相談・登録1分
 
 ## 「早稲田大学教育学部」の対策を、現在地から組み直す

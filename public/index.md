@@ -373,6 +373,46 @@ START HERE
 
 教材の価格と選び方は [教材プランのページ](https://kurodaschool.jp/materials/#prices)で確認できます。無料の英単語帳は [無料PDF「理解する英単語帳」を開く](https://drive.google.com/file/d/19DpoTJKQ1YeLE2oNYiVmFKXTxthqVqC_/view?usp=drivesdk)。ご相談の段階で注文は確定しません。
 
+黒田塾は、東京大学教育学部卒の黒田清友が授業・計画・添削の全回を担当する、オンライン専業の中学受験・大学受験個別指導塾です。
+
+東大文科一類・医学部の受験対策や、不登校から大学合格につながった取り組みを、 [実際の指導事例](https://kurodaschool.jp/cases/)で紹介しています。指導経験と合格を確認できた事例は分けて掲載しています。
+
+**指導事例** [難関大・医学部の受験対策と、大学合格までの事例を見る](https://kurodaschool.jp/cases/)
+
+**実績**累計50人以上を指導。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・難関中学・外国語大学など多数
+
+リンクで開けない場合は、 [友だち追加](https://lin.ee/VKV65IQ)して、キーワード「英単語帳」を送ってください。
+
+FIND BY GOAL
+
+## 目的から、
+必要なページへ。
+
+志望校の対策、中学受験、学校の補習、近くに塾がない地域からの受講まで、目的ごとに案内をまとめています。どれも講師は黒田清友1人で、全国どこからでもオンラインで受けられます。
+
+### 大学受験の対策塾を探す
+
+志望校の出題に合わせて、計画と答案添削を組み立てます。
+
+[東大対策塾 →](https://kurodaschool.jp/todai-juku/) [早慶対策塾 →](https://kurodaschool.jp/specialty/sokei-juku/) [MARCH対策塾 →](https://kurodaschool.jp/specialty/march/) [京大対策塾 →](https://kurodaschool.jp/specialty/kyodai/) [関関同立対策塾 →](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+### 中学受験・補習・塾探し
+
+保護者の方だけの相談もできます。体験授業は1時間3,000円です。
+
+[中学受験の個別指導 →](https://kurodaschool.jp/junior-high-exam/) [学校の授業の補習 →](https://kurodaschool.jp/hoshu/) [近くに塾がない方へ →](https://kurodaschool.jp/chiho-juku/) [なんとなく塾を探している方へ →](https://kurodaschool.jp/juku/) [黒田塾の評判（良い点と悪い点） →](https://kurodaschool.jp/review/)
+
+UNIVERSITY
+
+## 大学群別の対策塾。
+東大・京大・早慶・MARCH・関関同立。
+
+[専門対策をすべて見る →](https://kurodaschool.jp/specialty/)
+
+地方別に探す： [北海道](https://kurodaschool.jp/specialty/hokkaido/)、 [東北地方](https://kurodaschool.jp/specialty/tohoku-chiho/)、 [関東地方](https://kurodaschool.jp/specialty/kanto-chiho/)、 [中部地方](https://kurodaschool.jp/specialty/chubu-chiho/)、 [近畿地方](https://kurodaschool.jp/specialty/kinki-chiho/)、 [中国地方](https://kurodaschool.jp/specialty/chugoku-chiho/)、 [四国地方](https://kurodaschool.jp/specialty/shikoku-chiho/)、 [九州・沖縄](https://kurodaschool.jp/specialty/kyushu-okinawa/)
+
+[冬休み中学生の冬休みの勉強法（学年別）↗](https://kurodaschool.jp/study-guides/winter-chugakusei/) [東大英語120分の時間配分表↗](https://kurodaschool.jp/study-guides/todai-english-time-allocation/) [記述記述問題が書けない原因と答案の作り方↗](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+
 LINEで無料相談・登録1分
 
 ## 無料相談（30分）で、次の7日を決める

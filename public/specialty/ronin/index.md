@@ -82,6 +82,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+1日の時間割の例と、勉強時間を中身から決める方法は「 [浪人生の勉強時間](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)」にまとめています。
+
 LINEで無料相談・登録1分
 
 ## 「浪人生」の対策を、現在地から組み直す

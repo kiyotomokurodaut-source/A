@@ -77,6 +77,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+文系数学の範囲（数学Ⅰ・A・Ⅱ・B・Cのどこまでが入試で出るか）と確かめ方は「 [文系数学の範囲はどこまで？](https://kurodaschool.jp/study-guides/bunkei-math-hani/)」にまとめています。
+
+- [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
+- [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

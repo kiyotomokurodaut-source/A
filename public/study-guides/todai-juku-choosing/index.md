@@ -107,6 +107,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
+
+ほかの大学群の塾の選び方： [京大](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)・ [早慶](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)・ [MARCH](https://kurodaschool.jp/study-guides/march-juku-choosing/)・ [関関同立](https://kurodaschool.jp/study-guides/kankandoritsu-juku-choosing/)
+
+- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（東大）
+
+## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
+
+黒田塾は、志望する大学群ごとに出題形式に合わせた対策ページを用意しています。どのページも、東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
+
+- [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
+- [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。
+- [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
+- [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。
+- [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)：関大・関学・同志社・立命館の形式の違いから逆算します。
+
+いずれもオンラインで全国から受講できます。30分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

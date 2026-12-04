@@ -161,6 +161,14 @@ g(x) = (x − a)² + 2 − a² と平方完成します。a < 0 では x = 0 で
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
+
+文系数学の範囲（数学Ⅰ・A・Ⅱ・B・Cのどこまでが入試で出るか）と確かめ方は「 [文系数学の範囲はどこまで？](https://kurodaschool.jp/study-guides/bunkei-math-hani/)」にまとめています。
+
+- [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
+- [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
+- [ベクトルが苦手・わからない原因と克服法](https://kurodaschool.jp/study-guides/math-vector/)（数学）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

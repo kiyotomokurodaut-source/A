@@ -127,6 +127,11 @@ So を加えるだけでは、前の文から結論が導けるようにはな�
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
+
+- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
+- [大人の英語学び直し](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)（英語）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

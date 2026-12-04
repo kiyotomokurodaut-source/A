@@ -103,6 +103,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 国公立二次の地歴論述（日本史・世界史）は [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)で、読む・選ぶ・配るの3段階と、字数帯ごとの要素の絞り方から整理しています。
 
+あわせて読みたい：「 [地方国公立の共通テストは何割必要か](https://kurodaschool.jp/study-guides/chihou-kokkouritsu-border/)」
+
+金沢・岡山・千葉・広島の4大学を目指す場合は、 [金岡千広対策の塾](https://kurodaschool.jp/specialty/kinoka-senko/)にまとめています。
+
+東京科学大学を目指す方は、 [東京科学大学対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)で分担の形を整理しています。
+
+旧帝大の7大学の一覧と、入試の共通点・大学ごとに違う点は「 [旧帝大とは](https://kurodaschool.jp/study-guides/kyutei-towa/)」にまとめています。
+
+- [世界史の横のつながりの覚え方](https://kurodaschool.jp/study-guides/sekaishi-yoko/)
+
 LINEで無料相談・登録1分
 
 ## 国公立大学の対策を、現在地から組み直す

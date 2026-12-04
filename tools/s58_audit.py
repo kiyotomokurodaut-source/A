@@ -42,6 +42,12 @@ PILLAR_SKIP = (
     "大学別の推薦・総合型対策（10大学）",
 )
 
+# CTA・リンク集・用語辞典への導線（答えを書く節ではない）
+NAV_SKIP = (
+    "LINEで相談する", "大学別の推薦・総合型対策（", "受験用語辞典", "大学群別の対策塾",
+    "専用ガイドで演習記録から直す",
+)
+
 
 def strip_tags(s: str) -> str:
     return re.sub(r"\s+", "", re.sub(r"<[^>]+>", "", s))
@@ -61,6 +67,9 @@ def check_page(url: str, pillar: bool) -> tuple[list[str], int, int]:
         title = strip_tags(hm.group(1))
         tag = hm.group(0)
         if 'class="s48-line-title"' in tag:
+            skipped += 1
+            continue
+        if any(k in title for k in NAV_SKIP):
             skipped += 1
             continue
         if pillar and any(k in title for k in PILLAR_SKIP):

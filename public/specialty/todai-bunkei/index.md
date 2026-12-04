@@ -98,6 +98,27 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 東大文系対策は、英語の配分と全体計画から逆算する
+
+東大文系は科目ごとの対策を積む前に、英語の時間配分と年間の勉強計画を先に固定すると、直前期の迷いが減ります。
+
+英語は「 [東大英語の時間配分](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)」と「 [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)」、計画は「 [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)」で確認し、文系全体の配分を揃えてください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+- [国語対策の塾](https://kurodaschool.jp/specialty/kokugo/)
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+
+## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
+
+黒田塾は、志望する大学群ごとに出題形式に合わせた対策ページを用意しています。どのページも、東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
+
+- [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
+- [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。
+- [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
+- [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。
+- [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)：関大・関学・同志社・立命館の形式の違いから逆算します。
+
+いずれもオンラインで全国から受講できます。30分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
+
 LINEで無料相談・登録1分
 
 ## 「東大文系」の対策を、現在地から組み直す

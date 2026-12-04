@@ -151,6 +151,20 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+
+## 近くに塾がない場合、選択肢は「通える範囲」から「オンラインで受けられる範囲」に広がる
+
+近くに塾がない・田舎で塾が少ない場合の結論は、通学できる範囲だけで探すのをやめ、オンラインで受けられる指導まで含めて比べることです。志望校が難関大学でなくても、定期テスト対策や学校の授業の立て直し（補習）もオンラインで扱えます。地元の学校の進度に合わせた計画と、週ごとの点検があるかどうかが選ぶ基準になります。
+
+オンライン塾の選び方は [オンライン個別指導のページ](https://kurodaschool.jp/online-tutoring/)、学校の授業の立て直しは [補習塾のガイド](https://kurodaschool.jp/study-guides/hoshu-juku/)、地方国公立を目指す場合は [地方国公立の専門対策ページ](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もあわせて確認してください。
+
+志望校ごとに塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)・ [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)・ [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)の各ページにまとめています。
+
+## 志望校が決まってきたら、大学別の対策ページで形式を確認する
+
+地方からの受験では、志望校の形式や方式の情報も地元で得にくくなります。志望校の方向性が見えてきたら、大学別の専門対策ページで、形式の確認手順と配分の考え方を先に押さえてください。2024年に東京工業大学から名称が変わった [東京科学大対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)、 [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [上智専門対策](https://kurodaschool.jp/specialty/sophia/)、 [成成明学専門対策](https://kurodaschool.jp/specialty/seisei-meigaku/)、 [医学部対策の塾](https://kurodaschool.jp/specialty/igakubu-juku/)も、オンラインで同じ条件で確認できます。
+
 LINEで無料相談・登録1分
 
 ## 地方からの難関大対策を、週の組み方から見直す

@@ -33,6 +33,13 @@ from s59_generate import ISLAND_SKIP, ISLANDS, PAGES  # noqa: E402
 NEW_PAGES = [s["path"] for s in PAGES]
 
 
+# CTA・リンク集・用語辞典への導線（答えを書く節ではない）
+NAV_SKIP = (
+    "LINEで相談する", "大学別の推薦・総合型対策（", "受験用語辞典", "大学群別の対策塾",
+    "専用ガイドで演習記録から直す",
+)
+
+
 def strip_tags(s: str) -> str:
     return re.sub(r"\s+", "", re.sub(r"<[^>]+>", "", s))
 
@@ -52,7 +59,7 @@ def check_islands(url: str, main: str, skip: set[str],
         if 'class="s48-line-title"' in hm.group(1):
             skipped += 1
             continue
-        if title in skip:
+        if title in skip or any(k in title for k in NAV_SKIP):
             skipped += 1
             continue
         if only_sections:

@@ -231,6 +231,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+- [世界史の横のつながりの覚え方](https://kurodaschool.jp/study-guides/sekaishi-yoko/)（世界史）
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+
+論述の考え方は小論文にも通じます。形式の違いは「 [小論文の対策](https://kurodaschool.jp/specialty/shoronbun/)」、国語の記述答案の作り方は「 [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)」で確認できます。
+
 LINEで無料相談・登録1分
 
 ## 地歴の論述を、設問の型から見直す

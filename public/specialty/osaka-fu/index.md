@@ -108,6 +108,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 地方の国公立大学を第一志望にする場合は、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)で、共通テストと二次の配分の型、前期・後期と私立の併願、推薦、就職までを見てください。旧帝大を視野に入れる場合は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)で、7大学の二次の違いと足切りの確認を整理しています。
 
+科目ごとに答案を確認し、次に直す一点を決めます。英語・数学・国語・社会・小論文が担当科目です。理科は中学受験・高校受験と、大学受験の基礎科目（物理基礎・化学基礎・生物基礎・地学基礎）までで、物理・化学・生物・地学は対象外です。
+
+近畿大学などを目指す場合は、 [産近甲龍対策の塾](https://kurodaschool.jp/specialty/sankinkoryu/)にまとめています。
+
+近畿地方のほかの県と、地方全体の大学受験の事情は「 [近畿地方の塾（オンライン）](https://kurodaschool.jp/specialty/kinki-chiho/)」にまとめています。
+
+- [同志社大学対策の塾](https://kurodaschool.jp/specialty/doshisha/)
+- [立命館大学対策の塾](https://kurodaschool.jp/specialty/ritsumeikan/)
+- [関西学院大学対策の塾](https://kurodaschool.jp/specialty/kwansei-gakuin/)
+- [神戸大学対策の塾](https://kurodaschool.jp/specialty/kobe/)
+
 LINEで無料相談・登録1分
 
 ## 大阪府から、オンラインで受験対策を始める

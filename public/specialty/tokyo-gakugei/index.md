@@ -72,6 +72,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 東京学芸大学の推薦・総合型選抜を目指す方へ
+
+東京学芸大学の学校推薦型選抜・総合型選抜は、学部ごとに方式と出願条件が異なります。区分の確認手順、評定の見方、書類・小論文・面接の準備は [東京学芸大学の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/)で整理しています。一般選抜の対策と合わせて、使える選抜を先に確定させることが配分を決める前提です。
+
+- [お茶の水女子大学対策の塾](https://kurodaschool.jp/specialty/ochanomizu/)
+- [東京理科大学対策の塾](https://kurodaschool.jp/specialty/tokyo-rika/)
+- [東京都立大学対策の塾](https://kurodaschool.jp/specialty/tokyo-toritsu/)
+
 LINEで無料相談・登録1分
 
 ## 東京学芸大学の対策を、現在地から組み直す

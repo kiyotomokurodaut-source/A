@@ -78,6 +78,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+- [世界史の横のつながりの覚え方](https://kurodaschool.jp/study-guides/sekaishi-yoko/)
+- [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+
 LINEで無料相談・登録1分
 
 ## 「社会」の対策を、現在地から組み直す

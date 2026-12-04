@@ -152,6 +152,11 @@ T ＝ (x, y) が線分 PQ 上にあるための条件は、x² ＋ y² ≦ 25 �
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
+
+- [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
+- [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

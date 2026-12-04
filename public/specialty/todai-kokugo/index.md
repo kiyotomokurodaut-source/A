@@ -76,6 +76,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 国語対策は、英語・数学の配分と全体計画に接続する
+
+東大文系の国語は記述の型だけで決まらず、英語・数学に残す時間との兼ね合いで得点の安定度が変わります。
+
+英語は「 [東大英語の時間配分](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)」と「 [東大リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)」と「 [東大英語の対策戦略](https://kurodaschool.jp/study-guides/todai-english-strategy/)」、数学は「 [東大数学の見直し方](https://kurodaschool.jp/study-guides/todai-math-review/)」、全体計画は「 [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)」で確認し、国語に充てる時間を先に決めてください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+- [数学対策の塾](https://kurodaschool.jp/specialty/sugaku/)
+- [英語対策の塾](https://kurodaschool.jp/specialty/eigo/)
+
 LINEで無料相談・登録1分
 
 ## 「東大文系の国語対策」の対策を、現在地から組み直す

@@ -95,6 +95,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 旧帝大は、大学ごとに二次試験の形が違います。大学別の進め方は、各ページで整理しています。東北大学・九州大学については、本ページの設計手順（配点の確認、記述添削、併願設計）で対応します。
 
+旧帝大に続く地方国立大学の対策は、 [金岡千広対策の塾](https://kurodaschool.jp/specialty/kinoka-senko/)にまとめています。
+
+[旧帝大対策の全体像](https://kurodaschool.jp/specialty/kyutei/)
+
+旧帝大の7大学の一覧と、入試の共通点・大学ごとに違う点は「 [旧帝大とは](https://kurodaschool.jp/study-guides/kyutei-towa/)」にまとめています。
+
 LINEで無料相談・登録1分
 
 ## 無料相談（30分）で、次の7日を決める

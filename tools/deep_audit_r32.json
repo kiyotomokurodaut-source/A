@@ -5,21 +5,21 @@
   "indexable_pages": 687,
   "total_checks": 62,
   "summary": {
-    "PASS": 55,
-    "WARN": 7
+    "PASS": 53,
+    "WARN": 9
   },
   "by_category": {
     "Delivery": {
-      "PASS": 9,
-      "WARN": 2
+      "PASS": 8,
+      "WARN": 3
     },
     "Crawl": {
       "WARN": 2,
       "PASS": 8
     },
     "On-Page": {
-      "WARN": 3,
-      "PASS": 8
+      "WARN": 4,
+      "PASS": 7
     },
     "Schema": {
       "PASS": 10
@@ -113,9 +113,12 @@
       "cat": "Delivery",
       "id": 108,
       "name": "ハッシュ付きCSS/JSは immutable キャッシュ",
-      "status": "PASS",
-      "detail": "immutable でない 0件",
-      "samples": [],
+      "status": "WARN",
+      "detail": "immutable でない 2件",
+      "samples": [
+        "/assets/r17-components-7643958526ba.js",
+        "/assets/shindan-diagnosis-r32-1117687acf29.js"
+      ],
       "note": ""
     },
     {
@@ -132,9 +135,10 @@
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
       "status": "WARN",
-      "detail": "超過 1件（最大 298KB / /study-guides/、中央値 123KB）",
+      "detail": "超過 2件（最大 340KB / /study-guides/、中央値 123KB）",
       "samples": [
-        "/study-guides/ (298KB)"
+        "/about/ (249KB)",
+        "/study-guides/ (340KB)"
       ],
       "note": ""
     },
@@ -143,13 +147,9 @@
       "id": 111,
       "name": "トップから3クリック以内に全ページ",
       "status": "WARN",
-      "detail": "4クリック以上 157件 / 到達不能 0件 （最大深度 8）",
+      "detail": "4クリック以上 1件 / 到達不能 0件 （最大深度 4）",
       "samples": [
-        "/specialty/aoyama-gakuin-suisen/ (depth 5)",
-        "/specialty/chiba-suisen/ (depth 5)",
-        "/specialty/chuo-suisen/ (depth 5)",
-        "/specialty/dokkyo-suisen/ (depth 5)",
-        "/specialty/doshisha-suisen/ (depth 5)"
+        "/study-guides/juku-itsukara-daigaku/ (depth 4)"
       ],
       "note": ""
     },
@@ -267,13 +267,13 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "WARN",
-      "detail": "2本未満 69/687",
+      "detail": "2本未満 5/687",
       "samples": [
-        "/hoshu/ (0)",
-        "/naming/ (1)",
         "/referral/ (1)",
-        "/specialty/aoyama-gakuin-suisen/ (1)",
-        "/specialty/chiba-suisen/ (1)"
+        "/study-guides/chugaku-koritsu-ikkan/ (1)",
+        "/study-guides/kounin-daigaku-juken/ (1)",
+        "/study-guides/kyotsu-juku-hitsuyo/ (1)",
+        "/study-guides/sogogata-jisseki-nai/ (1)"
       ],
       "note": ""
     },
@@ -314,9 +314,11 @@
       "cat": "On-Page",
       "id": 124,
       "name": "1ページ内で H2 が重複しない",
-      "status": "PASS",
-      "detail": "重複 0件",
-      "samples": [],
+      "status": "WARN",
+      "detail": "重複 1件",
+      "samples": [
+        "/specialty/sogogata/: LINEで相談する（文面は入力済みです）"
+      ],
       "note": ""
     },
     {
@@ -432,7 +434,7 @@
       "id": 135,
       "name": "FAQ回答が30字以上（AIが引用できる完結した文）",
       "status": "PASS",
-      "detail": "30字未満 0件（40字未満は 39件）",
+      "detail": "30字未満 0件（40字未満は 41件）",
       "samples": [],
       "note": ""
     },

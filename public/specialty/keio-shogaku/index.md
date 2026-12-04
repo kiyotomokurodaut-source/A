@@ -97,6 +97,8 @@ A方式かB方式か、配分を先に決める。
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+あわせて読みたい：「 [慶應商学部A方式の対策](https://kurodaschool.jp/study-guides/keio-sho-a/)」
+
 LINEで無料相談・登録1分
 
 ## 「慶應義塾大学商学部の大学受験対策」の対策を、現在地から組み直す

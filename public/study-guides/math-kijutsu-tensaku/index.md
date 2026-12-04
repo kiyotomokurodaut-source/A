@@ -196,6 +196,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+志望校ごとに塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)・ [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)・ [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)の各ページにまとめています。
+
+京都大学の数学に絞った答案作成の手順は「 [京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)」にまとめています。
+
 LINEで無料相談・登録1分
 
 ## 数学の答案を、5段階で見直す

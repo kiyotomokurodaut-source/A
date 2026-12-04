@@ -73,6 +73,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
+
+## 英語戦略は、数学と国語の対策に接続して完成する
+
+英語の戦略だけを磨いても、数学と国語の見直し・記述対策が遅れれば文系全体の合計点は安定しません。
+
+数学は「 [東大数学の見直し方](https://kurodaschool.jp/study-guides/todai-math-review/)」、国語は「 [東大文系×国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)」で対策の置き方を確認し、英語戦略と並べて進めてください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+- [共通テスト英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)（英語・計画）
+- [大人の英語学び直し](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)（英語）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

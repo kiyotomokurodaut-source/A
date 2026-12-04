@@ -84,6 +84,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+- [東大文系対策の塾](https://kurodaschool.jp/specialty/todai-bunkei/)
+
+文系数学の範囲（数学Ⅰ・A・Ⅱ・B・Cのどこまでが入試で出るか）と確かめ方は「 [文系数学の範囲はどこまで？](https://kurodaschool.jp/study-guides/bunkei-math-hani/)」にまとめています。
+
 LINEで無料相談・登録1分
 
 ## 「数学」の対策を、現在地から組み直す

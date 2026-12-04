@@ -54,6 +54,8 @@ LINEの入力欄に言葉が入ります。ご自身で送信してください�
 
 東京大学教育学部卒。個別授業、答案の確認、学習計画を担当します。 [講師紹介](https://kurodaschool.jp/about/)と [実際の指導事例](https://kurodaschool.jp/cases/)を確認できます。
 
+[学校の授業の補習](https://kurodaschool.jp/hoshu/)
+
 LINEで無料相談・登録1分
 
 ## 無料相談（30分）で、次の7日を決める

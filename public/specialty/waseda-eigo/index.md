@@ -76,6 +76,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+- [早稲田大学文学部対策の塾](https://kurodaschool.jp/specialty/waseda-bungaku/)
+- [早稲田大学文化構想学部対策の塾](https://kurodaschool.jp/specialty/waseda-bunka-koso/)
+- [早稲田大学法学部対策の塾](https://kurodaschool.jp/specialty/waseda-hogaku/)
+- [早稲田大学国際教養学部対策の塾](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/)
+
 LINEで無料相談・登録1分
 
 ## 「早稲田大学の英語対策」の対策を、現在地から組み直す

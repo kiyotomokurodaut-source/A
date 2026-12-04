@@ -94,6 +94,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+- [中学受験に個別指導は必要か](https://kurodaschool.jp/study-guides/chugaku-kobetsu-hitsuyo/)（中学受験・塾選び）
+- [中学受験で塾と家庭教師を併用するときの役割分担](https://kurodaschool.jp/study-guides/chugaku-heiyo/)（中学受験・塾選び）
+- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

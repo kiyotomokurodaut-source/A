@@ -94,6 +94,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 医療・心理の支援の代わりにはなりません。治療中の方は主治医の指示を優先してください。
 - 対象科目は英語・数学・国語・社会・小論文・面接です。大学二次試験レベルの理科は指導対象外です。
 
+## 保健室登校の対策は、不登校・通信制の全体像と並べて決める
+
+保健室登校からの受験は、出席扱いや学習の遅れへの対応を、通信制への転籍も含めた全体像の中で決めると判断を誤りません。
+
+全体像は「 [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)」、通信制の進め方は「 [通信制高校からの大学受験](https://kurodaschool.jp/specialty/tsushin-kou/)」、学年別の時期は「 [高1・高2の専門対策](https://kurodaschool.jp/specialty/kou1-kou2/)」、帰国・海外の事情は「 [帰国生・海外在住の専門対策](https://kurodaschool.jp/specialty/kikokusei/)」と「 [海外在住のまま受ける大学受験](https://kurodaschool.jp/specialty/kaigai/)」、再挑戦は「 [仮面浪人の進め方](https://kurodaschool.jp/specialty/kamen-ronin/)」、部活明けの巻き返しは「 [部活引退後の専門対策](https://kurodaschool.jp/specialty/bukatsu-intai/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 LINEで無料相談・登録1分
 
 ## 無料相談（30分）で、次の7日を決める

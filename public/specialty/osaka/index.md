@@ -243,6 +243,27 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 国語・数学・英語・地歴の記述は、それぞれの添削ガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [社会の専門対策](https://kurodaschool.jp/specialty/shakai/)・ [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)・ [大阪公立大学専門対策](https://kurodaschool.jp/specialty/osaka-kouritsu/)・ [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)・ [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)です。
 
+黒田塾では、合格した大学名と人数の一覧は掲載していません。公開できる指導内容は [指導事例](https://kurodaschool.jp/cases/)で紹介しており、大阪大学への合格実績を個別にうたうことはしていません。対策は、現在の答案と志望学部の配点から設計します。掲載事例から合格率を計算したり、同じ結果を保証したりすることはできません。
+
+- [京都府の大学受験の塾](https://kurodaschool.jp/specialty/kyoto/)
+- [大阪府の大学受験の塾](https://kurodaschool.jp/specialty/osaka-fu/)
+- [同志社大学対策の塾](https://kurodaschool.jp/specialty/doshisha/)
+- [立命館大学対策の塾](https://kurodaschool.jp/specialty/ritsumeikan/)
+
+## 大学群別の対策塾（東大・京大・早慶・MARCH・関関同立）
+
+黒田塾は、志望する大学群ごとに出題形式に合わせた対策ページを用意しています。どのページも、東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
+
+- [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
+- [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。
+- [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
+- [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。
+- [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)：関大・関学・同志社・立命館の形式の違いから逆算します。
+
+いずれもオンラインで全国から受講できます。30分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
+
+旧帝大の7大学の一覧と、入試の共通点・大学ごとに違う点は「 [旧帝大とは](https://kurodaschool.jp/study-guides/kyutei-towa/)」にまとめています。
+
 LINEで無料相談・登録1分
 
 ## 大阪大学の配点を、答案と並べて確かめる

@@ -103,6 +103,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 国公立二次の地歴（日本史・世界史）の論述は [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)に、字数帯別の設計と添削で見る5観点をまとめています。単発添削は1答案3,000円（税込）、相談だけならスポット相談（60分12,000円・税込）を使えます。
 
+二次試験の記述対策は、科目別の添削ページとあわせて進めると弱点が見えやすくなります。論述形式の「 [小論文の対策](https://kurodaschool.jp/specialty/shoronbun/)」と、国語の答案作成を手順化した「 [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)」も参考にしてください。
+
+## 記述が書けない場合は、原因の切り分けから始める
+
+二次試験の記述で手が止まる場合は、 [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)で「条件を拾う・要素を並べる・文章にする」の3段階に分けて原因を確認してください。科目別の添削ガイドへの入口も同記事にまとめています。
+
 LINEで無料相談・登録1分
 
 ## 「二次試験・記述対策」の対策を、現在地から組み直す

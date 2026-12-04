@@ -91,6 +91,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 大学二次試験レベルの理科（物理・化学・生物・地学）は指導対象外です。
 - 学費と受験費用が同じ年に重なるため、始める前に家庭で費用を確認してください。
 
+## 仮面浪人の対策は、状況別の進め方と並べてリスクを減らす
+
+仮面浪人は、大学の授業と受験勉強の両立が崩れるとどちらも中途半端になります。部活引退後の巻き返しや学年別の計画の考え方を借りると、時間配分を現実的に組めます。
+
+部活明けの巻き返しは「 [部活引退後の専門対策](https://kurodaschool.jp/specialty/bukatsu-intai/)」、学年別の計画は「 [高1・高2の専門対策](https://kurodaschool.jp/specialty/kou1-kou2/)」、不登校・通信制は「 [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)」、保健室登校は「 [保健室登校からの大学受験](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)」、通信制は「 [通信制高校からの大学受験](https://kurodaschool.jp/specialty/tsushin-kou/)」、帰国・海外は「 [帰国生・海外在住の専門対策](https://kurodaschool.jp/specialty/kikokusei/)」と「 [海外在住のまま受ける大学受験](https://kurodaschool.jp/specialty/kaigai/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+1日の時間割の例と、勉強時間を中身から決める方法は「 [浪人生の勉強時間](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)」にまとめています。
+
 LINEで無料相談・登録1分
 
 ## 在籍したままの一年を、週単位で組み直す

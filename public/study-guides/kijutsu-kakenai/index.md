@@ -135,6 +135,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
+京都大学の国語に絞った記述答案の手順は「 [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)」にまとめています。
+
+## 記述問題の対策は、科目共通の型を先に作り、科目別の添削で仕上げる
+
+記述問題が書けない原因は、知識不足よりも、設問の条件を拾う順番と答案の構成の型が決まっていないことにあります。まずこの記事の3段階（条件を拾う・要素を並べる・文章にする）で科目共通の型を作り、そのうえで科目ごとの答案の作法を添削ガイドで確認する順番が結論です。
+
+科目別の進め方： [英語の記述添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)／ [国語の記述添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)／ [数学の記述添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)／ [地歴の論述添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。二次試験全体の記述対策は [二次試験・記述の専門対策ページ](https://kurodaschool.jp/specialty/nijishiken/)もあわせて確認してください。単発添削は1答案3,000円で、料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。
+
 LINEで無料相談・登録1分
 
 ## この記事の内容を、自分の答案で確かめる

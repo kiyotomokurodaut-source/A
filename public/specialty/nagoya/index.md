@@ -225,6 +225,19 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 単発添削は、答案1通を添削して返す入口です（科目は英語・数学・国語・社会・小論文）。継続して見る場合は、面談＋授業（週1回）の添削が月4通まで、週2回・週3回は回数無制限です。理科（物理・化学・生物・地学）は、中学受験・高校受験・共通テストのレベルまでで、大学二次試験レベルは対象外です。答案の出し方は [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)、小論文は [小論文の書き方（4段階）](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)もあわせてご覧ください。
 
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%A4%A7%E5%AD%A6%E5%AF%BE%E7%AD%96%E3%81%AE%E5%A1%BE%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/nagoya/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
+
+[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%83%BB%E7%AD%94%E6%A1%88%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%85%8D%E7%82%B9%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%A6%E6%AC%A1%E3%81%AB%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8%E3%82%92%E6%B1%BA%E3%82%81%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/nagoya/%EF%BC%BD)
+
+理科は中学受験・高校受験と、大学受験の基礎科目（物理基礎・化学基礎・生物基礎・地学基礎）までを扱い、物理・化学・生物・地学と大学二次試験レベルの理科は指導対象外です。名古屋大学の理学部・工学部・農学部・医学部などは2次に理科があるため、英語・数学・国語・社会と学習計画を黒田塾が担当し、理科は学校や他の指導で進める分担型になります。文系5学部は、黒田塾の指導範囲と重なります。
+
+- [愛知県の大学受験の塾](https://kurodaschool.jp/specialty/aichi/)
+- [岐阜県の大学受験の塾](https://kurodaschool.jp/specialty/gifu/)
+- [三重県の大学受験の塾](https://kurodaschool.jp/specialty/mie/)
+- [静岡県の大学受験の塾](https://kurodaschool.jp/specialty/shizuoka/)
+
+旧帝大の7大学の一覧と、入試の共通点・大学ごとに違う点は「 [旧帝大とは](https://kurodaschool.jp/study-guides/kyutei-towa/)」にまとめています。
+
 LINEで無料相談・登録1分
 
 ## 名古屋大学の配点を、答案と並べて確かめる
