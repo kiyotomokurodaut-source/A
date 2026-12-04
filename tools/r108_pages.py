@@ -401,7 +401,7 @@ ARTICLES = [
 # 表示は多いのにクリックがない（Search Console 11/4〜12/1）。検索語を題名の先頭に寄せる。
 RETITLE = {
     "study-guides/kyotsu-2027-yoso": {
-        "title": "共通テスト2027の難易度予想｜日程・科目と新課程2年目のポイント｜黒田塾",
+        "title": "共通テスト2027の難易度予想｜日程・科目と新課程3年目のポイント｜黒田塾",
         "desc": None,
     },
     "study-guides/naishin-tarinai": {
