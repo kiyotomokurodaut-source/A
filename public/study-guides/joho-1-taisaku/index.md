@@ -144,7 +144,7 @@ LINEで無料相談・登録1分
 - [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
-- [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)（共通テスト）
+- [旧帝大とは？7大学の一覧と入試の共通点・目指し方](https://kurodaschool.jp/study-guides/kyutei-towa/)（共通テスト）
 
 ## 関連する専門対策ページ
 

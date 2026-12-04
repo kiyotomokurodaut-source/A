@@ -130,3 +130,5 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 状況の近いページもあわせてご覧ください。 [浪人生専門対策。昨年の答案を分析し、今年の計画に変える。](https://kurodaschool.jp/specialty/ronin/)・ [共通テスト専門対策。科目ごとの目標点から、得点を設計する。](https://kurodaschool.jp/specialty/kyotsu-test/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+1日の時間割の例と、勉強時間を中身から決める方法は「 [浪人生の勉強時間](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)」にまとめています。

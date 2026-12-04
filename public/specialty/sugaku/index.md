@@ -129,6 +129,8 @@ LINEで無料相談・登録1分
 - [東大文系対策の塾](https://kurodaschool.jp/specialty/todai-bunkei/)
 - [東大文系の国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)
 
+文系数学の範囲（数学Ⅰ・A・Ⅱ・B・Cのどこまでが入試で出るか）と確かめ方は「 [文系数学の範囲はどこまで？](https://kurodaschool.jp/study-guides/bunkei-math-hani/)」にまとめています。
+
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。

@@ -2,7 +2,7 @@
 title: "総合型選抜で活動実績がないときの戦い方｜経験の棚卸し｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/"
 description: "総合型選抜を受けたいが、誇れる活動実績がない。実績は大会の賞だけではありません。日常の経験の棚卸しの方法、志望理由とのつなげ方、これから作れる実績の作り方を整理します。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 活動実績がないのではなく、言語化されていないだけのことが多い
@@ -86,9 +86,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
+- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)
 - [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)
-- [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)
+- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
 
 ## 関連する学習ガイド
 

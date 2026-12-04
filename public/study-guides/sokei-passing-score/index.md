@@ -84,7 +84,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)
 - [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
 - [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
+- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)
 
 ## 関連する学習ガイド
 

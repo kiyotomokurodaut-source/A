@@ -2,7 +2,7 @@
 title: "共通テスト数学の時間配分｜ⅠA・ⅡBCの70分の使い方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-math-time/"
 description: "共通テスト数学の時間配分を、数学Ⅰ・Aと数学Ⅱ・B・Cの両方について70分の配分の目安で整理します。科目ごとの詳しい配分表への入口と、2科目を通して解く練習の進め方、止まる判断の基準をまとめました。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト数学の時間配分は、科目ごとに70分の配分を先に決める
@@ -136,10 +136,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [文系数学の範囲はどこまで？共通テストと二次試験の出題範囲](https://kurodaschool.jp/study-guides/bunkei-math-hani/)（数学・共通テスト）
 - [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
 - [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
 - [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
-- [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
 
 ## 関連する学習ガイド
 

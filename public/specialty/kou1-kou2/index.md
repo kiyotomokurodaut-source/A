@@ -2,7 +2,7 @@
 title: "高1・高2の大学受験対策｜基礎固めと先取りの個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kou1-kou2/"
 description: "高1・高2の大学受験対策は、志望校の形式を知ったうえで英語・数学・国語の基礎を固めることが中心です。定期テストとの両立、評定の確保、推薦の選択肢を残す設計まで、東大卒講師が個別に計画します。"
-updated: "2026-11-30"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高1・高2専門対策。
@@ -168,9 +168,8 @@ LINEで無料相談・登録1分
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
 - [高3の1年間スケジュール](https://kurodaschool.jp/specialty/kou3-schedule/)
-- [通信制高校生の大学受験対策](https://kurodaschool.jp/specialty/tsushin-kou/)
-- [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)
 - [宅浪の大学受験対策](https://kurodaschool.jp/specialty/takuro/)
+- [中高一貫校生の大学受験対策](https://kurodaschool.jp/specialty/chukou-ikkan/)
 
 ## あわせて読む学習ガイド（無料）
 

@@ -2,7 +2,7 @@
 title: "関関同立の英語対策｜4大学の形式差と配分の決め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kankandoritsu-eigo/"
 description: "関関同立（関西大学・関西学院大学・同志社大学・立命館大学）の英語対策を、大学ごとの形式の確かめ方、長文と知識問題の配分、併願校間での過去問の回し方の順に整理します。"
-updated: "2026-11-29"
+updated: "2026-12-02"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立の英語は、4大学の形式の差から配分を決める

@@ -2,7 +2,7 @@
 title: "京大数学の対策｜記述答案の作り方と進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyodai-math/"
 description: "京都大学の数学対策を、方針の言語化から論証・場合分け・検算までの答案作成の手順、文系・理系での進め方の違い、過去問と添削の回し方の順に整理します。"
-updated: "2026-11-29"
+updated: "2026-12-02"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大数学は、答えより先に「答案の作り方」を決める

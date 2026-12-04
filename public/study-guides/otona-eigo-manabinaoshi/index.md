@@ -2,7 +2,7 @@
 title: "大人の英語学び直し｜社会人が仕事と両立して続ける進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/"
 description: "社会人が英語を勉強し直すときは、教材選びより先に「目的に合う入口」と「週の時間の置き方」を決めることが大切です。中学英語からの戻り方、TOEIC・英検へのつなげ方、独学と伴走支援の使い分けを整理します。"
-updated: "2026-11-29"
+updated: "2026-12-02"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大人の英語学び直し：目的に合う入口から、週の時間に落として続ける

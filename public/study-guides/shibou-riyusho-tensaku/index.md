@@ -2,7 +2,7 @@
 title: "志望理由書の添削の進め方｜何が直り、何度で仕上がるか｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/"
 description: "志望理由書の添削では、文章の上手さより「志望の筋・根拠・学びの計画」の3点が直ります。添削の進め方（提出→指摘→書き直し）、添削先の選び方、自分で点検する観点、単発添削の使い方を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 志望理由書の添削は、「書き直し」までが1セット

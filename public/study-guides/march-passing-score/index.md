@@ -91,7 +91,7 @@ MARCH受験を塾で対策する場合の指導内容・料金・塾の選び方
 
 - [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
 - [MARCHの受験科目](https://kurodaschool.jp/study-guides/march-exam-subjects/)
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
+- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)
 - [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)
 
 ## 関連する学習ガイド

@@ -2,7 +2,7 @@
 title: "受験コーチング塾の選び方｜管理の強さと面談頻度で見る｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/coaching-juku-erabikata/"
 description: "受験コーチング塾を選ぶときは、宣伝文句ではなく「何をどこまで管理するか」「面談の頻度と担当」「料金の内訳」で比べます。コーチング塾の仕組み、選び方の観点、契約前の確認リストを整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # コーチング塾は、「管理の中身」で選ぶ

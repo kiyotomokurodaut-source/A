@@ -2,12 +2,12 @@
 title: "共通テスト数学ⅡBCの時間配分｜70分の使い方と選択3項目｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-math-2bc/"
 description: "共通テスト数学Ⅱ・数学B・数学C（70分・100点）の時間配分と、4項目から3項目を選ぶ見極め方を整理します。2026年度平均54.52点の結果、2027年度の狙い目、選択ミスを防ぐ手順、失点防止までまとめました。"
-updated: "2026-12-03"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト数学Ⅱ・B・Cは、最初の3分で選択3項目を決めると70分が足りる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年12月3日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月29日
 
 共通テスト数学Ⅱ・数学B・数学Cは70分・100点で、数列・統計的な推測・ベクトル・平面上の曲線と複素数平面の4項目のうち3項目を選択して解答します。合計点が同じでも、選択の組み合わせで取りやすさは変わります。2026年度の平均点は54.52点で、前年より2.96点上がった年度でした。この記事では、選択3項目の決め方、70分の時間配分、2027年度の狙い目、選択ミスと計算ミスを防ぐ手順を整理します。
 
@@ -145,9 +145,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [共通テスト数学の時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-time/)（数学・共通テスト）
+- [文系数学の範囲はどこまで？共通テストと二次試験の出題範囲](https://kurodaschool.jp/study-guides/bunkei-math-hani/)（数学・共通テスト）
 - [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
 - [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 
 ## 関連する学習ガイド
 

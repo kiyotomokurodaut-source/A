@@ -154,6 +154,8 @@ LINEで無料相談・登録1分
 - [再受験・社会人の大学受験専門対策](https://kurodaschool.jp/specialty/saijuken/)
 - [仮面浪人・在学中の再受験](https://kurodaschool.jp/specialty/kamen-ronin/)
 
+旧帝大の7大学の一覧と、入試の共通点・大学ごとに違う点は「 [旧帝大とは](https://kurodaschool.jp/study-guides/kyutei-towa/)」にまとめています。
+
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。

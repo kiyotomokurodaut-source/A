@@ -2,7 +2,7 @@
 title: "早慶対策の塾の選び方｜比べる5つの項目｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/sokei-juku-choosing/"
 description: "早稲田・慶應対策の塾をどう選ぶかを、学部ごとの出題形式への対応、答案添削、併願計画、授業形態、料金の5項目で整理します。体験授業で確かめることもまとめます。"
-updated: "2026-11-29"
+updated: "2026-12-02"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早慶対策の塾は、学部ごとの形式と答案を見てくれるかで選ぶ

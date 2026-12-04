@@ -88,8 +88,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（記述）
 - [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述）
+- [旧帝大とは？7大学の一覧と入試の共通点・目指し方](https://kurodaschool.jp/study-guides/kyutei-towa/)（記述）
 - [京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（記述）
-- [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)（記述）
 
 ## 関連する学習ガイド
 

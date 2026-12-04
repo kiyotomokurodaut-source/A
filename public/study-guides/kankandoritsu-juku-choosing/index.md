@@ -2,7 +2,7 @@
 title: "関関同立対策の塾の選び方｜比べる5つの項目｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kankandoritsu-juku-choosing/"
 description: "関西大学・関西学院大学・同志社大学・立命館大学の対策塾をどう選ぶかを、出題形式への対応、答案添削、併願と日程の計画、授業形態、料金の5項目で整理します。"
-updated: "2026-11-29"
+updated: "2026-12-02"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立対策の塾は、4大学の形式の違いを扱うかで選ぶ

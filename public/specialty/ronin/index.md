@@ -126,6 +126,8 @@ LINEで無料相談・登録1分
 
 - [医学部受験の分担型対策](https://kurodaschool.jp/specialty/igakubu-buntan/)
 
+1日の時間割の例と、勉強時間を中身から決める方法は「 [浪人生の勉強時間](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)」にまとめています。
+
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。
