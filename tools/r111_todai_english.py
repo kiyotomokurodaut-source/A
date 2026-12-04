@@ -259,6 +259,8 @@ def apply(s: str) -> str:
         ob = new.find("</section>", new.find('<h3>やめたほうがよい解き方</h3>', oa) if '<h3>やめたほうがよい解き方</h3>' in new[oa:oa+20000] else oa) + len("</section>")
         if new[oa:ob] != ORDER:
             new = new[:oa] + ORDER + new[ob:]
+    # 英作文の助言（理由は一つに絞る）と失点表をそろえる
+    new = new.replace("<td>日本語段階で理由が2つあるか</td>", "<td>日本語の段階で理由と具体例がそろっているか</td>")
     # 各論のリンクを広げる
     new = new.replace(
         '<p><a href="/study-guides/todai-english-summary/">要約対策</a> ／ <a href="/study-guides/todai-english-writing/">英作文対策</a> ／ <a href="/study-guides/todai-listening/">リスニング対策</a></p>',
