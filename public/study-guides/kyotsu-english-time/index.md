@@ -2,12 +2,12 @@
 title: "共通テスト英語の時間配分｜80分で時間が足りない原因｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-english-time/"
 description: "共通テスト（共テ）英語リーディングが80分で終わらない原因を、語彙・一文の理解・情報の探し方・選択肢・時間配分に分けて整理。大問別の目標時間と終わっていたい時刻、時間が余るときの見直しの使い方まで、自作3問と復習シートつきで示します。"
-updated: "2026-12-04"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト英語の時間配分：80分で足りないときは、配分を先に決めて止まる作業を分ける
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年11月29日
 
 「最後まで読み終わらない」を、単語・一文の理解・情報の探し方・選択肢の判断・時間配分に分けて確認します。時間を追加すると解けるのか、追加しても分からないのかで、次の練習は変わります。このページでは短い自作問題と時間記録で、復習する作業を具体化します。
 
@@ -207,10 +207,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大英語対策の全体像](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・計画）
 - [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
 - [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）
+- [東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語）
 
 ## 関連する専門対策ページ
 

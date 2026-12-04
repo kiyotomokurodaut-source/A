@@ -2,12 +2,12 @@
 title: "東大リスニングは何分から？時間と対策・聞こえない原因4つ｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/todai-listening/"
 description: "東大英語のリスニングは約30分。2026年度は大学の通知で14時45分頃〜15時15分頃と案内されています。時間帯の確認、先読みとメモの型、「聞こえない」原因4種類の直し方と復習手順を解説。"
-updated: "2026-12-04"
+updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大リスニングの対策は、「聞こえない」を4種類に分けて復習する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年11月29日
 
 「リスニングが苦手」という一言では、次の練習が決まりません。同じ誤答でも、音が聞こえなかったのか、意味は分かったが保持できなかったのかで、復習は変わります。
 
@@ -167,7 +167,7 @@ LINEで無料相談・登録1分
 - [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・東大）
 - [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
 - [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語・東大）
-- [東大英語対策の全体像](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・東大）
+- [東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・東大）
 
 ## 関連する専門対策ページ
 
