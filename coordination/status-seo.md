@@ -2277,3 +2277,14 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
 - r124 がトップページの JSON-LD `dateModified` だけ 2026-12-05 に上げ、`last-modified` meta が 2026-11-30 のままだったため（深掘り監査 #115 の FAIL 1件）、meta を 2026-12-05 に揃えた。
 - 追補後の検証: build 689 URL・690ページ・689MD・feed 418／seo_guard errors 0／validate 690ページ／aio **PASS 81 / WARN 1 / FAIL 0**／deep **PASS 57 / WARN 5 / FAIL 0**／s58 FAIL 0／s59 FAIL 0／s61 未適用0／origin 側のページ消失 0。
 
+
+# d115〜d117（2026-12-05 2026-12-05 16:12 JST 時点・ローカルのみ・未push）
+
+ブランチ `d118`（`deb6ac78`）＝ origin/main `722f40b9` の上に再構成。第63弾・r124 と重なる部分は外した。
+
+- d115: 単独の大学・学部の専門対策ページ 40本の題名「〇〇大学の専門対策｜」→「〇〇大学対策の塾｜」（大学別の塾ページが別にある京大・九州・東北と、題名に塾を含む早稲田本体・上智・慶應は除外）。`/daigaku-juken/online/` を「大学受験のオンライン塾｜…」。大学群の塾ページ（第63弾の担当）と塾リンクの向け先には触れない（s63_pages.py の LEFTOVER パターンを壊さないため）。
+- d116: `/futoko/`（不登校の子のオンライン個別指導）と `/hattatsu/`（発達障害・グレーゾーンの子の学習支援）を新設。診断・療育・医療的助言はしないと明記。既存13ページ＋トップ＋サイトマップから導線。
+- d117: 大学・官公庁リンクのない学習ガイド 138本に「公的な情報源」1行（サイト内で既出の公式URLのみ）。d114 #46 強へ（なし 11/215）。
+- 検証: build 691 URL・692ページ／seo_guard errors 0／validate 692／aio PASS 81 WARN 1 FAIL 0／deep PASS 57 WARN 5 FAIL 0／s58・s59 FAIL 0／s61・s63 --check 差分なし／削除ファイル 0。d114: 強78・弱4（#39 /junior-high-exam/ FAQ表示1/LD5 は r124 由来、#70 GBP、#72 contact にメールなし、#75 llms.txt）。
+- 実測順位（Yahoo、ログインなし、広告除く）: MARCH 塾 約19位／塾 とりあえず 2位／早慶 塾・東大 塾 30位圏外／オンライン塾 大学受験 20位圏外。詳細は /mnt/project-files/kuroda-juku-seo/ranking-2026-12-05/README.md
+- 注意: `tools/r101_line_markers.py` は引数なしだと適用される（472ページ書き換え）。確認は `--check`。
