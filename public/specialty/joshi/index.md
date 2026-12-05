@@ -92,6 +92,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 女子大は、一般と推薦の対策を並べて比べる
+
+女子大の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [津田塾大学の専門対策](https://kurodaschool.jp/specialty/tsuda/)、 [東京女子大学の専門対策](https://kurodaschool.jp/specialty/tokyo-joshi/)、 [日本女子大学の専門対策](https://kurodaschool.jp/specialty/nihon-joshi/)、 [津田塾大学の推薦対策](https://kurodaschool.jp/specialty/tsuda-suisen/)、 [東京女子大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-joshi-suisen/)、 [日本女子大学の推薦対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 女子大対策についてよくある質問
 
 津田塾・東京女子・日本女子で対策はどう違いますか？

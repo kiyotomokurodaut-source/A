@@ -112,6 +112,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 国公立大学は、一般と推薦の対策を並べて比べる
+
+国公立大学の推薦対策は、一般選抜の対策と切り離さず、志望校どうしの条件を並べて比べることが結論です。推薦の条件は大学・学部で異なるため、このページの大学だけでなく、他の国公立大学の一般・推薦ページも併願設計の参考として確認してください。
+
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 横浜国立の対策についてよくある質問
 
 横国大の学校推薦型選抜と総合型選抜はどう違いますか？

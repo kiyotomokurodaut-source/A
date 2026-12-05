@@ -112,6 +112,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 単独大学は、一般と推薦の対策を並べて比べる
+
+その他単独大学の推薦対策は、一般選抜の対策と切り離さず、志望校どうしの条件を並べて比べることが結論です。推薦の条件は大学・学部で異なるため、このページの大学だけでなく、他の各大学の一般・推薦ページも併願設計の参考として確認してください。
+
+関連する対策ページは [獨協大学の専門対策](https://kurodaschool.jp/specialty/dokkyo/)、 [国際基督教大学の専門対策](https://kurodaschool.jp/specialty/icu/)、 [東京理科大学の専門対策](https://kurodaschool.jp/specialty/tokyo-rika/)、 [東京学芸大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)、 [お茶の水女子大学の専門対策](https://kurodaschool.jp/specialty/ochanomizu/)、 [獨協大学の推薦対策](https://kurodaschool.jp/specialty/dokkyo-suisen/)、 [東京理科大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-rika-suisen/)、 [東京学芸大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/)、 [お茶の水女子大学の推薦対策](https://kurodaschool.jp/specialty/ochanomizu-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## ICUの対策についてよくある質問
 
 国際基督教大学の総合型選抜と学校推薦型選抜はどう違いますか？

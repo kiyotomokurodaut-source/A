@@ -134,6 +134,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 転塾と塾をやめる判断は、理由・時期・次の選択肢を分けて決める
+
+転塾は、やめる理由・やめる時期・伝え方・次の塾の選び方を分けて決めると失敗が減ります。 退塾の手続きや期限は塾ごとに異なるため、契約書と規約での確認が前提です。
+
+関連する論点は [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 転塾についてよくある質問
 
 転塾すべきか迷っています。相談できますか？

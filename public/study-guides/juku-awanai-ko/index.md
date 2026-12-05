@@ -140,6 +140,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+## 転塾と塾をやめる判断は、理由・時期・次の選択肢を分けて決める
+
+子どもに塾が合わない場合は、保護者側で理由を整理し、やめる時期と次の選択肢を先に用意すると話し合いが進みます。 退塾の手続きや期限は塾ごとに異なるため、契約書と規約での確認が前提です。
+
+関連する論点は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 塾が合わない子のタイプ別の合わせ方についてよくある質問
 
 塾が合わない子は、どう見分ければよいですか？

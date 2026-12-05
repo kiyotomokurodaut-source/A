@@ -276,6 +276,12 @@ LINEで無料相談・登録1分
 
 この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [東京理科大学の推薦・総合型対策](https://kurodaschool.jp/suisen/tokyo-rika/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/suisen/keio/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)もあわせてご覧ください。
 
+## 単独大学は、一般と推薦の対策を並べて比べる
+
+その他単独大学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [獨協大学の専門対策](https://kurodaschool.jp/specialty/dokkyo/)、 [国際基督教大学の専門対策](https://kurodaschool.jp/specialty/icu/)、 [東京学芸大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)、 [お茶の水女子大学の専門対策](https://kurodaschool.jp/specialty/ochanomizu/)、 [獨協大学の推薦対策](https://kurodaschool.jp/specialty/dokkyo-suisen/)、 [国際基督教大学の推薦対策](https://kurodaschool.jp/specialty/icu-suisen/)、 [東京理科大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-rika-suisen/)、 [東京学芸大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/)、 [お茶の水女子大学の推薦対策](https://kurodaschool.jp/specialty/ochanomizu-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 東京理科大対策についてよくある質問
 
 東京理科大学の2027年度一般選抜は、どんな方式がありますか？

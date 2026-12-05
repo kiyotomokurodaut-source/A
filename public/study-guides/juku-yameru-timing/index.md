@@ -192,6 +192,12 @@ LINEで無料相談・登録1分
 
 辞めるのではなく移る場合の時期と手順は [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)にまとめています。
 
+## 転塾と塾をやめる判断は、理由・時期・次の選択肢を分けて決める
+
+やめる時期は、理由の切り分けと次の受け皿を決めてから逆算すると、空白期間を作らずに済みます。 退塾の手続きや期限は塾ごとに異なるため、契約書と規約での確認が前提です。
+
+関連する論点は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 塾を辞めるタイミングについてよくある質問
 
 塾を辞めるなら、学年の変わり目まで待つべきですか？

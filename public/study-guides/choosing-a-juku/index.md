@@ -2,12 +2,12 @@
 title: "塾の選び方｜集団塾・個別指導・家庭教師・学習管理を比較｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/choosing-a-juku/"
 description: "塾選びで見るべき項目を、集団塾・個別指導・家庭教師・学習管理の違いから整理。料金、担当者、授業外の支援、体験授業での質問を比較表とチェック項目で確認できます。"
-updated: "2026-11-29"
+updated: "2026-12-05"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾の選び方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月15日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月15日 ｜ 更新日：2026年12月5日
 
 「有名だから」「合格実績が多いから」だけでは、自分に必要な支援が受けられるかは分かりません。まず、今の勉強のどこで止まっているかを整理し、それを解決する仕組みがある塾を比較します。
 
@@ -17,7 +17,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 集団・個別・家庭教師・学習管理は、進度・質問・計画のどれを任せるかで比べる
 - 体験授業と面談では、答案の見方と計画の調整方法を具体的に質問する
 
-黒田塾の学習ガイド｜公開日：2026年9月15日 ｜ 更新日：2026年11月27日 ｜ [指導担当：黒田清友](https://kurodaschool.jp/about/)
+黒田塾の学習ガイド｜公開日：2026年9月15日 ｜ 更新日：2026年12月5日 ｜ [指導担当：黒田清友](https://kurodaschool.jp/about/)
 
 最初に確認するのは、授業の分かりやすさだけではありません。理解・演習・復習・計画のどこに課題があり、誰が、どの頻度でそこを支えるのかを確かめます。
 
@@ -126,6 +126,16 @@ LINEで無料相談・登録1分
 個別指導で上がらないときの点検は [個別指導で成績が上がらないとき](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)にまとめています。
 
 体験授業で聞く12の質問と、面談の服装・断り方の例文は [体験授業で聞くこと](https://kurodaschool.jp/hikaku/taiken-jugyo/)、中学生の選び方は [中学生の塾の選び方](https://kurodaschool.jp/hikaku/erabikata-chugakusei/)にまとめています。
+
+## 転塾と塾をやめる判断は、理由・時期・次の選択肢を分けて決める
+
+塾選びは、転塾を考えている場合も同じで、合わない理由を基準に変えて比べると選び直しが具体的になります。 退塾の手続きや期限は塾ごとに異なるため、契約書と規約での確認が前提です。
+
+関連する論点は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## まだ「とりあえず」の段階なら、探し始めの整理から
+
+塾の選び方を比べる前に、探し始めの段階で決めることを整理しておくと、候補の比較がぶれません。塾探しを始めたばかりの段階では、志望校や科目を全部決める必要はなく、目的・科目・予算の3つを置くところから始められます。探し始めの順番と、相談や体験で確認する項目は「 [「とりあえず塾」を探し始めたら](https://kurodaschool.jp/study-guides/juku-toriaezu/)」にまとめています。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## よくある質問
 

@@ -202,6 +202,12 @@ LINEで無料相談・登録1分
 
 早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、早慶全体の選び方は「 [早慶対策の塾選び](https://kurodaschool.jp/specialty/sokei-juku/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」、個別では「 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)」「 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)」「 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)」「 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)」「 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## 早慶上智は、一般と推薦の対策を並べて比べる
+
+早慶上智の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)、 [上智大学の専門対策](https://kurodaschool.jp/specialty/sophia/)、 [早稲田大学の推薦対策](https://kurodaschool.jp/specialty/waseda-suisen/)、 [慶應義塾大学の推薦対策](https://kurodaschool.jp/specialty/keio-suisen/)、 [上智大学の推薦対策](https://kurodaschool.jp/specialty/sophia-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 慶應対策についてよくある質問
 
 小論文の添削だけを集中的にお願いできますか？

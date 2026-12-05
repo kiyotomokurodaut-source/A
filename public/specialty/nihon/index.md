@@ -96,6 +96,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 日東駒専は、一般と推薦の対策を並べて比べる
+
+日東駒専の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [日東駒専の専門対策ハブ](https://kurodaschool.jp/specialty/nitto-komasen/)、 [東洋大学の専門対策](https://kurodaschool.jp/specialty/toyo/)、 [駒澤大学の専門対策](https://kurodaschool.jp/specialty/komazawa/)、 [専修大学の専門対策](https://kurodaschool.jp/specialty/senshu/)、 [日本大学の推薦対策](https://kurodaschool.jp/specialty/nihon-suisen/)、 [東洋大学の推薦対策](https://kurodaschool.jp/specialty/toyo-suisen/)、 [駒澤大学の推薦対策](https://kurodaschool.jp/specialty/komazawa-suisen/)、 [専修大学の推薦対策](https://kurodaschool.jp/specialty/senshu-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 日本大学専門対策についてよくある質問
 
 学部がまだ決まっていません。大丈夫ですか？

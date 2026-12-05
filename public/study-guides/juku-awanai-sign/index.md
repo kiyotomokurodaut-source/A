@@ -204,6 +204,12 @@ LINEで無料相談・登録1分
 
 サインが出たあと、タイプ別にどう合わせるかは [塾が合わない子のタイプ別の合わせ方](https://kurodaschool.jp/study-guides/juku-awanai-ko/)で扱っています。
 
+## 転塾と塾をやめる判断は、理由・時期・次の選択肢を分けて決める
+
+塾が合わないサインが見えたら、やめる判断の前に、時期・伝え方・次の塾の選び方まで一続きで確認してください。 退塾の手続きや期限は塾ごとに異なるため、契約書と規約での確認が前提です。
+
+関連する論点は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 塾が合わないサインについてよくある質問
 
 塾が合わないサインは、どこを見れば分かりますか？

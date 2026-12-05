@@ -170,6 +170,12 @@ LINEで無料相談・登録1分
 
 個別指導で上がらないまま、辞めるか迷っている場合は [個別指導で成績が上がらないとき](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)が、5つの数字での点検と判断の順番を扱っています。
 
+## 転塾と塾をやめる判断は、理由・時期・次の選択肢を分けて決める
+
+塾をやめたい気持ちは、合わないサインの確認、やめる時期、伝え方、次の選択肢を分けて整理すると判断できます。 退塾の手続きや期限は塾ごとに異なるため、契約書と規約での確認が前提です。
+
+関連する論点は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## よくある質問
 
 ### 塾をやめたいと思ったら、まず何をすればいいですか？
