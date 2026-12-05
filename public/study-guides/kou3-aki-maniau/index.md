@@ -159,6 +159,8 @@ LINEで無料相談・登録1分
 
 夏（7〜8月）からの設計は [高3の夏から間に合う条件](https://kurodaschool.jp/daigaku-juken/ko3-natsu/)、1年の計画の作り方は [大学受験の学習計画の立て方](https://kurodaschool.jp/daigaku-juken/keikaku/)で扱っています。
 
+公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## 高3の秋から始める受験についてよくある質問
 
 高3の秋からでも、成績は上がりますか？

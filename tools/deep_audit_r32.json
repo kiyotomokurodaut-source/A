@@ -1,8 +1,8 @@
 {
   "label": "",
   "generated_at": "2026-12-05",
-  "total_pages": 690,
-  "indexable_pages": 689,
+  "total_pages": 692,
+  "indexable_pages": 691,
   "total_checks": 62,
   "summary": {
     "PASS": 57,
@@ -78,7 +78,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/690（）",
+      "detail": "未使用CSSのあるページ 0/692（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -263,7 +263,7 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "WARN",
-      "detail": "2本未満 4/689",
+      "detail": "2本未満 4/691",
       "samples": [
         "/study-guides/chugaku-koritsu-ikkan/ (1)",
         "/study-guides/kankandoritsu-eigo/ (1)",
@@ -319,10 +319,9 @@
       "id": 125,
       "name": "学習ガイド本文 3,000字以上",
       "status": "WARN",
-      "detail": "不足 2/215",
+      "detail": "不足 1/215",
       "samples": [
-        "/study-guides/keio-keizai-a/ (2990字)",
-        "/study-guides/keio-sho-a/ (2910字)"
+        "/study-guides/keio-sho-a/ (2959字)"
       ],
       "note": ""
     },
@@ -349,13 +348,13 @@
       "id": 1271,
       "name": "公的・学術の一次情報を引くガイドが10本以上",
       "status": "PASS",
-      "detail": "公式参照あり 64/215本",
+      "detail": "公式参照あり 202/215本",
       "samples": [
-        "/study-guides/chireki-ronjutsu-tensaku/",
-        "/study-guides/chugaku-juku-follow/",
-        "/study-guides/chugaku-juku-hiyo/",
-        "/study-guides/chugaku-juku-itsukara/",
-        "/study-guides/chugaku-shou6-aki-nobinai/"
+        "/study-guides/12gatsu-kara/",
+        "/study-guides/akabon-kakomon-tsukaikata/",
+        "/study-guides/benkyou-shuukan/",
+        "/study-guides/bunkei-math-hani/",
+        "/study-guides/careless-mistake/"
       ],
       "note": ""
     },
@@ -436,7 +435,7 @@
       "id": 136,
       "name": "Article の必須6プロパティ",
       "status": "PASS",
-      "detail": "418記事中 不足 0件",
+      "detail": "420記事中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -481,7 +480,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "688行中 説明なし 0件",
+      "detail": "690行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -490,7 +489,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/689",
+      "detail": "未収録 0/691",
       "samples": [],
       "note": ""
     },
@@ -544,7 +543,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "689/689ページ",
+      "detail": "691/691ページ",
       "samples": [],
       "note": ""
     },

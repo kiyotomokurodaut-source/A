@@ -155,6 +155,8 @@ LINEで無料相談・登録1分
 
 結果票の数字を、次の計画に戻す手順は [模試の結果の見方](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)にまとめています。
 
+公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 ### E判定が出たら、志望校をすぐ下げるべきですか？

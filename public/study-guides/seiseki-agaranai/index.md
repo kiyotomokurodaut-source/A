@@ -107,6 +107,8 @@ LINEで無料相談・登録1分
 
 塾に通っている前提で、効果を5つの数字で測る方法は [塾に行っても成績が上がらないとき](https://kurodaschool.jp/study-guides/juku-ittemo-nobinai/)にまとめています。
 
+公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 勉強時間は十分なのに成績が上がりません。なぜですか？

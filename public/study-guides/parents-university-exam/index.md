@@ -90,6 +90,8 @@ LINEで無料相談・登録1分
 
 親ができることを4つに絞り、分担とストレスの分け方をまとめたものは [受験で親ができること](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)にあります。
 
+公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 ### 保護者は、毎日勉強時間を確認した方がよいですか？

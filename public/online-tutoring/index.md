@@ -148,6 +148,8 @@ The report that the students prepared was longer than we expected.
 
 [英語長文が読めない原因を、例題6問で確認する](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
 
+不登校や、発達障害・グレーゾーンの子の学習支援も行っています。 [不登校の子のオンライン個別指導](https://kurodaschool.jp/futoko/)・ [発達障害・グレーゾーンの子の学習支援](https://kurodaschool.jp/hattatsu/)をご覧ください。
+
 ## オンライン個別指導についてよくある質問
 
 オンラインだけで、成績は上がりますか？

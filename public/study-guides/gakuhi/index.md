@@ -214,6 +214,8 @@ LINEで無料相談・登録1分
 
 塾代に使える制度の種類と、自治体の窓口で確かめる手順は [塾の助成金と兄弟割引](https://kurodaschool.jp/hikaku/joseikin/)にまとめています。
 
+公的な情報源： [文部科学省「令和5年度子供の学習費調査」](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00002.html)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## 大学受験の学費についてよくある質問
 
 国公立大学の学費は、4年間でいくらですか？

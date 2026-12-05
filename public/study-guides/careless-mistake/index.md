@@ -101,6 +101,8 @@ LINEで無料相談・登録1分
 
 解き直しの型（印の3種類と3層）は [復習ができない子](https://kurodaschool.jp/study-guides/fukushuu-dekinai/)にまとめています。
 
+公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 ケアレスミスは、どのくらいまで減らせますか？

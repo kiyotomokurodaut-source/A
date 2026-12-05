@@ -72,6 +72,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 書類は「 [志望理由書の例文の読み方](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)」と「 [志望理由書の添削](https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/)」、評定は「 [評定平均の上げ方と計算](https://kurodaschool.jp/study-guides/hyotei-heikin/)」、選考は「 [校内選考の基準と通らない場合](https://kurodaschool.jp/study-guides/kounai-senko/)」で振り返り、切り替えの順番を決めてください。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 ### 推薦で不合格になったら、もうその大学は受けられませんか？

@@ -115,6 +115,8 @@ LINEで無料相談・登録1分
 
 12月から始める場合の6週間の組み方は [大学受験を12月から始める](https://kurodaschool.jp/study-guides/12gatsu-kara/)、高3の秋の判断は [高3の秋から間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-maniau/)にまとめています。
 
+公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 ### 高3の秋から始めても間に合いますか？

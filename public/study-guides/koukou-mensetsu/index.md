@@ -206,6 +206,8 @@ LINEで無料相談・登録1分
 
 志望理由書との整合と60秒の型は [面接の勉強法](https://kurodaschool.jp/subject/mensetsu/)で扱っています。
 
+公的な情報源： [東京都教育委員会 都立高校入試（公式）](https://www.kyoiku.metro.tokyo.lg.jp/admission/high_school/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## 高校受験の面接対策についてよくある質問
 
 高校受験の面接は、どのくらい配点がありますか？

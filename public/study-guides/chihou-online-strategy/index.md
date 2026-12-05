@@ -235,3 +235,5 @@ LINEで無料相談・登録1分
 30分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=study-guides-chihou-online-strategy&source=site#consultation-flow)
+
+公的な情報源： [東京大学 入学案内（公式）](https://www.u-tokyo.ac.jp/ja/admissions/)・ [京都大学 入試・高大連携（公式）](https://www.kyoto-u.ac.jp/ja/admissions)（制度・日程・配点は、必ず最新の公表資料で確認してください）

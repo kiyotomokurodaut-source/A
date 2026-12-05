@@ -90,6 +90,8 @@ LINEで無料相談・登録1分
 
 内申とテストの関係から5教科の配分を見直す手順は [中学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)で扱っています。
 
+公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [東京都教育委員会 都立高校入試（公式）](https://www.kyoiku.metro.tokyo.lg.jp/admission/high_school/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 ### 定期テスト前は、受験勉強を止めてもいいですか？

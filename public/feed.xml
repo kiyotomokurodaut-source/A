@@ -10,6 +10,24 @@
     <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kurodaschool.jp/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>発達障害・グレーゾーンの子の学習支援｜オンライン個別指導｜黒田塾</title>
+      <link>https://kurodaschool.jp/hattatsu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/hattatsu/</guid>
+      <description>発達障害やグレーゾーンと言われた子の勉強を、東大卒の代表がオンライン1対1で担当します。1問を小さく分ける、指示を文章で残すなど、その子の学び方に合わせた進め方と、相談で決めること、料金を整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[「集団の塾では授業についていけない」「説明を聞くだけでは頭に残らない」「宿題の量が多いと手が止まる」。こうした悩みは、本人の努力不足ではなく、学び方と教え方が合っていないことから起きている場合があります。]]></content:encoded>
+    </item>
+    <item>
+      <title>不登校の子のオンライン個別指導｜小中高・テキストだけでも｜黒田塾</title>
+      <link>https://kurodaschool.jp/futoko/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/futoko/</guid>
+      <description>不登校の小学生・中学生・高校生の勉強を、東大卒の代表がオンライン1対1で担当します。通話が難しい時期はテキストだけで進められます。再開の順番、出席扱いの確認先、進学までの道筋、料金を整理します。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[不登校の相談で多いのは「勉強が遅れていくのが心配」「塾に通える状態ではない」という声です。家から出られない時期でも、勉強は家で再開できます。]]></content:encoded>
+    </item>
+    <item>
       <title>大学受験を塾なしで進める｜7類型の判断と独学の限界｜黒田塾</title>
       <link>https://kurodaschool.jp/daigaku-juken/juku-nashi/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/daigaku-juken/juku-nashi/</guid>
@@ -1846,11 +1864,11 @@
       <content:encoded><![CDATA[「浪人するか迷っています」という相談は、2月の不合格のあとに集中します。浪人そのものより、1年で何を直すのかを決められるかが結果を分けます。]]></content:encoded>
     </item>
     <item>
-      <title>大学受験をオンラインで完結させる｜週の設計｜黒田塾</title>
+      <title>大学受験のオンライン塾｜自宅で完結させる週の設計｜黒田塾</title>
       <link>https://kurodaschool.jp/daigaku-juken/online/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/daigaku-juken/online/</guid>
       <description>大学受験をオンラインで完結させるには、自宅の環境と週の型が必要です。ライブ個別・映像・自習の3形態、映像授業が続かない理由、つまずきの検知、費用を東大教育学部卒が整理します。</description>
-      <category>学習ガイド</category>
+      <category>塾・指導の選び方</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[「大学受験をオンラインだけで進められますか」という相談は、地方在住や部活の強い高校の家庭から増えています。進められますが、条件があります。]]></content:encoded>
     </item>

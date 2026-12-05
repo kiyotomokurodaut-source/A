@@ -138,6 +138,8 @@ LINEで無料相談・登録1分
 
 結果票をどの順で読むかは [模試の結果の見方](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)にまとめています。
 
+公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 ### 模試の結果が悪かったとき、まず何をすればよいですか？

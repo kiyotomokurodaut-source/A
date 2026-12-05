@@ -63,7 +63,7 @@ AO = "https://www.univ.gakushuin.ac.jp/admissions/faculty-exam/ao/"
 ICR = "https://www.univ.gakushuin.ac.jp/academics/icr/"
 
 OLD_TITLE = "学習院大学の専門対策｜個別指導と受験計画｜黒田塾"
-NEW_TITLE = "学習院大学の専門対策｜コア・プラス・共テ利用の配点"
+NEW_TITLE = "学習院大学対策の塾｜コア・プラス・共テ利用の配点"
 OLD_DESC = (
     "学習院大学の受験対策は、学部ごとに異なる出題と配点を確認し、科目ごとの目標点を"
     "合計点から逆算することが中心です。東大卒講師が答案と計画を直接確認し、"

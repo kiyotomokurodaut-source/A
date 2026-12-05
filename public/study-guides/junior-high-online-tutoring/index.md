@@ -114,6 +114,8 @@ LINEで無料相談・登録1分
 
 高校受験の中学生の学習管理は [高校受験の塾の費用](https://kurodaschool.jp/study-guides/koukou-juku-hiyo/)・ [高校受験の内申が足りないとき](https://kurodaschool.jp/study-guides/koukou-naishin/)・ [中3の秋に伸びないとき](https://kurodaschool.jp/study-guides/koukou-chu3-aki/)にまとめています。
 
+公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 ### 集団塾に通いながら、オンライン個別指導を併用できますか？

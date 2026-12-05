@@ -204,6 +204,8 @@ LINEで無料相談・登録1分
 
 オンラインのデメリットを5つの領域に分け、契約前に確かめる7項目は [オンライン塾のデメリット](https://kurodaschool.jp/hikaku/online-demerit/)で扱っています。
 
+公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## 塾のオンラインと対面の比較についてよくある質問
 
 オンライン塾は、対面より成績が上がりにくいですか？

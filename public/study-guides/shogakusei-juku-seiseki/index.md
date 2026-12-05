@@ -149,6 +149,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 中学生の場合の見分け方（定期テスト・実力テスト・内申）は [中学生で塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)にまとめています。
 
+公的な情報源： [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## 小学生の塾の成績についてよくある質問
 
 小学生で塾の成績が上がらないのは、なぜですか？

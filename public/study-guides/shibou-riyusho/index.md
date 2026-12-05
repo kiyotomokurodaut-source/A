@@ -181,6 +181,8 @@ LINEで無料相談・登録1分
 
 夢を大きく書こうとするより、興味を持ったきっかけと、授業や学びで確かめたいことをつなぐ形が書きやすくなります。例文の使い方は「 [志望理由書の例文](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)」、直し方は「 [志望理由書の添削](https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 志望理由書は、何文字くらい書けばいいですか？

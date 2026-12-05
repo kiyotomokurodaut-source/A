@@ -95,6 +95,8 @@ LINEで無料相談・登録1分
 
 生活から立て直す順番は [中学生の勉強のやる気が出ないとき](https://kurodaschool.jp/study-guides/chuugakusei-yaruki/)、毎日の型は [勉強の習慣がつかないとき](https://kurodaschool.jp/study-guides/benkyou-shuukan/)にまとめています。
 
+公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 緊張で本番に実力が出せないのが心配です。

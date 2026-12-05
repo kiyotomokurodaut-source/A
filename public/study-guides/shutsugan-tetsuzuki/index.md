@@ -100,6 +100,8 @@ LINEで無料相談・登録1分
 
 出願の時期を1年で見渡すには [高3の年間スケジュール](https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/)（共通テスト出願9月15日〜10月2日、国公立出願1月25日〜2月3日）をあわせてご覧ください。
 
+公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 調査書は何通必要ですか？

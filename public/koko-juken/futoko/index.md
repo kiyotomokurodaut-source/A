@@ -151,6 +151,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 大学受験の段階で、出願資格・調査書・推薦の校内選考を確かめる手順は [不登校から大学受験するとき](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)にまとめています。
 
+不登校や、発達障害・グレーゾーンの子の学習支援も行っています。 [不登校の子のオンライン個別指導](https://kurodaschool.jp/futoko/)・ [発達障害・グレーゾーンの子の学習支援](https://kurodaschool.jp/hattatsu/)をご覧ください。
+
 ## 不登校からの高校受験についてよくある質問
 
 不登校でも高校受験はできますか？

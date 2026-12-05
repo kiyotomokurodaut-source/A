@@ -172,6 +172,8 @@ LINEで無料相談・登録1分
 
 学年・回数・期間から初年度の総額を出す計算と、形態別に同じ条件で並べる表は [オンライン個別指導の料金](https://kurodaschool.jp/hikaku/online-ryoukin/)で扱っています。
 
+公的な情報源： [文部科学省「令和5年度子供の学習費調査」](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00002.html)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## オンライン個別指導の料金についてよくある質問
 
 オンライン個別指導の料金相場は、月額いくらですか？

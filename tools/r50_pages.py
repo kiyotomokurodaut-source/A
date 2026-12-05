@@ -38,7 +38,7 @@ SITE = R.SITE
 TODAY = R.TODAY
 
 TSUKUBA = "/specialty/tsukuba/"
-TSUKUBA_TITLE = "筑波大学の専門対策｜2027年度の総合選抜と配点｜黒田塾"
+TSUKUBA_TITLE = "筑波大学対策の塾｜2027年度の総合選抜と配点｜黒田塾"
 TSUKUBA_DESC = (
     "筑波大学の2027年度一般選抜を、公式の学生募集要項から整理。総合選抜403人と"
     "学類・専門学群選抜901人、25学類の共通テストと個別の配点、前期の科目、"

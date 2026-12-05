@@ -151,6 +151,8 @@ LINEで無料相談・登録1分
 
 入る前に確かめる項目（目的・科目・予算・体験授業で聞くこと）は [入塾前に確かめる5つ](https://kurodaschool.jp/nantonaku/toriaezu/)にまとめています。塾を変えるか続けるかの判断は [塾をやめたいときの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)も参考にしてください。
 
+公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 ### 塾に入るかどうか自体、まだ決めていません。相談してもいいですか？

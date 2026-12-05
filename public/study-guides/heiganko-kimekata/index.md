@@ -120,6 +120,8 @@ LINEで無料相談・登録1分
 
 併願校を決めたあとの1年の流れは [高3の年間スケジュール](https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/)で、制度の日付から逆算して整理しています。
 
+公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省「令和5年度子供の学習費調査」](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00002.html)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
 ## よくある質問
 
 ### 併願校は、全部で何校くらい受けるのが目安ですか？
