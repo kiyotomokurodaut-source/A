@@ -2,14 +2,14 @@
 title: "大学受験の個別指導｜東大卒講師が直接担当、月額24,000円〜｜黒田塾"
 url: "https://kurodaschool.jp/university-exam/"
 description: "大学受験の個別指導なら黒田塾。東大卒の黒田清友が、志望校から逆算した学習計画と、英語・数学・国語・社会・小論文・面接の指導、答案添削を一人で担当。月額24,000円〜、全国対応、30分の無料相談あり。"
-updated: "2026-12-05"
+updated: "2026-12-06"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の個別指導。志望校から逆算した学習計画と受験コーチング。
 
 参考書を何冊終えたかだけでは、入試で使える力が身についたかは判断できません。黒田塾では、実際の答案と志望校の出題傾向から課題を整理し、科目ごとの優先順位をつけて学習計画を作ります。
 
-指導・執筆：黒田清友｜東京大学教育学部卒｜更新日：2026年12月5日
+指導・執筆：黒田清友｜東京大学教育学部卒｜更新日：2026年12月6日
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -297,7 +297,7 @@ LINEで無料相談・登録1分
 
 ## 学校・生活環境が特殊な場合の対策
 
-通信制高校、不登校・保健室登校、宅浪、海外在住では、使える時間も相談できる相手も変わります。一般の受験計画をそのまま当てはめず、次のページで週の組み方と確認事項を整理しています： [通信制高校生](https://kurodaschool.jp/specialty/tsushin-kou/)／ [不登校・保健室登校](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)／ [宅浪](https://kurodaschool.jp/specialty/takuro/)／ [海外在住](https://kurodaschool.jp/specialty/kaigai/)。
+通信制高校、不登校・保健室登校、宅浪、海外在住では、使える時間も相談できる相手も変わります。一般の受験計画をそのまま当てはめず、次のページで週の組み方と確認事項を整理しています： [通信制高校生](https://kurodaschool.jp/specialty/tsushin-kou/)／ [不登校・保健室登校](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)／ [宅浪](https://kurodaschool.jp/specialty/takuro/)／ [海外在住](https://kurodaschool.jp/specialty/kaigai/)。あわせて、不登校のまま受験を考える場合は [不登校の子の学習支援と受験の進め方](https://kurodaschool.jp/futoko/)、発達障害・グレーゾーンの特性に合わせた進め方は [発達障害の学習支援](https://kurodaschool.jp/hattatsu/)、不登校・通信制からの受験全体の設計は [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)、塾に通わずに進める場合は [塾なしの大学受験](https://kurodaschool.jp/daigaku-juken/juku-nashi/)で整理しています。
 
 ## 自分の場合、何を確かめるか迷ったら
 
