@@ -401,6 +401,10 @@ def home_cvr(check: bool) -> None:
         cards = (
             '<!-- s64:purposes -->' + TRUST_CSS +
             '<section class="wrap" aria-labelledby="s64-purposes-h" style="margin-top:34px">'
+            "<p style=\"font-size:14.5px;line-height:1.9;background:#fff;border:1px solid #d9e0ea;"
+            "border-radius:10px;padding:12px 16px\"><strong>進め方：</strong>"
+            "①無料相談で現状を診断 → ②週・日の計画と教材を決める → "
+            "③1対1の授業と答案の添削 → ④週次・月次で組み直す（全回、塾長の黒田が担当）</p>"
             '<h2 id="s64-purposes-h" style="font-size:clamp(1.15rem,2.2vw,1.45rem)">'
             "目的から探す（学習支援・指導事例・相談）</h2>"
             '<div class="s64-cards">'
