@@ -76,7 +76,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾では、模試の成績表をもとに「どの科目から、どう立て直すか」を一緒に整理する無料相談を行っています。成績表をお持ちいただければ、失点の傾向と次回までの重点を具体的にお伝えします。無理な勧誘は行いませんので、「家庭での関わり方に迷っている」という段階でもお気軽にご相談ください。
 
-ご相談・お問い合わせは、公式サイトの [お問い合わせフォーム](https://kurodaschool.jp/contact/)、またはLINE公式アカウント（@670gzfpd）から受け付けています。LINEでは「診断希望」と送っていただければ、相談の流れをご案内します。
+ご相談・お問い合わせは、公式サイトの [お問い合わせフォーム](https://kurodaschool.jp/contact/?topic=study-guides-parents-mock-exam-bad-result&source=site#consultation-flow)、またはLINE公式アカウント（@670gzfpd）から受け付けています。LINEでは「診断希望」と送っていただければ、相談の流れをご案内します。
 
 継続的なサポートをご希望の場合の料金は、面談のみ月額24,000円／授業のみ週1回30,000円／面談＋授業 週1回54,990円・週2回79,990円・週3回104,990円（いずれも税込・月4セット）です。詳しくは [料金ページ](https://kurodaschool.jp/pricing/)をご覧ください。
 
@@ -156,7 +156,7 @@ LINEで無料相談・登録1分
 
 ### 家庭だけでは立て直し方が分からないときは、どうすればよいですか？
 
-早めに第三者に相談することをおすすめします。黒田塾では、模試の成績表をもとに「どの科目から、どう立て直すか」を一緒に整理する [無料相談](https://kurodaschool.jp/contact/)を行っています。成績表をお持ちいただければ、失点の傾向と次回までの重点を具体的にお伝えします。無理な勧誘は行いませんので、「家庭での関わり方に迷っている」という段階でもご相談ください。
+早めに第三者に相談することをおすすめします。黒田塾では、模試の成績表をもとに「どの科目から、どう立て直すか」を一緒に整理する [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-parents-mock-exam-bad-result&source=site#consultation-flow)を行っています。成績表をお持ちいただければ、失点の傾向と次回までの重点を具体的にお伝えします。無理な勧誘は行いませんので、「家庭での関わり方に迷っている」という段階でもご相談ください。
 
 ## あわせて読みたい学習ガイド
 
@@ -181,6 +181,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-parents-mock-exam-bad-result&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

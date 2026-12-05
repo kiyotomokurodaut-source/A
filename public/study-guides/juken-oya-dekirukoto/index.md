@@ -129,7 +129,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 合格を保証するものではありません。親ができることを絞っても、結果は約束できません。ただ、親が落ち着いていると、子どもは勉強に集中しやすくなります。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=study-guides-juken-oya-dekirukoto&source=site#consultation-flow)。
 
 ## 不安を、事実と推測に分けてみる
 

@@ -119,7 +119,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 面接の練習は、志望校の過去の傾向が分からない場合でも、この5系統と3段構成で8割は対応できます。残りの2割は、学校ごとの特色（宗教・校風・部活）に関する質問です。志望校のパンフレットと説明会のメモを1枚にまとめておくと、直前の確認が短く済みます。
 
-このページとあわせて読みたい： [中学受験の過去問の使い方](https://kurodaschool.jp/chugaku-juken/kakomon/)・ [12月に出願が始まる学校の一覧](https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/)・ [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)・ [よくある質問](https://kurodaschool.jp/faq/)。
+このページとあわせて読みたい： [中学受験の過去問の使い方](https://kurodaschool.jp/chugaku-juken/kakomon/)・ [12月に出願が始まる学校の一覧](https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/)・ [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=chugaku-juken-mensetsu&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
 ## 書いた志望理由を、第三者に読んでもらう
 

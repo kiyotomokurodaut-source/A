@@ -103,7 +103,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾では、授業・学習計画・答案添削を代表が一人で担当しています。答案を見ながら、どの工程で切れているかを一緒に確認できます。料金は [料金とプラン](https://kurodaschool.jp/pricing/)に公開しています。
 
-このページとあわせて読みたい： [学習管理・コーチング](https://kurodaschool.jp/study-coaching/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習管理・コーチング](https://kurodaschool.jp/study-coaching/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-seiseki&source=site#consultation-flow)。
 
 ## 読み終わる前に、自分の条件で相談する
 

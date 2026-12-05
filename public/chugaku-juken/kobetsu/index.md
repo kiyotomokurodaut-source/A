@@ -123,7 +123,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 オンラインで受ける場合の条件は [中学受験のオンライン塾](https://kurodaschool.jp/chugaku-juken/online/)、家庭教師との違いは [中学受験の家庭教師・学習管理](https://kurodaschool.jp/junior-high-exam/)で整理しています。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=chugaku-juken-kobetsu&source=site#consultation-flow)。
 
 ## いまの塾に足すなら、どの形が合うか
 

@@ -90,7 +90,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は、授業・学習計画・答案添削を代表が担当するオンライン専業の個別指導です。入塾前に、必要な支援の量を整理する相談だけでも構いません。向き不向きは [個別指導塾の案内](https://kurodaschool.jp/juku/)、料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご覧ください。
 
-このページとあわせて読みたい： [塾に通わせる意味](https://kurodaschool.jp/nantonaku/imi/)・ [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)・ [よくある質問](https://kurodaschool.jp/faq/)。
+このページとあわせて読みたい： [塾に通わせる意味](https://kurodaschool.jp/nantonaku/imi/)・ [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-toriaezu&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
 ## 読み終わる前に、自分の条件で相談する
 

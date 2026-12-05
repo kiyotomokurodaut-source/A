@@ -200,7 +200,7 @@ LINEで無料相談・登録1分
 
 ### 1年分を解いた後は、何をすればよいですか？
 
-時間内の答案をそのまま残して採点し、失点を「知らなかった／解法を選べなかった／計算や書き間違い／時間が足りなかった」に分けて、原因ごとに次の行動を1つだけ決めます。解き直しは解説を読んだ直後ではなく、数日おいてから自力で通します。自分の開始時期の判断に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/)（オンライン・30分程度）で到達度に合わせて整理できます。
+時間内の答案をそのまま残して採点し、失点を「知らなかった／解法を選べなかった／計算や書き間違い／時間が足りなかった」に分けて、原因ごとに次の行動を1つだけ決めます。解き直しは解説を読んだ直後ではなく、数日おいてから自力で通します。自分の開始時期の判断に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-kakomon-start-timing&source=site#consultation-flow)（オンライン・30分程度）で到達度に合わせて整理できます。
 
 ### 過去問（赤本）は何年分やればよいですか？
 
@@ -239,4 +239,4 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kakomon-start-timing&source=site#consultation-flow)

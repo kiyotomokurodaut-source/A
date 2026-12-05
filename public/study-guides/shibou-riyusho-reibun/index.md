@@ -175,7 +175,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 捏造した経験は、面接の質問で露見します。事実だけを書いてください。
 - 黒田塾は合否を保証しません。材料の整理と原稿の添削までを担当します。
 
-このページとあわせて読みたい： [小論文の書き方](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)・ [公募推薦の対策](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)・ [面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)・ [指定校推薦の評定が足りないとき](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [無料受験診断](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [小論文の書き方](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)・ [公募推薦の対策](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)・ [面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)・ [指定校推薦の評定が足りないとき](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [無料受験診断](https://kurodaschool.jp/contact/?topic=study-guides-shibou-riyusho-reibun&source=site#consultation-flow)。
 
 相談前に、よくある不安
 
@@ -260,6 +260,6 @@ LINEで無料相談・登録1分
 
 [料金（単発添削3,000円・スポット相談12,000円）を見る](https://kurodaschool.jp/pricing/)
 
-LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/)／ [通話なしのフォーム相談](https://kurodaschool.jp/contact/)
+LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/)／ [通話なしのフォーム相談](https://kurodaschool.jp/contact/?topic=study-guides-shibou-riyusho-reibun&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

@@ -148,7 +148,7 @@ LINEで無料相談・登録1分
 
 ### 復習したのに、次の問題で同じミスをしてしまいます
 
-復習の成果は、「次の1題で同じ判断を再現できるか」で確かめます。総時間だけでなく、大問・作業ごとの時間を残し、今回の失点から次の課題と確認条件を決めてください。復習の回し方が定まらない場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/)（オンライン・30分程度）で過去問や模試の答案を見ながら整理できます。
+復習の成果は、「次の1題で同じ判断を再現できるか」で確かめます。総時間だけでなく、大問・作業ごとの時間を残し、今回の失点から次の課題と確認条件を決めてください。復習の回し方が定まらない場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-english-review&source=site#consultation-flow)（オンライン・30分程度）で過去問や模試の答案を見ながら整理できます。
 
 ## あわせて読みたい学習ガイド
 
@@ -175,4 +175,4 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-todai-english-review&source=site#consultation-flow)

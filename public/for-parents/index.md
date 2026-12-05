@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 英語の長文、数学の自力演習、中学受験の宿題。今の塾や学校の課題を踏まえ、黒田が個別指導と学習管理を担当します。
 
-[登録不要の学習チェックを試す](https://kurodaschool.jp/learning-check/) [30分の無料相談を確認する](https://kurodaschool.jp/contact/)
+[登録不要の学習チェックを試す](https://kurodaschool.jp/learning-check/) [30分の無料相談を確認する](https://kurodaschool.jp/contact/?topic=for-parents&source=site#consultation-flow)
 
 ## まず、ご家庭の状況に近い入口から
 

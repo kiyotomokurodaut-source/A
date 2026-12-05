@@ -118,7 +118,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 1つ目は、翌日に白紙で解くだけで避けられます。2つ目は30問に絞れば済みます。3つ目は、カレンダーに日付を入れておけば忘れません。合格を保証するものではありません。復習を回しても、成績が動くまでには2〜3回分の模試が必要なことが多いです。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=plan-moshi-fukushuu&source=site#consultation-flow)。
 
 ## まず自己採点の日を決める
 

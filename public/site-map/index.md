@@ -154,7 +154,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [同名の塾・法人の見分け方](https://kurodaschool.jp/about/naming/)
 - [指導事例](https://kurodaschool.jp/cases/)
 - [よくある質問](https://kurodaschool.jp/faq/)：料金・対応科目・受講方法の確認
-- [無料相談](https://kurodaschool.jp/contact/)
+- [無料相談](https://kurodaschool.jp/contact/?topic=site-map&source=site#consultation-flow)
 
 ## なんとなく塾に通う（塾の見直し）
 

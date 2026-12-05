@@ -118,7 +118,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 小6から始める場合の年間設計は [小学6年からでも間に合う条件](https://kurodaschool.jp/chugaku-juken/sho6-maniau/)で扱っています。
 
-このページとあわせて読みたい： [過去問はいつから解くか（中学・大学共通）](https://kurodaschool.jp/study-guides/kakomon-start-timing/)・ [小6の秋に伸びないときの直し方](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [過去問はいつから解くか（中学・大学共通）](https://kurodaschool.jp/study-guides/kakomon-start-timing/)・ [小6の秋に伸びないときの直し方](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=chugaku-juken-kakomon&source=site#consultation-flow)。
 
 ## 解いたあとの記録で、差がつく
 

@@ -124,7 +124,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 1つ目は、移る前に教材の引き継ぎを確認すれば避けられます。2つ目は、テキストで質問できる場を残せば済みます。3つ目は、年間一括の途中解約の扱いを契約前に確認してください。黒田塾では、この扱いは契約前の個別確認事項です。
 
-このページとあわせて読みたい： [個別指導塾の月額相場](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)・ [月額の仕組みと追加費用](https://kurodaschool.jp/study-guides/online-tutoring-fees/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)・ [よくある質問](https://kurodaschool.jp/faq/)。
+このページとあわせて読みたい： [個別指導塾の月額相場](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)・ [月額の仕組みと追加費用](https://kurodaschool.jp/study-guides/online-tutoring-fees/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=hikaku-yasui-online&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
 ## 読み終わる前に、自分の条件で相談する
 

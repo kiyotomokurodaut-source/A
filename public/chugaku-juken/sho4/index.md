@@ -114,7 +114,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 小5から塾に入る場合の設計は [小学5年から塾に入る場合](https://kurodaschool.jp/chugaku-juken/sho5/)で扱っています。
 
-このページとあわせて読みたい： [中学受験のオンライン個別指導（全体の設計）](https://kurodaschool.jp/chugaku-juken/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [中学受験のオンライン個別指導（全体の設計）](https://kurodaschool.jp/chugaku-juken/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=chugaku-juken-sho4&source=site#consultation-flow)。
 
 ## 宿題と直しの順番を、先に決めておく
 

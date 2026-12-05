@@ -193,7 +193,7 @@ LINEで無料相談・登録1分
 
 ### 自分の教材で止まる場所を相談できますか？
 
-解けなかった問題と自分の答案をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/)で相談できます。止まる場所を特定し、次の課題の作り方を一緒に決めます。
+解けなかった問題と自分の答案をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-math-self-solve&source=site#consultation-flow)で相談できます。止まる場所を特定し、次の課題の作り方を一緒に決めます。
 
 ## あわせて読みたい学習ガイド
 

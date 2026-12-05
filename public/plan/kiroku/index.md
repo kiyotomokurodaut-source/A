@@ -119,7 +119,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 1つ目は、3つの数字だけで始めれば避けられます。2つ目は、時間だけでは中身が分からず、量の判断ができません。3つ目は、記憶が薄れて正確になりません。合格を保証するものではありません。記録を続けても、成績が動くまでには時間がかかります。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=plan-kiroku&source=site#consultation-flow)。
 
 ## 今日の1行だけ、書いてみる
 

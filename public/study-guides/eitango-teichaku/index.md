@@ -130,7 +130,7 @@ LINEで無料相談・登録1分
 
 ### 単語帳は何周もしたのに、長文で意味が出てきません
 
-単語帳だけを何周もして長文で確認しないと、定着したつもりでも実戦で出てこない状態が続きます。長文で意味が出てこなかった語は、単語帳で知っていた語でも「定着が浅い語」として印を付け、周回に戻してください。自分の弱い語の傾向が見えにくい場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/)（オンライン・30分程度）で確認の配分を一緒に整理できます。
+単語帳だけを何周もして長文で確認しないと、定着したつもりでも実戦で出てこない状態が続きます。長文で意味が出てこなかった語は、単語帳で知っていた語でも「定着が浅い語」として印を付け、周回に戻してください。自分の弱い語の傾向が見えにくい場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-eitango-teichaku&source=site#consultation-flow)（オンライン・30分程度）で確認の配分を一緒に整理できます。
 
 ## あわせて読みたい学習ガイド
 
@@ -157,6 +157,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-eitango-teichaku&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

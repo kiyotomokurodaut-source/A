@@ -125,7 +125,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 出願資格や調査書の記載は、塾では判断できません。在籍校と募集要項で確認したうえで、学習の量と順番を一緒に組みます。料金は [料金とプラン](https://kurodaschool.jp/pricing/)に公開しています。合格を保証するものではありません。文部科学省の各種案内は [文部科学省](https://www.mext.go.jp/)から確認できます。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)・ [よくある質問](https://kurodaschool.jp/faq/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=study-guides-futoko-daigaku-juken&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
 ## まず在籍校で確認する3つを決める
 

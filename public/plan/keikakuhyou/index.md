@@ -126,7 +126,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 1つ目は、計画表を作ることが目的になってしまう形です。2つ目は、時間ではなく希望で書いている状態です。3つ目は、テスト前の2週間だけ課題を入れ替えれば済みます。テスト前の組み替えは [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)で扱っています。合格を保証するものではありません。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=plan-keikakuhyou&source=site#consultation-flow)。
 
 ## 今週の表を1枚だけ作ってみる
 

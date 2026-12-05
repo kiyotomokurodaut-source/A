@@ -158,7 +158,7 @@ LINEで無料相談・登録1分
 
 ### 体験や相談はできますか？
 
-黒田塾の [無料相談](https://kurodaschool.jp/contact/)で、現在の答案や模試結果をもとに進め方を相談できます。契約前に、確認項目への回答をその場で確認してください。
+黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-juku-choosing&source=site#consultation-flow)で、現在の答案や模試結果をもとに進め方を相談できます。契約前に、確認項目への回答をその場で確認してください。
 
 ## あわせて読みたい学習ガイド
 
@@ -185,4 +185,4 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-todai-juku-choosing&source=site#consultation-flow)

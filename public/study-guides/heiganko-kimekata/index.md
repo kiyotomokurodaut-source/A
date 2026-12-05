@@ -138,7 +138,7 @@ LINEで無料相談・登録1分
 
 ### 併願パターンの相談はできますか？
 
-志望校と現在の成績、日程の希望をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/)で相談できます。本人の負担と費用の総額を見ながら、役割ごとの配分を一緒に整理します。
+志望校と現在の成績、日程の希望をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-heiganko-kimekata&source=site#consultation-flow)で相談できます。本人の負担と費用の総額を見ながら、役割ごとの配分を一緒に整理します。
 
 ## あわせて読みたい学習ガイド
 
@@ -165,6 +165,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-heiganko-kimekata&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

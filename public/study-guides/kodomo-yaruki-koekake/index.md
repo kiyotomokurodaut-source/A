@@ -128,7 +128,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 料金は [料金とプラン](https://kurodaschool.jp/pricing/)に公開しています。合格を保証するものではありません。やる気は、1週間で劇的に変わるものではありません。小さく始めて、続けるほうが結果につながります。文部科学省の調査は [子供の学習費調査](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00002.html)で確認できます。
 
-このページとあわせて読みたい： [受験で親ができること](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [受験で親ができること](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=study-guides-kodomo-yaruki-koekake&source=site#consultation-flow)。
 
 ## 今日、事実を1つだけ返してみる
 

@@ -188,7 +188,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 辞めるか続けるかの判断は、家庭と本人のものです。塾が代わりに決めることはありません。
 - 黒田塾は、成績や合格を保証する指導はしていません。計画の設計と答案の確認までを担当します。
 
-このページとあわせて読みたい： [塾を辞めたいと考えたときの判断](https://kurodaschool.jp/study-guides/juku-yametai/)・ [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [無料受験診断](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [塾を辞めたいと考えたときの判断](https://kurodaschool.jp/study-guides/juku-yametai/)・ [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [無料受験診断](https://kurodaschool.jp/contact/?topic=study-guides-juku-yametai-tsutaekata&source=site#consultation-flow)。
 
 相談前に、よくある不安
 
@@ -283,6 +283,6 @@ LINEで無料相談・登録1分
 
 [料金（単発添削3,000円・スポット相談12,000円）を見る](https://kurodaschool.jp/pricing/)
 
-LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/)／ [通話なしのフォーム相談](https://kurodaschool.jp/contact/)
+LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/)／ [通話なしのフォーム相談](https://kurodaschool.jp/contact/?topic=study-guides-juku-yametai-tsutaekata&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

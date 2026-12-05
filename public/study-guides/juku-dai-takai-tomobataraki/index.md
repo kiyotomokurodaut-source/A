@@ -136,7 +136,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 1つ目は5項目で書き出せば避けられます。2つ目は時間を金額に換算すれば見えます。3つ目は、先に上限を決めておけば揉めません。合格を保証するものではありません。文部科学省の調査は [子供の学習費調査](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00002.html)で確認できます。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=study-guides-juku-dai-takai-tomobataraki&source=site#consultation-flow)。
 
 ## まず5項目で、年間の総額を出す
 

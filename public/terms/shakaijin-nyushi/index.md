@@ -55,6 +55,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 大人になってから学び直す・受験し直すなら、近い境遇のページも並べて確認する
+
+社会人入試の制度を調べるときは、用語の確認だけでなく、学び直しや再受験の実際の進め方も並べて確認することが結論です。制度は大学・学部で異なるため、関連ページで学習面の進め方を押さえたうえで募集要項を確認してください。
+
+関連するページは [大人の英語学び直しガイド](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)、 [再受験・社会人の専門対策](https://kurodaschool.jp/specialty/saijuken/)、 [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)、 [浪人・再受験の勉強計画ガイド](https://kurodaschool.jp/study-guides/gap-year-study-plan/)、 [高卒認定から大学受験を目指すガイド](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/) です。各大学・制度の条件や日程は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## よくある質問
 
 ### 社会人入試はどの大学でも実施していますか？

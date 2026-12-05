@@ -79,6 +79,18 @@ LINEで無料相談・登録1分
 
 公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
+## 大人になってから学び直す・受験し直すなら、近い境遇のページも並べて確認する
+
+大人の学び直しは、英語だけを切り取らず、再受験や社会人入試など近い境遇の進め方も並べて確認することが結論です。仕事と両立する週の設計は境遇ごとに共通する部分が多く、目的が資格取得か大学受験かで入口が変わるため、関連ページで全体像を先に押さえてください。
+
+関連するページは [再受験・社会人の専門対策](https://kurodaschool.jp/specialty/saijuken/)、 [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)、 [浪人・再受験の勉強計画ガイド](https://kurodaschool.jp/study-guides/gap-year-study-plan/)、 [高卒認定から大学受験を目指すガイド](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/)、 [社会人入試の用語解説](https://kurodaschool.jp/terms/shakaijin-nyushi/) です。各大学・制度の条件や日程は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## 大人の数学学び直しは、つまずいた単元まで戻って週の設計に入れることが出発点です
+
+英語と並んで相談が多いのが数学の学び直しで、結論は「高校数学を最初から通しでやり直すのではなく、今の目的に必要な単元まで戻り、週の時間の中に演習と確認を組み込むこと」です。仕事や資格取得、再受験など目的によって戻る範囲は変わるため、まずは目的と使える時間を整理してください。
+
+関連するページは [数学の専門対策](https://kurodaschool.jp/specialty/sugaku/)、 [再受験・社会人の専門対策](https://kurodaschool.jp/specialty/saijuken/)、 [浪人・再受験の勉強計画ガイド](https://kurodaschool.jp/study-guides/gap-year-study-plan/) です。料金の具体額は料金ページが正本です。各大学・制度の条件や日程は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## よくある質問
 
 ### 社会人ですが、英語は中学レベルからやり直す必要がありますか？
@@ -124,7 +136,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-otona-eigo-manabinaoshi&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

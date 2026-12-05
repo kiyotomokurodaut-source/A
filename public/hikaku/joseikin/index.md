@@ -129,7 +129,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 合格を保証するものではありません。制度の有無で学習の質は変わりません。答案の解き直しと計画の見直しが回るかを、3か月ごとに確認してください。
 
-このページとあわせて読みたい： [個別指導塾の月額相場](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)・ [学費の総額](https://kurodaschool.jp/study-guides/gakuhi/)・ [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)・ [よくある質問](https://kurodaschool.jp/faq/)。
+このページとあわせて読みたい： [個別指導塾の月額相場](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)・ [学費の総額](https://kurodaschool.jp/study-guides/gakuhi/)・ [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=hikaku-joseikin&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
 ## 読み終わる前に、自分の条件で相談する
 

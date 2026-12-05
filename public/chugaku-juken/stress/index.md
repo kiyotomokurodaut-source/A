@@ -114,7 +114,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 学年別の役割分担は [中学受験の親のサポート](https://kurodaschool.jp/chugaku-juken/oya-support/)で整理しています。
 
-このページとあわせて読みたい： [中学受験のオンライン個別指導（全体の設計）](https://kurodaschool.jp/chugaku-juken/)・ [やる気が起きないときの立て直し](https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [中学受験のオンライン個別指導（全体の設計）](https://kurodaschool.jp/chugaku-juken/)・ [やる気が起きないときの立て直し](https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=chugaku-juken-stress&source=site#consultation-flow)。
 
 ## 減らす前に、順番を決める
 

@@ -118,7 +118,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 中学受験の費用全体は [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)、料金プランは [料金とプラン](https://kurodaschool.jp/pricing/)で確認できます。
 
-このページとあわせて読みたい： [中学受験の家庭教師・学習管理](https://kurodaschool.jp/junior-high-exam/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)・ [よくある質問](https://kurodaschool.jp/faq/)。
+このページとあわせて読みたい： [中学受験の家庭教師・学習管理](https://kurodaschool.jp/junior-high-exam/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=chugaku-juken-online&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
 ## 画面越しでも、演習は確認できる
 

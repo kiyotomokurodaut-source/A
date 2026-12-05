@@ -99,7 +99,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 中学生本人が読んでいる場合は [なんとなく塾に通っている人へ](https://kurodaschool.jp/nantonaku/nantonaku/)、保護者の方は [塾に通わせる意味](https://kurodaschool.jp/nantonaku/imi/)も参考にしてください。
 
-このページとあわせて読みたい： [塾を辞めたいときのタイミング](https://kurodaschool.jp/nantonaku/yameru-timing/)・ [塾はいつから通うか](https://kurodaschool.jp/study-guides/juku-itsukara/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [塾を辞めたいときのタイミング](https://kurodaschool.jp/nantonaku/yameru-timing/)・ [塾はいつから通うか](https://kurodaschool.jp/study-guides/juku-itsukara/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-chuugakusei&source=site#consultation-flow)。
 
 ## 読み終わる前に、自分の条件で相談する
 

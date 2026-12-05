@@ -105,7 +105,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾では、面談のみ月額24,000円から、授業と面談の組み合わせまで5プランを公開しています。今の塾を減らす前に、必要な支援の量を整理する相談だけでも構いません。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご覧ください。
 
-このページとあわせて読みたい： [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)・ [学習管理・コーチング](https://kurodaschool.jp/study-coaching/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)・ [よくある質問](https://kurodaschool.jp/faq/)。
+このページとあわせて読みたい： [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)・ [学習管理・コーチング](https://kurodaschool.jp/study-coaching/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-mottainai&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
 ## 読み終わる前に、自分の条件で相談する
 

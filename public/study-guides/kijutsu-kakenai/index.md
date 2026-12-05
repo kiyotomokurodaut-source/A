@@ -175,7 +175,7 @@ LINEで無料相談・登録1分
 
 ### 添削を受けても、答案が変わりません
 
-添削を受けた答案は、指摘を踏まえて必ず書き直してください。模範解答を写すのではなく、自分の答案の構成を保ったまま指摘された部分を直す形が効果的です。書き直して初めて指摘が自分の手順に変わります。自分では良し悪しの判断が難しい場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/)（オンライン・30分程度）で答案をもとに止まっている段階を一緒に特定できます。
+添削を受けた答案は、指摘を踏まえて必ず書き直してください。模範解答を写すのではなく、自分の答案の構成を保ったまま指摘された部分を直す形が効果的です。書き直して初めて指摘が自分の手順に変わります。自分では良し悪しの判断が難しい場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-kijutsu-kakenai&source=site#consultation-flow)（オンライン・30分程度）で答案をもとに止まっている段階を一緒に特定できます。
 
 添削では、どんなことを指摘してもらえますか？
 
@@ -209,6 +209,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kijutsu-kakenai&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

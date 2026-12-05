@@ -113,7 +113,7 @@ g(x) = (x − a)² + 2 − a² と平方完成します。a < 0 では x = 0 で
 
 困っていること今の教材・授業（任意）コピーする文章
 
-[無料相談の内容と連絡方法を確認する](https://kurodaschool.jp/contact/) ／ [料金・指導範囲を確認する](https://kurodaschool.jp/pricing/)
+[無料相談の内容と連絡方法を確認する](https://kurodaschool.jp/contact/?topic=study-guides-todai-bunkei-math-strategy&source=site#consultation-flow) ／ [料金・指導範囲を確認する](https://kurodaschool.jp/pricing/)
 
 掲載例は学習方法を確認するための自作例です。個別の合格結果・得点上昇を保証するものではありません。 [編集方針・訂正連絡](https://kurodaschool.jp/about/#editorial-policy)
 
@@ -203,7 +203,7 @@ LINEで無料相談・登録1分
 
 ### 解法を覚えたのに、類題で使えません
 
-条件を変えた問題で、「判断が同じか」を確かめてください。類題で変わるのは区間の端点と定数項で、「区間内で頂点に最も近い点を選ぶ」という判断は変わりません。翌日に解答を隠し、場合分けの境界がなぜその値なのかを一文で説明できるかが確認になります。自分の答案の方針の立て方に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/)（オンライン・30分程度）で答案を見ながら整理できます。
+条件を変えた問題で、「判断が同じか」を確かめてください。類題で変わるのは区間の端点と定数項で、「区間内で頂点に最も近い点を選ぶ」という判断は変わりません。翌日に解答を隠し、場合分けの境界がなぜその値なのかを一文で説明できるかが確認になります。自分の答案の方針の立て方に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-bunkei-math-strategy&source=site#consultation-flow)（オンライン・30分程度）で答案を見ながら整理できます。
 
 途中までしか解けなかった答案も、添削してもらえますか？
 
@@ -234,4 +234,4 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-todai-bunkei-math-strategy&source=site#consultation-flow)

@@ -82,7 +82,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 辞める日が決まったら、それまでの授業は「終わりの確認」に使います。苦手な単元を1つ選び、最後の授業で質問する。返却された答案の直しを終わらせる。この2つをやっておくと、辞めた後の独学が始めやすくなります。
 
-黒田塾では、辞める前の相談だけでも受けています。今の塾の区切りと、辞めた後の学習計画を一緒に整理できます。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、面談の申し込みは [相談フォーム](https://kurodaschool.jp/contact/)からどうぞ。
+黒田塾では、辞める前の相談だけでも受けています。今の塾の区切りと、辞めた後の学習計画を一緒に整理できます。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、面談の申し込みは [相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-yamedoki&source=site#consultation-flow)からどうぞ。
 
 伝え方に迷う場合は [塾を辞める伝え方](https://kurodaschool.jp/nantonaku/tsutaekata/)を参照してください。
 

@@ -91,7 +91,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 他サイトで「黒田塾」の料金を見た場合、それがこのサイトの料金とは限りません。申し込む前に、URLと料金の記載を照らし合わせてください。
 
-料金の全文は [料金とプラン](https://kurodaschool.jp/pricing/)に、問い合わせの窓口は [相談フォーム](https://kurodaschool.jp/contact/)にあります。
+料金の全文は [料金とプラン](https://kurodaschool.jp/pricing/)に、問い合わせの窓口は [相談フォーム](https://kurodaschool.jp/contact/?topic=about-naming&source=site#consultation-flow)にあります。
 
 ## それでも分からないとき
 

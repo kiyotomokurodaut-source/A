@@ -132,7 +132,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 料金は [料金とプラン](https://kurodaschool.jp/pricing/)に載せています。
 
-このページとあわせて読みたい： [答案添削の受け方](https://kurodaschool.jp/daigaku-juken/tensaku/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [答案添削の受け方](https://kurodaschool.jp/daigaku-juken/tensaku/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=daigaku-juken-seiseki-agaranai&source=site#consultation-flow)。
 
 ## 授業の翌日に、10分の解き直し
 

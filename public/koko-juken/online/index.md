@@ -118,7 +118,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 オンラインと対面の一般的な比較は [オンラインと対面の比較](https://kurodaschool.jp/study-guides/online-vs-taimen/)、料金の一覧は [料金とプラン](https://kurodaschool.jp/pricing/)で確認できます。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=koko-juken-online&source=site#consultation-flow)。
 
 ## オンラインで残るものを、先に数える
 

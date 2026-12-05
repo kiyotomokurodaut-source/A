@@ -95,7 +95,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 困っていること今の教材・授業（任意）コピーする文章
 
-[無料相談の内容と連絡方法を確認する](https://kurodaschool.jp/contact/) ／ [料金・指導範囲を確認する](https://kurodaschool.jp/pricing/)
+[無料相談の内容と連絡方法を確認する](https://kurodaschool.jp/contact/?topic=study-guides-university-study-plan&source=site#consultation-flow) ／ [料金・指導範囲を確認する](https://kurodaschool.jp/pricing/)
 
 掲載例は学習方法を確認するための自作例です。個別の合格結果・得点上昇を保証するものではありません。 [編集方針・訂正連絡](https://kurodaschool.jp/about/#editorial-policy)
 
@@ -161,7 +161,7 @@ LINEで無料相談・登録1分
 
 ### 自分の週間計画を相談できますか？
 
-現在の時間割と使っている教材をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/)で相談できます。使える時間から逆算して、週間計画の組み方を一緒に決めます。
+現在の時間割と使っている教材をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-university-study-plan&source=site#consultation-flow)で相談できます。使える時間から逆算して、週間計画の組み方を一緒に決めます。
 
 ## あわせて読みたい学習ガイド
 
@@ -186,4 +186,4 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-university-study-plan&source=site#consultation-flow)

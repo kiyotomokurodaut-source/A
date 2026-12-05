@@ -120,7 +120,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 小4のうちの型作りは [小学4年生の塾と1年の組み立て](https://kurodaschool.jp/chugaku-juken/sho4/)で扱っています。
 
-このページとあわせて読みたい： [中学受験の算数・塾の宿題を整理する個別指導](https://kurodaschool.jp/junior-homework-support/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [中学受験の算数・塾の宿題を整理する個別指導](https://kurodaschool.jp/junior-homework-support/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=chugaku-juken-shukudai&source=site#consultation-flow)。
 
 ## 直しを先に置くと、宿題は短くなる
 

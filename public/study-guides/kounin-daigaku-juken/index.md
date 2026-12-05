@@ -91,6 +91,12 @@ LINEで無料相談・登録1分
 
 公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
+## 大人になってから学び直す・受験し直すなら、近い境遇のページも並べて確認する
+
+高卒認定から大学受験を目指す場合は、再受験や学び直しなど近い境遇の進め方も並べて確認することが結論です。制度の確認と学習の戻し方は段階ごとに分かれるため、関連ページで次の段階の見通しまで押さえてください。
+
+関連するページは [大人の英語学び直しガイド](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)、 [再受験・社会人の専門対策](https://kurodaschool.jp/specialty/saijuken/)、 [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)、 [浪人・再受験の勉強計画ガイド](https://kurodaschool.jp/study-guides/gap-year-study-plan/)、 [社会人入試の用語解説](https://kurodaschool.jp/terms/shakaijin-nyushi/) です。各大学・制度の条件や日程は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## よくある質問
 
 ### 高認に合格すれば、どの大学でも受験できますか？

@@ -213,7 +213,7 @@ LINEで無料相談・登録1分
 
 ### どの科目から買えばよいか迷っています。
 
-志望校と現在の困りごとから優先する科目を、黒田塾の [無料相談](https://kurodaschool.jp/contact/)で整理できます。科目を絞ってから購入すると、使わない教材を買わずに済みます。
+志望校と現在の困りごとから優先する科目を、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-materials-catalog&source=site#consultation-flow)で整理できます。科目を絞ってから購入すると、使わない教材を買わずに済みます。
 
 ## あわせて読みたい学習ガイド
 
@@ -237,6 +237,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-materials-catalog&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

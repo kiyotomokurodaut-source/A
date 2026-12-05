@@ -173,7 +173,7 @@ T=100分なら、英作文20分・見直し10分・読解70分です。読解が
 
 合格を保証するものではありません。このページが示すのは、通しで解くときの時間の作り方と、記録の残し方です。大問の数・試験時間・配点・出題範囲は、一橋大学が公表する募集要項と過去問の表紙で確認してください。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=school-hitotsubashi-eigo&source=site#consultation-flow)。
 
 ## 先に守るのは、白紙になると0点の大問
 

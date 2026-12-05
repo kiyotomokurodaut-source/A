@@ -180,7 +180,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 就学支援金・奨学金・減免の要件と金額は、年度・自治体・世帯で変わります。
 - 黒田塾は学費の支払いや奨学金の申請代行は行いません。進路と学習計画の相談を受けます。
 
-このページとあわせて読みたい： [オンライン家庭教師の費用](https://kurodaschool.jp/study-guides/online-tutoring-fees/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [無料受験診断](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [オンライン家庭教師の費用](https://kurodaschool.jp/study-guides/online-tutoring-fees/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [無料受験診断](https://kurodaschool.jp/contact/?topic=study-guides-gakuhi&source=site#consultation-flow)。
 
 相談前に、よくある不安
 
@@ -268,6 +268,6 @@ LINEで無料相談・登録1分
 
 [料金（単発添削3,000円・スポット相談12,000円）を見る](https://kurodaschool.jp/pricing/)
 
-LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/)／ [通話なしのフォーム相談](https://kurodaschool.jp/contact/)
+LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/)／ [通話なしのフォーム相談](https://kurodaschool.jp/contact/?topic=study-guides-gakuhi&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

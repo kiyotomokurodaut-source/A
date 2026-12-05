@@ -111,7 +111,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 不安を消そうとすると、子どもの勉強を増やす方向に動きます。増やす前に、いまの宿題と直しが回っているかを確認してください。
 
-保護者向けの相談は、通話なしのフォームでも受けています。くわしくは [相談フォーム](https://kurodaschool.jp/contact/)をご覧ください。
+保護者向けの相談は、通話なしのフォームでも受けています。くわしくは [相談フォーム](https://kurodaschool.jp/contact/?topic=chugaku-juken-oya-support&source=site#consultation-flow)をご覧ください。
 
 このページとあわせて読みたい： [中学受験の塾を辞めたいと言われたとき](https://kurodaschool.jp/chugaku-juken/yametai/)・ [テストの結果が悪いときの声かけ](https://kurodaschool.jp/study-guides/parents-koekake/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)。
 
