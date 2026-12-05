@@ -1,11 +1,11 @@
 ---
-title: "塾はとりあえず何をすればいい？探し始めの確認項目と順番｜黒田塾"
+title: "とりあえず塾｜何から決めるか、意味がないと言われる理由｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-toriaezu/"
 description: "「とりあえず塾」と探し始めた段階で決めることは3つだけです。目的・科目・予算の順に確認する項目、形式の違い、相談や体験で見るべき点を整理します。決めきれないまま時間だけ過ぎる失敗の避け方もまとめました。"
 updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 「とりあえず塾」を探し始めたら、決めることは3つだけ
+# とりあえず塾。何から決めるか、意味がないと言われる理由から考える。
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
 
@@ -125,6 +125,26 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 「とりあえず塾」は、意味がないと言われる理由
+
+とりあえずで入ると、目的が決まらないまま授業だけが増え、復習の時間が足りなくなります。
+
+「とりあえず塾 意味ない」と検索されるのは、入った後に変化を感じられない人が多いからだと思います。理由は塾そのものより、入る前に決めなかったことにあります。
+
+- 目的が決まっていないまま、科目数を増やしてしまう
+- 授業を受けることが目的になり、復習とテスト直しの時間が残らない
+- 合わないと分かっても、やめる条件を決めていないので続けてしまう
+
+3つとも、入る前に1つ決めておけば避けられます。目的・科目・予算のどれか1つを決めるだけで、塾の使い方は変わります。すでに通っていて「なんとなく」を感じている場合は、 [なんとなく塾に通っている方へ](https://kurodaschool.jp/nantonaku/)で類型から確かめてください。
+
+## とりあえず入った塾を、1か月で見直す
+
+入って1か月で、宿題の量と答案の返り方を見れば、続けるか変えるかを判断できます。
+
+とりあえずで入った場合でも、1か月あれば判断できます。見るのは2つです。宿題の量が学校の課題と両立しているか、答案や小テストの指摘が文章で返ってくるか。どちらも合わないまま3か月を過ぎると、変えるための時間のほうが惜しくなります。
+
+入る前に確かめる項目（目的・科目・予算・体験授業で聞くこと）は [入塾前に確かめる5つ](https://kurodaschool.jp/nantonaku/toriaezu/)にまとめています。塾を変えるか続けるかの判断は [塾をやめたいときの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)も参考にしてください。
+
 ## よくある質問
 
 ### 塾に入るかどうか自体、まだ決めていません。相談してもいいですか？
@@ -182,7 +202,7 @@ LINEで無料相談・登録1分
 
 ## この記事を読んで、残った不安を先に解消する
 
-「塾はとりあえず何をすればいい？探し始めの確認項目と順番」を読んで、当てはまる進め方か迷う場合の3点です。記事の内容は一般的な整理で、当てはめるかどうかは現在地で変わります。
+「とりあえず塾｜何から決めるか、意味がないと言われる理由」を読んで、当てはまる進め方か迷う場合の3点です。記事の内容は一般的な整理で、当てはめるかどうかは現在地で変わります。
 
 - **今の塾や教材を変えて、かえって遅れないか**面談では、いま使っている教材・進度・宿題量を先に確認します。乗り換えを前提にした提案はしません。併用のまま進め方を整える相談もできます。
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
@@ -208,4 +228,4 @@ LINEで無料相談・登録1分
 
 「とりあえず」で比べ始めたあと、志望校の方向性が見えてきたら、大学群ごとに分かれた専門対策のページで、形式と配分の確認に進めます。黒田塾の専門対策はすべてオンラインで、住んでいる場所による条件の違いはありません。
 
-国公立は [東大対策の塾](https://kurodaschool.jp/todai-juku/)・ [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)・ [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)・ [東京科学大対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)、私立は [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)・ [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)・ [上智専門対策](https://kurodaschool.jp/specialty/sophia/)・ [成成明学専門対策](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)、医学部は [医学部対策の塾](https://kurodaschool.jp/specialty/igakubu-juku/)を、それぞれ確認できます。全体の一覧は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)です。
+国公立は [東大対策の塾](https://kurodaschool.jp/todai-juku/)・ [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)・ [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)・ [東京科学大対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)、私立は [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)・ [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)・ [上智専門対策](https://kurodaschool.jp/specialty/sophia/)・ [成成明学専門対策](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)、医学部は [医学部対策の塾](https://kurodaschool.jp/specialty/igakubu-juku/)を、それぞれ確認できます。全体の一覧は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)です。

@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 県ごとの大学受験の事情は、県別のページで詳しく整理しています： [徳島県](https://kurodaschool.jp/specialty/tokushima/)、 [香川県](https://kurodaschool.jp/specialty/kagawa/)、 [愛媛県](https://kurodaschool.jp/specialty/ehime/)、 [高知県](https://kurodaschool.jp/specialty/kochi/)。
 
-志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [地方国公立対策の塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)、 [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)のページにまとめています。
+志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [地方国公立対策の塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)、 [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)のページにまとめています。
 
 *四国地方の県別ページと、県内の主な国立大学の例*
 

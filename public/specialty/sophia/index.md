@@ -323,7 +323,7 @@ TEAP方式なら英語の換算と選択科目、併用方式なら共通テス�
 
 ## 上智と併願されやすい大学と、計画のまとめ方
 
-上智を志望する受験生は、早稲田・慶應、ICU、MARCHなどを併願することが多く、英語の比重が高い大学どうしでも形式はそれぞれ違います。第一志望の上智の方式を軸に、併願校の過去問に触れる時期を先に決めておきます。大学ごとの進め方は [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)・ [ICUの専門対策](https://kurodaschool.jp/specialty/icu/)・ [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)にまとめています。
+上智を志望する受験生は、早稲田・慶應、ICU、MARCHなどを併願することが多く、英語の比重が高い大学どうしでも形式はそれぞれ違います。第一志望の上智の方式を軸に、併願校の過去問に触れる時期を先に決めておきます。大学ごとの進め方は [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)・ [ICUの専門対策](https://kurodaschool.jp/specialty/icu/)・ [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
 
 ## 上智の推薦・総合型選抜を目指す方へ
 

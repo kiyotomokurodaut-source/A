@@ -254,6 +254,8 @@ LINEで無料相談・登録1分
 
 同じ旧帝大の中での併願や、共通テストの足切りの考え方は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)で7大学を並べて整理しています。あわせて、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もご覧ください。
 
+名古屋大学の塾を選ぶときの5つの比較基準は、 [名古屋大学の塾](https://kurodaschool.jp/specialty/kyutei-juku/#nagoya-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+
 ## 名古屋大学対策についてよくある質問
 
 名古屋大学の前期日程は、どんな募集人員と配点ですか？

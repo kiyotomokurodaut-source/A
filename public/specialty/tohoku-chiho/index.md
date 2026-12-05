@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 県ごとの大学受験の事情は、県別のページで詳しく整理しています： [青森県](https://kurodaschool.jp/specialty/aomori/)、 [岩手県](https://kurodaschool.jp/specialty/iwate/)、 [宮城県](https://kurodaschool.jp/specialty/miyagi/)、 [秋田県](https://kurodaschool.jp/specialty/akita/)、 [山形県](https://kurodaschool.jp/specialty/yamagata/)、 [福島県](https://kurodaschool.jp/specialty/fukushima/)。
 
-志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)、 [旧帝大対策](https://kurodaschool.jp/specialty/kyutei/)のページにまとめています。
+志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)、 [旧帝大対策](https://kurodaschool.jp/specialty/kyutei/)のページにまとめています。
 
 *東北地方の県別ページと、県内の主な国立大学の例*
 

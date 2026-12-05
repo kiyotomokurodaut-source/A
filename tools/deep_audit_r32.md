@@ -23,7 +23,7 @@
 
 - **#104 [Delivery] 1ページの参照CSS合計 ≤ 70KB** — 超過 1件（中央値 61KB）（例: /contact/ (69KB)）
 - **#108 [Delivery] ハッシュ付きCSS/JSは immutable キャッシュ** — immutable でない 2件（例: /assets/r17-components-7643958526ba.js／/assets/shindan-diagnosis-r32-1117687acf29.js）
-- **#110 [Delivery] モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）** — 超過 2件（最大 340KB / /study-guides/、中央値 123KB）（例: /about/ (249KB)／/study-guides/ (340KB)）
+- **#110 [Delivery] モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）** — 超過 2件（最大 340KB / /study-guides/、中央値 123KB）（例: /about/ (250KB)／/study-guides/ (340KB)）
 - **#111 [Crawl] トップから3クリック以内に全ページ** — 4クリック以上 1件 / 到達不能 0件 （最大深度 4）（例: /study-guides/juku-itsukara-daigaku/ (depth 4)）
 - **#120 [Crawl] 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）** — 2本未満 7/688（例: /referral/ (1)／/study-guides/chugaku-koritsu-ikkan/ (1)／/study-guides/kankandoritsu-eigo/ (1)）
 - **#121 [On-Page] title の表示幅 ≤ 66（SERPで切れない）** — 66超 3件（最大 74）（例: /chiho-juku/ (74) 近くに塾がない・田舎で塾が少ない人のオンライン塾｜東大卒が全回担当｜／/study-guides/kyotsu-1month-left/ (71) 共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方｜／/study-guides/naishin-tarinai/ (68) 内申点が足りないときの高校受験対策｜当日点で届くかの判断手順｜黒田塾）

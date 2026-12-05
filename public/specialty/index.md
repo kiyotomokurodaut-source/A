@@ -826,7 +826,7 @@ AO入試の段階選考と共通テストの配分設計。
 
 基礎の穴の洗い出しと丁寧な答案作りを、計画から設計する学習院大学対策です。
 
-### [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)
+### [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)
 
 ## 地方別に塾を探す
 
@@ -835,10 +835,10 @@ AO入試の段階選考と共通テストの配分設計。
 黒田塾は、志望する大学群ごとに出題形式に合わせた対策ページを用意しています。どのページも、東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
 
 - [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
-- [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。
+- [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。
 - [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
-- [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。
-- [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)：関大・関学・同志社・立命館の形式の違いから逆算します。
+- [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。
+- [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)：関大・関学・同志社・立命館の形式の違いから逆算します。
 
 いずれもオンラインで全国から受講できます。30分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
 
@@ -846,7 +846,7 @@ AO入試の段階選考と共通テストの配分設計。
 
 志望校の対策を掲げる塾を選ぶときの結論は、看板の大学名ではなく、その大学・学部の出題形式に合わせて過去問の使い方と添削の観点を組み替え、週の計画まで同じ担当が見られるかで判断することです。出題が大学ごとに違う以上、対策の中身も大学ごとに違わなければ、専門対策とは言えません。
 
-黒田塾の専門対策は、 [東大受験の対策ページ](https://kurodaschool.jp/todai-juku/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)から、志望校ごとに確認できます。
+黒田塾の専門対策は、 [東大受験の対策ページ](https://kurodaschool.jp/todai-juku/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)から、志望校ごとに確認できます。
 
 LINEで無料相談・登録1分
 

@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 県ごとの大学受験の事情は、県別のページで詳しく整理しています： [福岡県](https://kurodaschool.jp/specialty/fukuoka/)、 [佐賀県](https://kurodaschool.jp/specialty/saga/)、 [長崎県](https://kurodaschool.jp/specialty/nagasaki/)、 [熊本県](https://kurodaschool.jp/specialty/kumamoto/)、 [大分県](https://kurodaschool.jp/specialty/oita/)、 [宮崎県](https://kurodaschool.jp/specialty/miyazaki/)、 [鹿児島県](https://kurodaschool.jp/specialty/kagoshima/)、 [沖縄県](https://kurodaschool.jp/specialty/okinawa/)。
 
-志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [旧帝大対策](https://kurodaschool.jp/specialty/kyutei/)、 [地方国公立対策の塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)のページにまとめています。
+志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [旧帝大対策](https://kurodaschool.jp/specialty/kyutei/)、 [地方国公立対策の塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)のページにまとめています。
 
 *九州・沖縄の県別ページと、県内の主な国立大学の例*
 

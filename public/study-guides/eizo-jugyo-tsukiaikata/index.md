@@ -83,7 +83,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 映像授業で補いにくい添削と計画は、志望校群別のページで確認する
 
-映像授業で補いにくいのは、答案の添削と、週単位で「どの形式に時間を割くか」の配分の判断です。この2つは志望校のグループによって形が変わるため、大学群別の対策ページで、形式に合わせた添削と計画の置き方を確認してください： [東大対策の塾](https://kurodaschool.jp/todai-juku/)、 [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)、 [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)。どのページも、担当は東京大学教育学部卒の代表・黒田清友が一人で務めます。まずは無料相談で、相談だけでも歓迎します（無理な勧誘はしません。原則24時間以内に返信します）。
+映像授業で補いにくいのは、答案の添削と、週単位で「どの形式に時間を割くか」の配分の判断です。この2つは志望校のグループによって形が変わるため、大学群別の対策ページで、形式に合わせた添削と計画の置き方を確認してください： [東大対策の塾](https://kurodaschool.jp/todai-juku/)、 [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)、 [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)。どのページも、担当は東京大学教育学部卒の代表・黒田清友が一人で務めます。まずは無料相談で、相談だけでも歓迎します（無理な勧誘はしません。原則24時間以内に返信します）。
 
 LINEで無料相談・登録1分
 

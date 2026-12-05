@@ -105,7 +105,7 @@ MARCHや日東駒専との併願では、形式の近い順に過去問演習を
 
 ## 成成明学と併願されやすい大学と、計画のまとめ方
 
-成成明学を受ける人は、上にMARCH、同じ層に学習院大学や獨協・國學院・武蔵などの大学、安全校に日東駒専を組み合わせることがよくあります。大学ごとに形式が違うため、標準問題の精度を上げる演習を軸にしつつ、各大学の過去問に触れる時期を先に決めておきます。大学群ごとの進め方は [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)・ [学習院大学対策の塾](https://kurodaschool.jp/specialty/gakushuin/)・ [日東駒専対策の塾](https://kurodaschool.jp/specialty/nitto-komasen/)にまとめています。
+成成明学を受ける人は、上にMARCH、同じ層に学習院大学や獨協・國學院・武蔵などの大学、安全校に日東駒専を組み合わせることがよくあります。大学ごとに形式が違うため、標準問題の精度を上げる演習を軸にしつつ、各大学の過去問に触れる時期を先に決めておきます。大学群ごとの進め方は [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)・ [学習院大学対策の塾](https://kurodaschool.jp/specialty/gakushuin/)・ [日東駒専対策の塾](https://kurodaschool.jp/specialty/nitto-komasen/)にまとめています。
 
 成成明学対策はいつから始めるべきですか？
 

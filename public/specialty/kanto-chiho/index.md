@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 県ごとの大学受験の事情は、県別のページで詳しく整理しています： [茨城県](https://kurodaschool.jp/specialty/ibaraki/)、 [栃木県](https://kurodaschool.jp/specialty/tochigi/)、 [群馬県](https://kurodaschool.jp/specialty/gunma/)、 [埼玉県](https://kurodaschool.jp/specialty/saitama-ken/)、 [千葉県](https://kurodaschool.jp/specialty/chiba-ken/)、 [東京都](https://kurodaschool.jp/specialty/tokyo/)、 [神奈川県](https://kurodaschool.jp/specialty/kanagawa/)。
 
-志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)、 [一橋大学対策の塾](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京科学大学対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [上智大学対策の塾](https://kurodaschool.jp/specialty/sophia/)、 [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)、 [成成明学対策の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)のページにまとめています。
+志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)、 [一橋大学対策の塾](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京科学大学対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [上智大学対策の塾](https://kurodaschool.jp/specialty/sophia/)、 [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)、 [成成明学対策の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)のページにまとめています。
 
 *関東地方の県別ページと、県内の主な国立大学の例*
 

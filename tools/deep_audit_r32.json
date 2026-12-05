@@ -137,7 +137,7 @@
       "status": "WARN",
       "detail": "超過 2件（最大 340KB / /study-guides/、中央値 123KB）",
       "samples": [
-        "/about/ (249KB)",
+        "/about/ (250KB)",
         "/study-guides/ (340KB)"
       ],
       "note": ""

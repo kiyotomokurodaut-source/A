@@ -447,8 +447,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [なんとなく塾に通っている方へ](https://kurodaschool.jp/nantonaku/) [同名の塾との違い](https://kurodaschool.jp/naming/)
 
-- [MARCH対策の塾](https://kurodaschool.jp/specialty/march/)
-- [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)
+- [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)
 - [東北大の推薦・総合型対策](https://kurodaschool.jp/specialty/tohoku-suisen/)
 - [北大の推薦・総合型対策](https://kurodaschool.jp/specialty/hokudai-suisen/)
 - [神戸大の推薦・総合型対策](https://kurodaschool.jp/specialty/kobe-suisen/)
@@ -491,7 +491,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [関西学院の推薦・総合型対策](https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/)
 - [同志社の推薦・総合型対策](https://kurodaschool.jp/specialty/doshisha-suisen/)
 - [立命館の推薦・総合型対策](https://kurodaschool.jp/specialty/ritsumeikan-suisen/)
-- [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)
+- [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)
 - [紹介プログラム](https://kurodaschool.jp/referral/)
 - [黒田塾の評判（良い点と悪い点）](https://kurodaschool.jp/review/)
 - [学校の授業の補習（オンライン個別指導）](https://kurodaschool.jp/hoshu/)

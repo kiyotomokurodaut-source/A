@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 県ごとの大学受験の事情は、県別のページで詳しく整理しています： [三重県](https://kurodaschool.jp/specialty/mie/)、 [滋賀県](https://kurodaschool.jp/specialty/shiga/)、 [京都府](https://kurodaschool.jp/specialty/kyoto/)、 [大阪府](https://kurodaschool.jp/specialty/osaka-fu/)、 [兵庫県](https://kurodaschool.jp/specialty/hyogo/)、 [奈良県](https://kurodaschool.jp/specialty/nara/)、 [和歌山県](https://kurodaschool.jp/specialty/wakayama/)。
 
-志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [京大対策の塾](https://kurodaschool.jp/specialty/kyodai/)、 [大阪大学対策の塾](https://kurodaschool.jp/specialty/osaka/)、 [神戸大学対策の塾](https://kurodaschool.jp/specialty/kobe/)、 [関関同立対策の塾](https://kurodaschool.jp/specialty/kankandoritsu/)のページにまとめています。
+志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)、 [大阪大学対策の塾](https://kurodaschool.jp/specialty/osaka/)、 [神戸大学対策の塾](https://kurodaschool.jp/specialty/kobe/)、 [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)のページにまとめています。
 
 *近畿地方の県別ページと、県内の主な国立大学の例*
 
