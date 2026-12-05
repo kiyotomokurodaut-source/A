@@ -105,7 +105,8 @@ def run(check: bool) -> int:
             continue
         m = re.search(r"<title>(.*?)</title>", raw, re.S)
         title = m.group(1) if m else ""
-        text = re.sub(r"<[^>]+>", "", main)
+        main_t = re.sub(r'<div class="summary-box d118-trust">.*?</div>|<section id="kuroda-way">.*?</section>', "", main, flags=re.S)
+        text = re.sub(r"<[^>]+>", "", main_t)  # d118 の共通枠の語では選ばない
         keys = pick(title.split("｜黒田塾")[0], text)
         if not keys:
             continue

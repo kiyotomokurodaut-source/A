@@ -383,6 +383,8 @@ START HERE
 
 教材の価格と選び方は [教材プランのページ](https://kurodaschool.jp/materials/#prices)で確認できます。無料の英単語帳は [無料PDF「理解する英単語帳」を開く](https://drive.google.com/file/d/19DpoTJKQ1YeLE2oNYiVmFKXTxthqVqC_/view?usp=drivesdk)。ご相談の段階で注文は確定しません。
 
+相談してから授業が始まり、毎週計画を見直すまでの流れは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
 黒田塾は、東京大学教育学部卒の黒田清友が授業・計画・添削の全回を担当する、オンライン専業の中学受験・大学受験個別指導塾です。
 
 東大文科一類・医学部の受験対策や、不登校から大学合格につながった取り組みを、 [実際の指導事例](https://kurodaschool.jp/cases/)で紹介しています。指導経験と合格を確認できた事例は分けて掲載しています。

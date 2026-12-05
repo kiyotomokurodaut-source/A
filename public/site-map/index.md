@@ -354,6 +354,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [MARCHの文系数学の対策](https://kurodaschool.jp/school/march-bunkei-sugaku/)
 - [医学部の数学の対策](https://kurodaschool.jp/school/igakubu-sugaku/)
 
+## 黒田塾の進め方
+
+- [黒田塾の進め方（相談から毎週の見直しまで）](https://kurodaschool.jp/nagare/)
+
 ## 不登校・発達障害の子の学習支援
 
 - [不登校の子のオンライン個別指導](https://kurodaschool.jp/futoko/)

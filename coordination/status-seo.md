@@ -2288,3 +2288,13 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
 - 検証: build 691 URL・692ページ／seo_guard errors 0／validate 692／aio PASS 81 WARN 1 FAIL 0／deep PASS 57 WARN 5 FAIL 0／s58・s59 FAIL 0／s61・s63 --check 差分なし／削除ファイル 0。d114: 強78・弱4（#39 /junior-high-exam/ FAQ表示1/LD5 は r124 由来、#70 GBP、#72 contact にメールなし、#75 llms.txt）。
 - 実測順位（Yahoo、ログインなし、広告除く）: MARCH 塾 約19位／塾 とりあえず 2位／早慶 塾・東大 塾 30位圏外／オンライン塾 大学受験 20位圏外。詳細は /mnt/project-files/kuroda-juku-seo/ranking-2026-12-05/README.md
 - 注意: `tools/r101_line_markers.py` は引数なしだと適用される（472ページ書き換え）。確認は `--check`。
+
+# d118（2026-12-06 06:56 JST・本番push）
+
+本人の指示（2026-12-06 0:39）: 記事に中身を持たせ、実績と「こう進めます」が分かる信頼できるページに。本人の「公開して」（06:53）で公開。origin/main `ceb98e22`（r125〜r129）の上に再構成。
+
+- `/nagare/`（黒田塾の進め方）を新設: 申し込み→無料相談30分→体験授業60分3,000円→プラン→90分授業・30分面談→計画の見直し→担当者と実績。数字はサイト既出のものだけ。
+- 学習ガイド215本: 最初のH2の前に「この記事を書いた黒田塾について」。214本のFAQの前に「黒田塾で相談した場合の進め方」（6分野×3段階）。教材カタログは除外。
+- r129（主要13ページ・ハブ25本の信頼ブロック）とは対象が重ならない。d118 は学習ガイドと /nagare/ が担当。
+- 導線: pricing・contact・faq・cases・online-tutoring・for-parents・juku・about・トップ・サイトマップ。contact にメール、/junior-high-exam/ のFAQ h3 に class。
+- 検証: 693ページ／seo_guard errors 0／validate 693／aio PASS 81 WARN 1／deep FAIL 0／d114 弱2（#70 GBP、#75 llms.txt）／削除 0。s58 FAIL 2・s59 FAIL 5 は origin/main（r129 の見出し変更）時点で同数、d118 由来ではない。
