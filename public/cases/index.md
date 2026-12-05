@@ -244,3 +244,7 @@ LINEで無料相談・登録1分
 会員登録なしの学習チェックで、英語・数学・算数・学習計画の困りごとから最初に試すことを確認できます。保護者向けの案内では、指導例・料金・無料相談をまとめて確認できます。
 
 [無料の学習チェックを試す](https://kurodaschool.jp/learning-check/) [保護者向けの案内を見る](https://kurodaschool.jp/for-parents/)
+
+不登校や、発達障害・グレーゾーンの子の学習支援も行っています。 [不登校の子のオンライン個別指導](https://kurodaschool.jp/futoko/)・ [発達障害・グレーゾーンの子の学習支援](https://kurodaschool.jp/hattatsu/)をご覧ください。
+
+相談してから授業が始まり、毎週計画を見直すまでの流れは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。

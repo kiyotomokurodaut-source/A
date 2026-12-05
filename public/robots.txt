@@ -10,6 +10,7 @@ Allow: /
 Disallow: /*?*print=
 Disallow: /*?*plan=
 Disallow: /*?*sheet=
+Disallow: /contact/?
 
 User-agent: GPTBot
 Allow: /

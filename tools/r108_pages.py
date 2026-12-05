@@ -405,7 +405,7 @@ RETITLE = {
         "desc": None,
     },
     "study-guides/naishin-tarinai": {
-        "title": "内申点が足りないときの高校受験対策｜当日点で届くかの判断手順｜黒田塾",
+        "title": "内申点が足りない高校受験｜当日点で逆転できるかの測り方｜黒田塾",
         "desc": None,
     },
 }

@@ -888,6 +888,7 @@ def write_robots() -> str:
         "Disallow: /*?*print=",
         "Disallow: /*?*plan=",
         "Disallow: /*?*sheet=",
+        "Disallow: /contact/?",
         "",
     ]
     for agent in AI_CRAWLERS:

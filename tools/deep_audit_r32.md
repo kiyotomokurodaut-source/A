@@ -22,9 +22,9 @@
 ## P1 — WARN（改善余地）（4件）
 
 - **#104 [Delivery] 1ページの参照CSS合計 ≤ 70KB** — 超過 1件（中央値 61KB）（例: /contact/ (69KB)）
-- **#110 [Delivery] モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）** — 超過 3件（最大 315KB / /study-guides/、中央値 125KB）（例: /about/ (263KB)／/ (221KB)／/study-guides/ (315KB)）
-- **#120 [Crawl] 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）** — 2本未満 4/692（例: /study-guides/chugaku-koritsu-ikkan/ (1)／/study-guides/kankandoritsu-eigo/ (1)／/study-guides/keio-law/ (1)）
-- **#121 [On-Page] title の表示幅 ≤ 66（SERPで切れない）** — 66超 5件（最大 78）（例: /specialty/kikokusei/ (78) 帰国子女・帰国生の大学受験対策｜海外からも受けられるオンライン個別指／/chiho-juku/ (74) 近くに塾がない・田舎で塾が少ない人のオンライン塾｜東大卒が全回担当｜／/study-guides/kyotsu-1month-left/ (71) 共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方｜）
+- **#110 [Delivery] モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）** — 超過 3件（最大 316KB / /study-guides/、中央値 126KB）（例: /about/ (264KB)／/ (222KB)／/study-guides/ (316KB)）
+- **#120 [Crawl] 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）** — 2本未満 3/692（例: /study-guides/chugaku-koritsu-ikkan/ (1)／/study-guides/kankandoritsu-eigo/ (1)／/study-guides/keio-law/ (1)）
+- **#121 [On-Page] title の表示幅 ≤ 66（SERPで切れない）** — 66超 3件（最大 78）（例: /specialty/kikokusei/ (78) 帰国子女・帰国生の大学受験対策｜海外からも受けられるオンライン個別指／/chiho-juku/ (74) 近くに塾がない・田舎で塾が少ない人のオンライン塾｜東大卒が全回担当｜／/study-guides/kyotsu-1month-left/ (71) 共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方｜）
 
 ## 全項目
 
@@ -40,7 +40,7 @@
 | 107 | Delivery | 参照アセット全てに Cache-Control 規則 | PASS | 規則なし 0件 |
 | 108 | Delivery | ハッシュ付きCSS/JSは immutable キャッシュ | PASS | immutable でない 0件 |
 | 109 | Delivery | レンダリングを止める外部JSがない（defer/async） | PASS | ブロッキング 0件 |
-| 110 | Delivery | モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り） | WARN | 超過 3件（最大 315KB / /study-guides/、中央値 125KB） |
+| 110 | Delivery | モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り） | WARN | 超過 3件（最大 316KB / /study-guides/、中央値 126KB） |
 | 111 | Crawl | トップから3クリック以内に全ページ | PASS | 4クリック以上 0件 / 到達不能 0件 （最大深度 3） |
 | 112 | Crawl | ページ内アンカー（#id）の到達性 | PASS | 行き先なし 0件 |
 | 113 | Crawl | canonical = og:url（厳密一致） | PASS | 不一致 0件 |
@@ -49,9 +49,9 @@
 | 116 | Crawl | sitemap の lastmod が ISO 形式・未来日なし | PASS | 不備 0件 |
 | 117 | Crawl | target=_blank の外部リンクに rel=noopener | PASS | noopener なし 0件 |
 | 118 | Crawl | 公的・学術ドメイン（go.jp/ac.jp）への一次情報参照 | PASS | 37ドメイン: ac.tsukuba.ac.jp, adm.sophia.ac.jp, admission.ritsumei.ac.jp, admissions.isct.ac.jp, admissions.tohoku.ac.jp, gakubunyushi.doshisha.ac.jp, juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.aoyama.ac.jp, www.chuo-u.ac.jp, www.dnc.ac.jp, www.doshisha.ac.jp, www.hiroshima-u.ac.jp, www.hit-u.ac.jp, www.hosei.ac.jp, www.jasso.go.jp, www.kanazawa-u.ac.jp, www.keio.ac.jp, www.kobe-u.ac.jp, www.kwansei.ac.jp, www.kyoto-u.ac.jp, www.kyushu-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.nagoya-u.ac.jp, www.nyusi.kansai-u.ac.jp, www.office.kobe-u.ac.jp, www.okayama-u.ac.jp, www.omu.ac.jp, www.osaka-u.ac.jp, www.rikkyo.ac.jp, www.s.u-tokyo.ac.jp, www.tmu.ac.jp, www.tohoku.ac.jp, www.tus.ac.jp, www.u-tokyo.ac.jp, www.univ.gakushuin.ac.jp |
-| 119 | Crawl | 404ページの noindex と回遊リンク（20本以上） | PASS | noindex=あり / 内部リンク 56本 |
-| 120 | Crawl | 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消） | WARN | 2本未満 4/692 |
-| 121 | On-Page | title の表示幅 ≤ 66（SERPで切れない） | WARN | 66超 5件（最大 78） |
+| 119 | Crawl | 404ページの noindex と回遊リンク（20本以上） | PASS | noindex=あり / 内部リンク 67本 |
+| 120 | Crawl | 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消） | WARN | 2本未満 3/692 |
+| 121 | On-Page | title の表示幅 ≤ 66（SERPで切れない） | WARN | 66超 3件（最大 78） |
 | 122 | On-Page | description ≤ 120字（読み切れる長さ） | PASS | 120字超 0件（最大 0字） |
 | 123 | On-Page | H1 が title の主題語（3文字n-gram）を含む | PASS | 不一致 0件 |
 | 124 | On-Page | 1ページ内で H2 が重複しない | PASS | 重複 0件 |

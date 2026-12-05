@@ -310,7 +310,7 @@ class Fixer:
         "/about/": "講師紹介｜黒田清友（東大教育学部卒）｜黒田塾",
         "/study-guides/parents-kyotsu-6-weeks/": "共通テストまで6週間、保護者ができること｜黒田塾",
         "/study-guides/todai-juku-choosing/": "東大受験の塾の選び方｜集団・個別・オンラインの7項目｜黒田塾",
-        "/study-guides/parents-mock-exam-bad-result/": "模試の結果が悪いとき、保護者がやるべきこと｜黒田塾",
+        "/study-guides/parents-mock-exam-bad-result/": "模試の結果が悪いときの親の関わり方｜やってはいけないこと｜黒田塾",
         "/study-guides/parents-kyotsu-exam-day/": "共通テスト前日・当日、保護者ができること｜黒田塾",
         "/study-guides/parents-mock-exam-hantei/": "模試の判定・偏差値を保護者はどう読むか｜E判定の読み方｜黒田塾",
         "/study-guides/juku-yametai/": "「塾をやめたい」と思ったときの判断｜辞める前に確認する5点｜黒田塾",

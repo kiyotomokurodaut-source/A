@@ -2298,3 +2298,15 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
 - r129（主要13ページ・ハブ25本の信頼ブロック）とは対象が重ならない。d118 は学習ガイドと /nagare/ が担当。
 - 導線: pricing・contact・faq・cases・online-tutoring・for-parents・juku・about・トップ・サイトマップ。contact にメール、/junior-high-exam/ のFAQ h3 に class。
 - 検証: 693ページ／seo_guard errors 0／validate 693／aio PASS 81 WARN 1／deep FAIL 0／d114 弱2（#70 GBP、#75 llms.txt）／削除 0。s58 FAIL 2・s59 FAIL 5 は origin/main（r129 の見出し変更）時点で同数、d118 由来ではない。
+
+# d121（2026-12-06・本番push）
+
+本人の指示（分析資料「50観点＋順位分析」に沿ってSEO強化）。Search Console 過去3か月の実数で対象を選んだ。
+
+- 題名の書き直し 22本（`tools/d121_ctr.py` の TITLES・TERM_TITLES）: 表示が多く平均5〜10位なのにクリック率0〜1%台の学習ガイド・用語集・大学別ページ。検索語と本文の中身（表・手順）を題名にそろえた。数値の追加なし。生成元8本も同期。
+- r133（同日 07:16 push）と重ならないよう、r133 が題名を変えた12本と sec-6 を足した用語集11本は d121 では触らない（`R133_TERMS`）。
+- 用語集11本に手順の節（`tools/d121_terms_data.py`）: GSC「クロール済み - インデックス未登録」の用語集のうち r133 が加筆していない8本＋表示の多い3本（heigan・kobosei-suisen・hoketsu-gokaku）。実施要項の日程・74単位など一般に確かめられる事実と確認手順のみ。目印 `<!-- d121:terms -->`。
+- 全ページのフッターに「状況から探す」（不登校・発達障害・塾なし大学/中学・通信制・進め方）と「ほかの大学の対策」（日東駒専・ICU・獨協・明治・慶應法）。目印 `<!-- d121:footer -->`。同じリンクがフッターにあれば出さない。
+- robots.txt に `Disallow: /contact/?`（GSCの「代替ページ（canonical あり）」236件が contact?topic= だったため）。リンク自体と topic の読み取りは残す。
+- d121 は後処理。用語集やフッターを生成し直すツールを走らせた後は `python3 tools/d121_ctr.py` を再実行。
+- 検証: 693ページ／build --check OK／seo_guard errors 0／validate 693／aio・deep 0 FAIL／s58・s59 FAIL 0／削除 0。d114_fix --check の1件（online-juku-demerit）と r101 --check 947 は origin/main 時点で同じ。
