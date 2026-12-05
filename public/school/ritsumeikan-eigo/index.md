@@ -140,7 +140,7 @@ IR方式は英語資格を出願要件にして点数換算します。共通テ
 #seo:daigaku
 #page:school-ritsumeikan-eigo
 
-[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-flow)
+[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -196,7 +196,7 @@ IR方式は英語資格を出願要件にして点数換算します。共通テ
 #seo:daigaku
 #page:school-ritsumeikan-eigo
 
-[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-flow)
+[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 

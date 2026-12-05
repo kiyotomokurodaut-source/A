@@ -2,12 +2,12 @@
 title: "大学受験の塾の費用｜年間の総額で計算する｜黒田塾"
 url: "https://kurodaschool.jp/daigaku-juken/juku-hiyou/"
 description: "大学受験の塾の費用は、月謝ではなく年間の総額で見ます。文部科学省の調査値、黒田塾の12・24・36か月の総額、費用を抑える順番を東大教育学部卒が整理します。"
-updated: "2026-12-01"
+updated: "2026-12-06"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の塾の費用は、月謝ではなく年間の総額で計算する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月6日
 
 **この記事の結論**：大学受験の塾の費用は、月謝×12に講習会費・教材費・模試代・交通費を足した年間総額で見ます。文部科学省「令和5年度子供の学習費調査」では、学習塾費の年額は公立高校（全日制）で147,140円、塾に支出した家庭の平均は約381,000円です。黒田塾なら週1回の面談＋授業で年659,880円（年間一括は549,900円）、週3回で年1,259,880円です。費用を抑える順番は、回数→単発→形態の順です。
 
@@ -41,7 +41,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 月謝の内訳の読み方は [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)で扱っています。相場の平均は、家庭ごとの適正額ではありません。
 
-## 文部科学省の調査値の読み方
+## 高3の塾代は、平均いくらか｜文部科学省の調査値の読み方
 
 全国の目安として、文部科学省「令和5年度子供の学習費調査」の学習塾費があります。学校種別の年額（1人あたり）は次のとおりです。
 
@@ -135,7 +135,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 #seo:daigaku
 #page:daigaku-juken-juku-hiyou
 
-[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-flow)
+[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -191,7 +191,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 #seo:daigaku
 #page:daigaku-juken-juku-hiyou
 
-[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-flow)
+[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 

@@ -138,7 +138,7 @@ CEFR B1以上の外部試験があれば、英語の筆記なしで受けられ�
 #seo:daigaku
 #page:school-kansai-eigo
 
-[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-flow)
+[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -194,7 +194,7 @@ CEFR B1レベル以上で、英語の筆記を課さない2教科型［英語外
 #seo:daigaku
 #page:school-kansai-eigo
 
-[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-flow)
+[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 

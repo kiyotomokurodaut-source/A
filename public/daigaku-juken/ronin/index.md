@@ -2,12 +2,12 @@
 title: "浪人と予備校の選び方｜自宅浪人との比較｜黒田塾"
 url: "https://kurodaschool.jp/daigaku-juken/ronin/"
 description: "浪人を決める前に確認する3つと、予備校3形態（大手・個別・自宅）の向き不向き、1年間のカレンダー、週の型、12か月の費用を東大教育学部卒が整理します。"
-updated: "2026-12-01"
+updated: "2026-12-06"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 浪人と予備校の選び方は、「1年あれば伸びる」を根拠で確かめて決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月6日
 
 **この記事の結論**：浪人を決める前に、①不合格の原因が特定できているか②1年の生活を支えられるか③費用を出せるかの3つを確認します。原因が「英語の長文で時間が足りない」のように1つに絞れていれば、1年で直せます。予備校は大手・個別・自宅の3形態で、自宅浪人は毎日の記録と月1回の外部判定がないと崩れます。
 
@@ -101,7 +101,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 浪人の計画の作り方は [浪人生の勉強計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)にあります。
 
-## 費用の計算
+## 浪人の塾・予備校の費用は、いくらか
 
 黒田塾で浪人1年を受ける場合の費用です（税込・月4セット）。予備校の授業料とは別に、教材・模試・受験料がかかります。
 
@@ -144,7 +144,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 #seo:daigaku
 #page:daigaku-juken-ronin
 
-[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-flow)
+[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -202,7 +202,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 #seo:daigaku
 #page:daigaku-juken-ronin
 
-[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-flow)
+[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
 無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 

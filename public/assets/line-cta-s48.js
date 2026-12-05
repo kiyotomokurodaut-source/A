@@ -47,8 +47,7 @@
     if (raw) return raw;
     var c = cluster();
     return '黒田塾の「' + heading() + '」を読みました。' +
-      (CLUSTER_ASK[c] || DEFAULT_ASK) +
-      '\n#seo:' + c + '\n#page:' + slug();
+      (CLUSTER_ASK[c] || DEFAULT_ASK);
   }
 
   function prefillHref() {

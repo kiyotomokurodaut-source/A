@@ -169,6 +169,9 @@
 /assets/line-cta-s48-69d301b6c47c.js
   Cache-Control: public, max-age=31536000, immutable
 
+/assets/line-cta-s48-8cb382103fbf.js
+  Cache-Control: public, max-age=31536000, immutable
+
 /assets/line-cta-s48.css
   Cache-Control: public, max-age=0, must-revalidate
 
