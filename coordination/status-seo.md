@@ -2298,3 +2298,11 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
 - r129（主要13ページ・ハブ25本の信頼ブロック）とは対象が重ならない。d118 は学習ガイドと /nagare/ が担当。
 - 導線: pricing・contact・faq・cases・online-tutoring・for-parents・juku・about・トップ・サイトマップ。contact にメール、/junior-high-exam/ のFAQ h3 に class。
 - 検証: 693ページ／seo_guard errors 0／validate 693／aio PASS 81 WARN 1／deep FAIL 0／d114 弱2（#70 GBP、#75 llms.txt）／削除 0。s58 FAIL 2・s59 FAIL 5 は origin/main（r129 の見出し変更）時点で同数、d118 由来ではない。
+
+### 4. 本番反映の実測（2026-12-06 07:10〜07:16 JST・push 1回）
+
+- push: `9c5bec21..ce517d6f`（`ce517d6f`）の**1回のみ**。直前の `git fetch origin` で先行なし（behind 0 / ahead 5）を確認。デプロイは1回分。
+- `https://kurodaschool.jp/sitemap.xml`: **692 URL**（ローカル `public/sitemap.xml` と一致）
+- HTTP 200 を実測（20本）: `/`・`/contact/`・`/cases/`・`/futoko/`・`/hattatsu/`・`/plan/`・`/pricing/`・`/about/`・`/nagare/`・`/specialty/march/`・`/specialty/march-juku/`・`/specialty/kyodai/`・`/specialty/aomori/`・`/specialty/okinawa/`・`/specialty/nagasaki/`・`/specialty/tokyo/`・`/daigaku-juken/juku-nashi/`・`/study-guides/juku-toriaezu/`・`/online-tutoring/`・`/for-parents/`
+- 反映の実測（本文マーカーで確認）: `/contact/`「相談の入口は3つ」1件、トップ「無料相談で現状を診断」1件・`s58-island` 2件、`/specialty/aomori/`「入試の組み合わせ」1件、`/specialty/tokyo/` `s64:pref:tokyo` 1件、`/futoko/`「昼間・午前中」1件、`/hattatsu/`「発達障害」3件、`/cases/` 本文5,673字、`/specialty/march/` の title は「MARCH専門対策｜明大・青学・立教・中央・法政の個別指導｜黒田塾」（「塾」は専門対策ページの題名から外れたまま）、`/plan/` title「受験の学習計画の立て方…」（301は復活せず実ページ）。
+- IndexNow: 全692 URLを送信し、`api.indexnow.org` 200 OK / `www.bing.com` 200 OK。
