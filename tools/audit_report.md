@@ -55,10 +55,10 @@
 | 38 | Linking | 学習ガイドの datePublished/dateModified 明示 | PASS | - | 日付なし 0/215本 |
 | 39 | Linking | feed.xml（RSS/Atom）配信 | PASS | - | feed.xml あり |
 | 40 | AIO | robots.txt での主要AIクローラ許可 | PASS | - | 未記載 0種 |
-| 41 | AIO | llms.txt 設置 | PASS | - | 113651 chars |
+| 41 | AIO | llms.txt 設置 | PASS | - | 113657 chars |
 | 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 230110 chars |
 | 43 | AIO | llms.txt の全ページ網羅率 | PASS | - | 未掲載 0/689ページ |
-| 44 | AIO | FAQPage JSON-LD 展開率 | PASS | - | 実装 676/689ページ |
+| 44 | AIO | FAQPage JSON-LD 展開率 | PASS | - | 実装 678/689ページ |
 | 45 | AIO | 組織 sameAs（外部媒体・SNS・書籍・連載リンク） | PASS | - | sameAs 9件 |
 | 46 | AIO | 講師 Person スキーマ（学歴・専門領域・sameAs） | PASS | - | alumniOf/knowsAbout=あり, sameAs=11件 |
 | 47 | AIO | Course/Offer スキーマ（料金・提供形態） | PASS | - | 実装 7ページ |

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/university-exam/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/todai-juku/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
@@ -25,11 +29,27 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/hyotei-heikin/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/choosing-a-juku/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/tsushin-kou/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/suisen/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/sokei-juku/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/sogogata/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
@@ -41,12 +61,72 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/futoukou-tsushin/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/shindan/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/pricing/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/online-tutoring/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/junior-high-exam/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/juku/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/for-parents/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
+      <image:title>担当講師・黒田清友</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/daigaku-juken/juku-nashi/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/university-exam/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <loc>https://kurodaschool.jp/contact/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/assets/consultation-strategy-kit-preview.webp</image:loc>
+      <image:title>面談後特典の90日受験戦略キット</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/about/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
+      <image:title>黒田清友・東京大学卒業式にて</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
+      <image:title>黒田清友・東京大学卒業式にて</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/images/kuroda-hero.webp</image:loc>
+      <image:title>黒田塾 代表 黒田清友（東京大学の卒業式にて）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
+      <image:title>黒田塾の講師・黒田清友。東京大学卒業式での写真</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/suisen/waseda/</loc>
@@ -293,10 +373,6 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/hyotei-heikin/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/futoko-daigaku-juken/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
@@ -405,10 +481,6 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/tsushin-kou/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/tsuda/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
@@ -442,14 +514,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/tochigi/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/suisen/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/sogogata/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
@@ -661,10 +725,6 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/futoukou-tsushin/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/fukushima/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
@@ -717,24 +777,12 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/pricing/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/online-tutoring/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/math-support/</loc>
     <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
       <image:title>担当講師・黒田清友</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/juku/</loc>
-    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/hikaku/</loc>
@@ -750,18 +798,6 @@
     <image:image>
       <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
       <image:title>担当講師・黒田清友</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/about/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
-      <image:title>黒田清友・東京大学卒業式にて</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
-      <image:title>黒田清友・東京大学卒業式にて</image:title>
     </image:image>
   </url>
   <url>
@@ -1985,28 +2021,12 @@
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/junior-high-exam/</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/data/todai-bunkei-math-50years/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/data/</loc>
     <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/images/kuroda-hero.webp</image:loc>
-      <image:title>黒田塾 代表 黒田清友（東京大学の卒業式にて）</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
-      <image:title>黒田塾の講師・黒田清友。東京大学卒業式での写真</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/</loc>
@@ -2693,14 +2713,6 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/for-parents/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
-      <image:title>担当講師・黒田清友</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/cases/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -2749,10 +2761,6 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/shindan/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/materials/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
@@ -2770,14 +2778,6 @@
     <image:image>
       <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
       <image:title>担当講師・黒田清友</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/contact/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/assets/consultation-strategy-kit-preview.webp</image:loc>
-      <image:title>面談後特典の90日受験戦略キット</image:title>
     </image:image>
   </url>
   <url>

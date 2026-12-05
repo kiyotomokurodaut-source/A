@@ -5,8 +5,8 @@
   "indexable_pages": 689,
   "total_checks": 62,
   "summary": {
-    "PASS": 56,
-    "WARN": 6
+    "PASS": 57,
+    "WARN": 5
   },
   "by_category": {
     "Delivery": {
@@ -18,8 +18,8 @@
       "WARN": 1
     },
     "On-Page": {
-      "WARN": 3,
-      "PASS": 8
+      "WARN": 2,
+      "PASS": 9
     },
     "Schema": {
       "PASS": 10
@@ -134,7 +134,7 @@
       "status": "WARN",
       "detail": "超過 2件（最大 315KB / /study-guides/、中央値 123KB）",
       "samples": [
-        "/about/ (250KB)",
+        "/about/ (252KB)",
         "/study-guides/ (315KB)"
       ],
       "note": ""
@@ -207,7 +207,7 @@
       "id": 118,
       "name": "公的・学術ドメイン（go.jp/ac.jp）への一次情報参照",
       "status": "PASS",
-      "detail": "36ドメイン: ac.tsukuba.ac.jp, adm.sophia.ac.jp, admission.ritsumei.ac.jp, admissions.isct.ac.jp, admissions.tohoku.ac.jp, gakubunyushi.doshisha.ac.jp, juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.aoyama.ac.jp, www.chuo-u.ac.jp, www.dnc.ac.jp, www.doshisha.ac.jp, www.hiroshima-u.ac.jp, www.hit-u.ac.jp, www.hosei.ac.jp, www.kanazawa-u.ac.jp, www.keio.ac.jp, www.kobe-u.ac.jp, www.kwansei.ac.jp, www.kyoto-u.ac.jp, www.kyushu-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.nagoya-u.ac.jp, www.nyusi.kansai-u.ac.jp, www.office.kobe-u.ac.jp, www.okayama-u.ac.jp, www.omu.ac.jp, www.osaka-u.ac.jp, www.rikkyo.ac.jp, www.s.u-tokyo.ac.jp, www.tmu.ac.jp, www.tohoku.ac.jp, www.tus.ac.jp, www.u-tokyo.ac.jp, www.univ.gakushuin.ac.jp",
+      "detail": "37ドメイン: ac.tsukuba.ac.jp, adm.sophia.ac.jp, admission.ritsumei.ac.jp, admissions.isct.ac.jp, admissions.tohoku.ac.jp, gakubunyushi.doshisha.ac.jp, juken.hit-u.ac.jp, nyushi.hosei.ac.jp, www.aoyama.ac.jp, www.chuo-u.ac.jp, www.dnc.ac.jp, www.doshisha.ac.jp, www.hiroshima-u.ac.jp, www.hit-u.ac.jp, www.hosei.ac.jp, www.jasso.go.jp, www.kanazawa-u.ac.jp, www.keio.ac.jp, www.kobe-u.ac.jp, www.kwansei.ac.jp, www.kyoto-u.ac.jp, www.kyushu-u.ac.jp, www.meiji.ac.jp, www.mext.go.jp, www.nagoya-u.ac.jp, www.nyusi.kansai-u.ac.jp, www.office.kobe-u.ac.jp, www.okayama-u.ac.jp, www.omu.ac.jp, www.osaka-u.ac.jp, www.rikkyo.ac.jp, www.s.u-tokyo.ac.jp, www.tmu.ac.jp, www.tohoku.ac.jp, www.tus.ac.jp, www.u-tokyo.ac.jp, www.univ.gakushuin.ac.jp",
       "samples": [
         "ac.tsukuba.ac.jp",
         "adm.sophia.ac.jp",
@@ -224,6 +224,7 @@
         "www.hiroshima-u.ac.jp",
         "www.hit-u.ac.jp",
         "www.hosei.ac.jp",
+        "www.jasso.go.jp",
         "www.kanazawa-u.ac.jp",
         "www.keio.ac.jp",
         "www.kobe-u.ac.jp",
@@ -299,11 +300,9 @@
       "cat": "On-Page",
       "id": 123,
       "name": "H1 が title の主題語（3文字n-gram）を含む",
-      "status": "WARN",
-      "detail": "不一致 1件",
-      "samples": [
-        "/specialty/sokei-juku/ (早慶塾 / 早慶受験の塾。学部と方式ごとに設)"
-      ],
+      "status": "PASS",
+      "detail": "不一致 0件",
+      "samples": [],
       "note": ""
     },
     {
@@ -350,7 +349,7 @@
       "id": 1271,
       "name": "公的・学術の一次情報を引くガイドが10本以上",
       "status": "PASS",
-      "detail": "公式参照あり 63/215本",
+      "detail": "公式参照あり 64/215本",
       "samples": [
         "/study-guides/chireki-ronjutsu-tensaku/",
         "/study-guides/chugaku-juku-follow/",

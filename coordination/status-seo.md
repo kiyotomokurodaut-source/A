@@ -2267,3 +2267,13 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
 
 - push は **1回のみ**（Netlifyデプロイ枠の節約）。統合コミットのハッシュと反映実測は `scheduled-actions/🚀-黒田塾サイト継続改善/notes.md` に記録した。
 - 公開後の実測（トップ・sitemap・`/specialty/march-juku/`・`/specialty/march/`・`/study-guides/juku-toriaezu/`・`/daigaku-juken/juku-nashi/`）と IndexNow 送信は同 notes.md。
+
+## 5. 追補統合（push直前に origin が r124 `07207022` まで進行）
+
+初回の push が `! [rejected] (fetch first)` で弾かれ（デプロイは発生していない）、`origin/main` が `r124`（50項目超の再監査と弱点修正・本人の指示 2026-12-05）まで進んでいたため、`07207022` を追補で統合した。
+
+- 競合6ファイル（`/juku/`・`/specialty/march/`・`/specialty/sogogata/`・`/specialty/suisen/`・`sitemap.xml` と `.md`）は今回も origin 側で解消し、s62 → s63 → s61 を再適用。
+- s63 に2点の補修を足した: ① origin が H1 を書き換えていた場合も s63 の見出しへ寄せる（`old_h1_alt`。`/specialty/sokei-juku/` の「早慶受験の塾。…」→「早慶塾。…」で深掘り監査 #123 の不一致を解消）② r124 が新設した H2「公的情報の確認先」（`/specialty/sogogata/`・`/specialty/suisen/`）へ Answer Island を補完（`s58_audit` の2件の FAIL を解消）。
+- r124 がトップページの JSON-LD `dateModified` だけ 2026-12-05 に上げ、`last-modified` meta が 2026-11-30 のままだったため（深掘り監査 #115 の FAIL 1件）、meta を 2026-12-05 に揃えた。
+- 追補後の検証: build 689 URL・690ページ・689MD・feed 418／seo_guard errors 0／validate 690ページ／aio **PASS 81 / WARN 1 / FAIL 0**／deep **PASS 57 / WARN 5 / FAIL 0**／s58 FAIL 0／s59 FAIL 0／s61 未適用0／origin 側のページ消失 0。
+

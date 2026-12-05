@@ -341,7 +341,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "113651 chars",
+      "detail": "113657 chars",
       "samples": []
     },
     {
@@ -365,7 +365,7 @@
       "id": 44,
       "name": "FAQPage JSON-LD 展開率",
       "status": "PASS",
-      "detail": "実装 676/689ページ",
+      "detail": "実装 678/689ページ",
       "samples": []
     },
     {
