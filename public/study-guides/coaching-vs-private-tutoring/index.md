@@ -84,7 +84,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 困っていること今の教材・授業（任意）コピーする文章
 
-[無料相談の内容と連絡方法を確認する](https://kurodaschool.jp/contact/) ／ [料金・指導範囲を確認する](https://kurodaschool.jp/pricing/)
+[無料相談の内容と連絡方法を確認する](https://kurodaschool.jp/contact/?topic=study-guides-coaching-vs-private-tutoring&source=site#consultation-flow) ／ [料金・指導範囲を確認する](https://kurodaschool.jp/pricing/)
 
 掲載例は学習方法を確認するための自作例です。個別の合格結果・得点上昇を保証するものではありません。 [編集方針・訂正連絡](https://kurodaschool.jp/about/#editorial-policy)
 
@@ -139,7 +139,7 @@ LINEで無料相談・登録1分
 
 ### 自分の困りごとが「分からない」のか「進められない」のか分かりません
 
-最初から原因を正確に診断しておく必要はありません。使っている教材、どこで手が止まるか、今の授業量を分かる範囲で整理すれば十分です。黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/)（30分・オンライン）では、その切り分けから一緒に確認します。相談だけでも歓迎です。
+最初から原因を正確に診断しておく必要はありません。使っている教材、どこで手が止まるか、今の授業量を分かる範囲で整理すれば十分です。黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-coaching-vs-private-tutoring&source=site#consultation-flow)（30分・オンライン）では、その切り分けから一緒に確認します。相談だけでも歓迎です。
 
 ## あわせて読みたい学習ガイド
 
@@ -164,4 +164,4 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-coaching-vs-private-tutoring&source=site#consultation-flow)

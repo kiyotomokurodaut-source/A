@@ -94,7 +94,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は、授業・学習計画・答案添削を代表の黒田清友が一人で担当するオンライン専業の個別指導です。教室は持たないため、環境づくりより進度管理と第三者性が中心になります。面談のみ月額24,000円から、授業と面談の組み合わせまで5プランを公開しています。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、向き不向きは [個別指導塾の案内](https://kurodaschool.jp/juku/)をご覧ください。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)・ [よくある質問](https://kurodaschool.jp/faq/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-imi&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
 ## 読み終わる前に、自分の条件で相談する
 

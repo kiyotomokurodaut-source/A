@@ -115,6 +115,18 @@ LINEで無料相談・登録1分
 
 公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
+## 大人になってから学び直す・受験し直すなら、近い境遇のページも並べて確認する
+
+浪人・再受験の勉強計画は、学び直しや社会人入試など近い境遇の進め方も並べて確認することが結論です。週の設計と確認日の置き方は境遇ごとに共通するため、関連ページで全体像を押さえてから計画を作ってください。
+
+関連するページは [大人の英語学び直しガイド](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)、 [再受験・社会人の専門対策](https://kurodaschool.jp/specialty/saijuken/)、 [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)、 [高卒認定から大学受験を目指すガイド](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/)、 [社会人入試の用語解説](https://kurodaschool.jp/terms/shakaijin-nyushi/) です。各大学・制度の条件や日程は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## 大人の数学学び直しは、つまずいた単元まで戻って週の設計に入れることが出発点です
+
+浪人・再受験の計画に数学の学び直しを組み込む場合は、計画の最初に「戻る単元の確認期間」を置くことが結論です。基礎の穴を残したまま演習量だけを増やすと計画が崩れやすいため、確認期間の終わりに到達点を確かめる日を先に決めてください。
+
+関連するページは [大人の英語学び直しガイド](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)、 [数学の専門対策](https://kurodaschool.jp/specialty/sugaku/)、 [再受験・社会人の専門対策](https://kurodaschool.jp/specialty/saijuken/) です。料金の具体額は料金ページが正本です。各大学・制度の条件や日程は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 浪人生の勉強計画についてよくある質問
 
 浪人は、1日何時間勉強すればよいですか？

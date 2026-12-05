@@ -132,7 +132,7 @@ LINEで無料相談・登録1分
 
 ### 併用の仕方を相談できますか？
 
-現在の塾・教材・テスト結果をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/)で相談できます。役割分担のパターンを一緒に決めます。
+現在の塾・教材・テスト結果をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-junior-high-online-tutoring&source=site#consultation-flow)で相談できます。役割分担のパターンを一緒に決めます。
 
 オンライン塾のデメリットと、向かない子の特徴・始める前に確かめる5つは「 [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)」にまとめています。
 
@@ -159,7 +159,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-junior-high-online-tutoring&source=site#consultation-flow)
 
 ## 集団塾とオンライン個別指導は、どう役割を分ければよいですか？
 

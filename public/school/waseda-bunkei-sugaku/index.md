@@ -120,7 +120,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 合格を保証するものではありません。配点・科目・日程は早稲田大学の募集要項で確認してください。
 
-このページとあわせて読みたい： [早稲田・政治経済学部の対策](https://kurodaschool.jp/specialty/waseda-seikei/)・ [大学受験の塾と学習設計](https://kurodaschool.jp/daigaku-juken/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [早稲田・政治経済学部の対策](https://kurodaschool.jp/specialty/waseda-seikei/)・ [大学受験の塾と学習設計](https://kurodaschool.jp/daigaku-juken/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=school-waseda-bunkei-sugaku&source=site#consultation-flow)。
 
 ## 学部が決まれば、対策の範囲も決まる
 

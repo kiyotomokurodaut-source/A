@@ -78,7 +78,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 親にも先生にも話しづらい場合は、塾の先生以外の大人に話す方法もあります。学校のカウンセラー、習い事の先生、親戚。誰でも構いません。話す内容は、「塾のことで迷っている」だけで十分です。
 
-黒田塾では、塾を辞める前提でない相談も受けています。学年と、今困っていることを送るだけで構いません。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、相談は [フォーム](https://kurodaschool.jp/contact/)からどうぞ。
+黒田塾では、塾を辞める前提でない相談も受けています。学年と、今困っていることを送るだけで構いません。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、相談は [フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-nantonaku&source=site#consultation-flow)からどうぞ。
 
 このページとあわせて読みたい： [塾に通う目的がないとき](https://kurodaschool.jp/nantonaku/mokuteki/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [よくある質問](https://kurodaschool.jp/faq/)。
 

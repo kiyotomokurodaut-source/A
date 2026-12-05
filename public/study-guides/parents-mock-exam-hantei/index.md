@@ -137,7 +137,7 @@ LINEで無料相談・登録1分
 
 ### 模試の結果の読み方を相談できますか？
 
-模試の成績表をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/)（保護者の方のみの参加も可能です）で相談できます。判定の読み方と、残り期間の優先順位を一緒に整理します。
+模試の成績表をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-parents-mock-exam-hantei&source=site#consultation-flow)（保護者の方のみの参加も可能です）で相談できます。判定の読み方と、残り期間の優先順位を一緒に整理します。
 
 ## あわせて読みたい学習ガイド
 
@@ -164,6 +164,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-parents-mock-exam-hantei&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

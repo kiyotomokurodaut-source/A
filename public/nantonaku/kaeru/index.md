@@ -93,7 +93,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は、授業・学習計画・答案添削を代表が一人で担当するオンライン専業の個別指導です。転塾先を探す前に、今の塾で変えられるものを確認する相談だけでも構いません。料金は [料金とプラン](https://kurodaschool.jp/pricing/)に公開しています。
 
-このページとあわせて読みたい： [塾を辞めたいときのタイミング](https://kurodaschool.jp/nantonaku/yameru-timing/)・ [オンラインと対面の比較](https://kurodaschool.jp/study-guides/online-vs-taimen/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)・ [よくある質問](https://kurodaschool.jp/faq/)。
+このページとあわせて読みたい： [塾を辞めたいときのタイミング](https://kurodaschool.jp/nantonaku/yameru-timing/)・ [オンラインと対面の比較](https://kurodaschool.jp/study-guides/online-vs-taimen/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-kaeru&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
 ## 読み終わる前に、自分の条件で相談する
 

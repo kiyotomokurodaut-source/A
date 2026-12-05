@@ -148,11 +148,11 @@ LINEに短い文面を送るだけでも相談できます。通話が苦手な�
 
 04
 
-### 必要なら、診断と教材で自分で進める
+### 無料受験戦略診断（30分）
 
-まだ相談は早い場合は、2分の簡易診断と無料教材で、自分で進める道もあります。登録不要・回答はブラウザ内だけで処理されます。
+計画を固めたい場合は、30分の無料面談で志望校までの優先順位を確定します。入塾は必須ではありません。
 
-[簡易診断を受ける →](https://kurodaschool.jp/shindan/)
+[無料診断の案内 →](https://kurodaschool.jp/contact/?topic=home&source=site#consultation-flow)
 
 THE KURODA METHOD
 
@@ -442,7 +442,7 @@ CONTINUING SUPPORT
 
 面談のみ月額24,000円、授業のみ月額30,000円から。いずれも税込・月4セット分。
 
-[継続受講の内容と月額料金 →](https://kurodaschool.jp/pricing/) [志望校別の専門対策（東大文系・早稲田・慶應・MARCH） →](https://kurodaschool.jp/specialty/) [授業・学習計画の無料相談 →](https://kurodaschool.jp/contact/)
+[継続受講の内容と月額料金 →](https://kurodaschool.jp/pricing/) [志望校別の専門対策（東大文系・早稲田・慶應・MARCH） →](https://kurodaschool.jp/specialty/) [授業・学習計画の無料相談 →](https://kurodaschool.jp/contact/?topic=home&source=site#consultation-flow)
 
 QUESTIONS
 
@@ -531,6 +531,33 @@ UNIVERSITY
 地方別に探す： [北海道](https://kurodaschool.jp/specialty/hokkaido/)、 [東北地方](https://kurodaschool.jp/specialty/tohoku-chiho/)、 [関東地方](https://kurodaschool.jp/specialty/kanto-chiho/)、 [中部地方](https://kurodaschool.jp/specialty/chubu-chiho/)、 [近畿地方](https://kurodaschool.jp/specialty/kinki-chiho/)、 [中国地方](https://kurodaschool.jp/specialty/chugoku-chiho/)、 [四国地方](https://kurodaschool.jp/specialty/shikoku-chiho/)、 [九州・沖縄](https://kurodaschool.jp/specialty/kyushu-okinawa/)
 
 [冬休み中学生の冬休みの勉強法（学年別）↗](https://kurodaschool.jp/study-guides/winter-chugakusei/) [東大英語120分の時間配分表↗](https://kurodaschool.jp/study-guides/todai-english-time-allocation/) [記述記述問題が書けない原因と答案の作り方↗](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+
+## 黒田塾は、誰が・どう進める塾か
+
+黒田塾は、代表・黒田が相談から振り返りまで一人で担当する、オンライン専用の塾です。
+
+黒田塾は、教材・授業・学習管理の入口が分かれているため、「結局、誰がどう進めてくれるのか」が見えにくい面があります。ここで、担当と実績、相談から受講までの進め方を一か所にまとめます。
+
+### 担当と実績：誰が教える塾か
+
+- 代表・黒田清友（東京大学文科二類に現役合格、教育学部を卒業）が、相談から授業・答案の添削・面談まで一人で担当します。担当者が途中で変わることはありません。
+- 累計指導人数は50人以上です。合格実績には、東京大学・慶應義塾大学・医学部・難関中学・外国語大学などがあります。
+- 「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載しています。指導の考え方は、連載とこのサイトの学習ガイドで公開しています。
+- 入塾金はありません。継続受講は、面談のみ月額24,000円、授業のみ（週1回）月額30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円（いずれも税込・月4セット）です。単発の添削（1答案3,000円）、スポット相談（60分12,000円）、体験授業（1時間3,000円）だけの利用もできます。
+
+合格者の人数や年次の内訳は公表していません。また、合格や成績の向上を保証する塾ではありません。実績は「誰が・どう教えるか」を判断する材料として公開しています。経歴と指導方針の詳細は [講師紹介](https://kurodaschool.jp/about/)にまとめています。
+
+### 進め方：相談から受講までの5つの段階
+
+1. **無料相談（公式LINE・30分）**：学年・志望校・最近の模試や答案の状況を送っていただくところから始まります。返信は代表・黒田が直接行い、原則24時間以内にお返しします。この段階で費用はかかりません。
+2. **学習診断**：送っていただいた答案・模試の結果から、失点を「知識の不足」「解法の選択ミス」「時間配分」に分け、今いちばん直すべき一点を特定します。診断の内容は、相談の中でそのままお伝えします。
+3. **計画の作成**：志望校の配点と試験までの残り期間から逆算し、週ごとに「どの教材を・どこまで進め・何で確認するか」を決めた計画を一人ひとりに作成します。学校や他の塾の課題がある場合は、その分量も計画に入れます。
+4. **授業・面談（月4セット）**：授業では答案の添削と解き直しを中心に進め、面談では計画の進み具合と次の週の配分を確認します。進み具合と計画の変更点は面談で共有し、保護者の方へも必要に応じてお伝えします。
+5. **振り返りと計画の調整**：模試や過去問演習の結果が出るたびに計画を見直します。伸びた部分は維持し、止まっている部分は教材や配分を組み直します。計画は一度作って終わりではなく、結果に合わせて更新し続けます。
+
+始める形は一つではありません。教材だけで進める方、授業と面談を継続する方、単発の添削やスポット相談だけを使う方がいます。どれが合うかは、無料相談と学習診断で現在地を確認してから決められます。最初から継続受講を前提にする必要はありません。
+
+相談だけでも歓迎です。無理な勧誘はしません。入塾金はなく、費用は月額のみで始められます。担当と実績の詳細は [講師紹介](https://kurodaschool.jp/about/)、料金の正本は [料金ページ](https://kurodaschool.jp/pricing/)、相談の進み方は [お問い合わせ](https://kurodaschool.jp/contact/?topic=home&source=site#consultation-flow)で確認できます。
 
 LINEで無料相談・登録1分
 

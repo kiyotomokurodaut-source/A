@@ -2365,3 +2365,25 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
 ### 4. 線引き（不変）
 
 料金5プラン（24,000／30,000／54,990／79,990／104,990円・税込・月4セット）・単発3,000円・スポット12,000円・体験3,000円・入塾金なし。`/legal/`・`/privacy/`・`/materials/terms/` とオンライン専業（住所非表示）は変更なし。架空の合格実績・年度別人数・合格率・口コミ・Review構造化データは不使用。大学の方式・科目・配点は募集要項が正本であることを各ページに明記。**push はしていない。**
+
+## 第64・65弾の統合（origin/main r125〜r129）と本番公開（2026-12-06・Pickle）
+
+### 1. 統合の経緯
+
+- 公開前の `git fetch origin` で、`origin/main` が `224f9339` から `ceb98e22`（Muse r129: 主要13ページ＋専門ハブ25ページへの信頼ブロック新設。r125〜r129のツールを含む）へ進んでいたため、第63弾と同じ手順で統合した。
+- 保護ブランチ `backup/pre-s6465-merge-20261206`（= `382c6156`）を切ってから `git merge origin/main -X theirs`。ファイル単位の衝突は0（両者の変更が同一行に入った箇所だけ origin 側を採る）。統合後、`tools/s63_pages.py` → `tools/s64_pages.py` → `tools/s65_pages.py` → `tools/fingerprint_assets_r17.py` → `tools/netlify_prepare_r17.py` → `build.py` を再適用し、第64・65弾の内容を戻した。
+- 削除ファイル: 0（`git diff --diff-filter=D --name-only origin/main` が空）。`/plan` → `/pricing/` の301は復活していない（`public/_redirects` はコメントのみ）。`public/plan/` 以下7ページは現存。
+
+### 2. r129 の信頼ブロックに Answer Island を追加（`tools/s6465_merge_fix.py`）
+
+- r129 は `<h2>` の直後が素の `<p>` で、サイト共通の Answer Island（`<p class="s58-island">`・40〜60字）の作法になっていなかった。統合直後は `s58_audit` FAIL 2件・`s59_audit` FAIL 5件（「H2 の直下に Island がない」）。
+- 38か所（主要13＋専門ハブ25）すべての H2 直下に、そのページの主題に合わせた 40〜60字の答えの一文を置き、r129 の導入文はその直後に残した。本文の実績・料金は r129 の記述のまま（新しい数値は足していない）。冪等・`--check` あり。
+
+### 3. 検証（統合後・push前）
+
+- `build.py --check` → SEO checks passed（**691 URL・692ページ・691MD・feed 420**）
+- `seo_guard_r17` errors 0 ／ `validate_release_r23` 692ページ通過
+- `seo_aio_meo_audit` **PASS 81 / WARN 1 / FAIL 0**（WARNは /terms/ の Speakable のみ）
+- `seo_deep_audit_r32` **PASS 57 / WARN 5 / FAIL 0**（従来と同種のWARNのみ）
+- `s58_audit` PASS（FAIL 0）／`s59_audit` PASS（FAIL 0）／`s61_editorial --check` 未適用0 ／`s61_pages --check` 未適用0 ／`s62_pages --check` PASS ／`s63_pages --check`・`s64_pages --check`・`s65_pages.py --check` 差分なし
+- 第64弾のマーカー（s64:pref 10・s64:trust 3・parents-cards 1）と第65弾（s65:pref 37）が統合後も全件存在。`/contact/` の3つの入口・`/cases/` 約5,700字・トップの /futoko/・/hattatsu/ 導線も維持。

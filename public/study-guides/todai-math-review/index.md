@@ -163,7 +163,7 @@ LINEで無料相談・登録1分
 
 ### 答案の見直し方を相談できますか？
 
-解いた答案をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/)で相談できます。止まった段階を一緒に特定し、次の復習課題を決めます。
+解いた答案をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-math-review&source=site#consultation-flow)で相談できます。止まった段階を一緒に特定し、次の復習課題を決めます。
 
 ## あわせて読みたい学習ガイド
 
@@ -190,4 +190,4 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-todai-math-review&source=site#consultation-flow)

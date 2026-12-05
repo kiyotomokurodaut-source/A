@@ -3742,7 +3742,7 @@ LINEで無料相談・登録1分
 
 ### 春休みに避けた方がよいことはありますか？
 
-志望校の過去問を解き始めること、新しい教材を何冊も買い揃えること、友人やSNSの勉強時間と自分を比べることです。土台が固まっていない段階で過去問を解いても、形式の確認以上の効果は得にくく、点数の低さが不安の材料になるだけです。進め方の決め方に迷う場合は、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/)（30分・オンライン）で現在地をもとに一緒に決められます。
+志望校の過去問を解き始めること、新しい教材を何冊も買い揃えること、友人やSNSの勉強時間と自分を比べることです。土台が固まっていない段階で過去問を解いても、形式の確認以上の効果は得にくく、点数の低さが不安の材料になるだけです。進め方の決め方に迷う場合は、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-spring-break-shin-kou3&source=site#consultation-flow)（30分・オンライン）で現在地をもとに一緒に決められます。
 
 ## あわせて読みたい学習ガイド
 
@@ -3777,6 +3777,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-spring-break-shin-kou3&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

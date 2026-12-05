@@ -933,7 +933,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 例題は解答を開く前に取り組み、誤答したら、知らなかった知識と取り違えた条件を分けます。計画シートは予定だけでなく、実際にかかった時間も記録します。掲載する架空例と実際の指導事例は区別してください。
 
-[英語の例題6問・解説PDF](https://kurodaschool.jp/downloads/english-reading-check-6.pdf)も利用できます。個別の答案や計画について相談する場合は、 [30分の無料相談の内容](https://kurodaschool.jp/contact/)と [料金・指導範囲](https://kurodaschool.jp/pricing/)を確認してください。
+[英語の例題6問・解説PDF](https://kurodaschool.jp/downloads/english-reading-check-6.pdf)も利用できます。個別の答案や計画について相談する場合は、 [30分の無料相談の内容](https://kurodaschool.jp/contact/?topic=study-guides&source=site#consultation-flow)と [料金・指導範囲](https://kurodaschool.jp/pricing/)を確認してください。
 
 167件のガイドを掲載しています。
 
@@ -1359,4 +1359,4 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides&source=site#consultation-flow)

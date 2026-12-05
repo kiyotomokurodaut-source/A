@@ -133,7 +133,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 面談も授業も、ビデオ通話が難しければテキスト中心で進められます。通話が苦手な場合は、相談もフォームから始めてください。
 
-料金は [料金とプラン](https://kurodaschool.jp/pricing/)、相談の方法は [無料相談](https://kurodaschool.jp/contact/)に載せています。オンライン指導の内容は [オンライン家庭教師](https://kurodaschool.jp/online-tutoring/)で確認できます。
+料金は [料金とプラン](https://kurodaschool.jp/pricing/)、相談の方法は [無料相談](https://kurodaschool.jp/contact/?topic=koko-juken-futoko&source=site#consultation-flow)に載せています。オンライン指導の内容は [オンライン家庭教師](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
 ## 学校に聞く3つを、先に決める
 

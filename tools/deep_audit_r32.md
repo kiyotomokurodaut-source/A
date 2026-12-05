@@ -22,7 +22,7 @@
 ## P1 — WARN（改善余地）（5件）
 
 - **#104 [Delivery] 1ページの参照CSS合計 ≤ 70KB** — 超過 1件（中央値 61KB）（例: /contact/ (69KB)）
-- **#110 [Delivery] モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）** — 超過 3件（最大 315KB / /study-guides/、中央値 124KB）（例: /about/ (258KB)／/ (216KB)／/study-guides/ (315KB)）
+- **#110 [Delivery] モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）** — 超過 3件（最大 315KB / /study-guides/、中央値 124KB）（例: /about/ (263KB)／/ (221KB)／/study-guides/ (315KB)）
 - **#120 [Crawl] 本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）** — 2本未満 4/691（例: /study-guides/chugaku-koritsu-ikkan/ (1)／/study-guides/kankandoritsu-eigo/ (1)／/study-guides/keio-law/ (1)）
 - **#121 [On-Page] title の表示幅 ≤ 66（SERPで切れない）** — 66超 5件（最大 78）（例: /specialty/kikokusei/ (78) 帰国子女・帰国生の大学受験対策｜海外からも受けられるオンライン個別指／/chiho-juku/ (74) 近くに塾がない・田舎で塾が少ない人のオンライン塾｜東大卒が全回担当｜／/study-guides/kyotsu-1month-left/ (71) 共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方｜）
 - **#125 [On-Page] 学習ガイド本文 3,000字以上** — 不足 1/215（例: /study-guides/keio-sho-a/ (2970字)）

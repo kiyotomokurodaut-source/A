@@ -124,7 +124,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 1つ目は、理由を3層に分けてから移れば避けられます。2つ目は、決定を子どもに任せきりにせず、条件を一緒に確かめれば済みます。3つ目は、塾に相談するだけで変わることがあります。合格を保証するものではありません。文部科学省の学習費の調査は [子供の学習費調査](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00002.html)で確認できます。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=study-guides-juku-awanai-ko&source=site#consultation-flow)。
 
 ## どこが合わないかを、3つに分けてみる
 

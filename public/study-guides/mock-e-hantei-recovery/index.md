@@ -173,7 +173,7 @@ LINEで無料相談・登録1分
 
 ### 対策が効いているかは、どう確認すればよいですか？
 
-次の模試や過去問演習を「判定を見る場」ではなく「対策が効いたかを検証する場」として使います。合計点だけでなく、狙った原因の失点が減ったかを確認してください。減っていない場合は勉強量ではなく方法を見直す合図です。黒田塾では [無料相談](https://kurodaschool.jp/contact/)（オンライン・30分程度）で、模試の結果をもとに配点と伸びしろから優先順位を一緒に決めています。
+次の模試や過去問演習を「判定を見る場」ではなく「対策が効いたかを検証する場」として使います。合計点だけでなく、狙った原因の失点が減ったかを確認してください。減っていない場合は勉強量ではなく方法を見直す合図です。黒田塾では [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-mock-e-hantei-recovery&source=site#consultation-flow)（オンライン・30分程度）で、模試の結果をもとに配点と伸びしろから優先順位を一緒に決めています。
 
 ## あわせて読みたい学習ガイド
 
@@ -200,6 +200,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-mock-e-hantei-recovery&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

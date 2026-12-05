@@ -8,7 +8,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 # 法人向けAI研修。
 非エンジニアが、明日の業務で使えるようになるまで。
 
-講師： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒・黒田塾代表
+講師： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒・黒田塾代表｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
 
 生成AIのツールを導入しても、現場で使われないままになっていませんか。黒田塾の法人向けAI研修は、非エンジニアの担当者が、自分の業務で生成AIを使い、社内で説明できるようになるところまでを、完全オンラインで支援します。
 
@@ -239,6 +239,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 このページは法人・団体向けの研修の案内です。中学受験・大学受験の個別指導や学習相談は、これまでどおり公式LINEと無料相談で受け付けています。相談は無料で、勧誘はしません。代表の黒田が直接返信し、返信は原則24時間以内です。
 
-[公式LINEで受験の相談をする](https://line.me/R/oaMessage/%40670gzfpd/?%E6%B3%95%E4%BA%BA%E5%90%91%E3%81%91AI%E7%A0%94%E4%BF%AE%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%8F%97%E9%A8%93%E3%81%AE%E7%9B%B8%E8%AB%87%E3%82%92%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82)／ [継続受講の料金](https://kurodaschool.jp/pricing/)／ [無料受験戦略診断](https://kurodaschool.jp/contact/)
+[公式LINEで受験の相談をする](https://line.me/R/oaMessage/%40670gzfpd/?%E6%B3%95%E4%BA%BA%E5%90%91%E3%81%91AI%E7%A0%94%E4%BF%AE%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%8F%97%E9%A8%93%E3%81%AE%E7%9B%B8%E8%AB%87%E3%82%92%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82)／ [継続受講の料金](https://kurodaschool.jp/pricing/)／ [無料受験戦略診断](https://kurodaschool.jp/contact/?topic=ai-training&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

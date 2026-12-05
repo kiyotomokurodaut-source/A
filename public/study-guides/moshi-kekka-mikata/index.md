@@ -120,7 +120,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 1つ目は、領域別から見る順番に変えれば避けられます。2つ目は、同じ模試の推移だけを見れば済みます。3つ目は、返却日に復習の日付を決めておけば防げます。合格を保証するものではありません。
 
-このページとあわせて読みたい： [模試の復習（失点原因の整理）](https://kurodaschool.jp/study-guides/mock-exam-review/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [模試の復習（失点原因の整理）](https://kurodaschool.jp/study-guides/mock-exam-review/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=study-guides-moshi-kekka-mikata&source=site#consultation-flow)。
 
 ## 判定ではなく、領域別を先に開く
 

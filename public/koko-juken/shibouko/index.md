@@ -118,7 +118,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 下げる判断は [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)、併願の組み方は [併願パターンの組み方](https://kurodaschool.jp/koko-juken/heigan/)で整理しています。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)・ [よくある質問](https://kurodaschool.jp/faq/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=koko-juken-shibouko&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
 ## 判定の前に、条件で絞る
 

@@ -3614,7 +3614,7 @@ LINEで無料相談・登録1分
 
 ### 出願先が決まったら、次に何をすればよいですか？
 
-共通テストの結果への感想は一度区切りをつけ、二次試験モードへ切り替えます。期間の中心は、志望校の過去問演習と記述答案の添削・書き直しです。切り替えが遅れる最大の原因は「出願で迷い続けること」です。判断に迷う場合は、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/)（30分・オンライン）で配点と距離をもとに一緒に整理できます。
+共通テストの結果への感想は一度区切りをつけ、二次試験モードへ切り替えます。期間の中心は、志望校の過去問演習と記述答案の添削・書き直しです。切り替えが遅れる最大の原因は「出願で迷い続けること」です。判断に迷う場合は、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-self-scoring&source=site#consultation-flow)（30分・オンライン）で配点と距離をもとに一緒に整理できます。
 
 ## あわせて読みたい学習ガイド
 
@@ -3648,6 +3648,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-self-scoring&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

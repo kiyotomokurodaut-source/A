@@ -101,7 +101,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 塾に行っているのに成績が動かない場合は [塾に行っているのに成績が上がらない理由](https://kurodaschool.jp/nantonaku/seiseki/)で、3つの点検を確認してください。
 
-このページとあわせて読みたい： [学習管理・コーチング](https://kurodaschool.jp/study-coaching/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)・ [よくある質問](https://kurodaschool.jp/faq/)。
+このページとあわせて読みたい： [学習管理・コーチング](https://kurodaschool.jp/study-coaching/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-shu1&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
 ## 読み終わる前に、自分の条件で相談する
 

@@ -119,7 +119,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 添削の科目と範囲は [教材プラン](https://kurodaschool.jp/materials/)に載せています。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=chugaku-juken-kokugo-kijutsu&source=site#consultation-flow)。
 
 ## 白紙になる前に、条件だけ書き出す
 

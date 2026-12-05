@@ -3433,7 +3433,7 @@ LINEで無料相談・登録1分
 
 ### 本番の時間配分は、いつ固定すればよいですか？
 
-直近の過去問演習をもとに、直前期のうちに固定します。大問ごとの目安時間、「何分考えて進まなければ次へ移るか」という見切りの基準、答案の見直しに残す時間を決め、紙に書き出して試験前日に見返せるようにしておきます。複数日の日程では、1日目の夜の過ごし方も決めておいてください。個別の仕上げ方は、黒田塾の [無料相談](https://kurodaschool.jp/contact/)（オンライン・30分程度）でも相談できます。
+直近の過去問演習をもとに、直前期のうちに固定します。大問ごとの目安時間、「何分考えて進まなければ次へ移るか」という見切りの基準、答案の見直しに残す時間を決め、紙に書き出して試験前日に見返せるようにしておきます。複数日の日程では、1日目の夜の過ごし方も決めておいてください。個別の仕上げ方は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-final-stage&source=site#consultation-flow)（オンライン・30分程度）でも相談できます。
 
 ## あわせて読みたい学習ガイド
 
@@ -3464,6 +3464,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-final-stage&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

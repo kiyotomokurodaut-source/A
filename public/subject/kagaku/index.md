@@ -131,7 +131,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 科目をまたいだ優先順位と文理別の時間配分は [科目別の勉強法（ピラー）](https://kurodaschool.jp/subject/)にまとめています。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=subject-kagaku&source=site#consultation-flow)。
 
 ## 読むのを止めて、計算の単位を1行書く
 

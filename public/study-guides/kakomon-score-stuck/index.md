@@ -121,7 +121,7 @@ LINEで無料相談・登録1分
 
 ### 点数が横ばいの期間は、どう判断すればよいですか？
 
-合計点ではなく、分類ごとの失点の推移で判断してください。狙った原因の失点が減っているなら続行し、減っていないなら勉強量を増やす前に方法を変えます。原因の切り分けが難しい場合は、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/)（30分・オンライン）で、演習記録をもとに次に直す一点を一緒に決められます。相談だけでも歓迎です。
+合計点ではなく、分類ごとの失点の推移で判断してください。狙った原因の失点が減っているなら続行し、減っていないなら勉強量を増やす前に方法を変えます。原因の切り分けが難しい場合は、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-kakomon-score-stuck&source=site#consultation-flow)（30分・オンライン）で、演習記録をもとに次に直す一点を一緒に決められます。相談だけでも歓迎です。
 
 ## あわせて読みたい学習ガイド
 
@@ -148,6 +148,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kakomon-score-stuck&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

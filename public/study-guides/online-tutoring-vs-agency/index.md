@@ -142,7 +142,7 @@ LINEで無料相談・登録1分
 
 ### 黒田塾は、どちらの形式ですか？
 
-黒田塾は、講師本人（代表）が直接担当する個人の塾で、会社経由の派遣ではありません。条件は料金ページと契約前の案内で明示しています。不明点は [無料相談](https://kurodaschool.jp/contact/)で確認できます。
+黒田塾は、講師本人（代表）が直接担当する個人の塾で、会社経由の派遣ではありません。条件は料金ページと契約前の案内で明示しています。不明点は [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-online-tutoring-vs-agency&source=site#consultation-flow)で確認できます。
 
 オンライン塾のデメリットと、向かない子の特徴・始める前に確かめる5つは「 [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)」にまとめています。
 
@@ -179,4 +179,4 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-online-tutoring-vs-agency&source=site#consultation-flow)

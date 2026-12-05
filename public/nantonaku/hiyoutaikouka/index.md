@@ -108,7 +108,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は、授業・学習計画・答案添削を代表の黒田清友が一人で担当するオンライン専業の個別指導です。教室は持たず、全国47都道府県から同じ料金で受講できます。計算の前提は [料金とプラン](https://kurodaschool.jp/pricing/)に、指導の内容は [個別指導塾の案内](https://kurodaschool.jp/juku/)に公開しています。
 
-このページとあわせて読みたい： [塾が週1で意味ないと言われる理由](https://kurodaschool.jp/nantonaku/shu1/)・ [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)・ [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [塾が週1で意味ないと言われる理由](https://kurodaschool.jp/nantonaku/shu1/)・ [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)・ [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-hiyoutaikouka&source=site#consultation-flow)。
 
 ## 読み終わる前に、自分の条件で相談する
 

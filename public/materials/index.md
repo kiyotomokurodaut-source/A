@@ -320,7 +320,7 @@ CONSULT BEFORE YOU CHOOSE
 
 LINEで価格表を確認するときは「**価格**」または「**教材料金**」、科目を相談するときは「**購入相談**」と送ってください。
 
-[授業・学習計画を相談したい方はこちら →](https://kurodaschool.jp/contact/)
+[授業・学習計画を相談したい方はこちら →](https://kurodaschool.jp/contact/?topic=materials&source=site#consultation-flow)
 
 ### 相談文のひな形
 
@@ -360,7 +360,7 @@ QUESTIONS
 
 授業も受けたい場合はどうすればよいですか？
 
-別の月額プランで、オンライン授業・学習管理をご案内しています。指導の対象科目や回数、教材との組合せは [継続受講の料金ページ](https://kurodaschool.jp/pricing/)と [無料相談](https://kurodaschool.jp/contact/)で確認できます。
+別の月額プランで、オンライン授業・学習管理をご案内しています。指導の対象科目や回数、教材との組合せは [継続受講の料金ページ](https://kurodaschool.jp/pricing/)と [無料相談](https://kurodaschool.jp/contact/?topic=materials&source=site#consultation-flow)で確認できます。
 
 先に教材の文章を読めますか？
 

@@ -161,7 +161,7 @@ LINEで無料相談・登録1分
 
 ### 宿題の進め方を相談できますか？
 
-記録した1週間分の予定と実際をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/)で相談できます。塾の宿題との付き合い方と、家庭で見る範囲を一緒に整理します。
+記録した1週間分の予定と実際をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-homework-priorities&source=site#consultation-flow)で相談できます。塾の宿題との付き合い方と、家庭で見る範囲を一緒に整理します。
 
 ## あわせて読みたい学習ガイド
 

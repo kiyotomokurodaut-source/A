@@ -116,7 +116,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 併願の組み方は [併願パターンの組み方](https://kurodaschool.jp/koko-juken/heigan/)、志望校の決め方は [志望校の決め方](https://kurodaschool.jp/koko-juken/shibouko/)で整理しています。
 
-このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/)。
+このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=koko-juken-suisen&source=site#consultation-flow)。
 
 ## 内申は中1から、志望理由は9月から
 

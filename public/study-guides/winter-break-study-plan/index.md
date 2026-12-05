@@ -3187,7 +3187,7 @@ LINEで無料相談・登録1分
 
 ### 冬休みに何を優先すべきか迷っています
 
-学年と現在の演習結果によって、優先順位は変わります。黒田塾では [無料の受験戦略診断](https://kurodaschool.jp/contact/)（30分・オンライン）で、冬休みにやること・やらないことを一緒に決めています。相談だけでも歓迎で、無理な勧誘はしません。
+学年と現在の演習結果によって、優先順位は変わります。黒田塾では [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-winter-break-study-plan&source=site#consultation-flow)（30分・オンライン）で、冬休みにやること・やらないことを一緒に決めています。相談だけでも歓迎で、無理な勧誘はしません。
 
 ## あわせて読みたい学習ガイド
 
@@ -3222,6 +3222,6 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/)
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-winter-break-study-plan&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
