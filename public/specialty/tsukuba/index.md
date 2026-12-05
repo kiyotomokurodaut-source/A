@@ -392,6 +392,18 @@ LINEで無料相談・登録1分
 
 この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [筑波大学の推薦・総合型対策](https://kurodaschool.jp/suisen/tsukuba/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/suisen/keio/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)もあわせてご覧ください。
 
+## 国公立大学の対策は、志望校どうしを並べて比べる
+
+筑波大学を目指す場合も、対策の出発点は国公立全体の配点の考え方と、他大学との併願設計です。筑波大学だけを孤立して考えず、近隣の国公立大学の対策と並べて確認すると計画が立てやすくなります。
+
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/) です。各大学の配点や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## 国公立大学は、一般と推薦の対策を並べて比べる
+
+国公立大学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 筑波大学対策についてよくある質問
 
 筑波大学の2027年度は、どんな募集人員ですか？

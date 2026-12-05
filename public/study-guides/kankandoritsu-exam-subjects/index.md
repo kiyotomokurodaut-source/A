@@ -2,12 +2,12 @@
 title: "関関同立の受験科目と入試方式｜確認の手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/"
 description: "関関同立（関西大学・関西学院大学・同志社大学・立命館大学）の受験科目と入試方式を、日程・方式の違い、共通テスト利用方式、募集要項での確認手順の順に整理します。"
-updated: "2026-12-02"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立の受験科目は、大学ごとの日程・方式の名前から確かめる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月4日
 
 関関同立は「関西の難関私大4校」とひとまとめに呼ばれますが、入試の日程や方式の名前と仕組みは大学ごとに違います。同じ文系学部でも、どの日程・方式で受けるかで科目と配点が変わるため、科目を一律に覚えると勉強の配分を誤ります。この記事では、全体像と、募集要項で確かめる順番を整理します。
 
@@ -106,6 +106,7 @@ LINEで無料相談・登録1分
 - [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)
 - [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)
 - [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)
+- [関関同立の英語対策](https://kurodaschool.jp/study-guides/kankandoritsu-eigo/)
 
 ## 関連する学習ガイド
 

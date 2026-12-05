@@ -1,8 +1,8 @@
 ---
-title: "関西大学の推薦・総合型対策｜AO入試など方式の確認｜黒田塾"
+title: "関西大学AO・推薦の出願条件｜学部別の確認手順｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kansai-suisen/"
 description: "関西大学の推薦・総合型選抜は、AO入試やスポーツ・文化活動を評価する特別選抜など、学部ごとに方式が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を整理した個別指導の案内です。"
-updated: "2026-12-03"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関西大学の推薦・総合型対策は、学部のAO・特別選抜の確認から始める
@@ -113,6 +113,12 @@ LINEで無料相談・登録1分
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/kansai-suisen/%EF%BC%BD) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-kansai-suisen&source=r27#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 関西大学の推薦は、関関同立の他大学の対策と並べて決める
+
+関西大学の推薦を考える場合は、関関同立の他大学の推薦と一般対策も並べて確認すると、校内選考と一般の両立を計画できます。
+
+あわせて「 [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)」「 [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)」「 [関西学院大学の専門対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)」「 [同志社大学の推薦対策](https://kurodaschool.jp/specialty/doshisha-suisen/)」「 [立命館大学の推薦対策](https://kurodaschool.jp/specialty/ritsumeikan-suisen/)」「 [関西学院大学の推薦対策](https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/)」も確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 関西の対策についてよくある質問
 

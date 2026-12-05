@@ -121,6 +121,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 旧帝大・難関国立は、一般と推薦の対策を並べて比べる
+
+旧帝大・難関国立の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [京都大学の専門対策](https://kurodaschool.jp/specialty/kyodai/)、 [北海道大学の専門対策](https://kurodaschool.jp/specialty/hokudai/)、 [東北大学の専門対策](https://kurodaschool.jp/specialty/tohoku-dai/)、 [神戸大学の専門対策](https://kurodaschool.jp/specialty/kobe/)、 [北海道大学の推薦対策](https://kurodaschool.jp/specialty/hokudai-suisen/)、 [東北大学の推薦対策](https://kurodaschool.jp/specialty/tohoku-suisen/)、 [神戸大学の推薦対策](https://kurodaschool.jp/specialty/kobe-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 旧帝大の対策についてよくある質問
 
 旧帝大対策の塾はどう選べばいいですか？

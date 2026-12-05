@@ -2,7 +2,7 @@
 title: "学習院大学の専門対策｜コア・プラス・共テ利用の配点"
 url: "https://kurodaschool.jp/specialty/gakushuin/"
 description: "学習院大学の2027年度一般選抜は、コア試験・プラス試験・大学入学共通テスト利用の3方式です。6学部の学科別募集人員と配点、英語外部検定の換算、推薦・総合型の日程と評定基準を要項の記載で整理します。"
-updated: "2026-11-29"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 学習院大学専門対策。
@@ -222,7 +222,7 @@ TOEFL iBTは2026年1月20日以前の受験と21日以降の受験で尺度が�
 
 公募制は評定平均と英語の基準で入口が決まります。志望理由書と面接で聞かれる内容を前提に、書類と小論文の準備を秋から進めます。
 
-担当科目は英語・数学（文系・理系）・国語・社会です。理科は指導対象外のため、理学部や理系型のプラス試験では、理科を外部で進める前提で計画を分担します。MARCH全体の考え方は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)もあわせてご覧ください。
+担当科目は英語・数学（文系・理系）・国語・社会です。物理・化学・生物・地学は指導対象外のため、理学部や理系型のプラス試験では、理科を外部で進める前提で計画を分担します。MARCH全体の考え方は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)もあわせてご覧ください。
 
 ## 対策の進め方
 
@@ -336,6 +336,12 @@ LINEで無料相談・登録1分
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-gakushuin&source=r27#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## MARCHは、一般と推薦の対策を並べて比べる
+
+MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)、 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)、 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)、 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)、 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)、 [明治大学の推薦対策](https://kurodaschool.jp/specialty/meiji-suisen/)、 [立教大学の推薦対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)、 [青山学院大学の推薦対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)、 [中央大学の推薦対策](https://kurodaschool.jp/specialty/chuo-suisen/)、 [法政大学の推薦対策](https://kurodaschool.jp/specialty/hosei-suisen/)、 [学習院大学の推薦対策](https://kurodaschool.jp/specialty/gakushuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 学習院大学専門対策についてよくある質問
 

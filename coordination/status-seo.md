@@ -2019,6 +2019,15 @@ MARCH比較表の大学名、京大の併用表も同じ方法で整えた。ス
 4. **統合後の補修**: 194ページに第61弾の制作体制表記・JSON-LDを適用（`s61_editorial.py`）、130ページに静的追従バー（`r27-sticky`）、140ページに記事中盤のLINE相談カードを補い、旧帝大・MARCH・関関同立のパンくず名称を画面表示に合わせた。資産は `fingerprint_assets_r17.py` で再採番し `_headers` を作り直した。
 5. **検査（すべてPASS）**: `build.py --check`（sitemap 684URL・HTML 685ページ・.md 684本・feed 413件）・`seo_guard_r17` errors 0・`validate_release_r23` 685ページ・`seo_aio_meo_audit` 82/82（FAIL 0・WARN 3）・`s58_audit` FAIL 0・`s59_audit` FAIL 0・`s61_editorial --check` 未適用0・`s61_pages --check` 未適用0・`seo_deep_audit_r32` 55 PASS/7 WARN/0 FAIL。
 6. **申し送り**: ①`/referral/`（originの紹介プログラム）は `/site-map/` から導線を追加して孤立を解消したが、`/pricing/` や `/faq/` からの文脈リンクは未設置。②`/specialty/kyutei/` と `/specialty/kyutei-juku/` が併存するため、どちらを正規にするか（統合 or canonical整理）は次の判断事項。③originのページのうち、記事中盤CTAを当てた140ページは文面が汎用（`mid-generic`）なので、必要ならページ別のプリフィル文面に置き換える。
+5. **検査（すべてPASS）**: `build.py --check`（sitemap 684URL・HTML 685ページ・.md 684本・feed 413件）・`seo_guard_r17` errors 0・`validate_release_r23` 685ページ・`seo_aio_meo_audit` 82/82（FAIL 0・WARN 3）・`s58_audit` FAIL 0・`s59_audit` FAIL 0・`s61_editorial --check` 未適用0・`s61_pages --check` 未適用0・`seo_deep_audit_r32` 55 PASS/7 WARN/0 FAIL。
+6. **申し送り**: ①`/referral/`（originの紹介プログラム）は `/site-map/` から導線を追加して孤立を解消したが、`/pricing/` や `/faq/` からの文脈リンクは未設置。②`/specialty/kyutei/` と `/specialty/kyutei-juku/` が併存するため、どちらを正規にするか（統合 or canonical整理）は次の判断事項。③originのページのうち、記事中盤CTAを当てた140ページは文面が汎用（`mid-generic`）なので、必要ならページ別のプリフィル文面に置き換える。
+
+## 2026-12-04 22:30 JST d114（Duet・点検82観点と修正、未公開・本人の公開了承待ち）
+- 点検: `python3 tools/d114_audit.py --md OUT.md`（82観点・実測のみ）。適用: `python3 tools/d114_fix.py`（冪等、`--check` あり）。
+- 実測: 強い 66・弱い 16 → 強い 78・弱い 4（origin/main dc29c1ab 基準）。
+- 変更: 理科の範囲表記（103ページ・build.py の llms/facts 文面・生成元3本、r101 の規則を再利用）／共食い題名6件の改題（東京科学大に「対策の塾選び」）／都道府県46ページの title を「〇〇の大学受験オンライン塾｜…」へ（prefecture_data_r24.py も）／/study-guides/ の重複 ItemList を外し 236KB・未掲載7本をカード化／被リンク不足ガイドへ関連記事から追加・/referral/・/naming/ を料金とFAQの本文から案内／online-juku-demerit に r31 関連記事・r27 カードと追従バー・r101 目印／FAQ の構造化データにだけあった3問を画面に表示／HSTS を netlify_headers_base_r17.txt に追加／中身が同じで印の合う資産へ参照を移す（2本）。
+- 既存の FAIL（s58 10件・s59 2件・s61 各1件）は origin/main と同じで、今回は増やしていない。
+- 残る弱い4: GBP の URL（本人のみ）／問い合わせページの電話・メール（方針の確認待ち）／llms.txt 249KB（全ページ列挙の設計を維持）／一次情報リンクのない学習ガイド 150本（長期）。
 
 # 第62弾（2026-12-05 03:00〜・Pickle・ローカル待機／pushなし）
 
@@ -2226,3 +2235,35 @@ MARCH比較表の大学名、京大の併用表も同じ方法で整えた。ス
 **統合時の判断が要る点（要確認）**: 「MARCH 塾」の主戦場を `/specialty/march-juku/`（こちら）とするか、
 r123 が title を「MARCH対策の塾」にした `/specialty/march/` とするか。両方に塾タイトルを置くと共食いが戻る。
 第63弾の方針は前者（塾ページに統一し、専門対策は対策の名前で残す）。
+
+# 本番公開 2026-12-05（第62・63弾＋origin/main r115〜r123 の統合、1回push）
+
+本人の承認「第63弾をorigin/mainと統合し、全監査PASSのうえ本番へpushしてください」を受けて実行した。
+
+## 1. 統合
+
+- 起点: ローカル `main` = `ac27b83`（第62弾）＋`2ed59244`（第63弾）＋記録2本（ahead 6）／`origin/main` = `e41227a4`（r115〜r123・本日公開分、behind 6）。
+- `coordination/status-seo.md` は origin 側の記録（第25〜61弾統合・d114）を土台に、第62弾・第63弾・リハーサルの節を残して併合した。
+- 競合 **95ファイル**（HTML/MD 91＋`sitemap.xml`・`feed.xml`・`llms.txt`・`llms-full.txt`）は、リハーサル通り **すべて origin 側（--theirs）** で解消した。
+- そのうえで `tools/s62_pages.py` → `tools/s63_pages.py` を再実行し、第62弾の `/daigaku-juken/juku-nashi/` と文脈リンク9本（競合で落ちた `/todai-juku/`・`/specialty/sokei-juku/`・`/specialty/igakubu-juku/`・`/study-guides/dokugaku-susumekata/` を含む）、第63弾のフッター・大学群ブロック（`#r82-group-juku`）・アンカー・節・title を上から当て直した。origin の r117〜r123 が足した H2 14本には Answer Island を補完した。
+- 第63弾の再適用で、r123 が戻していた `/specialty/march/`「MARCH対策の塾」等の専門対策タイトルは「MARCH専門対策」へ、`/study-guides/juku-toriaezu/` は「とりあえず塾｜…」へ戻した。
+- 追加補修: 統合で 1ページずつ未適用になっていた `s61_editorial`（JSON-LD）と `s61_pages`（`/study-guides/kyotsu-english-time/` のH1）を適用した。
+
+## 2. 判断した点
+
+- **「MARCH 塾」の主戦場は `/specialty/march-juku/`**（第63弾の方針）。専門対策ページ（`/specialty/march/`・`/specialty/kyodai/`・`/specialty/kankandoritsu/`・`/specialty/kyutei/`）からは「塾」を外し、塾の語は塾ページ8本に集約する。r123 は `/specialty/march/` を「MARCH対策の塾」にしていたが、両方に塾タイトルを置くと共食いが戻るため採用しなかった。
+
+## 3. 検証（すべて FAIL 0）
+
+- `build.py --check` → SEO checks passed（**689 URL・690ページ・689MD・feed 418**、facts.json Q&A 264問）
+- `seo_guard_r17` → html_pages 690 / sitemap_urls 689 / **errors 0**
+- `validate_release_r23` → 690ページ通過
+- `seo_aio_meo_audit` → **PASS 81 / WARN 1 / FAIL 0**
+- `seo_deep_audit_r32` → **PASS 56 / WARN 6 / FAIL 0**
+- `s58_audit` FAIL 0 ／ `s59_audit` FAIL 0 ／ `s61_editorial --check` 未適用0 ／ `s61_pages --check` 未適用0 ／ `s62_pages --check` PASS ／ `s63_pages --check` 差分なし
+- origin 側のページ消失 0（`git diff --diff-filter=D --name-only origin/main` が空）。`/plan` 301 は入っていない。`_redirects` の行き先はすべて実在。
+
+## 4. 公開
+
+- push は **1回のみ**（Netlifyデプロイ枠の節約）。統合コミットのハッシュと反映実測は `scheduled-actions/🚀-黒田塾サイト継続改善/notes.md` に記録した。
+- 公開後の実測（トップ・sitemap・`/specialty/march-juku/`・`/specialty/march/`・`/study-guides/juku-toriaezu/`・`/daigaku-juken/juku-nashi/`）と IndexNow 送信は同 notes.md。

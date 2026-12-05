@@ -2,12 +2,12 @@
 title: "中学受験で塾と家庭教師を併用するときの役割分担｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-heiyo/"
 description: "中学受験で集団塾と家庭教師・個別指導を併用（掛け持ち）するときの、役割の分け方、週の組み立て方、併用が向く状態と向かない状態を整理します。負担だけが増える併用の失敗も防げます。"
-updated: "2026-11-30"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 併用は、役割を分けないと負担だけが増える
+# 中学受験で塾と家庭教師を併用するなら、役割を分けないと負担だけが増える
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年11月30日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月4日
 
 集団塾に通いながら、家庭教師や個別指導を併用するご家庭は少なくありません。ただ、役割を決めずに授業を足すだけでは、宿題が二重になり、子どもの負担だけが増えます。併用が効くのは、塾と個別で『何を任せるか』を分けたときです。この記事では、役割の分け方、週の組み立て方、併用が向く状態を整理します。
 
@@ -111,6 +111,7 @@ LINEで無料相談・登録1分
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験・塾選び）
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
 - [中学受験は小5からで間に合うか](https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/)（中学受験）
+- [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)
 
 ## 関連する学習ガイド
 

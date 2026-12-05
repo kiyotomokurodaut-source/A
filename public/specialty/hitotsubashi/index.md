@@ -2,13 +2,13 @@
 title: "一橋大学の専門対策｜配点表と記述答案から設計｜黒田塾"
 url: "https://kurodaschool.jp/specialty/hitotsubashi/"
 description: "一橋大学の一般選抜は、共通テストと第2次試験の配点が学部で異なります。2027年度募集要項の配点表、第2次試験の科目と時間、4教科の記述で見る点、他塾併用3型、FAQ 6問をまとめました。"
-updated: "2026-12-03"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 一橋大学専門対策。
 学部ごとの配点から、4教科の記述答案を仕上げる。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月4日
 
 一橋大学の一般選抜は、大学入学共通テストと第2次試験の配点が学部ごとに変わります。2027年度の募集要項では、5学部の第2次試験は700点から820点で、同じ「文系」でも国語・数学・英語・地理歴史の重みが別々です。このページでは、公式の募集要項で確認できる募集人員・配点・日程と試験時間、第2次試験の記述で見る点、国語・数学・英語・地歴の4教科の添削ガイドとのつながり、他塾との併用3型までを整理します。配点は年度で変わるため、出願前には必ず募集要項の表で確認してください。
 
@@ -87,7 +87,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 社会学部 | 国語・地歴公民2・数学ⅠA／ⅡBC・理科1・外国語1・情報Ⅰ | 国語・数学・外国語（英語）・地理歴史1 |
 | ソーシャル・データサイエンス学部 | 国語・地歴公民2・数学ⅠA／ⅡBC・理科1・外国語1・情報Ⅰ | 数学・国語・外国語（英語）・総合問題 |
 
-社会学部は共通テストの理科が90点と大きく、法学部は情報Ⅰが30点、商学部は情報Ⅰが50点と、同じ6教科でも重みが変わります。理科は共通テストのレベルまでを黒田塾で扱い、大学二次試験レベルの理科は対象外です。
+社会学部は共通テストの理科が90点と大きく、法学部は情報Ⅰが30点、商学部は情報Ⅰが50点と、同じ6教科でも重みが変わります。理科は基礎科目（物理基礎・化学基礎・生物基礎・地学基礎）までを黒田塾で扱い、大学二次試験レベルの理科は対象外です。
 
 第1段階選抜は、共通テストの素点を学部別に並べ、募集人員の約3倍を通過させます。共通テストの時点で足切りがあるため、二次試験の配点が大きくても、共通テストの6教科を捨てる設計は取れません。
 
@@ -196,6 +196,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
 科目を1つに絞った通しの時間配分は [一橋英語](https://kurodaschool.jp/school/hitotsubashi-eigo/)と [一橋数学](https://kurodaschool.jp/school/hitotsubashi-sugaku/)にまとめています。数学の戻り方は、こちらの専門対策からも確認できます。
+
+## 国公立大学の対策は、志望校どうしを並べて比べる
+
+一橋大学を目指す場合も、対策の出発点は国公立全体の配点の考え方と、文系科目の比重の確認です。一橋大学だけを孤立して考えず、他の国公立大学の対策と並べて確認すると計画が立てやすくなります。
+
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/) です。各大学の配点や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## 国公立大学は、一般と推薦の対策を並べて比べる
+
+国公立大学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 一橋大学対策についてよくある質問
 

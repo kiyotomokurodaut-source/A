@@ -2,7 +2,7 @@
 title: "明治大学の専門対策｜学部別の個別指導と受験計画｜黒田塾"
 url: "https://kurodaschool.jp/specialty/meiji/"
 description: "明治大学の受験対策は、学部ごとに異なる出題と配点を確認し、英語を軸に科目ごとの目標点を逆算することが中心です。東大卒講師が答案と計画を直接確認し、併願校との両立まで個別に設計します。"
-updated: "2026-12-03"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 明治大学専門対策。
@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 併願校の形式との共通部分を先に固め、大学別の仕上げを時期ごとに差し込む計画を作ります。面談で進み具合を定期的に確認し、優先順位を入れ替えます。
 
-担当科目は英語・数学（文系）・国語・社会です。理科は指導対象外のため、理科が必要な学部・方式を志望する場合は、理科を外部で進める前提で、担当科目と計画の分担型として設計します。MARCH全体の考え方は「 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)」もあわせてご覧ください。
+担当科目は英語・数学（文系）・国語・社会です。物理・化学・生物・地学は指導対象外のため、理科が必要な学部・方式を志望する場合は、理科を外部で進める前提で、担当科目と計画の分担型として設計します。MARCH全体の考え方は「 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)」もあわせてご覧ください。
 
 明治大学対策で大切なのは、大学名ではなく学部の形式に合わせて学習を並べ替えることです。面談では答案と計画を並べて、学部とのずれが起きていないかを定期的に確認します。
 
@@ -159,6 +159,18 @@ LINEで無料相談・登録1分
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [明治大学の推薦・総合型対策](https://kurodaschool.jp/suisen/meiji/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/suisen/keio/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)もあわせてご覧ください。
+
+## 明治の対策は、早慶の併願先と並べて決める
+
+明治を軸にしながら早慶も狙う場合は、英語と社会・国語の仕上げ時期が重なるため、早慶の傾向を早めに知っておくと過去問の順番を決めやすくなります。
+
+早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、慶應は「 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)」、早慶全体は「 [早慶対策の塾選び](https://kurodaschool.jp/specialty/sokei-juku/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## MARCHは、一般と推薦の対策を並べて比べる
+
+MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)、 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)、 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)、 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)、 [学習院大学の専門対策](https://kurodaschool.jp/specialty/gakushuin/)、 [明治大学の推薦対策](https://kurodaschool.jp/specialty/meiji-suisen/)、 [立教大学の推薦対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)、 [青山学院大学の推薦対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)、 [中央大学の推薦対策](https://kurodaschool.jp/specialty/chuo-suisen/)、 [法政大学の推薦対策](https://kurodaschool.jp/specialty/hosei-suisen/)、 [学習院大学の推薦対策](https://kurodaschool.jp/specialty/gakushuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 明治大学の塾を選ぶときの5つの比較基準は、 [明治大学の塾](https://kurodaschool.jp/specialty/march-juku/#meiji-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 

@@ -135,6 +135,12 @@ LINEで無料相談・登録1分
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 成成明学は、一般と推薦の対策を並べて比べる
+
+成成明学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [成蹊大学の専門対策](https://kurodaschool.jp/specialty/seikei/)、 [成城大学の専門対策](https://kurodaschool.jp/specialty/seijo/)、 [明治学院大学の専門対策](https://kurodaschool.jp/specialty/meiji-gakuin/)、 [成蹊大学の推薦対策](https://kurodaschool.jp/specialty/seikei-suisen/)、 [成城大学の推薦対策](https://kurodaschool.jp/specialty/seijo-suisen/)、 [明治学院大学の推薦対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
 ## 成成明学対策についてよくある質問
 
 成蹊・成城・明治学院で対策はどう違いますか？

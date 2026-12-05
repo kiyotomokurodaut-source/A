@@ -2,12 +2,12 @@
 title: "中学受験2027｜12月出願の学校一覧とチェックリスト｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/"
 description: "2027年度中学入試で出願が12月に始まる学校を、千葉・埼玉・東京・神奈川の都県別に開始日順で一覧化しました。出願締切も併記。出願前のチェックリストとあわせて整理します。"
-updated: "2026-11-29"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験2027｜12月に出願が始まる学校一覧と出願チェックリスト
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月27日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月27日 ｜ 更新日：2026年12月4日
 
 「出願は1月に入ってから」と思っていたら、志望校の出願は12月に始まっていた。中学受験の出願スケジュールは学校ごとに大きく異なり、特に埼玉・千葉の学校は、冬期講習が始まる前の12月上旬から出願が動き出します。出願の開始に気づくのが遅れると、写真の準備や小学校への書類の依頼が年末の慌ただしさと重なり、肝心の勉強に集中できない状態になりかねません。
 
@@ -160,6 +160,7 @@ LINEで無料相談・登録1分
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
 - [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 - [中学受験で小6の秋に伸びない](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)（中学受験）
+- [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)
 
 ## 関連するページ
 

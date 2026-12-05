@@ -2,7 +2,7 @@
 title: "中央大学の専門対策｜学部別の個別指導と受験計画｜黒田塾"
 url: "https://kurodaschool.jp/specialty/chuo/"
 description: "中央大学の受験対策は、学部ごとに異なる出題と配点を確認し、科目ごとの目標点を合計点から逆算することが中心です。東大卒講師が答案と計画を直接確認し、併願校との両立まで個別に設計します。"
-updated: "2026-12-03"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中央大学専門対策。
@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 英語を軸に、国語・社会（または文系数学）の目標点を合計点から逆算して配分します。苦手科目は答案から失点の段階を分けます。
 
-担当科目は英語・数学（文系）・国語・社会です。理科は指導対象外のため、理科が必要な学部・方式では、理科を外部で進める前提で担当科目と計画の分担型として設計します。記述全般の考え方は「 [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)」もあわせてご覧ください。
+担当科目は英語・数学（文系）・国語・社会です。物理・化学・生物・地学は指導対象外のため、理科が必要な学部・方式では、理科を外部で進める前提で担当科目と計画の分担型として設計します。記述全般の考え方は「 [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)」もあわせてご覧ください。
 
 中央大学対策では、知識の量よりも、志望学部の形式で点を取る形に学習を並べ替えることが大切です。面談では答案を並べて、形式とのずれを定期的に確認します。
 
@@ -147,6 +147,18 @@ LINEで無料相談・登録1分
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [中央大学の推薦・総合型対策](https://kurodaschool.jp/suisen/chuo/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/suisen/keio/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)もあわせてご覧ください。
+
+## 中央の対策は、早慶の併願先と並べて決める
+
+中央は学部で出題の個性が強いため、早慶の併願先と並べて科目ごとの完成時期を決めると、過去問演習の配分を間違えません。
+
+早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、慶應は「 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)」、早慶全体は「 [早慶対策の塾選び](https://kurodaschool.jp/specialty/sokei-juku/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## MARCHは、一般と推薦の対策を並べて比べる
+
+MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)、 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)、 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)、 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)、 [学習院大学の専門対策](https://kurodaschool.jp/specialty/gakushuin/)、 [明治大学の推薦対策](https://kurodaschool.jp/specialty/meiji-suisen/)、 [立教大学の推薦対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)、 [青山学院大学の推薦対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)、 [中央大学の推薦対策](https://kurodaschool.jp/specialty/chuo-suisen/)、 [法政大学の推薦対策](https://kurodaschool.jp/specialty/hosei-suisen/)、 [学習院大学の推薦対策](https://kurodaschool.jp/specialty/gakushuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 中央大学の塾を選ぶときの5つの比較基準は、 [中央大学の塾](https://kurodaschool.jp/specialty/march-juku/#chuo-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 

@@ -2,12 +2,12 @@
 title: "関関同立の併願の組み方｜日程と形式から逆算｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kankandoritsu-heigan/"
 description: "関関同立の併願を、第一志望の形式、試験日の重なり、大学ごとの出題形式の違い、国公立や産近甲龍との組み合わせの順に決める手順を整理します。過去問の配分までまとめました。"
-updated: "2026-12-02"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立の併願は、第一志望の形式を軸に日程と形式の差から組む
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月4日
 
 関関同立を受ける人の多くは、4大学のうち複数を、さらに国公立や産近甲龍と組み合わせて併願します。受ける大学が増えるほど、過去問演習の時間は分散します。併願の組み方で大切なのは、校数を増やすことではなく、第一志望の形式を軸に「共通して効く土台」と「大学ごとに変える仕上げ」を分けることです。
 
@@ -106,6 +106,7 @@ LINEで無料相談・登録1分
 - [MARCH対策の塾の選び方](https://kurodaschool.jp/study-guides/march-juku-choosing/)（出願）
 - [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（出願）
 - [共通テスト利用入試の仕組みと併願戦略](https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/)（出願）
+- [関関同立の英語対策](https://kurodaschool.jp/study-guides/kankandoritsu-eigo/)
 
 ## 関連する学習ガイド
 

@@ -2,7 +2,7 @@
 title: "獨協大学の大学受験対策｜語学系学部の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/dokkyo/"
 description: "獨協大学を目指す受験生向けに、外国語学部・国際教養学部・経済学部・法学部の形式確認から、英語を軸にした科目配分の設計と答案確認の進め方をまとめました。東大卒講師がオンラインで計画から指導まで直接担当します。"
-updated: "2026-12-03"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 獨協大学の専門対策。
@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 学校の予定を前提に週単位の計画を作り、面談で進み具合を確認します。科目ごとに答案を確認し、次に直す一点を決めます。
 
-指導科目は英語・数学・国語・社会です。理科は指導対象外のため、理科が必要な方式を検討する場合は、学校や予備校との分担を含めて診断で整理します。
+指導科目は英語・数学・国語・社会です。物理・化学・生物・地学は指導対象外のため、理科が必要な方式を検討する場合は、学校や予備校との分担を含めて診断で整理します。
 
 対策は一度決めて終わりではありません。演習の記録と答案の変化を見ながら、面談ごとに「伸びた部分」と「まだ残っている課題」を分け、次の一週間の課題を更新します。模試で結果が動いたときも、計画全体を作り直すのではなく、優先順位の入れ替えで対応します。
 
@@ -95,6 +95,12 @@ LINEで無料相談・登録1分
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E7%8D%A8%E5%8D%94%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-dokkyo&source=r27#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 単独大学は、一般と推薦の対策を並べて比べる
+
+その他単独大学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [国際基督教大学の専門対策](https://kurodaschool.jp/specialty/icu/)、 [東京理科大学の専門対策](https://kurodaschool.jp/specialty/tokyo-rika/)、 [東京学芸大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)、 [お茶の水女子大学の専門対策](https://kurodaschool.jp/specialty/ochanomizu/)、 [獨協大学の推薦対策](https://kurodaschool.jp/specialty/dokkyo-suisen/)、 [国際基督教大学の推薦対策](https://kurodaschool.jp/specialty/icu-suisen/)、 [東京理科大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-rika-suisen/)、 [東京学芸大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/)、 [お茶の水女子大学の推薦対策](https://kurodaschool.jp/specialty/ochanomizu-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 獨協大学の大学受験対策についてよくある質問
 

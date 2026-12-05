@@ -2,7 +2,7 @@
 title: "埼玉大学の専門対策｜共通テストと二次の配分から設計｜黒田塾"
 url: "https://kurodaschool.jp/specialty/saitama/"
 description: "埼玉大学の受験対策は、学部ごとに異なる共通テストと二次試験の配分を確認し、科目ごとの目標点を逆算することが中心です。東大卒講師が現在の学力と配分を並べて、優先順位を個別に設計します。"
-updated: "2026-12-03"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 埼玉大学専門対策。
@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 共通テストと二次の切り替え時期を先に決め、模試の結果で配分を調整します。直前期の集中を防ぎます。
 
-担当科目は英語・数学・国語・社会・小論文です。理科は指導対象外のため、理科が必要な学部では、学校や他の教材で進める部分と黒田塾で扱う科目を分担して設計します。その分担も含めて、診断の段階で正直にお伝えします。
+担当科目は英語・数学・国語・社会・小論文です。物理・化学・生物・地学は指導対象外のため、理科が必要な学部では、学校や他の教材で進める部分と黒田塾で扱う科目を分担して設計します。その分担も含めて、診断の段階で正直にお伝えします。
 
 埼玉大学対策で大切なのは、大学名だけで計画を決めないことです。学部と配分が決まれば、やるべき科目の順番はかなり具体的に言語化できます。面談では模試の結果と配分を並べて、この順番を定期的に見直します。国公立全体の考え方は「 [国公立専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)」もあわせてご覧ください。
 
@@ -93,6 +93,18 @@ LINEで無料相談・登録1分
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%9F%BC%E7%8E%89%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-saitama&source=r27#consultation-flow)
 
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 国公立大学の対策は、志望校どうしを並べて比べる
+
+埼玉大学を目指す場合も、対策の出発点は国公立全体の配点の考え方と、他大学との併願設計です。埼玉大学だけを孤立して考えず、近隣の国公立大学の対策と並べて確認すると計画が立てやすくなります。
+
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/) です。各大学の配点や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## 国公立大学は、一般と推薦の対策を並べて比べる
+
+国公立大学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 埼玉大学対策についてよくある質問
 

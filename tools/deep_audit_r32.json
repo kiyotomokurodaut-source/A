@@ -1,21 +1,21 @@
 {
   "label": "",
   "generated_at": "2026-12-05",
-  "total_pages": 689,
-  "indexable_pages": 688,
+  "total_pages": 690,
+  "indexable_pages": 689,
   "total_checks": 62,
   "summary": {
-    "PASS": 54,
-    "WARN": 8
+    "PASS": 56,
+    "WARN": 6
   },
   "by_category": {
     "Delivery": {
-      "PASS": 8,
-      "WARN": 3
+      "PASS": 9,
+      "WARN": 2
     },
     "Crawl": {
-      "WARN": 2,
-      "PASS": 8
+      "PASS": 9,
+      "WARN": 1
     },
     "On-Page": {
       "WARN": 3,
@@ -78,7 +78,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/689（）",
+      "detail": "未使用CSSのあるページ 0/690（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -113,12 +113,9 @@
       "cat": "Delivery",
       "id": 108,
       "name": "ハッシュ付きCSS/JSは immutable キャッシュ",
-      "status": "WARN",
-      "detail": "immutable でない 2件",
-      "samples": [
-        "/assets/r17-components-7643958526ba.js",
-        "/assets/shindan-diagnosis-r32-1117687acf29.js"
-      ],
+      "status": "PASS",
+      "detail": "immutable でない 0件",
+      "samples": [],
       "note": ""
     },
     {
@@ -135,10 +132,10 @@
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
       "status": "WARN",
-      "detail": "超過 2件（最大 340KB / /study-guides/、中央値 123KB）",
+      "detail": "超過 2件（最大 315KB / /study-guides/、中央値 123KB）",
       "samples": [
         "/about/ (250KB)",
-        "/study-guides/ (340KB)"
+        "/study-guides/ (315KB)"
       ],
       "note": ""
     },
@@ -146,11 +143,9 @@
       "cat": "Crawl",
       "id": 111,
       "name": "トップから3クリック以内に全ページ",
-      "status": "WARN",
-      "detail": "4クリック以上 1件 / 到達不能 0件 （最大深度 4）",
-      "samples": [
-        "/study-guides/juku-itsukara-daigaku/ (depth 4)"
-      ],
+      "status": "PASS",
+      "detail": "4クリック以上 0件 / 到達不能 0件 （最大深度 3）",
+      "samples": [],
       "note": ""
     },
     {
@@ -267,13 +262,12 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "WARN",
-      "detail": "2本未満 7/688",
+      "detail": "2本未満 4/689",
       "samples": [
-        "/referral/ (1)",
         "/study-guides/chugaku-koritsu-ikkan/ (1)",
         "/study-guides/kankandoritsu-eigo/ (1)",
         "/study-guides/keio-law/ (1)",
-        "/study-guides/kounin-daigaku-juken/ (1)"
+        "/study-guides/sogogata-jisseki-nai/ (1)"
       ],
       "note": ""
     },
@@ -282,10 +276,12 @@
       "id": 121,
       "name": "title の表示幅 ≤ 66（SERPで切れない）",
       "status": "WARN",
-      "detail": "66超 3件（最大 74）",
+      "detail": "66超 5件（最大 78）",
       "samples": [
+        "/specialty/kikokusei/ (78) 帰国子女・帰国生の大学受験対策｜海外からも受けられるオンライン個別指",
         "/chiho-juku/ (74) 近くに塾がない・田舎で塾が少ない人のオンライン塾｜東大卒が全回担当｜",
         "/study-guides/kyotsu-1month-left/ (71) 共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方｜",
+        "/study-guides/kyotsu-2027-yoso/ (69) 共通テスト2027の難易度予想｜日程・科目と新課程3年目のポイント｜",
         "/study-guides/naishin-tarinai/ (68) 内申点が足りないときの高校受験対策｜当日点で届くかの判断手順｜黒田塾"
       ],
       "note": ""
@@ -306,7 +302,7 @@
       "status": "WARN",
       "detail": "不一致 1件",
       "samples": [
-        "/study-guides/chugaku-heiyo/ (中学受験で塾と家庭教師を併用する / 併用は、役割を分けないと負担だけ)"
+        "/specialty/sokei-juku/ (早慶塾 / 早慶受験の塾。学部と方式ごとに設)"
       ],
       "note": ""
     },
@@ -324,10 +320,10 @@
       "id": 125,
       "name": "学習ガイド本文 3,000字以上",
       "status": "WARN",
-      "detail": "不足 2/214",
+      "detail": "不足 2/215",
       "samples": [
         "/study-guides/keio-keizai-a/ (2990字)",
-        "/study-guides/keio-sho-a/ (2903字)"
+        "/study-guides/keio-sho-a/ (2910字)"
       ],
       "note": ""
     },
@@ -336,7 +332,7 @@
       "id": 126,
       "name": "ガイドに執筆者・公開日・更新日が画面上で読める（E-E-A-T）",
       "status": "PASS",
-      "detail": "不足 0/214",
+      "detail": "不足 0/215",
       "samples": [],
       "note": ""
     },
@@ -345,7 +341,7 @@
       "id": 127,
       "name": "ガイドに外部の出典リンクがある",
       "status": "PASS",
-      "detail": "出典なし 0/214本",
+      "detail": "出典なし 0/215本",
       "samples": [],
       "note": ""
     },
@@ -354,7 +350,7 @@
       "id": 1271,
       "name": "公的・学術の一次情報を引くガイドが10本以上",
       "status": "PASS",
-      "detail": "公式参照あり 63/214本",
+      "detail": "公式参照あり 63/215本",
       "samples": [
         "/study-guides/chireki-ronjutsu-tensaku/",
         "/study-guides/chugaku-juku-follow/",
@@ -441,7 +437,7 @@
       "id": 136,
       "name": "Article の必須6プロパティ",
       "status": "PASS",
-      "detail": "417記事中 不足 0件",
+      "detail": "418記事中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -486,7 +482,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "687行中 説明なし 0件",
+      "detail": "688行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -495,7 +491,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/688",
+      "detail": "未収録 0/689",
       "samples": [],
       "note": ""
     },
@@ -549,7 +545,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "688/688ページ",
+      "detail": "689/689ページ",
       "samples": [],
       "note": ""
     },

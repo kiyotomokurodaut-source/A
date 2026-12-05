@@ -2,7 +2,7 @@
 title: "法政大学の専門対策｜入試方式別の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/hosei/"
 description: "法政大学の受験対策は、学部と入試方式ごとに異なる出題と配点を確認し、科目ごとの目標点を逆算することが中心です。東大卒講師が答案と計画を直接確認し、併願校との両立まで個別に設計します。"
-updated: "2026-12-03"
+updated: "2026-12-04"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 法政大学専門対策。
@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 併願校との共通部分を先に固め、大学別の仕上げを時期ごとに差し込む計画を作ります。面談で進み具合を確認し、優先順位を入れ替えます。
 
-担当科目は英語・数学（文系）・国語・社会です。理科は指導対象外のため、理科が必要な学部・方式では、理科を外部で進める前提で担当科目と計画の分担型として設計します。MARCH全体の考え方は「 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)」もあわせてご覧ください。
+担当科目は英語・数学（文系）・国語・社会です。物理・化学・生物・地学は指導対象外のため、理科が必要な学部・方式では、理科を外部で進める前提で担当科目と計画の分担型として設計します。MARCH全体の考え方は「 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)」もあわせてご覧ください。
 
 法政大学対策で大切なのは、方式を決めることで学習の優先順位が自然に決まる状態を作ることです。面談では答案と計画を並べて、方式とのずれが起きていないかを定期的に確認します。
 
@@ -156,6 +156,18 @@ LINEで無料相談・登録1分
 無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [法政大学の推薦・総合型対策](https://kurodaschool.jp/suisen/hosei/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/suisen/keio/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)もあわせてご覧ください。
+
+## 法政の対策は、早慶の併願先と並べて決める
+
+法政は方式が多く併願しやすい反面、方式ごとに必要な対策が異なるため、早慶の併願先と並べて方式を絞ることが大切です。
+
+早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、慶應は「 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)」、早慶全体は「 [早慶対策の塾選び](https://kurodaschool.jp/specialty/sokei-juku/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## MARCHは、一般と推薦の対策を並べて比べる
+
+MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
+
+関連する対策ページは [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)、 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)、 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)、 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)、 [学習院大学の専門対策](https://kurodaschool.jp/specialty/gakushuin/)、 [明治大学の推薦対策](https://kurodaschool.jp/specialty/meiji-suisen/)、 [立教大学の推薦対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)、 [青山学院大学の推薦対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)、 [中央大学の推薦対策](https://kurodaschool.jp/specialty/chuo-suisen/)、 [法政大学の推薦対策](https://kurodaschool.jp/specialty/hosei-suisen/)、 [学習院大学の推薦対策](https://kurodaschool.jp/specialty/gakushuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 法政大学の塾を選ぶときの5つの比較基準は、 [法政大学の塾](https://kurodaschool.jp/specialty/march-juku/#hosei-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
