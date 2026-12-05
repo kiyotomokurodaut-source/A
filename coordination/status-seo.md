@@ -2198,3 +2198,31 @@ MARCH比較表の大学名、京大の併用表も同じ方法で整えた。ス
   （/specialty/march/・kyodai/・kankandoritsu/）の順位が一時的に下がる可能性がある。
 - 次弾候補: 専門対策ページ側の H2 に残る「塾」訴求（/specialty/march/ の「MARCH受験の塾選びの結論」等）を
   塾ページへ寄せる整理。日東駒専・成成明学の大学別「塾」行の追加。
+
+## 6. 統合の準備（2026-12-05 16:10時点・リハーサル実施）
+
+`origin/main` は同日さらに進み `e41227a4`（**r115〜r123 を公開・本人の指示 2026-12-05**、6コミット先行）。
+ローカルは4コミット先行。r123 は「主要5ページのクエリ対応徹底改造」で、今回こちらが直した
+ページの title/H1 を一部書き換えている（とくに `/specialty/march/` を「MARCH対策の塾」に、
+`/study-guides/juku-toriaezu/` を「とりあえず塾を探し始めたら」に変更、FAQ追加）。
+
+**捨てブランチで統合をリハーサルした結果（main は変更していない）**:
+
+1. `git merge origin/main` → 競合 **95ファイル**（HTML/MD 91＋生成物4）。同じページを双方が1行HTMLで書き換えているため、
+   自動マージは不可。
+2. 競合は **すべて origin 側（--theirs）で解消**し、`python3 tools/s63_pages.py` を再実行して
+   第63弾の構造（フッター・大学群ブロック・アンカー・節・title）を上から当て直す。
+3. この再適用で必要になった処理を s63_pages.py に追加した:
+   - **Islandの補完**: origin の r117〜r123 が足した H2 14本（/todai-juku/・/sokei-juku/・/kyodai/・/kankandoritsu/・
+     /specialty/suisen/ 5本・/specialty/sogogata/ 5本）に 40〜60字の Answer Island を補う。
+   - **専門対策ページの title から「塾」を外す再適用**: マージで `/specialty/march/`「MARCH対策の塾」・
+     `/specialty/kankandoritsu/`「関関同立の塾・専門対策」が戻るため、専門対策の名前へ戻す。
+   - `s59_audit` の Island 数チェックを `!=` → `<`（余分な Island は欠落ではない）。
+4. リハーサル後の検証は **すべて FAIL 0**: build（**690ページ・689 URL**・689MD・feed 418）／
+   seo_guard errors 0／validate 690ページ／aio_meo **PASS 81 / WARN 1 / FAIL 0**／deep **PASS 56 / WARN 6 / FAIL 0**／
+   s58 FAIL 0／s59 FAIL 0。
+   被リンクは MARCH塾 539・京大塾 528・関関同立塾 535・旧帝大の塾 568・早慶塾 553・東大塾 1,239。
+
+**統合時の判断が要る点（要確認）**: 「MARCH 塾」の主戦場を `/specialty/march-juku/`（こちら）とするか、
+r123 が title を「MARCH対策の塾」にした `/specialty/march/` とするか。両方に塾タイトルを置くと共食いが戻る。
+第63弾の方針は前者（塾ページに統一し、専門対策は対策の名前で残す）。
