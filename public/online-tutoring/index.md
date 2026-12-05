@@ -214,6 +214,8 @@ The report that the students prepared was longer than we expected.
 
 不登校や、発達障害・グレーゾーンの子の学習支援も行っています。 [不登校の子のオンライン個別指導](https://kurodaschool.jp/futoko/)・ [発達障害・グレーゾーンの子の学習支援](https://kurodaschool.jp/hattatsu/)をご覧ください。
 
+相談してから授業が始まり、毎週計画を見直すまでの流れは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
 ## オンライン個別指導についてよくある質問
 
 オンラインだけで、成績は上がりますか？

@@ -175,7 +175,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 面談を含むプランには、自作教材の作成費とLINEでの質問対応を含みます。授業のみプランの付帯サービスは契約前に確認します。市販教材の購入費は実費です。各プランの時間・添削・保護者面談の詳細は、料金一覧に掲載しています。
 
-[料金とサービス内容を確認する](https://kurodaschool.jp/pricing/)・ [受講までの流れを確認する](https://kurodaschool.jp/#flow)
+[料金とサービス内容を確認する](https://kurodaschool.jp/pricing/)・ [受講までの流れを確認する](https://kurodaschool.jp/nagare/)
 
 ## 具体例から、次の復習を考える
 

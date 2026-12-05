@@ -2289,101 +2289,12 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
 - 実測順位（Yahoo、ログインなし、広告除く）: MARCH 塾 約19位／塾 とりあえず 2位／早慶 塾・東大 塾 30位圏外／オンライン塾 大学受験 20位圏外。詳細は /mnt/project-files/kuroda-juku-seo/ranking-2026-12-05/README.md
 - 注意: `tools/r101_line_markers.py` は引数なしだと適用される（472ページ書き換え）。確認は `--check`。
 
-# 第64弾（2026-12-06 00:39 指示・ローカルのみ・未push）
+# d118（2026-12-06 06:56 JST・本番push）
 
-本人の指示：「SEO対策をさらに進めて、塾関連でどう調べられても上位に来るように。あと記事がちゃんと中身があるようにして。黒田塾の実績やこういうふうに進めますという信頼性が担保されたページに可能な限り作り直して。今見たところクリックはされても入会には繋がらなさそうだったので」
+本人の指示（2026-12-06 0:39）: 記事に中身を持たせ、実績と「こう進めます」が分かる信頼できるページに。本人の「公開して」（06:53）で公開。origin/main `ceb98e22`（r125〜r129）の上に再構成。
 
-実装は `tools/s64_pages.py`（冪等・`--check` あり）。`python3 tools/s64_pages.py` → `tools/fingerprint_assets_r17.py` → `tools/netlify_prepare_r17.py` → `build.py` の順で再現できる。
-
-## 1. CVR（クリック→入会）
-
-- **/contact/ の先頭**に「相談の入口は3つ」を新設。①LINEでそのまま相談（文面入りで開く）②相談内容を作ってそのまま送る（既存ツール。#consultation-form へ）③30分の流れと対応時間帯（#s64-flow）。押した先で必ず「送れる」形にした。
-- **ループの解消**: 「フォームで相談する（通話なし）」は、実体どおり「相談文を作ってLINEで送る（通話なし）」に改称し、リンク先を `#consultation-flow` → `#consultation-form`（文面作成ツール）へ変更（全690ページ・1,048リンク）。
-- **トップの主CTA**を「まずは無料相談（LINE・テキストのみOK）」に変更。`/shindan/` は副導線（テキストリンク）へ降格。ヒーロー直下に「目的から探す」4カード（/futoko/・/hattatsu/・/cases/・/contact/）を追加。START FLOW と診断バンド・最終CTAも相談優先に並べ替え。
-- **プリフィル文面の内部タグ削除**: `&#10;#seo:…&#10;#page:…` を158ページから、JS（line-cta-s48.js）の自動文面からも削除。自然な日本語だけにした。
-- **安心材料**（無理な勧誘なし／相談だけでも可／全回塾長本人／振替・解約は契約前に文書で共有・返信24時間以内）を /contact/・/pricing/・/legal/・/juku/ に明記。具体的な解約条件（前日まで無料等）は書いていない。
-
-## 2. 信頼性（実績・指導の進め方）
-
-- **/cases/**: 1,371字 → 約5,700字。事例ごとに「課題の型→見直したこと3点→週の進め方」を追記（東大文Ⅰ 日本史・数学／医学部 数学・英語／不登校→関西の外国語大学）。「何を載せ、何を載せていないか」表、合格実績の言い方と公表していない理由（年度別人数・合格率は出さない理由を明記）、相談の型別5分類、4ステップ、週の型、他塾形態との比較、FAQ4問を追加。合格が確認できているのは外国語大学1件という区別は維持。
-- **指導の4ステップ**（無料相談の診断→週・日の計画と教材→1対1授業と記述添削→週次・月次修正と保護者共有）を /juku/・/online-tutoring/・/for-parents/・/about/・/ に実装。1週間の学習サイクル表・塾形態別の比較表（7軸）・過去問50年分析の活かし方（/data/todai-bunkei-math-50years/ へリンク）を各ページに配置。
-
-## 3. 記事の中身
-
-- **/hoshu/**: 教科別の「よく止まる単元と戻る順番」表、学校教材と市販教材の使い分け、補習から受験対策へ移る判断表を追加。
-- **/learning-check/**: 結果3タイプ別の最初の7日、このチェックで分かること・分からないこと、相談へのつなぎを追加。
-- **主要10都道府県**（東京・神奈川・埼玉・千葉・愛知・大阪・京都・兵庫・福岡・北海道）: 「共通テストと個別試験をどう組み合わせるか」＋県内大学の一般選抜の型・併願で見る点の表を追加（設置区分ごとの一般的な制度説明。大学別の断定はしない）。
-- **/futoko/**: 「不登校の子は、昼間・午前中に勉強できるか」（時間帯別の組み方。受講枠は「希望を送り調整」で、確約はしない）。**/hattatsu/**: 「発達障害のある子の大学受験｜方式の選び方と配慮の確認」（一般選抜・総合型・推薦の使い分け、配慮申請は大学要項で確認・代行しないと明記）。
-
-## 4. SEO網羅
-
-- **カニバリ**: /specialty/march/ と /specialty/kankandoritsu/ のH1から「塾」を外し「MARCH専門対策。」「関関同立の専門対策。」へ（塾の語は塾ページ8本に集約）。
-- **サジェスト語のH2化**: 「高3の塾代は、平均いくらか」（/daigaku-juken/juku-hiyou/）、「浪人の塾・予備校の費用は、いくらか」（/daigaku-juken/ronin/）、「高1から塾はいつから？」（/study-guides/juku-itsukara/）、「高校生の塾の費用相場は、いくらか」（/study-guides/juku-hiyo-souba/）。目次ラベルも同期。
-- **導線**: フッターの「目的から塾を探す」に /futoko/・/hattatsu/・/cases/ を追加（473ページ）、モバイルメニューに2本追加（677ページ）、/for-parents/ の入口カードに不登校・発達特性の2枚と /contact/ 導線を追加。
-
-## 5. 検証（すべてローカル・FAIL 0）
-
-- build.py --check → 691 URL・692ページ・691MD・feed 420
-- seo_guard_r17 errors 0 ／ validate_release_r23 692ページ
-- seo_aio_meo_audit **PASS 81 / WARN 1 / FAIL 0**（WARNは /terms/ のSpeakableのみ、従来同一）
-- seo_deep_audit_r32 **PASS 57 / WARN 5 / FAIL 0**（WARNは従来と同種: CSS量・初期重量・本文内リンク・title幅・keio-sho-a本文量）
-- s58_audit FAIL 0 ／ s59_audit FAIL 0 ／ s61_editorial --check 未適用0 ／ s61_pages --check 未適用0 ／ s62_pages --check PASS ／ s63_pages --check 差分なし
-- 変更ページの last-modified・JSON-LD dateModified・更新日は 2026-12-06 に統一（フッターのみ変わったページは据え置き）
-
-## 6. 線引き（不変）
-
-料金5プラン・単発3,000円・スポット12,000円・体験3,000円・入塾金なし。振替・解約・休会は「契約前に文書で共有」までで、具体条件は書かない。架空の合格実績・年度別人数・合格率・口コミ・Review構造化データは不使用。診断・療育・医療の主張はしない。大学の方式・配点は要項で確認するよう明記。push はしていない。
-
-## 第65弾: 47都道府県の残り37県の地域固有化とAIO同期（2026-12-06・Pickle、ローカルのみ・未push）
-
-- 起点: ローカル `main` = `085c0423`（第64弾＋追補）。`origin/main` とは未統合のまま（push禁止）。
-- 実装: `tools/s65_pages.py`（冪等・`--check` あり）。`python3 tools/s65_pages.py` → `tools/fingerprint_assets_r17.py` → `tools/netlify_prepare_r17.py` → `build.py` の順で再現できる。
-
-### 1. 残り37県の地域固有化（第64弾と同じ骨格）
-
-- 第64弾が主要10都道府県（東京・神奈川・埼玉・千葉・愛知・大阪・京都・兵庫・福岡・北海道）に入れた「共通テストと個別試験をどう組み合わせるか」を、残り37県（青森〜沖縄）に同じ構造で実装した。
-- 各ページの構成: Answer Island（40〜60字の言い切り）→ 県内の主な進学先（国立・公立・私立の校数と大学名を `tools/prefecture_data_r24.py` の公開情報から算出した文）→ 一般選抜の型の表（大学・設置区分・型・併願で見る点）→ 年度で変わる旨と「合格を保証するものではない」→ 併願を組む順番4手順 → オンライン個別指導での進め方3点（答案撮影・週計画と30分面談・過去問は分野別）。
-- 目次同期: 各ページの `<nav aria-label="目次">` に「入試の組み合わせ」（`#s65-shikumi`）を追加（37ページ）。
-- 事実の扱い: 大学名・所在地・設置区分は r24 データの公開情報のみ。一般選抜の「型」は国立＝共通テスト＋個別試験（前期中心）、公立＝共通テスト＋個別試験（中期・後期を置く大学もある）、私立＝個別方式と共通テスト利用、という**制度レベルの一般説明**にとどめ、特定大学の科目・配点・日程は断定していない。
-
-### 2. AIO（`facts.json`・`llms-full.txt`）への第64弾の反映
-
-- `build.py` の `facts_payload` に `method`（指導の4ステップ：無料相談→週・日の計画と教材→1対1授業と添削→週次・月次で組み直す／全回塾長担当）と `cases`（3事例の位置づけ＝東大文Ⅰ日本史・数学＝難関分野の指導経験、医学部数学・英語＝指導経験、不登校→関西の外国語大学＝合格確認1件。公表していない項目＝年度別人数・合格率、期間・点数の変化、口コミ）を追加。
-- `facts.json` の `contact` を第64弾の実体に合わせた。`methods` は「Webフォーム・メール・LINE」→「LINE／相談文を作ってLINEで送る／電話（090-8473-2403）」へ、`entryPoints`（3つの入口）と `formNote`（フォームは自動送信しない）を追加。
-- `llms-full.txt` に「指導の4ステップ」「指導事例（3件）と公表していないこと」「相談の入口（3つ）」の節を追加し、サマリーに4ステップ1行、基本情報の問い合わせ行を実体に修正。`llms.txt` の「講師・相談・よくある質問」群に `/futoko/`・`/hattatsu/` を追加（従来は「その他のページ」にしか出ていなかった）。
-- 第64弾がページ上で「フォームは自動送信しない」と直したのに、**全ページのJSON-LDだけが「オンライン相談の受付（Webフォーム・メール・LINE）」のまま**だった。`tools/site_entity_r24.py` の定義と691ページのJSON-LDを「オンライン相談の受付（LINE・相談文・電話）」に揃えた（`s65_pages.py` の `fix_entity_contact`、冪等）。
-
-### 3. 検証（すべてローカル・FAIL 0）
-
-- `build.py --check` → SEO checks passed（**691 URL・692ページ・691MD・feed 420**、`facts.json` Q&A 264問）
-- `seo_guard_r17` → errors 0 ／ `validate_release_r23` → 692ページ通過
-- `seo_aio_meo_audit` → **PASS 81 / WARN 1 / FAIL 0**（WARNは /terms/ の Speakable のみ、従来同一）
-- `seo_deep_audit_r32` → **PASS 57 / WARN 5 / FAIL 0**（WARNは従来と同種: CSS量・初期重量・本文内リンク・title幅・keio-sho-a本文量）
-- `s58_audit` FAIL 0 ／ `s59_audit` FAIL 0 ／ `s61_editorial --check` 未適用0 ／ `s61_pages --check` 未適用0 ／ `s62_pages --check` PASS ／ `s63_pages --check` 差分なし ／ `s64_pages --check` 0 warnings
-- `s65_pages.py --check` は37ページすべて適用済み（0 applied / 37 skipped）で、生成セクションとページ本文の一致・目次項目の存在も別途照合した。
-
-### 4. 線引き（不変）
-
-料金5プラン（24,000／30,000／54,990／79,990／104,990円・税込・月4セット）・単発3,000円・スポット12,000円・体験3,000円・入塾金なし。`/legal/`・`/privacy/`・`/materials/terms/` とオンライン専業（住所非表示）は変更なし。架空の合格実績・年度別人数・合格率・口コミ・Review構造化データは不使用。大学の方式・科目・配点は募集要項が正本であることを各ページに明記。**push はしていない。**
-
-## 第64・65弾の統合（origin/main r125〜r129）と本番公開（2026-12-06・Pickle）
-
-### 1. 統合の経緯
-
-- 公開前の `git fetch origin` で、`origin/main` が `224f9339` から `ceb98e22`（Muse r129: 主要13ページ＋専門ハブ25ページへの信頼ブロック新設。r125〜r129のツールを含む）へ進んでいたため、第63弾と同じ手順で統合した。
-- 保護ブランチ `backup/pre-s6465-merge-20261206`（= `382c6156`）を切ってから `git merge origin/main -X theirs`。ファイル単位の衝突は0（両者の変更が同一行に入った箇所だけ origin 側を採る）。統合後、`tools/s63_pages.py` → `tools/s64_pages.py` → `tools/s65_pages.py` → `tools/fingerprint_assets_r17.py` → `tools/netlify_prepare_r17.py` → `build.py` を再適用し、第64・65弾の内容を戻した。
-- 削除ファイル: 0（`git diff --diff-filter=D --name-only origin/main` が空）。`/plan` → `/pricing/` の301は復活していない（`public/_redirects` はコメントのみ）。`public/plan/` 以下7ページは現存。
-
-### 2. r129 の信頼ブロックに Answer Island を追加（`tools/s6465_merge_fix.py`）
-
-- r129 は `<h2>` の直後が素の `<p>` で、サイト共通の Answer Island（`<p class="s58-island">`・40〜60字）の作法になっていなかった。統合直後は `s58_audit` FAIL 2件・`s59_audit` FAIL 5件（「H2 の直下に Island がない」）。
-- 38か所（主要13＋専門ハブ25）すべての H2 直下に、そのページの主題に合わせた 40〜60字の答えの一文を置き、r129 の導入文はその直後に残した。本文の実績・料金は r129 の記述のまま（新しい数値は足していない）。冪等・`--check` あり。
-
-### 3. 検証（統合後・push前）
-
-- `build.py --check` → SEO checks passed（**691 URL・692ページ・691MD・feed 420**）
-- `seo_guard_r17` errors 0 ／ `validate_release_r23` 692ページ通過
-- `seo_aio_meo_audit` **PASS 81 / WARN 1 / FAIL 0**（WARNは /terms/ の Speakable のみ）
-- `seo_deep_audit_r32` **PASS 57 / WARN 5 / FAIL 0**（従来と同種のWARNのみ）
-- `s58_audit` PASS（FAIL 0）／`s59_audit` PASS（FAIL 0）／`s61_editorial --check` 未適用0 ／`s61_pages --check` 未適用0 ／`s62_pages --check` PASS ／`s63_pages --check`・`s64_pages --check`・`s65_pages.py --check` 差分なし
-- 第64弾のマーカー（s64:pref 10・s64:trust 3・parents-cards 1）と第65弾（s65:pref 37）が統合後も全件存在。`/contact/` の3つの入口・`/cases/` 約5,700字・トップの /futoko/・/hattatsu/ 導線も維持。
+- `/nagare/`（黒田塾の進め方）を新設: 申し込み→無料相談30分→体験授業60分3,000円→プラン→90分授業・30分面談→計画の見直し→担当者と実績。数字はサイト既出のものだけ。
+- 学習ガイド215本: 最初のH2の前に「この記事を書いた黒田塾について」。214本のFAQの前に「黒田塾で相談した場合の進め方」（6分野×3段階）。教材カタログは除外。
+- r129（主要13ページ・ハブ25本の信頼ブロック）とは対象が重ならない。d118 は学習ガイドと /nagare/ が担当。
+- 導線: pricing・contact・faq・cases・online-tutoring・for-parents・juku・about・トップ・サイトマップ。contact にメール、/junior-high-exam/ のFAQ h3 に class。
+- 検証: 693ページ／seo_guard errors 0／validate 693／aio PASS 81 WARN 1／deep FAIL 0／d114 弱2（#70 GBP、#75 llms.txt）／削除 0。s58 FAIL 2・s59 FAIL 5 は origin/main（r129 の見出し変更）時点で同数、d118 由来ではない。

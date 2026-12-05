@@ -1,7 +1,7 @@
 # 黒田塾 SEO / AIO / MEO 診断レポート
 
 - 実行日: 2026-12-06
-- 対象: 691ページ（総HTML 692） / 診断項目 82（うち従来56観点）
+- 対象: 692ページ（総HTML 693） / 診断項目 82（うち従来56観点）
 - 結果（56観点）: PASS 56 / WARN 0 / FAIL 0
 - 結果（全体）: PASS 81 / WARN 1 / FAIL 0
 
@@ -9,14 +9,14 @@
 
 ## P2 — 余力で直す（1件）
 
-- **#64 [AIO] 全ページの SpeakableSpecification（h1・要点ボックス）** — 未実装 1/691件（例: /terms/）
+- **#64 [AIO] 全ページの SpeakableSpecification（h1・要点ボックス）** — 未実装 1/692件（例: /terms/）
 
 ## 全項目
 
 | # | 分類 | 観点 | 判定 | 優先度 | 詳細 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Technical | robots.txt 存在 | PASS | - | robots.txt あり |
-| 02 | Technical | sitemap.xml 妥当性 | PASS | - | 691 URLs |
+| 02 | Technical | sitemap.xml 妥当性 | PASS | - | 692 URLs |
 | 03 | Technical | インデックス対象ページのサイトマップ網羅 | PASS | - | 未登録 0件 |
 | 04 | Technical | サイトマップ内のnoindex/不要URL混入 | PASS | - | 不一致 0件 |
 | 05 | Technical | canonical 設定有無 | PASS | - | 未設定 0件 |
@@ -55,10 +55,10 @@
 | 38 | Linking | 学習ガイドの datePublished/dateModified 明示 | PASS | - | 日付なし 0/215本 |
 | 39 | Linking | feed.xml（RSS/Atom）配信 | PASS | - | feed.xml あり |
 | 40 | AIO | robots.txt での主要AIクローラ許可 | PASS | - | 未記載 0種 |
-| 41 | AIO | llms.txt 設置 | PASS | - | 113940 chars |
-| 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 231348 chars |
-| 43 | AIO | llms.txt の全ページ網羅率 | PASS | - | 未掲載 0/691ページ |
-| 44 | AIO | FAQPage JSON-LD 展開率 | PASS | - | 実装 680/691ページ |
+| 41 | AIO | llms.txt 設置 | PASS | - | 114085 chars |
+| 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 231557 chars |
+| 43 | AIO | llms.txt の全ページ網羅率 | PASS | - | 未掲載 0/692ページ |
+| 44 | AIO | FAQPage JSON-LD 展開率 | PASS | - | 実装 681/692ページ |
 | 45 | AIO | 組織 sameAs（外部媒体・SNS・書籍・連載リンク） | PASS | - | sameAs 9件 |
 | 46 | AIO | 講師 Person スキーマ（学歴・専門領域・sameAs） | PASS | - | alumniOf/knowsAbout=あり, sameAs=11件 |
 | 47 | AIO | Course/Offer スキーマ（料金・提供形態） | PASS | - | 実装 7ページ |
@@ -71,24 +71,24 @@
 | 54 | MEO | hasMap（GoogleマップURL）を載せない（オンライン専業） | PASS | - | 非掲載（方針どおり） |
 | 55 | MEO | 全国47都道府県の地域別ページ網羅率 | PASS | - | 現在 47/47都道府県 (hokkaido, aomori, iwate, miyagi, akita, yamagata, fukushima, ibaraki, tochigi, gunma...) |
 | 56 | MEO | 地図・GBPリンクに頼らず、外部サイテーションで信頼を補う | PASS | - | 地図リンクなし・sameAs 9件 |
-| 57 | AIO | llms-full.txt の必須セクション（料金・47都道府県・FAQ） | PASS | - | 231348 chars に主要情報あり |
+| 57 | AIO | llms-full.txt の必須セクション（料金・47都道府県・FAQ） | PASS | - | 231557 chars に主要情報あり |
 | 58 | AIO | 全ページの EducationalOrganization 定義が同一 | PASS | - | 1種の定義 |
 | 59 | MEO | 47都道府県ページの固有コンテンツ量（1,500字・見出し8以上） | PASS | - | 不足 0/47ページ |
 | 60 | MEO | 47都道府県ページの被リンク3本以上 | PASS | - | 3本未満 0/47ページ |
 | 61 | MEO | 都道府県ページのタイトル・見出しに地域名 | PASS | - | 地域名あり 47/47ページ |
 | 62 | Technical | last-modified が未来日でない | PASS | - | 未来日 0件 |
 | 63 | AIO | facts.json（AI向け一次情報のJSON） | PASS | - | 項目 32・料金5プラン |
-| 64 | AIO | 全ページの SpeakableSpecification（h1・要点ボックス） | WARN | P2 | 未実装 1/691件 |
+| 64 | AIO | 全ページの SpeakableSpecification（h1・要点ボックス） | WARN | P2 | 未実装 1/692件 |
 | 65 | AIO | 全ページの Person / WebSite 定義が同一 | PASS | - | Person 1種・WebSite 1種 |
 | 66 | Technical | IndexNow キーファイル（32文字・中身一致） | PASS | - | /48e6c2249edd47e7a2229c425cab62c5.txt |
-| 67 | AIO | 各ページのMarkdown版（.md）と head の alternate リンク | PASS | - | 未整備 0/691件 |
-| 68 | CRO | 全ページにLINE相談リンク（1本以上・法務ページを除く） | PASS | - | LINEリンクなし 0/691件 |
-| 69 | CRO | 1ページ内のLINE接点3本以上（ヘッダー・本文中・固定バー） | PASS | - | 3本未満 0/691件 |
-| 70 | CRO | 記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策） | PASS | - | 未設置 0/686件 |
-| 71 | CRO | スマホ追従バーがHTMLに静的設置（JS無効でも表示・初回表示から押せる） | PASS | - | 未設置 0/688件 |
-| 72 | CRO | カテゴリ別の相談テンプレ（oaMessageで文言プリフィル） | PASS | - | プリフィルなし 0/691件 |
+| 67 | AIO | 各ページのMarkdown版（.md）と head の alternate リンク | PASS | - | 未整備 0/692件 |
+| 68 | CRO | 全ページにLINE相談リンク（1本以上・法務ページを除く） | PASS | - | LINEリンクなし 0/692件 |
+| 69 | CRO | 1ページ内のLINE接点3本以上（ヘッダー・本文中・固定バー） | PASS | - | 3本未満 0/692件 |
+| 70 | CRO | 記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策） | PASS | - | 未設置 0/687件 |
+| 71 | CRO | スマホ追従バーがHTMLに静的設置（JS無効でも表示・初回表示から押せる） | PASS | - | 未設置 0/689件 |
+| 72 | CRO | カテゴリ別の相談テンプレ（oaMessageで文言プリフィル） | PASS | - | プリフィルなし 0/692件 |
 | 73 | CRO | LINEリンクの正規化（lin.ee/VKV65IQ・oaMessage の2種類に統一） | PASS | - | 旧リンク残存 0件 |
-| 74 | CRO | 心理的ハードルを下げる事実ベースのマイクロコピー（勧誘なし・直接返信・返信目安） | PASS | - | 明示なし 0/691件 |
+| 74 | CRO | 心理的ハードルを下げる事実ベースのマイクロコピー（勧誘なし・直接返信・返信目安） | PASS | - | 明示なし 0/692件 |
 | 75 | Linking | 学習ガイドの被リンク5本以上（発見性・評価の分散） | PASS | - | 5本未満 0/215本 |
 | 76 | Linking | 主要ハブから学習ガイドへの文脈導線（ハブごとに3本以上） | PASS | - | 3本未満 0/9ページ |
 | 77 | AIO | 学習ガイド同士の関連リンク（記事末3本以上・テーマで接続） | PASS | - | 3本未満 0/215本 |

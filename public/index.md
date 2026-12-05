@@ -486,11 +486,11 @@ START HERE
 ## まずは無料で、
 現在地を知ることから。
 
-[まずは無料相談（LINE・テキストのみOK）↗](https://lin.ee/VKV65IQ) [30分の相談の流れを見る →](https://kurodaschool.jp/contact/)
-
-[まだ相談は早い方は、2分の簡易診断（登録不要）から →](https://kurodaschool.jp/shindan/)
+[簡易AI診断を受ける（無料）→](https://kurodaschool.jp/shindan/) [無料相談を申し込む ↗](https://lin.ee/VKV65IQ)
 
 教材の価格と選び方は [教材プランのページ](https://kurodaschool.jp/materials/#prices)で確認できます。無料の英単語帳は [無料PDF「理解する英単語帳」を開く](https://drive.google.com/file/d/19DpoTJKQ1YeLE2oNYiVmFKXTxthqVqC_/view?usp=drivesdk)。ご相談の段階で注文は確定しません。
+
+相談してから授業が始まり、毎週計画を見直すまでの流れは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
 黒田塾は、東京大学教育学部卒の黒田清友が授業・計画・添削の全回を担当する、オンライン専業の中学受験・大学受験個別指導塾です。
 
