@@ -322,6 +322,14 @@ HEAD = {
         old_h1="日東駒専専門対策。<br/>基礎の取りこぼしをなくし、確実に点にする。",
         new_h1="日東駒専の塾。<br/>基礎の取りこぼしをなくし、確実に点にする。",
     ),
+    # 専門対策ページの title から「塾」を外す（マージ後に origin が塾タイトルを
+    # 戻していた場合の再適用。主戦場は〇〇塾ページ1つに揃える）。
+    "specialty/march": dict(
+        new_t="MARCH専門対策｜明治・青学・立教・中央・法政の個別指導｜黒田塾",
+    ),
+    "specialty/kankandoritsu": dict(
+        new_t="関関同立の専門対策｜4大学の配点と英語の形式から設計｜黒田塾",
+    ),
     "study-guides/juku-toriaezu": dict(
         old_t="塾はとりあえず何をすればいい？探し始めの確認項目と順番｜黒田塾",
         new_t="とりあえず塾｜何から決めるか、意味がないと言われる理由｜黒田塾",
@@ -368,7 +376,7 @@ def apply_head(check: bool) -> None:
             old_h1 = f"<h1>{d['old_h1']}</h1>"
             if old_h1 in s:
                 s = s.replace(old_h1, f"<h1>{d['new_h1']}</h1>")
-            else:
+            elif d["new_h1"][:8] not in s:
                 print(f"  ! H1 not found: {rel}")
         if s != orig:
             if not check:
@@ -1002,6 +1010,82 @@ def link_back(check: bool) -> None:
 
 
 # --------------------------------------------------------------------------- #
+# 9. Answer Island の補完（origin 側で新設された H2 に Island がない場合）
+# --------------------------------------------------------------------------- #
+ISLAND_BACKFILL = {
+    "/todai-juku/": {
+        "東大受験の塾を探し始めたら、最初に確認すること":
+            "東大受験の塾は、記述答案の添削と週の計画を、同じ担当が見られるかを先に確かめます。",
+    },
+    "/specialty/sokei-juku/": {
+        "早慶対策は、MARCHの併願先まで含めて計画する":
+            "早慶対策は、MARCHの併願先までの日程と配点を並べ、9月までに共通の土台を固めます。",
+    },
+    "/specialty/kyodai/": {
+        "旧帝大・難関国立は、一般と推薦の対策を並べて比べる":
+            "旧帝大・難関国立は、一般選抜と推薦の両方を並べ、出願時期から逆算して塾の使い方を決めます。",
+    },
+    "/specialty/kankandoritsu/": {
+        "関関同立は、一般対策と推薦対策を大学ごとに分けて確認する":
+            "関関同立は、一般選抜と推薦を大学ごとに分け、配点と日程を並べてから塾に頼む範囲を決めます。",
+    },
+    "/specialty/suisen/": {
+        "指定校推薦で塾を使うなら、校内選考の前から準備を始める":
+            "指定校推薦は校内選考が先なので、評定と書類の準備は選考の前から始めておいてください。",
+        "指定校推薦のデメリットと、辞退が難しい理由":
+            "指定校推薦は、辞退が難しく併願ができない点を、出願の前に学校へ確認してください。",
+        "指定校推薦の枠の調べ方と、部活・実績の扱い":
+            "指定校の枠は、学校が持つ推薦枠の一覧で確認し、部活や実績の扱いは担任に確かめます。",
+        "内部推薦・付属校の内部進学で、塾を使う場合の考え方":
+            "内部進学は、進学後の授業についていく準備として、英語と数学を先に固めると効きます。",
+        "推薦対策の参考書は、書類・小論文・面接の3つに分けて選ぶ":
+            "推薦の参考書は、書類・小論文・面接の3つに分け、足りない1つだけを足してください。",
+    },
+    "/specialty/sogogata/": {
+        "総合型選抜の塾は、書類と面接の対策が必要になった段階で選ぶ":
+            "総合型の塾は、書類と面接の対策が必要になった段階で、必要な範囲だけ頼むのが現実的です。",
+        "総合型選抜のプレゼンテーションは、書類の流れを口頭で再現できるように準備する":
+            "プレゼンは、書類に書いた学びの流れを、口頭で3分に再現できる状態まで練習します。",
+        "総合型選抜のポートフォリオは、活動の記録を学びの変化で並べる":
+            "ポートフォリオは、活動の量ではなく、活動を通じて何が変わったのかの順に並べます。",
+        "活動報告書は、事実を学びの流れで並べる":
+            "活動報告書は、事実を時系列で並べたうえで、そこから学んだことを1行ずつ添えます。",
+        "評定が不問・低めでも受けられる総合型選抜の見方":
+            "評定が不問の総合型は、書類と面接の比重が高いため、対策の配分を先に確認してください。",
+    },
+}
+
+
+def island_backfill(check: bool) -> None:
+    """origin 側で追加された H2 に、40〜60字の Answer Island を補う。"""
+    for rel, mapping in ISLAND_BACKFILL.items():
+        f = PUBLIC / rel.strip("/") / "index.html"
+        if not f.is_file():
+            continue
+        s = f.read_text(encoding="utf-8")
+        changed = 0
+        for title, text in mapping.items():
+            n = len(text)
+            assert 40 <= n <= 60, f"island {n}字 ({title})"
+            needle = f"<h2>{title}</h2>"
+            if needle not in s:
+                continue
+            if f'<h2>{title}</h2><p class="s58-island">' in s:
+                if f'<h2>{title}</h2><p class="s58-island">{text}</p>' in s:
+                    continue
+                s = re.sub(
+                    r'<h2>' + re.escape(title) + r'</h2><p class="s58-island">.*?</p>',
+                    f'<h2>{title}</h2><p class="s58-island">{text}</p>', s, count=1)
+            else:
+                s = s.replace(needle, needle + f'<p class="s58-island">{text}</p>', 1)
+            changed += 1
+        if changed:
+            print(f"  Islandを補完: {rel} ({changed}件)")
+            if not check:
+                f.write_text(s, encoding="utf-8")
+
+
+# --------------------------------------------------------------------------- #
 # main
 # --------------------------------------------------------------------------- #
 def main() -> int:
@@ -1040,6 +1124,8 @@ def main() -> int:
     link_back(args.check)
     print("== 8. 専門対策→塾の導線 ==")
     route_block(args.check)
+    print("== 9. Islandの補完 ==")
+    island_backfill(args.check)
     print("done")
     return 0
 

@@ -115,7 +115,7 @@ def main() -> int:
         main = main_block(raw)
         p, ok, skipped = check_islands(url, main, ISLAND_SKIP[url], only_sections=False)
         p += check_faq(url, raw)
-        if ok != len(mapping):
+        if ok < len(mapping):
             p.append(f"{url}: Island {ok}件（想定 {len(mapping)}件）")
         print(f"{url:<32} Island {ok:>2}件（対象外 {skipped:>2}件） "
               + ("PASS" if not p else "FAIL"))
