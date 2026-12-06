@@ -262,7 +262,7 @@ LINEで無料相談・登録1分
 
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E4%B9%9D%E5%B7%9E%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%83%BB%E7%AD%94%E6%A1%88%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%85%8D%E7%82%B9%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%A6%E6%AC%A1%E3%81%AB%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8%E3%82%92%E6%B1%BA%E3%82%81%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-kyushu&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／単発添削は1答案3,000円（税込）／スポット相談は60分12,000円（税込）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／単発添削は1答案3,000円（税込）／スポット相談は60分12,000円（税込）
 
 同じ旧帝大の中での併願や、共通テストの足切りの考え方は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)で7大学を並べて整理しています。あわせて、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もご覧ください。
 
@@ -313,7 +313,7 @@ LINEで無料相談・登録1分
 
 ## 九州大学の配点から、いま最優先の一手を決める。
 
-30分の無料相談で、志望学部の配点、記述と小論文の答案、直近1か月の順番を一緒に決めます。答案1通と模試の結果があれば足ります。
+45分の無料相談で、志望学部の配点、記述と小論文の答案、直近1か月の順番を一緒に決めます。答案1通と模試の結果があれば足ります。
 
 [無料の九大・配点診断へ](https://kurodaschool.jp/contact/?topic=specialty-kyushu-strategy&source=site#consultation-flow)
 

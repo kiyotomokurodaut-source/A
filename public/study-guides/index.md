@@ -933,7 +933,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 例題は解答を開く前に取り組み、誤答したら、知らなかった知識と取り違えた条件を分けます。計画シートは予定だけでなく、実際にかかった時間も記録します。掲載する架空例と実際の指導事例は区別してください。
 
-[英語の例題6問・解説PDF](https://kurodaschool.jp/downloads/english-reading-check-6.pdf)も利用できます。個別の答案や計画について相談する場合は、 [30分の無料相談の内容](https://kurodaschool.jp/contact/?topic=study-guides&source=site#consultation-flow)と [料金・指導範囲](https://kurodaschool.jp/pricing/)を確認してください。
+[英語の例題6問・解説PDF](https://kurodaschool.jp/downloads/english-reading-check-6.pdf)も利用できます。個別の答案や計画について相談する場合は、 [45分の無料相談の内容](https://kurodaschool.jp/contact/?topic=study-guides&source=site#consultation-flow)と [料金・指導範囲](https://kurodaschool.jp/pricing/)を確認してください。
 
 167件のガイドを掲載しています。
 
@@ -1349,13 +1349,13 @@ LINEで無料相談・登録1分
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E7%84%A1%E6%96%99%E3%81%AE%E5%8F%97%E9%A8%93%E5%8B%89%E5%BC%B7%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 あわせて、 [東大文系数学50年の出題記録（公開データ）](https://kurodaschool.jp/data/)と、 [全ページの一覧（サイトマップ）](https://kurodaschool.jp/site-map/)も無料で公開しています。
 
 ## 自分の場合はどうすべきか、相談できます
 
-記事の内容は一般的な整理です。実際の優先順位は、志望校・現在の成績・残り時間によって変わります。黒田塾では、無料の受験戦略診断（30分・オンライン）で、今の状況をもとに「次にやること・やらないこと」を一緒に決めています。相談だけでも歓迎です。無理な勧誘はいたしません。
+記事の内容は一般的な整理です。実際の優先順位は、志望校・現在の成績・残り時間によって変わります。黒田塾では、無料の受験戦略診断（45分・オンライン）で、今の状況をもとに「次にやること・やらないこと」を一緒に決めています。相談だけでも歓迎です。無理な勧誘はいたしません。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 

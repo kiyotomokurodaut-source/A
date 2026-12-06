@@ -302,7 +302,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒
 
-**30分の無料「受験戦略診断」**
+**45分の無料「受験戦略診断」**
 
 志望学部・方式の配分と現在の答案を整理し、筑波大学対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
@@ -370,7 +370,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。
 
-30分で現在地・科目配分・次の7日を整理します。
+45分で現在地・科目配分・次の7日を整理します。
 
 [共通テスト専門対策](https://kurodaschool.jp/specialty/kyotsu-test/)
 
@@ -388,7 +388,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E7%AD%91%E6%B3%A2%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-tsukuba&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [筑波大学の推薦・総合型対策](https://kurodaschool.jp/suisen/tsukuba/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/suisen/keio/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)もあわせてご覧ください。
 
@@ -451,7 +451,7 @@ LINEで無料相談・登録1分
 
 ## 筑波大学の配点から、いま最優先の一手を決める。
 
-30分の無料相談で、出願方式（総合選抜か学類選抜か）の選び方、記述答案、直近1か月の順番を一緒に決めます。答案1通と模試の結果があれば足ります。
+45分の無料相談で、出願方式（総合選抜か学類選抜か）の選び方、記述答案、直近1か月の順番を一緒に決めます。答案1通と模試の結果があれば足ります。
 
 [無料の筑波・学類診断へ](https://kurodaschool.jp/contact/?topic=specialty-tsukuba-strategy&source=site#consultation-flow)
 

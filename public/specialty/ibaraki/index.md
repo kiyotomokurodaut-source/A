@@ -14,7 +14,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月27日 ｜ 更新日：2026年12月4日
 
-**30分の無料「受験戦略診断」**
+**45分の無料「受験戦略診断」**
 
 茨城県の志望校と現在の答案、科目ごとの課題を整理し、次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
@@ -113,7 +113,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **週の計画と30分の面談で組み直す**学校・部活・通学の予定を前提に、次の7日の課題と「終わりの条件」を決めます。移動がないぶん、その時間を演習と復習に回せます。
 - **過去問は分野別に並べてから通す**年度別に解く前に、同じ型の問題を横に並べ、繰り返し出ている型から固めます。詳しい決め方は [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)と [過去問集の使い方](https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/)にまとめました。
 
-茨城県から受講する場合も、料金と内容は地域で変わりません。 [オンライン個別指導の進め方](https://kurodaschool.jp/online-tutoring/)と [料金](https://kurodaschool.jp/pricing/)、 [30分の無料相談の入口](https://kurodaschool.jp/contact/)から確認できます。
+茨城県から受講する場合も、料金と内容は地域で変わりません。 [オンライン個別指導の進め方](https://kurodaschool.jp/online-tutoring/)と [料金](https://kurodaschool.jp/pricing/)、 [45分の無料相談の入口](https://kurodaschool.jp/contact/)から確認できます。
 
 ## 対策の進め方
 
@@ -155,7 +155,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E8%8C%A8%E5%9F%8E%E7%9C%8C%E3%81%8B%E3%82%89%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%8F%97%E8%AC%9B%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E6%93%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-ibaraki&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 茨城県の大学受験対策についてよくある質問
 
@@ -177,7 +177,7 @@ LINEで無料相談・登録1分
 
 ## 茨城県での受験対策で、いま最優先の一手を決める。
 
-30分で現在地・科目配分・次の7日を整理します。
+45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-ibaraki-strategy&source=site#consultation-flow)
 

@@ -1,5 +1,5 @@
 ---
-title: "筑波大学の推薦・総合型対策｜推薦枠と小論文・面接｜黒田塾"
+title: "筑波大学の推薦・総合型選抜｜推薦枠と小論文・面接｜黒田塾"
 url: "https://kurodaschool.jp/suisen/tsukuba/"
 description: "筑波大学の推薦入試は一般公募制で指定校制がなく、高校ごとに推薦できる人数の上限があります。出願期間、小論文・面接・実技の選考、共通テストを課す学類の違いを整理します。"
 updated: "2026-12-01"
@@ -173,7 +173,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 筑波大学の推薦・総合型対策についてよくある質問
 
@@ -229,6 +229,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

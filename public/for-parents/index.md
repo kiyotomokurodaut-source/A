@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 英語の長文、数学の自力演習、中学受験の宿題。今の塾や学校の課題を踏まえ、黒田が個別指導と学習管理を担当します。
 
-[登録不要の学習チェックを試す](https://kurodaschool.jp/learning-check/) [30分の無料相談を確認する](https://kurodaschool.jp/contact/?topic=for-parents&source=site#consultation-flow)
+[登録不要の学習チェックを試す](https://kurodaschool.jp/learning-check/) [45分の無料相談を確認する](https://kurodaschool.jp/contact/?topic=for-parents&source=site#consultation-flow)
 
 ## まず、ご家庭の状況に近い入口から
 
@@ -64,7 +64,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 東京大学教育学部卒。個別授業、答案の確認、学習計画を担当します。 [講師紹介](https://kurodaschool.jp/about/)と [実際の指導事例](https://kurodaschool.jp/cases/)を確認できます。
 
-## 30分の無料相談で、まず整理する3つのこと
+## 45分の無料相談で、まず整理する3つのこと
 
 01 現在地
 
@@ -209,7 +209,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 LINEで無料相談・登録1分
 
-## 無料相談（30分）で、次の7日を決める
+## 無料相談（45分）で、次の7日を決める
 
 志望校と現在の答案から、次に優先することを決めます。相談だけでも歓迎します。
 
@@ -219,7 +219,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=for-parents&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 受験期に親ができることの整理は [受験で親ができること](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)、声かけの型は [子どものやる気を引き出す声かけ](https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/)にまとめています。
 
@@ -239,7 +239,7 @@ LINEで無料相談・登録1分
 
 相談は、保護者だけでもできますか？
 
-はい。30分の無料相談は、保護者の方だけでも利用できます。お子さまの状況とご家庭の困りごとを先に整理してから、必要な支援を一緒に考えます。
+はい。45分の無料相談は、保護者の方だけでも利用できます。お子さまの状況とご家庭の困りごとを先に整理してから、必要な支援を一緒に考えます。
 
 料金には何が含まれますか？
 

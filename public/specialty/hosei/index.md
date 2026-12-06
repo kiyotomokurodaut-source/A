@@ -14,7 +14,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月5日
 
-**30分の無料「受験戦略診断」**
+**45分の無料「受験戦略診断」**
 
 志望校の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
@@ -133,13 +133,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)：理科の分担を決め、英語・数学・小論文を持つ形で設計します。
 - [地方国公立の塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)：地元国公立の配点に絞り、共通テストと二次の配分を決めます。
 
-いずれもオンラインで全国から受講できます。30分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
+いずれもオンラインで全国から受講できます。45分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
 
 ## 法政大学対策で塾を使う場合は、方式の確定と併願全体の計画から始める
 
 法政大学を目指して塾を使う場合の結論は、過去問演習に入る前に、志望学部の試験方式を確定させ、併願校まで含めた計画を作ることです。学部・方式の選択肢が広く、併願の組み方で対策の優先順位が変わるためです。
 
-進め方は、①募集要項で志望学部の方式・科目・日程を確認する、②模試や過去問で科目ごとの基礎の抜けを洗い出す、③週単位で計画を点検し併願校との配分を直す、の3点です。方式・科目・日程は年度で変わるため、募集要項が正本です。MARCH全体の選び方と比較の観点は [MARCH対策ページの選び方の節](https://kurodaschool.jp/specialty/march/#r73-march-erabikata)にまとめています。
+進め方は、①募集要項で志望学部の方式・科目・日程を確認する、②模試や過去問で科目ごとの基礎の抜けを洗い出す、③週単位で計画を点検し併願校との配分を直す、の3点です。方式・科目・日程は年度で変わるため、募集要項が正本です。MARCH全体の選び方と比較の観点は [MARCH塾の選び方の節](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
 
 ## 黒田塾は、誰が・どう進める塾か
 
@@ -150,7 +150,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 代表・黒田清友（東京大学文科二類に現役合格、教育学部を卒業）が、相談から授業・答案の添削・面談まで一人で担当します。累計指導人数は50人以上で、合格実績には東京大学・慶應義塾大学・医学部・難関中学・外国語大学などがあります。
 - 「みんなの学校新聞」で教育コラムを連載中です。入塾金はなく、継続受講は面談のみ月額24,000円から（税込・月4セット）。単発の添削（1答案3,000円）や体験授業（1時間3,000円）だけの利用もできます。合格や成績の向上を保証するものではありません。
 
-進め方は、(1)公式LINEでの無料相談（30分・原則24時間以内に返信）、(2)答案・模試から失点の内訳を見る学習診断、(3)志望校の配点と残り期間から逆算する一人ひとりの計画作成、(4)授業・面談（月4セット）での添削と計画確認、(5)模試や過去問の結果ごとの振り返りと計画の調整、の5段階です。学校や他の塾の課題がある場合は、その分量も計画に入れます。
+進め方は、(1)公式LINEでの無料相談（45分・原則24時間以内に返信）、(2)答案・模試から失点の内訳を見る学習診断、(3)志望校の配点と残り期間から逆算する一人ひとりの計画作成、(4)授業・面談（月4セット）での添削と計画確認、(5)模試や過去問の結果ごとの振り返りと計画の調整、の5段階です。学校や他の塾の課題がある場合は、その分量も計画に入れます。
 
 相談だけでも歓迎です。無理な勧誘はしません。入塾金はなく、費用は月額のみで始められます。担当と実績の詳細は [講師紹介](https://kurodaschool.jp/about/)、料金の正本は [料金ページ](https://kurodaschool.jp/pricing/)、相談の進み方は [お問い合わせ](https://kurodaschool.jp/contact/?topic=specialty-hosei&source=site#consultation-flow)で確認できます。
 
@@ -166,7 +166,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-hosei&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 この大学の推薦・総合型の方式名と出願時期、書類と面接の準備は [法政大学の推薦・総合型対策](https://kurodaschool.jp/suisen/hosei/)にまとめています。他の大学と比べる場合は [早稲田大学](https://kurodaschool.jp/suisen/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/suisen/keio/)・ [上智大学](https://kurodaschool.jp/suisen/sophia/)もあわせてご覧ください。
 
@@ -182,7 +182,7 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 
 関連する対策ページは [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)、 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)、 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)、 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)、 [学習院大学の専門対策](https://kurodaschool.jp/specialty/gakushuin/)、 [明治大学の推薦対策](https://kurodaschool.jp/specialty/meiji-suisen/)、 [立教大学の推薦対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)、 [青山学院大学の推薦対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)、 [中央大学の推薦対策](https://kurodaschool.jp/specialty/chuo-suisen/)、 [法政大学の推薦対策](https://kurodaschool.jp/specialty/hosei-suisen/)、 [学習院大学の推薦対策](https://kurodaschool.jp/specialty/gakushuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
-法政大学の塾を選ぶときの5つの比較基準は、 [法政大学の塾](https://kurodaschool.jp/specialty/march-juku/#hosei-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+法政大学の塾を選ぶときの5つの比較基準は、 [MARCH塾の大学別の選び方](https://kurodaschool.jp/specialty/march-juku/#hosei-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
 ## 法政大学専門対策についてよくある質問
 
@@ -212,7 +212,7 @@ T日程は2月5日に英語150点と国語または数学100点の2科目で判�
 
 ## 法政大学対策で、いま最優先の一手を決める。
 
-30分で現在地・科目配分・次の7日を整理します。
+45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-hosei-strategy&source=site#consultation-flow)
 

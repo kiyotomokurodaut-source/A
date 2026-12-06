@@ -1,5 +1,5 @@
 ---
-title: "関西学院大学の推薦・総合型対策｜探究評価型の書類と面接｜黒田塾"
+title: "関西学院大学の推薦・総合型選抜｜探究評価型の書類と面接｜黒田塾"
 url: "https://kurodaschool.jp/suisen/kwansei-gakuin/"
 description: "関西学院大学の推薦・総合型は、探究評価型入学試験を全学部で実施し、グローバル選抜・スポーツ選抜・学校推薦型を加えた構成です。9〜12月の予定の埋め方と書類・面接の準備を東大教育学部卒が整理します。"
 updated: "2026-12-02"
@@ -146,7 +146,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 関西学院大学の推薦・総合型対策についてよくある質問
 
@@ -202,6 +202,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

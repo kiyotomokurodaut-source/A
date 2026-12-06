@@ -1,5 +1,5 @@
 ---
-title: "関西大学の推薦・総合型対策｜AO入試の日程と書類から組む｜黒田塾"
+title: "関西大学の推薦・総合型選抜｜AO入試の日程と書類から組む｜黒田塾"
 url: "https://kurodaschool.jp/suisen/kansai/"
 description: "関西大学のAO入試は全14学部で、9月1日〜7日に出願し、10月に2次選考、11月2日に発表です。公募制推薦と女子特別入試を含む日程と、書類・面接の準備を東大教育学部卒が整理します。"
 updated: "2026-12-02"
@@ -147,7 +147,7 @@ AO入試の結果は11月2日に出ます。12月から一般入試の過去問�
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 関西大学の推薦・総合型対策についてよくある質問
 
@@ -203,6 +203,6 @@ AOに落ちた場合、一般入試で受けられますか？
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

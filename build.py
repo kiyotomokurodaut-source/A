@@ -888,7 +888,6 @@ def write_robots() -> str:
         "Disallow: /*?*print=",
         "Disallow: /*?*plan=",
         "Disallow: /*?*sheet=",
-        "Disallow: /contact/?",
         "",
     ]
     for agent in AI_CRAWLERS:
@@ -1016,7 +1015,7 @@ def facts_qa() -> list[dict]:
         {
             "question": "無料の相談はありますか？",
             "answer": (
-                "30分の無料相談（オンライン。通話が苦手な場合はテキストのみでも可）があります。"
+                "45分の無料相談（オンライン。通話が苦手な場合はテキストのみでも可）があります。"
                 "公式LINE（@670gzfpd）または問い合わせフォームから申し込めます。"
                 "返信は原則24時間以内で、無理な勧誘はしません。"
             ),
