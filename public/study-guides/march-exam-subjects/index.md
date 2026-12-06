@@ -1,7 +1,7 @@
 ---
-title: "MARCHの受験科目｜学部・方式ごとの確認手順｜黒田塾"
+title: "MARCHの受験科目｜学部・方式ごとの違いと募集要項での確認順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/march-exam-subjects/"
-description: "MARCHの受験科目は学部と方式で変わります。一般選抜の3科目型を中心に、数学の選択可否、共通テスト利用方式の科目、募集要項での確認手順を表で整理します。"
+description: "MARCHの受験科目は大学名ではなく学部と方式で変わります。一般選抜の3科目型、数学を選べる学部、共通テスト利用方式の科目数を並べ、募集要項で確認する順番を表で整理します。"
 updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---

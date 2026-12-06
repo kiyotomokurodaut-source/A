@@ -888,6 +888,11 @@ def write_robots() -> str:
         "Disallow: /*?*print=",
         "Disallow: /*?*plan=",
         "Disallow: /*?*sheet=",
+        "# /contact/?topic=...&source=...#... is the same page as /contact/ with the",
+        "# message box pre-filled (an in-browser aid). 3,000+ internal links carry it,",
+        "# and Search Console had already crawled 236 of them as alternates. Keep",
+        "# crawlers on /contact/ itself; users still get the pre-filled text.",
+        "Disallow: /contact/?*",
         "",
     ]
     for agent in AI_CRAWLERS:

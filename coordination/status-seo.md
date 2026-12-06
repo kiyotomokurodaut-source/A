@@ -2306,3 +2306,16 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
 - HTTP 200 を実測（20本）: `/`・`/contact/`・`/cases/`・`/futoko/`・`/hattatsu/`・`/plan/`・`/pricing/`・`/about/`・`/nagare/`・`/specialty/march/`・`/specialty/march-juku/`・`/specialty/kyodai/`・`/specialty/aomori/`・`/specialty/okinawa/`・`/specialty/nagasaki/`・`/specialty/tokyo/`・`/daigaku-juken/juku-nashi/`・`/study-guides/juku-toriaezu/`・`/online-tutoring/`・`/for-parents/`
 - 反映の実測（本文マーカーで確認）: `/contact/`「相談の入口は3つ」1件、トップ「無料相談で現状を診断」1件・`s58-island` 2件、`/specialty/aomori/`「入試の組み合わせ」1件、`/specialty/tokyo/` `s64:pref:tokyo` 1件、`/futoko/`「昼間・午前中」1件、`/hattatsu/`「発達障害」3件、`/cases/` 本文5,673字、`/specialty/march/` の title は「MARCH専門対策｜明大・青学・立教・中央・法政の個別指導｜黒田塾」（「塾」は専門対策ページの題名から外れたまま）、`/plan/` title「受験の学習計画の立て方…」（301は復活せず実ページ）。
 - IndexNow: 全692 URLを送信し、`api.indexnow.org` 200 OK / `www.bing.com` 200 OK。
+
+## 2026-12-07 第66弾（GSC実測CTR改善）— ローカル完了・未push
+
+- **起点**: `reports/2026-12-06-50points-ranking-analysis.md`（GSC 3か月・表示20,363／クリック856／CTR4.2%）。表示の73%が5〜10位に集中し、5〜7位のCTRは0.30%・7〜10位は1.26%。商用語の順位を上げるには被リンクと時間が要るため、**すでに出ている位置のCTRを直す**方を第66弾にした。
+- **実装**: `tools/s66_ctr.py`（冪等・`--check` で未適用なら exit 1）。表示100回以上・平均順位4〜12位・CTRおおむね2.5%未満の**27ページ**を対象（合計 表示10,257・クリック148・CTR1.44%＝全体表示の約50%）。第63・64弾の主戦場塾ページと `/study-guides/kyotsu-english-time/`（第61弾がtitle固定）は除外。
+- **変更範囲**: title・meta description・og/twitterのtitle/description/image:alt・JSON-LD（WebPage name/description、Article headline/description、Service name）。H1・本文・料金・合格実績・last-modifiedは不変。数値は各ページに既出のものだけ。
+- **主な変更**: 記述（593表示0クリック）→「記述問題が書けない原因は3つ…」／併願（149表示0クリック）→「併願とは｜専願との違いと入学手続の期限で決める組み方」／内申（133表示0クリック）→「内申点が足りない高校受験｜当日点で挽回できる幅の測り方」／口頭試問（98表示0クリック）→「口頭試問とは｜面接との違いと、聞かれる内容・対策の順番」／専願（94表示0クリック）→「専願とは｜辞退できない理由と出願前に確かめる期限」／e判定（59表示0クリック）→「模試E判定からの巻き返し方｜失点の内訳から優先順位を決める」。全27件は `notes.md`（scheduled-actions/🚀-黒田塾サイト継続改善）の表に記録。
+- **JSON-LDの整合**: `/study-guides/kijutsu-kakenai/` の Article headline と `/university-exam/` の Service name が旧titleのまま残っていたため、head titleへ統一（DefinedTermの用語名は不変）。
+- **`/contact/?topic=` の重複クロール**: `build.py` の `write_robots()` に `Disallow: /contact/?*` を追加（`User-agent: *` グループ）。内部リンク3,277本、GSCでは代替ページ236件。プリフィルは `/contact/` のJSが `location.search` を読むため、ユーザーの動作は変わらない。`/contact/` 本体は許可のまま。GSC上での変化（代替ページ→robots.txtブロック）は1〜4週間後に確認する。
+- **表示幅**: deep #121「title 66超」5件→2件（`/study-guides/kyotsu-1month-left/` が71→59幅になりSERPで切れなくなった）。残りは `/specialty/kikokusei/`(78)・`/chiho-juku/`(74)。
+- **監査（FAIL 0）**: build 692 URL・693ページ・feed 421／guard errors 0／validate 693／aio PASS 81 WARN 1 FAIL 0／deep PASS 58 WARN 4 FAIL 0／s58・s59 PASS／s61_editorial・s61_pages・s62・s63・s64・s65・s6465_merge_fix すべて --check 差分なし／d114 FAIL 0。
+- **未push**: ローカル `main` に1コミットで待機。公開は本人の指示後に1回push（Netlifyデプロイ1回）。
+- **次に見る**: 公開2〜4週間後のGSCで、対象27ページのCTRと「記述」「併願」「内申」「専願」等の順位・クリック。CTRが動かない場合は、AI概要に答えを先に出されている語（定義語）なので、本文の結論先出し・比較表の追加（AIO側）へ移る。
