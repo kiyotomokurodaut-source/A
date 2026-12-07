@@ -2361,3 +2361,15 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
   r148 が両方に「○○に強い黒田塾」型を入れたため共食いが戻っている。統合（301）か役割分担の設計が必要。
 - 第66・67弾の題名は `SUPERSEDED` を外せば戻せる。r148・r152 の再測（2週間）後に、CTR で入れ替えを判断する。
 - deep #121 title 66幅超 2件（`/chiho-juku/` 74・`/study-guides/kyotsu-1month-left/` 71）、#123 H1不一致16件は残。
+
+## 5. 公開結果（2026-12-07 21:2x JST・記録のみ・pushなし）
+
+- push は **1回のみ**: `3147906f..0c6c3db4`（統合コミット `0c6c3db4`）。ロールバック用タグ `backup/pre-s6667-merge-20261207`（`bae5ab75`）。
+- 本番実測（デプロイ反映後）:
+  - `/` HTTP 200・title「大学受験・中学受験のオンライン個別指導｜東大卒が全回担当｜黒田塾」・twitter:title/description あり・`last-modified 2026-12-07`
+  - トップの事実バーに「合格指導は東大・早慶・MARCH・医学部など」、大学群の対策塾ナビが `/specialty/kyodai-juku/`・`march-juku`・`kankandoritsu-juku` へ（旧 `/specialty/march/` 等のテキストリンクは別ブロックに残存）
+  - `/specialty/march-juku/`「MARCHに強い黒田塾｜MARCH合格実績多数の個別指導」／`/specialty/sokei-juku/`「早慶に強い黒田塾｜…」／`/todai-juku/`「東大に強い黒田塾｜…」（r148 の題名がそのまま本番）
+  - `/specialty/keio/` H1「慶應義塾大学専門対策。」・`/study-guides/shuchu-sumaho-kankyo/`・`/study-guides/sankosho-mondaisyu-susumekata/` に `r27:cro-mid` カード、いずれも HTTP 200
+  - 代表20URL HTTP 200（/specialty/・/pricing/・/contact/・/about/・/futoko/・/hattatsu/・/daigaku-juken/・/online-tutoring/・/juku/・/shindan/ ほか）
+  - `/robots.txt` に `Disallow: /contact/` なし（r134どおり）／`/sitemap.xml` 694 URL（ローカルと一致）
+- IndexNow: `api.indexnow.org` 200 OK・`www.bing.com` 200 OK（sitemap 全694 URL）
