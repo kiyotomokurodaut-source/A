@@ -2319,3 +2319,23 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
 - **監査（FAIL 0）**: build 692 URL・693ページ・feed 421／guard errors 0／validate 693／aio PASS 81 WARN 1 FAIL 0／deep PASS 58 WARN 4 FAIL 0／s58・s59 PASS／s61_editorial・s61_pages・s62・s63・s64・s65・s6465_merge_fix すべて --check 差分なし／d114 FAIL 0。
 - **未push**: ローカル `main` に1コミットで待機。公開は本人の指示後に1回push（Netlifyデプロイ1回）。
 - **次に見る**: 公開2〜4週間後のGSCで、対象27ページのCTRと「記述」「併願」「内申」「専願」等の順位・クリック。CTRが動かない場合は、AI概要に答えを先に出されている語（定義語）なので、本文の結論先出し・比較表の追加（AIO側）へ移る。
+
+## 2026-12-07 第67弾（検索結果の見出しを「東大卒の塾長・合格実績」へ）— ローカル完了・未push
+
+- **本人の指示（原文）**: 「黒田塾SEOの教科（※強化）、Googleで検索したときの見出しももっと惹きつけられるものに変える(合格実績多数、〇〇(例えば、marchに強い、早慶に強い、)あとは東大卒の塾長が教える、など)も続けて」
+- **実装**: `tools/s67_titles.py`（冪等・`--check` で未適用なら exit 1）。**28ページ**の title・meta description・og/twitterのtitle/description/image:alt・JSON-LD（WebPage name/description、Article headline/description、Service name/headline）を差し替え。H1は慶應ページの1か所だけ大学名に揃えた（#123 の整合）。本文・料金・実績の数値・last-modifiedは不変。
+- **見出しの型**: 主キーワード（MARCH塾・早慶塾・東大塾・京大塾…）＋「東大卒の塾長が直接指導」＋大学群の強み（MARCHに強い／早慶に強い／東大合格実績）＋「黒田塾」。事実はサイト既出の範囲だけ（東大教育学部卒・文科二類現役合格、全回担当、累計50人以上、合格実績＝東大・早稲田・慶應・明治・法政・医学部・難関中学・外国語大学）。京大・青学・立教・中央など個別の合格実績を謳っていない大学には「合格実績」を付けていない。人数・合格率・口コミ・Reviewは足していない。
+- **主な変更（before → after、表示幅）**:
+  - `/` 大学受験・中学受験のオンライン個別指導｜東大卒が全回担当 (64) → **大学受験のオンライン塾｜東大卒の塾長が直接指導・合格実績** (64)
+  - `/specialty/march-juku/` MARCH塾｜MARCH・GMARCHの塾の選び方と費用 (48) → **MARCH塾｜MARCHに強い東大卒の塾長が直接指導** (50)
+  - `/specialty/sokei-juku/` 早慶塾｜早稲田・慶應の塾を学部と方式で選ぶ (50) → **早慶塾｜早慶に強い東大卒の塾長が直接指導** (48)
+  - `/todai-juku/` 東大塾｜東大受験の塾を東大卒の直接指導で選ぶ (52) → **東大塾｜東大合格実績・東大卒の塾長が直接指導** (52)
+  - `/specialty/kyodai-juku/` 京大塾｜配点と記述の添削で選ぶ京都大学の塾 (50) → **京大塾｜京大二次の記述を東大卒の塾長が直接添削** (54)
+  - `/pricing/` 料金｜単発添削3,000円・スポット相談12,000円・月額5プラン (64) → **料金｜単発添削3,000円・入塾金なし・月額24,000円〜** (57)
+  - `/contact/` 無料受験戦略診断｜30分で現在地と優先課題を整理 (54) → **無料相談30分｜通話なし・テキストだけでもOK** (50)
+  - `/specialty/kikokusei/` …オンライン個別指導 (78) → **帰国子女・帰国生の大学受験｜海外から東大卒の塾長が指導** (62)／`/chiho-juku/` (74) → **近くに塾がない・田舎のオンライン塾｜東大卒が全回担当** (60)
+  - ほか、専門対策ハブ、中学・高校受験ハブ、`/juku/`・`/online-tutoring/`・`/about/`・`/shindan/`・`/futoko/`・`/hattatsu/`、旧帝大・関関同立・日東駒専・医学部の各塾ページ、早稲田・慶應・明治・法政の大学ページ。全28件の対応表は `tools/s67_titles.py` の HEAD。
+- **本文の補強（BODY 6件）**: トップの事実バーに「合格指導は東大・早慶・MARCH・医学部など」を追加。トップの「大学群別の対策塾」で京大・MARCH・関関同立のリンク先を専門対策ページから各「◯◯塾」ページ（`/specialty/kyodai-juku/`・`/specialty/march-juku/`・`/specialty/kankandoritsu-juku/`）へ向け直し、アンカーも「京大塾」「MARCH塾」「関関同立塾」にした（「MARCH塾で検索しても出ない」への内部リンク側の手当て）。トップに twitter:title/description を追加（og と同値）。
+- **共食いの回避**: トップを「大学受験のオンライン塾」にしたため、`/daigaku-juken/online/` は「大学受験のオンライン塾の選び方」へ、`/chugaku-juken/` は `/chugaku-juken/online/` と重ならない「中学受験の塾」へ変更（d114 #32 共食い 0組）。
+- **監査（FAIL 0）**: build 692 URL・693ページ・feed 421・MD 692／guard errors 0／validate 693／aio PASS 81 WARN 1 FAIL 0（#64 /terms/ 既存）／deep **PASS 59 WARN 3 FAIL 0**（第66弾の WARN 4 から #121 title幅 2件を解消。残る WARN は #104 /contact/・#110 重量3件・#120 被リンク4件でいずれも既存）／s58・s59 PASS／s61_editorial・s61_pages・s62・s63・s64・s65・s6465_merge_fix・s66_ctr・s67_titles すべて --check 差分なし／d114 強80・弱2（#70 GBP・#75 llms.txt 251KB。第66弾と同じ）。
+- **未push**: ローカル `main` に1コミットで待機。公開は本人の指示後に1回push（Netlifyデプロイ1回）。公開後は GSC で「MARCH 塾」「早慶 塾」「東大 塾」の表示回数と CTR、`/specialty/march-juku/` のクリックを2〜4週間後に確認する。

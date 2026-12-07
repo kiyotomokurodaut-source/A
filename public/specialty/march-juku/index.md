@@ -1,7 +1,7 @@
 ---
-title: "MARCH塾｜MARCH・GMARCHの塾の選び方と費用｜黒田塾"
+title: "MARCH塾｜MARCHに強い東大卒の塾長が直接指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/march-juku/"
-description: "MARCH（GMARCH）志望で塾を探す人向けに、塾を選ぶ5つの基準、5大学の形式差、費用、いつから通うか、塾なしで進める場合、大学別の確認点を整理します。"
+description: "MARCH（明治・青学・立教・中央・法政）の塾なら黒田塾。5大学の形式差と配点から頼む範囲を決め、東大卒の塾長が答案添削と週の計画を直接担当します。合格実績に明治・法政・東京大学・早慶・医学部など。入塾金なし・月額24,000円から。"
 updated: "2026-11-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---

@@ -5,8 +5,8 @@
   "indexable_pages": 692,
   "total_checks": 62,
   "summary": {
-    "PASS": 58,
-    "WARN": 4
+    "PASS": 59,
+    "WARN": 3
   },
   "by_category": {
     "Delivery": {
@@ -18,8 +18,7 @@
       "WARN": 1
     },
     "On-Page": {
-      "WARN": 1,
-      "PASS": 10
+      "PASS": 11
     },
     "Schema": {
       "PASS": 10
@@ -277,12 +276,9 @@
       "cat": "On-Page",
       "id": 121,
       "name": "title の表示幅 ≤ 66（SERPで切れない）",
-      "status": "WARN",
-      "detail": "66超 2件（最大 78）",
-      "samples": [
-        "/specialty/kikokusei/ (78) 帰国子女・帰国生の大学受験対策｜海外からも受けられるオンライン個別指",
-        "/chiho-juku/ (74) 近くに塾がない・田舎で塾が少ない人のオンライン塾｜東大卒が全回担当｜"
-      ],
+      "status": "PASS",
+      "detail": "66超 0件（最大 0）",
+      "samples": [],
       "note": ""
     },
     {
