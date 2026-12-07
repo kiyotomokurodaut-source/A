@@ -227,4 +227,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+理由を分けてオンラインで埋める前に、オンライン側の弱点も知っておくと選び間違えません。 [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)で4つ確認できます。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

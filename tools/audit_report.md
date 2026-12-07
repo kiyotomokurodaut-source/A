@@ -1,20 +1,11 @@
 # 黒田塾 SEO / AIO / MEO 診断レポート
 
-- 実行日: 2026-12-07
+- 実行日: 2026-12-08
 - 対象: 694ページ（総HTML 695） / 診断項目 82（うち従来56観点）
-- 結果（56観点）: PASS 55 / WARN 1 / FAIL 0
-- 結果（全体）: PASS 79 / WARN 3 / FAIL 0
+- 結果（56観点）: PASS 56 / WARN 0 / FAIL 0
+- 結果（全体）: PASS 82 / WARN 0 / FAIL 0
 
 優先度は P0（FAIL: 検索・AI検索への流入に直結）／ P1（WARN: 主要な改善余地）／ P2（WARN: 望ましい改善）です。
-
-## P1 — 次に直す（1件）
-
-- **#35 [Linking] 被リンク3本以上（孤立ページ防止）** — 被リンク3未満 4件（例: /study-guides/kankandoritsu-eigo/ (1)／/study-guides/koukou-chu1-chu2/ (2)／/study-guides/online-juku-demerit/ (2)）
-
-## P2 — 余力で直す（2件）
-
-- **#64 [AIO] 全ページの SpeakableSpecification（h1・要点ボックス）** — 未実装 1/694件（例: /terms/）
-- **#75 [Linking] 学習ガイドの被リンク5本以上（発見性・評価の分散）** — 5本未満 14/217本（例: /study-guides/chihou-kokkouritsu-border/ (4)／/study-guides/chugaku-koritsu-ikkan/ (3)／/study-guides/juku-itsukara-daigaku/ (4)）
 
 ## 全項目
 
@@ -54,14 +45,14 @@
 | 32 | On-Page | Twitter/X Card メタタグ完備 | PASS | - | 不足 0件 |
 | 33 | Linking | 下層ページのパンくずHTML設置 | PASS | - | 未設置 0件 |
 | 34 | Linking | 下層ページの BreadcrumbList JSON-LD | PASS | - | 未設置 0件 |
-| 35 | Linking | 被リンク3本以上（孤立ページ防止） | WARN | P1 | 被リンク3未満 4件 |
+| 35 | Linking | 被リンク3本以上（孤立ページ防止） | PASS | - | 被リンク3未満 0件 |
 | 36 | Linking | 発リンク3本以上（回遊導線確保） | PASS | - | 発リンク3未満 0件 |
 | 37 | Linking | 相談CTAリンク（/contact/ または LINE）設置 | PASS | - | CTAなし 0件 |
 | 38 | Linking | 学習ガイドの datePublished/dateModified 明示 | PASS | - | 日付なし 0/217本 |
 | 39 | Linking | feed.xml（RSS/Atom）配信 | PASS | - | feed.xml あり |
 | 40 | AIO | robots.txt での主要AIクローラ許可 | PASS | - | 未記載 0種 |
 | 41 | AIO | llms.txt 設置 | PASS | - | 114913 chars |
-| 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 232682 chars |
+| 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 232969 chars |
 | 43 | AIO | llms.txt の全ページ網羅率 | PASS | - | 未掲載 0/694ページ |
 | 44 | AIO | FAQPage JSON-LD 展開率 | PASS | - | 実装 683/694ページ |
 | 45 | AIO | 組織 sameAs（外部媒体・SNS・書籍・連載リンク） | PASS | - | sameAs 9件 |
@@ -76,14 +67,14 @@
 | 54 | MEO | hasMap（GoogleマップURL）を載せない（オンライン専業） | PASS | - | 非掲載（方針どおり） |
 | 55 | MEO | 全国47都道府県の地域別ページ網羅率 | PASS | - | 現在 47/47都道府県 (hokkaido, aomori, iwate, miyagi, akita, yamagata, fukushima, ibaraki, tochigi, gunma...) |
 | 56 | MEO | 地図・GBPリンクに頼らず、外部サイテーションで信頼を補う | PASS | - | 地図リンクなし・sameAs 9件 |
-| 57 | AIO | llms-full.txt の必須セクション（料金・47都道府県・FAQ） | PASS | - | 232682 chars に主要情報あり |
+| 57 | AIO | llms-full.txt の必須セクション（料金・47都道府県・FAQ） | PASS | - | 232969 chars に主要情報あり |
 | 58 | AIO | 全ページの EducationalOrganization 定義が同一 | PASS | - | 1種の定義 |
 | 59 | MEO | 47都道府県ページの固有コンテンツ量（1,500字・見出し8以上） | PASS | - | 不足 0/47ページ |
 | 60 | MEO | 47都道府県ページの被リンク3本以上 | PASS | - | 3本未満 0/47ページ |
 | 61 | MEO | 都道府県ページのタイトル・見出しに地域名 | PASS | - | 地域名あり 47/47ページ |
 | 62 | Technical | last-modified が未来日でない | PASS | - | 未来日 0件 |
 | 63 | AIO | facts.json（AI向け一次情報のJSON） | PASS | - | 項目 32・料金5プラン |
-| 64 | AIO | 全ページの SpeakableSpecification（h1・要点ボックス） | WARN | P2 | 未実装 1/694件 |
+| 64 | AIO | 全ページの SpeakableSpecification（h1・要点ボックス） | PASS | - | 未実装 0/694件 |
 | 65 | AIO | 全ページの Person / WebSite 定義が同一 | PASS | - | Person 1種・WebSite 1種 |
 | 66 | Technical | IndexNow キーファイル（32文字・中身一致） | PASS | - | /48e6c2249edd47e7a2229c425cab62c5.txt |
 | 67 | AIO | 各ページのMarkdown版（.md）と head の alternate リンク | PASS | - | 未整備 0/694件 |
@@ -94,7 +85,7 @@
 | 72 | CRO | カテゴリ別の相談テンプレ（oaMessageで文言プリフィル） | PASS | - | プリフィルなし 0/694件 |
 | 73 | CRO | LINEリンクの正規化（lin.ee/VKV65IQ・oaMessage の2種類に統一） | PASS | - | 旧リンク残存 0件 |
 | 74 | CRO | 心理的ハードルを下げる事実ベースのマイクロコピー（勧誘なし・直接返信・返信目安） | PASS | - | 明示なし 0/694件 |
-| 75 | Linking | 学習ガイドの被リンク5本以上（発見性・評価の分散） | WARN | P2 | 5本未満 14/217本 |
+| 75 | Linking | 学習ガイドの被リンク5本以上（発見性・評価の分散） | PASS | - | 5本未満 0/217本 |
 | 76 | Linking | 主要ハブから学習ガイドへの文脈導線（ハブごとに3本以上） | PASS | - | 3本未満 0/9ページ |
 | 77 | AIO | 学習ガイド同士の関連リンク（記事末3本以上・テーマで接続） | PASS | - | 3本未満 0/217本 |
 | 78 | AIO | facts.json の引用用Q&A（8問以上・出典つき） | PASS | - | 264問 |

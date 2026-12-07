@@ -184,4 +184,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+適性検査の準備をいつ始めるかは、私立型の勉強をどこまで続けるかで変わります。公立中高一貫に絞る場合の対策は [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)で扱っています。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

@@ -216,6 +216,8 @@ LINEで無料相談・登録1分
 
 関連する論点は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+合わないサインを見つけたら、次は続けるか辞めるかを決める番です。判断の材料は [なんとなく通っている塾の点検](https://kurodaschool.jp/study-guides/juku-nantonaku/)にまとめています。
+
 公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
 ## 黒田塾で相談した場合の進め方

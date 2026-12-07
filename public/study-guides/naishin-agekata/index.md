@@ -82,6 +82,8 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+内申を上げる順番を決める前に、中1・中2で何を積むかを押さえると遠回りが減ります。 [中1・中2の準備](https://kurodaschool.jp/study-guides/koukou-chu1-chu2/)で学年ごとの優先を確認してください。
+
 公的な情報源： [東京都教育委員会 都立高校入試（公式）](https://www.kyoiku.metro.tokyo.lg.jp/admission/high_school/)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
 ## 黒田塾で相談した場合の進め方

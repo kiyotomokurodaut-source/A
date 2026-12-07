@@ -337,6 +337,8 @@ LINEで無料相談・登録1分
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-chihou-kokkouritsu-juku-strategy&source=site#consultation-flow)
 
+地方国公立は二次試験の配点比率によって、共通テストで必要な得点が変わります。教科ごとの目安の読み方は [地方国公立で必要な得点の目安](https://kurodaschool.jp/study-guides/chihou-kokkouritsu-border/)で確認してください。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## このページの作成者

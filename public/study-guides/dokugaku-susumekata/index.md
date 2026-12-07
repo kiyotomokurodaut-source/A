@@ -145,6 +145,8 @@ LINEで無料相談・登録1分
 
 志望校の型ごとに、塾なしで足りる条件と足りなくなるものを整理したページがあります。 [大学受験を塾なしで進める（7類型）](https://kurodaschool.jp/daigaku-juken/juku-nashi/)で、東大・京大・早慶・MARCH・関関同立・医学部・共通テスト利用を並べています。
 
+自宅で独学を進めるときは、教材を1冊に絞ることと、集中できる環境を先に作ることが両輪になります。1冊の仕上げ方は [参考書と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)、集中の設計は [勉強に集中できない原因と対策](https://kurodaschool.jp/study-guides/shuchu-sumaho-kankyo/)で扱っています。
+
 公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
 ## 黒田塾で相談した場合の進め方

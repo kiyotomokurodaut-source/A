@@ -243,4 +243,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+京大特色入試は学部ごとに選考が違うため、募集要項と書類から逆算して準備します。方式の違いは [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)で扱っています。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

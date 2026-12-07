@@ -156,6 +156,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 家での声かけの型と、学年別の違いは [子どものやる気を引き出す声かけ](https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/)で扱っています。
 
+中学生のやる気が出ない日は、生活リズムとスマホの使い方に原因が寄ることが多いです。机に向かう前の環境の整え方は [勉強に集中できない原因と対策](https://kurodaschool.jp/study-guides/shuchu-sumaho-kankyo/)にまとめています。
+
 公的な情報源： [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
 ## 黒田塾で相談した場合の進め方

@@ -915,7 +915,12 @@ def main() -> int:
         f"{len(link_lines)}行中 説明なし {len(no_desc)}件", no_desc[:2])
 
     llms_full = (PUBLIC / "llms-full.txt").read_text(encoding="utf-8") if (PUBLIC / "llms-full.txt").is_file() else ""
-    missing_full = sorted(u for u in indexable if (SITE + u) not in llms_full)
+    # URL は完全一致で見る（s68）。以前は部分文字列判定だったため、`/study-guides/` が
+    # `/study-guides/benkyou-shuukan/` に飲まれて未収録を見逃していた。
+    def _key(u: str) -> str:
+        return (u.split("#")[0].split("?")[0]).rstrip("/") or "/"
+    full_urls = {_key(x) for x in re.findall(r"https://kurodaschool\.jp(/[^\s)\]\"、。，]*)", llms_full)}
+    missing_full = sorted(u for u in indexable if _key(u) not in full_urls)
     add("AIO", 142, "llms-full.txt が全ページのURLを網羅",
         "PASS" if not missing_full else "WARN",
         f"未収録 {len(missing_full)}/{len(indexable)}", missing_full[:5])

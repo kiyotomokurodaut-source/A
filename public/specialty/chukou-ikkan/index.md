@@ -119,6 +119,8 @@ LINEで無料相談・登録1分
 - [不登校・通信制に強い黒田塾](https://kurodaschool.jp/specialty/futoukou-tsushin/)
 - [宅浪に強い黒田塾](https://kurodaschool.jp/specialty/takuro/)
 
+公立中高一貫の適性検査は、私立入試の教科の勉強の延長では届かない範囲が出ます。対策の組み立て方は [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)で整理しています。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## あわせて確認したい専門対策

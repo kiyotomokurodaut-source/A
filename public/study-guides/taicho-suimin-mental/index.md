@@ -101,6 +101,8 @@ LINEで無料相談・登録1分
 
 生活から立て直す順番は [中学生の勉強のやる気が出ないとき](https://kurodaschool.jp/study-guides/chuugakusei-yaruki/)、毎日の型は [勉強の習慣がつかないとき](https://kurodaschool.jp/study-guides/benkyou-shuukan/)にまとめています。
 
+睡眠と生活リズムを整えても集中が続かないときは、日中のスマホの使い方と勉強の区切り方が影響していることがあります。 [勉強に集中できない原因と対策](https://kurodaschool.jp/study-guides/shuchu-sumaho-kankyo/)で確かめてください。
+
 公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
 ## 黒田塾で相談した場合の進め方

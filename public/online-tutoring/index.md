@@ -315,6 +315,8 @@ LINEで無料相談・登録1分
 - [受験コーチングと個別指導の違い](https://kurodaschool.jp/study-guides/coaching-vs-private-tutoring/)
 - [塾なし独学の進め方と限界](https://kurodaschool.jp/study-guides/dokugaku-susumekata/)
 
+オンライン個別指導を選ぶ前に、通信環境・質問のしやすさ・生活リズムの3点は確認してください。よくある弱点は [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)で扱っています。
+
 ## 学校に通いにくい環境でも、同じ授業と面談を届ける
 
 黒田塾の指導はビデオ通話とテキストだけで完結するため、教室に通えるかどうかは受講の条件になりません。通信制高校・不登校／保健室登校・宅浪・海外在住のそれぞれについて、使える時間と提出物の扱いを変えた進め方を用意しています。関西圏の私大を目指す場合の4大学の配点と日程は [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)にまとめました。 [通信制高校生](https://kurodaschool.jp/specialty/tsushin-kou/)／ [不登校・保健室登校](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)／ [宅浪](https://kurodaschool.jp/specialty/takuro/)／ [海外在住](https://kurodaschool.jp/specialty/kaigai/)。

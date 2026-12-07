@@ -123,6 +123,8 @@ LINEで無料相談・登録1分
 - [慶應義塾大学商学部の大学受験対策](https://kurodaschool.jp/specialty/keio-shogaku/)
 - [慶應義塾大学SFCの大学受験対策](https://kurodaschool.jp/specialty/keio-sfc/)
 
+小論文は配分を決めてから書き始めると安定します。慶應経済A方式での小論文の位置づけは [慶應経済A方式の対策](https://kurodaschool.jp/study-guides/keio-keizai-a/)で確認できます。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## あわせて確認したい専門対策

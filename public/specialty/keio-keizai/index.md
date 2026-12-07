@@ -201,6 +201,8 @@ A方式は外国語と数学、B方式は外国語と地理歴史の2科目で�
 - [慶應義塾大学SFCの大学受験対策](https://kurodaschool.jp/specialty/keio-sfc/)
 - [慶應義塾大学文学部の大学受験対策](https://kurodaschool.jp/specialty/keio-bungaku/)
 
+A方式とB方式のどちらで出るかで、英語・数学・小論文の配分が変わります。3科目の配分の決め方は [慶應経済A方式の対策](https://kurodaschool.jp/study-guides/keio-keizai-a/)で扱っています。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## あわせて確認したい専門対策

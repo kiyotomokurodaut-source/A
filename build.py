@@ -32,6 +32,12 @@ SITE = "https://kurodaschool.jp"
 ROOT = Path(__file__).resolve().parent
 PUBLIC = ROOT / "public"
 
+
+def _path_key(path: str) -> str:
+    """URL パスの比較用の正規形（末尾スラッシュの有無を吸収するだけ。前方一致はしない）。"""
+    path = path.split("#")[0].split("?")[0]
+    return path.rstrip("/") or "/"
+
 SITE_NAME = "黒田塾"
 TEACHER = "黒田清友"
 SITE_TAGLINE = (
@@ -4999,8 +5005,15 @@ def write_llms_full(pages: list[Page]) -> str:
     # 上のどの節にも出てこないページ（集客ハブ・事例・データ・サイトマップなど）を
     # 落とさないよう、最後にタイトルと要約で一覧化する（r32）。
     body_so_far = "\n".join(out)
+    # URL は「完全一致」で見る（s68）。以前は単純な部分文字列判定だったため、
+    # `/study-guides/` が `/study-guides/benkyou-shuukan/` の文字列に飲まれ、
+    # `/data/` が `/data/todai-bunkei-math-50years/` に飲まれて、ハブページ2本が
+    # どの節にも出ないまま落ちていた（llms-full.txt が 694 URL を網羅していなかった）。
+    referenced = {
+        _path_key(u) for u in re.findall(r"https://kurodaschool\.jp(/[^\s)\]\"、。，]*)", body_so_far)
+    }
     missing = [p for p in sorted(live, key=lambda x: x.url_path)
-               if p.url not in body_so_far]
+               if _path_key(p.url_path) not in referenced]
     if missing:
         out += [
             "## そのほかの主要ページ（タイトルと要約）",

@@ -159,4 +159,6 @@ LINEで無料相談・登録1分
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-yaruki-tatenaoshi&source=site#consultation-flow)
 
+やる気を待つ前に、集中を妨げているものを一つ外すほうが早く動き出せます。スマホ・通知・場所の順での整理は [勉強に集中できない原因と対策](https://kurodaschool.jp/study-guides/shuchu-sumaho-kankyo/)で扱っています。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

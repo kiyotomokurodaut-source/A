@@ -262,4 +262,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+塾を選ぶ前に、志望校の英語の形式と今の失点を突き合わせておくと判断が早くなります。4大学の形式の差は [関関同立の英語の対策](https://kurodaschool.jp/study-guides/kankandoritsu-eigo/)にまとめています。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

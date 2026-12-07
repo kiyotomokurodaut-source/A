@@ -163,4 +163,6 @@ LINEで無料相談・登録1分
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-6weeks-student&source=site#consultation-flow)
 
+残り6週間で塾を使うかどうかは、伸ばす科目と演習量で決まります。判断の材料は [共通テスト対策に塾は必要か](https://kurodaschool.jp/study-guides/kyotsu-juku-hitsuyo/)にまとめています。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

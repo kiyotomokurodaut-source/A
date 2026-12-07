@@ -3,12 +3,10 @@
   "indexable_pages": 694,
   "total_checks": 82,
   "summary": {
-    "PASS": 55,
-    "WARN": 1
+    "PASS": 56
   },
   "summary_all": {
-    "PASS": 79,
-    "WARN": 3
+    "PASS": 82
   },
   "checks": [
     {
@@ -293,14 +291,9 @@
       "cat": "Linking",
       "id": 35,
       "name": "被リンク3本以上（孤立ページ防止）",
-      "status": "WARN",
-      "detail": "被リンク3未満 4件",
-      "samples": [
-        "/study-guides/kankandoritsu-eigo/ (1)",
-        "/study-guides/koukou-chu1-chu2/ (2)",
-        "/study-guides/online-juku-demerit/ (2)",
-        "/study-guides/shuchu-sumaho-kankyo/ (2)"
-      ]
+      "status": "PASS",
+      "detail": "被リンク3未満 0件",
+      "samples": []
     },
     {
       "cat": "Linking",
@@ -355,7 +348,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "232682 chars",
+      "detail": "232969 chars",
       "samples": []
     },
     {
@@ -485,7 +478,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "232682 chars に主要情報あり",
+      "detail": "232969 chars に主要情報あり",
       "samples": []
     },
     {
@@ -540,11 +533,9 @@
       "cat": "AIO",
       "id": 64,
       "name": "全ページの SpeakableSpecification（h1・要点ボックス）",
-      "status": "WARN",
-      "detail": "未実装 1/694件",
-      "samples": [
-        "/terms/"
-      ]
+      "status": "PASS",
+      "detail": "未実装 0/694件",
+      "samples": []
     },
     {
       "cat": "AIO",
@@ -630,15 +621,9 @@
       "cat": "Linking",
       "id": 75,
       "name": "学習ガイドの被リンク5本以上（発見性・評価の分散）",
-      "status": "WARN",
-      "detail": "5本未満 14/217本",
-      "samples": [
-        "/study-guides/chihou-kokkouritsu-border/ (4)",
-        "/study-guides/chugaku-koritsu-ikkan/ (3)",
-        "/study-guides/juku-itsukara-daigaku/ (4)",
-        "/study-guides/juku-nantonaku/ (4)",
-        "/study-guides/kankandoritsu-eigo/ (1)"
-      ]
+      "status": "PASS",
+      "detail": "5本未満 0/217本",
+      "samples": []
     },
     {
       "cat": "Linking",
@@ -697,5 +682,5 @@
       "samples": []
     }
   ],
-  "generated_at": "2026-12-07"
+  "generated_at": "2026-12-08"
 }

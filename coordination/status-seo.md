@@ -2373,3 +2373,47 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
   - 代表20URL HTTP 200（/specialty/・/pricing/・/contact/・/about/・/futoko/・/hattatsu/・/daigaku-juken/・/online-tutoring/・/juku/・/shindan/ ほか）
   - `/robots.txt` に `Disallow: /contact/` なし（r134どおり）／`/sitemap.xml` 694 URL（ローカルと一致）
 - IndexNow: `api.indexnow.org` 200 OK・`www.bing.com` 200 OK（sitemap 全694 URL）
+
+## 第68弾: r151新規ガイドの内部リンク補強・llms-full の694 URL完全同期（2026-12-08 03:00枠・ローカルのみ・未push）
+
+- **起点（実測）**: ローカル `main` `712668da`（origin/main `0c6c3db4` の1つ先）。r151 の新規2本の被リンクは
+  `/study-guides/shuchu-sumaho-kankyo/` が2本（`/study-guides/` と `/study-guides/seiseki-agaranai/` の記事末のみ、
+  本文内1本）、`/study-guides/sankosho-mondaisyu-susumekata/` が3本（うち2本は `/study-guides/sogogata-jisseki-nai/`・
+  `/study-guides/sokei-passing-score/` とテーマの遠いページ）。aio #35（被リンク3未満）4件・#75（学習ガイド被リンク5未満）
+  14本・deep #120（本文内被リンク2未満）5件が残っていた。
+- **題名は触らない**: r148（12/7 14:10）・r151〜153（12/7 20:00）のタイトル改革から2週間の再測期間中のため、
+  `<title>`・H1・description は一切変更していない（第66・67弾の題名も `SUPERSEDED` のまま）。
+- **1. 内部リンク（`tools/s68_guides_links.py`・冪等・`--check`）**: 34か所に本文中の1段落（`<!-- s68:xlink:* -->`）を追加。
+  アンカーは具体的な語（「こちら」なし）。挿入位置は既存スプリントと同じ `d117:sources` の直前、無いページは
+  `<nav aria-label="関連ページ">` の直前（いずれも `<main>` 内）。
+  - r151ガイド①集中・スマホ・環境: `/study-guides/benkyou-shuukan/`・`jishu-kanri`・`chuugakusei-yaruki`・
+    `yaruki-tatenaoshi`・`taicho-suimin-mental`・`juken-oya-dekirukoto`・`dokugaku-susumekata` から（被リンク 2→9、本文内9）。
+  - r151ガイド②参考書・問題集: `/daigaku-juken/sankosho-route/`・`akabon-kakomon-tsukaikata`・`eitango-teichaku`・
+    `math-self-solve`・`eizo-jugyo-tsukiaikata`・`kyotsu-kakomon`・`dokugaku-susumekata` から（3→10、本文内10）。
+  - 被リンク5本未満の12本: `chihou-kokkouritsu-border`(4→5)・`chugaku-koritsu-ikkan`(3→5)・`juku-itsukara-daigaku`(4→5)・
+    `juku-nantonaku`(4→5)・`kankandoritsu-eigo`(1→5)・`keio-keizai-a`(3→5)・`keio-law`(4→5)・`keio-sho-a`(4→5)・
+    `koukou-chu1-chu2`(2→5)・`kyodai-tokushoku`(4→5)・`kyotsu-juku-hitsuyo`(4→5)・`online-juku-demerit`(2→5)。
+    リンク元はテーマの近いハブ・ガイド（例: `kankandoritsu-eigo` は `/specialty/kankandoritsu/`・`kankandoritsu-juku`・
+    `kankandoritsu-exam-subjects`・`kankandoritsu-juku-choosing`、`online-juku-demerit` は `juku-ikenai-online`・
+    `online-vs-taimen`・`/online-tutoring/`）。
+- **2. llms-full.txt の694 URL完全同期（`build.py` のバグ修正）**: 「どの節にも出てこないページ」の判定が
+  `p.url not in body_so_far` の部分文字列一致だったため、`/study-guides/` が `/study-guides/xxx/` に、
+  `/data/` が `/data/todai-bunkei-math-50years/` に飲まれ、ハブ2本が llms-full から落ちていた（実測: 未収録2本）。
+  `_path_key()`（末尾スラッシュとクエリだけ正規化）で完全一致にし、2本を「そのほかの主要ページ」へ追加（232,682→232,969字）。
+  `tools/seo_deep_audit_r32.py` #142 も同じ部分一致だったため完全一致に修正（未収録 0/694 を実際に検査できるようにした）。
+- **3. `/terms/` の Speakable（`tools/s68_terms_aio.py`・冪等・`--check`）**: aio #64 が `/terms/` の1ページだけ WARN。
+  他ページと同じ `cssSelector: ["h1", ".summary-box"]` に揃えるため、本文冒頭に「このページの要点」4行の
+  `.summary-box` を追加し、WebPage ノードに `speakable` を追加（定義・用語・料金・日付は不変）。
+- **監査（すべて FAIL 0 / errors 0）**: `build.py --check` SEO checks passed（694 URL・695ページ・694MD・feed 423）／
+  `seo_guard_r17` errors 0／`validate_release_r23` 695ページ／
+  **`seo_aio_meo_audit` PASS 82・WARN 0・FAIL 0（初の全項目PASS。#35・#64・#75 を解消）**／
+  `seo_deep_audit_r32` PASS 57・WARN 5・FAIL 0（#120 を解消。残りは #104 CSS 69KB・#110 初期重量3件・
+  #121 title 66超2件・#122 description 122字1件・#123 H1不一致16件）／`s58_audit`・`s59_audit` FAIL 0／
+  `s61_editorial --check` 0／`s61_pages --check` 0／`s63_pages --check` 差分なし／`s64_pages --check` 36 steps 0 warnings／
+  `s65_pages --check` 0適用／`s6465_merge_fix --check` 0適用／`s66_ctr --check` 0ページ／`s67_titles --check` 0／
+  `s68_publish_20261207 --check` 0／`r148`・`r152` nothing to do／`d114_audit` 強い78・弱い4（#5 _redirects・
+  #32 r148由来のtitle共食い12組・#70 GBP・#75 llms.txt 253KB。いずれも本弾の変更前から不変）。
+- **触らなかった残件**: #121 title 幅（`/chiho-juku/` 74・`/study-guides/kyotsu-1month-left/` 71）・#122
+  （`/specialty/keio-suisen/` 122字）はタイトル・説明文の再測期間中のため見送り。#123 H1不一致16件は H1 改稿を伴うため次弾以降。
+  #104・#110 は CSS/画像の配信最適化で、内容の変更と切り離して扱う。
+- **状態**: ローカル `main` に1コミットで待機（push なし）。公開は本人の指示があったときに1回で（Netlify デプロイ1回）。

@@ -219,4 +219,6 @@ LINEで無料相談・登録1分
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-kakomon&source=site#consultation-flow)
 
+共通テストの過去問に入る前に、科目ごとの1冊を仕上げておくと演習の意味が出ます。教材の仕上げ方は [参考書と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)で確認できます。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

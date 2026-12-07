@@ -216,4 +216,6 @@ LINEで無料相談・登録1分
 
 [料金（単発添削3,000円・スポット相談12,000円）を見る](https://kurodaschool.jp/pricing/)
 
+中3の秋に伸びないときは、中1・中2の積み残しが原因のことがあります。学年ごとの土台は [中1・中2の準備](https://kurodaschool.jp/study-guides/koukou-chu1-chu2/)にまとめています。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

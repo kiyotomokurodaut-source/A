@@ -1,12 +1,12 @@
 {
   "label": "",
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "total_pages": 695,
   "indexable_pages": 694,
   "total_checks": 62,
   "summary": {
-    "PASS": 56,
-    "WARN": 6
+    "PASS": 57,
+    "WARN": 5
   },
   "by_category": {
     "Delivery": {
@@ -14,8 +14,7 @@
       "WARN": 2
     },
     "Crawl": {
-      "PASS": 9,
-      "WARN": 1
+      "PASS": 10
     },
     "On-Page": {
       "WARN": 3,
@@ -263,15 +262,9 @@
       "cat": "Crawl",
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
-      "status": "WARN",
-      "detail": "2本未満 5/694",
-      "samples": [
-        "/study-guides/chugaku-koritsu-ikkan/ (1)",
-        "/study-guides/kankandoritsu-eigo/ (1)",
-        "/study-guides/keio-law/ (1)",
-        "/study-guides/sankosho-mondaisyu-susumekata/ (1)",
-        "/study-guides/shuchu-sumaho-kankyo/ (1)"
-      ],
+      "status": "PASS",
+      "detail": "2本未満 0/694",
+      "samples": [],
       "note": ""
     },
     {

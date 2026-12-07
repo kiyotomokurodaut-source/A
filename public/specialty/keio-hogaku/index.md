@@ -202,6 +202,8 @@ A方式には評定の数値基準がありません。B方式は、調査書の
 - [慶應義塾大学SFCの大学受験対策](https://kurodaschool.jp/specialty/keio-sfc/)
 - [慶應義塾大学文学部の大学受験対策](https://kurodaschool.jp/specialty/keio-bungaku/)
 
+法学部は英語と地歴に論述を足した3本柱で組み立てます。科目ごとの配分は [慶應法学部の対策](https://kurodaschool.jp/study-guides/keio-law/)にまとめています。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## あわせて確認したい専門対策
