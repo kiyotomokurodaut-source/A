@@ -2,13 +2,13 @@
 title: "中学受験で小6の秋に伸びない｜原因と手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/"
 description: "中学受験の小6の秋（9〜12月）に成績が伸びないとき、原因を5つに分けて、優先順位の付け方、過去問の使い方、塾の先生との連携、志望校の見直し、家庭の役割を整理します。答案を見て「次に直す1点」を決める手順をまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 小6の秋に伸びないとき。
 原因を分けて、直す順番を決める。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 小6の秋は、模試の結果が伸びずに見える時期です。ただ、この時期の伸び悩みは、能力の問題ではなく、失点の種類が混ざっていることがほとんどです。知識・読み・計算・時間配分・志望校対策が一度に重なり、どこから直すか分からなくなります。
 
@@ -26,7 +26,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・難関中学・外国語大学などです。
-- 進め方は、無料相談（30分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## 伸びない原因は、どこにある？
 
@@ -138,7 +138,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%A7%E5%B0%8F6%E3%81%AE%E7%A7%8B%E3%81%AB%E4%BC%B8%E3%81%B3%E3%81%AA%E3%81%84%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-shou6-aki-nobinai&source=r28anx#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
 LINEで無料相談・登録1分
 
@@ -152,7 +152,7 @@ LINEで無料相談・登録1分
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%A7%E5%B0%8F6%E3%81%AE%E7%A7%8B%E3%81%AB%E4%BC%B8%E3%81%B3%E3%81%AA%E3%81%84%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-shou6-aki-nobinai&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 秋からの立て直しは、 [過去問の使い方](https://kurodaschool.jp/chugaku-juken/kakomon/)と [小6からの設計](https://kurodaschool.jp/chugaku-juken/sho6-maniau/)もあわせて読んでください。
 
@@ -160,7 +160,7 @@ LINEで無料相談・登録1分
 
 「中学受験で小6の秋に伸びない」で迷っている場合、黒田塾では次の3段階で進めます。どの段階でやめても構いません。
 
-1. 無料相談（30分）で、通っている塾のテスト・宿題・カリキュラムを見て、取りこぼしている単元と、宿題の量が回っているかを確かめます。
+1. 無料相談（45分）で、通っている塾のテスト・宿題・カリキュラムを見て、取りこぼしている単元と、宿題の量が回っているかを確かめます。
 2. 体験授業（60分3,000円）で、間違えた問題を一緒に解き直し、説明が本人に合うかを確かめます。
 3. 続ける場合は、いまの塾と併用しながら、宿題の優先順位と復習の範囲を週ごとに決め、塾の進度に合わせて計画を組み直します。
 
@@ -210,7 +210,7 @@ LINEで無料相談・登録1分
 
 - [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
-- [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験）
 
 ## このページの作成者

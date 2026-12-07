@@ -131,7 +131,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=chugaku&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 中学受験の「塾なし」と大学受験の「塾なし」は、確認の機会が違います。大学受験では模試と過去問の使い方が分かれ目になるため、 [大学受験を塾なしで進める](https://kurodaschool.jp/daigaku-juken/juku-nashi/)で7つの類型ごとに整理しています。
 
@@ -189,6 +189,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=chugaku&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

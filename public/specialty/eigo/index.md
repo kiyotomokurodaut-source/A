@@ -1,8 +1,8 @@
 ---
-title: "英語の専門対策｜長文・文法・英作文を分けて設計｜黒田塾"
+title: "英語に強い黒田塾｜長文・文法・英作文の専門対策"
 url: "https://kurodaschool.jp/specialty/eigo/"
-description: "大学受験の英語対策は、単語・文法の土台、長文の読み方、英作文の型を分けて設計することが中心です。「長文が読めない」という症状別の相談先と役割を分け、東大卒講師が答案から個別に指導します。"
-updated: "2026-11-29"
+description: "英語の専門対策なら黒田塾。単語・文法の土台、長文の読み方、英作文の型を分けて設計し、「長文が読めない」という症状別の進め方を、東大卒講師が答案から個別に指導します。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 英語専門対策。
@@ -12,9 +12,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の英語専門対策は、志望校の出題形式と現在の答案を並べ、現代文・古文・漢文のどこで失点しているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、読解の手順の確認から記述答案の添削までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
-**30分の無料「受験戦略診断」**
+**45分の無料「受験戦略診断」**
 
 志望校の形式と現在の状況を整理し、英語対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
@@ -99,7 +99,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 代表・黒田清友（東京大学文科二類に現役合格、教育学部を卒業）が、相談から授業・答案の添削・面談まで一人で担当します。累計指導人数は50人以上で、合格実績には東京大学・慶應義塾大学・医学部・難関中学・外国語大学などがあります。
 - 「みんなの学校新聞」で教育コラムを連載中です。入塾金はなく、継続受講は面談のみ月額24,000円から（税込・月4セット）。単発の添削（1答案3,000円）や体験授業（1時間3,000円）だけの利用もできます。合格や成績の向上を保証するものではありません。
 
-進め方は、(1)公式LINEでの無料相談（30分・原則24時間以内に返信）、(2)答案・模試から失点の内訳を見る学習診断、(3)志望校の配点と残り期間から逆算する一人ひとりの計画作成、(4)授業・面談（月4セット）での添削と計画確認、(5)模試や過去問の結果ごとの振り返りと計画の調整、の5段階です。学校や他の塾の課題がある場合は、その分量も計画に入れます。
+進め方は、(1)公式LINEでの無料相談（45分・原則24時間以内に返信）、(2)答案・模試から失点の内訳を見る学習診断、(3)志望校の配点と残り期間から逆算する一人ひとりの計画作成、(4)授業・面談（月4セット）での添削と計画確認、(5)模試や過去問の結果ごとの振り返りと計画の調整、の5段階です。学校や他の塾の課題がある場合は、その分量も計画に入れます。
 
 相談だけでも歓迎です。無理な勧誘はしません。入塾金はなく、費用は月額のみで始められます。担当と実績の詳細は [講師紹介](https://kurodaschool.jp/about/)、料金の正本は [料金ページ](https://kurodaschool.jp/pricing/)、相談の進み方は [お問い合わせ](https://kurodaschool.jp/contact/?topic=specialty-eigo&source=site#consultation-flow)で確認できます。
 
@@ -115,7 +115,7 @@ LINEで無料相談・登録1分
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E8%8B%B1%E8%AA%9E%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-eigo&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 英語対策についてよくある質問
 
@@ -137,7 +137,7 @@ LINEで無料相談・登録1分
 
 ## 英語対策で、いま最優先の一手を決める。
 
-30分で現在地・科目配分・次の7日を整理します。
+45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-eigo-strategy&source=site#consultation-flow)
 
@@ -145,19 +145,16 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [東大文系の専門対策](https://kurodaschool.jp/specialty/todai-bunkei/)
-- [東大文系の国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)
+- [東大国語に強い黒田塾](https://kurodaschool.jp/specialty/todai-kokugo/)
 
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
-- [共通テスト英語の長文が読めない](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
+- [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 - [英語外部検定利用入試の仕組み](https://kurodaschool.jp/study-guides/eigo-gaibu-kentei-nyushi/)
 - [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)
-- [共テ英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)
-- [東大英語対策の全体像](https://kurodaschool.jp/study-guides/todai-english-strategy/)
+- [東大卒の塾長が教える東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

@@ -2,7 +2,7 @@
 title: "大阪府の大学受験オンライン塾｜大阪大と関関同立の併願｜黒田塾"
 url: "https://kurodaschool.jp/specialty/osaka-fu/"
 description: "大阪府で大学受験を目指す受験生向けに、大阪大学・大阪公立大学など国公立の対策と、関関同立を中心とする私立の併願を整理する学習計画をまとめました。東大卒講師がオンラインで担当します。"
-updated: "2026-12-06"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大阪府の大学受験対策。
@@ -12,9 +12,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は教室を持たないオンライン専業の個別指導で、大阪府にも教室はありません。指導はすべてオンラインで行うため、大阪市はもちろん県内のどの地域からでも受講できます。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月27日 ｜ 更新日：2026年12月4日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月27日 ｜ 更新日：2026年12月1日
 
-**30分の無料「受験戦略診断」**
+**45分の無料「受験戦略診断」**
 
 大阪府の志望校と現在の答案、科目ごとの課題を整理し、次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
@@ -151,7 +151,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%A4%A7%E9%98%AA%E5%BA%9C%E3%81%8B%E3%82%89%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%8F%97%E8%AC%9B%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E6%93%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-osaka-fu&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 大阪府の大学受験対策についてよくある質問
 
@@ -173,7 +173,7 @@ LINEで無料相談・登録1分
 
 ## 大阪府での受験対策で、いま最優先の一手を決める。
 
-30分で現在地・科目配分・次の7日を整理します。
+45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-osaka-fu-strategy&source=site#consultation-flow)
 
@@ -181,10 +181,7 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)
-- [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)
-- [関西学院大学の専門対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)
-- [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
+- [京都大学に強い黒田塾](https://kurodaschool.jp/specialty/kyodai/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

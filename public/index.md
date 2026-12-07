@@ -1,8 +1,8 @@
 ---
-title: "大学受験のオンライン塾｜東大卒の塾長が直接指導・合格実績｜黒田塾"
+title: "大学受験・中学受験のオンライン個別指導｜東大卒が全回担当｜黒田塾"
 url: "https://kurodaschool.jp/"
-description: "東京大学教育学部卒の塾長・黒田清友が、授業も学習管理も答案添削も全回一人で担当するオンライン個別指導塾。合格実績は東大・早慶・MARCH（明治・法政）・医学部など。入塾金なし・月額24,000円から、全国対応・無料相談はLINEで。"
-updated: "2026-12-06"
+description: "東京大学教育学部卒の代表・黒田清友が、授業も学習管理も最初から最後まで一人で担当する大学受験の個別指導塾。無理な勧誘はせず、相談だけでも歓迎します。簡易AI診断・LINE相談は無料。継続受講は月額24,000円（税込）から。"
+updated: "2026-12-07"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 大学受験の個別指導塾 · オンライン専業・全国47都道府県対応
@@ -134,7 +134,7 @@ START FLOW
 
 ### 無料相談で、現在地を確かめる
 
-LINEに短い文面を送るだけでも相談できます。通話が苦手ならテキストのみで構いません。計画まで固めたい場合は、30分の無料相談で次の7日を決めます。
+LINEに短い文面を送るだけでも相談できます。通話が苦手ならテキストのみで構いません。計画まで固めたい場合は、45分の無料相談で次の7日を決めます。
 
 [相談の入口を見る →](https://kurodaschool.jp/contact/)
 
@@ -148,9 +148,9 @@ LINEに短い文面を送るだけでも相談できます。通話が苦手な�
 
 04
 
-### 無料受験戦略診断（30分）
+### 無料受験戦略診断（45分）
 
-計画を固めたい場合は、30分の無料面談で志望校までの優先順位を確定します。入塾は必須ではありません。
+計画を固めたい場合は、45分の無料面談で志望校までの優先順位を確定します。入塾は必須ではありません。
 
 [無料診断の案内 →](https://kurodaschool.jp/contact/?topic=home&source=site#consultation-flow)
 
@@ -513,7 +513,7 @@ FIND BY GOAL
 
 志望校の出題に合わせて、計画と答案添削を組み立てます。
 
-[東大対策塾 →](https://kurodaschool.jp/todai-juku/) [早慶対策塾 →](https://kurodaschool.jp/specialty/sokei-juku/) [MARCH対策塾 →](https://kurodaschool.jp/specialty/march/) [京大対策塾 →](https://kurodaschool.jp/specialty/kyodai/) [関関同立対策塾 →](https://kurodaschool.jp/specialty/kankandoritsu/)
+[東大対策塾 →](https://kurodaschool.jp/todai-juku/) [早慶対策塾 →](https://kurodaschool.jp/specialty/sokei-juku/) [MARCH対策塾 →](https://kurodaschool.jp/specialty/march/) [京大対策塾 →](https://kurodaschool.jp/specialty/kyodai/) [関関同立対策塾 →](https://kurodaschool.jp/specialty/kankandoritsu/) [オンライン塾の受講案内 →](https://kurodaschool.jp/online-tutoring/)
 
 ### 中学受験・補習・塾探し
 
@@ -561,7 +561,7 @@ UNIVERSITY
 
 LINEで無料相談・登録1分
 
-## 無料相談（30分）で、次の7日を決める
+## 無料相談（45分）で、次の7日を決める
 
 志望校と現在の答案から、次に優先することを決めます。相談だけでも歓迎します。
 
@@ -571,4 +571,4 @@ LINEで無料相談・登録1分
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=home&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）

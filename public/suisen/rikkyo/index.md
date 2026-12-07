@@ -1,5 +1,5 @@
 ---
-title: "立教大学の推薦・総合型対策｜自由選抜とアスリート選抜｜黒田塾"
+title: "立教大学の推薦・総合型選抜｜自由選抜とアスリート選抜｜黒田塾"
 url: "https://kurodaschool.jp/suisen/rikkyo/"
 description: "立教大学は公募制推薦を置かず、自己推薦型の自由選抜入試と国際コース選抜・アスリート選抜で受けます。学部学科ごとの出願資格、1次と2次の選考、併願の考え方を整理します。"
 updated: "2026-12-01"
@@ -169,7 +169,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 立教大学の推薦・総合型対策についてよくある質問
 
@@ -225,6 +225,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

@@ -2,12 +2,12 @@
 title: "教材カタログ｜BOOTHで買える黒田塾のPDF教材一覧｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/materials-catalog/"
 description: "黒田塾のオリジナルPDF教材のカタログです。完全対策講座（1科目20,000円）、文系数学、大学別・国公立二次対策、共通テスト・推薦対策の商品名と価格を紹介。販売はBOOTH「東大黒田塾」です。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 教材カタログ｜BOOTHで買えるPDF教材一覧
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 黒田塾のオリジナル教材は、BOOTHショップ「東大黒田塾」でダウンロード販売しています。このページでは、販売中・出品準備中の教材をカテゴリ別に、商品名と価格で紹介します。
 
@@ -25,7 +25,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・難関中学・外国語大学などです。
-- 進め方は、無料相談（30分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## 完全対策講座（科目別）
 
@@ -183,7 +183,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%95%99%E6%9D%90%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-materials-catalog&source=r28anx#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
 - [記述問題が書けない原因と書き方のコツ](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 
@@ -199,7 +199,7 @@ LINEで無料相談・登録1分
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%95%99%E6%9D%90%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-materials-catalog&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
@@ -225,9 +225,9 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)（英語）
+- [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)（英語）
 - [数学の解説は分かるのに解けない原因](https://kurodaschool.jp/study-guides/math-self-solve/)（数学）
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題の書き方](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 
 ## 関連する専門対策ページ
 
@@ -239,7 +239,7 @@ LINEで無料相談・登録1分
 
 ## 無料受験戦略診断のご案内
 
-「どの教材から始めればよいか分からない」「教材だけでなく学習計画も見てほしい」という場合は、無料の受験戦略診断（30分・オンライン）を行っています。現在の学習状況をもとに、取り組むべき科目と進め方を一緒に整理します。公式LINEからお申し込みください。無理な勧誘はいたしません。
+「どの教材から始めればよいか分からない」「教材だけでなく学習計画も見てほしい」という場合は、無料の受験戦略診断（45分・オンライン）を行っています。現在の学習状況をもとに、取り組むべき科目と進め方を一緒に整理します。公式LINEからお申し込みください。無理な勧誘はいたしません。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 

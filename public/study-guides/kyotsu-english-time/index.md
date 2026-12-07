@@ -1,13 +1,13 @@
 ---
-title: "共通テスト英語の時間配分｜80分の目安と足りない原因｜黒田塾"
+title: "共通テスト英語の時間配分｜80分の大問別目安と足りない原因｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-english-time/"
 description: "共通テスト英語の時間配分を、大問別の目標時刻と80分の目安から整理。時間が足りない・余る・おかしいと感じたときの原因の分け方と見直しの使い方を、自作3問と復習シートつきで示します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト英語で時間が足りないとき：80分の配分を先に決め、止まる作業を分ける
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年12月1日
 
 「最後まで読み終わらない」を、単語・一文の理解・情報の探し方・選択肢の判断・時間配分に分けて確認します。時間を追加すると解けるのか、追加しても分からないのかで、次の練習は変わります。このページでは短い自作問題と時間記録で、復習する作業を具体化します。
 
@@ -100,7 +100,7 @@ Q1. If the outdoor visit takes place, when should students arrive at the main ga
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E8%8B%B1%E8%AA%9E%E3%81%A7%E6%99%82%E9%96%93%E3%81%8C%E8%B6%B3%E3%82%8A%E3%81%AA%E3%81%84%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-english-time&source=r28anx#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
 - [記録シート：2回分の演習を並べて比べる](#record-sheet)
 
@@ -174,7 +174,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E8%8B%B1%E8%AA%9E%E3%81%A7%E6%99%82%E9%96%93%E3%81%8C%E8%B6%B3%E3%82%8A%E3%81%AA%E3%81%84%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-english-time&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 過去問で時間配分を測る：2026年度の大問別配点
 
@@ -222,7 +222,7 @@ LINEで無料相談・登録1分
 
 「共通テスト英語の時間配分」で迷っている場合、黒田塾では次の3段階で進めます。どの段階でやめても構いません。
 
-1. 無料相談（30分）で、いまの勉強のどこで止まっているか（理解・演習・復習・計画）を、答案と一週間の勉強から整理します。ほかの塾と比べている段階でも構いません。
+1. 無料相談（45分）で、いまの勉強のどこで止まっているか（理解・演習・復習・計画）を、答案と一週間の勉強から整理します。ほかの塾と比べている段階でも構いません。
 2. 体験授業（60分3,000円）や単発添削（1答案3,000円）で、続ける前に指導の中身を確かめられます。
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
@@ -254,10 +254,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語・計画）
-- [東大英語対策の全体像](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・計画）
-- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
-- [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
+- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
+- [東大卒の塾長が教える東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語）
+- [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語）
+- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト・計画）
 
 ## 関連する専門対策ページ
 
@@ -281,7 +281,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://line.me/R/oaMessage/%40670gzfpd/?%E8%8B%B1%E8%AA%9E%E7%9B%B8%E8%AB%87)
 
-約30分の無料面談を希望する方は「面談希望」と送ってください。無理な勧誘は一切ありません。 [指導内容・料金](https://kurodaschool.jp/pricing/)も先に確認できます。
+約45分の無料面談を希望する方は「面談希望」と送ってください。無理な勧誘は一切ありません。 [指導内容・料金](https://kurodaschool.jp/pricing/)も先に確認できます。
 
 ## 時間を追加すると解ける問題と、追加しても解けない問題は、どう見分けますか？
 

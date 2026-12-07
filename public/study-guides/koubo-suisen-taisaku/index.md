@@ -1,14 +1,14 @@
 ---
-title: "公募推薦の対策｜出願条件から面接・小論文まで｜黒田塾"
+title: "公募推薦に強い黒田塾｜出願条件から面接・小論文まで"
 url: "https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/"
 description: "公募制推薦の対策を、出願条件の確認、選考の型、書類、面接・小論文の準備、併願と入学手続の順に整理します。指定校推薦との違いと、9月から始める準備日程もまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 公募推薦の対策。
 出願条件から逆算して、書類と面接を仕上げる。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：公募推薦の対策は、出願条件（評定・出席・資格）を最初に確認し、選考の型（書類・面接・小論文・学科試験）を把握してから書類を書きます。書類は志望理由を軸に一本化し、面接と小論文は同じ材料で練習すると、9月からでも間に合います。
 
@@ -34,7 +34,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・難関中学・外国語大学などです。
-- 進め方は、無料相談（30分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## 公募推薦と指定校推薦の違い
 
@@ -212,7 +212,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%85%AC%E5%8B%9F%E6%8E%A8%E8%96%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-koubo-suisen-taisaku&source=r28anx#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
 LINEで無料相談・登録1分
 
@@ -226,7 +226,7 @@ LINEで無料相談・登録1分
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%85%AC%E5%8B%9F%E6%8E%A8%E8%96%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-koubo-suisen-taisaku&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
@@ -234,7 +234,7 @@ LINEで無料相談・登録1分
 
 「公募推薦の対策」で迷っている場合、黒田塾では次の3段階で進めます。どの段階でやめても構いません。
 
-1. 無料相談（30分）で、いまの勉強のどこで止まっているか（理解・演習・復習・計画）を、答案と一週間の勉強から整理します。ほかの塾と比べている段階でも構いません。
+1. 無料相談（45分）で、いまの勉強のどこで止まっているか（理解・演習・復習・計画）を、答案と一週間の勉強から整理します。ほかの塾と比べている段階でも構いません。
 2. 体験授業（60分3,000円）や単発添削（1答案3,000円）で、続ける前に指導の中身を確かめられます。
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
@@ -280,15 +280,14 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（面接）
+- [面接対策に強い黒田塾](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（面接）
+- [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（面接）
 - [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（面接）
-- [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)（小論文）
-- [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
-- [医学部面接の対策](https://kurodaschool.jp/study-guides/igakubu-mensetsu/)
+- [慶應法学部に強い黒田塾](https://kurodaschool.jp/study-guides/keio-law/)（小論文）
 
 ## 書類・面接・小論文を、1つの材料でそろえる。
 
-志望理由の材料を整理し、書類と面接で同じ話ができる形にします。30分の無料相談です。
+志望理由の材料を整理し、書類と面接で同じ話ができる形にします。45分の無料相談です。
 
 [無料相談へ](https://kurodaschool.jp/contact/?topic=guide-koubo-suisen-taisaku&source=site#consultation-flow)
 

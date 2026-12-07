@@ -129,7 +129,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 進度 | 面談で進捗と答案を確認し、計画を見直す（面談＋授業のプラン） |
 | 費用 | 月額・税込・月4セットの5プラン。入会金なし。面談のみ24,000円〜。別料金は市販教材の実費のみ |
 
-向かない場合も書きます。大人数の競争環境、教室の自習室、大学二次試験レベルの理科は対象外です。無料相談は30分で、通話が苦手ならテキストだけでも構いません（[相談フォーム](https://kurodaschool.jp/contact/?topic=hikaku-online-demerit&source=site#consultation-flow)）。
+向かない場合も書きます。大人数の競争環境、教室の自習室、大学二次試験レベルの理科は対象外です。無料相談は45分で、通話が苦手ならテキストだけでも構いません（[相談フォーム](https://kurodaschool.jp/contact/?topic=hikaku-online-demerit&source=site#consultation-flow)）。
 
 合格を保証するものではありません。オンラインか対面かより、復習と答案のやり直しが回るかで結果は変わります。
 
@@ -147,7 +147,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=hikaku&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 「塾に行けない」理由を5つに分け、オンラインで埋められる範囲を整理したものは [塾に行けないときのオンライン](https://kurodaschool.jp/study-guides/juku-ikenai-online/)にあります。
 
@@ -203,6 +203,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=hikaku&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

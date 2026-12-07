@@ -1,5 +1,5 @@
 ---
-title: "大学受験のオンライン塾の選び方｜自宅で完結させる週の設計｜黒田塾"
+title: "大学受験のオンライン塾｜自宅で完結させる週の設計｜黒田塾"
 url: "https://kurodaschool.jp/daigaku-juken/online/"
 description: "大学受験をオンラインで完結させるには、自宅の環境と週の型が必要です。ライブ個別・映像・自習の3形態、映像授業が続かない理由、つまずきの検知、費用を東大教育学部卒が整理します。"
 updated: "2026-12-05"
@@ -148,7 +148,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 塾に通えない事情がある場合の、理由別の整理は [塾に行けないときのオンライン](https://kurodaschool.jp/study-guides/juku-ikenai-online/)にまとめています。
 
@@ -206,6 +206,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

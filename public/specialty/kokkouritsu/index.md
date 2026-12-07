@@ -1,8 +1,8 @@
 ---
-title: "国公立大学の専門対策｜二次試験と共通テストの個別指導｜黒田塾"
+title: "国公立大学に強い黒田塾｜国公立受験の個別指導"
 url: "https://kurodaschool.jp/specialty/kokkouritsu/"
-description: "国公立大学の入試は、共通テストの配点と二次試験の記述の比重を大学ごとに読み分けることが出発点です。千葉大・横浜国立大・東京都立大・埼玉大・筑波大など、志望校の配点から逆算した計画と記述添削を東大卒講師が担当します。"
-updated: "2026-11-29"
+description: "国公立大学対策なら黒田塾。共通テストの配点と二次試験の記述の比重を大学ごとに読み分け、志望校の配点から逆算した計画と記述添削を、東大卒講師が全回担当するオンライン個別指導で行います。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 国公立専門対策。
@@ -12,9 +12,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の国公立専門対策は、志望校の配点表と現在の答案を並べることから始まります。東京大学教育学部を卒業した黒田清友が、学習計画の設計から記述答案の添削までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
-**30分の無料「受験戦略診断」**
+**45分の無料「受験戦略診断」**
 
 志望校の配点と現在の成績、科目別の課題を整理し、国公立対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
@@ -125,7 +125,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%9B%BD%E5%85%AC%E7%AB%8B%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-kokkouritsu&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 地方の国公立大学を第一志望にする場合の配分と併願は [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)に、旧帝大7大学の二次の違いは [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)にまとめています。
 
@@ -165,7 +165,7 @@ LINEで無料相談・登録1分
 
 ## 国公立対策で、いま最優先の一手を決める。
 
-30分で現在地・科目配分・次の7日を整理します。
+45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-kokkouritsu-strategy&source=site#consultation-flow)
 
@@ -173,17 +173,16 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [医学部受験の分担型対策](https://kurodaschool.jp/specialty/igakubu-buntan/)
-- [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)
-- [再受験・社会人の大学受験専門対策](https://kurodaschool.jp/specialty/saijuken/)
-- [仮面浪人・在学中の再受験](https://kurodaschool.jp/specialty/kamen-ronin/)
+- [医学部受験に強い黒田塾](https://kurodaschool.jp/specialty/igakubu-buntan/)
+- [浪人生に強い黒田塾](https://kurodaschool.jp/specialty/ronin/)
+- [再受験・社会人に強い黒田塾](https://kurodaschool.jp/specialty/saijuken/)
+- [仮面浪人に強い黒田塾](https://kurodaschool.jp/specialty/kamen-ronin/)
 
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
 - [日本史の流れのつかみ方](https://kurodaschool.jp/study-guides/nihonshi-nagare/)
-- [世界史の横のつながり](https://kurodaschool.jp/study-guides/sekaishi-yoko/)
 - [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

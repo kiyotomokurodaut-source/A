@@ -1,5 +1,5 @@
 ---
-title: "同志社大学の推薦・総合型対策｜AOと自己推薦の違い｜黒田塾"
+title: "同志社大学の推薦・総合型選抜｜AOと自己推薦の違い｜黒田塾"
 url: "https://kurodaschool.jp/suisen/doshisha/"
 description: "同志社大学の推薦・総合型は、AO入試・自己推薦入試・推薦選抜入試の3つに分かれ、AOは9月上旬出願・10月に小論文と面接です。方式の違いと、2027年度に変わる学部、書類の準備を東大教育学部卒が整理します。"
 updated: "2026-12-02"
@@ -144,7 +144,7 @@ AO・自己推薦の結果を待つ11月の間も、一般選抜の英語と国�
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 同志社大学の推薦・総合型対策についてよくある質問
 
@@ -200,6 +200,6 @@ AO入試は、いつ出願していつ試験ですか？
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

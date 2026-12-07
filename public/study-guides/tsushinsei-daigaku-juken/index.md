@@ -1,13 +1,13 @@
 ---
-title: "通信制高校から大学受験するとき｜単位と出願｜黒田塾"
+title: "通信制高校からの大学受験｜東大卒の塾長が教える単位と出願"
 url: "https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/"
 description: "通信制高校から大学受験するときは、卒業要件の単位・レポート・スクーリング、調査書、推薦の校内選考を先に確認します。両立のカレンダーと出願の手順をまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 通信制高校から大学受験するときは、単位と出願を先に確かめる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：通信制高校から大学受験するときは、①卒業に必要な単位数と、レポート・スクーリング・試験の年間の流れ②調査書に書かれる内容③推薦を使う場合の校内選考、の3つを在籍校で確認してください。単位が足りないと、受験以前に卒業見込みが立ちません。学習計画は、レポートの締切を先に置き、その間に受験勉強を差し込む順番で組みます。
 
@@ -27,7 +27,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・難関中学・外国語大学などです。
-- 進め方は、無料相談（30分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## 通信制の3つの型
 
@@ -147,13 +147,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=guide&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 黒田塾で相談した場合の進め方
 
 「通信制高校から大学受験するとき」で迷っている場合、黒田塾では次の3段階で進めます。どの段階でやめても構いません。
 
-1. 無料相談（30分）は、保護者だけでも、通話のない文章だけでも受け付けます。いまの状況と、家で使える時間を聞きます。
+1. 無料相談（45分）は、保護者だけでも、通話のない文章だけでも受け付けます。いまの状況と、家で使える時間を聞きます。
 2. 学校のワークやテストの間違いから止まっている単元を探し、自力で解けるところまで戻る計画を立てます。
 3. 授業はビデオ通話でも、答案の写真と文章だけでも進められます。調子の波に合わせて、量を週ごとに見直します。
 
@@ -193,11 +193,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [不登校から大学受験するとき](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)（不登校）
+- [不登校からの大学受験](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)（不登校）
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（推薦）
 - [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)（総合型）
-- [高卒認定（高認）から大学受験を目指す方法と進め方](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/)
 
 ## このページの作成者
 
@@ -221,6 +220,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=guide&source=s48#consultation-form)
 
-無料・30分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

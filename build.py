@@ -888,11 +888,6 @@ def write_robots() -> str:
         "Disallow: /*?*print=",
         "Disallow: /*?*plan=",
         "Disallow: /*?*sheet=",
-        "# /contact/?topic=...&source=...#... is the same page as /contact/ with the",
-        "# message box pre-filled (an in-browser aid). 3,000+ internal links carry it,",
-        "# and Search Console had already crawled 236 of them as alternates. Keep",
-        "# crawlers on /contact/ itself; users still get the pre-filled text.",
-        "Disallow: /contact/?*",
         "",
     ]
     for agent in AI_CRAWLERS:
@@ -1020,7 +1015,7 @@ def facts_qa() -> list[dict]:
         {
             "question": "無料の相談はありますか？",
             "answer": (
-                "30分の無料相談（オンライン。通話が苦手な場合はテキストのみでも可）があります。"
+                "45分の無料相談（オンライン。通話が苦手な場合はテキストのみでも可）があります。"
                 "公式LINE（@670gzfpd）または問い合わせフォームから申し込めます。"
                 "返信は原則24時間以内で、無理な勧誘はしません。"
             ),

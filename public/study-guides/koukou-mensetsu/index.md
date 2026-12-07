@@ -2,13 +2,13 @@
 title: "高校受験の面接対策｜質問例と作文の書き方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-mensetsu/"
 description: "高校受験の面接対策を、都道府県で違う実施形式と配点、よく聞かれる質問、志望理由の組み立て、作文の型、練習の順番まで整理します。当日の入退室と時間の注意もまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校受験の面接対策。
 質問の型と、作文の型から作る。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：高校受験の面接は、志望理由・中学校で頑張ったこと・高校でやりたいことの3つを、自分の言葉で1分ずつ話せるようにします。作文は結論→理由→具体例→まとめの型で、200字なら1段落目に結論を置きます。実施形式と配点は都道府県・学校ごとに違うため、募集要項で確認してください。
 
@@ -34,7 +34,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・難関中学・外国語大学などです。
-- 進め方は、無料相談（30分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## 面接の形式と配点を確認する
 
@@ -190,7 +190,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E9%AB%98%E6%A0%A1%E5%8F%97%E9%A8%93%E3%81%AE%E9%9D%A2%E6%8E%A5%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-koukou-mensetsu&source=r28anx#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
 LINEで無料相談・登録1分
 
@@ -204,7 +204,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E9%AB%98%E6%A0%A1%E5%8F%97%E9%A8%93%E3%81%AE%E9%9D%A2%E6%8E%A5%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-koukou-mensetsu&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 推薦の面接と作文の準備は [推薦・特色選抜の対策](https://kurodaschool.jp/koko-juken/suisen/)で、日程と校内選考を含めてまとめています。
 
@@ -218,7 +218,7 @@ LINEで無料相談・登録1分
 
 「高校受験の面接対策」で迷っている場合、黒田塾では次の3段階で進めます。どの段階でやめても構いません。
 
-1. 無料相談（30分）で、定期テストの答案と内申、志望校の入試の形を確かめ、点を伸ばしやすい教科と単元を決めます。
+1. 無料相談（45分）で、定期テストの答案と内申、志望校の入試の形を確かめ、点を伸ばしやすい教科と単元を決めます。
 2. 体験授業（60分3,000円）で、苦手な単元を解き直し、説明の仕方が合うかを確かめます。
 3. 続ける場合は、定期テストの範囲と入試の準備を一つの週間計画にまとめ、授業と面談で毎週確かめます。苦手な1教科だけの受講もできます。
 
@@ -264,10 +264,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [公募推薦の対策](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)（面接）
+- [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（面接）
+- [公募推薦に強い黒田塾](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)（面接）
+- [医学部面接の対策](https://kurodaschool.jp/study-guides/igakubu-mensetsu/)（面接）
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（小論文）
-- [志望理由書の例文](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)（小論文）
-- [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)（小論文）
 
 ## 面接と作文を、1回の練習で形にする。
 

@@ -1,8 +1,8 @@
 ---
-title: "二次試験・記述対策｜答案添削と個別指導｜黒田塾"
+title: "記述・二次試験に強い黒田塾｜答案添削と個別指導"
 url: "https://kurodaschool.jp/specialty/nijishiken/"
-description: "二次試験の記述対策は、知識を答案に変える訓練が中心です。英語・数学・国語・社会の記述答案を、採点の視点から添削し、部分点の取り方と時間配分まで東大卒講師が個別に設計します。"
-updated: "2026-11-29"
+description: "二次試験・記述の専門対策なら黒田塾。英語・数学・国語・社会の記述答案を採点の視点から添削し、部分点の取り方と時間配分まで東大卒講師が個別に設計します。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 二次試験・記述専門対策。
@@ -12,9 +12,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の二次試験・記述専門対策は、志望校の過去問答案を実際に書いてもらい、その答案を採点の視点で診断することから始まります。東京大学教育学部を卒業した黒田清友が、記述添削から時間配分の設計までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
-**30分の無料「受験戦略診断」**
+**45分の無料「受験戦略診断」**
 
 志望校と現在の答案、科目別の課題を整理し、二次試験・記述対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
@@ -121,7 +121,7 @@ LINEで無料相談・登録1分
 
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E3%83%BB%E8%A8%98%E8%BF%B0%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-nijishiken&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 二次試験・記述対策についてよくある質問
 
@@ -147,7 +147,7 @@ LINEで無料相談・登録1分
 
 ## 二次試験・記述対策で、いま最優先の一手を決める。
 
-30分で現在地・科目配分・次の7日を整理します。
+45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-nijishiken-strategy&source=site#consultation-flow)
 
@@ -155,9 +155,9 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)
-- [再受験・社会人の大学受験専門対策](https://kurodaschool.jp/specialty/saijuken/)
-- [仮面浪人・在学中の再受験](https://kurodaschool.jp/specialty/kamen-ronin/)
+- [浪人生に強い黒田塾](https://kurodaschool.jp/specialty/ronin/)
+- [再受験・社会人に強い黒田塾](https://kurodaschool.jp/specialty/saijuken/)
+- [仮面浪人に強い黒田塾](https://kurodaschool.jp/specialty/kamen-ronin/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

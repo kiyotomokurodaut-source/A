@@ -1,8 +1,8 @@
 ---
-title: "宅浪の大学受験対策｜予備校なしで崩れない学習管理｜黒田塾"
+title: "宅浪に強い黒田塾｜予備校なしの学習管理と個別指導"
 url: "https://kurodaschool.jp/specialty/takuro/"
-description: "予備校に通わず宅浪で大学受験を目指す人向けに、計画の作り方、外部模試の使い方、生活リズムの保ち方をまとめました。通塾不要の完全オンラインで、面談のみのプランでも学習管理と答案添削を続けられます。"
-updated: "2026-11-29"
+description: "宅浪の対策なら黒田塾。予備校に通わず大学受験を目指す人向けに、計画の作り方、外部模試の使い方、生活リズムの保ち方をまとめました。完全オンラインで、面談のみのプランでも学習管理と答案添削を続けられます。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 宅浪の大学受験。
@@ -19,7 +19,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 生活リズムは「起きる時刻」だけ固定する。勉強時間より先に決める
 - 面談のみ24,000円（月4回・30分）でも、計画と添削は続けられる
 
-**30分の無料「受験戦略診断」**
+**45分の無料「受験戦略診断」**
 
 宅浪の状況から、使える時間と出願条件を整理し、次に優先することを決めます。通話が難しい場合はテキストだけで相談できます。
 
@@ -111,7 +111,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 LINEで無料相談・登録1分
 
-## 無料相談（30分）で、次の7日を決める
+## 無料相談（45分）で、次の7日を決める
 
 志望校と現在の答案から、次に優先することを決めます。相談だけでも歓迎します。
 
@@ -121,7 +121,7 @@ LINEで無料相談・登録1分
 
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=https:--kurodaschool.jp-specialty-takuro&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 宅浪の大学受験についてよくある質問
 
@@ -155,7 +155,7 @@ LINEで無料相談・登録1分
 
 ## 宅浪からの受験で、いま最優先の一手を決める。
 
-30分で、使える時間・出願条件・次の7日を整理します。
+45分で、使える時間・出願条件・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-takuro-strategy&source=site#consultation-flow)
 
@@ -163,16 +163,16 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [中高一貫校生の大学受験対策](https://kurodaschool.jp/specialty/chukou-ikkan/)
-- [高1・高2の大学受験対策](https://kurodaschool.jp/specialty/kou1-kou2/)
+- [中高一貫校生に強い黒田塾](https://kurodaschool.jp/specialty/chukou-ikkan/)
+- [高1・高2に強い黒田塾](https://kurodaschool.jp/specialty/kou1-kou2/)
 - [高3の1年間スケジュール](https://kurodaschool.jp/specialty/kou3-schedule/)
-- [通信制高校生の大学受験対策](https://kurodaschool.jp/specialty/tsushin-kou/)
+- [不登校・通信制に強い黒田塾](https://kurodaschool.jp/specialty/futoukou-tsushin/)
 
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)
 - [やる気が出ないときの立て直し方](https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/)
 - [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)
 

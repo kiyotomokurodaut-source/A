@@ -184,12 +184,8 @@ BODY: list[tuple[str, str, str]] = [
         '<a href="/specialty/kankandoritsu/"><span>関関同立</span>関関同立対策の塾（オンライン個別指導）',
         '<a href="/specialty/kankandoritsu-juku/"><span>関関同立</span>関関同立塾（オンライン個別指導）',
     ),
-    # トップページには twitter:title / twitter:description が無いので、og と同じ値で追加する
-    (
-        "",
-        '<meta name="twitter:card" content="summary_large_image"><link rel="icon"',
-        '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="大学受験のオンライン塾｜東大卒の塾長が直接指導・合格実績｜黒田塾"><meta name="twitter:description" content="東京大学教育学部卒の塾長・黒田清友が、授業も学習管理も答案添削も全回一人で担当するオンライン個別指導塾。合格実績は東大・早慶・MARCH（明治・法政）・医学部など。入塾金なし・月額24,000円から、全国対応・無料相談はLINEで。"><link rel="icon"',
-    ),
+    # トップの twitter:title / twitter:description は第68弾（tools/s68_publish_20261207.py）が
+    # origin の題名に合わせて補完済み。第67弾の文面（30分・独自title）は採らない。
     # 慶應ページは title を「慶應義塾大学」で始めるため、H1 も大学名で揃える（#123 の整合）
     (
         "specialty/keio",
@@ -197,6 +193,41 @@ BODY: list[tuple[str, str, str]] = [
         "<h1>慶應義塾大学専門対策。<br/>小論文と英語を、学部別に仕上げる。</h1>",
     ),
 ]
+
+
+# 2026-12-07 の公開マージ（第68弾）: 下記の題名は origin/main の r148（14:10）・
+# r151〜r153（20:00）が同日、本人の同じ指示でより新しく差し替えて公開済みのため採らない
+# （brief「競合は origin 優先」。r148 は公開後2週間の再測期間中）。本文（BODY）の改善は
+# 従来どおり適用する。ここを空にすれば題名も従来どおり適用する。
+SUPERSEDED: frozenset[str] = frozenset({
+    '',
+    'about',
+    'chiho-juku',
+    'chugaku-juken',
+    'contact',
+    'daigaku-juken',
+    'daigaku-juken/online',
+    'futoko',
+    'hattatsu',
+    'juku',
+    'koko-juken',
+    'online-tutoring',
+    'pricing',
+    'specialty',
+    'specialty/hosei',
+    'specialty/igakubu-juku',
+    'specialty/kankandoritsu-juku',
+    'specialty/keio',
+    'specialty/kikokusei',
+    'specialty/kyodai-juku',
+    'specialty/kyutei-juku',
+    'specialty/march-juku',
+    'specialty/meiji',
+    'specialty/nitto-komasen',
+    'specialty/sokei-juku',
+    'specialty/waseda',
+    'todai-juku',
+})
 
 
 def width(s: str) -> int:
@@ -364,13 +395,19 @@ def main() -> int:
     args = ap.parse_args()
     validate()
 
-    head = [apply_head(rel, d, args.check) for rel, d in HEAD.items()]
+    head = [apply_head(rel, d, args.check) for rel, d in HEAD.items()
+            if rel not in SUPERSEDED]
+    for rel in SUPERSEDED:
+        if rel in HEAD:
+            head.append(f"skip (origin r148/r152): {rel or '/'}")
     body = apply_body(args.check)
     changed = [r for r in head + body if r.startswith(("applied:", "would apply:"))]
     for r in head + body:
         if not r.startswith("skip"):
             print(" ", r)
-    print(f"head 対象 {len(HEAD)}ページ / body 置換 {len(BODY)}件 / 変更 {len(changed)} / 既適用 {len(head) + len(body) - len(changed)}")
+    print(f"head 対象 {len(HEAD) - len(SUPERSEDED & set(HEAD))}ページ（origin採用のため対象外 "
+          f"{len(SUPERSEDED & set(HEAD))}） / body 置換 {len(BODY)}件 / 変更 {len(changed)}"
+          f" / 既適用 {len(head) + len(body) - len(changed) - 0}")
     if args.check and changed:
         return 1
     return 0

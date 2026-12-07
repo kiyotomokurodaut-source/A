@@ -1,8 +1,8 @@
 ---
-title: "医学部受験の分担型対策｜文系科目と面接｜黒田塾"
+title: "医学部受験に強い黒田塾｜文系科目と面接の分担対策"
 url: "https://kurodaschool.jp/specialty/igakubu-buntan/"
-description: "医学部受験を目指す受験生向けに、黒田塾が担当できる文系科目・共通テスト・小論文・面接と学習計画の分担型対策をまとめました。物理・化学・生物・地学は指導対象外のため、他科目との役割分担を正直に整理します。"
-updated: "2026-12-04"
+description: "医学部受験の分担型対策なら黒田塾。担当できる文系科目・共通テスト・小論文・面接と学習計画をまとめました。物理・化学・生物・地学は指導対象外のため、他科目との役割分担を正直に整理します。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 医学部受験の分担型対策。
@@ -12,9 +12,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 「医学部を目指しているが、文系科目と共通テストの管理が手薄になっている」「小論文と面接の準備を始める時期が分からない」という受験生・保護者の方に向け、担当範囲と分担の組み立て方を整理したページです。東京大学教育学部を卒業した黒田清友が、オンラインで、担当科目の指導から計画の確認までを直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月4日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
-**30分の無料「受験戦略診断」**
+**45分の無料「受験戦略診断」**
 
 志望校の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
@@ -100,7 +100,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%8C%BB%E5%AD%A6%E9%83%A8%E5%8F%97%E9%A8%93%E3%81%AE%E5%88%86%E6%8B%85%E5%9E%8B%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-igakubu-buntan&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 医学部で塾を探す場合の、頼める範囲と対象外の範囲、理科の分担、浪人を前提にした費用は [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)に整理しています。
 
@@ -120,11 +120,11 @@ LINEで無料相談・登録1分
 
 自分の場合はどの分担が合うか分かりません。相談できますか？
 
-はい。志望校の配点と現在の科目別の状況によって分担の形が変わるため、無料の受験戦略診断（30分・オンライン）で一緒に整理できます。相談だけでも歓迎です。無理な勧誘はいたしません。
+はい。志望校の配点と現在の科目別の状況によって分担の形が変わるため、無料の受験戦略診断（45分・オンライン）で一緒に整理できます。相談だけでも歓迎です。無理な勧誘はいたしません。
 
 ## 医学部受験の分担を、いま整理する。
 
-30分で現在地・科目配分・次の7日を整理します。
+45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-igakubu-buntan-strategy&source=site#consultation-flow)
 
@@ -132,18 +132,17 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)
-- [再受験・社会人の大学受験専門対策](https://kurodaschool.jp/specialty/saijuken/)
-- [仮面浪人・在学中の再受験](https://kurodaschool.jp/specialty/kamen-ronin/)
-- [二次試験・記述対策](https://kurodaschool.jp/specialty/nijishiken/)
+- [浪人生に強い黒田塾](https://kurodaschool.jp/specialty/ronin/)
+- [再受験・社会人に強い黒田塾](https://kurodaschool.jp/specialty/saijuken/)
+- [仮面浪人に強い黒田塾](https://kurodaschool.jp/specialty/kamen-ronin/)
+- [記述・二次試験に強い黒田塾](https://kurodaschool.jp/specialty/nijishiken/)
 
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 - [数学の解説は分かるのに解けない原因](https://kurodaschool.jp/study-guides/math-self-solve/)
-- [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
+- [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

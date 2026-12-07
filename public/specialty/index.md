@@ -1,8 +1,8 @@
 ---
-title: "大学受験の専門対策｜東大・早慶・MARCHに強い塾長｜黒田塾"
+title: "東大・早慶・MARCHに強い黒田塾｜大学別の専門対策"
 url: "https://kurodaschool.jp/specialty/"
-description: "東大・早稲田・慶應・MARCH・関関同立・旧帝大・医学部の専門対策。東大教育学部卒の塾長が、志望校の出題傾向から逆算した計画と答案添削を一人で担当します。合格実績は東大・早慶・明治・法政・医学部など。30分の無料相談あり。"
-updated: "2026-12-04"
+description: "大学別の専門対策なら黒田塾。東大・早慶・MARCHから地方国公立まで、大学ごとの出題傾向と配点から逆算した計画と答案添削を、東大教育学部卒の代表が全回担当します。45分の無料相談あり。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の専門対策。
@@ -10,9 +10,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 同じ「英語の勉強」でも、志望校が違えば、やるべきことは変わります。長文の分量、記述の有無、知識問題の深さ、時間配分の厳しさは、大学ごと、学部ごとにまったく異なるからです。黒田塾の専門対策は、志望校の出題傾向を起点に学習計画を組み立てる個別指導です。東京大学教育学部を卒業した黒田清友が、計画から答案添削までを直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月4日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
-**30分の無料「受験戦略診断」**
+**45分の無料「受験戦略診断」**
 
 志望校と現在の成績、科目別の課題を整理し、専門対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
@@ -247,6 +247,18 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 ### [不登校・保健室登校専門対策](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)
 
 出席や単位の確認と学習の設計を分け、体調の波を前提に「通常日・短縮日・休む日」で組む不登校・保健室登校向けの対策です。
+
+### [不登校の学習支援と受験](https://kurodaschool.jp/futoko/)
+
+登校の負担を前提にしない学習の進め方と、卒業資格・進学経路の確認を整理する、不登校の生徒向けの案内です。
+
+### [発達障害の学習支援](https://kurodaschool.jp/hattatsu/)
+
+発達障害・グレーゾーンの特性に合わせて、学習の量と進め方を設計する学習支援の案内です。支援は学習の範囲で行います。
+
+### [塾なしで大学受験](https://kurodaschool.jp/daigaku-juken/juku-nashi/)
+
+塾に通わず独学で大学受験を進める場合の、計画の立て方とつまずきやすい点を整理した案内です。
 
 ### [宅浪専門対策](https://kurodaschool.jp/specialty/takuro/)
 
@@ -840,7 +852,7 @@ AO入試の段階選考と共通テストの配分設計。
 - [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。
 - [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)：関大・関学・同志社・立命館の形式の違いから逆算します。
 
-いずれもオンラインで全国から受講できます。30分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
+いずれもオンラインで全国から受講できます。45分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
 
 ## 対策塾は、志望校の出題に合わせて計画と添削を組み替えられるかで選ぶ
 
@@ -860,7 +872,7 @@ LINEで無料相談・登録1分
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 専門対策についてよくある質問
 
@@ -882,7 +894,7 @@ LINEで無料相談・登録1分
 
 ## 志望校に向けた、いま最優先の一手を決める。
 
-30分で現在地・科目配分・次の7日を整理します。
+45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-strategy&source=site#consultation-flow)
 
@@ -891,7 +903,7 @@ LINEで無料相談・登録1分
 このページの内容と関係の深い記事です。登録なしで読めます。
 
 - [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)
-- [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)
+- [東大卒の塾長が教える模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)
 - [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)
 - [合格発表後の手続きガイド](https://kurodaschool.jp/study-guides/gokaku-happyo-tetsuzuki/)

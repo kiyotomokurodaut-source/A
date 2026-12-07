@@ -155,6 +155,13 @@ def width(s: str) -> int:
     return sum(2 if ord(c) > 0x2E7F else 1 for c in s)
 
 
+# 2026-12-07 の公開マージ（第68弾）で、これら27ページの題名は origin/main の
+# r148（14:10）と r151〜r153（20:00）が同日、本人の同じ指示でより新しく差し替えて
+# 公開済みのため、第66弾の題名は採らない（brief「競合は origin 優先」）。
+# 題名の効果測定のため6時間で再変更しない。ここを空にすれば従来どおり適用する。
+SUPERSEDED: frozenset[str] = frozenset(HEAD)
+
+
 def validate() -> None:
     problems: list[str] = []
     seen_t: dict[str, str] = {}
@@ -287,12 +294,13 @@ def main() -> int:
     args = ap.parse_args()
     validate()
 
-    results = [apply_one(rel, d, args.check) for rel, d in HEAD.items()]
+    results = [apply_one(rel, d, args.check) for rel, d in HEAD.items() if rel not in SUPERSEDED]
     applied = [r for r in results if r.startswith(("applied:", "would apply:"))]
     for r in results:
         if not r.startswith("skip"):
             print(" ", r)
-    print(f"対象 {len(HEAD)}ページ / 変更 {len(applied)} / 既適用 {len(results) - len(applied)}")
+    print(f"対象 {len(results)}ページ / 変更 {len(applied)} / 既適用 {len(results) - len(applied)}"
+          f"（origin r148・r151〜r153 採用のため対象外 {len(SUPERSEDED)}ページ）")
     if args.check and applied:
         return 1
     return 0

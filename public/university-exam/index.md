@@ -1,15 +1,15 @@
 ---
-title: "大学受験の個別指導｜東大卒が答案と計画を見る月額24,000円〜｜黒田塾"
+title: "大学受験の個別指導なら黒田塾｜東大卒の塾長が全回担当"
 url: "https://kurodaschool.jp/university-exam/"
-description: "大学受験の個別指導なら黒田塾。東大卒の黒田清友が、志望校の出題傾向と答案から課題を整理し、英語・数学・国語・社会・小論文の指導と学習計画を一人で担当します。入塾金なし、月額24,000円〜、全国対応、無料相談30分。"
-updated: "2026-12-05"
+description: "大学受験の個別指導なら黒田塾。東大卒の黒田清友が、志望校から逆算した学習計画と、英語・数学・国語・社会・小論文・面接の指導、答案添削を一人で担当。月額24,000円〜、全国対応、45分の無料相談あり。"
+updated: "2026-12-07"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の個別指導。志望校から逆算した学習計画と受験コーチング。
 
 参考書を何冊終えたかだけでは、入試で使える力が身についたかは判断できません。黒田塾では、実際の答案と志望校の出題傾向から課題を整理し、科目ごとの優先順位をつけて学習計画を作ります。
 
-指導・執筆：黒田清友｜東京大学教育学部卒｜更新日：2026年12月5日
+指導・執筆：黒田清友｜東京大学教育学部卒｜更新日：2026年12月7日
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -157,7 +157,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)：理科の分担を決め、英語・数学・小論文を持つ形で設計します。
 - [地方国公立の塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)：地元国公立の配点に絞り、共通テストと二次の配分を決めます。
 
-いずれもオンラインで全国から受講できます。30分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
+いずれもオンラインで全国から受講できます。45分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
 
 ## 大学受験対策は、誰が・どう進めるかで選ぶ
 
@@ -188,7 +188,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 LINEで無料相談・登録1分
 
-## 無料相談（30分）で、次の7日を決める
+## 無料相談（45分）で、次の7日を決める
 
 志望校と現在の答案から、次に優先することを決めます。相談だけでも歓迎します。
 
@@ -198,7 +198,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=university-exam&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 発展例：空間図形を、平面の条件に変える
 
@@ -297,7 +297,7 @@ LINEで無料相談・登録1分
 
 ## 学校・生活環境が特殊な場合の対策
 
-通信制高校、不登校・保健室登校、宅浪、海外在住では、使える時間も相談できる相手も変わります。一般の受験計画をそのまま当てはめず、次のページで週の組み方と確認事項を整理しています： [通信制高校生](https://kurodaschool.jp/specialty/tsushin-kou/)／ [不登校・保健室登校](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)／ [宅浪](https://kurodaschool.jp/specialty/takuro/)／ [海外在住](https://kurodaschool.jp/specialty/kaigai/)。
+通信制高校、不登校・保健室登校、宅浪、海外在住では、使える時間も相談できる相手も変わります。一般の受験計画をそのまま当てはめず、次のページで週の組み方と確認事項を整理しています： [通信制高校生](https://kurodaschool.jp/specialty/tsushin-kou/)／ [不登校・保健室登校](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/)／ [宅浪](https://kurodaschool.jp/specialty/takuro/)／ [海外在住](https://kurodaschool.jp/specialty/kaigai/)。あわせて、不登校のまま受験を考える場合は [不登校の子の学習支援と受験の進め方](https://kurodaschool.jp/futoko/)、発達障害・グレーゾーンの特性に合わせた進め方は [発達障害の学習支援](https://kurodaschool.jp/hattatsu/)、不登校・通信制からの受験全体の設計は [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)、塾に通わずに進める場合は [塾なしの大学受験](https://kurodaschool.jp/daigaku-juken/juku-nashi/)で整理しています。
 
 ## 自分の場合、何を確かめるか迷ったら
 

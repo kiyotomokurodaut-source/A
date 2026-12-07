@@ -26,3 +26,14 @@
 
 # 第49弾の /specialty/kyutei/ 統合は、統合後は origin 側で /specialty/kyutei/ が
 # 実ページとして公開されるため、実在ページを潰さないよう301を外した（2026-12-04）。
+
+# index.html 付きURLの正規化（r134・技術監査P1）。強制301でディレクトリURLへ寄せる。
+/index.html                    /                        301!
+/:a/index.html                 /:a/                     301!
+/:a/:b/index.html              /:a/:b/                  301!
+/:a/:b/:c/index.html           /:a/:b/:c/               301!
+
+# 旧URL・旧アイコン名（r134・技術監査P2）
+/business/ai-training/         /ai-training/            301
+/business/ai-training          /ai-training/            301
+/apple-touch-icon-precomposed.png  /apple-touch-icon.png  301

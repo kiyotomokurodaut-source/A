@@ -1,8 +1,8 @@
 ---
-title: "東大塾｜東大合格実績・東大卒の塾長が直接指導｜黒田塾"
+title: "東大に強い黒田塾｜東大合格実績多数の個別指導"
 url: "https://kurodaschool.jp/todai-juku/"
-description: "東大受験の塾なら黒田塾。東大文科二類に現役合格した塾長が、英語・数学・国語・社会の答案と90日計画を直接見ます。合格実績に東京大学・早慶・医学部など。入塾金なし・月額24,000円から、30分の無料相談は全国オンラインで。"
-updated: "2026-12-05"
+description: "東大対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、科目の時間配分・過去問の回し方・答案添削を一貫して設計します。入塾金なし・費用は月額のみ。45分の無料相談あり。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大塾。
@@ -10,7 +10,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 東大対策で必要なのは「難しい授業をたくさん受けること」だけではありません。共通テストと二次試験、複数科目、記述答案、過去問の復習を一つの計画にまとめる必要があります。黒田塾では、東京大学文科二類に現役合格し教育学部を卒業した黒田清友が、東大受験の学習計画と個別指導を直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜更新日：2026年12月5日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜更新日：2026年12月1日
 
 **このページの要点**
 
@@ -197,7 +197,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)：理科の分担を決め、英語・数学・小論文を持つ形で設計します。
 - [地方国公立の塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)：地元国公立の配点に絞り、共通テストと二次の配分を決めます。
 
-いずれもオンラインで全国から受講できます。30分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
+いずれもオンラインで全国から受講できます。45分の無料相談のほか、体験授業（1時間3,000円）も受けられます。料金の詳細は [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
 
 ## 東大対策は、誰が・どう進めるかで選ぶ
 
@@ -228,7 +228,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 LINEで無料相談・登録1分
 
-## 無料相談（30分）で、次の7日を決める
+## 無料相談（45分）で、次の7日を決める
 
 志望校と現在の答案から、次に優先することを決めます。相談だけでも歓迎します。
 
@@ -238,7 +238,7 @@ LINEで無料相談・登録1分
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=todai-juku&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 ### 黒田塾の指導現場で、よく出るつまずき
 
@@ -320,7 +320,7 @@ LINEで無料相談・登録1分
 
 ## 東大対策で、いま最優先の一手を決める。
 
-30分で現在地・科目配分・次の7日を整理します。
+45分で現在地・科目配分・次の7日を整理します。
 
 [無料の東大受験戦略診断へ](https://kurodaschool.jp/contact/?topic=todai-strategy&source=site#consultation-flow)
 
@@ -328,9 +328,8 @@ LINEで無料相談・登録1分
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)
-- [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)
+- [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)
 
 ## 東大英語を、失点原因ごとに対策する
 

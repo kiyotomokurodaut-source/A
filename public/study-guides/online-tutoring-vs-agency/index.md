@@ -2,12 +2,12 @@
 title: "オンライン家庭教師の個人契約と会社経由の違い｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/"
 description: "オンライン家庭教師を個人契約で頼む場合と、仲介会社を通す場合の違いを、料金の内訳・担当者の決まり方・交代・日程調整・トラブル時の窓口で比較し、契約前に確認する項目を整理します。"
-updated: "2026-12-03"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン家庭教師の個人契約と会社経由の違い
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年12月1日
 
 画面越しに授業を受ける点は同じでも、契約相手が変わると料金の内訳、担当者の決まり方、交代の可否、トラブル時の窓口が変わります。項目ごとの違いと、契約前に確認する8項目を整理します。
 
@@ -103,7 +103,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%AE%B6%E5%BA%AD%E6%95%99%E5%B8%AB%E3%81%AE%E5%80%8B%E4%BA%BA%E5%A5%91%E7%B4%84%E3%81%A8%E4%BC%9A%E7%A4%BE%E7%B5%8C%E7%94%B1%E3%81%AE%E9%81%95%E3%81%84%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-online-tutoring-vs-agency&source=r28anx#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
 - [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
@@ -120,7 +120,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%AE%B6%E5%BA%AD%E6%95%99%E5%B8%AB%E3%81%AE%E5%80%8B%E4%BA%BA%E5%A5%91%E7%B4%84%E3%81%A8%E4%BC%9A%E7%A4%BE%E7%B5%8C%E7%94%B1%E3%81%AE%E9%81%95%E3%81%84%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-online-tutoring-vs-agency&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 オンラインの料金を、形態別に同じ条件で並べる表は [オンライン個別指導の料金](https://kurodaschool.jp/hikaku/online-ryoukin/)で扱っています。
 
@@ -130,7 +130,7 @@ LINEで無料相談・登録1分
 
 「オンライン家庭教師の個人契約と会社経由の違い」で迷っている場合、黒田塾では次の3段階で進めます。どの段階でやめても構いません。
 
-1. 無料相談（30分）で、いまの勉強のどこで止まっているか（理解・演習・復習・計画）を、答案と一週間の勉強から整理します。ほかの塾と比べている段階でも構いません。
+1. 無料相談（45分）で、いまの勉強のどこで止まっているか（理解・演習・復習・計画）を、答案と一週間の勉強から整理します。ほかの塾と比べている段階でも構いません。
 2. 体験授業（60分3,000円）や単発添削（1答案3,000円）で、続ける前に指導の中身を確かめられます。
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
@@ -154,16 +154,14 @@ LINEで無料相談・登録1分
 
 黒田塾は、講師本人（代表）が直接担当する個人の塾で、会社経由の派遣ではありません。条件は料金ページと契約前の案内で明示しています。不明点は [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-online-tutoring-vs-agency&source=site#consultation-flow)で確認できます。
 
-オンライン塾のデメリットと、向かない子の特徴・始める前に確かめる5つは「 [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)」にまとめています。
-
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## 関連する専門対策ページ
 
@@ -185,7 +183,7 @@ LINEで無料相談・登録1分
 
 ## 自分の場合はどうすべきか、相談できます
 
-記事の内容は一般的な整理です。実際の優先順位は、志望校・現在の成績・残り時間によって変わります。黒田塾では、無料の受験戦略診断（30分・オンライン）で、今の状況をもとに「次にやること・やらないこと」を一緒に決めています。相談だけでも歓迎です。無理な勧誘はいたしません。
+記事の内容は一般的な整理です。実際の優先順位は、志望校・現在の成績・残り時間によって変わります。黒田塾では、無料の受験戦略診断（45分・オンライン）で、今の状況をもとに「次にやること・やらないこと」を一緒に決めています。相談だけでも歓迎です。無理な勧誘はいたしません。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 

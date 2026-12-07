@@ -1,13 +1,14 @@
 {
-  "total_pages": 693,
-  "indexable_pages": 692,
+  "total_pages": 695,
+  "indexable_pages": 694,
   "total_checks": 82,
   "summary": {
-    "PASS": 56
+    "PASS": 55,
+    "WARN": 1
   },
   "summary_all": {
-    "PASS": 81,
-    "WARN": 1
+    "PASS": 79,
+    "WARN": 3
   },
   "checks": [
     {
@@ -23,7 +24,7 @@
       "id": 2,
       "name": "sitemap.xml 妥当性",
       "status": "PASS",
-      "detail": "692 URLs",
+      "detail": "694 URLs",
       "samples": []
     },
     {
@@ -215,7 +216,7 @@
       "id": 26,
       "name": "記事見出しへの質問形式（？付きH2/H3）導入",
       "status": "PASS",
-      "detail": "質問見出しなし 0/215本",
+      "detail": "質問見出しなし 0/217本",
       "samples": []
     },
     {
@@ -223,7 +224,7 @@
       "id": 27,
       "name": "学習ガイドへの比較表（table）設置",
       "status": "PASS",
-      "detail": "tableなし 27/215本",
+      "detail": "tableなし 29/217本",
       "samples": [
         "/study-guides/chugaku-kobetsu-hitsuyo/",
         "/study-guides/chugaku-sho5-maniau/",
@@ -292,9 +293,14 @@
       "cat": "Linking",
       "id": 35,
       "name": "被リンク3本以上（孤立ページ防止）",
-      "status": "PASS",
-      "detail": "被リンク3未満 0件",
-      "samples": []
+      "status": "WARN",
+      "detail": "被リンク3未満 4件",
+      "samples": [
+        "/study-guides/kankandoritsu-eigo/ (1)",
+        "/study-guides/koukou-chu1-chu2/ (2)",
+        "/study-guides/online-juku-demerit/ (2)",
+        "/study-guides/shuchu-sumaho-kankyo/ (2)"
+      ]
     },
     {
       "cat": "Linking",
@@ -317,7 +323,7 @@
       "id": 38,
       "name": "学習ガイドの datePublished/dateModified 明示",
       "status": "PASS",
-      "detail": "日付なし 0/215本",
+      "detail": "日付なし 0/217本",
       "samples": []
     },
     {
@@ -341,7 +347,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "114535 chars",
+      "detail": "114913 chars",
       "samples": []
     },
     {
@@ -349,7 +355,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "232002 chars",
+      "detail": "232682 chars",
       "samples": []
     },
     {
@@ -357,7 +363,7 @@
       "id": 43,
       "name": "llms.txt の全ページ網羅率",
       "status": "PASS",
-      "detail": "未掲載 0/692ページ",
+      "detail": "未掲載 0/694ページ",
       "samples": []
     },
     {
@@ -365,7 +371,7 @@
       "id": 44,
       "name": "FAQPage JSON-LD 展開率",
       "status": "PASS",
-      "detail": "実装 681/692ページ",
+      "detail": "実装 683/694ページ",
       "samples": []
     },
     {
@@ -407,7 +413,7 @@
       "id": 48,
       "name": "記事冒頭の結論・要点ブロック（AI引用向け）",
       "status": "PASS",
-      "detail": "冒頭要点なし 0/215本",
+      "detail": "冒頭要点なし 0/217本",
       "samples": []
     },
     {
@@ -479,7 +485,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "232002 chars に主要情報あり",
+      "detail": "232682 chars に主要情報あり",
       "samples": []
     },
     {
@@ -535,7 +541,7 @@
       "id": 64,
       "name": "全ページの SpeakableSpecification（h1・要点ボックス）",
       "status": "WARN",
-      "detail": "未実装 1/692件",
+      "detail": "未実装 1/694件",
       "samples": [
         "/terms/"
       ]
@@ -561,7 +567,7 @@
       "id": 67,
       "name": "各ページのMarkdown版（.md）と head の alternate リンク",
       "status": "PASS",
-      "detail": "未整備 0/692件",
+      "detail": "未整備 0/694件",
       "samples": []
     },
     {
@@ -569,7 +575,7 @@
       "id": 68,
       "name": "全ページにLINE相談リンク（1本以上・法務ページを除く）",
       "status": "PASS",
-      "detail": "LINEリンクなし 0/692件",
+      "detail": "LINEリンクなし 0/694件",
       "samples": []
     },
     {
@@ -577,7 +583,7 @@
       "id": 69,
       "name": "1ページ内のLINE接点3本以上（ヘッダー・本文中・固定バー）",
       "status": "PASS",
-      "detail": "3本未満 0/692件",
+      "detail": "3本未満 0/694件",
       "samples": []
     },
     {
@@ -585,7 +591,7 @@
       "id": 70,
       "name": "記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策）",
       "status": "PASS",
-      "detail": "未設置 0/687件",
+      "detail": "未設置 0/689件",
       "samples": []
     },
     {
@@ -593,7 +599,7 @@
       "id": 71,
       "name": "スマホ追従バーがHTMLに静的設置（JS無効でも表示・初回表示から押せる）",
       "status": "PASS",
-      "detail": "未設置 0/689件",
+      "detail": "未設置 0/691件",
       "samples": []
     },
     {
@@ -601,7 +607,7 @@
       "id": 72,
       "name": "カテゴリ別の相談テンプレ（oaMessageで文言プリフィル）",
       "status": "PASS",
-      "detail": "プリフィルなし 0/692件",
+      "detail": "プリフィルなし 0/694件",
       "samples": []
     },
     {
@@ -617,16 +623,22 @@
       "id": 74,
       "name": "心理的ハードルを下げる事実ベースのマイクロコピー（勧誘なし・直接返信・返信目安）",
       "status": "PASS",
-      "detail": "明示なし 0/692件",
+      "detail": "明示なし 0/694件",
       "samples": []
     },
     {
       "cat": "Linking",
       "id": 75,
       "name": "学習ガイドの被リンク5本以上（発見性・評価の分散）",
-      "status": "PASS",
-      "detail": "5本未満 0/215本",
-      "samples": []
+      "status": "WARN",
+      "detail": "5本未満 14/217本",
+      "samples": [
+        "/study-guides/chihou-kokkouritsu-border/ (4)",
+        "/study-guides/chugaku-koritsu-ikkan/ (3)",
+        "/study-guides/juku-itsukara-daigaku/ (4)",
+        "/study-guides/juku-nantonaku/ (4)",
+        "/study-guides/kankandoritsu-eigo/ (1)"
+      ]
     },
     {
       "cat": "Linking",
@@ -641,7 +653,7 @@
       "id": 77,
       "name": "学習ガイド同士の関連リンク（記事末3本以上・テーマで接続）",
       "status": "PASS",
-      "detail": "3本未満 0/215本",
+      "detail": "3本未満 0/217本",
       "samples": []
     },
     {
@@ -657,7 +669,7 @@
       "id": 79,
       "name": "学習ガイド一覧の ItemList 構造化（全記事・件数一致）",
       "status": "PASS",
-      "detail": "ItemList 215件 / 記事 215本",
+      "detail": "ItemList 217件 / 記事 217本",
       "samples": []
     },
     {

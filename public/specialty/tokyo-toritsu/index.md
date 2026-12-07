@@ -1,14 +1,14 @@
 ---
-title: "東京都立大学対策の塾｜7学部の前期・後期の配点"
+title: "東京都立大学に強い黒田塾｜都立大受験の個別指導"
 url: "https://kurodaschool.jp/specialty/tokyo-toritsu/"
-description: "東京都立大学の2027年度一般選抜を、7学部17学科の募集人員と前期・後期の配点、共通テストと2次の比率、外部英語検定を使える学科、推薦・総合型の日程から整理します。"
-updated: "2026-12-05"
+description: "東京都立大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、7学部17学科の前期・後期の配点と共通テスト・2次の比率に合わせた計画と添削を行います。入塾金なし・費用は月額のみ。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東京都立大学専門対策。
 7学部17学科の配点から、前期と後期の受ける順番を決める。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月5日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 東京都立大学は、人文社会・法・経済経営・理・都市環境・システムデザイン・健康福祉の7学部17学科で構成される東京都の公立大学です。2027年度の一般選抜は前期日程と後期日程に分かれ、健康福祉学部の理学療法学科を除く全学科が両方で募集します。募集人員はあわせて1,080人（前期879人・後期201人）です。
 
@@ -16,7 +16,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 このページでは、2027年度の一般選抜学生募集要項に載っている募集人員・配点・時間割・外部英語検定の扱い・推薦と総合型の日程を整理します。国公立全体の進め方は [国公立専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、共通テストは [共通テスト専門対策](https://kurodaschool.jp/specialty/kyotsu-test/)もあわせてご覧ください。
 
-**30分の無料「受験戦略診断」**
+**45分の無料「受験戦略診断」**
 
 東京都立大学の志望学科の満点・比率と現在の答案を並べ、共通テストと2次の配分を決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
@@ -331,7 +331,7 @@ LINEで無料相談・登録1分
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%AB%8B%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-tokyo-toritsu&source=r27#consultation-form)
 
-無料・30分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 国公立大学の対策は、志望校どうしを並べて比べる
 
@@ -408,10 +408,9 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [東京学芸大学専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)
-- [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)
-- [お茶の水女子大学専門対策](https://kurodaschool.jp/specialty/ochanomizu/)
-- [東京理科大学の専門対策](https://kurodaschool.jp/specialty/tokyo-rika/)
+- [東京学芸大学に強い黒田塾](https://kurodaschool.jp/specialty/tokyo-gakugei/)
+- [お茶の水女子大学に強い黒田塾](https://kurodaschool.jp/specialty/ochanomizu/)
+- [東京理科大学に強い黒田塾](https://kurodaschool.jp/specialty/tokyo-rika/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
