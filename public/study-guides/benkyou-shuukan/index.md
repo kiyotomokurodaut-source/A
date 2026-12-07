@@ -2,12 +2,12 @@
 title: "勉強の習慣がつかないとき｜きっかけと記録で作る｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/benkyou-shuukan/"
 description: "勉強の習慣は、時間ではなく「きっかけ→行動→記録」の順で作ります。1日の固定点、1行の記録、週15分の見直し、崩れた日の戻し方を東大教育学部卒が整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 勉強の習慣は、時間ではなく「きっかけ」と「記録」で作る
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：勉強の習慣がつかないのは、意志ではなく、始めるきっかけと記録がないからです。①1日の固定点を3つ決める（起きる・帰宅後・寝る前）②やったことを1行だけ記録する③週の終わりに15分で見直す、の3つで作ります。時間を先に決めると、予定が崩れた日にゼロになり、習慣が切れます。崩れた日は、翌日に5分だけ戻します。
 
@@ -203,7 +203,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [中学生の勉強のやる気が出ないとき](https://kurodaschool.jp/study-guides/chuugakusei-yaruki/)（やる気）
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
 - [復習ができない子](https://kurodaschool.jp/study-guides/fukushuu-dekinai/)（復習）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（宿題）
 

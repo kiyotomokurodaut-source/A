@@ -2,12 +2,12 @@
 title: "共通テストまで残り6週間でやること｜受験生の対策｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-6weeks-student/"
 description: "共通テストまで残り6週間の受験生本人向けに、週ごとのやることを整理します。新しい範囲に手を広げず、本番形式の演習と解き直し、時間配分の固定、体調と生活リズムの整え方まで、得点化に絞った進め方をまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストまで残り6週間は、新しい範囲ではなく得点化の仕上げに使う
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 12月に入り、共通テスト本番まで残り6週間ほどになると、「まだ終わっていない参考書」「手つかずの単元」が急に目に付いて焦る受験生が増えます。しかし残り6週間の役割は、範囲を広げることではありません。今まで積み上げた力を、本番の得点に変えるための仕上げの時期です。
 
@@ -140,10 +140,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共通テスト理科の対策](https://kurodaschool.jp/study-guides/kyotsu-rika/)（共通テスト・計画）
-- [共通テスト数学Ⅱ・B・C](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)（共通テスト・計画）
-- [共通テスト数学Ⅰ・Aの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)（共通テスト・計画）
-- [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（共通テスト・計画）
+- [共通テスト理科の時間配分と平均点](https://kurodaschool.jp/study-guides/kyotsu-rika/)（共通テスト・計画）
+- [共通テスト数学ⅠAの時間配分【70分の目安表】撤退ラインつき](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)（共通テスト・計画）
+- [共通テスト国語の時間配分【大問別の目安表】90分の解く順](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（共通テスト・計画）
+- [共通テスト英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)（共通テスト・計画）
 
 ## 関連する専門対策ページ
 

@@ -1,13 +1,13 @@
 ---
-title: "不登校から大学受験するとき｜制度と出願の確認｜黒田塾"
+title: "不登校からの大学受験｜東大卒の塾長が教える制度と出願"
 url: "https://kurodaschool.jp/study-guides/futoko-daigaku-juken/"
 description: "不登校から大学受験するときは、卒業見込み・調査書・出席の扱いを先に確認します。出願できる方式、推薦と一般の違い、1日2時間から組む学習計画、相談先をまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校から大学受験するときは、出願資格と調査書から確認する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：不登校から大学受験するときは、勉強法より先に①在籍校の卒業見込み②調査書に何が書かれるか（出席日数・評定）③推薦を使うか、の3つを確認してください。出願資格は「在籍校を卒業見込み」「高卒認定試験に合格」「通信制へ転校」の3つのルートがあります。推薦は校内選考があるため、出席日数が評価に影響することがあります。個別の扱いは学校と大学で違うので、必ず在籍校と募集要項で確かめてください。
 
@@ -196,8 +196,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
 - [合格発表後の手続きガイド](https://kurodaschool.jp/study-guides/gokaku-happyo-tetsuzuki/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（推薦）
-- [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（通信制）
-- [高卒認定（高認）から大学受験を目指す方法と進め方](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/)
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（通信制）
 
 ## このページの作成者
 

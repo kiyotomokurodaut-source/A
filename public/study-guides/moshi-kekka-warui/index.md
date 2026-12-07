@@ -2,12 +2,12 @@
 title: "模試の結果が悪いときにやること｜3日以内の見直し手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/moshi-kekka-warui/"
 description: "模試の結果が悪かったとき、受験生が3日以内にやる見直しの手順を整理します。最初にやらないこと、失点の4分類、判定と偏差値の読み方、時期別の考え方、次の模試までの計画への落とし込みまでまとめました。"
-updated: "2026-12-03"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試の結果が悪かったら、判定より先に失点の内訳を3日以内に分ける
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月3日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月1日
 
 模試の結果が悪いと、志望校を変えるべきか、勉強法が間違っているのかと不安になります。ただ、模試の価値は判定そのものより、どこで何点落としたかが分かることにあります。この記事では、結果を受け取ってから3日以内にやる見直しの順番と、次の模試までの計画への落とし込み方を整理します。
 
@@ -127,10 +127,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（模試）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（模試）
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
 - [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（模試）
-- [高校受験の模試でE判定](https://kurodaschool.jp/study-guides/koukou-e-hantei/)（模試）
+- [模試の結果の見方](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)（模試）
 
 ## 関連する学習ガイド
 

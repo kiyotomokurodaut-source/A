@@ -1,8 +1,8 @@
 ---
-title: "二次試験・記述対策｜答案添削と個別指導｜黒田塾"
+title: "記述・二次試験に強い黒田塾｜答案添削と個別指導"
 url: "https://kurodaschool.jp/specialty/nijishiken/"
-description: "二次試験の記述対策は、知識を答案に変える訓練が中心です。英語・数学・国語・社会の記述答案を、採点の視点から添削し、部分点の取り方と時間配分まで東大卒講師が個別に設計します。"
-updated: "2026-11-29"
+description: "二次試験・記述の専門対策なら黒田塾。英語・数学・国語・社会の記述答案を採点の視点から添削し、部分点の取り方と時間配分まで東大卒講師が個別に設計します。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 二次試験・記述専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の二次試験・記述専門対策は、志望校の過去問答案を実際に書いてもらい、その答案を採点の視点で診断することから始まります。東京大学教育学部を卒業した黒田清友が、記述添削から時間配分の設計までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -155,9 +155,9 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)
-- [再受験・社会人の大学受験専門対策](https://kurodaschool.jp/specialty/saijuken/)
-- [仮面浪人・在学中の再受験](https://kurodaschool.jp/specialty/kamen-ronin/)
+- [浪人生に強い黒田塾](https://kurodaschool.jp/specialty/ronin/)
+- [再受験・社会人に強い黒田塾](https://kurodaschool.jp/specialty/saijuken/)
+- [仮面浪人に強い黒田塾](https://kurodaschool.jp/specialty/kamen-ronin/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

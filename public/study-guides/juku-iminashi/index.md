@@ -2,13 +2,13 @@
 title: "塾は意味ないと言われる理由｜通う意味の作り方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-iminashi/"
 description: "塾は意味ないと言われる理由を、目的がない・復習がない・答案が返らない・費用対効果が見えないの4つに分け、通う意味を作る条件、塾なしで足りる場合、費用対効果の測り方まで整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾は意味ない、と言われる理由。
 意味は設計で作る。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：塾が意味ないと言われるのは、目的がない・復習がない・答案が返らない・費用対効果が見えないの4つが原因です。通う意味は、目的を1文で決め、週の復習を確保し、答案に直す指示を求め、1か月ごとに変化を記録することで作れます。3か月続けて変化がなければ、塾なし・独学＋添削も選択肢です。
 
@@ -269,9 +269,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## 通う意味を、4つの指標で確かめる。
 

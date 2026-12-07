@@ -2,12 +2,12 @@
 title: "冬休みの勉強計画の立て方｜高3・高2の過ごし方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/winter-break-study-plan/"
 description: "冬休みは共通テスト直前の仕上げと二次試験の土台固めが重なる時期です。高3は形式演習と解き直し、高2は苦手単元の先取りに絞り、2週間で回せる計画の立て方と崩れたときの立て直し方を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 冬休みの勉強計画は「やることを増やす」のではなく、優先順位を決めることから
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 冬休みは2週間前後の短い期間ですが、共通テストを控えた高3にとっても、受験学年になる高2にとっても、一年で最も計画の差が出る時期です。学校の授業が止まるぶん自由に使える時間は増えますが、あれもこれもと詰め込むと、結局どれも中途半端なまま休みが終わります。冬休みの計画は「時間の確保」ではなく「優先順位の決定」です。学年ごとに役割が違うため、まず自分の学年の冬休みの役割を確認してから計画を立ててください。
 
@@ -3209,10 +3209,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
-- [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
-- [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（計画）
-- [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（計画）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（計画）
+- [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（計画）
+- [夏休みの勉強計画](https://kurodaschool.jp/study-guides/summer-break-study-plan/)（計画）
 
 ## 関連する専門対策ページ
 

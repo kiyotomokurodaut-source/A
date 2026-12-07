@@ -2,13 +2,13 @@
 title: "指定校推薦の評定が足りない｜計算と立て直し｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/"
 description: "指定校推薦の評定が足りないとき、まず評定平均の計算を確かめ、上げられる科目と時期を特定します。校内選考の仕組み、あと何が必要かの逆算、公募推薦・総合型・一般への切り替えまでまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 指定校推薦の評定が足りない。
 計算を確かめ、上げる順番を決める。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：指定校推薦の評定が足りないときは、まず評定平均を自分で計算し直し、対象になる時期と科目を確認します。足りない分が1科目の成績で埋まるなら定期テストで上げ、埋まらない場合は公募推薦・総合型・一般選抜を並行して準備します。校内選考の基準は高校ごとに違うため、進路指導での確認が最初の一歩です。
 
@@ -282,10 +282,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [中3の秋に伸びない](https://kurodaschool.jp/study-guides/koukou-chu3-aki/)（内申）
-- [塾の成績が上がらない中学生](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)（内申）
-- [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
-- [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)（内申）
+- [内申点が足りない高校受験](https://kurodaschool.jp/study-guides/naishin-tarinai/)（内申）
+- [内申の計算方法](https://kurodaschool.jp/study-guides/naishin-keisan/)（内申）
+- [内申の上げ方](https://kurodaschool.jp/study-guides/naishin-agekata/)（内申）
+- [高校受験の定期テスト対策](https://kurodaschool.jp/study-guides/koukou-teiki-test/)（内申）
 
 ## 推薦に残すか、一般に切り替えるかを、早めに決める。
 

@@ -1,13 +1,13 @@
 ---
-title: "塾なし独学の進め方と限界｜大学受験｜黒田塾"
+title: "塾なし独学の進め方と限界｜東大卒の塾長が教える大学受験"
 url: "https://kurodaschool.jp/study-guides/dokugaku-susumekata/"
 description: "塾なし独学で大学受験を進める方法を、計画・教材・復習・模試の使い方と、独学が難しくなる場面・部分的な支援の使い方まで整理します。東大卒講師が解説します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾なし独学で大学受験を進めるには、計画と確認の仕組みを自分で持つことが鍵になる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 塾に通わず独学で受験勉強を進めたい、費用を抑えたい、自分のペースで進めたい——そう考えて独学を選ぶ受験生は少なくありません。独学は不可能ではありませんが、計画を立てる、進み具合を確認する、つまずいた原因を切り分ける、といった塾が担う役割を自分で引き受ける必要があります。この記事では、独学を続けるための仕組みと、独学だけでは難しくなる場面、部分的な支援の使い方を整理します。
 
@@ -186,10 +186,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
-- [冬休みの勉強計画の立て方](https://kurodaschool.jp/study-guides/winter-break-study-plan/)（計画）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・計画）
+- [東大卒の塾長が教える浪人生の勉強計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（東大・計画）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
 
 ## 関連する専門対策ページ
 

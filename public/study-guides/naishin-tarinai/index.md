@@ -2,12 +2,12 @@
 title: "内申点が足りない高校受験｜当日点で逆転できるかの測り方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/naishin-tarinai/"
 description: "高校受験で内申（調査書点）が志望校に足りない場合の、仕組みの確認、足りない幅の測り方、当日点で挽回できる範囲の見方、志望校の組み直し方を整理します。"
-updated: "2026-12-06"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 内申点が足りない高校受験は、まず足りない幅を数字で測ってから判断する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月6日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 高校受験で「内申が足りない」と感じたとき、最初にやることは、足りない幅を数字で測ることです。内申（調査書）の扱いは都道府県で大きく違い、当日点との配分次第では挽回できる場合もあれば、志望校の組み直しが必要な場合もあります。この記事では、仕組みの確認から判断の手順までを整理します。
 
@@ -109,9 +109,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
-- [高校受験の定期テスト対策](https://kurodaschool.jp/study-guides/koukou-teiki-test/)（内申）
-- [高校受験の模試でE判定](https://kurodaschool.jp/study-guides/koukou-e-hantei/)（内申）
-- [高校受験は中1・中2から何をするか](https://kurodaschool.jp/study-guides/koukou-chu1-chu2/)（内申）
+- [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)（内申）
+- [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（内申）
+- [指定校推薦の評定が足りない](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)（内申）
 
 ## 関連する学習ガイド
 

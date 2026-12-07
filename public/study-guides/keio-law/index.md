@@ -1,13 +1,13 @@
 ---
-title: "慶應法学部の対策｜英語・地歴・論述力の進め方｜黒田塾"
+title: "慶應法学部に強い黒田塾｜英語・地歴・論述力の対策"
 url: "https://kurodaschool.jp/study-guides/keio-law/"
 description: "慶應義塾大学法学部の一般選抜（英語・地理歴史・論述力）の対策を整理します。論述力とは何か、地歴の完成度の作り方、英語の比重、FIT入試との違いまでまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應法学部の対策は、英語・地歴・論述力の3本柱で組む
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 慶應義塾大学法学部の一般選抜は、外国語（英語）、地理歴史、論述力で構成されるのが特徴です。数学を使わない代わりに、地歴の完成度と「論述力」という独自の試験が合否を分けます。この記事では、3科目それぞれの性格と進め方、FIT入試との違いを整理します。科目の確定は募集要項で確認してください。
 
@@ -108,11 +108,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [慶應経済A方式の対策](https://kurodaschool.jp/study-guides/keio-keizai-a/)（英語・小論文）
-- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
-- [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
-- [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
-- [慶應商学部A方式の対策](https://kurodaschool.jp/study-guides/keio-sho-a/)
+- [慶應経済A方式とは](https://kurodaschool.jp/study-guides/keio-keizai-a/)（英語・小論文）
+- [東大卒の塾長が教える東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
+- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
+- [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
 
 ## 関連する学習ガイド
 

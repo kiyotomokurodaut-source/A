@@ -1,13 +1,13 @@
 ---
-title: "学習計画表の作り方｜受験勉強の週間計画と無料テンプレート｜黒田塾"
+title: "東大卒の塾長が教える学習計画表の作り方｜無料テンプレート"
 url: "https://kurodaschool.jp/study-guides/weekly-study-plan/"
 description: "受験勉強の学習計画表は、1週間単位で作るのが基本です。曜日ごとの自習枠と課題の終了条件を決める立て方を解説し、無料の週間計画表（登録不要・保存・再読込・印刷可）でそのまま作れます。合計では収まるのに終わらない週の直し方も紹介。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 学習計画表の作り方と、無料の週間計画テンプレート（大学受験）
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月15日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月15日 ｜ 更新日：2026年12月1日
 
 勉強の計画が続かないときは、課題量と曜日ごとの時間が合っているかを確かめます。教材・終了条件・予定と実績を書き込める無料の週間プランナーと、具体的な修正例を用意しました。登録せずに保存・再読込・印刷できます。
 
@@ -253,10 +253,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
-- [冬休みの勉強計画の立て方](https://kurodaschool.jp/study-guides/winter-break-study-plan/)（計画）
-- [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・計画）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・計画）
+- [MARCH対策の塾の選び方](https://kurodaschool.jp/study-guides/march-juku-choosing/)（東大・計画）
+- [東大卒の塾長が教える浪人生の勉強計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（東大・計画）
 
 ## 関連する専門対策ページ
 

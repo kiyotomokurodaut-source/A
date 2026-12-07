@@ -1,13 +1,13 @@
 ---
-title: "受験コーチング塾の選び方｜管理の強さと面談頻度で見る｜黒田塾"
+title: "受験コーチング塾の選び方｜東大卒の塾長が教える見極め方"
 url: "https://kurodaschool.jp/study-guides/coaching-juku-erabikata/"
 description: "受験コーチング塾を選ぶときは、宣伝文句ではなく「何をどこまで管理するか」「面談の頻度と担当」「料金の内訳」で比べます。コーチング塾の仕組み、選び方の観点、契約前の確認リストを整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 受験コーチング塾の選び方は、「管理の中身」で決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
 
 受験コーチング塾は、授業をする代わりに、学習計画・進捗の確認・勉強法の修正を担う形式の塾です。ただ、塾ごとに「管理」の中身は大きく違い、週の計画を教材名まで具体化するところもあれば、声かけと進捗報告だけのところもあります。「コーチング」という言葉だけでは比べられないため、この記事では、仕組みの違いと、選ぶときの観点、契約前に確認したい項目を整理します。
 
@@ -131,10 +131,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
 
 ## 関連する学習ガイド
 

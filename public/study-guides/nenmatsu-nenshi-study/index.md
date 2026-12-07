@@ -2,12 +2,12 @@
 title: "年末年始の勉強計画｜帰省と両立する進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/nenmatsu-nenshi-study/"
 description: "年末年始の勉強計画の立て方を整理します。帰省や家族の予定で崩れやすい時期に、最低限続ける学習の決め方、まとまった時間の使い方、年明けの立て直し方まで、無理なく続く計画の作り方をまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 年末年始の勉強は「毎日少しでも続ける仕組み」を先に作る
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 年末年始は、帰省や家族の行事、生活リズムの変化で、勉強の計画が最も崩れやすい時期です。「年末年始に一気に進める」と意気込んで大きな計画を立て、崩れて自己嫌悪で年を明ける受験生は少なくありません。この時期の計画は、量の最大化ではなく「崩れても戻れる設計」にすることが目的です。
 
@@ -142,9 +142,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
-- [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（計画）
 
 ## 関連する専門対策ページ
 

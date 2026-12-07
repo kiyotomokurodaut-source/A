@@ -2,13 +2,13 @@
 title: "中学受験の塾の費用｜内訳と総額の出し方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/"
 description: "中学受験の塾の費用を、文部科学省の学習塾費の平均、月謝・講習会費・教材費・模試代・受験料の内訳、学年別の増え方、年収との向き合い方、払えないときの選択肢から整理します。総額を1枚で出す計算例と、黒田塾の5プランも掲載。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の塾の費用。
 月謝の前に、6年間の総額を出す。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 中学受験の塾の費用は、月謝だけでは分かりません。4教科の授業料に加えて、春・夏・冬の講習会費、教材費、模試代、志望校別の講座、受験料、入学金と授業料が重なります。学年が上がるほど支出は増えるため、小4の月謝を12倍した額では足りません。
 
@@ -234,9 +234,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験・塾選び）
-- [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験・塾選び）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験・塾選び）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験・塾選び）
-- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
+- [中学受験に個別指導は必要か](https://kurodaschool.jp/study-guides/chugaku-kobetsu-hitsuyo/)（中学受験・塾選び）
 
 ## このページの作成者
 

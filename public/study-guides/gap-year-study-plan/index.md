@@ -1,13 +1,13 @@
 ---
-title: "浪人生の勉強計画｜1日を埋めずに合格点から逆算する方法｜黒田塾"
+title: "東大卒の塾長が教える浪人生の勉強計画｜合格点から逆算"
 url: "https://kurodaschool.jp/study-guides/gap-year-study-plan/"
 description: "浪人生の勉強計画を、朝から夜まで埋める時間割ではなく、週ごとに成果を判定できる形へ変える方法を解説。復習日・過去問・基礎反復を両立させる設計例を示します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 浪人生の勉強計画は、長い勉強時間より「判定できる週」を作る
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年12月1日
 
 浪人すると自由時間が増える一方、区切りは減ります。予定表を朝から夜まで埋めると、遅れた瞬間に全体が崩れます。時間ではなく、週末に「何が改善したか判定できる」計画を作ります。
 
@@ -165,10 +165,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
-- [冬休みの勉強計画の立て方](https://kurodaschool.jp/study-guides/winter-break-study-plan/)（計画）
-- [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・計画）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・計画）
+- [東大卒の塾長が教える模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（東大・模試）
+- [MARCH対策の塾の選び方](https://kurodaschool.jp/study-guides/march-juku-choosing/)（東大・計画）
 
 ## 関連する専門対策ページ
 

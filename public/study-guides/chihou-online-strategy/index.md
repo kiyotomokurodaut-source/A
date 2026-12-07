@@ -2,12 +2,12 @@
 title: "地方から東大・京大・早慶を目指すオンライン学習戦略｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chihou-online-strategy/"
 description: "地方から東大・京大・早慶を目指すとき、差が出やすいのは受験情報・答案添削の機会・過去問演習のペース管理です。その差をオンラインでどう埋めるか、週次運用例、保護者が進捗と費用を確かめる方法、国公立二次の記述添削の体制までを整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 地方から東大・京大・早慶へ。差が出るのは、情報・添削・ペース管理。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 地方から東大・京大・早慶を目指すとき、授業の質だけを比べても差は埋まりません。実際に差が出やすいのは、志望校の情報をどう読むか、書いた答案を誰がどの頻度で見るか、過去問をどの順番とペースで重ねるか、という3点です。この3点は、住んでいる場所ではなく、週の組み方で変えられます。この記事では、地方と都市部で差が出やすい場面を整理したうえで、オンラインでどう埋めるか、週次の運用例、保護者の方が進捗と費用を確かめる方法、国公立二次の記述添削の体制までを順にまとめます。
 
@@ -234,17 +234,14 @@ LINEで無料相談・登録1分
 
 まず決めるのは、教材を増やすことではありません。志望校の配点と、いま書いた答案1通を並べ、次に直す一点を決めることです。答案がまだ無い場合は、使う予定の過去問1題で構いません。45分の無料相談で、情報・添削・ペース管理のどこから整えるかを一緒に決めます。
 
-オンライン塾のデメリットと、向かない子の特徴・始める前に確かめる5つは「 [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)」にまとめています。
-
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大学受験で親ができること](https://kurodaschool.jp/study-guides/parents-university-exam/)（保護者・大学受験）
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題の書き方](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（過去問）
-- [オンライン個別指導の料金](https://kurodaschool.jp/study-guides/online-tutoring-fees/)（料金）
-- [慶應経済A方式の対策](https://kurodaschool.jp/study-guides/keio-keizai-a/)
+- [オンライン個別指導の追加費用](https://kurodaschool.jp/study-guides/online-tutoring-fees/)（料金）
 
 ## 地方から難関大を目指す計画を、いまの答案から組み直す。
 

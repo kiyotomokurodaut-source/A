@@ -2,12 +2,12 @@
 title: "中3から高校受験は間に合うか｜残り期間の組み直し方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-maniawanai/"
 description: "中3から高校受験の勉強を始める場合に、間に合うかを「現在地と志望校の差」で判断する方法、内申と当日点の配分の確認、範囲の絞り方、月別の進め方を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中3から間に合うかは、時期ではなく差の大きさで決まる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 「中3から始めて間に合いますか」という質問に、時期だけでは答えられません。決めるのは、現在地と志望校の水準の差の大きさと、内申の状況です。差が小さければ中3の夏からでも十分に届きますし、差が大きい場合は志望校の組み直しを含めた判断が必要です。この記事では、判断の手順と残り期間の組み立て方を整理します。
 
@@ -112,16 +112,14 @@ LINEで無料相談・登録1分
 
 引退までの期間は、学校の勉強と苦手の土台に絞り、引退後に演習量を上げる設計にします。両立の前提は、やる範囲を絞ることです。
 
-高校受験の模試でE判定が出た場合に、内申と当日点のどちらに差があるかを確かめる手順は「 [高校受験の模試でE判定が出たとき](https://kurodaschool.jp/study-guides/koukou-e-hantei/)」にまとめています。
-
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)
-- [高3の秋から大学受験は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-maniau/)
-- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
-- [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)
+- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
+- [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)（）
+- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
+- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)（）
 
 ## 関連する学習ガイド
 

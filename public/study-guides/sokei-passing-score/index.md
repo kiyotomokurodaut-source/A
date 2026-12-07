@@ -2,12 +2,12 @@
 title: "早慶の合格最低点の見方｜得点調整後の数字の読み方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/sokei-passing-score/"
 description: "早稲田・慶應の合格最低点は大学・学部で公表の形が違い、得点調整後の数字です。素点との違い、学部同士を単純比較できない理由、過去問演習での目標の置き方を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早慶の合格最低点は、公表の形と得点調整を分けて読む
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 早慶の合格最低点は、大学と学部で公表の形がばらばらです。得点調整後の数字を公表する学部、合格者平均を併記する学部、そもそも公表しない学部もあります。数字だけを拾って「何割必要か」と一律に読むと、目標を誤ります。この記事では、早慶の公表値の読み方と、演習での目標の置き方を整理します。
 
@@ -111,10 +111,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
-- [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)
-- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
+- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
+- [大学受験の参考書の選び方と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)（）
 
 ## 関連する学習ガイド
 

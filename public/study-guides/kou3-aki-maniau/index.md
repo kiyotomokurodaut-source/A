@@ -2,13 +2,13 @@
 title: "高3の秋から間に合うか｜9〜11月の判断基準｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kou3-aki-maniau/"
 description: "高3の秋（9〜11月）から成績を上げられるかを、模試の見方、科目別の伸びしろ、共通テストと二次の配分、過去問の始め方、志望校を下げる判断、浪人の準備から整理します。判定ではなく失点の種類で決める手順をまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高3の秋から、間に合うか。
 判定ではなく、失点の種類で決める。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 高3の秋になると、模試の判定が気になります。ただ、判定は合否の予測であって、次に何をやるかは教えてくれません。9〜11月にやるべきことを決めるには、判定より答案の中身を見るほうが役に立ちます。
 
@@ -219,10 +219,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（模試）
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
 - [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（模試）
-- [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
-- [模試の結果の見方](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)（模試）
+- [模試の結果が悪いときの親の関わり方](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
 
 ## このページの作成者
 

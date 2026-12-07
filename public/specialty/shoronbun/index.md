@@ -1,8 +1,8 @@
 ---
-title: "小論文の専門対策｜構成と添削の個別指導｜黒田塾"
+title: "小論文に強い黒田塾｜構成と添削の専門対策"
 url: "https://kurodaschool.jp/specialty/shoronbun/"
-description: "小論文対策は、文章の型と、志望分野の材料の両方を積むことが中心です。課題文型・資料型・テーマ型それぞれの構成と添削を繰り返し、東大卒講師が個別に仕上げます。"
-updated: "2026-11-29"
+description: "小論文の専門対策なら黒田塾。文章の型と志望分野の材料の両方を積み、課題文型・資料型・テーマ型それぞれの構成と添削を繰り返して、東大卒講師が個別に仕上げます。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 小論文専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の小論文専門対策は、志望大学・学部の出題形式と、実際に書いた小論文を並べることから始まります。東京大学教育学部を卒業した黒田清友が、構成の指導から添削、志望分野の材料の整理までを直接担当する個別指導です。総合型選抜・学校推薦型・一般選抜の後期など、選抜ごとの形式にも対応します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -177,8 +177,7 @@ LINEで無料相談・登録1分
 このページの内容と関係の深い記事です。登録なしで読めます。
 
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)
-- [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+- [面接対策に強い黒田塾](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

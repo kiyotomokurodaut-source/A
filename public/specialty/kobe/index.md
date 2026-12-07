@@ -2,13 +2,13 @@
 title: "神戸大学に強い黒田塾｜神戸大受験の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/kobe/"
 description: "神戸大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、2027年度の共通テストと2次の配点、経済・経営の選抜方式に合わせた計画と記述添削を行います。入塾金なし・費用は月額のみ。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 神戸大学専門対策。
 2027年度の配点から、文系5学部の2次を設計する。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 神戸大学の一般選抜は、11学部のほとんどが前期日程と後期日程の2回で実施されます。2027年度の入学者選抜要項では、前期日程の募集人員が計1,922人、後期日程が計412人です。文系5学部でも、文学部は共通テスト450点・個別350点、法学部は475点・375点、経済学部と経営学部は選抜方式が分かれるなど、同じ「文系」でも設計が違います。このページでは、公式の入学者選抜要項と募集人員のページで確認できる募集人員・配点・日程・試験時間を転記し、答案で何を見るか、国語・数学・英語・小論文の添削ガイドとどうつなぐか、学校・予備校との併用3型までを整理します。配点は年度で変わるため、出願前には必ず募集要項の表で確認してください。
 
@@ -416,10 +416,8 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
-- [大阪府の大学受験対策](https://kurodaschool.jp/specialty/osaka-fu/)
-- [関西大学の専門対策](https://kurodaschool.jp/specialty/kansai/)
-- [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [立命館大学に強い黒田塾](https://kurodaschool.jp/specialty/ritsumeikan/)
+- [関西学院大学に強い黒田塾](https://kurodaschool.jp/specialty/kwansei-gakuin/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

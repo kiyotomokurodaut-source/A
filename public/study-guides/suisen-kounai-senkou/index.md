@@ -2,12 +2,12 @@
 title: "指定校推薦の校内選考｜基準・時期と通らないとき｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/suisen-kounai-senkou/"
 description: "指定校推薦の校内選考で見られる項目と重み、6〜9月の流れ、通らないときの切り替え先を整理します。評定平均の順位が基本で、同点なら欠席日数・課外活動・面接・志望理由で差がつきます。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 指定校推薦の校内選考は、学校の中の選考。基準と時期を先に知る。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 指定校推薦は、大学に願書を出す前に、高校の中の校内選考を通る必要があります。ここで見られる項目と時期を知らないまま対策を始めると、評定は足りているのに書類と面接で差がつく、ということが起きます。この記事では、校内選考で見られる項目、6〜9月の流れ、通らなかったときの切り替え先を整理します。
 
@@ -187,7 +187,7 @@ LINEで無料相談・登録1分
 - [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（評定）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願・不合格）
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（志望理由書）
-- [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（面接）
+- [面接対策に強い黒田塾](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（面接）
 
 ## 関連する専門対策
 

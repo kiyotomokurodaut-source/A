@@ -2,12 +2,12 @@
 title: "夏休みの勉強計画｜夏期講習の選び方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/summer-break-study-plan/"
 description: "夏休みの勉強計画の立て方を、目標設定・科目配分・週単位の進め方・夏期講習の選び方まで整理します。高3・高2が夏にやるべきことと、計画が崩れたときの立て直し方を解説します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 夏休みの勉強計画は「量」ではなく「終わらせる順番」で決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 夏休みは長い分、「たくさんやらなければ」という焦りで計画が膨らみ、結局どれも中途半端になりがちです。夏に成果が出る受験生は、やることを増やした人ではなく、終わらせる順番を決めて1冊・1単元ずつ仕上げた人です。この記事では、夏休みの計画の立て方と、夏期講習の選び方を整理します。
 
@@ -143,9 +143,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
-- [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
+- [冬期講習でやるべきこと](https://kurodaschool.jp/study-guides/touki-koshu-yarubeki/)（講習）
 
 ## 関連する専門対策ページ
 

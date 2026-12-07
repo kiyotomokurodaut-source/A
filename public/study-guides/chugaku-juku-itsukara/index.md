@@ -2,13 +2,13 @@
 title: "中学受験の塾はいつから｜小4・小5・小6の判断｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/"
 description: "中学受験の塾を始める時期を、小1〜小3・小4・小5・小6に分けて整理します。大手進学塾の開始時期、小4から始める場合の宿題量、小6からでも間に合う範囲、塾のタイプの選び方、費用の考え方までまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の塾はいつから？
 小4・小5・小6で、始め方は変わる。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 中学受験の塾は、一般に小学4年生の2月（新小4）から、4教科のカリキュラムが始まります。ただし、すべての家庭がその時期に始める必要はありません。小5からでも、小6からでも、始め方と優先順位を変えれば間に合う範囲があります。
 
@@ -217,9 +217,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験・塾選び）
-- [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験・塾選び）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験・塾選び）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験・塾選び）
-- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
+- [中学受験に個別指導は必要か](https://kurodaschool.jp/study-guides/chugaku-kobetsu-hitsuyo/)（中学受験・塾選び）
 
 ## このページの作成者
 

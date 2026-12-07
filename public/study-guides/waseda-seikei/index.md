@@ -1,13 +1,13 @@
 ---
-title: "早稲田政経の対策｜数学必須と総合問題への備え方｜黒田塾"
+title: "早稲田政経に強い黒田塾｜数学必須と総合問題の対策"
 url: "https://kurodaschool.jp/study-guides/waseda-seikei/"
 description: "早稲田大学政治経済学部の対策を整理します。共通テストと独自試験の組み合わせ、数学が必須であることの影響、総合問題の性格と備え方、計画の立て方です。要項の確認が前提です。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田政経の対策は、数学必須と総合問題を前提に組む
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 早稲田大学政治経済学部は、大学入学共通テストと学部独自試験を組み合わせる方式を取っており、数学が必須であることが大きな特徴です。文系学部の中でも設計が特殊で、他学部の対策の延長では対応できません。この記事では、入試の構造、数学必須の影響、総合問題への備え方を整理します。詳細は募集要項で確認してください。
 
@@ -106,10 +106,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 - [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
-- [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
-- [ベクトルが苦手・わからない原因と克服法](https://kurodaschool.jp/study-guides/math-vector/)（数学）
+- [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
+- [ベクトルが苦手な人の克服法](https://kurodaschool.jp/study-guides/math-vector/)（数学）
 
 ## 関連する学習ガイド
 

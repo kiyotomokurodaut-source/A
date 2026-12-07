@@ -2,13 +2,13 @@
 title: "同志社大学に強い黒田塾｜同志社受験の個別指導"
 url: "https://kurodaschool.jp/specialty/doshisha/"
 description: "同志社大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、全学部日程と学部個別日程の配点に合わせた計画と添削を行います。入塾金なし・費用は月額のみ。45分の無料相談あり。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 同志社大学の専門対策。
 全学部日程と学部個別日程の配点から、英語80点の基準まで。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 同志社大学の2027年度一般選抜は、全学部日程（理系2月4日・文系2月5日）と学部個別日程（2月6日〜10日）の2つです。全学部日程は全国17会場で同一時間・同一問題、学部個別日程は11会場で、学部ごとに試験日が分かれます。どちらの日程か、文系型か理系型かで、3教科の配点と総点が変わります。
 
@@ -217,10 +217,10 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)
-- [関西学院大学の専門対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)
-- [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
-- [神戸大学の専門対策](https://kurodaschool.jp/specialty/kobe/)
+- [立命館大学に強い黒田塾](https://kurodaschool.jp/specialty/ritsumeikan/)
+- [関西学院大学に強い黒田塾](https://kurodaschool.jp/specialty/kwansei-gakuin/)
+- [京都大学に強い黒田塾](https://kurodaschool.jp/specialty/kyodai/)
+- [神戸大学に強い黒田塾](https://kurodaschool.jp/specialty/kobe/)
 
 ## このページの著者
 

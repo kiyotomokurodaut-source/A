@@ -1,13 +1,13 @@
 ---
-title: "京大対策の塾の選び方｜比べる5つの項目｜黒田塾"
+title: "京大対策の塾の選び方｜東大卒の塾長が教える判断基準｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyodai-juku-choosing/"
 description: "京都大学対策の塾をどう選ぶかを、記述中心の二次試験への対応、答案添削の細かさ、共通テストとの配分、授業形態、料金の5項目で整理します。体験授業での確認点もまとめます。"
-updated: "2026-12-02"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大対策の塾は、記述答案をどこまで細かく見るかで選ぶ
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
 
 京大の二次試験は記述が中心で、答えに至る過程まで採点の対象になります。解説を聞いて分かったつもりになるだけでは得点につながりにくく、答案を書いて直す回数が結果を左右します。この記事では、京大対策の塾を比べるときの項目と、体験授業で確かめることを整理します。
 
@@ -118,10 +118,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（記述）
-- [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述）
-- [旧帝大とは？7大学の一覧と入試の共通点・目指し方](https://kurodaschool.jp/study-guides/kyutei-towa/)（記述）
-- [京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（記述）
+- [東大卒の塾長が教える京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（記述・東大）
+- [東大卒の塾長が教える京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)（記述・東大）
+- [数学の記述添削なら黒田塾](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述・東大）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
 
 ## 関連する学習ガイド
 

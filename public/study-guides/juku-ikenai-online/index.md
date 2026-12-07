@@ -201,7 +201,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾なし独学の進め方と限界](https://kurodaschool.jp/study-guides/dokugaku-susumekata/)（塾なし）
 - [高校受験のオンライン塾の選び方](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)（オンライン）
 - [塾が合わない子のタイプ別の合わせ方](https://kurodaschool.jp/study-guides/juku-awanai-ko/)（塾選び）
-- [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（通信制）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（通信制）
 
 ## このページの作成者
 

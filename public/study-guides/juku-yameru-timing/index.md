@@ -2,13 +2,13 @@
 title: "塾を辞めるタイミング｜判断の3軸と学年別の区切り｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-yameru-timing/"
 description: "塾を辞めるタイミングを、目的・成果の見え方・費用の3軸と、学年別の区切りから整理します。辞める前に試す3つ、親が辞めさせたい場合の進め方、辞めた後の選択肢までまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾を辞めるタイミング。
 学期の区切りより、3つのサインで決める。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：辞めるタイミングは「学期の区切り」ではなく、目的が言えない・答案が返らない・費用に見合う変化がない、の3つのサインで決めます。サインが出ても、面談・曜日や科目の変更・家庭学習の再設計を先に試し、それでも変わらないときに辞めるのが、成績を落とさない順番です。
 
@@ -257,9 +257,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## 続けるか変えるかを、事実から決める。
 

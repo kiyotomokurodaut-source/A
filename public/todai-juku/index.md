@@ -2,7 +2,7 @@
 title: "東大に強い黒田塾｜東大合格実績多数の個別指導"
 url: "https://kurodaschool.jp/todai-juku/"
 description: "東大対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、科目の時間配分・過去問の回し方・答案添削を一貫して設計します。入塾金なし・費用は月額のみ。45分の無料相談あり。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大塾。
@@ -10,7 +10,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 東大対策で必要なのは「難しい授業をたくさん受けること」だけではありません。共通テストと二次試験、複数科目、記述答案、過去問の復習を一つの計画にまとめる必要があります。黒田塾では、東京大学文科二類に現役合格し教育学部を卒業した黒田清友が、東大受験の学習計画と個別指導を直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜更新日：2026年12月1日
 
 **このページの要点**
 
@@ -328,9 +328,8 @@ LINEで無料相談・登録1分
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)
-- [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)
+- [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)
 
 ## 東大英語を、失点原因ごとに対策する
 

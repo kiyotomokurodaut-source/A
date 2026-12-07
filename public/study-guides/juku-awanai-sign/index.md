@@ -2,13 +2,13 @@
 title: "塾が合わないサイン｜学年別の現れ方と見極め｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-awanai-sign/"
 description: "塾が合わないサインを、行く前の様子・授業の話・答案・目的の4つから整理します。学年別の現れ方、相性の3つの層、親がやりがちな逆効果、見極めの期間までまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾が合わないサイン。
 見るのは、成績より前の4つ。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：塾が合わないサインは、行く前に嫌がる・授業の話をしない・答案が返らない・目的を言えないの4つです。1〜2個なら条件の変更で改善し、3〜4個が1か月続くなら転塾や辞める判断に進みます。見極めの期間は、条件変更から2〜4週間が目安です。
 
@@ -269,9 +269,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## 合わない原因を、相性と設計に分ける。
 

@@ -2,12 +2,12 @@
 title: "高1の冬休みの勉強法｜基礎固めと習慣づくり｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/winter-kou1/"
 description: "高1の冬休みの勉強法を整理します。英語・数学の基礎の穴埋めの進め方、1日の学習リズムの作り方、部活との両立、冬期講習の使い方と、年明け・高2へつなげる準備までをまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高1の冬休みは「先取り」より、基礎の穴を埋めて習慣を作る期間
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 高1の冬休みは、受験までまだ時間がある分、「何をすればいいか分からない」「周りは先取りをしているらしい」と迷いやすい時期です。学校の授業が止まる2週間前後は、受験勉強を始める期間というより、1学期・2学期で積み残した基礎の穴を埋め、毎日の学習リズムを作り直すための期間と捉えてください。
 
@@ -142,9 +142,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [新高3の春休みの勉強法](https://kurodaschool.jp/study-guides/spring-break-shin-kou3/)（計画・習慣）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
-- [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（計画）
 
 ## 関連するガイドと専門対策ページ
 

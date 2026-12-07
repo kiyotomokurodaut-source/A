@@ -2,12 +2,12 @@
 title: "今から受験勉強を始めても間に合うか｜学年別の始め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/ima-kara-maniau/"
 description: "今から受験勉強を始めても間に合うかを、残り時間と科目数から考えます。高2・高3・夏以降の時期別に最初にやる3つ、直前期に過去問から入る進め方、間に合わなくなる典型例を整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 今から受験勉強を始めても間に合うかは、残り時間と科目数で決まる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年12月1日
 
 受験勉強を始めるのが遅いと感じると、どの教材から手をつければいいか分からなくなり、教材を揃えるところで時間を使いがちです。間に合うかどうかは、残り時間と必要な科目数の組み合わせで決まります。この記事では、時期別に最初にやる3つと、直前期の入り方、間に合わなくなる典型例を整理します。
 
@@ -155,8 +155,8 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [浪人生の勉強計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（計画）
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
+- [東大卒の塾長が教える浪人生の勉強計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
 - [夏休みの勉強計画](https://kurodaschool.jp/study-guides/summer-break-study-plan/)（計画）
 - [新高3の春休みの勉強法](https://kurodaschool.jp/study-guides/spring-break-shin-kou3/)（計画）
 

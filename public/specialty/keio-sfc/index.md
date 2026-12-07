@@ -2,7 +2,7 @@
 title: "慶應義塾大学SFCの大学受験対策｜小論文と英語・数学｜黒田塾"
 url: "https://kurodaschool.jp/specialty/keio-sfc/"
 description: "慶應義塾大学SFC（総合政策学部・環境情報学部）を目指す受験生向けに、小論文を軸にした対策と、英語・数学の選択の考え方をまとめました。東大卒講師がオンラインで計画から指導まで直接担当します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應義塾大学SFCの専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾のSFC対策は、募集要項で科目と方式を確認し、英語または数学と小論文の配分を合計点から設計することから始まります。方式によって科目は異なるため未検証の配点は扱わず、確認と組み立て方を中心にまとめます。代表の黒田清友が最初から最後まで一人で担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -195,8 +195,8 @@ SFCの数学は、数学Ⅲまで必要ですか？
 
 - [慶應義塾大学の小論文対策](https://kurodaschool.jp/specialty/keio-shoronbun/)
 - [慶應義塾大学文学部の大学受験対策](https://kurodaschool.jp/specialty/keio-bungaku/)
-- [慶應義塾大学法学部の大学受験対策](https://kurodaschool.jp/specialty/keio-hogaku/)
 - [慶應義塾大学経済学部の大学受験対策](https://kurodaschool.jp/specialty/keio-keizai/)
+- [慶應義塾大学商学部の大学受験対策](https://kurodaschool.jp/specialty/keio-shogaku/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

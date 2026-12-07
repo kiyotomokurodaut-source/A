@@ -2,12 +2,12 @@
 title: "共通テスト英語の時間配分｜80分の大問別目安と足りない原因｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-english-time/"
 description: "共通テスト英語の時間配分を、大問別の目標時刻と80分の目安から整理。時間が足りない・余る・おかしいと感じたときの原因の分け方と見直しの使い方を、自作3問と復習シートつきで示します。"
-updated: "2026-12-06"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト英語で時間が足りないとき：80分の配分を先に決め、止まる作業を分ける
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年12月6日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年12月1日
 
 「最後まで読み終わらない」を、単語・一文の理解・情報の探し方・選択肢の判断・時間配分に分けて確認します。時間を追加すると解けるのか、追加しても分からないのかで、次の練習は変わります。このページでは短い自作問題と時間記録で、復習する作業を具体化します。
 
@@ -254,10 +254,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語・計画）
-- [東大英語対策の全体像](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・計画）
-- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
-- [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
+- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
+- [東大卒の塾長が教える東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語）
+- [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語）
+- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト・計画）
 
 ## 関連する専門対策ページ
 

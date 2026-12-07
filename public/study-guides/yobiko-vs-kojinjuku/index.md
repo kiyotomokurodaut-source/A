@@ -1,13 +1,13 @@
 ---
-title: "大手予備校と個人塾の違い｜大学受験の選び方｜黒田塾"
+title: "大手予備校と個人塾の違い｜東大卒の塾長が教える選び方"
 url: "https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/"
 description: "大手予備校と個人塾の違いを、授業の形式・質問や添削の届きやすさ・計画管理・費用・向いている受験生のタイプから比較します。どちらが良いかではなく、自分の不足に合う選び方を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大手予備校と個人塾の違いは「規模」ではなく「不足を埋める形」
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 「大手予備校と個人塾、どちらがいいのですか」という相談は多くあります。答えは受験生の現在の不足によって変わります。授業を受ける場が不足しているのか、自分の答案を見てもらう場が不足しているのか、計画と実行の管理が不足しているのかで、選ぶべき形は違います。この記事では、両者の違いを項目ごとに比較します。
 
@@ -152,10 +152,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・塾選び）
 
 ## 関連する専門対策ページ
 

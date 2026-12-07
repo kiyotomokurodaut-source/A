@@ -2,7 +2,7 @@
 title: "立教大学に強い黒田塾｜立教受験の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/rikkyo/"
 description: "立教大学対策なら黒田塾。学部と入試方式ごとに異なる科目と形式を確認し、英語を軸に合計点から科目配分を設計する計画を、東大卒講師が答案の確認から個別に指導するオンライン個別指導です。入塾金なし・費用は月額のみ。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 立教大学専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の立教大学専門対策は、志望校の出題形式と現在の答案を並べ、現代文・古文・漢文のどこで失点しているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、読解の手順の確認から記述答案の添削までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -213,8 +213,7 @@ MARCHの他大学との併願も相談できますか？
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)
-- [MARCHの英語対策](https://kurodaschool.jp/specialty/march-eigo/)
+- [MARCH英語に強い黒田塾](https://kurodaschool.jp/specialty/march-eigo/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

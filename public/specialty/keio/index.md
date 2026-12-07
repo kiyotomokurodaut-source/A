@@ -2,7 +2,7 @@
 title: "慶應に強い黒田塾｜慶應合格実績多数の個別指導"
 url: "https://kurodaschool.jp/specialty/keio/"
 description: "慶應対策なら黒田塾。慶應義塾大学の小論文と答案添削をオンライン個別指導で行います。文学部・法学部の小論文は100点、SFCは200点と比重が大きいため、学部別の配点と科目から計画を組みます。入塾金なし・費用は月額のみ。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の慶應専門対策は、志望学部の出題に合わせ、英語と小論文を軸に計画を組み立てる個別指導です。東京大学教育学部を卒業した黒田清友が、小論文の添削から学習計画の管理までを直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -266,9 +266,7 @@ SFC（総合政策学部・環境情報学部）の対策もできますか？
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
-- [共通テスト英語の長文が読めない](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+- [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 
 ## 慶應義塾大学の総合型選抜（FIT入試・自主応募制・SFCのAO）
 

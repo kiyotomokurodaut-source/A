@@ -2,13 +2,13 @@
 title: "関関同立に強い黒田塾｜4大学の専門対策と個別指導"
 url: "https://kurodaschool.jp/specialty/kankandoritsu/"
 description: "関関同立対策なら黒田塾。同志社・立命館・関西学院・関西大学は、配点も日程も英語の条件も大学ごとに大きく異なります。4大学の配点と日程を並べて第一志望から逆算し、東大卒の代表が個別指導で専門対策を行います。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立の専門対策。
 4大学の配点と日程を並べ、第一志望から逆算する。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 関関同立（同志社大学・立命館大学・関西学院大学・関西大学）は、「関西の難関私大」と一括りに語られますが、2027年度の一般選抜は配点も日程も方式も大学ごとに違います。文系3教科の総点は、立命館大学の全学統一方式が320点、同志社大学と関西大学の3教科型が450〜500点、関西学院大学の学部個別日程が600点です。英語1科目の配点も、100点から300点まで開きます。
 
@@ -423,10 +423,10 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
-- [神戸大学の専門対策](https://kurodaschool.jp/specialty/kobe/)
-- [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
-- [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
+- [京都大学に強い黒田塾](https://kurodaschool.jp/specialty/kyodai/)
+- [神戸大学に強い黒田塾](https://kurodaschool.jp/specialty/kobe/)
+- [大阪大学に強い黒田塾](https://kurodaschool.jp/specialty/osaka/)
+- [京都府の大学受験オンライン塾](https://kurodaschool.jp/specialty/kyoto/)
 
 ## このページの著者
 

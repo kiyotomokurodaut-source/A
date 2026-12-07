@@ -1,8 +1,8 @@
 ---
-title: "通信制高校生の大学受験対策｜レポートと受験勉強の両立｜黒田塾"
+title: "通信制高校生に強い黒田塾｜大学受験とレポートの両立"
 url: "https://kurodaschool.jp/specialty/tsushin-kou/"
-description: "通信制高校から大学受験を目指す人向けに、レポート提出・スクーリング・単位認定試験と受験勉強を同じ年間カレンダーで設計する方法をまとめました。通塾不要の完全オンラインで、出願資格の確認から答案添削まで担当します。"
-updated: "2026-12-05"
+description: "通信制高校生の大学受験対策なら黒田塾。レポート提出・スクーリング・単位認定試験と受験勉強を同じ年間カレンダーで設計します。通塾不要の完全オンラインで、出願資格の確認から答案添削まで担当します。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 通信制高校から大学受験。
@@ -219,9 +219,8 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [宅浪の大学受験対策](https://kurodaschool.jp/specialty/takuro/)
-- [中高一貫校生の大学受験対策](https://kurodaschool.jp/specialty/chukou-ikkan/)
-- [高1・高2の大学受験対策](https://kurodaschool.jp/specialty/kou1-kou2/)
+- [宅浪に強い黒田塾](https://kurodaschool.jp/specialty/takuro/)
+- [中高一貫校生に強い黒田塾](https://kurodaschool.jp/specialty/chukou-ikkan/)
 - [高3の1年間スケジュール](https://kurodaschool.jp/specialty/kou3-schedule/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

@@ -2,12 +2,12 @@
 title: "補習塾とは｜進学塾との違い・向いている子・選び方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/hoshu-juku/"
 description: "補習塾は、学校の授業に付いていける状態に戻すための塾です。進学塾・予備校・学校の補習との違い、補習が向いている子の特徴、定期テスト対策とのつなげ方、費用の考え方を整理します。"
-updated: "2026-12-02"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 補習塾とは：学校の授業に「戻れる」状態を作る塾
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
 
 「塾に通っているのに学校の授業が分からない」「受験対策の前に、学校の内容が止まっている」——この状態で探されるのが補習塾です。補習塾の目的は、受験の先取りではなく、学校の授業に付いていける状態に戻すことにあります。この記事では、進学塾・予備校・学校の補習授業との違い、補習が向いている子の特徴、定期テスト対策とのつなげ方を整理します。
 
@@ -130,9 +130,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## 関連する学習ガイド
 

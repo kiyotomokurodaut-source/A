@@ -1,13 +1,13 @@
 ---
-title: "東大英語の対策｜大問別の解き方・解く順番・時期別の勉強法｜黒田塾"
+title: "東大卒の塾長が教える東大英語の対策｜大問別の解き方と勉強法"
 url: "https://kurodaschool.jp/study-guides/todai-english-strategy/"
 description: "東大英語（120分・120点、うち聞き取り30分）の対策を大問ごとに整理。要約・自由英作文・和文英訳・リスニング・誤り指摘・和訳・長文の解き方、序盤で崩れない解く順番、高2から直前期までの勉強法をまとめます。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大英語の対策：大問ごとの解き方・解く順番・時期別の勉強法
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年12月1日
 
 東大英語は試験時間120分・配点120点で、そのうち約30分は試験の途中で放送される聞き取り（リスニング）です。要約、読解、自由英作文、和文英訳、リスニング、誤り指摘、英文和訳、長文読解と、性質の違う作業が5つの大問に詰め込まれています。対策は「大問ごとに何を練習するか」と「120分の中でどの順に解くか」を分けて考えると、伸ばす場所がはっきりします。この記事では、大問ごとの解き方、序盤で崩れない解く順番、高2から直前期までの進め方、過去問を次の1週間につなげる復習を、黒田塾で東大英語の答案を見てきた経験から整理します。
 
@@ -256,10 +256,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共テ英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)（英語・計画）
-- [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・計画）
-- [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)（英語）
-- [共通テスト英語の長文が読めない](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)（英語）
+- [東大卒の塾長が教える京大英語の対策](https://kurodaschool.jp/study-guides/kyodai-english/)（英語・東大）
+- [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)（英語・東大）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
 
 ## 関連する専門対策ページ
 

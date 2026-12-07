@@ -1,8 +1,8 @@
 ---
-title: "再受験・社会人の大学受験専門対策｜働きながら進める個別指導｜黒田塾"
+title: "再受験・社会人に強い黒田塾｜働きながら進める個別指導"
 url: "https://kurodaschool.jp/specialty/saijuken/"
-description: "再受験・社会人の大学受験は、限られた学習時間の配分と、ブランクのある科目の立て直し順序が要です。オンラインと面談で計画を管理し、東大卒講師が一人で担当する個別指導で、生活と両立する進め方を設計します。"
-updated: "2026-11-29"
+description: "再受験・社会人の大学受験対策なら黒田塾。限られた学習時間の配分と、ブランクのある科目の立て直し順序を設計し、東大卒講師が一人で担当する個別指導で生活と両立する進め方を作ります。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 再受験・社会人の専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の再受験・社会人対策は、使える学習時間と現在の答案をもとに、科目ごとの立て直し順序を決めることから始まります。東京大学教育学部を卒業した黒田清友が、学習計画の設計から記述答案の添削までを直接担当する個別指導です。授業・面談はオンラインに対応し、仕事のある平日夜や週末の時間帯も相談できます。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -147,10 +147,10 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [仮面浪人・在学中の再受験](https://kurodaschool.jp/specialty/kamen-ronin/)
-- [二次試験・記述対策](https://kurodaschool.jp/specialty/nijishiken/)
-- [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)
-- [医学部受験の分担型対策](https://kurodaschool.jp/specialty/igakubu-buntan/)
+- [仮面浪人に強い黒田塾](https://kurodaschool.jp/specialty/kamen-ronin/)
+- [記述・二次試験に強い黒田塾](https://kurodaschool.jp/specialty/nijishiken/)
+- [国公立大学に強い黒田塾](https://kurodaschool.jp/specialty/kokkouritsu/)
+- [医学部受験に強い黒田塾](https://kurodaschool.jp/specialty/igakubu-buntan/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

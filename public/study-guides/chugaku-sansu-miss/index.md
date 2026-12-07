@@ -2,12 +2,12 @@
 title: "中学受験の算数の計算ミスと単元のつまずきを減らす方法｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-sansu-miss/"
 description: "中学受験の算数で計算ミスが多い、図形や速さで手が止まる。ミスとつまずきは原因が違い、直し方も違います。ミスの種類の分け方、単元ごとの戻り方、家庭で回せる確認の手順を整理します。"
-updated: "2026-11-30"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 算数の計算ミスと単元のつまずきは、原因を分けると減らせる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年11月30日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月1日
 
 「分かっているのに計算ミスで落とす」「図形や速さになると急に解けなくなる」。中学受験の算数で多いこの2つは、同じ『算数ができない』に見えて原因が違います。計算ミスは手順と確認の問題、単元のつまずきは前提の抜けの問題です。分けて対処すれば、どちらも減らせます。この記事では、ミスの種類の分け方、つまずきやすい単元ごとの戻り方、家庭で回せる確認の手順を整理します。
 
@@ -128,10 +128,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
-- [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験）
-- [中学受験は小5からで間に合うか](https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/)（中学受験）
 
 ## 関連する学習ガイド
 

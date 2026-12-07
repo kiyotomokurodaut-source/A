@@ -2,12 +2,12 @@
 title: "MARCHの受験科目【表】学部・方式で変わる科目と数学の可否｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/march-exam-subjects/"
 description: "MARCHの受験科目は学部と方式で変わります。一般選抜の3科目型を中心に、数学の選択可否、共通テスト利用方式の科目、募集要項での確認手順を表で整理します。"
-updated: "2026-12-06"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCHの受験科目は、学部と方式の組み合わせで決まる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月6日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 「MARCHの受験科目」は1つではありません。大学が同じでも学部が違えば科目が変わり、同じ学部でも方式（一般選抜・共通テスト利用など）が違えば変わります。科目を間違えて覚えたまま勉強を進めるのが一番の損失です。この記事では、全体像と、要項での確認手順を整理します。
 
@@ -122,10 +122,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)
-- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
-- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
+- [早稲田商学部に強い黒田塾](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
+- [早稲田政経に強い黒田塾](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
+- [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
 
 ## 関連する学習ガイド
 

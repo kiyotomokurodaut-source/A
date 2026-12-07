@@ -1,13 +1,13 @@
 ---
-title: "数学の記述答案の書き方と添削｜東大・京大・早慶｜黒田塾"
+title: "数学の記述添削なら黒田塾｜東大・京大・早慶の答案対策"
 url: "https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/"
 description: "答えは合っているのに減点される答案と、途中まででも部分点が残る答案の差を、条件整理・方針・場合分け・論証・計算の5段階で整理します。単発添削1答案3,000円の出し方と、東大文系数学50年データとの連動もまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-07"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 数学の記述答案は、答えより「途中の設計」で差がつく
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月7日
 
 数学の記述答案は、答えが合っているかどうかだけでは点数が決まりません。同じ答えでも、何を文字で置き、どの条件を使い、どう結論づけたかで評価が変わります。逆に、完答に届かなくても、方針と条件が答案に残っていれば部分点が積み上がります。この記事では、減点される答案と部分点が残る答案の差を4か所に分け、5段階の添削基準、減点パターン別の直し方、自作例のビフォーアフター、東大文系数学50年データとの連動、答案の出し方までを整理します。
 
@@ -177,11 +177,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学・東大）
+- [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学・東大）
 - [数学の解説は分かるのに解けない原因](https://kurodaschool.jp/study-guides/math-self-solve/)（数学・復習）
 - [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（記述）
 - [数学の確率が苦手な人へ](https://kurodaschool.jp/study-guides/math-kakuritsu/)（数学）
-- [慶應経済A方式の対策](https://kurodaschool.jp/study-guides/keio-keizai-a/)
 
 ## 同じ順番で見る、他の教科の添削ガイド
 

@@ -2,12 +2,12 @@
 title: "過去問はいつから解くか｜中学受験・大学受験の判断基準｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kakomon-start-timing/"
 description: "過去問を解き始める時期を、月ではなく3つの条件で判断する方法を説明します。中学受験と大学受験の一般的な目安、1年分を解いたあとの手順、早すぎる・遅すぎるときのサインを整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 過去問はいつから解き始めるか：月ではなく3つの条件で決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年12月1日
 
 過去問の開始時期を「何月から」で決めると、範囲が終わっていないのに解き始めたり、条件が整っているのに先延ばしにしたりが起こります。形式を知る目的と到達度を測る目的を分け、後者は3つの条件で判断します。
 
@@ -221,7 +221,7 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
-- [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験）
 - [中学受験で小6の秋に伸びない](https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/)（中学受験）
 

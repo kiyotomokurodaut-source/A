@@ -2,12 +2,12 @@
 title: "高校受験の模試でE判定｜志望校を変える前に確かめること｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-e-hantei/"
 description: "高校受験の模試でE判定が出たときに、志望校を変える前に確かめることを整理します。判定の根拠（当日点のみか内申込みか）、内申と当日点のどちらに差があるか、残り期間の計画の立て直し方までまとめました。"
-updated: "2026-12-03"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校受験の模試でE判定が出たら、内申と当日点のどちらに差があるかを先に見る
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月3日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月1日
 
 高校受験の模試でE判定が出ると、志望校を下げるべきか迷います。ただ、高校受験の合否は多くの場合、当日の試験の点と内申（調査書の評定）を組み合わせて決まり、その比重は都道府県や学校によって違います。この記事では、E判定が出たときに確かめる順番と、残り期間の計画の立て直し方を整理します。
 
@@ -126,10 +126,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（模試）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（模試）
 - [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
-- [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
-- [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（模試）
+- [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)（内申）
+- [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（内申）
 
 ## 関連する学習ガイド
 

@@ -1,13 +1,13 @@
 ---
-title: "東大英語の自由英作文の書き方｜型と72語の答案例｜黒田塾"
+title: "東大卒の塾長が教える東大英語の自由英作文｜型と答案例"
 url: "https://kurodaschool.jp/study-guides/todai-english-writing/"
 description: "東大英語の自由英作文（60〜80語）は、主張を一文で決め、理由と具体例で支える型で書けます。自作課題・72語の答案例と全文和訳、文法と論理の誤答例、見直しの順序まで、答案を改善する手順を解説します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大英語の英作文を、自作答案・和訳・誤答例で練習する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年12月1日
 
 解説制作：黒田塾（AI補助）｜指導担当： [黒田清友](https://kurodaschool.jp/about/)｜更新：2026年11月26日
 
@@ -186,10 +186,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
-- [東大英語対策の全体像](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・東大）
-- [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)（英語）
-- [共テ英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)（英語）
+- [東大卒の塾長が教える東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・東大）
+- [東大卒の塾長が教える京大英語の対策](https://kurodaschool.jp/study-guides/kyodai-english/)（英語・東大）
+- [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)（英語・東大）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
 
 ## 関連する専門対策ページ
 

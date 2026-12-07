@@ -2,13 +2,13 @@
 title: "塾の転塾のデメリット｜費用・進度・人間関係の3つ｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/tenjuku-demerit/"
 description: "転塾のデメリットを、費用の二重・教材と進度のリセット・人間関係の作り直しの3つに分けて整理します。失敗する型、転塾の手順、転塾しないで改善する方法までまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 転塾のデメリット。
 3つのコストを知ってから、動く。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：転塾のデメリットは、費用の二重・教材と進度のリセット・人間関係と質問環境の作り直しの3つです。回避する鍵は、移る前に「原因を1つに切り分ける」「引き継ぎメモを作る」「体験と1か月の試用で確かめる」の3点にあります。
 
@@ -258,9 +258,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## 転塾の前に、原因を1つに切り分ける。
 

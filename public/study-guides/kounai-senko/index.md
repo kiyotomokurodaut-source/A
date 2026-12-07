@@ -2,12 +2,12 @@
 title: "校内選考の基準と通らない時の対策｜指定校推薦の仕組み｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kounai-senko/"
 description: "校内選考の基準は学校ごとに異なります。一般的に見られる要素（評定平均・出席状況・活動実績）の確認方法、校内選考の時期と流れ、通らなかった時に切り替える公募推薦・総合型選抜・一般選抜の3つの進路を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 校内選考は「基準の確認」→「時期の把握」→「通らない場合の切替」で考える
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 指定校推薦や学校推薦型選抜を考え始めたのに、「校内選考で選ばれる基準が分からない」「自分が通るかどうか分からず、準備を始めてよいのか迷う」――推薦入試でよくある止まり方です。校内選考の基準は学校ごとに定められ、外部からは見えにくいものですが、確認すべき要素と、通らなかった場合の切り替え先は先に整理できます。この記事では、校内選考で一般的に見られる要素の確認方法、時期と流れ、通らなかった時の3つの選択肢を整理します。
 
@@ -110,10 +110,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
-- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)
-- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)
-- [高3の秋から大学受験は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-maniau/)
+- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
+- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
+- [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)（）
+- [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)（）
 
 ## 関連する学習ガイド
 

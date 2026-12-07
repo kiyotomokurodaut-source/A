@@ -1,8 +1,8 @@
 ---
-title: "大学受験の専門対策｜東大・早慶・MARCH特化の個別指導｜黒田塾"
+title: "東大・早慶・MARCHに強い黒田塾｜大学別の専門対策"
 url: "https://kurodaschool.jp/specialty/"
-description: "志望校が決まったら、対策は大学ごとに分かれます。東大・早稲田・慶應・MARCHの専門対策を、東大教育学部卒の講師が個別指導。出題傾向から逆算した計画と答案添削で得点を取ります。45分の無料相談あり。"
-updated: "2026-12-06"
+description: "大学別の専門対策なら黒田塾。東大・早慶・MARCHから地方国公立まで、大学ごとの出題傾向と配点から逆算した計画と答案添削を、東大教育学部卒の代表が全回担当します。45分の無料相談あり。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の専門対策。
@@ -10,7 +10,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 同じ「英語の勉強」でも、志望校が違えば、やるべきことは変わります。長文の分量、記述の有無、知識問題の深さ、時間配分の厳しさは、大学ごと、学部ごとにまったく異なるからです。黒田塾の専門対策は、志望校の出題傾向を起点に学習計画を組み立てる個別指導です。東京大学教育学部を卒業した黒田清友が、計画から答案添削までを直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月6日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -903,7 +903,7 @@ LINEで無料相談・登録1分
 このページの内容と関係の深い記事です。登録なしで読めます。
 
 - [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)
-- [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)
+- [東大卒の塾長が教える模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)
 - [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)
 - [合格発表後の手続きガイド](https://kurodaschool.jp/study-guides/gokaku-happyo-tetsuzuki/)

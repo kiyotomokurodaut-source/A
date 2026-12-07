@@ -2,7 +2,7 @@
 title: "慶應義塾大学の小論文対策｜学部別の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/keio-shoronbun/"
 description: "慶應義塾大学の小論文対策は、学部ごとに異なる課題文と設問の型を確認し、要約・意見論述の構成を添削と書き直しで仕上げることが中心です。東大卒講師が答案を直接確認し、志望学部に合わせた書き方を個別に設計します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應義塾大学の小論文専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 慶應義塾大学小論文専門対策は、志望先の募集要項と現在の答案を並べ、科目ごとの課題を分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。全体の考え方は「 [慶應義塾大学専門対策](https://kurodaschool.jp/specialty/keio/)」もあわせてご覧ください。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月4日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -119,9 +119,9 @@ LINEで無料相談・登録1分
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
 - [慶應義塾大学文学部の大学受験対策](https://kurodaschool.jp/specialty/keio-bungaku/)
-- [慶應義塾大学法学部の大学受験対策](https://kurodaschool.jp/specialty/keio-hogaku/)
 - [慶應義塾大学経済学部の大学受験対策](https://kurodaschool.jp/specialty/keio-keizai/)
 - [慶應義塾大学商学部の大学受験対策](https://kurodaschool.jp/specialty/keio-shogaku/)
+- [慶應義塾大学SFCの大学受験対策](https://kurodaschool.jp/specialty/keio-sfc/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

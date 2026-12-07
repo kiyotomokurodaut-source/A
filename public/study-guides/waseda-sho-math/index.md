@@ -1,13 +1,13 @@
 ---
-title: "早稲田商学部の数学対策｜選択の判断と勉強の順番｜黒田塾"
+title: "早稲田商学部に強い黒田塾｜数学の選択と勉強の順番"
 url: "https://kurodaschool.jp/study-guides/waseda-sho-math/"
 description: "早稲田大学商学部で数学を選択する場合の対策を整理します。地歴との選択判断の基準、出題の性格、時間配分、演習の進め方まで。方式の確認は募集要項が正本です。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田商学部の数学は、選択の判断と標準問題の精度で決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 早稲田大学商学部の一般選抜では、選択科目として数学を選ぶことができます。数学で受けるかどうかは、得意不得意だけでなく、地歴との完成度の比較と、併願校での使い回しで決まります。この記事では、選択の判断基準、商学部の数学の性格、勉強の順番を整理します。科目の確定は募集要項で確認してください。
 
@@ -112,10 +112,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
+- [早稲田政経に強い黒田塾](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 - [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
-- [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
+- [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
 
 ## 関連する学習ガイド
 

@@ -2,13 +2,13 @@
 title: "東京都立大学に強い黒田塾｜都立大受験の個別指導"
 url: "https://kurodaschool.jp/specialty/tokyo-toritsu/"
 description: "東京都立大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、7学部17学科の前期・後期の配点と共通テスト・2次の比率に合わせた計画と添削を行います。入塾金なし・費用は月額のみ。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東京都立大学専門対策。
 7学部17学科の配点から、前期と後期の受ける順番を決める。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 東京都立大学は、人文社会・法・経済経営・理・都市環境・システムデザイン・健康福祉の7学部17学科で構成される東京都の公立大学です。2027年度の一般選抜は前期日程と後期日程に分かれ、健康福祉学部の理学療法学科を除く全学科が両方で募集します。募集人員はあわせて1,080人（前期879人・後期201人）です。
 
@@ -408,10 +408,9 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [東京学芸大学専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)
-- [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)
-- [お茶の水女子大学専門対策](https://kurodaschool.jp/specialty/ochanomizu/)
-- [東京理科大学の専門対策](https://kurodaschool.jp/specialty/tokyo-rika/)
+- [東京学芸大学に強い黒田塾](https://kurodaschool.jp/specialty/tokyo-gakugei/)
+- [お茶の水女子大学に強い黒田塾](https://kurodaschool.jp/specialty/ochanomizu/)
+- [東京理科大学に強い黒田塾](https://kurodaschool.jp/specialty/tokyo-rika/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

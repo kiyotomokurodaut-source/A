@@ -2,7 +2,7 @@
 title: "京都大学に強い黒田塾｜京大の記述・配点の専門対策"
 url: "https://kurodaschool.jp/specialty/kyodai/"
 description: "京都大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、学部別の配点と記述答案の直し方、阪大・神戸大・関関同立との併願設計まで専門対策を行います。入塾金なし・費用は月額のみ。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京都大学専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の京都大学専門対策は、志望学部の募集要項と現在の答案を並べ、国語・数学・英語の記述で何が足りないかを分けるところから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当するオンライン個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 塾を探している場合は、 [京大塾](https://kurodaschool.jp/specialty/kyodai-juku/)に、塾の選び方・費用・いつから通うか・塾なしで進める場合をまとめています。このページは前期日程の配点と記述の対策です。
 
@@ -281,10 +281,7 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [大阪府の大学受験対策](https://kurodaschool.jp/specialty/osaka-fu/)
-- [関西大学の専門対策](https://kurodaschool.jp/specialty/kansai/)
-- [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)
-- [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)
+- [関西学院大学に強い黒田塾](https://kurodaschool.jp/specialty/kwansei-gakuin/)
 
 ## 推薦・総合型での受験も考える場合
 

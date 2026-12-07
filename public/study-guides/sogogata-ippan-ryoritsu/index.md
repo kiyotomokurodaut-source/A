@@ -2,12 +2,12 @@
 title: "総合型・推薦と一般選抜の両立｜併願の確認と月別の配分｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/"
 description: "総合型・学校推薦型と一般選抜の両立を、専願か併願かの確認、制度上の日程、国公立の入学手続のルール、月別の時間配分、共通の練習にできる記述と小論文の順で整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 総合型・推薦と一般選抜は、両立できる。ただし順番を決めてから。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 総合型選抜・学校推薦型選抜と一般選抜は、同じ年に出願できます。ただし、出願したあとの扱いは方式で大きく変わります。専願か併願可か、共通テストを課すか、合格したら入学手続をいつまでに行うか。この3点を募集要項で確認しないまま「両方やる」と決めると、書類の締切に合わせて一般の勉強が止まり、11月から12月の切り替えで戻れなくなります。この記事では、制度上の日程、国公立大学の入学手続のルール、併願の型、月別の配分、同じ練習で回せる単元の順に整理します。出典は文部科学省「令和9年度大学入学者選抜実施要項」と国立大学協会「国立大学の2027年度入学者選抜についての実施要領」です。
 
@@ -230,11 +230,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
-- [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（出願）
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
 
 ## この記事の著者
 

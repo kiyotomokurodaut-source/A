@@ -2,12 +2,12 @@
 title: "新高3の春休みの勉強法｜受験勉強の始め方と計画｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/spring-break-shin-kou3/"
 description: "新高3の春休みは、受験勉強の進め方そのものを決める時期です。志望校と現状の距離の確認、英語・数学の土台作り、1日の固定枠の作り方、春休みにやらないことまで、受験学年のスタートの切り方を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 新高3の春休みは、勉強量ではなく「受験勉強の進め方」を決める時期
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 高校2年生の春休みは、受験学年への切り替えの時期です。「春休みから本気で頑張る」と意気込む受験生は多いのですが、春休みの成果を分けるのは勉強量の多さではありません。1年間の受験勉強の進め方、つまり「何を、どの順番で、どうやって確認しながら進めるか」を決められるかどうかです。この記事では、志望校と現状の確認の仕方、春休みに固めるべき土台、無理のない計画の作り方を整理します。
 
@@ -3764,10 +3764,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
 - [冬休みの勉強計画の立て方](https://kurodaschool.jp/study-guides/winter-break-study-plan/)（計画）
-- [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（計画）
-- [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（計画）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（計画）
+- [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（計画）
+- [夏休みの勉強計画](https://kurodaschool.jp/study-guides/summer-break-study-plan/)（計画）
 
 ## 関連する専門対策ページ
 

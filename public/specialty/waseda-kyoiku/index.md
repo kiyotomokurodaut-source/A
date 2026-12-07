@@ -2,7 +2,7 @@
 title: "早稲田大学教育学部対策の塾｜学科別の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda-kyoiku/"
 description: "早稲田大学教育学部の受験対策は、学科ごとに異なる科目と形式を確認し、英語・国語を軸に合計点から目標点を逆算することが中心です。東大卒講師が答案と計画を直接確認し、学科選択の判断から個別に設計します。"
-updated: "2026-12-05"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田大学教育学部専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 早稲田大学教育学部専門対策は、志望先の募集要項と現在の答案を並べ、科目ごとの課題を分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。全体の考え方は「 [早稲田大学専門対策](https://kurodaschool.jp/specialty/waseda/)」もあわせてご覧ください。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月5日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -187,10 +187,9 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [早稲田大学政治経済学部の専門対策](https://kurodaschool.jp/specialty/waseda-seikei/)
-- [早稲田大学社会科学部の専門対策](https://kurodaschool.jp/specialty/waseda-shakai-kagaku/)
-- [早稲田大学商学部の専門対策](https://kurodaschool.jp/specialty/waseda-shogaku/)
 - [早稲田大学の英語対策](https://kurodaschool.jp/specialty/waseda-eigo/)
+- [早稲田大学法学部対策の塾](https://kurodaschool.jp/specialty/waseda-hogaku/)
+- [早稲田大学国際教養学部対策の塾](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

@@ -2,12 +2,12 @@
 title: "内申の上げ方｜評価の3観点と定期テストの使い方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/naishin-agekata/"
 description: "高校受験の内申（評定）を上げる方法を、評価の3観点（知識・技能／思考・判断・表現／主体性）から整理します。定期テスト、提出物、授業への取り組みの優先順位をまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 内申の上げ方は、評価の3観点に沿って決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 内申（評定）は、定期テストの点数だけで決まるものではありません。現在の学習指導要領では「知識・技能」「思考・判断・表現」「主体的に学習に取り組む態度」の3観点で評価され、テスト・提出物・授業での取り組みが材料になります。この記事では、3観点に沿った上げ方と、残り期間での優先順位を整理します。
 
@@ -116,10 +116,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)（内申）
+- [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（内申）
+- [指定校推薦の評定が足りない](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)（内申）
 - [高校受験の定期テスト対策](https://kurodaschool.jp/study-guides/koukou-teiki-test/)（内申）
-- [高校受験の模試でE判定](https://kurodaschool.jp/study-guides/koukou-e-hantei/)（内申）
-- [高校受験は中1・中2から何をするか](https://kurodaschool.jp/study-guides/koukou-chu1-chu2/)（内申）
-- [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
 
 ## 関連する学習ガイド
 

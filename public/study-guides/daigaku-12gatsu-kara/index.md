@@ -2,12 +2,12 @@
 title: "大学受験は12月からでも間に合う？優先順位と進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/daigaku-12gatsu-kara/"
 description: "大学受験は12月からでも間に合うかを、狙う試験と残り日数から判断する方法を整理します。共通テストまでの優先順位、科目の絞り方、1日の組み立て、私立一般選抜への接続まで、始める時期が遅い場合の現実的な設計です。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 12月から始める場合は、共通テストに絞って設計する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 12月は、共通テストまで約1ヶ月強の時期です。この時期から対策を本格化させる場合、できることは限られますが、ゼロではありません。鍵は、対象を共通テストに絞り、科目ごとに「取る範囲」を決めることです。この記事では、優先順位の決め方と進め方を整理します。なお、共通テスト本番の日程は年度の公表で確認してください。
 
@@ -106,10 +106,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
-- [旧帝大とは？7大学の一覧と入試の共通点・目指し方](https://kurodaschool.jp/study-guides/kyutei-towa/)（共通テスト）
+- [旧帝大とは](https://kurodaschool.jp/study-guides/kyutei-towa/)（共通テスト）
 
 ## 関連する学習ガイド
 

@@ -1,13 +1,13 @@
 ---
-title: "京大英語の対策｜和訳と英作文の答案手順｜黒田塾"
+title: "東大卒の塾長が教える京大英語の対策｜和訳と英作文の手順"
 url: "https://kurodaschool.jp/study-guides/kyodai-english/"
 description: "京都大学の英語対策を、下線部和訳の組み立て方、和文英訳の答案手順、長文の記述設問への答え方、添削で確認する観点の順に整理します。"
-updated: "2026-12-02"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大英語は、和訳と英作文の「答案の手順」で差がつく
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
 
 京都大学の英語は、長文読解の中に下線部和訳などの記述設問があり、和文英訳を含む英作文も課される、記述中心の試験です。読んで分かることと、日本語・英語の答案として書き切ることの間には差があり、その差は答案の手順を決めて練習するかどうかで生まれます。この記事では、和訳と英作文の答案手順、長文の記述設問への答え方、添削で確認する観点を整理します。
 
@@ -125,10 +125,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
-- [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
-- [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
-- [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）
+- [東大卒の塾長が教える東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
+- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
+- [東大卒の塾長が教える東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語・東大）
+- [東大卒の塾長が教える東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・東大）
 
 ## 関連する学習ガイド
 

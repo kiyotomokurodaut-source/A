@@ -2,7 +2,7 @@
 title: "慶應義塾大学経済学部の大学受験対策｜英語と数学・地歴｜黒田塾"
 url: "https://kurodaschool.jp/specialty/keio-keizai/"
 description: "慶應義塾大学経済学部は2027年度から小論文が休止し、英語と数学または地理歴史の2科目400点になりました。方式ごとの科目の選び方と、数学・地歴の記述答案の対策をまとめました。東大卒講師がオンラインで直接担当します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應義塾大学経済学部の専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の慶應経済対策は、まず募集要項で受験方式と科目を確認し、英語ともう一科目、小論文のどこで何点取るかを合計点から逆算することから始まります。学部・方式によって科目や配点は異なるため、このページでは未検証の配点は扱わず、確認の進め方と対策の組み立て方を中心にまとめます。東京大学教育学部を卒業した黒田清友が、代表として最初から最後まで一人で担当し、担当が途中で変わることはありません。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -200,7 +200,6 @@ A方式は外国語と数学、B方式は外国語と地理歴史の2科目で�
 - [慶應義塾大学商学部の大学受験対策](https://kurodaschool.jp/specialty/keio-shogaku/)
 - [慶應義塾大学SFCの大学受験対策](https://kurodaschool.jp/specialty/keio-sfc/)
 - [慶應義塾大学文学部の大学受験対策](https://kurodaschool.jp/specialty/keio-bungaku/)
-- [慶應義塾大学法学部の大学受験対策](https://kurodaschool.jp/specialty/keio-hogaku/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

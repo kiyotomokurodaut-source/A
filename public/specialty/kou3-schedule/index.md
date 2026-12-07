@@ -1,8 +1,8 @@
 ---
-title: "高3の1年間スケジュール｜時期別の学習計画｜黒田塾"
+title: "高3の1年間スケジュール｜東大卒の塾長が教える学習計画"
 url: "https://kurodaschool.jp/specialty/kou3-schedule/"
-description: "高3の1年間を、春の基礎固め・夏の集中・秋の過去問・直前期の仕上げに分けて、時期ごとにやるべき学習と計画の作り方を整理します。東大卒講師が一人ひとりの志望校と現在地から逆算して設計します。"
-updated: "2026-11-29"
+description: "高3の学習計画なら黒田塾。春の基礎固め・夏の集中・秋の過去問・直前期の仕上げに分け、時期ごとにやるべき学習と計画の作り方を、東大卒講師が志望校と現在地から逆算して設計します。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高3の1年間スケジュール。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の高3向け対策は、志望校と現在の答案を並べ、春・夏・秋・直前期の役割を決めることから始まります。東京大学教育学部を卒業した黒田清友が、オンラインで科目の指導から計画の確認までを直接担当する個別指導です。担当が途中で変わらないため、時期ごとの計画のつながりが途切れません。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -120,10 +120,9 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [通信制高校生の大学受験対策](https://kurodaschool.jp/specialty/tsushin-kou/)
-- [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)
-- [宅浪の大学受験対策](https://kurodaschool.jp/specialty/takuro/)
-- [中高一貫校生の大学受験対策](https://kurodaschool.jp/specialty/chukou-ikkan/)
+- [不登校・通信制に強い黒田塾](https://kurodaschool.jp/specialty/futoukou-tsushin/)
+- [宅浪に強い黒田塾](https://kurodaschool.jp/specialty/takuro/)
+- [中高一貫校生に強い黒田塾](https://kurodaschool.jp/specialty/chukou-ikkan/)
 
 ## あわせて読む学習ガイド（無料）
 

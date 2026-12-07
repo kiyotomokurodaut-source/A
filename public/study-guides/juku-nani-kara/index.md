@@ -2,12 +2,12 @@
 title: "塾で受験勉強を始めるなら何から？最初にやる5つの手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-nani-kara/"
 description: "塾で受験勉強を始めるときに、最初にやることを5つの手順で整理します。現在地の把握、志望校との差分の確認、科目の優先順位、最初の1ヶ月の計画、教材の揃え方まで、順番に解説します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾で受験勉強を始めるなら、最初にやることは現在地の把握
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 塾に入ることが決まっても、「何から始めればいいか」で止まるケースは少なくありません。教材を買いそろえることでも、授業の回数を増やすことでもなく、最初にやるのは現在地の把握です。この記事では、始める前に済ませる5つの手順を順番に整理します。
 
@@ -120,9 +120,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（塾選び）
 
 ## 関連する学習ガイド
 

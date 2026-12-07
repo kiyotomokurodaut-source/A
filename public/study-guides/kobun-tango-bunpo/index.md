@@ -2,12 +2,12 @@
 title: "古文単語・文法の覚え方｜読解につなげる定着法｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kobun-tango-bunpo/"
 description: "古文単語と文法の覚え方を、多義語の整理・語呂に頼らない定着法・助動詞と敬語と識別の学び方・読解への接続まで整理します。共通テストと二次試験で使える古文の土台の作り方を解説します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 古文単語と文法は「暗記で終わらせず」読解で使える形で覚える
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 古文の単語帳を何周しても長文になると読めない、助動詞の表は覚えたのに本文で判別できない——そんな状態で古文に苦手意識を持つ受験生は少なくありません。原因の多くは、単語と文法を別々に暗記し、本文の中でどう働くかまでつなげていないことにあります。この記事では、古文単語の覚え方、文法の学び方、そして読解へつなげる練習の順番を整理します。
 
@@ -150,7 +150,7 @@ LINEで無料相談・登録1分
 
 - [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)（国語）
 - [漢文句法の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho/)（国語）
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題の書き方](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 
 ## 関連する専門対策ページ
 

@@ -2,13 +2,13 @@
 title: "大学受験を12月から始める｜6週間の組み方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/12gatsu-kara/"
 description: "12月から大学受験の勉強を始める人向けに、共通テストまでの6週間で何を優先するか、二次試験までの3か月の配分、科目別の手順、塾に頼むなら何か、間に合う範囲と間に合わない範囲を整理します。単発添削3,000円から使えます。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験を12月から始める。
 6週間で、点になる順に絞る。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 12月から大学受験の勉強を始める場合、共通テストまで約6週間、国公立の二次試験まで約3か月です。新しい参考書を最初から始める時間はありませんが、点になる範囲に絞れば、順位を上げられる余地は残っています。
 
@@ -228,9 +228,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
+- [中学生の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
 - [冬休みの勉強計画の立て方](https://kurodaschool.jp/study-guides/winter-break-study-plan/)（計画）
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
 
 ## このページの作成者
 

@@ -1,13 +1,13 @@
 ---
-title: "高卒認定（高認）から大学受験を目指す方法と進め方｜黒田塾"
+title: "高認からの大学受験｜東大卒の塾長が教える進め方"
 url: "https://kurodaschool.jp/study-guides/kounin-daigaku-juken/"
 description: "高卒認定（高認）から大学受験を目指す進め方を整理します。試験の仕組みと受験資格、通信制高校との違い、合格後に受験勉強をどう組み立てるか、学び直しを塾で進める形までまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高卒認定（高認）から大学受験を目指すには
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月1日
 
 高校を離れたあと、「大学受験はもう無理かもしれない」と感じて検索している人へ。高卒認定試験（高認）に合格すれば、高校を卒業していなくても大学の入学試験を受ける資格が得られます。この記事では、高認の仕組みと、合格後に受験勉強をどう組み立てるかを順に整理します。
 
@@ -135,10 +135,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)（）
-- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
-- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
-- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
 
 ## 関連する学習ガイド
 

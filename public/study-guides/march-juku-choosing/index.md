@@ -1,13 +1,13 @@
 ---
-title: "MARCH対策の塾の選び方｜比べる5つの項目｜黒田塾"
+title: "MARCH対策の塾の選び方｜東大卒の塾長が教える判断基準｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/march-juku-choosing/"
 description: "明治・青山学院・立教・中央・法政の対策塾をどう選ぶかを、出題形式への対応、答案添削、併願と日程の計画、授業形態、料金の5項目で整理します。体験授業での確認点もまとめます。"
-updated: "2026-12-02"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCH対策の塾は、併願の計画まで任せられるかで選ぶ
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
 
 MARCHは5大学をまとめて受ける人が多く、大学ごとに出題の傾向も日程も違います。科目の授業がよくても、併願の組み方と過去問の時期がばらばらだと、得点が伸び切らないまま本番を迎えます。この記事では、MARCH対策の塾を比べるときの項目と、体験授業で確かめることを整理します。
 
@@ -116,10 +116,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [自習の管理を塾に任せるとは](https://kurodaschool.jp/study-guides/jishu-kanri/)（計画・塾選び）
-- [塾なし独学の進め方と限界](https://kurodaschool.jp/study-guides/dokugaku-susumekata/)（計画・塾選び）
-- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・計画）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・計画）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・計画）
 
 ## 関連する学習ガイド
 

@@ -2,12 +2,12 @@
 title: "定期テストと受験勉強の両立｜内申と受験、どちらを先に取るか｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/"
 description: "定期テストと受験勉強の両立を、期限の違う2つの試験として分けて考えます。2週間前からの計画、内申が必要な人と不要な人の分け方、テスト後に受験へ持ち替える手順を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 定期テストと受験勉強は、期限の違う2つの試験として分ける
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月28日 ｜ 更新日：2026年12月1日
 
 定期テストのたびに受験勉強が止まり、テストが終わると今度は受験が迫ってくる。この繰り返しで焦る高校生は少なくありません。原因は、期限の違う2つの試験を同じ計画で回そうとすることです。この記事では、定期テストの2週間前からの計画、内申が必要な人と不要な人の分け方、テスト後に受験へ持ち替える手順を整理します。
 
@@ -130,7 +130,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
 - [新高3の春休みの勉強法](https://kurodaschool.jp/study-guides/spring-break-shin-kou3/)（計画）
 - [夏休みの勉強計画](https://kurodaschool.jp/study-guides/summer-break-study-plan/)（計画）
 

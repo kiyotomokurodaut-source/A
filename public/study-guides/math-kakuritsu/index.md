@@ -2,12 +2,12 @@
 title: "数学の確率が苦手な人へ｜場合の数から克服｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/math-kakuritsu/"
 description: "文系数学・共通テストで頻出の確率が苦手な人向けに、場合の数の土台、樹形図と公式の使い分け、条件付き確率までの克服手順を整理します。解法を覚えるのではなく、数え方の型を作る勉強法を解説します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 確率が苦手な原因は「数え方の型」が決まっていないこと
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 「確率は問題によって解き方が違いすぎて、何をすればいいか分からない」「場合の数と確率の違いから曖昧」という声は、文系数学の受験生から特によく聞かれます。確率は、公式の暗記量ではなく、数える対象を整理する型が身についているかで差がつく単元です。この記事では、場合の数の土台から、樹形図と公式の使い分け、条件付き確率までの克服手順を整理します。
 
@@ -144,10 +144,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 - [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
-- [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
-- [数学のベクトルが苦手な人へ](https://kurodaschool.jp/study-guides/math-vector/)（数学）
+- [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
+- [ベクトルが苦手な人の克服法](https://kurodaschool.jp/study-guides/math-vector/)（数学）
 
 ## 関連する専門対策ページ
 

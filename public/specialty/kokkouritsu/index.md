@@ -2,7 +2,7 @@
 title: "国公立大学に強い黒田塾｜国公立受験の個別指導"
 url: "https://kurodaschool.jp/specialty/kokkouritsu/"
 description: "国公立大学対策なら黒田塾。共通テストの配点と二次試験の記述の比重を大学ごとに読み分け、志望校の配点から逆算した計画と記述添削を、東大卒講師が全回担当するオンライン個別指導で行います。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 国公立専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の国公立専門対策は、志望校の配点表と現在の答案を並べることから始まります。東京大学教育学部を卒業した黒田清友が、学習計画の設計から記述答案の添削までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -173,17 +173,16 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [医学部受験の分担型対策](https://kurodaschool.jp/specialty/igakubu-buntan/)
-- [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)
-- [再受験・社会人の大学受験専門対策](https://kurodaschool.jp/specialty/saijuken/)
-- [仮面浪人・在学中の再受験](https://kurodaschool.jp/specialty/kamen-ronin/)
+- [医学部受験に強い黒田塾](https://kurodaschool.jp/specialty/igakubu-buntan/)
+- [浪人生に強い黒田塾](https://kurodaschool.jp/specialty/ronin/)
+- [再受験・社会人に強い黒田塾](https://kurodaschool.jp/specialty/saijuken/)
+- [仮面浪人に強い黒田塾](https://kurodaschool.jp/specialty/kamen-ronin/)
 
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
 - [日本史の流れのつかみ方](https://kurodaschool.jp/study-guides/nihonshi-nagare/)
-- [世界史の横のつながり](https://kurodaschool.jp/study-guides/sekaishi-yoko/)
 - [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

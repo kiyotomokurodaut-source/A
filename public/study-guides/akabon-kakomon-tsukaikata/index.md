@@ -1,13 +1,13 @@
 ---
-title: "赤本の使い方｜何年分・年度の順番・復習ノート｜黒田塾"
+title: "東大卒の塾長が教える赤本の使い方｜年分と復習ノート"
 url: "https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/"
 description: "赤本（大学赤本シリーズ）は大学別の過去問集で、版によって収録年度が違います。何年分そろえるか、どの年度から解くか、復習ノートの作り方、添削に回す答案の選び方を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 赤本の使い方：何年分・どの年度から・どう復習するか
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 赤本は買って解くだけでは力になりません。版によって収録年度が違い、配点や推薦・総合型の過去問は載っていないため、買う前と解いた後の手順を決めておく必要があります。この記事では、赤本の選び方、何年分をどの順で解くか、復習ノートの作り方、添削に回す答案の選び方までを順に整理します。
 
@@ -208,10 +208,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [冬期講習後の復習法](https://kurodaschool.jp/study-guides/touki-koshu-fukushu/)（復習）
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（復習）
-- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（復習）
-- [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（復習）
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（東大・復習）
+- [東大卒の塾長が教える東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（東大・復習）
+- [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（東大・復習）
+- [東大卒の塾長が教える模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（東大・復習）
 
 ## 関連する学習ガイド
 

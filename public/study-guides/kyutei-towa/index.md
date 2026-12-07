@@ -2,12 +2,12 @@
 title: "旧帝大とは｜7大学の一覧・入試の共通点と目指し方の順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyutei-towa/"
 description: "旧帝大（旧七帝大）とは、北海道・東北・東京・名古屋・京都・大阪・九州の7大学です。7大学の一覧と設立の順、共通テストと記述式の二次試験という入試の共通点、大学ごとの違い、目指すときの準備の順番を整理します。"
-updated: "2026-12-06"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 旧帝大は7つの国立大学。入試は共通テストと記述式の二次試験の両方で決まる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月6日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月1日
 
 「旧帝大」は、戦前に設置された帝国大学を前身とする国立大学の呼び方で、現在の日本にある7大学を指して「旧七帝大」とも呼ばれます。どの大学も一般選抜の中心は共通テストと大学独自の二次試験（個別学力検査）で、二次は記述式が中心です。この記事では、7大学の一覧、入試の共通点と違い、目指すときの準備の順番を整理します。
 
@@ -127,7 +127,7 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（旧帝大）
-- [京大二次試験の対策](https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/)（二次試験）
+- [東大卒の塾長が教える京大二次試験の対策](https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/)（二次試験）
 - [地方国公立の共通テストは何割必要か](https://kurodaschool.jp/study-guides/chihou-kokkouritsu-border/)（国公立）
 - [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（二次試験の直前期）
 

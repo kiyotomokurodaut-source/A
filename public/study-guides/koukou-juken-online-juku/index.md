@@ -2,12 +2,12 @@
 title: "高校受験のオンライン塾の選び方｜苦手科目だけ頼む確認項目｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-juken-online-juku/"
 description: "高校受験のオンライン塾を、志望校・苦手科目・体験授業・教材・復習・料金の順に確認する項目を整理。苦手科目だけ頼むときの設計と、3行で相談する書き方もまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校受験のオンライン塾の選び方｜苦手科目だけ頼むときの確認項目
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 高校受験のオンライン塾は、学校別の入試対策ができるか、答案を見て次の課題を決めてくれるか、授業のない日も無理なく復習できるか、の順に確認してください。たとえば「数学だけ困っている」なら、全科目を取り直すより、どこで失点しているかを先に見るほうが選びやすくなります。この記事は黒田塾が作成した比較ガイドで、第三者による推薦ではありません。特定の塾を持ち上げたり、評価を下げたりする目的はなく、確認する順番だけを整理します。
 
@@ -281,16 +281,14 @@ LINEで無料相談・登録1分
 
 出典：高等学校の入学者選抜は、各都道府県の教育委員会が公表する選抜実施要項と、志望校の募集要項で確認してください（[文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)・ [東京都教育委員会 都立高校入試（公式）](https://www.kyoiku.metro.tokyo.lg.jp/admission/high_school/)）。
 
-オンライン塾のデメリットと、向かない子の特徴・始める前に確かめる5つは「 [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)」にまとめています。
-
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## この記事の著者
 

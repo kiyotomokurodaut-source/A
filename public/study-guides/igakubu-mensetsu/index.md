@@ -2,12 +2,12 @@
 title: "医学部面接の対策｜質問の型と準備の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/igakubu-mensetsu/"
 description: "医学部面接について、重視される理由、個人・集団・MMIなどの形式の種類、よくある質問の型、回答の作り方と練習の進め方を整理します。配点の有無は要項で確認してください。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 医学部面接は、質問の型を知り、回答を文章で作ってから練習する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 医学部の面接は、多くの大学で実施され、合否に直結する場合もある選考です。志望理由だけでなく、医療への理解、倫理的な判断、コミュニケーションの取り方まで見られます。付け焼き刃の受け答えでは対応できないため、準備の型が必要です。この記事では、形式の種類、質問の型、準備の進め方を整理します。
 
@@ -123,9 +123,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（面接）
+- [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（面接）
+- [公募推薦に強い黒田塾](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)（面接）
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（小論文）
-- [志望理由書の添削の進め方](https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/)（小論文）
-- [志望理由書の例文と直し方](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)（小論文）
 
 ## 関連する学習ガイド
 

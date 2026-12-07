@@ -2,12 +2,12 @@
 title: "浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/"
 description: "浪人生の勉強時間を、時間の長さではなく中身で決める方法を整理します。1日の時間割の例、午前・午後・夜の使い分け、休みの置き方、勉強時間が取れない日の立て直し方、時期ごとの配分の変え方までまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 浪人生の勉強時間は、長さより「何に使うか」を先に決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月1日
 
 浪人すると、一日のほとんどを勉強に使えるようになります。そのぶん「何時間やったか」が目標になりやすく、長く机に向かっていても成績が伸びない状態に陥りがちです。この記事では、勉強時間を中身から決める方法と、1日の時間割の例、崩れたときの立て直し方を整理します。
 
@@ -116,8 +116,8 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [浪人生の勉強計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（浪人）
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（学習計画）
+- [東大卒の塾長が教える浪人生の勉強計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（浪人）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（学習計画）
 - [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（浪人）
 - [受験期の体調管理・睡眠・本番メンタル](https://kurodaschool.jp/study-guides/taicho-suimin-mental/)（生活リズム）
 

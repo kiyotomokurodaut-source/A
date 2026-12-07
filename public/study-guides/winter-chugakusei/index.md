@@ -2,12 +2,12 @@
 title: "中学生の冬休みの勉強法｜中1・中2・中3の優先順位｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/winter-chugakusei/"
 description: "中学生の冬休みの勉強法を学年別に整理します。中1・中2は苦手単元の固め直しと習慣づくり、中3は高校入試に向けた演習と解き直し。短い冬休みで優先すべきことと、やりすぎない計画の立て方をまとめました。"
-updated: "2026-12-06"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学生の冬休みの勉強法は、苦手の持ち越しを止める2週間に使う
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月6日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 中学生の冬休みは2週間前後と短く、学校の宿題と部活動、年末年始の予定が重なります。「冬休みに一気に成績を上げる」というより、「2学期に曖昧になった単元を持ち越さない」ための期間と考えるのが現実的です。苦手の持ち越しは、学年が上がるほど取り戻すのに時間がかかります。
 
@@ -138,10 +138,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
-- [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
-- [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（計画）
-- [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（計画）
+- [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（計画）
 
 ## 関連する専門対策ページ
 

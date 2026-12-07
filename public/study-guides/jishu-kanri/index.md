@@ -1,5 +1,5 @@
 ---
-title: "自習の管理を塾に任せるとは｜計画・記録・面談の仕組み｜黒田塾"
+title: "自習の管理に強い黒田塾｜計画・記録・面談の仕組み"
 url: "https://kurodaschool.jp/study-guides/jishu-kanri/"
 description: "大学受験の自習は、時間の長さより「何を・どこまで・いつ確認するか」の管理で差がつきます。自習が計画倒れになる理由、塾が管理する範囲、1週間の管理サイクル、授業型との違いを整理します。"
 updated: "2026-12-01"
@@ -133,10 +133,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [MARCH対策の塾の選び方](https://kurodaschool.jp/study-guides/march-juku-choosing/)（計画・塾選び）
-- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
+- [中学生の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
+- [冬休みの勉強計画の立て方](https://kurodaschool.jp/study-guides/winter-break-study-plan/)（計画）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
 
 ## 関連する学習ガイド
 

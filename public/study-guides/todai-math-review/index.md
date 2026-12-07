@@ -1,13 +1,13 @@
 ---
-title: "東大数学の復習法｜白紙で方針を再現するやり直し｜黒田塾"
+title: "東大卒の塾長が教える東大数学の復習法｜白紙で再現する"
 url: "https://kurodaschool.jp/study-guides/todai-math-review/"
 description: "東大数学の過去問・模試の復習を、条件整理、方針選択、計算、論証、検算に分けて分析。解説を読めば分かる状態から、白紙で方針を立てられる状態へ変える復習手順を東大卒講師が解説します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大数学の復習法：解法暗記ではなく「方針を選ぶ理由」を残す
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年12月1日
 
 解説を読んだ直後は分かったように感じます。重要なのは、翌日、問題だけを見て最初の一手を説明できるかです。東大数学の復習では、誤答を5段階に分けます。
 
@@ -179,10 +179,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学・東大）
-- [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（数学・東大）
-- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（東大・復習）
-- [数学のベクトルが苦手な人へ](https://kurodaschool.jp/study-guides/math-vector/)（数学）
+- [東大卒の塾長が教える京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（数学・東大）
+- [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学・東大）
+- [東大卒の塾長が教える模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（東大・復習）
+- [数学の記述添削なら黒田塾](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（数学・東大）
 
 ## 関連する専門対策ページ
 

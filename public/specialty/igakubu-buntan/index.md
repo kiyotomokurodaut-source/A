@@ -1,8 +1,8 @@
 ---
-title: "医学部受験の分担型対策｜文系科目と面接｜黒田塾"
+title: "医学部受験に強い黒田塾｜文系科目と面接の分担対策"
 url: "https://kurodaschool.jp/specialty/igakubu-buntan/"
-description: "医学部受験を目指す受験生向けに、黒田塾が担当できる文系科目・共通テスト・小論文・面接と学習計画の分担型対策をまとめました。物理・化学・生物・地学は指導対象外のため、他科目との役割分担を正直に整理します。"
-updated: "2026-12-04"
+description: "医学部受験の分担型対策なら黒田塾。担当できる文系科目・共通テスト・小論文・面接と学習計画をまとめました。物理・化学・生物・地学は指導対象外のため、他科目との役割分担を正直に整理します。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 医学部受験の分担型対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 「医学部を目指しているが、文系科目と共通テストの管理が手薄になっている」「小論文と面接の準備を始める時期が分からない」という受験生・保護者の方に向け、担当範囲と分担の組み立て方を整理したページです。東京大学教育学部を卒業した黒田清友が、オンラインで、担当科目の指導から計画の確認までを直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月4日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -132,18 +132,17 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)
-- [再受験・社会人の大学受験専門対策](https://kurodaschool.jp/specialty/saijuken/)
-- [仮面浪人・在学中の再受験](https://kurodaschool.jp/specialty/kamen-ronin/)
-- [二次試験・記述対策](https://kurodaschool.jp/specialty/nijishiken/)
+- [浪人生に強い黒田塾](https://kurodaschool.jp/specialty/ronin/)
+- [再受験・社会人に強い黒田塾](https://kurodaschool.jp/specialty/saijuken/)
+- [仮面浪人に強い黒田塾](https://kurodaschool.jp/specialty/kamen-ronin/)
+- [記述・二次試験に強い黒田塾](https://kurodaschool.jp/specialty/nijishiken/)
 
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 - [数学の解説は分かるのに解けない原因](https://kurodaschool.jp/study-guides/math-self-solve/)
-- [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
+- [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

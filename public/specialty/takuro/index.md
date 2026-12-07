@@ -1,8 +1,8 @@
 ---
-title: "宅浪の大学受験対策｜予備校なしで崩れない学習管理｜黒田塾"
+title: "宅浪に強い黒田塾｜予備校なしの学習管理と個別指導"
 url: "https://kurodaschool.jp/specialty/takuro/"
-description: "予備校に通わず宅浪で大学受験を目指す人向けに、計画の作り方、外部模試の使い方、生活リズムの保ち方をまとめました。通塾不要の完全オンラインで、面談のみのプランでも学習管理と答案添削を続けられます。"
-updated: "2026-11-29"
+description: "宅浪の対策なら黒田塾。予備校に通わず大学受験を目指す人向けに、計画の作り方、外部模試の使い方、生活リズムの保ち方をまとめました。完全オンラインで、面談のみのプランでも学習管理と答案添削を続けられます。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 宅浪の大学受験。
@@ -163,16 +163,16 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [中高一貫校生の大学受験対策](https://kurodaschool.jp/specialty/chukou-ikkan/)
-- [高1・高2の大学受験対策](https://kurodaschool.jp/specialty/kou1-kou2/)
+- [中高一貫校生に強い黒田塾](https://kurodaschool.jp/specialty/chukou-ikkan/)
+- [高1・高2に強い黒田塾](https://kurodaschool.jp/specialty/kou1-kou2/)
 - [高3の1年間スケジュール](https://kurodaschool.jp/specialty/kou3-schedule/)
-- [通信制高校生の大学受験対策](https://kurodaschool.jp/specialty/tsushin-kou/)
+- [不登校・通信制に強い黒田塾](https://kurodaschool.jp/specialty/futoukou-tsushin/)
 
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)
 - [やる気が出ないときの立て直し方](https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/)
 - [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)
 

@@ -2,13 +2,13 @@
 title: "高校受験の塾の費用｜平均と払えないときの選択｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-juku-hiyo/"
 description: "高校受験の塾の費用を、文部科学省の学習塾費（公立中学校で年230,385円、中3で341,220円）、月謝の内訳、学年別の増え方、自治体の塾代助成、高校生等奨学給付金、払えないときの見直し順から整理します。中学生の学習管理の受け方も掲載。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校受験の塾の費用。
 中3で増える前に、内訳と助成を知る。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 高校受験の塾の費用は、中3で大きく増えます。文部科学省の調査では、公立中学校の学習塾費は1年生133,647円、2年生213,759円、3年生341,220円です。受験学年になるほど、講習と模試が加わるためです。
 
@@ -239,9 +239,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## このページの作成者
 

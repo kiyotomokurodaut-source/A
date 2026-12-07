@@ -1,14 +1,14 @@
 ---
-title: "仮面浪人・在学中の再受験｜単位と両立する学習管理｜黒田塾"
+title: "仮面浪人に強い黒田塾｜単位と両立する学習管理"
 url: "https://kurodaschool.jp/specialty/kamen-ronin/"
-description: "大学に在籍しながら再受験を目指す仮面浪人向けに、履修と両立する週次ルーティン、予備校か宅浪かの判断軸、面談のみ月額24,000円でのペース管理、休学・退学を決める時期を整理します。"
-updated: "2026-11-29"
+description: "仮面浪人の対策なら黒田塾。大学に在籍しながら再受験を目指す人向けに、履修と両立する週次ルーティン、予備校か宅浪かの判断軸、面談のみ月額24,000円でのペース管理、休学・退学を決める時期を整理します。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 仮面浪人。
 在籍したままの一年を、二重生活のまま崩さない。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 仮面浪人は、勉強時間の確保より「二重生活の設計」でつまずきます。平日の昼は大学の講義と課題、夜と週末が受験勉強。この形は、時間割を決めただけでは続きません。単位の取り方、休学・退学を決める時期、家族との費用の確認、そして「不合格だった場合にどうするか」を、出願の前に決めておく必要があります。黒田塾は、その判断と週単位の計画を外部に置くための指導です。授業を増やすのではなく、面談と答案添削で、優先順位を一緒に決めます。
 
@@ -149,9 +149,9 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [二次試験・記述対策](https://kurodaschool.jp/specialty/nijishiken/)
-- [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)
-- [医学部受験の分担型対策](https://kurodaschool.jp/specialty/igakubu-buntan/)
+- [記述・二次試験に強い黒田塾](https://kurodaschool.jp/specialty/nijishiken/)
+- [国公立大学に強い黒田塾](https://kurodaschool.jp/specialty/kokkouritsu/)
+- [医学部受験に強い黒田塾](https://kurodaschool.jp/specialty/igakubu-buntan/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

@@ -2,13 +2,13 @@
 title: "志望理由書の例文｜そのまま使わない型と字数配分｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/"
 description: "志望理由書の例文を、使える型と字数配分の形で示します。400字・800字の構成例、よくあるNG例と直し方、学部別の材料の作り方、書き出せないときの質問リストまでまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 志望理由書の例文。
 真似するのは文ではなく、型と配分。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：志望理由書の例文は、文章ではなく型として使います。結論→根拠（経験）→行動→大学でやること、の4段落に分け、字数を配分する。経験は自分の言葉で1つに絞り、面接で同じ話ができる状態にしてください。
 
@@ -263,10 +263,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [志望理由書の添削なら黒田塾](https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/)（志望理由書）
+- [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（小論文）
 - [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（小論文）
-- [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)（小論文）
-- [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（志望理由書）
-- [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（志望理由書）
+- [慶應法学部に強い黒田塾](https://kurodaschool.jp/study-guides/keio-law/)（小論文）
 
 ## 志望理由の材料を、1枚のメモにする。
 

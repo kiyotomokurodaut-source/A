@@ -2,12 +2,12 @@
 title: "旧帝大の足切り（二段階選抜）の仕組みと確認手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyutei-ashikiri/"
 description: "旧帝大の二段階選抜（足切り）について、実施の有無が大学・学部・年度で違うこと、基準の置き方、志願状況の読み方、出願判断の手順を整理します。数値は要項で確認してください。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 旧帝大の足切り（二段階選抜）は、大学・学部ごとに実施と基準が違う
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 国公立大学の入試では、志願者が多い場合に共通テストの成績で第一段階の選抜を行い、通過した人だけが二次試験を受けられる「二段階選抜」が行われることがあります。いわゆる足切りです。旧帝大でも実施の有無と基準は大学・学部で異なります。この記事では、仕組みと確認手順、出願の判断方法を整理します。具体的な倍率や得点は募集要項で確認してください。
 
@@ -118,16 +118,14 @@ LINEで無料相談・登録1分
 
 その大学の二次試験は受けられません。後期日程や他の国公立、私立の一般選抜への切り替えを、出願期限内に判断します。
 
-旧帝大の7大学の一覧と、入試の共通点・大学ごとに違う点は「 [旧帝大とは](https://kurodaschool.jp/study-guides/kyutei-towa/)」にまとめています。
-
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [MARCHの受験科目](https://kurodaschool.jp/study-guides/march-exam-subjects/)
-- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
-- [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)
-- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)
+- [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)（）
+- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
+- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
+- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
 
 ## 関連する学習ガイド
 

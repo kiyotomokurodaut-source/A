@@ -2,12 +2,12 @@
 title: "MARCHの合格最低点の見方｜得点調整と目標設定｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/march-passing-score/"
 description: "MARCHの合格最低点は、大学の公表資料で確認します。得点調整後の数字であること、素点への読み替え方、過去問演習での目標の置き方、公表されない場合の代替指標を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCHの合格最低点は、得点調整後の数字として読む
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 「合格最低点は何点か」は、MARCHを目指す受験生が最初に知りたくなる数字です。ただし公表される合格最低点は、多くの場合「得点調整後」の数字で、過去問を解いたときの素点とそのまま比べることはできません。この記事では、公表資料の探し方、得点調整の考え方、目標の置き方を整理します。具体的な数値は、各大学の公表資料で確認してください。
 
@@ -119,10 +119,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
-- [MARCHの受験科目](https://kurodaschool.jp/study-guides/march-exam-subjects/)
-- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)
-- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)
+- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
+- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
+- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)（）
+- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
 
 ## 関連する学習ガイド
 

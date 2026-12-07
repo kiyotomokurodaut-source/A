@@ -1,8 +1,8 @@
 ---
-title: "社会の専門対策｜日本史・世界史・地理・政経｜黒田塾"
+title: "社会に強い黒田塾｜日本史・世界史・地理・政経の対策"
 url: "https://kurodaschool.jp/specialty/shakai/"
-description: "大学受験の社会対策は、流れの理解と用語の定着、論述への対応を分けて設計することが中心です。日本史・世界史・地理・政治経済から志望校に合わせ、東大卒講師が個別に指導します。"
-updated: "2026-11-29"
+description: "社会の専門対策なら黒田塾。流れの理解と用語の定着、論述への対応を分けて設計し、日本史・世界史・地理・政治経済から志望校に合わせて東大卒講師が個別に指導します。"
+updated: "2026-12-07"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 社会専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の社会専門対策は、志望校の出題形式と現在の答案・模試の結果を並べ、日本史・世界史・地理・政治経済のうち受験科目について、どこで失点しているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、学習計画の設計から論述添削までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
 
 **45分の無料「受験戦略診断」**
 
@@ -124,8 +124,6 @@ LINEで無料相談・登録1分
 このページの内容と関係の深い記事です。登録なしで読めます。
 
 - [日本史の流れのつかみ方](https://kurodaschool.jp/study-guides/nihonshi-nagare/)
-- [世界史の横のつながり](https://kurodaschool.jp/study-guides/sekaishi-yoko/)
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

@@ -2,13 +2,13 @@
 title: "関西学院大学に強い黒田塾｜関学受験の個別指導"
 url: "https://kurodaschool.jp/specialty/kwansei-gakuin/"
 description: "関西学院大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、全学部日程・学部個別日程・英数日程の配点に合わせた計画と添削を行います。入塾金なし・費用は月額のみ。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関西学院大学の専門対策。
 配点の違う日程を並べ、英語の重みから方式を選ぶ。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 関西学院大学の2027年度一般入試は、全学部日程（2月1日・2日）・学部個別日程（傾斜配点型2月3日・4日、均等配点型2月6日・7日）・英数日程（2月5日）・共通テスト併用日程で構成されます。文系10学部の全学部日程は英語200点・国語200点・地歴または数学150点の550点、学部個別日程はどちらの型も600点です。
 
@@ -192,10 +192,10 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
-- [神戸大学の専門対策](https://kurodaschool.jp/specialty/kobe/)
-- [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
-- [京都府の大学受験対策](https://kurodaschool.jp/specialty/kyoto/)
+- [京都大学に強い黒田塾](https://kurodaschool.jp/specialty/kyodai/)
+- [神戸大学に強い黒田塾](https://kurodaschool.jp/specialty/kobe/)
+- [大阪大学に強い黒田塾](https://kurodaschool.jp/specialty/osaka/)
+- [京都府の大学受験オンライン塾](https://kurodaschool.jp/specialty/kyoto/)
 
 ## このページの著者
 

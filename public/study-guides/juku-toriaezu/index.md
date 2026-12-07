@@ -2,12 +2,12 @@
 title: "とりあえず塾｜何から決めるか、意味がないと言われる理由｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-toriaezu/"
 description: "「とりあえず塾」と探し始めた段階で決めることは3つだけです。目的・科目・予算の順に確認する項目、形式の違い、相談や体験で見るべき点を整理します。決めきれないまま時間だけ過ぎる失敗の避け方もまとめました。"
-updated: "2026-12-05"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # とりあえず塾。何から決めるか、意味がないと言われる理由から考える。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月5日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 塾を探し始めたばかりで、相場も形式の違いも分からないのは普通のことです。その段階で志望校も科目も全部決める必要はありません。比較を始めるために必要なのは、目的・科目・予算の3つを大まかに置くことだけです。この記事では、探し始めの順番と、相談や体験の場で確認すべき項目を整理します。
 
@@ -235,9 +235,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## 関連する学習ガイド
 

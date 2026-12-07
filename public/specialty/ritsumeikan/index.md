@@ -2,13 +2,13 @@
 title: "立命館大学に強い黒田塾｜立命館受験の個別指導"
 url: "https://kurodaschool.jp/specialty/ritsumeikan/"
 description: "立命館大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、全学統一方式と学部個別配点の違いに合わせた計画と添削を行います。入塾金なし・費用は月額のみ。45分の無料相談あり。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 立命館大学の専門対策。
 方式ごとの配点と、基準点なしの総合点判定から組み立てる。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 立命館大学の2027年度一般選抜は、本学独自試験の3教科入試を中心に、全学統一方式・学部個別配点方式・薬学方式・理系型3教科方式・IR方式（英語資格試験利用型）・共通テスト併用方式・後期分割方式に分かれます。全学統一方式の文系は英語120点・国語100点・選択科目100点の320点、学部個別配点方式の文系型は選択科目が150点になる370点です。
 
@@ -206,10 +206,10 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [関西学院大学の専門対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)
-- [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
-- [神戸大学の専門対策](https://kurodaschool.jp/specialty/kobe/)
-- [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)
+- [関西学院大学に強い黒田塾](https://kurodaschool.jp/specialty/kwansei-gakuin/)
+- [京都大学に強い黒田塾](https://kurodaschool.jp/specialty/kyodai/)
+- [神戸大学に強い黒田塾](https://kurodaschool.jp/specialty/kobe/)
+- [大阪大学に強い黒田塾](https://kurodaschool.jp/specialty/osaka/)
 
 ## このページの著者
 

@@ -2,12 +2,12 @@
 title: "現代文の読み方｜根拠を持って選択肢を選ぶ手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/gendaibun-yomikata/"
 description: "現代文の読み方を、本文の構造のつかみ方、傍線部の根拠の探し方、選択肢の比べ方、記述答案の組み立て方まで整理します。感覚で解く状態から、根拠を持って答える状態へ進める手順を解説します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 現代文は「感覚で読む」から「根拠で選ぶ」へ進める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 現代文は勉強しても点が安定しない、選択肢を二つまで絞った後に外すことが多い——そんな悩みを持つ受験生は少なくありません。現代文の失点の多くは、語彙や背景知識よりも、本文の根拠を確認しないまま選択肢の印象で選んでしまうことにあります。この記事では、本文の読み方、根拠の探し方、選択肢の比べ方を手順として整理します。
 
@@ -156,7 +156,7 @@ LINEで無料相談・登録1分
 
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（国語）
 - [漢文句法の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho/)（国語）
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題の書き方](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 
 ## 関連する専門対策ページ
 

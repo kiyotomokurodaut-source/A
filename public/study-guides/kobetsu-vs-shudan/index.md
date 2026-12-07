@@ -1,13 +1,13 @@
 ---
-title: "個別指導と集団塾の違い｜向いている受験生の特徴｜黒田塾"
+title: "個別指導と集団塾の違い｜東大卒の塾長が教える向き不向き"
 url: "https://kurodaschool.jp/study-guides/kobetsu-vs-shudan/"
 description: "個別指導と集団塾の違いを解説します。授業の進み方、質問のしやすさ、計画の管理、料金の考え方を比較し、それぞれに向いている受験生の特徴と、併用という選択肢、塾選びで確認すべきポイントを整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 個別指導と集団塾の違いは「誰に合わせて進むか」に集約される
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 塾を探し始めて、「集団塾と個別指導のどちらが合っているのか分からない」「今の塾で成績が伸びないのは形式のせいなのか」と迷う受験生・保護者は少なくありません。どちらが優れているかではなく、授業が誰の理解度とペースに合わせて進むかという仕組みの違いが、合う・合わないを分けます。この記事では、両形式の違いと、向いている受験生の特徴を整理します。
 
@@ -150,10 +150,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・塾選び）
 
 ## 関連する専門対策ページ
 

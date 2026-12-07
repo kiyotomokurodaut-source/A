@@ -2,12 +2,12 @@
 title: "出願手続き・願書の実務ガイド｜大学受験｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/"
 description: "大学受験の出願手続きを、スケジュール管理・必要書類（調査書・写真・証明書）・Web出願の注意点・入金と郵送の確認まで実務の順番で整理します。直前の慌てを防ぐチェックリストとして使えます。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 出願手続き・願書の準備は、締切から逆算する実務
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 出願のトラブルの多くは、学力ではなく実務の見落としで起きます。調査書の発行に日数がかかる、Web出願の登録と入金と郵送が別締切だった、写真の規格が違った――いずれも、締切から逆算した一覧を作っておけば防げるものです。この記事では、出願手続きの実務を順番に整理します。
 
@@ -147,10 +147,10 @@ Web出願で登録しただけでは出願完了になりませんか？
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
 - [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)（出願）
-- [共通テスト利用入試の仕組みと併願戦略](https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/)（出願）
 
 ## 関連する専門対策ページ
 

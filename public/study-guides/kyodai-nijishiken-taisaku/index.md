@@ -1,13 +1,13 @@
 ---
-title: "京大二次試験の対策｜記述答案を科目別に直す｜黒田塾"
+title: "東大卒の塾長が教える京大二次試験の対策｜記述答案の直し方"
 url: "https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/"
 description: "京都大学の二次試験（個別学力検査）の対策を、学部別の配点の確認、国語・数学・英語の記述答案の直し方、共通テストとの時間配分、過去問の使い方の順に整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大二次試験の対策は、学部の配点を確かめてから記述答案を科目別に直す
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
 
 京都大学の一般選抜は前期日程のみで、合否は共通テストと個別学力検査（二次試験）の合計で決まります。二次試験は国語・数学・英語のいずれも記述式で、答案の書き方がそのまま得点になります。この記事では、配点の確認から、科目ごとの答案の直し方、共通テストとの時間配分までを順に整理します。
 
@@ -118,10 +118,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（記述）
-- [旧帝大とは？7大学の一覧と入試の共通点・目指し方](https://kurodaschool.jp/study-guides/kyutei-towa/)（記述）
-- [京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（記述）
-- [京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)（記述）
+- [東大卒の塾長が教える京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（記述・東大）
+- [東大卒の塾長が教える京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)（記述・東大）
+- [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)（記述・東大）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
 
 ## 関連する学習ガイド
 

@@ -1,13 +1,13 @@
 ---
-title: "大学受験の塾はいつから？学年別の目安と遅れた場合の進め方｜黒田塾"
+title: "大学受験の塾はいつから｜東大卒の塾長が教える学年別の目安"
 url: "https://kurodaschool.jp/study-guides/juku-itsukara-daigaku/"
 description: "大学受験の塾にいつから通うべきか、志望校と学年ごとの目安を整理します。高2の夏〜秋が基準になる理由、高3から始める場合の進め方、部活引退後や推薦を使う場合の前倒しの考え方までまとめました。"
-updated: "2026-12-05"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の塾はいつから通うべきか
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月5日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月1日
 
 「周りはもう塾に通っているのに、自分はまだ何もしていない」——この焦りを感じて検索している人は、決して出遅れているわけではありません。大学受験の塾を始める時期は、志望校と今の学力の差で決まります。この記事では、学年ごとの目安と、遅いと感じた場合に何から始めるかを順に整理します。
 
@@ -131,10 +131,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
 
 ## 関連する学習ガイド
 

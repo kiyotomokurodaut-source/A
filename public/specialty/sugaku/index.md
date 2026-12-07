@@ -1,8 +1,8 @@
 ---
-title: "数学の専門対策｜文系数学を中心に方針の立て方｜黒田塾"
+title: "数学に強い黒田塾｜文系数学の専門対策と個別指導"
 url: "https://kurodaschool.jp/specialty/sugaku/"
-description: "大学受験の数学対策は、計算の土台、方針の立て方、答案の書き方を分けて設計することが中心です。「解説は分かるのに解けない」という症状別の相談先と役割を分け、東大卒講師が答案から個別に指導します。"
-updated: "2026-11-29"
+description: "数学の専門対策なら黒田塾。計算の土台、方針の立て方、答案の書き方を分けて設計し、「解説は分かるのに解けない」という症状別の進め方を、東大卒講師が答案から個別に指導します。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 数学専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の数学専門対策は、志望校の出題形式と現在の答案を並べ、現代文・古文・漢文のどこで失点しているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、読解の手順の確認から記述答案の添削までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -149,8 +149,7 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [東大文系の専門対策](https://kurodaschool.jp/specialty/todai-bunkei/)
-- [東大文系の国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)
+- [東大国語に強い黒田塾](https://kurodaschool.jp/specialty/todai-kokugo/)
 
 ## あわせて読む学習ガイド（無料）
 
@@ -159,8 +158,8 @@ LINEで無料相談・登録1分
 - [数学の解説は分かるのに解けない原因](https://kurodaschool.jp/study-guides/math-self-solve/)
 - [数学の確率が苦手な人へ](https://kurodaschool.jp/study-guides/math-kakuritsu/)
 - [数学の数列が苦手な人へ](https://kurodaschool.jp/study-guides/math-suretsu/)
-- [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)
+- [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

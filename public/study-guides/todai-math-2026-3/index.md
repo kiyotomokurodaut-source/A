@@ -2,13 +2,13 @@
 title: "東大理系数学2026第3問｜球面・重心・弦の通過範囲｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/todai-math-2026-3/"
 description: "2026年東大理系数学第3問を、重心から中点の軌跡、円と直線の交点条件、通過範囲まで解説。動かせる弦の図、除外点(5,0)の理由、十分性の確認、記述答案例を掲載しています。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大理系数学2026 第3問の解説
 球面・重心から、弦の通過範囲を求める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月16日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月16日 ｜ 更新日：2026年12月1日
 
 空間図形の問題でも、すべての点を三次元のまま追う必要はありません。この問題では、重心の条件から一つの高さを固定し、平面上の「円と直線が交わる条件」に変えると、通過範囲を説明できます。
 
@@ -209,10 +209,10 @@ PとQの座標を別々に置く前に、重心の条件からRのz座標を先�
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学・東大）
-- [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（数学・東大）
-- [数学のベクトルが苦手な人へ](https://kurodaschool.jp/study-guides/math-vector/)（数学）
-- [数学の数列が苦手な人へ](https://kurodaschool.jp/study-guides/math-suretsu/)（数学）
+- [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学・東大）
+- [数学の記述添削なら黒田塾](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（数学・東大）
+- [東大卒の塾長が教える京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（数学・東大）
+- [ベクトルが苦手な人の克服法](https://kurodaschool.jp/study-guides/math-vector/)（数学）
 
 ## 関連する専門対策ページ
 

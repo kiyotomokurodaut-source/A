@@ -2,12 +2,12 @@
 title: "高校受験は中1・中2から何をするか｜塾の始め時と準備｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-chu1-chu2/"
 description: "高校受験に向けて、中1・中2のうちに何をしておくか。内申の土台になる定期テスト、英語・数学の積み上げ、中2から始めても間に合う進め方、塾を始める判断の目安を整理します。"
-updated: "2026-11-30"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中1・中2の準備は、内申の土台と英数の積み上げ
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年11月30日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月1日
 
 「高校受験の準備は中3からでよい」と思われがちですが、中1・中2の定期テストは内申の土台になり、英語と数学は積み上げ型のため、遅れは中3で一気に表面化します。逆に、この時期にやることは多くありません。土台を固めることに絞れば、部活と両立しながら進められます。この記事では、中1・中2でやること、塾を始める判断の目安、中2から始める場合の進め方を整理します。
 
@@ -116,10 +116,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [塾の成績が上がらない中学生](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)（塾選び・内申）
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
-- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
 
 ## 関連する学習ガイド
 

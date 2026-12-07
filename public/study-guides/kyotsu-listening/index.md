@@ -2,12 +2,12 @@
 title: "共通テスト英語リスニングの対策｜聞き取り方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-listening/"
 description: "大学入学共通テストの英語リスニング対策。大問別の配点（2回読み40点・1回読み60点）、2026年度平均54.65点、2027年度の予想、聞き取れない原因の切り分け、先読みとメモの取り方まで整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト英語リスニングの対策は、「耳の良さ」より先読みと原因別の練習
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 「リスニングだけ点数が安定しない」「聞き取れない部分があると、その後も引きずってしまう」という悩みは、共通テスト受験生に共通します。リスニングはセンスの問題に見えますが、実際には、出題形式への慣れ、音と文字を結びつける力、設問の先読みの手順で差がつきます。この記事では、聞き取れない原因を切り分け、残り時間で得点を安定させる練習の進め方を整理します。
 
@@ -194,9 +194,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [共通テスト英語の長文が読めない](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)（英語・共通テスト）
-- [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
-- [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
-- [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）
+- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
+- [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
+- [東大卒の塾長が教える東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）
 
 ## 関連する専門対策ページ
 

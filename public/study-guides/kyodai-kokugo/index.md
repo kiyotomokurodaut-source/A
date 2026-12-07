@@ -1,13 +1,13 @@
 ---
-title: "京大国語の対策｜記述答案の作り方と進め方｜黒田塾"
+title: "東大卒の塾長が教える京大国語の対策｜記述答案の進め方"
 url: "https://kurodaschool.jp/study-guides/kyodai-kokugo/"
 description: "京都大学の国語対策を、記述答案を作成する手順、現代文・古文・漢文それぞれの進め方、字数への収め方、過去問と添削の回し方の順に整理します。"
-updated: "2026-12-03"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大国語は、読解力より先に「記述答案の作り方」を決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月3日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月1日
 
 京都大学の国語は、本文の内容を記述式で答える試験です。本文を読んで内容が分かっていることと、設問が求める要素を字数の中で過不足なく答案に書けることの間には、大きな差があります。この記事では、京大国語の記述答案を作成する手順、現代文・古文・漢文それぞれの進め方、過去問と添削の回し方を整理します。具体的な配点や合格最低点は年度・学部で変わるため、大学が公表する情報で確認してください。
 
@@ -126,10 +126,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（記述）
-- [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述）
-- [旧帝大とは？7大学の一覧と入試の共通点・目指し方](https://kurodaschool.jp/study-guides/kyutei-towa/)（記述）
-- [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)（記述）
+- [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)（記述・東大）
+- [数学の記述添削なら黒田塾](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述・東大）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
 
 ## 関連する学習ガイド
 

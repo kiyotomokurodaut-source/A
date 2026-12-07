@@ -2,7 +2,7 @@
 title: "護国寺エリアからの大学受験｜東大卒講師のオンライン個別指導"
 url: "https://kurodaschool.jp/specialty/gokokuji/"
 description: "護国寺・文京区からオンラインで受講できる大学受験の個別指導。有楽町線沿いの落ち着いた環境で、東大教育学部卒の講師が学習計画と答案添削を一貫して担当します。教室を持たず全国から受講できます。"
-updated: "2026-11-28"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 護国寺エリアからの大学受験対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾はオンライン専業の個別指導で、文京区を含む全国どこからでも受講できます。護国寺駅は東京メトロ有楽町線の駅で、池袋・有楽町方面へのアクセスがあり、駅名の由来である護国寺をはじめ、音羽通り沿いに落ち着いた街並みが広がります。このページでは護国寺エリアの学習環境と対策の組み立て方をまとめます。代表の黒田清友が最初から最後まで一人で担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -119,7 +119,7 @@ LINEで無料相談・登録1分
 - [根津エリアからの大学受験](https://kurodaschool.jp/specialty/nezu/)
 - [湯島エリアからの大学受験](https://kurodaschool.jp/specialty/yushima/)
 - [東大前駅周辺からの大学受験](https://kurodaschool.jp/specialty/todaimae/)
-- [本郷三丁目駅周辺からの大学受験](https://kurodaschool.jp/specialty/hongo-sanchome/)
+- [本郷三丁目の個別指導](https://kurodaschool.jp/specialty/hongo-sanchome/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

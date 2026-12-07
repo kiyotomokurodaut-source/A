@@ -2,7 +2,7 @@
 title: "MARCHに強い黒田塾｜5大学の専門対策と個別指導"
 url: "https://kurodaschool.jp/specialty/march/"
 description: "MARCH対策なら黒田塾。明治・青山学院・立教・中央・法政は大学・学部ごとに出題傾向が異なります。東大卒の代表が全回担当するオンライン個別指導で、併願設計から過去問対策まで専門対策を行います。入塾金なし・費用は月額のみ。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCH専門対策。
@@ -12,7 +12,7 @@ MARCH（明治大学・青山学院大学・立教大学・中央大学・法政
 
 黒田塾のMARCH専門対策は、5大学の傾向の違いを踏まえた併願設計と、標準問題の精度を上げる訓練を組み合わせる個別指導です。東京大学教育学部を卒業した黒田清友が、計画から答案の確認までを直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **このページの要点**
 
@@ -299,8 +299,7 @@ MARCHの個別指導では、どんな進め方をしますか？
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
-- [共通テスト英語の長文が読めない](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
+- [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)
 
 ## MARCHの総合型選抜・自己推薦

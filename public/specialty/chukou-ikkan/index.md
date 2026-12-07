@@ -1,8 +1,8 @@
 ---
-title: "中高一貫校生の大学受験対策｜早期の計画設計｜黒田塾"
+title: "中高一貫校生に強い黒田塾｜大学受験の計画設計"
 url: "https://kurodaschool.jp/specialty/chukou-ikkan/"
-description: "中高一貫校生の大学受験対策を、進度の速さを活かす計画の作り方、学校の定期テストと受験勉強の接続、中だるみしやすい中堅学年の立て直し方から整理します。東大卒講師が学校の進度に合わせて直接設計します。"
-updated: "2026-12-03"
+description: "中高一貫校生の対策なら黒田塾。進度の速さを活かす計画の作り方、学校の定期テストと受験勉強の接続、中だるみしやすい学年の立て直し方を、東大卒講師が学校の進度に合わせて直接設計します。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中高一貫校生の大学受験対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の中高一貫校生向け対策は、学校のカリキュラムと現在の成績、志望校を並べ、学校の学習を受験に効く形へ整理することから始まります。東京大学教育学部を卒業した黒田清友が、オンラインで科目の指導から計画の確認までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月3日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -116,9 +116,8 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [通信制高校生の大学受験対策](https://kurodaschool.jp/specialty/tsushin-kou/)
-- [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)
-- [宅浪の大学受験対策](https://kurodaschool.jp/specialty/takuro/)
+- [不登校・通信制に強い黒田塾](https://kurodaschool.jp/specialty/futoukou-tsushin/)
+- [宅浪に強い黒田塾](https://kurodaschool.jp/specialty/takuro/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

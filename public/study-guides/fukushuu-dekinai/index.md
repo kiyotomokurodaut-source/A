@@ -2,12 +2,12 @@
 title: "復習ができない子｜解き直しの型と印の使い方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/fukushuu-dekinai/"
 description: "復習ができないのは、何を復習するかが決まっていないからです。復習の3層、印の3種類、解き直しノート、科目別の復習、テスト前の設計を東大教育学部卒が整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 復習ができない子は、復習する問題を「印」で決めれば動き出す
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：復習ができないのは、やる気ではなく「何を復習するか」が決まっていないからです。①演習のときに印を3種類だけ付ける②当日・1週間後・1か月後の3層で解き直す③教科ごとに復習の形を固定する、の3つで動きます。印があれば、復習のたびに「どこをやるか」を考えずに済み、10分でも進みます。
 
@@ -199,9 +199,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [ケアレスミスの減らし方](https://kurodaschool.jp/study-guides/careless-mistake/)（復習・ミス）
-- [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（模試・復習）
-- [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)（復習）
-- [赤本の使い方](https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/)（過去問）
+- [東大卒の塾長が教える模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（模試・復習）
+- [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)（復習）
+- [東大卒の塾長が教える赤本の使い方](https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/)（過去問）
 
 ## このページの作成者
 

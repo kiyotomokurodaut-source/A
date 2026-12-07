@@ -1,14 +1,14 @@
 ---
-title: "塾のオンラインと対面の比較｜6つの軸と向き不向き｜黒田塾"
+title: "オンライン塾と対面の比較｜東大卒の塾長が教える6つの軸"
 url: "https://kurodaschool.jp/study-guides/online-vs-taimen/"
 description: "塾のオンラインと対面を、通塾時間・質問のしやすさ・演習量・費用・成績の見え方・集中の6軸で比較します。向き不向きのチェックリスト、評判の読み方、併用という選択までまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾のオンラインと対面。
 6つの軸で比べ、向き不向きで選ぶ。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：オンラインと対面は、優劣ではなく向き不向きで選びます。通塾時間が長い・質問が苦手・演習量を増やしたいならオンライン、その場の緊張感や友人が必要なら対面が向きます。判断は、通塾時間・質問の手段・答案の返却速度の3つを実際に確かめてからにしてください。
 
@@ -262,10 +262,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
 
 ## オンラインで足りるかを、1回で確かめる。
 

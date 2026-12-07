@@ -1,13 +1,13 @@
 ---
-title: "京大数学の対策｜記述答案の作り方と進め方｜黒田塾"
+title: "東大卒の塾長が教える京大数学の対策｜記述答案の作り方"
 url: "https://kurodaschool.jp/study-guides/kyodai-math/"
 description: "京都大学の数学対策を、方針の言語化から論証・場合分け・検算までの答案作成の手順、文系・理系での進め方の違い、過去問と添削の回し方の順に整理します。"
-updated: "2026-12-02"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大数学は、答えより先に「答案の作り方」を決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
 
 京都大学の数学は、答えだけを書いても点にならない記述式です。考えた過程を答案の上で再現できるかどうかが問われるため、「解法を知っている」ことと「答案を書き切れる」ことの間に大きな差があります。この記事では、京大数学の答案を作成する手順、文系・理系での進め方の違い、過去問と添削の回し方を整理します。具体的な配点や合格最低点は年度・学部で変わるため、大学が公表する情報で確認してください。
 
@@ -126,10 +126,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
-- [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
-- [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学・東大）
+- [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)（記述・東大）
+- [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学・東大）
+- [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学・東大）
 
 ## 関連する学習ガイド
 

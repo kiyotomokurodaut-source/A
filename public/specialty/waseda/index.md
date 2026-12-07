@@ -2,7 +2,7 @@
 title: "早稲田大学に強い黒田塾｜早稲田受験の個別指導"
 url: "https://kurodaschool.jp/specialty/waseda/"
 description: "早稲田対策なら黒田塾。学部ごとに入試科目も出題傾向も大きく異なる早稲田大学に合わせ、東大卒講師が全回担当するオンライン個別指導で、過去問の使い方から学習計画まで一貫して設計します。入塾金なし・費用は月額のみ。"
-updated: "2026-12-07"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の早稲田専門対策は、志望学部の出題傾向と現在の答案を並べることから始まります。東京大学教育学部を卒業した黒田清友が、学習計画の設計から過去問の添削までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -322,8 +322,7 @@ LINEで無料相談・登録1分
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [英単語が定着しない原因と覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
-- [共通テスト英語の長文が読めない](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
+- [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 - [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)
 
 ## 早稲田大学の総合型選抜（地域探究・貢献入試ほか）

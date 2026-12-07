@@ -2,12 +2,12 @@
 title: "高校受験の定期テスト対策｜内申につながる勉強の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-teiki-test/"
 description: "高校受験では定期テストの結果が内申点につながります。テスト2週間前からの進め方、教科ごとの確認の順番、内申の仕組みの地域差まで、定期テストを受験勉強と両立させる手順を整理します。"
-updated: "2026-11-30"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 定期テスト対策は、内申と受験勉強を分けない
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年11月30日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月1日
 
 高校受験では、定期テストの結果が内申点（調査書の評定）につながります。そのため定期テスト対策は、受験勉強とは別の作業ではなく、受験の一部です。とはいえ、テストのたびに受験勉強が止まる進め方では、実力の土台が育ちません。この記事では、テスト2週間前からの進め方と、内申の仕組みの見方を整理します。
 
@@ -124,10 +124,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [塾の成績が上がらない中学生](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)（習慣・内申）
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（習慣）
 - [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
-- [新高3の春休みの勉強法](https://kurodaschool.jp/study-guides/spring-break-shin-kou3/)（習慣）
-- [勉強しても成績が上がらない理由](https://kurodaschool.jp/study-guides/seiseki-agaranai/)（習慣）
+- [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)（内申）
 
 ## 関連する学習ガイド
 

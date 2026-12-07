@@ -2,12 +2,12 @@
 title: "数学の微分・積分が苦手な人へ｜計算とグラフから克服｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/math-bisekibun/"
 description: "文系数学・共通テストで配点の大きい微分・積分が苦手な人向けに、微分の意味とグラフの接続、積分の面積計算の型、計算ミスを減らす手順を整理します。公式の暗記ではなく、意味から積み上げる克服手順を解説します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 微分・積分が苦手な原因は「計算」と「意味」が切り離されていること
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 「微分の計算はできるのに、グラフの問題になると手が止まる」「積分は面積を求めるものだとは知っているが、式の立て方が分からない」という声は、文系数学の受験生からよく聞かれます。微分・積分は、計算の技術と、増減や面積という意味の理解が結びついて初めて得点になる単元です。この記事では、微分の意味とグラフの接続から、積分の面積計算の型、計算ミスを減らす手順まで、克服の順番を整理します。
 
@@ -142,10 +142,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 - [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
-- [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
-- [数学のベクトルが苦手な人へ](https://kurodaschool.jp/study-guides/math-vector/)（数学）
+- [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
+- [ベクトルが苦手な人の克服法](https://kurodaschool.jp/study-guides/math-vector/)（数学）
 
 ## 関連する専門対策ページ
 

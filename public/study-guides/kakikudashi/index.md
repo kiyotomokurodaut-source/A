@@ -2,12 +2,12 @@
 title: "書き下し文の書き方｜送り仮名・置き字・再読文字のルール｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kakikudashi/"
 description: "漢文の書き下し文の書き方を、ひらがなに直す字、読まない置き字、二度読む再読文字のルールに分けて整理します。返り点の順に並べ替える手順と、例文3つの書き下し、よくある間違いまでまとめました。"
-updated: "2026-12-03"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 書き下し文は、4つのルールを順に当てはめれば書ける
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月3日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月1日
 
 書き下し文は、返り点と送り仮名のついた漢文（訓読文）を、日本語の語順の漢字かな交じり文に書き直したものです。書き方には決まったルールがあり、読む順番、ひらがなに直す字、読まない字、二度読む字の4点を押さえれば、初めて見る文でも書き下せます。この記事では、そのルールを順に整理し、例文で確かめます。
 
@@ -143,8 +143,8 @@ LINEで無料相談・登録1分
 
 - [漢文句法の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho/)（漢文）
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（古典）
-- [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（共通テスト国語）
-- [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)（国語の記述）
+- [共通テスト国語の時間配分【大問別の目安表】90分の解く順](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（共通テスト国語）
+- [国語の記述添削なら黒田塾](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)（国語の記述）
 
 ## 関連する学習ガイド
 

@@ -2,13 +2,13 @@
 title: "大学受験の学費｜国公立と私立の総額の出し方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/gakuhi/"
 description: "大学受験の学費を、国公立の標準額、私立の内訳、医学部の6年制、高校・中学の私立まで整理します。4年間の総額を出す計算シートと、奨学金・減免の確認先、塾費用との並べ方もまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の学費。
 4年・6年の総額で比べる。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：国公立大学は入学料282,000円と授業料535,800円（年額）が標準で、4年間の合計は2,425,200円です。私立は入学金・授業料・施設設備費の合計で学部ごとに大きく違い、医学部は6年分になります。比べるときは月額ではなく、卒業までの総額を同じ表で出してください。
 
@@ -273,8 +273,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)（）
+- [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)（）
+- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)（）
 - [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
 
 ## 学費と塾費用を、1枚の表に並べる。
 

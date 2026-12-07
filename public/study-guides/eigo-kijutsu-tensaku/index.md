@@ -1,13 +1,13 @@
 ---
-title: "英語記述の添削｜自由英作文・和文英訳・和訳・要約の直し方｜黒田塾"
+title: "英語記述の添削なら黒田塾｜英作文・和訳・要約の直し方"
 url: "https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/"
 description: "自由英作文・和文英訳・英文和訳・要約で点が動かない原因を、設問タイプ別の減点ポイントと添削の観点で整理します。自作例のビフォーアフター、単発添削1答案3,000円の出し方、返却後の音読と書き直しのサイクルまでまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 英語の記述答案の添削は、設問の型ごとに直す場所が違う
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 英語の記述は、単語と文法が分かっていても点が動かないことがあります。原因は英語力より前の段階にあることが多く、設問が何を求めているかを取り違えていたり、日本語の段階で要素を並べていなかったり、最後に語数と日本語の自然さを確認していなかったりします。自由英作文・和文英訳・英文和訳・要約は、同じ英語の記述でも直す場所が違います。この記事では、4つの設問タイプごとに書く前に決めること、減点ポイントと添削の観点、自作例のビフォーアフター、答案の出し方5手順、返却後の音読と書き直しのサイクルまでを整理します。
 
@@ -209,10 +209,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・英作文）
-- [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語・要約）
-- [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・復習）
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・英作文）
+- [東大卒の塾長が教える東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語・要約）
+- [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・復習）
+- [記述問題の書き方](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 
 ## 同じ順番で見る、他の教科の添削ガイド
 

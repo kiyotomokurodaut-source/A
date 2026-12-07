@@ -2,12 +2,12 @@
 title: "中学受験は小5からで間に合うか｜残り1年の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/"
 description: "中学受験を小5から始める場合に、間に合うかを現在地で判断する方法、カリキュラムの遅れの埋め方、算数を中心にした科目の優先順位、志望校の置き方を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 小5からの中学受験は、現在地と志望校の距離で判断する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 中学受験は小4（新小4の2月）から始める家庭が多いため、小5からの開始は「遅いのではないか」と不安になりがちです。ただし、間に合うかどうかは開始時期ではなく、現在地（算数の土台と学習習慣）と志望校の水準の距離で決まります。この記事では、判断の材料と、残り期間の進め方を整理します。
 
@@ -108,10 +108,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
-- [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 - [中学受験の塾の宿題が終わらないとき](https://kurodaschool.jp/study-guides/homework-priorities/)（中学受験）
-- [中学受験の算数の計算ミスと単元のつまずきを減らす方法](https://kurodaschool.jp/study-guides/chugaku-sansu-miss/)（中学受験）
 
 ## 関連する学習ガイド
 

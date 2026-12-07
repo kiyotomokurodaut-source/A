@@ -1,13 +1,13 @@
 ---
-title: "国語の記述答案の添削｜現代文・古文・漢文の直し方｜黒田塾"
+title: "国語の記述添削なら黒田塾｜現代文・古文・漢文の直し方"
 url: "https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/"
 description: "国公立二次・私大の国語記述で点が動かない原因を、設問の条件分解・採点観点・減点パターン別に整理します。単発添削1答案3,000円の出し方と、返却後の書き直しサイクルまでまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-07"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 国語の記述答案は、設問の条件を分けてから書く
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月7日
 
 国語の記述で点数が動かないとき、原因は「読めていない」とは限りません。本文は分かっているのに、設問の条件を答案の形に変える段階で崩れていることが多くあります。傍線部が何を問い、何字で、どの根拠を使うのか。この3つを書く前に決められれば、答案は安定します。この記事では、設問の条件分解、現代文・古文・漢文それぞれの採点観点、減点パターン別の直し方、自作例のビフォーアフター、答案の出し方と返却後の解き直しサイクルまでを順に整理します。
 
@@ -196,7 +196,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題の書き方](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)（現代文）
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（古文）
 - [漢文句法の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho/)（漢文）

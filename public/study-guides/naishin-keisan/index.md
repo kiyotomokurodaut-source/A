@@ -2,12 +2,12 @@
 title: "内申の計算方法｜都道府県で違う調査書点の仕組み｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/naishin-keisan/"
 description: "内申（調査書点）の計算方法を、評定の合計という基本の型、対象学年・副教科の扱い・当日点への換算が都道府県で違う点、自分の内申の出し方と確認先まで整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 内申の計算は、評定の合計を地元の方式で換算する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 内申（調査書点）の計算方法は、全国共通ではありません。基本の型は「各科目の評定（5段階）を合計する」ことですが、対象になる学年、副教科の扱い、当日点への換算方法は都道府県ごとに決められています。この記事では、仕組みの共通部分と、地域で違う部分、自分の内申を出す手順を整理します。確定情報は、お住まいの都道府県の教育委員会の資料が正本です。
 
@@ -120,9 +120,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
-- [高校受験の定期テスト対策](https://kurodaschool.jp/study-guides/koukou-teiki-test/)（内申）
-- [高校受験の模試でE判定](https://kurodaschool.jp/study-guides/koukou-e-hantei/)（内申）
-- [高校受験は中1・中2から何をするか](https://kurodaschool.jp/study-guides/koukou-chu1-chu2/)（内申）
+- [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)（内申）
+- [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（内申）
+- [指定校推薦の評定が足りない](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)（内申）
 
 ## 関連する学習ガイド
 

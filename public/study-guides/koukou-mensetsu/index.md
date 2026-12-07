@@ -2,13 +2,13 @@
 title: "高校受験の面接対策｜質問例と作文の書き方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-mensetsu/"
 description: "高校受験の面接対策を、都道府県で違う実施形式と配点、よく聞かれる質問、志望理由の組み立て、作文の型、練習の順番まで整理します。当日の入退室と時間の注意もまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校受験の面接対策。
 質問の型と、作文の型から作る。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：高校受験の面接は、志望理由・中学校で頑張ったこと・高校でやりたいことの3つを、自分の言葉で1分ずつ話せるようにします。作文は結論→理由→具体例→まとめの型で、200字なら1段落目に結論を置きます。実施形式と配点は都道府県・学校ごとに違うため、募集要項で確認してください。
 
@@ -264,10 +264,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [公募推薦の対策](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)（面接）
+- [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（面接）
+- [公募推薦に強い黒田塾](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)（面接）
+- [医学部面接の対策](https://kurodaschool.jp/study-guides/igakubu-mensetsu/)（面接）
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（小論文）
-- [志望理由書の例文](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)（小論文）
-- [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)（小論文）
 
 ## 面接と作文を、1回の練習で形にする。
 

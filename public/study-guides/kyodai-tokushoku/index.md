@@ -1,13 +1,13 @@
 ---
-title: "京大特色入試の対策｜書類と学びの設計書の進め方｜黒田塾"
+title: "京大特色入試の対策｜東大卒の塾長が教える書類の進め方"
 url: "https://kurodaschool.jp/study-guides/kyodai-tokushoku/"
 description: "京都大学の特色入試について、学部ごとに選考が違う全体像、学びの設計書などの提出書類の作り方、出願までの進め方、一般選抜との両立を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大特色入試は、学部ごとの選考に合わせて書類から作る
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 京都大学の特色入試は、学部ごとに選考方法が大きく異なる方式です。提出書類（学びの設計書など）、学科ごとの試験、面接・口頭試問などを組み合わせて、多面的に評価します。一般選抜の学力だけでは測らないため、準備の進め方も変わります。この記事では、全体像と書類の作り方、一般選抜との両立を整理します。詳細は募集要項で確認してください。
 
@@ -110,10 +110,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)
-- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)
-- [MARCHの受験科目](https://kurodaschool.jp/study-guides/march-exam-subjects/)
-- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
 
 ## 関連する学習ガイド
 

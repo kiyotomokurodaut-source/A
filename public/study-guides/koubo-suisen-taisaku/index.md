@@ -1,14 +1,14 @@
 ---
-title: "公募推薦の対策｜出願条件から面接・小論文まで｜黒田塾"
+title: "公募推薦に強い黒田塾｜出願条件から面接・小論文まで"
 url: "https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/"
 description: "公募制推薦の対策を、出願条件の確認、選考の型、書類、面接・小論文の準備、併願と入学手続の順に整理します。指定校推薦との違いと、9月から始める準備日程もまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 公募推薦の対策。
 出願条件から逆算して、書類と面接を仕上げる。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：公募推薦の対策は、出願条件（評定・出席・資格）を最初に確認し、選考の型（書類・面接・小論文・学科試験）を把握してから書類を書きます。書類は志望理由を軸に一本化し、面接と小論文は同じ材料で練習すると、9月からでも間に合います。
 
@@ -280,11 +280,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（面接）
+- [面接対策に強い黒田塾](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（面接）
+- [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（面接）
 - [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（面接）
-- [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)（小論文）
-- [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
-- [医学部面接の対策](https://kurodaschool.jp/study-guides/igakubu-mensetsu/)
+- [慶應法学部に強い黒田塾](https://kurodaschool.jp/study-guides/keio-law/)（小論文）
 
 ## 書類・面接・小論文を、1つの材料でそろえる。
 

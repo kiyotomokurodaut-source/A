@@ -1,13 +1,13 @@
 ---
-title: "東大英語リスニング対策｜聞こえない原因4つと聞き直し復習法｜黒田塾"
+title: "東大卒の塾長が教える東大英語リスニング対策｜聞き直し復習法"
 url: "https://kurodaschool.jp/study-guides/todai-listening/"
 description: "東大英語のリスニング（約30分）で「聞こえない」原因を、音の認識・意味理解・情報保持・選択肢処理の4種類に分解。スクリプトで原因を特定し、失点した位置だけを短く聞き直す復習手順と、本番までの対策の進め方を解説します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大リスニングの対策は、「聞こえない」を4種類に分けて復習する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年12月1日
 
 「リスニングが苦手」という一言では、次の練習が決まりません。同じ誤答でも、音が聞こえなかったのか、意味は分かったが保持できなかったのかで、復習は変わります。
 
@@ -212,10 +212,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・東大）
-- [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
-- [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語・東大）
-- [東大英語対策の全体像](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・東大）
+- [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・東大）
+- [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)（英語・東大）
+- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
+- [東大卒の塾長が教える東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語・東大）
 
 ## 関連する専門対策ページ
 

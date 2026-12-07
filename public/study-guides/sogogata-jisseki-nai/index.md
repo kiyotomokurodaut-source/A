@@ -2,12 +2,12 @@
 title: "総合型選抜で活動実績がないときの戦い方｜経験の棚卸し｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/"
 description: "総合型選抜を受けたいが、誇れる活動実績がない。実績は大会の賞だけではありません。日常の経験の棚卸しの方法、志望理由とのつなげ方、これから作れる実績の作り方を整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 総合型選抜で活動実績がないときは、経験を言葉にして棚卸しする
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月1日
 
 総合型選抜を考え始めた生徒から最も多い相談が、『活動実績が何もない』です。しかし、面談で高校生活を聞いていくと、部活動での工夫、委員会、探究の授業、家庭の事情の中での取り組みなど、材料はほとんどの場合に見つかります。不足しているのは実績そのものより、それを大学の学びにつながる言葉にする作業です。この記事では、経験の棚卸しの方法と、志望理由へのつなげ方を整理します。
 
@@ -117,10 +117,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)
-- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)
-- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
+- [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
+- [大学受験の参考書の選び方と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)（）
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
+- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)（）
 
 ## 関連する学習ガイド
 

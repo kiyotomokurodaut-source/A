@@ -1,8 +1,8 @@
 ---
-title: "転塾の専門対策｜塾を変える判断と移行設計｜黒田塾"
+title: "転塾に強い黒田塾｜塾を変える判断と移行の設計"
 url: "https://kurodaschool.jp/specialty/tenjuku/"
-description: "大学受験の転塾は、合わない理由の特定から始まります。いまの塾で足りている部分と不足を分け、変えるべきか残るべきか、移行の進め方まで東大卒講師が個別に整理します。"
-updated: "2026-11-29"
+description: "転塾の対策なら黒田塾。合わない理由の特定から始め、いまの塾で足りている部分と不足を分け、変えるべきか残るべきか、移行の進め方まで東大卒講師が個別に整理します。"
+updated: "2026-12-07"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 転塾専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の転塾専門対策は、現在の塾の使い方と成績・答案の状況を並べ、足りている部分と不足を分けることから始まります。東京大学教育学部を卒業した黒田清友が、転塾すべきかの判断材料の整理から、移行後の計画までを直接担当する個別指導です。塾選びの考え方は「 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/)」にもまとめています。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
 
 **45分の無料「受験戦略診断」**
 
@@ -168,7 +168,6 @@ LINEで無料相談・登録1分
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [「塾をやめたい」と思ったときの判断](https://kurodaschool.jp/study-guides/juku-yametai/)
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)
 

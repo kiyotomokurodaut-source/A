@@ -2,12 +2,12 @@
 title: "合格発表後の手続きガイド｜入学金と期限の確認｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/gokaku-happyo-tetsuzuki/"
 description: "大学の合格発表後に必要な手続きを、入学金の納入期限、入学手続きの書類、追加合格・補欠の連絡への備え、進学先が決まった後の動きまで、見落としを防ぐ順番で整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 合格発表後は「期限」がすべて：入学金と手続きの見落としを防ぐ進め方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 合格発表の喜びの直後から、入学金の納入や入学手続きの期限がすぐに動き始めます。期限を1日でも過ぎると入学の権利を失うことがある一方、手続きの案内は大学ごとに形式も期限も異なり、見落としが起きやすい時期です。この記事では、合格発表後に確認すべき手続きを順番に整理し、追加合格の連絡への備えまで含めて、落ち着いて進めるための手順を解説します。
 
@@ -144,10 +144,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
 - [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)（出願）
-- [共通テスト利用入試の仕組みと併願戦略](https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/)（出願）
 
 ## 関連する専門対策ページ
 

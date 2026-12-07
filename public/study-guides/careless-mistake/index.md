@@ -2,12 +2,12 @@
 title: "ケアレスミスの減らし方｜原因別に対策する｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/careless-mistake/"
 description: "ケアレスミスを減らす方法を、読み違い・転記ミス・計算ミス・見直し不足など原因別に整理します。ミスの記録の取り方、演習での直し方、本番で使える確認手順まで、全科目に効く対策を解説します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # ケアレスミスは「気をつける」では減らない。原因別に潰す
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 「分かっていたのに間違えた」「あと1問のケアレスミスで合格点に届かなかった」という悔しさは、多くの受験生が経験します。ケアレスミスは注意力の問題として片づけられがちですが、実際には読み違い・転記・計算・見直しの手順など、原因ごとに別の癖が隠れています。この記事では、ミスを記録して原因別に分け、演習の中で一つずつ潰していく方法を整理します。
 
@@ -148,7 +148,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（復習）
+- [東大卒の塾長が教える模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（復習）
 - [勉強しても成績が上がらない理由](https://kurodaschool.jp/study-guides/seiseki-agaranai/)（習慣）
 - [数学の解説は分かるのに解けない原因](https://kurodaschool.jp/study-guides/math-self-solve/)（数学・復習）
 

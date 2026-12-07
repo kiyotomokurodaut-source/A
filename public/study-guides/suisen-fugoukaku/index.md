@@ -2,12 +2,12 @@
 title: "推薦で不合格になったら｜その後の切り替え先とやること｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/suisen-fugoukaku/"
 description: "推薦入試で不合格になったら、まず残りの方式と日程を確認し、準備の流用と一般選抜への切り替えを並行して決めます。学校推薦型・総合型選抜で落ちた後の進め方、立ち直るための最初の3手順と、出願先の組み立て直しを整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 推薦で不合格になったら「残りの方式の確認」→「準備の流用」→「一般選抜の再開」で考える
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 学校推薦型選抜や総合型選抜で不合格になり、「もう終わったのではないか」「一般選抜に切り替えて間に合うのか」と止まってしまう――推薦入試の結果の後に、よくある止まり方です。不合格でも、残っている方式と日程、流用できる準備を整理すれば、次にやることは決まります。この記事では、不合格の後に確認する3つ、一般選抜への切り替え方、他の推薦方式が残っている場合の見方を整理します。
 
@@ -112,10 +112,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)
-- [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)
-- [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
+- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
+- [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
+- [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)（）
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
 
 ## 関連する学習ガイド
 

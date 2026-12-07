@@ -2,12 +2,12 @@
 title: "医学部の足切り（二段階選抜）の仕組みと出願判断｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/igakubu-ashikiri/"
 description: "医学部の二段階選抜（足切り）について、国公立と私立の違い、基準の確認先、共通テスト後の出願判断、私立併願との組み立て方を整理します。数値は要項で確認してください。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 医学部の足切りは、国公立と私立で仕組みが違う
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 医学部は志願者が集中するため、二段階選抜（第一段階で共通テストなどの成績により絞り、通過者が次の選考に進む仕組み）を採用する大学が多い領域です。ただし国公立と私立では仕組みの置き方が異なります。この記事では、医学部の二段階選抜の確認方法と、共通テスト後の出願判断を整理します。
 
@@ -108,10 +108,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
-- [MARCH対策の塾の選び方](https://kurodaschool.jp/study-guides/march-juku-choosing/)（出願）
-- [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（出願）
-- [共通テスト利用入試の仕組みと併願戦略](https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/)（出願）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
+- [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
+- [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)（出願）
 
 ## 関連する学習ガイド
 

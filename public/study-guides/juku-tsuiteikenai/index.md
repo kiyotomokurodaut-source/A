@@ -2,13 +2,13 @@
 title: "塾についていけない｜原因4つと立て直しの順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-tsuiteikenai/"
 description: "塾の授業についていけない原因を、前提知識の穴・進度・宿題量・質問できない環境の4つに分け、見分け方と立て直しの順番を整理します。コース変更、質問の作り方、宿題の優先順位までまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾についていけない。
 授業を増やす前に、原因を4つに分ける。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：塾についていけない原因は、前提知識の穴・進度の速さ・宿題量・質問できない環境の4つです。まず1つに特定し、知識の穴なら戻る単元を決めて反復、進度ならコース変更、宿題量なら優先順位の決定、質問環境なら質問の作り方から直します。
 
@@ -260,9 +260,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## つまずきの原因を、答案1通から分ける。
 

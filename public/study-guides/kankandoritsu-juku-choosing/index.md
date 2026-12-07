@@ -1,13 +1,13 @@
 ---
-title: "関関同立対策の塾の選び方｜比べる5つの項目｜黒田塾"
+title: "関関同立対策の塾の選び方｜東大卒の塾長が教える判断基準｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kankandoritsu-juku-choosing/"
 description: "関西大学・関西学院大学・同志社大学・立命館大学の対策塾をどう選ぶかを、出題形式への対応、答案添削、併願と日程の計画、授業形態、料金の5項目で整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立対策の塾は、4大学の形式の違いを扱うかで選ぶ
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
 
 関関同立は4大学を併願する人が多い一方で、出題の形式と日程・方式の仕組みは大学ごとに違います。科目の授業だけを受けて、形式への慣れと併願の計画を後回しにすると、本番で力を出し切れないことがあります。この記事では、関関同立対策の塾を比べるときの項目と、体験授業で確かめることを整理します。
 
@@ -118,11 +118,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
-- [大学受験の個別指導の料金相場](https://kurodaschool.jp/study-guides/private-tutoring-fees/)（塾選び）
-- [オンライン家庭教師の個人契約](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)（塾選び）
-- [関関同立の英語対策](https://kurodaschool.jp/study-guides/kankandoritsu-eigo/)
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
 
 ## 関連する学習ガイド
 

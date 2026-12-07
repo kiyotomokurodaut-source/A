@@ -2,12 +2,12 @@
 title: "映像授業との付き合い方｜見ただけにしない使い方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/eizo-jugyo-tsukiaikata/"
 description: "映像授業を大学受験で使うときの付き合い方を、見る前の準備・視聴後の確認問題・復習への組み込み方と、映像だけでは不足する添削や計画管理の補い方まで整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 映像授業は「見る」だけでは点数にならない：確認と復習を組み合わせて初めて力になる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 映像授業は、自分のペースで学べて、苦手な単元だけを選んで見られる便利な手段です。一方で、見終わったあとに「分かったつもり」で終わってしまい、試験では解けないという声も多く聞きます。映像授業の効果は、視聴そのものではなく、見る前後の確認と復習の設計で決まります。この記事では、映像授業を点数につなげる使い方と、映像だけでは補いにくい部分の扱い方を整理します。
 
@@ -149,7 +149,7 @@ LINEで無料相談・登録1分
 - [塾なし独学の進め方と限界](https://kurodaschool.jp/study-guides/dokugaku-susumekata/)（塾選び）
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 - [オンライン家庭教師の個人契約と会社経由の違い](https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/)（塾選び）
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
 
 ## 関連する専門対策ページ
 

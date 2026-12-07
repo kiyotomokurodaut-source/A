@@ -2,12 +2,12 @@
 title: "転塾のタイミング｜辞めさせたい親が先に決めること｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/tenjuku-timing/"
 description: "転塾のタイミングは、5つのサインと学期の区切りで判断します。転塾したほうがよい場合と、しないほうがよい場合、親が辞めさせたいときの進め方、費用の二重を避ける時期、転塾先に渡す情報を整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 転塾のタイミングは、5つのサインと学期の区切りで決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：転塾のタイミングは、①5つのサインのうち2つ以上が3か月続く②学期の区切り（3月・7月・12月）に合う③費用の二重が起きない、の3条件で決めます。親が辞めさせたい場合も、本人の同意と次の場の確保を先にしてください。サインが1つだけで、原因が解き直しや提出物にあるなら、転塾より先に塾の中で形を変えるほうが早く動きます。
 
@@ -196,7 +196,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
 - [塾を辞めるタイミング](https://kurodaschool.jp/study-guides/juku-yameru-timing/)（塾選び）
 - [塾を辞めたいときの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)（塾選び）
-- [なんとなく塾に通い続けていないか](https://kurodaschool.jp/study-guides/juku-nantonaku/)
 
 ## このページの作成者
 

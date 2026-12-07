@@ -1,13 +1,13 @@
 ---
-title: "英単語が定着しない原因と覚え方｜反復の設計法｜黒田塾"
+title: "東大卒の塾長が教える英単語の覚え方｜定着する反復の設計"
 url: "https://kurodaschool.jp/study-guides/eitango-teichaku/"
 description: "英単語が定着しない原因と、覚えるための反復の設計法を解説します。一度に覚えようとしない周回型の進め方、訳語だけでなくイメージと語法で確認する方法、長文の中で確認する段階まで、単語学習の手順を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 英単語が定着しないのは、記憶力ではなく反復の設計の問題
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 単語帳を何度開いても、いざ長文で出てくると意味が出てこない。英単語が定着しない悩みは、記憶力のせいにされがちですが、多くの場合は反復の設計に原因があります。1語に時間をかけすぎる、確認の間隔が空きすぎる、訳語を眺めるだけで「思い出す練習」をしていない、といった進め方では、どれだけ時間をかけても定着しません。この記事では、単語が定着する反復の仕組みと、具体的な進め方を整理します。
 
@@ -152,10 +152,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語・復習）
-- [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・復習）
-- [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
-- [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
+- [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・東大）
+- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
+- [東大卒の塾長が教える東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語・東大）
+- [東大卒の塾長が教える東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・東大）
 
 ## 関連する専門対策ページ
 

@@ -2,12 +2,12 @@
 title: "推薦・総合型の対策はいつから｜学年別の始め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/suisen-itsukara/"
 description: "推薦・総合型の対策を始める時期を学年別に整理します。標準は高2の夏。評定は高1から積み上がり、高3の春に書類、夏に小論文と面接へ。高3からでも間に合う場合の逆算もまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 推薦・総合型の対策は、高2の夏から。評定は高1から動いている。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 推薦・総合型の対策は、いつ始めれば間に合うのか。この問いへの答えは、「何を始めるか」で変わります。評定は高1から積み上がり、活動は高2で作り、書類は高3の春、小論文と面接は夏から。この記事では、学年別にいつ何を始めるかを表にし、高3から始める場合の逆算も整理します。
 
@@ -187,7 +187,6 @@ LINEで無料相談・登録1分
 - [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（校内選考）
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（志望理由書）
 - [小論文の書き方](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)（小論文）
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
 
 ## 関連する専門対策
 

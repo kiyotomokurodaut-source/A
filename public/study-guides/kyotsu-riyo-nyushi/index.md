@@ -2,12 +2,12 @@
 title: "共通テスト利用入試の仕組みと併願戦略｜出願の決め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/"
 description: "共通テスト利用入試の仕組みと併願戦略を解説します。方式の種類、ボーダーの読み方、安全校・実力相応校・挑戦校の組み立て方、自己採点後の動きまで、私立大学の出願を失敗しないための判断手順を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト利用入試は「仕組みの理解」と「併願の設計」で差がつく
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 共通テストの結果だけで合否が決まる大学があると知りつつ、「どの大学に、どの方式で出願すればいいのか分からない」「自己採点が終わってから慌てて調べた」という声は毎年聞かれます。共通テスト利用入試は、個別試験を受けずに共通テストの得点で合否が判定される仕組みで、併願戦略の中心になる一方、方式の種類やボーダーの読み方を誤ると、実力相応の大学にも届かない出願になりかねません。この記事では、仕組みの全体像と、出願を組み立てる手順を整理します。
 
@@ -143,7 +143,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
 - [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)（出願）
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）

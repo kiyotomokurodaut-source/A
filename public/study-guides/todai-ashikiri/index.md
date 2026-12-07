@@ -2,12 +2,12 @@
 title: "東大の足切り（第一段階選抜）とは｜目安の見方と出願判断｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/todai-ashikiri/"
 description: "東京大学の第一段階選抜（足切り）について、科類ごとに判定される仕組み、共通テストの得点の見方、出願判断の手順、通過後の二次対策への切り替えを整理します。"
-updated: "2026-12-06"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大の足切り（第一段階選抜）は、科類ごとに共通テストの得点で判定される
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月6日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 東京大学の一般選抜では、共通テストの成績による第一段階選抜が行われ、通過した受験生が二次試験（個別学力検査）に進みます。判定は科類（文科一類・二類・三類、理科一類・二類・三類）ごとに行われ、必要な水準は科類と年度で異なります。この記事では仕組みと、目安の見方、出願判断の手順を整理します。具体的な倍率は募集要項で確認してください。
 
@@ -119,10 +119,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大）
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（東大）
-- [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（東大）
-- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（東大）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・出願）
+- [東大卒の塾長が教える模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（東大・模試）
+- [MARCH対策の塾の選び方](https://kurodaschool.jp/study-guides/march-juku-choosing/)（東大・出願）
+- [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（共通テスト・出願）
 
 ## 関連する学習ガイド
 

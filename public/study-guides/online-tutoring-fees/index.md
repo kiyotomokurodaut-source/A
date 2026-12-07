@@ -2,12 +2,12 @@
 title: "オンライン個別指導の追加費用｜月額の仕組みと見抜き方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/online-tutoring-fees/"
 description: "オンライン個別指導の料金は、コマ制・月額制・セット制の違いと、学習管理や添削を含むかで中身が変わります。月額の内訳、追加費用の見抜き方、90分1回あたりへの換算、黒田塾5プランとの照合を整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン個別指導の料金は、何で決まるか。月額の仕組みと追加費用の見抜き方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 オンライン個別指導の料金を調べると、同じ「月額」でも塾ごとに中身が違うことに気づきます。コマ制と月額制では表記の単位が違い、学習管理・教材・添削を含むかどうかでも、支払う金額の意味が変わります。この記事では、月額の内訳を分けて見る方法、追加費用の見抜き方、90分1回あたりに換算して比べる手順、そして黒田塾の5プランに何が含まれるかを整理します。特定の塾の価格を評価するのではなく、見積もりを自分で読めるようにするための記事です。
 
@@ -216,16 +216,14 @@ LINEで無料相談・登録1分
 
 継続受講は月額（税込・月4セット）で、入会金はありません。市販教材の購入費は実費です。単発添削（1答案3,000円）やスポット相談（60分12,000円）は、継続契約なしで利用できます。欠席時の扱い・振替・支払い方法・解約の条件は、契約前に個別に確認してください。
 
-オンライン塾のデメリットと、向かない子の特徴・始める前に確かめる5つは「 [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)」にまとめています。
-
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## 関連する専門対策ページ
 

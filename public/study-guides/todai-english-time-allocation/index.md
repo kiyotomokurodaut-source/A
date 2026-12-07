@@ -2,12 +2,12 @@
 title: "東大英語の時間配分解く順番と120分の使い方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/todai-english-time-allocation/"
 description: "東大英語120分の時間配分を、解く順番の理由とともに、試験開始からの経過時刻つきの配分表で示します。リスニングの下読みの選び方、大問ごとの目安と見直しの確保、演習記録から自分用の配分へ直す方法まで解説します。"
-updated: "2026-12-06"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大英語120分の時間配分｜リスニングと見直しを先に確保する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年12月6日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月26日 ｜ 更新日：2026年12月1日
 
 東大英語の時間配分では、リスニングの時間帯を先に確保し、残りの時間へ筆記問題と見直しを割り当てます。「問題ごとに何分使うか」だけでなく、「試験開始後何分になったら次へ進むか」を決めると、予定のずれに気づきやすくなります。さらに、どの順番で解くかも、序盤の焦りと推敲に必要な時間を考えて、先に決めておきます。
 
@@ -249,10 +249,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
-- [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・東大）
-- [共テ英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)（英語・計画）
-- [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・計画）
+- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
+- [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・東大）
+- [大人の英語学び直し](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)（英語・東大）
+- [東大卒の塾長が教える京大英語の対策](https://kurodaschool.jp/study-guides/kyodai-english/)（英語・東大）
 
 ## 関連する専門対策ページ
 

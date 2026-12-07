@@ -1,8 +1,8 @@
 ---
-title: "不登校・通信制からの大学受験｜発達障害の学習支援にも対応｜黒田塾"
+title: "不登校・通信制に強い黒田塾｜大学受験の個別指導"
 url: "https://kurodaschool.jp/specialty/futoukou-tsushin/"
-description: "不登校・通信制高校からの大学受験は、出席状況に合わせた学習設計と、出願条件の確認から始まります。生活リズムを崩さない計画と個別指導で、東大卒講師が受験まで伴走します。"
-updated: "2026-12-05"
+description: "不登校・通信制からの大学受験対策なら黒田塾。出席状況に合わせた学習設計と出願条件の確認から始め、生活リズムを崩さない計画と個別指導で東大卒講師が受験まで伴走します。発達障害の学習支援にも対応します。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校・通信制専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の不登校・通信制専門対策は、現在の学習状況と生活リズム、志望校の出願条件を並べることから始まります。東京大学教育学部を卒業した黒田清友が、学習計画の設計から個別指導までを直接担当します。オンライン中心で、自宅から受講できます。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月5日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -239,8 +239,8 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [宅浪の大学受験対策](https://kurodaschool.jp/specialty/takuro/)
-- [中高一貫校生の大学受験対策](https://kurodaschool.jp/specialty/chukou-ikkan/)
+- [宅浪に強い黒田塾](https://kurodaschool.jp/specialty/takuro/)
+- [中高一貫校生に強い黒田塾](https://kurodaschool.jp/specialty/chukou-ikkan/)
 - [高3の1年間スケジュール](https://kurodaschool.jp/specialty/kou3-schedule/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

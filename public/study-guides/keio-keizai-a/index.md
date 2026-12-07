@@ -2,12 +2,12 @@
 title: "慶應経済A方式とは｜B方式との違いと3科目の配分の決め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/keio-keizai-a/"
 description: "慶應義塾大学経済学部のA方式（英語・数学・小論文）の対策を整理します。B方式との違いと選び方、数学の出題の性格、小論文の備え、3科目の配分をどう決めるかまでをまとめました。"
-updated: "2026-12-06"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應経済A方式は、英語・数学・小論文の配分を先に決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月6日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 慶應義塾大学経済学部には、A方式とB方式があります。A方式は外国語・数学・小論文、B方式は外国語・地理歴史・小論文という構成で、どちらを選ぶかで対策が大きく変わります。この記事ではA方式を取り上げ、方式の選び方、数学と小論文の備え、配分の決め方を整理します。科目の確定は募集要項で確認してください。
 
@@ -110,10 +110,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [慶應法学部の対策](https://kurodaschool.jp/study-guides/keio-law/)（英語・小論文）
-- [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
-- [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
+- [慶應法学部に強い黒田塾](https://kurodaschool.jp/study-guides/keio-law/)（英語・小論文）
+- [早稲田商学部に強い黒田塾](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
+- [早稲田政経に強い黒田塾](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 
 ## 関連する学習ガイド
 

@@ -199,7 +199,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [大学受験で親ができること](https://kurodaschool.jp/study-guides/parents-university-exam/)（保護者）
 - [受験生への声かけ](https://kurodaschool.jp/study-guides/parents-koekake/)（保護者）
-- [模試の結果が悪いとき、保護者がやるべきこと](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（保護者）
+- [模試の結果が悪いときの親の関わり方](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（保護者）
 - [子どものやる気を引き出す声かけ](https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/)（保護者）
 
 ## このページの作成者

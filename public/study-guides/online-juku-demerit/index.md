@@ -1,13 +1,13 @@
 ---
-title: "オンライン塾のデメリットは？向かない子と確かめる5つ｜黒田塾"
+title: "オンライン塾のデメリット｜東大卒の塾長が教える向き不向き"
 url: "https://kurodaschool.jp/study-guides/online-juku-demerit/"
 description: "オンライン塾のデメリットは、手元の答案が見えにくい、授業の外の勉強が見えにくい、自習室や競争がない、通信の準備が要るの4つです。向かない子の特徴と、質問・学習管理・料金など始める前に確かめる5つを整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾のデメリットは4つ。どれも「始める前に確かめる」ことで避けられる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月1日
 
 オンライン塾の主なデメリットは、手元のノートや答案が先生から見えにくいこと、授業の外でどれだけ勉強したかが見えにくいこと、自習室や周りの競争がないこと、通信と機材の準備が要ることの4つです。どれも、塾の進め方と家庭の環境しだいで小さくできます。この記事では、デメリットごとに起きやすいことと確かめること、向かない子の特徴、オンライン専業の黒田塾が実際にどうしているかを整理します。
 
@@ -132,10 +132,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [塾の探し方と決め方](https://kurodaschool.jp/study-guides/juku-sagashikata/)（塾・指導の選び方）
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [大学受験の塾はいつから？学年別の目安と遅れた場合の進め方](https://kurodaschool.jp/study-guides/juku-itsukara-daigaku/)（塾選び）
-- [オンライン個別指導の追加費用](https://kurodaschool.jp/study-guides/online-tutoring-fees/)（料金）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
 
 ## 関連する学習ガイド
 

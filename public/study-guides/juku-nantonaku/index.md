@@ -2,12 +2,12 @@
 title: "なんとなく塾に通い続けていないか｜惰性の点検と見直し方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-nantonaku/"
 description: "塾に通っているのに成績が変わらない、なんとなく惰性で続けている。そんな状態を点検する項目、続ける・変える・やめるの判断の仕方、やめたら成績が下がる不安への向き合い方を整理します。"
-updated: "2026-12-05"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 「なんとなく通っている」は、点検すれば判断できる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月5日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月1日
 
 塾に通い始めて数か月〜数年。成績は大きく変わらず、辞めるきっかけもなく、なんとなく続けている。この状態は珍しくありません。問題は、続けることが悪いことではなく、『何のために通っているか』が曖昧なまま月謝だけが出ていくことです。この記事では、惰性かどうかを点検する項目と、続ける・変える・やめるの判断の仕方を整理します。
 
@@ -131,9 +131,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## 関連する学習ガイド
 

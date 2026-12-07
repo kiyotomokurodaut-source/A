@@ -2,12 +2,12 @@
 title: "共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-1month-left/"
 description: "共通テストまで残り1ヶ月。新しく手を広げる時期ではなく、科目ごとに「伸びる余地」と「本番の配点」から優先順位を付け、やめることを決める時期です。週単位の組み立て方と、直前1週間に残すことを解説します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストまであと1ヶ月でやることは、「追加」ではなく「選別」
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 模試の結果が思うように伸びず、何から手をつければいいか分からなくなっている。やることリストだけが増えていく――残り1ヶ月で一番危ないのは、勉強量の不足ではなく、優先順位がないまま全部を中途半端に触ることです。共通テスト本番は2027年1月16日（土）・17日（日）です。この記事では、残り約1ヶ月でやることを「科目ごとの選別」「週単位の組み立て」「やめることの決定」の3つに絞って整理します。冬休みの過ごし方そのものは冬休み記事で扱っているので、ここでは1ヶ月全体の優先順位の付け方に絞ります。
 
@@ -104,10 +104,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
-- [旧帝大とは？7大学の一覧と入試の共通点・目指し方](https://kurodaschool.jp/study-guides/kyutei-towa/)（共通テスト）
+- [旧帝大とは](https://kurodaschool.jp/study-guides/kyutei-towa/)（共通テスト）
 
 ## 関連する学習ガイド
 

@@ -2,12 +2,12 @@
 title: "文系数学の範囲はどこまで？共通テストと二次試験の出題範囲｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/bunkei-math-hani/"
 description: "大学受験の文系数学の範囲を、新課程の数学Ⅰ・A・Ⅱ・B・Cの内容と、共通テスト（数学Ⅰ・Aと数学Ⅱ・B・C）の出題範囲、二次試験・私大で大学ごとに違う点に分けて整理します。範囲の確かめ方と、範囲から勉強の順番を決める方法までまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 文系数学の範囲は数学Ⅰ・A・Ⅱ・Bが中心。数学Cをどこまで出すかは大学で違う
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月1日
 
 文系の大学受験で数学を使う場合、学ぶ範囲は理系より狭く、数学Ⅲは含まれません。ただし、新しい学習指導要領の入試では数学Cが加わり、ベクトルなどを出題するかどうかが大学によって違います。この記事では、科目ごとの内容、共通テストの範囲、二次試験・私大の範囲の違いと確かめ方を順に整理します。
 
@@ -119,10 +119,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [MARCH文系数学の対策](https://kurodaschool.jp/study-guides/march-bunkei-math/)（文系数学）
-- [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（文系数学）
-- [共通テスト数学ⅡBCの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)（共通テスト数学）
-- [ベクトルが苦手・わからない原因と克服法](https://kurodaschool.jp/study-guides/math-vector/)（ベクトル）
+- [MARCH文系数学に強い黒田塾](https://kurodaschool.jp/study-guides/march-bunkei-math/)（文系数学）
+- [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（文系数学）
+- [共通テスト数学Ⅱ・B・C](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)（共通テスト数学）
+- [ベクトルが苦手な人の克服法](https://kurodaschool.jp/study-guides/math-vector/)（ベクトル）
 
 ## 関連する学習ガイド
 

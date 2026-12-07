@@ -2,12 +2,12 @@
 title: "やる気が出ないときの立て直し方｜受験勉強｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/"
 description: "受験勉強でやる気が出ないときの立て直し方を解説します。やる気が出ない原因の切り分け、小さな再開の作り方、計画の組み直し、学習管理（コーチング）で維持する仕組みまで、止まった勉強を動かす手順を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # やる気が出ないのは、意志ではなく「仕組みと疲労」の問題として扱う
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 「やる気が出なくて机に向かえない日が続いている」「計画だけが積み上がって自己嫌悪になる」という相談は、受験生からも保護者の方からもよく届きます。やる気が出ない状態を意志の弱さとして責めても、回復は早くなりません。この記事では、やる気が出ない原因を切り分け、小さく再開し、続く仕組みに変えるまでの手順を整理します。
 
@@ -141,7 +141,7 @@ LINEで無料相談・登録1分
 - [受験期の体調管理・睡眠・本番メンタル](https://kurodaschool.jp/study-guides/taicho-suimin-mental/)（メンタル）
 - [勉強しても成績が上がらない理由](https://kurodaschool.jp/study-guides/seiseki-agaranai/)（習慣）
 - [ケアレスミスの減らし方](https://kurodaschool.jp/study-guides/careless-mistake/)（習慣）
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
 
 ## 関連する専門対策ページ
 

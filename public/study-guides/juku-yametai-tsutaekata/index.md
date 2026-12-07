@@ -2,13 +2,13 @@
 title: "塾を辞めたいときの伝え方｜親と先生への例文｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/"
 description: "塾を辞めたいと思ったときの、親・塾の先生・担任への伝え方を例文つきで整理します。伝える前に決める3つ、引き止めへの返事、退塾届と授業料の締め日、辞めた後の3週間の過ごし方まで、契約の確認点とあわせてまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾を辞めたい。
 伝える前に決める3つと、親・先生への例文。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 **この記事の結論**：伝える前に「辞める理由を1つ」と「辞めた後の1週間の予定」を決めておくと、話が進みます。親には事実→気持ち→提案の順で、塾には退塾の意思をメール1通で明確に伝えます。授業料の締め日と退塾届の提出方法は、言う前に契約書面で確認してください。
 
@@ -287,9 +287,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [推薦に塾は必要か](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## 辞める前に、いまの塾で足りているものを確かめる。
 

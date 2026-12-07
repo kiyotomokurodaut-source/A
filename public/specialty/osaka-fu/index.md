@@ -2,7 +2,7 @@
 title: "大阪府の大学受験オンライン塾｜大阪大と関関同立の併願｜黒田塾"
 url: "https://kurodaschool.jp/specialty/osaka-fu/"
 description: "大阪府で大学受験を目指す受験生向けに、大阪大学・大阪公立大学など国公立の対策と、関関同立を中心とする私立の併願を整理する学習計画をまとめました。東大卒講師がオンラインで担当します。"
-updated: "2026-12-06"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大阪府の大学受験対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は教室を持たないオンライン専業の個別指導で、大阪府にも教室はありません。指導はすべてオンラインで行うため、大阪市はもちろん県内のどの地域からでも受講できます。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月27日 ｜ 更新日：2026年12月4日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月27日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -181,10 +181,7 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)
-- [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)
-- [関西学院大学の専門対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)
-- [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)
+- [京都大学に強い黒田塾](https://kurodaschool.jp/specialty/kyodai/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

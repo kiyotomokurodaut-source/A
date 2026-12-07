@@ -1,13 +1,13 @@
 ---
-title: "地歴論述（日本史・世界史）の添削｜点が止まる理由と直し方｜黒田塾"
+title: "地歴論述の添削なら黒田塾｜点が止まる理由と直し方"
 url: "https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/"
 description: "日本史・世界史の論述で点が止まる理由を、用語・因果・比較・時期の枠から整理します。字数帯別の設計表、添削で見る5観点、自作例のビフォーアフター、単発添削1答案3,000円の出し方と返却後の知識の穴埋めまでまとめました。"
-updated: "2026-12-04"
+updated: "2026-12-07"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 地歴論述（日本史・世界史）の添削：用語を並べても点が止まる理由と直し方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月7日
 
 地歴の論述は、用語を覚えていても点が動かない科目です。原因は知識の量より前の段階にあることが多く、設問が何を聞いているかを取り違えていたり、出来事を並べただけで因果や比較の形になっていなかったり、指定の時期・地域の枠を外していたりします。この記事では、論述で点が止まる3つの段階、大学別に問われやすいこと、字数帯別の設計、添削で見る5観点、自作例のビフォーアフター、答案の出し方5手順と返却後の知識の穴埋めまでを整理します。例はすべて自作例で、実際の入試問題や模範解答ではありません。
 
@@ -214,7 +214,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [日本史の流れのつかみ方](https://kurodaschool.jp/study-guides/nihonshi-nagare/)（日本史）
 - [世界史の横のつながり](https://kurodaschool.jp/study-guides/sekaishi-yoko/)（世界史）
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [記述問題の書き方](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（記述）
 
 ## 同じ順番で見る、他の教科の添削ガイド

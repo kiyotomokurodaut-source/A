@@ -1,13 +1,13 @@
 ---
-title: "MARCH文系数学の対策｜出題範囲と勉強の順番｜黒田塾"
+title: "MARCH文系数学に強い黒田塾｜出題範囲と勉強の順番"
 url: "https://kurodaschool.jp/study-guides/march-bunkei-math/"
 description: "MARCHの文系数学について、試験範囲の確認方法、大学・学部ごとに数学が使えるかの見方、頻出分野の優先順位と計算精度の作り方を整理します。過去問の使い方までまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCH文系数学は、範囲の確認と頻出分野の精度で決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 MARCH（明治・青山学院・立教・中央・法政）を文系数学で受ける場合、最初に必要なのは「どの範囲が・どの学部で使えるか」の確認です。文系数学は範囲が限られるぶん、頻出分野の標準問題を取りこぼさない精度が合否を分けます。この記事では、範囲の確認手順、数学を選ぶ判断、分野の優先順位、精度の作り方を順に整理します。
 
@@ -119,15 +119,13 @@ LINEで無料相談・登録1分
 
 共通テストの数学は範囲が共通テストの形式になるため、個別試験の文系数学とは対策が分かれます。どちらの方式を軸にするかで、演習の配分が変わります。
 
-文系数学の範囲（数学Ⅰ・A・Ⅱ・B・Cのどこまでが入試で出るか）と確かめ方は「 [文系数学の範囲はどこまで？](https://kurodaschool.jp/study-guides/bunkei-math-hani/)」にまとめています。
-
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
-- [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
+- [早稲田商学部に強い黒田塾](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
+- [早稲田政経に強い黒田塾](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 - [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
 
 ## 関連する学習ガイド

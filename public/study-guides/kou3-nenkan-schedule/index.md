@@ -2,12 +2,12 @@
 title: "高3の年間スケジュール｜4月から3月まで｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/"
 description: "2027年度は共通テストの出願が9月15日〜10月2日、国公立の出願が1月25日〜2月3日、前期日程が2月25日から。制度の日程を軸に、4月から3月までに何を決め、何をやめるかを月ごとに整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高3の年間スケジュール：4月から3月まで、月ごとに何をするか
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 1年の計画は、模試の結果ではなく、制度として決まっている日付から組みます。共通テストの出願、国公立大学の出願と前期・後期の日程、合格発表と入学手続の締切は全国で共通です。この記事では、2027年度の日程を軸に、4月から3月までに何を決め、何をやめるかを月ごとに整理します。
 
@@ -201,9 +201,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
-- [冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
+- [中学生の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-chugakusei/)（計画）
 - [冬休みの勉強計画の立て方](https://kurodaschool.jp/study-guides/winter-break-study-plan/)（計画）
-- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
 
 ## 関連する学習ガイド
 

@@ -1,8 +1,8 @@
 ---
-title: "東大文系の専門対策｜国語・数学・英語・社会の個別指導｜黒田塾"
+title: "東大文系に強い黒田塾｜4科目の専門対策と個別指導"
 url: "https://kurodaschool.jp/specialty/todai-bunkei/"
-description: "東大文系の二次試験は、国語・数学・英語・地歴2科目のすべてが記述式です。東大文科二類に現役合格した講師が、科目配分から答案添削まで専門対策。文系数学の教材や、英語・国語・社会の学習法も公開しています。"
-updated: "2026-11-29"
+description: "東大文系の対策なら黒田塾。二次試験は国語・数学・英語・地歴2科目のすべてが記述式です。東大文科二類に現役合格した講師が、科目配分から答案添削まで専門対策を行います。"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大文系専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の東大文系専門対策は、東京大学文科二類に現役合格し、同大学教育学部を卒業した黒田清友が直接担当する個別指導です。東大受験全般の考え方は「 [東大受験の個別指導](https://kurodaschool.jp/todai-juku/)」のページにまとめ、このページでは文系に絞った対策を説明します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年11月29日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 **45分の無料「受験戦略診断」**
 
@@ -189,9 +189,8 @@ LINEで無料相談・登録1分
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
-- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)
-- [東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/)
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
+- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)
+- [東大卒の塾長が教える東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/)
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)
 
 ## 東京大学の学校推薦型選抜（推薦入試）

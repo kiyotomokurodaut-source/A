@@ -2,12 +2,12 @@
 title: "公立中高一貫校の適性検査対策｜私立入試との違いと進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/"
 description: "公立中高一貫校の適性検査は、私立入試の4教科とは問われ方が違います。適性検査の特徴、私立との併願の組み立て方、作文・記述の練習の進め方、始める時期の目安を整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 公立中高一貫校の適性検査対策は、私立入試の勉強の延長では届かない
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月1日
 
 公立中高一貫校の入試は「適性検査」と呼ばれ、私立中学の4教科入試とは問われ方が大きく違います。知識の量より、資料を読み取り、考えを文章で説明する力が中心です。私立向けの勉強だけでは届かない一方、型を理解して練習すれば、対策の方向ははっきりします。この記事では、適性検査の特徴、私立との併願の組み立て方、作文・記述の練習の進め方を整理します。
 
@@ -123,10 +123,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)
-- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)
-- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)
-- [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)
+- [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)（）
+- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
+- [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)（）
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
 
 ## 関連する学習ガイド
 

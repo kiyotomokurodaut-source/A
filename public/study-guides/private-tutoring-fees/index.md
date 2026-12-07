@@ -1,13 +1,13 @@
 ---
-title: "大学受験の個別指導の料金相場｜月謝の内訳と比較のしかた｜黒田塾"
+title: "大学受験の個別指導の料金相場｜東大卒の塾長が教える比較法"
 url: "https://kurodaschool.jp/study-guides/private-tutoring-fees/"
 description: "大学受験の個別指導の料金は、コマ制か月額制か、面談や質問対応が含まれるかで大きく変わり、単純な相場比較はできません。料金の内訳、90分1回あたりへの換算と比較のしかた、契約前の確認項目を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の個別指導の料金相場と、月謝の内訳の見方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月18日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月18日 ｜ 更新日：2026年12月1日
 
 大学受験の個別指導の料金を調べると、塾ごとに金額が大きく違っていて戸惑うことがあります。実は、個別指導の料金は授業の時間と回数だけで決まっているわけではありません。面談による学習管理や質問対応、教材の作成まで含むかどうかで、同じ月額でも中身がまったく変わります。金額だけを並べても比較にならないのは、そのためです。この記事では、料金の内訳と、条件をそろえて比較するための換算のしかたを整理します。
 
@@ -179,10 +179,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
 
 ## 月額の内訳を、項目ごとに確かめる
 

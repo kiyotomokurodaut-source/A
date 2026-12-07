@@ -2,12 +2,12 @@
 title: "共通テスト冬休みの過ごし方｜本番形式の演習と解き直し｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-winter-break/"
 description: "共通テスト本番（2027年1月16日・17日）まで残り約3週間。冬休みの過ごし方を受験生本人向けに整理します。新しい知識の詰め込みではなく、本番の時間割での通し演習、間違いの解き直し、暗記の最終確認への切り替え方を示します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストの冬休みの過ごし方は、本番の時間割で解く練習に切り替える
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 冬休みに入ると学校の授業が止まり、1日の使い方を自分で決められる期間が始まります。共通テスト本番は2027年1月16日（土）・17日（日）で、残りは約3週間です。この時期に新しい参考書や新しい単元に手を広げても、定着する前に本番を迎えます。冬休みの役割は、範囲を広げることではなく、今ある力を本番の得点に変えることです。具体的には、本番の時間割での通し演習、間違いの解き直し、暗記の最終確認の3つに絞ります。
 
@@ -148,9 +148,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト・計画）
-- [共通テスト理科の対策](https://kurodaschool.jp/study-guides/kyotsu-rika/)（共通テスト・計画）
-- [共通テスト数学Ⅱ・B・C](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)（共通テスト・計画）
-- [共通テスト数学Ⅰ・Aの時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)（共通テスト・計画）
+- [共通テスト理科の時間配分と平均点](https://kurodaschool.jp/study-guides/kyotsu-rika/)（共通テスト・計画）
+- [共通テスト数学ⅠAの時間配分【70分の目安表】撤退ラインつき](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)（共通テスト・計画）
+- [共通テスト国語の時間配分【大問別の目安表】90分の解く順](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（共通テスト・計画）
 
 ## 関連する学習ガイド
 

@@ -1,13 +1,13 @@
 ---
-title: "関関同立の英語対策｜4大学の形式差と配分の決め方｜黒田塾"
+title: "関関同立英語に強い黒田塾｜4大学の形式差と配分"
 url: "https://kurodaschool.jp/study-guides/kankandoritsu-eigo/"
 description: "関関同立（関西大学・関西学院大学・同志社大学・立命館大学）の英語対策を、大学ごとの形式の確かめ方、長文と知識問題の配分、併願校間での過去問の回し方の順に整理します。"
-updated: "2026-12-02"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立の英語は、4大学の形式の差から配分を決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
 
 関関同立の英語は、4大学で出題の形式がそろっていません。長文の比重、文法・語彙などの知識問題の扱い、会話文や整序などの設問形式は、大学と日程・方式によって変わります。「関関同立の英語」として一括りに勉強すると、第一志望の形式に合わない演習に時間を割いてしまいます。この記事では、形式の確かめ方、長文と知識問題の配分の決め方、併願校の間で過去問をどう回すかを整理します。
 
@@ -117,10 +117,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
-- [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
-- [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
-- [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）
+- [東大卒の塾長が教える東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
+- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
+- [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
+- [東大卒の塾長が教える東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）
 
 ## 関連する学習ガイド
 

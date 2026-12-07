@@ -2,12 +2,12 @@
 title: "中学受験の集団塾フォロー｜塾のテキストで復習を回す"
 url: "https://kurodaschool.jp/study-guides/chugaku-juku-follow/"
 description: "中学受験の集団塾に通いながら、塾のテキストをそのまま使って復習を回す組み方を整理します。週1回の面談（月額24,000円）と週2回の授業の使い分け、学年別の週間例、家庭の役割分担、確認点をまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の集団塾フォロー。塾のテキストを、そのまま復習に変える。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 中学受験の集団塾に通い始めると、多くの家庭が同じ壁に当たります。授業は分かったはずなのに、宿題の解き直しが終わらない。テキストが増え続けて、どれを先にやるのか決められない。テストの点数は取れているのに、同じ単元でまた間違える。集団塾のカリキュラムは、多くの受験生が同じ順序で進めるように組まれています。合わないのは塾そのものではなく、家庭での復習の順序であることが少なくありません。この記事では、塾のテキストをそのまま使い、週1〜2回のフォローで復習を回す組み方を整理します。
 
@@ -236,7 +236,7 @@ LINEで無料相談・登録1分
 - [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験・塾選び）
 - [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)（中学受験・塾選び）
 - [中学受験2027](https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/)（中学受験）
-- [中学受験のオンライン個別指導](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験・塾選び）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験・塾選び）
 
 ## 中学受験の指導ページ
 

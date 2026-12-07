@@ -2,13 +2,13 @@
 title: "塾の費用相場｜文部科学省の調査から読み方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-hiyo-souba/"
 description: "塾の費用相場を、文部科学省「令和5年度子供の学習費調査」の学習塾費から読み解きます。全家庭の平均と支出した家庭の平均の違い、月謝の内訳、安い塾の見極め、月額5プランと単発添削3,000円の使い分けまで整理しました。"
-updated: "2026-12-06"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾の費用相場は、平均の読み方から。
 月謝の前に、年間で見る。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月5日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
 
 塾の費用を調べると、月謝の数字が先に出てきます。ただ、月謝だけを見ても、年間の総額は分かりません。講習会費、教材費、模試代、入会金、交通費が加わり、学年が上がるほど支出は増えます。
 
@@ -235,9 +235,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（塾選び）
-- [塾の転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## このページの作成者
 

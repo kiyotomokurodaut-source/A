@@ -1,13 +1,13 @@
 ---
-title: "志望理由書の書き方｜構成と添削の進め方｜黒田塾"
+title: "志望理由書の書き方｜東大卒の塾長が教える構成と添削"
 url: "https://kurodaschool.jp/study-guides/shibou-riyusho/"
 description: "志望理由書の書き方を、大学が読む理由・構成の作り方・書き出しと具体例の作り方・推敲と添削の進め方まで整理します。総合型選抜・学校推薦型選抜で、自分の言葉で志望動機を伝えるための手順を解説します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 志望理由書は「書きたいこと」ではなく「大学に伝わる順番」で書く
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年11月28日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 志望理由書を前にすると、「何から書けばいいのか分からない」「ありきたりな文章になってしまう」と手が止まる受験生は少なくありません。志望理由書は、大学に対して「なぜこの大学・学部で学びたいのか」「入学後に何を学び、将来どうつなげるのか」を、根拠とともに伝える書類です。この記事では、書き始める前の材料集めから、構成の作り方、推敲と添削の進め方までを順番に整理します。
 
@@ -232,8 +232,8 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大学受験の面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（志望理由書）
-- [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
+- [面接対策に強い黒田塾](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（志望理由書）
+- [記述問題の書き方](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
 
 ## 関連する専門対策ページ

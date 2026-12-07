@@ -2,12 +2,12 @@
 title: "併願校の決め方｜日程・費用・レベルの3点を先に決める手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/heiganko-kimekata/"
 description: "併願校は「何校受けるか」の前に、日程（入学金の納入期限）、受験料の総額、レベルの配分を整理して決めます。第一志望の対策時間を削らないための、具体的な決め方の手順を解説します。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 併願校の決め方：校数の前に、日程・費用・レベルを決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月18日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月18日 ｜ 更新日：2026年12月1日
 
 併願校選びでよくある失敗は、「とりあえず受けられそうな大学を並べて、校数だけが増えていく」ことです。併願校には役割があります。役割を先に決めると、必要な校数と顔ぶれは自然に決まってきます。
 
@@ -160,10 +160,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
 - [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)（出願）
-- [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（出願）
 
 ## 関連する専門対策ページ
 

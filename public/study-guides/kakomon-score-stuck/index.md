@@ -2,12 +2,12 @@
 title: "過去問の点数が伸びない原因と対策｜失点の分類法｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kakomon-score-stuck/"
 description: "過去問を解いても点数が伸びない原因と対策を解説します。失点を知識・手順・時間配分に分類する方法、解き直しの進め方、年度の使い方と科目別の確認ポイントまで、過去問演習を得点に変えるための手順を整理します。"
-updated: "2026-12-04"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 過去問の点数が伸びない原因は、解く量ではなく失点の扱い方にある
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月4日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
 
 過去問を何年分も解いているのに点数が伸びない、という悩みは受験生によくあります。この場合、不足しているのは演習量ではなく、1回ごとの演習から失点の原因を取り出し、次の演習までに直す仕組みです。解いて、丸付けをして、解説を読んで終わる演習では、同じ原因の失点が次の年度でも繰り返されます。この記事では、過去問演習を得点に変えるための、失点の分類と解き直しの進め方を整理します。
 
@@ -143,10 +143,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/)（過去問）
+- [東大卒の塾長が教える東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/)（過去問）
 - [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（過去問）
-- [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（過去問）
 - [共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)（過去問）
+- [東大卒の塾長が教える赤本の使い方](https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/)（過去問）
 
 ## 関連する専門対策ページ
 

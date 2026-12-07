@@ -2,12 +2,12 @@
 title: "共通テスト対策に塾は必要か｜独学の条件と判断基準｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-juku-hitsuyo/"
 description: "共通テスト対策に塾が必要かどうかを、独学で進められる3つの条件から判断します。条件を満たす場合の進め方、塾を使うと変わる点、科目を絞る使い方、始める時期の目安まで整理しました。"
-updated: "2026-11-29"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト対策に塾は必要か
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年11月29日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月1日
 
 「共通テスト対策は独学で足りるのか、塾を使った方がいいのか」——高1・高2のうちにこの判断を間違えると、高3で計画の立て直しが必要になります。この記事では、塾が必要かどうかを感覚ではなく、独学で進められる条件がそろっているかで判断する基準を整理します。
 
@@ -118,9 +118,9 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
-- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
 ## 関連する学習ガイド
 

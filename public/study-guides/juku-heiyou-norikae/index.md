@@ -2,12 +2,12 @@
 title: "今の塾と併用するか乗り換えるか｜大学受験の判断手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-heiyou-norikae/"
 description: "すでに塾や予備校に通っている高校生・保護者向けに、別の塾を併用するか乗り換えるかを判断する手順を整理します。足りないものの見分け方、費用と時間の比べ方、体験授業で確かめることまで。"
-updated: "2026-12-02"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 今の塾に足りないものを見分けてから、併用か乗り換えかを決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
 
 とりあえず塾に通っているものの、成績が思うように伸びない。そんなときに、すぐ塾を変えるのも、なんとなく塾を増やすのも、遠回りになることがあります。先に「今の塾で足りていないのは何か」を分けると、併用で足りるのか、乗り換えが必要なのかが見えてきます。この記事では、その判断の手順を順に整理します。
 
@@ -118,10 +118,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大受験の塾の選び方](https://kurodaschool.jp/study-guides/todai-juku-choosing/)（塾選び）
-- [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
-- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
-- [大学受験の個別指導の料金相場](https://kurodaschool.jp/study-guides/private-tutoring-fees/)（塾選び）
+- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
+- [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（塾選び）
 
 ## 関連する学習ガイド
 

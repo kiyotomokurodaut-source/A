@@ -1,13 +1,13 @@
 ---
-title: "大人の英語学び直し｜社会人が仕事と両立して続ける進め方｜黒田塾"
+title: "大人の英語学び直し｜東大卒の塾長が教える両立の進め方"
 url: "https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/"
 description: "社会人が英語を勉強し直すときは、教材選びより先に「目的に合う入口」と「週の時間の置き方」を決めることが大切です。中学英語からの戻り方、TOEIC・英検へのつなげ方、独学と伴走支援の使い分けを整理します。"
-updated: "2026-12-02"
+updated: "2026-12-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大人の英語学び直し：目的に合う入口から、週の時間に落として続ける
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
 
 「英語を勉強し直したいが、何から始めるか分からない」「教材を買っても続かない」——社会人の学び直しでつまずく原因の多くは、意欲ではなく入口と時間の設計です。学生時代の英語がどの段階で止まっているかは人によって違い、TOEIC対策が必要な人と、中学英語の土台から戻るべき人では、最初の一歩が変わります。この記事では、目的別の入口の決め方、仕事と両立する週の進め方、独学で進める範囲と伴走支援を使う範囲を整理します。
 
@@ -133,10 +133,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
-- [東大英語の自由英作文の書き方](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
-- [東大英語の時間配分【配分表】120分の使い方と大問別の目安](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
-- [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）
+- [東大卒の塾長が教える東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
+- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
+- [東大卒の塾長が教える東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語・東大）
+- [東大卒の塾長が教える東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・東大）
 
 ## 関連する学習ガイド
 
