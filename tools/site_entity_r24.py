@@ -52,6 +52,7 @@ SAME_AS = [
     "https://coconala.com/users/6410593",
     "https://np-schools.com/news/29554/",
     "https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/",
+    "https://lin.ee/VKV65IQ",
 ]
 
 # 同名・類似名の塾・法人との識別文（r29）。外部の塾を評価する記述はせず、事実

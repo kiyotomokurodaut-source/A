@@ -613,6 +613,7 @@ SAME_AS = [
     "https://coconala.com/users/6410593",
     "https://np-schools.com/news/29554/",
     "https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/",
+    "https://lin.ee/VKV65IQ",
 ]
 
 # 47都道府県の地域ページ（/specialty/<slug>/）。地理的に固定の一覧。
