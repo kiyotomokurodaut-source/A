@@ -1060,7 +1060,7 @@ A_MAIN = (
     + A_LINE_NOTE
     + '<nav aria-label="関連ページ" class="jump-links">'
     '<a href="/about/">講師紹介</a>'
-    '<a href="/online-tutoring/">オンライン受講</a>'
+    '<a href="/online-tutoring/">オンライン塾（個別指導）</a>'
     '<a href="/pricing/">継続受講の料金</a>'
     '<a href="/legal/">特定商取引法に基づく表記</a></nav>'
     '<p class="editor-note"><a href="/about/#editorial-policy">'

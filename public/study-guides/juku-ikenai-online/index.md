@@ -140,6 +140,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 料金は [料金とプラン](https://kurodaschool.jp/pricing/)に公開しています。合格を保証するものではありません。文部科学省の学習費の調査は [子供の学習費調査](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00002.html)で確認できます。
 
+小学生から高校生まで、学年をまたいだ [オンライン塾（黒田塾）の全体像](https://kurodaschool.jp/online-tutoring/)（対象・料金・選び方）は、ひとつのページにまとめています。
+
 ## 理由を1つに絞ってから相談する
 
 このページの内容を、自分の学年・志望校に置き換えて相談できます。
