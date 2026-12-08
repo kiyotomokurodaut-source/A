@@ -156,6 +156,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 「今日はやる気が出ない」で止まるときは、気持ちを待たずに机の上とスマホの置き場所を先に決めると動き出せます。集中が切れる原因を環境から整理する手順は [勉強に集中できない原因と対策](https://kurodaschool.jp/study-guides/shuchu-sumaho-kankyo/)にまとめています。
 
+勉強の習慣が戻らないときは、時間を増やすより、同じ曜日・同じ時間に同じ量だけ置くほうが続きます。無理のない量の決め方は [大人の数学学び直しの進め方](https://kurodaschool.jp/study-guides/otona-sugaku-manabinaoshi/)で扱っています。
+
 公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
 ## 黒田塾で相談した場合の進め方

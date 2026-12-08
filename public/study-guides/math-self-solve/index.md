@@ -183,6 +183,8 @@ LINEで無料相談・登録1分
 
 解説が分かるのに自力で解けないときは、問題集を替えるより「同じ問題を何周したか」が効きます。周回の記録と買い替えの判断は [参考書と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)で扱っています。
 
+解説を読めば分かるのに自力で解けないときは、学年を戻りすぎず、止まった単元だけを拾い直すほうが早いです。戻る範囲の決め方は [大人の数学学び直しの進め方](https://kurodaschool.jp/study-guides/otona-sugaku-manabinaoshi/)にまとめています。
+
 公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
 ## 黒田塾で相談した場合の進め方

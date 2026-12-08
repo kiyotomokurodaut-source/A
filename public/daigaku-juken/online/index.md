@@ -152,6 +152,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 塾に通えない事情がある場合の、理由別の整理は [塾に行けないときのオンライン](https://kurodaschool.jp/study-guides/juku-ikenai-online/)にまとめています。
 
+週の型と面談の組み方は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)（90分授業・月4セット）で確認できます。
+
 ## 大学受験のオンライン塾についてよくある質問
 
 大学受験を、オンラインだけで進められますか？

@@ -2,22 +2,10 @@
 
 - 実行日: 2026-12-08
 - 対象: 695ページ（総HTML 696） / 診断項目 82（うち従来56観点）
-- 結果（56観点）: PASS 55 / WARN 1 / FAIL 0
-- 結果（全体）: PASS 79 / WARN 2 / FAIL 1
+- 結果（56観点）: PASS 56 / WARN 0 / FAIL 0
+- 結果（全体）: PASS 82 / WARN 0 / FAIL 0
 
 優先度は P0（FAIL: 検索・AI検索への流入に直結）／ P1（WARN: 主要な改善余地）／ P2（WARN: 望ましい改善）です。
-
-## P0 — すぐ直す（1件）
-
-- **#70 [CRO] 記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策）** — 未設置 1/690件（例: /study-guides/otona-sugaku-manabinaoshi/）
-
-## P1 — 次に直す（1件）
-
-- **#35 [Linking] 被リンク3本以上（孤立ページ防止）** — 被リンク3未満 1件（例: /study-guides/otona-sugaku-manabinaoshi/ (2)）
-
-## P2 — 余力で直す（1件）
-
-- **#75 [Linking] 学習ガイドの被リンク5本以上（発見性・評価の分散）** — 5本未満 1/218本（例: /study-guides/otona-sugaku-manabinaoshi/ (2)）
 
 ## 全項目
 
@@ -57,13 +45,13 @@
 | 32 | On-Page | Twitter/X Card メタタグ完備 | PASS | - | 不足 0件 |
 | 33 | Linking | 下層ページのパンくずHTML設置 | PASS | - | 未設置 0件 |
 | 34 | Linking | 下層ページの BreadcrumbList JSON-LD | PASS | - | 未設置 0件 |
-| 35 | Linking | 被リンク3本以上（孤立ページ防止） | WARN | P1 | 被リンク3未満 1件 |
+| 35 | Linking | 被リンク3本以上（孤立ページ防止） | PASS | - | 被リンク3未満 0件 |
 | 36 | Linking | 発リンク3本以上（回遊導線確保） | PASS | - | 発リンク3未満 0件 |
 | 37 | Linking | 相談CTAリンク（/contact/ または LINE）設置 | PASS | - | CTAなし 0件 |
 | 38 | Linking | 学習ガイドの datePublished/dateModified 明示 | PASS | - | 日付なし 0/218本 |
 | 39 | Linking | feed.xml（RSS/Atom）配信 | PASS | - | feed.xml あり |
 | 40 | AIO | robots.txt での主要AIクローラ許可 | PASS | - | 未記載 0種 |
-| 41 | AIO | llms.txt 設置 | PASS | - | 115710 chars |
+| 41 | AIO | llms.txt 設置 | PASS | - | 115701 chars |
 | 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 233885 chars |
 | 43 | AIO | llms.txt の全ページ網羅率 | PASS | - | 未掲載 0/695ページ |
 | 44 | AIO | FAQPage JSON-LD 展開率 | PASS | - | 実装 684/695ページ |
@@ -92,12 +80,12 @@
 | 67 | AIO | 各ページのMarkdown版（.md）と head の alternate リンク | PASS | - | 未整備 0/695件 |
 | 68 | CRO | 全ページにLINE相談リンク（1本以上・法務ページを除く） | PASS | - | LINEリンクなし 0/695件 |
 | 69 | CRO | 1ページ内のLINE接点3本以上（ヘッダー・本文中・固定バー） | PASS | - | 3本未満 0/695件 |
-| 70 | CRO | 記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策） | FAIL | P0 | 未設置 1/690件 |
+| 70 | CRO | 記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策） | PASS | - | 未設置 0/690件 |
 | 71 | CRO | スマホ追従バーがHTMLに静的設置（JS無効でも表示・初回表示から押せる） | PASS | - | 未設置 0/692件 |
 | 72 | CRO | カテゴリ別の相談テンプレ（oaMessageで文言プリフィル） | PASS | - | プリフィルなし 0/695件 |
 | 73 | CRO | LINEリンクの正規化（lin.ee/VKV65IQ・oaMessage の2種類に統一） | PASS | - | 旧リンク残存 0件 |
 | 74 | CRO | 心理的ハードルを下げる事実ベースのマイクロコピー（勧誘なし・直接返信・返信目安） | PASS | - | 明示なし 0/695件 |
-| 75 | Linking | 学習ガイドの被リンク5本以上（発見性・評価の分散） | WARN | P2 | 5本未満 1/218本 |
+| 75 | Linking | 学習ガイドの被リンク5本以上（発見性・評価の分散） | PASS | - | 5本未満 0/218本 |
 | 76 | Linking | 主要ハブから学習ガイドへの文脈導線（ハブごとに3本以上） | PASS | - | 3本未満 0/9ページ |
 | 77 | AIO | 学習ガイド同士の関連リンク（記事末3本以上・テーマで接続） | PASS | - | 3本未満 0/218本 |
 | 78 | AIO | facts.json の引用用Q&A（8問以上・出典つき） | PASS | - | 264問 |

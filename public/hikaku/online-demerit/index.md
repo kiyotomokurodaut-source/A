@@ -151,6 +151,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 「塾に行けない」理由を5つに分け、オンラインで埋められる範囲を整理したものは [塾に行けないときのオンライン](https://kurodaschool.jp/study-guides/juku-ikenai-online/)にあります。
 
+デメリットを踏まえて、それでも合うかを判断する材料は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)（週の型・料金・必要な機材）にまとめています。
+
 ## オンライン塾のデメリットについてよくある質問
 
 オンライン塾は、子どもがサボりませんか？

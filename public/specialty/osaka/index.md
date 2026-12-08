@@ -204,6 +204,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 大阪大学の塾を選ぶときの5つの比較基準は、 [大阪大学の塾](https://kurodaschool.jp/specialty/kyutei-juku/#osaka-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
+大阪府から受講する場合の授業・面談・料金は、 [オンライン塾の受講案内（全国47都道府県対応）](https://kurodaschool.jp/online-tutoring/)で確認できます。
+
 ## 大阪大学対策についてよくある質問
 
 大阪大学に後期日程はありますか？

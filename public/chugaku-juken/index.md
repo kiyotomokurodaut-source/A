@@ -144,6 +144,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 算数の単元の優先順と1問あたりの時間は [中学受験の算数の勉強法](https://kurodaschool.jp/subject/sansu/)にまとめています。
 
+中学受験をオンラインで進める場合の授業と面談は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
+
 ## 中学受験の塾と進め方についてよくある質問
 
 中学受験の塾は、いつから通うのが一般的ですか？

@@ -138,6 +138,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 通えない理由から形態を選ぶ手順は [塾に行けないときのオンライン](https://kurodaschool.jp/study-guides/juku-ikenai-online/)で扱っています。
 
+高校受験のオンライン受講の対応科目と料金は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
+
 ## 高校受験のオンライン塾についてよくある質問
 
 高校受験をオンライン塾だけで乗り切れますか？

@@ -219,6 +219,8 @@ LINEで無料相談・登録1分
 
 計画表を3枚に分ける作り方と、記入の7手順は [受験の計画表の作り方](https://kurodaschool.jp/plan/keikakuhyou/)、学習計画の全体は [受験の学習計画](https://kurodaschool.jp/plan/)にまとめています。
 
+仕事や家庭と両立する場合、週の計画は「使える時間」から逆算して固定枠を先に置くのが確実です。社会人の学び直しでの週の組み方は [大人の数学学び直しの進め方](https://kurodaschool.jp/study-guides/otona-sugaku-manabinaoshi/)で確認できます。
+
 公的な情報源： [大学入試センター 大学入学共通テスト（公式）](https://www.dnc.ac.jp/kyotsu/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
 ## 黒田塾で相談した場合の進め方

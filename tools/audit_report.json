@@ -3,13 +3,10 @@
   "indexable_pages": 695,
   "total_checks": 82,
   "summary": {
-    "PASS": 55,
-    "WARN": 1
+    "PASS": 56
   },
   "summary_all": {
-    "PASS": 79,
-    "WARN": 2,
-    "FAIL": 1
+    "PASS": 82
   },
   "checks": [
     {
@@ -294,11 +291,9 @@
       "cat": "Linking",
       "id": 35,
       "name": "被リンク3本以上（孤立ページ防止）",
-      "status": "WARN",
-      "detail": "被リンク3未満 1件",
-      "samples": [
-        "/study-guides/otona-sugaku-manabinaoshi/ (2)"
-      ]
+      "status": "PASS",
+      "detail": "被リンク3未満 0件",
+      "samples": []
     },
     {
       "cat": "Linking",
@@ -345,7 +340,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "115710 chars",
+      "detail": "115701 chars",
       "samples": []
     },
     {
@@ -586,11 +581,9 @@
       "cat": "CRO",
       "id": 70,
       "name": "記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策）",
-      "status": "FAIL",
-      "detail": "未設置 1/690件",
-      "samples": [
-        "/study-guides/otona-sugaku-manabinaoshi/"
-      ]
+      "status": "PASS",
+      "detail": "未設置 0/690件",
+      "samples": []
     },
     {
       "cat": "CRO",
@@ -628,11 +621,9 @@
       "cat": "Linking",
       "id": 75,
       "name": "学習ガイドの被リンク5本以上（発見性・評価の分散）",
-      "status": "WARN",
-      "detail": "5本未満 1/218本",
-      "samples": [
-        "/study-guides/otona-sugaku-manabinaoshi/ (2)"
-      ]
+      "status": "PASS",
+      "detail": "5本未満 0/218本",
+      "samples": []
     },
     {
       "cat": "Linking",
