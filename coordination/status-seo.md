@@ -2453,7 +2453,13 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
     robots.txt の `Disallow: /contact/?*` は使わない（r134で外した経緯、ブロックするとURLだけが残る）。
 - **4. `/terms/` 72ページの品質底上げ（`tools/s69_terms_depth.py`＋`tools/s69_terms_data.py`・冪等・`--check`）**
   - 全72ページに固有の1節「この用語を、自分の受験計画に当てはめる」＝本文（用語言に固有・文脈リンク1本）＋確認項目3つを追加。
-    本文は1,745〜2,000字 → 2,200〜2,500字。用語の定義・料金・数値は変えず、更新日を 2026-12-08 に揃えた。
+    本文は平均 2,029字 → 2,200字。用語の定義・料金・数値は変えず、更新日を 2026-12-08 に揃えた。
+  - **孤立の解消（`tools/s69_terms_links.py`・冪等・`--check`）**：サイト全体で `/terms/` へ張られていたリンクは24本だけで、
+    ほぼ全てが用語辞典の索引と兄弟用語からだった。主要20ページ（`/specialty/suisen/`・`/specialty/sogogata/`・`/university-exam/`・
+    `shibou-riyusho`・`hyotei-heikin`・`kounai-senko`・`mensetsu-taisaku`・`shoronbun-kakikata`・`kyotsu-riyo-nyushi`・`heiganko-kimekata`・
+    `gokaku-happyo-tetsuzuki`・`koubo-suisen-taisaku`・`shiteikou-hyotei-tarinai`・`sogogata-jisseki-nai`・`chugaku-koritsu-ikkan`・
+    `naishin-keisan`・`futoko-daigaku-juken`・`kounin-daigaku-juken`・`/specialty/tsushin-kou/`・`/specialty/kaigai/`）から
+    「用語の意味は〜」の形で文脈リンクを追加し、**外部被リンク 24 → 68本**。読み手がその場で定義に戻れる導線にした。
 - **5. origin側r154の新規ページの監査FAIL解消（`tools/s69_otona_fix.py`）**
   - `/study-guides/otona-sugaku-manabinaoshi/` が #70（相談カード未設置・FAIL）と #35/#75（被リンク2本・WARN）だったため、
     r27相談カードを追加し、テーマの近い4本（`dokugaku-susumekata`・`math-self-solve`・`weekly-study-plan`・`benkyou-shuukan`）
