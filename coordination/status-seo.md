@@ -2417,3 +2417,53 @@ r123 が title を「MARCH対策の塾」にした `/specialty/march/` とする
   （`/specialty/keio-suisen/` 122字）はタイトル・説明文の再測期間中のため見送り。#123 H1不一致16件は H1 改稿を伴うため次弾以降。
   #104・#110 は CSS/画像の配信最適化で、内容の変更と切り離して扱う。
 - **状態**: ローカル `main` に1コミットで待機（push なし）。公開は本人の指示があったときに1回で（Netlify デプロイ1回）。
+
+## 第69弾（2026-12-08 21:00〜）「塾 オンライン」集中・共食い解消・クロール整理（ローカルのみ・未push）
+
+起点：ローカル第68弾（`ee3b7407`）を `origin/main`（`a17c8ddc`・r154〜r166）へマージし、`tools/s68_*.py` を再適用してから着手。
+マージは3ファイル（`chugaku-juken/tekisei-kensa`・`daigaku-juken/sankosho-route`・`study-guides/eitango-teichaku`）だけ競合し、
+origin側（r166の更新日・本文）を採ってから s68 の文脈リンクを再適用した。
+
+- **1. 「塾 オンライン／オンライン塾」の主戦場を `/online-tutoring/` に確定（`tools/s69_online_pillar.py`・冪等・`--check`）**
+  - title「オンライン塾なら黒田塾｜大学受験のオンライン個別指導」とH1は既に主語がオンライン塾のため変更せず、
+    本文に3節を追加：①3つの型（映像授業型・ライブ個別型・添削アプリ型）の比較表、②月額に含まれるもの／実費／別料金の表、
+    ③端末（PC・タブレット・スマホ）とカメラの表。金額は `/pricing/` の公開値のみ（入会金なし・市販教材は実費・
+    単発添削3,000円・スポット相談12,000円・体験授業3,000円）。映像授業型は「一般的な形態の説明」に留め、特定サービスの評価は書かない。
+  - FAQ4問（映像授業との違い／スマホのみ可否／入会金・教材費／対象学年）を本文とFAQPage構造化データの両方に追加。
+  - **共食いの解消**：`/area/` の title「大学受験のオンライン塾なら黒田塾｜全国47都道府県対応」が主戦場とほぼ同一だったため
+    「対応エリア｜全国47都道府県から受講できるオンライン個別指導」へ変更（地域ハブの意図に限定）。
+    `/chiho-juku/`（近くに塾がない）・`/daigaku-juken/online/`・`/chugaku-juken/online/`・`/koko-juken/online/`・
+    `/hikaku/*`・`/study-guides/online-*` は別意図のスポークとして残した。
+  - 内部リンク：「オンライン塾の受講案内」アンカーで、47都道府県ページ（`section#access` の末尾）と主要ハブ14本
+    （`/juku/`・`/hikaku/`・`/hikaku/online-demerit/`・`/hikaku/yasui-online/`・`/hikaku/online-ryoukin/`・`/chiho-juku/`・`/area/`・
+    `/daigaku-juken/`・`/daigaku-juken/online/`・`/chugaku-juken/`・`/chugaku-juken/online/`・`/koko-juken/online/`・
+    `/study-guides/online-vs-taimen/`・`/study-guides/online-juku-demerit/`）から主戦場へ接続（61ページ）。
+- **2. 同一大学の重複5組を役割で棲み分け（`tools/s69_dup_pairs.py`・冪等・`--check`）**
+  - 対象と実測：`/specialty/march/`(59被リンク) と `march-juku`(482)、`kyutei/`(33) と `kyutei-juku`(480)、
+    `kankandoritsu/`(81) と `kankandoritsu-juku`(489)、`kyushu/`(10) と `kyushu-dai`(477)、`tohoku/`(9) と `tohoku-dai`(478)。
+    titleはいずれも先頭が同一（「◯◯に強い黒田塾」）で、-juku/-dai 側に site-wide の導線が集中していた。
+  - 301統合はせず、**専門対策＝大学群ハブ／塾＝頼む範囲・費用・時期**で役割を分けた。理由：3組は本文に既に「違い」の節があり、
+    27,000字規模の固有本文（塾選び・費用・時期）を削る損失が大きい。2組（kyushu・tohoku）は -dai 側に477本の導線があり、
+    301は477ファイルのリンク差し替えと順位の付いたURLの消失を伴う。GSC未接続で同一クエリの実測がないため、統合の判断は保留した。
+  - `-juku`/`-dai` 5ページの title を「◯◯塾をオンラインで｜…」型へ（「◯◯に強い黒田塾」は専門対策側に残し、r148・r166の見出し改革は巻き戻さない）。
+    description は120字以内に収め、kyushu・tohoku は「役割の違い」節と相互リンクを追加。
+- **3. `/contact/?topic=` の重複クロール対策（`tools/s69_contact_crawl.py`・冪等・`--check`）**
+  - サイト内の `/contact/?topic=…` は3,291本・1,702種類のURL（695ページ全部）。canonical は `/contact/` を指しているが、
+    発見・クロールは止まらないため、**URLは変えずに `rel="nofollow"`** を付けた（JSプリセット・遷移・CVR導線は不変）。
+    robots.txt の `Disallow: /contact/?*` は使わない（r134で外した経緯、ブロックするとURLだけが残る）。
+- **4. `/terms/` 72ページの品質底上げ（`tools/s69_terms_depth.py`＋`tools/s69_terms_data.py`・冪等・`--check`）**
+  - 全72ページに固有の1節「この用語を、自分の受験計画に当てはめる」＝本文（用語言に固有・文脈リンク1本）＋確認項目3つを追加。
+    本文は1,745〜2,000字 → 2,200〜2,500字。用語の定義・料金・数値は変えず、更新日を 2026-12-08 に揃えた。
+- **5. origin側r154の新規ページの監査FAIL解消（`tools/s69_otona_fix.py`）**
+  - `/study-guides/otona-sugaku-manabinaoshi/` が #70（相談カード未設置・FAIL）と #35/#75（被リンク2本・WARN）だったため、
+    r27相談カードを追加し、テーマの近い4本（`dokugaku-susumekata`・`math-self-solve`・`weekly-study-plan`・`benkyou-shuukan`）
+    から文脈リンクを追加して被リンク6本にした。
+- **監査（すべて FAIL 0）**：`build.py --check` SEO checks passed（695 URL・696ページ・695MD・feed 424）／
+  `seo_guard_r17` errors 0／`validate_release_r23` 696ページ PASS／
+  **`seo_aio_meo_audit` PASS 82・WARN 0・FAIL 0**／`seo_deep_audit_r32` PASS 57・WARN 5・FAIL 0／
+  `s58_audit`・`s59_audit` FAIL 0／`s61_editorial --check` 0／`s61_pages --check` 0／
+  `d114_audit` 強い78・弱い4（#5 _redirects のワイルドカード・#21 title 33字超・#82 代表者名4ページ。いずれも本弾前から不変）。
+  deep の残り5件は #104 CSS重量（`/contact/`）・#110 初期重量3件（`/`・`/about/`・`/study-guides/`）・
+  #121 title幅4件・#122 description 1件（`/specialty/keio-suisen/`）・#123 H1不一致19件（r166の194ページ改題に由来）。
+- **状態**：ローカル `main` に3コミット（統合・第69弾-1/3・第69弾-2/4）。**push はしていない**。
+  公開する場合は `docs/push-checklist.md` の順で1回のpushにまとめる（Netlify デプロイ1回）。
