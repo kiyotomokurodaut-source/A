@@ -24,7 +24,8 @@ git diff --stat origin/main...main | tail -1
       （`git diff --diff-filter=D --name-only origin/main...HEAD` が空）
 - [ ] `/plan` → `/pricing/` のような301が、実在ページを潰していない
       （`public/_redirects` の各行の行き先が `public/` に存在する）
-- [ ] `python3 build.py --check` が `SEO checks passed`（490 URL）
+- [ ] `python3 build.py --check` が `SEO checks passed`（2026-12-08時点で 695 URL・696ページ）
+- [ ] 第69弾の冪等スクリプトが「未適用 0」：`s69_online_pillar --check`・`s69_contact_crawl --check`・`s69_dup_pairs --check`・`s69_terms_depth --check`・`s69_terms_links --check`
 - [ ] `python3 tools/seo_guard_r17.py` errors 0
 - [ ] `python3 tools/validate_release_r23.py` PASS
 - [ ] `python3 tools/seo_aio_meo_audit.py` FAIL 0
