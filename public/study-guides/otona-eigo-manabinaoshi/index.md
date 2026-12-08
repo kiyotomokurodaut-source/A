@@ -95,7 +95,7 @@ LINEで無料相談・登録1分
 
 英語と並んで相談が多いのが数学の学び直しで、結論は「高校数学を最初から通しでやり直すのではなく、今の目的に必要な単元まで戻り、週の時間の中に演習と確認を組み込むこと」です。仕事や資格取得、再受験など目的によって戻る範囲は変わるため、まずは目的と使える時間を整理してください。
 
-関連するページは [数学の専門対策](https://kurodaschool.jp/specialty/sugaku/)、 [再受験・社会人の専門対策](https://kurodaschool.jp/specialty/saijuken/)、 [浪人・再受験の勉強計画ガイド](https://kurodaschool.jp/study-guides/gap-year-study-plan/) です。料金の具体額は料金ページが正本です。各大学・制度の条件や日程は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+詳しい進め方は [大人の数学学び直し](https://kurodaschool.jp/study-guides/otona-sugaku-manabinaoshi/)にまとめています。関連するページは [数学の専門対策](https://kurodaschool.jp/specialty/sugaku/)、 [再受験・社会人の専門対策](https://kurodaschool.jp/specialty/saijuken/)、 [浪人・再受験の勉強計画ガイド](https://kurodaschool.jp/study-guides/gap-year-study-plan/) です。料金の具体額は料金ページが正本です。各大学・制度の条件や日程は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 黒田塾で相談した場合の進め方
 

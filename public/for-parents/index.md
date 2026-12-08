@@ -10,6 +10,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 # 保護者の方へ。
 授業を増やす前に、今の困りごとと必要な支援を。
 
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜更新日：2026年12月1日
+
 英語の長文、数学の自力演習、中学受験の宿題。今の塾や学校の課題を踏まえ、黒田が個別指導と学習管理を担当します。
 
 [登録不要の学習チェックを試す](https://kurodaschool.jp/learning-check/) [45分の無料相談を確認する](https://kurodaschool.jp/contact/?topic=for-parents&source=site#consultation-flow)
