@@ -1,8 +1,8 @@
 {
   "label": "",
   "generated_at": "2026-12-08",
-  "total_pages": 695,
-  "indexable_pages": 694,
+  "total_pages": 696,
+  "indexable_pages": 695,
   "total_checks": 62,
   "summary": {
     "PASS": 57,
@@ -77,7 +77,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/695（）",
+      "detail": "未使用CSSのあるページ 0/696（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -131,11 +131,11 @@
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
       "status": "WARN",
-      "detail": "超過 3件（最大 318KB / /study-guides/、中央値 126KB）",
+      "detail": "超過 3件（最大 319KB / /study-guides/、中央値 126KB）",
       "samples": [
         "/about/ (264KB)",
         "/ (222KB)",
-        "/study-guides/ (318KB)"
+        "/study-guides/ (319KB)"
       ],
       "note": ""
     },
@@ -263,7 +263,7 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "PASS",
-      "detail": "2本未満 0/694",
+      "detail": "2本未満 0/695",
       "samples": [],
       "note": ""
     },
@@ -272,10 +272,12 @@
       "id": 121,
       "name": "title の表示幅 ≤ 66（SERPで切れない）",
       "status": "WARN",
-      "detail": "66超 2件（最大 74）",
+      "detail": "66超 4件（最大 74）",
       "samples": [
         "/chiho-juku/ (74) 近くに塾がない・田舎で塾が少ない人のオンライン塾｜東大卒が全回担当｜",
-        "/study-guides/kyotsu-1month-left/ (71) 共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方｜"
+        "/study-guides/kyotsu-1month-left/ (71) 共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方｜",
+        "/specialty/ochanomizu-eki/ (68) 御茶ノ水駅周辺の大学受験に強い黒田塾｜東大卒講師のオンライン個別指導",
+        "/specialty/edogawabashi/ (68) 江戸川橋駅周辺の大学受験に強い黒田塾｜東大卒講師のオンライン個別指導"
       ],
       "note": ""
     },
@@ -295,13 +297,13 @@
       "id": 123,
       "name": "H1 が title の主題語（3文字n-gram）を含む",
       "status": "WARN",
-      "detail": "不一致 16件",
+      "detail": "不一致 19件",
       "samples": [
+        "/chugaku-juken/sho4/ (東大卒の塾長が教える小4からの中 / 小4の1年は、点数より「型」を作)",
         "/english-support/ (英語に強い黒田塾 / 単語は分かる。でも、長文になると)",
         "/math-support/ (数学に強い黒田塾 / 解説は分かる。でも、自分では方針)",
-        "/specialty/eigo/ (英語に強い黒田塾 / 英語専門対策。土台・長文・英作文)",
-        "/specialty/hokudai/ (北大に強い黒田塾 / 北海道大学専門対策。総合入試と学)",
-        "/specialty/ (東大・早慶・MARCHに強い黒田 / 大学受験の専門対策。志望校ごとに)"
+        "/school/kansai-eigo/ (東大卒の塾長が教える関大英語の対 / 関西大学の英語は、90分200点)",
+        "/school/kwansei-gakuin-eigo/ (東大卒の塾長が教える関学英語の対 / 関西学院大学の英語は、200〜3)"
       ],
       "note": ""
     },
@@ -319,7 +321,7 @@
       "id": 125,
       "name": "学習ガイド本文 3,000字以上",
       "status": "PASS",
-      "detail": "不足 0/217",
+      "detail": "不足 0/218",
       "samples": [],
       "note": ""
     },
@@ -328,7 +330,7 @@
       "id": 126,
       "name": "ガイドに執筆者・公開日・更新日が画面上で読める（E-E-A-T）",
       "status": "PASS",
-      "detail": "不足 0/217",
+      "detail": "不足 0/218",
       "samples": [],
       "note": ""
     },
@@ -337,7 +339,7 @@
       "id": 127,
       "name": "ガイドに外部の出典リンクがある",
       "status": "PASS",
-      "detail": "出典なし 0/217本",
+      "detail": "出典なし 0/218本",
       "samples": [],
       "note": ""
     },
@@ -346,7 +348,7 @@
       "id": 1271,
       "name": "公的・学術の一次情報を引くガイドが10本以上",
       "status": "PASS",
-      "detail": "公式参照あり 202/217本",
+      "detail": "公式参照あり 202/218本",
       "samples": [
         "/study-guides/12gatsu-kara/",
         "/study-guides/akabon-kakomon-tsukaikata/",
@@ -433,7 +435,7 @@
       "id": 136,
       "name": "Article の必須6プロパティ",
       "status": "PASS",
-      "detail": "423記事中 不足 0件",
+      "detail": "424記事中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -478,7 +480,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "693行中 説明なし 0件",
+      "detail": "694行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -487,7 +489,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/694",
+      "detail": "未収録 0/695",
       "samples": [],
       "note": ""
     },
@@ -541,7 +543,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "694/694ページ",
+      "detail": "695/695ページ",
       "samples": [],
       "note": ""
     },

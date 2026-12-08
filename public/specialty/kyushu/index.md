@@ -319,6 +319,8 @@ LINEで無料相談・登録1分
 
 [単発添削（1答案3,000円）・スポット相談（60分12,000円）の料金を見る](https://kurodaschool.jp/pricing/)
 
+塾に何を頼むか・費用・始める時期から決めたい場合は、 [九州大学の塾（頼む範囲と費用）](https://kurodaschool.jp/specialty/kyushu-dai/)で確認できます。学部別の配点はこのページ、頼み方と時期は塾ページ、という順で読むと迷いません。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## あわせて確認したい専門対策
