@@ -6,7 +6,8 @@
     "PASS": 56
   },
   "summary_all": {
-    "PASS": 82
+    "PASS": 81,
+    "WARN": 1
   },
   "checks": [
     {
@@ -340,7 +341,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "115699 chars",
+      "detail": "115675 chars",
       "samples": []
     },
     {
@@ -348,7 +349,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "233883 chars",
+      "detail": "233892 chars",
       "samples": []
     },
     {
@@ -478,7 +479,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "233883 chars に主要情報あり",
+      "detail": "233892 chars に主要情報あり",
       "samples": []
     },
     {
@@ -661,9 +662,11 @@
       "cat": "On-Page",
       "id": 80,
       "name": "主要な集客ページの説明文に行動喚起（無料・相談・診断など）",
-      "status": "PASS",
-      "detail": "未記載 0/12ページ",
-      "samples": []
+      "status": "WARN",
+      "detail": "未記載 1/12ページ",
+      "samples": [
+        "/online-tutoring/"
+      ]
     },
     {
       "cat": "Linking",

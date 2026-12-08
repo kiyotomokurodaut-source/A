@@ -130,7 +130,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 指導はオンライン個別指導のみで、全国47都道府県から受講できます。通話手段、曜日・時間帯などの具体的な条件は受講前に確認します。
 
-[オンライン受講](https://kurodaschool.jp/online-tutoring/) ／ [中学受験](https://kurodaschool.jp/junior-high-exam/) ／ [大学受験](https://kurodaschool.jp/university-exam/)
+[オンライン塾（個別指導）](https://kurodaschool.jp/online-tutoring/) ／ [中学受験](https://kurodaschool.jp/junior-high-exam/) ／ [大学受験](https://kurodaschool.jp/university-exam/)
 
 黒田塾は、東京大学教育学部卒の黒田清友が授業・計画・添削の全回を担当する、オンライン専業の中学受験・大学受験個別指導塾です。
 

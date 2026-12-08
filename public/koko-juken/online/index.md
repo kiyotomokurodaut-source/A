@@ -120,6 +120,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=koko-juken-online&source=site#consultation-flow)。
 
+小学生から高校生まで、学年をまたいだ [オンライン塾（黒田塾）の全体像](https://kurodaschool.jp/online-tutoring/)（対象・料金・選び方）は、ひとつのページにまとめています。
+
 ## オンラインで残るものを、先に数える
 
 このページの内容を、自分の学年・志望校に置き換えて相談できます。

@@ -120,6 +120,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 このページとあわせて読みたい： [中学受験の家庭教師・学習管理](https://kurodaschool.jp/junior-high-exam/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=chugaku-juken-online&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
+小学生から高校生まで、学年をまたいだ [オンライン塾（黒田塾）の全体像](https://kurodaschool.jp/online-tutoring/)（対象・料金・選び方）は、ひとつのページにまとめています。
+
 ## 画面越しでも、演習は確認できる
 
 このページの内容を、自分の学年・志望校に置き換えて相談できます。

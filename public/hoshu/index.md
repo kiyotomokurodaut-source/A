@@ -176,6 +176,8 @@ SUPPLEMENTARY LESSONS
 - [高1の冬休みの勉強法｜基礎固めと習慣づくり](https://kurodaschool.jp/study-guides/winter-kou1/)
 - [冬休みの勉強計画の立て方（高2・高3）](https://kurodaschool.jp/study-guides/winter-break-study-plan/)
 
+小学生から高校生まで、学年をまたいだ [オンライン塾（黒田塾）の全体像](https://kurodaschool.jp/online-tutoring/)（対象・料金・選び方）は、ひとつのページにまとめています。
+
 LINEで無料相談・登録1分
 
 ## 無料相談（45分）で、次の7日を決める

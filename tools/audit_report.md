@@ -3,9 +3,13 @@
 - 実行日: 2026-12-08
 - 対象: 695ページ（総HTML 696） / 診断項目 82（うち従来56観点）
 - 結果（56観点）: PASS 56 / WARN 0 / FAIL 0
-- 結果（全体）: PASS 82 / WARN 0 / FAIL 0
+- 結果（全体）: PASS 81 / WARN 1 / FAIL 0
 
 優先度は P0（FAIL: 検索・AI検索への流入に直結）／ P1（WARN: 主要な改善余地）／ P2（WARN: 望ましい改善）です。
+
+## P2 — 余力で直す（1件）
+
+- **#80 [On-Page] 主要な集客ページの説明文に行動喚起（無料・相談・診断など）** — 未記載 1/12ページ（例: /online-tutoring/）
 
 ## 全項目
 
@@ -51,8 +55,8 @@
 | 38 | Linking | 学習ガイドの datePublished/dateModified 明示 | PASS | - | 日付なし 0/218本 |
 | 39 | Linking | feed.xml（RSS/Atom）配信 | PASS | - | feed.xml あり |
 | 40 | AIO | robots.txt での主要AIクローラ許可 | PASS | - | 未記載 0種 |
-| 41 | AIO | llms.txt 設置 | PASS | - | 115699 chars |
-| 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 233883 chars |
+| 41 | AIO | llms.txt 設置 | PASS | - | 115675 chars |
+| 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 233892 chars |
 | 43 | AIO | llms.txt の全ページ網羅率 | PASS | - | 未掲載 0/695ページ |
 | 44 | AIO | FAQPage JSON-LD 展開率 | PASS | - | 実装 684/695ページ |
 | 45 | AIO | 組織 sameAs（外部媒体・SNS・書籍・連載リンク） | PASS | - | sameAs 9件 |
@@ -67,7 +71,7 @@
 | 54 | MEO | hasMap（GoogleマップURL）を載せない（オンライン専業） | PASS | - | 非掲載（方針どおり） |
 | 55 | MEO | 全国47都道府県の地域別ページ網羅率 | PASS | - | 現在 47/47都道府県 (hokkaido, aomori, iwate, miyagi, akita, yamagata, fukushima, ibaraki, tochigi, gunma...) |
 | 56 | MEO | 地図・GBPリンクに頼らず、外部サイテーションで信頼を補う | PASS | - | 地図リンクなし・sameAs 9件 |
-| 57 | AIO | llms-full.txt の必須セクション（料金・47都道府県・FAQ） | PASS | - | 233883 chars に主要情報あり |
+| 57 | AIO | llms-full.txt の必須セクション（料金・47都道府県・FAQ） | PASS | - | 233892 chars に主要情報あり |
 | 58 | AIO | 全ページの EducationalOrganization 定義が同一 | PASS | - | 1種の定義 |
 | 59 | MEO | 47都道府県ページの固有コンテンツ量（1,500字・見出し8以上） | PASS | - | 不足 0/47ページ |
 | 60 | MEO | 47都道府県ページの被リンク3本以上 | PASS | - | 3本未満 0/47ページ |
@@ -90,7 +94,7 @@
 | 77 | AIO | 学習ガイド同士の関連リンク（記事末3本以上・テーマで接続） | PASS | - | 3本未満 0/218本 |
 | 78 | AIO | facts.json の引用用Q&A（8問以上・出典つき） | PASS | - | 264問 |
 | 79 | AIO | 学習ガイド一覧の ItemList 構造化（全記事・件数一致） | PASS | - | ItemList 218件 / 記事 218本 |
-| 80 | On-Page | 主要な集客ページの説明文に行動喚起（無料・相談・診断など） | PASS | - | 未記載 0/12ページ |
+| 80 | On-Page | 主要な集客ページの説明文に行動喚起（無料・相談・診断など） | WARN | P2 | 未記載 1/12ページ |
 | 81 | Linking | 内部リンクのアンカーテキストが具体的（「こちら」等の0件） | PASS | - | 汎用アンカー 0件 |
 | 82 | AIO | llms-full.txt の引用用Q&A節（facts.json と同件数） | PASS | - | Q&A 264問 / facts.json 264問 |
 

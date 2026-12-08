@@ -160,6 +160,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [早慶対策の塾の選び方](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)（塾選び）
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)（塾選び）
 
+小学生から高校生まで、学年をまたいだ [オンライン塾（黒田塾）の全体像](https://kurodaschool.jp/online-tutoring/)（対象・料金・選び方）は、ひとつのページにまとめています。
+
 LINEで無料相談・登録1分
 
 ## 料金の見積もりを、自分の条件で確かめる
