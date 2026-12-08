@@ -2479,3 +2479,21 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 計測: Yahoo!検索（ログアウト）「塾 オンライン」1〜2ページ目に kurodaschool.jp なし。上位は大手塾公式と比較サイト。関連語は中学・中学受験・中学生。`site:` では /online-tutoring/ が先頭で、インデックス済み（約568件）。
 - 変更（tools/d122_online_juku.py、--check あり）: /online-tutoring/ の題名・説明文・H1を小中高向けに（r148 の生成元データも同じ文言に同期）。学年・目的別の表を r169 の定義節の直後に追加（定義・選び方は r169 と重ねない）。学年別オンライン案内・関連ガイド11本からハブへ文脈リンク。全ページのフッター文言「オンライン受講」→「オンライン塾（個別指導）」（生成元4本も）。
 - 数値は料金ページの既存値のみ。d114_audit・d114_fix --check は origin と同値。
+
+## 公開結果（2026-12-08 22:2x JST）第68・69弾＋origin（r169・d122）の統合公開
+
+- push は **1回のみ**: `1a5e0f00..3176dc70`（統合コミット `3176dc70`）。ロールバック用タグ `backup/pre-s6869-merge-20261208`（`f414745d`）。
+- 前提: 作業開始時に `origin/main` が2コミット先行（`76075b61 r169`・`1a5e0f00 d122` = /online-tutoring/ 強化と全ページのフッター文言変更）。`docs/push-checklist.md` の順で統合した（`docs/push-playbook.md` は存在せず、実体はこのチェックリスト）。
+- 統合: 699ページの生成物衝突は **origin を正**として解決 → `build.py` で再生成 → 第68・69弾の冪等スクリプト9本を再適用（`s68_publish_20261207`・`s68_terms_aio`・`s68_guides_links`・`s69_online_pillar`・`s69_contact_crawl`・`s69_dup_pairs`・`s69_terms_depth`・`s69_terms_links`・`s69_otona_fix`、すべて未適用 0）。origin 側ページの削除 0・`_redirects` の行き先欠落 0。
+- 修正: `s69_online_pillar` の `MARK_TOC` が本文の `id="s69-online-types"` と衝突し、目次3項目が未挿入だったため、目次リンク `href="#s69-online-types"` の有無で判定するよう直して追加した（未適用 0 を確認）。
+- 監査: `build.py --check` SEO checks passed（**695 URL・696ページ**・MD 695・feed 424）／`seo_guard_r17` errors 0／`validate_release_r23` 696ページ PASS／**`seo_aio_meo_audit` PASS 81・WARN 1・FAIL 0**／`s58_audit`・`s59_audit` PASS／`s61_editorial --check` 0／`s61_pages --check` 0／`d114_audit` 強い78・弱い4（本弾前から不変）。
+  - WARN 1件は #80「主要集客ページの説明文に行動喚起語」＝`/online-tutoring/`。d122 の新しい説明文（「体験授業は1時間3,000円です。」で終わる）由来。消すには「無料相談45分」等を足す（次弾の候補。Museの文面なので今回は触っていない）。
+- 本番実測（デプロイ反映後）: 代表18URL HTTP 200（`/`・`/online-tutoring/`・`/area/`・`/specialty/march/`・`/specialty/march-juku/`・`/terms/`・`/terms/ao-nyushi/`・`/terms/free-school/`・`/terms/tsushinsei-koko/`・`/study-guides/otona-sugaku-manabinaoshi/`・`/contact/`・`/pricing/`・`/about/`・`/chiho-juku/`・`/koko-juken/online/`・`/todai-juku/`・`/futoko/`・`/hattatsu/`、加えて`/specialty/tokyo/`）。
+  - `/online-tutoring/`: title は d122 の「オンライン塾なら黒田塾｜小中高の個別指導を東大卒が全回担当」、s69 の3節（型比較・費用内訳・機材）＋目次3項＋FAQ 11問・FAQPage 11問が本番HTMLに存在。
+  - `/area/`: title「対応エリア｜全国47都道府県から受講できるオンライン個別指導」（s69 で主戦場との共食いを解消）。
+  - `/terms/`: summary-box と Speakable あり、terms 72ページすべてに固有節あり（`/terms/ao-nyushi/`・`/terms/tsushinsei-koko/` を実測）。47都道府県とハブに `s69:pillar-link` あり（`/specialty/tokyo/`・`/koko-juken/online/` を実測）。
+  - `/study-guides/otona-sugaku-manabinaoshi/`: 相談カード `r27:cro-mid` あり・JSON-LD の WebPage 名が自ページの題名に一致（s68_publish の修正が反映）。
+  - `/specialty/march-juku/`「MARCH塾をオンラインで｜頼む範囲・費用・始める時期」／`/specialty/march/`「MARCHに強い黒田塾｜5大学の専門対策と個別指導」（同一大学重複の棲み分けが本番）。
+  - `https://kurodaschool.jp/sitemap.xml` = **695 URL**（ローカルの `public/sitemap.xml` と一致）。
+- IndexNow: `api.indexnow.org` **200 OK**・`www.bing.com` **200 OK**（695 URL）。
+- この記録は**ローカルのみ**（push していない）。次回の公開時に一緒に出る。
