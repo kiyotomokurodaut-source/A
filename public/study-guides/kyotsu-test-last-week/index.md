@@ -3164,7 +3164,7 @@ LINEで無料相談・登録1分
 
 ### 直前で不安が強く、何をすべきか分かりません
 
-この1週間は実力を上げる週ではなく、今ある力を出し切る準備の週です。やることを3つに絞ると、不安との付き合い方も変わります。自分の状況に合わせて整理したい方には、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-test-last-week&source=site#consultation-flow)（30分・オンライン）があります。無理な勧誘はいたしません。
+この1週間は実力を上げる週ではなく、今ある力を出し切る準備の週です。やることを3つに絞ると、不安との付き合い方も変わります。自分の状況に合わせて整理したい方には、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-test-last-week&source=site#consultation-flow)（45分・オンライン）があります。無理な勧誘はいたしません。
 
 ## あわせて読みたい学習ガイド
 

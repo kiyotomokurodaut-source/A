@@ -154,7 +154,7 @@ LINEで無料相談・登録1分
 
 ### 残り2ヶ月で、何を優先すべきか分かりません
 
-やることは「形式演習と解き直し」と、時間配分の型づくりに絞ります。模試の判定は現在地の確認だけに使い、作業内容まで振り回されないようにしてください。個別の優先順位は、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-test-final-stage&source=site#consultation-flow)（30分・オンライン）で一緒に決められます。
+やることは「形式演習と解き直し」と、時間配分の型づくりに絞ります。模試の判定は現在地の確認だけに使い、作業内容まで振り回されないようにしてください。個別の優先順位は、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-test-final-stage&source=site#consultation-flow)（45分・オンライン）で一緒に決められます。
 
 ## あわせて読みたい学習ガイド
 

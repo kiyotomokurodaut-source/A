@@ -253,7 +253,7 @@ LINEで無料相談・登録1分
 
 ## データを見たうえで、次の一手を決める。
 
-分野ごとの優先順位と、今の答案との差を30分で整理します。
+分野ごとの優先順位と、今の答案との差を45分で整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=data-todai-bunkei-math-50years&source=site#consultation-flow)
 

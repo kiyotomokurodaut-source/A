@@ -168,7 +168,7 @@ LINEで無料相談・登録1分
 
 ### 当日の朝の送り出し方は、どうすればよいですか？
 
-前日に決めた時刻に起き、いつもの朝食を食べ、いつもの身支度で出発する流れを守ることが当日の最大の支援です。送り出しの言葉は「いってらっしゃい」で十分です。2日目も1日目とまったく同じ流れを再現してください。本番までの家庭での関わり方に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-parents-kyotsu-exam-day&source=site#consultation-flow)（オンライン・30分程度）でも相談できます。
+前日に決めた時刻に起き、いつもの朝食を食べ、いつもの身支度で出発する流れを守ることが当日の最大の支援です。送り出しの言葉は「いってらっしゃい」で十分です。2日目も1日目とまったく同じ流れを再現してください。本番までの家庭での関わり方に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-parents-kyotsu-exam-day&source=site#consultation-flow)（オンライン・45分程度）でも相談できます。
 
 ## あわせて読みたい学習ガイド
 

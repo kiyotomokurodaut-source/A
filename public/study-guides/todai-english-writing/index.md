@@ -180,7 +180,7 @@ LINEで無料相談・登録1分
 
 ### 難しい単語や表現を増やせば、点は上がりますか？
 
-答案の良さは難語の数では判断しません。設問に答えているか、立場と理由の関係が読み取れるか、指定語数を満たしているかが先です。答案例でも、平易な表現で役割の明確な文を積み重ねています。自分の答案の直し方に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-english-writing&source=site#consultation-flow)（オンライン・30分程度）で答案を見ながら確認できます。
+答案の良さは難語の数では判断しません。設問に答えているか、立場と理由の関係が読み取れるか、指定語数を満たしているかが先です。答案例でも、平易な表現で役割の明確な文を積み重ねています。自分の答案の直し方に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-english-writing&source=site#consultation-flow)（オンライン・45分程度）で答案を見ながら確認できます。
 
 ## あわせて読みたい学習ガイド
 

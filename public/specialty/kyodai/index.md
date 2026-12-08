@@ -273,7 +273,7 @@ LINEで無料相談・登録1分
 
 ## 京都大学対策で、いま最優先の一手を決める。
 
-30分で現在地・学部の配点・次の7日を整理します。
+45分で現在地・学部の配点・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-kyodai-strategy&source=site#consultation-flow)
 

@@ -181,7 +181,7 @@ LINEで無料相談・登録1分
 
 ### 残り6週間の家庭での関わり方を相談できますか？
 
-できます。黒田塾では保護者向けの無料セミナー（45分・個別開催）を随時受け付けているほか、保護者の方だけの [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-parents-kyotsu-6-weeks&source=site#consultation-flow)（オンライン・30分程度）も受けています。ご家庭の状況に合わせて、生活・実務・声かけの進め方を一緒に整理します。無理な勧誘はしません。
+できます。黒田塾では保護者向けの無料セミナー（45分・個別開催）を随時受け付けているほか、保護者の方だけの [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-parents-kyotsu-6-weeks&source=site#consultation-flow)（オンライン・45分程度）も受けています。ご家庭の状況に合わせて、生活・実務・声かけの進め方を一緒に整理します。無理な勧誘はしません。
 
 ## あわせて読みたい学習ガイド
 

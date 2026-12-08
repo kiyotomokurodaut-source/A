@@ -310,7 +310,7 @@ MARCH受験の塾は、どこで選べばよいですか？
 
 ## MARCH志望で、塾に頼む範囲を1つに絞る。
 
-30分で、志望学部の配点と答案から、次にやることを決めます。
+45分で、志望学部の配点と答案から、次にやることを決めます。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-march-juku-strategy&source=site#consultation-flow)
 

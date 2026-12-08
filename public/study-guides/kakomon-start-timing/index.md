@@ -87,7 +87,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料受験戦略診断へ](https://kurodaschool.jp/contact/?topic=kakomon-timing&source=site#consultation-flow) [無料の学習ガイド一覧](https://kurodaschool.jp/study-guides/)
 
-オンラインで30分程度。入塾は必須ではありません。面談実施後、希望者に「90日学習ロードマップ設計キット」をLINEでお送りします。
+オンラインで45分程度。入塾は必須ではありません。面談実施後、希望者に「90日学習ロードマップ設計キット」をLINEでお送りします。
 
 この記事は一般的な判断手順の説明です。志望校の出題形式・科目・配点は学校や年度によって変わります。出願先の最新の募集要項と、通っている塾・学校の演習計画を必ず確認してください。 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
@@ -210,7 +210,7 @@ LINEで無料相談・登録1分
 
 ### 1年分を解いた後は、何をすればよいですか？
 
-時間内の答案をそのまま残して採点し、失点を「知らなかった／解法を選べなかった／計算や書き間違い／時間が足りなかった」に分けて、原因ごとに次の行動を1つだけ決めます。解き直しは解説を読んだ直後ではなく、数日おいてから自力で通します。自分の開始時期の判断に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-kakomon-start-timing&source=site#consultation-flow)（オンライン・30分程度）で到達度に合わせて整理できます。
+時間内の答案をそのまま残して採点し、失点を「知らなかった／解法を選べなかった／計算や書き間違い／時間が足りなかった」に分けて、原因ごとに次の行動を1つだけ決めます。解き直しは解説を読んだ直後ではなく、数日おいてから自力で通します。自分の開始時期の判断に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-kakomon-start-timing&source=site#consultation-flow)（オンライン・45分程度）で到達度に合わせて整理できます。
 
 ### 過去問（赤本）は何年分やればよいですか？
 
