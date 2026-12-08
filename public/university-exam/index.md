@@ -277,6 +277,8 @@ LINEで無料相談・登録1分
 - [ケアレスミスの減らし方](https://kurodaschool.jp/study-guides/careless-mistake/)
 - [日本史の流れのつかみ方](https://kurodaschool.jp/study-guides/nihonshi-nagare/)
 
+入試の方式名と手続きの言葉は、年度ごとの要項で定義が変わります。基本の意味は [共通テスト利用入試](https://kurodaschool.jp/terms/kyotsu-riyo/)・ [併願](https://kurodaschool.jp/terms/heigan/)・ [入学手続](https://kurodaschool.jp/terms/nyuugaku-tetsuzuki/)で確認できます。
+
 ## 学習計画を、自分の状況に合わせて組み直す
 
 ### [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)

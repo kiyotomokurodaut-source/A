@@ -134,6 +134,8 @@ LINEで無料相談・登録1分
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-kaigai-strategy&source=site#consultation-flow)
 
+海外在住・帰国生の出願では、日本の高校とは書類の揃え方が変わります。用語の意味は [帰国生入試](https://kurodaschool.jp/terms/kikokusei-nyushi/)と [成績証明書](https://kurodaschool.jp/terms/seiseki-shomeisho/)で確認できます。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## このページの作成者

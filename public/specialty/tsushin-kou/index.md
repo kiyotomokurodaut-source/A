@@ -223,6 +223,8 @@ LINEで無料相談・登録1分
 - [中高一貫校生に強い黒田塾](https://kurodaschool.jp/specialty/chukou-ikkan/)
 - [高3の1年間スケジュール](https://kurodaschool.jp/specialty/kou3-schedule/)
 
+通信制・定時制から大学受験を考える場合、卒業資格の取り方が先に来ます。制度の言葉は [通信制高校](https://kurodaschool.jp/terms/tsushinsei-koko/)・ [単位制](https://kurodaschool.jp/terms/tanisei/)・ [スクーリング](https://kurodaschool.jp/terms/schooling/)で確認できます。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## このページの作成者

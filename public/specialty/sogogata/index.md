@@ -297,6 +297,8 @@ LINEで無料相談・登録1分
 
 - [記述問題の書き方](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)
 
+総合型選抜で使われる評価の言葉は、要項ごとに定義が違います。用語の意味は [総合型選抜](https://kurodaschool.jp/terms/sogogata-senbatsu/)と [多面的・総合的評価](https://kurodaschool.jp/terms/tamenteki-hyoka/)で確認できます。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## あわせて確認したい専門対策

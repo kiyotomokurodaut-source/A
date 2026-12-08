@@ -222,4 +222,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+不登校から大学受験を目指す場合、高卒認定という選択肢もあります。制度の意味は [高卒認定](https://kurodaschool.jp/terms/kosotsu-nintei/)と [不登校](https://kurodaschool.jp/terms/futoko/)で確認できます。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

@@ -193,6 +193,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-hyotei-heikin&source=site#consultation-flow)
 
+評定は、観点別評価を総合して決まり、指導要録に記録されます。評定が決まる仕組みは [観点別評価](https://kurodaschool.jp/terms/kanten-betsu-hyoka/)と [指導要録](https://kurodaschool.jp/terms/shido-yoroku/)で確認できます。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 LINEで無料相談・登録1分

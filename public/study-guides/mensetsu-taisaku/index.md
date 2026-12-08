@@ -249,6 +249,8 @@ LINEで無料相談・登録1分
 
 気持ちの切り替えと残り期間の使い方は、志望校の選抜日程を並べて決めてください。面接が続く場合は、書き出した詰まりどころだけを次の練習の対象にします。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+面接の準備では、口頭試問やグループディスカッションとの違いを先に押さえます。それぞれの定義は [口頭試問](https://kurodaschool.jp/terms/koto-shimon/)・ [グループディスカッション](https://kurodaschool.jp/terms/group-discussion/)・ [面接カード](https://kurodaschool.jp/terms/mensetsu-card/)で確認できます。
+
 公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
 ## 黒田塾で相談した場合の進め方

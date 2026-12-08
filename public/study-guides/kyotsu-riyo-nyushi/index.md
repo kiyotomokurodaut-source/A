@@ -166,4 +166,6 @@ LINEで無料相談・登録1分
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-riyo-nyushi&source=site#consultation-flow)
 
+共通テスト利用の方式を読むときは、得点の使い方が方式ごとに違う点に注意します。用語の意味は [共通テスト利用入試](https://kurodaschool.jp/terms/kyotsu-riyo/)・ [二段階選抜](https://kurodaschool.jp/terms/nijidankai-senbatsu/)・ [傾斜配点](https://kurodaschool.jp/terms/keisha-haiten/)で確認できます。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

@@ -451,6 +451,8 @@ LINEで無料相談・登録1分
 
 - [英語外部検定利用入試の仕組み](https://kurodaschool.jp/study-guides/eigo-gaibu-kentei-nyushi/)
 
+推薦・総合型の対策に入る前に、方式の名前と要件をそろえておくと迷いません。用語の意味は [学校推薦型選抜](https://kurodaschool.jp/terms/gakko-suisen-gata/)・ [公募制推薦](https://kurodaschool.jp/terms/kobosei-suisen/)・ [出願要件](https://kurodaschool.jp/terms/shutsugan-yoken/)で確認できます。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## あわせて確認したい専門対策

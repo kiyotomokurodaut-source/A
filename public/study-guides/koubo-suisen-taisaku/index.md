@@ -228,6 +228,8 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+公募制推薦では、活動実績をどう書くかが書類の中心になります。用語の意味は [公募制推薦](https://kurodaschool.jp/terms/kobosei-suisen/)と [活動実績](https://kurodaschool.jp/terms/katsudo-jisseki/)で確認できます。
+
 公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
 ## 黒田塾で相談した場合の進め方
