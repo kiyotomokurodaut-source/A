@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/todai-juku/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/sokei-juku/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/juku/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/data/todai-bunkei-math-50years/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/terms/tsushinsei-koko/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
@@ -873,10 +889,6 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/juku/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/hikaku/yasui-online/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
@@ -1202,10 +1214,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/sophia/</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/sokei-juku/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
@@ -1711,10 +1719,6 @@
   <url>
     <loc>https://kurodaschool.jp/chiho-juku/</loc>
     <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/todai-juku/</loc>
-    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/suisen/tsukuba/</loc>
@@ -2699,10 +2703,6 @@
   <url>
     <loc>https://kurodaschool.jp/about/naming/</loc>
     <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/data/todai-bunkei-math-50years/</loc>
-    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/data/</loc>

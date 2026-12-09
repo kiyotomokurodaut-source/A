@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [発達障害・グレーゾーンの学習支援を見る](https://kurodaschool.jp/hattatsu/)
 
-[相談の入口（LINE・相談文・30分の流れ）を見る](https://kurodaschool.jp/contact/)
+[相談の入口（LINE・相談文・45分の流れ）を見る](https://kurodaschool.jp/contact/)
 
 ## 塾を比較するとき、先に確認したい5項目
 

@@ -18,7 +18,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [① 公式LINEを友だち追加](https://lin.ee/VKV65IQ) [②「数学相談」を送る](https://line.me/R/oaMessage/%40670gzfpd/?%E6%95%B0%E5%AD%A6%E7%9B%B8%E8%AB%87) [まず無料の学習チェックを試す](https://kurodaschool.jp/learning-check/?theme=math)
 
-LINEの入力欄に言葉が入ります。ご自身で送信してください。30分の面談を希望する方は「面談希望」と送ってください。
+LINEの入力欄に言葉が入ります。ご自身で送信してください。45分の面談を希望する方は「面談希望」と送ってください。
 
 ## このような場面を、具体的に確認します
 
