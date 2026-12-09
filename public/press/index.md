@@ -62,6 +62,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 資料 | 内容 | 引用するときの表記 |
 | --- | --- | --- |
 | [東大文系数学 過去問データベース](https://kurodaschool.jp/data/todai-bunkei-math-50years/) | 1977〜2026年の200問を、年度・大問番号・出題分野・難易度の目安で整理。CSV・JSONでも取得できる | 黒田塾『東大文系数学 過去問データベース（1977〜2026年）』とURL |
+| [東大理系数学 出題データ](https://kurodaschool.jp/data/todai-rikei-math/) | 1998〜2026年の174問を、年度・大問番号・出題分野で整理。文系との比較表つき。CSV・JSONでも取得できる | 黒田塾『東大理系数学 出題データ（1998〜2026年）』とURL |
 | [公開データの一覧](https://kurodaschool.jp/data/) | 公開中のデータと、機械可読ファイル（facts.json・llms.txt）の一覧 | 黒田塾「公開データ」とURL |
 | [無料学習チェック](https://kurodaschool.jp/learning-check/) | 英語・数学・中学受験・学習計画のチェックシート | 黒田塾「無料学習チェック」とURL |
 
