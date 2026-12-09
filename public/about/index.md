@@ -62,7 +62,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 表は、名前の紛らわしさを避けるために、公開されている情報の範囲で分野と所在地だけを並べたものです。各塾・法人の評価や優劣を示すものではありません。掲載内容は各運営元の情報をご確認ください。
 
-黒田塾への問い合わせは、このサイトの [相談フォーム](https://kurodaschool.jp/contact/?topic=about&source=site#consultation-flow)、メール、公式LINE（@670gzfpd）で受け付けています。教室はないため、所在地への来訪や電話での受付は行っていません。
+黒田塾への問い合わせは、このサイトの [相談フォーム](https://kurodaschool.jp/contact/?topic=about&source=site#consultation-flow)、メール、公式LINE（@670gzfpd）で受け付けています。取材・寄稿のご依頼と、掲載用のプロフィール・写真は [取材・寄稿・引用のご案内](https://kurodaschool.jp/press/)にまとめています。教室はないため、所在地への来訪や電話での受付は行っていません。
 
 どの「黒田塾」かを見分ける4つの項目と、水戸市・行政書士講座・福岡市・大阪市の同名塾との違いは、 [同名の塾・法人の見分け方](https://kurodaschool.jp/about/naming/)にまとめています。
 

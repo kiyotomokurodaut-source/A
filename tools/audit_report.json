@@ -1,6 +1,6 @@
 {
-  "total_pages": 696,
-  "indexable_pages": 695,
+  "total_pages": 697,
+  "indexable_pages": 696,
   "total_checks": 82,
   "summary": {
     "PASS": 56
@@ -23,7 +23,7 @@
       "id": 2,
       "name": "sitemap.xml 妥当性",
       "status": "PASS",
-      "detail": "695 URLs",
+      "detail": "696 URLs",
       "samples": []
     },
     {
@@ -341,7 +341,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "115675 chars",
+      "detail": "115877 chars",
       "samples": []
     },
     {
@@ -349,7 +349,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "233892 chars",
+      "detail": "234082 chars",
       "samples": []
     },
     {
@@ -357,7 +357,7 @@
       "id": 43,
       "name": "llms.txt の全ページ網羅率",
       "status": "PASS",
-      "detail": "未掲載 0/695ページ",
+      "detail": "未掲載 0/696ページ",
       "samples": []
     },
     {
@@ -365,7 +365,7 @@
       "id": 44,
       "name": "FAQPage JSON-LD 展開率",
       "status": "PASS",
-      "detail": "実装 684/695ページ",
+      "detail": "実装 685/696ページ",
       "samples": []
     },
     {
@@ -373,7 +373,7 @@
       "id": 45,
       "name": "組織 sameAs（外部媒体・SNS・書籍・連載リンク）",
       "status": "PASS",
-      "detail": "sameAs 9件",
+      "detail": "sameAs 11件",
       "samples": [
         "https://x.com/kurodaschool",
         "https://note.com/iris_ruins",
@@ -383,7 +383,9 @@
         "https://kurodajuku.booth.pm/",
         "https://coconala.com/users/6410593",
         "https://np-schools.com/news/29554/",
-        "https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/"
+        "https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/",
+        "https://lin.ee/VKV65IQ",
+        "https://juku.ameba.jp/b00021083/"
       ]
     },
     {
@@ -471,7 +473,7 @@
       "id": 56,
       "name": "地図・GBPリンクに頼らず、外部サイテーションで信頼を補う",
       "status": "PASS",
-      "detail": "地図リンクなし・sameAs 9件",
+      "detail": "地図リンクなし・sameAs 11件",
       "samples": []
     },
     {
@@ -479,7 +481,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "233892 chars に主要情報あり",
+      "detail": "234082 chars に主要情報あり",
       "samples": []
     },
     {
@@ -535,7 +537,7 @@
       "id": 64,
       "name": "全ページの SpeakableSpecification（h1・要点ボックス）",
       "status": "PASS",
-      "detail": "未実装 0/695件",
+      "detail": "未実装 0/696件",
       "samples": []
     },
     {
@@ -559,7 +561,7 @@
       "id": 67,
       "name": "各ページのMarkdown版（.md）と head の alternate リンク",
       "status": "PASS",
-      "detail": "未整備 0/695件",
+      "detail": "未整備 0/696件",
       "samples": []
     },
     {
@@ -567,7 +569,7 @@
       "id": 68,
       "name": "全ページにLINE相談リンク（1本以上・法務ページを除く）",
       "status": "PASS",
-      "detail": "LINEリンクなし 0/695件",
+      "detail": "LINEリンクなし 0/696件",
       "samples": []
     },
     {
@@ -575,7 +577,7 @@
       "id": 69,
       "name": "1ページ内のLINE接点3本以上（ヘッダー・本文中・固定バー）",
       "status": "PASS",
-      "detail": "3本未満 0/695件",
+      "detail": "3本未満 0/696件",
       "samples": []
     },
     {
@@ -583,7 +585,7 @@
       "id": 70,
       "name": "記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策）",
       "status": "PASS",
-      "detail": "未設置 0/690件",
+      "detail": "未設置 0/691件",
       "samples": []
     },
     {
@@ -591,7 +593,7 @@
       "id": 71,
       "name": "スマホ追従バーがHTMLに静的設置（JS無効でも表示・初回表示から押せる）",
       "status": "PASS",
-      "detail": "未設置 0/692件",
+      "detail": "未設置 0/693件",
       "samples": []
     },
     {
@@ -599,7 +601,7 @@
       "id": 72,
       "name": "カテゴリ別の相談テンプレ（oaMessageで文言プリフィル）",
       "status": "PASS",
-      "detail": "プリフィルなし 0/695件",
+      "detail": "プリフィルなし 0/696件",
       "samples": []
     },
     {
@@ -615,7 +617,7 @@
       "id": 74,
       "name": "心理的ハードルを下げる事実ベースのマイクロコピー（勧誘なし・直接返信・返信目安）",
       "status": "PASS",
-      "detail": "明示なし 0/695件",
+      "detail": "明示なし 0/696件",
       "samples": []
     },
     {
@@ -685,5 +687,5 @@
       "samples": []
     }
   ],
-  "generated_at": "2026-12-08"
+  "generated_at": "2026-12-09"
 }
