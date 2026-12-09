@@ -2,7 +2,7 @@
 title: "不登校・通信制に強い黒田塾｜大学受験の個別指導"
 url: "https://kurodaschool.jp/specialty/futoukou-tsushin/"
 description: "不登校・通信制からの大学受験対策なら黒田塾。出席状況に合わせた学習設計と出願条件の確認から始め、生活リズムを崩さない計画と個別指導で東大卒講師が受験まで伴走します。発達障害の学習支援にも対応します。"
-updated: "2026-12-01"
+updated: "2026-12-10"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校・通信制専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の不登校・通信制専門対策は、現在の学習状況と生活リズム、志望校の出願条件を並べることから始まります。東京大学教育学部を卒業した黒田清友が、学習計画の設計から個別指導までを直接担当します。オンライン中心で、自宅から受講できます。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月10日
 
 **45分の無料「受験戦略診断」**
 
@@ -21,6 +21,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-futoukou-tsushin-strategy&source=site#consultation-flow)
 
 ## 不登校・通信制から受験を目指す方の課題
+
+**この記事の要点**
+
+- 不登校・通信制からでも、現在地の把握と段階的な学習計画で大学受験は目指せます。学習支援の範囲で伴走します。
 
 ### 1. 何から始めればよいかが見えない
 
@@ -248,3 +252,7 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [共通テスト専門対策。科目ごとの目標点から、得点を設計する。](https://kurodaschool.jp/specialty/kyotsu-test/)・ [総合型選抜専門対策。志望理由書・小論文・面接を、一つの軸で仕上げる。](https://kurodaschool.jp/specialty/sogogata/)・ [学校推薦型専門対策。評定と小論文・面接を、両立させて仕上げる。](https://kurodaschool.jp/specialty/suisen/)・ [二次試験・記述専門対策。知識を、得点になる答案に変える。](https://kurodaschool.jp/specialty/nijishiken/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## この記事の著者
+
+黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

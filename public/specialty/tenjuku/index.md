@@ -2,7 +2,7 @@
 title: "転塾に強い黒田塾｜塾を変える判断と移行の設計"
 url: "https://kurodaschool.jp/specialty/tenjuku/"
 description: "転塾の対策なら黒田塾。合わない理由の特定から始め、いまの塾で足りている部分と不足を分け、変えるべきか残るべきか、移行の進め方まで東大卒講師が個別に整理します。"
-updated: "2026-12-07"
+updated: "2026-12-10"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 転塾専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の転塾専門対策は、現在の塾の使い方と成績・答案の状況を並べ、足りている部分と不足を分けることから始まります。東京大学教育学部を卒業した黒田清友が、転塾すべきかの判断材料の整理から、移行後の計画までを直接担当する個別指導です。塾選びの考え方は「 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/)」にもまとめています。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月10日
 
 **45分の無料「受験戦略診断」**
 
@@ -21,6 +21,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-tenjuku-strategy&source=site#consultation-flow)
 
 ## 転塾を考える受験生の課題
+
+**この記事の要点**
+
+- 転塾の判断は、合わない理由が環境か方法かで変わります。理由を分けてから、移る・補う・続けるを選んでください。
 
 ### 1. 合わない理由が言語化できていない
 
