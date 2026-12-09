@@ -4196,9 +4196,9 @@ def write_llms(pages: list[Page]) -> str:
 
     Answer engines quote a page far more reliably when they can see, in one
     request, which URL answers which question. Ordinary crawling still works;
-    this only removes the guessing. Every indexable page appears here, so a
-    page added without a group line still gets listed in その他 rather than
-    being invisible to the map.
+    this only removes the guessing. Core groups are listed page by page; the
+    large groups (regions, specialty, guides, the rest) point to their hub and
+    to llms-full.txt, which still carries every indexable URL (d125).
     """
     by_path = {p.url_path: p for p in indexable(pages)}
     listed: set[str] = set()
@@ -4219,7 +4219,9 @@ def write_llms(pages: list[Page]) -> str:
         if not p:
             return None
         listed.add(path)
-        return f"- [{p.title.split('｜')[0]}]({p.url}): {p.description}"
+        # llms.txt は地図なので、説明は最初の1文に絞る（全文は llms-full.txt）。
+        desc = p.description.split("。")[0].rstrip("。") + "。"
+        return f"- [{p.title.split('｜')[0]}]({p.url}): {desc}"
 
     price_lines = [
         f"- {name}：月額{price}（{note}）" for name, price, note in PRICING
@@ -4276,7 +4278,7 @@ def write_llms(pages: list[Page]) -> str:
         ),
         (
             "公開データ（機械可読な出題記録）",
-            ["/data/", "/data/todai-bunkei-math-50years/"],
+            ["/data/", "/data/todai-bunkei-math-50years/", "/data/todai-rikei-math/"],
         ),
     ]
 
@@ -4356,16 +4358,41 @@ def write_llms(pages: list[Page]) -> str:
         "- [みんなの学校新聞の連載コラム](https://np-schools.com/news/29554/): 連載「東大卒 黒田塾長と考える 学びの進め方」の掲載例。",
         "",
     ]
+    # d125: 件数の多い節（地域・専門対策・学習ガイド・その他）は一覧ページだけを載せ、
+    # 全URLと要約は llms-full.txt に任せる。llms.txt を50KB以内の「地図」に保つため
+    # （llmstxt.org の Optional 節の考え方。以前は全700URLで約260KBあった）。
+    big_hubs = {
+        "全国47都道府県の地域ページ（指導はオンライン）": "/area/",
+        "志望校・試験種別ごとの専門対策": "/specialty/",
+        "無料の学習ガイドと記入シート": "/study-guides/",
+    }
+    optional: list[str] = []
     for heading, paths in groups:
-        rows = [r for r in (line(path) for path in paths) if r]
+        present = [path for path in paths if path in by_path]
+        if heading in big_hubs and len(present) > 30:
+            listed.update(present)
+            hub = by_path.get(big_hubs[heading])
+            if hub:
+                optional.append(
+                    f"- [{heading}]({hub.url}): 全{len(present)}ページの一覧。"
+                    f"各ページのURLと要約は {SITE}/llms-full.txt の同名の節にあります。"
+                )
+            continue
+        rows = [r for r in (line(path) for path in present) if r]
         if not rows:
             continue
         out += [f"## {heading}", ""] + rows + [""]
 
     rest = sorted(p for p in by_path if p not in listed and p != "/")
-    rows = [r for r in (line(path) for path in rest) if r]
-    if rows:
-        out += ["## その他のページ", ""] + rows + [""]
+    if rest:
+        listed.update(rest)
+        sm = by_path.get("/site-map/")
+        optional.append(
+            f"- [その他のページ（{len(rest)}ページ）]({sm.url if sm else SITE + '/site-map/'}): "
+            f"サイトマップ。全ページのURLと要約は {SITE}/llms-full.txt にあります。"
+        )
+    if optional:
+        out += ["## Optional", ""] + optional + [""]
 
     out += [
         "## 引用時の表記ルール",
@@ -5475,6 +5502,11 @@ def check(pages: list[Page]) -> list[str]:
     llms_txt = (PUBLIC / "llms.txt").read_text(encoding="utf-8")
     if "## 引用時の表記ルール" not in llms_txt:
         errors.append("llms.txt: missing the 引用時の表記ルール section")
+    if len(llms_txt.encode("utf-8")) > 50_000:
+        errors.append(
+            f"llms.txt: {len(llms_txt.encode('utf-8'))} bytes, keep it under 50KB "
+            "(large groups point to llms-full.txt; d125)"
+        )
 
     # --- _redirects が実在ページを潰していないこと（第60弾: /plan 301 の再発防止） ---
     # Netlify は `/plan` のルールを `/plan/` 配下にも当てるため、実在ディレクトリと

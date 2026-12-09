@@ -5,11 +5,47 @@
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/waseda-sho-math/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/waseda-seikei/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/keio-sho-a/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/keio-law/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/juku-toriaezu/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/juku-itsukara/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/choosing-a-juku/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/sugaku/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/sokei-juku/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/eigo/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
@@ -19,6 +55,10 @@
       <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
       <image:title>黒田清友（黒田塾代表）の写真</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/junior-high-exam/</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/juku/</loc>
@@ -31,6 +71,18 @@
   <url>
     <loc>https://kurodaschool.jp/data/todai-bunkei-math-50years/</loc>
     <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/images/kuroda-hero.webp</image:loc>
+      <image:title>黒田塾 代表 黒田清友（東京大学の卒業式にて）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
+      <image:title>黒田塾の講師・黒田清友。東京大学卒業式での写真</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/tsushinsei-koko/</loc>
@@ -1125,10 +1177,6 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/choosing-a-juku/</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -1509,10 +1557,6 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/junior-high-exam/</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/hattatsu/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -1535,18 +1579,6 @@
   <url>
     <loc>https://kurodaschool.jp/chugaku-juken/</loc>
     <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/images/kuroda-hero.webp</image:loc>
-      <image:title>黒田塾 代表 黒田清友（東京大学の卒業式にて）</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
-      <image:title>黒田塾の講師・黒田清友。東京大学卒業式での写真</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/</loc>
@@ -1799,14 +1831,6 @@
       <image:loc>https://kurodaschool.jp/assets/weekly-example-0e8357a075c0.webp</image:loc>
       <image:title>架空の記入例。課題は週600分で上限648分以内だが、水曜は自習枠90分に数学100分を入れ10分超過している</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/waseda-sho-math/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/waseda-seikei/</loc>
-    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/university-study-plan/</loc>
@@ -2213,10 +2237,6 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -2234,14 +2254,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/kobetsu-vs-shudan/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/keio-sho-a/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/keio-law/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
@@ -2306,10 +2318,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/juku-nani-kara/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/juku-itsukara/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
@@ -2529,10 +2537,6 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/sugaku/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/shoronbun/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -2622,10 +2626,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/futoukou-tsushin/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/eigo/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>

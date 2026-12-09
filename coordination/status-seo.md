@@ -2479,3 +2479,11 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 計測: Yahoo!検索（ログアウト）「塾 オンライン」1〜2ページ目に kurodaschool.jp なし。上位は大手塾公式と比較サイト。関連語は中学・中学受験・中学生。`site:` では /online-tutoring/ が先頭で、インデックス済み（約568件）。
 - 変更（tools/d122_online_juku.py、--check あり）: /online-tutoring/ の題名・説明文・H1を小中高向けに（r148 の生成元データも同じ文言に同期）。学年・目的別の表を r169 の定義節の直後に追加（定義・選び方は r169 と重ねない）。学年別オンライン案内・関連ガイド11本からハブへ文脈リンク。全ページのフッター文言「オンライン受講」→「オンライン塾（個別指導）」（生成元4本も）。
 - 数値は料金ページの既存値のみ。d114_audit・d114_fix --check は origin と同値。
+
+## d125（2026-12-10 JST）メタタグ・AI向けファイルの点検と修正
+- 点検: 698ページの title・description・canonical・OGP・JSON-LD はほぼ揃っていた。llms.txt が約260KB（全URL列挙）、title の先頭語が同じページの組が10組。
+- 変更（tools/d125_meta_aio.py、--check あり）: 学習ガイド7本と specialty/eigo・sugaku・junior-high-exam の題名を役割別に変更（r152・ledger_r46 の生成元も同期）。トップの meta last-modified を JSON-LD に揃えた。/legal/・/materials/terms/・/privacy/ に og:site_name・og:locale。
+- build.py write_llms: 地域・専門対策・学習ガイド・その他の大きい節は一覧ページ＋llms-full.txt への案内（## Optional）に。llms.txt 39KB。50KB超を build --check で検出。seo_aio_meo_audit #43 は llms.txt＋llms-full.txt で網羅を判定。/data/todai-rikei-math/ は公開データ節に個別掲載。
+- 生成元の同期: d115・d116・d121 の題名表を r172 で復旧された現行題名に、d116・d118 の無料相談を45分（r174）に合わせた。d118 は nagare を s48 の旧CTAで書き戻すため適用しない。
+- 未着手: /press/ と /data/todai-rikei-math/ が growth-r20 CSS を未使用のまま読み込み（deep_audit #1051、作成元セッションの範囲）。
+- d114_audit 強い 76→78。build --check・validate_release・s58/s59 は通過。

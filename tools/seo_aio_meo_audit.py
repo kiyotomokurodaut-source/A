@@ -393,8 +393,9 @@ def main() -> int:
     add("AIO", 41, "llms.txt 設置", "PASS" if llms_txt else "FAIL", f"{len(llms_txt)} chars" if llms_txt else "なし")
     add("AIO", 42, "llms-full.txt（LLM向け全ページ要約集）設置", "PASS" if llms_full else "FAIL",
         f"{len(llms_full_text)} chars" if llms_full else "未設置（AIO引用率向上に有効）")
-    llms_missing = [u for u in indexable if u not in llms_txt and u != "/"]
-    add("AIO", 43, "llms.txt の全ページ網羅率", "PASS" if not llms_missing else "WARN", f"未掲載 {len(llms_missing)}/{len(indexable)}ページ", llms_missing[:5])
+    # d125: llms.txt は要約地図（大きい節は一覧ページへ）、全URLは llms-full.txt が持つ。
+    llms_missing = [u for u in indexable if u not in llms_txt and u not in llms_full_text and u != "/"]
+    add("AIO", 43, "llms.txt＋llms-full.txt の全ページ網羅率", "PASS" if not llms_missing else "WARN", f"未掲載 {len(llms_missing)}/{len(indexable)}ページ", llms_missing[:5])
     faq_pages = [u for u, pg in indexable.items() if any(n.get("@type") == "FAQPage" for n in flatten_ld(pg.jsonld))]
     add("AIO", 44, "FAQPage JSON-LD 展開率", "PASS" if len(faq_pages) >= 50 else "WARN", f"実装 {len(faq_pages)}/{len(indexable)}ページ")
 

@@ -60,7 +60,7 @@ UNIV_SKIP = {
 
 # 4. オンライン塾
 ONLINE_RETITLE = {
-    "daigaku-juken/online": "大学受験のオンライン塾｜自宅で完結させる週の設計｜黒田塾",
+    "daigaku-juken/online": "東大卒の塾長が教える大学受験のオンライン塾｜週の設計",
 }
 
 GENERATORS = sorted((ROOT / "tools").glob("*.py"))

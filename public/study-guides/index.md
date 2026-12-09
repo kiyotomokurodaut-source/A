@@ -167,7 +167,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 塾選び
 
-### [大学受験の塾はいつから｜学年別の判断基準｜黒田塾](https://kurodaschool.jp/study-guides/juku-itsukara/)
+### [塾は高1・高2・高3のいつから？始めるサインと学年別の準備｜黒田塾](https://kurodaschool.jp/study-guides/juku-itsukara/)
 
 始める時期を、失点の種類と学年から整理します。
 

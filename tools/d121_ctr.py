@@ -38,7 +38,7 @@ TITLES: dict[str, str] = {
     "study-guides/todai-ashikiri": "東大の足切り（第一段階選抜）とは｜目安の見方と出願判断｜黒田塾",
     "study-guides/kyotsu-rika": "共通テスト理科の時間配分と平均点｜物理・化学・生物・基礎｜黒田塾",
     "study-guides/kyotsu-math-time": "共通テスト数学の時間配分【早見表】ⅠA・ⅡBC各70分｜黒田塾",
-    "specialty/kyutei": "旧帝大対策の塾｜7大学の二次試験・配点の違いと確認手順｜黒田塾",
+    "specialty/kyutei": "旧帝大に強い黒田塾｜7大学の専門対策と個別指導",
     "study-guides/kyotsu-english-time": "共通テスト英語の時間配分｜80分の大問別目安と足りない原因｜黒田塾",
     "study-guides/march-exam-subjects": "MARCHの受験科目【表】学部・方式で変わる科目と数学の可否｜黒田塾",
     "study-guides/hyotei-heikin": "評定平均の計算方法（式と手順）｜足りない時の3つの選択肢｜黒田塾",
@@ -46,9 +46,9 @@ TITLES: dict[str, str] = {
     "terms/kobosei-suisen": "公募制推薦とは？指定校推薦との違いと出願条件の見方｜黒田塾",
     "study-guides/parents-mock-exam-bad-result": "模試の結果が悪いときの親の関わり方｜やってはいけないこと｜黒田塾",
     "terms/hoketsu-gokaku": "補欠合格とは？繰り上げまでの流れと待つ間にやること｜黒田塾",
-    "specialty/icu": "ICU対策の塾｜英語と小論文を軸にした個別指導｜黒田塾",
-    "specialty/hongo-sanchome": "本郷三丁目の個別指導｜東大卒講師のオンライン大学受験｜黒田塾",
-    "specialty/nitto-komasen": "日東駒専の塾｜おすすめの選び方と比較する5つの基準｜黒田塾",
+    "specialty/icu": "ICUに強い黒田塾｜国際基督教大学受験の個別指導",
+    "specialty/hongo-sanchome": "本郷三丁目の大学受験に強い黒田塾｜東大卒講師のオンライン個別指導",
+    "specialty/nitto-komasen": "日東駒専に強い黒田塾｜日東駒専受験の個別指導",
 }
 
 # 用語集の未登録ページで「とは」の検索に合わせる題名（本文の定義と一致するもの）
