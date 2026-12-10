@@ -1,0 +1,135 @@
+\chapter{出題傾向の分析}
+\section{試験の概要}
+慶應義塾大学の物理は、理工学部（理科2科目120分）と医学部（理科2科目120分）で独自に出題される。理工学部は大問3題の空欄補充形式が中心で、医学部は空欄補充に加えて描図・論述が課される。どちらも\textbf{誘導が細かく、一つの設定を最後まで追い切る力}が問われる。
+\section{約半世紀の変遷（概観）}
+\begin{center}
+\begin{tabularx}{\linewidth}{lX}\toprule
+時期 & 出題の特徴\\\midrule
+1970〜80年代 & 工学部・医学部ともに記述と空欄補充の併用。\\
+1990年代 & 理工学部で空欄補充形式が中心になる。\\
+2000年代 & 剛体・交流・原子核など、範囲の端の分野からも出題される。\\
+2010年代 & 医学部で論述・グラフの描図が増え、思考力を重視。\\
+2020年代 & 空欄補充主体（理工）と思考力型（医）の二本立てが定着。\\\bottomrule
+\end{tabularx}
+\end{center}
+\section{慶應物理が測っている力}
+\begin{trend}{3つの柱}
+\begin{enumerate}
+  \item \textbf{全範囲の網羅}：剛体・交流・原子核を含め、手薄な分野を作らない。
+  \item \textbf{空欄の連鎖の管理}：前の答えの誤りが後に響く形式で、一つひとつを検算する。
+  \item \textbf{現象の説明}（医学部）：結果の物理的意味を短い文章で述べる。
+\end{enumerate}
+\end{trend}
+\section{得点戦略}
+1題20分。空欄補充は答えの次元と特殊な場合の値を確かめてから先に進む。
+
+\chapter{体系講義}
+\input{core/physics}
+\section{慶應物理のための補講 --- 剛体と交流}
+\textbf{剛体のつり合い}：力のつり合い（2成分）と、任意の点のまわりの力のモーメントのつり合い。未知の力が多く集まる点をモーメントの中心に選ぶ。\par
+\textbf{交流回路}：抵抗・コイル・コンデンサーのリアクタンスは $R$, $\omega L$, $\dfrac1{\omega C}$。直列 RLC のインピーダンス $Z=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2}$，共振角周波数 $\omega_0=\dfrac1{\sqrt{LC}}$。
+
+\chapter{例題}
+\begin{reidai}{等質量の弾性斜衝突}
+なめらかな水平面上で、静止している小球 B に、同じ質量の小球 A が速さ $v$ で弾性衝突した。衝突後、A と B の速度のなす角を求めよ（正面衝突ではないとする）。
+\end{reidai}
+\begin{kaito}
+$90^\circ$
+\end{kaito}
+\begin{kaisetsu}
+運動量保存 $\vec v=\vec v_\mathrm A+\vec v_\mathrm B$ とエネルギー保存 $v^2=v_\mathrm A^2+v_\mathrm B^2$ から、$\vec v_\mathrm A\cdot\vec v_\mathrm B=0$。
+\end{kaisetsu}
+
+\begin{reidai}{全反射}
+屈折率 $n$ のガラスから空気に光が進むとき、全反射が起こる臨界角 $\theta_c$ を求めよ。
+\end{reidai}
+\begin{kaito}
+$\sin\theta_c=\dfrac1n$
+\end{kaito}
+\begin{kaisetsu}
+屈折の法則 $n\sin\theta=\sin\phi$ で、$\phi=90^\circ$ となる入射角が臨界角。
+\end{kaisetsu}
+
+\chapter{実戦演習}
+本章の3題を、合計60分で解くこと。
+\begin{enshu}{壁に立てかけたはしご}{20分・20点}
+長さ $l$、質量 $m$ の一様なはしごを、なめらかな鉛直の壁に立てかけ、床と角 $\theta$ をなすように置いた。はしごと床の静止摩擦係数を $\mu$、重力加速度を $g$ とする。
+\begin{enumerate}[label=(\arabic*)]
+  \item はしごが静止しているとき、床からの垂直抗力は \fbox{ア}，壁からの垂直抗力は \fbox{イ}（$m,g,\theta$ で）である。
+  \item はしごが滑らないための $\theta$ の条件は $\tan\theta\ge$ \fbox{ウ} である。
+  \item 質量 $M$ の人がはしごの下端から距離 $x$ の位置に立つ。はしごが滑らない $x$ の条件を求めよ。［記述］
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{RLC 直列回路}{20分・20点}
+抵抗 $R$、コイル $L$、コンデンサー $C$ を直列につなぎ、電圧 $V=V_0\sin\omega t$ の交流電源に接続した。
+\begin{enumerate}[label=(\arabic*)]
+  \item 回路のインピーダンスは \fbox{エ}、電流の振幅は \fbox{オ} である。
+  \item 電流の振幅が最大になる角周波数は \fbox{カ} で、そのとき電流と電圧の位相差は \fbox{キ} である。
+  \item (2) のとき、回路で消費される電力の時間平均は \fbox{ク} である。
+  \item $\omega$ が (2) の値より大きいとき、電流の位相は電圧に対して進むか遅れるか。理由とともに答えよ。［記述］
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{放射性崩壊と結合エネルギー}{20分・20点}
+\begin{enumerate}[label=(\arabic*)]
+  \item \ce{^{238}_{92}U} が $\alpha$ 崩壊と $\beta$ 崩壊を繰り返して \ce{^{206}_{82}Pb} になるとき、$\alpha$ 崩壊は \fbox{ケ} 回、$\beta$ 崩壊は \fbox{コ} 回起こる。
+  \item 半減期 $T$ の放射性同位体が、時間 $3T$ の後にもとの何分の1になるかは \fbox{サ} である。
+  \item \ce{^4_2He} 原子核の質量は、構成する陽子2個と中性子2個の質量の和より $\SI{0.0304}{u}$ 小さい。$\SI{1}{u}$ の質量に相当するエネルギーを \SI{931}{MeV} として、\ce{^4_2He} の結合エネルギーは \fbox{シ} MeV である。
+  \item 原子核の結合エネルギーと質量欠損の関係を、アインシュタインの関係式を用いて説明せよ。［記述］
+\end{enumerate}
+\end{enshu}
+
+\chapter{詳細解説・採点基準}
+\section*{実戦演習1　壁に立てかけたはしご}\addcontentsline{toc}{section}{実戦演習1　詳細解説}
+\begin{kaito}
+ア $mg$\quad イ $\dfrac{mg}{2\tan\theta}$\quad ウ $\dfrac{1}{2\mu}$\quad (3) $x\le\dfrac{\{2\mu(m+M)\tan\theta-m\}l}{2M}$（右辺が $l$ 以上なら最上端まで滑らない）
+\end{kaito}
+\begin{kaisetsu}
+床の垂直抗力 $N$、摩擦力 $f$、壁の垂直抗力 $N'$。鉛直：$N=mg$。水平：$f=N'$。下端のまわりのモーメント：$N'l\sin\theta=mg\frac l2\cos\theta$。滑らない条件 $f\le\mu N$ より $\frac{mg}{2\tan\theta}\le\mu mg$。
+(3) $N=(m+M)g$，$N'l\sin\theta=mg\frac l2\cos\theta+Mgx\cos\theta$。$N'\le\mu(m+M)g$ から $x$ の条件を得る。
+\end{kaisetsu}
+\begin{saiten}{20}
+ア & 2\\
+イ（モーメントのつり合い） & 4\\
+ウ & 4\\
+(3) 力のつり合いとモーメントの式 & 4\\
+(3) 摩擦の条件を用いた不等式 & 4\\
+(3) 正答 & 2\\
+\end{saiten}
+
+\section*{実戦演習2　RLC 直列回路}\addcontentsline{toc}{section}{実戦演習2　詳細解説}
+\begin{kaito}
+エ $\sqrt{R^2+\left(\omega L-\dfrac1{\omega C}\right)^2}$\quad オ $\dfrac{V_0}{\sqrt{R^2+\left(\omega L-\frac1{\omega C}\right)^2}}$\quad カ $\dfrac1{\sqrt{LC}}$\quad キ 0\quad ク $\dfrac{V_0^2}{2R}$\\
+(4) 遅れる。$\omega L>\dfrac1{\omega C}$ となり、回路全体がコイルの性質（誘導性）を示すから。
+\end{kaito}
+\begin{kaisetsu}
+共振ではコイルとコンデンサーの電圧が打ち消し合い、回路は抵抗だけの回路と同じになる。
+\end{kaisetsu}
+\begin{saiten}{20}
+エ & 3\\
+オ & 2\\
+カ & 3\\
+キ & 2\\
+ク & 3\\
+(4) 遅れることの正答 & 3\\
+(4) 理由（誘導性リアクタンスが大きい） & 4\\
+\end{saiten}
+
+\section*{実戦演習3　放射性崩壊と結合エネルギー}\addcontentsline{toc}{section}{実戦演習3　詳細解説}
+\begin{kaito}
+ケ 8\quad コ 6\quad サ $\dfrac18$\quad シ 28.3\\
+(4) 原子核は、ばらばらの核子の状態よりエネルギーが結合エネルギー $E$ だけ低い。$E=\Delta mc^2$ の関係により、このエネルギーの差が質量の差（質量欠損 $\Delta m$）として現れる。
+\end{kaito}
+\begin{kaisetsu}
+ケ：質量数の減少 $238-206=32$ は $\alpha$ 崩壊だけで生じるので $32\div4=8$ 回。コ：$\alpha$ 崩壊8回で原子番号は16減って76。実際は82なので、$\beta$ 崩壊で6増えた。
+シ：$0.0304\times931=28.3$。
+\end{kaisetsu}
+\begin{saiten}{20}
+ケ & 3\\
+コ & 3\\
+サ & 3\\
+シ & 3\\
+(4) 結合エネルギーと質量欠損の対応 & 4\\
+(4) $E=\Delta mc^2$ の使用 & 4\\
+\end{saiten}

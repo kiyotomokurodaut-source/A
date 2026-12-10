@@ -1,0 +1,140 @@
+\chapter{出題傾向の分析}
+\section{試験の概要}
+慶應義塾大学の理系数学は学部ごとに独自問題で、理工学部は120分、医学部は100分である。理工学部は結果のみを答える空欄補充形式が中心で、一部の大問で記述が求められる。医学部は空欄補充と記述の併用で、確率や極限の難度の高い問題が多い。いずれも\textbf{誘導の意図を素早く読み取り、正確な答えを出す力}が問われる。
+\section{約半世紀の変遷（概観）}
+\begin{center}
+\begin{tabularx}{\linewidth}{lX}\toprule
+時期 & 出題の特徴\\\midrule
+1970〜80年代 & 工学部（現理工学部）・医学部とも記述と空欄補充を併用。微積分と確率が中心。\\
+1990年代 & 理工学部で空欄補充の比重が高まり、問題数が増える。\\
+2000年代 & 確率と極限を組み合わせた誘導型の問題が頻出。\\
+2010年代 & 空間図形・ベクトル、複素数平面の出題が増加。\\
+2020年代 & 空欄補充主体を維持。最後の空欄で一段深い考察を求める構成。\\\bottomrule
+\end{tabularx}
+\end{center}
+\section{慶應理系数学が測っている力}
+\begin{trend}{3つの柱}
+\begin{enumerate}
+  \item \textbf{答えの正確さ}：空欄補充では途中点がない。検算の習慣が必須。
+  \item \textbf{誘導の読解}：前の空欄の結果が次の空欄のヒントになっている構造を見抜く。
+  \item \textbf{確率と極限}：期待値・区分求積・はさみうちを使いこなす。
+\end{enumerate}
+\end{trend}
+\section{得点戦略}
+空欄補充は部分点がないので、各空欄の答えを特殊な値（$n=1,2$ など）で検算してから次へ進む。記述問題は論証の流れを簡潔に示す。
+
+\chapter{体系講義}
+\input{core/math}
+\section{慶應理系数学のための補講 --- 組合せの恒等式}
+$\displaystyle\sum_{k=r}^{n}\binom{k}{r}=\binom{n+1}{r+1}$（ホッケースティック恒等式）。$k\binom{k-1}{2}=3\binom{k}{3}$ のような変形と組み合わせると、最大値・最小値の期待値が一行で求まる。
+
+\chapter{例題}
+\begin{reidai}{二項定理}
+$\left(x+\dfrac2x\right)^6$ の展開式における定数項を求めよ。
+\end{reidai}
+\begin{kaito}
+160
+\end{kaito}
+\begin{kaisetsu}
+一般項は $\binom6kx^{6-k}\left(\frac2x\right)^k=\binom6k2^kx^{6-2k}$。$k=3$ で $\binom63\cdot8=160$。
+\end{kaisetsu}
+
+\begin{reidai}{内分点のベクトル}
+三角形 OAB において、辺 OA を $2:1$ に内分する点を C、辺 OB の中点を D とし、AD と BC の交点を P とする。$\overrightarrow{OP}$ を $\overrightarrow{OA},\overrightarrow{OB}$ で表せ。
+\end{reidai}
+\begin{kaito}
+$\overrightarrow{OP}=\dfrac12\overrightarrow{OA}+\dfrac14\overrightarrow{OB}$
+\end{kaito}
+\begin{kaisetsu}
+$\overrightarrow{OP}=(1-s)\overrightarrow{OA}+\frac s2\overrightarrow{OB}=\frac{2(1-t)}{3}\overrightarrow{OA}+t\overrightarrow{OB}$。係数比較（$\overrightarrow{OA},\overrightarrow{OB}$ は一次独立）で $1-s=\frac{2(1-t)}3$，$\frac s2=t$。解いて $s=\frac12$，$t=\frac14$。
+\end{kaisetsu}
+
+\chapter{実戦演習}
+本章の3題を、合計70分で解くこと。空欄には答えのみを記入し、［記述］と指示された設問は過程も書くこと。
+\begin{enshu}{最大値の期待値}{25分・20点}
+1 から $n$ までの番号が書かれた $n$ 枚のカード（$n\ge3$）から同時に3枚を取り出し、その中の最大の番号を $X$ とする。
+\begin{enumerate}[label=(\arabic*)]
+  \item $X=k$ となる確率は \fbox{ア} である（$3\le k\le n$）。
+  \item $X$ の期待値は \fbox{イ} である。［記述］
+  \item $n=10$ のとき、$X\le7$ となる確率は \fbox{ウ} である。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{区分求積と極限}{20分・20点}
+\begin{enumerate}[label=(\arabic*)]
+  \item $\displaystyle\lim_{n\to\infty}\sum_{k=1}^{n}\frac{1}{n+k}=$ \fbox{エ}
+  \item $\displaystyle\int_0^1\log(1+x)\,\diff x=$ \fbox{オ}
+  \item $\displaystyle\lim_{n\to\infty}\left(\frac{(2n)!}{n!\,n^n}\right)^{\frac1n}=$ \fbox{カ}［記述］
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{正四面体}{25分・20点}
+1辺の長さ1の正四面体 OABC において、$\vec a=\overrightarrow{OA}$，$\vec b=\overrightarrow{OB}$，$\vec c=\overrightarrow{OC}$ とする。
+\begin{enumerate}[label=(\arabic*)]
+  \item $\vec a\cdot\vec b=$ \fbox{キ}
+  \item 三角形 ABC の重心を G とする。$\overrightarrow{OG}$ が平面 ABC に垂直であることを示せ。［記述］
+  \item 線分 OG の長さは \fbox{ク}，正四面体の体積は \fbox{ケ} である。
+  \item 辺 OA の中点を M、辺 BC の中点を N とするとき、線分 MN の長さは \fbox{コ} である。
+\end{enumerate}
+\end{enshu}
+
+\chapter{詳細解説・採点基準}
+\section*{実戦演習1　最大値の期待値}\addcontentsline{toc}{section}{実戦演習1　詳細解説}
+\begin{kaito}
+ア $\dfrac{\binom{k-1}{2}}{\binom n3}=\dfrac{3(k-1)(k-2)}{n(n-1)(n-2)}$\quad イ $\dfrac{3(n+1)}{4}$\quad ウ $\dfrac{7}{24}$
+\end{kaito}
+\begin{kaisetsu}
+ア：最大が $k$ になるのは、$k$ を含み、残り2枚を $1,\dots,k-1$ から選ぶ場合。
+イ：$E[X]=\dfrac{1}{\binom n3}\displaystyle\sum_{k=3}^{n}k\binom{k-1}{2}$。$k\binom{k-1}{2}=3\binom k3$ より、和は $3\displaystyle\sum_{k=3}^{n}\binom k3=3\binom{n+1}{4}$。よって $E[X]=\dfrac{3\binom{n+1}4}{\binom n3}=\dfrac{3(n+1)}{4}$。
+ウ：3枚とも7以下：$\dfrac{\binom73}{\binom{10}3}=\dfrac{35}{120}=\dfrac7{24}$。
+\end{kaisetsu}
+\begin{saiten}{20}
+ア（正答のみ） & 5\\
+イ：期待値の式を立てる & 3\\
+イ：$k\binom{k-1}2=3\binom k3$ の変形 & 3\\
+イ：和の計算（恒等式または別法） & 3\\
+イ：正答 & 1\\
+ウ（正答のみ） & 5\\
+\end{saiten}
+
+\section*{実戦演習2　区分求積と極限}\addcontentsline{toc}{section}{実戦演習2　詳細解説}
+\begin{kaito}
+エ $\log2$\quad オ $2\log2-1$\quad カ $\dfrac4\e$
+\end{kaito}
+\begin{kaisetsu}
+エ：$\frac1n\sum\frac{1}{1+\frac kn}\to\int_0^1\frac{\diff x}{1+x}$。オ：部分積分 $\bigl[(1+x)\log(1+x)-x\bigr]_0^1$。
+カ：$a_n=\left(\frac{(2n)!}{n!n^n}\right)^{\frac1n}$ とすると $\frac{(2n)!}{n!}=(n+1)(n+2)\cdots(2n)$ なので
+$\log a_n=\frac1n\sum_{k=1}^{n}\log\frac{n+k}{n}=\frac1n\sum_{k=1}^{n}\log\left(1+\frac kn\right)\to\int_0^1\log(1+x)\diff x=2\log2-1$。
+よって $a_n\to\e^{2\log2-1}=\frac4\e$。
+\end{kaisetsu}
+\begin{saiten}{20}
+エ（正答のみ） & 5\\
+オ（正答のみ） & 5\\
+カ：対数をとる方針 & 2\\
+カ：$\frac{(2n)!}{n!}$ の積の形への変形 & 3\\
+カ：区分求積への帰着 & 3\\
+カ：正答 & 2\\
+\end{saiten}
+
+\section*{実戦演習3　正四面体}\addcontentsline{toc}{section}{実戦演習3　詳細解説}
+\begin{kaito}
+キ $\dfrac12$\quad ク $\dfrac{\sqrt6}{3}$\quad ケ $\dfrac{\sqrt2}{12}$\quad コ $\dfrac{\sqrt2}{2}$
+\end{kaito}
+\begin{kaisetsu}
+キ：$|\vec a||\vec b|\cos60^\circ$。
+(2) $\overrightarrow{OG}=\frac13(\vec a+\vec b+\vec c)$，$\overrightarrow{AB}=\vec b-\vec a$。$\overrightarrow{OG}\cdot\overrightarrow{AB}=\frac13(\vec a\cdot\vec b+|\vec b|^2+\vec b\cdot\vec c-|\vec a|^2-\vec a\cdot\vec b-\vec a\cdot\vec c)=\frac13\left(1+\frac12-1-\frac12\right)=0$。同様に $\overrightarrow{OG}\cdot\overrightarrow{AC}=0$。$\overrightarrow{AB},\overrightarrow{AC}$ は平面 ABC 上の一次独立なベクトルなので、OG は平面 ABC に垂直。
+ク：$|\overrightarrow{OG}|^2=\frac19(3+3)=\frac23$。ケ：$\frac13\cdot\frac{\sqrt3}4\cdot\frac{\sqrt6}3=\frac{\sqrt2}{12}$。
+コ：$\overrightarrow{MN}=\frac12(\vec b+\vec c-\vec a)$，$|\overrightarrow{MN}|^2=\frac14\left(3+2\cdot\frac12-2\cdot\frac12-2\cdot\frac12\right)=\frac12$。
+\end{kaisetsu}
+\begin{saiten}{20}
+キ（正答のみ） & 3\\
+(2) $\overrightarrow{OG}$ を表す & 2\\
+(2) 2つの内積が0であることの計算 & 4\\
+(2) 平面内の一次独立な2ベクトルとの垂直から結論 & 2\\
+ク（正答のみ） & 3\\
+ケ（正答のみ） & 3\\
+コ（正答のみ） & 3\\
+\end{saiten}
+\begin{caution}
+(2) で内積を1つだけ計算して結論づける答案は、論証不十分として減点される。平面に垂直であることには、平面内の一次独立な2ベクトルとの垂直が必要である。
+\end{caution}
