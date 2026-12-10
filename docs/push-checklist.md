@@ -26,6 +26,7 @@ git diff --stat origin/main...main | tail -1
       （`public/_redirects` の各行の行き先が `public/` に存在する）
 - [ ] `python3 build.py --check` が `SEO checks passed`（2026-12-08時点で 695 URL・696ページ）
 - [ ] 第69弾の冪等スクリプトが「未適用 0」：`s69_online_pillar --check`・`s69_contact_crawl --check`・`s69_dup_pairs --check`・`s69_terms_depth --check`・`s69_terms_links --check`
+- [ ] 第70弾の冪等スクリプトが「未適用 0」：`s70_serp_polish --check`（題名・説明文を d122_online_juku など生成元が書き戻すため、**d122 より後**に実行する）
 - [ ] `python3 tools/seo_guard_r17.py` errors 0
 - [ ] `python3 tools/validate_release_r23.py` PASS
 - [ ] `python3 tools/seo_aio_meo_audit.py` FAIL 0

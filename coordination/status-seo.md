@@ -2497,3 +2497,16 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
   - `https://kurodaschool.jp/sitemap.xml` = **695 URL**（ローカルの `public/sitemap.xml` と一致）。
 - IndexNow: `api.indexnow.org` **200 OK**・`www.bing.com` **200 OK**（695 URL）。
 - この記録は**ローカルのみ**（push していない）。次回の公開時に一緒に出る。
+
+## 第70弾（2026-12-11 03:0x JST）検索結果・AI回答での見え方の欠陥を0に（ローカル完了・未push）
+
+- 起点: 第69弾公開時（2026-12-08 22:20）に残った `aio #80`（`/online-tutoring/` の説明文に行動喚起がない）と `deep #121`（title 幅>66・4件）・`deep #122`（description 122字・1件）。
+- 前提: ローカル `main` = `131e63c3`（公開済み `3176dc70` ＋記録）。`git fetch` は 403。本番の題名・説明文がローカルと異なるため origin には Muse の r174 以降の先行がある。今枠はローカルのみ（push/pull/merge なし）。ライブ `/` は HTTP 200。
+- 実装 `tools/s70_serp_polish.py`（冪等・`--check`）:
+  1. `/online-tutoring/` の説明文（113字）。d122 の事実（学年・全回担当・入塾金なし・授業のみ月額30,000円）はそのままで、末尾を「体験授業は1時間3,000円です。」→「45分の無料相談で次の7日を決めます。」に。meta／og／twitter／JSON-LD（WebPage・Service）の5か所を同時更新。生成元 `d122_online_juku.py` の `HUB_DESC` 末尾も同文へ（d122 --check を緑に保つ）。
+  2. `/specialty/keio-suisen/` の説明文 122→116字。
+  3. title 幅: `/chiho-juku/` 74→64・`/study-guides/kyotsu-1month-left/` 71→62・`/specialty/ochanomizu-eki/` 68→60・`/specialty/edogawabashi/` 68→60。先頭の主題語は不変で、head／OGP／JSON-LD を同一文字列に揃えた。
+- 不変: 本文・H1・料金・購入条件・`/legal/`・`/privacy/`・オンライン専業方針・合格実績・更新日。`deep #123`（H1 が title の主題語を含まない19件）は r148・r166 の見出しの語り口を尊重して見送り。
+- `fingerprint_assets_r17` が出した `/assets/analytics-r28.js` のハッシュ付き参照（696ページ・中身は同一）は、Muse 側の命名に合わせて元に戻し、コミットに含めていない。
+- 監査: `build.py --check`（695 URL・696ページ・695MD・feed 424）／guard errors 0／validate 696ページ／**aio PASS 82・WARN 0・FAIL 0**／**deep PASS 59・WARN 3・FAIL 0**（残り #104・#110・#123）／s58・s59 FAIL 0／s61〜s70・d122 の `--check` すべて未適用0。
+- 状態: ローカル `main` に1コミット。push なし。公開は承認後に origin 先行分を統合し、`s70` を最後に再適用してから1回で。
