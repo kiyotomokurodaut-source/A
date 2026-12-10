@@ -14,6 +14,11 @@
   line-navigation-r15.js は .r27-sticky があるページでは追従バーを重複生成しない。
 * 訴求は公開済みの事実のみ（無理な勧誘をしない・代表が直接返信・原則24時間以内・
   月額24,000円〜・オンライン専業・テキストのみでも可）。実績の誇張や口コミの捏造はしない。
+
+r200（2026-12-10）: 追従バーを .r27-sticky-bar のラッパーにし、LINEボタンの
+左横に電話ボタン（.r27-tel、tel:09084732403）を追加した。保護者からの
+電話問い合わせ導線を増やすため。電話番号はサイト既存表記（090-8473-2403、
+/contact/ ほかで公開済み）と同一。NO_STICKY のページには付けない。
 """
 from __future__ import annotations
 
@@ -38,7 +43,12 @@ LEGACY_LINE_URLS = {
     "https://line.me/R/ti/p/@670gzfpd": LINE_ADD,
 }
 
-CSS_HREF = "/assets/line-cro-r27.css?v=20261127"
+CSS_HREF = "/assets/line-cro-r27.css?v=20261210"
+CSS_HREF_OLD = "/assets/line-cro-r27.css?v=20261127"
+
+# --- 電話の正本（r200） -----------------------------------------------------
+TEL_HREF = "tel:09084732403"
+TEL_NUMBER = "090-8473-2403"
 CSS_LINK = f'<link rel="stylesheet" href="{CSS_HREF}"/>'
 
 MID_START = "<!-- r27:cro-mid:start -->"
@@ -202,7 +212,7 @@ def head_lead(cat: str, label: str) -> tuple[str, str]:
             "事例は一例です。同じ状況でなくても、現在地から次の一手を整理します。",
         )
     return (
-        "無料相談（30分）で、次の7日を決める",
+        "無料相談（45分）で、次の7日を決める",
         "志望校と現在の答案から、次に優先することを決めます。"
         "相談だけでも歓迎します。",
     )
@@ -230,7 +240,7 @@ def mid_cta(url: str, raw: str) -> str:
         f'<a class="r27-alt" href="/contact/?topic={slug}&amp;source=r27#consultation-flow">'
         "フォームで相談する（通話なし）</a>"
         "</div>"
-        '<p class="r27-fact">無料・30分／オンライン（通話が苦手ならテキストのみでも可）／'
+        '<p class="r27-fact">無料・45分／オンライン（通話が苦手ならテキストのみでも可）／'
         "継続受講は月額24,000円〜（税込・月4セット）</p>"
         f"</section>{MID_END}"
     )
@@ -240,11 +250,17 @@ def sticky(url: str) -> str:
     cat = category(url)
     slug = url.replace("https://kurodaschool.jp", "").strip("/").replace("/", "-") or "home"
     return (
+        '<div class="r27-sticky-bar">'
+        f'<a class="r27-tel" href="{TEL_HREF}" data-tel-cta="sticky-{slug}">'
+        '<span class="r27-tel-main">電話をかける</span>'
+        f'<span class="r27-tel-sub">{TEL_NUMBER}</span>'
+        "</a>"
         f'<a class="r27-sticky" href="{LINE_ADD}" target="_blank" rel="noopener" '
         f'data-line-cta="sticky-{slug}">'
         '<span class="r27-sticky-main">LINEで無料相談（登録1分）</span>'
         '<span class="r27-sticky-sub">東大卒が直接返信・勧誘なし</span>'
         "</a>"
+        "</div>"
     )
 
 
@@ -270,23 +286,30 @@ def apply_page(path: Path, raw: str, url: str) -> str:
     # 1) LINEのURLを正本へ統一（旧リンクの残存をなくす）
     for old, new in LEGACY_LINE_URLS.items():
         raw = raw.replace(old, new)
-    # 2) CSS
+    # 2) CSS（r200でバージョンを更新し、旧指定は差し替える）
+    if CSS_HREF_OLD in raw:
+        raw = raw.replace(CSS_HREF_OLD, CSS_HREF)
     if "line-cro-r27.css" not in raw:
         raw = raw.replace("</head>", CSS_LINK + "</head>", 1)
-    # 3) 本文中CTA（既存ブロックは中身を差し替え）
+    # 3) 本文中CTA
+    # r200で変更：既存ブロックは再生成しない（保持する）。後続ウェーブが
+    # ページ別に見出し・文言をカスタマイズし、r174で45分表記へ統一済みのため、
+    # テンプレートで再生成するとそれらが巻き戻る（2026-12-10のr200適用時に
+    # 692ページで実際に巻き戻りが発生し、復旧した）。新規ページでブロックが
+    # 無い場合のみテンプレートから挿入する。
     if url not in NO_MID:
-        block = mid_cta(url, raw)
         if MID_START in raw and MID_END in raw:
-            head, _, rest = raw.partition(MID_START)
-            _, _, tail = rest.partition(MID_END)
-            raw = head + block + tail
+            pass  # 既存ブロックはそのまま保持
         else:
+            block = mid_cta(url, raw)
             try:
                 raw = insert_mid(raw, block)
             except SystemExit as exc:
                 raise SystemExit(f"{path}: {exc}") from exc
-    # 4) 追従バー（HTMLに静的設置）
-    if url not in NO_STICKY and 'class="r27-sticky"' not in raw:
+    # 4) 追従バー（HTMLに静的設置。r200: 旧形式は電話ボタン付きバーへ差し替え）
+    if url not in NO_STICKY:
+        raw = re.sub(r'<div class="r27-sticky-bar">.*?</div>', "", raw, flags=re.S)
+        raw = re.sub(r'<a class="r27-sticky"[^>]*>.*?</a>', "", raw, flags=re.S)
         raw = raw.replace("</body>", sticky(url) + "</body>", 1)
     return raw
 
@@ -301,7 +324,7 @@ def main() -> int:
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args()
 
-    changed, problems, mids, sticks, oa = 0, [], 0, 0, 0
+    changed, problems, mids, sticks, oa, tels = 0, [], 0, 0, 0, 0
     for path in sorted(PUBLIC.rglob("index.html")):
         url = route(path)
         raw = path.read_text(encoding="utf-8")
@@ -314,6 +337,10 @@ def main() -> int:
                 problems.append(f"{url}: 本文中CTAなし")
             if 'class="r27-sticky"' not in new and url not in NO_STICKY:
                 problems.append(f"{url}: 追従バーなし")
+            if url not in NO_STICKY and (
+                'class="r27-tel"' not in new or f'href="{TEL_HREF}"' not in new
+            ):
+                problems.append(f"{url}: 電話ボタンなし")
             if "line-cro-r27.css" not in new:
                 problems.append(f"{url}: r27 CSSなし")
             if "oaMessage" not in new and url not in NO_MID:
@@ -325,8 +352,9 @@ def main() -> int:
         mids += 1 if MID_START in new else 0
         sticks += 1 if 'class="r27-sticky"' in new else 0
         oa += 1 if "oaMessage" in new else 0
+        tels += 1 if 'class="r27-tel"' in new else 0
 
-    print(f"r27 CRO: 更新 {changed} ページ / 本文中CTA {mids} / 追従バー {sticks} / oaMessage {oa}")
+    print(f"r27 CRO: 更新 {changed} ページ / 本文中CTA {mids} / 追従バー {sticks} / 電話ボタン {tels} / oaMessage {oa}")
     if problems:
         print("\n".join(problems[:40]), file=sys.stderr)
         return 1
