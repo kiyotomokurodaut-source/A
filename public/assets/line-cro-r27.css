@@ -30,3 +30,26 @@
   body{padding-bottom:calc(86px + env(safe-area-inset-bottom));}
 }
 @media print{.r27-sticky-bar,.r27-sticky{display:none!important}}
+/* r202（2026-12-10）: 導線強化の部品。中盤2択ブロック（.r202-cta）・料金ページ用バー
+   （.r202-bar）・プラン行CTA（.r202-plan-cta）・お問い合わせ電話カードのボタン。 */
+.r202-cta{margin:34px 0;padding:22px 24px;border:1px solid #cfe6d8;border-left:6px solid #06c755;border-radius:14px;background:#f6fbf7;}
+.r202-cta h2{margin:0 0 8px;font-size:1.12rem;line-height:1.5;color:#14351f;}
+.r202-lead{margin:0 0 14px;font-size:.92rem;color:#3f4f46;line-height:1.8;}
+.r202-actions{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:stretch;}
+.r202-line{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:13px 22px;border-radius:10px;background:#06c755;color:#fff!important;font-weight:800;font-size:1rem;text-decoration:none!important;box-shadow:0 4px 14px rgba(6,199,85,.28);}
+.r202-line:hover{background:#05b04b;}
+.r202-tel{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:13px 22px;border-radius:10px;background:#0e2a52;color:#fff!important;font-weight:800;font-size:1rem;text-decoration:none!important;box-shadow:0 4px 14px rgba(14,42,82,.25);}
+.r202-tel:hover{background:#143d75;}
+.r202-hours{margin:10px 0 0;font-size:.78rem;color:#5b6b61;line-height:1.7;}
+.r202-bar{margin:20px 0;padding:18px 20px;border:1px solid #d9e0ea;border-left:6px solid #0e2a52;border-radius:12px;background:#f4f7fb;}
+.r202-bar h3{margin:0 0 6px;font-size:1rem;line-height:1.5;color:#0e2a52;}
+.r202-bar p{margin:0 0 12px;font-size:.88rem;color:#3f4f46;line-height:1.8;}
+.r202-plan-cta td{background:#f6fbf7;padding:10px 12px;}
+.r202-plan-cta .r202-line,.r202-plan-cta .r202-tel{min-height:42px;padding:9px 16px;font-size:.9rem;box-shadow:none;}
+.s64-card a.btn.r202-tel-btn{background:#0e2a52;color:#fff;text-decoration:none;}
+.r202-flow-link{margin:14px 0 0;font-size:.88rem;line-height:1.8;}
+@media (max-width:760px){
+  .r202-cta{padding:18px;margin:28px 0;border-left-width:5px;border-radius:12px;}
+  .r202-cta h2{font-size:1.04rem;}
+  .r202-line,.r202-tel{width:100%;}
+}

@@ -19,6 +19,11 @@ r200（2026-12-10）: 追従バーを .r27-sticky-bar のラッパーにし、LI
 左横に電話ボタン（.r27-tel、tel:09084732403）を追加した。保護者からの
 電話問い合わせ導線を増やすため。電話番号はサイト既存表記（090-8473-2403、
 /contact/ ほかで公開済み）と同一。NO_STICKY のページには付けない。
+
+r202（2026-12-10）: 電話ボタンの主文言を「電話をかける」から「電話で無料相談」
+へ変更し、LINE側（無料相談）と対称にした（仕様書 案D-1）。あわせて
+line-cro-r27.css に r202 用の導線部品（中盤2択ブロック等）を追加したため、
+CSSのキャッシュバスターを ?v=20261210b へ更新した。
 """
 from __future__ import annotations
 
@@ -43,8 +48,14 @@ LEGACY_LINE_URLS = {
     "https://line.me/R/ti/p/@670gzfpd": LINE_ADD,
 }
 
-CSS_HREF = "/assets/line-cro-r27.css?v=20261210"
-CSS_HREF_OLD = "/assets/line-cro-r27.css?v=20261127"
+CSS_HREF = "/assets/line-cro-r27.css?v=20261210b"
+# 置換は必ず末尾の引用符まで含めて行う（"?v=20261210" が "?v=20261210b" の
+# 部分文字列になるため、引用符なしで置換すると版数が増殖する）。
+CSS_HREF_OLDS = [
+    "/assets/line-cro-r27.css?v=20261210bb",  # r202初回適用時の増殖分（修復用）
+    "/assets/line-cro-r27.css?v=20261210",
+    "/assets/line-cro-r27.css?v=20261127",
+]
 
 # --- 電話の正本（r200） -----------------------------------------------------
 TEL_HREF = "tel:09084732403"
@@ -252,7 +263,7 @@ def sticky(url: str) -> str:
     return (
         '<div class="r27-sticky-bar">'
         f'<a class="r27-tel" href="{TEL_HREF}" data-tel-cta="sticky-{slug}">'
-        '<span class="r27-tel-main">電話をかける</span>'
+        '<span class="r27-tel-main">電話で無料相談</span>'
         f'<span class="r27-tel-sub">{TEL_NUMBER}</span>'
         "</a>"
         f'<a class="r27-sticky" href="{LINE_ADD}" target="_blank" rel="noopener" '
@@ -286,9 +297,10 @@ def apply_page(path: Path, raw: str, url: str) -> str:
     # 1) LINEのURLを正本へ統一（旧リンクの残存をなくす）
     for old, new in LEGACY_LINE_URLS.items():
         raw = raw.replace(old, new)
-    # 2) CSS（r200でバージョンを更新し、旧指定は差し替える）
-    if CSS_HREF_OLD in raw:
-        raw = raw.replace(CSS_HREF_OLD, CSS_HREF)
+    # 2) CSS（r200・r202でバージョンを更新し、旧指定は差し替える）
+    for old in CSS_HREF_OLDS:
+        if old + '"' in raw:
+            raw = raw.replace(old + '"', CSS_HREF + '"')
     if "line-cro-r27.css" not in raw:
         raw = raw.replace("</head>", CSS_LINK + "</head>", 1)
     # 3) 本文中CTA
