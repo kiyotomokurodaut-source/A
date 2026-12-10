@@ -1,0 +1,148 @@
+\chapter{出題傾向の分析}
+\section{試験の概要}
+大阪大学の理科（理・工・基礎工・医など）は2科目150分。物理は大問3題で、力学・電磁気が各1題、熱力学または波動が1題という構成が基本である。空所補充と記述（導出過程）が混在し、\textbf{標準的な題材を、ていねいな誘導で深く掘り下げる}のが特徴である。
+\section{約半世紀の変遷（概観）}
+\begin{center}
+\begin{tabularx}{\linewidth}{lX}\toprule
+時期 & 出題の特徴\\\midrule
+1970〜80年代 & 典型的な設定の記述問題。基本法則の運用を正面から問う。\\
+1990年代 & 誘導付きの大問が定着。グラフの描図や数値計算を含む。\\
+2000年代 & 一つの装置を段階的に変化させる「設定変更型」の大問が増える。\\
+2010年代 & 文字式の処理量が増え、計算力で差がつく。\\
+2020年代 & 標準題材の深掘りという方針は不変。実験的な状況設定も見られる。\\\bottomrule
+\end{tabularx}
+\end{center}
+\section{阪大物理が測っている力}
+\begin{trend}{3つの柱}
+\begin{enumerate}
+  \item \textbf{典型題材の完全理解}：教科書の基本現象を、条件を変えても扱える。
+  \item \textbf{文字式の処理力}：長い式を整理し、見通しよく答えを出す。
+  \item \textbf{等比級数・漸化式の活用}：繰り返し現象（衝突・反射・充放電）を数列で処理する。
+\end{enumerate}
+\end{trend}
+\section{得点戦略}
+1題25分。誘導が丁寧なので、前半を落とすと後半に進めない。前半の答えは次元と特別な場合（$e=1$ や $e=0$ など）で検算してから先に進む。目標は7割。
+
+\chapter{体系講義}
+\input{core/physics}
+\section{阪大物理のための補講 --- 繰り返し現象と無限等比級数}
+はね返り係数 $e$ の床での繰り返し衝突では、$n$ 回目の衝突直後の速さが $e^nv_0$ となる。所要時間・移動距離は無限等比級数 $\displaystyle\sum_{n=0}^{\infty}r^n=\frac{1}{1-r}\ (|r|<1)$ で求められる。
+
+\chapter{例題}
+\begin{reidai}{鉛直面内の円運動}
+半径 $r$ のなめらかな円筒の内面に沿って、最下点から小球に初速 $v_0$ を与える。小球が円筒内面から離れずに最高点を通過するための $v_0$ の条件を求めよ。重力加速度を $g$ とする。
+\end{reidai}
+\begin{kaito}
+$v_0\ge\sqrt{5gr}$
+\end{kaito}
+\begin{kaisetsu}
+最高点での速さを $v$、垂直抗力を $N$ とすると $m\frac{v^2}{r}=N+mg$。$N\ge0$ より $v^2\ge gr$。エネルギー保存 $\frac12mv_0^2=\frac12mv^2+2mgr$ と合わせて $v_0^2\ge5gr$。
+\end{kaisetsu}
+
+\begin{reidai}{誘電体の挿入}
+電気容量 $C$ の平行板コンデンサーを起電力 $V$ の電池につないだまま、極板間を比誘電率 $\varepsilon_r$ の誘電体で満たした。電荷と静電エネルギーはそれぞれ何倍になるか。
+\end{reidai}
+\begin{kaito}
+電荷・静電エネルギーともに $\varepsilon_r$ 倍
+\end{kaito}
+\begin{kaisetsu}
+容量が $\varepsilon_rC$ になり、電圧は $V$ のまま。$Q=\varepsilon_rCV$，$U=\frac12\varepsilon_rCV^2$。電池につないだままか、切り離したかで結論が逆になる（切り離すと $Q$ 一定で $U$ は $\frac{1}{\varepsilon_r}$ 倍）。
+\end{kaisetsu}
+
+\chapter{実戦演習}
+本章の3題を、合計75分で解くこと。
+\begin{enshu}{床との繰り返し衝突}{25分・20点}
+高さ $h$ の位置から小球を静かに落とす。床とのはね返り係数を $e\ (0<e<1)$、重力加速度を $g$ とし、空気抵抗は無視する。
+\begin{enumerate}[label=(\arabic*)]
+  \item 最初に床に衝突する直前の速さ $v_0$ と、落下にかかる時間 $t_0$ を求めよ。
+  \item $n$ 回目の衝突の後に到達する最高点の高さ $h_n$ を求めよ。
+  \item 小球が静止するまでの全時間 $T$ を $t_0$ と $e$ で表せ。
+  \item 小球が静止するまでの全移動距離 $L$ を求めよ。
+  \item 小球が静止するまでに失われた力学的エネルギーはいくらか。その行方を簡潔に述べよ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{回転コイルによる発電}{25分・20点}
+面積 $S$、巻数1のコイルが、磁束密度 $B$ の一様な磁場中で、磁場に垂直な軸のまわりに一定の角速度 $\omega$ で回転している。時刻 $t=0$ でコイル面は磁場に垂直である。コイルの両端は抵抗値 $R$ の抵抗につながれ、コイル自身の抵抗と自己インダクタンスは無視する。
+\begin{enumerate}[label=(\arabic*)]
+  \item コイルを貫く磁束 $\Phi(t)$ を求めよ。
+  \item 誘導起電力 $V(t)$ の大きさの最大値を求めよ。
+  \item 抵抗で消費される電力の時間平均を求めよ。
+  \item コイルを一定の角速度で回し続けるために外部から加える仕事率の時間平均を求め、(3) と比較せよ。
+  \item 角速度を2倍にすると、(3) の平均電力は何倍になるか。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{気柱の共鳴}{25分・20点}
+一端を閉じた管の開口端付近で振動数 $f$ のおんさを鳴らし、管内の水面を下げていくと、開口端から水面までの距離が $L_1$ のとき最初の共鳴が、$L_2$ のとき2回目の共鳴が起こった。
+\begin{enumerate}[label=(\arabic*)]
+  \item 音の波長 $\lambda$ と音速 $V$ を、$f, L_1, L_2$ で表せ。
+  \item 開口端補正 $\Delta$ を求めよ。
+  \item $f=\SI{500}{Hz}$，$L_1=\SI{16.0}{cm}$，$L_2=\SI{50.0}{cm}$ のとき、$V$ と $\Delta$ を求めよ。
+  \item (3) の音速から、そのときの気温を求めよ。ただし音速は気温 $t$ [\si{\celsius}] のとき $331.5+0.6t$ [m/s] とする。
+  \item 気温が上がると、最初の共鳴が起こる水面の位置はどう変わるか。理由とともに答えよ。
+\end{enumerate}
+\end{enshu}
+
+\chapter{詳細解説・採点基準}
+\section*{実戦演習1　床との繰り返し衝突}\addcontentsline{toc}{section}{実戦演習1　詳細解説}
+\begin{kaito}
+(1) $v_0=\sqrt{2gh}$，$t_0=\sqrt{\dfrac{2h}{g}}$\quad (2) $h_n=e^{2n}h$\quad (3) $T=\dfrac{1+e}{1-e}t_0$\quad (4) $L=\dfrac{1+e^2}{1-e^2}h$\quad (5) $mgh$。衝突のたびに熱や音、床と小球の変形のエネルギーとして失われる。
+\end{kaito}
+\begin{kaisetsu}
+(2) $n$ 回目の衝突直後の速さは $e^nv_0$。最高点の高さは $\frac{(e^nv_0)^2}{2g}=e^{2n}h$。
+(3) $n$ 回目の衝突から次の衝突までの時間は $\frac{2e^nv_0}{g}=2e^nt_0$。$T=t_0+\sum_{n=1}^{\infty}2e^nt_0=t_0+\frac{2e}{1-e}t_0=\frac{1+e}{1-e}t_0$。
+(4) $L=h+\sum_{n=1}^{\infty}2e^{2n}h=h+\frac{2e^2}{1-e^2}h=\frac{1+e^2}{1-e^2}h$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 正答 & 2\\
+(2) 衝突後の速さ $e^nv_0$ の把握 & 2\\
+(2) 正答 & 2\\
+(3) 各区間の時間 $2e^nt_0$ & 3\\
+(3) 無限等比級数の和として正答 & 3\\
+(4) 立式（往復で $2h_n$） & 2\\
+(4) 正答 & 2\\
+(5) 失われたエネルギー & 2\\
+(5) 行方の説明 & 2\\
+\end{saiten}
+
+\section*{実戦演習2　回転コイルによる発電}\addcontentsline{toc}{section}{実戦演習2　詳細解説}
+\begin{kaito}
+(1) $\Phi=BS\cos\omega t$\quad (2) $BS\omega$\quad (3) $\dfrac{(BS\omega)^2}{2R}$\quad (4) $\dfrac{(BS\omega)^2}{2R}$ で (3) に等しい。\quad (5) 4倍
+\end{kaito}
+\begin{kaisetsu}
+(2) $V=-\frac{\diff\Phi}{\diff t}=BS\omega\sin\omega t$。(3) $P=\frac{V^2}{R}$ で、$\sin^2$ の時間平均は $\frac12$。
+(4) 電流が流れるとコイルは回転を妨げるトルクを受ける。一定角速度を保つには、このトルクに逆らう仕事が必要で、エネルギー保存から外力の仕事率は抵抗の消費電力に等しい。
+(5) $P\propto\omega^2$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 正答 & 3\\
+(2) 起電力の式と最大値 & 4\\
+(3) 平均で $\frac12$ になることの根拠 & 3\\
+(3) 正答 & 2\\
+(4) エネルギー保存に基づく説明 & 4\\
+(4) 正答 & 2\\
+(5) 正答 & 2\\
+\end{saiten}
+
+\section*{実戦演習3　気柱の共鳴}\addcontentsline{toc}{section}{実戦演習3　詳細解説}
+\begin{kaito}
+(1) $\lambda=2(L_2-L_1)$，$V=2f(L_2-L_1)$\quad (2) $\Delta=\dfrac{L_2-3L_1}{2}$\quad (3) $V=\SI{340}{m/s}$，$\Delta=\SI{1.0}{cm}$\quad (4) 約 \SI{14}{\celsius}\\
+(5) 開口端から遠ざかる（$L_1$ が大きくなる）。音速が増すと同じ振動数での波長が長くなり、$L_1+\Delta=\frac{\lambda}{4}$ が大きくなるから。
+\end{kaito}
+\begin{kaisetsu}
+(1) 隣り合う共鳴の気柱長の差は半波長。(2) $L_1+\Delta=\frac{\lambda}{4}=\frac{L_2-L_1}{2}$ より。
+(3) $\lambda=2\times0.340=\SI{0.680}{m}$，$V=500\times0.680=340$。$\Delta=\frac{50.0-48.0}{2}=1.0$ cm。
+(4) $331.5+0.6t=340$ より $t\approx14$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 半波長の関係 & 3\\
+(1) 正答 & 2\\
+(2) 立式（$L_1+\Delta=\lambda/4$） & 2\\
+(2) 正答 & 2\\
+(3) $V$ の正答 & 2\\
+(3) $\Delta$ の正答 & 2\\
+(4) 正答 & 2\\
+(5) 向きの正答 & 2\\
+(5) 理由 & 3\\
+\end{saiten}
