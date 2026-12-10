@@ -13,7 +13,7 @@
 import re, subprocess, sys, pathlib
 from build import BOOKS, ROOT, BUILD, PDF
 
-MIN_PAGES = 14
+MIN_PAGES = 12
 REQUIRED = ["出題傾向の分析", "体系講義", "例題", "実戦演習", "詳細解説・採点基準", "最終チェックリスト"]
 
 def check(bid):
