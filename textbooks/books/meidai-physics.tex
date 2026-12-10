@@ -1,0 +1,139 @@
+\chapter{出題傾向の分析}
+\section{試験の概要}
+名古屋大学の理科は2科目150分。物理は大問3題で、力学・電磁気・波動または熱の構成が基本である。各大問は設問数が多く、導出過程を含めて記述させる形式が中心で、\textbf{標準的な問題を正確に、かつ速く}解く力が求められる。
+\section{約半世紀の変遷（概観）}
+\begin{center}
+\begin{tabularx}{\linewidth}{lX}\toprule
+時期 & 出題の特徴\\\midrule
+1970〜80年代 & 典型問題を中心とする記述式。\\
+1990年代 & 設問数の多い大問が定着し、計算量が増える。\\
+2000年代 & 電磁気でコイル・交流など時間変化を扱う問題が増加。\\
+2010年代 & グラフの描図・読み取りと、物理量の時間変化の追跡が頻出。\\
+2020年代 & 標準的だが手順の多い問題。答案に考え方を示すことが重視される。\\\bottomrule
+\end{tabularx}
+\end{center}
+\section{名大物理が測っている力}
+\begin{trend}{3つの柱}
+\begin{enumerate}
+  \item \textbf{典型問題の完成度}：衝突・単振動・回路・波の基本処理を誤りなく行う。
+  \item \textbf{時間変化の追跡}：過渡現象・振動の時間変化を式とグラフで表す。
+  \item \textbf{記述の明確さ}：使う法則と立式の根拠を簡潔に示す。
+\end{enumerate}
+\end{trend}
+\section{得点戦略}
+1題25分。典型問題が多いため、合格には7割以上が必要になる。失点の大半は計算ミスなので、各設問の最後に次元の確認を行う。
+
+\chapter{体系講義}
+\input{core/physics}
+\section{名大物理のための補講 --- コイルを含む回路}
+コイルの両端の電圧は $L\dfrac{\diff I}{\diff t}$。スイッチを入れた直後、コイルは電流の変化を妨げるので電流は0のまま（断線と同じ）。十分時間がたつとコイルは導線と同じ。蓄えられるエネルギーは $\frac12LI^2$。
+
+\chapter{例題}
+\begin{reidai}{粗い斜面を滑る物体}
+傾斜角 $\theta$ の粗い斜面上を、質量 $m$ の物体が斜面に沿って距離 $l$ だけ滑り下りた。動摩擦係数を $\mu'$、初速を0とするとき、滑り下りた後の速さを求めよ。
+\end{reidai}
+\begin{kaito}
+$\sqrt{2gl(\sin\theta-\mu'\cos\theta)}$
+\end{kaito}
+\begin{kaisetsu}
+エネルギーと仕事の関係：$\frac12mv^2=mgl\sin\theta-\mu'mg\cos\theta\cdot l$。
+\end{kaisetsu}
+
+\begin{reidai}{ホイートストンブリッジ}
+抵抗 $R_1,R_2,R_3,R_x$ からなるブリッジで、検流計に電流が流れないとき $R_1R_x=R_2R_3$ が成り立つ（$R_1$ と $R_2$、$R_3$ と $R_x$ がそれぞれ直列）。この条件を導け。
+\end{reidai}
+\begin{kaito}
+$R_x=\dfrac{R_2R_3}{R_1}$
+\end{kaito}
+\begin{kaisetsu}
+検流計の両端が等電位なので、$R_1$ と $R_3$ の電圧が等しく、$R_2$ と $R_x$ の電圧も等しい。各枝の電流を $I_1, I_2$ とすると $R_1I_1=R_3I_2$，$R_2I_1=R_xI_2$。辺々割って $\frac{R_1}{R_2}=\frac{R_3}{R_x}$。
+\end{kaisetsu}
+
+\chapter{実戦演習}
+本章の3題を、合計75分で解くこと。
+\begin{enshu}{ばね付き物体への衝突}{25分・20点}
+なめらかな水平面上で、ばね定数 $k$ のばねの一端が壁に固定され、他端に質量 $M$ の物体 B が取り付けられて静止している。質量 $m$ の物体 A が速さ $v_0$ で B に衝突し、一体となって運動した。
+\begin{enumerate}[label=(\arabic*)]
+  \item 衝突直後の速さ $V$ を求めよ。
+  \item 衝突で失われた力学的エネルギーを求めよ。
+  \item ばねの縮みの最大値を求めよ。
+  \item 衝突してからばねが最も縮むまでの時間を求めよ。
+  \item その後、一体となった物体は再び衝突した位置を通過する。このときの速さと向きを答えよ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{コイルを含む回路の過渡現象}{25分・20点}
+起電力 $E$ の電池（内部抵抗なし）、スイッチ S、抵抗値 $R$ の抵抗、自己インダクタンス $L$ のコイルが直列につながれている。時刻 $t=0$ に S を閉じた。
+\begin{enumerate}[label=(\arabic*)]
+  \item S を閉じた直後の電流と、電流の増加率 $\dfrac{\diff I}{\diff t}$ を求めよ。
+  \item 十分時間がたった後の電流 $I_\infty$ を求めよ。
+  \item 電流 $I(t)$ を求め、グラフの概形を描け。
+  \item 十分時間がたったとき、コイルに蓄えられているエネルギーを求めよ。
+  \item 電流が $I_\infty$ になった後、電池を回路から外すと同時に、コイルと抵抗だけの閉回路をつくった。この後、抵抗で発生するジュール熱の総量を求めよ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{進行波と定常波}{25分・20点}
+$x$ 軸上を伝わる正弦波の変位が $y=0.020\sin\{2\pi(5.0t-0.50x)\}$（$x,y$ は m，$t$ は s）で表される。
+\begin{enumerate}[label=(\arabic*)]
+  \item この波の振幅・振動数・波長・速さと、進む向きを答えよ。
+  \item 媒質の各点の速さの最大値を求めよ（$\pi=3.14$）。
+  \item $t=0$ における波形を、$0\le x\le4.0$ の範囲で描け。
+  \item この波が $x=L$ の固定端で反射し、入射波と重なって定常波ができた。節の間隔と、$x=L$ に最も近い腹の位置を答えよ。
+  \item 自由端で反射した場合、(4) の答えはどう変わるか。
+\end{enumerate}
+\end{enshu}
+
+\chapter{詳細解説・採点基準}
+\section*{実戦演習1　ばね付き物体への衝突}\addcontentsline{toc}{section}{実戦演習1　詳細解説}
+\begin{kaito}
+(1) $V=\dfrac{mv_0}{m+M}$\quad (2) $\dfrac{mM}{2(m+M)}v_0^2$\quad (3) $\dfrac{mv_0}{\sqrt{k(m+M)}}$\quad (4) $\dfrac{\pi}{2}\sqrt{\dfrac{m+M}{k}}$\quad (5) 速さ $V$，衝突前の A と逆向き
+\end{kaito}
+\begin{kaisetsu}
+(1) 衝突は瞬間的なので、ばねの力の力積は無視でき運動量保存が成り立つ。(2) $\frac12mv_0^2-\frac12(m+M)V^2$。(3) $\frac12(m+M)V^2=\frac12kx^2$。(4) 質量 $m+M$ の単振動の $\frac14$ 周期。(5) 単振動の対称性（エネルギー保存）より同じ速さで逆向き。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 運動量保存の根拠と正答 & 4\\
+(2) 正答 & 3\\
+(3) エネルギー保存の立式 & 2\\
+(3) 正答 & 2\\
+(4) 質量 $m+M$ の単振動とみなす & 3\\
+(4) $\frac14$ 周期として正答 & 2\\
+(5) 速さ・向き & 4\\
+\end{saiten}
+
+\section*{実戦演習2　コイルを含む回路の過渡現象}\addcontentsline{toc}{section}{実戦演習2　詳細解説}
+\begin{kaito}
+(1) 電流 0，$\dfrac{\diff I}{\diff t}=\dfrac{E}{L}$\quad (2) $\dfrac ER$\quad (3) $I=\dfrac ER\left(1-\e^{-\frac RLt}\right)$（0から増加し $E/R$ に漸近する曲線）\quad (4) $\dfrac{LE^2}{2R^2}$\quad (5) $\dfrac{LE^2}{2R^2}$
+\end{kaito}
+\begin{kaisetsu}
+回路の式 $E-L\frac{\diff I}{\diff t}=RI$。(1) $I=0$ を代入。(3) 一階線形微分方程式を解く。時定数は $L/R$。(5) コイルのエネルギーがすべて抵抗でジュール熱になる。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 直後の電流が0である理由 & 2\\
+(1) 増加率 & 2\\
+(2) 正答 & 2\\
+(3) 回路方程式 & 3\\
+(3) 解の正答 & 3\\
+(3) グラフ（漸近線・初期の傾き $E/L$） & 2\\
+(4) 正答 & 3\\
+(5) エネルギー保存による正答 & 3\\
+\end{saiten}
+
+\section*{実戦演習3　進行波と定常波}\addcontentsline{toc}{section}{実戦演習3　詳細解説}
+\begin{kaito}
+(1) 振幅 \SI{0.020}{m}，振動数 \SI{5.0}{Hz}，波長 \SI{2.0}{m}，速さ \SI{10}{m/s}，$x$ 軸正の向き\quad (2) \SI{0.63}{m/s}\\
+(3) $y=-0.020\sin(\pi x)$ の波形（$x=0,1,2,3,4$ で0，$x=0.5$ で $-0.020$）\\
+(4) 節の間隔 \SI{1.0}{m}，最も近い腹は $x=L-0.50$ m\quad (5) 節の間隔は同じ \SI{1.0}{m}。$x=L$ が腹になり、最も近い節は $x=L-0.50$ m。
+\end{kaito}
+\begin{kaisetsu}
+(1) $\sin2\pi\left(\frac tT-\frac x\lambda\right)$ と比べて $T=0.20$ s，$\lambda=2.0$ m。(2) $A\omega=0.020\times2\pi\times5.0=0.628$。(4) 固定端は節で、節の間隔は $\frac\lambda2$、腹は節の中間。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 各量（各1点）と向き & 5\\
+(2) 正答 & 3\\
+(3) 波形 & 3\\
+(4) 節の間隔 & 2\\
+(4) 腹の位置（固定端が節） & 3\\
+(5) 自由端が腹になることと位置 & 4\\
+\end{saiten}

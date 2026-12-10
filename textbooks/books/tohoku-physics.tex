@@ -1,0 +1,146 @@
+\chapter{出題傾向の分析}
+\section{試験の概要}
+東北大学の理科は2科目150分。物理は大問3題で、力学・電磁気が各1題、熱力学または波動が1題という構成が基本である。結果だけでなく導出過程を書かせる設問が多く、\textbf{基本法則から順序立てて式を組み立てる力}が評価される。
+\section{約半世紀の変遷（概観）}
+\begin{center}
+\begin{tabularx}{\linewidth}{lX}\toprule
+時期 & 出題の特徴\\\midrule
+1970〜80年代 & 典型問題を記述で解かせる形式。\\
+1990年代 & 誘導付きの大問が定着し、設問数が増える。\\
+2000年代 & 電場・電位、円運動など、ベクトル的な扱いを要する問題が増加。\\
+2010年代 & 熱力学でピストンとばねを組み合わせた問題が頻出。\\
+2020年代 & 標準〜やや難の良問。近似を用いた微小振動の解析も見られる。\\\bottomrule
+\end{tabularx}
+\end{center}
+\section{東北大物理が測っている力}
+\begin{trend}{3つの柱}
+\begin{enumerate}
+  \item \textbf{ベクトルの扱い}：力・電場を成分に分解し、正しく合成する。
+  \item \textbf{微小振動の解析}：つり合いの位置からのずれに対する復元力を近似で求める。
+  \item \textbf{熱力学の総合}：気体の状態変化と力学（ばね・ピストン）を組み合わせる。
+\end{enumerate}
+\end{trend}
+\section{得点戦略}
+1題25分。導出過程に点があるので、途中式を省略しない。目標は7割。
+
+\chapter{体系講義}
+\input{core/physics}
+\section{東北大物理のための補講 --- 微小振動}
+つり合いの位置 $x_0$ からのずれ $\xi$ について、合力を $\xi$ の1次まで展開し $F\simeq-K\xi$ の形にすれば、角振動数 $\omega=\sqrt{K/m}$ の単振動である。$|\xi|\ll a$ のとき $(a^2+\xi^2)^{-3/2}\simeq a^{-3}$。
+
+\chapter{例題}
+\begin{reidai}{浮力}
+密度 $\rho$ の直方体の木片が、密度 $\rho_0\ (>\rho)$ の液体に浮いている。木片の体積のうち液面下にある割合を求めよ。
+\end{reidai}
+\begin{kaito}
+$\dfrac{\rho}{\rho_0}$
+\end{kaito}
+\begin{kaisetsu}
+木片の体積を $V$、液面下の体積を $V'$ とすると、つり合いより $\rho_0V'g=\rho Vg$。
+\end{kaisetsu}
+
+\begin{reidai}{光電効果}
+金属に振動数 $\nu$ の光を当て、阻止電圧 $V_0$ を測定した。$V_0$ を $\nu$ に対してグラフにすると直線になる。その傾きと、横軸との交点の意味を答えよ。電気素量を $e$、プランク定数を $h$、仕事関数を $W$ とする。
+\end{reidai}
+\begin{kaito}
+傾き $\dfrac he$。横軸との交点は限界振動数 $\nu_0=\dfrac Wh$。
+\end{kaito}
+\begin{kaisetsu}
+$eV_0=h\nu-W$ より $V_0=\frac he\nu-\frac We$。
+\end{kaisetsu}
+
+\chapter{実戦演習}
+本章の3題を、合計75分で解くこと。
+\begin{enshu}{円錐振り子}{25分・20点}
+長さ $l$ の軽い糸の一端を天井の点 O に固定し、他端に質量 $m$ の小球をつけ、糸が鉛直線と角 $\theta$ をなすようにして、水平面内で角速度 $\omega$ の等速円運動をさせる。重力加速度を $g$ とする。
+\begin{enumerate}[label=(\arabic*)]
+  \item 糸の張力の大きさ $S$ を求めよ。
+  \item $\omega$ を $g, l, \theta$ で表せ。
+  \item 周期 $T$ を求めよ。$\theta$ が大きくなると周期はどうなるか。
+  \item $\theta=60^\circ$ となる $\omega$ を求めよ。
+  \item 円運動をしている小球の運動エネルギーを $m, g, l, \theta$ で表せ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{二つの点電荷による電場と微小振動}{25分・20点}
+$xy$ 平面上の点 $(-a,0)$ と $(a,0)$ に、電気量 $Q\,(>0)$ の点電荷が固定されている。クーロンの法則の比例定数を $k$ とし、重力は無視する。
+\begin{enumerate}[label=(\arabic*)]
+  \item $y$ 軸上の点 $(0,y)$（$y>0$）における電場の向きと大きさを求めよ。
+  \item 点 $(0,y)$ の電位を求めよ（無限遠を基準とする）。
+  \item 原点 O における電場の大きさを求めよ。
+  \item 質量 $m$、電気量 $-q\,(q>0)$ の粒子を点 $(0,y_0)$（$0<y_0\ll a$）で静かに放した。粒子は $y$ 軸上を単振動する。その周期を求めよ。
+  \item (4) の粒子が原点を通過するときの速さを、(2) の結果を用いて求めよ（近似を用いず答えよ）。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{ばね付きピストンと気体}{25分・20点}
+断面積 $S$ のなめらかに動くピストンをもつシリンダーに、単原子分子理想気体が封入されている。ピストンの外側は圧力 $p_0$ の大気で、ピストンはばね定数 $k$ のばねで壁とつながれている。はじめ、ばねは自然長で、気体の圧力は $p_0$、体積は $V_0$、温度は $T_0$ であった。気体をゆっくり加熱したところ、ピストンが $x$ だけ外向きに移動し、ばねが $x$ だけ縮んだ。
+\begin{enumerate}[label=(\arabic*)]
+  \item このときの気体の圧力 $p$ を求めよ。
+  \item このときの温度 $T$ を求めよ。
+  \item 気体が外部にした仕事 $W$ を求めよ。
+  \item 気体の内部エネルギーの変化 $\Delta U$ と、吸収した熱量 $Q$ を求めよ。
+  \item この過程を $p$-$V$ 図に描き、(3) の仕事が図のどの部分の面積に当たるかを示せ。
+\end{enumerate}
+\end{enshu}
+
+\chapter{詳細解説・採点基準}
+\section*{実戦演習1　円錐振り子}\addcontentsline{toc}{section}{実戦演習1　詳細解説}
+\begin{kaito}
+(1) $S=\dfrac{mg}{\cos\theta}$\quad (2) $\omega=\sqrt{\dfrac{g}{l\cos\theta}}$\quad (3) $T=2\pi\sqrt{\dfrac{l\cos\theta}{g}}$，$\theta$ が大きいほど短くなる\quad (4) $\sqrt{\dfrac{2g}{l}}$\quad (5) $\dfrac{mgl\sin^2\theta}{2\cos\theta}$
+\end{kaito}
+\begin{kaisetsu}
+鉛直方向のつり合い $S\cos\theta=mg$。水平方向の運動方程式 $ml\sin\theta\,\omega^2=S\sin\theta$ より $\omega^2=\frac{S}{ml}=\frac{g}{l\cos\theta}$。
+(5) $\frac12m(l\sin\theta\,\omega)^2=\frac12ml^2\sin^2\theta\cdot\frac{g}{l\cos\theta}$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 鉛直方向のつり合い & 3\\
+(2) 水平方向の運動方程式 & 3\\
+(2) 正答 & 2\\
+(3) 周期と $\theta$ 依存性 & 4\\
+(4) 正答 & 3\\
+(5) 円運動の半径 $l\sin\theta$ を用いた立式 & 3\\
+(5) 正答 & 2\\
+\end{saiten}
+
+\section*{実戦演習2　二つの点電荷による電場と微小振動}\addcontentsline{toc}{section}{実戦演習2　詳細解説}
+\begin{kaito}
+(1) $y$ 軸正の向き，$\dfrac{2kQy}{(a^2+y^2)^{3/2}}$\quad (2) $\dfrac{2kQ}{\sqrt{a^2+y^2}}$\quad (3) 0\quad (4) $2\pi\sqrt{\dfrac{ma^3}{2kQq}}$\\ (5) $\sqrt{\dfrac{4kQq}{m}\left(\dfrac1a-\dfrac{1}{\sqrt{a^2+y_0^2}}\right)}$
+\end{kaito}
+\begin{kaisetsu}
+(1) 各電荷による電場の大きさは $\frac{kQ}{a^2+y^2}$。$x$ 成分は打ち消し合い、$y$ 成分は $\frac{y}{\sqrt{a^2+y^2}}$ 倍されて2つ分が足し合わされる。
+(4) 粒子が受ける力は $-\frac{2kQqy}{(a^2+y^2)^{3/2}}\simeq-\frac{2kQq}{a^3}y$。$K=\frac{2kQq}{a^3}$ で $T=2\pi\sqrt{m/K}$。
+(5) エネルギー保存：$-qV(y_0)=\frac12mv^2-qV(0)$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 成分の打ち消しの説明 & 2\\
+(1) 向き・大きさ & 3\\
+(2) 正答 & 3\\
+(3) 正答 & 1\\
+(4) 復元力の近似 & 4\\
+(4) 周期の正答 & 2\\
+(5) エネルギー保存の立式（電位と電荷の符号） & 3\\
+(5) 正答 & 2\\
+\end{saiten}
+
+\section*{実戦演習3　ばね付きピストンと気体}\addcontentsline{toc}{section}{実戦演習3　詳細解説}
+\begin{kaito}
+(1) $p=p_0+\dfrac{kx}{S}$\quad (2) $T=\dfrac{(p_0+\frac{kx}{S})(V_0+Sx)}{p_0V_0}T_0$\quad (3) $W=p_0Sx+\dfrac12kx^2$\\
+(4) $\Delta U=\dfrac32\left(p_0Sx+\dfrac{kV_0}{S}x+kx^2\right)$，$Q=\dfrac52p_0Sx+\dfrac{3kV_0}{2S}x+2kx^2$\\
+(5) $p$ は $V$ の1次関数として直線的に増加する。$W$ はその直線と $V$ 軸、$V=V_0$, $V=V_0+Sx$ で囲まれた台形の面積。
+\end{kaito}
+\begin{kaisetsu}
+(1) ピストンのつり合い $pS=p_0S+kx$。(3) 気体は大気を押す仕事 $p_0Sx$ と、ばねを縮める仕事 $\frac12kx^2$ をする。
+(4) $\Delta U=\frac32(pV-p_0V_0)$ を展開し、$Q=\Delta U+W$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) ピストンのつり合いと正答 & 3\\
+(2) 状態方程式による正答 & 2\\
+(3) 大気への仕事とばねへの仕事 & 4\\
+(4) $\Delta U$ の立式と正答 & 4\\
+(4) $Q$ の正答 & 3\\
+(5) 図と面積の対応 & 4\\
+\end{saiten}
+\begin{caution}
+(3) で $W=p\cdot Sx$（終状態の圧力 $\times$ 体積変化）とする誤り。圧力が変化する過程では仕事は面積で求める。
+\end{caution}

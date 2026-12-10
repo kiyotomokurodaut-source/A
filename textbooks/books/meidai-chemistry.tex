@@ -1,0 +1,150 @@
+\chapter{出題傾向の分析}
+\section{試験の概要}
+名古屋大学の理科は2科目150分。化学は大問3〜4題で、理論化学の計算（気体・電池・平衡）と有機化学（構造決定・油脂・高分子）が中心である。設問数が多く、\textbf{計算過程を正確に書く記述力}と処理速度の両方が求められる。
+\section{約半世紀の変遷（概観）}
+\begin{center}
+\begin{tabularx}{\linewidth}{lX}\toprule
+時期 & 出題の特徴\\\midrule
+1970〜80年代 & 理論・無機・有機の標準問題。反応式と量的関係を重視。\\
+1990年代 & 気体の計算と有機の構造決定が大問の柱になる。\\
+2000年代 & 電池・電気分解の定量問題が増加。\\
+2010年代 & 油脂・糖・アミノ酸など天然有機化合物の出題が定着。\\
+2020年代 & 標準的な題材で設問数が多い。計算の正確さが合否を分ける。\\\bottomrule
+\end{tabularx}
+\end{center}
+\section{名大化学が測っている力}
+\begin{trend}{3つの柱}
+\begin{enumerate}
+  \item \textbf{量的関係の処理}：反応式から物質量・質量・体積の変化を正確に追う。
+  \item \textbf{気体の状態変化}：反応前後・温度変化を含む気体の計算。
+  \item \textbf{天然有機化合物}：油脂・糖・アミノ酸の構造と性質。
+\end{enumerate}
+\end{trend}
+\section{得点戦略}
+1題20〜25分。標準問題が多く、合格には7割前後が必要。計算は表を作って物質量を管理する。
+
+\chapter{体系講義}
+\input{core/chemistry}
+\section{名大化学のための補講 --- 油脂の計算}
+油脂はグリセリンと脂肪酸3分子のエステル。けん化価（油脂1 g のけん化に必要な KOH の mg 数）$=\dfrac{3\times56\times10^3}{M}$。ヨウ素価（油脂100 g に付加する \ce{I2} の g 数）$=\dfrac{100\times254\times n}{M}$（$n$ は1分子中の \ce{C=C} の数）。
+
+\chapter{例題}
+\begin{reidai}{浸透圧と分子量}
+ある非電解質 \SI{1.0}{g} を水に溶かして \SI{100}{mL} とした溶液の浸透圧は、\SI{27}{\celsius} で \SI{8.3e3}{Pa} であった。この物質の分子量を求めよ（$R=\SI{8.3e3}{Pa.L/(K.mol)}$）。
+\end{reidai}
+\begin{kaito}
+\num{3.0e3}
+\end{kaito}
+\begin{kaisetsu}
+$\Pi V=\frac wMRT$ より $M=\frac{1.0\times8.3\times10^3\times300}{8.3\times10^3\times0.100}=3.0\times10^3$。
+\end{kaisetsu}
+
+\begin{reidai}{過マンガン酸カリウムによる滴定}
+濃度未知の過酸化水素水 \SI{10.0}{mL} を硫酸酸性にし、\SI{0.0200}{mol/L} の過マンガン酸カリウム水溶液で滴定したところ \SI{12.0}{mL} で終点に達した。過酸化水素の濃度を求めよ。
+\end{reidai}
+\begin{kaito}
+\SI{0.0600}{mol/L}
+\end{kaito}
+\begin{kaisetsu}
+\ce{2MnO4- + 5H2O2 + 6H+ -> 2Mn^2+ + 5O2 + 8H2O}。$c\times10.0=\frac52\times0.0200\times12.0$。終点は過マンガン酸イオンの赤紫色が消えなくなる点。
+\end{kaisetsu}
+
+\chapter{実戦演習}
+本章の3題を、合計65分で解くこと。$R=\SI{8.31e3}{Pa.L/(K.mol)}$，\ce{H} 1.0，\ce{C} 12，\ce{O} 16，\ce{S} 32，\ce{Pb} 207，\ce{K} 39，\ce{I} 127，$F=\SI{9.65e4}{C/mol}$ とする。
+\begin{enshu}{メタンの燃焼と気体の圧力}{20分・20点}
+容積 \SI{10.0}{L} の容器にメタン \SI{0.10}{mol} と酸素 \SI{0.50}{mol} を入れ、\SI{300}{K} に保った。点火してメタンを完全燃焼させたのち、再び \SI{300}{K} に戻した。\SI{300}{K} での水の飽和蒸気圧は \SI{3.6e3}{Pa} とし、液体の体積と気体の水への溶解は無視する。
+\begin{enumerate}[label=(\arabic*)]
+  \item 燃焼前の全圧を求めよ。
+  \item 燃焼の化学反応式を書き、燃焼後の各物質の物質量を求めよ。
+  \item 燃焼後、容器内に液体の水が存在するかを判定せよ。
+  \item 燃焼後の全圧を有効数字2桁で求めよ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{鉛蓄電池}{20分・20点}
+鉛蓄電池は、負極に \ce{Pb}、正極に \ce{PbO2}、電解液に希硫酸を用いた電池である。
+\begin{enumerate}[label=(\arabic*)]
+  \item 放電時の負極・正極の反応を、電子 \ce{e-} を含む式で書け。
+  \item 放電時の全体の反応式を書け。
+  \item \SI{9650}{C} の電気量を放電したとき、負極と正極の質量はそれぞれ何 g 増加または減少するか。
+  \item (3) のとき、電解液中の硫酸は何 g 減少し、水は何 g 増加するか。
+  \item 放電を続けると電池の起電力が低下する。その理由を電解液の変化に着目して述べよ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{油脂}{25分・20点}
+ある油脂 A は、グリセリンとオレイン酸 \ce{C17H33COOH}（\ce{C=C} を1個もつ）だけからなるトリグリセリドである。
+\begin{enumerate}[label=(\arabic*)]
+  \item A の分子式と分子量を求めよ。
+  \item A \SI{1.0}{g} をけん化するのに必要な水酸化カリウムは何 mg か（けん化価）。整数で答えよ。
+  \item A \SI{100}{g} に付加するヨウ素は何 g か（ヨウ素価）。有効数字3桁で答えよ。
+  \item A に触媒を用いて水素を付加させると、常温で固体の油脂が得られる。この理由を、分子の形に着目して説明せよ。
+  \item A をけん化して得られるセッケンが油汚れを落とすしくみを、「疎水性」「親水性」「ミセル」の語を用いて説明せよ。
+\end{enumerate}
+\end{enshu}
+
+\chapter{詳細解説・採点基準}
+\section*{実戦演習1　メタンの燃焼と気体の圧力}\addcontentsline{toc}{section}{実戦演習1　詳細解説}
+\begin{kaito}
+(1) \SI{1.5e5}{Pa}\quad (2) \ce{CH4 + 2O2 -> CO2 + 2H2O}；\ce{O2} \SI{0.30}{mol}，\ce{CO2} \SI{0.10}{mol}，\ce{H2O} \SI{0.20}{mol}\quad (3) 存在する\quad (4) \SI{1.0e5}{Pa}
+\end{kaito}
+\begin{kaisetsu}
+$\frac{RT}{V}=\frac{8.31\times10^3\times300}{10.0}=2.49\times10^5$ Pa/mol。(1) $p=\frac{nRT}{V}=\frac{0.60\times8.31\times10^3\times300}{10.0}=1.50\times10^5$ Pa。
+(3) 水がすべて気体なら $\frac{0.20\times8.31\times10^3\times300}{10.0}=4.99\times10^4$ Pa ＞ \SI{3.6e3}{Pa}。
+(4) \ce{O2}＋\ce{CO2} \SI{0.40}{mol}：\SI{9.97e4}{Pa}。水 \SI{3.6e3}{Pa} を加えて \SI{1.03e5}{Pa}。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 正答 & 3\\
+(2) 反応式 & 2\\
+(2) 各物質量 & 3\\
+(3) 仮定した分圧と飽和蒸気圧の比較 & 4\\
+(3) 結論 & 1\\
+(4) 水以外の気体の分圧 & 3\\
+(4) 水蒸気圧を加えて正答 & 4\\
+\end{saiten}
+
+\section*{実戦演習2　鉛蓄電池}\addcontentsline{toc}{section}{実戦演習2　詳細解説}
+\begin{kaito}
+(1) 負極 \ce{Pb + SO4^2- -> PbSO4 + 2e-}，正極 \ce{PbO2 + 4H+ + SO4^2- + 2e- -> PbSO4 + 2H2O}\\
+(2) \ce{Pb + PbO2 + 2H2SO4 -> 2PbSO4 + 2H2O}\\
+(3) 負極 \SI{4.8}{g} 増加，正極 \SI{3.2}{g} 増加\quad (4) 硫酸 \SI{9.8}{g} 減少，水 \SI{1.8}{g} 増加\\
+(5) 放電により硫酸が消費され水が生じるため、硫酸の濃度が低下するから。
+\end{kaito}
+\begin{kaisetsu}
+電子 \SI{0.100}{mol}。負極は電子2 mol あたり \ce{Pb} が \ce{PbSO4} になり \ce{SO4}（96 g）増える：$96\times0.0500=4.8$。正極は \ce{PbO2} が \ce{PbSO4} になり \ce{SO2}（64 g）増える：$64\times0.0500=3.2$。
+硫酸は電子1 mol あたり1 mol 消費：$98\times0.100=9.8$。水は電子1 mol あたり1 mol 生成：$18\times0.100=1.8$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 負極の反応式 & 2\\
+(1) 正極の反応式 & 3\\
+(2) 全体の反応式 & 2\\
+(3) 電子の物質量 & 2\\
+(3) 負極の質量変化 & 2\\
+(3) 正極の質量変化 & 3\\
+(4) 硫酸・水の質量変化 & 4\\
+(5) 理由 & 2\\
+\end{saiten}
+
+\section*{実戦演習3　油脂}\addcontentsline{toc}{section}{実戦演習3　詳細解説}
+\begin{kaito}
+(1) \ce{C57H104O6}，884\quad (2) 190 mg\quad (3) \SI{86.2}{g}\\
+(4) 不飽和脂肪酸のシス形の \ce{C=C} により折れ曲がった分子は密に詰まりにくいが、水素付加で飽和脂肪酸になると直線状になり、分子間力が強くはたらいて融点が上がるから。\\
+(5) セッケンの陰イオンは疎水性の炭化水素基と親水性の \ce{-COO-} をもつ。疎水性部分を油汚れに向けて取り囲み、親水性部分を外側の水に向けたミセルをつくって、油を水中に分散させる。
+\end{kaito}
+\begin{kaisetsu}
+(1) グリセリン \ce{C3H8O3} と脂肪酸 \ce{C18H34O2} 3分子から水3分子が取れる：\ce{C57H104O6}，$57\times12+104+96=884$。
+(2) $\frac{1.0}{884}\times3\times56\times10^3=190$。(3) $\frac{100}{884}\times3\times254=86.2$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 分子式と分子量 & 3\\
+(2) 立式（KOH 3 mol） & 2\\
+(2) 正答 & 2\\
+(3) 立式（\ce{C=C} 3個） & 2\\
+(3) 正答 & 2\\
+(4) 分子の形と分子間力 & 4\\
+(5) 疎水基・親水基 & 2\\
+(5) ミセルの形成と油の分散 & 3\\
+\end{saiten}
+\begin{caution}
+油脂の分子式で、エステル化で取れる水3分子を引き忘れる誤りが多い。
+\end{caution}
