@@ -17,6 +17,7 @@
 \RequirePackage{xcolor}
 \RequirePackage[hidelinks,pdfusetitle]{hyperref}
 \RequirePackage{lastpage}
+\RequirePackage{needspace}
 
 \definecolor{szNavy}{HTML}{1F2F55}
 \definecolor{szRed}{HTML}{A3242B}
@@ -76,11 +77,11 @@
 \newcounter{enshu}
 \newtcolorbox{reidai}[1]{szbase,colback=white,colframe=szNavy,colbacktitle=szNavy,title={\refstepcounter{reidai}例題 \thereidai\quad #1}}
 \newtcolorbox{enshu}[2]{szbase,colback=white,colframe=szRed,colbacktitle=szRed,title={\refstepcounter{enshu}実戦演習 \theenshu\quad #1\hfill 〔目標 #2〕}}
-\newenvironment{kaito}{\par\medskip\noindent{\sffamily\bfseries\color{szNavy}【解答】}\par}{\par}
-\newenvironment{kaisetsu}{\par\medskip\noindent{\sffamily\bfseries\color{szNavy}【解説】}\par}{\par}
+\newenvironment{kaito}{\par\needspace{4\baselineskip}\medskip\noindent{\sffamily\bfseries\color{szNavy}【解答】}\par}{\par}
+\newenvironment{kaisetsu}{\par\needspace{4\baselineskip}\medskip\noindent{\sffamily\bfseries\color{szNavy}【解説】}\par}{\par}
 \newcommand{\EnshuHead}[1]{\section*{実戦演習 #1}\addcontentsline{toc}{section}{実戦演習 #1}}
 % 採点基準表： \begin{saiten}{満点} 行... \end{saiten}
-\newenvironment{saiten}[1]{\par\medskip\noindent{\sffamily\bfseries\color{szRed}【採点基準】（満点 #1 点）}\par\smallskip\noindent\tabularx{\linewidth}{@{}>{\raggedright\arraybackslash}X r@{}}\toprule 評価項目 & 配点\\\midrule}{\bottomrule\endtabularx\par\medskip}
+\newenvironment{saiten}[1]{\par\needspace{8\baselineskip}\medskip\noindent{\sffamily\bfseries\color{szRed}【採点基準】（満点 #1 点）}\par\smallskip\noindent\tabularx{\linewidth}{@{}>{\raggedright\arraybackslash}X r@{}}\toprule 評価項目 & 配点\\\midrule}{\bottomrule\endtabularx\par\medskip}
 
 \newcommand{\Blank}[1][3em]{\underline{\hspace{#1}}}
 \newcommand{\ans}[1]{\fbox{\ensuremath{#1}}}

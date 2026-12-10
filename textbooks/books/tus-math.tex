@@ -1,0 +1,143 @@
+\chapter{出題傾向の分析}
+\section{試験の概要}
+東京理科大学の数学は学部・入試方式ごとに問題が異なるが、多くは\textbf{マークシート式の小問集合}と\textbf{記述式の大問}の組み合わせで、試験時間は80〜100分程度である。小問集合では幅広い分野から標準問題が素早く問われ、記述式では微積分や数列の論証が中心になる。
+\section{約半世紀の変遷（概観）}
+\begin{center}
+\begin{tabularx}{\linewidth}{lX}\toprule
+時期 & 出題の特徴\\\midrule
+1970〜80年代 & 理工系単科大学として、計算力を重視した記述式が中心。\\
+1990年代 & マークシート式の小問集合が導入され、出題範囲が広がる。\\
+2000年代 & 学部・方式の多様化に伴い、形式が細分化。グループ方式など独自方式も。\\
+2010年代 & 小問集合＋記述大問の形式が多くの学部で定着。\\
+2020年代 & 数学III の微積分が記述の中心。計算量が多く、時間内の処理が鍵。\\\bottomrule
+\end{tabularx}
+\end{center}
+\section{理科大数学が測っている力}
+\begin{trend}{3つの柱}
+\begin{enumerate}
+  \item \textbf{標準問題の即答力}：小問集合を1問数分で解き切る。
+  \item \textbf{計算の正確さ}：マーク式は途中点がないので、符号・係数の誤りが致命的。
+  \item \textbf{記述の基本的論証}：増減表・帰納法・極限の論証を型どおりに書く。
+\end{enumerate}
+\end{trend}
+\section{得点戦略}
+小問集合を全体の4割程度の時間で処理し、記述大問に時間を残す。マーク式は、答えの桁数・符号の欄の数からも検算できる。
+
+\chapter{体系講義}
+\input{core/math}
+\section{理科大数学のための補講 --- マーク式の検算}
+(1) 解答欄の形（分数・根号・符号）から答えの形を予想する。(2) 求めた式に $n=1,2$ や特別な値を代入して確かめる。(3) 確率は0以上1以下、面積は正、という範囲の確認を必ず行う。
+
+\chapter{例題}
+\begin{reidai}{指数の計算}
+$2^x=3$ のとき、$4^x+8^{-x}$ の値を求めよ。
+\end{reidai}
+\begin{kaito}
+$\dfrac{244}{27}$
+\end{kaito}
+\begin{kaisetsu}
+$4^x=(2^x)^2=9$，$8^{-x}=(2^x)^{-3}=\frac1{27}$。$9+\frac1{27}=\frac{244}{27}$。
+\end{kaisetsu}
+
+\begin{reidai}{三角関数の合成}
+$0\le x<2\pi$ のとき、$\sin x+\sqrt3\cos x$ の最大値とそのときの $x$ を求めよ。
+\end{reidai}
+\begin{kaito}
+最大値 2（$x=\dfrac\pi6$）
+\end{kaito}
+\begin{kaisetsu}
+$\sin x+\sqrt3\cos x=2\sin\left(x+\frac\pi3\right)$。$x+\frac\pi3=\frac\pi2$ で最大。
+\end{kaisetsu}
+
+\chapter{実戦演習}
+本章の3題を、合計60分で解くこと。演習1は答えのみ、演習2・3は過程も記述せよ。
+\begin{enshu}{小問集合}{20分・30点}
+\begin{enumerate}[label=(\arabic*)]
+  \item $x$ の2次方程式 $x^2-2ax+a+2=0$ が異なる2つの正の解をもつような $a$ の範囲は \fbox{ア} である。
+  \item $\displaystyle\sum_{k=1}^{n}k\cdot2^k=$ \fbox{イ}
+  \item 円 $x^2+y^2=5$ 上の点 $(1,2)$ における接線の方程式は \fbox{ウ} である。
+  \item 1個のさいころを3回投げるとき、出た目の積が偶数になる確率は \fbox{エ} である。
+  \item $\displaystyle\int_0^{\frac\pi2}x\sin x\,\diff x=$ \fbox{オ}
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{3次関数と実数解}{20分・35点}
+$a$ を実数の定数とし、$f(x)=x^3-3ax^2+3(a^2-1)x$ とする。
+\begin{enumerate}[label=(\arabic*)]
+  \item $f(x)$ の極大値と極小値を与える $x$ の値を求めよ。
+  \item 方程式 $f(x)=0$ が異なる3つの実数解をもつような $a$ の範囲を求めよ。
+  \item $a=1$ のとき、曲線 $y=f(x)$ と $x$ 軸で囲まれた部分の面積を求めよ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{数学的帰納法による不等式}{20分・35点}
+すべての自然数 $n$ について、次の不等式が成り立つことを証明せよ。
+\[
+  1+\frac1{2^2}+\frac1{3^2}+\cdots+\frac1{n^2}\le2-\frac1n
+\]
+また、この結果から、左辺の和が $n$ によらずある一定の値より小さいことを述べよ。
+\end{enshu}
+
+\chapter{詳細解説・採点基準}
+\section*{実戦演習1　小問集合}\addcontentsline{toc}{section}{実戦演習1　詳細解説}
+\begin{kaito}
+ア $a>2$\quad イ $(n-1)2^{n+1}+2$\quad ウ $x+2y=5$\quad エ $\dfrac78$\quad オ 1
+\end{kaito}
+\begin{kaisetsu}
+ア：判別式 $a^2-a-2>0$（$a<-1$ または $a>2$），解の和 $2a>0$，積 $a+2>0$。共通部分は $a>2$。
+イ：$S=\sum k2^k$ とし $2S-S$ を計算すると $S=n2^{n+1}-(2+4+\cdots+2^n)=n2^{n+1}-(2^{n+1}-2)$。$n=1$ で2，$n=2$ で10と確認できる。
+ウ：$x_0x+y_0y=r^2$。エ：余事象（3回とも奇数）$\left(\frac12\right)^3$ を1から引く。オ：部分積分 $\bigl[-x\cos x\bigr]_0^{\pi/2}+\int_0^{\pi/2}\cos x\,\diff x=0+1$。
+\end{kaisetsu}
+\begin{saiten}{30}
+ア（正答のみ） & 6\\
+イ（正答のみ） & 6\\
+ウ（正答のみ） & 6\\
+エ（正答のみ） & 6\\
+オ（正答のみ） & 6\\
+\end{saiten}
+
+\section*{実戦演習2　3次関数と実数解}\addcontentsline{toc}{section}{実戦演習2　詳細解説}
+\begin{kaito}
+(1) 極大 $x=a-1$，極小 $x=a+1$\quad (2) $-2<a<2$ かつ $a\ne\pm1$\quad (3) $\dfrac{27}{4}$
+\end{kaito}
+\begin{kaisetsu}
+(1) $f'(x)=3x^2-6ax+3(a^2-1)=3\{x-(a-1)\}\{x-(a+1)\}$。$a-1<a+1$ より、$x=a-1$ で極大、$x=a+1$ で極小。
+(2) $f(x)=x\{x^2-3ax+3(a^2-1)\}$。$x=0$ 以外に異なる2つの実数解をもち、それらが0でない条件を求める。判別式 $9a^2-12(a^2-1)=12-3a^2>0$ より $-2<a<2$。0が解でない条件 $3(a^2-1)\ne0$ より $a\ne\pm1$。
+(3) $a=1$ のとき $f(x)=x^3-3x^2=x^2(x-3)$。$0\le x\le3$ で $f(x)\le0$。面積 $=\displaystyle\int_0^3(3x^2-x^3)\,\diff x=\Bigl[x^3-\frac{x^4}{4}\Bigr]_0^3=27-\frac{81}{4}=\frac{27}{4}$。
+\end{kaisetsu}
+\begin{saiten}{35}
+(1) $f'(x)$ の因数分解 & 4\\
+(1) 極大・極小の判定（大小関係の明示） & 4\\
+(2) $x$ をくくり出し二次方程式に帰着 & 5\\
+(2) 判別式の条件 & 5\\
+(2) 0 が解にならない条件 & 5\\
+(3) 囲まれる範囲と符号の確認 & 5\\
+(3) 積分計算と正答 & 7\\
+\end{saiten}
+
+\section*{実戦演習3　数学的帰納法による不等式}\addcontentsline{toc}{section}{実戦演習3　詳細解説}
+\begin{kaito}
+（証明）左辺を $S_n$ とし、$S_n\le2-\frac1n$ …① を数学的帰納法で示す。\\
+［1］$n=1$ のとき、$S_1=1$，$2-1=1$ なので①は成り立つ。\\
+［2］$n=k$ のとき①が成り立つと仮定する。$S_{k+1}=S_k+\frac{1}{(k+1)^2}\le2-\frac1k+\frac1{(k+1)^2}$。ここで
+\[
+  \left(2-\frac1{k+1}\right)-\left(2-\frac1k+\frac1{(k+1)^2}\right)=\frac1k-\frac1{k+1}-\frac1{(k+1)^2}=\frac{1}{k(k+1)^2}>0
+\]
+なので $S_{k+1}<2-\frac{1}{k+1}$ となり、$n=k+1$ のときも①が成り立つ。\\
+［1］［2］より、すべての自然数 $n$ について①が成り立つ。\hfill$\blacksquare$\\
+また、$2-\frac1n<2$ なので、すべての $n$ について $S_n<2$ である。
+\end{kaito}
+\begin{kaisetsu}
+差の計算：$\frac1k-\frac1{k+1}=\frac{1}{k(k+1)}$ で、これから $\frac{1}{(k+1)^2}$ を引くと $\frac{(k+1)-k}{k(k+1)^2}=\frac1{k(k+1)^2}$。$S_n$ は単調増加で上に有界なので収束する（極限は $\frac{\pi^2}{6}$ であることが知られている）。
+\end{kaisetsu}
+\begin{saiten}{35}
+$n=1$ の確認 & 5\\
+帰納法の仮定の明示 & 5\\
+$S_{k+1}$ の評価式 & 7\\
+差が正であることの計算 & 10\\
+結論の明示 & 3\\
+$S_n<2$ の指摘 & 5\\
+\end{saiten}
+\begin{caution}
+帰納法の答案で、［2］の結論部分（$n=k+1$ のときも成り立つ）を書き忘れると減点される。型を省略しないこと。
+\end{caution}
