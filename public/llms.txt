@@ -59,8 +59,8 @@
 - [オンライン塾なら黒田塾](https://kurodaschool.jp/online-tutoring/): オンライン塾の黒田塾。
 - [学習管理に強い黒田塾](https://kurodaschool.jp/study-coaching/): 学習管理なら黒田塾。
 - [中学受験のオンライン家庭教師](https://kurodaschool.jp/junior-high-exam/): 中学受験のオンライン家庭教師なら黒田塾。
-- [大学受験の個別指導なら黒田塾](https://kurodaschool.jp/university-exam/): 大学受験の個別指導なら黒田塾。
-- [料金](https://kurodaschool.jp/pricing/): 単発添削は1答案3,000円、スポット相談は60分12,000円、継続受講は月額24,000円から104,990円の5プラン（税込・月4セット）。
+- [大学受験に強い個別指導塾](https://kurodaschool.jp/university-exam/): 大学受験に強い黒田塾。
+- [料金](https://kurodaschool.jp/pricing/): 東大教育学部卒の代表が全回担当する黒田塾の料金。
 - [教材プランと価格](https://kurodaschool.jp/materials/): 黒田塾の科目別PDF教材プラン。
 - [指導事例](https://kurodaschool.jp/cases/): 黒田塾の匿名の指導事例です。
 
@@ -205,8 +205,8 @@
 
 - [講師紹介](https://kurodaschool.jp/about/): 黒田塾の講師・黒田清友の紹介。
 - [無料受験戦略診断](https://kurodaschool.jp/contact/): 黒田塾の45分無料受験戦略診断。
-- [不登校の学習支援なら黒田塾](https://kurodaschool.jp/futoko/): 不登校の小学生・中学生・高校生の勉強を、東大卒の代表がオンライン1対1で担当します。
-- [発達障害の学習支援なら黒田塾](https://kurodaschool.jp/hattatsu/): 発達障害やグレーゾーンと言われた子の勉強を、東大卒の代表がオンライン1対1で担当します。
+- [不登校の学習支援に強い黒田塾](https://kurodaschool.jp/futoko/): 不登校の小学生・中学生・高校生の勉強を、東大教育学部卒の代表がオンライン1対1で担当します。
+- [発達障害の学習支援なら黒田塾](https://kurodaschool.jp/hattatsu/): 発達障害やグレーゾーンと言われた子の勉強を、東大教育学部卒の代表がオンライン1対1で担当します。
 - [よくある質問](https://kurodaschool.jp/faq/): 黒田塾によく寄せられる質問に、東大教育学部卒の代表が回答します。
 
 ## 公開データ（機械可読な出題記録）
