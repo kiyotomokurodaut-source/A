@@ -1,0 +1,141 @@
+\chapter{出題傾向の分析}
+\section{試験の概要}
+早稲田大学の理工系3学部（基幹理工・創造理工・先進理工）の数学は120分で、大問5題の記述式である。数学III（微分・積分・極限）の比重が大きく、複素数平面・確率・整数からも出題される。1題24分の計算で、\textbf{計算量の多い問題を最後までやり切る力}が試される。
+\section{約半世紀の変遷（概観）}
+\begin{center}
+\begin{tabularx}{\linewidth}{lX}\toprule
+時期 & 出題の特徴\\\midrule
+1970〜80年代 & 理工学部として記述式の伝統。微積分の計算問題が中心。\\
+1990年代 & 確率・数列を組み合わせた問題が増加。\\
+2000年代 & 理工3学部への改組後も大問5題の記述式を維持。積分の計算量が多い。\\
+2010年代 & 複素数平面の再導入に伴い、図形と複素数の融合問題が登場。\\
+2020年代 & 微積分の重い計算に加え、確率漸化式や整数の論証も頻出。\\\bottomrule
+\end{tabularx}
+\end{center}
+\section{早稲田理工数学が測っている力}
+\begin{trend}{3つの柱}
+\begin{enumerate}
+  \item \textbf{積分計算の完遂力}：部分積分・置換積分を組み合わせた長い計算を誤りなく行う。
+  \item \textbf{漸化式の処理}：確率・数列の推移を漸化式で表し、一般項を求める。
+  \item \textbf{複素数と図形}：1 の $n$ 乗根・回転を使った図形の処理。
+\end{enumerate}
+\end{trend}
+\section{得点戦略}
+5題のうち3題完答＋2題の部分点で合格圏に入る。最初の10分で5題を見渡し、計算量の少ない問題から着手する。
+
+\chapter{体系講義}
+\input{core/math}
+\section{早稲田理工数学のための補講 --- 対数関数の積分}
+$\displaystyle\int\log x\,\diff x=x\log x-x+C$，$\displaystyle\int(\log x)^2\diff x=x(\log x)^2-2x\log x+2x+C$。後者は部分積分で $\log x$ の次数を一つずつ下げて得る。回転体の体積で頻繁に使う。
+
+\chapter{例題}
+\begin{reidai}{整数の剰余}
+どのような整数 $n$ に対しても、$n^2+1$ は3で割り切れないことを示せ。
+\end{reidai}
+\begin{kaito}
+（証明）整数 $n$ を3で割った余りで分類する。$n=3k$ のとき $n^2=9k^2$，$n=3k\pm1$ のとき $n^2=9k^2\pm6k+1$。よって $n^2$ を3で割った余りは0または1であり、$n^2+1$ を3で割った余りは1または2である。したがって $n^2+1$ は3で割り切れない。\hfill$\blacksquare$
+\end{kaito}
+\begin{kaisetsu}
+「すべての整数」についての命題は、剰余による場合分けで有限個のケースに帰着させる。
+\end{kaisetsu}
+
+\begin{reidai}{指数関数の不等式}
+すべての実数 $x$ について $\e^x\ge1+x$ が成り立つことを示せ。
+\end{reidai}
+\begin{kaito}
+（証明）$f(x)=\e^x-1-x$ とおくと $f'(x)=\e^x-1$。$x<0$ で $f'(x)<0$，$x>0$ で $f'(x)>0$ なので、$f(x)$ は $x=0$ で最小値 $f(0)=0$ をとる。よって $f(x)\ge0$。\hfill$\blacksquare$
+\end{kaito}
+\begin{kaisetsu}
+差の関数の最小値が0以上であることを示す、不等式証明の基本形。等号成立は $x=0$ のとき。
+\end{kaisetsu}
+
+\chapter{実戦演習}
+本章の3題を、合計75分で解くこと。
+\begin{enshu}{三角形の頂点を移動する点}{25分・20点}
+三角形 ABC の頂点上を動く点 P がある。P ははじめ A にあり、1秒ごとに、いま居る頂点以外の2頂点のいずれかに、それぞれ確率 $\frac12$ で移動する。$n$ 秒後に P が A にある確率を $p_n$ とする（$p_0=1$）。
+\begin{enumerate}[label=(\arabic*)]
+  \item $p_{n+1}$ を $p_n$ で表せ。
+  \item $p_n$ を $n$ の式で表せ。
+  \item $\displaystyle\lim_{n\to\infty}p_n$ を求め、その値の意味を述べよ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{対数関数の接線と回転体}{25分・20点}
+曲線 $C:\ y=\log x$ に原点から引いた接線を $\ell$ とする。
+\begin{enumerate}[label=(\arabic*)]
+  \item 接点の座標と $\ell$ の方程式を求めよ。
+  \item $C$，$\ell$，$x$ 軸で囲まれた部分の面積 $S$ を求めよ。
+  \item (2) の部分を $x$ 軸のまわりに1回転してできる立体の体積 $V$ を求めよ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{1 の5乗根}{25分・20点}
+$\omega=\cos\dfrac{2\pi}{5}+i\sin\dfrac{2\pi}{5}$ とする。
+\begin{enumerate}[label=(\arabic*)]
+  \item $1+\omega+\omega^2+\omega^3+\omega^4=0$ を示せ。
+  \item $\alpha=\omega+\omega^4$，$\beta=\omega^2+\omega^3$ とするとき、$\alpha+\beta$ と $\alpha\beta$ の値を求めよ。
+  \item $\cos\dfrac{2\pi}{5}$ の値を求めよ。
+  \item $(1-\omega)(1-\omega^2)(1-\omega^3)(1-\omega^4)$ の値を求めよ。
+\end{enumerate}
+\end{enshu}
+
+\chapter{詳細解説・採点基準}
+\section*{実戦演習1　三角形の頂点を移動する点}\addcontentsline{toc}{section}{実戦演習1　詳細解説}
+\begin{kaito}
+(1) $p_{n+1}=\dfrac12(1-p_n)$\quad (2) $p_n=\dfrac13+\dfrac23\left(-\dfrac12\right)^n$\quad (3) $\dfrac13$。十分長い時間がたつと、P は3頂点のいずれにも等しい確率で存在するようになる。
+\end{kaito}
+\begin{kaisetsu}
+(1) $n+1$ 秒後に A にあるのは、$n$ 秒後に A 以外（確率 $1-p_n$）にあり、次に A へ移る（確率 $\frac12$）場合に限る。
+(2) 特性方程式 $\alpha=\frac12(1-\alpha)$ より $\alpha=\frac13$。$p_{n+1}-\frac13=-\frac12\left(p_n-\frac13\right)$ で、$p_0-\frac13=\frac23$。
+(3) $\left|-\frac12\right|<1$ より $\left(-\frac12\right)^n\to0$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 推移の説明（A 以外から A へ） & 3\\
+(1) 正答 & 3\\
+(2) 等比数列への変形 & 4\\
+(2) 初項の確認と正答 & 3\\
+(3) 極限の正答と根拠 & 4\\
+(3) 意味の説明 & 3\\
+\end{saiten}
+
+\section*{実戦演習2　対数関数の接線と回転体}\addcontentsline{toc}{section}{実戦演習2　詳細解説}
+\begin{kaito}
+(1) 接点 $(\e,1)$，$\ell:\ y=\dfrac{x}{\e}$\quad (2) $S=\dfrac\e2-1$\quad (3) $V=\dfrac{2\pi}{3}(3-\e)$
+\end{kaito}
+\begin{kaisetsu}
+(1) 接点を $(t,\log t)$ とすると接線は $y=\frac1t(x-t)+\log t$。原点を通るので $0=-1+\log t$，$t=\e$。
+(2) 求める部分は、$\ell$ と $x$ 軸と直線 $x=\e$ で囲まれた三角形から、$C$ と $x$ 軸と $x=\e$ で囲まれた部分を除いたもの。$S=\frac12\cdot\e\cdot1-\displaystyle\int_1^{\e}\log x\,\diff x=\frac\e2-\bigl[x\log x-x\bigr]_1^{\e}=\frac\e2-1$。
+(3) 三角形の回転体（円錐）の体積 $\frac13\pi\cdot1^2\cdot\e$ から、$\pi\displaystyle\int_1^{\e}(\log x)^2\diff x=\pi\bigl[x(\log x)^2-2x\log x+2x\bigr]_1^{\e}=\pi(\e-2)$ を引く。$V=\frac{\pi\e}{3}-\pi(\e-2)=\frac{2\pi}{3}(3-\e)$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 接線の方程式の立式 & 2\\
+(1) 正答 & 2\\
+(2) 領域の把握（三角形から曲線下を除く） & 3\\
+(2) 積分計算と正答 & 3\\
+(3) 円錐から引く方針 & 3\\
+(3) $\displaystyle\int(\log x)^2\diff x$ の部分積分 & 4\\
+(3) 正答 & 3\\
+\end{saiten}
+
+\section*{実戦演習3　1 の5乗根}\addcontentsline{toc}{section}{実戦演習3　詳細解説}
+\begin{kaito}
+(1) 略（下の解説）\quad (2) $\alpha+\beta=-1$，$\alpha\beta=-1$\quad (3) $\dfrac{\sqrt5-1}{4}$\quad (4) 5
+\end{kaito}
+\begin{kaisetsu}
+(1) ド・モアブルの定理より $\omega^5=1$。$\omega^5-1=(\omega-1)(1+\omega+\omega^2+\omega^3+\omega^4)=0$ で、$\omega\ne1$ より示された。
+(2) $\alpha+\beta=-1$。$\alpha\beta=\omega^3+\omega^4+\omega^6+\omega^7=\omega^3+\omega^4+\omega+\omega^2=-1$。
+(3) $\alpha,\beta$ は $t^2+t-1=0$ の2解。$\omega^4=\overline{\omega}$ より $\alpha=2\cos\frac{2\pi}{5}>0$ なので $\alpha=\frac{-1+\sqrt5}{2}$。
+(4) $x^4+x^3+x^2+x+1=(x-\omega)(x-\omega^2)(x-\omega^3)(x-\omega^4)$ に $x=1$ を代入。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) $\omega^5=1$ と因数分解による証明 & 4\\
+(2) $\alpha+\beta$ & 2\\
+(2) $\alpha\beta$ の計算 & 3\\
+(3) 二次方程式の導出 & 2\\
+(3) $\alpha>0$ の判断と正答 & 4\\
+(4) 因数分解の利用 & 3\\
+(4) 正答 & 2\\
+\end{saiten}
+\begin{caution}
+(3) で二次方程式の2解のうちどちらが $\alpha$ かを判断せずに答える答案は、論証不十分として減点される。
+\end{caution}

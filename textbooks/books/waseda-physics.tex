@@ -1,0 +1,139 @@
+\chapter{出題傾向の分析}
+\section{試験の概要}
+早稲田大学理工系3学部の理科は、2科目を120分で解く。物理は大問3題程度で、解答群から選ぶ選択式と、導出過程や答えを書く記述式が併用される。1科目あたり約60分と時間が短く、\textbf{標準問題を高速で正確に処理する力}が最重要である。
+\section{約半世紀の変遷（概観）}
+\begin{center}
+\begin{tabularx}{\linewidth}{lX}\toprule
+時期 & 出題の特徴\\\midrule
+1970〜80年代 & 記述中心。力学・電磁気の典型問題が多い。\\
+1990年代 & 選択式（解答群）の導入が進み、問題数が増える。\\
+2000年代 & 理工3学部共通問題として定着。原子分野の出題も見られる。\\
+2010年代 & 選択式と記述式の併用。慣性力・回路・原子が頻出。\\
+2020年代 & 時間に対して分量が多い傾向が続き、処理速度で差がつく。\\\bottomrule
+\end{tabularx}
+\end{center}
+\section{早稲田物理が測っている力}
+\begin{trend}{3つの柱}
+\begin{enumerate}
+  \item \textbf{処理速度}：典型問題を考え込まずに立式できる。
+  \item \textbf{慣性力の運用}：加速する座標系での見かけの力を正しく扱う。
+  \item \textbf{原子分野}：ボーア模型・光電効果・原子核の計算。
+\end{enumerate}
+\end{trend}
+\section{得点戦略}
+1題20分。選択式は選択肢の次元・極限から消去法を使うと速い。記述は答えに至る主要な式を必ず書く。目標は7割。
+
+\chapter{体系講義}
+\input{core/physics}
+\section{早稲田物理のための補講 --- ボーアの水素原子模型}
+円運動 $m\dfrac{v^2}{r}=\dfrac{1}{4\pi\varepsilon_0}\dfrac{e^2}{r^2}$ と量子条件 $mvr=n\dfrac{h}{2\pi}$ から $r_n=\dfrac{\varepsilon_0h^2}{\pi me^2}n^2$，$E_n=-\dfrac{me^4}{8\varepsilon_0^2h^2}\cdot\dfrac{1}{n^2}$。遷移で放出される光は $h\nu=E_n-E_{n'}$。
+
+\chapter{例題}
+\begin{reidai}{空中での衝突}
+水平距離 $L$、高さ $H$ の位置にある小球 B を時刻0に静かに放し、同時に地面上の点から小球 A を B に向けて速さ $v_0$ で投げ上げた。A が地面に落ちる前に B に当たるための $v_0$ の条件を求めよ。
+\end{reidai}
+\begin{kaito}
+$v_0>\sqrt{\dfrac{g(L^2+H^2)}{2H}}$
+\end{kaito}
+\begin{kaisetsu}
+両球とも同じ重力加速度で落下するので、B から見た A は等速直線運動をし、必ず B に向かう。距離 $\sqrt{L^2+H^2}$ を進む時間 $t=\frac{\sqrt{L^2+H^2}}{v_0}$ の間に B が地面に達しない条件 $\frac12gt^2<H$ から求まる。
+\end{kaisetsu}
+
+\begin{reidai}{平行電流間の力}
+距離 $d$ 離れた平行な長い導線に、同じ向きに電流 $I_1, I_2$ が流れている。導線の長さ $l$ の部分が受ける力の大きさと向きを答えよ。真空の透磁率を $\mu_0$ とする。
+\end{reidai}
+\begin{kaito}
+大きさ $\dfrac{\mu_0I_1I_2l}{2\pi d}$，互いに引き合う向き
+\end{kaito}
+\begin{kaisetsu}
+導線1が導線2の位置につくる磁場 $\frac{\mu_0I_1}{2\pi d}$ から、力 $I_2Bl$。同じ向きの電流は引き合う。
+\end{kaisetsu}
+
+\chapter{実戦演習}
+本章の3題を、合計60分で解くこと。
+\begin{enshu}{加速する斜面台}{20分・20点}
+傾斜角 $\theta$ のなめらかな斜面をもつ台が、水平面上を水平方向に加速度 $a$ で運動している（加速度の向きは、斜面の低い側、すなわち斜面が面している側を向くとし、$a>0$ とする）。斜面上に質量 $m$ の小物体を置く。重力加速度を $g$ とする。
+\begin{enumerate}[label=(\arabic*)]
+  \item 台とともに動く観測者から見て、小物体にはたらく慣性力の向きと大きさを答えよ。
+  \item 小物体が台に対して静止するための $a$ を求めよ。
+  \item (2) のとき、小物体が斜面から受ける垂直抗力の大きさを求めよ。
+  \item $a$ が (2) の値より大きいとき、台から見た小物体の斜面に沿った加速度の大きさと向きを求めよ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{電池の内部抵抗と電流計}{20分・20点}
+起電力 $E$、内部抵抗 $r$ の電池に可変抵抗 $R$ をつなぐ。
+\begin{enumerate}[label=(\arabic*)]
+  \item 回路を流れる電流と、電池の端子電圧を求めよ。
+  \item 可変抵抗で消費される電力 $P$ を $R$ の関数として表し、$P$ が最大となる $R$ と、そのときの $P$ を求めよ。
+  \item (2) のとき、電池が供給する電力のうち可変抵抗で消費される割合を求めよ。
+  \item 内部抵抗 $r_\mathrm{A}$、最大目盛り $I_0$ の電流計で、最大 $nI_0$ までの電流を測りたい。電流計にどのような抵抗をどうつなげばよいか。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{ボーアの水素原子模型}{20分・20点}
+水素原子の電子（質量 $m$、電気量 $-e$）が、陽子のまわりを半径 $r$ の等速円運動をしているとする。真空の誘電率を $\varepsilon_0$、プランク定数を $h$ とする。
+\begin{enumerate}[label=(\arabic*)]
+  \item 円運動の式と量子条件 $mvr=\dfrac{nh}{2\pi}$ から、半径 $r_n$ を求めよ。
+  \item 電子の全エネルギー $E_n$（運動エネルギー＋位置エネルギー）を求めよ。
+  \item $n=3$ から $n=2$ への遷移で放出される光の波長 $\lambda$ を、$E_1$（$n=1$ のエネルギー，負の値）、$h$、光速 $c$ で表せ。
+  \item 量子条件 $2\pi r=n\lambda_e$（$\lambda_e$ は電子の物質波の波長）の物理的意味を簡潔に述べよ。
+\end{enumerate}
+\end{enshu}
+
+\chapter{詳細解説・採点基準}
+\section*{実戦演習1　加速する斜面台}\addcontentsline{toc}{section}{実戦演習1　詳細解説}
+\begin{kaito}
+(1) 水平で加速度と逆向き，大きさ $ma$\quad (2) $a=g\tan\theta$\quad (3) $\dfrac{mg}{\cos\theta}$\quad (4) $a\cos\theta-g\sin\theta$，斜面に沿って上向き
+\end{kaito}
+\begin{kaisetsu}
+台が斜面の低い側へ加速すると、慣性力は水平で逆向き（斜面の高い側）にはたらき、小物体を斜面に押し付けるとともに斜面に沿って上向きの成分をもつ。斜面方向：$ma\cos\theta-mg\sin\theta$（上向きを正）。これが0のとき $a=g\tan\theta$。垂直方向：$N=mg\cos\theta+ma\sin\theta=\frac{mg}{\cos\theta}$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 向きと大きさ & 4\\
+(2) 斜面方向の力のつり合い & 3\\
+(2) 正答 & 2\\
+(3) 垂直方向の立式 & 3\\
+(3) 正答 & 2\\
+(4) 大きさ & 4\\
+(4) 向き & 2\\
+\end{saiten}
+
+\section*{実戦演習2　電池の内部抵抗と電流計}\addcontentsline{toc}{section}{実戦演習2　詳細解説}
+\begin{kaito}
+(1) $I=\dfrac{E}{R+r}$，端子電圧 $\dfrac{ER}{R+r}$\quad (2) $P=\dfrac{E^2R}{(R+r)^2}$，$R=r$ のとき最大値 $\dfrac{E^2}{4r}$\quad (3) $\dfrac12$\\
+(4) 抵抗値 $\dfrac{r_\mathrm{A}}{n-1}$ の抵抗（分流器）を電流計に並列につなぐ。
+\end{kaito}
+\begin{kaisetsu}
+(2) $P=\dfrac{E^2}{R+2r+\frac{r^2}{R}}$ と変形し、相加平均・相乗平均の関係 $R+\frac{r^2}{R}\ge2r$（等号 $R=r$）を使う。
+(4) 電流計に $I_0$、分流器に $(n-1)I_0$ を流す。両者の電圧が等しいので $r_\mathrm{A}I_0=r_s(n-1)I_0$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 電流・端子電圧 & 4\\
+(2) $P$ の式 & 2\\
+(2) 最大となる条件の導出 & 4\\
+(2) 最大値 & 2\\
+(3) 正答 & 3\\
+(4) 並列につなぐこと & 2\\
+(4) 抵抗値 & 3\\
+\end{saiten}
+
+\section*{実戦演習3　ボーアの水素原子模型}\addcontentsline{toc}{section}{実戦演習3　詳細解説}
+\begin{kaito}
+(1) $r_n=\dfrac{\varepsilon_0h^2}{\pi me^2}n^2$\quad (2) $E_n=-\dfrac{me^4}{8\varepsilon_0^2h^2n^2}$\quad (3) $\lambda=-\dfrac{36hc}{5E_1}$\\
+(4) 電子の物質波が円軌道上で定常波をつくる（一周がちょうど波長の整数倍になる）条件である。
+\end{kaito}
+\begin{kaisetsu}
+(1) $m\frac{v^2}{r}=\frac{e^2}{4\pi\varepsilon_0r^2}$ と $v=\frac{nh}{2\pi mr}$ から $v$ を消去。
+(2) 運動エネルギー $\frac12mv^2=\frac{e^2}{8\pi\varepsilon_0r}$，位置エネルギー $-\frac{e^2}{4\pi\varepsilon_0r}$。和は $-\frac{e^2}{8\pi\varepsilon_0r_n}$。
+(3) $E_n=\frac{E_1}{n^2}$ より $E_3-E_2=E_1\left(\frac19-\frac14\right)=-\frac{5}{36}E_1$。$\frac{hc}{\lambda}=-\frac{5}{36}E_1$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 二式の連立 & 3\\
+(1) 正答 & 2\\
+(2) 運動エネルギーと位置エネルギーの和 & 3\\
+(2) 正答 & 2\\
+(3) エネルギー差の計算 & 3\\
+(3) 正答（符号を含む） & 3\\
+(4) 定常波の条件であることの説明 & 4\\
+\end{saiten}
