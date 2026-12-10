@@ -1,0 +1,207 @@
+\chapter{出題傾向の分析}
+\section{試験の概要}
+東京大学の理科（第2次学力試験・理科一類〜三類）は、物理・化学・生物・地学から2科目を選び、2科目合わせて150分で解く。物理は大問3題で、例年、力学・電磁気がそれぞれ1題ずつ、残る1題が熱力学か波動（年により原子を含む）という構成が基本になっている。解答用紙は問ごとの区切りが少ない大きな枠で、途中の考え方を書く余地が広く取られている。
+
+\section{約半世紀の変遷（概観）}
+\begin{center}
+\begin{tabularx}{\linewidth}{lX}\toprule
+時期 & 出題の特徴\\\midrule
+1970〜80年代 & 標準的な設定で、基本法則を正確に適用できるかを問う問題が中心。図示・グラフの描図を求める設問がすでに見られる。\\
+1990年代 & 誘導の長い大問が定着。前半の結果を後半で使う「連鎖型」の構成が主流になる。\\
+2000年代 & 教科書にない設定（未知の装置・現象）を、誘導に沿ってモデル化させる問題が増加。\\
+2010年代 & 近似（$|x|\ll1$ での一次近似）、グラフの読み取り、定性的な説明を組み合わせた総合問題が増える。\\
+2020年代 & 設定の新しさは維持しつつ、各小問の要求は基本原理に忠実。計算量よりも「状況の把握」で差がつく。\\\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{東大物理が測っている力}
+\begin{trend}{3つの柱}
+\begin{enumerate}
+  \item \textbf{モデル化の力}：初めて見る装置を、質点・ばね・コンデンサーなど既知の要素に置き換える。
+  \item \textbf{保存則の運用力}：運動量・エネルギー・電気量の保存を、どの系・どの区間で使えるかを判断する。
+  \item \textbf{近似と定性判断}：一次近似を使って式を簡単にし、結果の物理的な意味をことばで説明する。
+\end{enumerate}
+\end{trend}
+
+\section{得点戦略}
+合格者の多くは、物理で6割〜7割程度を確保している。3題すべてを完答する必要はない。各大問の前半（設問(1)〜(3)程度）を確実に取り、後半は「方針が立つものだけ」書く。2科目150分なので、物理に使える時間は75分前後である。1題25分を上限にし、詰まったら次の大問に移る。
+
+\chapter{体系講義}
+\input{core/physics}
+\section{東大物理のための補講 --- 一次近似}
+$|x|\ll1$ のとき $(1+x)^n\simeq1+nx$、$\sin x\simeq x$、$\cos x\simeq 1-\frac{x^2}{2}$、$\e^x\simeq1+x$。東大では「$\varepsilon$ の1次まで求めよ」という指示が頻繁に出る。2次以上の項を捨てる位置を誤ると、答えの形が変わってしまう。\textbf{近似は最後に一度だけ}行うのが原則である。
+
+\chapter{例題}
+\begin{reidai}{動く台の上の小物体（運動量保存とエネルギー保存）}
+なめらかな水平面上に、質量 $M$ の台が置かれている。台の上面は半径 $R$ の四分円の曲面になっていて、最下点で水平面と滑らかにつながる。質量 $m$ の小物体を曲面の最上点（台に対して静止）から静かに放した。摩擦はなく、重力加速度の大きさを $g$ とする。
+\begin{enumerate}[label=(\arabic*)]
+  \item 小物体が曲面の最下点に達したときの、小物体の速さ $v$ と台の速さ $V$ を求めよ。
+  \item この間に台が移動した距離を求めよ。
+\end{enumerate}
+\end{reidai}
+\begin{kaito}
+(1) $v=\sqrt{\dfrac{2MgR}{M+m}}$,\quad $V=\dfrac{m}{M}\sqrt{\dfrac{2MgR}{M+m}}$\qquad
+(2) $\dfrac{mR}{M+m}$
+\end{kaito}
+\begin{kaisetsu}
+(1) 水平方向には（小物体＋台）に外力が働かないので、水平方向の運動量が保存される。最下点では小物体の速度は水平なので $mv-MV=0$。垂直抗力は互いに仕事をし合うが、系全体では力学的エネルギーが保存される：$mgR=\frac12mv^2+\frac12MV^2$。二式から $v,V$ が求まる。
+
+(2) 水平方向の運動量が常に0なので、重心の水平位置は動かない。小物体の台に対する水平変位は $R$ だから、台の変位を $X$ とすると、小物体の水平面に対する変位は $R-X$ で、$m(R-X)=MX$。よって $X=\dfrac{mR}{M+m}$。
+\end{kaisetsu}
+\begin{point}
+  台の移動距離は、運動量保存を\textbf{時間積分}した「重心不動」から一行で出る。速度の式を積分しようとしないこと。
+\end{point}
+
+\begin{reidai}{一定の力で引かれる導体棒（電磁誘導）}
+間隔 $l$ の平行な導体レールが水平に置かれ、一端が抵抗値 $R$ の抵抗でつながれている。鉛直上向きに磁束密度 $B$ の一様な磁場がある。質量 $m$ の導体棒をレールに垂直に置き、時刻 $t=0$ から一定の力 $F$ でレールに沿って引いた。棒とレールの摩擦、抵抗以外の電気抵抗、回路の自己インダクタンスは無視する。
+\begin{enumerate}[label=(\arabic*)]
+  \item 棒の速さが $v$ のときの加速度を求めよ。
+  \item 十分時間がたった後の棒の速さ $v_\infty$ を求め、このとき力 $F$ の仕事率と抵抗の消費電力が等しいことを確かめよ。
+  \item 速さ $v$ を時刻 $t$ の関数として求めよ。
+\end{enumerate}
+\end{reidai}
+\begin{kaito}
+(1) $a=\dfrac{F}{m}-\dfrac{B^2l^2}{mR}v$\qquad (2) $v_\infty=\dfrac{FR}{B^2l^2}$\qquad (3) $v=\dfrac{FR}{B^2l^2}\left(1-\e^{-\frac{B^2l^2}{mR}t}\right)$
+\end{kaito}
+\begin{kaisetsu}
+(1) 誘導起電力 $vBl$、電流 $I=\dfrac{vBl}{R}$、棒が受ける力は $IBl=\dfrac{B^2l^2v}{R}$ で運動を妨げる向き。$ma=F-\dfrac{B^2l^2}{R}v$。
+
+(2) $a=0$ として $v_\infty$ を得る。仕事率 $Fv_\infty=\dfrac{F^2R}{B^2l^2}$、消費電力 $I^2R=\left(\dfrac{v_\infty Bl}{R}\right)^2R=\dfrac{F^2R}{B^2l^2}$ で一致する。
+
+(3) $\tau=\dfrac{mR}{B^2l^2}$ とおくと $\dfrac{\diff v}{\diff t}=-\dfrac{1}{\tau}(v-v_\infty)$。$v(0)=0$ のもとで解いて答えを得る。
+\end{kaisetsu}
+
+\chapter{実戦演習}
+本章の3題を、合計75分で解くこと（1題25分が目安）。
+\begin{enshu}{ばねでつながれた2物体}{25分・20点}
+なめらかな水平面上に、質量 $m$ の物体 A, B が自然長のばね（ばね定数 $k$）でつながれて静止している。時刻 $t=0$ に A だけに、B に向かう向きの速さ $v_0$ を与えた。A から B へ向かう向きを正とする。
+\begin{enumerate}[label=(\arabic*)]
+  \item A, B の重心の速度を求めよ。
+  \item ばねの縮みの最大値 $d$ を求めよ。
+  \item ばねが初めて自然長に戻るまでの時間 $T_1$ を求めよ。
+  \item 時刻 $t\ (0\le t\le T_1)$ における A, B の速度 $v_\mathrm{A},\,v_\mathrm{B}$ を求めよ。
+  \item 時刻 $0$ から $T_1$ までの間に B が移動した距離を求めよ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{抵抗を通したコンデンサーの接続}{25分・20点}
+電気容量 $C$ のコンデンサー $\mathrm{C_1}$ を起電力 $V$ の電池で充電し、電池を外した。次に、電荷をもたない電気容量 $2C$ のコンデンサー $\mathrm{C_2}$ と抵抗値 $R$ の抵抗を、$\mathrm{C_1}$ と直列に一つの閉回路となるようにつないだ（スイッチ S を閉じた時刻を $t=0$ とする）。
+\begin{enumerate}[label=(\arabic*)]
+  \item S を閉じた直後に抵抗を流れる電流の大きさを求めよ。
+  \item 十分時間がたった後の $\mathrm{C_1}$ の極板間の電圧を求めよ。
+  \item S を閉じてから十分時間がたつまでに、抵抗で発生したジュール熱を求めよ。
+  \item 電流が時間とともに減衰するときの時定数を求めよ。また、(3) の熱は抵抗値 $R$ によらないことを、ことばで説明せよ。
+\end{enumerate}
+\end{enshu}
+
+\begin{enshu}{単原子理想気体の熱サイクル}{25分・20点}
+$n$ モルの単原子分子理想気体を、図の状態 A$(p_0,V_0)$ $\to$ B$(2p_0,V_0)$ $\to$ C$(2p_0,2V_0)$ $\to$ D$(p_0,2V_0)$ $\to$ A の順に、各辺に沿ってゆっくり変化させる。状態 A の温度を $T_0$ とする。
+\begin{center}
+\begin{tikzpicture}[scale=1.1,>=Stealth]
+\draw[->] (0,0)--(3.6,0) node[right]{$V$};
+\draw[->] (0,0)--(0,2.8) node[above]{$p$};
+\draw[thick,->] (1,1)--(1,2); \draw[thick,->] (1,2)--(2.6,2); \draw[thick,->] (2.6,2)--(2.6,1); \draw[thick,->] (2.6,1)--(1,1);
+\node[below left] at (1,1){A}; \node[above left] at (1,2){B}; \node[above right] at (2.6,2){C}; \node[below right] at (2.6,1){D};
+\draw[dashed] (1,0) node[below]{$V_0$}--(1,1); \draw[dashed] (2.6,0) node[below]{$2V_0$}--(2.6,1);
+\draw[dashed] (0,1) node[left]{$p_0$}--(1,1); \draw[dashed] (0,2) node[left]{$2p_0$}--(1,2);
+\end{tikzpicture}
+\end{center}
+\begin{enumerate}[label=(\arabic*)]
+  \item 状態 C の温度を $T_0$ を用いて表せ。
+  \item 1サイクルで気体が外部にする正味の仕事 $W$ を求めよ。
+  \item 1サイクルで気体が吸収する熱量の総和 $Q_{\text{in}}$ と、熱効率 $e$ を求めよ。
+  \item このサイクルの最高温度と最低温度の間で働くカルノーサイクルの効率 $e_{\text{C}}$ と $e$ を比べ、$e<e_{\text{C}}$ となる理由を簡潔に説明せよ。
+  \item 状態 C における分子の二乗平均速度は、状態 A の何倍か。
+\end{enumerate}
+\end{enshu}
+
+\chapter{詳細解説・採点基準}
+\section*{実戦演習1　ばねでつながれた2物体}\addcontentsline{toc}{section}{実戦演習1　詳細解説}
+\begin{kaito}
+(1) $\dfrac{v_0}{2}$\quad (2) $d=v_0\sqrt{\dfrac{m}{2k}}$\quad (3) $T_1=\pi\sqrt{\dfrac{m}{2k}}$\quad
+(4) $v_\mathrm{A}=\dfrac{v_0}{2}(1+\cos\omega t),\ v_\mathrm{B}=\dfrac{v_0}{2}(1-\cos\omega t)$（$\omega=\sqrt{2k/m}$）\quad (5) $\dfrac{\pi v_0}{2}\sqrt{\dfrac{m}{2k}}$
+\end{kaito}
+\begin{kaisetsu}
+(1) 水平方向の外力はないので重心速度は一定で $\dfrac{mv_0+0}{2m}=\dfrac{v_0}{2}$。
+
+(2) 最大に縮んだ瞬間、A と B の速度は等しく、ともに重心速度 $\frac{v_0}{2}$ である。エネルギー保存より $\frac12mv_0^2=\frac12(2m)\left(\frac{v_0}{2}\right)^2+\frac12kd^2$。よって $kd^2=\frac12mv_0^2$、$d=v_0\sqrt{\dfrac{m}{2k}}$。
+
+(3) 重心から見ると、A と B はそれぞれ重心に固定された長さ半分のばね（ばね定数 $2k$）につながれて単振動する。A の運動方程式（重心系）は $m\ddot{x}=-2kx$ で $\omega=\sqrt{2k/m}$。自然長に戻るまでは半周期なので $T_1=\dfrac{\pi}{\omega}=\pi\sqrt{\dfrac{m}{2k}}$。
+
+(4) 重心系での A の速度は初め $+\frac{v_0}{2}$ で、単振動するから $\frac{v_0}{2}\cos\omega t$。これに重心速度を足して $v_\mathrm{A}$。B は重心系で常に A と逆向き・同じ大きさの速度をもつ。
+
+(5) $\displaystyle\int_0^{T_1}v_\mathrm{B}\,\diff t=\frac{v_0}{2}\left[t-\frac{\sin\omega t}{\omega}\right]_0^{\pi/\omega}=\frac{\pi v_0}{2\omega}$。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 運動量保存（外力がないこと）に言及して重心速度を得る & 2\\
+(2) 最大縮みで速度が等しいことを明示 & 2\\
+(2) エネルギー保存の式を立て $d$ を得る & 2\\
+(3) 重心系で単振動とみなし、$\omega=\sqrt{2k/m}$ を導く（換算質量 $m/2$ とばね定数 $k$ による説明も可） & 3\\
+(3) 半周期であることを示して $T_1$ を得る & 1\\
+(4) $v_\mathrm{A}$ を正しく得る & 3\\
+(4) $v_\mathrm{B}$ を正しく得る（$v_\mathrm{A}+v_\mathrm{B}=v_0$ の確認を含む） & 2\\
+(5) 速度の時間積分として立式 & 3\\
+(5) 正答 & 2\\
+\end{saiten}
+\begin{caution}
+\begin{itemize}
+  \item (3) で $\omega=\sqrt{k/m}$ とする誤り。B も動いているので、A に対するばねの「実効的な固さ」は $k$ ではない。
+  \item (5) で「平均速度 $\times$ 時間」と考え $\frac{v_0}{2}T_1$ とするのは、たまたま一致するが根拠の記述がなければ減点対象になる。
+\end{itemize}
+\end{caution}
+
+\section*{実戦演習2　抵抗を通したコンデンサーの接続}\addcontentsline{toc}{section}{実戦演習2　詳細解説}
+\begin{kaito}
+(1) $\dfrac{V}{R}$\quad (2) $\dfrac{V}{3}$\quad (3) $\dfrac13CV^2$\quad (4) $\dfrac23RC$
+\end{kaito}
+\begin{kaisetsu}
+(1) 直後は $\mathrm{C_2}$ の電荷が0なので電圧も0。回路の電位差は $\mathrm{C_1}$ の $V$ だけが抵抗にかかる。
+
+(2) 十分時間がたつと電流が0になり、両コンデンサーの電圧が等しくなる。$\mathrm{C_1}$ と $\mathrm{C_2}$ の向かい合う極板からなる孤立部分の電気量保存より、$CV=CV'+2CV'$。よって $V'=\dfrac{V}{3}$。
+
+(3) 静電エネルギーの減少がジュール熱になる：$\frac12CV^2-\frac12(3C)\left(\frac V3\right)^2=\frac12CV^2-\frac16CV^2=\frac13CV^2$。
+
+(4) $\mathrm{C_1}$ の電荷を $q_1$、$\mathrm{C_2}$ の電荷を $q_2=CV-q_1$ とし、電流 $I=-\dfrac{\diff q_1}{\diff t}$ とすると $\dfrac{q_1}{C}-\dfrac{q_2}{2C}=RI$。これは直列合成容量 $C'=\dfrac{C\cdot2C}{3C}=\dfrac23C$ の放電と同じ形の式になり、時定数は $RC'=\dfrac23RC$。$R$ を大きくすると電流は小さくなるが流れる時間が長くなり、発熱の総量はエネルギー保存で決まる始状態と終状態の差に等しいので $R$ によらない。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 直後に $\mathrm{C_2}$ の電圧が0であることを根拠に正答 & 3\\
+(2) 電気量保存の式を立てる（孤立部分の指摘を含む） & 3\\
+(2) 正答 & 2\\
+(3) 静電エネルギーの差としてジュール熱を求める方針 & 3\\
+(3) 正答 & 2\\
+(4) 回路方程式を立てる & 3\\
+(4) 時定数 $\frac23RC$ & 2\\
+(4) $R$ によらない理由（エネルギー保存・始状態と終状態で決まる）を説明 & 2\\
+\end{saiten}
+
+\section*{実戦演習3　単原子理想気体の熱サイクル}\addcontentsline{toc}{section}{実戦演習3　詳細解説}
+\begin{kaito}
+(1) $4T_0$\quad (2) $W=p_0V_0$\quad (3) $Q_{\text{in}}=\dfrac{13}{2}p_0V_0,\ e=\dfrac{2}{13}$\quad (4) $e_\text{C}=\dfrac34$\quad (5) 2倍
+\end{kaito}
+\begin{kaisetsu}
+(1) $pV\propto T$ より $T_\mathrm{C}=\dfrac{2p_0\cdot2V_0}{p_0V_0}T_0=4T_0$。
+
+(2) 正味の仕事は $p$-$V$ 図で囲まれた面積 $(2p_0-p_0)(2V_0-V_0)=p_0V_0$。
+
+(3) 熱を吸収するのは温度が上がる A$\to$B（定積）と B$\to$C（定圧）である。
+A$\to$B：$Q=\frac32\Delta(pV)=\frac32(2p_0V_0-p_0V_0)=\frac32p_0V_0$。
+B$\to$C：$Q=\frac52\Delta(pV)=\frac52(4p_0V_0-2p_0V_0)=5p_0V_0$。
+合計 $\frac{13}{2}p_0V_0$、$e=\dfrac{p_0V_0}{\frac{13}{2}p_0V_0}=\dfrac{2}{13}$。
+
+(4) 最高温度 $4T_0$（C）、最低温度 $T_0$（A）なので $e_\text{C}=1-\frac14=\frac34$。実際のサイクルでは、熱の出入りが最高・最低温度だけで行われず、途中の温度で吸熱・放熱する。高温熱源からより低い温度で熱を受け取るぶん、効率は下がる。
+
+(5) 二乗平均速度は $\sqrt{3RT/M}$ で $\sqrt T$ に比例するから $\sqrt{4}=2$ 倍。
+\end{kaisetsu}
+\begin{saiten}{20}
+(1) 状態方程式から正答 & 2\\
+(2) 面積（または各過程の仕事の和）として正答 & 3\\
+(3) 吸熱過程が A$\to$B, B$\to$C であることの判断 & 3\\
+(3) 各過程の熱量（$C_V=\frac32R,\ C_p=\frac52R$ の使用） & 4\\
+(3) 熱効率の正答 & 2\\
+(4) $e_\text{C}$ の正答 & 2\\
+(4) 理由の説明（途中の温度で熱の出入りがある） & 2\\
+(5) 正答（$\sqrt T$ 比例の根拠を含む） & 2\\
+\end{saiten}
+\begin{caution}
+熱効率の分母に「吸収した熱 $-$ 放出した熱」を入れる誤りが多い。分母は\textbf{吸収した熱の総和}である。
+\end{caution}

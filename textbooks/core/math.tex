@@ -1,0 +1,42 @@
+% 体系講義：数学（理系・全大学共通コア）
+\section{答案の原則 --- 論理の飛躍をなくす}
+記述式の数学では、正しい答えよりも\textbf{正しい論証}に点が与えられる。
+\begin{enumerate}
+  \item 文字の定義域・条件を最初に書く（$x>0$、$n$ は自然数 など）。
+  \item 同値変形か、必要条件にすぎないかを意識する。必要条件で絞ったら十分性を確認する。
+  \item 場合分けは「漏れなく・重複なく」。境界の値をどちらに入れたか明記する。
+\end{enumerate}
+
+\section{整数}
+\begin{itemize}
+  \item 約数・倍数：素因数分解、互いに素の利用（$a\mid bc$ かつ $\gcd(a,b)=1$ なら $a\mid c$）。
+  \item 剰余：$n$ を $m$ で割った余りで分類する。平方数を 3, 4, 8 で割った余りは頻出。
+  \item 不定方程式：積の形 $(\ )(\ )=$ 整数 に変形、または大小関係で範囲を絞る。
+\end{itemize}
+\begin{point}
+  「すべての自然数 $n$ について」が付いたら数学的帰納法を、「存在しないことを示せ」と言われたら背理法を最初に検討する。
+\end{point}
+
+\section{微分・積分}
+\subsection*{関数の増減と不等式}
+不等式 $f(x)\ge g(x)$ の証明は $h(x)=f(x)-g(x)$ の最小値が0以上であることを示す。$h'(x)$ の符号が分かりにくいときは $h''(x)$ まで調べる。
+\subsection*{定積分と面積・体積}
+回転体の体積 $V=\pi\displaystyle\int_a^b \{f(x)\}^2\,\diff x$。$y$ 軸まわりは $V=2\pi\displaystyle\int_a^b x\,f(x)\,\diff x$（バームクーヘン積分；答案では導出の一言を添える）。
+\subsection*{極限}
+はさみうちの原理、区分求積法 $\displaystyle\lim_{n\to\infty}\frac1n\sum_{k=1}^{n}f\!\left(\frac kn\right)=\int_0^1 f(x)\,\diff x$、$\displaystyle\lim_{x\to0}\frac{\sin x}{x}=1$、$\displaystyle\lim_{n\to\infty}\Bigl(1+\frac1n\Bigr)^n=\e$。
+
+\section{複素数平面}
+$z=r(\cos\theta+i\sin\theta)$ の積は「長さを掛けて偏角を足す」。点 $\alpha$ を中心に $\theta$ 回転：$w-\alpha=(\cos\theta+i\sin\theta)(z-\alpha)$。$|z-\alpha|=|z-\beta|$ は垂直二等分線、$\left|\dfrac{z-\alpha}{z-\beta}\right|=k\ (k\ne1)$ はアポロニウスの円。
+
+\section{確率}
+\begin{itemize}
+  \item 根元事象が同様に確からしいように設定する（区別できないものも区別して数える）。
+  \item 漸化式型：$n$ 回目の状態から $n+1$ 回目の状態への推移を図にして $p_{n+1}=ap_n+b$ を立てる。
+  \item 期待値の線形性 $E[X+Y]=E[X]+E[Y]$ は独立でなくても成り立つ。
+\end{itemize}
+
+\section{ベクトル・空間図形}
+空間の点が平面 $ABC$ 上にある条件：$\overrightarrow{OP}=s\overrightarrow{OA}+t\overrightarrow{OB}+u\overrightarrow{OC}$ かつ $s+t+u=1$。直線と平面の垂直は、平面内の一次独立な2ベクトルとの内積が0。
+
+\section{数列と漸化式}
+$a_{n+1}=pa_n+q$ は特性方程式 $\alpha=p\alpha+q$ の解を引いて等比数列に帰着する。$a_{n+2}=pa_{n+1}+qa_n$ は $x^2=px+q$ の2解 $\alpha,\beta$ を使い $a_{n+2}-\alpha a_{n+1}=\beta(a_{n+1}-\alpha a_n)$。
