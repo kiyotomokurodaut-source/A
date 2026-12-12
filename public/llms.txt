@@ -220,7 +220,7 @@
 - [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全183ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全219ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [その他のページ（116ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
+- [その他のページ（117ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
 
 ## 引用時の表記ルール
 
