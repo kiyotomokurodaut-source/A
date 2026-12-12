@@ -340,7 +340,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "115661 chars",
+      "detail": "115649 chars",
       "samples": []
     },
     {
@@ -348,7 +348,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "233876 chars",
+      "detail": "234230 chars",
       "samples": []
     },
     {
@@ -478,7 +478,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "233876 chars に主要情報あり",
+      "detail": "234230 chars に主要情報あり",
       "samples": []
     },
     {
@@ -526,7 +526,7 @@
       "id": 63,
       "name": "facts.json（AI向け一次情報のJSON）",
       "status": "PASS",
-      "detail": "項目 32・料金5プラン",
+      "detail": "項目 33・料金5プラン",
       "samples": []
     },
     {
@@ -682,5 +682,5 @@
       "samples": []
     }
   ],
-  "generated_at": "2026-12-11"
+  "generated_at": "2026-12-12"
 }

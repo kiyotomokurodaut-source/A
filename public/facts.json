@@ -133,6 +133,46 @@
     "admissions": "東京大学、慶應義塾大学、医学部、難関中学、外国語大学など多数",
     "note": "合格を保証するものではない。"
   },
+  "daigakuGun": {
+    "kyutei": {
+      "name": "旧帝大（旧七帝大）",
+      "universities": [
+        {
+          "name": "北海道大学",
+          "prefecture": "北海道"
+        },
+        {
+          "name": "東北大学",
+          "prefecture": "宮城県"
+        },
+        {
+          "name": "東京大学",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "名古屋大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "name": "京都大学",
+          "prefecture": "京都府"
+        },
+        {
+          "name": "大阪大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "name": "九州大学",
+          "prefecture": "福岡県"
+        }
+      ],
+      "common": "7大学はいずれも国立大学で、一般選抜は共通テストと大学別の二次試験の両方で決まる。",
+      "differs": "共通テストと二次試験の配点比率、二段階選抜（足切り）の有無、二次試験の出題形式は大学（学部）ごとに異なる。",
+      "checkWith": "志望大学が公表する募集要項と入試情報ページ。",
+      "source": "https://kurodaschool.jp/specialty/kyutei/",
+      "definition": "https://kurodaschool.jp/study-guides/kyutei-towa/"
+    }
+  },
   "qa": [
     {
       "question": "黒田塾はどんな塾ですか？",

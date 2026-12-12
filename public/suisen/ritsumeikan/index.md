@@ -129,6 +129,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 合格を保証するものではありません。このページが示すのは、方式を選び、書類と試験の準備をどの順番で進めるかです。出願資格（学習成績の状況・外国語検定の基準など）は学科ごとに異なるため、要項の「出願資格・要件」で確認してください。
 
+立命館大学の推薦・総合型対策を始める前に、使う機材（パソコン・タブレット・スマホ）と月額に含まれない費用は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確かめられます。
+
 このページとあわせて読みたい： [大学別の推薦・総合型対策（ハブ）](https://kurodaschool.jp/suisen/)・ [立命館大学の英語対策](https://kurodaschool.jp/school/ritsumeikan-eigo/)・ [同志社大学の推薦・総合型対策](https://kurodaschool.jp/suisen/doshisha/)。
 
 ## 方式名が分かると、書類の様式も決まる

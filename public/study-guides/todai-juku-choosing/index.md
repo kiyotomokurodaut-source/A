@@ -65,6 +65,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [東大受験の指導内容を見る](https://kurodaschool.jp/todai-juku/) [無料戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=todai&src=todai-juku-choosing#consultation-form)
 
+塾を選ぶ基準を整理したあと、実際に答案と計画を誰が見るかを確かめる段階は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)にまとめています。
+
 ## 体験授業のあとに、答案で確認する
 
 「分かりやすかった」という感想と、「自分で再現できた」という確認を分けます。授業で解いた問題について、解説を見ずに最初の一手とその理由を書いてください。できなかった場合、どの前提が不足しているのか、次に何を練習するのかまで説明してもらえるかを確認します。

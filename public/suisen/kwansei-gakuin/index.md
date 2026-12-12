@@ -132,6 +132,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 合格を保証するものではありません。このページが示すのは、方式を選び、書類と試験の準備をどの順番で進めるかです。出願資格（学習成績の状況・外国語検定の基準など）は学科ごとに異なるため、要項の「出願資格・要件」で確認してください。
 
+関西学院大学の推薦・総合型対策の答案添削と週の計画をオンラインで頼む場合、対応科目・進め方・月額の内訳は [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)にまとめています。
+
 このページとあわせて読みたい： [大学別の推薦・総合型対策（ハブ）](https://kurodaschool.jp/suisen/)・ [関西学院大学の専門対策（一般入試）](https://kurodaschool.jp/specialty/kwansei-gakuin/)・ [関西学院大学の英語対策](https://kurodaschool.jp/school/kwansei-gakuin-eigo/)・ [立命館大学の推薦・総合型対策](https://kurodaschool.jp/suisen/ritsumeikan/)・ [関西大学の推薦・総合型対策](https://kurodaschool.jp/suisen/kansai/)・ [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)。
 
 ## 探究の記録は、書類の材料になる

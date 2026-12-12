@@ -582,6 +582,28 @@ TRACK_RECORD = {
     "admissions": "東京大学、慶應義塾大学、医学部、難関中学、外国語大学など多数",
     "note": "合格を保証するものではない。",
 }
+# 大学群の定義（第71弾）。「旧帝大」は検索されるが、AI検索でも人が読むときも
+# 「どの7大学か」が最初に要る。大学名と所在地は /specialty/kyutei/ の表と同じ値だけを使い、
+# 配点・選抜方法のような年度で変わる数値は持たない（募集要項が正本）。
+DAIGAKU_GUN = {
+    "kyutei": {
+        "name": "旧帝大（旧七帝大）",
+        "universities": [
+            {"name": "北海道大学", "prefecture": "北海道"},
+            {"name": "東北大学", "prefecture": "宮城県"},
+            {"name": "東京大学", "prefecture": "東京都"},
+            {"name": "名古屋大学", "prefecture": "愛知県"},
+            {"name": "京都大学", "prefecture": "京都府"},
+            {"name": "大阪大学", "prefecture": "大阪府"},
+            {"name": "九州大学", "prefecture": "福岡県"},
+        ],
+        "common": "7大学はいずれも国立大学で、一般選抜は共通テストと大学別の二次試験の両方で決まる。",
+        "differs": "共通テストと二次試験の配点比率、二段階選抜（足切り）の有無、二次試験の出題形式は大学（学部）ごとに異なる。",
+        "checkWith": "志望大学が公表する募集要項と入試情報ページ。",
+        "source": f"{SITE}/specialty/kyutei/",
+        "definition": f"{SITE}/study-guides/kyutei-towa/",
+    },
+}
 # 同名・類似名の塾・法人との識別文（r29）。tools/site_entity_r24.py の
 # NAMING_NOTE と同じ文面を保つ（build.py の検査で主要語の欠落を検出する）。
 NAMING_NOTE = (
@@ -3805,6 +3827,7 @@ def facts_payload(pages: list[Page]) -> dict:
             "source": f"{SITE}/pricing/",
         },
         "trackRecord": TRACK_RECORD,
+        "daigakuGun": DAIGAKU_GUN,
         "qa": facts_qa(),
         "suisenFacts": {
             "note": (
@@ -4567,6 +4590,23 @@ def kyotsu_llms_lines() -> list[str]:
     return out
 
 
+def daigaku_gun_llms_lines() -> list[str]:
+    """llms-full.txt の「大学群の定義」節。facts.json の daigakuGun と同源。"""
+    d = DAIGAKU_GUN["kyutei"]
+    out = [f"## {d['name']}とは（{len(d['universities'])}大学）", ""]
+    for u in d["universities"]:
+        out.append(f"- {u['name']}（{u['prefecture']}）")
+    out += [
+        "",
+        f"- 共通点: {d['common']}",
+        f"- 大学ごとに違う点: {d['differs']}",
+        f"- 確認先: {d['checkWith']}",
+        f"- 出典: {d['source']}／定義と目指し方: {d['definition']}",
+        "",
+    ]
+    return out
+
+
 def write_llms_full(pages: list[Page]) -> str:
     """llms-full.txt: one request that carries every quotable fact.
 
@@ -4974,6 +5014,7 @@ def write_llms_full(pages: list[Page]) -> str:
 
     out += dataset_llms_lines(dataset_summary())
     out += kyotsu_llms_lines()
+    out += daigaku_gun_llms_lines()
     for heading, lead, paths in CLUSTER_SECTIONS:
         out += [f"## {heading}", "", lead, ""]
         for path in paths:
