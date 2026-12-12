@@ -582,9 +582,11 @@ TRACK_RECORD = {
     "admissions": "東京大学、慶應義塾大学、医学部、難関中学、外国語大学など多数",
     "note": "合格を保証するものではない。",
 }
-# 大学群の定義（第71弾）。「旧帝大」は検索されるが、AI検索でも人が読むときも
-# 「どの7大学か」が最初に要る。大学名と所在地は /specialty/kyutei/ の表と同じ値だけを使い、
-# 配点・選抜方法のような年度で変わる数値は持たない（募集要項が正本）。
+# 大学群の定義（第71弾で旧帝大、第72弾で早慶・MARCH・関関同立ほかを追加）。
+# 「MARCHとは」のように大学群名で検索・質問されても、AI検索でも人が読むときも
+# 「どの大学か」「どこが共通で、何が大学ごとに違うか」が最初に要る。
+# 値は既存ページの記載だけを使い、配点・日程・偏差値のような年度で変わる数値は持たない
+# （募集要項が正本）。所在地は /specialty/kyutei/ で裏が取れている旧帝大だけに置く。
 DAIGAKU_GUN = {
     "kyutei": {
         "name": "旧帝大（旧七帝大）",
@@ -602,6 +604,147 @@ DAIGAKU_GUN = {
         "checkWith": "志望大学が公表する募集要項と入試情報ページ。",
         "source": f"{SITE}/specialty/kyutei/",
         "definition": f"{SITE}/study-guides/kyutei-towa/",
+    },
+    # 第72弾: 早慶。/specialty/sokei-juku/ の「早稲田と慶應は、対策の組み立てが違う」表が正本。
+    "sokei": {
+        "name": "早慶（早稲田大学・慶應義塾大学）",
+        "universities": [
+            {"name": "早稲田大学"},
+            {"name": "慶應義塾大学"},
+        ],
+        "common": "2大学とも私立で、英語がほぼ全学部の中心科目になる。",
+        "differs": (
+            "早稲田は学部別の3科目型が中心で、学部ごとに独自問題を出し、共通テスト利用方式を置く学部がある。"
+            "慶應は学部独自試験が中心で、国語の代わりに小論文を課す学部が多い。英語の形式も学部ごとに異なる。"
+        ),
+        "checkWith": "志望学部の募集要項（方式・科目・配点・共通テスト利用の有無）。",
+        "source": f"{SITE}/specialty/sokei-juku/",
+    },
+    # 第72弾: MARCH。/specialty/march/ の5大学の傾向表（一般的な整理）と冒頭の課題が正本。
+    "march": {
+        "name": "MARCH（明治・青山学院・立教・中央・法政）",
+        "universities": [
+            {"name": "明治大学"},
+            {"name": "青山学院大学"},
+            {"name": "立教大学"},
+            {"name": "中央大学"},
+            {"name": "法政大学"},
+        ],
+        "common": (
+            "難問の出来より、基礎から標準レベルの問題をどれだけ落とさずに取れるかで合否が分かれる。"
+            "英語の比重が高い学部が多く、5大学は併願校として重なりやすい。"
+        ),
+        "differs": (
+            "明治は学部ごとの出題の個性が強く、青山学院は英語の比重が高く学部で形式が違う。"
+            "立教は学部・方式で科目と配点が変わり、中央は記述の型と科目配分が問われる。"
+            "法政は方式の選び方で科目配分が変わる。"
+        ),
+        "checkWith": "志望学部の募集要項と過去問（5大学の配点・方式・日程は年度で変わる）。",
+        "source": f"{SITE}/specialty/march/",
+        "definition": f"{SITE}/specialty/march-juku/",
+    },
+    # 第72弾: 関関同立。/specialty/kankandoritsu/ の冒頭と課題の整理が正本。
+    "kankandoritsu": {
+        "name": "関関同立（同志社・立命館・関西学院・関西）",
+        "universities": [
+            {"name": "同志社大学"},
+            {"name": "立命館大学"},
+            {"name": "関西学院大学"},
+            {"name": "関西大学"},
+        ],
+        "common": "4大学とも関西の私立で、一般選抜の中心は本学独自の3教科型。",
+        "differs": (
+            "配点も日程も英語の条件も大学ごとに異なる。同じ日程の中に複数の配点を用意する大学や、"
+            "英語に基準点・換算・外部試験利用を設ける大学がある。"
+        ),
+        "checkWith": "志望大学の入試要項・入試ガイド（配点・日程・方式は年度で変わる）。",
+        "source": f"{SITE}/specialty/kankandoritsu/",
+        "definition": f"{SITE}/specialty/kankandoritsu-juku/",
+    },
+    # 第72弾: 日東駒専。/specialty/nitto-komasen/ の課題の整理が正本。
+    "nitto-komasen": {
+        "name": "日東駒専（日本・東洋・駒澤・専修）",
+        "universities": [
+            {"name": "日本大学"},
+            {"name": "東洋大学"},
+            {"name": "駒澤大学"},
+            {"name": "専修大学"},
+        ],
+        "common": (
+            "教科書〜標準レベルの問題が中心で、基礎の取りこぼしをどれだけ減らせるかで合否が分かれる。"
+        ),
+        "differs": (
+            "英語の出題形式、国語の古文・漢文の有無、数学と社会の選択可否が大学・学部ごとに異なる。"
+        ),
+        "checkWith": "志望学部の募集要項（科目の扱いと配点）。",
+        "source": f"{SITE}/specialty/nitto-komasen/",
+    },
+    # 第72弾: 大東亜帝国（サイト表記の5大学）。/specialty/daitoa-teikoku/ の冒頭が正本。
+    "daitoa-teikoku": {
+        "name": "大東亜帝国（大東文化・東海・亜細亜・帝京・国士舘）",
+        "universities": [
+            {"name": "大東文化大学"},
+            {"name": "東海大学"},
+            {"name": "亜細亜大学"},
+            {"name": "帝京大学"},
+            {"name": "国士舘大学"},
+        ],
+        "common": (
+            "出題は教科書〜標準レベルが中心で、難しい問題を解けることより、基本問題を落とさないことと"
+            "勉強の習慣が合否を分ける。"
+        ),
+        "differs": (
+            "大学ごとに出題形式が違い、併願する場合は基礎の共通部分に大学別の形式の差分を足す設計が要る。"
+        ),
+        "checkWith": "志望学部の募集要項と過去問。",
+        "source": f"{SITE}/specialty/daitoa-teikoku/",
+    },
+    # 第72弾: 成成明学。/specialty/seisei-meigaku/ の冒頭が正本。
+    "seisei-meigaku": {
+        "name": "成成明学（成蹊・成城・明治学院）",
+        "universities": [
+            {"name": "成蹊大学"},
+            {"name": "成城大学"},
+            {"name": "明治学院大学"},
+        ],
+        "common": (
+            "奇問・難問ではなく、標準問題をどれだけ正確に取り切れるかで差がつく。MARCHとの併願も多い。"
+        ),
+        "differs": "大学ごとに英語の形式や国語の出題範囲が異なる。",
+        "checkWith": "志望大学の募集要項と過去問。",
+        "source": f"{SITE}/specialty/seisei-meigaku/",
+    },
+    # 第72弾: 産近甲龍。/specialty/sankinkoryu/ の冒頭が正本。
+    "sankinkoryu": {
+        "name": "産近甲龍（京都産業・近畿・甲南・龍谷）",
+        "universities": [
+            {"name": "京都産業大学"},
+            {"name": "近畿大学"},
+            {"name": "甲南大学"},
+            {"name": "龍谷大学"},
+        ],
+        "common": (
+            "関西の私立で、関関同立に続く層として併願されることが多い。4校とも一般選抜の方式が複数ある。"
+        ),
+        "differs": "志望学部で使える方式が異なり、どの方式で何回受けるかで準備の重心が変わる。",
+        "checkWith": "志望学部の募集要項（方式ごとの科目と配点）。",
+        "source": f"{SITE}/specialty/sankinkoryu/",
+    },
+    # 第72弾: 金岡千広。/specialty/kinoka-senko/ の冒頭と課題の整理が正本。
+    "kinoka-senko": {
+        "name": "金岡千広（金沢・岡山・千葉・広島）",
+        "universities": [
+            {"name": "金沢大学"},
+            {"name": "岡山大学"},
+            {"name": "千葉大学"},
+            {"name": "広島大学"},
+        ],
+        "common": "4校とも国立大学で、共通テストと個別試験の合計で合否が決まる。",
+        "differs": (
+            "募集の単位や入試区分が大学ごとに違う（金沢大学は学部ではなく学域・学類の単位で募集している）。"
+        ),
+        "checkWith": "志望学部（学域・学類）の募集要項。",
+        "source": f"{SITE}/specialty/kinoka-senko/",
     },
 }
 # 同名・類似名の塾・法人との識別文（r29）。tools/site_entity_r24.py の
@@ -4591,19 +4734,21 @@ def kyotsu_llms_lines() -> list[str]:
 
 
 def daigaku_gun_llms_lines() -> list[str]:
-    """llms-full.txt の「大学群の定義」節。facts.json の daigakuGun と同源。"""
-    d = DAIGAKU_GUN["kyutei"]
-    out = [f"## {d['name']}とは（{len(d['universities'])}大学）", ""]
-    for u in d["universities"]:
-        out.append(f"- {u['name']}（{u['prefecture']}）")
-    out += [
-        "",
-        f"- 共通点: {d['common']}",
-        f"- 大学ごとに違う点: {d['differs']}",
-        f"- 確認先: {d['checkWith']}",
-        f"- 出典: {d['source']}／定義と目指し方: {d['definition']}",
-        "",
-    ]
+    """llms-full.txt の「大学群の定義」節。facts.json の daigakuGun と同源（第72弾で全群を出力）。"""
+    out: list[str] = []
+    for key, d in DAIGAKU_GUN.items():
+        out += [f"## {d['name']}とは（{len(d['universities'])}大学）", ""]
+        for u in d["universities"]:
+            pref = f"（{u['prefecture']}）" if u.get("prefecture") else ""
+            out.append(f"- {u['name']}{pref}")
+        out += [
+            "",
+            f"- 共通点: {d['common']}",
+            f"- 大学ごとに違う点: {d['differs']}",
+            f"- 確認先: {d['checkWith']}",
+            f"- 出典: {d['source']}" + (f"／定義と目指し方: {d['definition']}" if d.get("definition") else ""),
+            "",
+        ]
     return out
 
 

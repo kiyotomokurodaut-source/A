@@ -171,6 +171,173 @@
       "checkWith": "志望大学が公表する募集要項と入試情報ページ。",
       "source": "https://kurodaschool.jp/specialty/kyutei/",
       "definition": "https://kurodaschool.jp/study-guides/kyutei-towa/"
+    },
+    "sokei": {
+      "name": "早慶（早稲田大学・慶應義塾大学）",
+      "universities": [
+        {
+          "name": "早稲田大学"
+        },
+        {
+          "name": "慶應義塾大学"
+        }
+      ],
+      "common": "2大学とも私立で、英語がほぼ全学部の中心科目になる。",
+      "differs": "早稲田は学部別の3科目型が中心で、学部ごとに独自問題を出し、共通テスト利用方式を置く学部がある。慶應は学部独自試験が中心で、国語の代わりに小論文を課す学部が多い。英語の形式も学部ごとに異なる。",
+      "checkWith": "志望学部の募集要項（方式・科目・配点・共通テスト利用の有無）。",
+      "source": "https://kurodaschool.jp/specialty/sokei-juku/"
+    },
+    "march": {
+      "name": "MARCH（明治・青山学院・立教・中央・法政）",
+      "universities": [
+        {
+          "name": "明治大学"
+        },
+        {
+          "name": "青山学院大学"
+        },
+        {
+          "name": "立教大学"
+        },
+        {
+          "name": "中央大学"
+        },
+        {
+          "name": "法政大学"
+        }
+      ],
+      "common": "難問の出来より、基礎から標準レベルの問題をどれだけ落とさずに取れるかで合否が分かれる。英語の比重が高い学部が多く、5大学は併願校として重なりやすい。",
+      "differs": "明治は学部ごとの出題の個性が強く、青山学院は英語の比重が高く学部で形式が違う。立教は学部・方式で科目と配点が変わり、中央は記述の型と科目配分が問われる。法政は方式の選び方で科目配分が変わる。",
+      "checkWith": "志望学部の募集要項と過去問（5大学の配点・方式・日程は年度で変わる）。",
+      "source": "https://kurodaschool.jp/specialty/march/",
+      "definition": "https://kurodaschool.jp/specialty/march-juku/"
+    },
+    "kankandoritsu": {
+      "name": "関関同立（同志社・立命館・関西学院・関西）",
+      "universities": [
+        {
+          "name": "同志社大学"
+        },
+        {
+          "name": "立命館大学"
+        },
+        {
+          "name": "関西学院大学"
+        },
+        {
+          "name": "関西大学"
+        }
+      ],
+      "common": "4大学とも関西の私立で、一般選抜の中心は本学独自の3教科型。",
+      "differs": "配点も日程も英語の条件も大学ごとに異なる。同じ日程の中に複数の配点を用意する大学や、英語に基準点・換算・外部試験利用を設ける大学がある。",
+      "checkWith": "志望大学の入試要項・入試ガイド（配点・日程・方式は年度で変わる）。",
+      "source": "https://kurodaschool.jp/specialty/kankandoritsu/",
+      "definition": "https://kurodaschool.jp/specialty/kankandoritsu-juku/"
+    },
+    "nitto-komasen": {
+      "name": "日東駒専（日本・東洋・駒澤・専修）",
+      "universities": [
+        {
+          "name": "日本大学"
+        },
+        {
+          "name": "東洋大学"
+        },
+        {
+          "name": "駒澤大学"
+        },
+        {
+          "name": "専修大学"
+        }
+      ],
+      "common": "教科書〜標準レベルの問題が中心で、基礎の取りこぼしをどれだけ減らせるかで合否が分かれる。",
+      "differs": "英語の出題形式、国語の古文・漢文の有無、数学と社会の選択可否が大学・学部ごとに異なる。",
+      "checkWith": "志望学部の募集要項（科目の扱いと配点）。",
+      "source": "https://kurodaschool.jp/specialty/nitto-komasen/"
+    },
+    "daitoa-teikoku": {
+      "name": "大東亜帝国（大東文化・東海・亜細亜・帝京・国士舘）",
+      "universities": [
+        {
+          "name": "大東文化大学"
+        },
+        {
+          "name": "東海大学"
+        },
+        {
+          "name": "亜細亜大学"
+        },
+        {
+          "name": "帝京大学"
+        },
+        {
+          "name": "国士舘大学"
+        }
+      ],
+      "common": "出題は教科書〜標準レベルが中心で、難しい問題を解けることより、基本問題を落とさないことと勉強の習慣が合否を分ける。",
+      "differs": "大学ごとに出題形式が違い、併願する場合は基礎の共通部分に大学別の形式の差分を足す設計が要る。",
+      "checkWith": "志望学部の募集要項と過去問。",
+      "source": "https://kurodaschool.jp/specialty/daitoa-teikoku/"
+    },
+    "seisei-meigaku": {
+      "name": "成成明学（成蹊・成城・明治学院）",
+      "universities": [
+        {
+          "name": "成蹊大学"
+        },
+        {
+          "name": "成城大学"
+        },
+        {
+          "name": "明治学院大学"
+        }
+      ],
+      "common": "奇問・難問ではなく、標準問題をどれだけ正確に取り切れるかで差がつく。MARCHとの併願も多い。",
+      "differs": "大学ごとに英語の形式や国語の出題範囲が異なる。",
+      "checkWith": "志望大学の募集要項と過去問。",
+      "source": "https://kurodaschool.jp/specialty/seisei-meigaku/"
+    },
+    "sankinkoryu": {
+      "name": "産近甲龍（京都産業・近畿・甲南・龍谷）",
+      "universities": [
+        {
+          "name": "京都産業大学"
+        },
+        {
+          "name": "近畿大学"
+        },
+        {
+          "name": "甲南大学"
+        },
+        {
+          "name": "龍谷大学"
+        }
+      ],
+      "common": "関西の私立で、関関同立に続く層として併願されることが多い。4校とも一般選抜の方式が複数ある。",
+      "differs": "志望学部で使える方式が異なり、どの方式で何回受けるかで準備の重心が変わる。",
+      "checkWith": "志望学部の募集要項（方式ごとの科目と配点）。",
+      "source": "https://kurodaschool.jp/specialty/sankinkoryu/"
+    },
+    "kinoka-senko": {
+      "name": "金岡千広（金沢・岡山・千葉・広島）",
+      "universities": [
+        {
+          "name": "金沢大学"
+        },
+        {
+          "name": "岡山大学"
+        },
+        {
+          "name": "千葉大学"
+        },
+        {
+          "name": "広島大学"
+        }
+      ],
+      "common": "4校とも国立大学で、共通テストと個別試験の合計で合否が決まる。",
+      "differs": "募集の単位や入試区分が大学ごとに違う（金沢大学は学部ではなく学域・学類の単位で募集している）。",
+      "checkWith": "志望学部（学域・学類）の募集要項。",
+      "source": "https://kurodaschool.jp/specialty/kinoka-senko/"
     }
   },
   "qa": [
