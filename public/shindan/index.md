@@ -60,7 +60,11 @@ LINEで無料相談・登録1分
 
 LINEで気軽に聞くか、45分の無料受験戦略診断で計画まで固めるか。どちらも費用はかかりません。LINEの無料相談には、原則24時間以内に返信します。
 
-[無料相談を申し込む](https://lin.ee/VKV65IQ) [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?source=line-shindan)
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
+[無料の受験戦略診断へ](https://kurodaschool.jp/contact/?source=line-shindan)
 
 ## 結果を、次の7日間の行動に変える
 

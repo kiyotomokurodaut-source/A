@@ -433,6 +433,8 @@ LINEで無料相談・登録1分
 
 [無料の外大・専攻語診断へ](https://kurodaschool.jp/contact/?topic=specialty-tokyo-gaigo-strategy&source=site#consultation-flow)
 
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
 [単発添削（1答案3,000円）・スポット相談（60分12,000円）の料金を見る](https://kurodaschool.jp/pricing/)
 
 ## 東京の国公立・女子大対策

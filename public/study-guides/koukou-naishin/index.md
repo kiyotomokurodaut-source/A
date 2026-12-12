@@ -232,6 +232,8 @@ LINEで無料相談・登録1分
 
 [無料の学習相談へ](https://kurodaschool.jp/contact/?topic=study-guides-koukou-naishin&source=site#consultation-flow)
 
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
 [料金（単発添削3,000円・スポット相談12,000円）を見る](https://kurodaschool.jp/pricing/)
 
 中1・中2のうちは当日点より内申の土台づくりが先に効きます。学年ごとの準備は [中1・中2の準備](https://kurodaschool.jp/study-guides/koukou-chu1-chu2/)で整理しています。

@@ -191,6 +191,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-hyotei-heikin&source=site#consultation-flow)
 
 評定は、観点別評価を総合して決まり、指導要録に記録されます。評定が決まる仕組みは [観点別評価](https://kurodaschool.jp/terms/kanten-betsu-hyoka/)と [指導要録](https://kurodaschool.jp/terms/shido-yoroku/)で確認できます。
@@ -238,6 +240,8 @@ LINEで無料相談・登録1分
 送信される文面：「無料相談を希望します。評定平均と推薦の出願方式について、現在の評定状況を送るので相談したいです。」
 
 [無料相談を申し込む](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E8%A9%95%E5%AE%9A%E5%B9%B3%E5%9D%87%E3%81%A8%E6%8E%A8%E8%96%A6%E3%81%AE%E5%87%BA%E9%A1%98%E6%96%B9%E5%BC%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%81%E7%8F%BE%E5%9C%A8%E3%81%AE%E8%A9%95%E5%AE%9A%E7%8A%B6%E6%B3%81%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/hyotei-heikin/%EF%BC%BD)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 通話なしでOK／無理な勧誘なし／返信は原則24時間以内／送信文面は入力済みです／相談だけでもOKです。
 
