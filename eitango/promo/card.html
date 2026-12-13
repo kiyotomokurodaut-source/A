@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10131a;--sub:#5b6270;--blue:#0b4f8a;--blue-bg:#e7eef6;--red:#c1121f;--line:#d9dde4;--paper:#fbfaf7}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:675px;background:var(--paper);font-family:"Noto Sans JP",sans-serif;color:var(--ink);overflow:hidden}
+.wrap{position:relative;height:100%;padding:50px 60px 90px;display:grid;grid-template-columns:1fr 410px;gap:44px}
+
+.kicker{font-weight:700;font-size:22px;color:var(--blue);letter-spacing:.06em}
+h1{font:700 92px/1 "Literata",serif;letter-spacing:-.02em;margin:10px 0 14px}
+h1 b{font-family:"Noto Sans JP";font-weight:900}
+.tag{font-weight:900;font-size:36px;line-height:1.3;margin-bottom:24px}
+.flow{display:flex;flex-wrap:wrap;gap:10px 6px;align-items:center;margin-bottom:26px}
+.flow span{font-weight:700;font-size:18px;border:2px solid var(--ink);border-radius:999px;padding:5px 13px;background:#fff}
+.flow span.hot{background:var(--blue);border-color:var(--blue);color:#fff}
+.flow i{font-style:normal;color:var(--sub);font-size:17px}
+.facts{display:flex;gap:22px}
+.facts div{border-top:4px solid var(--ink);padding-top:8px}
+.facts b{display:block;font:900 32px/1.25 "Noto Sans JP",sans-serif}
+.facts small{font-weight:700;font-size:18px;color:var(--sub)}
+.card{align-self:center;background:#fff;border:2px solid var(--line);border-radius:22px;padding:30px 30px 26px;box-shadow:0 14px 40px rgba(16,19,26,.08)}
+.pos{display:inline-block;font-size:16px;border:1.5px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--sub);font-weight:500}
+.w{display:flex;align-items:center;gap:14px;margin:10px 0 18px}
+.w b{font:700 64px/1 "Literata",serif}
+.spk{width:46px;height:46px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center}
+.lab{font-size:15px;font-weight:700;color:var(--sub);margin-bottom:6px}
+.core{border:3px solid var(--blue);background:var(--blue-bg);border-radius:14px;padding:14px 18px;font-weight:900;font-size:25px}
+.tree{list-style:none;padding:8px 0 0 22px;margin-left:22px;border-left:3px solid var(--blue)}
+.tree li{position:relative;font-size:22px;font-weight:500;padding:7px 0 7px 16px}
+.tree li::before{content:"";position:absolute;left:-22px;top:50%;width:30px;border-top:3px solid var(--blue)}
+.ex{margin-top:14px;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font:600 19px/1.45 "Literata",serif;display:flex;gap:10px}
+.ex u{color:var(--blue);text-decoration-thickness:2px}
+.url{position:absolute;left:0;right:0;bottom:0;height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 60px;background:var(--ink);color:#c9ced8;font-weight:700;font-size:20px}
+.url b{color:#fff;font-size:24px;letter-spacing:.02em}
+</style></head><body>
+<div class="wrap">
+  <div>
+    <div class="kicker">大学受験 英単語アプリ</div>
+    <h1>神単<b></b>3000</h1>
+    <div class="tag">聞いて、選んで、<br>核から覚える。</div>
+    <div class="flow">
+      <span>音声で出題</span><i>→</i><span>四択</span><i>→</i><span>正解・不正解</span><i>→</i><span class="hot">コアイメージ</span><i>→</i><span>広がる意味</span><i>→</i><span>例文をタップで発音</span>
+    </div>
+    <div class="facts">
+      <div><b><span style="font:700 36px/1.15 Literata,serif">3000</span>語</b><small>4ステージ</small></div>
+      <div><b>共テ〜早慶</b><small>対応レベル</small></div>
+      <div><b>無料</b><small>登録・インストール不要</small></div>
+    </div>
+  </div>
+  <div class="card">
+    <span class="pos">名詞・動詞　Stage 3</span>
+    <div class="w"><b>address</b><span class="spk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10131a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></span></div>
+    <div class="lab">コアイメージ</div>
+    <div class="core">ある方向へまっすぐ向ける</div>
+    <ul class="tree"><li>〜に取り組む</li><li>〜に話しかける・演説する</li><li>住所・演説</li></ul>
+    <div class="ex"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b4f8a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg><span>We must <u>address</u> the problem of child poverty.</span></div>
+  </div>
+  <div class="url"><span>スマホのブラウザですぐ使える</span><b>kurodaschool.jp/eitango/</b></div>
+</div>
+</body></html>
