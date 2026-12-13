@@ -1,0 +1,101 @@
+# Stage 4 難関 (1) 長文テーマ語
+cognitive|形|知る（cogn）働きに関わる|認知の|*Cognitive* abilities decline with age.|認知能力は加齢とともに低下する。|cognition 名 認知
+consciousness|名|自分で一緒に知っている状態|意識／自覚|He lost *consciousness* after the accident.|彼は事故の後に意識を失った。|
+anthropology|名|人間（anthropo）の学問|人類学|Cultural *anthropology* studies how people live.|文化人類学は人々の暮らし方を研究する。|
+sociology|名|社会（socio）の学問|社会学|She majored in *sociology*.|彼女は社会学を専攻した。|
+linguistics|名|言語（lingua）の学問|言語学|*Linguistics* is the scientific study of language.|言語学は言語の科学的研究だ。|linguistic 形
+neuron|名|神経（neuro）の細胞|神経細胞|The brain contains billions of *neurons*.|脳には何十億もの神経細胞がある。|neural 形
+genome|名|遺伝子（gene）の総体|ゲノム|Scientists have mapped the human *genome*.|科学者たちはヒトゲノムを解読した。|
+biodiversity|名|生命（bio）の多様性|生物多様性|Deforestation threatens *biodiversity*.|森林破壊は生物多様性を脅かす。|
+deforestation|名|森（forest）を取り去ること|森林破壊|*Deforestation* is a major cause of climate change.|森林破壊は気候変動の大きな原因だ。|
+sustainability|名|下から支え続けられること|持続可能性|Companies are focusing on *sustainability*.|企業は持続可能性に力を入れている。|sustainable 形
+urbanization|名|都市（urb）になっていくこと|都市化|Rapid *urbanization* causes housing shortages.|急速な都市化は住宅不足を引き起こす。|
+demographic|形・名|人口（demo）を記すこと|人口統計の／（特定の）層|Japan faces serious *demographic* changes.|日本は深刻な人口構成の変化に直面している。|demography 名 人口統計学
+sovereignty|名|上に立つ者の力|主権|The country defended its *sovereignty*.|その国は自国の主権を守った。|sovereign 形
+colonialism|名|植民地（colony）を支配する仕組み|植民地主義|The country suffered under *colonialism*.|その国は植民地主義の下で苦しんだ。|
+propaganda|名|広める（propagate）ための宣伝|（政治的な）宣伝|The government used *propaganda* to control people.|政府は人々を操るために宣伝を利用した。|
+censorship|名|検閲（censor）すること|検閲|Freedom of the press means no *censorship*.|報道の自由とは検閲がないことを意味する。|
+surveillance|名|上から見張ること|監視|Cameras provide 24-hour *surveillance*.|カメラが24時間監視している。|
+algorithm|名|計算の手順|アルゴリズム／計算手順|Social media *algorithms* decide what we see.|SNSのアルゴリズムが私たちの目にするものを決めている。|
+automation|名|自分で（auto）動くようにすること|自動化|*Automation* may replace many jobs.|自動化は多くの仕事に取って代わるかもしれない。|
+placebo|名|「喜ばせよう」とする偽薬|偽薬／プラセボ|The *placebo* effect can be surprisingly strong.|偽薬効果は驚くほど強いことがある。|
+metabolism|名|体の中で変化させる働き|新陳代謝|Exercise speeds up your *metabolism*.|運動は代謝を高める。|
+pathogen|名|病気（patho）を生むもの|病原体|Viruses and bacteria are *pathogens*.|ウイルスや細菌は病原体だ。|
+dementia|名|心（ment）が離れていく病|認知症|The number of people with *dementia* is increasing.|認知症の人の数は増えている。|
+insomnia|名|眠り（somn）がない状態|不眠症|Stress can cause *insomnia*.|ストレスは不眠症を引き起こすことがある。|
+empathy|名|相手の中に入って感じること|共感|Good doctors show *empathy* for their patients.|良い医者は患者に共感を示す。|sympathy（同情）との違いに注意
+altruism|名|他人（alter）のためを思うこと|利他主義|*Altruism* is found in many animal species.|利他的行動は多くの動物種に見られる。|altruistic 形
+reciprocity|名|行って戻るやりとり|相互関係／互恵|Trade is based on *reciprocity*.|貿易は互恵に基づいている。|reciprocal 形
+conformity|名|同じ形（form）に合わせること|同調／順応|Japanese society is often said to value *conformity*.|日本社会は同調を重んじるとよく言われる。|
+primate|名|第一の（prime）動物|霊長類|Humans and apes are *primates*.|人間と類人猿は霊長類だ。|
+photosynthesis|名|光（photo）で合成すること|光合成|Plants make food through *photosynthesis*.|植物は光合成で養分を作る。|
+geology|名|大地（geo）の学問|地質学／地質|He studies the *geology* of volcanoes.|彼は火山の地質を研究している。|
+asylum|名|捕らえられない避難所|（政治的）亡命／保護|He asked for political *asylum*.|彼は政治亡命を求めた。|
+bilingual|形|二つ（bi）の言語の|2か国語を話す|She grew up *bilingual* in English and Japanese.|彼女は英語と日本語のバイリンガルとして育った。|
+plagiarism|名|他人の作品を盗むこと|盗用／剽窃|*Plagiarism* is a serious academic offense.|盗用は学問上の重大な不正だ。|
+copyright|名|写す（copy）権利|著作権|The song is protected by *copyright*.|その歌は著作権で保護されている。|
+tariff|名|輸入品にかける税の表|関税|The government raised *tariffs* on imports.|政府は輸入品の関税を引き上げた。|
+subsidy|名|下から支える援助金|補助金|Farmers receive government *subsidies*.|農家は政府の補助金を受け取っている。|
+deflation|名|空気が抜けて縮むこと|デフレ|*Deflation* hurt the economy for years.|デフレは何年も経済を苦しめた。|⇔inflation
+austerity|名|厳しく切り詰めること|緊縮（財政）／耐乏|The government introduced *austerity* measures.|政府は緊縮策を導入した。|austere 形
+monetary|形|お金（money）の|貨幣の／金融の|The central bank controls *monetary* policy.|中央銀行が金融政策を担っている。|
+mortgage|名・動|死んだ（mort）誓約|住宅ローン／抵当|They took out a *mortgage* to buy a house.|彼らは家を買うために住宅ローンを組んだ。|t は発音しない
+dividend|名|分けられる（divide）もの|配当金／恩恵|The company pays a *dividend* to its shareholders.|その会社は株主に配当金を払う。|
+stakeholder|名|賭け金を預かる人|利害関係者|We must consider all *stakeholders*.|すべての利害関係者を考慮しなければならない。|
+shareholder|名|株（share）を持つ人|株主|The *shareholders* approved the merger.|株主たちは合併を承認した。|
+consumerism|名|消費（consume）を重んじる考え|消費主義／消費者保護運動|*Consumerism* has changed our values.|消費主義は私たちの価値観を変えた。|
+materialism|名|物（material）を重んじる考え|物質主義／唯物論|He criticized the *materialism* of modern society.|彼は現代社会の物質主義を批判した。|
+utilitarian|形|役に立つこと（utility）を重んじる|実用的な／功利主義の|The building has a *utilitarian* design.|その建物は実用本位の設計だ。|
+satire|名|ごちゃまぜの風刺|風刺|The novel is a *satire* on politics.|その小説は政治の風刺だ。|satirical 形
+allegory|名|別のことを語る話|寓話／たとえ話|The story is an *allegory* of war.|その物語は戦争のたとえ話だ。|
+protagonist|名|最初に（proto）戦う役者|主人公／主唱者|The *protagonist* of the novel is a young girl.|その小説の主人公は少女だ。|
+genre|名|種類（genus）|（芸術の）ジャンル|Mystery is my favorite *genre*.|ミステリーは私の好きなジャンルだ。|
+renaissance|名|再び生まれること|ルネサンス／復興|The city is enjoying a cultural *renaissance*.|その都市は文化的復興を遂げている。|
+secular|形|世俗の時代（saeculum）の|世俗の／宗教に関係のない|France is a *secular* state.|フランスは政教分離の国家だ。|
+cosmology|名|宇宙（cosmos）の学問|宇宙論|Modern *cosmology* began with Einstein.|現代宇宙論はアインシュタインに始まった。|
+atom|名|これ以上分けられないもの|原子|Everything is made of *atoms*.|すべては原子でできている。|atomic 形
+paradigm|名|手本として示された型|枠組み／模範|The discovery caused a *paradigm* shift.|その発見はパラダイムシフトを引き起こした。|
+hierarchy|名|聖職者の位の序列|階層（制度）／序列|There is a strict *hierarchy* in the company.|その会社には厳格な上下関係がある。|hierarchical 形
+heterogeneous|形|異なる（hetero）種類の|異質な／不均質な|The class is very *heterogeneous*.|そのクラスは非常に多様な生徒から成る。|⇔homogeneous
+dichotomy|名|二つに切り分けること|二分（法）／対立|There is a *dichotomy* between theory and practice.|理論と実践の間には二分がある。|
+nuance|名|かすかな色合いの違い|微妙な差異／ニュアンス|Translators must understand cultural *nuances*.|翻訳者は文化的な微妙な違いを理解しなければならない。|
+ubiquitous|形|どこにでも（ubique）ある|至るところにある|Smartphones are now *ubiquitous*.|スマートフォンは今や至るところにある。|
+pivotal|形|回転の軸（pivot）になる|極めて重要な|She played a *pivotal* role in the negotiations.|彼女はその交渉で極めて重要な役割を果たした。|
+juxtapose|動|すぐそばに並べて置く|〜を並べて置く（対比する）|The artist *juxtaposed* old and new images.|その芸術家は古い画像と新しい画像を並べて対比させた。|juxtaposition 名
+exacerbate|動|さらに苦く（acerb）する|〜を悪化させる|Stress can *exacerbate* the symptoms.|ストレスは症状を悪化させることがある。|
+impede|動|足（ped）に枷をはめる|〜を妨げる|Heavy snow *impeded* traffic.|大雪が交通を妨げた。|impediment 名
+salient|形|跳び出して目立つ|顕著な／重要な|Let me summarize the *salient* points.|重要な点を要約させてください。|
+implicit|形|中に折り込まれた|暗黙の／絶対的な|There was an *implicit* agreement between them.|彼らの間には暗黙の了解があった。|⇔explicit
+inadvertently|副|注意を向けずに|うっかり／不注意で|I *inadvertently* deleted the file.|うっかりそのファイルを消してしまった。|
+mundane|形|この世（mundus）の平凡な|ありふれた／退屈な|He was tired of his *mundane* life.|彼は平凡な生活に飽き飽きしていた。|
+myriad|名・形|一万の|無数（の）|There are a *myriad* of stars in the sky.|空には無数の星がある。|
+plethora|名|満ちあふれすぎた状態|過多／大量|There is a *plethora* of information online.|ネット上には情報があふれている。|
+precarious|形|祈りにすがるしかない|不安定な／危なっかしい|He is in a *precarious* financial situation.|彼は経済的に不安定な状況にある。|
+inexorable|形|願っても動かせない|止められない／容赦ない|Nobody can stop the *inexorable* march of time.|容赦なく進む時の流れは誰にも止められない。|
+idiosyncratic|形|その人独自の混ざり方をした|特異な／独特の|He has an *idiosyncratic* style of writing.|彼には独特の文体がある。|idiosyncrasy 名
+ostensibly|副|見せかけとしては|表向きは|He went to Paris, *ostensibly* on business.|彼は表向きは仕事でパリに行った。|ostensible 形
+meticulous|形|恐れるほど細かい|細心の注意を払った|She keeps *meticulous* records.|彼女は非常に細かく記録をつけている。|
+pervasive|形|すみずみまで通り抜ける|広く行き渡った|Corruption is *pervasive* in the system.|その制度には腐敗がはびこっている。|
+prolific|形|子孫をたくさん生む|多作の／多産な|She is a *prolific* writer.|彼女は多作な作家だ。|
+proliferate|動|どんどん生み増える|急増する／拡散する|Fast-food restaurants have *proliferated*.|ファストフード店が急増した。|proliferation 名
+propensity|名|前に傾いていること|傾向／性癖|He has a *propensity* to exaggerate.|彼には誇張する傾向がある。|
+paramount|形|山の上にそびえる|最も重要な|Safety is of *paramount* importance.|安全が最も重要だ。|
+peripheral|形|周辺（periphery）の|周辺的な／重要でない|That is only a *peripheral* issue.|それは周辺的な問題にすぎない。|
+detrimental|形|すり減らして害を与える|有害な（to）|Smoking is *detrimental* to your health.|喫煙は健康に有害だ。|
+disparity|名|等しく（par）ないこと|格差／相違|There is a huge *disparity* in income.|所得には大きな格差がある。|
+discrepancy|名|音が食い違うこと|不一致／食い違い|There is a *discrepancy* between the two reports.|2つの報告書には食い違いがある。|
+fallacy|名|人をあざむく考え|誤った考え／誤謬|It is a *fallacy* that money brings happiness.|お金が幸福をもたらすというのは誤った考えだ。|
+anomaly|名|規則から外れたもの|異例／例外|The cold summer was an *anomaly*.|その冷夏は異例だった。|
+enigma|名|謎かけ|なぞ／不可解なもの|He remains an *enigma* to me.|彼は私にとって今もなぞの人物だ。|enigmatic 形
+epitome|名|切り詰めた要約→典型|典型／縮図|She is the *epitome* of elegance.|彼女は優雅さの典型だ。|
+euphemism|名|よく（eu）聞こえる言い方|婉曲表現|"Pass away" is a *euphemism* for "die."|「亡くなる」は「死ぬ」の婉曲表現だ。|
+ephemeral|形|一日（hemera）だけの|はかない／つかの間の|Fame is often *ephemeral*.|名声はしばしばはかない。|
+elusive|形|するりと逃げる|捕まえにくい／理解しにくい|Success remained *elusive*.|成功はなかなか手に入らなかった。|elude 動
+eminent|形|ほかより高く突き出た|著名な／卓越した|She is an *eminent* scientist.|彼女は著名な科学者だ。|imminent（差し迫った）と区別
+imminent|形|上から迫ってくる|差し迫った|The storm is *imminent*.|嵐が迫っている。|
+impetus|名|前へ突き進む力|勢い／推進力|The new law gave *impetus* to the reform.|新しい法律が改革に弾みをつけた。|
+catalyst|名|変化を引き起こすもの|触媒／きっかけ|The war was a *catalyst* for change.|その戦争は変化のきっかけになった。|
+culminate|動|頂点（culmen）に達する|最高潮に達する（in）|The festival *culminated* in a fireworks display.|祭りは花火大会で最高潮に達した。|
+repercussion|名|跳ね返ってくる衝撃|（通例複数で）影響／反響|The decision had serious *repercussions*.|その決定は深刻な影響を及ぼした。|
+predicament|名|はっきり言われた困った状態|苦境|He found himself in a difficult *predicament*.|彼は困難な苦境に陥った。|
+dilute|動・形|水で洗い流して薄める|〜を薄める／弱める|*Dilute* the juice with water.|ジュースを水で薄めなさい。|
