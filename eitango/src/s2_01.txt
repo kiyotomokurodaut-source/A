@@ -1,0 +1,169 @@
+# Stage 2 標準 (1)
+acquire|動|努力して自分のものとして取り込む|〜を獲得する／（知識・習慣を）身につける|Children *acquire* language naturally.|子どもは自然に言語を身につける。|acquisition 名 習得
+adequate|形|必要な線にちょうど等しく届いている|十分な／適切な|The pay is *adequate* for my needs.|給料は私が必要とするには十分だ。|⇔inadequate
+alter|動|別の（alter）ものへと一部を変える|〜を変える／変わる|We had to *alter* our travel plans.|旅行の計画を変更しなければならなかった。|alteration 名／alternative 形 代わりの
+anticipate|動|先回りしてつかんでおく|〜を予期する／〜を楽しみに待つ|We didn't *anticipate* so many visitors.|これほど多くの来場者は予想していなかった。|anticipation 名
+appreciate|動|価値（price）を正しく見積もる|〜を感謝する／〜の良さがわかる／〜を正しく認識する|I really *appreciate* your help.|ご協力に本当に感謝します。|appreciate 人 は不可（物事を目的語に）
+assess|動|そばに座って値打ちを見定める|〜を評価する／〜を査定する|It's too early to *assess* the damage.|被害を評価するにはまだ早すぎる。|assessment 名
+assign|動|しるし（sign）をつけて割り当てる|〜を割り当てる／〜を任命する|The teacher *assigned* us a lot of homework.|先生は私たちにたくさんの宿題を出した。|assignment 名 課題
+associate|動・名|仲間（socius）として結びつける|〜を連想する（with）／〜を関係づける／仲間|Many people *associate* summer with the beach.|多くの人は夏と言えば海を連想する。|association 名 協会・連想
+assure|動|確か（sure）だと請け合う|〜に保証する／〜を安心させる|I *assure* you that everything will be fine.|すべてうまくいくと保証します。|assurance 名
+bias|名|一方へ斜めに傾いたものの見方|偏見／先入観／傾向|The report showed a clear *bias* against women.|その報告書には女性に対する明らかな偏見が見られた。|biased 形
+capacity|名|中に受け入れられる量|収容能力／容量／能力|The stadium has a *capacity* of 50,000.|そのスタジアムの収容人数は5万人だ。|
+circumstance|名|周りをぐるりと取り巻く状況|（通例複数で）状況／事情|Under no *circumstances* should you open this door.|どんな事情があってもこのドアを開けてはいけない。|circum(周り)+stance(立つ)
+cite|動|呼び出して証拠として示す|〜を引用する／〜を例に挙げる|He *cited* several studies to support his argument.|彼は主張を裏付けるためにいくつかの研究を引用した。|citation 名
+commit|動|手元から送り出して預ける|（罪を）犯す／〜を委ねる／（be committed to）〜に打ち込む|He *committed* a serious crime.|彼は重大な罪を犯した。|commitment 名 献身・約束
+compensate|動|重さを合わせて釣り合わせる|〜を償う（for）／埋め合わせる|Nothing can *compensate* for the loss of a child.|子どもを失った埋め合わせになるものは何もない。|compensation 名 補償
+component|名|全体を一緒に組み上げる部品|構成要素／部品|Trust is an essential *component* of teamwork.|信頼はチームワークに不可欠な要素だ。|
+compose|動|ばらばらのものを一緒に置いて組み立てる|〜を構成する（be composed of）／〜を作曲する|Water is *composed* of hydrogen and oxygen.|水は水素と酸素から成る。|composition 名 作文・構成
+comprehend|動|丸ごとしっかりつかみ取る|〜を理解する|I couldn't *comprehend* what he was saying.|彼が何を言っているのか理解できなかった。|comprehension 名／comprehensive 形 包括的な
+conceive|動|心の中にしっかり取り込む|〜を思いつく／〜を想像する（of）|Who first *conceived* the idea?|誰が最初にその考えを思いついたのか。|concept 名 概念／conception 名
+conduct|動・名|一緒に導いて進める|〜を行う／〜を指揮する／行い|They *conducted* a survey of 500 students.|彼らは500人の学生を対象に調査を行った。|conductor 名 指揮者・車掌
+confront|動|額（front）を突き合わせて向き合う|〜に立ち向かう／（困難が）〜に立ちはだかる|We must *confront* the problem directly.|私たちはその問題に正面から立ち向かわなければならない。|confrontation 名
+conscious|形|一緒に知っている→自覚している|意識して（of）／意識のある|She is very *conscious* of her appearance.|彼女は自分の外見をとても気にしている。|consciousness 名
+consequence|名|あとに続いて起こること|結果／重要性|You must accept the *consequences* of your actions.|自分の行動の結果は受け入れなければならない。|as a consequence 結果として
+conserve|動|まとめてしっかり守る|〜を保存する／〜を節約する|We must *conserve* energy.|私たちはエネルギーを節約しなければならない。|conservation 名 保護／conservative 形 保守的な
+considerable|形|考慮に入れるべきほど|かなりの／相当な|He spent a *considerable* amount of money.|彼はかなりの額のお金を使った。|considerate（思いやりのある）と区別
+constant|形|一緒にしっかり立ち続ける|絶え間ない／一定の|The machine makes a *constant* noise.|その機械は絶え間なく音を立てる。|constantly 副
+constitute|動|一緒に立たせて組み上げる|〜を構成する／〜とみなされる|Women *constitute* about half of the workforce.|女性が労働力の約半分を占める。|constitution 名 憲法・体質
+construct|動|一緒に積み上げて造る|〜を建設する／〜を組み立てる|A new bridge is being *constructed*.|新しい橋が建設中だ。|construction 名
+consult|動|意見を求めて相談する|〜に相談する／（辞書などを）調べる|You should *consult* a doctor.|医者に診てもらったほうがいい。|consultant 名
+consume|動|すっかり取り込んで使い尽くす|〜を消費する／〜を食べる|This car *consumes* less fuel.|この車は燃料の消費が少ない。|consumption 名
+contemporary|形・名|時（tempus）を同じくする|現代の／同時代の／同時代の人|I'm interested in *contemporary* art.|私は現代美術に興味がある。|
+context|名|一緒に織り込まれた前後関係|文脈／状況／背景|You can guess the meaning from the *context*.|意味は文脈から推測できる。|text(織る)
+contract|名・動|一緒に引き寄せて結ぶ|契約（書）／〜を契約する／縮む・（病気に）かかる|He signed a three-year *contract*.|彼は3年契約にサインした。|
+controversy|名|反対向きに回る意見がぶつかること|論争|The new law caused a lot of *controversy*.|新しい法律は大きな論争を引き起こした。|controversial 形 物議をかもす
+convert|動|ぐるりと向きを変えて別のものにする|〜を変える（into）／改宗する|They *converted* the old school into a museum.|彼らは古い学校を博物館に改装した。|conversion 名
+cooperate|動|一緒に（co）働く（operate）|協力する|The two countries *cooperated* on the project.|両国はその事業で協力した。|cooperation 名
+crucial|形|十字路（crux）のように運命を分ける|決定的に重要な|This is a *crucial* moment in history.|今は歴史上決定的な瞬間だ。|
+decline|動・名|下へ傾いていく／申し出を下へ退ける|衰える／減少する／〜を断る／衰退|The birth rate has been *declining*.|出生率は低下し続けている。|丁寧に断る（refuseより柔らか）
+dedicate|動|すっかり捧げると宣言する|〜を捧げる（to）|She *dedicated* her life to helping the poor.|彼女は貧しい人々を助けることに人生を捧げた。|dedication 名
+define|動|境界（fin）をはっきり引く|〜を定義する／〜を明確にする|How do you *define* success?|あなたは成功をどう定義しますか。|definition 名／definite 形 明確な
+demonstrate|動|はっきり指し示して見せる|〜を証明する／〜を実演する／デモをする|The study *demonstrates* that exercise improves memory.|その研究は運動が記憶力を高めることを証明している。|demonstration 名
+derive|動|川の流れを源から引いてくる|（derive from）〜に由来する／〜を引き出す|Many English words are *derived* from Latin.|多くの英単語はラテン語に由来する。|
+despair|名・動|希望（spair）が離れていく|絶望／絶望する（of）|He was in *despair* after losing his job.|彼は失業して絶望していた。|desperate 形 必死の
+detect|動|覆いを外して見つけ出す|〜を見つける／〜を検知する|The test can *detect* cancer at an early stage.|その検査はがんを早期に発見できる。|detective 名 探偵
+devote|動|誓い（vow）を立てて捧げる|〜を捧げる（to）／（devote oneself to）〜に専念する|He *devoted* himself to his research.|彼は研究に打ち込んだ。|devotion 名
+dimension|名|測り取られた広がり|次元／寸法／側面|There is a moral *dimension* to this problem.|この問題には道徳的な側面がある。|
+diminish|動|小さく（mini）していく|減る／〜を減らす|The pain gradually *diminished*.|痛みは徐々に和らいだ。|
+display|動・名|折りたたんだものを広げて見せる|〜を展示する／（感情などを）表に出す／展示|She never *displays* her feelings.|彼女は決して感情を表に出さない。|on display 展示されて
+dispose|動|離れた所に置いて片をつける|（dispose of）〜を処分する|How should we *dispose* of nuclear waste?|核廃棄物をどう処分すべきか。|disposal 名／disposable 形 使い捨ての
+distinct|形|刺して区別したようにくっきり違う|はっきりした／別個の（from）|There is a *distinct* difference between the two.|その2つにははっきりした違いがある。|distinctive 形 独特の
+distinguish|動|突き刺して見分ける|〜を区別する（A from B）／〜を際立たせる|Can you *distinguish* a crow from a raven?|カラスとワタリガラスを見分けられますか。|distinguished 形 著名な
+diverse|形|いろいろな方向に向いている|多様な|Tokyo is a culturally *diverse* city.|東京は文化的に多様な都市だ。|diversity 名
+dominate|動|主人（dominus）として上から支配する|〜を支配する／〜で優位を占める|Large companies *dominate* the market.|大企業が市場を支配している。|dominant 形
+donate|動|贈り物として与える|〜を寄付する／（血液・臓器を）提供する|He *donated* money to the hospital.|彼は病院にお金を寄付した。|donation 名
+eliminate|動|敷居（limen）の外へ追い出す|〜を取り除く／〜を敗退させる|We need to *eliminate* unnecessary costs.|不要な費用をなくす必要がある。|elimination 名
+embarrass|動|前に障害物を置いてまごつかせる|〜に恥ずかしい思いをさせる／〜を困らせる|I was *embarrassed* by my mistake.|自分の間違いが恥ずかしかった。|embarrassment 名
+emerge|動|水の中から外へ浮かび上がる|現れる／明らかになる|New problems *emerged* during the project.|プロジェクトの途中で新たな問題が出てきた。|emergence 名／emergency 名 緊急
+enable|動|できる（able）状態にする|〜が…するのを可能にする（to do）|The internet *enables* us to work from home.|インターネットのおかげで在宅で働ける。|
+enhance|動|高く持ち上げてさらに良くする|〜を高める／〜を強化する|Good lighting can *enhance* the beauty of a room.|良い照明は部屋の美しさを引き立てる。|
+ensure|動|確実（sure）な状態にする|〜を確実にする／〜を保証する|Please *ensure* that all doors are locked.|すべてのドアに鍵がかかっているか確かめてください。|
+enormous|形|基準（norm）から外れるほど大きい|莫大な／巨大な|The project cost an *enormous* amount of money.|その事業には莫大な費用がかかった。|
+evaluate|動|価値（value）を引き出して見定める|〜を評価する|Teachers *evaluate* students on their work.|教師は課題で生徒を評価する。|evaluation 名
+evolve|動|巻物を外へ広げるように展開する|進化する／発展する|Birds *evolved* from dinosaurs.|鳥は恐竜から進化した。|evolution 名
+exceed|動|限度の外へ出て進む|〜を超える|The cost *exceeded* our budget.|費用は予算を超えた。|excess 名 超過／excessive 形 過度の
+exclude|動|外に閉め出す|〜を除外する／〜を締め出す|Children under 12 are *excluded* from the competition.|12歳未満の子どもはその大会から除外される。|⇔include
+expand|動|外へ広げて大きくする|〜を拡大する／膨張する|The company plans to *expand* into Asia.|その会社はアジアに進出する計画だ。|expansion 名
+exploit|動|外へ引き出して使い尽くす|〜を利用する／〜を搾取する／〜を開発する|They *exploited* workers by paying them very little.|彼らはわずかな賃金しか払わずに労働者を搾取した。|exploitation 名
+expose|動|外に置いてさらす|〜をさらす（to）／〜を暴露する|Don't *expose* your skin to the sun for too long.|肌を長時間日光にさらさないように。|exposure 名
+facilitate|動|容易（facile）にする|〜を促進する／〜を容易にする|The new system will *facilitate* communication.|新しいシステムは意思疎通を円滑にするだろう。|
+fascinate|動|魔法をかけて心を奪う|〜を魅了する|I was *fascinated* by her story.|私は彼女の話に魅了された。|fascinating 形
+flexible|形|折り曲げても（flex）折れない|柔軟な／融通のきく|I have a *flexible* work schedule.|私の勤務時間は融通がきく。|flexibility 名
+fluent|形|流れる（flu）ように話す|流暢な|She is *fluent* in three languages.|彼女は3か国語を流暢に話す。|fluency 名
+forbid|動|しないように前もって命じる|〜を禁じる|Smoking is *forbidden* here.|ここは禁煙だ。|forbid-forbade-forbidden
+foster|動|食べ物を与えて育てる|〜を育成する／〜を促進する／（実子でない子を）養育する|Reading *fosters* imagination.|読書は想像力を育む。|
+frustrate|動|むだ（frustra）に終わらせる|〜をいらいらさせる／（計画を）挫折させる|He was *frustrated* by the slow progress.|進み具合が遅くて彼はいらだっていた。|frustration 名
+fulfill|動|いっぱいに満たして果たす|（約束・義務を）果たす／（夢を）実現する|She finally *fulfilled* her dream of becoming a pilot.|彼女はついにパイロットになる夢を実現した。|fulfillment 名
+generate|動|新しく生み出す|〜を生み出す／（電気を）発生させる|Wind power *generates* clean energy.|風力発電はクリーンなエネルギーを生み出す。|generation 名 世代・発生
+grasp|動・名|手でしっかりつかむ→頭でつかむ|〜をつかむ／〜を理解する／把握|It took me a while to *grasp* the idea.|その考えを理解するのにしばらくかかった。|
+guarantee|動・名|大丈夫だと責任をもって請け合う|〜を保証する／保証|Money doesn't *guarantee* happiness.|お金が幸福を保証するわけではない。|
+highlight|動・名|強い光を当てて目立たせる|〜を強調する／呼び物|The report *highlights* the need for change.|その報告書は変化の必要性を強調している。|
+hypothesis|名|下に置いた仮の考え|仮説|Scientists tested the *hypothesis*.|科学者たちはその仮説を検証した。|複数形 hypotheses
+illustrate|動|光を当てて照らし出す|〜を例を挙げて説明する／〜に挿絵を入れる|Let me *illustrate* this point with an example.|この点を例を使って説明しましょう。|illustration 名
+impact|名・動|ぐっと押しつけられてぶつかる力|影響／衝撃／〜に影響を与える|Social media has a huge *impact* on young people.|SNSは若者に大きな影響を与えている。|have an impact on
+imply|動|中に折り込んで含ませる|〜を暗に意味する／〜をほのめかす|His silence *implied* that he agreed.|彼の沈黙は同意したことを暗に示していた。|implication 名 含み・影響
+impose|動|上に置いて押しつける|（税・義務を）課す（on）／〜を押しつける|The government *imposed* a tax on sugar.|政府は砂糖に税を課した。|
+impress|動|心にぐっと押しつけて跡を残す|〜に感銘を与える／〜に印象づける|I was *impressed* by his speech.|彼のスピーチに感銘を受けた。|impression 名 印象／impressive 形
+incident|名|ふと降りかかった出来事|出来事／事件|The *incident* happened late at night.|その事件は夜遅くに起こった。|incidentally 副 ところで
+inevitable|形|避ける（evit）ことができない|避けられない／必然の|Change is *inevitable*.|変化は避けられない。|
+infer|動|中へ運び込んで結論を導く|〜を推論する（from）|What can you *infer* from this data?|このデータから何が推測できますか。|inference 名
+inherit|動|跡継ぎ（heir）として受け取る|〜を相続する／〜を受け継ぐ|She *inherited* a large fortune from her father.|彼女は父親から莫大な財産を相続した。|inheritance 名
+insist|動|その上にどっしり立って譲らない|〜だと主張する（on, that）／〜を強く要求する|He *insisted* on paying for dinner.|彼は夕食代を自分が払うと言い張った。|insist that S (should) 原形
+inspire|動|息（spir）を吹き込む|〜を奮い立たせる／〜にひらめきを与える|Her story *inspired* me to work harder.|彼女の話に刺激されて私はもっと頑張ろうと思った。|inspiration 名
+install|動|定位置に据えつける|〜を設置する／〜をインストールする|We *installed* solar panels on the roof.|屋根に太陽光パネルを設置した。|installation 名
+intend|動|ある方向へ心を伸ばす|〜するつもりである（to do）／〜を意図する|I *intend* to study abroad next year.|来年留学するつもりだ。|intention 名
+interpret|動|間に入って意味を伝える|〜を解釈する／〜を通訳する|How do you *interpret* this poem?|この詩をどう解釈しますか。|interpretation 名
+investigate|動|足跡をたどって詳しく調べる|〜を調査する／〜を捜査する|The police are *investigating* the case.|警察がその事件を捜査している。|investigation 名
+isolate|動|島（isola）のように切り離す|〜を孤立させる／〜を隔離する|The village was *isolated* by the heavy snow.|大雪で村は孤立した。|isolation 名
+justify|動|正しい（just）と示す|〜を正当化する|Nothing can *justify* violence.|何をもってしても暴力は正当化できない。|justification 名
+launch|動・名|勢いよく投げ出す|〜を開始する／〜を発売する／〜を打ち上げる|The company *launched* a new product.|その会社は新製品を発売した。|
+mature|形・動|時が満ちて熟した|成熟した／大人びた／成熟する|She is very *mature* for her age.|彼女は年の割にとても大人びている。|maturity 名
+mechanism|名|機械（machine）の仕組み|仕組み／機構|Scientists are studying the *mechanism* of memory.|科学者たちは記憶の仕組みを研究している。|
+migrate|動|住む場所を移す|移住する／（鳥などが）渡る|Many birds *migrate* south in winter.|多くの鳥は冬に南へ渡る。|migration 名／immigrate 移住してくる／emigrate 移住していく
+modify|動|型（mode）に合わせて手直しする|〜を修正する／〜を変更する|The plan was *modified* several times.|計画は何度か修正された。|modification 名
+monitor|動・名|そばで見張って注意する|〜を監視する／監視装置・画面|Doctors *monitored* his condition closely.|医師たちは彼の容体を注意深く見守った。|
+motivate|動|動かす（mot）理由を与える|〜にやる気を起こさせる|Good teachers *motivate* their students.|良い教師は生徒にやる気を起こさせる。|motivation 名
+negotiate|動|暇がない（neg+otium）→商売をする|交渉する／〜を取り決める|The union *negotiated* with the company for higher wages.|組合は賃上げを求めて会社と交渉した。|negotiation 名
+neglect|動・名|拾い上げずに放っておく|〜を怠る／〜をほったらかす／怠慢|Don't *neglect* your health.|健康をおろそかにしてはいけない。|negligence 名
+notion|名|心に知られた（not）考え|概念／考え|The *notion* that money brings happiness is common.|お金が幸せをもたらすという考えはよくある。|
+obligation|名|しっかり縛りつけられた務め|義務／恩義|We have an *obligation* to help.|私たちには助ける義務がある。|oblige 動 be obliged to do
+occupy|動|場所や時間をつかんで埋める|〜を占める／〜を占領する／（be occupied with）〜で忙しい|The seat is *occupied*.|その席はふさがっている。|occupation 名 職業・占領
+outcome|名|最後に外に出てきたもの|結果／成果|Nobody can predict the *outcome* of the election.|選挙の結果は誰にも予測できない。|
+overcome|動|上を越えて打ち勝つ|〜を克服する／〜に打ち勝つ|She *overcame* many difficulties.|彼女は多くの困難を乗り越えた。|be overcome with 〜に圧倒される
+participate|動|一部（part）を受け持つ|参加する（in）|Everyone is welcome to *participate* in the event.|どなたでもそのイベントに参加できます。|participant 名
+perceive|動|しっかりとらえて感じ取る|〜に気づく／〜を知覚する／〜を…とみなす|Colors are *perceived* differently by different people.|色の感じ方は人によって違う。|perception 名
+permanent|形|最後までずっと残る|永続的な／常設の|He is looking for a *permanent* job.|彼は定職を探している。|⇔temporary
+phenomenon|名|目の前に現れ出たもの|現象|Global warming is a worldwide *phenomenon*.|地球温暖化は世界的な現象だ。|複数形 phenomena
+possess|動|力をもって座を占める|〜を所有する／（考えなどが）〜にとりつく|He *possesses* great courage.|彼は大きな勇気を持っている。|possession 名 所有（物）
+precise|形|余分を切り落として正確な|正確な／精密な|Can you give me the *precise* figures?|正確な数字を教えてもらえますか。|precisely 副
+preserve|動|前もって守っておく|〜を保存する／〜を保護する|We must *preserve* the forest for future generations.|私たちは将来の世代のために森を守らなければならない。|preservation 名
+prohibit|動|前に立ちふさがって止める|〜を禁止する（from doing）|Smoking is *prohibited* in all restaurants.|すべての飲食店で喫煙は禁止されている。|prohibit A from doing
+prompt|動・形|前に取り出して駆り立てる|〜を促す／〜を引き起こす／即座の|What *prompted* you to change jobs?|転職のきっかけは何でしたか。|promptly 副 すぐに
+prospect|名|前方を見通すこと|見通し／可能性／展望|There is little *prospect* of improvement.|改善の見込みはほとんどない。|prospective 形 見込みのある
+pursue|動|前へと追いかけていく|〜を追い求める／〜を続ける|She *pursued* a career in law.|彼女は法律の道を歩んだ。|pursuit 名
+qualify|動|ある資質（quality）を与える|資格を得る（for）／〜に資格を与える|She *qualified* as a doctor last year.|彼女は昨年医師の資格を得た。|qualification 名
+rational|形|理（ratio）にかなった|理性的な／合理的な|Humans are not always *rational*.|人間は常に理性的なわけではない。|
+refer|動|元の所へ運んで結びつける|（refer to）〜に言及する・〜を参照する・〜を指す|Please *refer* to the manual for details.|詳しくはマニュアルを参照してください。|reference 名
+reform|動・名|もう一度形を作り直す|〜を改革する／改革|The government plans to *reform* the education system.|政府は教育制度を改革する計画だ。|日本語の「家のリフォーム」はrenovation
+regulate|動|定規（regula）を当てて整える|〜を規制する／〜を調整する|The law *regulates* the use of drones.|その法律はドローンの使用を規制している。|regulation 名
+reinforce|動|もう一度力（force）を入れて強める|〜を強化する／〜を補強する|The bridge was *reinforced* with steel.|その橋は鋼鉄で補強された。|
+reluctant|形|もがいて逆らう|気が進まない（to do）|He was *reluctant* to admit his mistake.|彼は自分の間違いを認めたがらなかった。|reluctance 名
+remark|名・動|気づいたことを言う|意見／発言／〜と述べる|He made a rude *remark* about my clothes.|彼は私の服について失礼なことを言った。|remarkable 形 注目すべき
+remedy|名・動|元どおりに癒やすもの|治療法／救済策／〜を改善する|There is no simple *remedy* for poverty.|貧困への簡単な解決策はない。|
+resolve|動・名|固まったものを解きほぐす|〜を解決する／〜を決意する／決意|We need to *resolve* this conflict peacefully.|この対立を平和的に解決する必要がある。|resolution 名 決意・解決・解像度
+restore|動|元の状態に立て直す|〜を回復させる／〜を修復する|The old castle has been *restored*.|その古城は修復された。|restoration 名
+restrict|動|ぎゅっと締めつけて範囲を狭める|〜を制限する|Speed is *restricted* to 40 km/h here.|ここでは速度が時速40キロに制限されている。|restriction 名
+retain|動|後ろでしっかり持ち続ける|〜を保つ／〜を保持する|This material *retains* heat well.|この素材は熱をよく保つ。|
+retire|動|後ろへ退く|引退する／退職する|My father *retired* at 65.|父は65歳で退職した。|retirement 名
+scarce|形|量がほんのわずかしかない|乏しい／不足して|Water is *scarce* in this region.|この地域では水が乏しい。|scarcely 副 ほとんど〜ない
+scheme|名|形を整えた計画|計画／たくらみ／構図|The government introduced a new *scheme* to help small businesses.|政府は中小企業を支援する新たな計画を導入した。|
+sector|名|切り分けられた一部分|部門／分野|The service *sector* is growing rapidly.|サービス部門が急速に成長している。|
+secure|形・動|心配（cura）がない|安全な／確実な／〜を確保する|We *secured* seats for the concert.|私たちはコンサートの席を確保した。|security 名
+sequence|名|後に続いていく並び|連続／順序|The events happened in a strange *sequence*.|出来事は奇妙な順序で起こった。|
+shift|動・名|位置や向きをずらす|〜を移す／変わる／変化・交替制の勤務|There has been a *shift* in public opinion.|世論に変化があった。|night shift 夜勤
+sophisticated|形|手を加えて洗練された|洗練された／精巧な|This is a very *sophisticated* machine.|これは非常に精巧な機械だ。|
+span|名・動|端から端までの長さ|期間／範囲／〜にわたる|Children have a short attention *span*.|子どもは集中力が続く時間が短い。|
+specialize|動|特別な（special）一分野に絞る|専門にする（in）|She *specializes* in children's books.|彼女は児童書を専門にしている。|
+stimulate|動|突き棒でつついて動かす|〜を刺激する／〜を活性化する|The government wants to *stimulate* the economy.|政府は経済を活性化させたいと考えている。|stimulus 名 刺激
+strategy|名|軍を率いる術|戦略|We need a new marketing *strategy*.|新しい販売戦略が必要だ。|strategic 形
+submit|動|下に送り出して差し出す|〜を提出する／屈服する（to）|Please *submit* your report by Friday.|金曜日までに報告書を提出してください。|submission 名
+substitute|名・動|下に立って代わりをする|代わりのもの／〜を代わりに使う（for）|You can *substitute* honey for sugar.|砂糖の代わりに蜂蜜を使える。|substitute A for B AをBの代わりに使う
+sum|名・動|一番上（summus）にまとめた全体|合計／金額／（sum up）〜を要約する|He paid a large *sum* of money.|彼は多額の金を払った。|
+surgery|名|手で行う医術|手術／外科|He had *surgery* on his knee.|彼はひざの手術を受けた。|surgeon 名 外科医
+sustain|動|下から支え続ける|〜を維持する／〜を支える／（損害を）被る|We cannot *sustain* this level of growth.|この水準の成長は維持できない。|sustainable 形 持続可能な
+symptom|名|一緒に降りかかるしるし|症状／兆候|Fever is a common *symptom* of flu.|発熱はインフルエンザのよくある症状だ。|
+tackle|動・名|道具を持って取っ組み合う|〜に取り組む／〜にタックルする|We must *tackle* the problem of poverty.|貧困の問題に取り組まなければならない。|
+tolerate|動|重さに耐えて受け入れる|〜を我慢する／〜を許容する|I can't *tolerate* his rudeness any longer.|彼の無礼にはもう我慢できない。|tolerance 名 寛容
+transfer|動・名|向こう側へ運ぶ|〜を移す／転勤させる／乗り換える／移動|He was *transferred* to the Osaka office.|彼は大阪支社に転勤になった。|
+transform|動|形を向こう側へ変える|〜を一変させる（into）|The internet has *transformed* our lives.|インターネットは私たちの生活を一変させた。|transformation 名
+transmit|動|向こう側へ送る|〜を伝える／〜を送信する／（病気を）うつす|The disease is *transmitted* by mosquitoes.|その病気は蚊によって媒介される。|transmission 名
+undergo|動|下をくぐり抜ける|（変化・試練・手術を）経験する・受ける|The city has *undergone* great changes.|その都市は大きな変化を経験した。|undergo-underwent-undergone
+undertake|動|下から引き受ける|〜を引き受ける／〜に着手する|She *undertook* the task of organizing the event.|彼女はそのイベントを準備する仕事を引き受けた。|
+utilize|動|役に立つ（util）ように使う|〜を利用する|We should *utilize* renewable energy.|再生可能エネルギーを利用すべきだ。|use の堅い語
+vary|動|いろいろに変わる|異なる／変わる／〜を変化させる|Prices *vary* from store to store.|値段は店によって異なる。|variety 名／various 形
+verify|動|真実（veri）であることを確かめる|〜を確かめる／〜を立証する|Please *verify* your email address.|メールアドレスを確認してください。|
+vulnerable|形|傷（vulnus）つけられやすい|弱い／攻撃されやすい（to）|Old people are more *vulnerable* to the flu.|高齢者はインフルエンザにかかりやすい。|vulnerability 名
+withdraw|動|後ろへ引き戻す|〜を引き出す／撤退する／〜を撤回する|I *withdrew* some money from the bank.|銀行からお金を引き出した。|withdrawal 名
+witness|名・動|その場で見て知っている人|目撃者／〜を目撃する|Did anyone *witness* the accident?|誰かその事故を目撃しましたか。|
+yield|動・名|圧力に負けて譲る／実りを生み出す|〜を生み出す／屈する（to）／収穫（量）|The farm *yields* a lot of rice.|その農場では米がたくさんとれる。|

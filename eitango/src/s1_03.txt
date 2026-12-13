@@ -9,37 +9,29 @@ anxious|形|心がきゅっと締めつけられる|心配して（about）／�
 aware|形|周りの状況に気を配って知っている|気づいて（of）／意識して|Are you *aware* of the risks?|リスクに気づいていますか。|awareness 名 意識
 brave|形|危険にひるまず立ち向かう|勇敢な|The *brave* firefighter saved the child.|勇敢な消防士がその子どもを救った。|bravery 名
 calm|形・動|波や風が止んで静まった|穏やかな／冷静な／〜を落ち着かせる|Stay *calm* and listen to me.|落ち着いて私の話を聞いて。|発音[kɑːm]（lは発音しない）
-careful|形|注意（care）が行き届いた|注意深い／慎重な|Be *careful* when you cross the street.|通りを渡るときは気をつけて。|⇔careless
-cheap|形|値段が低く手に入りやすい|安い／安っぽい|This shirt was very *cheap*.|このシャツはとても安かった。|「値段が安い」はlow price
 clear|形・動|光が通るように曇りがない|明らかな／澄んだ／〜を片付ける|It is *clear* that he is lying.|彼がうそをついているのは明らかだ。|clearly 副
 comfortable|形|力（fort）を添えられたように楽な|快適な／くつろいだ|This sofa is very *comfortable*.|このソファはとても座り心地がいい。|comfort 名 快適さ・慰め
 complete|形・動|足りないところがなく満ちている|完全な／〜を完成させる|The building will be *completed* next year.|その建物は来年完成する。|completely 副 完全に
 complex|形|いくつもの要素が編み込まれた|複雑な／複合の|This is a *complex* problem with no easy answer.|これは簡単な答えのない複雑な問題だ。|complexity 名
 correct|形・動|まっすぐ正しい方向に導かれた|正しい／〜を訂正する|Please *correct* my mistakes.|私の間違いを直してください。|
 curious|形|気になって知りたくてたまらない|好奇心の強い／奇妙な|Children are *curious* about everything.|子どもは何にでも好奇心を持つ。|curiosity 名
-dangerous|形|害が及びそうで危ない|危険な|It is *dangerous* to swim in this river.|この川で泳ぐのは危険だ。|
-difficult|形|やり遂げるのに手間がかかる|難しい／扱いにくい|It is *difficult* to master a language.|言語を習得するのは難しい。|difficulty 名
 direct|形・動|間に何も挟まずまっすぐな|直接の／〜を向ける／〜を指揮する|Is there a *direct* flight to London?|ロンドンへの直行便はありますか。|director 名
 early|形・副|ある時間の始めのほうの|早い／初期の／早く|I got up *early* this morning.|今朝は早く起きた。|
-easy|形|力を入れずにできる|簡単な／気楽な|The test was *easier* than I expected.|テストは予想より簡単だった。|
 effective|形|狙いどおりの結果を外に生む|効果的な／有効な|This is an *effective* way to learn words.|これは単語を覚える効果的な方法だ。|effect 名
 equal|形・動|重さや大きさがつり合っている|等しい／平等な／〜に等しい|All people are *equal* under the law.|法の下ではすべての人が平等だ。|equality 名 平等
 exact|形|寸分たがわずぴたりと合った|正確な／まさにその|What is the *exact* time?|正確な時刻は何時ですか。|exactly 副 まさに
 excellent|形|ほかより抜きん出て優れた|非常に優れた|She speaks *excellent* English.|彼女は見事な英語を話す。|
 false|形|本当ではない|誤った／偽の|The rumor turned out to be *false*.|そのうわさは誤りだとわかった。|⇔true
 familiar|形|家族（family）のように慣れ親しんだ|よく知られた（to）／よく知っている（with）|His face looks *familiar* to me.|彼の顔には見覚えがある。|A is familiar to 人／人 is familiar with A
-famous|形|名前がよく知られた|有名な|Kyoto is *famous* for its old temples.|京都は古い寺で有名だ。|
 fair|形|かたよりがなく公平な|公正な／かなりの／（髪が）金色の・（肌が）色白の|It's not *fair* to blame him.|彼を責めるのは公平ではない。|unfair 形
 familiarity|名|慣れ親しんでいること|よく知っていること／親しみ|*Familiarity* with computers is required.|コンピューターに慣れていることが求められる。|familiar 形
 fresh|形|できたて・とれたてで新しい|新鮮な／新たな|These vegetables are very *fresh*.|これらの野菜はとても新鮮だ。|
-friendly|形|友達のように打ち解けた|好意的な／親しみやすい|The staff here are very *friendly*.|ここのスタッフはとても感じがいい。|-ly だが形容詞
 general|形|全体に広く当てはまる|一般的な／全体的な|In *general*, women live longer than men.|一般に女性は男性より長生きする。|generally 副
 gentle|形|生まれのよい→穏やかでやさしい|穏やかな／優しい|He spoke in a *gentle* voice.|彼は穏やかな声で話した。|
 honest|形|うそやごまかしがない|正直な|To be *honest*, I don't like it.|正直に言うと、それは好きではない。|honesty 名
 independent|形|何にもぶら下がっていない|独立した／自立した|She became *independent* of her parents at 18.|彼女は18歳で親から自立した。|in(否定)+depend
 lazy|形|体を動かすのを面倒がる|怠惰な／のんびりした|Don't be so *lazy*!|そんなに怠けるな！|
 likely|形・副|いかにもそうなりそうな|〜しそうな（to do）／ありそうな|It is *likely* to rain this afternoon.|午後は雨が降りそうだ。|⇔unlikely
-loud|形|音が大きく響く|（声・音が）大きい|Please don't talk so *loud*.|そんなに大声で話さないで。|aloud 副 声に出して
 negative|形|「ない」の方向に向いた|否定的な／悲観的な／マイナスの|Don't be so *negative* about the future.|将来についてそんなに悲観的になるな。|⇔positive
 nervous|形|神経（nerve）がぴんと張りつめた|緊張して／神経質な|I always get *nervous* before speeches.|スピーチの前はいつも緊張する。|
 ordinary|形|いつもの順序（order）どおりの|普通の／平凡な|It was just an *ordinary* day.|それはごく普通の一日だった。|extraordinary 形 並外れた
@@ -49,7 +41,6 @@ popular|形|人々（people）に広く好まれる|人気のある／大衆の|
 positive|形|プラスの方向にはっきり置かれた|肯定的な／前向きな／確信して|Try to keep a *positive* attitude.|前向きな態度を保つようにしなさい。|
 proper|形|そのものにぴったり合った|適切な／正式の|You need *proper* training to do this job.|この仕事をするには適切な訓練が必要だ。|properly 副 きちんと
 proud|形|自分を高く誇らしく感じる|誇りに思って（of）／高慢な|I'm *proud* of my son.|私は息子を誇りに思っている。|pride 名
-quiet|形|音や動きが少なく静か|静かな／おとなしい|Please be *quiet* in the library.|図書館では静かにしてください。|quite（かなり）と区別
 rare|形|まばらでめったにない|まれな／珍しい／（肉が）生焼けの|This bird is very *rare* in Japan.|この鳥は日本ではとても珍しい。|rarely 副 めったに〜ない
 real|形|頭の中でなく実際にある|本当の／現実の|Is this a *real* diamond?|これは本物のダイヤモンドですか。|reality 名
 regular|形|定規（regula）どおり規則的な|定期的な／規則正しい／普通の|*Regular* exercise is good for your health.|定期的な運動は健康に良い。|regularly 副
@@ -68,7 +59,6 @@ terrible|形|震え上がるほどひどい|ひどい／恐ろしい|I had a *te
 total|形・名|全部を一つにまとめた|全体の／まったくの／合計|The *total* cost was 50,000 yen.|総費用は5万円だった。|
 typical|形|型（type）をよく表した|典型的な／特有の（of）|This is a *typical* Japanese breakfast.|これは典型的な日本の朝食だ。|
 unique|形|ただ一つ（uni）しかない|唯一の／独特の|Each person's fingerprints are *unique*.|指紋は一人一人違う。|
-useful|形|使い道（use）がたっぷりある|役に立つ|This dictionary is very *useful*.|この辞書はとても役に立つ。|
 usual|形|いつも使われている|いつもの／普通の|He arrived later than *usual*.|彼はいつもより遅れて来た。|as usual いつものように
 wise|形|物事をよく見通している|賢い／賢明な|It was *wise* of you to save money.|お金を貯めておいたとは賢明だったね。|wisdom 名 知恵
 worth|形・名|それだけの値打ちがある|〜の価値がある（前置詞的に名詞・動名詞をとる）／価値|This book is *worth* reading.|この本は読む価値がある。|worthwhile 形
@@ -77,13 +67,11 @@ arrange|動|列に並べて整える|〜を手配する／〜を並べる|I'll *
 attack|動・名|相手に襲いかかる|〜を攻撃する／（病気が）〜を襲う／攻撃・発作|He had a heart *attack*.|彼は心臓発作を起こした。|
 attract|動|自分のほうへ引き寄せる|〜を引きつける／〜を魅了する|The festival *attracts* many tourists.|その祭りは多くの観光客を引きつける。|attractive 形 魅力的な
 blame|動・名|悪い結果の責任を相手にかぶせる|〜を責める／〜のせいにする（for, on）／非難|Don't *blame* yourself for the accident.|事故のことで自分を責めないで。|blame A for B／blame B on A
-borrow|動|あとで返す約束で借りる|〜を借りる|Can I *borrow* your pen?|ペンを借りてもいいですか。|⇔lend
 celebrate|動|大勢で集まって祝う|〜を祝う|We *celebrated* her birthday with a party.|私たちはパーティーを開いて彼女の誕生日を祝った。|celebration 名
 change|動・名|別のものに入れ替わる|変わる／〜を変える／変化／おつり・小銭|Keep the *change*.|おつりは取っておいて。|
 charge|動・名|荷を積む→負担・責任を負わせる|〜を請求する／〜を充電する／料金・責任・告発|They *charged* me 3,000 yen for the repair.|修理代として3000円請求された。|in charge of 〜を担当して／free of charge 無料で
 check|動・名|止めて確かめる|〜を確認する／〜を抑える／点検・小切手|Please *check* your answers again.|もう一度答えを確認してください。|
 cheer|動・名|気分を明るく盛り上げる|〜を元気づける（up）／声援を送る／歓声|The fans *cheered* for their team.|ファンは自分のチームに声援を送った。|cheerful 形 陽気な
-climb|動|手足を使って上へよじ登る|〜に登る／上がる|We *climbed* Mt. Fuji last summer.|去年の夏に富士山に登った。|b は発音しない
 count|動・名|一つずつ数え上げる|〜を数える／重要である／（count on）〜を頼りにする|Every vote *counts*.|一票一票が大切だ。|
 cross|動・名|十字に交わって横切る|〜を横切る／〜を交差させる／十字|*Cross* the street at the traffic light.|信号のところで通りを渡りなさい。|cross one's mind 心に浮かぶ
 cure|動・名|病気を取り除いて元に戻す|〜を治す（of）／治療法|This medicine will *cure* you of your cold.|この薬で風邪が治るでしょう。|cure A of B
@@ -99,7 +87,6 @@ greet|動|会ったときに声をかけて迎える|〜に挨拶する／〜を
 hang|動|上の一点からぶら下げる|〜を掛ける／ぶら下がる／（hang up）電話を切る|*Hang* your coat on the hook.|コートをフックに掛けなさい。|活用 hang-hung-hung
 hide|動|人目につかない所にしまい込む|〜を隠す／隠れる|He *hid* the money under the bed.|彼はお金をベッドの下に隠した。|活用 hide-hid-hidden
 hurt|動|体や心を傷つけて痛ませる|〜を傷つける／痛む|My feet *hurt* after the long walk.|長く歩いたので足が痛い。|活用 hurt-hurt-hurt
-lend|動|あとで返してもらう約束で渡す|〜を貸す|Could you *lend* me your dictionary?|辞書を貸してもらえますか。|lend 人 物
 lie|動・名|横たわっている／真実でないことを言う|横たわる・ある／うそをつく／うそ|The answer *lies* in this book.|答えはこの本の中にある。|lie-lay-lain（横たわる）／lie-lied-lied（うそをつく）
 lay|動|何かを横にして置く|〜を置く／〜を横たえる／（卵を）産む|She *laid* the baby on the bed.|彼女は赤ん坊をベッドに寝かせた。|lay-laid-laid
 marry|動|夫婦として結びつく|〜と結婚する|She *married* a doctor.|彼女は医者と結婚した。|marry with は誤り／get married to
@@ -114,7 +101,6 @@ plant|名・動|地面に植えて根づかせる|植物／工場／〜を植え
 pour|動|上から勢いよく注ぐ|〜を注ぐ／激しく降る|It's *pouring* outside.|外は土砂降りだ。|
 pray|動|神に向かって願いを捧げる|祈る|We *prayed* for peace.|私たちは平和を祈った。|prayer 名 祈り
 press|動・名|上からぐっと押しつける|〜を押す／〜に迫る／報道機関|*Press* the button to start.|ボタンを押すと始まります。|the press 報道陣
-pull|動|手前に引き寄せる|〜を引く|*Pull* the door to open it.|ドアを引いて開けなさい。|⇔push
 punish|動|悪い行いに罰を与える|〜を罰する|He was *punished* for lying.|彼はうそをついたことで罰を受けた。|punishment 名
 recover|動|失ったものを取り戻す|回復する（from）／〜を取り戻す|She *recovered* quickly from the flu.|彼女はインフルエンザから早く回復した。|recovery 名
 rescue|動・名|危険の中から引き出して救う|〜を救助する／救助|The fishermen were *rescued* by a helicopter.|漁師たちはヘリコプターで救助された。|
@@ -133,14 +119,12 @@ stretch|動・名|引っぱってぐんと伸ばす|〜を伸ばす／広がる�
 strike|動・名|勢いよく打ち当たる|〜を打つ／（考えが）〜に浮かぶ／ストライキ|A good idea *struck* me.|いい考えが浮かんだ。|strike-struck-struck
 taste|動・名|舌で触れて味わう|〜の味がする／〜を味わう／味・好み|This soup *tastes* good.|このスープはおいしい。|
 tear|動・名|引っぱってびりっと裂く／涙|〜を引き裂く／涙（[tiər]）|She *tore* the letter into pieces.|彼女はその手紙をびりびりに破った。|tear-tore-torn（[teər]）
-throw|動|手から勢いよく放る|〜を投げる|*Throw* the ball to me.|ボールを私に投げて。|throw away 捨てる
 tie|動・名|ひもで結びつける|〜を結ぶ／引き分ける／結びつき・ネクタイ|Family *ties* are very strong in this country.|この国では家族のきずなが非常に強い。|
 travel|動・名|苦労して遠くへ移動する|旅行する／（光・音が）伝わる／旅行|Light *travels* faster than sound.|光は音より速く伝わる。|
 trust|動・名|しっかり頼りにして任せる|〜を信頼する／信頼|I *trust* you completely.|私はあなたを全面的に信頼している。|
 wake|動|眠りから意識が戻る|目を覚ます／〜を起こす|Please *wake* me up at six.|6時に起こしてください。|wake-woke-woken
 wander|動|当てもなくふらふら歩き回る|歩き回る／さまよう|We *wandered* around the old town.|私たちは旧市街をぶらぶら歩いた。|wonder と区別
 warn|動|危険をあらかじめ知らせる|〜に警告する|The doctor *warned* him to stop smoking.|医者は彼にたばこをやめるよう警告した。|warning 名
-wash|動|水で汚れを流し落とす|〜を洗う|*Wash* your hands before eating.|食べる前に手を洗いなさい。|
 wear|動|身につけている状態|〜を身につけている／すり減る（out）|She *wears* glasses.|彼女は眼鏡をかけている。|put on は「身につける動作」
 win|動|競って勝ちを手に入れる|〜に勝つ／〜を獲得する|Our team *won* the game.|私たちのチームが試合に勝った。|win 試合・賞／beat 相手
 wish|動・名|実現しそうにないことを願う|〜であればよいのにと思う／〜を祈る／願い|I *wish* I could fly.|空を飛べたらいいのに。|I wish + 仮定法

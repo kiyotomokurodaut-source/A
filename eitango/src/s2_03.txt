@@ -1,0 +1,138 @@
+# Stage 2 標準 (3)
+envy|名・動|横目でじっと見て羨む|ねたみ／〜をうらやむ|I *envy* you your good memory.|あなたの記憶力の良さがうらやましい。|envy 人 物／envious 形
+equivalent|形・名|価値が等しい|同等の（to）／相当するもの|A mile is *equivalent* to about 1.6 kilometers.|1マイルは約1.6キロに相当する。|
+era|名|数え始めた区切りの時代|時代／年代|We are living in the *era* of artificial intelligence.|私たちはAIの時代に生きている。|
+essence|名|そのものがそのものである中心|本質／エキス|The *essence* of education is to teach people to think.|教育の本質は人に考えることを教えることだ。|essential 形
+ethnic|形|民族（ethnos）の|民族の／民族特有の|The country has many *ethnic* groups.|その国には多くの民族集団がいる。|
+evident|形|はっきり見えて（vid）いる|明白な|It is *evident* that he is guilty.|彼が有罪であることは明白だ。|evidence 名
+exaggerate|動|山のように積み上げて大げさにする|〜を誇張する|He tends to *exaggerate* his achievements.|彼は自分の業績を誇張しがちだ。|exaggeration 名
+exhaust|動・名|中身を外へすっかり汲み出す|〜を疲れ果てさせる／〜を使い果たす／排気ガス|I'm completely *exhausted*.|私はくたくたに疲れている。|exhaustion 名
+expense|名|外へ量って払い出すお金|費用／犠牲|He studied abroad at his parents' *expense*.|彼は親の費用で留学した。|at the expense of 〜を犠牲にして
+explode|動|拍手で舞台から追い出す→爆発する|爆発する／急増する|The bomb *exploded* in the street.|爆弾が通りで爆発した。|explosion 名
+explore|動|外へ叫びながら獲物を探す|〜を探検する／〜を調査する|Let's *explore* the possibilities.|可能性を探ってみよう。|exploration 名
+export|動・名|港（port）の外へ運び出す|〜を輸出する／輸出（品）|Japan *exports* cars to many countries.|日本は多くの国に車を輸出している。|⇔import
+external|形|外側の|外部の／外的な|The medicine is for *external* use only.|その薬は外用のみだ。|⇔internal
+extinct|形|火が消えるように絶えた|絶滅した／（火山が）活動を停止した|Dinosaurs became *extinct* millions of years ago.|恐竜は何百万年も前に絶滅した。|extinction 名
+extraordinary|形|普通（ordinary）の外にある|並外れた／異常な|She has an *extraordinary* memory.|彼女は並外れた記憶力の持ち主だ。|
+extreme|形・名|一番外れの端にある|極端な／極度の／極端|The region has *extreme* weather.|その地域は極端な天候だ。|extremely 副
+fatal|形|運命（fate）を決めてしまう|致命的な|The accident was *fatal*.|その事故は死者を出した。|
+fertile|形|実りをたくさん運ぶ|肥沃な／繁殖力のある|The land here is very *fertile*.|この辺りの土地はとても肥沃だ。|⇔barren
+fierce|形|野生の獣のように荒々しい|激しい／獰猛な|There is *fierce* competition for jobs.|仕事の奪い合いが激しい。|
+finance|名・動|支払いを済ませる（fin）こと|財政／金融／〜に融資する|He studied *finance* at university.|彼は大学で金融を学んだ。|financial 形
+firm|名・形|固い（firmus）|会社／堅い／断固とした|She works for a law *firm*.|彼女は法律事務所で働いている。|
+flourish|動|花（flor）が咲き誇る|栄える／繁盛する|Art *flourished* in Italy during the Renaissance.|ルネサンス期のイタリアでは芸術が栄えた。|
+forecast|名・動|前もって投げて見積もる|予報／予想／〜を予報する|The weather *forecast* says it will rain.|天気予報では雨が降るそうだ。|
+former|形|前の（for）ほうの|前の／元の／（the former）前者|He is a *former* soccer player.|彼は元サッカー選手だ。|⇔the latter 後者
+fortune|名|運命の女神が回す輪|運／財産|He made a *fortune* in the IT business.|彼はIT事業で財産を築いた。|fortunate 形
+found|動|土台（fund）を据える|〜を設立する／〜の基礎を置く|The company was *founded* in 1950.|その会社は1950年に設立された。|found-founded-founded（findの過去形と区別）
+fragile|形|壊れ（frag）やすい|壊れやすい／もろい|Be careful, this glass is *fragile*.|気をつけて、このグラスは壊れやすい。|
+frequent|形|ぎっしり詰まるほど度々の|頻繁な|He is a *frequent* visitor to the library.|彼は図書館の常連だ。|frequency 名 頻度
+frighten|動|恐怖（fright）を与える|〜をおびえさせる|The loud noise *frightened* the children.|大きな音に子どもたちはおびえた。|
+fund|名・動|土台となるお金|資金／基金／〜に資金を出す|They are raising *funds* for the new hospital.|彼らは新しい病院のための資金を集めている。|
+gender|名|社会的・文化的な性の区別|性／性別|Pay should not depend on *gender*.|給料は性別で決まるべきではない。|
+genetic|形|遺伝子（gene）の|遺伝子の／遺伝の|The disease is *genetic*.|その病気は遺伝性だ。|gene 名
+genuine|形|生まれつきの本物|本物の／心からの|Is this a *genuine* diamond?|これは本物のダイヤモンドですか。|
+glance|名・動|ちらりと視線を走らせる|ちらりと見る（at）／一瞥|She *glanced* at her watch.|彼女はちらりと腕時計を見た。|at first glance 一見したところ
+glimpse|名・動|ほんの一瞬かすかに見える|ちらっと見えること／〜をちらりと見る|I caught a *glimpse* of the singer.|その歌手の姿をちらっと見た。|
+grant|動・名|求めに応じて与える|〜を与える／〜を認める／助成金|I *grant* that you are right, but…|あなたが正しいことは認めるが…|take A for granted Aを当然と思う
+gratitude|名|ありがたく（grat）思う気持ち|感謝|I'd like to express my *gratitude* to everyone.|皆さんに感謝の気持ちを表したい。|
+grief|名|心に重くのしかかる悲しみ|深い悲しみ|She was overcome with *grief*.|彼女は悲しみに打ちひしがれた。|grieve 動
+guilty|形|罪を負っている|有罪の／罪悪感のある|I feel *guilty* about lying to her.|彼女にうそをついて罪悪感を覚える。|guilt 名
+habitat|名|住みついている（habit）場所|生息地|The panda's natural *habitat* is shrinking.|パンダの自然の生息地は縮小している。|
+harsh|形|ざらざらとして厳しい|厳しい／過酷な|They survived the *harsh* winter.|彼らは厳しい冬を生き延びた。|
+harvest|名・動|実りを刈り取る|収穫（物）／〜を収穫する|This year's rice *harvest* was good.|今年の米の収穫は良かった。|
+hesitate|動|しがみついて動けない|ためらう|Don't *hesitate* to ask questions.|遠慮なく質問してください。|hesitation 名
+horizon|名|空と大地を分ける境界|地平線／水平線／（複数で）視野|Travel broadens your *horizons*.|旅は視野を広げる。|horizontal 形 水平の
+hostile|形|敵（hostis）の|敵意のある（to）|The local people were *hostile* to the newcomers.|地元の人々は新参者に敵対的だった。|hostility 名
+humble|形|地面（humus）に近く低い|謙虚な／粗末な|He is very *humble* about his success.|彼は自分の成功について非常に謙虚だ。|
+humid|形|水分を含んでじめじめした|湿気の多い|Summer in Japan is hot and *humid*.|日本の夏は暑くて湿気が多い。|humidity 名
+identical|形|まったく同じ（idem）|まったく同じ（to）|The twins look *identical*.|その双子は見分けがつかないほど似ている。|identical twins 一卵性双生児
+identity|名|ほかではないその人自身であること|身元／独自性／同一性|Language is part of our cultural *identity*.|言語は私たちの文化的アイデンティティの一部だ。|
+illusion|名|もてあそぶようにだます見え方|錯覚／幻想|It's an *illusion* that money buys happiness.|お金で幸せが買えるというのは幻想だ。|
+imitate|動|似せて写し取る|〜をまねる|Children *imitate* their parents.|子どもは親をまねる。|imitation 名
+immense|形|測れない（mens）ほど大きい|巨大な／計り知れない|The project was an *immense* success.|その事業は大成功だった。|
+immigrant|名|中へ移り住んできた人|（外国からの）移民|The city has a large *immigrant* population.|その都市には移民が多い。|emigrant 名（外国へ出ていく）移民
+implement|動・名|中を満たして実行する|〜を実行する／道具|The plan will be *implemented* next year.|その計画は来年実行される。|implementation 名
+import|動・名|港（port）の中へ運び入れる|〜を輸入する／輸入（品）|Japan *imports* most of its oil.|日本は石油の大部分を輸入している。|⇔export
+impulse|名|内から突き動かす力|衝動|I bought it on *impulse*.|衝動買いしてしまった。|impulsive 形
+incentive|名|歌って気持ちをかき立てるもの|動機づけ／報奨金|Tax cuts give companies an *incentive* to invest.|減税は企業に投資の動機を与える。|
+incline|動・名|ある方向へ傾ける|〜する気にさせる（be inclined to do）／傾く／傾斜|I'm *inclined* to agree with you.|あなたに賛成したい気がする。|inclination 名
+incorporate|動|一つの体（corpus）の中に取り込む|〜を組み込む（into）|We *incorporated* your ideas into the plan.|あなたの考えを計画に取り入れた。|
+indifferent|形|違い（difference）を感じない|無関心な（to）|He is *indifferent* to politics.|彼は政治に無関心だ。|indifference 名
+indispensable|形|分け与えて手放すことができない|不可欠な（to, for）|A car is *indispensable* in the countryside.|田舎では車が不可欠だ。|
+induce|動|中へ導き入れる|〜を引き起こす／〜に…させる（to do）|Nothing could *induce* him to change his mind.|何をもってしても彼の考えを変えさせることはできなかった。|
+infant|名|まだ話せない（in+fant）子|乳児／幼児|The *infant* was sleeping peacefully.|赤ん坊はすやすやと眠っていた。|infancy 名
+infect|動|中に入り込んで染める|〜に感染させる|Many people were *infected* with the virus.|多くの人がそのウイルスに感染した。|infection 名
+inferior|形|より下にある|劣った（to）|This product is *inferior* to that one.|この製品はあの製品より劣っている。|to を使う（than は不可）
+inflation|名|中に空気を吹き込んでふくらませること|インフレ／膨張|*Inflation* reduces the value of money.|インフレはお金の価値を下げる。|
+inform|動|中に形を与える→知らせる|〜に知らせる（of, that）|Please *inform* us of any changes.|変更があればお知らせください。|inform A of B
+infrastructure|名|下で支える構造|（社会の）基盤設備|The country needs to improve its *infrastructure*.|その国はインフラを改善する必要がある。|
+initiative|名|最初の一歩を踏み出す力|主導権／自発性／新たな取り組み|She took the *initiative* in organizing the event.|彼女は率先してそのイベントを企画した。|
+innocent|形|害を与えない|無罪の／無邪気な|He claimed that he was *innocent*.|彼は自分は無実だと主張した。|innocence 名
+innovation|名|中に新しい（nov）ものを取り込むこと|革新／新機軸|*Innovation* is the key to growth.|革新は成長の鍵だ。|innovative 形
+insight|名|中を見抜く目|洞察（力）|The book gives us *insight* into Japanese culture.|その本は日本文化についての洞察を与えてくれる。|
+instinct|名|内から突き動かすもの|本能／直感|Birds build nests by *instinct*.|鳥は本能で巣を作る。|instinctive 形
+institution|名|しっかり立てられた仕組み|制度／機関／施設|Marriage is a social *institution*.|結婚は社会制度の一つだ。|institute 名 研究所
+insult|動・名|飛びかかって傷つける|〜を侮辱する／侮辱|He *insulted* me in front of everyone.|彼はみんなの前で私を侮辱した。|
+insurance|名|確か（sure）にしておくための備え|保険|Do you have health *insurance*?|健康保険に入っていますか。|insure 動
+integrate|動|欠けのない全体（integer）にまとめる|〜を統合する／溶け込む（into）|Immigrants need help to *integrate* into society.|移民が社会に溶け込むには支援が必要だ。|integration 名
+intellectual|形・名|知性（intellect）の|知的な／知識人|Chess is an *intellectual* game.|チェスは知的なゲームだ。|
+intelligence|名|間を見分けて選ぶ力|知能／情報（諜報）|Dolphins are animals of high *intelligence*.|イルカは知能の高い動物だ。|intelligent 形
+intense|形|ぴんと張りつめた|強烈な／激しい|The heat was *intense*.|暑さは強烈だった。|intensive 形 集中的な
+interact|動|互いの間で働きかける|交流する／相互に作用する（with）|Children learn by *interacting* with others.|子どもはほかの人との関わりを通して学ぶ。|interaction 名
+interfere|動|間に入ってぶつかる|干渉する（in）／妨げる（with）|Don't *interfere* in other people's business.|他人のことに干渉するな。|interference 名
+internal|形|内側の|内部の／国内の|The company is facing *internal* problems.|その会社は内部の問題を抱えている。|⇔external
+interval|名|壁と壁の間|間隔／合間|Buses run at ten-minute *intervals*.|バスは10分間隔で運行している。|
+intervene|動|間に入ってくる|介入する／仲裁する|The government had to *intervene*.|政府が介入しなければならなかった。|intervention 名
+intimate|形|一番内側の|親密な／詳しい|They are *intimate* friends.|彼らは親友だ。|
+invade|動|中へ踏み込む|〜に侵入する／〜を侵害する|The army *invaded* the neighboring country.|軍は隣国に侵攻した。|invasion 名
+invest|動|衣（vest）を着せるようにお金をつぎ込む|〜を投資する（in）／（時間・労力を）注ぐ|He *invested* all his money in the company.|彼は全財産をその会社に投資した。|investment 名
+irritate|動|かっとさせる|〜をいらいらさせる／〜をひりひりさせる|His constant complaining *irritates* me.|彼の絶え間ない愚痴にいらいらする。|irritation 名
+journal|名|日々（jour）の記録|専門誌／日誌|The study was published in a medical *journal*.|その研究は医学専門誌に掲載された。|journalist 名
+keen|形|刃のように鋭い|熱心な（on, to do）／鋭い|She is *keen* on tennis.|彼女はテニスに熱中している。|
+latter|形・名|あとの（late）ほう|後半の／（the latter）後者|I prefer the *latter* option.|私は後者の選択肢のほうがいい。|⇔the former
+legend|名|読まれるべき言い伝え|伝説／伝説的人物|According to *legend*, the lake has a monster.|伝説によれば、その湖には怪物がいるという。|legendary 形
+liberty|名|束縛から自由（liber）であること|自由|They fought for *liberty*.|彼らは自由のために戦った。|at liberty 自由に〜できる
+literal|形|文字（litera）どおりの|文字どおりの|Don't take his words in a *literal* sense.|彼の言葉を文字どおりに受け取るな。|literally 副
+literacy|名|文字を読み書きできること|読み書きの能力／（ある分野の）知識|Computer *literacy* is essential today.|今日ではコンピューターを使いこなす能力が不可欠だ。|literate 形
+loyal|形|法（leg）に忠実な|忠実な|Dogs are *loyal* to their owners.|犬は飼い主に忠実だ。|loyalty 名
+luxury|名|有り余ってぜいたくな状態|ぜいたく（品）|They live in *luxury*.|彼らはぜいたくに暮らしている。|luxurious 形
+manufacture|動・名|手（manu）で作る→大量に作る|〜を製造する／製造|The company *manufactures* car parts.|その会社は自動車部品を製造している。|manufacturer 名
+margin|名|縁にある余白|余白／差／利ざや|Write your notes in the *margin*.|余白にメモを書きなさい。|by a narrow margin 僅差で
+marine|形|海（mare）の|海の／海洋の|They study *marine* life.|彼らは海洋生物を研究している。|
+maximum|名・形|最も大きい（max）|最大限／最大の|The *maximum* speed here is 60 km/h.|ここの最高速度は時速60キロだ。|⇔minimum
+meanwhile|副|その間に|その間に／一方では|*Meanwhile*, the rain continued.|その間にも雨は降り続いた。|
+medieval|形|中間（medi）の時代の|中世の|We visited a *medieval* castle.|私たちは中世の城を訪れた。|
+merchant|名|商品（merc）を扱う人|商人|He was a wealthy *merchant*.|彼は裕福な商人だった。|
+merit|名・動|受けるに値するもの|長所／価値／〜に値する|The plan has many *merits*.|その計画には多くの利点がある。|
+minimum|名・形|最も小さい（mini）|最小限／最低限の|The *minimum* wage was raised.|最低賃金が引き上げられた。|
+minister|名|小さい（minus）者→仕える者|大臣／牧師|He was appointed Prime *Minister*.|彼は首相に任命された。|ministry 名 省
+miracle|名|驚いて目を見張る出来事|奇跡|It's a *miracle* that nobody was hurt.|誰もけがをしなかったのは奇跡だ。|miraculous 形
+mobile|形|動かせる|移動可能な／流動的な|*Mobile* phones changed our lives.|携帯電話は私たちの生活を変えた。|mobility 名
+moderate|形・動|ほどよい度合い（mode）に保った|適度な／穏健な／〜を和らげる|*Moderate* exercise is good for you.|適度な運動は体に良い。|
+modest|形|ほどよい度合い（mode）にとどめた|謙虚な／控えめな／ささやかな|He is *modest* about his abilities.|彼は自分の能力について謙虚だ。|modesty 名
+motive|名|動かす（mot）もの|動機|What was the *motive* for the crime?|犯行の動機は何だったのか。|
+multiple|形|多くの重なり|多数の／複数の|The accident caused *multiple* injuries.|その事故で多数の負傷者が出た。|multiply 動 増やす・掛ける
+mutual|形|互いに交わし合う|相互の／共通の|They have *mutual* respect for each other.|彼らは互いに尊敬し合っている。|mutual friend 共通の友人
+myth|名|昔から語られる作り話|神話／（根拠のない）通説|It's a *myth* that we only use 10% of our brain.|脳の10%しか使っていないというのは俗説だ。|
+namely|副|名前（name）を挙げれば|すなわち|Two students, *namely* Ken and Mai, were absent.|2人の生徒、すなわちケンとマイが欠席した。|
+native|形・名|生まれた（nat）ときからの|生まれ故郷の／その土地固有の／〜出身の人|Kangaroos are *native* to Australia.|カンガルーはオーストラリア原産だ。|native speaker 母語話者
+neutral|形|どちら（neuter）にもつかない|中立の|Switzerland remained *neutral* during the war.|スイスは戦争中中立を保った。|
+nevertheless|副|それでもなお|それにもかかわらず|It was raining. *Nevertheless*, we went out.|雨が降っていた。それでも私たちは出かけた。|
+noble|形|よく知られた身分の高い|気高い／貴族の|It was a *noble* act to help them.|彼らを助けたのは気高い行為だった。|
+norm|名|大工の直角定規→基準|規範／標準|Working from home has become the *norm*.|在宅勤務が当たり前になった。|normal 形
+numerous|形|数（number）が多い|非常に多くの|He has written *numerous* books.|彼は非常に多くの本を書いてきた。|
+objective|名・形|狙う対象（object）|目的／客観的な|Try to be *objective* when you judge.|判断するときは客観的になるよう努めなさい。|⇔subjective 主観的な
+obstacle|名|前に立ちはだかるもの|障害（物）|Fear is the biggest *obstacle* to success.|恐れは成功への最大の障害だ。|
+occasional|形|時折起こる|時折の|We get *occasional* visits from our cousins.|いとこたちが時折訪ねてくる。|occasionally 副
+odd|形|ペアからはみ出た一つ|奇妙な／奇数の／半端な|That's *odd*. I thought I locked the door.|おかしいな。ドアに鍵をかけたと思ったのに。|odds 名 見込み
+offend|動|ぶつかって傷つける|〜の感情を害する／罪を犯す|I'm sorry if I *offended* you.|気分を害したならすみません。|offense 名
+opponent|名|反対側に置かれた人|相手／反対者|She beat her *opponent* easily.|彼女は対戦相手に楽勝した。|
+oppose|動|反対側に置く|〜に反対する|Many people *oppose* the new tax.|多くの人が新税に反対している。|be opposed to doing
+optimistic|形|最善（optimum）を見る|楽観的な|She is *optimistic* about the future.|彼女は将来について楽観的だ。|⇔pessimistic
+organism|名|器官（organ）が組み合わさった生き物|生物／有機体|Bacteria are tiny *organisms*.|細菌はごく小さな生物だ。|
+outline|名・動|外側の線|概要／輪郭／〜の概略を述べる|He gave us an *outline* of the plan.|彼は計画の概要を説明した。|
+output|名|外へ出されたもの|生産高／出力|The factory increased its *output*.|その工場は生産高を増やした。|⇔input
+overlook|動|上を越えて見る→見落とす／見渡す|〜を見落とす／〜を大目に見る／〜を見渡す|The hotel *overlooks* the sea.|そのホテルからは海が見渡せる。|
+overwhelm|動|上からすっぽり覆いかぶさる|〜を圧倒する|I was *overwhelmed* by the beauty of the scenery.|景色の美しさに圧倒された。|overwhelming 形
+owe|動|借りを負っている|〜に借りがある／（owe A to B）AはBのおかげである|I *owe* my success to my parents.|私の成功は両親のおかげだ。|owing to 〜のために

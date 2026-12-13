@@ -31,6 +31,8 @@ for f in sorted((ROOT / "src").glob("s[1-4]_*.txt")):
         seen[key] = where
         if not all(c in POS for c in pos.split("・")):
             errors.append(f"{where}: 品詞 {pos}")
+        if "ダミー" in line or not re.fullmatch(r"[A-Za-z][A-Za-z\-' ]*", w):
+            errors.append(f"{where}: 不正な見出し語 {w}")
         if not (core and mean and en and ja):
             errors.append(f"{where}: 空欄あり {w}")
         if len(re.findall(r"\*[^*]+\*", en)) != 1:
