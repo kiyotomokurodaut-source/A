@@ -173,6 +173,8 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-junior-high-online-tutoring&source=site#consultation-flow)
 
 ## 集団塾とオンライン個別指導は、どう役割を分ければよいですか？

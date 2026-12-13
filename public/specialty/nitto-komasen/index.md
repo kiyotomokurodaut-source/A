@@ -1,8 +1,8 @@
 ---
-title: "日東駒専に強い黒田塾｜日東駒専受験の個別指導"
+title: "日東駒専に強い塾・黒田塾｜日東駒専受験の個別指導"
 url: "https://kurodaschool.jp/specialty/nitto-komasen/"
 description: "日東駒専対策なら黒田塾。日本大学・東洋大学・駒澤大学・専修大学は基礎〜標準問題を落とさない精度が合否を分けます。東大卒講師が全回担当するオンライン個別指導で、知識の穴を潰す計画と演習を設計します。"
-updated: "2026-12-07"
+updated: "2026-12-12"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 日東駒専の塾。
@@ -168,6 +168,8 @@ MARCHとの併願にも対応できますか？
 45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-nitto-komasen-strategy&source=site#consultation-flow)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

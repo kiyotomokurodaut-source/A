@@ -219,6 +219,8 @@ LINEで無料相談・登録1分
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-ashikiri-strategy&source=site#consultation-flow)
 
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
 [料金（単発添削3,000円・スポット相談12,000円）を見る](https://kurodaschool.jp/pricing/)
 
 LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/)／ [通話なしのフォーム相談](https://kurodaschool.jp/contact/?topic=specialty-ashikiri&source=site#consultation-flow)

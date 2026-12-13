@@ -1,8 +1,8 @@
 ---
-title: "ICUに強い黒田塾｜国際基督教大学受験の個別指導"
+title: "ICUに強い塾・黒田塾｜国際基督教大学受験の個別指導"
 url: "https://kurodaschool.jp/specialty/icu/"
 description: "ICU対策なら黒田塾。国際基督教大学を目指す受験生向けに、募集要項の確認から英語の運用力と小論文・面接につながる思考の整理、学習計画までを、東大卒講師が一人で担当するオンライン個別指導です。"
-updated: "2026-12-07"
+updated: "2026-12-12"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # ICU（国際基督教大学）専門対策。
@@ -145,6 +145,8 @@ ICUの英語対策は、共通テストの英語対策と何が違いますか�
 45分で現在地・科目配分・次の7日を整理します。相談だけでも歓迎です。無理な勧誘はいたしません。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-icu-strategy&source=site#consultation-flow)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

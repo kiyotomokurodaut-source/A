@@ -164,6 +164,8 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-riyo-nyushi&source=site#consultation-flow)
 
 共通テスト利用の方式を読むときは、得点の使い方が方式ごとに違う点に注意します。用語の意味は [共通テスト利用入試](https://kurodaschool.jp/terms/kyotsu-riyo/)・ [二段階選抜](https://kurodaschool.jp/terms/nijidankai-senbatsu/)・ [傾斜配点](https://kurodaschool.jp/terms/keisha-haiten/)で確認できます。

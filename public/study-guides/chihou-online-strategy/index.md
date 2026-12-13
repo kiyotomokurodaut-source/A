@@ -251,4 +251,6 @@ LINEで無料相談・登録1分
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=study-guides-chihou-online-strategy&source=site#consultation-flow)
 
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
 公的な情報源： [東京大学 入学案内（公式）](https://www.u-tokyo.ac.jp/ja/admissions/)・ [京都大学 入試・高大連携（公式）](https://www.kyoto-u.ac.jp/ja/admissions)（制度・日程・配点は、必ず最新の公表資料で確認してください）

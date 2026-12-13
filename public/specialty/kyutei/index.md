@@ -1,8 +1,8 @@
 ---
-title: "旧帝大に強い黒田塾｜7大学の専門対策と個別指導"
+title: "旧帝大に強い塾・黒田塾｜7大学の専門対策と個別指導"
 url: "https://kurodaschool.jp/specialty/kyutei/"
 description: "旧帝大対策なら黒田塾。北海道・東北・東京・名古屋・京都・大阪・九州の7大学について、共通テストと二次試験の配分の見方と記述答案の作り方を、東大卒の代表が全回担当するオンライン個別指導で対策します。"
-updated: "2026-12-07"
+updated: "2026-12-12"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 旧帝大対策は、大学ごとに配点と記述の性格が違う
@@ -163,6 +163,8 @@ LINEで無料相談・登録1分
 45分で、志望校の方式・現在の成績・次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-kyutei-strategy&source=site#consultation-flow)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

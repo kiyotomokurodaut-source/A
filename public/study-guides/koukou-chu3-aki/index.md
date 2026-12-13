@@ -214,6 +214,8 @@ LINEで無料相談・登録1分
 
 [無料の学習相談へ](https://kurodaschool.jp/contact/?topic=study-guides-koukou-chu3-aki&source=site#consultation-flow)
 
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
 [料金（単発添削3,000円・スポット相談12,000円）を見る](https://kurodaschool.jp/pricing/)
 
 中3の秋に伸びないときは、中1・中2の積み残しが原因のことがあります。学年ごとの土台は [中1・中2の準備](https://kurodaschool.jp/study-guides/koukou-chu1-chu2/)にまとめています。

@@ -1,8 +1,8 @@
 ---
-title: "成成明学に強い黒田塾｜成成明学受験の個別指導"
+title: "成成明学に強い塾・黒田塾｜成成明学受験の個別指導"
 url: "https://kurodaschool.jp/specialty/seisei-meigaku/"
 description: "成成明学対策なら黒田塾。成蹊大学・成城大学・明治学院大学は標準問題の精度と大学ごとの形式対応が鍵です。MARCHとの併願設計も含め、東大卒講師が全回担当するオンライン個別指導で計画と答案確認を行います。"
-updated: "2026-12-07"
+updated: "2026-12-12"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 成成明学専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の成成明学専門対策は、志望大学の形式と現在の答案を並べることから始まります。東京大学教育学部を卒業した黒田清友が、学習計画の設計から答案の確認までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月12日
 
 **45分の無料「受験戦略診断」**
 
@@ -164,6 +164,8 @@ MARCHと併願する場合の進め方は？
 45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-seisei-meigaku-strategy&source=site#consultation-flow)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
