@@ -3,7 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>神単3000</title>
+<title>神単3000｜コアイメージで覚える大学受験英単語</title>
+<meta name="description" content="英単語を聞いて四択で答え、コアイメージから意味のつながりと例文で覚える大学受験用の英単語アプリ。共通テストから早慶レベルまで4ステージ3000語。登録不要・無料でブラウザから使えます。">
+<link rel="canonical" href="https://kurodaschool.jp/eitango/">
+<meta name="theme-color" content="#0b4f8a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="神単3000">
 <meta name="claude:search" content="大学受験用の英単語アプリ。英単語が読み上げられ、日本語の意味を四択で答えると、正誤の後にコアイメージ、そこから広がる意味、タップで発音される例文が出る。共通テストから早慶レベルまで4ステージ3000語を、忘れかけた頃に出し直す復習機能で覚える単語帳。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -186,7 +192,7 @@ h3{font:700 19px/1.3 var(--sans);margin:30px 0 12px}
     <h3>ステージ<span class="note">（タップで新しい単語を出すステージを選びます）</span></h3>
     <div class="stages" id="stages"></div>
     <div class="legend"><span><i style="background:var(--blue)"></i>覚えた</span><span><i style="background:light-dark(#8fb7dc,#2f5f8a)"></i>学習中</span><span><i style="background:var(--line)"></i>まだ</span></div>
-    <p class="note" id="syncNote"></p>
+    <p class="note" id="syncNote">学習記録はこの端末のブラウザに保存されます（別の端末やブラウザとは共有されません）。</p>
   </section>
 
   <section id="vQuiz" hidden>
@@ -620,7 +626,11 @@ document.addEventListener('keydown', e => {
 $('fs').innerHTML += STAGES.map(s => `<option value="${s.n}">${esc(s.t)}</option>`).join('');
 (async () => {
   try {
-    const res = await fetch('words.json');
+    // /eitango のように末尾の / なしで開かれても /eitango/words.json を読む
+    let res = await fetch('words.json');
+    const last = location.pathname.split('/').pop();
+    if (!res.ok && last && !last.includes('.')) res = await fetch(last + '/words.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
     const reader = res.body.getReader();
     const chunks = []; let got = 0;
     for (;;) {

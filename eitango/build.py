@@ -47,3 +47,13 @@ out = ROOT / "words.json"
 out.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n", encoding="utf-8")
 by = {s: sum(1 for r in rows if r[7] == s) for s in (1, 2, 3, 4)}
 print(f"OK {len(rows)}語  " + "  ".join(f"S{s}:{c}" for s, c in by.items()) + f"  {out.stat().st_size//1024}KB")
+
+# 塾サイト（Netlify の public/）へ配信用にコピーする。
+# public/eitango/ は生成物なので直接編集せず、eitango/ 側を直してこのスクリプトを実行する。
+import shutil
+site = ROOT.parent / "public" / "eitango"
+if site.parent.is_dir():
+    site.mkdir(exist_ok=True)
+    for name in ("index.html", "words.json"):
+        shutil.copyfile(ROOT / name, site / name)
+    print(f"→ {site.relative_to(ROOT.parent)}/ に index.html と words.json をコピー")
