@@ -6,6 +6,20 @@
 <title>神単3000｜コアイメージで覚える大学受験英単語</title>
 <meta name="description" content="英単語を聞いて四択で答え、コアイメージから意味のつながりと例文で覚える大学受験用の英単語アプリ。共通テストから早慶レベルまで4ステージ3000語。登録不要・無料でブラウザから使えます。">
 <link rel="canonical" href="https://kurodaschool.jp/eitango/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="黒田塾（大学受験・オンライン）">
+<meta property="og:title" content="神単3000｜コアイメージで覚える大学受験英単語">
+<meta property="og:description" content="聞いて、選んで、核から覚える。英単語を聞いて四択で答え、コアイメージから広がる意味と例文で覚える。共通テスト〜早慶レベルの3000語。無料・登録不要。">
+<meta property="og:url" content="https://kurodaschool.jp/eitango/">
+<meta property="og:image" content="https://kurodaschool.jp/eitango/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="神単3000：聞いて、選んで、核から覚える大学受験英単語アプリ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="神単3000｜コアイメージで覚える大学受験英単語">
+<meta name="twitter:description" content="聞いて、選んで、核から覚える。英単語を聞いて四択で答え、コアイメージから広がる意味と例文で覚える。共通テスト〜早慶レベルの3000語。無料・登録不要。">
+<meta name="twitter:image" content="https://kurodaschool.jp/eitango/og.png">
 <meta name="theme-color" content="#0b4f8a">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -377,12 +391,24 @@ if ('speechSynthesis' in window) { speechSynthesis.onvoiceschanged = () => speec
 let Q = null;   // {list:[word...], i, right, wrong:Set, kind, answered}
 const meanings = r => r[3].split('／').map(s => s.trim()).filter(Boolean);
 const norm = s => s.replace(/（[^）]*）|\([^)]*\)/g, '').replace(/[〜～…・、。\s]/g, '').replace(/^(を|に|が|と|で|へ|から)/, '').replace(/(する|させる|される|な|だ|の|に|と|的)$/, '');
+// 訳語の「形」：〜付きか、動詞・形容詞・副詞・名詞のどれに見えるか。
+// 正解だけ形が違うと見た目で当たってしまうので、選択肢の形をそろえる。
+const shapeCache = new Map();
+function shapeOf(r) {
+  if (shapeCache.has(r)) return shapeCache.get(r);
+  const m = meanings(r)[0].replace(/（[^）]*）/g, '').split('・')[0].trim();
+  const t = m.startsWith('〜') ? '~' : '';
+  const k = t + (r[1][0] === '副' || /(に|て|と|ら|ず)$/.test(m) ? 'd' : /(る|う|く|ぐ|す|つ|ぬ|ぶ|む)$/.test(m) ? 'v' : /(い|な|の|的)$/.test(m) ? 'a' : 'n');
+  shapeCache.set(r, k);
+  return k;
+}
 function distractors(r) {
   const mine = meanings(r).map(norm);
-  const pos = r[1][0];
+  const pos = r[1][0], key = shapeOf(r);
   const pool = [];
-  const near = W.filter(x => x !== r && x[1][0] === pos && Math.abs(x[7] - r[7]) <= 1);
-  const src = near.length > 40 ? near : W.filter(x => x !== r && x[1][0] === pos);
+  const near = W.filter(x => x !== r && Math.abs(x[7] - r[7]) <= 1 && shapeOf(x) === key);
+  const wide = W.filter(x => x !== r && shapeOf(x) === key);
+  const src = near.length > 40 ? near : wide.length > 40 ? wide : W.filter(x => x !== r && x[1][0] === pos);
   let guard = 0;
   while (pool.length < 3 && guard++ < 400) {
     const x = src[Math.floor(Math.random() * src.length)];

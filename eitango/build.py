@@ -54,6 +54,6 @@ import shutil
 site = ROOT.parent / "public" / "eitango"
 if site.parent.is_dir():
     site.mkdir(exist_ok=True)
-    for name in ("index.html", "words.json"):
-        shutil.copyfile(ROOT / name, site / name)
-    print(f"→ {site.relative_to(ROOT.parent)}/ に index.html と words.json をコピー")
+    for src, name in (("index.html", "index.html"), ("words.json", "words.json"), ("promo/og.png", "og.png")):
+        shutil.copyfile(ROOT / src, site / name)
+    print(f"→ {site.relative_to(ROOT.parent)}/ に index.html・words.json・og.png をコピー")
