@@ -95,6 +95,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 大学別の進め方は、 [東北大学対策の塾](https://kurodaschool.jp/specialty/tohoku-dai/)・ [九州大学対策の塾](https://kurodaschool.jp/specialty/kyushu-dai/)・ [北海道大学対策の塾](https://kurodaschool.jp/specialty/hokudai/)にまとめています。
 
+共通テストのボーダー（河合塾の2027年度入試予想）は、大学別に [東京大学](https://kurodaschool.jp/study-guides/todai-border/)・ [京都大学](https://kurodaschool.jp/study-guides/kyodai-border/)・ [大阪大学](https://kurodaschool.jp/study-guides/handai-border/)・ [名古屋大学](https://kurodaschool.jp/study-guides/nagoya-border/)・ [東北大学](https://kurodaschool.jp/study-guides/tohoku-border/)・ [北海道大学](https://kurodaschool.jp/study-guides/hokudai-border/)・ [九州大学](https://kurodaschool.jp/study-guides/kyushu-border/)の各記事にまとめています。ボーダーの意味と、出願判断の進め方もあわせて確認できます。
+
 ## 料金について
 
 専門対策の料金は、通常の継続受講と共通の5プラン（月額・税込・月4セット）です。面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円（いずれも月額・税込・月4セット）で、住んでいる場所や志望校によって料金が変わることはありません。入塾金はいただいていません。授業を増やす前に、面談のみの学習管理で計画と添削だけを頼る使い方もできます。

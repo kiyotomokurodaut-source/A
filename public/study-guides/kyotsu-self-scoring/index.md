@@ -3579,6 +3579,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ボーダーは各予備校が公表する判定資料も目安になりますが、最終判断は大学の公表する配点と要項に置いてください。自己採点にはずれがあるため、距離が小さい場合は、ずれの幅も見込んだうえで前期・中期・後期と私立の組み立てを決めます。
 
+- [京都大学の共通テストボーダー（学部別の得点率）](https://kurodaschool.jp/study-guides/kyodai-border/)（京都大学）
+- [東京大学の共通テストボーダー（科類別の得点率）](https://kurodaschool.jp/study-guides/todai-border/)（東京大学）
 - [東大の足切り（第一段階選抜）の仕組みと目安の見方](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）

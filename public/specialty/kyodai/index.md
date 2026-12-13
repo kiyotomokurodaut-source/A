@@ -295,4 +295,4 @@ LINEで無料相談・登録1分
 
 ## あわせて確認したい専門対策
 
-志望校のグループや科目が近いページもあわせてご覧ください。 [東大文系専門対策。記述と論述を、答案から鍛える。](https://kurodaschool.jp/specialty/todai-bunkei/)・ [大阪大学専門対策。二次の記述と科目配分を、学部から設計する。](https://kurodaschool.jp/specialty/osaka/)・ [神戸大学専門対策。二次の配点と記述の型を、学部別に整える。](https://kurodaschool.jp/specialty/kobe/)・ [二次試験・記述専門対策。答案の型から作り直す。](https://kurodaschool.jp/specialty/nijishiken/)・ [国語専門対策。現代文・古文・漢文の記述を分けて直す。](https://kurodaschool.jp/specialty/kokugo/)・ [英語専門対策。和訳と英作文を、根拠から書けるようにする。](https://kurodaschool.jp/specialty/eigo/)
+志望校のグループや科目が近いページもあわせてご覧ください。 [東大文系専門対策。記述と論述を、答案から鍛える。](https://kurodaschool.jp/specialty/todai-bunkei/)・ [大阪大学専門対策。二次の記述と科目配分を、学部から設計する。](https://kurodaschool.jp/specialty/osaka/)・ [神戸大学専門対策。二次の配点と記述の型を、学部別に整える。](https://kurodaschool.jp/specialty/kobe/)・ [二次試験・記述専門対策。答案の型から作り直す。](https://kurodaschool.jp/specialty/nijishiken/)・ [国語専門対策。現代文・古文・漢文の記述を分けて直す。](https://kurodaschool.jp/specialty/kokugo/)・ [英語専門対策。和訳と英作文を、根拠から書けるようにする。](https://kurodaschool.jp/specialty/eigo/) 共通テストのボーダーは [京都大学の共通テストボーダー](https://kurodaschool.jp/study-guides/kyodai-border/)にまとめています。

@@ -122,6 +122,13 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [九州大学の共通テストボーダー（学部別の得点率）](https://kurodaschool.jp/study-guides/kyushu-border/)（九州大学）
+- [北海道大学の共通テストボーダー（区分別の得点率）](https://kurodaschool.jp/study-guides/hokudai-border/)（北海道大学）
+- [東北大学の共通テストボーダー（学部別の得点率）](https://kurodaschool.jp/study-guides/tohoku-border/)（東北大学）
+- [名古屋大学の共通テストボーダー（学部別の得点率）](https://kurodaschool.jp/study-guides/nagoya-border/)（名古屋大学）
+- [大阪大学の共通テストボーダー（学部別の得点率）](https://kurodaschool.jp/study-guides/handai-border/)（大阪大学）
+- [京都大学の共通テストボーダー（学部別の得点率）](https://kurodaschool.jp/study-guides/kyodai-border/)（京都大学）
+- [東京大学の共通テストボーダー（科類別の得点率）](https://kurodaschool.jp/study-guides/todai-border/)（東京大学）
 - [MARCHの合格最低点の見方](https://kurodaschool.jp/study-guides/march-passing-score/)（）
 - [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
 - [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）

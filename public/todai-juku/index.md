@@ -356,6 +356,7 @@ LINEで無料相談・登録1分
 
 このページの内容と関係の深い記事です。登録なしで読めます。
 
+- [東京大学の共通テストボーダー（科類別の得点率と出願判断）](https://kurodaschool.jp/study-guides/todai-border/)
 - [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)
 - [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)
 
