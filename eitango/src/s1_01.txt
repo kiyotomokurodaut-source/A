@@ -1,0 +1,160 @@
+# Stage 1 基礎 (1)  単語|品詞|コアイメージ|意味|例文|訳|語源・派生
+consider|動|頭の中で対象をじっくり眺め回す|〜をよく考える／〜を…とみなす／〜を考慮に入れる|We should *consider* all the options before we decide.|決める前に、すべての選択肢をよく考えるべきだ。|consideration 名 考慮／considerable 形 かなりの／considerate 形 思いやりのある
+suggest|動|相手の前にそっと差し出して示す|〜を提案する／〜をそれとなく示す|My teacher *suggested* that I read more English novels.|先生は私にもっと英語の小説を読むよう提案した。|suggest that S (should) 原形 の形に注意／suggestion 名
+provide|動|先を見越して必要なものを用意して渡す|〜を供給する／〜を与える／（provide for）〜に備える|The school *provides* free lunches for all students.|その学校は全生徒に無料の昼食を提供している。|pro(前を)+vide(見る)→先を見て用意する／provide A with B
+require|動|欠けているものを強く求める|〜を必要とする／〜を要求する|This job *requires* a lot of patience.|この仕事にはかなりの忍耐が必要だ。|requirement 名 必要条件
+include|動|枠の中に閉じ込めて含める|〜を含む／〜を含める|The price *includes* breakfast and dinner.|その料金には朝食と夕食が含まれている。|in(中に)+clude(閉じる)／⇔exclude 除外する
+increase|動・名|量や数が上へ上へと積み増す|増える／〜を増やす／増加|The number of foreign tourists has *increased* sharply.|外国人観光客の数が急増した。|名詞はアクセントが前（íncrease）
+decrease|動・名|量や数が下へと減っていく|減る／〜を減らす／減少|Sales *decreased* by ten percent last year.|昨年、売上は10%減少した。|de(下へ)+crease(増える)
+improve|動|今の状態をより良い方向へ押し上げる|〜を改善する／良くなる|You can *improve* your English by reading every day.|毎日読むことで英語力を伸ばせる。|improvement 名 改善
+develop|動|包みを開いて中身を外に広げていく|〜を発達させる／〜を開発する／（病気に）なる／（写真を）現像する|Children *develop* language skills very quickly.|子どもは言語能力を非常に速く発達させる。|de(否定)+velop(包む)→包みをほどく／developing country 発展途上国
+create|動|何もないところから新しく生み出す|〜を創造する／〜を生み出す|The new factory will *create* hundreds of jobs.|新しい工場は何百もの雇用を生み出すだろう。|creative 形 創造的な／creature 名 生き物
+produce|動|前へと押し出して形にする|〜を生産する／〜を生み出す／〜を提示する|This region *produces* most of the country's rice.|この地域がその国の米の大半を生産している。|pro(前へ)+duce(導く)／product 名 製品
+reduce|動|元の状態へ引き下げて小さくする|〜を減らす／〜を（ある状態に）変える|We need to *reduce* the amount of plastic we use.|私たちは使うプラスチックの量を減らす必要がある。|re(後ろへ)+duce(導く)／reduction 名
+allow|動|行く手をふさがずに通してやる|〜を許す／〜が…するのを可能にする|The new system *allows* users to pay by phone.|新しいシステムで利用者は電話で支払えるようになる。|allow O to do／allowance 名 手当・小遣い
+expect|動|先の方を見て何かが来るのを待ち構える|〜を予期する／〜を期待する／〜するつもりだ|We *expect* the train to arrive on time.|電車は時間どおりに着くと見込んでいる。|ex(外を)+spect(見る)／expectation 名
+explain|動|もつれたものを平らに広げて見えるようにする|〜を説明する|Could you *explain* how this machine works?|この機械がどう動くのか説明していただけますか。|explain to 人 that…（explain 人 that は不可）
+decide|動|迷いを断ち切って一つに決める|〜を決める／決心する|She *decided* to study abroad after graduation.|彼女は卒業後に留学することに決めた。|de(離して)+cide(切る)／decision 名 決定
+describe|動|見たものを言葉で写し取る|〜を描写する／〜の特徴を述べる|Can you *describe* the man you saw?|見かけた男の特徴を説明できますか。|de(下に)+scribe(書く)／description 名
+compare|動|二つを横に並べて見比べる|〜を比較する／〜をたとえる|*Compare* your answers with your partner's.|自分の答えをペアの相手の答えと比べなさい。|compare A to B（AをBにたとえる）／comparison 名
+contain|動|入れ物が中身をしっかり抱えている|〜を含む／（感情を）抑える|This drink *contains* a lot of sugar.|この飲み物には砂糖がたくさん含まれている。|container 名 容器
+continue|動|途切れさせずにつなげていく|続く／〜を続ける|The rain *continued* all day.|雨は一日中降り続いた。|continuous 形 絶え間ない
+remain|動|ほかが動いても、その場・その状態にとどまる|〜のままである／残る|The museum will *remain* closed until April.|博物館は4月まで閉館したままだ。|remains 名 遺跡・残り物
+receive|動|向こうから来たものを手で受け止める|〜を受け取る／（評価・扱いを）受ける|I *received* a letter from my grandmother.|祖母から手紙を受け取った。|reception 名 受付・歓迎会／receipt 名 領収書
+achieve|動|努力して最後の地点までたどり着く|〜を達成する／〜を成し遂げる|She *achieved* her goal of running a marathon.|彼女はマラソンを走るという目標を達成した。|achievement 名 達成・業績
+apply|動|ぴたりと当てて、くっつける|申し込む（for）／〜を適用する（to）／当てはまる|He *applied* for a job at a bank.|彼は銀行の仕事に応募した。|application 名 申込・応用／applicant 名 応募者
+avoid|動|ぶつからないように脇へよける|〜を避ける|You should *avoid* eating too much before bed.|寝る前の食べすぎは避けたほうがいい。|avoid doing（to不定詞は不可）
+prefer|動|二つを比べて片方を前に置く|〜のほうを好む|I *prefer* tea to coffee.|私はコーヒーより紅茶が好きだ。|prefer A to B／preference 名 好み
+prevent|動|前に立ちはだかって事を起こさせない|〜を防ぐ／〜が…するのを妨げる|The heavy snow *prevented* us from going out.|大雪のせいで私たちは外出できなかった。|prevent O from doing／prevention 名 予防
+protect|動|前に覆いをかけて危険から守る|〜を守る／〜を保護する|Sunscreen *protects* your skin from UV rays.|日焼け止めは紫外線から肌を守る。|protect A from B／protection 名
+recognize|動|見たものを「あれだ」と記憶と照らし合わせる|〜だとわかる／〜を認める|I didn't *recognize* her with her new hairstyle.|髪型が変わっていて彼女だと気づかなかった。|recognition 名 認識・承認
+realize|動|頭の中のものが現実（real）になる|〜に気づく／〜を実現する|I suddenly *realized* that I had left my wallet at home.|財布を家に置いてきたことに突然気づいた。|realization 名
+mention|動・名|話のついでに軽く触れる|〜に言及する／〜について話す／言及|Did he *mention* where he was going?|彼はどこへ行くか言っていましたか。|not to mention 〜は言うまでもなく
+offer|動・名|相手の前に「どうぞ」と差し出す|〜を提供する／〜を申し出る／申し出|They *offered* me a seat on the bus.|バスで彼らは私に席を譲ってくれた。|offer to do 〜しようと申し出る
+refuse|動|差し出されたものを突き返す|〜を断る／〜を拒む|He *refused* to answer the question.|彼はその質問に答えるのを拒んだ。|refusal 名 拒否
+accept|動|差し出されたものを自分の側へ受け入れる|〜を受け入れる／〜を認める|She *accepted* the invitation to the party.|彼女はパーティーへの招待を受けた。|acceptable 形 受け入れられる
+admit|動|中に入るのを許す→事実を認めて受け入れる|〜を（しぶしぶ）認める／入場・入学を許す|He *admitted* that he had made a mistake.|彼は自分が間違えたことを認めた。|admit doing／admission 名 入場（料）・承認
+deny|動|「そうではない」と打ち消す|〜を否定する／〜を与えない|The minister *denied* the rumor.|大臣はそのうわさを否定した。|denial 名 否定
+agree|動|相手と気持ちが同じ方向を向く|同意する／意見が一致する|I *agree* with you on this point.|この点ではあなたに賛成だ。|agree with 人／agree to 提案
+argue|動|理由を突きつけて自分の主張を押し出す|〜だと主張する／口論する|Some scientists *argue* that the climate is changing faster than expected.|気候は予想より速く変化していると主張する科学者もいる。|argument 名 議論・口論
+claim|動・名|自分のものだと声を上げて主張する|〜だと主張する／〜を要求する／主張|He *claims* that he saw a UFO.|彼はUFOを見たと主張している。|日本語の「クレーム（苦情）」はcomplaint
+complain|動|不満を外に吐き出す|不平を言う／苦情を言う|Neighbors *complained* about the noise.|近所の人たちが騒音に苦情を言った。|complaint 名 苦情
+encourage|動|心（courage）を中に入れて元気づける|〜を励ます／〜を促す|My parents *encouraged* me to try new things.|両親は私に新しいことに挑戦するよう励ましてくれた。|⇔discourage／encourage O to do
+force|動・名|力ずくで押しやる|〜に無理やり…させる／力・軍隊|The storm *forced* us to cancel the trip.|嵐のせいで旅行を中止せざるをえなかった。|force O to do
+manage|動|手綱を握ってうまく扱う|なんとか…する（to do）／〜を経営する・管理する|I *managed* to finish the report on time.|なんとか期限内に報告書を仕上げた。|man(手)が語源／management 名 経営
+support|動・名|下から支えて倒れないようにする|〜を支持する／〜を支える・養う／支援|Many people *support* the plan.|多くの人がその計画を支持している。|
+rely|動|倒れないように相手に寄りかかる|頼る（on）／当てにする|Many people *rely* on their smartphones for news.|多くの人がニュースをスマホに頼っている。|reliable 形 信頼できる／reliance 名
+depend|動|上からぶら下がって、支えにかかっている|頼る（on）／〜次第である|Whether we go or not *depends* on the weather.|行くかどうかは天気次第だ。|de(下に)+pend(ぶら下がる)／dependent 形
+focus|動・名|光や注意を一点に集める|集中する（on）／焦点|Try to *focus* on one task at a time.|一度に一つの作業に集中するようにしなさい。|
+solve|動|固く結ばれたものをほどく|〜を解決する／（問題を）解く|We worked together to *solve* the problem.|私たちは協力してその問題を解決した。|solution 名 解決策
+communicate|動|考えや気持ちを相手と共有する|意思を伝え合う／〜を伝える|Dolphins *communicate* with each other using sounds.|イルカは音を使って互いに意思疎通する。|commun(共有)／communication 名
+share|動・名|一つのものを分け合って一緒に持つ|〜を共有する／〜を分け合う／分け前・割合|I *share* a room with my sister.|私は姉と部屋を共有している。|market share 市場占有率
+gain|動・名|努力の結果として手に入れる|〜を得る／（体重などが）増える／利益|She *gained* a lot of experience working abroad.|彼女は海外で働いて多くの経験を得た。|gain weight 体重が増える
+lose|動|持っていたものが手から離れていく|〜を失う／負ける／（時計が）遅れる|I *lost* my umbrella on the train.|電車に傘を置き忘れた（なくした）。|loss 名 損失
+own|動・形|自分のものとして手元に持っている|〜を所有する／自分自身の|Who *owns* this car?|この車の持ち主は誰ですか。|owner 名 所有者／of one's own 自分自身の
+belong|動|本来あるべき場所にぴったり収まっている|（belong to）〜のものである・〜に所属する|This bag *belongs* to my brother.|このかばんは兄のものだ。|belongings 名 所持品（進行形にしない）
+exist|動|この世に確かに立って存在する|存在する／生きていく|Do you think life *exists* on other planets?|ほかの惑星に生命は存在すると思いますか。|existence 名 存在
+appear|動|見えなかったものが視界に現れる|現れる／〜のように見える|A rainbow *appeared* after the rain.|雨のあとに虹が現れた。|⇔disappear／appearance 名 外見・出現
+seem|動|外から見るとそう感じられる|〜のように思われる|He *seems* to know a lot about history.|彼は歴史に詳しいようだ。|It seems that S V
+happen|動|予定外のことがひょっこり起こる|起こる／偶然〜する（to do）|What *happened* to your bike?|自転車どうしたの？|happen to do たまたま〜する
+occur|動|出来事や考えがふっと起こる・浮かぶ|起こる／（考えが）思い浮かぶ（to 人）|The accident *occurred* late at night.|その事故は深夜に起きた。|It occurred to me that… ふと…と思った
+cause|動・名|結果を引き起こすおおもと|〜を引き起こす／原因|Heavy rain *caused* the river to flood.|大雨で川が氾濫した。|cause and effect 原因と結果
+affect|動|外から働きかけて影響を与える|〜に影響する／（病気が）〜を冒す|Lack of sleep can *affect* your concentration.|睡眠不足は集中力に影響しうる。|effect（名 結果・影響）と区別
+influence|動・名|目に見えない力が流れ込んで変える|〜に影響を与える／影響（力）|My uncle *influenced* my decision to become a doctor.|医者になろうという私の決断には叔父の影響があった。|in(中へ)+flu(流れる)
+result|名・動|あることの後に跳ね返ってくるもの|結果／（result in）〜という結果になる／（result from）〜から生じる|As a *result* of the storm, the game was cancelled.|嵐の結果、試合は中止になった。|result in 結果／result from 原因 に注意
+effect|名|ある原因から外に出てきた変化|影響／効果／結果|The medicine had an immediate *effect*.|その薬はすぐに効いた。|effective 形 効果的な／have an effect on 〜に影響を与える
+reason|名・動|物事の筋道を支えるもの|理由／理性／推論する|There is no *reason* to worry.|心配する理由はない。|reasonable 形 理にかなった・手頃な
+purpose|名|前に置いて目指すもの|目的／意図|What is the *purpose* of your visit?|訪問の目的は何ですか。|on purpose わざと
+process|名・動|段階を踏んで前へ進む流れ|過程／工程／〜を処理する|Learning a language is a slow *process*.|言語の習得はゆっくりとした過程だ。|
+method|名|目的地へ向かう決まった道筋|方法／方式|This is an effective *method* of teaching vocabulary.|これは語彙を教える効果的な方法だ。|
+situation|名|ある時点で置かれている位置・状況|状況／立場|We are in a difficult *situation*.|私たちは難しい状況にある。|
+condition|名|物事が成り立つための前提・状態|状態／条件／（複数で）環境|The car is in good *condition*.|その車は状態が良い。|on condition that 〜という条件で
+environment|名|周りをぐるりと取り巻いているもの|環境／自然環境|Children need a safe *environment* to grow up in.|子どもには安全な成長環境が必要だ。|environmental 形
+society|名|仲間（socius）が集まってできた集団|社会／協会／交際|We live in an aging *society*.|私たちは高齢化社会に生きている。|social 形 社会の・社交的な
+culture|名|土地を耕すように人が育ててきたもの|文化／教養／栽培|Food is an important part of Japanese *culture*.|食は日本文化の重要な一部だ。|cult(耕す)→agriculture 農業
+experience|名・動|実際にその中を通り抜けること|経験／〜を経験する|Studying abroad was a valuable *experience* for me.|留学は私にとって貴重な経験だった。|
+knowledge|名|頭の中に蓄えられた「知っていること」|知識／認識|He has a good *knowledge* of computers.|彼はコンピューターに詳しい。|不可算名詞
+skill|名|練習で身につけた腕前|技能／技術／熟練|Communication *skills* are important in any job.|どんな仕事でもコミュニケーション能力は大切だ。|skilled／skillful 形
+ability|名|〜することができる力|能力／才能|She has the *ability* to stay calm under pressure.|彼女にはプレッシャーの中でも冷静でいられる能力がある。|able 形／disability 名 障害
+opportunity|名|港（port）に向かう順風＝好都合な時|機会／好機|This job is a great *opportunity* to learn new skills.|この仕事は新しい技能を学ぶ絶好の機会だ。|
+chance|名|偶然ころがり込んでくるもの|機会／可能性／偶然|There is a good *chance* that it will rain tomorrow.|明日は雨が降る可能性が高い。|by chance 偶然に
+risk|名・動|悪いことが起こるかもしれない危うさ|危険（性）／〜を危険にさらす|Smoking increases the *risk* of cancer.|喫煙はがんのリスクを高める。|at the risk of 〜の危険を冒して
+benefit|名・動|自分にとってプラスになるもの|利益／恩恵／〜のためになる・利益を得る|Regular exercise has many health *benefits*.|定期的な運動は健康に多くの利点がある。|beneficial 形 有益な
+advantage|名|一歩前に出ていて有利な位置|有利な点／長所|Being tall is an *advantage* in basketball.|背が高いことはバスケットボールで有利だ。|take advantage of 〜を利用する
+value|名・動|そのものが持つ重み・値打ち|価値／価値観（複数）／〜を重んじる|I *value* your opinion.|あなたの意見を大切にしている。|valuable 形 貴重な／invaluable 形 計り知れないほど貴重な
+quality|名|そのものの「どんな」にあたる中身|質／品質／特質|The *quality* of the food here is excellent.|ここの料理の質はすばらしい。|⇔quantity 量
+amount|名・動|積み上がった全体の量|量／総額／（amount to）合計〜になる|A large *amount* of money was stolen.|大金が盗まれた。|不可算名詞と一緒に使う
+average|名・形|全体をならして平らにした値|平均（の）／普通の|The *average* age of the students is 17.|生徒の平均年齢は17歳だ。|on average 平均して
+rate|名・動|何かと比べた割合・速さ|割合／速度／料金／〜を評価する|The unemployment *rate* fell last month.|先月、失業率が下がった。|at any rate とにかく
+population|名|ある場所に住む人々の全体|人口／（生物の）個体数|Tokyo has a *population* of about 14 million.|東京の人口は約1400万人だ。|「多い・少ない」はlarge／small
+generation|名|同じ時期に生み出された人々のまとまり|世代／発生|Young *generations* use social media differently.|若い世代はSNSを違ったふうに使う。|generate 動 生み出す
+century|名|100（centum）年のひとまとまり|世紀／100年|This castle was built in the 16th *century*.|この城は16世紀に建てられた。|cent(100)
+period|名|ぐるりと回って区切られたひとまとまりの時間|期間／時代／ピリオド|He lived in Paris for a short *period*.|彼は短期間パリに住んでいた。|
+moment|名|時の流れの中の一点|瞬間／（the moment S V）〜した瞬間|Just a *moment*, please.|少々お待ちください。|momentary 形 一瞬の
+event|名|外に出て目に見える形になった出来事|出来事／行事／種目|The festival is the biggest *event* of the year.|その祭りは一年で最大の行事だ。|in the event of 〜の場合には
+fact|名|実際に起こった（なされた）こと|事実／実際|It is a *fact* that the earth goes around the sun.|地球が太陽の周りを回っているのは事実だ。|in fact 実際は
+information|名|形を与えられて伝わる知らせ|情報|For more *information*, visit our website.|詳しい情報は当社のウェブサイトをご覧ください。|不可算名詞（an informationは不可）
+research|名・動|何度も繰り返し探し求める|研究／調査／〜を研究する|She is doing *research* on climate change.|彼女は気候変動の研究をしている。|re(何度も)+search
+survey|名・動|上から全体を見渡して調べる|調査／〜を調査する／〜を見渡す|A recent *survey* shows that many teenagers feel stressed.|最近の調査によると多くの10代がストレスを感じている。|sur(上から)+vey(見る)
+data|名|判断の材料として与えられたもの|データ／資料|We collected *data* from over 1,000 people.|私たちは1000人以上からデータを集めた。|もとはdatumの複数形
+evidence|名|はっきり見える（vid）証拠|証拠／根拠|There is no *evidence* that he stole the money.|彼がその金を盗んだという証拠はない。|evident 形 明白な
+theory|名|物事を見て組み立てた説明の体系|理論／学説|Darwin's *theory* of evolution changed science.|ダーウィンの進化論は科学を変えた。|theoretical 形
+subject|名・形|下に投げ置かれて扱われるもの|話題／科目／被験者／（be subject to）〜を受けやすい|Math is my favorite *subject*.|数学は私の好きな科目だ。|sub(下に)+ject(投げる)
+object|名・動|前に投げ出されて向き合うもの|物体／対象／目的／反対する（to）|What is that strange *object* in the sky?|空にあるあの奇妙な物体は何だろう。|object to doing 〜に反対する（toは前置詞）
+issue|名・動|外へ流れ出てきたもの|問題（点）／発行（物）／〜を発行する・出す|Climate change is a global *issue*.|気候変動は地球規模の問題だ。|
+trouble|名・動|かき乱されて落ち着かない状態|困難／面倒／〜を悩ませる|I had *trouble* finding the station.|駅を見つけるのに苦労した。|have trouble (in) doing
+feature|名・動|ぱっと目につく顔立ち・特徴|特徴／（顔の）造作／〜を特集する・目玉にする|The main *feature* of this phone is its camera.|この電話の一番の特長はカメラだ。|
+role|名|劇の中で割り当てられた役|役割／役|Parents play an important *role* in education.|親は教育において重要な役割を果たす。|play a role in 〜で役割を果たす
+image|名|心や鏡に映し出された像|像／イメージ／印象|The company wants to improve its *image*.|その会社はイメージを向上させたいと考えている。|imagine 動
+view|名・動|目の前に広がって見えるもの|眺め／意見・見方／〜を見る・みなす|In my *view*, the plan will fail.|私の見方では、その計画は失敗するだろう。|view A as B AをBとみなす
+attention|名|心をそちらにぴんと伸ばすこと|注意／注目|May I have your *attention*, please?|皆さま、お知らせいたします（ご注目ください）。|pay attention to 〜に注意を払う／attend 動
+effort|名|外に向けて力（fort）を出すこと|努力／骨折り|Learning a language takes a lot of *effort*.|言語の習得には大きな努力が必要だ。|make an effort 努力する
+success|名|うまく次へと続いていくこと|成功／成功した人・もの|The concert was a great *success*.|コンサートは大成功だった。|succeed 動 成功する／successful 形
+progress|名・動|一歩一歩前へ進むこと|進歩／前進／進歩する|You have made great *progress* in English.|あなたの英語はとても上達した。|make progress 進歩する（不可算）
+future|名・形|これから先にやって来る時|未来／将来性／未来の|Nobody knows what the *future* holds.|未来に何が待っているかは誰にもわからない。|in the future 将来
+education|名|能力を外へ引き出して育てること|教育|Everyone has the right to *education*.|誰もが教育を受ける権利を持っている。|educate 動／educational 形
+government|名|国という船の舵をとるもの|政府／統治|The *government* announced a new tax policy.|政府は新しい税制を発表した。|govern 動 治める
+economy|名|家（eco）の切り盛り→国のお金の回り方|経済／節約|The *economy* is growing slowly.|経済はゆっくり成長している。|economic 形 経済の／economical 形 節約になる
+industry|名|休まず働くこと→ものを作る活動|産業／工業／勤勉|The tourism *industry* is important to this town.|観光業はこの町にとって重要だ。|industrial 形 産業の／industrious 形 勤勉な
+technology|名|技術（techne）を体系化した知|科学技術／テクノロジー|Modern *technology* has changed the way we live.|現代の科学技術は私たちの暮らし方を変えた。|technological 形
+nature|名|生まれつき備わっているもの|自然／性質／本質|Humans are social by *nature*.|人間は生まれつき社会的な存在だ。|natural 形／by nature 生まれつき
+species|名|見た目で区別できる生き物の種類|（生物の）種|Many *species* are in danger of extinction.|多くの種が絶滅の危機にある。|単複同形
+health|名|体が欠けずに丸ごと整っている状態|健康（状態）|Smoking is bad for your *health*.|喫煙は健康に悪い。|healthy 形
+disease|名|ease（楽）でない状態|病気／疾患|Heart *disease* is a major cause of death.|心臓病は主要な死因の一つだ。|dis(否定)+ease(楽)
+medicine|名|病を測って治すもの|薬／医学|Take this *medicine* three times a day.|この薬を1日3回飲みなさい。|medical 形 医療の
+patient|名・形|苦しみにじっと耐えている|患者／忍耐強い|The doctor is examining a *patient*.|医者は患者を診察している。|patience 名 忍耐／⇔impatient
+energy|名|内にため込まれた働く力|エネルギー／活力|Solar *energy* is a clean source of power.|太陽エネルギーはクリーンな電力源だ。|発音は[énərdʒi]
+resource|名|何度もわき出てくる源|資源／（複数で）財源・手段|Japan has few natural *resources*.|日本には天然資源がほとんどない。|
+material|名・形|ものを形づくるもとになる物質|材料／資料／物質的な|This bag is made of recycled *materials*.|このかばんは再生素材でできている。|
+surface|名|外側の顔（face）＝表面|表面／うわべ|Oil floats on the *surface* of water.|油は水面に浮く。|sur(上)+face
+local|形|ある特定の場所（loc）に結びついた|地元の／その地域の|Buy vegetables from *local* farmers.|地元の農家から野菜を買おう。|「田舎の」の意味はない
+public|形・名|人々みんなに開かれている|公共の／公の／一般の人々|Smoking is banned in *public* places.|公共の場所では喫煙が禁止されている。|in public 人前で
+private|形|みんなから切り離された自分だけの|私的な／民間の／内密の|This is a *private* beach.|ここはプライベートビーチだ。|privacy 名
+common|形|みんなが共通して持っている|共通の／ありふれた／一般の|It is *common* for students to have part-time jobs.|学生がアルバイトをするのはよくあることだ。|have A in common Aを共通に持つ
+similar|形|形や性質がよく似ている|似ている（to）／同様の|My opinion is *similar* to yours.|私の意見はあなたのと似ている。|similarity 名 類似点
+different|形|離れて別々の方向に運ばれている|異なる（from）／さまざまな|Japanese culture is *different* from American culture.|日本の文化はアメリカの文化と異なる。|differ 動 異なる
+various|形|いろいろな色が混じり合っている|さまざまな|The shop sells *various* kinds of tea.|その店はさまざまな種類のお茶を売っている。|vary 動 変わる／variety 名 多様性
+certain|形|はっきり定まっていて揺るがない|確かな／ある（特定の）／一定の|I am *certain* that he will come.|彼は必ず来ると確信している。|certainly 副 確かに
+possible|形|起こりうる・やろうと思えばできる|可能な／ありうる|Is it *possible* to get there by train?|そこへ電車で行くことはできますか。|as … as possible できるだけ…
+necessary|形|どうしても避けて通れない|必要な／必然的な|Is it *necessary* to bring a passport?|パスポートを持ってくる必要がありますか。|necessity 名 必要（性）
+available|形|手を伸ばせばすぐ使える状態にある|利用できる／入手できる／手が空いている|The tickets are *available* online.|チケットはオンラインで購入できる。|
+important|形|中へ重みを運び込むほど大事な|重要な|Sleep is *important* for good health.|睡眠は健康にとって重要だ。|importance 名
+main|形|いくつかある中で最も力のある|主な／主要な|What is the *main* reason for your decision?|あなたがそう決めた主な理由は何ですか。|mainly 副 主に
+major|形・名・動|より大きくて重要な側|主要な／大多数の／専攻（する）|Traffic is a *major* problem in this city.|交通はこの街の大きな問題だ。|majority 名 大多数／major in 〜を専攻する
+basic|形|一番下にあって全体を支える|基本的な／基礎の|You need a *basic* knowledge of math for this course.|この講座には数学の基礎知識が必要だ。|base 名 土台
+simple|形|一つに折りたたまれて混じりけがない|簡単な／単純な／質素な|The rules of the game are very *simple*.|そのゲームのルールはとても簡単だ。|simplify 動 単純にする
+modern|形|今のやり方に合った|現代の／近代的な|*Modern* medicine has made great progress.|現代医学は大きく進歩した。|
+traditional|形|昔から手渡しで受け継がれてきた|伝統的な|They wore *traditional* Japanese clothes.|彼らは日本の伝統的な衣装を着ていた。|tradition 名 伝統
+natural|形|手を加えずに生まれたままの|自然の／当然の／生まれつきの|It is *natural* to feel nervous before a test.|テスト前に緊張するのは当然だ。|naturally 副 当然・自然に
+physical|形|手で触れられる物の・体の|身体の／物理的な／物質の|*Physical* exercise is good for your mind, too.|体を動かすことは心にも良い。|physics 名 物理学
+mental|形|心（mind）の働きに関する|精神の／知能の|Stress can affect your *mental* health.|ストレスは心の健康に影響しうる。|mentally 副
+social|形|人と人とのつながりに関わる|社会の／社交の|Humans are *social* animals.|人間は社会的な動物だ。|
+global|形|地球（globe）まるごとの|地球規模の／全体的な|Global warming is a *global* problem.|地球温暖化は地球規模の問題だ。|globalization 名
+national|形|国（nation）全体に関わる|国の／国民の／国立の|Today is a *national* holiday.|今日は国民の祝日だ。|nationality 名 国籍
+international|形|国と国の間にまたがる|国際的な|English is an *international* language.|英語は国際語だ。|inter(〜の間)
+foreign|形|門の外からやって来た|外国の／異質な（to）|Can you speak any *foreign* languages?|何か外国語を話せますか。|foreigner 名 外国人（失礼に響くことも）
+huge|形|ずば抜けて大きい|巨大な／莫大な|They live in a *huge* house.|彼らは巨大な家に住んでいる。|
+whole|形・名|欠けたところのない丸ごと|全体の／丸ごとの／全体|I spent the *whole* day reading.|丸一日を読書に費やした。|as a whole 全体として
+entire|形|手つかずで完全にそろった|全体の／まったくの|The *entire* class passed the exam.|クラス全員が試験に合格した。|entirely 副 完全に
+recent|形|つい最近生まれた・起こった|最近の|*Recent* studies show that sleep affects memory.|最近の研究では睡眠が記憶に影響することが示されている。|recently 副 最近（完了形・過去形と）
+current|形・名|今まさに流れている|現在の／流通している／流れ・電流|What is your *current* address?|現住所はどこですか。|currency 名 通貨
