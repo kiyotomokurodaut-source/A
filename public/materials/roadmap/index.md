@@ -62,6 +62,8 @@ KURODA SCHOOL / FREE MATERIALS
 
 公式LINE： [友だち追加はこちら](https://lin.ee/ZMVkeM9)（アカウント @670gzfpd）
 
+教材を教科・レベルから直接探したい場合は、 [無料教材ツリー](https://kuroda-free-tree.kghf5vw5p5.chatgpt.site/)で584件の無料教材を一覧できます。使う順番に迷う場合は、このロードマップのルートA〜Cに戻って確認してください。
+
 ## よくある質問
 
 無料教材はすべて無料ですか？
