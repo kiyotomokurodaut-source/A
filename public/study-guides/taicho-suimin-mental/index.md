@@ -170,6 +170,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [共通テスト直前に体調を崩したら（追試験の仕組みと判断）](https://kurodaschool.jp/study-guides/kyotsu-taicho-furyo/)（共通テスト）
 - [やる気が出ないときの立て直し方](https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/)（メンタル）
 - [ケアレスミスの減らし方](https://kurodaschool.jp/study-guides/careless-mistake/)（習慣）
 - [勉強しても成績が上がらない理由](https://kurodaschool.jp/study-guides/seiseki-agaranai/)（習慣）

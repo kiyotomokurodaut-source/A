@@ -3174,6 +3174,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [共通テスト直前に体調を崩したら（追試験の仕組みと判断）](https://kurodaschool.jp/study-guides/kyotsu-taicho-furyo/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト・計画）
 - [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト・計画）
 - [共通テスト理科の時間配分と平均点](https://kurodaschool.jp/study-guides/kyotsu-rika/)（共通テスト・計画）
