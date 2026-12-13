@@ -170,6 +170,8 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)（大学群の対策）
+- [成蹊・成城・明治学院の受験対策](https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/)（大学群の対策）
 - [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
 - [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）

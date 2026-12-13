@@ -144,6 +144,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [地方国立大学の受験対策｜配点の読み方と5教科の設計](https://kurodaschool.jp/study-guides/chihou-kokuritsu-exam-guide/)（対策の総論）
 - [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（旧帝大）
 - [共通テストの自己採点と出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（共通テスト）
 - [東北大学の共通テストボーダー](https://kurodaschool.jp/study-guides/tohoku-border/)（東北大学）

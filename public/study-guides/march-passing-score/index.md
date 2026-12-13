@@ -119,6 +119,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [MARCH受験対策の全体像｜5大学の方式と併願設計](https://kurodaschool.jp/study-guides/march-exam-guide/)（総論）
 - [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
 - [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
 - [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)（）

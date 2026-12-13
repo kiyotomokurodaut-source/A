@@ -122,6 +122,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [医学部受験対策の総整理｜国公立と私立の違いから](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)（総論）
 - [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（面接）
 - [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（面接）
 - [公募推薦に強い黒田塾](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)（面接）

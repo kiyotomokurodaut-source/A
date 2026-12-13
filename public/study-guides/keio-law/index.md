@@ -108,6 +108,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [早慶受験対策の全体像｜早稲田と慶應の方式の違いから](https://kurodaschool.jp/study-guides/sokei-exam-guide/)（総論）
 - [慶應経済A方式とは](https://kurodaschool.jp/study-guides/keio-keizai-a/)（英語・小論文）
 - [東大卒の塾長が教える東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
 - [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）

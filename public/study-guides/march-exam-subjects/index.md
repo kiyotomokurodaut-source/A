@@ -122,6 +122,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [MARCH受験対策の全体像｜5大学の方式と併願設計](https://kurodaschool.jp/study-guides/march-exam-guide/)（総論）
 - [早稲田商学部に強い黒田塾](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
 - [早稲田政経に強い黒田塾](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
 - [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
