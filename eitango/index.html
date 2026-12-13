@@ -302,8 +302,10 @@ const sync = {
       if (!db || !user) return;
       const id = await user.id();
       if (!id) return;
-      this.db = db; this.doc = db.doc('data/users/' + id + '/progress');
-      const snap = await this.doc.get();
+      const doc = db.doc('data/users/' + id + '/progress');
+      const snap = await doc.get();
+      // 読み込みが返ってから書き込みを有効にする（未読のまま上書きしないため）
+      this.db = db; this.doc = doc;
       if (snap.exists) {
         const r = snap.data();
         if ((r.updated || 0) > meta.updated && r.p) {
