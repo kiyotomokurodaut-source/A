@@ -95,6 +95,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [共通テスト直前に新しい参考書を買わない理由（手持ち教材の回し方）](https://kurodaschool.jp/study-guides/kyotsu-chokuzen-kyozai/)（共通テスト）
 - [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
 - [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)（）
 - [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）

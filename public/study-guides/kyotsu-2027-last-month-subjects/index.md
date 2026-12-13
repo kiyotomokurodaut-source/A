@@ -178,6 +178,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [共通テスト情報Iの直前対策（4分野の確認の進め方）](https://kurodaschool.jp/study-guides/joho-1-chokuzen/)（共通テスト）
 - [共通テスト2027の難易度予想：日程・科目と科目別の狙い目](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/)（共通テスト）
 - [共通テスト英語リーディングの時間配分と解く順番](https://kurodaschool.jp/study-guides/kyotsu-english-reading-order/)（共通テスト）
 - [共通テスト過去問の使い方（何年分・いつから）](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)（共通テスト）

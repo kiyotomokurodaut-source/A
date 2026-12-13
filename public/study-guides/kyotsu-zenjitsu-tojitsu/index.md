@@ -160,6 +160,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [共通テスト当日の休み時間の使い方（回復と切り替え）](https://kurodaschool.jp/study-guides/kyotsu-kyukei-jikan/)（共通テスト）
 - [共通テストのマークミスを防ぐ（塗り方・確認・ずれたときの対処）](https://kurodaschool.jp/study-guides/kyotsu-mark-sheet/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
 - [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト）
