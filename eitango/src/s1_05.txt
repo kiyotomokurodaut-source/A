@@ -1,0 +1,67 @@
+# Stage 1 基礎 (5)
+adapt|動|状況に合わせて形を変えてなじませる|適応する（to）／〜を合わせる・改作する|Animals must *adapt* to their environment.|動物は環境に適応しなければならない。|adapt（適応）とadopt（採用）を区別／adaptation 名
+adopt|動|よそのものを選んで自分の側に取り込む|〜を採用する／〜を養子にする|The school *adopted* a new teaching method.|その学校は新しい指導法を採用した。|adoption 名
+announce|動|みんなに向けて声に出して知らせる|〜を発表する／〜を告げる|The company *announced* its new product.|その会社は新製品を発表した。|announcement 名
+approach|動・名|目標に向かってじわじわ近づく|〜に近づく／〜に取り組む／接近・取り組み方|We need a new *approach* to this problem.|この問題には新しい取り組み方が必要だ。|approach to は誤り（他動詞）
+assume|動|証拠はないが、そうだと引き受けて考える|〜だと思い込む／（責任などを）引き受ける|I *assume* that you have read the report.|報告書は読んだものと思っています。|assumption 名 仮定
+attach|動|ぴたりとくっつけて離れないようにする|〜を取りつける／（be attached to）〜に愛着がある|Please *attach* a photo to the application.|申込書に写真を貼ってください。|attachment 名 愛着・添付ファイル
+attempt|動・名|うまくいくか試しにやってみる|〜を試みる／試み|He *attempted* to climb the cliff.|彼はその崖を登ろうと試みた。|
+bear|動|重いものをじっと支えて運ぶ|〜に耐える（can't bear）／〜を産む／〜を持つ・心に抱く|I can't *bear* this noise any longer.|この騒音にはもう耐えられない。|bear-bore-borne（born）／bear in mind 心に留める
+bring|動|こちらへ運んでくる|〜を持ってくる／〜をもたらす|The news *brought* tears to her eyes.|その知らせに彼女の目に涙があふれた。|bring about 引き起こす
+build|動|材料を積み上げて形にする|〜を建てる／〜を築く|They *built* a strong relationship of trust.|彼らは強い信頼関係を築いた。|
+carry|動|ある場所から別の場所へ運ぶ|〜を運ぶ／〜を持ち歩く／（carry out）〜を実行する|They *carried* out the plan successfully.|彼らはその計画をうまく実行した。|
+catch|動|動いているものをぱっととらえる|〜をつかまえる／（病気に）かかる／〜に間に合う／〜を理解する|Sorry, I didn't *catch* your name.|すみません、お名前を聞き取れませんでした。|
+concentrate|動|ばらばらのものを一つの中心に集める|集中する（on）／〜を集中させる|I can't *concentrate* on my work with this noise.|この騒音では仕事に集中できない。|concentration 名
+confirm|動|ぐらつきを固めてしっかりさせる|〜を確認する／〜を裏付ける|Please *confirm* your reservation.|予約を確認してください。|
+consist|動|一緒にしっかり立っている|（consist of）〜から成る／（consist in）〜にある|The team *consists* of ten members.|そのチームは10人のメンバーから成る。|進行形・受動態にしない
+contribute|動|みんなと一緒に分け与える|貢献する（to）／〜を寄付する／〜の一因となる|Smoking *contributes* to heart disease.|喫煙は心臓病の一因となる。|contribution 名
+convince|動|相手を完全に打ち負かして納得させる|〜を納得させる／〜を説得する|I *convinced* him that I was right.|私が正しいことを彼に納得させた。|be convinced that 〜と確信している
+cost|動・名|何かを手に入れるのに差し出す必要があるもの|（費用が）かかる／（犠牲を）払わせる／費用|The mistake *cost* him his job.|その失敗で彼は職を失った。|cost-cost-cost
+deserve|動|それにふさわしい働きをしている|〜に値する|You *deserve* a rest after all that work.|あれだけ働いたのだから休んで当然だ。|
+disappoint|動|約束した期待を外す|〜を失望させる|I'm *disappointed* with the results.|結果にがっかりしている。|disappointment 名
+emphasize|動|そこだけ強く目立たせる|〜を強調する|The teacher *emphasized* the importance of reading.|先生は読書の大切さを強調した。|emphasis 名
+encounter|動・名|思いがけず真正面から出くわす|〜に出会う／（困難に）直面する／遭遇|We *encountered* many problems during the project.|そのプロジェクトの間に多くの問題に直面した。|
+estimate|動・名|手がかりから大体の値を見積もる|〜を見積もる／〜と推定する／見積もり|The damage is *estimated* at one million dollars.|損害は100万ドルと推定されている。|
+exhibit|動・名|外に持ち出して見せる|〜を展示する／（感情などを）示す／展示品|His paintings are *exhibited* in the museum.|彼の絵がその美術館に展示されている。|exhibition 名 展覧会
+extend|動|外へ向けて長く伸ばす|〜を延長する／広がる／（手を）差し伸べる|The deadline was *extended* by a week.|締め切りが1週間延長された。|extension 名／extensive 形 広範囲の
+fit|動・形|形や大きさがぴたりと合う|〜に合う／健康な／適した|This jacket doesn't *fit* me.|この上着は私に合わない。|keep fit 健康を保つ
+grow|動|内側から少しずつ大きくなる|成長する／〜を栽培する／しだいに〜になる|It's *growing* dark outside.|外はしだいに暗くなってきた。|growth 名
+handle|動・名|手でつかんでうまく扱う|〜を扱う／〜に対処する／取っ手|She *handled* the difficult situation well.|彼女はその難しい状況をうまく処理した。|
+hold|動|手の中にしっかり保つ|〜を持つ／（会を）開く／〜を収容する／〜だと考える|The meeting will be *held* next Friday.|会議は来週の金曜日に開かれる。|hold-held-held
+ignore|動|知らないふりをして相手にしない|〜を無視する|He *ignored* my advice.|彼は私の忠告を無視した。|ignorant 形 無知な（意味の違いに注意）
+interrupt|動|間に割って入って流れを断つ|〜を遮る／〜を中断させる|Sorry to *interrupt*, but may I ask a question?|お話の途中すみませんが、質問してもいいですか。|
+keep|動|ある状態のまま手放さずに保つ|〜を保つ／〜し続ける（doing）／〜を飼う|Sorry to *keep* you waiting.|お待たせしてすみません。|keep A from doing AにBさせない
+lead|動・名|先頭に立って引っぱっていく|〜を導く／（lead to）〜につながる／先頭|Too much stress can *lead* to illness.|ストレスが多すぎると病気につながりかねない。|lead-led-led
+leave|動・名|その場を離れ、あとに残す|〜を去る／〜を置き忘れる／〜のままにしておく／休暇|Don't *leave* the door open.|ドアを開けっぱなしにしないで。|leave A to B AをBに任せる
+let|動|止めずにそのまま〜させる|〜させてやる／〜を貸す|*Let* me know if you need help.|助けが必要なら知らせてください。|let 人 do（原形）
+maintain|動|手（main）で持ち続ける|〜を維持する／〜と主張する|It's important to *maintain* a healthy weight.|健康的な体重を維持することは大切だ。|maintenance 名
+matter|名・動|中身として問題になる物・事|問題／物質／重要である|It doesn't *matter* what others think.|ほかの人がどう思おうと問題ではない。|What's the matter? どうしたの？
+obey|動|耳を傾けて言われたとおりにする|〜に従う|Soldiers must *obey* orders.|兵士は命令に従わなければならない。|obedient 形 従順な
+observe|動|じっと見守る→決まりを守る|〜を観察する／〜に気づく／（規則を）守る|Scientists *observed* the birds for months.|科学者たちは何か月もその鳥を観察した。|observation 名 観察／observance 名 遵守
+operate|動|機械や組織を動かして働かせる|〜を操作する／作動する／手術する（on）|Can you *operate* this machine?|この機械を操作できますか。|operation 名 手術・作業
+organize|動|部分を組み立てて働くまとまりにする|〜を組織する／〜を整理する／〜を準備する|She *organized* a party for her friends.|彼女は友人のためにパーティーを企画した。|organization 名 組織
+persuade|動|甘い言葉で相手をその気にさせる|〜を説得する（to do）|I *persuaded* him to see a doctor.|彼を説得して医者に診てもらうようにした。|persuasion 名
+predict|動|前もって言い当てる|〜を予言する／〜を予測する|It is hard to *predict* the future.|未来を予測するのは難しい。|pre(前に)+dict(言う)／prediction 名
+pretend|動|前に広げて見せかける|〜のふりをする|He *pretended* to be asleep.|彼は眠っているふりをした。|
+promote|動|前へと動かす|〜を促進する／〜を昇進させる／〜を宣伝する|She was *promoted* to manager.|彼女は部長に昇進した。|promotion 名
+quit|動|やめて自由になる|〜をやめる／（仕事を）辞める|He *quit* his job last month.|彼は先月仕事を辞めた。|quit-quit-quit／quit doing
+recall|動・名|記憶を呼び戻す|〜を思い出す／〜を回収する／回収（リコール）|I can't *recall* his name.|彼の名前を思い出せない。|
+regard|動・名|あるものとして目を向ける|〜を…とみなす（as）／配慮・点（in this regard）|They *regard* him as a hero.|彼らは彼を英雄とみなしている。|regarding 前 〜に関して／with regard to 〜に関して
+reject|動|後ろへ投げ返す|〜を拒絶する／〜を不合格にする|My proposal was *rejected*.|私の提案は却下された。|re(後ろへ)+ject(投げる)
+relate|動|元の所へ運んで結びつける|〜を関連づける（to）／関係がある|Your health is closely *related* to what you eat.|健康は何を食べるかと密接に関係している。|relation 名
+release|動・名|握っていたものを放して自由にする|〜を解放する／〜を発表・発売する／放出|The band will *release* a new album next month.|そのバンドは来月新しいアルバムを出す。|
+rent|動・名|お金を払って借り（貸し）する|〜を賃借りする／〜を賃貸しする／家賃|We *rented* a car at the airport.|私たちは空港で車を借りた。|
+reply|動・名|折り返して答える|返事をする（to）／返事|Please *reply* to this email by Friday.|金曜日までにこのメールに返信してください。|
+request|動・名|もう一度求める→丁寧に頼む|〜を要請する／要請|Visitors are *requested* not to take photos.|来館者は写真撮影をご遠慮ください。|
+resist|動|後ろに踏みとどまって逆らう|〜に抵抗する／〜を我慢する（doing）|I couldn't *resist* eating the cake.|ケーキを食べるのを我慢できなかった。|resistance 名
+satisfy|動|十分（satis）に満たす|〜を満足させる／（条件を）満たす|I'm not *satisfied* with my score.|自分の点数に満足していない。|satisfaction 名
+serve|動|人のために仕えて差し出す|〜に仕える／（食事を）出す／〜の役に立つ|Dinner will be *served* at seven.|夕食は7時にお出しします。|serve as 〜として役立つ
+settle|動|揺れていたものが落ち着いて座る|〜を解決する／定住する／落ち着く|They *settled* in Canada after the war.|彼らは戦後カナダに定住した。|settlement 名
+struggle|動・名|もがきながら必死に戦う|奮闘する／もがく／苦闘|She *struggled* to finish the work on time.|彼女は期限内に仕事を終えようと奮闘した。|
+suppose|動|下に置いて仮に考える|〜だと思う／（be supposed to）〜することになっている|You are *supposed* to wear a uniform.|制服を着ることになっています。|
+surround|動|周りをぐるりと取り囲む|〜を囲む|The house is *surrounded* by trees.|その家は木々に囲まれている。|surroundings 名 環境
+suspect|動・名|下から見上げて怪しむ|〜ではないかと疑う（that）／容疑者|I *suspect* that he is lying.|彼はうそをついているのではないかと思う。|doubt と区別／suspicion 名
+tend|動|ある方向へ自然と伸びていく|（tend to do）〜しがちである／〜の世話をする|People *tend* to believe what they want to believe.|人は信じたいことを信じがちだ。|tendency 名 傾向
+threaten|動|危険を突きつけておどす|〜を脅す／〜を脅かす|Climate change *threatens* many species.|気候変動は多くの種を脅かしている。|threat 名 脅威
+vote|動・名|願いを表す一票を投じる|投票する／投票・票|Young people should *vote* in elections.|若者は選挙で投票すべきだ。|
+weigh|動|はかりにかけて重さを量る|〜の重さを量る／重さが〜ある／〜をよく考える|The baby *weighs* three kilograms.|その赤ん坊の体重は3キロだ。|weight 名

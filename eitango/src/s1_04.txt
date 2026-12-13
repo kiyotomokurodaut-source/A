@@ -1,0 +1,72 @@
+# Stage 1 基礎 (4)
+absent|形|その場から離れていない|欠席して（from）／不在の|He was *absent* from school yesterday.|彼は昨日学校を休んだ。|absence 名
+according|副|〜にぴったり合わせて|（according to）〜によれば・〜に応じて|*According* to the weather report, it will snow.|天気予報によると雪が降るそうだ。|
+actually|副|頭の中ではなく実際には|実は／実際に|I *actually* enjoyed the movie.|実はその映画は楽しめた。|
+almost|副|あと一歩で届くところまで|ほとんど／もう少しで|*Almost* all the students passed.|ほとんどすべての生徒が合格した。|almost all the 名詞（almost the 名詞は不可）
+already|副|思ったより早く、もう|すでに／もう|I've *already* finished my homework.|もう宿題を終えた。|
+although|接|〜という事実はあるけれども|〜だけれども|*Although* it was raining, we went out.|雨が降っていたけれど、私たちは出かけた。|though より堅い
+anyway|副|それはさておき、どちらにしても|とにかく／いずれにせよ|It's expensive, but I'll buy it *anyway*.|高いけれど、とにかく買うよ。|
+apart|副|離れて別々に|離れて／ばらばらに／（apart from）〜を除けば|The two towns are ten miles *apart*.|その2つの町は10マイル離れている。|
+besides|副・前|それの脇にさらにもう一つ|そのうえ／〜に加えて|*Besides* English, she speaks French.|英語に加えて彼女はフランス語を話す。|beside（〜のそばに）と区別
+despite|前|それに負けずに|〜にもかかわらず|*Despite* the rain, the game continued.|雨にもかかわらず試合は続いた。|in spite of と同義（despite of は誤り）
+during|前|ある期間の最初から最後まで、その間に|〜の間（に）|I fell asleep *during* the movie.|映画の途中で寝てしまった。|for は「長さ」、during は「特定期間」
+either|形・副|二つのうちどちらか一方|どちらか／（否定文で）〜もまた|You can take *either* bus.|どちらのバスに乗ってもいい。|either A or B
+eventually|副|いろいろあった末に結局|ついに／最終的には|He *eventually* found a job.|彼はついに仕事を見つけた。|eventual 形
+exactly|副|寸分たがわず|正確に／まさに|That's *exactly* what I wanted.|それはまさに私が欲しかったものだ。|
+finally|副|順番の最後に|ついに／最後に|*Finally*, the long winter ended.|ついに長い冬が終わった。|
+forward|副|前の方へ|前へ／先へ|I'm looking *forward* to seeing you.|あなたに会えるのを楽しみにしている。|look forward to doing
+however|副|しかし、どんなふうに〜しても|しかしながら／どんなに〜でも|It was cold. *However*, we enjoyed the trip.|寒かった。しかし旅行は楽しめた。|however + 形容詞 + S V
+indeed|副|行い（deed）の中で→本当に|実に／確かに|It was *indeed* a difficult task.|それは実に難しい仕事だった。|
+instead|副|その場所（stead）に代わって|その代わりに／（instead of）〜の代わりに|Let's walk *instead* of taking a taxi.|タクシーに乗らずに歩こう。|
+nearly|副|もう少しで届く近さ|ほとんど／危うく|I *nearly* missed the train.|危うく電車に乗り遅れるところだった。|
+otherwise|副|そうでない別のやり方だと|さもないと／それ以外の点では|Hurry up, *otherwise* you'll be late.|急ぎなさい、さもないと遅れるよ。|
+perhaps|副|ひょっとすると|たぶん／もしかすると|*Perhaps* he forgot about the meeting.|たぶん彼は会議を忘れたのだろう。|
+probably|副|かなりの確率で|おそらく|It will *probably* rain tomorrow.|明日はおそらく雨だろう。|probable 形
+quite|副|すっかり／思った以上に|かなり／まったく|The test was *quite* difficult.|テストはかなり難しかった。|
+rather|副|どちらかといえばむしろ|むしろ／やや|I'd *rather* stay home tonight.|今夜はむしろ家にいたい。|would rather do／A rather than B
+recently|副|つい最近|最近|I *recently* started learning the guitar.|最近ギターを習い始めた。|
+seldom|副|ごくまれにしか|めったに〜ない|He *seldom* eats breakfast.|彼はめったに朝食を食べない。|rarely と同義
+since|前・接|ある時点からずっと／理由の出発点|〜以来／〜なので|I have lived here *since* 2015.|私は2015年からここに住んでいる。|
+still|副・形|動かずにそのまま|まだ／それでも／静止した|Are you *still* hungry?|まだお腹すいてる？|keep still じっとしている
+therefore|副|それゆえに前へ|それゆえ／したがって|He was ill and *therefore* could not come.|彼は病気で、それゆえ来られなかった。|
+though|接・副|〜だけれど|〜だけれども／（文末で）でも|It was a hard job. I enjoyed it, *though*.|大変な仕事だった。でも楽しかった。|
+unless|接|〜という条件が成り立たない限り|〜しない限り|You won't pass *unless* you study harder.|もっと勉強しない限り合格しないよ。|
+whether|接|二つのどちらであるか|〜かどうか／〜であろうとなかろうと|I don't know *whether* he will come.|彼が来るかどうかわからない。|whether A or B
+while|接・名|〜しているその間|〜する間に／〜だが一方／しばらくの間|*While* I was cooking, the phone rang.|料理をしている間に電話が鳴った。|for a while しばらく
+within|前|ある範囲の内側に|〜以内に／〜の内部で|Please reply *within* a week.|1週間以内に返事をください。|
+abroad|副|国の外の広いところへ|海外に（で）|She wants to study *abroad*.|彼女は留学したがっている。|go to abroad は誤り
+afterward|副|そのことのあとで|あとで／その後|We had dinner and went for a walk *afterward*.|夕食を食べ、その後散歩に出かけた。|
+ahead|副|頭（head）が向いている前方に|前方に／先に|Go straight *ahead*.|まっすぐ進んでください。|ahead of 〜より先に
+alone|形・副|ほかに誰もいないひとりで|ひとりで／〜だけ|She lives *alone*.|彼女はひとり暮らしだ。|let alone 〜は言うまでもなく
+anymore|副|もう今では（否定文で）|もはや（〜ない）|I don't live there *anymore*.|もうそこには住んでいない。|
+especially|副|ほかと比べて特に際立って|特に|I love fruit, *especially* strawberries.|果物が好きで、特にイチゴが好きだ。|
+gradually|副|一段一段（grade）少しずつ|徐々に|The weather *gradually* got warmer.|天気は徐々に暖かくなった。|gradual 形
+immediately|副|間に何も挟まずすぐに|すぐに／直接に|Call me *immediately* if anything happens.|何かあったらすぐ電話して。|immediate 形
+mostly|副|大部分は|主に／たいてい|The audience was *mostly* young people.|聴衆はほとんどが若者だった。|
+nowadays|副|昔と比べて今日では|このごろは|*Nowadays* many people work from home.|このごろは多くの人が在宅で働いている。|
+once|副・接|ある時に一度|一度／かつて／いったん〜すると|*Once* you start, you can't stop.|いったん始めたらやめられない。|at once すぐに
+simply|副|余計なものなく|単に／簡単に／まったく|I *simply* don't understand.|まったく理解できない。|
+slightly|副|ほんの少しだけ|わずかに|Prices have risen *slightly*.|物価がわずかに上がった。|slight 形
+suddenly|副|前ぶれなくいきなり|突然|*Suddenly*, the lights went out.|突然、明かりが消えた。|
+toward|前|〜の方へ向かって|〜の方へ／〜に対して／〜近く|He walked *toward* the door.|彼はドアのほうへ歩いて行った。|
+unfortunately|副|運（fortune）悪く|残念ながら|*Unfortunately*, the event was cancelled.|残念ながらそのイベントは中止された。|
+yet|副・接|期待しているのにまだ|（否定）まだ／（疑問）もう／それでも|Have you finished *yet*?|もう終わった？|
+amazing|形|驚いて目を見張るほどの|驚くべき／すばらしい|The view from the top was *amazing*.|頂上からの眺めはすばらしかった。|amaze 動
+confident|形|すっかり信じきっている|自信がある／確信して|She is *confident* that she will win.|彼女は勝つと確信している。|confidence 名
+convenient|形|ちょうどよく一緒に来る|便利な／都合のよい|When is it *convenient* for you?|いつならご都合がいいですか。|人を主語にしない
+empty|形・動|中身が何もない|空の／〜を空にする|The room was *empty*.|部屋は空っぽだった。|
+flat|形|でこぼこがなく平らな|平らな／（タイヤが）パンクした／単調な|The land here is very *flat*.|このあたりの土地はとても平らだ。|
+foolish|形|考えが足りずばかげた|愚かな|It was *foolish* of me to believe him.|彼を信じるなんて私が愚かだった。|
+ill|形・副|体の調子が悪い|病気の／悪い|He was *ill* in bed for a week.|彼は1週間病気で寝ていた。|illness 名
+lonely|形|ひとりで寂しい|孤独な／寂しい|She felt *lonely* after moving to a new city.|新しい街に引っ越して彼女は寂しく感じた。|alone（ひとりで）と区別
+narrow|形|幅が狭い|狭い／かろうじての|We walked down a *narrow* street.|私たちは狭い通りを歩いた。|部屋が「狭い」はsmall
+pleasant|形|心を喜ばせる|心地よい／感じのよい|We had a *pleasant* evening.|楽しい夜を過ごした。|please 動
+poor|形|足りないものが多い|貧しい／下手な／かわいそうな|I'm *poor* at singing.|私は歌が下手だ。|
+safe|形|危険から守られている|安全な／無事な|Is it *safe* to walk here at night?|夜ここを歩いても安全ですか。|
+shy|形|人前でもじもじする|恥ずかしがりの／内気な|He is too *shy* to speak in class.|彼は内気すぎて授業中に発言できない。|
+sick|形|体の調子が悪い／うんざりした|病気の／吐き気がする／うんざりして（of）|I'm *sick* of hearing the same excuse.|同じ言い訳を聞くのはうんざりだ。|
+thick|形|厚みや密度がたっぷりある|厚い／濃い／密集した|The book was very *thick*.|その本はとても分厚かった。|⇔thin
+tiny|形|ごく小さい|ちっぽけな|She lives in a *tiny* apartment.|彼女はとても小さなアパートに住んでいる。|
+tired|形|力を使い果たした／飽きた|疲れた／飽きた（of）|I'm *tired* of eating the same food.|同じ物を食べるのに飽きた。|be tired from 〜で疲れた
+wide|形|左右に大きく開いている|幅の広い／広範な|The river is very *wide* here.|ここで川はとても広くなっている。|width 名
+wild|形|人の手が入っていない|野生の／荒れた／熱狂的な|We saw *wild* monkeys in the mountains.|山で野生のサルを見た。|

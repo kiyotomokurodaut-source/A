@@ -1,0 +1,128 @@
+# Stage 2 標準 (2)
+abstract|形・名・動|具体的なものから引き離された|抽象的な／要約／〜を抽出する|Love is an *abstract* concept.|愛は抽象的な概念だ。|⇔concrete
+absorb|動|中へすっかり吸い込む|〜を吸収する／（be absorbed in）〜に夢中になる|He was *absorbed* in his book.|彼は本に夢中になっていた。|absorption 名
+abundant|形|波があふれ出るほど豊かな|豊富な|The region is *abundant* in natural resources.|その地域は天然資源が豊富だ。|abundance 名
+accompany|動|仲間（company）として一緒について行く|〜に同行する／〜に伴って起こる|Children must be *accompanied* by an adult.|子どもは大人の同伴が必要だ。|
+accomplish|動|最後まで仕上げてやり遂げる|〜を成し遂げる|We *accomplished* our goal ahead of schedule.|私たちは予定より早く目標を達成した。|accomplishment 名
+account|名・動|勘定を数えて説明する|説明／口座／（account for）〜を説明する・〜の割合を占める|Women *account* for 60% of the staff.|女性が職員の60%を占めている。|take A into account Aを考慮に入れる／on account of 〜のために
+accuse|動|理由（cause）を突きつけて責める|〜を非難する／〜を告訴する（of）|He was *accused* of stealing money.|彼はお金を盗んだとして告発された。|accuse A of B
+accustomed|形|習慣（custom）として慣れた|（be accustomed to）〜に慣れている|I'm not *accustomed* to getting up early.|私は早起きに慣れていない。|to の後は名詞・動名詞
+acknowledge|動|知っていると認める|〜を認める／〜に謝意を表す|He *acknowledged* that he was wrong.|彼は自分が間違っていたと認めた。|acknowledgment 名
+adjust|動|ぴったり合うように調整する|〜を調節する／適応する（to）|It took a while to *adjust* to the new school.|新しい学校に慣れるのにしばらくかかった。|adjustment 名
+admire|動|驚嘆して見上げる|〜を称賛する／〜に感心する|I *admire* her courage.|彼女の勇気には感心する。|admiration 名
+advocate|動・名|声（voc）を上げて支持する|〜を主張する／〜を擁護する／擁護者|They *advocate* the use of renewable energy.|彼らは再生可能エネルギーの利用を提唱している。|
+aggressive|形|相手に向かって前進していく|攻撃的な／積極的な|The dog became *aggressive* when strangers came near.|知らない人が近づくとその犬は攻撃的になった。|aggression 名
+alternative|形・名|もう一つ別の（alter）選択肢|代わりの／二者択一の／代案|Is there an *alternative* to this plan?|この計画の代案はありますか。|
+amuse|動|ぼんやり楽しませる|〜を楽しませる／〜を笑わせる|His jokes *amused* everyone.|彼の冗談はみんなを楽しませた。|amusement 名
+analyze|動|ばらばらにほどいて調べる|〜を分析する|We *analyzed* the results of the survey.|私たちは調査結果を分析した。|analysis 名（複数 analyses）
+ancestor|名|前を歩いていった人|祖先|Our *ancestors* lived by hunting.|私たちの祖先は狩猟で暮らしていた。|⇔descendant 子孫
+apparent|形|はっきり見えて（appear）いる|明らかな／見かけの|It was *apparent* that she was upset.|彼女が動揺しているのは明らかだった。|apparently 副 どうやら〜らしい
+appeal|動・名|相手に呼びかけて訴える|訴える／（appeal to）〜の心に訴える／魅力|The idea *appeals* to young people.|その考えは若者の心に響く。|
+appetite|名|何かを求める気持ち|食欲／欲求|I have no *appetite* today.|今日は食欲がない。|
+approve|動|よいと認める|承認する／（approve of）〜をよいと思う|My parents don't *approve* of my plan.|両親は私の計画に賛成していない。|approval 名
+approximately|副|ほぼ近く（proxim）に|およそ|The trip takes *approximately* three hours.|その旅はおよそ3時間かかる。|approximate 形
+arise|動|下から起き上がって表に出る|生じる／起こる|A new problem has *arisen*.|新たな問題が生じた。|arise-arose-arisen
+aspect|名|ある方向から見た姿|側面／観点|We must consider every *aspect* of the problem.|その問題のあらゆる側面を考えなければならない。|
+assemble|動|一か所にまとめる|集まる／〜を集める／〜を組み立てる|The students *assembled* in the hall.|生徒たちは講堂に集まった。|assembly 名 集会
+assist|動|そばに立って手を貸す|〜を手伝う|She *assisted* the doctor during the operation.|彼女は手術中に医師を補助した。|assistance 名
+astonish|動|雷に打たれたように驚かす|〜をびっくりさせる|We were *astonished* at the news.|私たちはその知らせに仰天した。|
+atmosphere|名|地球を包む空気の球→周りの空気感|大気／雰囲気|The restaurant has a friendly *atmosphere*.|そのレストランは親しみやすい雰囲気だ。|
+attribute|動・名|原因や性質をそこに割り当てる|（attribute A to B）AをBのせいにする／特性|He *attributed* his success to hard work.|彼は自分の成功を努力のおかげだとした。|
+authority|名|ものを生み出す人（author）の力|権威／権限／（複数で）当局|He is an *authority* on ancient history.|彼は古代史の権威だ。|
+automatic|形|自分で（auto）動く|自動の／無意識の|The doors are *automatic*.|ドアは自動だ。|automatically 副
+awkward|形|向きがちぐはぐで居心地が悪い|ぎこちない／気まずい／扱いにくい|There was an *awkward* silence.|気まずい沈黙が流れた。|
+ban|動・名|公に「だめだ」と告げる|〜を禁止する／禁止|The city *banned* smoking in public places.|市は公共の場での喫煙を禁止した。|
+bargain|名・動|損得を話し合って決める|お買い得品／取引／交渉する|This coat was a real *bargain*.|このコートは本当にお買い得だった。|
+barrier|名|行く手をふさぐ柵|障壁／障害|Language can be a *barrier* to communication.|言葉が意思疎通の障壁になりうる。|barrier-free バリアフリーの
+behalf|名|その人の側|（on behalf of）〜を代表して・〜のために|I'm speaking on *behalf* of my classmates.|クラスメートを代表してお話しします。|
+betray|動|敵に引き渡して裏切る|〜を裏切る／〜をうっかり表す|He *betrayed* his friend's trust.|彼は友人の信頼を裏切った。|betrayal 名
+bold|形|ひるまず前に出る|大胆な／（文字が）太字の|It was a *bold* decision.|それは大胆な決断だった。|
+boost|動・名|下から押し上げる|〜を増加させる／〜を高める／後押し|The new product *boosted* sales.|新製品が売上を押し上げた。|
+bound|形|縛られて（bind）決まった方向に|きっと〜する（to do）／〜行きの（for）／義務がある|He is *bound* to succeed.|彼はきっと成功する。|
+brief|形|短く切り詰めた|短い／簡潔な|Please keep your speech *brief*.|スピーチは手短にしてください。|in brief 要するに
+burden|名・動|背中に負った重い荷|重荷／負担／〜に負担をかける|I don't want to be a *burden* to my children.|子どもたちの負担になりたくない。|
+bury|動|土の中にしまい込む|〜を埋める／〜を埋葬する|The treasure was *buried* under a tree.|宝は木の下に埋められていた。|burial 名
+calculate|動|小石（calculus）で数える|〜を計算する／〜を見積もる|*Calculate* the total cost.|総費用を計算しなさい。|calculation 名
+cancel|動|格子線で消す|〜を取り消す|The game was *cancelled* because of rain.|試合は雨で中止になった。|
+candidate|名|白い（candid）服を着た志願者|候補者／志願者|She is a *candidate* for president.|彼女は大統領候補だ。|
+capture|動・名|手でとらえて捕まえる|〜を捕まえる／（心・注意を）とらえる／捕獲|The photo *captures* the beauty of the sunset.|その写真は夕日の美しさをとらえている。|
+cease|動|それ以上続かず止まる|やむ／〜をやめる|The noise suddenly *ceased*.|騒音が突然やんだ。|ceaseless 形 絶え間ない
+chaos|名|形が定まらずめちゃくちゃな状態|混沌／大混乱|The storm left the city in *chaos*.|嵐のあと街は大混乱に陥った。|chaotic 形
+characteristic|形・名|その人らしさ（character）を示す|特有の（of）／特徴|Honesty is one of his best *characteristics*.|正直さは彼の最大の長所の一つだ。|
+charity|名|思いやり（caritas）の行い|慈善／慈善団体|She gives money to *charity* every year.|彼女は毎年慈善事業に寄付している。|
+cherish|動|大切に（cher）胸に抱く|〜を大事にする／（思い出などを）胸に抱く|I *cherish* the time I spend with my family.|家族と過ごす時間を大切にしている。|
+civil|形|市民（civis）の|市民の／民間の／礼儀正しい|The country was torn apart by *civil* war.|その国は内戦で引き裂かれた。|civil rights 公民権
+clarify|動|はっきり（clear）させる|〜を明らかにする|Could you *clarify* what you mean?|どういう意味か明確にしていただけますか。|
+classify|動|種類（class）ごとに分ける|〜を分類する|Books are *classified* by subject.|本は主題別に分類されている。|classification 名
+client|名|保護を頼ってくる人|（専門職の）依頼人／顧客|The lawyer met with his *client*.|弁護士は依頼人と面会した。|
+coincidence|名|一緒にぴたりと重なること|偶然の一致|What a *coincidence*!|なんという偶然でしょう！|coincide 動 同時に起こる
+collapse|動・名|一緒に崩れ落ちる|崩壊する／倒れる／崩壊|The bridge *collapsed* during the earthquake.|地震でその橋は崩落した。|
+colony|名|耕す人が住みついた土地|植民地／（生物の）集団|India was once a British *colony*.|インドはかつてイギリスの植民地だった。|
+combine|動|二つずつ（bini）一緒にする|〜を結合させる／結びつく|*Combine* the flour and the eggs.|小麦粉と卵を混ぜ合わせなさい。|combination 名
+comment|名・動|頭に浮かんだことを述べる|論評／意見を述べる|He refused to *comment* on the matter.|彼はその件についてコメントを拒んだ。|
+commerce|名|商品（merc）を一緒にやりとりすること|商業／貿易|The city is a center of *commerce*.|その都市は商業の中心地だ。|commercial 形・名 商業の／CM
+compete|動|一緒に同じものを求める|競争する（with, for）|Many companies *compete* for customers.|多くの会社が顧客を奪い合っている。|competition 名
+complicated|形|いくつも折り重なって絡み合った|複雑な|The instructions are too *complicated*.|説明書が複雑すぎる。|
+compromise|名・動|互いに約束して歩み寄る|妥協／妥協する／〜を危うくする|We reached a *compromise*.|私たちは妥協に達した。|
+compulsory|形|強制されて（compel）いる|義務的な／強制的な|Education is *compulsory* until the age of 15.|15歳までは教育が義務だ。|
+conceal|動|すっかり覆い隠す|〜を隠す|She tried to *conceal* her feelings.|彼女は自分の気持ちを隠そうとした。|
+concern|名・動|心をそちらへふるい分ける|心配／関心事／〜に関係する／〜を心配させる|There is growing *concern* about air pollution.|大気汚染への懸念が高まっている。|as far as I'm concerned 私に関する限り
+concrete|形・名|一緒に固まった|具体的な／コンクリート|Can you give me a *concrete* example?|具体的な例を挙げてもらえますか。|⇔abstract
+condemn|動|罪ありと強く言い渡す|〜を非難する／〜に刑を宣告する|The world *condemned* the attack.|世界はその攻撃を非難した。|
+confess|動|すっかり打ち明ける|〜を白状する／〜を告白する|He *confessed* that he had stolen the money.|彼はお金を盗んだことを白状した。|confession 名
+confidence|名|すっかり信じていること|自信／信頼／秘密|She has *confidence* in her abilities.|彼女は自分の能力に自信を持っている。|confident 形
+conflict|名・動|一緒にぶつかり合う|対立／紛争／矛盾する|There is a *conflict* between the two groups.|その2つの集団の間には対立がある。|
+confuse|動|一緒に注いで混ぜてしまう|〜を混同する（with）／〜を困惑させる|I always *confuse* him with his brother.|私はいつも彼と彼の兄を取り違える。|confusion 名
+congratulate|動|一緒に喜ぶ|〜を祝う（on）|I *congratulated* her on passing the exam.|私は彼女の試験合格を祝った。|congratulations 名 おめでとう
+conquer|動|求めて手に入れる→征服する|〜を征服する／〜を克服する|He finally *conquered* his fear of flying.|彼はついに飛行機恐怖症を克服した。|conquest 名
+consent|名・動|一緒に同じことを感じて認める|同意／同意する（to）|Parents must give their *consent*.|親の同意が必要だ。|
+consistent|形|一緒にしっかり立って揺るがない|一貫した／一致した（with）|His actions are not *consistent* with his words.|彼の行動は言葉と一致していない。|consistency 名
+contradict|動|反対のことを言う|〜と矛盾する／〜に反論する|The two reports *contradict* each other.|その2つの報告は互いに矛盾している。|contradiction 名
+convention|名|一緒に集まって決めた約束|慣習／大会／協定|It is a social *convention* to shake hands.|握手するのは社会的な慣習だ。|conventional 形 従来の
+convey|動|道（via）を通って運ぶ|〜を伝える／〜を運ぶ|Words cannot *convey* how grateful I am.|どれほど感謝しているか言葉では伝えられない。|
+corporation|名|一つの体（corpus）になった集団|（大）企業／法人|She works for a large *corporation*.|彼女は大企業で働いている。|corporate 形
+correspond|動|一緒に応え合う|一致する（with, to）／文通する|His words do not *correspond* with his actions.|彼の言葉は行動と一致しない。|correspondence 名
+courage|名|心（cor）の強さ|勇気|It takes *courage* to admit your mistakes.|自分の誤りを認めるには勇気がいる。|courageous 形
+credit|名・動|信じて任せること|信用／功績／単位／〜を信じる|She deserves *credit* for the success.|成功は彼女の手柄だ。|credit A with B AにBがあると思う
+crisis|名|分かれ目に立たされた危機|危機|The country is facing an economic *crisis*.|その国は経済危機に直面している。|複数形 crises
+criticize|動|善し悪しを判断して欠点を言う|〜を批判する|He was *criticized* for his comments.|彼は発言を批判された。|criticism 名／critic 名 批評家
+cruel|形|血を流させるほど荒々しい|残酷な|It's *cruel* to keep a dog in a small cage.|犬を小さなおりに入れておくのは残酷だ。|cruelty 名
+cultivate|動|土地を耕す→能力を耕す|〜を耕す／〜を養う|Reading *cultivates* the mind.|読書は心を養う。|cultivation 名
+currency|名|今まさに流通しているもの|通貨／流通|The yen is the Japanese *currency*.|円は日本の通貨だ。|
+decade|名|10（deca）のまとまり|10年間|Prices have doubled in the past *decade*.|この10年で物価は2倍になった。|
+declare|動|はっきり（clear）宣言する|〜を宣言する／（税関で）〜を申告する|The country *declared* independence in 1960.|その国は1960年に独立を宣言した。|declaration 名
+defeat|動・名|相手を打ち負かす|〜を打ち負かす／敗北|Our team was *defeated* in the final.|私たちのチームは決勝で敗れた。|
+defend|動|攻撃を打ち払って守る|〜を守る／〜を弁護する|He *defended* his friend against criticism.|彼は批判から友人をかばった。|defense 名
+delicate|形|繊細で壊れやすい|繊細な／微妙な／もろい|This is a *delicate* issue.|これは微妙な問題だ。|
+deliberate|形・動|天秤にかけてよく量った|故意の／慎重な／熟考する|It was a *deliberate* attempt to deceive us.|それは私たちをだまそうとする意図的な試みだった。|deliberately 副 わざと
+democracy|名|民衆（demos）による支配|民主主義|*Democracy* depends on free elections.|民主主義は自由な選挙に支えられている。|democratic 形
+deposit|名・動|下に置いて預ける|預金／手付金／堆積物／〜を預ける|I paid a *deposit* on the apartment.|アパートの敷金を払った。|
+depress|動|下に押し下げる|〜を落ち込ませる／〜を不景気にする|The news *depressed* me.|その知らせに私は落ち込んだ。|depression 名 うつ・不況
+deprive|動|すっかり取り上げて奪う|（deprive A of B）AからBを奪う|The war *deprived* many children of education.|戦争は多くの子どもから教育を奪った。|
+descend|動|下へ登る→降りる|下る／（descend from）〜の子孫である|The plane began to *descend*.|飛行機は降下し始めた。|descendant 名 子孫
+destiny|名|あらかじめ立てられた行く末|運命|She believed it was her *destiny* to become a singer.|彼女は歌手になるのが自分の運命だと信じていた。|destination 名 目的地
+devastate|動|すっかり荒廃させる|〜を壊滅させる／〜を打ちのめす|The earthquake *devastated* the city.|地震がその都市を壊滅させた。|
+dialect|名|地域ごとの話し方|方言|He speaks in a strong local *dialect*.|彼は強い地元の方言で話す。|
+digest|動・名|ばらばらに運んで分解する|〜を消化する／〜を理解する／要約|Some foods are hard to *digest*.|消化しにくい食べ物もある。|digestion 名
+dignity|名|ふさわしい価値（dign）|尊厳／威厳|Everyone should be treated with *dignity*.|誰もが尊厳をもって扱われるべきだ。|
+dilemma|名|二つの命題の間で動けない|板挟み／ジレンマ|I'm in a *dilemma* about what to do.|どうすべきか板挟みになっている。|
+diplomat|名|公文書を携える人|外交官|She works as a *diplomat* in Paris.|彼女はパリで外交官として働いている。|diplomatic 形 外交の
+discipline|名・動|弟子（disciple）に教え込む規律|規律／しつけ／学問分野／〜をしつける|The school is known for its strict *discipline*.|その学校は厳しい規律で知られている。|
+discourage|動|勇気（courage）を取り去る|〜を落胆させる／〜を思いとどまらせる（from）|Don't let one failure *discourage* you.|一度の失敗でくじけてはいけない。|discourage A from doing
+discriminate|動|分けて区別する|差別する（against）／区別する|It is illegal to *discriminate* against women.|女性を差別するのは違法だ。|discrimination 名
+dismiss|動|離れたところへ送り出す|〜を退ける／〜を解雇する／〜を解散させる|He *dismissed* the idea as nonsense.|彼はその考えをばかげているとはねつけた。|
+dispute|名・動|離れて考えを言い合う|論争／〜に異議を唱える|There is a *dispute* over the border.|国境をめぐる紛争がある。|
+disturb|動|すっかりかき乱す|〜の邪魔をする／〜を不安にさせる|Please do not *disturb*.|起こさないでください（入室ご遠慮ください）。|disturbance 名
+dominant|形|上から支配している|支配的な／優勢な|English is the *dominant* language on the internet.|英語はインターネット上で支配的な言語だ。|
+drain|動・名|水をすっかり流し出す|〜の水を抜く／〜を消耗させる／排水管|Long meetings *drain* my energy.|長い会議は私の気力を奪う。|brain drain 頭脳流出
+dramatic|形|劇（drama）のように急激な|劇的な|There has been a *dramatic* rise in prices.|物価が劇的に上昇した。|
+dwell|動|ひとところにとどまる|住む／（dwell on）〜についてくよくよ考える|Don't *dwell* on the past.|過去のことをくよくよ考えるな。|dwelling 名 住居
+eager|形|鋭く何かを求めている|熱望して（to do, for）|She is *eager* to learn.|彼女は学ぶ意欲にあふれている。|
+economic|形|経済（economy）の|経済の|The country is in an *economic* crisis.|その国は経済危機にある。|economical 形 節約になる
+edit|動|外に出す形に整える|〜を編集する|She *edits* a fashion magazine.|彼女はファッション雑誌を編集している。|editor 名
+elaborate|形・動|手間をかけて作り込んだ|精巧な／入念な／詳しく述べる（on）|They made *elaborate* plans for the wedding.|彼らは結婚式の入念な計画を立てた。|
+elderly|形|年長の|年配の|We should help *elderly* people.|お年寄りを手助けすべきだ。|the elderly 高齢者
+embrace|動・名|両腕の中に抱きかかえる|〜を抱きしめる／〜を受け入れる|The company *embraced* the new technology.|その会社は新技術を積極的に取り入れた。|
+endure|動|固く（dur）耐え続ける|〜に耐える／持ちこたえる|She *endured* years of pain.|彼女は何年もの痛みに耐えた。|endurance 名
+engage|動|約束で縛って引き込む|（engage in）〜に従事する／〜を引きつける／（be engaged to）〜と婚約している|He is *engaged* in research on cancer.|彼はがんの研究に従事している。|engagement 名
+enormously|副|並外れて|非常に|The movie was *enormously* popular.|その映画はものすごい人気だった。|enormous 形

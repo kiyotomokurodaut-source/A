@@ -1,0 +1,66 @@
+# Stage 1 基礎 (6)
+achievement|名|最後までたどり着いて手にしたもの|達成／業績|Winning the prize was a great *achievement*.|その賞を取ったことは大きな業績だった。|achieve 動
+advertisement|名|人の注意をそちらへ向けさせるもの|広告|I saw an *advertisement* for a new phone.|新しい電話の広告を見た。|advertise 動／ad と略す
+attitude|名|物事に向かうときの構え|態度／考え方|She has a positive *attitude* toward life.|彼女は人生に前向きな態度を持っている。|
+balance|名・動|天秤が左右でつり合っている|釣り合い／（預金の）残高／〜の釣り合いをとる|Try to keep a *balance* between work and play.|仕事と遊びのバランスを保つようにしなさい。|
+border|名・動|二つの領域を分ける縁|国境／境界／〜に接する|We crossed the *border* into France.|私たちは国境を越えてフランスに入った。|
+brain|名|考えを生み出す頭の中の器官|脳／頭脳|The *brain* needs a lot of energy.|脳は多くのエネルギーを必要とする。|
+budget|名|使えるお金の袋|予算|We are working on a tight *budget*.|私たちは厳しい予算でやりくりしている。|
+cell|名|小さく区切られた部屋|細胞／独房／電池|The human body has trillions of *cells*.|人間の体には何兆もの細胞がある。|cell phone 携帯電話
+challenge|名・動|力を試される難題を突きつけられる|難題・課題／〜に異議を唱える|Climate change is one of the biggest *challenges* we face.|気候変動は私たちが直面する最大の課題の一つだ。|日本語の「挑戦する」はtry
+citizen|名|都市（city）に暮らす一員|市民／国民|Every *citizen* has the right to vote.|すべての国民に投票権がある。|
+climate|名|ある地域で長く続く天気の傾向|気候／風潮|Japan has a mild *climate*.|日本は温暖な気候だ。|weather は日々の天気
+coast|名|陸と海の境目の土地|沿岸／海岸|They live on the east *coast*.|彼らは東海岸に住んでいる。|
+colleague|名|同じ職場で一緒に働く仲間|同僚|I had lunch with my *colleagues*.|同僚と昼食をとった。|
+conclusion|名|閉じて締めくくった最後|結論／終わり|We came to the *conclusion* that the plan was too expensive.|その計画は費用がかかりすぎるという結論に達した。|conclude 動
+conference|名|人が持ち寄って話し合う場|会議|She gave a speech at an international *conference*.|彼女は国際会議で講演した。|
+consumer|名|ものを使い尽くす側の人|消費者|*Consumers* are becoming more careful about prices.|消費者は価格にますます慎重になっている。|consume 動 消費する
+contact|名・動|触れ合ってつながる|接触／連絡／〜に連絡する|Please *contact* us if you have any questions.|質問があればご連絡ください。|contact with は誤り（他動詞）
+content|名・形|中に収められたもの／中が満たされた|中身／内容／満足して（with）|She is *content* with her life.|彼女は自分の生活に満足している。|名詞は[kɑ́ntent]、形容詞は[kəntént]
+contrast|名・動|並べて違いを際立たせる|対照／〜を対比する|In *contrast* to her sister, she is very quiet.|姉とは対照的に、彼女はとてもおとなしい。|by contrast 対照的に
+crop|名|畑で育てて刈り取るもの|作物／収穫高|Rice is the main *crop* in this area.|米がこの地域の主要作物だ。|
+department|名|全体から分けられた一部門|部門／（大学の）学部・学科／売り場|He works in the sales *department*.|彼は営業部で働いている。|department store 百貨店
+desire|名・動|星（sidus）を求めるように強く望む|欲望／願望／〜を強く望む|She has a strong *desire* to succeed.|彼女は成功したいという強い願望を持っている。|
+device|名|工夫して作られた道具|装置／工夫|This *device* can measure your heart rate.|この装置は心拍数を測ることができる。|devise 動 考案する
+diet|名|毎日の決まった食べ物|日常の食事／食事療法／（日本などの）国会|A balanced *diet* is important for health.|バランスのとれた食事は健康に大切だ。|go on a diet ダイエットする
+disaster|名|悪い星の下に起こる大惨事|災害／大失敗|The earthquake was a terrible *disaster*.|その地震はひどい災害だった。|natural disaster 自然災害
+distribution|名|分けて配って行き渡らせること|分配／流通／分布|The *distribution* of wealth is unequal.|富の分配は不平等だ。|distribute 動
+domestic|形|家（domus）の中の→国内の|家庭の／国内の／飼いならされた|*Domestic* flights leave from Terminal 1.|国内線は第1ターミナルから出発する。|domestic animal 家畜
+election|名|選び出すこと|選挙|The next *election* will be held in July.|次の選挙は7月に行われる。|elect 動
+element|名|全体をつくるもとの成分|要素／元素|Trust is a key *element* of friendship.|信頼は友情の重要な要素だ。|elementary 形 初歩の
+expression|名|内にあるものを外へ押し出すこと|表現／表情／言い回し|She had a sad *expression* on her face.|彼女は悲しげな表情を浮かべていた。|
+facility|名|物事を容易にするもの|施設／設備／器用さ|The hotel has excellent sports *facilities*.|そのホテルには優れたスポーツ施設がある。|
+fashion|名|作り方→はやりのやり方|流行／やり方|Short skirts are in *fashion* this year.|今年は短いスカートが流行している。|in a ～ fashion 〜なやり方で
+feather|名|鳥の体を覆う羽|羽毛|Birds of a *feather* flock together.|類は友を呼ぶ（同じ羽の鳥は群れる）。|
+fee|名|サービスへの対価として払うお金|料金／謝礼|The entrance *fee* is 500 yen.|入場料は500円だ。|
+festival|名|みんなで祝うおめでたい時|祭り／祭典|The town holds a music *festival* every summer.|その町では毎年夏に音楽祭が開かれる。|
+fiction|名|作り上げられた話|小説／作り話|Truth is stranger than *fiction*.|事実は小説より奇なり。|⇔nonfiction
+flood|名・動|水があふれ出して押し寄せる|洪水／殺到／〜を水浸しにする|The town was hit by a big *flood*.|その町は大洪水に見舞われた。|
+function|名・動|そのものが果たす働き|機能／働く・機能する|What is the *function* of this button?|このボタンの機能は何ですか。|
+grade|名・動|一段一段の段階|成績／学年／等級／〜を採点する|She got good *grades* in math.|彼女は数学で良い成績をとった。|
+guest|名|招かれてやって来た客|（招待）客／宿泊客|We have *guests* coming for dinner.|夕食にお客さんが来る。|customer は店の客
+harm|名・動|傷つけて損なうもの|害／〜を害する|Too much sun can *harm* your skin.|日光を浴びすぎると肌を傷めることがある。|harmful 形
+heat|名・動|熱く伝わってくる力|熱／暑さ／〜を熱する|I can't stand this *heat*.|この暑さには耐えられない。|
+ingredient|名|中に入って料理を形づくるもの|材料／成分／要素|Mix all the *ingredients* in a bowl.|すべての材料をボウルで混ぜなさい。|
+injury|名|正しくない（in+jur）傷つけられ方|けが／損害|He couldn't play because of an *injury*.|彼はけがのため出場できなかった。|injure 動
+instrument|名|何かをするために組み立てた道具|楽器／器具|Can you play any musical *instruments*?|何か楽器を弾けますか。|
+invitation|名|こちらへ来るよう呼ぶこと|招待（状）|Thank you for your *invitation*.|ご招待ありがとうございます。|invite 動
+item|名|リストに並ぶ一つ一つ|品目／項目／記事|Check each *item* on the list.|リストの各項目を確認しなさい。|
+labor|名・動|骨を折って働くこと|労働／労働力／苦労|The factory needs cheap *labor*.|その工場は安い労働力を必要としている。|laboratory 名 研究所
+landscape|名|ひと目で見渡せる土地の眺め|風景／景観|The *landscape* of the area is beautiful.|その地域の景観は美しい。|
+leisure|名|しなければならないことから解放された時間|余暇|What do you do in your *leisure* time?|余暇には何をしていますか。|
+majority|名|より大きいほう（major）|大多数／過半数|The *majority* of students agreed.|大多数の生徒が賛成した。|⇔minority 少数（派）
+manner|名|手（manus）の扱い方→やり方|方法／態度／（複数で）作法|Table *manners* differ from country to country.|食事の作法は国によって異なる。|in a ～ manner 〜な方法で
+mass|名・形|ひとかたまりの大きな量|大量／大衆／大量の|*Mass* media influence public opinion.|マスメディアは世論に影響を与える。|massive 形 巨大な
+meal|名|決まった時に取る食事|食事|We have three *meals* a day.|私たちは1日3食食べる。|
+mission|名|送り出された務め|使命／任務／使節団|Their *mission* is to help children in need.|彼らの使命は困っている子どもたちを助けることだ。|
+motion|名|動いていること|動き／動作／（会議の）動議|The film was shown in slow *motion*.|その映像はスローモーションで映された。|
+muscle|名|皮膚の下で小ネズミのように動くもの|筋肉|Exercise makes your *muscles* stronger.|運動すると筋肉が強くなる。|c は発音しない
+neighborhood|名|近所の一帯|近所／地域|There is a nice park in my *neighborhood*.|うちの近所にすてきな公園がある。|
+network|名|網目のようにつながった仕組み|ネットワーク／網状組織|The country has a good railway *network*.|その国には優れた鉄道網がある。|
+nutrition|名|体を養う栄養|栄養（摂取）|Good *nutrition* is essential for growing children.|成長期の子どもには良い栄養が欠かせない。|nutrient 名 栄養素
+occasion|名|何かがふと起こる時|場合／機会／行事|I wear this suit only on special *occasions*.|このスーツは特別な時にしか着ない。|occasionally 副 時折
+official|形・名|職務として公に認められた|公式の／役人|English is the *official* language of the country.|英語はその国の公用語だ。|office 名
+origin|名|物事が立ち上がったはじまり|起源／生まれ|What is the *origin* of this custom?|この習慣の起源は何ですか。|original 形
+pattern|名|手本として繰り返される型|型／模様／傾向|Sleep *patterns* change as we get older.|年をとるにつれて睡眠の型は変わる。|
+pleasure|名|心が満たされて楽しいこと|喜び／楽しみ|It's a *pleasure* to meet you.|お会いできてうれしいです。|with pleasure 喜んで
