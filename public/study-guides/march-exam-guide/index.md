@@ -125,6 +125,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [私立大学一般入試の直前1か月（2月入試に向けた対策計画）](https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/)（私立入試）
 - [MARCHの受験科目と対策](https://kurodaschool.jp/study-guides/march-exam-subjects/)（科目の確認）
 - [MARCHの合格点の考え方](https://kurodaschool.jp/study-guides/march-passing-score/)（目標点の設定）
 - [MARCH文系数学の対策](https://kurodaschool.jp/study-guides/march-bunkei-math/)（数学選択の検討）

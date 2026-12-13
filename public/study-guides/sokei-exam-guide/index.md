@@ -125,6 +125,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [私立大学一般入試の直前1か月（2月入試に向けた対策計画）](https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/)（私立入試）
 - [早稲田政治経済学部の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（学部別の対策）
 - [慶應法学部の対策](https://kurodaschool.jp/study-guides/keio-law/)（学部別の対策）
 - [MARCHの受験科目と対策](https://kurodaschool.jp/study-guides/march-exam-subjects/)（併願先の確認）

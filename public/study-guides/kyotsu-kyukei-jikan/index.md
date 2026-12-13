@@ -129,6 +129,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [共通テスト2日目への切り替え方（1日目の夜と当日の進め方）](https://kurodaschool.jp/study-guides/kyotsu-day2-kirikae/)（共通テスト）
 - [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)（共通テスト）
 - [共通テストのマークミス対策](https://kurodaschool.jp/study-guides/kyotsu-mark-sheet/)（共通テスト）
 - [共通テスト直前1週間の過ごし方：最終確認リスト](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)（共通テスト）
