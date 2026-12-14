@@ -7,8 +7,71 @@
     <language>ja</language>
     <copyright>© 2026 黒田塾（黒田清友）</copyright>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kurodaschool.jp/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>高校受験の直前1か月の勉強計画｜公立入試に向けた仕上げ方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/</guid>
+      <description>高校受験の直前1か月の勉強計画を整理します。内申が固まった後の時間の使い方、志望校の過去問の回し方、教科別の仕上げ、面接・作文がある場合の備え、私立入試との両立と体調管理です。</description>
+      <category>学習計画・復習</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[高校受験の直前1か月は、内申のための勉強から、入試当日の得点のための勉強へ、重心を移す時期です。公立高校の入試は多くの地域で2月を中心に行われ、私立高校の入試がその前後に重なります。この記事では、直前1か月の時間の使い方、過去問の回し方、教科別の仕上げ、面接・作文の備えを整理します。入試の日程や選抜の仕組みは地域ごとに異なるため、具体的な内容は各地域の案内と志望校の募集要項で確認してください。中3の残り期間全体の組み直し方は、中3から高校受験は間に合うかにまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>国公立大学の後期日程対策｜出願判断と前期との両立｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/</guid>
+      <description>国公立大学の後期日程について、出願を判断する材料、前期日程との両立の仕方、小論文・面接・総合問題が中心になる後期の対策の進め方を整理します。具体的な日程や選抜方法は各大学の募集要項で確認する前提です。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[国公立大学の後期日程は、前期日程の結果が分かる前に出願が締め切られ、前期の合格発表の後に試験が行われる、判断のタイミングが難しい日程です。選抜方法も前期とは異なり、小論文・面接・総合問題を中心とする大学が多くなります。この記事では、出願を判断する材料、前期との両立の仕方、後期の対策の中身を整理します。具体的な日程・配点・選抜方法は大学ごとに異なるため、必ず各大学の募集要項で確認してください。共通テスト後の全体の流れは共通テスト後の切り替え方にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>中学受験の本番直前対策｜1月入試と2月本番の過ごし方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/chugaku-juken-chokuzen/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/chugaku-juken-chokuzen/</guid>
+      <description>中学受験の本番直前期の過ごし方を整理します。埼玉・千葉の1月入試の位置づけ、東京・神奈川の2月入試に向けた過去問の解き直しと時間配分の固定、睡眠と体調、連日受験の組み方と保護者の動き方です。</description>
+      <category>中学受験</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[中学受験の入試は、埼玉・千葉の学校を中心に1月から始まり、東京・神奈川の学校は2月1日から始まる日程が中心です。出願が終わった直前期は、新しいことを増やす時期ではなく、過去問の解き直しと当日の動きを固定する時期です。この記事では、1月入試の位置づけ、過去問の使い方、科目別の直前作業、睡眠と体調、保護者の動き方を整理します。出願の手続きは中学受験2027・12月の出願チェックリストにまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>東北大理系数学データ｜2019〜2026年48問の分野別一覧｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/tohoku-rikei-math/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/tohoku-rikei-math/</guid>
+      <description>2019〜2026年の東北大学・理系数学48問を、年度・大問番号・出題分野で整理したデータです。複数出典で照合できた範囲のみを集計し、主分野は微積分11問（22.9%）、確率・場合の数8問、図形と方程式7問の順です。</description>
+      <category>数学</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2019〜2026年の東北大学・理系数学48問（各年6問）を、年度・大問番号・出題分野で整理しました。集計は、複数の出典で分野分類を照合できた範囲に限っています。主分野として数えると、多い順に微積分の11問（22.9%）、確率・場合の数の8問（16.7%）、図形と方程式の7問（14.6%）です。整数は主分野としては1問だけですが、関係分野として含まれる問題は6問あり、他の分野と組み合わさって出る形が中心です。]]></content:encoded>
+    </item>
+    <item>
+      <title>阪大理系数学データ｜2019〜2026年40問の分野別一覧｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/osaka-rikei-math/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/osaka-rikei-math/</guid>
+      <description>2019〜2026年の大阪大学・理系数学40問を、年度・大問番号・出題分野で整理したデータです。複数出典で照合できた範囲のみを集計し、主分野は微積分12問（30.0%）、ベクトル7問、確率・場合の数5問の順です。</description>
+      <category>数学</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2019〜2026年の大阪大学・理系数学40問（各年5問）を、年度・大問番号・出題分野で整理しました。集計は、複数の出典で分野分類を照合できた範囲に限っています。主分野として数えると、多い順に微積分の12問（30.0%）、ベクトルの7問（17.5%）、確率・場合の数の5問（12.5%）です。第5問は確率・場合の数が8年中4年で主分野になっています。]]></content:encoded>
+    </item>
+    <item>
+      <title>京大理系数学データ｜1998〜2026年174問の分野別一覧｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/kyoto-rikei-math/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/kyoto-rikei-math/</guid>
+      <description>1998〜2026年の京都大学・理系数学174問を、年度・大問番号・出題分野で整理したデータです。主分野は微積分31問（17.8%）、確率・場合の数23問、ベクトル19問の順で、全問を複数の出典で照合しています。</description>
+      <category>数学</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[1998〜2026年の京大理系数学174問（各年6問）を、年度・大問番号・出題分野で整理しました。主分野として数えると、多い順に微積分の31問（17.8%）、確率・場合の数の23問（13.2%）、ベクトルの19問（10.9%）です。第6問は確率・場合の数が29年中11年で主分野になっており、大問番号による偏りがはっきり出ています。全問について、複数の出典で大問ごとの分野分類を照合できました。]]></content:encoded>
+    </item>
+    <item>
+      <title>一橋大学数学データ｜2019〜2026年40問の分野別一覧｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/hitotsubashi-math/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/hitotsubashi-math/</guid>
+      <description>2019〜2026年の一橋大学の数学40問を、年度・大問番号・出題分野で整理したデータです。複数出典で照合できた範囲のみを集計し、第1問は8年中7年が整数、第5問は8年連続で確率・場合の数でした。</description>
+      <category>数学</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2019〜2026年の一橋大学の数学40問（各年5問）を、年度・大問番号・出題分野で整理しました。集計は、複数の出典で分野分類を照合できた範囲に限っています。主分野として数えると、微積分と確率・場合の数が各8問（20.0%）、整数が7問（17.5%）です。大問番号による偏りがはっきりしており、第1問は8年中7年が整数、第5問は8年すべてが確率・場合の数でした。]]></content:encoded>
+    </item>
     <item>
       <title>東北大学の共通テストボーダーは何割か｜学部別の得点率と出願判断｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/tohoku-border/</link>

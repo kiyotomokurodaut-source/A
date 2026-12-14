@@ -34,6 +34,4 @@
 /:a/:b/:c/index.html           /:a/:b/:c/               301!
 
 # 旧URL・旧アイコン名（r134・技術監査P2）
-/business/ai-training/         /ai-training/            301
-/business/ai-training          /ai-training/            301
 /apple-touch-icon-precomposed.png  /apple-touch-icon.png  301

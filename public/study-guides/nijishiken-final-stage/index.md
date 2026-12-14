@@ -3455,6 +3455,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [国公立大学の後期日程対策（出願判断と前期との両立）](https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/)（後期日程）
 - [数学の記述添削なら黒田塾](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述）
 - [東大卒の塾長が教える京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)（記述）
 - [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)（記述）

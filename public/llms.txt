@@ -214,13 +214,17 @@
 - [公開データ](https://kurodaschool.jp/data/): 黒田塾が公開しているデータの一覧です。
 - [東大文系数学50年分の出題データ](https://kurodaschool.jp/data/todai-bunkei-math-50years/): 1977〜2026年の東大文系数学200問を、年度・大問番号・出題分野・難易度の目安で整理したデータベースを無料公開しています。
 - [東大理系数学データ](https://kurodaschool.jp/data/todai-rikei-math/): 1998〜2026年の東大理系数学174問を、年度・大問番号・出題分野で整理したデータです。
+- [京大理系数学データ](https://kurodaschool.jp/data/kyoto-rikei-math/): 1998〜2026年の京都大学・理系数学174問を、年度・大問番号・出題分野で整理したデータです。
+- [阪大理系数学データ](https://kurodaschool.jp/data/osaka-rikei-math/): 2019〜2026年の大阪大学・理系数学40問を、年度・大問番号・出題分野で整理したデータです。
+- [東北大理系数学データ](https://kurodaschool.jp/data/tohoku-rikei-math/): 2019〜2026年の東北大学・理系数学48問を、年度・大問番号・出題分野で整理したデータです。
+- [一橋大学数学データ](https://kurodaschool.jp/data/hitotsubashi-math/): 2019〜2026年の一橋大学の数学40問を、年度・大問番号・出題分野で整理したデータです。
 
 ## Optional
 
 - [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全183ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全244ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [その他のページ（117ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
+- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全247ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
+- [その他のページ（118ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
 
 ## 引用時の表記ルール
 

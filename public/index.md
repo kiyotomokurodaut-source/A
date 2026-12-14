@@ -559,6 +559,14 @@ UNIVERSITY
 
 相談だけでも歓迎です。無理な勧誘はしません。入塾金はなく、費用は月額のみで始められます。担当と実績の詳細は [講師紹介](https://kurodaschool.jp/about/)、料金の正本は [料金ページ](https://kurodaschool.jp/pricing/)、相談の進み方は [お問い合わせ](https://kurodaschool.jp/contact/?topic=home&source=site#consultation-flow)で確認できます。
 
+FOR BUSINESS
+
+## 法人の方へ：生成AIの導入支援も行っています
+
+黒田塾の本業は受験指導です。あわせて、代表が教材制作で培ったAI活用の手順化の技術で、社内にAIに詳しい担当者がいない企業・部門向けに、部門別プロンプト集と手順書の制作も承っています。入口は無料のAI活用診断です。
+
+[法人向けAI導入支援の詳細 →](https://kurodaschool.jp/business/ai-training/)
+
 LINEで無料相談・登録1分
 
 ## 無料相談（45分）で、次の7日を決める

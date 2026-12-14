@@ -1,0 +1,2787 @@
+{
+ "name": "黒田塾『京都大学 理系数学 出題データ（1998〜2026年）』",
+ "url": "https://kurodaschool.jp/data/kyoto-rikei-math/",
+ "updated": "2026-12-14",
+ "license": "引用・再利用可（出典としてデータ名とURLを明記）",
+ "coverage": "京都大学 前期日程 理系数学 1998〜2026年 各年6問（2007〜2010年は乙問題のみ）",
+ "domains": [
+  "微積分",
+  "立体の体積",
+  "極限",
+  "確率・場合の数",
+  "整数",
+  "図形と方程式",
+  "ベクトル",
+  "数列",
+  "三角関数",
+  "指数・対数",
+  "複素数",
+  "行列",
+  "図形と計量",
+  "関数・方程式",
+  "論証"
+ ],
+ "sources": [
+  {
+   "id": "densu",
+   "label": "電数図書館「京大理系数学 出題分野」",
+   "url": "https://www.densu.jp/table/ifrkyoto2.htm"
+  },
+  {
+   "id": "kuralab",
+   "label": "KuraLab「東大・京大 数学の出題分野 年表」",
+   "url": "https://kuralab.fun"
+  },
+  {
+   "id": "5ka9",
+   "label": "大学受験合格大作戦「京都大学 理系数学の傾向と対策」",
+   "url": "https://www.5ka9.com/2008/06/post-11.html"
+  },
+  {
+   "id": "daigakubetsu",
+   "label": "大学別数学研究室「京大理系数学の解答・解説」",
+   "url": "https://yuta-eng.com/kaisetsu/kyodai-rikei"
+  },
+  {
+   "id": "kyoto-intent",
+   "label": "京都大学 出題意図等（数学・理系）",
+   "url": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR08_eqdocumentsR08_3_M04-c07252a84dded205bf1b783c16958a54.pdf"
+  },
+  {
+   "id": "kawaijuku",
+   "label": "河合塾 入試問題分析（京都大学・理系数学）",
+   "url": "https://kaisoku.kawai-juku.ac.jp/nyushi/honshi/26/k01-21c.pdf"
+  },
+  {
+   "id": "yozemi",
+   "label": "代々木ゼミナール 解答速報 概評",
+   "url": "https://sokuho.yozemi.ac.jp"
+  }
+ ],
+ "notes": [
+  "問題文は含まない",
+  "主分野・副タグは黒田塾の整理",
+  "conflict=true は出典間で分野が食い違った問題（電数図書館の分類のまま掲載）",
+  "2007〜2010年は乙問題のみ（甲問題は基礎資料に収録なし）"
+ ],
+ "records": [
+  {
+   "year": 1998,
+   "q": 1,
+   "source_label": "図形の計量、円と三角形",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1998,
+   "q": 2,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1998,
+   "q": 3,
+   "source_label": "空間ベクトル、四面体",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1998,
+   "q": 4,
+   "source_label": "数列の極限、格子点",
+   "primary": "極限",
+   "domains": [
+    "極限",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1998,
+   "q": 5,
+   "source_label": "確率と期待値",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1998,
+   "q": 6,
+   "source_label": "回転体の体積、微分と増減",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1999,
+   "q": 1,
+   "source_label": "定積分と面積、軌跡",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1999,
+   "q": 2,
+   "source_label": "平面ベクトル、楕円",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 1999,
+   "q": 3,
+   "source_label": "不等式、定積分",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 1999,
+   "q": 4,
+   "source_label": "複素数と図形",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1999,
+   "q": 5,
+   "source_label": "論証、実数",
+   "primary": "論証",
+   "domains": [
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1999,
+   "q": 6,
+   "source_label": "媒介変数表示、定積分と面積",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2000,
+   "q": 1,
+   "source_label": "平面ベクトル、円と四角形",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2000,
+   "q": 2,
+   "source_label": "2次方程式、複素数",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2000,
+   "q": 3,
+   "source_label": "空間ベクトル、三角不等式",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "三角関数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2000,
+   "q": 4,
+   "source_label": "複素数",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2000,
+   "q": 5,
+   "source_label": "定積分の計算、数列の極限",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2000,
+   "q": 6,
+   "source_label": "確率、漸化式と極限",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2001,
+   "q": 1,
+   "source_label": "接線",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2001,
+   "q": 2,
+   "source_label": "高次方程式、複素数",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2001,
+   "q": 3,
+   "source_label": "数列",
+   "primary": "数列",
+   "domains": [
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2001,
+   "q": 4,
+   "source_label": "論証、空間ベクトル",
+   "primary": "論証",
+   "domains": [
+    "論証",
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2001,
+   "q": 5,
+   "source_label": "複素数、数列",
+   "primary": "複素数",
+   "domains": [
+    "複素数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2001,
+   "q": 6,
+   "source_label": "定積分の計算、数列の極限",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2002,
+   "q": 1,
+   "source_label": "漸化式、極限",
+   "primary": "数列",
+   "domains": [
+    "数列",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2002,
+   "q": 2,
+   "source_label": "図形の計量、最大と最小",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2002,
+   "q": 3,
+   "source_label": "高次方程式、整数",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2002,
+   "q": 4,
+   "source_label": "極方程式、曲線の長さ",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2002,
+   "q": 5,
+   "source_label": "微分の応用",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2002,
+   "q": 6,
+   "source_label": "複素数平面、漸化式",
+   "primary": "複素数",
+   "domains": [
+    "複素数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2003,
+   "q": 1,
+   "source_label": "漸化式",
+   "primary": "数列",
+   "domains": [
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2003,
+   "q": 2,
+   "source_label": "回転体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2003,
+   "q": 3,
+   "source_label": "空間ベクトル、四面体",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2003,
+   "q": 4,
+   "source_label": "整式、複素数",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2003,
+   "q": 5,
+   "source_label": "行列の演算",
+   "primary": "行列",
+   "domains": [
+    "行列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2003,
+   "q": 6,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2004,
+   "q": 1,
+   "source_label": "三角関数、最大と最小",
+   "primary": "三角関数",
+   "domains": [
+    "三角関数",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2004,
+   "q": 2,
+   "source_label": "定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2004,
+   "q": 3,
+   "source_label": "整式、数列の極限",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2004,
+   "q": 4,
+   "source_label": "行列の演算",
+   "primary": "行列",
+   "domains": [
+    "行列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2004,
+   "q": 5,
+   "source_label": "複素数と図形",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2004,
+   "q": 6,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2005,
+   "q": 1,
+   "source_label": "放物線と直線",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2005,
+   "q": 2,
+   "source_label": "整数、対数計算",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "指数・対数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2005,
+   "q": 3,
+   "source_label": "複素数と図形",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2005,
+   "q": 4,
+   "source_label": "不定方程式",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2005,
+   "q": 5,
+   "source_label": "微分の応用",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2005,
+   "q": 6,
+   "source_label": "場合の数、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2006,
+   "q": 1,
+   "source_label": "整式",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2006,
+   "q": 2,
+   "source_label": "空間図形、直線",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2006,
+   "q": 3,
+   "source_label": "接線、定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2006,
+   "q": 4,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2006,
+   "q": 5,
+   "source_label": "平面ベクトル、重心",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2006,
+   "q": 6,
+   "source_label": "定積分の計算",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2007,
+   "q": 1,
+   "source_label": "定積分の計算、場合の数",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2007,
+   "q": 2,
+   "source_label": "漸化式、極限",
+   "primary": "数列",
+   "domains": [
+    "数列",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2007,
+   "q": 3,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2007,
+   "q": 4,
+   "source_label": "平面ベクトル、円と三角形",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2007,
+   "q": 5,
+   "source_label": "1次変換",
+   "primary": "行列",
+   "domains": [
+    "行列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2007,
+   "q": 6,
+   "source_label": "関数方程式",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2008,
+   "q": 1,
+   "source_label": "微分の応用",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2008,
+   "q": 2,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2008,
+   "q": 3,
+   "source_label": "論証、空間図形",
+   "primary": "論証",
+   "domains": [
+    "論証",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2008,
+   "q": 4,
+   "source_label": "2次関数、絶対値",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2008,
+   "q": 5,
+   "source_label": "立体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2008,
+   "q": 6,
+   "source_label": "図形の計量、球面",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2009,
+   "q": 1,
+   "source_label": "空間ベクトル、直線",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2009,
+   "q": 2,
+   "source_label": "論証、内心",
+   "primary": "論証",
+   "domains": [
+    "論証",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2009,
+   "q": 3,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2009,
+   "q": 4,
+   "source_label": "1次変換",
+   "primary": "行列",
+   "domains": [
+    "行列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2009,
+   "q": 5,
+   "source_label": "極方程式、回転体の体積",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2009,
+   "q": 6,
+   "source_label": "整数、数学的帰納法",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2010,
+   "q": 1,
+   "source_label": "空間ベクトル、四面体",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2010,
+   "q": 2,
+   "source_label": "最大と最小、三角形",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2010,
+   "q": 3,
+   "source_label": "定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2010,
+   "q": 4,
+   "source_label": "図形の計量、三角形",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2010,
+   "q": 5,
+   "source_label": "整数、数列",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2010,
+   "q": 6,
+   "source_label": "確率、区分求積",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2011,
+   "q": 1,
+   "source_label": "確率、定積分の計算",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2011,
+   "q": 2,
+   "source_label": "1次変換",
+   "primary": "行列",
+   "domains": [
+    "行列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2011,
+   "q": 3,
+   "source_label": "定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2011,
+   "q": 4,
+   "source_label": "数学的帰納法、不等式",
+   "primary": "論証",
+   "domains": [
+    "論証",
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2011,
+   "q": 5,
+   "source_label": "球面と平面、最大と最小",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2011,
+   "q": 6,
+   "source_label": "論証、空間図形",
+   "primary": "論証",
+   "domains": [
+    "論証",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2012,
+   "q": 1,
+   "source_label": "数列の極限、定積分の計算",
+   "primary": "極限",
+   "domains": [
+    "極限",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2012,
+   "q": 2,
+   "source_label": "空間ベクトル、四面体",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2012,
+   "q": 3,
+   "source_label": "最大と最小",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2012,
+   "q": 4,
+   "source_label": "論証、整数",
+   "primary": "論証",
+   "domains": [
+    "論証",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2012,
+   "q": 5,
+   "source_label": "命題と論証、平面図形",
+   "primary": "論証",
+   "domains": [
+    "論証",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2012,
+   "q": 6,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2013,
+   "q": 1,
+   "source_label": "平面ベクトル、平行四辺形",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2013,
+   "q": 2,
+   "source_label": "種々の数列、漸化式",
+   "primary": "数列",
+   "domains": [
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2013,
+   "q": 3,
+   "source_label": "整式、整数",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2013,
+   "q": 4,
+   "source_label": "微分と増減",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2013,
+   "q": 5,
+   "source_label": "定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2013,
+   "q": 6,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2014,
+   "q": 1,
+   "source_label": "空間ベクトル、直線",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2014,
+   "q": 2,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2014,
+   "q": 3,
+   "source_label": "図形の計量、最大と最小",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2014,
+   "q": 4,
+   "source_label": "関数の極限",
+   "primary": "極限",
+   "domains": [
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2014,
+   "q": 5,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2014,
+   "q": 6,
+   "source_label": "定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2015,
+   "q": 1,
+   "source_label": "回転体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2015,
+   "q": 2,
+   "source_label": "図形の計量、面積",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2015,
+   "q": 3,
+   "source_label": "微分の応用、極限",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2015,
+   "q": 4,
+   "source_label": "空間ベクトル、四面体",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2015,
+   "q": 5,
+   "source_label": "論証、整式",
+   "primary": "論証",
+   "domains": [
+    "論証",
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2015,
+   "q": 6,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 1,
+   "source_label": "微分と増減、数列の極限",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 2,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 3,
+   "source_label": "空間図形、論証",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 4,
+   "source_label": "回転体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 5,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 6,
+   "source_label": "整式、複素数",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 1,
+   "source_label": "複素数、軌跡",
+   "primary": "複素数",
+   "domains": [
+    "複素数",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 2,
+   "source_label": "空間ベクトル、四面体",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 3,
+   "source_label": "三角関数、整数",
+   "primary": "三角関数",
+   "domains": [
+    "三角関数",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 4,
+   "source_label": "図形の計量、内心",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 5,
+   "source_label": "定積分と面積、微分と増減",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 6,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2018,
+   "q": 1,
+   "source_label": "接線、軌跡",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2018,
+   "q": 2,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2018,
+   "q": 3,
+   "source_label": "図形の計量、三角関数",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "三角関数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2018,
+   "q": 4,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2018,
+   "q": 5,
+   "source_label": "法線、曲線の長さ",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2018,
+   "q": 6,
+   "source_label": "空間ベクトル、立体の性質",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "5ka9"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2019,
+   "q": 1,
+   "source_label": "論証、定積分の計算",
+   "primary": "論証",
+   "domains": [
+    "論証",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2019,
+   "q": 2,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2019,
+   "q": 3,
+   "source_label": "軌跡、定積分と面積",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2019,
+   "q": 4,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2019,
+   "q": 5,
+   "source_label": "図形の計量、微分と増減",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2019,
+   "q": 6,
+   "source_label": "複素数、対数計算",
+   "primary": "複素数",
+   "domains": [
+    "複素数",
+    "指数・対数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2020,
+   "q": 1,
+   "source_label": "複素数平面",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 2,
+   "source_label": "極限、数学的帰納法",
+   "primary": "極限",
+   "domains": [
+    "極限",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2020,
+   "q": 3,
+   "source_label": "空間ベクトル、内積",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 4,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 5,
+   "source_label": "場合の数",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 6,
+   "source_label": "回転体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2021,
+   "q": 1,
+   "source_label": "空間図形、確率",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2021,
+   "q": 2,
+   "source_label": "微分と増減",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 3,
+   "source_label": "無限級数、複素数",
+   "primary": "極限",
+   "domains": [
+    "極限",
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 4,
+   "source_label": "曲線の長さ",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 5,
+   "source_label": "外心と垂心、軌跡",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2021,
+   "q": 6,
+   "source_label": "整数、平均値の定理",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 1,
+   "source_label": "対数、論証",
+   "primary": "指数・対数",
+   "domains": [
+    "指数・対数",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2022,
+   "q": 2,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 3,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 4,
+   "source_label": "三角比の応用、四面体",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2022,
+   "q": 5,
+   "source_label": "微分と増減",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 6,
+   "source_label": "漸化式",
+   "primary": "数列",
+   "domains": [
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 1,
+   "source_label": "定積分の計算、整式の除法",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 2,
+   "source_label": "空間ベクトル",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 3,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 4,
+   "source_label": "微分と増減",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 5,
+   "source_label": "通過領域、立体の体積",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2023,
+   "q": 6,
+   "source_label": "三角関数、論証",
+   "primary": "三角関数",
+   "domains": [
+    "三角関数",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2024,
+   "q": 1,
+   "source_label": "確率、極限",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 2,
+   "source_label": "複素数平面、軌跡",
+   "primary": "複素数",
+   "domains": [
+    "複素数",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2024,
+   "q": 3,
+   "source_label": "空間ベクトル",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 4,
+   "source_label": "漸化式、整数",
+   "primary": "数列",
+   "domains": [
+    "数列",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 5,
+   "source_label": "定積分と面積、関数の極限",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2024,
+   "q": 6,
+   "source_label": "整数、数列の極限",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2025,
+   "q": 1,
+   "source_label": "複素数平面、定積分の計算",
+   "primary": "複素数",
+   "domains": [
+    "複素数",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu",
+    "kyoto-intent"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 2,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu",
+    "kyoto-intent"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 3,
+   "source_label": "微分と増減",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu",
+    "kyoto-intent"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 4,
+   "source_label": "空間ベクトル、論証",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu",
+    "kyoto-intent"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2025,
+   "q": 5,
+   "source_label": "空間図形、双曲線",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu",
+    "kyoto-intent"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 6,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "daigakubetsu",
+    "kyoto-intent"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2026,
+   "q": 1,
+   "source_label": "微分と増減、領域",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "kyoto-intent",
+    "kawaijuku",
+    "yozemi"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2026,
+   "q": 2,
+   "source_label": "空間図形",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "kyoto-intent",
+    "kawaijuku",
+    "yozemi"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2026,
+   "q": 3,
+   "source_label": "整式、論証",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "kyoto-intent",
+    "kawaijuku",
+    "yozemi"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2026,
+   "q": 4,
+   "source_label": "図形の計量",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "kyoto-intent",
+    "kawaijuku",
+    "yozemi"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2026,
+   "q": 5,
+   "source_label": "回転体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "kyoto-intent",
+    "kawaijuku",
+    "yozemi"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2026,
+   "q": 6,
+   "source_label": "期待値",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "kuralab",
+    "kyoto-intent",
+    "kawaijuku",
+    "yozemi"
+   ],
+   "conflict": true
+  }
+ ]
+}

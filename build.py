@@ -4278,7 +4278,9 @@ def write_llms(pages: list[Page]) -> str:
         ),
         (
             "公開データ（機械可読な出題記録）",
-            ["/data/", "/data/todai-bunkei-math-50years/", "/data/todai-rikei-math/"],
+            ["/data/", "/data/todai-bunkei-math-50years/", "/data/todai-rikei-math/",
+             "/data/kyoto-rikei-math/", "/data/osaka-rikei-math/",
+             "/data/tohoku-rikei-math/", "/data/hitotsubashi-math/"],
         ),
     ]
 
