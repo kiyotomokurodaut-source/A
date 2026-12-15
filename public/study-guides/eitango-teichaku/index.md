@@ -173,6 +173,10 @@ LINEで無料相談・登録1分
 - [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語・東大）
 - [大人の英語学び直し](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)（英語・東大）
 
+## 覚え方を、そのまま練習できる無料アプリ「神単3000」
+
+この記事で紹介した「答えを隠して思い出す」「忘れかけた頃に出し直す」という進め方は、黒田塾の無料英単語アプリ [神単3000](https://kurodaschool.jp/eitango/)でそのまま練習できます。英単語を聞いて四択で答え、コアイメージと例文で確認する形式で、共通テストから早慶レベルまで4ステージ3000語を収録。登録不要・無料でブラウザから使えます。
+
 ## 関連する専門対策ページ
 
 この記事の内容とあわせて、 [英語の専門対策](https://kurodaschool.jp/specialty/eigo/)・ [共通テスト対策](https://kurodaschool.jp/specialty/kyotsu-test/) で対策の進め方を整理しています。自分の状況に近いページからご覧ください。
