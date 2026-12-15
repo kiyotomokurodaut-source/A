@@ -1,6 +1,6 @@
 {
   "label": "",
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-15",
   "total_pages": 696,
   "indexable_pages": 695,
   "total_checks": 62,
@@ -437,7 +437,7 @@
       "id": 137,
       "name": "Service に serviceType / provider / areaServed",
       "status": "PASS",
-      "detail": "239件中 不足 0件",
+      "detail": "240件中 不足 0件",
       "samples": [],
       "note": ""
     },

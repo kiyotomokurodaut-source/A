@@ -1,6 +1,6 @@
 # 黒田塾 深掘りSEO/AIO診断（第11弾・新観点）
 
-- 実行日: 2026-12-13
+- 実行日: 2026-12-15
 - 対象: インデックス対象 695ページ（総HTML 696）
 - 観点: 62（既存82観点とは重複しない新観点。PASS 59 / WARN 3 / FAIL 0）
 
@@ -67,7 +67,7 @@
 | 134 | Schema | FAQPage の質問が画面上にも表示されている | PASS | 非表示 0件 |
 | 135 | Schema | FAQ回答が30字以上（AIが引用できる完結した文） | PASS | 30字未満 0件（40字未満は 39件） |
 | 136 | Schema | Article の必須6プロパティ | PASS | 424記事中 不足 0件 |
-| 137 | Schema | Service に serviceType / provider / areaServed | PASS | 239件中 不足 0件 |
+| 137 | Schema | Service に serviceType / provider / areaServed | PASS | 240件中 不足 0件 |
 | 138 | Schema | Course の offers に price / priceCurrency | PASS | 19件中 不足 0件 |
 | 139 | Schema | 構造化データの料金が料金ページの本文と一致 | PASS | Offer価格 5種 / 本文にない額 0件 |
 | 140 | Schema | 全JSON-LDがパースでき @context を持つ | PASS | @context欠 0件 / パース不能 0件 |
