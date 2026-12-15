@@ -1,14 +1,14 @@
 ---
-title: "九州大学に強い黒田塾｜後期の小論文と配点対策"
+title: "九州大学に強い塾・黒田塾｜後期の小論文と配点対策"
 url: "https://kurodaschool.jp/specialty/kyushu/"
-description: "九州大学の対策なら黒田塾。2027年度一般選抜を公式の選抜概要から整理し、学部別の配点、文系3学部の2次科目と試験時間、後期の小論文、記述で見る点をまとめました。"
-updated: "2026-12-07"
+description: "九州大学の対策なら黒田塾。2027年度一般選抜を公式の選抜概要から整理し、学部別の配点、文系3学部の2次科目と試験時間、後期の小論文、記述で見る点をまとめました。東大卒の代表が担当します。"
+updated: "2026-12-12"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 九州大学専門対策。
 2027年度の配点から、文系と後期の小論文を設計する。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月12日
 
 九州大学の一般選抜は、12学部のすべてが前期日程、7学部が後期日程を実施します。2027年度（令和9年度）の入学者選抜概要では、一般選抜の募集人員が計2,189人（前期2,012人・後期177人）です。文系でも、文学部は共通テスト275点・個別500点、法学部は350点・600点、経済学部（経済・経営）は475点・600点と配点の置き方が違い、後期日程は文学部・法学部・経済学部・農学部が小論文を課します。このページでは、九州大学が公開している入学者選抜概要の募集人員・配点・試験時間・日程を転記し、答案で何を見るか、国語・数学・英語・小論文の添削ガイドとどうつなぐか、学校・予備校との併用3型までを整理します。一般選抜の学生募集要項は12月中旬公表予定のため、開始時刻などは公表後に確認してください。
 
@@ -20,7 +20,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 後期は文学部・経済学部・農学部が小論文180分300点、法学部は講義に関する理解度確認試験250点
 - 文学部などの理科は、基礎4科目から2範囲を第1解答科目で選ぶ必要がある
 
-**30分の無料「九大・配点診断」**
+**45分の無料「九大・配点診断」**
 
 志望学部の配点表と、いま持っている答案を並べ、国語・数学・英語・小論文のどこから手をつけるかを決めます。答案1通と模試の結果があれば足ります。通話が苦手な場合はテキストだけでも実施できます。
 
@@ -317,6 +317,8 @@ LINEで無料相談・登録1分
 
 [無料の九大・配点診断へ](https://kurodaschool.jp/contact/?topic=specialty-kyushu-strategy&source=site#consultation-flow)
 
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
 [単発添削（1答案3,000円）・スポット相談（60分12,000円）の料金を見る](https://kurodaschool.jp/pricing/)
 
 塾に何を頼むか・費用・始める時期から決めたい場合は、 [九州大学の塾（頼む範囲と費用）](https://kurodaschool.jp/specialty/kyushu-dai/)で確認できます。学部別の配点はこのページ、頼み方と時期は塾ページ、という順で読むと迷いません。
@@ -325,4 +327,4 @@ LINEで無料相談・登録1分
 
 ## あわせて確認したい専門対策
 
-国語・数学・英語・小論文の記述は、それぞれのガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [小論文の書き方（4段階）](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [小論文の専門対策](https://kurodaschool.jp/specialty/shoronbun/)・ [東北大学専門対策](https://kurodaschool.jp/specialty/tohoku/)・ [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)です。
+国語・数学・英語・小論文の記述は、それぞれのガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [小論文の書き方（4段階）](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [小論文の専門対策](https://kurodaschool.jp/specialty/shoronbun/)・ [東北大学専門対策](https://kurodaschool.jp/specialty/tohoku/)・ [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)です。 共通テストのボーダーは [九州大学の共通テストボーダー](https://kurodaschool.jp/study-guides/kyushu-border/)にまとめています。

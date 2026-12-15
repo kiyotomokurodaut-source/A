@@ -110,6 +110,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 予想問題を本番の時刻で解く前に、科目ごとの時間配分を決めておきます。数学Ⅰ・Aは [70分の時間配分と撤退ライン](https://kurodaschool.jp/study-guides/kyotsu-math-1a/)、数学Ⅱ・B・Cは [70分の時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)、英語の長文は [読むスピード（語/分）の測り方](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)を基準にしてください。
 
+残り1か月の科目別の優先順位は [共通テスト2027まで残り1か月の科目別対策](https://kurodaschool.jp/study-guides/kyotsu-2027-last-month-subjects/)、英語リーディングの配点と解く順番は [共通テスト英語リーディングの時間配分と解く順番](https://kurodaschool.jp/study-guides/kyotsu-english-reading-order/)で扱います。
+
 ## まとめ
 
 - 本試験は2027年1月16日・17日。1日目は国語→英語R→英語Lの3連続
@@ -203,6 +205,8 @@ LINEで無料相談・登録1分
 黒田塾では、2027年度の共通テスト予想問題（黒田塾模試 第5回）を、本番と同じ配点・大問構成で作成しました。無料の受験戦略診断（45分・オンライン）では、答案の失点分類と時間配分の診断を行い、残り期間で優先する単元を決めます。通話が苦手な場合はテキストのみでも構いません。無理な勧誘はいたしません。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-2027-yoso&source=site#consultation-flow)
 

@@ -203,7 +203,7 @@ PとQの座標を別々に置く前に、重心の条件からRのz座標を先�
 
 ### この1問を、他の問題の復習にどうつなげればよいですか？
 
-「条件を一つ固定して次元を下げる」「除外点が出る理由を言葉にする」など、この問題で使った判断を文章で残してください。答えの再現ではなく判断の再現が目標です。自分の答案のどこで判断が止まるか見えにくい場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-math-2026-3&source=site#consultation-flow)（オンライン・30分程度）で答案を見ながら整理できます。
+「条件を一つ固定して次元を下げる」「除外点が出る理由を言葉にする」など、この問題で使った判断を文章で残してください。答えの再現ではなく判断の再現が目標です。自分の答案のどこで判断が止まるか見えにくい場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-math-2026-3&source=site#consultation-flow)（オンライン・45分程度）で答案を見ながら整理できます。
 
 ## あわせて読みたい学習ガイド
 
@@ -245,6 +245,8 @@ PとQの座標を別々に置く前に、重心の条件からRのz座標を先�
 [大学受験の個別指導を見る](https://kurodaschool.jp/university-exam/) ／ [日本史・数学、医学部受験の指導事例](https://kurodaschool.jp/cases/) ／ [料金と含まれるサービス](https://kurodaschool.jp/pricing/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [このページで気づいた課題から、相談内容をまとめる](https://kurodaschool.jp/contact/?topic=todai#consultation-form)
 

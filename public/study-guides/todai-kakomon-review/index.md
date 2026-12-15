@@ -153,7 +153,7 @@ LINEで無料相談・登録1分
 
 ### 自己採点で、部分点を断定してよいですか？
 
-大学が公表していない配点や部分点は、自己採点で断定しないでください。「答えは一致」「論拠の確認が必要」「採点保留」のように分けて残します。模範解答と書き方が違うだけで誤りになるわけではありませんが、自分の答案が論理的に成立しているかの検証は別に必要です。答案の確認に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-kakomon-review&source=site#consultation-flow)（オンライン・30分程度）で答案を見ながら整理できます。
+大学が公表していない配点や部分点は、自己採点で断定しないでください。「答えは一致」「論拠の確認が必要」「採点保留」のように分けて残します。模範解答と書き方が違うだけで誤りになるわけではありませんが、自分の答案が論理的に成立しているかの検証は別に必要です。答案の確認に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-kakomon-review&source=site#consultation-flow)（オンライン・45分程度）で答案を見ながら整理できます。
 
 ## あわせて読みたい学習ガイド
 
@@ -178,4 +178,6 @@ LINEで無料相談・登録1分
 
 無料受験戦略診断では、答案があれば失点原因を一緒に分類します。答案がなくても相談できます。
 
-[30分の無料受験戦略診断へ](https://kurodaschool.jp/contact/?topic=todai-strategy&source=site#consultation-flow)
+[45分の無料受験戦略診断へ](https://kurodaschool.jp/contact/?topic=todai-strategy&source=site#consultation-flow)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）

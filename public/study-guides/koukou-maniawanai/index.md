@@ -116,6 +116,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [高校受験の直前1か月の勉強計画（公立入試に向けた仕上げ方）](https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/)（高校受験）
 - [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
 - [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)（）
 - [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
@@ -134,6 +135,8 @@ LINEで無料相談・登録1分
 黒田塾の無料の受験戦略診断（45分・オンライン）では、模試と内申から志望校との差を測り、範囲の絞り方と月別の進め方を一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-koukou-maniawanai&source=site#consultation-flow)
 

@@ -1,0 +1,27 @@
+# Stage 1 基礎 (8)
+physician|名|体（physic）を診る医者|内科医／医師|You should consult a *physician*.|医師に相談したほうがいい。|physicist 名 物理学者と区別
+political|形|政治（politics）に関わる|政治の／政治的な|There are many *political* parties in Japan.|日本には多くの政党がある。|politician 名 政治家
+potential|形・名|内に力（potent）を秘めた|潜在的な／可能性|She has great *potential* as a singer.|彼女は歌手として大きな可能性を秘めている。|
+practical|形|実際に行う（practice）場面で役立つ|実用的な／現実的な|We need a *practical* solution.|実際的な解決策が必要だ。|practically 副 ほとんど
+previous|形|前に通った道の|前の／以前の|I had met him on a *previous* occasion.|以前の機会に彼に会ったことがあった。|previously 副
+primary|形|一番目（prime）の|主要な／最初の／初等の|The *primary* cause of the fire is unknown.|火事の主な原因はわかっていない。|primary school 小学校
+pure|形|混じりけのない|純粋な／まったくの|It was *pure* luck that we met.|私たちが出会ったのはまったくの偶然だった。|purity 名
+rapid|形|ぐいっとさらうように速い|急速な|There has been a *rapid* increase in prices.|物価が急速に上昇している。|rapidly 副
+reasonable|形|筋道（reason）が通った|理にかなった／手頃な|The prices at this shop are *reasonable*.|この店の値段は手頃だ。|
+remote|形|遠く離れて動かされた|遠く離れた／わずかな|They live in a *remote* village.|彼らは人里離れた村に住んでいる。|remote control リモコン
+rural|形|田舎（rus）の|田舎の／農村の|More people are moving from *rural* areas to cities.|農村部から都市へ移る人が増えている。|⇔urban
+urban|形|都市（urbs）の|都市の／都会的な|*Urban* areas are becoming more crowded.|都市部はますます混雑している。|
+scientific|形|科学の手順に従った|科学的な|There is no *scientific* evidence for it.|それには科学的な根拠がない。|
+sensitive|形|感覚（sense）が鋭く反応しやすい|敏感な（to）／傷つきやすい／取り扱いに注意を要する|She is *sensitive* to criticism.|彼女は批判に敏感だ。|sensible（分別のある）と区別
+significant|形|しるし（sign）を残すほど重要な|重要な／かなりの|There has been a *significant* change in the climate.|気候に大きな変化があった。|significance 名
+specific|形|種類（species）を特定した|特定の／具体的な|Could you be more *specific*?|もう少し具体的に言ってもらえますか。|specifically 副
+stable|形|しっかり立って揺るがない|安定した|He has a *stable* job.|彼は安定した仕事についている。|stability 名
+steady|形|ぐらつかずに一定の|着実な／安定した|She is making *steady* progress.|彼女は着実に進歩している。|
+suitable|形|ぴったり合う（suit）|適した（for）|This movie is not *suitable* for children.|この映画は子ども向きではない。|
+temporary|形|一時（tempus）だけの|一時的な|This is only a *temporary* solution.|これは一時的な解決策にすぎない。|⇔permanent
+tough|形|固くて簡単には折れない|困難な／頑丈な／厳しい|It was a *tough* decision.|それは難しい決断だった。|
+universal|形|すべてに広く行き渡る|普遍的な／全員の|Music is a *universal* language.|音楽は世界共通の言語だ。|
+valuable|形|値打ち（value）がある|貴重な|Thank you for your *valuable* advice.|貴重な助言をありがとうございます。|valuables 名 貴重品
+violent|形|力ずくで荒々しい|暴力的な／激しい|There was a *violent* storm last night.|昨夜は激しい嵐だった。|violence 名
+visible|形|目に見える（vis）|目に見える／明らかな|The island is *visible* from the shore.|その島は海岸から見える。|⇔invisible
+vital|形|命（vita）に関わる|極めて重要な／生命の|Sleep is *vital* for good health.|睡眠は健康にとって極めて重要だ。|vitality 名 活力

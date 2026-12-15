@@ -1,14 +1,14 @@
 ---
-title: "東北大学に強い黒田塾｜文系4学部の2次対策"
+title: "東北大学に強い塾・黒田塾｜文系4学部の2次対策"
 url: "https://kurodaschool.jp/specialty/tohoku/"
-description: "東北大学の対策なら黒田塾。2027年度一般選抜を公式の募集要項から整理し、学部別の配点、文学部・法学部の2次科目と試験時間、記述で見る点、添削の進め方をまとめました。"
-updated: "2026-12-07"
+description: "東北大学の対策なら黒田塾。2027年度一般選抜を公式の募集要項から整理し、学部別の配点、文学部・法学部の2次科目と試験時間、記述で見る点、添削の進め方をまとめました。東大卒の代表が担当します。"
+updated: "2026-12-12"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東北大学専門対策。
 2027年度の配点から、文系4学部の2次を設計する。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月12日
 
 東北大学の一般選抜は、全学部が前期日程、経済学部と理学部だけが後期日程を実施します。2027年度（令和9年度）の一般選抜学生募集要項では、前期日程の募集人員が計1,494人、後期日程が計80人です。文系4学部でも、文学部は共通テスト700点・個別1,300点、法学部は950点・1,950点、経済学部（文系）は1,100点・1,800点と、同じ「文系」でも配点の置き方が違います。このページでは、公式の学生募集要項で確認できる募集人員・配点・日程・試験時間を転記し、答案で何を見るか、国語・数学・英語・社会の添削ガイドとどうつなぐか、学校・予備校との併用3型までを整理します。配点は年度で変わるため、出願前には必ず募集要項の表で確認してください。
 
@@ -20,7 +20,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 国語は5科目を1科目として出題。数学はBの数列、Cのベクトルまで
 - 情報Ⅰは全学部で指定科目。英語はリーディング150点＋リスニング50点に換算
 
-**30分の無料「東北大・配点診断」**
+**45分の無料「東北大・配点診断」**
 
 志望学部の配点表と、いま持っている答案を並べ、国語・数学・英語・社会のどこから手をつけるかを決めます。答案1通と模試の結果があれば足ります。通話が苦手な場合はテキストだけでも実施できます。
 
@@ -310,6 +310,8 @@ LINEで無料相談・登録1分
 
 [無料の東北大・配点診断へ](https://kurodaschool.jp/contact/?topic=specialty-tohoku-strategy&source=site#consultation-flow)
 
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
 [単発添削（1答案3,000円）・スポット相談（60分12,000円）の料金を見る](https://kurodaschool.jp/pricing/)
 
 塾に何を頼むか・費用・始める時期から決めたい場合は、 [東北大学の塾（頼む範囲と費用）](https://kurodaschool.jp/specialty/tohoku-dai/)で確認できます。学部別の配点はこのページ、頼み方と時期は塾ページ、という順で読むと迷いません。
@@ -318,4 +320,4 @@ LINEで無料相談・登録1分
 
 ## あわせて確認したい専門対策
 
-国語・数学・英語・社会の記述は、それぞれのガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴の論述答案の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [社会の専門対策](https://kurodaschool.jp/specialty/shakai/)・ [北海道大学専門対策](https://kurodaschool.jp/specialty/hokudai/)・ [九州大学専門対策](https://kurodaschool.jp/specialty/kyushu/)です。
+国語・数学・英語・社会の記述は、それぞれのガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴の論述答案の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [社会の専門対策](https://kurodaschool.jp/specialty/shakai/)・ [北海道大学専門対策](https://kurodaschool.jp/specialty/hokudai/)・ [九州大学専門対策](https://kurodaschool.jp/specialty/kyushu/)です。 共通テストのボーダーは [東北大学の共通テストボーダー](https://kurodaschool.jp/study-guides/tohoku-border/)にまとめています。

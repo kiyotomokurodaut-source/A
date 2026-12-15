@@ -119,8 +119,6 @@ MARCHの併願は、日程の重なりで決まります。5大学の試験日�
 
 合格を保証するものではありません。配点・科目・日程は各大学の募集要項で確認してください。
 
-MARCHの数学の答案添削と週の計画をオンラインで頼む場合、対応科目・進め方・月額の内訳は [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)にまとめています。
-
 このページとあわせて読みたい： [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)・ [大学受験の塾と学習設計](https://kurodaschool.jp/daigaku-juken/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)。
 
 ## 絞ると、1校あたりの対策が濃くなる

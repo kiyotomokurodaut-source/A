@@ -196,9 +196,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=terms&source=site#consultation-flow)
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
-用語を調べたあとで、その対策をオンラインで頼む場合の授業の形（1回90分）と週1回の面談、月額に含まれる範囲は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確かめられます。
+[無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=terms&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

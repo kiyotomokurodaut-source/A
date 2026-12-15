@@ -208,6 +208,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [中学受験の本番直前対策（1月入試と2月本番の過ごし方）](https://kurodaschool.jp/study-guides/chugaku-juken-chokuzen/)（中学受験）
 - [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
 - [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
@@ -222,6 +223,8 @@ LINEで無料相談・登録1分
 過去問と塾の宿題を持ち寄って、12月までに直す1点を決めます。
 
 [無料の学習相談へ](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-shou6-aki-nobinai&source=site#consultation-flow)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [料金（単発添削3,000円・スポット相談12,000円）を見る](https://kurodaschool.jp/pricing/)
 

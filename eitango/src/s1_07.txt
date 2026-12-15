@@ -1,0 +1,80 @@
+# Stage 1 基礎 (7)
+principle|名|最初（prime）に据えられた根本|原理／原則／主義|He refused to lie as a matter of *principle*.|彼は主義としてうそをつくことを拒んだ。|principal 形 主要な（同音異義）
+priority|名|ほかより前（prior）に来るもの|優先（事項）|Safety is our top *priority*.|安全が私たちの最優先事項だ。|prior 形 前の
+profit|名・動|前に進んで手元に増えたもの|利益／利益を得る|The company made a large *profit* this year.|その会社は今年大きな利益を上げた。|profitable 形
+property|名|自分に固有（proper）のもの|財産／所有物／特性|This land is private *property*.|この土地は私有地だ。|
+proposal|名|前に置いて差し出す案|提案／結婚の申し込み|They accepted our *proposal*.|彼らは私たちの提案を受け入れた。|propose 動
+quantity|名|「どれだけ」にあたる量|量／数量|Quality is more important than *quantity*.|量より質が大切だ。|⇔quality
+reality|名|頭の中ではない現実|現実|His dream became a *reality*.|彼の夢は現実になった。|in reality 実際には
+region|名|支配の及ぶ一定の範囲|地域／地方／領域|This *region* is famous for its wine.|この地方はワインで有名だ。|regional 形
+relative|名・形|ほかとの関係（relation）の中で見る|親戚／相対的な|All my *relatives* came to the wedding.|親戚全員が結婚式に来た。|relatively 副 比較的
+reputation|名|何度も考え合わされた世間の評価|評判／名声|The restaurant has a good *reputation*.|そのレストランは評判がいい。|
+revolution|名|ぐるりと回転してひっくり返ること|革命／回転|The Industrial *Revolution* began in Britain.|産業革命はイギリスで始まった。|revolve 動 回転する
+reward|名・動|働きに見合って返されるもの|報酬／ほうび／〜に報いる|Hard work brings its own *reward*.|努力はそれ自体が報いとなる。|
+route|名|切り開かれた道筋|道筋／経路|What is the fastest *route* to the airport?|空港へ一番早く行ける道はどれですか。|
+salary|名|塩（sal）を買うために渡されたお金|給料（月給）|He gets a good *salary*.|彼はいい給料をもらっている。|「高い・安い」はhigh／low
+sample|名・動|全体から取り出した一部分|見本／標本／〜を試食する|Free *samples* were given out at the store.|店で無料の試供品が配られた。|
+scene|名|舞台の上の一場面|場面／現場／景色|The police arrived at the *scene* of the crime.|警察が犯行現場に到着した。|scenery 名 風景（不可算）
+schedule|名・動|時間に沿って書かれた予定|予定（表）／〜を予定する|The meeting is *scheduled* for 3 p.m.|会議は午後3時に予定されている。|ahead of schedule 予定より早く
+section|名|切り分けられた一部分|部分／区域／部門|Read the first *section* of the report.|報告書の最初の部分を読みなさい。|
+shape|名・動|外から見た形|形／状態／〜を形づくる|He is in good *shape*.|彼は体調がいい。|in shape 体調が良い
+shortage|名|足りない（short）状態|不足|There is a *shortage* of doctors in rural areas.|地方では医師が不足している。|
+site|名|物が置かれている場所|用地／現場／（ウェブ）サイト|This is the *site* of the new hospital.|ここが新しい病院の建設予定地だ。|
+standard|名・形|旗を立てて示した基準|基準／水準／標準の|The *standard* of living has risen.|生活水準が上がった。|
+status|名|社会の中で立っている位置|地位／状態|Women's *status* has improved greatly.|女性の地位は大きく向上した。|
+stage|名|立つ場所→一段階|段階／舞台|The project is still in its early *stages*.|その事業はまだ初期段階にある。|
+stomach|名|食べ物が入る袋|胃／腹|I have a pain in my *stomach*.|お腹が痛い。|stomachache 名 腹痛
+strength|名|強い（strong）こと|力／強さ／長所|He doesn't have the *strength* to lift it.|彼にはそれを持ち上げる力がない。|strengthen 動
+stress|名・動|ぎゅっと締めつける圧力|ストレス／強調／〜を強調する|He *stressed* the importance of teamwork.|彼はチームワークの大切さを強調した。|
+tax|名・動|国に触れて納めるお金|税金／〜に課税する|The government raised the consumption *tax*.|政府は消費税を引き上げた。|
+tool|名|手で使う道具|道具／手段|Language is a *tool* for communication.|言語はコミュニケーションの道具だ。|
+tradition|名|手から手へ受け渡されてきたもの|伝統／慣習|We should respect local *traditions*.|地元の伝統を尊重すべきだ。|
+treasure|名・動|大切にしまい込まれた宝|宝物／〜を大切にする|I *treasure* the memories of my childhood.|子どもの頃の思い出を大切にしている。|
+trend|名|物事が向かっていく方向|傾向／流行|There is a growing *trend* toward online shopping.|ネット通販へ向かう傾向が強まっている。|
+universe|名|一つ（uni）に回るものすべて|宇宙／全世界|How big is the *universe*?|宇宙はどれくらい大きいのだろう。|universal 形 普遍的な
+vehicle|名|人や物を運ぶもの|乗り物／車両／伝達手段|No *vehicles* are allowed in this area.|この区域は車両進入禁止だ。|
+volume|名|巻物の一巻分のかさ|量／容積／音量／（本の）巻|Please turn down the *volume*.|音量を下げてください。|
+wealth|名|豊かに満ち足りた状態|富／豊富さ|He made his *wealth* in the oil business.|彼は石油事業で富を築いた。|wealthy 形
+wisdom|名|経験から得た深い知恵|知恵／賢明さ|Old people have a lot of *wisdom*.|お年寄りは多くの知恵を持っている。|wise 形
+youth|名|若い（young）時期|青春時代／若さ／若者|In his *youth*, he was a good athlete.|若い頃、彼は優れた運動選手だった。|
+absolute|形|何ものからも解き放たれた|絶対的な／完全な|I have *absolute* trust in her.|私は彼女を全面的に信頼している。|absolutely 副 まったく・その通り
+annual|形|一年（annus）ごとの|毎年の／年間の|The *annual* festival is held in May.|毎年恒例の祭りは5月に開かれる。|anniversary 名 記念日
+artificial|形|人の技（art）で作られた|人工の／不自然な|This drink contains no *artificial* colors.|この飲み物には人工着色料が含まれていない。|artificial intelligence 人工知能
+asleep|形|眠りに落ちている状態|眠って|The baby is fast *asleep*.|赤ん坊はぐっすり眠っている。|fall asleep 眠り込む
+basically|副|土台のところでは|基本的に／要するに|*Basically*, I agree with you.|基本的にはあなたに賛成だ。|
+blind|形|目が見えない|目の不自由な／盲目的な|Love is *blind*.|恋は盲目。|blind to 〜に気づかない
+broad|形|左右にゆったり広い|幅の広い／広範囲の|She has a *broad* knowledge of art.|彼女は芸術について幅広い知識を持っている。|breadth 名
+capable|形|中に受け入れて扱う力がある|能力がある（of doing）|He is *capable* of running a company.|彼には会社を経営する能力がある。|capability 名
+central|形|真ん中（center）にある|中心の／主要な|The hotel is in *central* London.|そのホテルはロンドン中心部にある。|
+chemical|形・名|化学（chemistry）に関わる|化学の／化学物質|Some *chemicals* are harmful to the body.|体に有害な化学物質もある。|
+classical|形|規範となる昔の|古典の／（音楽が）クラシックの|I like *classical* music.|私はクラシック音楽が好きだ。|
+cultural|形|文化に関わる|文化の|There are many *cultural* differences between the two countries.|その2国の間には多くの文化的な違いがある。|
+daily|形・副|毎日の|日々の／毎日|Exercise is part of my *daily* routine.|運動は私の日課の一部だ。|
+deep|形|下へずっと奥まで続く|深い／（感情が）強い|He let out a *deep* sigh.|彼は深いため息をついた。|depth 名
+digital|形|数字（digit）で表された|デジタルの|We live in the *digital* age.|私たちはデジタル時代に生きている。|
+efficient|形|むだなく力を結果に変える|効率的な／有能な|This is a more *efficient* way of working.|これはより効率的な働き方だ。|efficiency 名
+electric|形|電気で動く|電気の／電動の|*Electric* cars are becoming popular.|電気自動車が普及しつつある。|electricity 名 電気
+essential|形|本質（essence）に欠かせない|不可欠な／本質的な|Water is *essential* for life.|水は生命にとって不可欠だ。|
+eventual|形|最後に行き着く|最終的な|Nobody knew the *eventual* result.|最終的な結果は誰にもわからなかった。|eventually 副
+extra|形・名|通常の外側に足された|余分の／追加の／追加料金|Breakfast is available at *extra* charge.|朝食は追加料金で利用できる。|
+fundamental|形|土台（fund）に関わる|根本的な／基本的な|There is a *fundamental* difference between the two ideas.|その2つの考えには根本的な違いがある。|
+fortunate|形|運（fortune）に恵まれた|幸運な|We were *fortunate* to have good weather.|天気に恵まれて幸運だった。|fortunately 副
+gradual|形|一段一段進む|徐々の|There has been a *gradual* increase in prices.|物価が徐々に上がっている。|
+historical|形|歴史に関する|歴史の／史実に基づく|This is a *historical* novel.|これは歴史小説だ。|historic 歴史的に重要な
+ideal|形・名|頭の中に描いた最高の形|理想的な／理想|This is an *ideal* place for a picnic.|ここはピクニックに理想的な場所だ。|
+immediate|形|間に何も挟まない|即座の／直接の／当面の|We need an *immediate* answer.|すぐに答えが必要だ。|
+initial|形・名|はじめ（init）の|最初の／頭文字|My *initial* reaction was surprise.|私の最初の反応は驚きだった。|initially 副 当初は
+legal|形|法（lex）にかなった|法律の／合法の|Is it *legal* to park here?|ここに駐車するのは合法ですか。|⇔illegal
+liberal|形|自由（liber）を重んじる|自由主義の／寛大な／教養の|She has *liberal* views on education.|彼女は教育について自由な考えを持っている。|liberal arts 教養科目
+logical|形|筋道（logic）が通った|論理的な|That's a *logical* conclusion.|それは論理的な結論だ。|
+medical|形|医療に関わる|医学の／医療の|She is a *medical* student.|彼女は医学生だ。|
+military|形・名|兵士（miles）に関わる|軍の／軍隊|He served in the *military* for two years.|彼は2年間軍隊に勤めた。|
+minor|形・名|より小さい側|小さい方の／重要でない／未成年者|It's only a *minor* problem.|それはささいな問題にすぎない。|minority 名
+moral|形・名|生き方のきまり（mores）に関わる|道徳の／教訓|The story has a clear *moral*.|その物語には明確な教訓がある。|morale（士気）と区別
+musical|形|音楽の|音楽の／音楽的才能のある|She comes from a *musical* family.|彼女は音楽一家の出身だ。|
+nuclear|形|核（nucleus）の|核の／原子力の|*Nuclear* weapons must be eliminated.|核兵器は廃絶されなければならない。|
+obvious|形|道の真ん前にあって誰でもわかる|明らかな|It was *obvious* that she was tired.|彼女が疲れているのは明らかだった。|obviously 副
+opposite|形・名・前|向かい合って逆の側に置かれた|反対の／向かい側の／正反対のもの|The bank is *opposite* the station.|銀行は駅の向かいにある。|oppose 動
+overall|形・副|全部をひっくるめた|全体的な／全体として|*Overall*, the trip was a success.|全体として旅行は成功だった。|
+particular|形|全体の中の特定の一部分|特定の／特別の／好みがうるさい（about）|He is very *particular* about food.|彼は食べ物にとてもうるさい。|in particular 特に
+personal|形|その人自身の|個人の／私的な|Can I ask you a *personal* question?|個人的な質問をしてもいいですか。|personality 名 個性

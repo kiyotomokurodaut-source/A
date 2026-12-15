@@ -356,6 +356,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の進め方
 
+[取材・寄稿・引用のご案内](https://kurodaschool.jp/press/)（掲載用プロフィール・引用の表記）
+
 - [黒田塾の進め方（相談から毎週の見直しまで）](https://kurodaschool.jp/nagare/)
 
 ## 不登校・発達障害の子の学習支援

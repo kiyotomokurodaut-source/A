@@ -3449,12 +3449,13 @@ LINEで無料相談・登録1分
 
 ### 本番の時間配分は、いつ固定すればよいですか？
 
-直近の過去問演習をもとに、直前期のうちに固定します。大問ごとの目安時間、「何分考えて進まなければ次へ移るか」という見切りの基準、答案の見直しに残す時間を決め、紙に書き出して試験前日に見返せるようにしておきます。複数日の日程では、1日目の夜の過ごし方も決めておいてください。個別の仕上げ方は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-final-stage&source=site#consultation-flow)（オンライン・30分程度）でも相談できます。
+直近の過去問演習をもとに、直前期のうちに固定します。大問ごとの目安時間、「何分考えて進まなければ次へ移るか」という見切りの基準、答案の見直しに残す時間を決め、紙に書き出して試験前日に見返せるようにしておきます。複数日の日程では、1日目の夜の過ごし方も決めておいてください。個別の仕上げ方は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-final-stage&source=site#consultation-flow)（オンライン・45分程度）でも相談できます。
 
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [国公立大学の後期日程対策（出願判断と前期との両立）](https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/)（後期日程）
 - [数学の記述添削なら黒田塾](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述）
 - [東大卒の塾長が教える京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)（記述）
 - [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)（記述）
@@ -3479,6 +3480,8 @@ LINEで無料相談・登録1分
 また、「直前期にどの答案を仕上げるべきか」を自分の状況に合わせて整理したい方には、無料の受験戦略診断（45分・オンライン）を行っています。今の過去問演習の結果をもとに、本番までの優先順位を一緒に決めます。公式LINEからお申し込みください。無理な勧誘はいたしません。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-final-stage&source=site#consultation-flow)
 

@@ -154,7 +154,7 @@ LINEで無料相談・登録1分
 
 ### 残り2ヶ月で、何を優先すべきか分かりません
 
-やることは「形式演習と解き直し」と、時間配分の型づくりに絞ります。模試の判定は現在地の確認だけに使い、作業内容まで振り回されないようにしてください。個別の優先順位は、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-test-final-stage&source=site#consultation-flow)（30分・オンライン）で一緒に決められます。
+やることは「形式演習と解き直し」と、時間配分の型づくりに絞ります。模試の判定は現在地の確認だけに使い、作業内容まで振り回されないようにしてください。個別の優先順位は、黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-test-final-stage&source=site#consultation-flow)（45分・オンライン）で一緒に決められます。
 
 ## あわせて読みたい学習ガイド
 
@@ -190,6 +190,8 @@ LINEで無料相談・登録1分
 また、「残り2ヶ月で何を優先すべきか」を自分の状況に合わせて整理したい方には、無料の受験戦略診断（45分・オンライン）を行っています。今の模試結果と学習状況をもとに、直前期にやること・やらないことを一緒に決めます。公式LINEからお申し込みください。無理な勧誘はいたしません。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-test-final-stage&source=site#consultation-flow)
 

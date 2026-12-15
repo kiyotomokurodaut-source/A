@@ -141,8 +141,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 京都大学の入試方式と学部ごとの配点は [京都大学の専門対策](https://kurodaschool.jp/specialty/kyodai/)で確認手順を扱っています。募集要項は [京都大学の入試情報](https://www.kyoto-u.ac.jp/ja/admissions)で確認してください。
 
-京大数学をオンラインで受講する場合の授業の形（1回90分）と週1回の面談、月額に含まれる範囲は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
-
 ## 失敗しやすい3つのパターン
 
 **やってしまいがちな3つ**

@@ -1,14 +1,14 @@
 ---
-title: "名古屋大学に強い黒田塾｜名大受験の個別指導・対策"
+title: "名古屋大学に強い塾・黒田塾｜名大受験の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/nagoya/"
-description: "名古屋大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、2027年度の文系5学部の配点と2次の記述に合わせた計画と添削を行います。入塾金なし・費用は月額のみ。45分の無料相談あり。"
-updated: "2026-12-07"
+description: "名古屋大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、2027年度の文系5学部の配点と2次の記述に合わせた計画と添削を行います。東大卒の代表が全回担当。入塾金なし・費用は月額のみ。45分の無料相談あり。"
+updated: "2026-12-12"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 名古屋大学専門対策。
 2027年度の配点から、文系5学部の記述を仕上げる。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月12日
 
 名古屋大学の一般選抜は、前期日程が全学部、後期日程が医学部医学科だけで実施されます。2027年度の募集要項では、文系5学部の第2次試験の配点が法学部600点から教育学部1,800点まで開き、同じ「文系」でも国語・数学・英語・地理歴史の重みが学部ごとに違います。このページでは、公式の募集要項で確認できる募集人員・配点・日程・2次科目と時間割、要項の出題方針から見る記述の観点、国語・数学・英語・地歴の添削ガイドとのつながり、学校・予備校との併用3型までを整理します。配点は年度で変わるため、出願前には必ず募集要項の表で確認してください。
 
@@ -19,7 +19,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 2次は2月25日・26日の2日間。文学部は1日目に英語と地歴、2日目に数学と国語を受ける
 - 記述は国語・数学・英語・地歴で見る点が違う。答案1通から単発添削3,000円で確かめられる
 
-**30分の無料「名大・配点診断」**
+**45分の無料「名大・配点診断」**
 
 志望学部の配点表と、いま持っている答案を並べ、4教科のどこから手をつけるかを決めます。答案1通と模試の結果があれば足ります。通話が苦手な場合はテキストだけでも実施できます。
 
@@ -302,6 +302,8 @@ LINEで無料相談・登録1分
 
 [無料の名大・配点診断へ](https://kurodaschool.jp/contact/?topic=specialty-nagoya-strategy&source=site#consultation-flow)
 
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
 [単発添削（1答案3,000円）・スポット相談（60分12,000円）の料金を見る](https://kurodaschool.jp/pricing/)
 
 ## 東海地方の大学対策
@@ -317,4 +319,4 @@ LINEで無料相談・登録1分
 
 ## あわせて確認したい専門対策
 
-国語・数学・英語・地歴の記述は、それぞれの添削ガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [社会の専門対策](https://kurodaschool.jp/specialty/shakai/)・ [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)・ [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)・ [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)です。
+国語・数学・英語・地歴の記述は、それぞれの添削ガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [社会の専門対策](https://kurodaschool.jp/specialty/shakai/)・ [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)・ [大阪大学専門対策](https://kurodaschool.jp/specialty/osaka/)・ [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)です。 共通テストのボーダーは [名古屋大学の共通テストボーダー](https://kurodaschool.jp/study-guides/nagoya-border/)にまとめています。

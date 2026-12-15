@@ -1,0 +1,149 @@
+# Stage 2 標準 (4)
+panic|名・動|牧神パンが起こす突然の恐怖|パニック／うろたえる|Don't *panic*. Everything will be fine.|あわてないで。大丈夫だから。|panic-panicked-panicked
+parallel|形・名|互いのそばを並んで走る|平行の／類似した／類似点|There are many *parallels* between the two stories.|その2つの物語には多くの類似点がある。|
+passion|名|身を焦がすほど強い思い|情熱／熱中しているもの|She has a *passion* for music.|彼女は音楽に情熱を注いでいる。|passionate 形
+passive|形|受けて耐えるだけの|受け身の／消極的な|He played a *passive* role in the discussion.|彼は話し合いで受け身の役割に回った。|⇔active
+peculiar|形|その人だけに属する|独特の（to）／奇妙な|This custom is *peculiar* to Japan.|この習慣は日本特有のものだ。|
+pedestrian|名・形|足（ped）で歩く人|歩行者／歩行者の|This street is for *pedestrians* only.|この通りは歩行者専用だ。|
+penalty|名|罪の償いとして科されるもの|罰／罰金|The *penalty* for speeding is a fine.|スピード違反の罰は罰金だ。|
+perspective|名|透かして見通す見方|観点／見方／遠近法|Try to see things from a different *perspective*.|違う観点から物事を見るようにしなさい。|
+pessimistic|形|最悪（pessimum）を見る|悲観的な|He is *pessimistic* about the economy.|彼は景気について悲観的だ。|
+philosophy|名|知恵（sophia）を愛すること|哲学／人生観|My *philosophy* is to enjoy every day.|私の人生観は毎日を楽しむことだ。|
+plain|形・名|平らで飾りのない|明白な／質素な／平原|The truth is *plain* to see.|真実は明らかだ。|
+plot|名・動|小さく区切った土地→筋書き|筋／陰謀／小区画／〜をたくらむ|The *plot* of the movie was hard to follow.|その映画の筋はわかりにくかった。|
+poison|名・動|飲むと害になるもの|毒／〜に毒を入れる・〜を汚染する|Some mushrooms contain deadly *poison*.|猛毒を含むキノコもある。|poisonous 形
+portion|名|分け与えられた一部分|部分／（食べ物の）一人前|A large *portion* of the budget goes to education.|予算の大部分は教育に充てられる。|
+portrait|名|そっくり描き出したもの|肖像画／描写|She painted a *portrait* of her mother.|彼女は母親の肖像画を描いた。|portray 動
+pose|動・名|ある位置に置く|（問題などを）引き起こす・提起する／ポーズをとる|Climate change *poses* a serious threat.|気候変動は深刻な脅威をもたらす。|pose a problem 問題を引き起こす
+postpone|動|後ろ（post）に置く|〜を延期する|The meeting was *postponed* until next week.|会議は来週に延期された。|put off と同義
+precede|動|前を（pre）行く|〜に先行する|A strong wind *preceded* the storm.|嵐の前に強い風が吹いた。|precedent 名 前例
+precious|形|値段（price）がつけられないほど|貴重な／大切な|Time is *precious*.|時間は貴重だ。|
+predator|名|獲物を奪い取るもの|捕食者|Lions are *predators*.|ライオンは捕食者だ。|⇔prey 獲物
+prejudice|名|前もって（pre）下した判断|偏見|We must fight racial *prejudice*.|人種的偏見と闘わなければならない。|
+prescribe|動|前もって書く|（薬を）処方する／〜を規定する|The doctor *prescribed* some medicine.|医者は薬を処方した。|prescription 名 処方箋
+presence|名|その場にいること|存在／出席|Your *presence* is requested at the meeting.|会議にご出席ください。|in the presence of 〜のいる前で
+presume|動|前もって受け取る|〜と推定する／〜と思う|I *presume* you have heard the news.|その知らせは聞いているものと思います。|presumably 副 おそらく
+prevail|動|ほかより強い力を持つ|普及している／打ち勝つ（over）|This custom still *prevails* in rural areas.|この習慣は今も農村部で広く行われている。|prevalent 形
+prey|名・動|奪い取られるもの|獲物／餌食／（prey on）〜を捕食する|Owls *prey* on mice.|フクロウはネズミを捕食する。|
+primitive|形|最初（prime）の段階の|原始的な|*Primitive* people used stone tools.|原始人は石器を使っていた。|
+privilege|名|個人（privus）に向けた法|特権／名誉|It was a *privilege* to work with you.|あなたと一緒に働けて光栄でした。|
+procedure|名|前へ進む（proceed）手順|手順／手続き|Please follow the safety *procedures*.|安全手順に従ってください。|
+proceed|動|前へ進む|進む／続ける（with, to do）|Please *proceed* to Gate 5.|5番ゲートへお進みください。|process 名
+profession|名|公に宣言した職業|（専門的な）職業|He is a lawyer by *profession*.|彼の職業は弁護士だ。|professional 形
+profound|形|底（fund）の前まで深い|深い／重大な|The war had a *profound* effect on him.|戦争は彼に深い影響を与えた。|
+prominent|形|前へ突き出た|著名な／目立つ|She is a *prominent* scientist.|彼女は著名な科学者だ。|
+proportion|名|部分（portion）の割合|割合／比率／釣り合い|A large *proportion* of the population is elderly.|人口の大部分が高齢者だ。|in proportion to 〜に比例して
+prosper|動|希望どおりに進む|繁栄する|The town *prospered* thanks to tourism.|その町は観光のおかげで栄えた。|prosperity 名／prosperous 形
+psychology|名|心（psyche）の学問|心理学／心理|She studies child *psychology*.|彼女は児童心理学を学んでいる。|psychological 形
+punctual|形|点（punct）にぴったり合う|時間を守る|Japanese trains are very *punctual*.|日本の電車は時間にとても正確だ。|
+purchase|動・名|追い求めて手に入れる|〜を購入する／購入（品）|You can *purchase* tickets online.|チケットはオンラインで購入できる。|
+quote|動・名|番号をつけて引く|〜を引用する／〜の値をつける／引用|He *quoted* a line from Shakespeare.|彼はシェイクスピアの一節を引用した。|quotation 名
+radical|形|根（radix）っこからの|根本的な／過激な|The company needs *radical* changes.|その会社には根本的な改革が必要だ。|
+random|形|勢いに任せて|無作為の／手当たり次第の|The winners were chosen at *random*.|当選者は無作為に選ばれた。|at random 無作為に
+range|名・動|ずらりと並んだ幅|範囲／〜に及ぶ（from A to B）|Prices *range* from 1,000 to 5,000 yen.|価格は1000円から5000円まである。|
+rank|名・動|列に並べた順位|地位／順位／〜を位置づける|Japan *ranks* high in life expectancy.|日本は平均寿命で上位に入っている。|
+recession|名|後ろへ退くこと|景気後退|The country is in a *recession*.|その国は景気後退の中にある。|
+recruit|動・名|新たに育てて補充する|〜を募集する／新入社員|The company is *recruiting* engineers.|その会社は技術者を募集している。|
+refrain|動|手綱を引いて抑える|控える（from doing）|Please *refrain* from smoking.|喫煙はご遠慮ください。|
+refugee|名|逃げ込んで避難した人|難民|Thousands of *refugees* crossed the border.|何千人もの難民が国境を越えた。|refuge 名 避難所
+regret|動・名|後ろを振り返って嘆く|〜を後悔する／〜を残念に思う／後悔|I *regret* not studying harder.|もっと勉強しなかったことを後悔している。|regret doing（したこと）／regret to do（残念ながら〜する）
+relevant|形|持ち上げて関わりのある|関連のある（to）／適切な|His comment was not *relevant* to the topic.|彼の発言は話題と関係がなかった。|⇔irrelevant
+relieve|動|重荷を軽く（lev）する|〜を和らげる／〜を安心させる／（relieve A of B）AからBを取り除く|This medicine will *relieve* the pain.|この薬で痛みが和らぐだろう。|relief 名 安心
+remind|動|もう一度心（mind）に戻す|〜に思い出させる（of, to do）|This song *reminds* me of my school days.|この歌を聞くと学生時代を思い出す。|remind A of B
+render|動|お返しとして与える|〜を…にする／〜を与える|The news *rendered* him speechless.|その知らせに彼は言葉を失った。|
+resemble|動|再び似せる|〜に似ている|She *resembles* her mother.|彼女は母親に似ている。|resemble with は誤り／resemblance 名
+reserve|動・名|後ろにとっておく|〜を予約する／〜を取っておく／蓄え・遠慮|I've *reserved* a table for two.|2人分のテーブルを予約してある。|reservation 名
+reside|動|後ろにどっしり座る→住む|住む|He *resides* in London.|彼はロンドンに住んでいる。|resident 名 住民
+resign|動|署名（sign）を取り消す|辞職する（from）／（resign oneself to）〜を甘受する|The minister *resigned* after the scandal.|その大臣は不祥事の後辞任した。|resignation 名
+resort|名・動|困ったときに出かけていく先|行楽地／頼みの綱／（resort to）〜に訴える|Violence should be the last *resort*.|暴力は最後の手段であるべきだ。|
+respective|形|それぞれに目を向けた|それぞれの|They went back to their *respective* homes.|彼らはそれぞれの家に帰った。|respectively 副 それぞれ
+restrain|動|後ろへ強く引き締める|〜を抑える／〜を制止する|He couldn't *restrain* his anger.|彼は怒りを抑えられなかった。|restraint 名
+retail|名・動|小さく切り分けて売る|小売り／〜を小売りする|She works in *retail*.|彼女は小売業で働いている。|⇔wholesale 卸売り
+reverse|動・名・形|後ろへ向きを変える|〜を逆にする／〜を覆す／逆／逆の|The court *reversed* the decision.|裁判所はその判決を覆した。|
+revise|動|もう一度見直す|〜を改訂する／〜を修正する|The book was *revised* last year.|その本は昨年改訂された。|revision 名
+ridiculous|形|笑い（rid）ものになるほどの|ばかげた|That's a *ridiculous* idea.|それはばかげた考えだ。|ridicule 動 あざける
+rigid|形|かちかちに固い|厳格な／堅い|The school has very *rigid* rules.|その学校の規則は非常に厳格だ。|
+ritual|名|決まった手順の儀式|儀式／習慣的行為|Making coffee is my morning *ritual*.|コーヒーを入れるのが私の朝の日課だ。|
+rival|名・動|同じ川（rivus）を使う者どうし|競争相手／〜に匹敵する|The two companies are *rivals*.|その2社はライバルだ。|
+rob|動|力ずくで奪い取る|（rob A of B）AからBを奪う|He was *robbed* of his wallet.|彼は財布を奪われた。|robbery 名
+routine|名・形|通い慣れた道（route）|決まりきった手順／日課／いつもの|Exercise is part of my daily *routine*.|運動は私の日課の一部だ。|
+ruin|動・名|崩れ落ちる|〜を台無しにする／破滅／（複数で）廃墟|The rain *ruined* our picnic.|雨でピクニックが台無しになった。|
+sacrifice|名・動|神聖（sacr）にして捧げる|犠牲／〜を犠牲にする|Parents make many *sacrifices* for their children.|親は子どものために多くの犠牲を払う。|
+scale|名・動|はしごの目盛り|規模／尺度／目盛り／はかり／〜をよじ登る|The project was carried out on a large *scale*.|その事業は大規模に行われた。|
+scatter|動|ぱらぱらとまき散らす|〜をまき散らす／散らばる|Toys were *scattered* all over the floor.|おもちゃが床じゅうに散らばっていた。|
+scope|名|見渡せる範囲|範囲／余地|This question is beyond the *scope* of this book.|この問題は本書の範囲を超えている。|
+seize|動|ぐっとつかみ取る|〜をつかむ／〜を奪う／〜を押収する|You must *seize* the opportunity.|機会をつかまなければならない。|
+sensible|形|感覚（sense）が健全な|分別のある／賢明な|That's a *sensible* decision.|それは賢明な判断だ。|sensitive（敏感な）と区別
+sentence|名・動|心で感じたことを言い表したもの|文／判決／〜に判決を下す|He was *sentenced* to ten years in prison.|彼は懲役10年の判決を受けた。|
+shallow|形|底が浅い|浅い／浅はかな|The river is *shallow* here.|川はここで浅くなっている。|⇔deep
+shelter|名・動|覆いをかけて守る場所|避難所／住まい／〜を保護する|We took *shelter* from the rain under a tree.|私たちは木の下で雨宿りした。|food, clothing and shelter 衣食住
+shrink|動|縮こまって小さくなる|縮む／減る／しりごみする|My sweater *shrank* in the wash.|洗濯したらセーターが縮んだ。|shrink-shrank-shrunk
+sibling|名|同じ親を持つ者|きょうだい|Do you have any *siblings*?|きょうだいはいますか。|
+sigh|動・名|深く息をつく|ため息をつく／ため息|She *sighed* with relief.|彼女は安堵のため息をついた。|
+simultaneous|形|同じ時（simul）の|同時の|*Simultaneous* interpretation was provided.|同時通訳が提供された。|simultaneously 副
+sincere|形|混じりけのない|誠実な／心からの|Please accept my *sincere* apologies.|心からおわび申し上げます。|sincerely 副
+skeptical|形|じっと見て疑う|懐疑的な（of, about）|I'm *skeptical* about his claims.|彼の主張には懐疑的だ。|
+slavery|名|奴隷（slave）である状態|奴隷制度|*Slavery* was abolished in the 19th century.|奴隷制度は19世紀に廃止された。|
+solid|形・名|中が詰まって固い|固体の／しっかりした／固体|Ice is water in a *solid* state.|氷は固体の状態の水だ。|
+soul|名|体に宿る命|魂／精神／人|There wasn't a *soul* in the street.|通りには人っ子一人いなかった。|
+spare|動・形|大切にとっておく|〜を割く／〜を省く／予備の|Could you *spare* me a few minutes?|少しお時間をいただけますか。|spare time 余暇
+sphere|名|球体→範囲|球／領域|The country is in China's *sphere* of influence.|その国は中国の勢力圏にある。|
+spontaneous|形|自分の意思から湧き出る|自発的な／自然発生的な|The audience burst into *spontaneous* applause.|観客から自然に拍手が湧き起こった。|
+statistics|名|国家（state）の数字を集めたもの|統計（学）／統計データ|*Statistics* show that crime is decreasing.|統計によれば犯罪は減っている。|statistical 形
+steep|形|角度が急な|険しい／急激な|The road up the hill is very *steep*.|丘を上る道はとても急だ。|
+stock|名・動|蓄えられたもの|在庫／株／蓄え／〜を蓄える|The item is out of *stock*.|その商品は在庫切れだ。|stock market 株式市場
+stubborn|形|切り株のように動かない|頑固な|He is too *stubborn* to admit he is wrong.|彼は頑固すぎて自分の誤りを認めない。|
+subsequent|形|あとに続いて起こる|その後の|*Subsequent* events proved him right.|その後の出来事で彼の正しさが証明された。|subsequently 副
+subtle|形|細かく織り込まれた|微妙な／繊細な|There is a *subtle* difference between the two colors.|その2色には微妙な違いがある。|b は発音しない
+suburb|名|都市（urb）の下にある|郊外|They live in the *suburbs* of Tokyo.|彼らは東京の郊外に住んでいる。|
+succeed|動|下から続いて後に来る|成功する（in）／〜の後を継ぐ|She *succeeded* her father as president.|彼女は父親の後を継いで社長になった。|success 名 成功／succession 名 継承
+sue|動|あとを追いかける→訴える|〜を訴える|He *sued* the company for damages.|彼は損害賠償を求めてその会社を訴えた。|
+summit|名|一番上（summus）|頂上／首脳会談|The G7 *summit* was held in Hiroshima.|G7サミットは広島で開かれた。|
+superficial|形|表面（surface）だけの|表面的な／浅薄な|He has only a *superficial* knowledge of the subject.|彼はその分野について表面的な知識しかない。|
+superior|形|より上にある|優れた（to）／上位の|This model is *superior* to the old one.|このモデルは旧型より優れている。|to を使う／superiority 名
+supplement|名・動|足りない分を満たして補う|補足／栄養補助食品／〜を補う|She takes vitamin *supplements*.|彼女はビタミンのサプリを飲んでいる。|
+suppress|動|下へ押さえつける|〜を抑える／〜を鎮圧する|She tried to *suppress* a laugh.|彼女は笑いをこらえようとした。|
+surplus|名|あり余って上回る分|余剰|The country has a trade *surplus*.|その国は貿易黒字だ。|⇔deficit 赤字
+suspend|動|下にぶら下げる→一時止める|〜を一時停止する／〜を停学にする／〜をつるす|Train services were *suspended* due to the snow.|雪のため列車の運行が見合わされた。|suspension 名
+swallow|動・名|のどの奥へ飲み込む|〜を飲み込む／〜をうのみにする／ツバメ|He *swallowed* the pill with water.|彼は錠剤を水で飲み込んだ。|
+sympathy|名|一緒に感じる（pathy）|同情／共感|I have great *sympathy* for the victims.|被害者に深く同情する。|sympathize 動
+temper|名|ほどよく混ぜた気質|気性／機嫌|He lost his *temper* and started shouting.|彼はかっとなって怒鳴りだした。|lose one's temper かっとなる
+tempt|動|手を伸ばしたくなるよう誘う|〜を誘惑する／〜する気にさせる|I was *tempted* to buy the dress.|そのドレスを買いたい気持ちになった。|temptation 名
+tender|形|やわらかく傷つきやすい|やわらかい／優しい／痛む|The meat was very *tender*.|その肉はとてもやわらかかった。|
+tense|形・名|ぴんと張った|緊張した／（文法の）時制|The atmosphere in the room was *tense*.|部屋の空気は張りつめていた。|tension 名
+territory|名|支配が及ぶ土地（terra）|領土／縄張り／領域|The island is Japanese *territory*.|その島は日本の領土だ。|
+theme|名|置かれた話題|主題／テーマ|The *theme* of the novel is love.|その小説のテーマは愛だ。|
+therapy|名|手当てして治すこと|治療／療法|She is receiving *therapy* for depression.|彼女はうつ病の治療を受けている。|
+thorough|形|端から端まで通り抜けた|徹底的な|The police made a *thorough* search.|警察は徹底的な捜索を行った。|thoroughly 副
+thrive|動|ぐんぐん勢いよく育つ|繁栄する／元気に育つ|Plants *thrive* in this climate.|この気候では植物がよく育つ。|
+tidy|形・動|きちんと片付いた|整頓された／〜を片付ける（up）|Keep your room *tidy*.|部屋をきちんと片付けておきなさい。|
+trait|名|引かれた線→特徴|特性|Patience is one of her best *traits*.|忍耐強さは彼女の最大の長所の一つだ。|
+tragedy|名|悲劇の舞台|悲劇／惨事|The accident was a terrible *tragedy*.|その事故は大変な惨事だった。|tragic 形
+transport|動・名|向こう側へ運ぶ|〜を輸送する／輸送（機関）|The goods are *transported* by ship.|商品は船で輸送される。|transportation 名
+trap|名・動|獲物を捕らえる仕掛け|わな／〜を閉じ込める|Many people were *trapped* in the building.|多くの人が建物に閉じ込められた。|
+tremendous|形|震え（trem）がくるほど大きい|ものすごい|She made a *tremendous* effort.|彼女はものすごい努力をした。|
+trial|名|試してみること|試み／裁判／試練|The new drug is still on *trial*.|新薬はまだ試験段階だ。|trial and error 試行錯誤
+tribe|名|血縁で結ばれた集団|部族|The *tribe* lives deep in the forest.|その部族は森の奥深くに暮らしている。|
+trigger|名・動|引き金を引く|引き金／〜を引き起こす|Stress can *trigger* headaches.|ストレスが頭痛の引き金になることがある。|
+triumph|名・動|勝利の行進|勝利／大成功／勝利を収める|The film was a *triumph*.|その映画は大成功だった。|
+trivial|形|三差路（tri+via）で話すような|ささいな|Don't worry about such *trivial* matters.|そんなささいなことは気にするな。|
+ultimate|形|最後の最後の|究極の／最終的な|Our *ultimate* goal is world peace.|私たちの究極の目標は世界平和だ。|ultimately 副
+upset|動・形|上下をひっくり返す|〜を動揺させる／〜をだめにする／動揺した|She was *upset* by the news.|彼女はその知らせに動揺した。|
+urge|動・名|後ろから強く押す|〜に強く促す（to do）／衝動|The doctor *urged* him to stop smoking.|医者は彼に禁煙を強く勧めた。|
+urgent|形|強く押し迫った|緊急の|This is an *urgent* matter.|これは緊急の用件だ。|urgency 名
+vacant|形|中が空っぽの|空いている|Is this seat *vacant*?|この席は空いていますか。|vacancy 名 空き
+vague|形|ふらふらさまよう|あいまいな／ぼんやりした|He gave a *vague* answer.|彼はあいまいな答えをした。|
+vain|形|中身が空っぽの|むだな／うぬぼれた|All our efforts were in *vain*.|私たちの努力はすべてむだに終わった。|in vain むだに
+vanish|動|中身がなくなって消える|消える|The ship *vanished* without a trace.|その船は跡形もなく消えた。|
+vast|形|果てしなく広がる|広大な／莫大な|The Sahara is a *vast* desert.|サハラは広大な砂漠だ。|
+venture|名・動|危険を冒して進む|冒険的事業／思い切って〜する|He *ventured* out into the storm.|彼は思い切って嵐の中へ出て行った。|
+vertical|形|頂点（vertex）へまっすぐ向かう|垂直の／縦の|Draw a *vertical* line.|縦線を引きなさい。|⇔horizontal
+violate|動|力ずくで踏みにじる|〜に違反する／〜を侵害する|He *violated* the traffic rules.|彼は交通規則に違反した。|violation 名
+virtual|形|事実上そのものの力を持つ|事実上の／仮想の|The project was a *virtual* failure.|その事業は事実上の失敗だった。|virtually 副 事実上
+virtue|名|人としての力（vir）|美徳／長所|Patience is a *virtue*.|忍耐は美徳だ。|by virtue of 〜のおかげで
+vivid|形|生き生き（viv）とした|鮮やかな／生き生きとした|I have a *vivid* memory of that day.|あの日のことは鮮明に覚えている。|
+voluntary|形|自分の意思（vol）で|自発的な／ボランティアの|She does *voluntary* work at a hospital.|彼女は病院でボランティアをしている。|volunteer 名
+wage|名|働いた分の約束の支払い|（時間給の）賃金|The minimum *wage* was raised.|最低賃金が引き上げられた。|salary は月給
+welfare|名|うまく（well）やっていく状態|福祉／幸福|The government spends a lot on social *welfare*.|政府は社会福祉に多額を費やしている。|
+widespread|形|広く広がった|広範囲にわたる／普及した|There is *widespread* support for the plan.|その計画は幅広い支持を得ている。|
+worship|名・動|価値（worth）を認めて崇める|崇拝／〜を崇拝する|People came to the temple to *worship*.|人々は参拝するために寺に来た。|

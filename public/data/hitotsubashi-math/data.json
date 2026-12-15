@@ -1,0 +1,647 @@
+{
+ "name": "黒田塾『一橋大学 数学 出題データ（2019〜2026年）』",
+ "url": "https://kurodaschool.jp/data/hitotsubashi-math/",
+ "updated": "2026-12-14",
+ "license": "引用・再利用可（出典としてデータ名とURLを明記）",
+ "coverage": "一橋大学 前期日程 数学 2019〜2026年 各年5問（複数出典で照合できた範囲）",
+ "domains": [
+  "微積分",
+  "確率・場合の数",
+  "整数",
+  "図形と方程式",
+  "ベクトル",
+  "数列",
+  "三角関数",
+  "指数・対数",
+  "図形と計量",
+  "関数・方程式"
+ ],
+ "sources": [
+  {
+   "id": "densu",
+   "label": "電数図書館「一橋大文系数学 出題分野」",
+   "url": "https://www.densu.jp/table/ifrhitotsubashi1.htm"
+  },
+  {
+   "id": "chanyaru",
+   "label": "株式会社ちゃんとやる「一橋大学 対策資料」",
+   "url": "https://chanyaru.com/wp-content/uploads/2026/07/一橋大-対策.pdf"
+  },
+  {
+   "id": "daigakubetsu",
+   "label": "大学別数学研究室「一橋大数学 過去問解説」",
+   "url": "https://yuta-eng.com/kaisetsu/hitotsubashi"
+  },
+  {
+   "id": "kawaijuku",
+   "label": "河合塾 入試問題分析（一橋大学・数学）",
+   "url": "https://kaisoku.kawai-juku.ac.jp/nyushi/honshi/26/ht1-21c.pdf"
+  }
+ ],
+ "notes": [
+  "問題文は含まない",
+  "主分野・副タグは黒田塾の整理",
+  "conflict=true は出典間で分野が食い違った問題（電数図書館の分類のまま掲載）",
+  "収録は複数出典で照合できた2019〜2026年のみ。1998〜2018年は単一出典のため収録していない"
+ ],
+ "records": [
+  {
+   "year": 2019,
+   "q": 1,
+   "source_label": "整数、漸化式",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2019,
+   "q": 2,
+   "source_label": "軌跡、平面ベクトル",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2019,
+   "q": 3,
+   "source_label": "接線、定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2019,
+   "q": 4,
+   "source_label": "2円の関係、微分と増減",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2019,
+   "q": 5,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 1,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 2,
+   "source_label": "三角方程式",
+   "primary": "三角関数",
+   "domains": [
+    "三角関数"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 3,
+   "source_label": "内積、最大と最小",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 4,
+   "source_label": "定積分の計算",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 5,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 1,
+   "source_label": "整数、場合の数",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 2,
+   "source_label": "数列の和",
+   "primary": "数列",
+   "domains": [
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 3,
+   "source_label": "領域、最大と最小",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2021,
+   "q": 4,
+   "source_label": "微分と増減、円と放物線",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 5,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2022,
+   "q": 1,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 2,
+   "source_label": "微分と増減、三角関数",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "三角関数"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 3,
+   "source_label": "不等式、領域",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 4,
+   "source_label": "空間図形",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 5,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 1,
+   "source_label": "不定方程式、二項係数",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 2,
+   "source_label": "接線",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2023,
+   "q": 3,
+   "source_label": "空間ベクトル、球と四面体",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 4,
+   "source_label": "群数列",
+   "primary": "数列",
+   "domains": [
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 5,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2024,
+   "q": 1,
+   "source_label": "数列、整数",
+   "primary": "数列",
+   "domains": [
+    "数列",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2024,
+   "q": 2,
+   "source_label": "接線、定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 3,
+   "source_label": "整式の除法",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 4,
+   "source_label": "空間ベクトル、微分と増減",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 5,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2025,
+   "q": 1,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "daigakubetsu",
+    "kawaijuku",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2025,
+   "q": 2,
+   "source_label": "円と直線、軌跡",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "daigakubetsu",
+    "kawaijuku",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 3,
+   "source_label": "微分の応用、定積分の計算",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "daigakubetsu",
+    "kawaijuku",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 4,
+   "source_label": "空間ベクトル、領域",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "daigakubetsu",
+    "kawaijuku",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2025,
+   "q": 5,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "daigakubetsu",
+    "kawaijuku",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2026,
+   "q": 1,
+   "source_label": "不定方程式",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "daigakubetsu",
+    "kawaijuku",
+    "chanyaru"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2026,
+   "q": 2,
+   "source_label": "漸化式、対数",
+   "primary": "数列",
+   "domains": [
+    "数列",
+    "指数・対数"
+   ],
+   "sources": [
+    "densu",
+    "daigakubetsu",
+    "kawaijuku",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2026,
+   "q": 3,
+   "source_label": "微分と増減",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "daigakubetsu",
+    "kawaijuku",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2026,
+   "q": 4,
+   "source_label": "空間図形",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "daigakubetsu",
+    "kawaijuku",
+    "chanyaru"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2026,
+   "q": 5,
+   "source_label": "確率、期待値",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "daigakubetsu",
+    "kawaijuku",
+    "chanyaru"
+   ],
+   "conflict": false
+  }
+ ]
+}

@@ -153,8 +153,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 京都大学の入試方式は [京都大学の専門対策](https://kurodaschool.jp/specialty/kyodai/)で確認手順を扱っています。募集要項は [京都大学の入試情報](https://www.kyoto-u.ac.jp/ja/admissions)で確認してください。
 
-京大国語を始める前に、使う機材（パソコン・タブレット・スマホ）と月額に含まれない費用は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確かめられます。
-
 ## 失敗しやすい3つのパターン
 
 **やってしまいがちな3つ**

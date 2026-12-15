@@ -174,6 +174,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [中学受験の本番直前対策（1月入試と2月本番の過ごし方）](https://kurodaschool.jp/study-guides/chugaku-juken-chokuzen/)（中学受験）
 - [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
 - [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
@@ -192,6 +193,8 @@ LINEで無料相談・登録1分
 記事の内容は一般的な整理です。実際の優先順位は、志望校・現在の成績・残り時間によって変わります。黒田塾では、無料の受験戦略診断（45分・オンライン）で、今の状況をもとに「次にやること・やらないこと」を一緒に決めています。相談だけでも歓迎です。無理な勧誘はいたしません。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-juken-12gatsu-shutsugan&source=site#consultation-flow)
 

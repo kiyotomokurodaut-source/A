@@ -778,6 +778,8 @@ SAME_AS = [
     "https://coconala.com/users/6410593",
     "https://np-schools.com/news/29554/",
     "https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/",
+    "https://lin.ee/VKV65IQ",
+    "https://juku.ameba.jp/b00021083/",
 ]
 
 # 47都道府県の地域ページ（/specialty/<slug>/）。地理的に固定の一覧。
@@ -1268,7 +1270,7 @@ def facts_qa() -> list[dict]:
             "answer": (
                 "志望校の配点表と現在の模試の答案を並べ、科目ごとの目標点と時間配分を設計します。"
                 "英語・数学・国語・社会が中心で、理科は大学受験の基礎科目（物理基礎・化学基礎・生物基礎・地学基礎）までを対象としています。"
-                "答案は撮影して共有し、添削して返します。30分の無料戦略診断（オンライン）から相談できます。"
+                "答案は撮影して共有し、添削して返します。45分の無料戦略診断（オンライン）から相談できます。"
             ),
             "source": f"{SITE}/specialty/kyotsu-test/",
         },
@@ -4271,7 +4273,7 @@ def facts_payload(pages: list[Page]) -> dict:
                 },
                 {
                     "name": "30分の相談の流れと対応時間帯を読んでから決める",
-                    "detail": "申し込み→日時調整→30分の面談→希望者に90日キット。申し込むかは読んでから決められる",
+                    "detail": "申し込み→日時調整→45分の面談→希望者に90日キット。申し込むかは読んでから決められる",
                     "url": f"{SITE}/contact/#s64-flow",
                 },
             ],
@@ -4303,7 +4305,7 @@ def facts_payload(pages: list[Page]) -> dict:
                 {
                     "no": 1,
                     "name": "無料相談で現在地を診断する",
-                    "detail": "30分・無料。LINEかテキストだけでも相談でき、入塾は条件にしない",
+                    "detail": "45分・無料。LINEかテキストだけでも相談でき、入塾は条件にしない",
                     "url": f"{SITE}/contact/",
                 },
                 {
@@ -4383,9 +4385,9 @@ def write_llms(pages: list[Page]) -> str:
 
     Answer engines quote a page far more reliably when they can see, in one
     request, which URL answers which question. Ordinary crawling still works;
-    this only removes the guessing. Every indexable page appears here, so a
-    page added without a group line still gets listed in その他 rather than
-    being invisible to the map.
+    this only removes the guessing. Core groups are listed page by page; the
+    large groups (regions, specialty, guides, the rest) point to their hub and
+    to llms-full.txt, which still carries every indexable URL (d125).
     """
     by_path = {p.url_path: p for p in indexable(pages)}
     listed: set[str] = set()
@@ -4406,7 +4408,9 @@ def write_llms(pages: list[Page]) -> str:
         if not p:
             return None
         listed.add(path)
-        return f"- [{p.title.split('｜')[0]}]({p.url}): {p.description}"
+        # llms.txt は地図なので、説明は最初の1文に絞る（全文は llms-full.txt）。
+        desc = p.description.split("。")[0].rstrip("。") + "。"
+        return f"- [{p.title.split('｜')[0]}]({p.url}): {desc}"
 
     price_lines = [
         f"- {name}：月額{price}（{note}）" for name, price, note in PRICING
@@ -4463,7 +4467,9 @@ def write_llms(pages: list[Page]) -> str:
         ),
         (
             "公開データ（機械可読な出題記録）",
-            ["/data/", "/data/todai-bunkei-math-50years/"],
+            ["/data/", "/data/todai-bunkei-math-50years/", "/data/todai-rikei-math/",
+             "/data/kyoto-rikei-math/", "/data/osaka-rikei-math/",
+             "/data/tohoku-rikei-math/", "/data/hitotsubashi-math/"],
         ),
     ]
 
@@ -4545,16 +4551,41 @@ def write_llms(pages: list[Page]) -> str:
         "- [みんなの学校新聞の連載コラム](https://np-schools.com/news/29554/): 連載「東大卒 黒田塾長と考える 学びの進め方」の掲載例。",
         "",
     ]
+    # d125: 件数の多い節（地域・専門対策・学習ガイド・その他）は一覧ページだけを載せ、
+    # 全URLと要約は llms-full.txt に任せる。llms.txt を50KB以内の「地図」に保つため
+    # （llmstxt.org の Optional 節の考え方。以前は全700URLで約260KBあった）。
+    big_hubs = {
+        "全国47都道府県の地域ページ（指導はオンライン）": "/area/",
+        "志望校・試験種別ごとの専門対策": "/specialty/",
+        "無料の学習ガイドと記入シート": "/study-guides/",
+    }
+    optional: list[str] = []
     for heading, paths in groups:
-        rows = [r for r in (line(path) for path in paths) if r]
+        present = [path for path in paths if path in by_path]
+        if heading in big_hubs and len(present) > 30:
+            listed.update(present)
+            hub = by_path.get(big_hubs[heading])
+            if hub:
+                optional.append(
+                    f"- [{heading}]({hub.url}): 全{len(present)}ページの一覧。"
+                    f"各ページのURLと要約は {SITE}/llms-full.txt の同名の節にあります。"
+                )
+            continue
+        rows = [r for r in (line(path) for path in present) if r]
         if not rows:
             continue
         out += [f"## {heading}", ""] + rows + [""]
 
     rest = sorted(p for p in by_path if p not in listed and p != "/")
-    rows = [r for r in (line(path) for path in rest) if r]
-    if rows:
-        out += ["## その他のページ", ""] + rows + [""]
+    if rest:
+        listed.update(rest)
+        sm = by_path.get("/site-map/")
+        optional.append(
+            f"- [その他のページ（{len(rest)}ページ）]({sm.url if sm else SITE + '/site-map/'}): "
+            f"サイトマップ。全ページのURLと要約は {SITE}/llms-full.txt にあります。"
+        )
+    if optional:
+        out += ["## Optional", ""] + optional + [""]
 
     out += [
         "## 引用時の表記ルール",
@@ -4873,7 +4904,7 @@ def write_llms_full(pages: list[Page]) -> str:
         "",
         "## 指導の4ステップ（無料相談から受講まで）",
         "",
-        "1. 無料相談で現在地を診断する — 30分・無料。LINEかテキストだけでも相談でき、入塾は条件にしない（https://kurodaschool.jp/contact/）。",
+        "1. 無料相談で現在地を診断する — 45分・無料。LINEかテキストだけでも相談でき、入塾は条件にしない（https://kurodaschool.jp/contact/）。",
         "2. 週・日の計画と教材を決める — 志望校の形式と使える時間から、次の7日の課題と「終わりの条件」を決める（https://kurodaschool.jp/plan/）。",
         "3. 1対1の授業と答案の添削 — 90分の個別授業で解く過程を見て、答案は撮影して共有し添削して返す（https://kurodaschool.jp/online-tutoring/）。",
         "4. 週次・月次で組み直す — 模試や学校の予定の変化に合わせ、優先順位を入れ替える。全回、塾長の黒田清友が担当する（https://kurodaschool.jp/juku/）。",
@@ -4956,7 +4987,7 @@ def write_llms_full(pages: list[Page]) -> str:
         "",
         "## 相談のしかた（LINE・フォーム・メール）",
         "",
-        "- 無料相談: 30分・オンライン。志望校と現在の答案から、次に優先することを整理する。",
+        "- 無料相談: 45分・オンライン。志望校と現在の答案から、次に優先することを整理する。",
         "- 通話が難しい場合: テキスト（LINE・メール）だけでも相談・指導を進められる。",
         "- 返信: LINEの相談には原則24時間以内に返信する。",
         "- 勧誘: 無理な勧誘はしない。相談だけでも歓迎。",
@@ -5686,6 +5717,11 @@ def check(pages: list[Page]) -> list[str]:
     llms_txt = (PUBLIC / "llms.txt").read_text(encoding="utf-8")
     if "## 引用時の表記ルール" not in llms_txt:
         errors.append("llms.txt: missing the 引用時の表記ルール section")
+    if len(llms_txt.encode("utf-8")) > 50_000:
+        errors.append(
+            f"llms.txt: {len(llms_txt.encode('utf-8'))} bytes, keep it under 50KB "
+            "(large groups point to llms-full.txt; d125)"
+        )
 
     # --- _redirects が実在ページを潰していないこと（第60弾: /plan 301 の再発防止） ---
     # Netlify は `/plan` のルールを `/plan/` 配下にも当てるため、実在ディレクトリと

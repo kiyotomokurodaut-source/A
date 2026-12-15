@@ -96,7 +96,7 @@
  if(share)share.addEventListener('click',async()=>{
   const status=document.getElementById('parent-share-status');
   if(!navigator.share){status.textContent='このブラウザでは共有画面を開けません。下の文章をコピーして転送できます。';return;}
-  try{await navigator.share({title:'黒田塾｜保護者の方へ',text:'英語・数学・中学受験の宿題で困っている方へ。指導例・料金・30分の無料相談を確認できます。',url:'https://kurodaschool.jp/for-parents/'});status.textContent='共有画面を閉じました。送信先や送信結果は、このページでは確認しません。';}
+  try{await navigator.share({title:'黒田塾｜保護者の方へ',text:'英語・数学・中学受験の宿題で困っている方へ。指導例・料金・45分の無料相談を確認できます。',url:'https://kurodaschool.jp/for-parents/'});status.textContent='共有画面を閉じました。送信先や送信結果は、このページでは確認しません。';}
   catch(e){status.textContent=e.name==='AbortError'?'共有を中止しました。':'共有画面を開けませんでした。下の文章をコピーして転送できます。';}
  });
 })();

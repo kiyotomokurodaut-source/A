@@ -142,8 +142,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 京都大学の入試制度と学部ごとの配点の確認手順は [京都大学の専門対策](https://kurodaschool.jp/specialty/kyodai/)で扱っています。募集要項は [京都大学の入試情報](https://www.kyoto-u.ac.jp/ja/admissions)で確認してください。
 
-京大英語の答案添削と週の計画をオンラインで頼む場合、対応科目・進め方・月額の内訳は [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)にまとめています。
-
 ## 失敗しやすい3つのパターン
 
 通しの練習で、よく見る失敗は次の3つです。

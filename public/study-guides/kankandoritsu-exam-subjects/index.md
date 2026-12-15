@@ -122,6 +122,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [関関同立受験対策の全体像｜4大学の設計と学習計画](https://kurodaschool.jp/study-guides/kankandoritsu-exam-guide/)（総論）
 - [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
 - [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)（）
 - [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
@@ -140,6 +141,8 @@ LINEで無料相談・登録1分
 黒田塾の無料の受験戦略診断（45分・オンライン）では、志望校と併願候補、今の模試や過去問の答案から、次に優先することを一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kankandoritsu-exam-subjects&source=site#consultation-flow)
 

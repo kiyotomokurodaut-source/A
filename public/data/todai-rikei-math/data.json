@@ -1,0 +1,2546 @@
+{
+ "name": "黒田塾『東大理系数学 出題データ（1998〜2026年）』",
+ "url": "https://kurodaschool.jp/data/todai-rikei-math/",
+ "updated": "2026-12-09",
+ "license": "引用・再利用可（出典としてデータ名とURLを明記）",
+ "coverage": "東京大学 前期日程 理科（理系）数学 1998〜2026年 各年6問",
+ "domains": [
+  "微積分",
+  "立体の体積",
+  "極限",
+  "確率・場合の数",
+  "整数",
+  "図形と方程式",
+  "ベクトル",
+  "数列",
+  "三角関数",
+  "指数・対数",
+  "複素数",
+  "行列",
+  "図形と計量",
+  "関数・方程式",
+  "論証"
+ ],
+ "sources": [
+  {
+   "id": "densu",
+   "label": "電数図書館「東大理系数学 出題分野」",
+   "url": "https://www.densu.jp/table/ifrtokyo2.htm"
+  },
+  {
+   "id": "evolton",
+   "label": "Evolton 東大 数学 年度別・大問別の出題分野",
+   "url": "https://evolton.jp/problems/tokyo/"
+  }
+ ],
+ "notes": [
+  "問題文は含まない",
+  "主分野・副タグは黒田塾の整理",
+  "conflict=true は資料間で分野が食い違った問題（電数図書館の表記に従った）"
+ ],
+ "records": [
+  {
+   "year": 1998,
+   "q": 1,
+   "source_label": "微分と極値",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1998,
+   "q": 2,
+   "source_label": "数列の極限、格子点",
+   "primary": "極限",
+   "domains": [
+    "極限",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1998,
+   "q": 3,
+   "source_label": "図形と漸化式、極限",
+   "primary": "数列",
+   "domains": [
+    "数列",
+    "極限",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1998,
+   "q": 4,
+   "source_label": "整数、ガウス記号",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 1998,
+   "q": 5,
+   "source_label": "平面ベクトル、数列の極限",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1998,
+   "q": 6,
+   "source_label": "立体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1999,
+   "q": 1,
+   "source_label": "論証、三角関数",
+   "primary": "論証",
+   "domains": [
+    "論証",
+    "三角関数"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1999,
+   "q": 2,
+   "source_label": "複素数、極限",
+   "primary": "複素数",
+   "domains": [
+    "複素数",
+    "極限"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1999,
+   "q": 3,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1999,
+   "q": 4,
+   "source_label": "空間図形、円板",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "ベクトル"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1999,
+   "q": 5,
+   "source_label": "二項係数、論証",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "論証"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 1999,
+   "q": 6,
+   "source_label": "定積分の計算、不等式",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2000,
+   "q": 1,
+   "source_label": "最大と最小、楕円",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2000,
+   "q": 2,
+   "source_label": "複素数と図形",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2000,
+   "q": 3,
+   "source_label": "数列の極限、微分の応用",
+   "primary": "極限",
+   "domains": [
+    "極限",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2000,
+   "q": 4,
+   "source_label": "円と直線、媒介変数表示",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "三角関数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2000,
+   "q": 5,
+   "source_label": "整数、場合の数",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2000,
+   "q": 6,
+   "source_label": "行列、立体の体積",
+   "primary": "行列",
+   "domains": [
+    "行列",
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2001,
+   "q": 1,
+   "source_label": "図形の計量、球と四面体",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2001,
+   "q": 2,
+   "source_label": "積分方程式",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2001,
+   "q": 3,
+   "source_label": "微分と増減",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2001,
+   "q": 4,
+   "source_label": "複素数と図形、漸化式",
+   "primary": "複素数",
+   "domains": [
+    "複素数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2001,
+   "q": 5,
+   "source_label": "論証",
+   "primary": "論証",
+   "domains": [
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2001,
+   "q": 6,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2002,
+   "q": 1,
+   "source_label": "放物線、三角関数",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "三角関数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2002,
+   "q": 2,
+   "source_label": "整数、漸化式",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2002,
+   "q": 3,
+   "source_label": "球面の方程式、図形の交わり",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2002,
+   "q": 4,
+   "source_label": "接線、微分の応用",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2002,
+   "q": 5,
+   "source_label": "区分求積",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2002,
+   "q": 6,
+   "source_label": "整数と数列、論証",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "数列",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2003,
+   "q": 1,
+   "source_label": "2次関数、定積分の計算",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2003,
+   "q": 2,
+   "source_label": "複素数平面",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2003,
+   "q": 3,
+   "source_label": "立体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2003,
+   "q": 4,
+   "source_label": "整数、漸化式",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "数列"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2003,
+   "q": 5,
+   "source_label": "確率、数列の極限",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "極限"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2003,
+   "q": 6,
+   "source_label": "論証",
+   "primary": "論証",
+   "domains": [
+    "論証"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2004,
+   "q": 1,
+   "source_label": "放物線と直線",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2004,
+   "q": 2,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2004,
+   "q": 3,
+   "source_label": "媒介変数表示、定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2004,
+   "q": 4,
+   "source_label": "微分の応用、数列",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2004,
+   "q": 5,
+   "source_label": "立体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2004,
+   "q": 6,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2005,
+   "q": 1,
+   "source_label": "微分の計算、漸化式",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "数列"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2005,
+   "q": 2,
+   "source_label": "複素数平面",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2005,
+   "q": 3,
+   "source_label": "微分の応用、数列の極限",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2005,
+   "q": 4,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2005,
+   "q": 5,
+   "source_label": "確率、数列",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2005,
+   "q": 6,
+   "source_label": "立体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2006,
+   "q": 1,
+   "source_label": "平面ベクトル、媒介変数表示",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2006,
+   "q": 2,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2006,
+   "q": 3,
+   "source_label": "点と直線、三角関数",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "三角関数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2006,
+   "q": 4,
+   "source_label": "不定方程式、数列",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2006,
+   "q": 5,
+   "source_label": "不等式、数列の極限",
+   "primary": "極限",
+   "domains": [
+    "極限",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2006,
+   "q": 6,
+   "source_label": "定積分の計算、逆関数",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "指数・対数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2007,
+   "q": 1,
+   "source_label": "論証、整数と整式",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "論証",
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2007,
+   "q": 2,
+   "source_label": "三角比の応用、数列の極限",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "極限"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2007,
+   "q": 3,
+   "source_label": "軌跡と領域",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2007,
+   "q": 4,
+   "source_label": "行列の演算",
+   "primary": "行列",
+   "domains": [
+    "行列"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2007,
+   "q": 5,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2007,
+   "q": 6,
+   "source_label": "定積分の計算、不等式",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2008,
+   "q": 1,
+   "source_label": "1次変換、漸化式",
+   "primary": "行列",
+   "domains": [
+    "行列",
+    "数列"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2008,
+   "q": 2,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2008,
+   "q": 3,
+   "source_label": "立体の体積、正八面体",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2008,
+   "q": 4,
+   "source_label": "放物線と直線、微分と増減",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2008,
+   "q": 5,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2008,
+   "q": 6,
+   "source_label": "媒介変数表示、定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2009,
+   "q": 1,
+   "source_label": "整数、二項係数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2009,
+   "q": 2,
+   "source_label": "行列のn乗、数列の極限",
+   "primary": "行列",
+   "domains": [
+    "行列",
+    "極限"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2009,
+   "q": 3,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2009,
+   "q": 4,
+   "source_label": "立体の体積、関数の極限",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "極限"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2009,
+   "q": 5,
+   "source_label": "微分の応用、不等式",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2009,
+   "q": 6,
+   "source_label": "平面ベクトル、三角関数",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "三角関数"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2010,
+   "q": 1,
+   "source_label": "立体の体積、最大と最小",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2010,
+   "q": 2,
+   "source_label": "定積分の計算、不等式",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2010,
+   "q": 3,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2010,
+   "q": 4,
+   "source_label": "定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2010,
+   "q": 5,
+   "source_label": "三角関数、図形の計量",
+   "primary": "三角関数",
+   "domains": [
+    "三角関数",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2010,
+   "q": 6,
+   "source_label": "空間ベクトル、図形の計量",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2011,
+   "q": 1,
+   "source_label": "円と直線",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2011,
+   "q": 2,
+   "source_label": "整数、数列",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "数列"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2011,
+   "q": 3,
+   "source_label": "定積分の計算、関数の極限",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2011,
+   "q": 4,
+   "source_label": "軌跡",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2011,
+   "q": 5,
+   "source_label": "整数、数列",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "数列"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2011,
+   "q": 6,
+   "source_label": "不等式と領域、体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2012,
+   "q": 1,
+   "source_label": "円と直線、微分と増減",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2012,
+   "q": 2,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2012,
+   "q": 3,
+   "source_label": "回転体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2012,
+   "q": 4,
+   "source_label": "整数、論証",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2012,
+   "q": 5,
+   "source_label": "行列の演算、整数",
+   "primary": "行列",
+   "domains": [
+    "行列",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2012,
+   "q": 6,
+   "source_label": "行列の演算",
+   "primary": "行列",
+   "domains": [
+    "行列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2013,
+   "q": 1,
+   "source_label": "1次変換",
+   "primary": "行列",
+   "domains": [
+    "行列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2013,
+   "q": 2,
+   "source_label": "微分の応用",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2013,
+   "q": 3,
+   "source_label": "確率、無限級数",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2013,
+   "q": 4,
+   "source_label": "平面ベクトル、図形の計量",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2013,
+   "q": 5,
+   "source_label": "整数、論証",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2013,
+   "q": 6,
+   "source_label": "回転体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2014,
+   "q": 1,
+   "source_label": "空間ベクトル、三角関数",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "三角関数"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2014,
+   "q": 2,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2014,
+   "q": 3,
+   "source_label": "放物線、定積分の計算",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2014,
+   "q": 4,
+   "source_label": "数列の極限",
+   "primary": "極限",
+   "domains": [
+    "極限",
+    "数列"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2014,
+   "q": 5,
+   "source_label": "整数、漸化式",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "数列"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2014,
+   "q": 6,
+   "source_label": "通過領域",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2015,
+   "q": 1,
+   "source_label": "通過領域",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2015,
+   "q": 2,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2015,
+   "q": 3,
+   "source_label": "微分の応用、回転体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2015,
+   "q": 4,
+   "source_label": "漸化式",
+   "primary": "数列",
+   "domains": [
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2015,
+   "q": 5,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2015,
+   "q": 6,
+   "source_label": "定積分の計算、極限",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 1,
+   "source_label": "微分の応用",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "指数・対数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 2,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 3,
+   "source_label": "空間座標、微分と増減",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 4,
+   "source_label": "複素数と図形",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 5,
+   "source_label": "整数",
+   "primary": "整数",
+   "domains": [
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2016,
+   "q": 6,
+   "source_label": "空間図形、立体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 1,
+   "source_label": "三角関数、2次関数",
+   "primary": "三角関数",
+   "domains": [
+    "三角関数",
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 2,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 3,
+   "source_label": "複素数と図形",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 4,
+   "source_label": "漸化式、整数",
+   "primary": "数列",
+   "domains": [
+    "数列",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 5,
+   "source_label": "放物線と接線",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2017,
+   "q": 6,
+   "source_label": "空間図形、立体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2018,
+   "q": 1,
+   "source_label": "微分と増減",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2018,
+   "q": 2,
+   "source_label": "数列、二項係数",
+   "primary": "数列",
+   "domains": [
+    "数列",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2018,
+   "q": 3,
+   "source_label": "平面ベクトル、領域",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2018,
+   "q": 4,
+   "source_label": "微分の応用",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2018,
+   "q": 5,
+   "source_label": "複素数と図形、軌跡",
+   "primary": "複素数",
+   "domains": [
+    "複素数",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2018,
+   "q": 6,
+   "source_label": "立体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2019,
+   "q": 1,
+   "source_label": "定積分の計算",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2019,
+   "q": 2,
+   "source_label": "図形の計量、微分と増減",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2019,
+   "q": 3,
+   "source_label": "空間図形",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2019,
+   "q": 4,
+   "source_label": "整数、論証",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2019,
+   "q": 5,
+   "source_label": "微分の応用、数列の極限",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2019,
+   "q": 6,
+   "source_label": "高次方程式、複素数平面",
+   "primary": "複素数",
+   "domains": [
+    "複素数",
+    "関数・方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 1,
+   "source_label": "論証、連立不等式",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 2,
+   "source_label": "平面図形",
+   "primary": "図形と計量",
+   "domains": [
+    "図形と計量",
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 3,
+   "source_label": "微分と増減、面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 4,
+   "source_label": "整数、数列",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 5,
+   "source_label": "立体の体積、通過領域",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2020,
+   "q": 6,
+   "source_label": "楕円、媒介変数表示",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 1,
+   "source_label": "通過領域",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 2,
+   "source_label": "複素数平面",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 3,
+   "source_label": "接線、定積分の計算",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 4,
+   "source_label": "整数、二項係数",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 5,
+   "source_label": "微分と増減",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "三角関数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2021,
+   "q": 6,
+   "source_label": "恒等式、整数",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 1,
+   "source_label": "積分方程式",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 2,
+   "source_label": "漸化式、整数",
+   "primary": "数列",
+   "domains": [
+    "数列",
+    "整数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 3,
+   "source_label": "領域",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 4,
+   "source_label": "微分の応用、定積分と面積",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 5,
+   "source_label": "立体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2022,
+   "q": 6,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 1,
+   "source_label": "定積分の計算、区分求積法",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 2,
+   "source_label": "確率",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 3,
+   "source_label": "放物線と直線、微分と増減",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 4,
+   "source_label": "空間ベクトル",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 5,
+   "source_label": "整式の除法、論証",
+   "primary": "関数・方程式",
+   "domains": [
+    "関数・方程式",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2023,
+   "q": 6,
+   "source_label": "立体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 1,
+   "source_label": "空間ベクトル、領域",
+   "primary": "ベクトル",
+   "domains": [
+    "ベクトル",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 2,
+   "source_label": "定積分の計算",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 3,
+   "source_label": "確率、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 4,
+   "source_label": "接線、微分の応用",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 5,
+   "source_label": "回転体の体積",
+   "primary": "立体の体積",
+   "domains": [
+    "立体の体積",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2024,
+   "q": 6,
+   "source_label": "論証、整数",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 1,
+   "source_label": "軌跡、面積と弧長",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 2,
+   "source_label": "定積分の計算、極限",
+   "primary": "微積分",
+   "domains": [
+    "微積分",
+    "極限"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 3,
+   "source_label": "三角関数、図形の計量",
+   "primary": "三角関数",
+   "domains": [
+    "三角関数",
+    "図形と計量"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 4,
+   "source_label": "論証、整数",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 5,
+   "source_label": "場合の数、漸化式",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "数列"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2025,
+   "q": 6,
+   "source_label": "複素数平面",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2026,
+   "q": 1,
+   "source_label": "微分と増減、定積分の計算",
+   "primary": "微積分",
+   "domains": [
+    "微積分"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2026,
+   "q": 2,
+   "source_label": "確率、格子点",
+   "primary": "確率・場合の数",
+   "domains": [
+    "確率・場合の数",
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2026,
+   "q": 3,
+   "source_label": "軌跡と領域、双曲線",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2026,
+   "q": 4,
+   "source_label": "直線、三角関数",
+   "primary": "図形と方程式",
+   "domains": [
+    "図形と方程式",
+    "三角関数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": true
+  },
+  {
+   "year": 2026,
+   "q": 5,
+   "source_label": "複素数平面",
+   "primary": "複素数",
+   "domains": [
+    "複素数"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  },
+  {
+   "year": 2026,
+   "q": 6,
+   "source_label": "整数、論証",
+   "primary": "整数",
+   "domains": [
+    "整数",
+    "論証"
+   ],
+   "sources": [
+    "densu",
+    "evolton"
+   ],
+   "conflict": false
+  }
+ ]
+}

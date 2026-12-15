@@ -7,8 +7,314 @@
     <language>ja</language>
     <copyright>© 2026 黒田塾（黒田清友）</copyright>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kurodaschool.jp/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>高校受験の直前1か月の勉強計画｜公立入試に向けた仕上げ方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/</guid>
+      <description>高校受験の直前1か月の勉強計画を整理します。内申が固まった後の時間の使い方、志望校の過去問の回し方、教科別の仕上げ、面接・作文がある場合の備え、私立入試との両立と体調管理です。</description>
+      <category>学習計画・復習</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[高校受験の直前1か月は、内申のための勉強から、入試当日の得点のための勉強へ、重心を移す時期です。公立高校の入試は多くの地域で2月を中心に行われ、私立高校の入試がその前後に重なります。この記事では、直前1か月の時間の使い方、過去問の回し方、教科別の仕上げ、面接・作文の備えを整理します。入試の日程や選抜の仕組みは地域ごとに異なるため、具体的な内容は各地域の案内と志望校の募集要項で確認してください。中3の残り期間全体の組み直し方は、中3から高校受験は間に合うかにまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>国公立大学の後期日程対策｜出願判断と前期との両立｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/</guid>
+      <description>国公立大学の後期日程について、出願を判断する材料、前期日程との両立の仕方、小論文・面接・総合問題が中心になる後期の対策の進め方を整理します。具体的な日程や選抜方法は各大学の募集要項で確認する前提です。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[国公立大学の後期日程は、前期日程の結果が分かる前に出願が締め切られ、前期の合格発表の後に試験が行われる、判断のタイミングが難しい日程です。選抜方法も前期とは異なり、小論文・面接・総合問題を中心とする大学が多くなります。この記事では、出願を判断する材料、前期との両立の仕方、後期の対策の中身を整理します。具体的な日程・配点・選抜方法は大学ごとに異なるため、必ず各大学の募集要項で確認してください。共通テスト後の全体の流れは共通テスト後の切り替え方にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>中学受験の本番直前対策｜1月入試と2月本番の過ごし方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/chugaku-juken-chokuzen/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/chugaku-juken-chokuzen/</guid>
+      <description>中学受験の本番直前期の過ごし方を整理します。埼玉・千葉の1月入試の位置づけ、東京・神奈川の2月入試に向けた過去問の解き直しと時間配分の固定、睡眠と体調、連日受験の組み方と保護者の動き方です。</description>
+      <category>中学受験</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[中学受験の入試は、埼玉・千葉の学校を中心に1月から始まり、東京・神奈川の学校は2月1日から始まる日程が中心です。出願が終わった直前期は、新しいことを増やす時期ではなく、過去問の解き直しと当日の動きを固定する時期です。この記事では、1月入試の位置づけ、過去問の使い方、科目別の直前作業、睡眠と体調、保護者の動き方を整理します。出願の手続きは中学受験2027・12月の出願チェックリストにまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>東北大理系数学データ｜2019〜2026年48問の分野別一覧｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/tohoku-rikei-math/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/tohoku-rikei-math/</guid>
+      <description>2019〜2026年の東北大学・理系数学48問を、年度・大問番号・出題分野で整理したデータです。複数出典で照合できた範囲のみを集計し、主分野は微積分11問（22.9%）、確率・場合の数8問、図形と方程式7問の順です。</description>
+      <category>数学</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2019〜2026年の東北大学・理系数学48問（各年6問）を、年度・大問番号・出題分野で整理しました。集計は、複数の出典で分野分類を照合できた範囲に限っています。主分野として数えると、多い順に微積分の11問（22.9%）、確率・場合の数の8問（16.7%）、図形と方程式の7問（14.6%）です。整数は主分野としては1問だけですが、関係分野として含まれる問題は6問あり、他の分野と組み合わさって出る形が中心です。]]></content:encoded>
+    </item>
+    <item>
+      <title>阪大理系数学データ｜2019〜2026年40問の分野別一覧｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/osaka-rikei-math/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/osaka-rikei-math/</guid>
+      <description>2019〜2026年の大阪大学・理系数学40問を、年度・大問番号・出題分野で整理したデータです。複数出典で照合できた範囲のみを集計し、主分野は微積分12問（30.0%）、ベクトル7問、確率・場合の数5問の順です。</description>
+      <category>数学</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2019〜2026年の大阪大学・理系数学40問（各年5問）を、年度・大問番号・出題分野で整理しました。集計は、複数の出典で分野分類を照合できた範囲に限っています。主分野として数えると、多い順に微積分の12問（30.0%）、ベクトルの7問（17.5%）、確率・場合の数の5問（12.5%）です。第5問は確率・場合の数が8年中4年で主分野になっています。]]></content:encoded>
+    </item>
+    <item>
+      <title>京大理系数学データ｜1998〜2026年174問の分野別一覧｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/kyoto-rikei-math/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/kyoto-rikei-math/</guid>
+      <description>1998〜2026年の京都大学・理系数学174問を、年度・大問番号・出題分野で整理したデータです。主分野は微積分31問（17.8%）、確率・場合の数23問、ベクトル19問の順で、全問を複数の出典で照合しています。</description>
+      <category>数学</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[1998〜2026年の京大理系数学174問（各年6問）を、年度・大問番号・出題分野で整理しました。主分野として数えると、多い順に微積分の31問（17.8%）、確率・場合の数の23問（13.2%）、ベクトルの19問（10.9%）です。第6問は確率・場合の数が29年中11年で主分野になっており、大問番号による偏りがはっきり出ています。全問について、複数の出典で大問ごとの分野分類を照合できました。]]></content:encoded>
+    </item>
+    <item>
+      <title>一橋大学数学データ｜2019〜2026年40問の分野別一覧｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/hitotsubashi-math/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/hitotsubashi-math/</guid>
+      <description>2019〜2026年の一橋大学の数学40問を、年度・大問番号・出題分野で整理したデータです。複数出典で照合できた範囲のみを集計し、第1問は8年中7年が整数、第5問は8年連続で確率・場合の数でした。</description>
+      <category>数学</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2019〜2026年の一橋大学の数学40問（各年5問）を、年度・大問番号・出題分野で整理しました。集計は、複数の出典で分野分類を照合できた範囲に限っています。主分野として数えると、微積分と確率・場合の数が各8問（20.0%）、整数が7問（17.5%）です。大問番号による偏りがはっきりしており、第1問は8年中7年が整数、第5問は8年すべてが確率・場合の数でした。]]></content:encoded>
+    </item>
+    <item>
+      <title>東北大学の共通テストボーダーは何割か｜学部別の得点率と出願判断｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/tohoku-border/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/tohoku-border/</guid>
+      <description>東北大学の共通テストボーダー得点率を学部別に整理します。河合塾の2027年度入試予想では前期65〜85%。ボーダーの意味、自己採点後の出願判断、二次との配点バランスの考え方をまとめます。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[東北大学の共通テストボーダーは、河合塾の2027年度入試予想で前期65〜85%（学部・学科別、医学部保健学科を含みます）です。多くの学部が76〜80%に集まる一方、後期日程は前期より高い得点率が示されています。この記事では、学部別のボーダー得点率と出願判断の進め方を整理します。東北大の対策全体は東北大学専門対策にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>東京大学の共通テストボーダーは何割か｜科類別の得点率と出願判断｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/todai-border/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/todai-border/</guid>
+      <description>東京大学の共通テストボーダー得点率を科類別に整理します。河合塾の2027年度入試予想では前期85〜90%。ボーダーの意味、合格最低点・足切りとの違い、自己採点後の出願判断と配点の考え方をまとめます。</description>
+      <category>東大受験</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[東京大学の共通テストボーダーは、河合塾の2027年度入試予想で前期85〜90%（科類別）です。ただし東大は、共通テストの得点がそのまま合否を決める大学ではありません。この記事では、科類別のボーダー得点率、ボーダーと合格最低点・足切りの違い、自己採点後の出願判断の進め方を整理します。東大の対策全体は東京大学専門対策にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>私立大学一般入試の直前1か月｜2月入試に向けた対策計画｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/</guid>
+      <description>私立大学の一般入試が集中する1月下旬〜2月に向けた、直前1か月の対策計画を整理します。併願の日程管理、過去問の回し方、科目別の直前作業と、共通テスト後の切り替え方です。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[私立大学の一般入試は、多くの大学で1月下旬から2月にかけて実施されます。共通テスト（2027年1月16日・17日）が終わると、間を置かずに私立の入試期間に入ります。この1か月は、勉強の内容そのものより、「どの大学の・どの方式の・どの年度の過去問を、いつ解くか」という計画の組み方で出来が変わります。この記事では、直前1か月の計画を、日程管理、過去問の回し方、科目別の作業、体調管理の順に整理します。大学群ごとの方式の違いは、早慶受験対策の全体像やMARCH受験対策にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>名古屋大学の共通テストボーダーは何割か｜学部別の得点率と出願判断｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/nagoya-border/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/nagoya-border/</guid>
+      <description>名古屋大学の共通テストボーダー得点率を学部別に整理します。河合塾の2027年度入試予想では前期65〜86%。ボーダーの意味、自己採点後の出願判断、二次との配点バランスの考え方をまとめます。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[名古屋大学の共通テストボーダーは、河合塾の2027年度入試予想で前期65〜86%（学部・学科別、医学部保健学科を含みます）です。医学部を除く学部は75〜80%に集まります。この記事では、学部別のボーダー得点率と出願判断の進め方を整理します。名大の対策全体は名古屋大学専門対策にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>九州大学の共通テストボーダーは何割か｜学部別の得点率と出願判断｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyushu-border/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyushu-border/</guid>
+      <description>九州大学の共通テストボーダー得点率を学部別に整理します。河合塾の2027年度入試予想では前期66〜85%。ボーダーの意味、自己採点後の出願判断、二次との配点バランスの考え方をまとめます。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[九州大学の共通テストボーダーは、河合塾の2027年度入試予想で前期66〜85%（学部・学科別、医学部保健学科を含みます）です。多くの学部は72〜80%に集まります。この記事では、学部別のボーダー得点率と出願判断の進め方を整理します。九大の対策全体は九州大学専門対策にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト当日のトラブル対処法｜遅刻・忘れ物・交通遅延｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-tojitsu-trouble/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-tojitsu-trouble/</guid>
+      <description>共通テスト当日に遅刻・交通遅延・受験票の忘れ物・体調の急変が起きたときの決まりと動き方を、大学入試センター「受験上の注意」の確認済み事項（遅刻は開始後20分以内まで等）に基づいて整理します。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2027年度（令和9年度）の大学入学共通テスト本試験は、2027年1月16日（土）・17日（日）です。当日のトラブルで最も避けたいのは、起きたこと自体よりも、「もうだめだ」と思い込んで動けなくなることです。遅刻や忘れ物には、大学入試センターの「受験上の注意」で決まりが定められています。この記事では、確認済みの決まりに基づいて、場面ごとの動き方を整理します。当日の全体の流れは共通テスト前日・当日の過ごし方にまとめているので、ここではトラブルが起きた場合に絞ります。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト直前に体調を崩したら｜追試験の仕組みと無理をしない判断｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-taicho-furyo/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-taicho-furyo/</guid>
+      <description>共通テスト本番（2027年1月16日・17日）直前に体調を崩したときの判断の進め方と、追試験・再試験（1月23日・24日）の仕組み、回復までの勉強の切り替え方を整理します。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2027年度（令和9年度）の大学入学共通テスト本試験は、2027年1月16日（土）・17日（日）です。直前の時期に熱や体調不良が出ると、「無理をしてでも受けるべきか」で迷い、焦って勉強を詰め込みがちです。この記事では、判断を分ける順番と、追試験・再試験（1月23日・24日）の仕組み、回復までの勉強の切り替え方を整理します。体調の判断そのものは医療機関に相談してください。この記事は、その相談と並行して「受験の進め方」を決めるための材料です。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テストのマークミスを防ぐ｜塗り方・確認のタイミング・ずれたときの対処｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-mark-sheet/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-mark-sheet/</guid>
+      <description>共通テストのマークシートで起きる「ずらし」「塗り残し」「二重マーク」を防ぐために、塗る順番の決め方、大問ごとの番号照合、終了前の確認の進め方と、ずれていることに気づいたときの直し方を整理します。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2027年度（令和9年度）の大学入学共通テスト本試験は、2027年1月16日（土）・17日（日）です。共通テストはマークシート方式のため、解く力とは別のところで点が動きます。問題は解けているのに、塗る位置が1つずれただけで、その先が連鎖して崩れることがあります。この記事では、マークミスの種類ごとに原因を分け、塗る順番の決め方、確認のタイミング、ずれていることに気づいたときの直し方を整理します。対策の中心は「本番で気をつける」ではなく、「手順を先に固定して、演習で再現しておく」ことです。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト当日の休み時間の使い方｜科目の間の切り替え方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-kyukei-jikan/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-kyukei-jikan/</guid>
+      <description>共通テスト当日、科目と科目の間の休み時間をどう使うか。前の科目の答え合わせをしない理由、次の科目への切り替え方、休み時間にやること・やらないことの線引きと、体調側の使い方を整理します。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2027年度（令和9年度）の大学入学共通テスト本試験は、2027年1月16日（土）・17日（日）の2日間です。1日に複数の科目を受けるため、科目と科目の間には休み時間があります。この休み時間は短く、使い方を当日に考え始めても決まりません。この記事では、休み時間の役割を「回復」と「切り替え」の2つに分け、やることとやらないことの線引きを先に決めておく進め方を整理します。当日の全体の流れは、共通テスト前日・当日の過ごし方にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト2日目への切り替え方｜1日目の夜と当日の進め方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-day2-kirikae/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-day2-kirikae/</guid>
+      <description>共通テスト1日目が終わった後の夜の過ごし方と、2日目（理科・数学・情報I）への頭の切り替え方を整理します。自己採点は最小限にし、睡眠と2日目の進め方の確認に絞る進め方です。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2027年度（令和9年度）の大学入学共通テスト本試験は、2027年1月16日（土）・17日（日）の2日間です。1日目は地理歴史・公民、国語、英語で、2日目は理科、数学Ⅰ・数学A、数学Ⅱ・数学B・数学C、情報Iと、科目の性格が大きく入れ替わります。この切り替えは当日の気分任せではうまくいかないため、1日目の夜にやることを先に決めておく必要があります。この記事では、1日目終了直後から2日目の開始までの動きを、時間の順に整理します。科目間の休み時間の使い方は共通テスト当日の休み時間の使い方にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト直前に新しい参考書を買わない理由｜手持ち教材の回し方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-chokuzen-kyozai/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-chokuzen-kyozai/</guid>
+      <description>共通テスト直前期に新しい参考書・問題集に手を出すと、なぜ解き直しの時間が奪われるのか。例外になる場合の線引きと、手持ちの教材・模試・過去問を残り期間でどう回すかを整理します。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2027年度（令和9年度）の大学入学共通テスト本試験は、2027年1月16日（土）・17日（日）です。本番が近づくと、「この問題集もやっておいた方がよいのでは」という気持ちが強くなります。しかし直前期に不足しているのは教材ではなく、解いた問題を解き直し、手順を固定するための時間です。この記事では、新しい教材が直前期に奪うものを整理し、例外になる場合の線引きと、手持ち教材の回し方をまとめます。参考書の選び方そのものは、大学受験の参考書の選び方と問題集の進め方にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>京都大学の共通テストボーダーは何割か｜学部別の得点率と出願判断｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyodai-border/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyodai-border/</guid>
+      <description>京都大学の共通テストボーダー得点率を学部別に整理します。河合塾の2027年度入試予想では前期77〜90%。ボーダーの意味、自己採点後の出願判断、二次との配点バランスの考え方をまとめます。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[京都大学の共通テストボーダーは、河合塾の2027年度入試予想で前期77〜90%（学部・学科別）です。京大は学部ごとの開きが大きく、二次試験の比重が大きい大学でもあります。この記事では、学部別のボーダー得点率と、出願判断の進め方を整理します。京大の対策全体は京都大学専門対策にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト情報Iの直前対策｜4分野の確認の進め方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/joho-1-chokuzen/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/joho-1-chokuzen/</guid>
+      <description>共通テスト「情報I」の直前期にやることを、4分野（情報社会と問題解決、コミュニケーションと情報デザイン、コンピュータとプログラミング、情報通信ネットワークとデータの活用）ごとに、弱点の洗い出し方と確認の進め方で整理します。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2027年度（令和9年度）の大学入学共通テスト本試験は、2027年1月16日（土）・17日（日）です。「情報I」は新しい科目で、過去問の蓄積が少ない分、直前期に「何をすればよいか」が見えにくい科目です。この記事では、情報Iの直前期の作業を「新しい範囲を広げる」から「4分野ごとに弱点を確認する」へ切り替える進め方を整理します。通年の勉強法は共通テスト情報Iの対策にまとめているので、ここでは直前期の確認作業に絞ります。]]></content:encoded>
+    </item>
+    <item>
+      <title>北海道大学の共通テストボーダーは何割か｜区分別の得点率と出願判断｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/hokudai-border/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/hokudai-border/</guid>
+      <description>北海道大学の共通テストボーダー得点率を募集区分別に整理します。河合塾の2027年度入試予想では前期63〜86%。総合入試の見方、自己採点後の出願判断、配点（共通テスト315点・二次450点）の考え方をまとめます。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[北海道大学の共通テストボーダーは、河合塾の2027年度入試予想で前期63〜86%（医学部保健学科を含みます）です。北大は理・工・農・薬などが前期は「総合入試」で募集されるため、ボーダーの読み方が他の旧帝大と少し違います。この記事では、区分別のボーダー得点率と出願判断の進め方を整理します。北大の対策全体は北海道大学専門対策にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>大阪大学の共通テストボーダーは何割か｜学部別の得点率と出願判断｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/handai-border/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/handai-border/</guid>
+      <description>大阪大学の共通テストボーダー得点率を学部別に整理します。河合塾の2027年度入試予想では前期70〜87%。ボーダーの意味、自己採点後の出願判断、二次との配点バランスの考え方をまとめます。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[大阪大学の共通テストボーダーは、河合塾の2027年度入試予想で前期70〜87%（学部・学科別）です。外国語学部の語科ごとの開きが大きいなど、学部内の差が目立つ大学です。この記事では、学部別のボーダー得点率と出願判断の進め方を整理します。阪大の対策全体は大阪大学専門対策にまとめています。]]></content:encoded>
+    </item>
+    <item>
+      <title>早慶受験対策の全体像｜早稲田と慶應でまったく違う入試方式と科目別対策｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/sokei-exam-guide/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/sokei-exam-guide/</guid>
+      <description>早稲田大学と慶應義塾大学の一般選抜は、共通テストの使い方も科目構成も大きく異なります。両校の方式の違い、科目別の対策の考え方、過去問演習と併願設計の進め方を、2027年度の公式要項にもとづいて整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日]]></content:encoded>
+    </item>
+    <item>
+      <title>成成明学の受験対策｜成蹊・成城・明治学院の方式の違いと対策｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/</guid>
+      <description>成蹊・成城・明治学院の一般選抜を比較。2教科型・3教科型・共通テスト利用の違い、英語と国語の対策、MARCHや日東駒専との併願設計まで解説します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日]]></content:encoded>
+    </item>
+    <item>
+      <title>日東駒専の受験対策｜4大学の方式の違いと科目別の進め方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/</guid>
+      <description>日東駒専（日本・東洋・駒澤・専修）の一般選抜は、大学ごと・学部ごとに方式が大きく異なります。4大学の方式の違い、科目別の基礎固め、MARCH・成成明学との併願設計、過去問演習の進め方を整理しました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日]]></content:encoded>
+    </item>
+    <item>
+      <title>旧帝大・一橋の理系数学｜29年・640問の出題分野データ｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/nijishiken-math-data-kyuteidai/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/nijishiken-math-data-kyuteidai/</guid>
+      <description>京大・阪大・東北大・一橋の数学、1998〜2026年の全640問を大問ごとに集計。微積分が4大学すべてで最多など、出題分野の偏りと対策の優先順位をデータで示します。</description>
+      <category>数学</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[二次試験の数学対策で「どの分野から手をつけるか」は、よく感覚で語られます。そこで黒田塾では、京都大学・大阪大学・東北大学の理系数学と一橋大学の数学について、1998年から2026年までの29年分・全640問を大問ごとに集計し、「どの分野が、どれだけ出ているか」を数えました。問題文は扱わず、「どの大問がどの分野から出題されたか」という記録だけの集計です。この記事では、その結果と、結果から言える対策の優先順位を整理します。]]></content:encoded>
+    </item>
+    <item>
+      <title>MARCH受験対策｜5大学の方式の違いと併願設計｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/march-exam-guide/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/march-exam-guide/</guid>
+      <description>MARCH5大学の一般選抜は方式も英語の扱いも大学ごとに大きく異なります。全学部日程・個別日程・共通テスト利用の違い、英語外部検定の使い方、早慶・日東駒専との併願設計まで、2027年度入試の確認済み情報をもとに整理します。（119字）</description>
+      <category>学習ガイド</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト英語リーディングの時間配分と解く順番｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-english-reading-order/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-english-reading-order/</guid>
+      <description>共通テスト英語リーディングは80分・100点で、後半4大問に61点が寄っています。2026年度の大問別配点から、解く順番と時間配分、得点帯別の戦略を整理します。</description>
+      <category>共通テスト</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[英語リーディングは80分・100点です。2025年度・2026年度と8大問構成が続き、配点の置き方にははっきりした偏りがあります。前半4大問で39点、後半4大問で61点。この偏りを知らずに「前から順番に、同じペースで」解くと、配点の大きい後半にたどり着く前に時間が終わります。この記事では、2026年度本試験の大問構成と配点（大学入試センターの正解表に基づく値）をもとに、解く順番と時間配分の決め方、得点帯別の戦略を整理します。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト2027まで残り1か月｜科目別の直前対策と優先順位｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-2027-last-month-subjects/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-2027-last-month-subjects/</guid>
+      <description>2027年1月16日・17日の共通テストまで残り1か月。確定している日程・時間割と2026年度の平均点から、科目別の優先順位と残り4週間の組み立て方を整理します。</description>
+      <category>共通テスト</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[2027年度（令和9年度）の大学入学共通テスト本試験は、2027年1月16日（土）・17日（日）です。今日（12月中旬）から数えると、残りは約1か月。この時期に効くのは、新しい範囲を増やすことではなく、科目ごとに「取る点」と「捨てる作業」を決め切ることです。この記事では、確定している日程・時間割と、2026年度の結果（大学入試センター公表の平均点）をもとに、科目別の優先順位の付け方を整理します。]]></content:encoded>
+    </item>
+    <item>
+      <title>関関同立の受験対策｜4大学の入試方式の違いと学習計画の立て方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kankandoritsu-exam-guide/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kankandoritsu-exam-guide/</guid>
+      <description>関関同立（関西大学・関西学院大学・同志社大学・立命館大学）の一般選抜は、方式と配点が大学ごとに大きく異なります。4大学の違い、科目別対策、月別の学習計画、関東から受験する場合の注意点を総論として整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日]]></content:encoded>
+    </item>
+    <item>
+      <title>医学部受験対策の総整理｜国公立と私立の違いと科目別の進め方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/igakubu-exam-guide/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/igakubu-exam-guide/</guid>
+      <description>医学部受験の全体像を解説。国公立と私立の入試の違い、数学・英語・理科2科目の対策、共通テストの進め方、面接・小論文への備え、学習計画と模試の使い方まで、学習対策の総論として整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日]]></content:encoded>
+    </item>
+    <item>
+      <title>地方国立大学の受験対策｜共通テストと二次の配点から逆算する学習設計｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/chihou-kokuritsu-exam-guide/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/chihou-kokuritsu-exam-guide/</guid>
+      <description>地方国立大学の一般選抜は、学部によって共通テストと二次試験の配点バランスが大きく異なります。配点の読み方、5教科を落とさない学習設計、記述対策、併願の組み方まで、志望校選びの前に知っておきたい考え方を整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日]]></content:encoded>
+    </item>
+    <item>
+      <title>取材・寄稿・引用のご案内｜プロフィールと公開データ｜黒田塾</title>
+      <link>https://kurodaschool.jp/press/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/press/</guid>
+      <description>黒田塾代表・黒田清友への取材・寄稿・出演のご依頼と、公開データや教材の引用・リンクについての案内です。掲載用のプロフィールと写真、引用の表記とHTML、連絡先をまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[記者・編集者・番組制作の方、学校や団体で資料を作る方、ブログで受験情報を書く方に向けたページです。掲載用のプロフィール、写真、引用の表記、連絡先を一か所にまとめました。]]></content:encoded>
+    </item>
+    <item>
+      <title>東大理系数学データ｜1998〜2026年174問の分野別一覧｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/todai-rikei-math/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/todai-rikei-math/</guid>
+      <description>1998〜2026年の東大理系数学174問を、年度・大問番号・出題分野で整理したデータです。分野別の出題頻度、大問番号ごとの傾向、同じ期間の文系数学との比較、確認した出典を掲載します。</description>
+      <category>東大受験</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[1998〜2026年の東大理系数学174問（各年6問）を、年度・大問番号・出題分野で整理しました。主分野として数えると、多い順に微積分の35問（20.1%）、整数の25問（14.4%）、図形と方程式の22問（12.6%）です。立体の体積は18問で、29年のうち18年に出ています。微積分・立体の体積・極限を合わせた解析の問題は57問（32.8%）です。]]></content:encoded>
+    </item>
     <item>
       <title>大人の数学学び直し｜つまずいた単元から戻る進め方｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/otona-sugaku-manabinaoshi/</link>
@@ -40,25 +346,25 @@
       <title>黒田塾の進め方｜無料相談・体験授業から毎週の授業まで｜黒田塾</title>
       <link>https://kurodaschool.jp/nagare/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/nagare/</guid>
-      <description>黒田塾に相談してから授業が始まり、毎週計画を見直すまでの流れを6段階で説明します。無料相談30分、体験授業60分3,000円、月額プラン、90分授業と30分面談の中身、担当者と実績をまとめました。</description>
+      <description>黒田塾に相談してから授業が始まり、毎週計画を見直すまでの流れを6段階で説明します。無料相談45分、体験授業60分3,000円、月額プラン、90分授業と30分面談の中身、担当者と実績をまとめました。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[塾を比べるとき、料金や合格実績は見えても、入ってから毎週何が起きるかは見えにくいものです。このページでは、黒田塾に相談してから授業が続いていくまでを、段階ごとに具体的に書きます。]]></content:encoded>
     </item>
     <item>
-      <title>発達障害・グレーゾーンの子の学習支援｜オンライン個別指導｜黒田塾</title>
+      <title>発達障害の学習支援なら黒田塾｜東大卒の塾長が教えるオンライン個別指導</title>
       <link>https://kurodaschool.jp/hattatsu/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/hattatsu/</guid>
-      <description>発達障害やグレーゾーンと言われた子の勉強を、東大卒の代表がオンライン1対1で担当します。1問を小さく分ける、指示を文章で残すなど、その子の学び方に合わせた進め方と、相談で決めること、料金を整理します。</description>
-      <category>学習ガイド</category>
+      <description>発達障害やグレーゾーンと言われた子の勉強を、東大教育学部卒の代表がオンライン1対1で担当します。1問を小さく分ける、指示を文章で残すなど、その子の学び方に合わせた進め方と、相談で決めること、料金を整理します。累計指導50名以上。</description>
+      <category>塾・指導の選び方</category>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[「集団の塾では授業についていけない」「説明を聞くだけでは頭に残らない」「宿題の量が多いと手が止まる」。こうした悩みは、本人の努力不足ではなく、学び方と教え方が合っていないことから起きている場合があります。]]></content:encoded>
     </item>
     <item>
-      <title>不登校の子のオンライン個別指導｜小中高・テキストだけでも｜黒田塾</title>
+      <title>不登校の学習支援に強い黒田塾｜東大卒が教えるオンライン個別指導</title>
       <link>https://kurodaschool.jp/futoko/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/futoko/</guid>
-      <description>不登校の小学生・中学生・高校生の勉強を、東大卒の代表がオンライン1対1で担当します。通話が難しい時期はテキストだけで進められます。再開の順番、出席扱いの確認先、進学までの道筋、料金を整理します。</description>
+      <description>不登校の小学生・中学生・高校生の勉強を、東大教育学部卒の代表がオンライン1対1で担当します。通話が難しい時期はテキストだけで進められます。再開の順番、出席扱いの確認先、進学までの道筋、料金を整理します。累計指導50名以上。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[不登校の相談で多いのは「勉強が遅れていくのが心配」「塾に通える状態ではない」という声です。家から出られない時期でも、勉強は家で再開できます。]]></content:encoded>
@@ -100,7 +406,7 @@
       <content:encoded><![CDATA[「旧帝大」は、戦前に設置された帝国大学を前身とする国立大学の呼び方で、現在の日本にある7大学を指して「旧七帝大」とも呼ばれます。どの大学も一般選抜の中心は共通テストと大学独自の二次試験（個別学力検査）で、二次は記述式が中心です。この記事では、7大学の一覧、入試の共通点と違い、目指すときの準備の順番を整理します。]]></content:encoded>
     </item>
     <item>
-      <title>共通テスト対策に塾は必要か｜独学の条件と判断基準｜黒田塾</title>
+      <title>共通テスト対策に塾は必要か｜独学の条件を東大卒が判定</title>
       <link>https://kurodaschool.jp/study-guides/kyotsu-juku-hitsuyo/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-juku-hitsuyo/</guid>
       <description>共通テスト対策に塾が必要かどうかを、独学で進められる3つの条件から判断します。条件を満たす場合の進め方、塾を使うと変わる点、科目を絞る使い方、始める時期の目安まで整理しました。</description>
@@ -181,10 +487,10 @@
       <content:encoded><![CDATA[書き下し文は、返り点と送り仮名のついた漢文（訓読文）を、日本語の語順の漢字かな交じり文に書き直したものです。書き方には決まったルールがあり、読む順番、ひらがなに直す字、読まない字、二度読む字の4点を押さえれば、初めて見る文でも書き下せます。この記事では、そのルールを順に整理し、例文で確かめます。]]></content:encoded>
     </item>
     <item>
-      <title>横国大の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>横浜国立大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/</guid>
-      <description>横浜国立大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>横浜国立大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[横浜国立大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理工学部など理系学部では分担を前提に案内します。]]></content:encoded>
@@ -193,88 +499,88 @@
       <title>早稲田の推薦・総合型対策塾｜学部ごとの方式確認から｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/waseda-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/waseda-suisen/</guid>
-      <description>早稲田大学の学校推薦型選抜（指定校推薦）と総合型選抜は、学部ごとに実施の有無と選考方法が大きく異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>早稲田大学の学校推薦型選抜（指定校推薦）と総合型選抜は、学部ごとに実施の有無と選考方法が大きく異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[早稲田大学の推薦・総合型選抜は、大学全体で一つの方式があるわけではなく、学部ごとに実施の有無、区分の名称、出願条件、選考方法が異なります。学校推薦型選抜（指定校推薦）を中心とする学部もあれば、総合型選抜を独自の方式で実施する学部もあります。最初に志望学部の方式を確定させないと、書類・小論文・学力試験の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>筑波大の推薦・総合型対策塾｜学群・学類の確認から｜黒田塾</title>
+      <title>筑波大学の推薦・総合型対策塾｜学群・学類の確認から｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/tsukuba-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/tsukuba-suisen/</guid>
-      <description>筑波大学の学校推薦型選抜と総合型選抜は、学群・学類ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>筑波大学の学校推薦型選抜と総合型選抜は、学群・学類ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[筑波大学は学群・学類という編成をとり、推薦・総合型選抜の実施状況も学類ごとに異なります。大学名だけの情報で準備を進めると、志望学類の方式とずれることがあります。最初に志望学類の区分と選考方法を確定させることが前提です。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理系学類では分担を前提に案内します。]]></content:encoded>
     </item>
     <item>
-      <title>津田塾の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>津田塾大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/tsuda-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/tsuda-suisen/</guid>
-      <description>津田塾大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>津田塾大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[津田塾大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>東洋の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>東洋の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/toyo-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/toyo-suisen/</guid>
-      <description>東洋大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>東洋大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[東洋大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>都立大の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>東京都立大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/</guid>
-      <description>東京都立大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>東京都立大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[東京都立大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理系学部では分担を前提に案内します。]]></content:encoded>
     </item>
     <item>
-      <title>東京理科の推薦・総合型対策塾｜学部の方式確認から｜黒田塾</title>
+      <title>東京理科大学の推薦・総合型対策塾｜学部の方式確認から｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/tokyo-rika-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/tokyo-rika-suisen/</guid>
-      <description>東京理科大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>東京理科大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[東京理科大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理系学部では英語・数学と書類・面接の分担を前提に案内します。]]></content:encoded>
     </item>
     <item>
-      <title>東京女子の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>東京女子大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/tokyo-joshi-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/tokyo-joshi-suisen/</guid>
-      <description>東京女子大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>東京女子大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[東京女子大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>東京学芸の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>東京学芸大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/</guid>
-      <description>東京学芸大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>東京学芸大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[東京学芸大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>東京外大の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>東京外国語大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/</guid>
-      <description>東京外国語大学の学校推薦型選抜と総合型選抜は、実施の有無と選考方法を要項で確認する必要があります。出願条件の確認手順、書類・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>東京外国語大学の学校推薦型選抜と総合型選抜は、実施の有無と選考方法を要項で確認する必要があります。出願条件の確認手順、書類・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[東京外国語大学の推薦・総合型選抜は、言語文化学部・国際社会学部・国際日本学部で学びの内容が異なり、選考でも専攻言語や地域への関心の具体性が土台になります。最初に志望学部の区分と選考方法を確定させることが前提です。黒田塾はオンライン専業の個別指導で、方式の確認から書類の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>東北大の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>東北大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/tohoku-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/tohoku-suisen/</guid>
-      <description>東北大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>東北大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[東北大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理系学部では英語・数学と書類・面接の分担を前提に案内します。]]></content:encoded>
@@ -283,61 +589,61 @@
       <title>上智の推薦・総合型対策塾｜公募制推薦の条件確認から｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/sophia-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/sophia-suisen/</guid>
-      <description>上智大学の学校推薦型選抜は公募制推薦入試が中心で、出願条件に評定と外国語検定試験の基準が学科ごとに定められます。条件の確認手順、学科試問・面接の準備、評定と検定の見方を整理した個別指導の案内です。</description>
+      <description>上智大学の学校推薦型選抜は公募制推薦入試が中心で、出願条件に評定と外国語検定試験の基準が学科ごとに定められます。条件の確認手順、学科試問・面接の準備、評定と検定の見方を整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[上智大学の学校推薦型選抜は、公募制推薦入試が中心です。高校からの推薦を受けて出願し、書類と学科ごとの試問・面接などで選考されます。出願条件には、全体の学習成績の状況（評定）と外国語検定試験の基準が学科ごとに定められるため、条件を満たすかどうかの確認が対策の第一歩になります。黒田塾はオンライン専業の個別指導で、条件確認から書類と試問の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>専修の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>専修の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/senshu-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/senshu-suisen/</guid>
-      <description>専修大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>専修大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[専修大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>成蹊の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>成蹊の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/seikei-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/seikei-suisen/</guid>
-      <description>成蹊大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>成蹊大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[成蹊大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>成城の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>成城の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/seijo-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/seijo-suisen/</guid>
-      <description>成城大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>成城大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[成城大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>産近甲龍に強い黒田塾｜産近甲龍受験の個別指導</title>
+      <title>産近甲龍に強い塾・黒田塾｜産近甲龍受験の個別指導</title>
       <link>https://kurodaschool.jp/specialty/sankinkoryu/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/sankinkoryu/</guid>
-      <description>産近甲龍対策なら黒田塾。京都産業大学・近畿大学・甲南大学・龍谷大学を目指す受験生向けのオンライン個別指導です。大学ごとの方式選び、標準問題の精度、関関同立との併願設計までを、東大教育学部卒の代表が担当します。</description>
+      <description>産近甲龍対策なら黒田塾。京都産業大学・近畿大学・甲南大学・龍谷大学を目指す受験生向けのオンライン個別指導です。大学ごとの方式選び、標準問題の精度、関関同立との併願設計までを、東大教育学部卒の代表が担当します。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[産近甲龍は、京都産業大学・近畿大学・甲南大学・龍谷大学の4校をまとめた呼び方で、関西の私立大学では関関同立に続く層として併願されることの多い大学群です。4校とも一般選抜の方式が複数あり、どの方式で何回受けるかで準備の重心が変わります。黒田塾は教室を持たないオンライン専業の個別指導で、東京大学教育学部卒の代表・黒田清友が授業・学習計画・答案添削を全回担当します。関西以外に住んでいても同じ条件で受講できます。]]></content:encoded>
     </item>
     <item>
-      <title>埼玉大の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>埼玉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/saitama-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/saitama-suisen/</guid>
-      <description>埼玉大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>埼玉大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[埼玉大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理学部・工学部では分担を前提に案内します。]]></content:encoded>
     </item>
     <item>
-      <title>龍谷の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>龍谷の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/ryukoku-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/ryukoku-suisen/</guid>
-      <description>龍谷大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>龍谷大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[龍谷大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
@@ -346,7 +652,7 @@
       <title>立命館の推薦・総合型対策塾｜AO選抜など方式の確認から｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/ritsumeikan-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/ritsumeikan-suisen/</guid>
-      <description>立命館大学の推薦・総合型選抜は、AO選抜入試をはじめ学部ごとに方式の名称と選考が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を整理した個別指導の案内です。</description>
+      <description>立命館大学の推薦・総合型選抜は、AO選抜入試をはじめ学部ごとに方式の名称と選考が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[立命館大学の推薦・総合型選抜は、AO選抜入試を中心に、学部ごとに方式の名称と選考方法が異なります。書類と面接を軸にする方式、課題やプレゼンテーションを含む方式など、学部が変われば準備の中身も変わります。加えて、スポーツや文化活動の実績を評価する選抜や指定校推薦もあります。黒田塾はオンライン専業の個別指導で、方式確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
@@ -355,34 +661,34 @@
       <title>立教の推薦・総合型対策塾｜自由選抜入試の確認から｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/rikkyo-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/rikkyo-suisen/</guid>
-      <description>立教大学の総合型選抜は自由選抜入試が中心で、学部ごとに書類と選考の進め方が異なります。出願条件の確認手順、書類・面接の準備、資格や活動の見方を、志望学部の要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>立教大学の総合型選抜は自由選抜入試が中心で、学部ごとに書類と選考の進め方が異なります。出願条件の確認手順、書類・面接の準備、資格や活動の見方を、志望学部の要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[立教大学の総合型選抜は「自由選抜入試」が中心です。高校での活動や資格、志望学部への適性を書類と選考で評価する方式で、学部ごとに求める材料と選考の進め方が異なります。加えて、スポーツの実績を評価する選抜など、対象を絞った方式もあります。どの方式が自分に使えるかは、志望学部の要項での確認が前提です。黒田塾はオンライン専業の個別指導で、条件確認から書類の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>お茶の水女子の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>お茶の水女子大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/ochanomizu-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/ochanomizu-suisen/</guid>
-      <description>お茶の水女子大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>お茶の水女子大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[お茶の水女子大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>日本大学の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>日本大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/nihon-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/nihon-suisen/</guid>
-      <description>日本大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>日本大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[日本大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>日本女子の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>日本女子大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/nihon-joshi-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/nihon-joshi-suisen/</guid>
-      <description>日本女子大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>日本女子大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[日本女子大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
@@ -391,25 +697,25 @@
       <title>明治の推薦・総合型対策塾｜自己推薦など学部方式の確認｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/meiji-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/meiji-suisen/</guid>
-      <description>明治大学の推薦・総合型選抜は、自己推薦特別入試をはじめ学部ごとに名称と選考が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、志望学部の要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>明治大学の推薦・総合型選抜は、自己推薦特別入試をはじめ学部ごとに名称と選考が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、志望学部の要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[明治大学の推薦・総合型選抜は、学部ごとに特別入試の名称と選考方法が異なります。自己推薦特別入試を実施する学部もあれば、学校推薦型の公募制や、資格・活動を評価する方式を持つ学部もあります。学部が変われば、出願条件も書類の内容も変わります。黒田塾はオンライン専業の個別指導で、志望学部の方式確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>明治学院の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>明治学院の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/meiji-gakuin-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/meiji-gakuin-suisen/</guid>
-      <description>明治学院大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>明治学院大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[明治学院大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>京都産業の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>京都産業大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/kyoto-sangyo-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kyoto-sangyo-suisen/</guid>
-      <description>京都産業大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>京都産業大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[京都産業大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
@@ -418,52 +724,52 @@
       <title>関西学院の推薦・総合型対策塾｜総合型選抜の確認から｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/</guid>
-      <description>関西学院大学の推薦・総合型選抜は、総合型選抜やスポーツ選抜、指定校推薦など方式が複数あります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、志望学部の要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>関西学院大学の推薦・総合型選抜は、総合型選抜やスポーツ選抜、指定校推薦など方式が複数あります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、志望学部の要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[関西学院大学の推薦・総合型選抜は、総合型選抜、スポーツ能力に優れた者を対象とする選抜、指定校推薦など、複数の方式があります。学部ごとに実施の有無と求める材料が異なるため、自分の条件で使える方式を先に確定させることが対策の出発点です。黒田塾はオンライン専業の個別指導で、方式確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>甲南の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>甲南の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/konan-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/konan-suisen/</guid>
-      <description>甲南大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>甲南大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[甲南大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>駒澤の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>駒澤の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/komazawa-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/komazawa-suisen/</guid>
-      <description>駒澤大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>駒澤大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[駒澤大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>神戸の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>神戸大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/kobe-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kobe-suisen/</guid>
-      <description>神戸大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>神戸大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[神戸大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理系学部では英語・数学と書類・面接の分担を前提に案内します。]]></content:encoded>
     </item>
     <item>
-      <title>金岡千広に強い黒田塾｜4大学の個別指導・対策</title>
+      <title>金岡千広に強い塾・黒田塾｜4大学の個別指導・対策</title>
       <link>https://kurodaschool.jp/specialty/kinoka-senko/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kinoka-senko/</guid>
-      <description>金岡千広の対策なら黒田塾。金沢・岡山・千葉・広島大学を目指す受験生向けのオンライン個別指導で、共通テストと二次の配分、文系科目の記述添削、併願設計までを東大教育学部卒の代表が担当します。</description>
+      <description>金岡千広の対策なら黒田塾。金沢・岡山・千葉・広島大学を目指す受験生向けのオンライン個別指導で、共通テストと二次の配分、文系科目の記述添削、併願設計までを東大教育学部卒の代表が担当します。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[金岡千広は、金沢大学・岡山大学・千葉大学・広島大学の4校をまとめた呼び方で、旧帝大に続く規模の地方国立大学として並べて語られることの多い大学群です。4校とも共通テストと個別試験の合計で合否が決まるため、志望学部の配点を確かめて科目ごとの目標点を決めるところから計画を組みます。黒田塾は教室を持たないオンライン専業の個別指導で、東京大学教育学部卒の代表・黒田清友が授業・学習計画・答案添削を全回担当します。]]></content:encoded>
     </item>
     <item>
-      <title>近畿の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>近畿大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/kindai-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kindai-suisen/</guid>
-      <description>近畿大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>近畿大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[近畿大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理系学部では英語・数学と書類・面接の分担を前提に案内します。]]></content:encoded>
@@ -472,7 +778,7 @@
       <title>慶應の推薦・総合型対策塾｜FIT・AOの書類・面接対策｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/keio-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/keio-suisen/</guid>
-      <description>慶應義塾大学の総合型選抜は、法学部のFIT入試、総合政策・環境情報学部（SFC）のAO入試、文学部の自主応募制による推薦入試など、学部ごとに名称と選考が異なります。黒田塾は方式に合わせた書類・論述・面接対策を代表が一人で担当します。</description>
+      <description>慶應義塾大学の総合型選抜は、法学部のFIT入試、総合政策・環境情報学部（SFC）のAO入試、文学部の自主応募制による推薦入試など、学部ごとに名称と選考が異なります。黒田塾は、方式に合わせた書類・論述・面接対策を東大卒の代表が一人で担当する個別指導です。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[慶應義塾大学の推薦・総合型選抜は、学部ごとに名称も選考も大きく異なります。法学部のFIT入試、総合政策学部・環境情報学部（SFC）のAO入試、文学部の自主応募制による推薦入試など、同じ大学でも求められる準備は別物です。方式ごとに書類の比重、論述・小論文の有無、面接の形式が違うため、志望学部の方式を確定させることが対策の出発点になります。黒田塾はオンライン専業の個別指導で、方式確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
@@ -481,16 +787,16 @@
       <title>関西大学AO・推薦の対策塾｜学部別の書類・面接対策｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/kansai-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kansai-suisen/</guid>
-      <description>関西大学の推薦・総合型選抜は、AO入試やスポーツ・文化活動を評価する特別選抜など、学部ごとに方式が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を整理した個別指導の案内です。</description>
+      <description>関西大学の推薦・総合型選抜は、AO入試やスポーツ・文化活動を評価する特別選抜など、学部ごとに方式が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[関西大学の推薦・総合型選抜は、AO入試を実施する学部と、スポーツや文化活動の実績を評価する特別選抜、学校推薦型の方式など、学部ごとに顔ぶれが異なります。求められる材料も選考の進め方も方式で変わるため、志望学部の方式を確定させることが対策の出発点です。黒田塾はオンライン専業の個別指導で、関西在住でも全国どこからでも、方式確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>ICUの推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>ICUの推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/icu-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/icu-suisen/</guid>
-      <description>国際基督教大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>国際基督教大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[国際基督教大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
@@ -499,34 +805,34 @@
       <title>法政の推薦・総合型対策塾｜自己推薦など方式の確認から｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/hosei-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/hosei-suisen/</guid>
-      <description>法政大学の推薦・総合型選抜は、自己推薦入試をはじめ学部ごとに方式が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定と資格の見方を、志望学部の要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>法政大学の推薦・総合型選抜は、自己推薦入試をはじめ学部ごとに方式が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定と資格の見方を、志望学部の要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[法政大学の推薦・総合型選抜は、自己推薦入試を実施する学部が多く、学部ごとに出願条件と選考方法が異なります。グローバル系の学部では英語資格が条件や評価の対象になることもあります。学部が変われば必要な準備が変わるため、志望学部の方式確認が出発点です。黒田塾はオンライン専業の個別指導で、条件確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>北大の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>北海道大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/hokudai-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/hokudai-suisen/</guid>
-      <description>北海道大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>北海道大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[北海道大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理系学部では英語・数学と書類・面接の分担を前提に案内します。]]></content:encoded>
     </item>
     <item>
-      <title>一橋大の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>一橋大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/hitotsubashi-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/hitotsubashi-suisen/</guid>
-      <description>一橋大学の学校推薦型選抜は学部ごとに実施され、共通テストの扱いや選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>一橋大学の学校推薦型選抜は学部ごとに実施され、共通テストの扱いや選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[一橋大学の学校推薦型選抜は学部ごとに実施され、出願条件や選考方法が異なります。社会科学系の単科大学のため、志望理由書では「社会科学を学ぶ理由」を具体的に言語化できるかが中心になります。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>学習院の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>学習院の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/gakushuin-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/gakushuin-suisen/</guid>
-      <description>学習院大学の学校推薦型選抜（指定校推薦）と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>学習院大学の学校推薦型選抜（指定校推薦）と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[学習院大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。指定校推薦は校内選考が前提で、総合型選抜は学部独自の選考が中心です。最初に志望学部の方式を確定させないと、書類・小論文・学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
@@ -535,16 +841,16 @@
       <title>同志社の推薦・総合型対策塾｜自己推薦など方式の確認｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/doshisha-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/doshisha-suisen/</guid>
-      <description>同志社大学の推薦・総合型選抜は、自己推薦入試をはじめ学部ごとに方式が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、志望学部の要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>同志社大学の推薦・総合型選抜は、自己推薦入試をはじめ学部ごとに方式が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、志望学部の要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[同志社大学の推薦・総合型選抜は、自己推薦入試を実施する学部と、学校推薦型やスポーツの実績を評価する選抜を持つ学部など、学部ごとに顔ぶれが異なります。出願条件も選考方法も学部単位で定められるため、志望学部の方式を確定させることが対策の出発点です。黒田塾はオンライン専業の個別指導で、方式確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>獨協の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>獨協の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/dokkyo-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/dokkyo-suisen/</guid>
-      <description>獨協大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>獨協大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[獨協大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
@@ -553,16 +859,16 @@
       <title>中央の推薦・総合型対策塾｜学部ごとの特別入試の確認｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/chuo-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/chuo-suisen/</guid>
-      <description>中央大学の推薦・総合型選抜は、英語運用能力を評価する特別入試や自己推薦入試など、学部ごとに方式が多様です。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を整理した個別指導の案内です。</description>
+      <description>中央大学の推薦・総合型選抜は、英語運用能力を評価する特別入試や自己推薦入試など、学部ごとに方式が多様です。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[中央大学の推薦・総合型選抜は、学部ごとに特別入試の顔ぶれが大きく異なります。英語運用能力を評価する方式、自己推薦の方式、学校推薦型の方式など、学部が変われば出願条件も選考も変わります。志望学部の方式を確定させずに準備を始めると、条件に合わない対策に時間を使うことになります。黒田塾はオンライン専業の個別指導で、方式確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>千葉大の推薦・総合型に強い黒田塾｜方式確認と対策</title>
+      <title>千葉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策</title>
       <link>https://kurodaschool.jp/specialty/chiba-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/chiba-suisen/</guid>
-      <description>千葉大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無、出願条件、共通テストの要否が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。</description>
+      <description>千葉大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無、出願条件、共通テストの要否が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[千葉大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なり、学校推薦型選抜で共通テストを課す学部もあります。最初に志望学部の区分と共通テストの要否を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理系学部では英語・数学と書類・面接の分担を前提に案内します。]]></content:encoded>
@@ -571,7 +877,7 @@
       <title>青山学院の推薦・総合型対策塾｜自己推薦の条件確認から｜黒田塾</title>
       <link>https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/</guid>
-      <description>青山学院大学の推薦・総合型選抜は、自己推薦入試をはじめ学部・学科ごとに方式が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定と資格の見方を整理した個別指導の案内です。</description>
+      <description>青山学院大学の推薦・総合型選抜は、自己推薦入試をはじめ学部・学科ごとに方式が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定と資格の見方を整理した個別指導の案内です。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[青山学院大学の推薦・総合型選抜は、自己推薦入試を中心に、学部・学科ごとに実施の有無と条件が異なります。学科によっては外国語の資格や特定分野の活動が出願条件や評価の対象になります。志望学科の条件を確認しないまま準備を進めると、出願自体ができないことがあります。黒田塾はオンライン専業の個別指導で、条件確認から書類と答案の添削までを代表が一人で担当します。]]></content:encoded>
@@ -739,10 +1045,10 @@
       <content:encoded><![CDATA[「塾に通っているのに学校の授業が分からない」「受験対策の前に、学校の内容が止まっている」——この状態で探されるのが補習塾です。補習塾の目的は、受験の先取りではなく、学校の授業に付いていける状態に戻すことにあります。この記事では、進学塾・予備校・学校の補習授業との違い、補習が向いている子の特徴、定期テスト対策とのつなげ方を整理します。]]></content:encoded>
     </item>
     <item>
-      <title>東北大学の塾をオンラインで｜文系4学部の2次配分から</title>
+      <title>東北大学に強い塾・黒田塾｜東北大対策のオンライン個別指導</title>
       <link>https://kurodaschool.jp/specialty/tohoku-dai/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/tohoku-dai/</guid>
-      <description>東北大学の塾を探している方へ。文系4学部の2次配分から、答案添削・過去問の直し・計画管理のどれを頼むかを決めます。東大教育学部卒が全回担当、入塾金なし。配点と試験時間は「東北大学専門対策」で。</description>
+      <description>東北大学対策なら黒田塾。文系4学部の2次配分から、答案添削・過去問の直し・計画管理のどれを頼むかを決めます。東大教育学部卒の代表が全回担当、東大卒の代表が全回担当。入塾金なし・費用は月額のみです。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[東北大学（宮城県仙台市）を目指す受験生に向けたページです。旧帝大の一つである東北大の一般選抜は、共通テストと個別試験の両方で合計点を作る試験です。どちらに何点を置くかは学部ごとに違うため、最初に志望学部の配点を確かめ、そこから週の計画を組み立てます。黒田塾は教室を持たないオンライン専業の個別指導で、東京大学教育学部卒の代表・黒田清友が授業・学習計画・答案添削を全回担当します。住んでいる地域に関係なく受講できます。]]></content:encoded>
@@ -775,19 +1081,19 @@
       <content:encoded><![CDATA[九州・沖縄の福岡県・佐賀県・長崎県・熊本県・大分県・宮崎県・鹿児島県・沖縄県にお住まいで、大学受験の塾を探している方に向けたページです。黒田塾は教室を持たないオンライン専業の個別指導塾で、東京大学教育学部卒の代表・黒田清友が授業・学習計画・答案添削を全回一人で担当します。九州大学や各県の国立大学を目指す場合も、首都圏や関西の大学を目指す場合も、受講の条件は同じです。]]></content:encoded>
     </item>
     <item>
-      <title>九州大学の塾をオンラインで｜共通テストと2次の配分から</title>
+      <title>九州大学に強い塾・黒田塾｜九大対策のオンライン個別指導</title>
       <link>https://kurodaschool.jp/specialty/kyushu-dai/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kyushu-dai/</guid>
-      <description>九州大学の塾を探している方へ。共通テストと2次の配分から、答案添削・過去問の直し・計画管理のどれを頼むかを決めます。東大教育学部卒が全回担当、入塾金なし。配点と後期小論文は「九州大学専門対策」で。</description>
+      <description>九州大学対策なら黒田塾。共通テストと2次の配分から、答案添削・過去問の直し・計画管理のどれを頼むかを決めます。東大教育学部卒の代表が全回担当、東大卒の代表が全回担当。入塾金なし・費用は月額のみです。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[九州大学（福岡県福岡市）を目指す受験生に向けたページです。旧帝大の一つである九大の一般選抜は、共通テストと個別試験の両方で合計点を作る試験です。どちらに何点を置くかは学部ごとに違うため、最初に志望学部の配点を確かめ、そこから週の計画を組み立てます。黒田塾は教室を持たないオンライン専業の個別指導で、東京大学教育学部卒の代表・黒田清友が授業・学習計画・答案添削を全回担当します。住んでいる地域に関係なく受講できます。]]></content:encoded>
     </item>
     <item>
-      <title>京大に強い黒田塾｜京都大学受験の個別指導・対策</title>
+      <title>京都大学に強い塾・黒田塾｜京都大学受験の個別指導・対策</title>
       <link>https://kurodaschool.jp/specialty/kyodai-juku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kyodai-juku/</guid>
-      <description>京大対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、前期日程の配点と記述答案の添削を軸に計画を設計します。入塾金なし・費用は月額のみ。45分の無料相談あり。</description>
+      <description>京大対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、前期日程の配点と記述答案の添削を軸に計画を設計します。東大卒の代表が全回担当。入塾金なし・費用は月額のみ。45分の無料相談あり。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[京都大学の一般選抜は前期日程だけで実施され、合否は大学入学共通テストと、記述・論述中心の個別学力検査の合計で決まります。学部ごとに配点の比率が違うため、同じ「京大対策」でも文学部と法学部では力の置き方が変わります。]]></content:encoded>
@@ -811,10 +1117,10 @@
       <content:encoded><![CDATA[関東地方の茨城県・栃木県・群馬県・埼玉県・千葉県・東京都・神奈川県にお住まいで、大学受験の塾を探している方に向けたページです。黒田塾は教室を持たないオンライン専業の個別指導塾で、東京大学教育学部卒の代表・黒田清友が授業・学習計画・答案添削を全回一人で担当します。東大・一橋・東京科学大や早慶上智・MARCHなど都内の大学を目指す場合も、関西など県外の大学を目指す場合も、受講の条件は同じです。]]></content:encoded>
     </item>
     <item>
-      <title>関関同立の塾をオンラインで｜4大学の配点・費用・時期</title>
+      <title>関関同立に強い塾・黒田塾｜4大学対策のオンライン個別指導</title>
       <link>https://kurodaschool.jp/specialty/kankandoritsu-juku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kankandoritsu-juku/</guid>
-      <description>関関同立の塾を探している方へ。4大学の総点と英語の配点、費用、始める時期を並べ、塾に頼む範囲を1つに絞ります。東大教育学部卒が全回担当、入塾金なし。出題傾向は「関関同立の専門対策」で。</description>
+      <description>関関同立対策なら黒田塾。4大学の総点と英語の配点、費用、始める時期を並べ、塾に頼む範囲を1つに絞ります。東大教育学部卒の代表が全回担当、東大卒の代表が全回担当。入塾金なし・費用は月額のみです。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[関関同立（同志社大学・立命館大学・関西学院大学・関西大学）は、「関西の難関私大」と一括りにされますが、2027年度の一般選抜は配点も日程も英語の条件も大学ごとに違います。同じ勉強量を4大学へ均等に分けると、配点の大きい科目に時間を寄せられません。]]></content:encoded>
@@ -1225,10 +1531,10 @@
       <content:encoded><![CDATA[個別指導は、集団塾より「分からないところを聞ける」形ですが、成績が必ず上がるわけではありません。授業の外の演習と解き直しが足りないと、分かったまま点になりません。]]></content:encoded>
     </item>
     <item>
-      <title>塾に行っても成績が上がらない｜効果を測る5つの数字｜黒田塾</title>
+      <title>塾に行っても伸びない理由｜5つの数字の点検法を東大卒が解説</title>
       <link>https://kurodaschool.jp/study-guides/juku-ittemo-nobinai/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-ittemo-nobinai/</guid>
-      <description>塾に行っても成績が上がらないときは、効果を5つの数字で測ります。量・質・時期の3つに原因を分け、授業を受けているだけになっていないか、伸びない子が止まる学年の段差、塾に伝える3つを整理します。</description>
+      <description>塾に行っても成績が上がらないときは、効果を5つの数字で測ります。量・質・時期の3つに原因を分け、授業を受けているだけになっていないか、塾に伝える3つを整理します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[「塾に行っているのに成績が上がらない」という相談は、毎月あります。このとき、いきなり塾を変えるのは順番が逆です。まず、効果が出ているかを数字で確かめます。]]></content:encoded>
@@ -1540,19 +1846,19 @@
       <content:encoded><![CDATA[「週1の塾は意味ない」と言われることがあります。これは塾の回数そのものが悪いのではなく、週1の授業に対して、家での演習が伴っていない場合に起きる現象です。]]></content:encoded>
     </item>
     <item>
-      <title>塾に行っているのに成績が上がらない理由と3つの点検｜黒田塾</title>
+      <title>塾で成績が上がらない理由｜3つの点検を東大卒の塾長が解説</title>
       <link>https://kurodaschool.jp/nantonaku/seiseki/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/nantonaku/seiseki/</guid>
-      <description>塾に通っているのに成績が上がらないときは、通う時間とできるようになった量のズレを疑います。演習量・再現性・答案の返却の3点を、数字で点検する手順をまとめます。</description>
+      <description>塾に通っているのに成績が上がらないときは、通う時間とできるようになった量のズレを疑います。演習量・再現性・答案の返却の3点を数字で点検する手順を、東大卒の塾長が解説します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[塾に行っているのに成績が上がらない、という相談はとても多いです。このとき「勉強量が足りない」と結論づけると、たいてい間違えます。塾に通えば週に数時間は勉強しているので、量はゼロではありません。問題は、その時間が「できるようになる」に変換されていないことです。]]></content:encoded>
     </item>
     <item>
-      <title>なんとなく塾に通っている人へ｜状態の確かめ方｜黒田塾</title>
+      <title>なんとなく塾に通っている人へ｜続ける・変えるの判断材料</title>
       <link>https://kurodaschool.jp/nantonaku/nantonaku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/nantonaku/nantonaku/</guid>
-      <description>なんとなく塾に通っている中学生・高校生に向けて、自分の状態を8問で確かめ、親や先生に何を伝えればいいかを整理します。塾を辞める前提でなくて構いません。</description>
+      <description>なんとなく塾に通っている中学生・高校生に向けて、自分の状態を8問で確かめ、続ける・変える・辞めるの判断材料を整理します。親や先生に何を伝えればいいかもまとめました。辞める前提でなくて構いません。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[塾に通っているけれど、なぜ通っているのか説明できない。授業は受けているけれど、できるようになった実感がない。そう感じている中学生・高校生は少なくありません。]]></content:encoded>
@@ -1579,7 +1885,7 @@
       <title>塾を変えるべきタイミング｜辞める前に見る3点｜黒田塾</title>
       <link>https://kurodaschool.jp/nantonaku/kaeru/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/nantonaku/kaeru/</guid>
-      <description>塾を変えるべきタイミングを、辞める前に見る3点（担当・進度・目的）で整理します。塾以外を変える選択肢と、減らす→変える→辞めるの順番もまとめました。</description>
+      <description>塾を変えるべきタイミングを、辞める前に見る3点（担当・進度・目的）で整理します。塾以外を変える選択肢と、減らす→変える→辞めるの順番、変えた先で失敗しない確認点もまとめました。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[塾が合わないと感じたとき、最初に思いつくのは転塾です。ですが、合わない原因は塾そのものではなく、曜日・コマ数・クラス・教材にあることが少なくありません。]]></content:encoded>
@@ -1594,10 +1900,10 @@
       <content:encoded><![CDATA[子どもを塾に通わせている理由を聞かれると、うまく答えられないことがあります。周りが通っているから、成績が心配だから、家で勉強しないから。どれも間違いではありませんが、そのままでは塾の役割が決まりません。]]></content:encoded>
     </item>
     <item>
-      <title>塾の費用対効果の計算｜月謝を時間と成果で割る｜黒田塾</title>
+      <title>塾の費用対効果の計算方法｜月謝の元が取れているかの確かめ方</title>
       <link>https://kurodaschool.jp/nantonaku/hiyoutaikouka/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/nantonaku/hiyoutaikouka/</guid>
-      <description>塾の費用対効果は、時間単価・総額・添削単価の3つで計算できます。黒田塾の公開料金を例に、計算式と成果指標の置き方をまとめました。</description>
+      <description>塾の費用対効果は、時間単価・総額・添削単価の3つで計算できます。黒田塾の公開料金（月額24,000円〜・入塾金なし）を例に、計算式と成果指標の置き方をまとめました。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[塾の費用対効果を考えようとすると、月謝の高さばかりが話題になります。しかし、月謝は時間と成果で割ると比較できます。同じ月謝でも、指導時間が違えば単価は変わり、成果が動くかどうかで意味も変わります。]]></content:encoded>
@@ -1783,11 +2089,11 @@
       <content:encoded><![CDATA[「オンライン個別指導は、月いくらですか」と聞かれます。この質問には答えがありますが、そのままでは役に立ちません。同じ月額でも、月の回数と1回の長さが違えば、1回あたりの金額は変わるからです。]]></content:encoded>
     </item>
     <item>
-      <title>東大卒の塾長が教えるオンライン塾のデメリットと対策</title>
+      <title>オンライン塾のデメリットと対策｜入る前の確認7項目｜黒田塾</title>
       <link>https://kurodaschool.jp/hikaku/online-demerit/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/hikaku/online-demerit/</guid>
-      <description>オンライン塾のデメリットを、通信・集中・質問・進度・費用の5領域で整理します。「怖い」と感じる不安の正体、入る前に確かめる7項目、黒田塾が補っている点までを具体的に説明します。</description>
-      <category>東大受験</category>
+      <description>オンライン塾のデメリットを、通信・集中・質問・進度・費用の5領域で整理します。不安の正体、入る前に確かめる7項目、黒田塾が補っている点まで、東大卒の塾長が具体的に説明します。</description>
+      <category>塾・指導の選び方</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[「オンライン塾は怖い」「サボりそう」という相談を受けます。この不安はもっともで、教室に通う場合と比べて、見えるものが少ないのは事実です。ただし、見えないことの多くは、契約前に確かめられます。]]></content:encoded>
     </item>
@@ -1828,11 +2134,11 @@
       <content:encoded><![CDATA[中学生の塾選びで失敗するのは、目標を決めずに「評判がよい塾」「近い塾」から探す場合です。定期テストを上げたいのか、内申を取りたいのか、高校入試に備えたいのかで、必要な機能は違います。]]></content:encoded>
     </item>
     <item>
-      <title>東大卒の塾長が教えるコーチング塾と個別塾の選び方の違い</title>
+      <title>コーチング塾と個別指導の違い｜5軸の比較と選び方｜黒田塾</title>
       <link>https://kurodaschool.jp/hikaku/coach-vs-kobetsu/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/hikaku/coach-vs-kobetsu/</guid>
       <description>学習コーチング塾（学生コーチ中心）と、塾長が全授業を担当するオンライン個別塾を、講師の質・添削の回数・総額・自習管理・向き不向きの5軸で比べます。契約前に確認する7項目もまとめました。</description>
-      <category>東大受験</category>
+      <category>塾・指導の選び方</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[「学習コーチング」と「塾長が教える個別塾」は、どちらが上という関係ではありません。毎日の自習を誰が管理するのか、答案を誰が見るのか、教える人が途中で代わるのか。任せる範囲が違うだけで、合う・合わないは家庭ごとに変わります。]]></content:encoded>
     </item>
@@ -1900,11 +2206,11 @@
       <content:encoded><![CDATA[「浪人するか迷っています」という相談は、2月の不合格のあとに集中します。浪人そのものより、1年で何を直すのかを決められるかが結果を分けます。]]></content:encoded>
     </item>
     <item>
-      <title>大学受験のオンライン塾｜自宅で完結させる週の設計｜黒田塾</title>
+      <title>東大卒の塾長が教える大学受験のオンライン塾｜週の設計</title>
       <link>https://kurodaschool.jp/daigaku-juken/online/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/daigaku-juken/online/</guid>
       <description>大学受験をオンラインで完結させるには、自宅の環境と週の型が必要です。ライブ個別・映像・自習の3形態、映像授業が続かない理由、つまずきの検知、費用を東大教育学部卒が整理します。</description>
-      <category>塾・指導の選び方</category>
+      <category>東大受験</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[「大学受験をオンラインだけで進められますか」という相談は、地方在住や部活の強い高校の家庭から増えています。進められますが、条件があります。]]></content:encoded>
     </item>
@@ -2269,29 +2575,29 @@
       <content:encoded><![CDATA[集団塾に通いながら、家庭教師や個別指導を併用するご家庭は少なくありません。ただ、役割を決めずに授業を足すだけでは、宿題が二重になり、子どもの負担だけが増えます。併用が効くのは、塾と個別で『何を任せるか』を分けたときです。この記事では、役割の分け方、週の組み立て方、併用が向く状態を整理します。]]></content:encoded>
     </item>
     <item>
-      <title>東大文系数学50年データ｜1977〜2026年200問の分野別一覧｜黒田塾</title>
+      <title>東大文系数学50年分の出題データ｜200問を分野別に無料公開</title>
       <link>https://kurodaschool.jp/data/todai-bunkei-math-50years/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/data/todai-bunkei-math-50years/</guid>
-      <description>1977〜2026年の東大文系数学200問を、年度・大問番号・出題分野・難易度の目安で整理したデータベースです。分野別の出題頻度ランキング、年次別の推移表、確認した出典を掲載します。</description>
+      <description>1977〜2026年の東大文系数学200問を、年度・大問番号・出題分野・難易度の目安で整理したデータベースを無料公開しています。分野別の出題頻度ランキングと年次推移、JSON・CSVの機械可読ファイルも配布します。</description>
       <category>東大受験</category>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[1977〜2026年の東大文系数学200問を、年度・大問番号・出題分野で整理しました。主分野として数えると、最も多いのは図形と方程式の49問（24.5%）、次いで微積分の42問（21.0%）、確率・場合の数の31問（15.5%）です。この3分野で全体の61.0%を占め、残りが整数・数列・ベクトル・図形と計量などに分かれます。データは年度ごとに出典を照合し、確認できた出題だけを載せています。]]></content:encoded>
     </item>
     <item>
-      <title>早稲田商学部に強い黒田塾｜数学の選択と勉強の順番</title>
+      <title>早稲田商学部の数学｜選ぶかどうかの判断基準と勉強の順番｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/waseda-sho-math/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/waseda-sho-math/</guid>
       <description>早稲田大学商学部で数学を選択する場合の対策を整理します。地歴との選択判断の基準、出題の性格、時間配分、演習の進め方まで。方式の確認は募集要項が正本です。</description>
-      <category>塾・指導の選び方</category>
+      <category>数学</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[早稲田大学商学部の一般選抜では、選択科目として数学を選ぶことができます。数学で受けるかどうかは、得意不得意だけでなく、地歴との完成度の比較と、併願校での使い回しで決まります。この記事では、選択の判断基準、商学部の数学の性格、勉強の順番を整理します。科目の確定は募集要項で確認してください。]]></content:encoded>
     </item>
     <item>
-      <title>早稲田政経に強い黒田塾｜数学必須と総合問題の対策</title>
+      <title>早稲田政経の入試対策｜数学必須と総合問題の備え方｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/waseda-seikei/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/waseda-seikei/</guid>
       <description>早稲田大学政治経済学部の対策を整理します。共通テストと独自試験の組み合わせ、数学が必須であることの影響、総合問題の性格と備え方、計画の立て方です。要項の確認が前提です。</description>
-      <category>塾・指導の選び方</category>
+      <category>学習ガイド</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[早稲田大学政治経済学部は、大学入学共通テストと学部独自試験を組み合わせる方式を取っており、数学が必須であることが大きな特徴です。文系学部の中でも設計が特殊で、他学部の対策の延長では対応できません。この記事では、入試の構造、数学必須の影響、総合問題への備え方を整理します。詳細は募集要項で確認してください。]]></content:encoded>
     </item>
@@ -2323,10 +2629,10 @@
       <content:encoded><![CDATA[指定校推薦は、大学に願書を出す前に、高校の中の校内選考を通る必要があります。ここで見られる項目と時期を知らないまま対策を始めると、評定は足りているのに書類と面接で差がつく、ということが起きます。この記事では、校内選考で見られる項目、6〜9月の流れ、通らなかったときの切り替え先を整理します。]]></content:encoded>
     </item>
     <item>
-      <title>推薦に塾は必要か｜費用の相場と要る人・要らない人｜黒田塾</title>
+      <title>推薦・総合型に塾は必要か｜費用相場と判断基準｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/suisen-juku-hikaku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/suisen-juku-hikaku/</guid>
-      <description>推薦・総合型に塾は必要かを、必要な人と不要な人、費用の相場（専門塾・個別指導・オンライン）、比較の軸で整理します。書類1本3,000円の添削から試せます。</description>
+      <description>推薦・総合型に塾は必要かを、必要な人と不要な人、費用の相場（専門塾・個別指導・オンライン）、比較の軸で整理します。黒田塾は書類1本3,000円の単発添削から試せます。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[推薦・総合型の対策で塾が必要かどうかは、志望校の選考形式と、身近に添削してくれる人がいるかで決まります。全科目の授業を受け直す必要は、多くの場合ありません。この記事では、塾が要る人・要らない人、費用の相場、黒田塾の入口と料金、比較するときに見る4点を整理します。]]></content:encoded>
@@ -2431,10 +2737,10 @@
       <content:encoded><![CDATA[オンラインと対面のどちらが良いかは、成績の上がり方では決められません。決め手になるのは、通塾にかかる時間、質問のしやすさ、演習量、費用、成績の見え方、集中の6つです。この6つは、家庭の事情と子どもの性格で重みが変わります。]]></content:encoded>
     </item>
     <item>
-      <title>オンライン個別指導の追加費用｜月額の仕組みと見抜き方｜黒田塾</title>
+      <title>オンライン個別指導の料金と追加費用｜見抜き方を東大卒が解説</title>
       <link>https://kurodaschool.jp/study-guides/online-tutoring-fees/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/online-tutoring-fees/</guid>
-      <description>オンライン個別指導の料金は、コマ制・月額制・セット制の違いと、学習管理や添削を含むかで中身が変わります。月額の内訳、追加費用の見抜き方、90分1回あたりへの換算、黒田塾5プランとの照合を整理します。</description>
+      <description>オンライン個別指導の料金は、コマ制・月額制・セット制の違いと、学習管理や添削を含むかで中身が変わります。月額の内訳、追加費用の見抜き方、黒田塾の5プラン（入塾金なし）との照合を整理します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[オンライン個別指導の料金を調べると、同じ「月額」でも塾ごとに中身が違うことに気づきます。コマ制と月額制では表記の単位が違い、学習管理・教材・添削を含むかどうかでも、支払う金額の意味が変わります。この記事では、月額の内訳を分けて見る方法、追加費用の見抜き方、90分1回あたりに換算して比べる手順、そして黒田塾の5プランに何が含まれるかを整理します。特定の塾の価格を評価するのではなく、見積もりを自分で読めるようにするための記事です。]]></content:encoded>
@@ -2530,10 +2836,10 @@
       <content:encoded><![CDATA[共通テストの数学は、数学①（数学Ⅰ・数学A）と数学②（数学Ⅱ・数学B・数学C）の2科目とも70分・100点です。ただ、中身の構成は科目ごとに違うため、時間配分も科目ごとに決める必要があります。このページでは、両科目に共通する配分の原則と、科目ごとの配分の早見をまとめ、詳しい大問別の配分表がある各科目のページへ案内します。]]></content:encoded>
     </item>
     <item>
-      <title>共通テスト あと1ヶ月｜やることと「やめること」の決め方｜黒田塾</title>
+      <title>共通テストまで1ヶ月でやること｜優先順位を東大卒が組み立て</title>
       <link>https://kurodaschool.jp/study-guides/kyotsu-1month-left/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-1month-left/</guid>
-      <description>共通テストまで残り1ヶ月。新しく手を広げる時期ではなく、科目ごとに「伸びる余地」と「本番の配点」から優先順位を付け、やめることを決める時期です。週単位の組み立て方と、直前1週間に残すことを解説します。</description>
+      <description>共通テストまで残り1ヶ月。新しく手を広げる時期ではなく、科目ごとに「伸びる余地」と「本番の配点」から優先順位を付け、やめることを決める時期です。週単位の組み立て方と直前1週間に残すことを解説します。</description>
       <category>共通テスト</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[模試の結果が思うように伸びず、何から手をつければいいか分からなくなっている。やることリストだけが増えていく――残り1ヶ月で一番危ないのは、勉強量の不足ではなく、優先順位がないまま全部を中途半端に触ることです。共通テスト本番は2027年1月16日（土）・17日（日）です。この記事では、残り約1ヶ月でやることを「科目ごとの選別」「週単位の組み立て」「やめることの決定」の3つに絞って整理します。冬休みの過ごし方そのものは冬休み記事で扱っているので、ここでは1ヶ月全体の優先順位の付け方に絞ります。]]></content:encoded>
@@ -2548,10 +2854,10 @@
       <content:encoded><![CDATA[京都大学の特色入試は、学部ごとに選考方法が大きく異なる方式です。提出書類（学びの設計書など）、学科ごとの試験、面接・口頭試問などを組み合わせて、多面的に評価します。一般選抜の学力だけでは測らないため、準備の進め方も変わります。この記事では、全体像と書類の作り方、一般選抜との両立を整理します。詳細は募集要項で確認してください。]]></content:encoded>
     </item>
     <item>
-      <title>校内選考とは｜基準・時期と通らなかった時の切り替え先｜黒田塾</title>
+      <title>校内選考の基準と通らない時の対策｜指定校推薦の仕組み｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/kounai-senko/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kounai-senko/</guid>
-      <description>校内選考とは、学校が推薦者を決める手続きです。見られやすい要素（評定平均・出席状況・活動実績）の確認方法、校内締切の時期、通らなかった時に切り替える公募推薦・総合型選抜・一般選抜の3つの進路を整理します。</description>
+      <description>校内選考の基準は学校ごとに異なります。一般的に見られる要素（評定平均・出席状況・活動実績）の確認方法、校内選考の時期と流れ、通らなかった時に切り替える公募推薦・総合型選抜・一般選抜の3つの進路を整理します。</description>
       <category>学習ガイド</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[指定校推薦や学校推薦型選抜を考え始めたのに、「校内選考で選ばれる基準が分からない」「自分が通るかどうか分からず、準備を始めてよいのか迷う」――推薦入試でよくある止まり方です。校内選考の基準は学校ごとに定められ、外部からは見えにくいものですが、確認すべき要素と、通らなかった場合の切り替え先は先に整理できます。この記事では、校内選考で一般的に見られる要素の確認方法、時期と流れ、通らなかった時の3つの選択肢を整理します。]]></content:encoded>
@@ -2584,11 +2890,11 @@
       <content:encoded><![CDATA[「中3から始めて間に合いますか」という質問に、時期だけでは答えられません。決めるのは、現在地と志望校の水準の差の大きさと、内申の状況です。差が小さければ中3の夏からでも十分に届きますし、差が大きい場合は志望校の組み直しを含めた判断が必要です。この記事では、判断の手順と残り期間の組み立て方を整理します。]]></content:encoded>
     </item>
     <item>
-      <title>高校受験の塾の費用｜平均と払えないときの選択｜黒田塾</title>
+      <title>高校受験の塾代はいくら？平均と内訳を東大卒の塾長が解説</title>
       <link>https://kurodaschool.jp/study-guides/koukou-juku-hiyo/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/koukou-juku-hiyo/</guid>
-      <description>高校受験の塾の費用を、文部科学省の学習塾費（公立中学校で年230,385円、中3で341,220円）、月謝の内訳、学年別の増え方、自治体の塾代助成、高校生等奨学給付金、払えないときの見直し順から整理します。中学生の学習管理の受け方も掲載。</description>
-      <category>塾・指導の選び方</category>
+      <description>高校受験の塾の費用を、文部科学省の学習塾費の平均、月謝の内訳、学年別の増え方、自治体の塾代助成、払えないときの見直し順から整理します。中学生の学習管理の受け方も掲載しました。</description>
+      <category>東大受験</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[高校受験の塾の費用は、中3で大きく増えます。文部科学省の調査では、公立中学校の学習塾費は1年生133,647円、2年生213,759円、3年生341,220円です。受験学年になるほど、講習と模試が加わるためです。]]></content:encoded>
     </item>
@@ -2611,11 +2917,11 @@
       <content:encoded><![CDATA[中3の秋は、定期テストと模試が重なり、どちらを見ればよいか分からなくなります。高校受験は、調査書の評定（内申）と当日点の両方で決まるため、「伸びない」と感じたときに、どちらが足りないのかを分ける必要があります。]]></content:encoded>
     </item>
     <item>
-      <title>公募推薦に強い黒田塾｜出願条件から面接・小論文まで</title>
+      <title>公募推薦の対策ガイド｜出願条件から書類・面接・小論文までの順番｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/</guid>
       <description>公募制推薦の対策を、出願条件の確認、選考の型、書類、面接・小論文の準備、併願と入学手続の順に整理します。指定校推薦との違いと、9月から始める準備日程もまとめました。</description>
-      <category>塾・指導の選び方</category>
+      <category>学習ガイド</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[公募制推薦は、指定校推薦と違って自分で出願でき、高校の推薦枠に縛られません。そのぶん、出願条件・選考の型・書類の内容を、自分で確認して準備する必要があります。]]></content:encoded>
     </item>
@@ -2647,20 +2953,20 @@
       <content:encoded><![CDATA[国語の記述で点数が動かないとき、原因は「読めていない」とは限りません。本文は分かっているのに、設問の条件を答案の形に変える段階で崩れていることが多くあります。傍線部が何を問い、何字で、どの根拠を使うのか。この3つを書く前に決められれば、答案は安定します。この記事では、設問の条件分解、現代文・古文・漢文それぞれの採点観点、減点パターン別の直し方、自作例のビフォーアフター、答案の出し方と返却後の解き直しサイクルまでを順に整理します。]]></content:encoded>
     </item>
     <item>
-      <title>慶應商学部に強い黒田塾｜A方式の数学と地歴の対策</title>
+      <title>慶應商学部A方式の対策｜数学と地歴の配分の決め方｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/keio-sho-a/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/keio-sho-a/</guid>
       <description>慶應義塾大学商学部のA方式（英語・数学・地理歴史）の対策を整理します。B方式の論文テストとの違い、数学の出題の性格、地歴の選択、配分の決め方です。</description>
-      <category>塾・指導の選び方</category>
+      <category>学習ガイド</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[慶應義塾大学商学部にはA方式とB方式があります。A方式は外国語・数学・地理歴史、B方式は外国語・地理歴史・論文テストという構成です。A方式は数学と地歴の両方を使うため、2科目の完成度のバランスが設計の中心になります。この記事では、方式の違い、数学と地歴の進め方、配分を整理します。]]></content:encoded>
     </item>
     <item>
-      <title>慶應法学部に強い黒田塾｜英語・地歴・論述力の対策</title>
+      <title>慶應法学部の入試対策｜英語・地歴・論述力の勉強法｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/keio-law/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/keio-law/</guid>
       <description>慶應義塾大学法学部の一般選抜（英語・地理歴史・論述力）の対策を整理します。論述力とは何か、地歴の完成度の作り方、英語の比重、FIT入試との違いまでまとめました。</description>
-      <category>塾・指導の選び方</category>
+      <category>学習ガイド</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[慶應義塾大学法学部の一般選抜は、外国語（英語）、地理歴史、論述力で構成されるのが特徴です。数学を使わない代わりに、地歴の完成度と「論述力」という独自の試験が合否を分けます。この記事では、3科目それぞれの性格と進め方、FIT入試との違いを整理します。科目の確定は募集要項で確認してください。]]></content:encoded>
     </item>
@@ -2701,13 +3007,13 @@
       <content:encoded><![CDATA[塾の授業が分からなくなったとき、いちばん多い対応は「授業を増やす」です。しかし、ついていけない原因が前提知識の穴なら、授業を増やしても穴は埋まりません。原因を分けないまま足すと、時間と費用だけが増えます。]]></content:encoded>
     </item>
     <item>
-      <title>とりあえず塾｜何から決めるか、意味がないと言われる理由｜黒田塾</title>
+      <title>とりあえず塾｜何から決めるかと、東大・明治など逆転合格の実績｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/juku-toriaezu/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-toriaezu/</guid>
-      <description>「とりあえず塾」と探し始めた段階で決めることは3つだけです。目的・科目・予算の順に確認する項目、形式の違い、相談や体験で見るべき点を整理します。決めきれないまま時間だけ過ぎる失敗の避け方もまとめました。</description>
+      <description>「とりあえず塾」と探し始めた段階で決めることは3つだけです。目的・科目・予算の確認項目、形式の違い、相談や体験で見るべき点を整理します。東大・慶應・明治などMARCH合格実績多数の黒田塾が、逆転合格につながる決め方までまとめました。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <content:encoded><![CDATA[塾を探し始めたばかりで、相場も形式の違いも分からないのは普通のことです。その段階で志望校も科目も全部決める必要はありません。比較を始めるために必要なのは、目的・科目・予算の3つを大まかに置くことだけです。この記事では、探し始めの順番と、相談や体験の場で確認すべき項目を整理します。]]></content:encoded>
+      <content:encoded><![CDATA[塾を探し始めたばかりで、相場も形式の違いも分からないのは普通のことです。その段階で志望校も科目も全部決める必要はありません。比較を始めるために必要なのは、目的・科目・予算の3つを大まかに置くことだけです。この記事では、探し始めの順番と、相談や体験の場で確認すべき項目を整理します。迷ったときの判断材料になるのが実績です。書き手の黒田塾は、東大・慶應・医学部・難関中学などへの合格実績があり、MARCHへの合格実績も多数あります（明治大学への逆転合格の実績を含みます）。]]></content:encoded>
     </item>
     <item>
       <title>塾で受験勉強を始めるなら何から？最初にやる5つの手順｜黒田塾</title>
@@ -2719,11 +3025,11 @@
       <content:encoded><![CDATA[塾に入ることが決まっても、「何から始めればいいか」で止まるケースは少なくありません。教材を買いそろえることでも、授業の回数を増やすことでもなく、最初にやるのは現在地の把握です。この記事では、始める前に済ませる5つの手順を順番に整理します。]]></content:encoded>
     </item>
     <item>
-      <title>大学受験の塾はいつから｜学年別の判断基準｜黒田塾</title>
+      <title>大学受験の塾はいつから？学年別の判断基準を東大卒が解説</title>
       <link>https://kurodaschool.jp/study-guides/juku-itsukara/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-itsukara/</guid>
-      <description>大学受験の塾を始める時期を、高1・高2・高3・高3の夏・秋に分けて、始めるサインと始めない判断の両方から整理します。早すぎる場合の見極め、入塾の時期、費用の考え方、塾のタイプの選び方、独学で足りる条件までまとめました。</description>
-      <category>塾・指導の選び方</category>
+      <description>大学受験の塾を始める時期を、高1・高2・高3・夏・秋に分けて、始めるサインと始めない判断の両方から整理します。費用の考え方、塾のタイプの選び方、独学で足りる条件まで、東大卒の塾長が解説します。</description>
+      <category>東大受験</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[「大学受験の塾はいつから始めればよいか」という質問には、学年だけでは答えられません。同じ高2でも、英単語が入っていない人と、長文は読めるが時間が足りない人では、必要な支援が違います。時期を決める前に、いまの失点の種類を見るほうが、費用も時間も無駄になりません。]]></content:encoded>
     </item>
@@ -2737,11 +3043,11 @@
       <content:encoded><![CDATA[「塾に行っても意味がない」という言葉は、塾そのものへの評価ではありません。目的がない、復習がない、答案が返らない、費用に見合う変化が見えない。この4つのどれかが起きているとき、同じ言葉が出ます。]]></content:encoded>
     </item>
     <item>
-      <title>塾の費用相場｜文部科学省の調査から読み方｜黒田塾</title>
+      <title>塾の費用相場はいくら？文科省調査から東大卒の塾長が解説</title>
       <link>https://kurodaschool.jp/study-guides/juku-hiyo-souba/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/juku-hiyo-souba/</guid>
-      <description>塾の費用相場を、文部科学省「令和5年度子供の学習費調査」の学習塾費から読み解きます。全家庭の平均と支出した家庭の平均の違い、月謝の内訳、安い塾の見極め、月額5プランと単発添削3,000円の使い分けまで整理しました。</description>
-      <category>塾・指導の選び方</category>
+      <description>塾の費用相場を、文部科学省「令和5年度子供の学習費調査」の学習塾費から読み解きます。全家庭の平均と支出した家庭の平均の違い、月謝の内訳、安い塾の見極め、黒田塾の月額5プランとの照らし合わせまで。</description>
+      <category>東大受験</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[塾の費用を調べると、月謝の数字が先に出てきます。ただ、月謝だけを見ても、年間の総額は分かりません。講習会費、教材費、模試代、入会金、交通費が加わり、学年が上がるほど支出は増えます。]]></content:encoded>
     </item>
@@ -2845,11 +3151,11 @@
       <content:encoded><![CDATA[中学受験の塾は、一般に小学4年生の2月（新小4）から、4教科のカリキュラムが始まります。ただし、すべての家庭がその時期に始める必要はありません。小5からでも、小6からでも、始め方と優先順位を変えれば間に合う範囲があります。]]></content:encoded>
     </item>
     <item>
-      <title>中学受験の塾の費用｜内訳と総額の出し方｜黒田塾</title>
+      <title>中学受験の塾の費用はいくら？内訳と総額を東大卒が計算</title>
       <link>https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/</guid>
-      <description>中学受験の塾の費用を、文部科学省の学習塾費の平均、月謝・講習会費・教材費・模試代・受験料の内訳、学年別の増え方、年収との向き合い方、払えないときの選択肢から整理します。総額を1枚で出す計算例と、黒田塾の5プランも掲載。</description>
-      <category>中学受験</category>
+      <description>中学受験の塾の費用を、文部科学省の学習塾費の平均、月謝・講習会費・教材費・模試代・受験料の内訳、学年別の増え方、払えないときの選択肢から整理します。総額を1枚で出す計算例も掲載しました。</description>
+      <category>東大受験</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[中学受験の塾の費用は、月謝だけでは分かりません。4教科の授業料に加えて、春・夏・冬の講習会費、教材費、模試代、志望校別の講座、受験料、入学金と授業料が重なります。学年が上がるほど支出は増えるため、小4の月謝を12倍した額では足りません。]]></content:encoded>
     </item>
@@ -2872,10 +3178,10 @@
       <content:encoded><![CDATA[地歴の論述は、用語を覚えていても点が動かない科目です。原因は知識の量より前の段階にあることが多く、設問が何を聞いているかを取り違えていたり、出来事を並べただけで因果や比較の形になっていなかったり、指定の時期・地域の枠を外していたりします。この記事では、論述で点が止まる3つの段階、大学別に問われやすいこと、字数帯別の設計、添削で見る5観点、自作例のビフォーアフター、答案の出し方5手順と返却後の知識の穴埋めまでを整理します。例はすべて自作例で、実際の入試問題や模範解答ではありません。]]></content:encoded>
     </item>
     <item>
-      <title>地方から東大・京大・早慶を目指すオンライン学習戦略｜黒田塾</title>
+      <title>地方から東大・京大・早慶へ｜情報格差を埋めるオンライン戦略</title>
       <link>https://kurodaschool.jp/study-guides/chihou-online-strategy/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/chihou-online-strategy/</guid>
-      <description>地方から東大・京大・早慶を目指すとき、差が出やすいのは受験情報・答案添削の機会・過去問演習のペース管理です。その差をオンラインでどう埋めるか、週次運用例、保護者が進捗と費用を確かめる方法、国公立二次の記述添削の体制までを整理します。</description>
+      <description>地方から東大・京大・早慶を目指すとき、差が出やすいのは受験情報・答案添削の機会・過去問演習のペース管理です。その差をオンラインでどう埋めるか、週次運用例と記述添削の体制まで整理します。</description>
       <category>東大受験</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[地方から東大・京大・早慶を目指すとき、授業の質だけを比べても差は埋まりません。実際に差が出やすいのは、志望校の情報をどう読むか、書いた答案を誰がどの頻度で見るか、過去問をどの順番とペースで重ねるか、という3点です。この3点は、住んでいる場所ではなく、週の組み方で変えられます。この記事では、地方と都市部で差が出やすい場面を整理したうえで、オンラインでどう埋めるか、週次の運用例、保護者の方が進捗と費用を確かめる方法、国公立二次の記述添削の体制までを順にまとめます。]]></content:encoded>
@@ -2908,46 +3214,46 @@
       <content:encoded><![CDATA[12月から大学受験の勉強を始める場合、共通テストまで約6週間、国公立の二次試験まで約3か月です。新しい参考書を最初から始める時間はありませんが、点になる範囲に絞れば、順位を上げられる余地は残っています。]]></content:encoded>
     </item>
     <item>
-      <title>早慶に強い黒田塾｜早慶受験の個別指導・対策</title>
+      <title>早慶に強い塾・黒田塾｜早慶対策のオンライン塾・個別指導</title>
       <link>https://kurodaschool.jp/specialty/sokei-juku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/sokei-juku/</guid>
-      <description>早慶対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、早稲田・慶應の学部と方式ごとの違いに合わせて計画と答案添削を設計します。入塾金なし・費用は月額のみ。45分の無料相談あり。</description>
+      <description>早慶対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン塾の個別指導で、早稲田・慶應の学部と方式ごとの違いに合わせて計画と答案添削を設計します。東大卒の代表が全回担当。入塾金なし・費用は月額のみ。45分の無料相談あり。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[早稲田大学と慶應義塾大学は、同じ「早慶」でも学部ごとに試験の形が大きく違います。英語の比重が高い学部、数学を選べる学部、小論文や論述が合否を分ける学部。志望学部と受験方式を先に決めないと、勉強の配分が定まりません。黒田塾はオンライン専業の個別指導で、学部・方式ごとの設計から答案の添削までを代表が一人で担当します。]]></content:encoded>
     </item>
     <item>
-      <title>旧帝大の一覧と二次試験｜7大学の配点と確認手順｜黒田塾</title>
+      <title>旧帝大に強い塾・黒田塾｜7大学の専門対策と個別指導</title>
       <link>https://kurodaschool.jp/specialty/kyutei/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kyutei/</guid>
-      <description>旧帝大は北海道・東北・東京・名古屋・京都・大阪・九州の7大学です。配点比率・二段階選抜・記述の性格は大学ごとに違うため、7大学それぞれの確認手順をまとめました。答案の添削は東大卒の代表が全回担当。45分の無料相談で確認できます。</description>
-      <category>学習ガイド</category>
+      <description>旧帝大対策なら黒田塾。北海道・東北・東京・名古屋・京都・大阪・九州の7大学について、共通テストと二次試験の配分の見方と記述答案の作り方を、東大卒の代表が全回担当するオンライン個別指導で対策します。</description>
+      <category>塾・指導の選び方</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[旧帝大は、北海道大学・東北大学・東京大学・名古屋大学・京都大学・大阪大学・九州大学の7大学を指します。共通テストと二次試験の配点比率も、二次試験の記述の性格も、大学ごとに大きく違います。「旧帝大レベル」という一括りの対策ではなく、志望大学の配点と出題形式から逆算して設計することが出発点です。]]></content:encoded>
     </item>
     <item>
-      <title>旧帝大の塾をオンラインで｜7大学の配分から頼む範囲を決める</title>
+      <title>旧帝大に強い塾・黒田塾｜7大学対策のオンライン個別指導</title>
       <link>https://kurodaschool.jp/specialty/kyutei-juku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kyutei-juku/</guid>
-      <description>旧帝大の塾を探している方へ。7大学の共通テストと2次の配分を並べ、答案添削・過去問の直し・計画管理のどれを頼むかを決めます。東大教育学部卒が全回担当、入塾金なし。出題傾向は「旧帝大専門対策」で。</description>
+      <description>旧帝大対策なら黒田塾。7大学の共通テストと2次の配分を並べ、答案添削・過去問の直し・計画管理のどれを頼むかを決めます。東大教育学部卒の代表が全回担当、東大卒の代表が全回担当。入塾金なし・費用は月額のみです。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[旧帝大の入試は、共通テストと二次試験の配分が大学ごとに違い、二次は記述式が中心です。塾選びで見るべきは、志望大学の配点に合わせて計画を作れることと、記述答案を継続して添削してもらえることの2点です。黒田塾はオンライン専業の個別指導で、東大教育学部卒の代表が計画から添削までを直接担当します。]]></content:encoded>
     </item>
     <item>
-      <title>公募推薦に強い黒田塾｜評定と学力試験の両立対策</title>
+      <title>公募推薦に強い塾・黒田塾｜評定と学力試験の両立対策</title>
       <link>https://kurodaschool.jp/specialty/kobo-suisen/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/kobo-suisen/</guid>
-      <description>公募推薦の対策なら黒田塾。出願条件の確認、評定の扱い、学力試験・小論文・面接の準備を、一般選抜との両立まで含めて設計する個別指導です。指定校推薦との違いも整理します。</description>
+      <description>公募推薦の対策なら黒田塾。出願条件の確認、評定の扱い、学力試験・小論文・面接の準備を、一般選抜との両立まで含めて設計する個別指導です。指定校推薦との違いも整理します。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[学校推薦型選抜の公募制（公募推薦）は、学校長の推薦を受けて出願し、大学ごとに学力試験・小論文・面接などで選考される方式です。指定校推薦と違い、学力試験の比重が大きい大学も多く、「推薦だから楽」という進め方は通用しません。出願条件の確認と、一般選抜との両立の設計が対策の中心になります。]]></content:encoded>
     </item>
     <item>
-      <title>地方国公立に強い黒田塾｜地元国公立の個別指導</title>
+      <title>地方国公立に強い塾・黒田塾｜地元国公立の個別指導</title>
       <link>https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/</guid>
-      <description>地方国公立対策なら黒田塾。地元の国公立大学を目指す受験生向けに、共通テストと二次試験の配分を大学ごとに設計するオンライン個別指導です。地元に専門塾がなくても、志望大学に合わせた計画と答案添削を受けられます。</description>
+      <description>地方国公立対策なら黒田塾。地元の国公立大学を目指す受験生向けに、共通テストと二次試験の配分を大学ごとに設計するオンライン個別指導です。地元に専門塾がなくても、志望大学に合わせた計画と答案添削を受けられます。東大卒の代表が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[地方国公立大学の入試は、大学ごとに共通テストと二次試験の配点比率が大きく違い、前期・後期の日程の使い方でも戦略が変わります。地元に志望大学専門の塾がない場合でも、配点と形式は大学の公表資料で確認できます。黒田塾はオンライン専業の個別指導で、志望大学の配点から逆算した計画と記述答案の添削を担当します。]]></content:encoded>
@@ -3043,11 +3349,11 @@
       <content:encoded><![CDATA[塾の授業が合わない、成績が動かない、通う時間が惜しい。塾をやめたいと思う理由は人によって違いますが、「やめるかどうか」だけを先に決めると、同じ不満を別の塾でもう一度繰り返すことがあります。この記事では、やめたい理由を5つに分け、辞める前に確認する5点、辞めた後に必要になるものを順に整理します。結論を先に書くと、判断は「辞める」「変える」「使い方を変える」の3択で、決めるのは理由の種類です。]]></content:encoded>
     </item>
     <item>
-      <title>今から受験勉強を始めても間に合うか｜学年別の始め方｜黒田塾</title>
+      <title>今から始めて間に合う？受験勉強の始め方を東大卒が解説</title>
       <link>https://kurodaschool.jp/study-guides/ima-kara-maniau/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/ima-kara-maniau/</guid>
       <description>今から受験勉強を始めても間に合うかを、残り時間と科目数から考えます。高2・高3・夏以降の時期別に最初にやる3つ、直前期に過去問から入る進め方、間に合わなくなる典型例を整理します。</description>
-      <category>勉強法</category>
+      <category>東大受験</category>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[受験勉強を始めるのが遅いと感じると、どの教材から手をつければいいか分からなくなり、教材を揃えるところで時間を使いがちです。間に合うかどうかは、残り時間と必要な科目数の組み合わせで決まります。この記事では、時期別に最初にやる3つと、直前期の入り方、間に合わなくなる典型例を整理します。]]></content:encoded>
     </item>
@@ -3055,7 +3361,7 @@
       <title>通信制高校生に強い黒田塾｜大学受験とレポートの両立</title>
       <link>https://kurodaschool.jp/specialty/tsushin-kou/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/specialty/tsushin-kou/</guid>
-      <description>通信制高校生の大学受験対策なら黒田塾。レポート提出・スクーリング・単位認定試験と受験勉強を同じ年間カレンダーで設計します。通塾不要の完全オンラインで、出願資格の確認から答案添削まで担当します。</description>
+      <description>通信制高校生の大学受験対策なら黒田塾。レポート提出・スクーリング・単位認定試験と受験勉強を同じ年間カレンダーで設計します。通塾不要の完全オンラインで、出願資格の確認から答案添削まで、東大卒講師が担当します。</description>
       <category>塾・指導の選び方</category>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[通信制高校からの大学受験で最初に決めるのは、勉強量ではありません。レポートの提出期限、スクーリングの日程、単位認定試験の時期を先にカレンダーへ置き、残った時間に受験勉強を入れる順番です。平日の昼間に時間があるぶん、計画を先に決めないと、締切に追われて演習が止まります。黒田塾は教室を持たないオンライン専業で、学校の予定を前提に年間の設計から担当します。]]></content:encoded>
@@ -3160,7 +3466,7 @@
       <content:encoded><![CDATA[冬期講習が終わると、「たくさん授業を受けたから大丈夫」という安心感とともに、テキストが棚に積まれたままになるケースが少なくありません。しかし講習で「分かったつもり」になった内容は、自分の手で解き直さなければ得点には変わりません。講習の効果を決めるのは受講した時間ではなく、終わった後の2週間の復習です。]]></content:encoded>
     </item>
     <item>
-      <title>冬期講習の選び方｜受験学年別の比較ポイント｜黒田塾</title>
+      <title>冬期講習の選び方｜学年別の比較ポイントを東大卒が解説</title>
       <link>https://kurodaschool.jp/study-guides/touki-koshu-erabikata/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/touki-koshu-erabikata/</guid>
       <description>冬期講習の選び方を、受験生・高2・高1の学年別に整理します。講座数を増やす前に目的を一つに絞る考え方、普段の学習との重複チェック、費用と日程の確認点、申し込み前に比べるべき項目をまとめました。</description>
@@ -3817,7 +4123,7 @@
       <content:encoded><![CDATA[知っている単語を訳して並べても、英文の意味がつながらない。そんなときは、単語をさらに増やす前に、どこまで読めていて、どこで読み違えたのかを確かめてみましょう。]]></content:encoded>
     </item>
     <item>
-      <title>塾の選び方｜東大卒の塾長が教える4形態の比較と判断基準</title>
+      <title>塾の種類を比較｜集団・個別・家庭教師・学習管理の違いと判断基準</title>
       <link>https://kurodaschool.jp/study-guides/choosing-a-juku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/choosing-a-juku/</guid>
       <description>塾選びで見るべき項目を、集団塾・個別指導・家庭教師・学習管理の違いから整理。料金、担当者、授業外の支援、体験授業での質問を比較表とチェック項目で確認できます。</description>

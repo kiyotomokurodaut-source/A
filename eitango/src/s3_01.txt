@@ -1,0 +1,32 @@
+# Stage 3 発展 (1) 多義語
+address|名・動|ある方向へまっすぐ向ける|〜に取り組む／〜に話しかける・演説する／住所・演説|We must *address* the problem of child poverty.|子どもの貧困問題に取り組まなければならない。|address A to B（手紙をBあてに出す）
+bill|名・動|書きつけた紙切れ|請求書／法案／紙幣／（くちばし）|The *bill* was passed by the Diet.|その法案は国会で可決された。|
+case|名|中に入った一つの事例・箱|場合／事例／事件／症例／真相|That is not the *case*.|それは事実ではない。|in case S V 〜するといけないから
+figure|名・動|目に見える形|数字／人物／姿／図／（figure out）〜を理解する|I can't *figure* out how to use this app.|このアプリの使い方がわからない。|
+fine|形・名・動|仕上がって終わった（fin）|元気な・晴れた・細かい／罰金／〜に罰金を科す|He was *fined* 10,000 yen for speeding.|彼はスピード違反で1万円の罰金を科された。|
+last|動・形|最後まで続く|続く／長持ちする／最後の・最も〜しそうにない|The meeting *lasted* three hours.|会議は3時間続いた。|the last person to do 最も〜しそうにない人
+note|名・動|書き留めた印|メモ／注／紙幣／〜に注意する・〜と述べる|Please *note* that the store closes at six.|店は6時に閉まりますのでご注意ください。|
+party|名|分けられた一団|パーティー／政党／一行／（契約の）当事者|Both *parties* signed the contract.|両当事者が契約書に署名した。|
+race|名・動|速さを競う／同じ系統の集団|競走／人種・民族／急ぐ|People of every *race* live in this city.|この都市にはあらゆる人種の人々が住んでいる。|racial 形
+run|動・名|途切れずに流れるように動く|走る／〜を経営する／（液体が）流れる／（機械が）動く／（run out of）〜を使い果たす|She *runs* a small bakery.|彼女は小さなパン屋を経営している。|in the long run 長い目で見れば
+sound|名・形・動|響き渡る／傷がなく健全な|音／健全な・しっかりした／〜に聞こえる|A *sound* mind in a sound body.|健全な精神は健全な肉体に宿る。|sound asleep ぐっすり眠って
+stand|動・名|その場に立って動かない|立つ／（can't stand）〜に耐える／〜の立場をとる／台・屋台|I can't *stand* hot weather.|暑い天気には耐えられない。|stand for 〜を表す・〜を支持する
+state|名・動|立っている状態|状態／国家・州／〜を述べる|The building is in a poor *state*.|その建物はひどい状態だ。|statement 名 声明
+suit|動・名|ぴったり後を追ってそろう|〜に合う・似合う／スーツ／訴訟|Does Friday *suit* you?|金曜日は都合がいいですか。|suitable 形
+turn|動・名|くるりと向きを変える|回る／〜になる／順番・変化|It's your *turn*.|あなたの番です。|turn down 断る／turn out 〜だとわかる
+spell|動・名|一つずつ文字を唱える／ひとまとまりの期間|〜をつづる／ひと続きの期間／呪文|We had a long dry *spell* this summer.|この夏は日照りが長く続いた。|
+due|形|当然支払われるべき|（due to）〜が原因で／期限が来て／到着予定で|The train is *due* at 10:30.|電車は10時30分に着く予定だ。|due to 〜のため
+grave|名・形|掘った穴／重く沈んだ|墓／重大な|This is a *grave* mistake.|これは重大な誤りだ。|gravity 名
+hardly|副|かたく（hard）締めて、ほとんど〜ない|ほとんど〜ない|I could *hardly* believe my eyes.|自分の目がほとんど信じられなかった。|「熱心に」はhard
+right|名・形|まっすぐ正しい|権利／右／正しい／ちょうど|Everyone has the *right* to education.|誰もが教育を受ける権利を持っている。|
+room|名|空いている場所|部屋／余地・空間（不可算）|There is no *room* for doubt.|疑う余地はない。|make room for 〜のために場所をあける
+spirit|名|吹き込まれた息→心|精神／気分／霊／（複数で）蒸留酒|They were in high *spirits*.|彼らは上機嫌だった。|
+sort|名・動|同じ性質のものの仲間分け|種類／〜を分類する（out）|What *sort* of music do you like?|どんな種類の音楽が好きですか。|sort of ある程度
+touch|動・名|手で触れて接する|〜に触れる／〜を感動させる／接触・少量|Let's keep in *touch*.|連絡を取り合おう。|a touch of 少しの
+will|名・助|意志して望む|意志／遺言／〜するだろう|Where there's a *will*, there's a way.|意志あるところに道は開ける。|
+tip|名・動|先っぽ・ちょっとしたもの|先端／チップ／助言・ヒント／〜を傾ける|Here are some *tips* for saving money.|お金を節約するためのヒントをいくつか紹介します。|
+line|名・動|一本に伸びた線|線／列／行／職業・分野／〜に並ぶ|What *line* of work are you in?|どんなお仕事をされていますか。|
+store|名・動|蓄えておく|店／蓄え／〜を保存する・蓄える|Squirrels *store* nuts for the winter.|リスは冬に備えて木の実を蓄える。|be in store for 〜を待ち受けている
+way|名|進んでいく道筋|道／方法／点（in this way）／（副詞的に）ずっと|In a *way*, you are right.|ある意味ではあなたは正しい。|by the way ところで／on the way 途中で
+work|名・動|力を出して働く|仕事／作品／（機械などが）うまくいく・効く|The plan *worked* well.|その計画はうまくいった。|works 名 工場（単複同形）
+book|名・動|書き記したもの→記帳する|本／〜を予約する|I *booked* a table for four.|4人分の席を予約した。|

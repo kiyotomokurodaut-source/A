@@ -141,6 +141,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [国公立大学の後期日程対策（出願判断と前期との両立）](https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/)（後期日程）
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
 - [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)（共通テスト）
@@ -161,6 +162,8 @@ LINEで無料相談・登録1分
 記事の内容は一般的な整理です。実際の優先順位は、志望校・現在の成績・残り時間によって変わります。黒田塾では、無料の受験戦略診断（45分・オンライン）で、今の状況をもとに「次にやること・やらないこと」を一緒に決めています。相談だけでも歓迎です。無理な勧誘はいたしません。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-after-switch&source=site#consultation-flow)
 

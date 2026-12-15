@@ -155,7 +155,7 @@ LINEで無料相談・登録1分
 
 ### 自分の困りごとが「分からない」のか「進められない」のか分かりません
 
-最初から原因を正確に診断しておく必要はありません。使っている教材、どこで手が止まるか、今の授業量を分かる範囲で整理すれば十分です。黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-coaching-vs-private-tutoring&source=site#consultation-flow)（30分・オンライン）では、その切り分けから一緒に確認します。相談だけでも歓迎です。
+最初から原因を正確に診断しておく必要はありません。使っている教材、どこで手が止まるか、今の授業量を分かる範囲で整理すれば十分です。黒田塾の [無料の受験戦略診断](https://kurodaschool.jp/contact/?topic=study-guides-coaching-vs-private-tutoring&source=site#consultation-flow)（45分・オンライン）では、その切り分けから一緒に確認します。相談だけでも歓迎です。
 
 ## あわせて読みたい学習ガイド
 
@@ -179,5 +179,7 @@ LINEで無料相談・登録1分
 記事の内容は一般的な整理です。実際の優先順位は、志望校・現在の成績・残り時間によって変わります。黒田塾では、無料の受験戦略診断（45分・オンライン）で、今の状況をもとに「次にやること・やらないこと」を一緒に決めています。相談だけでも歓迎です。無理な勧誘はいたしません。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-coaching-vs-private-tutoring&source=site#consultation-flow)

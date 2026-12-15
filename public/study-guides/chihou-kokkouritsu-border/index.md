@@ -119,6 +119,8 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [九州大学の共通テストボーダー（学部別の得点率）](https://kurodaschool.jp/study-guides/kyushu-border/)（九州大学）
+- [北海道大学の共通テストボーダー（区分別の得点率）](https://kurodaschool.jp/study-guides/hokudai-border/)（北海道大学）
 - [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
@@ -137,6 +139,8 @@ LINEで無料相談・登録1分
 黒田塾の無料の受験戦略診断（45分・オンライン）では、志望大学の配点表と模試の結果から、換算した位置と科目ごとの目標を一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-chihou-kokkouritsu-border&source=site#consultation-flow)
 

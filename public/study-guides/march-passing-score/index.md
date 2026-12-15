@@ -119,6 +119,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [MARCH受験対策の全体像｜5大学の方式と併願設計](https://kurodaschool.jp/study-guides/march-exam-guide/)（総論）
 - [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
 - [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
 - [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)（）
@@ -137,6 +138,8 @@ LINEで無料相談・登録1分
 黒田塾の無料の受験戦略診断（45分・オンライン）では、公表資料の読み方から、過去問演習で使う素点ベースの目標と科目ごとの下限を一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-march-passing-score&source=site#consultation-flow)
 

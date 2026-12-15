@@ -74,8 +74,6 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 
 記述答案の直し方は、科目ごとの添削ガイドにまとめています。 [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削（日本史・世界史）](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。どの教科も、設問の要求を読み、要素を拾い、並べ、字数に収める順番で見て、次に直す一点を返します。単発添削は1答案3,000円（税込）から使えます。
 
-志望校の専門対策を始める前に、使う機材（パソコン・タブレット・スマホ）と月額に含まれない費用は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確かめられます。
-
 ## 志望校別の専門対策ページ
 
 志望校ごとに、受験生がつまずきやすい課題と、黒田塾での対策の進め方をまとめました。まずは志望校のページで、自分の課題に近いものがあるか確認してください。
@@ -899,6 +897,8 @@ LINEで無料相談・登録1分
 45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-strategy&source=site#consultation-flow)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 ## あわせて読む学習ガイド（無料）
 

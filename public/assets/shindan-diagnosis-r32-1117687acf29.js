@@ -233,7 +233,7 @@ function showResult(){
  var cards={
   materials:{title:'教材で自分で進める',body:'診断結果の教材から始める進め方です。進める順番と復習のタイミングは、上の「使い方」のとおりに進めてください。',links:'<a class="btn btn-dark" href="'+BOOTH+'" target="_blank" rel="noopener">BOOTHで教材を見る</a> <a class="btn" href="/study-guides/materials-catalog/">教材カタログ</a>'},
   line:{title:'LINEで相談する',body:'結果を見ながら、黒田に直接相談できます。「この教材で合っているか」「順番はこれでいいか」といった確認だけでも構いません。無料相談には原則24時間以内に返信します。',links:'<a class="btn btn-line" href="'+LINE_URL+'" target="_blank" rel="noopener">無料相談を申し込む</a>'},
-  diagnosis:{title:'無料受験戦略診断（30分）',body:'志望校までの計画を固めたい場合は、30分の無料面談で現在地と優先課題を確定します。入塾は必須ではありません。',links:'<a class="btn btn-dark" href="/contact/">無料診断を申し込む</a>'}
+  diagnosis:{title:'無料受験戦略診断（45分）',body:'志望校までの計画を固めたい場合は、45分の無料面談で現在地と優先課題を確定します。入塾は必須ではありません。',links:'<a class="btn btn-dark" href="/contact/">無料診断を申し込む</a>'}
  };
  ['materials','line','diagnosis'].forEach(function(k){
   var c=cards[k];

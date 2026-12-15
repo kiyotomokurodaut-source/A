@@ -161,8 +161,6 @@ T=100分なら、英作文20分・見直し10分・読解70分です。読解が
 
 一橋大学の入試方式と配点は [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)で確認手順を扱っています。募集要項は [一橋大学の入試情報](https://juken.hit-u.ac.jp/admission/info/guidelines/index.html)で確認してください。
 
-一橋英語をオンラインで受講する場合の授業の形（1回90分）と週1回の面談、月額に含まれる範囲は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
-
 ## 失敗しやすい3つのパターン
 
 **やってしまいがちな3つ**

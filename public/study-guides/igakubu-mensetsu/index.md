@@ -122,6 +122,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [医学部受験対策の総整理｜国公立と私立の違いから](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)（総論）
 - [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（面接）
 - [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（面接）
 - [公募推薦に強い黒田塾](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)（面接）
@@ -140,6 +141,8 @@ LINEで無料相談・登録1分
 黒田塾の無料の受験戦略診断（45分・オンライン）では、出願校の面接形式と自分の経験から、回答作りの進め方を一緒に決めます。スポット相談（60分12,000円）で面接だけの相談もできます。公式LINEには原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-igakubu-mensetsu&source=site#consultation-flow)
 
