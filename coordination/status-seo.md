@@ -2647,3 +2647,13 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - **残る FAIL 5件はすべて origin の 12/10〜12/15 の新規ページ由来**（本番に既に出ている）: aio #58 `EducationalOrganization` 2種（`/eitango/`）・#68/#70/#71 の CRO要素不足（`/eitango/`・`/business/ai-training/`）・#79 学習ガイド `ItemList` 218/246、deep #1051 未使用CSS 6ページ・#115 `/materials/` の更新日・#131 `/data/` 7ページのパンくず名・#139 `Offer` 価格（19,800/29,800/49,800円）・#155 `/eitango/` の隠しテキスト疑い。s58 FAIL 1・s59 FAIL 4 も origin と同じ既存。**今回の push で新たに増えた FAIL は0**。次弾の候補。
 - **触っていないもの**: 5プランと単発の金額（24,000/30,000/54,990/79,990/104,990円・1答案3,000円・60分12,000円）・入塾金なし・合格実績・`/legal/`（r266の住所は請求時提供のまま）・`/privacy/`・個人住所と電話番号・全ページ共通の `Organization`・Museの新しい題名と記事本文。
 - **本番**: `git push origin main` は**1回**（`3176dc70..` 第70〜73弾＋統合コミット）。反映確認は下の「本番確認」。
+
+### 本番確認（2026-12-15 21:5x JST）
+
+- push: `c345279b..08585df2`（**1回**。第70〜73弾5コミット＋統合 `07948932`＋再適用 `08585df2`）。Netlify の反映は push から約2分で確認。
+- 代表12URL HTTP 200（`/`・`/pricing/`・`/online-tutoring/`・`/juku/`・`/terms/`・`/about/`・`/faq/`・`/specialty/kyutei/`・`/study-guides/kyotsu-1month-left/`・`/specialty/keio-suisen/`・`/chiho-juku/`・`/contact/`）。
+- `https://kurodaschool.jp/pricing/`: `#formats` 節あり・「オンライン集団授業」7か所・「東京都内での対面授業・出講」6か所・説明文115字（「集団・都内対面も応相談。」で終わる）。
+- 事実の言い直しの反映: `/about/`「オンライン集団授業と、東京都内での対面授業・出講も応相談」2か所／`/faq/`「東京都内での出講は応相談」2か所／`/area/`「東京都内であれば、対面授業・出講も応相談」2か所／`/review/` 1か所／`/study-guides/koukou-naishin/`「オンライン集団授業は応相談」2か所／`/online-tutoring/`・`/juku/` の「45分の無料相談」あり。
+- `https://kurodaschool.jp/sitemap.xml` = **732 URL**（ローカルの `public/sitemap.xml` と一致）。
+- IndexNow: `api.indexnow.org` **200 OK**・`www.bing.com` **200 OK**（732 URL）。
+- 残: GSC のサイトマップ再送信（386→732 URL）と主要URLの個別登録は本人の操作。Netlify のビルドログ（デプロイID）は管理画面でのみ確認できる。
