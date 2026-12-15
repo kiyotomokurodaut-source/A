@@ -102,6 +102,21 @@ PRICING_DESC_NEW = (
     "オンライン集団・都内対面も応相談。"
 )
 
+# 2026-12-15 統合時: origin 側の r208/r233（12/12）が料金ページの説明文を
+# 「累計指導50名以上、入塾金なし」入りの127字版へ書き換えていた（deep #122 の120字超）。
+# 事実（単発3,000円・スポット12,000円・5プラン24,000〜104,990円・税込・月4セット・入塾金なし）を
+# 保ったまま、集団・都内対面の応相談を足して115字に収める。
+PRICING_DESC_OLD_R233 = (
+    "東大教育学部卒の代表が全回担当する黒田塾の料金。単発添削は1答案3,000円、スポット相談は60分12,000円、"
+    "継続受講は月額24,000円から104,990円の5プラン（税込・月4セット）。年間一括は2か月分無料です。"
+    "累計指導50名以上、入塾金なし。"
+)
+PRICING_DESC_NEW_R233 = (
+    "東大教育学部卒の代表が全回担当する黒田塾の料金。単発添削は1答案3,000円、スポット相談は60分12,000円、"
+    "継続受講は月額24,000円から104,990円の5プラン（税込・月4セット）。入塾金なし。"
+    "集団・都内対面も応相談。"
+)
+
 PRICING_SERVICE_NODE = (
     '{"@type":"Service","@id":"https://kurodaschool.jp/pricing/#formats",'
     '"name":"オンライン集団授業・東京都内での対面授業（応相談）",'
@@ -181,8 +196,10 @@ EDITS = [
      PRICING_FORMATS_SECTION + '<section id="scope">', '<section id="formats">'),
     ("public/pricing/index.html", PRICING_SCOPE_OLD, PRICING_SCOPE_NEW,
      "東京都内での対面授業・出講にも応相談で対応します"),
-    ("public/pricing/index.html", PRICING_DESC_OLD, PRICING_DESC_NEW,
-     "オンライン集団・都内対面も応相談。"),
+    # 2026-12-15 統合時: 12/11版の説明文（PRICING_DESC_OLD）は origin 側の r208/r233 で
+    # 書き換わって存在しないため、下の r233 版の1件だけを対象にする（PRICING_DESC_OLD は記録用に残す）。
+    ("public/pricing/index.html", PRICING_DESC_OLD_R233, PRICING_DESC_NEW_R233,
+     "集団・都内対面も応相談。"),
     ("public/about/index.html", ABOUT_DD_OLD, ABOUT_DD_NEW,
      "オンライン集団授業と、東京都内での対面授業・出講も応相談で対応します。"),
     ("public/about/index.html", ABOUT_FORMAT_OLD, ABOUT_FORMAT_NEW,
@@ -298,7 +315,8 @@ def main() -> int:
     for rel, old, new, marker in EDITS:
         path = ROOT / rel
         raw = path.read_text(encoding="utf-8")
-        if marker in raw:
+        marks = marker if isinstance(marker, (tuple, list)) else (marker,)
+        if any(m in raw for m in marks):
             continue
         if old in raw:
             if not args.check:

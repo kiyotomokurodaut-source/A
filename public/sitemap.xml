@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/study-guides/koukou-naishin/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/koukou-juku-hiyo/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/koukou-chu3-aki/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/review/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/pricing/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/juku/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/faq/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/about/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
+      <image:title>黒田清友・東京大学卒業式にて</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
+      <image:title>黒田清友・東京大学卒業式にて</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/images/kuroda-hero.webp</image:loc>
+      <image:title>黒田塾 代表 黒田清友（東京大学の卒業式にて）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
+      <image:title>黒田塾の講師・黒田清友。東京大学卒業式での写真</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -701,10 +757,6 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/koukou-juku-hiyo/</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/juku-ittemo-nobinai/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
@@ -741,10 +793,6 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/review/</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/online-tutoring/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
@@ -777,10 +825,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/juku/</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/hoshu/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
@@ -799,10 +843,6 @@
       <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
       <image:title>担当講師・黒田清友</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/faq/</loc>
-    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/data/todai-bunkei-math-50years/</loc>
@@ -863,18 +903,6 @@
   <url>
     <loc>https://kurodaschool.jp/data/todai-rikei-math/</loc>
     <lastmod>2026-12-09</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/images/kuroda-hero.webp</image:loc>
-      <image:title>黒田塾 代表 黒田清友（東京大学の卒業式にて）</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
-      <image:title>黒田塾の講師・黒田清友。東京大学卒業式での写真</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/tsushinsei-koko/</loc>
@@ -1837,10 +1865,6 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/area/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/suisen/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -1977,10 +2001,6 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/pricing/</loc>
-    <lastmod>2026-12-06</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/nagare/</loc>
     <lastmod>2026-12-06</lastmod>
   </url>
@@ -1994,18 +2014,6 @@
     <image:image>
       <image:loc>https://kurodaschool.jp/assets/consultation-strategy-kit-preview.webp</image:loc>
       <image:title>面談後特典の90日受験戦略キット</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/about/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
-      <image:title>黒田清友・東京大学卒業式にて</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-600.webp</image:loc>
-      <image:title>黒田清友・東京大学卒業式にて</image:title>
     </image:image>
   </url>
   <url>
@@ -2026,10 +2034,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/kyotsu-shakai/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/koukou-naishin/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
@@ -2926,10 +2930,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/kyotsu-after-switch/</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/koukou-chu3-aki/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>

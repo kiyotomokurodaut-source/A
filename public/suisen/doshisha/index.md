@@ -130,6 +130,8 @@ AO・自己推薦の結果を待つ11月の間も、一般選抜の英語と国�
 
 合格を保証するものではありません。このページが示すのは、方式を選び、書類と試験の準備をどの順番で進めるかです。出願資格（学習成績の状況・外国語検定の基準など）は学科ごとに異なるため、要項の「出願資格・要件」で確認してください。
 
+同志社大学の推薦・総合型対策をオンラインで受講する場合の授業の形（1回90分）と週1回の面談、月額に含まれる範囲は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
+
 このページとあわせて読みたい： [大学別の推薦・総合型対策（ハブ）](https://kurodaschool.jp/suisen/)・ [同志社大学の専門対策（一般選抜）](https://kurodaschool.jp/specialty/doshisha/)・ [同志社大学の英語対策](https://kurodaschool.jp/school/doshisha-eigo/)・ [立命館大学の推薦・総合型対策](https://kurodaschool.jp/suisen/ritsumeikan/)・ [関西大学の推薦・総合型対策](https://kurodaschool.jp/suisen/kansai/)。
 
 ## 方式名が分かると、準備の順番が決まる

@@ -200,6 +200,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=terms&source=site#consultation-flow)
 
+用語を調べたあとで、その対策をオンラインで頼む場合の授業の形（1回90分）と週1回の面談、月額に含まれる範囲は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確かめられます。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 LINEで無料相談・登録1分

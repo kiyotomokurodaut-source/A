@@ -2629,3 +2629,21 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 本巡回ではサイト変更・公開は行っていない。リモートmainはr230〜r232一括公開（39fd6ca）のまま、ローカルHEADと一致。ライブ確認：トップHTTP 200、sitemap 698 URL。
 - スプリント側の進捗を取り込み：r234（クラスタ8 P2未着手4件：筑波大学附属・東京学芸大学附属の大学受験塾／個別指導）が2026-12-12 18:38に完了し、台帳の未着手は46→42件、クラスタ8の残りは36件（未公開キュー：r233分＋r234分）。前回巡回（18:38）時点ではr234は開始・作業中だったため、本巡回で完了を取り込む。
 - 目標KW「塾 とりあえず」は1位維持（スプリント側r234記録）。Gemini実測は保管庫キー無効でブロック継続。r219〜r232分のGSC再測目安は2026-12-26頃。
+
+## 公開（2026-12-15 21:3x〜）第70〜73弾＋origin（r174〜r267）の統合公開 — push 1回
+
+- **承認**: 本人の「push ok」（2026-12-15 21:34）。第70〜73弾（第73弾のみ 12/15 19:32「集団授業(オンライン)にも対応、都内なら対面も」・20:31「ok」）を本番へ出す。
+- **前提**: `git fetch` の結果、`origin/main` は `c345279b`（r267）まで**30コミット先行**（12/10〜12/15のMuse作業：r174〜r267。`/eitango/` 神単3000、電話導線 r233〜r237、`/legal/` の住所公開 r265 → 非公開へ戻す r266、過去問DB r264、新記事 r243〜r254、クラスタ専用節 r194〜r243 ほか）。ローカル `main` は `bff1e6cc`（第73弾）で5コミット先行。
+- **統合**: merge コミット `07948932`。生成物 `public/` の衝突**71件は origin を正**として解決（Museの新しい見出し・r266の住所非公開指示を巻き戻さない）。`build.py` は自動統合（`DAIGAKU_GUN` 9群と r174 の「45分」表記・`SAME_AS` のLINE/アメ塾・d125 の `llms.txt` 要約化が共存）。`coordination/status-seo.md` は両側の記録を保持。**origin側のページ削除 0**（`git diff --diff-filter=D origin/main` 空）。
+- **再適用（生成物は origin を土台に、第70〜73弾を当て直した）**:
+  - `build.py` 再生成 → **732 URL・733ページ・732MD・feed 458**、`bundle` ハッシュ `48e6c224…`。
+  - `s70_serp_polish`（`--check` 未適用0）: origin の r208 が説明文を「累計指導50名以上」入りへ書き換えていたため、その文面を**起点**に `/online-tutoring/`（129→118字・「45分の無料相談」）と `/specialty/keio-suisen/`（meta 126字と og等123字の食い違いも解消し118字に統一）を整え、題名幅の3ページ（`/chiho-juku/` 74→64・`/specialty/ochanomizu-eki/` 68→60・`/specialty/edogawabashi/` 68→60）を短縮。`/study-guides/kyotsu-1month-left/` は r233 が幅57で改題済みのため対象外（Museの見出しを維持）。`d122_online_juku.py` の `HUB_DESC` も同じ文面に同期（`d122 --check` 未適用0）。
+  - `s71_serp`（未適用0）: 題名4件は r202〜r237（12/12）が Muse の新しい見出しへ改題済みで幅も基準内のため**現行を維持**し、残る欠陥の `/juku/` 説明文だけを126→114字＋「45分の無料相談」に。
+  - `s71_pillar_links`（未適用0）: 57ページ（`/suisen/` 16・`/school/` 15・大学別・学習ガイド21ほか）に主戦場への文脈リンクを追加。
+  - `s72_terms_pillar_links`（未適用0）: 用語集73ページに `/online-tutoring/` への文脈リンク。
+  - `s73_formats`（未適用0）: `/pricing/` に `#formats`（オンライン個別＝標準／オンライン集団＝応相談／東京都内の対面・出講＝応相談）、説明文は r233 版127字→115字（集団・都内対面も応相談）、JSON-LD に `Service`（`/pricing/#formats`）、事実の言い直し9ページ（`/about/`・`/`・`/faq/`・`/area/`・`/review/`・`/juku/`・学習ガイド3本）。日付は変更した10ページのみ 2026-12-15。
+  - `s61_editorial`・`s61_pages`・`s63`・`s64`・`s65`・`s66_ctr`・`s67_titles`・`s68_publish`・`s68_terms_aio`・`s68_guides_links`・`s69_online_pillar`・`s69_contact_crawl`（nofollow 3,455本＋第72弾分）・`s69_dup_pairs`・`s69_terms_depth`・`s69_terms_links`・`s69_otona_fix`・`d122` は origin と同じ結果で、こちらの差分なし。
+- **監査（統合前 origin との比較）**: `seo_aio_meo_audit` **PASS 64・WARN 13・FAIL 5**（origin 63/14/5＝改善1・悪化0。aio #80 は解消）／`seo_deep_audit_r32` **PASS 46・WARN 11・FAIL 5**（横ばい。ただし #121 題名幅 22→19件・#122 説明文 10→6件・#115 更新日 2→1件）／`seo_guard_r17` errors 0（アセット指紋の警告2件は origin と同じ）／`validate_release_r23` 733ページ PASS／`build.py --check` SEO checks passed。
+- **残る FAIL 5件はすべて origin の 12/10〜12/15 の新規ページ由来**（本番に既に出ている）: aio #58 `EducationalOrganization` 2種（`/eitango/`）・#68/#70/#71 の CRO要素不足（`/eitango/`・`/business/ai-training/`）・#79 学習ガイド `ItemList` 218/246、deep #1051 未使用CSS 6ページ・#115 `/materials/` の更新日・#131 `/data/` 7ページのパンくず名・#139 `Offer` 価格（19,800/29,800/49,800円）・#155 `/eitango/` の隠しテキスト疑い。s58 FAIL 1・s59 FAIL 4 も origin と同じ既存。**今回の push で新たに増えた FAIL は0**。次弾の候補。
+- **触っていないもの**: 5プランと単発の金額（24,000/30,000/54,990/79,990/104,990円・1答案3,000円・60分12,000円）・入塾金なし・合格実績・`/legal/`（r266の住所は請求時提供のまま）・`/privacy/`・個人住所と電話番号・全ページ共通の `Organization`・Museの新しい題名と記事本文。
+- **本番**: `git push origin main` は**1回**（`3176dc70..` 第70〜73弾＋統合コミット）。反映確認は下の「本番確認」。

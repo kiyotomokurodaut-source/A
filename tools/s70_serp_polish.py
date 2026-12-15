@@ -32,27 +32,43 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 
 # ---------------------------------------------------------------- 1. 説明文（行動喚起）
+# 2026-12-15 統合時: origin 側の r208（12/12）が説明文を「累計指導50名以上」入りの129字版へ
+# 書き換えていたため、その文面を起点にする（Museの新しい訴求は残す）。
 ONT_OLD = (
+    "オンライン塾の黒田塾。小学生の中学受験、中学生の高校受験、高校生の大学受験と学校の補習を、"
+    "東大教育学部卒の塾長が1対1で全回担当します。累計指導50名以上、合格先は東大・慶應・医学部・難関中学など。"
+    "入塾金なし、授業のみ月額30,000円（税込・週1回）から。"
+)
+ONT_NEW = (
+    "オンライン塾の黒田塾。小学生の中学受験、中学生の高校受験、高校生の大学受験と学校の補習を、"
+    "東大教育学部卒の塾長が1対1で全回担当。累計指導50名以上、合格先は東大・慶應・医学部など。"
+    "入塾金なし、月額30,000円から。45分の無料相談。"
+)
+# 2026-12-11 時点の旧文面（origin 側で既に r208 版へ置き換わっている場合の保険）
+ONT_OLD_R70 = (
     "オンライン塾の黒田塾。小学生の中学受験、中学生の高校受験、高校生の大学受験と学校の補習を、"
     "東大卒の塾長が1対1で全回担当します。入塾金なし、授業のみ月額30,000円（税込・週1回）から。"
     "体験授業は1時間3,000円です。"
 )
-ONT_NEW = (
-    "オンライン塾の黒田塾。小学生の中学受験、中学生の高校受験、高校生の大学受験と学校の補習を、"
-    "東大卒の塾長が1対1で全回担当します。入塾金なし、授業のみ月額30,000円（税込・週1回）から。"
-    "45分の無料相談で次の7日を決めます。"
-)
 
 # ---------------------------------------------------------------- 2. 説明文（120字以内）
+# 2026-12-15 統合時: origin 側の r208（12/12）が題名・説明文を「東大卒」入りへ書き換えていた。
+# meta は 126字（東大卒あり）、og/twitter/JSON-LD は 123字（東大卒なし）と食い違っていたため、
+# 「東大卒」を残した 118字の1文に揃える。
 KEIO_OLD = (
     "慶應義塾大学の総合型選抜は、法学部のFIT入試、総合政策・環境情報学部（SFC）のAO入試、"
     "文学部の自主応募制による推薦入試など、学部ごとに名称と選考が異なります。"
     "黒田塾は、方式に合わせた書類・論述・面接対策を代表が一人で担当する個別指導です。"
 )
+KEIO_OLD_META = (
+    "慶應義塾大学の総合型選抜は、法学部のFIT入試、総合政策・環境情報学部（SFC）のAO入試、"
+    "文学部の自主応募制による推薦入試など、学部ごとに名称と選考が異なります。"
+    "黒田塾は、方式に合わせた書類・論述・面接対策を東大卒の代表が一人で担当する個別指導です。"
+)
 KEIO_NEW = (
     "慶應義塾大学の総合型選抜は、法学部のFIT入試、総合政策・環境情報学部（SFC）のAO入試、"
     "文学部の自主応募制による推薦入試など、学部ごとに名称と選考が異なります。"
-    "黒田塾は方式に合わせた書類・論述・面接対策を代表が一人で担当します。"
+    "黒田塾は、方式に合わせた書類・論述・面接対策を東大卒の代表が担当します。"
 )
 
 # ---------------------------------------------------------------- 3. 題名（表示幅 ≤66）
@@ -62,11 +78,9 @@ TITLES = [
         "近くに塾がない・田舎で塾が少ない人のオンライン塾｜東大卒が全回担当｜黒田塾",  # 74
         "近くに塾がない・田舎の人のオンライン塾｜東大卒が全回担当｜黒田塾",  # 64
     ),
-    (
-        "study-guides/kyotsu-1month-left/index.html",
-        "共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方｜黒田塾",  # 71
-        "共通テスト あと1ヶ月｜やることと「やめること」の決め方｜黒田塾",  # 62
-    ),
+    # 2026-12-15 統合時: `/study-guides/kyotsu-1month-left/` は origin 側の r233（12/12 23:57）が
+    # 「共通テストまで1ヶ月でやること｜優先順位を東大卒が組み立て」（幅57）へ改題済み。
+    # Museの新しい見出しを巻き戻さないため、この1件は対象から外した（幅は基準内）。
     (
         "specialty/ochanomizu-eki/index.html",
         "御茶ノ水駅周辺の大学受験に強い黒田塾｜東大卒講師のオンライン個別指導",  # 68
@@ -96,7 +110,9 @@ def display_width(text: str) -> int:
 def build_jobs() -> list[tuple[str, list[tuple[str, str, str]]]]:
     jobs: list[tuple[str, list[tuple[str, str, str]]]] = [
         ("online-tutoring/index.html", [(ONT_OLD, ONT_NEW, "説明文に無料相談45分")]),
+        ("online-tutoring/index.html", [(ONT_OLD_R70, ONT_NEW, "説明文に無料相談45分（旧文面・任意）")]),
         ("specialty/keio-suisen/index.html", [(KEIO_OLD, KEIO_NEW, "説明文を120字以内")]),
+        ("specialty/keio-suisen/index.html", [(KEIO_OLD_META, KEIO_NEW, "説明文を120字以内（meta）")]),
     ]
     for rel, old, new in TITLES:
         jobs.append((rel, [(old, new, "題名の表示幅")]))
@@ -129,12 +145,15 @@ def main() -> int:
     # 生成元（d122）の定数も同じ説明文に揃える
     if D122_TOOL.exists():
         src = D122_TOOL.read_text(encoding="utf-8")
-        if D122_OLD_TAIL in src:
-            (pending if args.check else applied).append("tools/d122_online_juku.py: HUB_DESC の末尾")
-            if not args.check:
-                D122_TOOL.write_text(src.replace(D122_OLD_TAIL, D122_NEW_TAIL), encoding="utf-8")
-        elif D122_NEW_TAIL not in src:
-            pending.append("tools/d122_online_juku.py: HUB_DESC の末尾（対象文字列が見つからない）")
+        if ONT_NEW not in src:
+            i = src.index("HUB_DESC = (")
+            j = src.index(")\n", i) + 1
+            src2 = src[:i] + 'HUB_DESC = ("' + ONT_NEW + '")' + src[j:]
+            if args.check:
+                pending.append("tools/d122_online_juku.py: HUB_DESC")
+            else:
+                D122_TOOL.write_text(src2, encoding="utf-8")
+                applied.append("tools/d122_online_juku.py: HUB_DESC")
 
     for rel, edits in build_jobs():
         path = PUBLIC / rel
@@ -146,8 +165,8 @@ def main() -> int:
         for old, new, label in edits:
             n = html.count(old)
             if n == 0:
-                if new in html:
-                    continue  # 適用済み
+                if new in html or "任意" in label:
+                    continue  # 適用済み、または別の文面で既に置換済み
                 pending.append(f"{rel}: {label}（対象文字列が見つからない）")
                 continue
             html = html.replace(old, new)
