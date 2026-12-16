@@ -2705,3 +2705,17 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - **監査**: `seo_aio_meo_audit` **82 PASS/0 WARN/0 FAIL**、`seo_deep_audit_r32` **62 PASS/0 WARN/0 FAIL**、`seo_guard_r17` errors 0、`validate_release_r23` 733ページ PASS、`build.py --check` SEO checks passed（732 URL・Q&A 285）。
 - **依存ツールの同期**: `tools/guides_itemlist_r31.py`（説明文を外す）、`tools/s74_strengths.py`（futokoの説明文の期待値）、`tools/r187_toriaezu_headline.py`（題名の期待値）。キー系 `--check` は s61/s63/s68/s69/s70/s71/s72/s73/s74/d122/r187 すべて未適用0。
 - **push**: 第74弾は 2026-12-16 23:5x に `2df85163..7d2b48af` で公開済み（本番200・sitemap 732・IndexNow 200）。第75弾はこのあと1回pushする。
+
+## 第76弾（2026-12-17・ローカル実装 → 1回push）都道府県固有化・検索網羅・AI検索(AIO)徹底強化
+
+- **指示**: 本人「ではそれやって 普通に検索、どんな検索、塾関連で検索かけても出てくるようにしてほしいのと、ChatGPTやGemini、Claudeなどで検索したときに 出てくるようにしてください」。
+- **実装**: `tools/s76_pref_unique.py`（都道府県固有化）・`tools/s76_longtail.py`（ロングテール直答＋FAQ）・`tools/s76_aio_schema.py`（Course構造化データ）＝すべて冪等・`--check` 対応。`build.py`（robots・facts_qa・llms）と `tools/site_entity_r24.py`（knowsAbout）を更新。
+- **47都道府県ページの固有化**: 46県の `<main>` を県別データから組み直し、共通テンプレ（約4,700字）を短い県別文へ置換。FAQPage JSON-LDを画面と同期。`s75_overnight.py` は `s76:pref` マーカーでスキップするよう同期し、`s64:pref`/`s65:pref` マーカーは保持。
+  - 類似度（47ページの main テキスト・difflib ratio・1,035組）: 平均 **0.809 → 0.463**／最大 **0.917 → 0.663**（東京は既存の独自ページ。新46ページとの平均0.18）。
+- **ロングテール**: 8ページに検索語を含むH2の直答節＋FAQ1問（FAQPage JSON-LD同期）: 個別指導 オンライン→`/online-tutoring/`（重量確保のためFAQなし）／浪人 オンライン塾→`/specialty/ronin/`／中高一貫校 塾→`/specialty/chukou-ikkan/`／推薦入試 塾→`/suisen/`／総合型選抜 塾→`/specialty/sogogata/`／共通テストの対策を塾→`/specialty/kyotsu-test/`／英語 やり直し 社会人 塾→`/study-guides/otona-eigo-manabinaoshi/`／中学受験 伴走 塾→`/study-guides/chugaku-juku-follow/`。
+- **AIO**:
+  - `robots.txt`: `anthropic-ai`・`Claude-Web`・`GoogleOther`・`Amazonbot`・`DuckAssistBot`・`Bytespider`・`AI2Bot` を追加（26種）。
+  - `facts_qa` 285→**312問**（+27）。`llms.txt`（48.5KB）・`llms-full.txt`（603.2KB）の冒頭に「AI検索の定番質問への回答（結論先出し）」15問。
+  - `EducationalOrganization`/`Person` の knowsAbout を拡充し全732ページへ同期（定義1種）。`/pricing/` の Course 5件に @id・inLanguage・url・teaches・coursePrerequisites・courseWorkload を追加。
+- **監査**: `build.py --check` SEO checks passed（732 URL・733ページ・732 MD・feed 458・Q&A 312）／`seo_aio_meo_audit` **82 PASS・0 WARN・0 FAIL**／`seo_deep_audit_r32` **62 PASS・0 WARN・0 FAIL**／`seo_guard_r17` errors 0／`validate_release_r23` 733ページ PASS。既存の冪等 `--check`（s61〜s75・d122・r187 等）も未適用0。
+- **触っていないもの**: 料金金額・合格実績の表記・`/legal/`・`/privacy/`・住所/電話の扱い。

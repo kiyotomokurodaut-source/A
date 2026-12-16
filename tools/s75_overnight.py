@@ -710,6 +710,9 @@ def prefecture_sections(w: "D.W") -> int:
         if not f.is_file():
             continue
         raw = w.read(f)
+        # 第76弾で都道府県ページの本文を組み直した（s76:pref マーカー）。以後は s76 が担当。
+        if f"<!-- s76:pref:{slug} -->" in raw:
+            continue
         section = _pref_section(data)
         if section in raw:
             continue

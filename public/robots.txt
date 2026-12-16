@@ -32,7 +32,19 @@ Allow: /
 User-agent: Claude-SearchBot
 Allow: /
 
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
 User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
 Allow: /
 
 User-agent: Applebot
@@ -44,9 +56,6 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 Crawl-delay: 1
-
-User-agent: Claude-User
-Allow: /
 
 User-agent: CCBot
 Allow: /
@@ -64,6 +73,18 @@ User-agent: Diffbot
 Allow: /
 
 User-agent: MistralAI-User
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: AI2Bot
 Allow: /
 
 Sitemap: https://kurodaschool.jp/sitemap.xml

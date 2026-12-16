@@ -46,3 +46,25 @@
 **監査（Before → After)**: `seo_aio_meo_audit` 82/0/0 → **82 PASS・0 WARN・0 FAIL**（Q&A 285問）／`seo_deep_audit_r32` 56 PASS・6 WARN・0 FAIL → **62 PASS・0 WARN・0 FAIL**／`seo_guard_r17` errors 0／`validate_release_r23` 733ページ PASS／`build.py --check` SEO checks passed（732 URL・733ページ・732 MD・feed 458）。
 
 **触っていないもの**: 料金（24,000/30,000/54,990/79,990/104,990円・1答案3,000円・60分12,000円）・合格実績の表記・`/legal/`・`/privacy/`・個人住所と電話（電話番号は既存の `tel:` 導線のみ）・Museが同日公開した見出し。
+
+## 第76弾（2026-12-17・ローカル実装 → 1回push）— 都道府県固有化・ロングテール・AI検索(AIO)徹底強化
+
+本人の「普通に検索、どんな検索、塾関連で検索かけても出てくるようにしてほしい。ChatGPTやGemini、Claudeなどで検索したときにも出てくるように」を受けた回。実装は `tools/s76_pref_unique.py`・`tools/s76_longtail.py`・`tools/s76_aio_schema.py`（すべて冪等・`--check` 対応）と `build.py` / `tools/site_entity_r24.py`。
+
+1. **47都道府県ページの固有化（持ち越し課題）** — `s76_pref_unique.py`
+   - 46都道府県の `<main>` を県別データ（課題・受験環境・大学一覧・アクセス・FAQ）から組み直し、共通テンプレート（対策カード・進め方の表・共通の料金節など約4,700字）を短い県別の文へ置換。固有の節は「課題」「受験環境」「主な大学（表＋1校ずつのメモ）」「地元校から難関大・医学部を狙うときの考え方」「黒田式メソッドの当てはめ」「オンライン受講」「FAQ4問」。FAQPage JSON-LD は画面の4問に同期。
+   - 旧 `s64:pref` / `s65:pref` マーカーは保持し、`s75_overnight.py` の `prefecture_sections` は `s76:pref` マーカーでスキップするよう同期。
+   - 類似度（47都道府県の main テキスト・difflib ratio、1,035組）: 平均 **0.809 → 0.463**、最大 **0.917 → 0.663**（46県のみ: 0.825→0.464、最大 0.917→0.657）。東京は既存の独自ページのまま（新46ページとの平均 0.18）。本文は1ページ約2,600〜3,200字を維持。
+2. **ロングテール＆検索意図の直答＋FAQ** — `s76_longtail.py`（8ページに検索語を含むH2の直答節＋FAQ1問、FAQPage JSON-LD 同期）
+   - 個別指導 オンライン → `/online-tutoring/`（モバイル重量215KB確保のため直答節のみ・FAQなし）
+   - 浪人 オンライン塾 → `/specialty/ronin/`／中高一貫校 塾 → `/specialty/chukou-ikkan/`／推薦入試 塾 → `/suisen/`
+   - 総合型選抜 塾 → `/specialty/sogogata/`／共通テストの対策を塾 → `/specialty/kyotsu-test/`
+   - 英語 やり直し 社会人 塾 → `/study-guides/otona-eigo-manabinaoshi/`／中学受験 伴走 塾 → `/study-guides/chugaku-juku-follow/`
+3. **AI検索（LLMO）強化** — `build.py` / `site_entity_r24.py` / `s76_aio_schema.py`
+   - `robots.txt`: `AI_CRAWLERS` に `anthropic-ai`・`Claude-Web`・`GoogleOther`・`Amazonbot`・`DuckAssistBot`・`Bytespider`・`AI2Bot` を追加（26種）。GPTBot / OAI-SearchBot / ChatGPT-User / ClaudeBot / Claude-SearchBot / Claude-User / PerplexityBot / Perplexity-User / Google-Extended / Applebot-Extended 等は継続して明示許可。
+   - `facts_qa` 285→**312問**（+27）。「おすすめのオンライン塾は？」「東大卒が教える個人塾は？」「不登校から大学受験できる塾は？」「社会人の英語学び直しに合う塾は？」「オンライン個別と集団の違いは？」ほか、自然な質問に結論・数値（月額24,000円〜104,990円・90分・45分・指導実績50人以上）・特徴（黒田式メソッド）で回答。
+   - `llms.txt`（42.2KB→48.5KB、50KB未満）と `llms-full.txt`（584.9KB→603.2KB）の冒頭に「## AI検索の定番質問への回答（結論先出し）」15問（出典URLつき）を追加。
+   - `EducationalOrganization` / `Person` の `knowsAbout` を拡充（高校受験・共通テスト対策・学校推薦型選抜・総合型選抜・浪人生の学習管理・オンライン塾・個別指導塾 等）し、`entity_speakable_r26.py` で全732ページへ同期（定義は1種のまま）。
+   - `/pricing/` の Course 5件に `@id`・`inLanguage`・`url`・`teaches`・`coursePrerequisites`・`courseWorkload`（PT2H/PT6H/PT8H/PT14H/PT20H）を追加（料金・offers の値は既存のまま）。
+- **監査**: `build.py --check` SEO checks passed（732 URL・733ページ・732 MD・feed 458・Q&A 312）／`seo_aio_meo_audit` **82 PASS・0 WARN・0 FAIL**／`seo_deep_audit_r32` **62 PASS・0 WARN・0 FAIL**／`seo_guard_r17` errors 0／`validate_release_r23` 733ページ PASS／既存の冪等 `--check`（s61〜s75・d122・r187 等）も未適用0。
+- **触っていないもの**: 料金の金額、合格実績の表記、`/legal/`・`/privacy/`、住所・電話の扱い、Muse の見出し・記事。
