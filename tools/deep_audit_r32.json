@@ -5,13 +5,13 @@
   "indexable_pages": 732,
   "total_checks": 62,
   "summary": {
-    "PASS": 57,
-    "WARN": 5
+    "PASS": 56,
+    "WARN": 6
   },
   "by_category": {
     "Delivery": {
-      "PASS": 8,
-      "WARN": 3
+      "PASS": 7,
+      "WARN": 4
     },
     "Crawl": {
       "PASS": 10
@@ -86,9 +86,11 @@
       "cat": "Delivery",
       "id": 105,
       "name": "インラインCSS ≤ 6KB/ページ",
-      "status": "PASS",
-      "detail": "超過 0件",
-      "samples": [],
+      "status": "WARN",
+      "detail": "超過 1件",
+      "samples": [
+        "/ (6472 bytes)"
+      ],
       "note": ""
     },
     {
@@ -137,7 +139,7 @@
       "detail": "超過 3件（最大 314KB / /study-guides/、中央値 131KB）",
       "samples": [
         "/about/ (271KB)",
-        "/ (230KB)",
+        "/ (233KB)",
         "/study-guides/ (314KB)"
       ],
       "note": ""

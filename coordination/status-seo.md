@@ -2679,3 +2679,8 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
   - `s70_serp_polish.py`・`s71_serp.py`・`d122_online_juku.py` の期待値を第74弾の新 head に同期。`s73_formats.py` の date bump を「より新しい日付は巻き戻さない」ように調整。`s69_dup_pairs.py` はMuse側の最新タイトルに合わせて更新。
 - **検査結果（ローカル）**: `build.py --check` **SEO checks passed**（732 URL・733ページ・732 MD・feed 458・Q&A 269）／`seo_aio_meo_audit` **PASS 82・WARN 0・FAIL 0**（開始時 64・13・5）／`seo_deep_audit_r32` **PASS 57・WARN 5・FAIL 0**（開始時 46・11・5。残WARNは #104 CSS重量2件・#106 インラインJS・#110 モバイル重量3件・#121 題名幅18件・#123 H1不一致19件）／`seo_guard_r17` **errors 0**／`validate_release_r23` **733ページ PASS**／`s74_strengths --check` 未適用0・`s61_editorial`・`s61_pages`・`s63`・`s65`・`s68`・`s69_contact_crawl`・`s69_terms_*`・`s69_otona_fix`・`s70`・`s71`・`s72`・`s73`・`s74`・`d122` すべて未適用0（`s69_dup_pairs` はMuseの最新タイトルに合わせて更新済み）。`s58_audit` FAIL1・`s59_audit` FAIL4 は origin 由来の既存。
 - **pushなし（ローカル待機）**。本番公開は本人の承認後。
+
+### 第74弾の統合（2026-12-16・未push）
+
+- `git fetch origin` の結果、origin/main は `2df85163`（r268・r271）で2コミット先行（r268=トップの個人塾訴求、r271=pricing/for-parents/contact/aboutとbuild.pyのAIO「大手より、親身に寄り添う個人塾」・メディア実績）。origin を正としてマージし、競合した `build.py` は origin の個人塾訴求と第74弾の記述を統合、`public/index.html`・`public/for-parents/index.html`・`public/facts.json`・`public/llms.txt`・`public/index.md` は origin 版に第74弾を再適用して解消した（`s74_strengths` 再実行・`entity_speakable_r26` 再同期・`build.py --check`）。
+- 統合後: `seo_aio_meo_audit` **PASS 82・WARN 0・FAIL 0**／`seo_deep_audit_r32` **PASS 56・WARN 6・FAIL 0**（#105 インラインCSSの1件は origin のトップ追加分）／`seo_guard_r17` errors 0／`validate_release_r23` PASS／各 `--check` 未適用0。

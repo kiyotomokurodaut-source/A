@@ -2,13 +2,13 @@
 
 - 実行日: 2026-12-16
 - 対象: インデックス対象 732ページ（総HTML 733）
-- 観点: 62（既存82観点とは重複しない新観点。PASS 57 / WARN 5 / FAIL 0）
+- 観点: 62（既存82観点とは重複しない新観点。PASS 56 / WARN 6 / FAIL 0）
 
 ## カテゴリ別
 
 | カテゴリ | PASS | WARN | FAIL |
 | --- | --- | --- | --- |
-| Delivery | 8 | 3 | 0 |
+| Delivery | 7 | 4 | 0 |
 | Crawl | 10 | 0 | 0 |
 | On-Page | 9 | 2 | 0 |
 | Schema | 10 | 0 | 0 |
@@ -19,11 +19,12 @@
 ## P0 — FAIL（検索・AI検索への流入に直結）（0件）
 
 
-## P1 — WARN（改善余地）（5件）
+## P1 — WARN（改善余地）（6件）
 
 - **#104 [Delivery] 1ページの参照CSS合計 ≤ 70KB** — 超過 2件（中央値 64KB）（例: /contact/ (72KB)／/todai-juku/ (68KB)）
+- **#105 [Delivery] インラインCSS ≤ 6KB/ページ** — 超過 1件（例: / (6472 bytes)）
 - **#106 [Delivery] インラインJS（JSON-LD以外）≤ 1KB/ページ** — 超過 1件（例: /eitango/ (20366 bytes)）
-- **#110 [Delivery] モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）** — 超過 3件（最大 314KB / /study-guides/、中央値 131KB）（例: /about/ (271KB)／/ (230KB)／/study-guides/ (314KB)）
+- **#110 [Delivery] モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）** — 超過 3件（最大 314KB / /study-guides/、中央値 131KB）（例: /about/ (271KB)／/ (233KB)／/study-guides/ (314KB)）
 - **#121 [On-Page] title の表示幅 ≤ 66（SERPで切れない）** — 66超 18件（最大 80）（例: /study-guides/kyotsu-mark-sheet/ (80) 共通テストのマークミスを防ぐ｜塗り方・確認のタイミング・ずれたときの／/study-guides/sokei-exam-guide/ (76) 早慶受験対策の全体像｜早稲田と慶應でまったく違う入試方式と科目別対策／/study-guides/chihou-kokuritsu-exam-guide/ (74) 地方国立大学の受験対策｜共通テストと二次の配点から逆算する学習設計｜）
 - **#123 [On-Page] H1 が title の主題語（3文字n-gram）を含む** — 不一致 19件（例: /area/ (大学受験のオンライン塾なら黒田塾 / 対応エリアは全国47都道府県。教)／/chugaku-juken/sho4/ (東大卒の塾長が教える小4からの中 / 小4の1年は、点数より「型」を作)／/hoshu/ (補習塾なら黒田塾 / 学校の授業の補習：オンライン個別)）
 
@@ -36,7 +37,7 @@
 | 103 | Delivery | 大きい画像の srcset（モバイルへの過大配信を避ける） | PASS | srcset なし 0件 |
 | 104 | Delivery | 1ページの参照CSS合計 ≤ 70KB | WARN | 超過 2件（中央値 64KB） |
 | 1051 | Delivery | 未使用スタイルシートを読み込まない（安全に外せるもの） | PASS | 未使用CSSのあるページ 0/733（） |
-| 105 | Delivery | インラインCSS ≤ 6KB/ページ | PASS | 超過 0件 |
+| 105 | Delivery | インラインCSS ≤ 6KB/ページ | WARN | 超過 1件 |
 | 106 | Delivery | インラインJS（JSON-LD以外）≤ 1KB/ページ | WARN | 超過 1件 |
 | 107 | Delivery | 参照アセット全てに Cache-Control 規則 | PASS | 規則なし 0件 |
 | 108 | Delivery | ハッシュ付きCSS/JSは immutable キャッシュ | PASS | immutable でない 0件 |

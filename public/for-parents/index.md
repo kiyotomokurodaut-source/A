@@ -16,6 +16,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [登録不要の学習チェックを試す](https://kurodaschool.jp/learning-check/) [45分の無料相談を確認する](https://kurodaschool.jp/contact/?topic=for-parents&source=site#consultation-flow)
 
+大手塾では、授業の担当と面談の担当と相談の窓口が分かれることが珍しくありません。黒田塾は個人塾なので、お子さまの様子を一番よく知る塾長本人に、LINEで直接相談できます。ご返信は原則24時間以内です。
+
 ## まず、ご家庭の状況に近い入口から
 
 **この記事の要点**
