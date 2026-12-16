@@ -2719,3 +2719,10 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
   - `EducationalOrganization`/`Person` の knowsAbout を拡充し全732ページへ同期（定義1種）。`/pricing/` の Course 5件に @id・inLanguage・url・teaches・coursePrerequisites・courseWorkload を追加。
 - **監査**: `build.py --check` SEO checks passed（732 URL・733ページ・732 MD・feed 458・Q&A 312）／`seo_aio_meo_audit` **82 PASS・0 WARN・0 FAIL**／`seo_deep_audit_r32` **62 PASS・0 WARN・0 FAIL**／`seo_guard_r17` errors 0／`validate_release_r23` 733ページ PASS。既存の冪等 `--check`（s61〜s75・d122・r187 等）も未適用0。
 - **触っていないもの**: 料金金額・合格実績の表記・`/legal/`・`/privacy/`・住所/電話の扱い。
+
+### 第76弾の本番確認（2026-12-17 01:5x JST）
+
+- push: `e0822f61..96f365d7`（**1回**）。Netlify 反映後、代表15 URL（`/`・`/pricing/`・`/online-tutoring/`・`/specialty/aichi/`・`/specialty/hokkaido/`・`/specialty/ronin/`・`/specialty/chukou-ikkan/`・`/suisen/`・`/specialty/sogogata/`・`/specialty/kyotsu-test/`・`/study-guides/otona-eigo-manabinaoshi/`・`/study-guides/chugaku-juku-follow/`・`/robots.txt`・`/llms.txt`・`/facts.json`）すべて HTTP 200。
+- 本番確認: `/specialty/aichi/` に `s76:pref:aichi` と新見出し「愛知県の高校から難関大・医学部を狙うときの考え方」、`/online-tutoring/` に「個別指導 オンライン」の直答節、`/robots.txt` に `anthropic-ai`（User-agent 26種）、`/facts.json` の `qa` 312問、`/llms.txt` に「AI検索の定番質問への回答」、`/sitemap.xml` 732 URL（ローカルと一致）。
+- IndexNow: `api.indexnow.org` **200 OK**・`www.bing.com` **200 OK**（732 URL）。
+- 残: GSC のサイトマップ再送信と主要URLの個別登録は本人の操作。
