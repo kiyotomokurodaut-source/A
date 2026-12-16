@@ -526,6 +526,7 @@ INTENT = {
     },
     "todai-juku": {
         "h2": "東大の塾を選ぶとき、合格者数より先に見るのは答案の戻り方",
+        "island": "東大の塾は合格者数より答案が誰に返るかを確認し、東大卒の塾長が指導と添削を全回担当する形を選びます。",
         "lead": (
             "<strong>結論：</strong>東大の塾を選ぶとき、先に確かめたいのは「書いた答案が誰に返ってくるか」です。"
             "黒田塾は、東京大学文科二類に入学し教育学部を2026年3月に卒業した黒田清友が、"
@@ -545,6 +546,7 @@ INTENT = {
     },
     "specialty/march-juku": {
         "h2": "MARCH塾で頼む範囲の決め方｜5大学の配点から逆算する",
+        "island": "MARCH5大学の配点と英語長文の比率から逆算し、1科目からでも必要な範囲だけを選んで対策します。",
         "lead": (
             "<strong>結論：</strong>MARCHの塾を選ぶときは、5大学・学部ごとの配点と方式の違いを先に並べ、"
             "塾に頼む範囲を1つに絞るのが近道です。黒田塾は入塾金なし・月額24,000円"
@@ -609,9 +611,10 @@ def intent_blocks(w: "D.W") -> int:
         raw = w.read(f)
         if 'id="s75-intent"' in raw:
             continue
+        island = f'<p class="s58-island">{d["island"]}</p>' if d.get("island") else ""
         section = (
-            '<section id="s75-intent"><h2>' + d["h2"] + "</h2>"
-            '<p>' + d["lead"] + "</p><ul>"
+            '<section id="s75-intent"><h2>' + d["h2"] + "</h2>" + island
+            + '<p>' + d["lead"] + "</p><ul>"
             + "".join(f"<li>{i}</li>" for i in d["items"])
             + "</ul><p>" + d["links"] + "</p></section>"
         )

@@ -70,6 +70,7 @@ def check_islands(url: str, main: str, skip: set[str],
                 continue
         elif any(k in title for k in
                  ("よくある質問", "まとめ", "このページの作成者", "このページの著者",
+                  "この記事の著者", "無料相談（45分",
                   "出典", "記事一覧", "あわせて読む", "あわせて確認したい",
                   "関西の大学対策", "いま最優先", "現在地から組み直す")):
             skipped += 1
