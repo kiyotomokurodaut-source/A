@@ -340,7 +340,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "20421 chars",
+      "detail": "20376 chars",
       "samples": []
     },
     {
@@ -348,7 +348,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "251122 chars",
+      "detail": "253851 chars",
       "samples": []
     },
     {
@@ -408,8 +408,10 @@
       "id": 48,
       "name": "記事冒頭の結論・要点ブロック（AI引用向け）",
       "status": "PASS",
-      "detail": "冒頭要点なし 0/246本",
-      "samples": []
+      "detail": "冒頭要点なし 1/246本",
+      "samples": [
+        "/study-guides/otona-eigo-manabinaoshi/"
+      ]
     },
     {
       "cat": "AIO",
@@ -480,7 +482,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "251122 chars に主要情報あり",
+      "detail": "253851 chars に主要情報あり",
       "samples": []
     },
     {
@@ -648,7 +650,7 @@
       "id": 78,
       "name": "facts.json の引用用Q&A（8問以上・出典つき）",
       "status": "PASS",
-      "detail": "269問",
+      "detail": "285問",
       "samples": []
     },
     {
@@ -680,9 +682,9 @@
       "id": 82,
       "name": "llms-full.txt の引用用Q&A節（facts.json と同件数）",
       "status": "PASS",
-      "detail": "Q&A 269問 / facts.json 269問",
+      "detail": "Q&A 285問 / facts.json 285問",
       "samples": []
     }
   ],
-  "generated_at": "2026-12-16"
+  "generated_at": "2026-12-17"
 }

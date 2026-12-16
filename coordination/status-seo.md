@@ -2684,3 +2684,24 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 
 - `git fetch origin` の結果、origin/main は `2df85163`（r268・r271）で2コミット先行（r268=トップの個人塾訴求、r271=pricing/for-parents/contact/aboutとbuild.pyのAIO「大手より、親身に寄り添う個人塾」・メディア実績）。origin を正としてマージし、競合した `build.py` は origin の個人塾訴求と第74弾の記述を統合、`public/index.html`・`public/for-parents/index.html`・`public/facts.json`・`public/llms.txt`・`public/index.md` は origin 版に第74弾を再適用して解消した（`s74_strengths` 再実行・`entity_speakable_r26` 再同期・`build.py --check`）。
 - 統合後: `seo_aio_meo_audit` **PASS 82・WARN 0・FAIL 0**／`seo_deep_audit_r32` **PASS 56・WARN 6・FAIL 0**（#105 インラインCSSの1件は origin のトップ追加分）／`seo_guard_r17` errors 0／`validate_release_r23` PASS／各 `--check` 未適用0。
+
+## 第75弾（2026-12-16・夜通し・ローカル実装のみ）（2026-12-17 00:5x JST）
+
+- **指示**: 本人「夜を通してSEOとAIOをさらに強化する施策を10個以上考え、実行すること。黒田塾の。地道にやってください。他の塾がトップにいるのは我慢ならん」。実装は `tools/s75_overnight.py`（冪等・`--check` 未適用0）。
+- **技術（deep監査のWARN 6→0）**:
+  - #121 題名幅66超 18件→0（`/study-guides/kyotsu-mark-sheet/` 80→56 ほか）
+  - #123 H1不一致 19件→0
+  - #105 トップのインラインCSS 6,472B→外部 `/assets/top-r75-0bde167c8d64.css`
+  - #106 `/eitango/` のインラインJS 20,366B→外部 `eitango-app-r75-1f6084ef5a4b.js`
+  - #104 参照CSS 70KB超 2件→0（`/contact/` 72→62KB、`/todai-juku/` 68→58KB。r21を実使用分のみの459Bに）
+  - #110 モバイル重量 3件→0（`/` 233→135KB、`/about/` 271→153KB、`/study-guides/` 314→212KB）。profile-300.webp・kuroda-hero-320w.webp を追加、ItemListの説明文を外し（86→38KB）、一覧CSSを実使用分に絞り（67→21KB）、カードの分類チップをCSS描画へ。
+- **コンテンツ/AIO**:
+  - 検索意図の直答節6ページ（`塾 オンライン`・`大学受験塾`・`東大の塾`・`MARCHの塾`・`不登校の塾`・`社会人の英語学び直し`）。各H2に検索語、結論＋確認3点＋料金/相談リンク。
+  - クラスタ48ページ→`/online-tutoring/` の文脈リンク（本文内リンクを持つページ 251→297）。
+  - 47都道府県ページに独自節（設置区分別の大学数・志望校別の確認項目・黒田式メソッド・受講形態）。
+  - 用語集72ページに同分野の用語4本のリンク（6クラスタ）。
+  - LINE相談カードに `/pricing/#formats` への二次導線（9ページ）。
+  - `facts_qa` 269→285問、`/contact/` に HowTo、説明文3ページの磨き上げ（`/specialty/march-juku/` の重複文修正）。
+- **監査**: `seo_aio_meo_audit` **82 PASS/0 WARN/0 FAIL**、`seo_deep_audit_r32` **62 PASS/0 WARN/0 FAIL**、`seo_guard_r17` errors 0、`validate_release_r23` 733ページ PASS、`build.py --check` SEO checks passed（732 URL・Q&A 285）。
+- **依存ツールの同期**: `tools/guides_itemlist_r31.py`（説明文を外す）、`tools/s74_strengths.py`（futokoの説明文の期待値）、`tools/r187_toriaezu_headline.py`（題名の期待値）。キー系 `--check` は s61/s63/s68/s69/s70/s71/s72/s73/s74/d122/r187 すべて未適用0。
+- **push**: 第74弾は 2026-12-16 23:5x に `2df85163..7d2b48af` で公開済み（本番200・sitemap 732・IndexNow 200）。第75弾はこのあと1回pushする。

@@ -24,3 +24,25 @@
 - `git fetch origin` で origin/main が `2df85163`（r268・r271）まで2コミット先行していることを確認。r268 はトップの個人塾訴求（ヒーローコピー・hero-facts・個人塾比較節）、r271 は pricing / for-parents / contact / about の個人塾追記と build.py の AIO（「大手より、親身に寄り添う個人塾」・メディア実績）を追加。
 - origin を正としてマージし、競合（build.py・public/index.html・for-parents/index.html・facts.json・llms.txt・index.md）は origin の新文面を残したうえで s74 を再適用して解消した（個人塾訴求・メディア実績と第74弾の強み・監査修正が共存）。
 - 統合後の監査: `seo_aio_meo_audit` PASS 82/WARN 0/FAIL 0、`seo_deep_audit_r32` PASS 56/WARN 6/FAIL 0（origin のトップ追加CSSで #105 が1件増）、`seo_guard_r17` errors 0、`validate_release_r23` PASS。
+
+## 第75弾（2026-12-16・夜通し・ローカルのみ）— SEO/AIO 13施策
+
+本人の「夜を通してSEOとAIOをさらに強化する施策を10個以上考え、実行すること。黒田塾の。地道にやってください。他の塾がトップにいるのは我慢ならん」を受けた回。実装は `tools/s75_overnight.py`（冪等・`--check` で未適用0）。
+
+1. **題名の表示幅の是正（deep #121）**: 66超だった18ページを短縮（例 `/study-guides/kyotsu-mark-sheet/` 80→56、`/study-guides/nagoya-border/` 72→62、`/materials/roadmap/` 73→57、`/hattatsu/` 68→60）。検索語（「ボーダーは何割か」「とりあえず塾」等）は残した。
+2. **H1 と題名の主題語の一致（deep #123）**: 19ページのH1に題名の主題語を入れた（`/area/`「大学受験のオンライン塾、黒田塾の対応エリアは…」、`/specialty/*`「〇〇に強い黒田塾の…」など）。`<br/>` を含むH1はタグを外して文字で照合。
+3. **トップのインラインCSSの外部化（deep #105）**: 3ブロック・6.4KB → `/assets/top-r75-0bde167c8d64.css`。
+4. **`/eitango/` のインラインJSの外部化（deep #106）**: 20KB → `/assets/eitango-app-r75-1f6084ef5a4b.js`（defer）。
+5. **`/contact/`・`/todai-juku/` のCSS軽量化（deep #104）**: growth-r21（5.4KB）のうち実際に使う規則だけの `/assets/r21-lite-r75-5a6a890576b5.css`（459B）に差し替え。参照CSS 72→62KB・68→58KB。
+6. **モバイル重量（deep #110）**: `profile-300.webp`（16KB）と `kuroda-hero-320w.webp`（19KB）を生成してsrcsetに追加、`/` 233→135KB、`/about/` 271→153KB。
+7. **`/study-guides/` の軽量化（deep #110）**: ItemList（246件）から説明文を外して name+url に（86→38KB）、一覧のCSSをそのページで使う規則だけに絞り（67→21KB）、151枚のカードの分類チップを `::before` のCSS描画に移して題名のブランド反復も除去。314→212KB。
+8. **検索意図への直答節（6ページ）**: 「塾 オンライン」`/online-tutoring/`、「大学受験塾」`/daigaku-juken/`、「東大の塾」`/todai-juku/`、「MARCHの塾」`/specialty/march-juku/`、「不登校の塾」`/futoko/`、「社会人の英語学び直し」`/study-guides/otona-eigo-manabinaoshi/`。H2に検索語を置き、結論→3つの確認点→料金・相談へのリンクを本文の入口に置いた（`id="s75-intent"`）。
+9. **クラスタ→主戦場の文脈リンク（48ページ）**: 中学受験・大学受験・高校受験の各下層ページの「関連ページ」に、分野別アンカーテキストで `/online-tutoring/` を追加（本文内リンクを持つページ 251→297）。
+10. **47都道府県ページの独自節**: 設置区分別の大学数（データから算出）・志望校別に最初に確認する項目（大学ごとの確認メモ）・黒田式メソッドの使い方・受講形態（オンライン集団・都内対面＝応相談）を `id="s75-local"` に。同じ文面の繰り返しを減らすため、料金・受講形態の説明はこの節に集約した。
+11. **用語集の同分野リンク（72ページ）**: 6クラスタ（推薦・総合型／一般選抜・出願／評定・調査書／面接・小論文／不登校・通信制／塾・学習）ごとに隣接する用語4本を「関連ページ」に追加。
+12. **相談カードに「先に料金と受講形態を見る」導線（9ページ）**: LINE相談カードの下に `/pricing/#formats` への二次導線を置き、料金を見てから決める人の離脱を減らす。
+13. **AIO・構造化データ**: `facts_qa` を 269→285問（塾の比較・選び方・東大/MARCH・不登校・社会人・受講形態・料金の細目）。`/contact/` に HowTo（無料相談の3ステップ・totalTime PT45M）。説明文の磨き上げ3ページ（`/specialty/march-juku/` の重複文を修正し「MARCH塾」を受け、`/daigaku-juken/`「大学受験塾」、`/futoko/`「不登校の子の塾」）。
+
+**監査（Before → After)**: `seo_aio_meo_audit` 82/0/0 → **82 PASS・0 WARN・0 FAIL**（Q&A 285問）／`seo_deep_audit_r32` 56 PASS・6 WARN・0 FAIL → **62 PASS・0 WARN・0 FAIL**／`seo_guard_r17` errors 0／`validate_release_r23` 733ページ PASS／`build.py --check` SEO checks passed（732 URL・733ページ・732 MD・feed 458）。
+
+**触っていないもの**: 料金（24,000/30,000/54,990/79,990/104,990円・1答案3,000円・60分12,000円）・合格実績の表記・`/legal/`・`/privacy/`・個人住所と電話（電話番号は既存の `tel:` 導線のみ）・Museが同日公開した見出し。

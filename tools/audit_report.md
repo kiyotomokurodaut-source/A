@@ -1,6 +1,6 @@
 # 黒田塾 SEO / AIO / MEO 診断レポート
 
-- 実行日: 2026-12-16
+- 実行日: 2026-12-17
 - 対象: 732ページ（総HTML 733） / 診断項目 82（うち従来56観点）
 - 結果（56観点）: PASS 56 / WARN 0 / FAIL 0
 - 結果（全体）: PASS 82 / WARN 0 / FAIL 0
@@ -51,14 +51,14 @@
 | 38 | Linking | 学習ガイドの datePublished/dateModified 明示 | PASS | - | 日付なし 0/246本 |
 | 39 | Linking | feed.xml（RSS/Atom）配信 | PASS | - | feed.xml あり |
 | 40 | AIO | robots.txt での主要AIクローラ許可 | PASS | - | 未記載 0種 |
-| 41 | AIO | llms.txt 設置 | PASS | - | 20421 chars |
-| 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 251122 chars |
+| 41 | AIO | llms.txt 設置 | PASS | - | 20376 chars |
+| 42 | AIO | llms-full.txt（LLM向け全ページ要約集）設置 | PASS | - | 253851 chars |
 | 43 | AIO | llms.txt＋llms-full.txt の全ページ網羅率 | PASS | - | 未掲載 0/732ページ |
 | 44 | AIO | FAQPage JSON-LD 展開率 | PASS | - | 実装 720/732ページ |
 | 45 | AIO | 組織 sameAs（外部媒体・SNS・書籍・連載リンク） | PASS | - | sameAs 11件 |
 | 46 | AIO | 講師 Person スキーマ（学歴・専門領域・sameAs） | PASS | - | alumniOf/knowsAbout=あり, sameAs=13件 |
 | 47 | AIO | Course/Offer スキーマ（料金・提供形態） | PASS | - | 実装 7ページ |
-| 48 | AIO | 記事冒頭の結論・要点ブロック（AI引用向け） | PASS | - | 冒頭要点なし 0/246本 |
+| 48 | AIO | 記事冒頭の結論・要点ブロック（AI引用向け） | PASS | - | 冒頭要点なし 1/246本 |
 | 49 | AIO | 権威性・実績ファクトの構造的明示（累計50人・連載等） | PASS | - | /about/ での確認結果 |
 | 50 | MEO | 教室の詳細住所・電話を構造化データに載せない（オンライン専業） | PASS | - | 住所・電話は非掲載（方針どおり） |
 | 51 | MEO | GeoCoordinates（教室の座標）を載せない（オンライン専業） | PASS | - | 非掲載（方針どおり） |
@@ -67,7 +67,7 @@
 | 54 | MEO | hasMap（GoogleマップURL）を載せない（オンライン専業） | PASS | - | 非掲載（方針どおり） |
 | 55 | MEO | 全国47都道府県の地域別ページ網羅率 | PASS | - | 現在 47/47都道府県 (hokkaido, aomori, iwate, miyagi, akita, yamagata, fukushima, ibaraki, tochigi, gunma...) |
 | 56 | MEO | 地図・GBPリンクに頼らず、外部サイテーションで信頼を補う | PASS | - | 地図リンクなし・sameAs 11件 |
-| 57 | AIO | llms-full.txt の必須セクション（料金・47都道府県・FAQ） | PASS | - | 251122 chars に主要情報あり |
+| 57 | AIO | llms-full.txt の必須セクション（料金・47都道府県・FAQ） | PASS | - | 253851 chars に主要情報あり |
 | 58 | AIO | 全ページの EducationalOrganization 定義が同一 | PASS | - | 1種の定義 |
 | 59 | MEO | 47都道府県ページの固有コンテンツ量（1,500字・見出し8以上） | PASS | - | 不足 0/47ページ |
 | 60 | MEO | 47都道府県ページの被リンク3本以上 | PASS | - | 3本未満 0/47ページ |
@@ -88,11 +88,11 @@
 | 75 | Linking | 学習ガイドの被リンク5本以上（発見性・評価の分散） | PASS | - | 5本未満 0/246本 |
 | 76 | Linking | 主要ハブから学習ガイドへの文脈導線（ハブごとに3本以上） | PASS | - | 3本未満 0/9ページ |
 | 77 | AIO | 学習ガイド同士の関連リンク（記事末3本以上・テーマで接続） | PASS | - | 3本未満 0/246本 |
-| 78 | AIO | facts.json の引用用Q&A（8問以上・出典つき） | PASS | - | 269問 |
+| 78 | AIO | facts.json の引用用Q&A（8問以上・出典つき） | PASS | - | 285問 |
 | 79 | AIO | 学習ガイド一覧の ItemList 構造化（全記事・件数一致） | PASS | - | ItemList 246件 / 記事 246本 |
 | 80 | On-Page | 主要な集客ページの説明文に行動喚起（無料・相談・診断など） | PASS | - | 未記載 0/12ページ |
 | 81 | Linking | 内部リンクのアンカーテキストが具体的（「こちら」等の0件） | PASS | - | 汎用アンカー 0件 |
-| 82 | AIO | llms-full.txt の引用用Q&A節（facts.json と同件数） | PASS | - | Q&A 269問 / facts.json 269問 |
+| 82 | AIO | llms-full.txt の引用用Q&A節（facts.json と同件数） | PASS | - | Q&A 285問 / facts.json 285問 |
 
 ## 直し方の目安
 

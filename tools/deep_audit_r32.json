@@ -1,24 +1,21 @@
 {
   "label": "",
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "total_pages": 733,
   "indexable_pages": 732,
   "total_checks": 62,
   "summary": {
-    "PASS": 56,
-    "WARN": 6
+    "PASS": 62
   },
   "by_category": {
     "Delivery": {
-      "PASS": 7,
-      "WARN": 4
+      "PASS": 11
     },
     "Crawl": {
       "PASS": 10
     },
     "On-Page": {
-      "WARN": 2,
-      "PASS": 9
+      "PASS": 11
     },
     "Schema": {
       "PASS": 10
@@ -65,12 +62,9 @@
       "cat": "Delivery",
       "id": 104,
       "name": "1ページの参照CSS合計 ≤ 70KB",
-      "status": "WARN",
-      "detail": "超過 2件（中央値 64KB）",
-      "samples": [
-        "/contact/ (72KB)",
-        "/todai-juku/ (68KB)"
-      ],
+      "status": "PASS",
+      "detail": "超過 0件（中央値 64KB）",
+      "samples": [],
       "note": ""
     },
     {
@@ -86,22 +80,18 @@
       "cat": "Delivery",
       "id": 105,
       "name": "インラインCSS ≤ 6KB/ページ",
-      "status": "WARN",
-      "detail": "超過 1件",
-      "samples": [
-        "/ (6472 bytes)"
-      ],
+      "status": "PASS",
+      "detail": "超過 0件",
+      "samples": [],
       "note": ""
     },
     {
       "cat": "Delivery",
       "id": 106,
       "name": "インラインJS（JSON-LD以外）≤ 1KB/ページ",
-      "status": "WARN",
-      "detail": "超過 1件",
-      "samples": [
-        "/eitango/ (20366 bytes)"
-      ],
+      "status": "PASS",
+      "detail": "超過 0件",
+      "samples": [],
       "note": ""
     },
     {
@@ -135,13 +125,9 @@
       "cat": "Delivery",
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
-      "status": "WARN",
-      "detail": "超過 3件（最大 314KB / /study-guides/、中央値 131KB）",
-      "samples": [
-        "/about/ (271KB)",
-        "/ (233KB)",
-        "/study-guides/ (314KB)"
-      ],
+      "status": "PASS",
+      "detail": "超過 0件（最大 213KB / /online-tutoring/、中央値 131KB）",
+      "samples": [],
       "note": ""
     },
     {
@@ -277,15 +263,9 @@
       "cat": "On-Page",
       "id": 121,
       "name": "title の表示幅 ≤ 66（SERPで切れない）",
-      "status": "WARN",
-      "detail": "66超 18件（最大 80）",
-      "samples": [
-        "/study-guides/kyotsu-mark-sheet/ (80) 共通テストのマークミスを防ぐ｜塗り方・確認のタイミング・ずれたときの",
-        "/study-guides/sokei-exam-guide/ (76) 早慶受験対策の全体像｜早稲田と慶應でまったく違う入試方式と科目別対策",
-        "/study-guides/chihou-kokuritsu-exam-guide/ (74) 地方国立大学の受験対策｜共通テストと二次の配点から逆算する学習設計｜",
-        "/materials/roadmap/ (73) 黒田塾の無料教材ロードマップ｜584件の無料教材を「何から・どの順で",
-        "/study-guides/nagoya-border/ (72) 名古屋大学の共通テストボーダーは何割か｜学部別の得点率と出願判断｜黒"
-      ],
+      "status": "PASS",
+      "detail": "66超 0件（最大 0）",
+      "samples": [],
       "note": ""
     },
     {
@@ -301,15 +281,9 @@
       "cat": "On-Page",
       "id": 123,
       "name": "H1 が title の主題語（3文字n-gram）を含む",
-      "status": "WARN",
-      "detail": "不一致 19件",
-      "samples": [
-        "/area/ (大学受験のオンライン塾なら黒田塾 / 対応エリアは全国47都道府県。教)",
-        "/chugaku-juken/sho4/ (東大卒の塾長が教える小4からの中 / 小4の1年は、点数より「型」を作)",
-        "/hoshu/ (補習塾なら黒田塾 / 学校の授業の補習：オンライン個別)",
-        "/math-support/ (数学に強い黒田塾 / 解説は分かる。でも、自分では方針)",
-        "/school/kansai-eigo/ (東大卒の塾長が教える関大英語の対 / 関西大学の英語は、90分200点)"
-      ],
+      "status": "PASS",
+      "detail": "不一致 0件",
+      "samples": [],
       "note": ""
     },
     {
@@ -503,7 +477,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "269問中 不達 0件",
+      "detail": "285問中 不達 0件",
       "samples": [],
       "note": ""
     },
@@ -575,7 +549,7 @@
       "id": 151,
       "name": "主要CTAのタップ領域44px以上（CSS）",
       "status": "PASS",
-      "detail": "min-height 44px以上の宣言 68件",
+      "detail": "min-height 44px以上の宣言 82件",
       "samples": [],
       "note": ""
     },

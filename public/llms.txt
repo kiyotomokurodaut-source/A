@@ -121,7 +121,7 @@
 
 ## 大学受験（塾・受験の進め方）
 
-- [大学受験のオンライン塾](https://kurodaschool.jp/daigaku-juken/): 大学受験のオンライン塾・黒田塾の学習設計。
+- [大学受験のオンライン塾](https://kurodaschool.jp/daigaku-juken/): 大学受験塾を探すなら黒田塾。
 - [東大卒の塾長が教える大学受験の学習計画](https://kurodaschool.jp/daigaku-juken/keikaku/): 大学受験の計画は、年→月→週→日の4階層で作ります。
 - [東大卒の塾長が教える参考書ルートの組み方](https://kurodaschool.jp/daigaku-juken/sankosho-route/): 参考書ルートは、買う前に「1冊を完走できるか」で決まります。
 - [東大卒の塾長が教える大学受験の個別指導の選び方](https://kurodaschool.jp/daigaku-juken/kobetsu/): 大学受験の個別指導は、講師・科目・演習量・添削・記録の5つで選びます。
@@ -217,7 +217,7 @@
 
 - [講師紹介](https://kurodaschool.jp/about/): 黒田塾の講師・黒田清友の紹介。
 - [無料受験戦略診断](https://kurodaschool.jp/contact/): 黒田塾の45分無料受験戦略診断。
-- [不登校からの大学進学・学習支援](https://kurodaschool.jp/futoko/): 不登校の小学生・中学生・高校生の勉強と大学進学を、東大文科二類入学・教育学部卒の塾長がオンライン1対1で担当。
+- [不登校からの大学進学・学習支援](https://kurodaschool.jp/futoko/): 不登校の子の塾をお探しなら黒田塾。
 - [発達障害の学習支援なら黒田塾](https://kurodaschool.jp/hattatsu/): 発達障害やグレーゾーンと言われた子の勉強を、東大教育学部卒の代表がオンライン1対1で担当します。
 - [よくある質問](https://kurodaschool.jp/faq/): 黒田塾によく寄せられる質問に、東大教育学部卒の代表が回答します。
 
