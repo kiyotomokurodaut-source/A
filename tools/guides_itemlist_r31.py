@@ -78,7 +78,10 @@ def payload(items: list[dict]) -> str:
                 "position": i,
                 "name": item["name"],
                 "url": item["url"],
-                "description": item["description"],
+                # 246本分の説明文を全部入れると /study-guides/ が 250KB を超えるため、
+                # 一覧の説明は先頭60字に短縮する（第74弾。監査 #15 は250KB未満）。
+                "description": (item["description"][:60] + "…")
+                if len(item["description"]) > 60 else item["description"],
             }
             for i, item in enumerate(items, 1)
         ],

@@ -2,12 +2,12 @@
 title: "関関同立対策の塾の選び方｜東大卒の塾長が教える判断基準｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kankandoritsu-juku-choosing/"
 description: "関西大学・関西学院大学・同志社大学・立命館大学の対策塾をどう選ぶかを、出題形式への対応、答案添削、併願と日程の計画、授業形態、料金の5項目で整理します。"
-updated: "2026-12-01"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立対策の塾は、4大学の形式の違いを扱うかで選ぶ
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 関関同立は4大学を併願する人が多い一方で、出題の形式と日程・方式の仕組みは大学ごとに違います。科目の授業だけを受けて、形式への慣れと併願の計画を後回しにすると、本番で力を出し切れないことがあります。この記事では、関関同立対策の塾を比べるときの項目と、体験授業で確かめることを整理します。
 
@@ -124,6 +124,7 @@ LINEで無料相談・登録1分
 - [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
 - [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
 - [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
+- [関関同立の受験対策](https://kurodaschool.jp/study-guides/kankandoritsu-exam-guide/)（関関同立）
 
 ## 関連する学習ガイド
 

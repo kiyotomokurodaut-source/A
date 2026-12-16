@@ -2,12 +2,12 @@
 title: "早慶受験対策の全体像｜早稲田と慶應でまったく違う入試方式と科目別対策｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/sokei-exam-guide/"
 description: "早稲田大学と慶應義塾大学の一般選抜は、共通テストの使い方も科目構成も大きく異なります。両校の方式の違い、科目別の対策の考え方、過去問演習と併願設計の進め方を、2027年度の公式要項にもとづいて整理します。"
-updated: "2026-12-12"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早慶受験対策の全体像｜早稲田と慶應でまったく違う入試方式と科目別対策
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 **この記事を書いた黒田塾について**
 
@@ -129,6 +129,8 @@ LINEで無料相談・登録1分
 - [早稲田政治経済学部の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（学部別の対策）
 - [慶應法学部の対策](https://kurodaschool.jp/study-guides/keio-law/)（学部別の対策）
 - [MARCHの受験科目と対策](https://kurodaschool.jp/study-guides/march-exam-subjects/)（併願先の確認）
+- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)（大学群）
+- [成成明学の受験対策](https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/)（大学群）
 
 ## 関連する学習ガイド
 

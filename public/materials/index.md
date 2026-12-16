@@ -2,7 +2,7 @@
 title: "教材プランと価格｜黒田式メソッド 完全対策講座｜黒田塾"
 url: "https://kurodaschool.jp/materials/"
 description: "黒田塾の科目別PDF教材プラン。1科目20,000円、3科目57,000円、5科目92,500円、10科目180,000円、19科目297,000円（すべて税込）。友だち割、各科目の対応範囲、無料で全文を読める英単語帳を案内します。"
-updated: "2026-11-28"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 KURODA METHOD / SUBJECT MATERIALS

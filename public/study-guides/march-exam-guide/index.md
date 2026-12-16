@@ -2,12 +2,12 @@
 title: "MARCH受験対策｜5大学の方式の違いと併願設計｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/march-exam-guide/"
 description: "MARCH5大学の一般選抜は方式も英語の扱いも大学ごとに大きく異なります。全学部日程・個別日程・共通テスト利用の違い、英語外部検定の使い方、早慶・日東駒専との併願設計まで、2027年度入試の確認済み情報をもとに整理します。（119字）"
-updated: "2026-12-12"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCH受験対策｜5大学の方式の違いと併願設計
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 **この記事を書いた黒田塾について**
 
@@ -121,6 +121,8 @@ LINEで無料相談・登録1分
 
 受け方次第です。共通テスト利用は独自試験を受けずに済む一方、必要な得点水準は方式・学部で大きく異なり、科目型（3科目型か6科目型か）で負担も変わります。対策を独自試験と並行して進められる人には有効な併願手段ですが、対策なしに「保険」と考えるのは危険です。模試の成績と志望方式の科目型が合っているかを確認してから出願を決めてください。 ---
 
+関連する学習ガイド： [私立大学一般入試の直前1か月](https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/)
+
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
@@ -129,6 +131,8 @@ LINEで無料相談・登録1分
 - [MARCHの受験科目と対策](https://kurodaschool.jp/study-guides/march-exam-subjects/)（科目の確認）
 - [MARCHの合格点の考え方](https://kurodaschool.jp/study-guides/march-passing-score/)（目標点の設定）
 - [MARCH文系数学の対策](https://kurodaschool.jp/study-guides/march-bunkei-math/)（数学選択の検討）
+- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)（大学群）
+- [成成明学の受験対策](https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/)（大学群）
 
 ## 関連する学習ガイド
 

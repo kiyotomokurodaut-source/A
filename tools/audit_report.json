@@ -3,13 +3,10 @@
   "indexable_pages": 732,
   "total_checks": 82,
   "summary": {
-    "PASS": 49,
-    "WARN": 7
+    "PASS": 56
   },
   "summary_all": {
-    "PASS": 64,
-    "WARN": 13,
-    "FAIL": 5
+    "PASS": 82
   },
   "checks": [
     {
@@ -208,22 +205,17 @@
       "cat": "On-Page",
       "id": 25,
       "name": "シンコンテンツ回避（600字以上）",
-      "status": "WARN",
-      "detail": "600字未満 1件",
-      "samples": [
-        "/eitango/ (577字)"
-      ]
+      "status": "PASS",
+      "detail": "600字未満 0件",
+      "samples": []
     },
     {
       "cat": "On-Page",
       "id": 26,
       "name": "記事見出しへの質問形式（？付きH2/H3）導入",
-      "status": "WARN",
-      "detail": "質問見出しなし 2/246本",
-      "samples": [
-        "/study-guides/chugaku-juken-chokuzen/",
-        "/study-guides/kokuritsu-koki-taisaku/"
-      ]
+      "status": "PASS",
+      "detail": "質問見出しなし 0/246本",
+      "samples": []
     },
     {
       "cat": "On-Page",
@@ -283,55 +275,41 @@
       "cat": "Linking",
       "id": 33,
       "name": "下層ページのパンくずHTML設置",
-      "status": "WARN",
-      "detail": "未設置 1件",
-      "samples": [
-        "/eitango/"
-      ]
+      "status": "PASS",
+      "detail": "未設置 0件",
+      "samples": []
     },
     {
       "cat": "Linking",
       "id": 34,
       "name": "下層ページの BreadcrumbList JSON-LD",
-      "status": "WARN",
-      "detail": "未設置 1件",
-      "samples": [
-        "/eitango/"
-      ]
+      "status": "PASS",
+      "detail": "未設置 0件",
+      "samples": []
     },
     {
       "cat": "Linking",
       "id": 35,
       "name": "被リンク3本以上（孤立ページ防止）",
-      "status": "WARN",
-      "detail": "被リンク3未満 14件",
-      "samples": [
-        "/eitango/ (1)",
-        "/materials/roadmap/ (1)",
-        "/study-guides/chihou-kokuritsu-exam-guide/ (1)",
-        "/study-guides/chugaku-juken-chokuzen/ (2)",
-        "/study-guides/igakubu-exam-guide/ (1)"
-      ]
+      "status": "PASS",
+      "detail": "被リンク3未満 0件",
+      "samples": []
     },
     {
       "cat": "Linking",
       "id": 36,
       "name": "発リンク3本以上（回遊導線確保）",
-      "status": "WARN",
-      "detail": "発リンク3未満 1件",
-      "samples": [
-        "/eitango/ (0)"
-      ]
+      "status": "PASS",
+      "detail": "発リンク3未満 0件",
+      "samples": []
     },
     {
       "cat": "Linking",
       "id": 37,
       "name": "相談CTAリンク（/contact/ または LINE）設置",
-      "status": "WARN",
-      "detail": "CTAなし 1件",
-      "samples": [
-        "/eitango/"
-      ]
+      "status": "PASS",
+      "detail": "CTAなし 0件",
+      "samples": []
     },
     {
       "cat": "Linking",
@@ -362,7 +340,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "19509 chars",
+      "detail": "20294 chars",
       "samples": []
     },
     {
@@ -370,7 +348,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "248704 chars",
+      "detail": "251066 chars",
       "samples": []
     },
     {
@@ -414,7 +392,7 @@
       "id": 46,
       "name": "講師 Person スキーマ（学歴・専門領域・sameAs）",
       "status": "PASS",
-      "detail": "alumniOf/knowsAbout=あり, sameAs=11件",
+      "detail": "alumniOf/knowsAbout=あり, sameAs=13件",
       "samples": []
     },
     {
@@ -502,15 +480,15 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "248704 chars に主要情報あり",
+      "detail": "251066 chars に主要情報あり",
       "samples": []
     },
     {
       "cat": "AIO",
       "id": 58,
       "name": "全ページの EducationalOrganization 定義が同一",
-      "status": "FAIL",
-      "detail": "2種の定義",
+      "status": "PASS",
+      "detail": "1種の定義",
       "samples": []
     },
     {
@@ -550,18 +528,16 @@
       "id": 63,
       "name": "facts.json（AI向け一次情報のJSON）",
       "status": "PASS",
-      "detail": "項目 35・料金5プラン",
+      "detail": "項目 38・料金5プラン",
       "samples": []
     },
     {
       "cat": "AIO",
       "id": 64,
       "name": "全ページの SpeakableSpecification（h1・要点ボックス）",
-      "status": "WARN",
-      "detail": "未実装 1/732件",
-      "samples": [
-        "/eitango/"
-      ]
+      "status": "PASS",
+      "detail": "未実装 0/732件",
+      "samples": []
     },
     {
       "cat": "AIO",
@@ -583,66 +559,49 @@
       "cat": "AIO",
       "id": 67,
       "name": "各ページのMarkdown版（.md）と head の alternate リンク",
-      "status": "WARN",
-      "detail": "未整備 1/732件",
-      "samples": [
-        "/eitango/"
-      ]
+      "status": "PASS",
+      "detail": "未整備 0/732件",
+      "samples": []
     },
     {
       "cat": "CRO",
       "id": 68,
       "name": "全ページにLINE相談リンク（1本以上・法務ページを除く）",
-      "status": "FAIL",
-      "detail": "LINEリンクなし 1/732件",
-      "samples": [
-        "/eitango/"
-      ]
+      "status": "PASS",
+      "detail": "LINEリンクなし 0/732件",
+      "samples": []
     },
     {
       "cat": "CRO",
       "id": 69,
       "name": "1ページ内のLINE接点3本以上（ヘッダー・本文中・固定バー）",
-      "status": "WARN",
-      "detail": "3本未満 2/732件",
-      "samples": [
-        "/business/ai-training/ (1)",
-        "/eitango/ (0)"
-      ]
+      "status": "PASS",
+      "detail": "3本未満 0/732件",
+      "samples": []
     },
     {
       "cat": "CRO",
       "id": 70,
       "name": "記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策）",
-      "status": "FAIL",
-      "detail": "未設置 3/727件",
-      "samples": [
-        "/business/ai-training/",
-        "/eitango/",
-        "/study-guides/koukou-juken-chokuzen/"
-      ]
+      "status": "PASS",
+      "detail": "未設置 0/727件",
+      "samples": []
     },
     {
       "cat": "CRO",
       "id": 71,
       "name": "スマホ追従バーがHTMLに静的設置（JS無効でも表示・初回表示から押せる）",
-      "status": "FAIL",
-      "detail": "未設置 2/729件",
-      "samples": [
-        "/business/ai-training/",
-        "/eitango/"
-      ]
+      "status": "PASS",
+      "detail": "未設置 0/729件",
+      "samples": []
     },
     {
       "cat": "CRO",
       "id": 72,
       "name": "カテゴリ別の相談テンプレ（oaMessageで文言プリフィル）",
-      "status": "WARN",
-      "detail": "プリフィルなし 2/732件",
-      "samples": [
-        "/business/ai-training/",
-        "/eitango/"
-      ]
+      "status": "PASS",
+      "detail": "プリフィルなし 0/732件",
+      "samples": []
     },
     {
       "cat": "CRO",
@@ -656,26 +615,17 @@
       "cat": "CRO",
       "id": 74,
       "name": "心理的ハードルを下げる事実ベースのマイクロコピー（勧誘なし・直接返信・返信目安）",
-      "status": "WARN",
-      "detail": "明示なし 2/732件",
-      "samples": [
-        "/business/ai-training/",
-        "/eitango/"
-      ]
+      "status": "PASS",
+      "detail": "明示なし 0/732件",
+      "samples": []
     },
     {
       "cat": "Linking",
       "id": 75,
       "name": "学習ガイドの被リンク5本以上（発見性・評価の分散）",
-      "status": "WARN",
-      "detail": "5本未満 20/246本",
-      "samples": [
-        "/study-guides/chihou-kokuritsu-exam-guide/ (1)",
-        "/study-guides/chugaku-juken-chokuzen/ (2)",
-        "/study-guides/igakubu-exam-guide/ (1)",
-        "/study-guides/joho-1-chokuzen/ (3)",
-        "/study-guides/kankandoritsu-exam-guide/ (1)"
-      ]
+      "status": "PASS",
+      "detail": "5本未満 0/246本",
+      "samples": []
     },
     {
       "cat": "Linking",
@@ -698,15 +648,15 @@
       "id": 78,
       "name": "facts.json の引用用Q&A（8問以上・出典つき）",
       "status": "PASS",
-      "detail": "264問",
+      "detail": "269問",
       "samples": []
     },
     {
       "cat": "AIO",
       "id": 79,
       "name": "学習ガイド一覧の ItemList 構造化（全記事・件数一致）",
-      "status": "FAIL",
-      "detail": "ItemList 218件 / 記事 246本",
+      "status": "PASS",
+      "detail": "ItemList 246件 / 記事 246本",
       "samples": []
     },
     {
@@ -730,9 +680,9 @@
       "id": 82,
       "name": "llms-full.txt の引用用Q&A節（facts.json と同件数）",
       "status": "PASS",
-      "detail": "Q&A 264問 / facts.json 264問",
+      "detail": "Q&A 269問 / facts.json 269問",
       "samples": []
     }
   ],
-  "generated_at": "2026-12-15"
+  "generated_at": "2026-12-16"
 }

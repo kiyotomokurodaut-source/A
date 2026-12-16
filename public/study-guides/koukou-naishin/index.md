@@ -2,13 +2,13 @@
 title: "高校受験の内申が足りない｜計算と上げ方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-naishin/"
 description: "高校受験の内申が足りないときの計算方法（9教科×5段階＝45点満点）、上げ方の順番、オール3の意味、推薦の基準、当日点で狙う学校の選び方、都道府県差の確認先を整理します。中学生の学習管理としてオンラインで受けられます。"
-updated: "2026-12-15"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校受験の内申が足りないとき。
 計算して、上げる順番を決める。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月15日 ｜ 更新日：2026年12月15日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 高校受験では、調査書の評定（内申）と入試の得点を合わせて合否が決まります。内申が足りないと感じたら、まず自分の内申を計算し、どの教科で上げられるかを確かめてください。感覚で「足りない」と決めると、上げられない教科に時間を使います。
 
@@ -221,6 +221,7 @@ LINEで無料相談・登録1分
 - [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)（内申）
 - [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（内申）
 - [指定校推薦の評定が足りない](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)（内申）
+- [高校受験の直前1か月の勉強計画](https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/)（高校受験）
 
 ## このページの作成者
 

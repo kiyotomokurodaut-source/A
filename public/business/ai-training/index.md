@@ -2,7 +2,7 @@
 title: "法人向けAI導入支援｜担当者がいない企業の生成AI活用｜黒田塾"
 url: "https://kurodaschool.jp/business/ai-training/"
 description: "社内にAIに詳しい担当者がいない企業・部門向けの導入支援です。無料のAI活用診断で効率化できる業務を整理し、部門別プロンプト集と手順書を制作します。情報漏洩・著作権・個人情報の線引きも手順書に明示します。"
-updated: "2026-12-14"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 生成AIの導入支援。
@@ -123,3 +123,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料AI活用診断を申し込む](https://kurodaschool.jp/contact/?topic=business-ai-training&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+LINEで無料相談・登録1分
+
+## この内容を、自分の状況で確かめる
+
+読み終える前に、気になる点だけでも相談できます。無理に勧誘することはありません。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大文科二類入学・教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・いま困っていることを送るだけで、次の一手を整理
+
+[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E6%B3%95%E4%BA%BA%E5%90%91%E3%81%91AI%E5%B0%8E%E5%85%A5%E6%94%AF%E6%8F%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E7%A4%BE%E5%86%85%E3%81%AE%E6%A5%AD%E5%8B%99%E5%86%85%E5%AE%B9%E3%81%A8%E4%BA%BA%E6%95%B0%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=business-ai-training&source=r27#consultation-form)
+
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません

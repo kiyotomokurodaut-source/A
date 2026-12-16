@@ -275,11 +275,29 @@ def jp(iso: str) -> str:
 
 
 def bump_dates(raw: str) -> str:
-    raw = LM_RE.sub(lambda m: m.group(1) + TODAY + m.group(3), raw)
-    raw = LM_RE2.sub(lambda m: m.group(1) + TODAY + m.group(3), raw)
-    raw = DM_RE.sub(lambda m: m.group(1) + TODAY + m.group(3), raw)
-    raw = TIME_RE.sub(lambda m: f'<time datetime="{TODAY}">{TODAY_JP}</time>', raw)
-    raw = FAQ_BYLINE_RE.sub(lambda m: m.group(1) + TODAY_JP + m.group(5), raw)
+    # 後続スプリントが新しい日付へ更新したページは巻き戻さない（第74弾で追加）。
+    def iso(m: re.Match) -> str:
+        d = m.group(2)
+        return m.group(1) + (TODAY if d < TODAY else d) + m.group(3)
+
+    raw = LM_RE.sub(iso, raw)
+    raw = LM_RE2.sub(iso, raw)
+    raw = DM_RE.sub(iso, raw)
+
+    def tm(m: re.Match) -> str:
+        if m.group(1) >= TODAY:
+            return m.group(0)
+        return f'<time datetime="{TODAY}">{TODAY_JP}</time>'
+
+    raw = TIME_RE.sub(tm, raw)
+
+    def fb(m: re.Match) -> str:
+        iso2 = f"{int(m.group(2)):04d}-{int(m.group(3)):02d}-{int(m.group(4)):02d}"
+        if iso2 >= TODAY:
+            return m.group(0)
+        return m.group(1) + TODAY_JP + m.group(5)
+
+    raw = FAQ_BYLINE_RE.sub(fb, raw)
     return raw
 
 

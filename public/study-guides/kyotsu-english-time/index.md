@@ -2,12 +2,12 @@
 title: "共通テスト英語の時間配分｜80分の大問別目安と足りない原因｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-english-time/"
 description: "共通テスト英語の時間配分を、大問別の目標時刻と80分の目安から整理。時間が足りない・余る・おかしいと感じたときの原因の分け方と見直しの使い方を、自作3問と復習シートつきで示します。"
-updated: "2026-12-01"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト英語で時間が足りないとき：80分の配分を先に決め、止まる作業を分ける
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月21日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 「最後まで読み終わらない」を、単語・一文の理解・情報の探し方・選択肢の判断・時間配分に分けて確認します。時間を追加すると解けるのか、追加しても分からないのかで、次の練習は変わります。このページでは短い自作問題と時間記録で、復習する作業を具体化します。
 
@@ -252,6 +252,8 @@ LINEで無料相談・登録1分
 
 配点の大きい大問を解き直すより、マークずれ、複数の解答番号にまたがる完答問題、設問の条件（not・except・語数指定）の3点を確認してください。時間が余るのに得点が伸びない場合は、根拠を確かめずに選んだ選択肢が残っていることが多いので、印をつけた設問だけ本文と照合します。
 
+関連する学習ガイド： [共通テスト当日の休み時間の使い方](https://kurodaschool.jp/study-guides/kyotsu-kyukei-jikan/)
+
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
@@ -260,6 +262,8 @@ LINEで無料相談・登録1分
 - [東大卒の塾長が教える東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語）
 - [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（英語）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト・計画）
+- [共通テスト英語リーディングの時間配分と解く順番](https://kurodaschool.jp/study-guides/kyotsu-english-reading-order/)（共通テスト）
+- [共通テスト当日の休み時間の使い方](https://kurodaschool.jp/study-guides/kyotsu-kyukei-jikan/)（共通テスト）
 
 ## 関連する専門対策ページ
 

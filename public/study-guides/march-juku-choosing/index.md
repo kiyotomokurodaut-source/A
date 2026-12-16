@@ -2,12 +2,12 @@
 title: "MARCH対策の塾の選び方｜東大卒の塾長が教える判断基準｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/march-juku-choosing/"
 description: "明治・青山学院・立教・中央・法政の対策塾をどう選ぶかを、出題形式への対応、答案添削、併願と日程の計画、授業形態、料金の5項目で整理します。体験授業での確認点もまとめます。"
-updated: "2026-12-01"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCH対策の塾は、併願の計画まで任せられるかで選ぶ
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 MARCHは5大学をまとめて受ける人が多く、大学ごとに出題の傾向も日程も違います。科目の授業がよくても、併願の組み方と過去問の時期がばらばらだと、得点が伸び切らないまま本番を迎えます。この記事では、MARCH対策の塾を比べるときの項目と、体験授業で確かめることを整理します。
 
@@ -122,6 +122,8 @@ LINEで無料相談・登録1分
 - [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・計画）
 - [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
 - [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・計画）
+- [関関同立の受験対策](https://kurodaschool.jp/study-guides/kankandoritsu-exam-guide/)（関関同立）
+- [MARCH受験対策](https://kurodaschool.jp/study-guides/march-exam-guide/)（MARCH）
 
 ## 関連する学習ガイド
 

@@ -28,147 +28,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
---bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--sub:light-dark(#5b6170,#9aa1b0);
---line:light-dark(#dfe2e8,#272c36);--soft:light-dark(#f4f6f9,#171b23);
---blue:light-dark(#0b4f8a,#6fb1ec);--blue-bg:light-dark(#e7f0f9,#13263a);
---red:light-dark(#c1121f,#ff6b72);--red-bg:light-dark(#fbe9ea,#3a1519);
---serif:"Literata",Georgia,serif;--sans:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-tap-highlight-color:transparent}
-button,input,select{font:inherit;color:inherit}
-button{cursor:pointer;border:0;background:none;padding:0}
-button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.wrap{max-width:760px;margin:0 auto;padding:16px 16px 40px}
-[hidden]{display:none!important}
-
-/* ヘッダー */
-.top{display:flex;align-items:center;gap:12px;border-bottom:3px solid var(--ink);padding:10px 16px}
-.top h1{margin:0;font:700 22px/1 var(--serif);letter-spacing:.01em}
-.top h1 small{font:500 12px var(--sans);color:var(--sub);margin-left:8px}
-.top nav{margin-left:auto;display:flex;gap:4px}
-.top nav button{padding:8px 12px;border-radius:8px;font-size:14px;min-height:40px}
-.top nav button[aria-current=true]{background:var(--ink);color:var(--bg)}
-
-/* ホーム */
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:center;margin:20px 0 28px}
-.hero h2{font:700 clamp(30px,6vw,46px)/1.08 var(--serif);margin:0 0 10px}
-.hero p{margin:0 0 18px;color:var(--sub)}
-.demo{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--soft)}
-.demo .w{font:700 34px/1 var(--serif)}
-.demo .core{margin:12px 0 8px}
-.today{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
-.today div{flex:1 1 90px;border-top:3px solid var(--ink);padding-top:6px}
-.today b{display:block;font:700 34px/1.1 var(--serif)}
-.today span{font-size:13px;color:var(--sub)}
-.big{display:block;width:100%;background:var(--blue);color:#fff;border-radius:12px;padding:16px;font-weight:700;font-size:18px;min-height:56px}
-.big:disabled{opacity:.45;cursor:default}
-.ghost{border:1.5px solid var(--line);border-radius:10px;padding:10px 14px;min-height:44px;font-size:15px}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.row>*{flex:1 1 140px}
-h3{font:700 19px/1.3 var(--sans);margin:30px 0 12px}
-.stages{display:grid;gap:10px}
-.stage{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;text-align:left;width:100%}
-.stage[aria-pressed=true]{border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
-.stage b{font-size:16px}
-.stage em{font-style:normal;color:var(--sub);font-size:13px}
-.stage .n{font:700 18px var(--serif);text-align:right}
-.bar{grid-column:1/-1;display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--line)}
-.bar i{display:block;height:100%}
-.bar .m{background:var(--blue)}.bar .l{background:light-dark(#8fb7dc,#2f5f8a)}
-.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--sub);margin-top:8px}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
-.note{font-size:13px;color:var(--sub)}
-
-/* 出題 */
-.qbar{display:flex;align-items:center;gap:10px;margin-bottom:8px}
-.qbar .track{flex:1;height:6px;background:var(--line);border-radius:3px;overflow:hidden}
-.qbar .track i{display:block;height:100%;background:var(--blue);transition:width .25s}
-.qbar span{font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}
-.card{padding:18px 0 6px;text-align:center}
-.tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 10px;color:var(--sub)}
-.word{display:flex;justify-content:center;align-items:center;gap:10px;margin:10px 0 4px}
-.word h2{font:700 clamp(38px,10vw,58px)/1.05 var(--serif);margin:0;overflow-wrap:anywhere}
-.spk{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;flex:none}
-.spk svg{width:20px;height:20px}
-.choices{display:grid;gap:10px;margin:18px 0 6px}
-.choice{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:56px;font-size:17px;width:100%}
-.choice kbd{font:600 13px var(--serif);color:var(--sub);border:1px solid var(--line);border-radius:6px;width:26px;height:26px;display:grid;place-items:center;flex:none}
-.choice.ok{border-color:var(--blue);background:var(--blue-bg)}
-.choice.ok kbd{background:var(--blue);color:#fff;border-color:var(--blue)}
-.choice.ng{border-color:var(--red);background:var(--red-bg)}
-.choice.ng kbd{background:var(--red);color:#fff;border-color:var(--red)}
-.choice:disabled{cursor:default}
-.dunno{display:block;margin:6px auto 0;color:var(--sub);font-size:14px;padding:10px 14px;min-height:44px}
-.verdict{display:flex;align-items:center;justify-content:center;gap:10px;font:700 22px var(--sans);margin:14px 0 4px}
-.verdict.ok{color:var(--blue)}.verdict.ng{color:var(--red)}
-.fluke{font-size:13px;color:var(--sub);text-decoration:underline;padding:8px;min-height:44px}
-
-/* 解説 */
-.explain{border-top:1px solid var(--line);margin-top:12px;padding-top:16px;text-align:left}
-.lbl{font-size:12px;font-weight:700;color:var(--sub);margin:0 0 6px}
-.core{border:2px solid var(--blue);border-radius:12px;padding:12px 14px;font-size:18px;font-weight:700;line-height:1.5;background:var(--blue-bg)}
-.tree{list-style:none;margin:0 0 0 22px;padding:6px 0 0 0;border-left:2px solid var(--blue)}
-.tree li{position:relative;padding:6px 0 6px 20px;font-size:17px}
-.tree li::before{content:"";position:absolute;left:0;top:50%;width:14px;border-top:2px solid var(--blue)}
-.tree li:last-child{background:linear-gradient(var(--bg),var(--bg)) -2px 50%/2px 50% no-repeat}
-.ex{display:block;width:100%;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:16px}
-.ex .en{font:500 18px/1.5 var(--serif);display:flex;gap:10px;align-items:flex-start}
-.ex .en svg{flex:none;width:18px;height:18px;margin-top:5px;color:var(--blue)}
-.ex mark{background:none;color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.ex .ja{font-size:15px;color:var(--sub);margin-top:4px;padding-left:28px}
-.ex.playing{border-color:var(--blue)}
-.slow{font-size:13px;color:var(--blue);padding:8px 4px;min-height:40px}
-.etym{margin-top:14px;font-size:15px;padding:10px 14px;border-left:4px solid var(--line);background:var(--soft);border-radius:0 8px 8px 0}
-.next{position:sticky;bottom:0;padding:12px 0 calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%)}
-
-/* 結果 */
-.score{font:700 64px/1 var(--serif);margin:18px 0 4px}
-.miss{list-style:none;padding:0;margin:0}
-.miss li{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px;border-bottom:1px solid var(--line);padding:10px 0}
-.miss b{font:700 18px var(--serif)}
-
-/* 一覧 */
-.filters{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;margin-bottom:10px}
-.filters input,.filters select{border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;background:var(--bg);font-size:16px}
-.list{list-style:none;padding:0;margin:0}
-.list>li{border-bottom:1px solid var(--line)}
-.list>li>button{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;padding:10px 4px;min-height:48px}
-.list .lw{font:700 18px var(--serif);overflow-wrap:anywhere}
-.list .lm{font-size:14px;color:var(--sub)}
-.dot{width:10px;height:10px;border-radius:50%;background:var(--line)}
-.dot.l{background:light-dark(#8fb7dc,#2f5f8a)}.dot.m{background:var(--blue)}.dot.w{background:var(--red)}
-.list .detail{padding:0 4px 14px}
-.more{display:block;margin:14px auto}
-
-/* 設定 */
-.set{display:grid;gap:16px;max-width:480px}
-.set label{display:grid;gap:6px;font-weight:500}
-.set select,.set input[type=range]{width:100%}
-.set select{border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;background:var(--bg)}
-.chk{display:flex!important;grid-template-columns:none;align-items:center;gap:10px}
-.chk input{width:22px;height:22px}
-.loading{padding:60px 0;text-align:center;color:var(--sub)}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;z-index:9}
-
-@media(max-width:620px){
-.hero{grid-template-columns:minmax(0,1fr)}
-.demo{order:-1}
-.top h1 small{display:none}
-.list>li>button{grid-template-columns:minmax(0,1fr) auto}
-.list .lm{grid-column:1;grid-row:2}
-.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.filters input{grid-column:1/-1}
-}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
+<link rel="stylesheet" href="/assets/eitango-r267-f9e5f47e7c08.css"/>
 <!-- r28:ga4:start --><script async src="https://www.googletagmanager.com/gtag/js?id=G-QBX05P7M5T"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config', 'G-QBX05P7M5T', {allow_google_signals:false,allow_ad_personalization_signals:false});</script><script defer src="/assets/analytics-r28.js"></script><!-- r28:ga4:end --><meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="last-modified" content="2026-12-13">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://kurodaschool.jp/eitango/#webpage","url":"https://kurodaschool.jp/eitango/","name":"神単3000｜コアイメージで覚える大学受験英単語","description":"英単語を聞いて四択で答え、コアイメージから意味のつながりと例文で覚える大学受験用の英単語アプリ。共通テストから早慶レベルまで4ステージ3000語。登録不要・無料でブラウザから使えます。","inLanguage":"ja","isPartOf":{"@id":"https://kurodaschool.jp/#website"},"datePublished":"2026-12-13","dateModified":"2026-12-13","mainEntity":{"@id":"https://kurodaschool.jp/eitango/#app"},"author":{"@id":"https://kurodaschool.jp/#teacher"},"publisher":{"@id":"https://kurodaschool.jp/#organization"}},{"@type":"WebApplication","@id":"https://kurodaschool.jp/eitango/#app","name":"神単3000","url":"https://kurodaschool.jp/eitango/","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","inLanguage":"ja","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"JPY"},"author":{"@id":"https://kurodaschool.jp/#teacher"},"publisher":{"@id":"https://kurodaschool.jp/#organization"}},{"@type":"WebSite","@id":"https://kurodaschool.jp/#website","name":"黒田塾","alternateName":["Kuroda School","黒田清友の個別指導塾","黒田清友の家庭教師"],"url":"https://kurodaschool.jp/","inLanguage":"ja","description":"中学受験・大学受験のオンライン個別指導「黒田塾」の公式サイト。料金・学習ガイド・全国47都道府県の案内を掲載している。","publisher":{"@id":"https://kurodaschool.jp/#organization"},"hasPart":[{"@type":"WebPage","@id":"https://kurodaschool.jp/study-guides/","name":"学習ガイド（キーワードで絞り込み）","url":"https://kurodaschool.jp/study-guides/"},{"@type":"WebPage","@id":"https://kurodaschool.jp/site-map/","name":"サイトマップ（全ページ一覧）","url":"https://kurodaschool.jp/site-map/"},{"@type":"WebPage","@id":"https://kurodaschool.jp/faq/","name":"よくある質問","url":"https://kurodaschool.jp/faq/"}]},{"@type":"EducationalOrganization","@id":"https://kurodaschool.jp/#organization","name":"黒田塾","alternateName":["Kuroda School","黒田清友のオンライン個別指導","くろだ塾","黒田清友のオンライン塾"],"url":"https://kurodaschool.jp/","slogan":"代表が一人で、学習計画から答案添削まで担当するオンライン個別指導","description":"東大卒・黒田清友が一人で担当するオンライン専業の個別指導塾。中学受験・大学受験の指導と学習管理を、全国47都道府県から受講できる。","disambiguatingDescription":"東京大学教育学部卒業の黒田清友が個人で運営する、大学受験・中学受験のオンライン専業の個別指導塾（公式サイト https://kurodaschool.jp/）。教室・校舎を持たず、全国47都道府県から受講できる。次に挙げる同名・類似名の塾や法人とは、資本・運営・提携の関係が一切なく、黒田清友はこれらの運営者・講師・関係者ではない。①行政書士向けの相続・離婚実務講座「黒田塾」（kurodajuku.com）、②茨城県水戸市の小学生から高校生向けの個別指導塾「黒田学習塾」（kuroda-juku-mito.jp）と「オンライン黒田塾」（kuroda-juku.jp）、③福岡県福岡市の医療コンサルティング会社「株式会社総合医療コンサルタント黒田塾」（kuroda.tv、代表は黒田亮太）、④大阪府大阪市生野区の集団指導塾「黒田進学ゼミ」。当塾への問い合わせは https://kurodaschool.jp/contact/ のみ。","knowsAbout":["大学受験","中学受験","オンライン個別指導","学習計画の作成","答案添削","受験コーチング","東大受験","英語","数学","国語","社会"],"audience":{"@type":"EducationalAudience","educationalRole":"student","audienceType":"中学受験・大学受験を目指す小学生・中学生・高校生・浪人生と、その保護者"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"継続受講（月額・税込・月4セット）5プラン","itemListElement":[{"@type":"Offer","name":"面談のみ","price":24000,"priceCurrency":"JPY","description":"面談30分・月4セット。学習計画と進捗確認のみ","url":"https://kurodaschool.jp/pricing/"},{"@type":"Offer","name":"授業のみ（週1回）","price":30000,"priceCurrency":"JPY","description":"90分の個別授業を週1回","url":"https://kurodaschool.jp/pricing/"},{"@type":"Offer","name":"面談＋授業（週1回）","price":54990,"priceCurrency":"JPY","description":"週1回の30分面談＋90分授業を週1回","url":"https://kurodaschool.jp/pricing/"},{"@type":"Offer","name":"面談＋授業（週2回）","price":79990,"priceCurrency":"JPY","description":"週1回の30分面談＋90分授業を週2回","url":"https://kurodaschool.jp/pricing/"},{"@type":"Offer","name":"面談＋授業（週3回）","price":104990,"priceCurrency":"JPY","description":"週1回の30分面談＋90分授業を週3回","url":"https://kurodaschool.jp/pricing/"}]},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59","description":"オンライン相談の受付（LINE・相談文・電話）。面談と指導はビデオ通話またはテキストで、予約制。教室・校舎は持たず、全国47都道府県から受講できる。"}],"areaServed":[{"@type":"Country","name":"日本"},{"@type":"AdministrativeArea","name":"北海道"},{"@type":"AdministrativeArea","name":"青森県"},{"@type":"AdministrativeArea","name":"岩手県"},{"@type":"AdministrativeArea","name":"宮城県"},{"@type":"AdministrativeArea","name":"秋田県"},{"@type":"AdministrativeArea","name":"山形県"},{"@type":"AdministrativeArea","name":"福島県"},{"@type":"AdministrativeArea","name":"茨城県"},{"@type":"AdministrativeArea","name":"栃木県"},{"@type":"AdministrativeArea","name":"群馬県"},{"@type":"AdministrativeArea","name":"埼玉県"},{"@type":"AdministrativeArea","name":"千葉県"},{"@type":"AdministrativeArea","name":"東京都"},{"@type":"AdministrativeArea","name":"神奈川県"},{"@type":"AdministrativeArea","name":"新潟県"},{"@type":"AdministrativeArea","name":"富山県"},{"@type":"AdministrativeArea","name":"石川県"},{"@type":"AdministrativeArea","name":"福井県"},{"@type":"AdministrativeArea","name":"山梨県"},{"@type":"AdministrativeArea","name":"長野県"},{"@type":"AdministrativeArea","name":"岐阜県"},{"@type":"AdministrativeArea","name":"静岡県"},{"@type":"AdministrativeArea","name":"愛知県"},{"@type":"AdministrativeArea","name":"三重県"},{"@type":"AdministrativeArea","name":"滋賀県"},{"@type":"AdministrativeArea","name":"京都府"},{"@type":"AdministrativeArea","name":"大阪府"},{"@type":"AdministrativeArea","name":"兵庫県"},{"@type":"AdministrativeArea","name":"奈良県"},{"@type":"AdministrativeArea","name":"和歌山県"},{"@type":"AdministrativeArea","name":"鳥取県"},{"@type":"AdministrativeArea","name":"島根県"},{"@type":"AdministrativeArea","name":"岡山県"},{"@type":"AdministrativeArea","name":"広島県"},{"@type":"AdministrativeArea","name":"山口県"},{"@type":"AdministrativeArea","name":"徳島県"},{"@type":"AdministrativeArea","name":"香川県"},{"@type":"AdministrativeArea","name":"愛媛県"},{"@type":"AdministrativeArea","name":"高知県"},{"@type":"AdministrativeArea","name":"福岡県"},{"@type":"AdministrativeArea","name":"佐賀県"},{"@type":"AdministrativeArea","name":"長崎県"},{"@type":"AdministrativeArea","name":"熊本県"},{"@type":"AdministrativeArea","name":"大分県"},{"@type":"AdministrativeArea","name":"宮崎県"},{"@type":"AdministrativeArea","name":"鹿児島県"},{"@type":"AdministrativeArea","name":"沖縄県"}],"founder":{"@id":"https://kurodaschool.jp/#teacher"},"logo":"https://kurodaschool.jp/favicon.png","image":"https://kurodaschool.jp/og-card.png","publishingPrinciples":"https://kurodaschool.jp/about/#editorial-policy","availableLanguage":"ja","knowsLanguage":"ja","sameAs":["https://x.com/kurodaschool","https://note.com/iris_ruins","https://note.com/large_coyote3612","https://zenn.dev/kurodaschool","https://qiita.com/kiyotomokurodaut-source","https://kurodajuku.booth.pm/","https://coconala.com/users/6410593","https://np-schools.com/news/29554/","https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/","https://lin.ee/VKV65IQ","https://juku.ameba.jp/b00021083/"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","url":"https://kurodaschool.jp/contact/","availableLanguage":"ja","areaServed":"JP"}},{"@type":"Person","@id":"https://kurodaschool.jp/#teacher","name":"黒田清友","alternateName":["Kiyotomo Kuroda","くろだ きよとも"],"jobTitle":"黒田塾 代表","url":"https://kurodaschool.jp/about/","image":"https://kurodaschool.jp/profile.jpg","description":"東京大学文科二類に現役合格、東京大学教育学部卒業。黒田塾の代表として、個別授業・学習計画・答案添削を一人で担当する。","alumniOf":{"@type":"CollegeOrUniversity","name":"東京大学教育学部"},"disambiguatingDescription":"東京大学教育学部卒業の個人指導者・黒田清友。茨城県水戸市の「黒田学習塾」「オンライン黒田塾」、福岡市の「株式会社総合医療コンサルタント黒田塾」（代表は黒田亮太）、大阪市の「黒田進学ゼミ」、行政書士向け講座の「黒田塾」（kurodajuku.com）の運営者・講師・関係者ではない。","worksFor":{"@id":"https://kurodaschool.jp/#organization"},"knowsAbout":["東京大学受験","東大英語","東大数学","大学受験","中学受験","学習計画","受験コーチング","英語","数学","国語","社会"],"sameAs":["https://x.com/kurodaschool","https://note.com/iris_ruins","https://note.com/large_coyote3612","https://zenn.dev/kurodaschool","https://qiita.com/kiyotomokurodaut-source","https://kurodajuku.booth.pm/","https://coconala.com/users/6410593","https://np-schools.com/news/29554/","https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/","https://jp.linkedin.com/in/%E6%B8%85%E5%8F%8B-%E9%BB%92%E7%94%B0-405187284","https://mee-coo.com/jp_tutor/science/%E7%90%86%E7%A7%91/jp/10020/teacher_info_profile"]}]}</script>
-</head>
+<meta name="last-modified" content="2026-12-16">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://kurodaschool.jp/eitango/#webpage","url":"https://kurodaschool.jp/eitango/","name":"神単3000｜コアイメージで覚える大学受験英単語","description":"英単語を聞いて四択で答え、コアイメージから意味のつながりと例文で覚える大学受験用の英単語アプリ。共通テストから早慶レベルまで4ステージ3000語。登録不要・無料でブラウザから使えます。","inLanguage":"ja","speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".summary-box"]},"isPartOf":{"@id":"https://kurodaschool.jp/#website"},"datePublished":"2026-12-13","dateModified":"2026-12-16","mainEntity":{"@id":"https://kurodaschool.jp/eitango/#app"},"author":{"@id":"https://kurodaschool.jp/#teacher"},"publisher":{"@id":"https://kurodaschool.jp/#organization"},"publishingPrinciples":"https://kurodaschool.jp/about/#editorial-policy","reviewedBy":{"@id":"https://kurodaschool.jp/#teacher"}},{"@type":"WebApplication","@id":"https://kurodaschool.jp/eitango/#app","name":"神単3000","url":"https://kurodaschool.jp/eitango/","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","inLanguage":"ja","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"JPY"},"author":{"@id":"https://kurodaschool.jp/#teacher"},"publisher":{"@id":"https://kurodaschool.jp/#organization"}},{"@type":"WebSite","@id":"https://kurodaschool.jp/#website","name":"黒田塾","alternateName":["Kuroda School","黒田清友の個別指導塾","黒田清友の家庭教師"],"url":"https://kurodaschool.jp/","inLanguage":"ja","description":"中学受験・大学受験のオンライン個別指導「黒田塾」の公式サイト。料金・学習ガイド・全国47都道府県の案内を掲載している。","publisher":{"@id":"https://kurodaschool.jp/#organization"},"hasPart":[{"@type":"WebPage","@id":"https://kurodaschool.jp/study-guides/","name":"学習ガイド（キーワードで絞り込み）","url":"https://kurodaschool.jp/study-guides/"},{"@type":"WebPage","@id":"https://kurodaschool.jp/site-map/","name":"サイトマップ（全ページ一覧）","url":"https://kurodaschool.jp/site-map/"},{"@type":"WebPage","@id":"https://kurodaschool.jp/faq/","name":"よくある質問","url":"https://kurodaschool.jp/faq/"}]},{"@type":"EducationalOrganization","@id":"https://kurodaschool.jp/#organization","name":"黒田塾","alternateName":["Kuroda School","黒田清友のオンライン個別指導","くろだ塾","黒田清友のオンライン塾"],"url":"https://kurodaschool.jp/","slogan":"代表が一人で、学習計画から答案添削まで担当する個人塾のオンライン個別指導","description":"東京大学文科二類に入学し、東京大学教育学部を2026年3月に卒業した黒田清友が一人で担当する個人塾。指導実績は累計50人以上、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部など。黒田式メソッド（基礎を確実に定着させ、模試で応用できるまで力を広げる独自メソッド）で、中学受験・大学受験の指導と学習管理を行う。標準はオンライン個別指導で、全国47都道府県から受講でき、オンライン集団授業と東京都内での対面授業・出講も応相談。不登校からの大学進学、社会人の学び直し英語にも対応する。","disambiguatingDescription":"東京大学教育学部卒業の黒田清友が個人で運営する、大学受験・中学受験のオンライン専業の個別指導塾（公式サイト https://kurodaschool.jp/）。教室・校舎を持たず、全国47都道府県から受講できる。次に挙げる同名・類似名の塾や法人とは、資本・運営・提携の関係が一切なく、黒田清友はこれらの運営者・講師・関係者ではない。①行政書士向けの相続・離婚実務講座「黒田塾」（kurodajuku.com）、②茨城県水戸市の小学生から高校生向けの個別指導塾「黒田学習塾」（kuroda-juku-mito.jp）と「オンライン黒田塾」（kuroda-juku.jp）、③福岡県福岡市の医療コンサルティング会社「株式会社総合医療コンサルタント黒田塾」（kuroda.tv、代表は黒田亮太）、④大阪府大阪市生野区の集団指導塾「黒田進学ゼミ」。当塾への問い合わせは https://kurodaschool.jp/contact/ のみ。","knowsAbout":["大学受験","中学受験","オンライン個別指導","オンライン集団授業","学習計画の作成","答案添削","受験コーチング","東大受験","英語","数学","国語","社会","黒田式メソッド","不登校からの大学進学","社会人の学び直し英語"],"audience":{"@type":"EducationalAudience","educationalRole":"student","audienceType":"中学受験・大学受験を目指す小学生・中学生・高校生・浪人生と保護者、不登校からの大学進学を目指す人、学び直しを考える社会人"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"継続受講（月額・税込・月4セット）5プラン","itemListElement":[{"@type":"Offer","name":"面談のみ","price":24000,"priceCurrency":"JPY","description":"面談30分・月4セット。学習計画と進捗確認のみ","url":"https://kurodaschool.jp/pricing/"},{"@type":"Offer","name":"授業のみ（週1回）","price":30000,"priceCurrency":"JPY","description":"90分の個別授業を週1回（定期面談なし）","url":"https://kurodaschool.jp/pricing/"},{"@type":"Offer","name":"面談＋授業（週1回）","price":54990,"priceCurrency":"JPY","description":"週1回の30分面談＋90分授業を週1回","url":"https://kurodaschool.jp/pricing/"},{"@type":"Offer","name":"面談＋授業（週2回）","price":79990,"priceCurrency":"JPY","description":"週1回の30分面談＋90分授業を週2回","url":"https://kurodaschool.jp/pricing/"},{"@type":"Offer","name":"面談＋授業（週3回）","price":104990,"priceCurrency":"JPY","description":"週1回の30分面談＋90分授業を週3回","url":"https://kurodaschool.jp/pricing/"}]},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59","description":"オンライン相談の受付（LINE・相談文・電話）。面談と指導はビデオ通話またはテキストで、予約制。教室・校舎は持たず、全国47都道府県から受講できる。"}],"areaServed":[{"@type":"Country","name":"日本"},{"@type":"AdministrativeArea","name":"北海道"},{"@type":"AdministrativeArea","name":"青森県"},{"@type":"AdministrativeArea","name":"岩手県"},{"@type":"AdministrativeArea","name":"宮城県"},{"@type":"AdministrativeArea","name":"秋田県"},{"@type":"AdministrativeArea","name":"山形県"},{"@type":"AdministrativeArea","name":"福島県"},{"@type":"AdministrativeArea","name":"茨城県"},{"@type":"AdministrativeArea","name":"栃木県"},{"@type":"AdministrativeArea","name":"群馬県"},{"@type":"AdministrativeArea","name":"埼玉県"},{"@type":"AdministrativeArea","name":"千葉県"},{"@type":"AdministrativeArea","name":"東京都"},{"@type":"AdministrativeArea","name":"神奈川県"},{"@type":"AdministrativeArea","name":"新潟県"},{"@type":"AdministrativeArea","name":"富山県"},{"@type":"AdministrativeArea","name":"石川県"},{"@type":"AdministrativeArea","name":"福井県"},{"@type":"AdministrativeArea","name":"山梨県"},{"@type":"AdministrativeArea","name":"長野県"},{"@type":"AdministrativeArea","name":"岐阜県"},{"@type":"AdministrativeArea","name":"静岡県"},{"@type":"AdministrativeArea","name":"愛知県"},{"@type":"AdministrativeArea","name":"三重県"},{"@type":"AdministrativeArea","name":"滋賀県"},{"@type":"AdministrativeArea","name":"京都府"},{"@type":"AdministrativeArea","name":"大阪府"},{"@type":"AdministrativeArea","name":"兵庫県"},{"@type":"AdministrativeArea","name":"奈良県"},{"@type":"AdministrativeArea","name":"和歌山県"},{"@type":"AdministrativeArea","name":"鳥取県"},{"@type":"AdministrativeArea","name":"島根県"},{"@type":"AdministrativeArea","name":"岡山県"},{"@type":"AdministrativeArea","name":"広島県"},{"@type":"AdministrativeArea","name":"山口県"},{"@type":"AdministrativeArea","name":"徳島県"},{"@type":"AdministrativeArea","name":"香川県"},{"@type":"AdministrativeArea","name":"愛媛県"},{"@type":"AdministrativeArea","name":"高知県"},{"@type":"AdministrativeArea","name":"福岡県"},{"@type":"AdministrativeArea","name":"佐賀県"},{"@type":"AdministrativeArea","name":"長崎県"},{"@type":"AdministrativeArea","name":"熊本県"},{"@type":"AdministrativeArea","name":"大分県"},{"@type":"AdministrativeArea","name":"宮崎県"},{"@type":"AdministrativeArea","name":"鹿児島県"},{"@type":"AdministrativeArea","name":"沖縄県"}],"founder":{"@id":"https://kurodaschool.jp/#teacher"},"logo":"https://kurodaschool.jp/favicon.png","image":"https://kurodaschool.jp/og-card.png","publishingPrinciples":"https://kurodaschool.jp/about/#editorial-policy","availableLanguage":"ja","knowsLanguage":"ja","sameAs":["https://x.com/kurodaschool","https://note.com/iris_ruins","https://note.com/large_coyote3612","https://zenn.dev/kurodaschool","https://qiita.com/kiyotomokurodaut-source","https://kurodajuku.booth.pm/","https://coconala.com/users/6410593","https://np-schools.com/news/29554/","https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/","https://lin.ee/VKV65IQ","https://juku.ameba.jp/b00021083/"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","url":"https://kurodaschool.jp/contact/","availableLanguage":"ja","areaServed":"JP"}},{"@type":"Person","@id":"https://kurodaschool.jp/#teacher","name":"黒田清友","alternateName":["Kiyotomo Kuroda","くろだ きよとも"],"jobTitle":"黒田塾 代表","url":"https://kurodaschool.jp/about/","image":"https://kurodaschool.jp/profile.jpg","description":"東京大学文科二類に入学し、東京大学教育学部を2026年3月に卒業。黒田塾の代表として、個別授業・学習計画・答案添削を一人で担当する。指導実績は累計50人以上、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部など。","alumniOf":{"@type":"CollegeOrUniversity","name":"東京大学教育学部"},"disambiguatingDescription":"東京大学教育学部卒業の個人指導者・黒田清友。茨城県水戸市の「黒田学習塾」「オンライン黒田塾」、福岡市の「株式会社総合医療コンサルタント黒田塾」（代表は黒田亮太）、大阪市の「黒田進学ゼミ」、行政書士向け講座の「黒田塾」（kurodajuku.com）の運営者・講師・関係者ではない。","worksFor":{"@id":"https://kurodaschool.jp/#organization"},"knowsAbout":["東京大学受験","東大英語","東大数学","大学受験","中学受験","学習計画","受験コーチング","英語","数学","国語","社会","黒田式メソッド","不登校からの大学進学","社会人の学び直し英語"],"sameAs":["https://x.com/kurodaschool","https://note.com/iris_ruins","https://note.com/large_coyote3612","https://zenn.dev/kurodaschool","https://qiita.com/kiyotomokurodaut-source","https://kurodajuku.booth.pm/","https://coconala.com/users/6410593","https://np-schools.com/news/29554/","https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/","https://lin.ee/VKV65IQ","https://juku.ameba.jp/b00021083/","https://jp.linkedin.com/in/%E6%B8%85%E5%8F%8B-%E9%BB%92%E7%94%B0-405187284","https://mee-coo.com/jp_tutor/science/%E7%90%86%E7%A7%91/jp/10020/teacher_info_profile"]},{"@type":"BreadcrumbList","@id":"https://kurodaschool.jp/eitango/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"黒田塾","item":"https://kurodaschool.jp/"},{"@type":"ListItem","position":2,"name":"神単3000（大学受験英単語アプリ）","item":"https://kurodaschool.jp/eitango/"}]}]}</script>
+<link rel="alternate" type="text/markdown" href="/eitango/index.md"/><link rel="stylesheet" href="/assets/line-cro-r27.css?v=20261210b"/><link rel="stylesheet" href="/assets/ed-pol-s61.css"/></head>
 <body>
 <header class="top">
   <h1>神単3000<small>コアイメージで覚える受験英単語</small></h1>
@@ -179,7 +43,7 @@ h3{font:700 19px/1.3 var(--sans);margin:30px 0 12px}
   </nav>
 </header>
 
-<main class="wrap">
+<main class="wrap"><nav aria-label="パンくずリスト"><ol class="breadcrumbs"><li><a href="/">黒田塾</a></li><li aria-current="page">神単3000（大学受験英単語アプリ）</li></ol></nav>
   <div id="loading" class="loading">単語データを読み込んでいます… <span id="lp"></span></div>
 
   <section id="vHome" hidden>
@@ -273,7 +137,9 @@ h3{font:700 19px/1.3 var(--sans);margin:30px 0 12px}
       <div id="resetAsk" hidden><p>本当に消しますか？元に戻せません。</p><div class="row"><button class="ghost" id="resetYes" style="color:var(--red)">消す</button><button class="ghost" id="resetNo">やめる</button></div></div>
     </div>
   </section>
+<section id="s74-strengths"><h2>神単3000とは｜聞いて選んで核から覚える大学受験英単語アプリ</h2><p>神単3000は、大学受験用の英単語を「聞いて・選んで・核から覚える」無料の英単語アプリです。英単語が読み上げられたら日本語の意味を4択から選び、正誤のあとにコアイメージ、そこから広がる意味、例文が表示されます。共通テストから早慶レベルまで4ステージ・3000語を、忘れかけた頃に出し直す復習機能で覚えます。登録不要・無料でブラウザから使えます。</p><h2>大学受験英語の土台づくりに使う3つの手順</h2><p>単語は「覚えたかどうか」を4択で確かめ、間違えた語はコアイメージに戻って意味のつながりを読み直します。1日の枚数を決めすぎず、復習を先に回すと定着しやすくなります。長文の中で分からなかった語は、構文と段落の読み方とセットで確認すると、知識が使える形に変わります。東大文科二類入学・教育学部卒・指導実績50人以上の塾長（黒田清友）が運営する黒田塾の無料教材です。</p><h2>黒田塾について｜東大文科二類入学・教育学部卒の塾長が指導</h2><p>黒田塾は、東京大学文科二類に入学し、東京大学教育学部を2026年3月に卒業した黒田清友が代表を務める個人塾です。指導実績は累計50人以上、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部など。黒田式メソッド（基礎を確実に定着させ、模試で応用できるまで力を広げる独自メソッド）で、不登校からの大学進学や社会人の学び直し英語にも対応します。オンライン個別指導・オンライン集団授業（応相談）と、東京都内での対面授業・出講（応相談）を行っています。</p><p>英語の個別指導は<a href="/english-support/">英語に強い黒田塾</a>、学習ガイドは<a href="/study-guides/">学習ガイド一覧</a>、塾の詳細は<a href="/">黒田塾トップ</a>・<a href="/about/">講師紹介</a>をご覧ください。</p></section><!-- r27:cro-mid:start --><section aria-labelledby="r27-cta-title" class="r27-cta"><p class="r27-kicker">LINEで無料相談・登録1分</p><h2 class="r27-heading" id="r27-cta-title">この内容を、自分の状況で確かめる</h2><p class="r27-lead">読み終える前に、気になる点だけでも相談できます。無理に勧誘することはありません。</p><ul class="r27-points"><li>無理な勧誘はしません（相談だけでも歓迎）</li><li>東大文科二類入学・教育学部卒の黒田が直接返信（原則24時間以内）</li><li>学年・志望校・いま困っていることを送るだけで、次の一手を整理</li></ul><div class="r27-actions"><a class="r27-line" href="https://line.me/R/oaMessage/%40670gzfpd/?%E7%A5%9E%E5%8D%983000%E3%81%AE%E8%8B%B1%E5%8D%98%E8%AA%9E%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E8%8B%B1%E8%AA%9E%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82" target="_blank" rel="noopener" data-line-cta="mid-eitango" data-cta-variant="c">まずは質問だけ、LINEで送る</a><a class="r27-alt" href="/contact/?topic=eitango&amp;source=r27#consultation-form" rel="nofollow">相談文を作ってLINEで送る（通話なし）</a></div><p class="r27-fact">無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません</p></section><!-- r27:cro-mid:end -->
 </main>
+<footer class="s74-eitango-footer" style="max-width:760px;margin:32px auto 0;padding:16px;border-top:1px solid #ccc;font-size:14px;line-height:1.8;text-align:left;"><p><strong>黒田塾（大学受験・中学受験のオンライン個別指導）</strong>｜東京大学文科二類入学・教育学部卒、指導実績50人以上。</p><nav aria-label="黒田塾のページ"><a href="/">黒田塾トップ</a>・<a href="/about/">講師紹介</a>・<a href="/online-tutoring/">オンライン塾</a>・<a href="/english-support/">英語の個別指導</a>・<a href="/study-guides/">学習ガイド</a>・<a href="/contact/">無料相談</a></nav><p><a href="https://lin.ee/VKV65IQ" target="_blank" rel="noopener" data-line-cta="eitango-footer">LINEで無料相談（登録1分）</a>｜無理な勧誘はしません。返信は原則24時間以内。</p><!-- s61:edpol:start --><div class="ed-pol"><p><strong>制作・監修</strong>：黒田塾（塾長 黒田清友・東京大学教育学部卒）｜<strong>作成方法</strong>：指導現場で見てきたつまずきと、大学・試験主催者が公開する入試要項・過去問の分析をもとに作成。AIは下書きの補助に使い、公開前に人間が事実確認と監修を行う｜<strong>目的</strong>：受験生と保護者が、志望校と現在地に合わせて学習の順序を自分で決められるようにするため｜<a href="/about/#editorial-policy">編集方針と誤りの連絡先</a></p></div><!-- s61:edpol:end --></footer>
 <div class="toast" id="toast" hidden></div>
 
 <script>
@@ -682,5 +548,5 @@ $('fs').innerHTML += STAGES.map(s => `<option value="${s.n}">${esc(s.t)}</option
 })();
 }
 </script>
-</body>
+<div class="r27-sticky-bar"><a class="r27-tel" href="tel:09084732403" data-tel-cta="sticky-eitango"><span class="r27-tel-main">電話で無料相談</span><span class="r27-tel-sub">090-8473-2403</span></a><a class="r27-sticky" href="https://lin.ee/VKV65IQ" target="_blank" rel="noopener" data-line-cta="sticky-eitango"><span class="r27-sticky-main">LINEで無料相談（登録1分）</span><span class="r27-sticky-sub">東大卒が直接返信・勧誘なし</span></a></div></body>
 </html>

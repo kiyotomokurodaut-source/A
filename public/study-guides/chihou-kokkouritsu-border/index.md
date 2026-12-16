@@ -2,12 +2,12 @@
 title: "地方国公立の共通テストは何割必要か｜ボーダーの見方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chihou-kokkouritsu-border/"
 description: "地方国公立大学で「共通テストは何割必要か」に一律の答えがない理由、配点比率の確認手順、ボーダーと合格最低点の違い、二次で挽回できる幅の考え方を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 地方国公立の「何割必要か」は、配点比率で決まる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 「地方国公立に受かるには共通テストで何割必要ですか」という質問には、一律の答えがありません。必要な得点率は、大学・学部の配点比率（二次の比重）と、その年の競争で決まるからです。この記事では、ボーダーの数字の読み方、配点比率の確認手順、二次で挽回できる幅の考え方を整理します。
 
@@ -115,6 +115,10 @@ LINEで無料相談・登録1分
 
 募集人員が少なく競争の形も違うため、目安は分けて見ます。小論文や面接が中心の大学では、対策の形自体が変わります。
 
+関連する学習ガイド： [地方国立大学の受験対策](https://kurodaschool.jp/study-guides/chihou-kokuritsu-exam-guide/)
+
+関連する学習ガイド： [国公立大学の後期日程対策](https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/)
+
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
@@ -125,6 +129,8 @@ LINEで無料相談・登録1分
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
 - [旧帝大とは](https://kurodaschool.jp/study-guides/kyutei-towa/)（共通テスト）
+- [地方国立大学の受験対策](https://kurodaschool.jp/study-guides/chihou-kokuritsu-exam-guide/)（地方国立）
+- [国公立大学の後期日程対策](https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/)（国公立）
 
 ## 関連する学習ガイド
 

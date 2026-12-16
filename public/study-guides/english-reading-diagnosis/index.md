@@ -2,12 +2,12 @@
 title: "共通テスト英語の長文が読めない｜読むスピードの測り方と原因｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/english-reading-diagnosis/"
 description: "共通テスト英語の長文が読めない原因を、語彙・構文・指示語・段落の論理に分けて診断します。80分で読み切るための読むスピード（語/分）の測り方、速くする練習の順番、例題6問と無料PDFまでまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 英単語は分かるのに長文が読めないときの確認法
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年9月15日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 知っている単語を訳して並べても、英文の意味がつながらない。そんなときは、単語をさらに増やす前に、どこまで読めていて、どこで読み違えたのかを確かめてみましょう。
 
@@ -413,6 +413,7 @@ LINEで無料相談・登録1分
 - [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
 - [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
 - [東大卒の塾長が教える東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語）
+- [共通テスト英語リーディングの時間配分と解く順番](https://kurodaschool.jp/study-guides/kyotsu-english-reading-order/)（共通テスト）
 
 ## 関連する専門対策ページ
 

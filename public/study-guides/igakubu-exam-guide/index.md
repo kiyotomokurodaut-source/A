@@ -2,12 +2,12 @@
 title: "医学部受験対策の総整理｜国公立と私立の違いと科目別の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/igakubu-exam-guide/"
 description: "医学部受験の全体像を解説。国公立と私立の入試の違い、数学・英語・理科2科目の対策、共通テストの進め方、面接・小論文への備え、学習計画と模試の使い方まで、学習対策の総論として整理します。"
-updated: "2026-12-12"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 医学部受験対策の総整理｜国公立と私立の違いと科目別の進め方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 **この記事を書いた黒田塾について**
 
@@ -125,6 +125,8 @@ LINEで無料相談・登録1分
 
 本格的な対策は、学科試験の目処が立った後、一次試験の合格後や出願校の決定後からで十分です。それまでは、志望理由や理想の医師像について自分の言葉で話せるよう、経験の棚卸しだけをしておきましょう。面接では知識量よりも、質問に誠実に向き合い、理由を筋道立てて説明できるかが見られます。模範解答の暗記ではなく、日常的に「なぜそう考えるのか」を言語化する習慣が、そのまま対策になります。 ---
 
+関連する学習ガイド： [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)
+
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
@@ -132,6 +134,7 @@ LINEで無料相談・登録1分
 - [医学部の面接対策](https://kurodaschool.jp/study-guides/igakubu-mensetsu/)（面接の備え）
 - [医学部の足切りの仕組み](https://kurodaschool.jp/study-guides/igakubu-ashikiri/)（出願判断）
 - [二次試験の数学対策](https://kurodaschool.jp/study-guides/nijishiken-math-data-kyuteidai/)（記述の対策）
+- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)（大学群）
 
 ## 関連する学習ガイド
 

@@ -2,12 +2,12 @@
 title: "共通テストまで6週間、保護者ができること｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/"
 description: "共通テスト本番まで残り6週間。保護者ができることと、やってはいけないことを整理します。生活リズムと体調の支え方、出願・併願の実務の引き受け方、残り6週間の週ごとの目安、本番形式の演習を支える環境づくりまで、家庭でできることをまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストまで残り6週間、保護者ができること・やってはいけないこと
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 12月に入ると、大学入学共通テスト本番まで残り6週間ほどになります。過去問や予想問題の点数に一喜一憂しやすい時期で、本人だけでなく保護者の側にも焦りが出てきます。
 
@@ -195,6 +195,11 @@ LINEで無料相談・登録1分
 - [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)（共通テスト・計画）
 - [共通テスト理科の時間配分と平均点](https://kurodaschool.jp/study-guides/kyotsu-rika/)（共通テスト・計画）
 - [共通テスト数学Ⅱ・B・C](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)（共通テスト・計画）
+- [地方国立大学の受験対策](https://kurodaschool.jp/study-guides/chihou-kokuritsu-exam-guide/)（地方国立）
+- [国公立大学の後期日程対策](https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/)（国公立）
+- [共通テスト当日のトラブル対処法](https://kurodaschool.jp/study-guides/kyotsu-tojitsu-trouble/)（共通テスト）
+- [共通テスト直前に新しい参考書を買わない理由](https://kurodaschool.jp/study-guides/kyotsu-chokuzen-kyozai/)（共通テスト）
+- [共通テスト直前に体調を崩したら](https://kurodaschool.jp/study-guides/kyotsu-taicho-furyo/)（共通テスト）
 
 ## 関連する専門対策ページ
 

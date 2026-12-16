@@ -2657,3 +2657,25 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - `https://kurodaschool.jp/sitemap.xml` = **732 URL**（ローカルの `public/sitemap.xml` と一致）。
 - IndexNow: `api.indexnow.org` **200 OK**・`www.bing.com` **200 OK**（732 URL）。
 - 残: GSC のサイトマップ再送信（386→732 URL）と主要URLの個別登録は本人の操作。Netlify のビルドログ（デプロイID）は管理画面でのみ確認できる。
+
+## 第74弾（ローカル実装・未push）（2026-12-16）
+
+- **指示**: 本人から公式解禁された強み・事実（指導実績50人以上／合格実績=東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部など／東京大学文科二類入学・東京大学教育学部卒業（2026年3月）／黒田式メソッド=基礎を確実に定着させ、模試で応用できるまで力を広げる独自メソッド／不登校からの大学進学・学び直し・社会人の学び直し英語／個人塾だからこそ一人ひとりの多様なニーズ・現状に合わせて柔軟に対応／オンライン個別・オンライン集団・都内対面（応相談））をAIOとSEOへ織り込む。音声入力の「文化二類」は「文科二類」と表記。
+- **AIO（build.py・site_entity_r24.py）**:
+  - `facts.json`: `trackRecord.admissions` に南山中学等を追加、`kurodaMethod`（定義・理解→再現→適用の3段階）・`supportNeeds`・`strengths` を新設、`founder` に文科二類入学・教育学部2026年3月卒業・knowsAbout（黒田式メソッド・不登校・社会人学び直し英語）を追加、descriptionを更新。
+  - `facts_qa()`: 既存2問（誰が教えますか／指導実績）を更新し、6問を追加（黒田式メソッドとは／東大卒が教える個人塾の強み／不登校から大学進学／社会人の英語学び直し／オンライン塾のおすすめ対象）→ `qa` 269問（+6）。
+  - `llms.txt`・`llms-full.txt`: 概要・講師・ひと目で分かる黒田塾・状況別の使い方・引用時の表記ルールを更新し、黒田式メソッド／対応ニーズ（不登校・学び直し）の節を追加。
+  - `site_entity_r24.py`: 全ページ共通の `EducationalOrganization`（description・knowsAbout・audience）と `Person`（description・knowsAbout）を更新し、`entity_speakable_r26.py` で全732ページのJSON-LDを同期（`#58` 2種→1種、`#64` /eitango/ も解消）。
+- **SEO（tools/s74_strengths.py・冪等／--check）**:
+  - 主要13ページの title/description/OGP/JSON-LD を更新：`/`（title「東大卒のオンライン塾｜指導50人以上・早慶MARCH合格実績｜黒田塾」120字desc）・`/online-tutoring/`・`/juku/`・`/about/`・`/cases/`・`/pricing/`・`/futoko/`・`/specialty/futoukou-tsushin/`・`/study-guides/otona-eigo-manabinaoshi/`・`/english-support/`・`/specialty/kyotsu-test/`・`/press/`・`/study-guides/kyotsu-2027-yoso/`・`/study-guides/mock-exam-review/`（あわせて deep #122 の5ページの説明文も120字以内へ）。
+  - 強みセクション（H2＋一覧＋リンク）を10ページに追加：トップ・`/online-tutoring/`・`/juku/`・`/futoko/`・`/specialty/futoukou-tsushin/`・`/study-guides/otona-eigo-manabinaoshi/`・`/english-support/`・`/specialty/kyotsu-test/`・`/study-guides/kyotsu-2027-yoso/`・`/study-guides/mock-exam-review/`。
+  - `/about/` の経歴と指導実績を書き直し（文科二類入学・教育学部2026年3月卒業・南山中学・黒田式メソッド・個人塾の強み）、指導の進め方に定義文を追加。`/cases/` の合格実績の言い方、`/press/` の掲載プロフィール、`/pricing/` の受講形態に追記。トップの#methodに黒田式メソッドの定義文、`/juku/` のr203-methodにも定義文。
+  - FAQ（画面表示＋FAQPage JSON-LD）を7ページ（`/online-tutoring/`・`/juku/`・`/futoko/`・`/specialty/futoukou-tsushin/`・`/study-guides/otona-eigo-manabinaoshi/`・`/english-support/`・`/specialty/kyotsu-test/`）に追加（黒田式メソッド・不登校・社会人学び直し等）。`/online-tutoring/` の既有FAQの「対面の授業はできません」を第73弾の応相談表記に合わせた。
+- **監査FAIL/WARNの修正（第74弾内）**:
+  - `/eitango/`: インラインCSSを `assets/eitango-r267-f9e5f47e7c08.css` に外部化、パンくずHTML＋BreadcrumbList、Markdown alternate、LINE相談カード（oaMessage）・追従バー・フッター、本文セクション（H2×3）を追加。`/business/ai-training/` と `/study-guides/koukou-juken-chokuzen/` にもLINE相談カード等を追加。`/study-guides/chugaku-juken-chokuzen/`・`/study-guides/kokuritsu-koki-taisaku/` に質問形式のH3を追加。
+  - `/study-guides/` のItemListを246本に再生成（説明文を60字に短縮しHTML 254KB→232KB）。弱い被リンク（20ガイド＋eitango/roadmap）を関連ガイド欄と本文内リンクで補強。
+  - パンくずJSON-LDの名称不一致7件（data 5ページ・guides 2ページ）を修正、未使用CSS参照6ページを削除、`/materials/` の更新日を統一、`/materials/roadmap/` の重複 `</main>` を修正。
+  - 資産指紋の不一致2件（learning-check-r21・shindan-diagnosis-r32）を内容ハッシュの正しいファイル名へ改名し、参照・`tools/r17_assets.json`・`public/_headers` を更新。`netlify_prepare_r17.py` を実行（新CSSを含む）。`s61_editorial` と `s69_contact_crawl` の未適用を解消。
+  - `s70_serp_polish.py`・`s71_serp.py`・`d122_online_juku.py` の期待値を第74弾の新 head に同期。`s73_formats.py` の date bump を「より新しい日付は巻き戻さない」ように調整。`s69_dup_pairs.py` はMuse側の最新タイトルに合わせて更新。
+- **検査結果（ローカル）**: `build.py --check` **SEO checks passed**（732 URL・733ページ・732 MD・feed 458・Q&A 269）／`seo_aio_meo_audit` **PASS 82・WARN 0・FAIL 0**（開始時 64・13・5）／`seo_deep_audit_r32` **PASS 57・WARN 5・FAIL 0**（開始時 46・11・5。残WARNは #104 CSS重量2件・#106 インラインJS・#110 モバイル重量3件・#121 題名幅18件・#123 H1不一致19件）／`seo_guard_r17` **errors 0**／`validate_release_r23` **733ページ PASS**／`s74_strengths --check` 未適用0・`s61_editorial`・`s61_pages`・`s63`・`s65`・`s68`・`s69_contact_crawl`・`s69_terms_*`・`s69_otona_fix`・`s70`・`s71`・`s72`・`s73`・`s74`・`d122` すべて未適用0（`s69_dup_pairs` はMuseの最新タイトルに合わせて更新済み）。`s58_audit` FAIL1・`s59_audit` FAIL4 は origin 由来の既存。
+- **pushなし（ローカル待機）**。本番公開は本人の承認後。

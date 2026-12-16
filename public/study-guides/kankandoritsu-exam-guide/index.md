@@ -2,12 +2,12 @@
 title: "関関同立の受験対策｜4大学の入試方式の違いと学習計画の立て方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kankandoritsu-exam-guide/"
 description: "関関同立（関西大学・関西学院大学・同志社大学・立命館大学）の一般選抜は、方式と配点が大学ごとに大きく異なります。4大学の違い、科目別対策、月別の学習計画、関東から受験する場合の注意点を総論として整理します。"
-updated: "2026-12-12"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立の受験対策｜4大学の入試方式の違いと学習計画の立て方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 **この記事を書いた黒田塾について**
 
@@ -142,6 +142,8 @@ LINEで無料相談・登録1分
 - [関関同立の受験科目](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)（科目の確認）
 - [関関同立の英語対策](https://kurodaschool.jp/study-guides/kankandoritsu-eigo/)（英語の対策）
 - [関関同立の併願設計](https://kurodaschool.jp/study-guides/kankandoritsu-heigan/)（併願の組み立て）
+- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)（大学群）
+- [成成明学の受験対策](https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/)（大学群）
 
 ## 関連する学習ガイド
 

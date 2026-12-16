@@ -2,12 +2,12 @@
 title: "今の塾と併用するか乗り換えるか｜大学受験の判断手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-heiyou-norikae/"
 description: "すでに塾や予備校に通っている高校生・保護者向けに、別の塾を併用するか乗り換えるかを判断する手順を整理します。足りないものの見分け方、費用と時間の比べ方、体験授業で確かめることまで。"
-updated: "2026-12-01"
+updated: "2026-12-16"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 今の塾に足りないものを見分けてから、併用か乗り換えかを決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
 
 とりあえず塾に通っているものの、成績が思うように伸びない。そんなときに、すぐ塾を変えるのも、なんとなく塾を増やすのも、遠回りになることがあります。先に「今の塾で足りていないのは何か」を分けると、併用で足りるのか、乗り換えが必要なのかが見えてきます。この記事では、その判断の手順を順に整理します。
 
@@ -122,6 +122,7 @@ LINEで無料相談・登録1分
 - [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
 - [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 - [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（塾選び）
+- [医学部受験対策の総整理](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)（医学部）
 
 ## 関連する学習ガイド
 

@@ -112,6 +112,9 @@
 /assets/ed-pol-s61.css
   Cache-Control: public, max-age=0, must-revalidate
 
+/assets/eitango-r267-f9e5f47e7c08.css
+  Cache-Control: public, max-age=31536000, immutable
+
 /assets/english-handout-preview-ea4eb66dc61e-540w.webp
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -151,7 +154,7 @@
 /assets/learning-check-r21-2e3f4d7bc7d9.js
   Cache-Control: public, max-age=0, must-revalidate
 
-/assets/learning-check-r21-5b3007429422.js
+/assets/learning-check-r21-79cafa213dcd.js
   Cache-Control: public, max-age=31536000, immutable
 
 /assets/learning-check-r21.js
@@ -241,7 +244,7 @@
 /assets/shindan-diagnosis-r32-1117687acf29.js
   Cache-Control: public, max-age=0, must-revalidate
 
-/assets/shindan-diagnosis-r32-2a53c17bd5f7.js
+/assets/shindan-diagnosis-r32-c4f5406245bc.js
   Cache-Control: public, max-age=31536000, immutable
 
 /assets/shindan-diagnosis-r32.js
