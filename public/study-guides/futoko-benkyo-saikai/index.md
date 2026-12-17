@@ -152,6 +152,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（通信制）
 - [高卒認定からの大学受験](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/)（高認）
 - [ブランクがある場合の学習計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（学習計画）
+- [不登校・通信制からの出願スケジュール](https://kurodaschool.jp/study-guides/futoko-shutsugan-schedule/)（出願）
 
 ## このページの作成者
 

@@ -187,6 +187,7 @@ LINEで無料相談・登録1分
 - [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
 - [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（保護者）
 - [共通テスト当日のトラブル対処法](https://kurodaschool.jp/study-guides/kyotsu-tojitsu-trouble/)（共通テスト）
+- [共通テスト後の保護者の関わり方](https://kurodaschool.jp/study-guides/parents-kyotsu-ato/)（保護者）
 
 ## 関連する専門対策ページ
 

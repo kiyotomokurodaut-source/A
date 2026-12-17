@@ -247,6 +247,7 @@ LINEで無料相談・登録1分
 - [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（過去問）
 - [オンライン個別指導の追加費用](https://kurodaschool.jp/study-guides/online-tutoring-fees/)（料金）
 - [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)（早慶）
+- [地方から二次試験を受けに行く準備](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)（地方）
 
 ## 地方から難関大を目指す計画を、いまの答案から組み直す。
 

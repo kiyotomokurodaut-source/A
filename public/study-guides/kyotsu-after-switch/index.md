@@ -155,6 +155,7 @@ LINEで無料相談・登録1分
 - [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)（共通テスト）
 - [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト）
 - [共通テスト2日目への切り替え方](https://kurodaschool.jp/study-guides/kyotsu-day2-kirikae/)（共通テスト）
+- [地方から二次試験を受けに行く準備](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)（二次試験）
 
 ## 関連するガイドと専門対策ページ
 

@@ -152,6 +152,7 @@ LINEで無料相談・登録1分
 - [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（共通テスト）
 - [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)（二次試験）
 - [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)（受験計画）
+- [公立大学の中期日程とは](https://kurodaschool.jp/study-guides/chuki-nittei-taisaku/)（国公立）
 
 ## 関連するガイドと専門対策ページ
 

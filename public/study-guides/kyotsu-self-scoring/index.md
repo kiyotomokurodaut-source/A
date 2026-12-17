@@ -3585,6 +3585,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
 - [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
 - [MARCH対策の塾の選び方](https://kurodaschool.jp/study-guides/march-juku-choosing/)（出願）
+- [共通テスト後の保護者の関わり方](https://kurodaschool.jp/study-guides/parents-kyotsu-ato/)（保護者）
+- [公立大学の中期日程とは](https://kurodaschool.jp/study-guides/chuki-nittei-taisaku/)（国公立）
 
 ## 共通テストの自己採点後は、合計点だけで決めず科目ごとの配点換算と出願先の方式を確認してから決める
 

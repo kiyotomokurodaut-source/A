@@ -134,6 +134,7 @@ LINEで無料相談・登録1分
 - [MARCH受験対策](https://kurodaschool.jp/study-guides/march-exam-guide/)（大学群対策）
 - [共通テスト後の切り替え方](https://kurodaschool.jp/study-guides/kyotsu-after-switch/)（共通テスト）
 - [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)（受験計画）
+- [地方から二次試験を受けに行く準備](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)（二次試験）
 
 ## 関連する学習ガイド
 

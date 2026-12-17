@@ -589,6 +589,19 @@ KYOTSU_2027 = {
         "85%・9割の設計": f"{SITE}/study-guides/kyotsu-9wari-senryaku/",
         "リサーチと足切り・出願判断": f"{SITE}/study-guides/kyotsu-research-shussan/",
         "追試験・再試験の条件": f"{SITE}/study-guides/kyotsu-tsuishiken/",
+        # r307で追加した5本＋共通テスト後の受けページ＋r310の新規4本（キーが llms-full.txt の見出しになる）
+        "あと2週間でやること": f"{SITE}/study-guides/kyotsu-2weeks-left/",
+        "国語の直前対策（最終確認）": f"{SITE}/study-guides/kyotsu-kokugo-chokuzen/",
+        "リスニング直前1週間の仕上げ方": f"{SITE}/study-guides/kyotsu-listening-chokuzen/",
+        "地歴・公民の直前対策（暗記の最終回転）": f"{SITE}/study-guides/kyotsu-shakai-chokuzen/",
+        "得点調整と平均点の見方": f"{SITE}/study-guides/kyotsu-tokuten-chousei/",
+        "自己採点後の出願判断": f"{SITE}/study-guides/kyotsu-self-scoring/",
+        "共通テスト利用入試の仕組みと併願戦略": f"{SITE}/study-guides/kyotsu-riyo-nyushi/",
+        "共通テスト後の切り替え方": f"{SITE}/study-guides/kyotsu-after-switch/",
+        "公立大学の中期日程": f"{SITE}/study-guides/chuki-nittei-taisaku/",
+        "不登校・通信制からの出願スケジュール": f"{SITE}/study-guides/futoko-shutsugan-schedule/",
+        "共通テスト後の保護者の関わり方": f"{SITE}/study-guides/parents-kyotsu-ato/",
+        "地方から二次試験を受けに行く準備": f"{SITE}/study-guides/nijishiken-ensei-junbi/",
     },
     "copyright": "過去問の本文・設問は転載せず、大学入試センターの公開ページへリンクする。",
     "source": "https://www.dnc.ac.jp/kyotsu/",
@@ -4693,6 +4706,41 @@ def facts_qa() -> list[dict]:
                 "英語・数学の穴を優先したほうが総点は上がります。"
             ),
             "source": f"{SITE}/study-guides/joho-1-taisaku/",
+        },
+        {
+            "question": "共通テストの得点調整とは何ですか？",
+            "answer": (
+                "科目の間で平均点に大きな差が生じた場合に、その差をならすために行われる調整です。"
+                "実施の有無と対象は大学入試センターが公表するまで分からないため、出願判断は得点調整を当てにせず、"
+                "自己採点の結果と志望校の配点換算で決めることが基本です。"
+            ),
+            "source": f"{SITE}/study-guides/kyotsu-tokuten-chousei/",
+        },
+        {
+            "question": "公立大学の中期日程とは何ですか？",
+            "answer": (
+                "一部の公立大学が前期日程と後期日程の間に設ける日程で、前期日程とは別の大学・学部にも出願できます。"
+                "試験形式は小論文・総合問題・学科試験など大学ごとに異なるため、出願と対策は各大学の募集要項で"
+                "確認して進めます。"
+            ),
+            "source": f"{SITE}/study-guides/chuki-nittei-taisaku/",
+        },
+        {
+            "question": "不登校・通信制高校からの出願で、先にやることは何ですか？",
+            "answer": (
+                "調査書など学校に発行を頼むものを先に動かすことです。発行には日数がかかるため、出願校が固まったら"
+                "在籍校へ必要書類と部数を相談し、締切は大学ごとに1枚の表へ集めて管理します。"
+            ),
+            "source": f"{SITE}/study-guides/futoko-shutsugan-schedule/",
+        },
+        {
+            "question": "地方から二次試験を受けに行くときの準備は何ですか？",
+            "answer": (
+                "宿泊先は会場までの経路が単純な場所を選び、出願先が固まった時点で予約し、前日入りして"
+                "宿泊先から会場までの経路を実際にたどっておくことが基本です。当日は新しいことをせず、"
+                "いつもの朝の流れを再現します。"
+            ),
+            "source": f"{SITE}/study-guides/nijishiken-ensei-junbi/",
         },
     ]
 
