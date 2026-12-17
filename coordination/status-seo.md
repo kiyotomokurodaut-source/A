@@ -2782,3 +2782,24 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - IndexNow: 新規14本＋更新10本（25 URL）を差分送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。続けてサイトマップ773 URLも送信し、両方 **200 OK**。
 - 統合時の修正: Muse r310 の新規4本のうち、題名の表示幅が68だった2本（`parents-kyotsu-ato`・`chuki-nittei-taisaku`）を66以内に短縮し、被リンク5本未満だった3本に既存8ページから文脈リンクを追加した（Museの本文・見出し・事実は変更なし）。
 - 残: GSC のサイトマップ再送信（750→773 URL）と主要URLの個別登録は本人の操作。
+
+### 第79弾（2026-12-17 21:0x）— 実測→勝負ページの組み直し・比較表HTMLの全数修復（1回push）
+
+- **実測**: 「オンライン塾 東大」31位以下（1〜3ページ目に無し）／「東大 オンライン塾」11位以下／「オンライン塾 早慶」21位以下／「オンライン塾 MARCH」11位以下／「オンライン塾 おすすめ 大学受験」11位以下。一方「MARCH 塾 どこがいい」は **8位前後で、AI概要が黒田塾を名指し引用**（比較表にも「黒田塾 オンライン個別／月額のみ」）。`site:kurodaschool.jp` は10ページ分（100件以上）が返り、個別ページは索引済み。
+- **原因**: 題名・H1が全て「◯◯に強い塾・黒田塾」型で、検索語の語順「オンライン塾 ＋ 大学名」が先頭に無い。内部リンクは `todai-juku` 766本・`sokei-juku` 553本・`march-juku` 555本あるが、アンカーは「東大対策の塾」等で検索語が0本。
+- **比較表の破損**: `tools/ledger_r46_common.py` の `tbl()` が行セルを `<td>` で包まず、2列目以降が表の外に出ていた。**108表・415行・30ページ**を生成元の行データから `<tbody>` 組み直しで修復（`tools/s79_tables.py`）。本番 `/specialty/march-juku/` の「MARCH5大学の一般選抜の型」は 15セル・空セル0を確認。
+- **勝負ページ**（`tools/s79_pillars.py`・URLは不変）: `/todai-juku/`＝オンライン塾 東大／`/specialty/sokei-juku/`＝オンライン塾 早慶／`/specialty/march-juku/`＝オンライン塾 MARCH／`/specialty/march/`＝MARCH 塾 どこがいい（既存8位を維持）／`/daigaku-juken/`＝大学受験のオンライン塾 おすすめ／`/futoko/`＝不登校 オンライン塾／`/study-guides/otona-eigo-manabinaoshi/`＝社会人 英語 オンライン塾。トップは「東大・早慶・MARCH対策のオンライン塾」、`/online-tutoring/` は「オンライン塾の選び方と料金」。
+  各ページのH1直後に `id="s79-query"`（直答→塾の型の比較表→どこがいいかの5確認点→向く人/向かない人→費用）を新設し、FAQを1問ずつ追加（画面とFAQPageを同位置に）。
+- **内部リンク**: `/specialty/` に「検索語から探す」表（アンカー＝検索語9語）、`/`・`/online-tutoring/` に大学別ジャンプ、大学群の下層84ページから検索語アンカーで集約。
+- **AIO**: `AI_ANSWERS` +6問、`facts_qa` 364→**374問**（統合後384問）、`llms.txt` **47,214→49,413バイト**（50,000B以内）。`facts.json` の `contact.consultation.length` が「30分」のままだったのを**45分**へ統一（`entryPoints[2]` の見出しも同様）。
+- **統合**: `git fetch` で origin が r312（Muse・新規10本）まで1コミット先行。`build.py` の `facts_qa`・`facts.json`・`llms-full.txt` の3衝突を、第79弾10問と r312 10問の両立で解消。`tools/s79_merge_fix.py` で r312 の新規10本に残っていた監査指摘（CTA見出しの重複10件・H1不一致1件・被リンク不足・`/study-guides/` 221KB）を修正。
+- **監査**: `build.py --check` SEO checks passed（**783 URL・784ページ**・feed 509・Q&A 384）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**／`s58`・`s59` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 784ページ PASS／`s79_tables`・`s79_pillars`・`s79_merge_fix` 未適用0／`public/` の4塾名0件。
+
+### 第79弾の本番確認（2026-12-17 21:1x JST）
+
+- push: `090705cb..c65c5ffe`（**1回**）。第79弾 `31644f8a` と統合 `c65c5ffe`。
+- HTTP 200: `/`・`/online-tutoring/`・`/todai-juku/`・`/specialty/sokei-juku/`・`/specialty/march-juku/`・`/specialty/march/`・`/daigaku-juken/`・`/futoko/`・`/specialty/`・`/sitemap.xml`・`/llms.txt`・`/facts.json` の12本すべて200。
+- 本番の内容: `/todai-juku/` の題名が「オンライン塾で東大を目指す｜東大卒が答案と週次計画を見る｜黒田塾」、`/specialty/march-juku/` が「オンライン塾でMARCHを目指す｜5大学の配点で頼む範囲を決める｜黒田塾」、`/` が「東大・早慶・MARCH対策のオンライン塾｜東大卒が全回担当｜黒田塾」。`sitemap.xml` **783 URL**、`/facts.json` の `qa` **384問**・`contact.consultation.length` **45分**。
+- 比較表: 本番 `/specialty/march-juku/`・`/todai-juku/`・`/online-tutoring/`・`/specialty/sokei-juku/` で壊れた行 **0**、MARCH5大学の表は15セル・空セル0。
+- IndexNow: 変更11URL → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**、続けてサイトマップ783 URLも両方 **200 OK**。
+- 残: 順位の反映確認（Googleは数日〜数週間）。GSCのサイトマップ再送信（773→783 URL）と主要URLの個別登録は本人の操作。
