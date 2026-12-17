@@ -2755,3 +2755,12 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - **統合**: `git fetch` の結果 origin/main は `2cc9cd89`（r295・r297+r300）で**2コミット先行**。生成物 `public/` の衝突**37件は origin を正**として解決し、その上に第77弾を再適用（16本の再生成・配線・軽量化）。origin 側の新規2本に残っていた FAIL/WARN を `s77_merge_fix.py` で修正（共通エンティティへ同期・H2の質問形式・本文からの文脈リンク・説明文120字以内）。**origin側のページ削除 0**。
 - **監査（統合後）**: `build.py --check` **SEO checks passed**（750 URL・751ページ・750 MD・feed 476・Q&A 336）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**／`s58_audit` PASS／`s59_audit` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 751ページ PASS／`s75_overnight`・`s76_longtail`・`s76_pref_unique`・`s76_aio_schema` 未適用0。`public/` 内の4塾名（究進塾・極進塾・東大伴走・SHIOK・ゴウカライズ）は**0件**。
 - **触っていないもの**: 料金金額・合格実績の表記・`/legal/`・`/privacy/`・住所/電話の扱い・originの新しい題名と本文。
+
+### 第77弾の本番確認（2026-12-17 17:5x JST）
+
+- push: `2cc9cd89..c5557c58`（**1回**）。内訳は 第77弾 `1e4f3d6f`・統合 `4933db13`・記録 `c5557c58`。Netlify の反映は push から約45秒で確認。
+- 代表・新規URLの HTTP 200: `/`・`/pricing/`・`/specialty/kyotsu-test/`・`/study-guides/`・`/sitemap.xml`・`/llms.txt`・`/facts.json` と、新規16本すべて（`kyotsu-joho-programming`・`kyotsu-joho-data`・`kyotsu-kokugo-jitsuyo`・`kyotsu-gendaibun`・`kyotsu-kobun-chokuzen`・`kyotsu-kanbun-chokuzen`・`kyotsu-nihonshi-shiryo`・`kyotsu-sekaishi-shiryo`・`kyotsu-chiri-tokei`・`kyotsu-koukyo-seikei`・`kyotsu-koukyo-rinri`・`kyotsu-rika-kiso`・`kyotsu-8wari-senryaku`・`kyotsu-9wari-senryaku`・`kyotsu-research-shussan`・`kyotsu-tsuishiken`）。origin の新規2本（`moshi-de-tsukaenai`・`futoko-benkyo-saikai`）も 200。
+- 本番の内容確認: `/study-guides/kyotsu-joho-programming/` に Answer Island 7節、`/study-guides/kyotsu-tsuishiken/` に「2027年1月23日」の記載、`/specialty/kyotsu-test/` に `s77-kyotsu-guides` の科目別ガイド節、`/study-guides/` の共通テストカードは24枚（新規16＋既存8）、`/facts.json` は `qa` **336問**・`kyotsuTest.guides` **27件**。
+- `https://kurodaschool.jp/sitemap.xml` = **750 URL**（ローカルの `public/sitemap.xml` と一致）。
+- IndexNow: `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**（新規・更新26URLを差分送信し、その後にサイトマップ750 URLも送信）。
+- 残: GSC のサイトマップ再送信（732→750 URL）と主要URLの個別登録は本人の操作。
