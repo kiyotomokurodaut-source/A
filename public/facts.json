@@ -173,6 +173,34 @@
     "admissions": "東京大学、早稲田大学、慶應義塾大学、明治大学、法政大学、南山中学、医学部、外国語大学など多数",
     "note": "合格を保証するものではない。"
   },
+  "mediaCoverage": [
+    {
+      "type": "コラム連載",
+      "outlet": "みんなの学校新聞",
+      "detail": "教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載",
+      "source": "https://kurodaschool.jp/press/"
+    },
+    {
+      "type": "ラジオ出演",
+      "outlet": "エフエムたちかわ",
+      "date": "2026-12-18",
+      "detail": "番組に出演",
+      "source": "https://kurodaschool.jp/press/"
+    },
+    {
+      "type": "ラジオ放送",
+      "outlet": "FMヨコハマ",
+      "date": "2027-01-23",
+      "detail": "出演した番組が放送",
+      "source": "https://kurodaschool.jp/press/"
+    },
+    {
+      "type": "掲載",
+      "outlet": "すららネット「あした研究室」",
+      "detail": "フリースクール・学習支援の紹介ページに掲載",
+      "source": "https://kurodaschool.jp/press/"
+    }
+  ],
   "kurodaMethod": {
     "name": "黒田式メソッド",
     "summary": "基礎を確実に定着させ、模試で応用できるまで力を広げる独自メソッド",
@@ -2737,7 +2765,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 732,
+  "pageCount": 734,
   "updated": "2026-12-17",
   "lastVerified": "2026-12-17"
 }

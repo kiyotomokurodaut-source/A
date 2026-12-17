@@ -4453,6 +4453,13 @@ def facts_payload(pages: list[Page]) -> dict:
 
     値はサイト本文・料金の正本（PRICING）と同じものだけを使い、
     ここで新しい事実を作らない。更新日はページの last-modified の最大値。
+
+    鮮度運用（A2, r300で明記）: lastVerified は updated（索引対象ページの
+    last-modified 最大値）と同値に保つ。公開のたびに公開対象ページの内容を
+    照合し、そのページの last-modified を公開日へ更新してから生成し直す
+    ことで、lastVerified を公開日へ進める。内容を照合していないのに
+    lastVerified だけを先の日付へ進めることはしない（check() でも
+    lastVerified == updated かつ未来日でないことを検査する）。
     """
     live = indexable(pages)
     updated = max((p.lastmod for p in live if p.lastmod), default=date.today().isoformat())
@@ -4552,6 +4559,12 @@ def facts_payload(pages: list[Page]) -> dict:
             "source": f"{SITE}/pricing/",
         },
         "trackRecord": TRACK_RECORD,
+        "mediaCoverage": [
+            {"type": "コラム連載", "outlet": "みんなの学校新聞", "detail": "教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載", "source": f"{SITE}/press/"},
+            {"type": "ラジオ出演", "outlet": "エフエムたちかわ", "date": "2026-12-18", "detail": "番組に出演", "source": f"{SITE}/press/"},
+            {"type": "ラジオ放送", "outlet": "FMヨコハマ", "date": "2027-01-23", "detail": "出演した番組が放送", "source": f"{SITE}/press/"},
+            {"type": "掲載", "outlet": "すららネット「あした研究室」", "detail": "フリースクール・学習支援の紹介ページに掲載", "source": f"{SITE}/press/"},
+        ],
         "kurodaMethod": {
             "name": "黒田式メソッド",
             "summary": "基礎を確実に定着させ、模試で応用できるまで力を広げる独自メソッド",
@@ -6181,6 +6194,13 @@ def check(pages: list[Page]) -> list[str]:
                         err(p, "organization disambiguatingDescription differs from NAMING_NOTE")
                     if node.get("sameAs") != SAME_AS:
                         err(p, "organization sameAs differs from SAME_AS")
+                if node.get("@id") == f"{SITE}/#teacher":
+                    # Person も Organization と同じ SAME_AS で束ねる（r300, C3）。
+                    # r293 で Organization だけ統一した際に Person が旧構成
+                    # （LinkedIn・mee-coo入り、Instagram・Threadsなし）のまま
+                    # 全ページに残ったため、ここで恒常的に検査する。
+                    if node.get("sameAs") != SAME_AS:
+                        err(p, "teacher sameAs differs from SAME_AS")
         node = p.article_node()
         if node:
             for field in ("headline", "datePublished", "dateModified", "author"):
@@ -6257,6 +6277,17 @@ def check(pages: list[Page]) -> list[str]:
         missing_terms = [t for t in NAMING_TERMS if t not in naming]
         if missing_terms:
             errors.append(f"facts.json: namingNote lacks {missing_terms}")
+        # 鮮度（A2, r300）: lastVerified は updated と同値で、未来日でないこと。
+        if facts.get("lastVerified") != facts.get("updated"):
+            errors.append(
+                f"facts.json: lastVerified {facts.get('lastVerified')!r} "
+                f"!= updated {facts.get('updated')!r}"
+            )
+        elif (facts.get("lastVerified") or "") > date.today().isoformat():
+            errors.append(f"facts.json: lastVerified {facts['lastVerified']} is in the future")
+        founder_same_as = ((facts.get("founder") or {}).get("sameAs")) or []
+        if founder_same_as != SAME_AS:
+            errors.append("facts.json: founder sameAs differs from SAME_AS")
         # AI検索がそのまま引用するQ&A（第10弾）。件数と中身が空でないこと、
         # llms-full.txt の引用用Q&Aと同じ件数であることを検査する。
         qa = facts.get("qa") or []

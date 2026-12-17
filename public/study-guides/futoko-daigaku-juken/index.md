@@ -196,6 +196,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
 - [合格発表後の手続きガイド](https://kurodaschool.jp/study-guides/gokaku-happyo-tetsuzuki/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（推薦）
+- [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)（不登校）
 - [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（通信制）
 
 ## このページの作成者

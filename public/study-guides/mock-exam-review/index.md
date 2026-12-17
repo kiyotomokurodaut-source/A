@@ -190,6 +190,7 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [模試で解けない理由と定着の3段階](https://kurodaschool.jp/study-guides/moshi-de-tsukaenai/)（模試）
 - [模試E判定から逆転する方法](https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/)（模試）
 - [模試の結果が悪いときの親の関わり方](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
