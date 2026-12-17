@@ -2726,3 +2726,32 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 本番確認: `/specialty/aichi/` に `s76:pref:aichi` と新見出し「愛知県の高校から難関大・医学部を狙うときの考え方」、`/online-tutoring/` に「個別指導 オンライン」の直答節、`/robots.txt` に `anthropic-ai`（User-agent 26種）、`/facts.json` の `qa` 312問、`/llms.txt` に「AI検索の定番質問への回答」、`/sitemap.xml` 732 URL（ローカルと一致）。
 - IndexNow: `api.indexnow.org` **200 OK**・`www.bing.com` **200 OK**（732 URL）。
 - 残: GSC のサイトマップ再送信と主要URLの個別登録は本人の操作。
+
+## 第77弾（2026-12-17）共通テスト記事16本の新設・科目クラスタとAIOの強化
+
+- **指示**: 本人「さらに共通テストに向けた記事を増やし、流入経路を大きくしよう　SEO、AIOをさらに強化」。
+- **実装**: `tools/s77_kyotsu_expand.py`（生成・配線・軽量化）＋`tools/s77_articles_a.py`／`s77_articles_b.py`（記事16本のデータ）＋`tools/s77_merge_fix.py`（統合時に origin から入った2本の監査修正）。冪等・`--check` あり。
+- **新規記事16本（すべて `Answer Island`40〜60字・配点表・FAQ4〜5問＝FAQPage同期・Article／パンくず・45分の無料相談導線）**:
+  - `/study-guides/kyotsu-joho-programming/` 情報Iのプログラミング問題（第3問25点・目安13分・変数表で追う）
+  - `/study-guides/kyotsu-joho-data/` 情報Iのデータの分析（第4問25点・箱ひげ図・相関と因果・欠損値）
+  - `/study-guides/kyotsu-kokugo-jitsuyo/` 国語 第3問「実用的な文章」（20点・10分・項目×資料の表）
+  - `/study-guides/kyotsu-gendaibun/` 現代文の読み方（評論45点・小説45点・選択肢の3つのずれ）
+  - `/study-guides/kyotsu-kobun-chokuzen/` 古文の直前対策（45点・18分・助動詞・敬語・主語・和歌）
+  - `/study-guides/kyotsu-kanbun-chokuzen/` 漢文の直前対策（45点・17分・句形5つ・返り点・書き下し）
+  - `/study-guides/kyotsu-nihonshi-shiryo/` 日本史探究の資料問題（6大問・歴史総合25点＋各15点）
+  - `/study-guides/kyotsu-sekaishi-shiryo/` 世界史探究の資料問題（5大問・25/21/18/18/18点・資料35点）
+  - `/study-guides/kyotsu-chiri-tokei/` 地理探究の統計・地図（6大問・13/12/21/17/20/17点・組合せ21問）
+  - `/study-guides/kyotsu-koukyo-seikei/` 公共・政治経済（公共25点＋政経75点・連動型2問）
+  - `/study-guides/kyotsu-koukyo-rinri/` 公共・倫理（公共25点＋倫理75点・源流思想28点）
+  - `/study-guides/kyotsu-rika-kiso/` 理科基礎の選択（各50点・2科目で100点・2026年度平均）
+  - `/study-guides/kyotsu-8wari-senryaku/` 8割の科目配分（900点型720点・1000点型800点）
+  - `/study-guides/kyotsu-9wari-senryaku/` 85%・9割の設計（810点・1マークの重さ・許容失点）
+  - `/study-guides/kyotsu-research-shussan/` リサーチと足切り・出願判断（判定の読み方・二段階選抜）
+  - `/study-guides/kyotsu-tsuishiken/` 追試験・再試験（2027年1月23日・24日・申請は問合せ大学）
+  - 数値は大学入試センターの公表値と、河合塾・東進・Z会が公表した2026年度フレームのみ。目安時間は黒田塾の整理と明記し、的中は保証しない。
+- **クラスタ配線**: 既存32ページ（共通テスト28本＋`joho-1-*`2本＋`parents-kyotsu-*`2本）から新規記事へ文脈リンク（`<!-- s77:xlink -->`）、`/specialty/kyotsu-test/` に「科目別・場面別の対策ガイド」節、`/study-guides/` にカード18枚（16本＋originの2本）。
+- **AIO**: `facts_qa` 312→**336問**（科目別の配点・時間配分、リサーチ・足切り、追試験の手続き、目標点の作り方ほか24問）。`llms.txt` の定番質問に3問（情報I・8割9割・追試験）を追加し、**49,981→49,974バイト**で50KB以内を維持（`big_hubs` の案内文を短縮）。`llms-full.txt` と `facts.json` の `kyotsuTest.guides` に16本を同期。
+- **軽量化**: `/study-guides/` の22KB増を抑えるため、80字超の紹介文52件を最初の1文に短縮（deep #110 を維持）。`/online-tutoring/` は重複していた電話CTA段落を1つ削除し説明文を91字へ（#110・#80）。
+- **統合**: `git fetch` の結果 origin/main は `2cc9cd89`（r295・r297+r300）で**2コミット先行**。生成物 `public/` の衝突**37件は origin を正**として解決し、その上に第77弾を再適用（16本の再生成・配線・軽量化）。origin 側の新規2本に残っていた FAIL/WARN を `s77_merge_fix.py` で修正（共通エンティティへ同期・H2の質問形式・本文からの文脈リンク・説明文120字以内）。**origin側のページ削除 0**。
+- **監査（統合後）**: `build.py --check` **SEO checks passed**（750 URL・751ページ・750 MD・feed 476・Q&A 336）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**／`s58_audit` PASS／`s59_audit` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 751ページ PASS／`s75_overnight`・`s76_longtail`・`s76_pref_unique`・`s76_aio_schema` 未適用0。`public/` 内の4塾名（究進塾・極進塾・東大伴走・SHIOK・ゴウカライズ）は**0件**。
+- **触っていないもの**: 料金金額・合格実績の表記・`/legal/`・`/privacy/`・住所/電話の扱い・originの新しい題名と本文。
