@@ -197,6 +197,7 @@ LINEで無料相談・登録1分
 - [模試の結果が悪いときの親の関わり方](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
 - [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)（過去問）
+- [受ける模試の選び方](https://kurodaschool.jp/study-guides/moshi-erabikata/)（模試）
 
 ## 関連する専門対策ページ
 

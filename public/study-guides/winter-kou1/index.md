@@ -150,6 +150,7 @@ LINEで無料相談・登録1分
 - [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画）
 - [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画）
 - [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（計画）
+- [文理選択の決め方](https://kurodaschool.jp/study-guides/bunri-sentaku/)（進路）
 
 ## 関連するガイドと専門対策ページ
 

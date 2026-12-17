@@ -242,6 +242,7 @@ LINEで無料相談・登録1分
 - [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
 - [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
 - [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
+- [大学受験にかかる費用の全体像](https://kurodaschool.jp/study-guides/juken-hiyo-zentaizo/)（費用）
 
 ## このページの作成者
 

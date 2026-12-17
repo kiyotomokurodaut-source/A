@@ -3777,6 +3777,7 @@ LINEで無料相談・登録1分
 - [東大卒の塾長が教える東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（計画）
 - [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（計画）
 - [夏休みの勉強計画](https://kurodaschool.jp/study-guides/summer-break-study-plan/)（計画）
+- [文理選択の決め方](https://kurodaschool.jp/study-guides/bunri-sentaku/)（進路）
 
 ## 関連する専門対策ページ
 

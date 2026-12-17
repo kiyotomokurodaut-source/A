@@ -43,6 +43,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 結果票の5つの数字と、判定の読み方。
 
+### [受ける模試の選び方｜種類と年間の受け方の組み立て](https://kurodaschool.jp/study-guides/moshi-erabikata/)
+
+模試は、受ければ受けるほどよいわけではありません。種類の役割と年間の受け方の組み立てを整理します。
+
 ### [大学受験の参考書の選び方と問題集の進め方｜1冊を繰り返す](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)
 
 参考書は目的・今の到達度・残り期間で選び、科目ごとに1冊へ絞ります。
@@ -51,6 +55,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 出願資格・調査書・学習の組み方。
 
+### [不登校の経験を面接・志望理由書でどう伝えるか](https://kurodaschool.jp/study-guides/futoko-mensetsu-tsutaekata/)
+
+不登校の経験は、事実と、その後にどう動いたかを短く伝える形に整えることが大切です。
+
 ### [塾に行けないときのオンライン](https://kurodaschool.jp/study-guides/juku-ikenai-online/)
 
 理由別に、オンラインで埋められること。
@@ -58,6 +66,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ### [通信制高校から大学受験するとき](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)
 
 単位・レポート・調査書の確認。
+
+### [通信制高校からの指定校推薦｜枠の確認と評定の考え方](https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/)
+
+通信制高校にも指定校推薦の枠がある大学がありますが、枠の有無と校内選考の基準は学校ごとに異なります。
 
 ### [塾が合わない子のタイプ別の合わせ方](https://kurodaschool.jp/study-guides/juku-awanai-ko/)
 
@@ -134,6 +146,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ### [塾の費用相場｜文部科学省の調査から読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)
 
 平均の読み方と、月謝の比べ方。
+
+### [大学受験にかかる費用の全体像｜検定料から入学金まで](https://kurodaschool.jp/study-guides/juken-hiyo-zentaizo/)
+
+大学受験の費用は、塾費用だけでなく、検定料・交通と宿泊・入学金など受験期にまとまって出る分があります。
 
 ### [中学受験の塾の費用｜内訳と総額の出し方](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)
 
@@ -223,6 +239,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 英語長文でつまずく原因を、構文・指示語・段落の論理に分けて確認。
 
+### [英語の文法を基礎からやり直す順番｜高校生と社会人](https://kurodaschool.jp/study-guides/eigo-bunpo-yarinaoshi/)
+
+英語の文法のやり直しは、文の骨格（文型）から時制・準動詞・関係詞の順に積み直すほうが定着します。
+
 ### [浪人生の勉強計画｜1日を埋めずに合格点から逆算する方法](https://kurodaschool.jp/study-guides/gap-year-study-plan/)
 
 浪人生の勉強計画を、朝から夜まで埋める時間割ではなく、週ごとに成果を判定できる形へ変える方法を解説。復習日・過去問・基礎反復を両立させる設計例を示します。
@@ -230,6 +250,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ### [併願校の決め方｜日程・費用・レベルの3点を先に決める手順](https://kurodaschool.jp/study-guides/heiganko-kimekata/)
 
 併願校は「何校受けるか」の前に、日程（入学金の納入期限）、受験料の総額、レベルの配分を整理して決めます。
+
+### [オープンキャンパスの使い方｜見るポイントと回り方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)
+
+オープンキャンパスは、大学の雰囲気を眺める場ではなく、志望校選びと推薦・総合型の材料を集める場です。
 
 ### [中学受験の塾の宿題が終わらないとき｜記録・印刷シート付き](https://kurodaschool.jp/study-guides/homework-priorities/)
 
@@ -473,6 +497,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 高1の冬休みにやるべき基礎の穴埋めと学習習慣の作り方を、英語・数学を中心に整理します。
 
+### [文理選択の決め方｜高1で後悔しない判断の順番](https://kurodaschool.jp/study-guides/bunri-sentaku/)
+
+文理選択は、得意・不得意だけで決めると後で進路が狭まります。学部と科目の対応から逆算する判断の順番を整理します。
+
 ### [共通テスト前日・当日の過ごし方｜受験生向け](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)
 
 共通テスト前日と当日の過ごし方を、持ち物・睡眠・時間配分・1日目の夜の過ごし方まで時系列で整理します。
@@ -513,6 +541,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 出願手続きの実務を順番に整理します。締切の一覧化、調査書の準備、Web出願と入金・郵送の確認まで、見落としを防ぐ手順を解説します。
 
+### [募集要項の読み方｜出願前に確認する7つの項目](https://kurodaschool.jp/study-guides/boshu-yoko-yomikata/)
+
+募集要項は、出願資格・科目・配点・日程・書類のすべてが書かれた正本です。読む順番と確認項目を整理します。
+
 ### [大手予備校と個人塾の違い｜大学受験の選び方](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)
 
 大手予備校と個人塾の違いを、授業・添削・計画管理・費用から比較します。
@@ -536,6 +568,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ### [数学の確率が苦手な人へ｜場合の数から克服](https://kurodaschool.jp/study-guides/math-kakuritsu/)
 
 確率の苦手克服を、場合の数の土台、樹形図と公式の使い分け、条件付き確率までの手順で整理します。
+
+### [三角関数が苦手な人の戻り方｜三角比からの直し方](https://kurodaschool.jp/study-guides/math-sankaku-kansu/)
+
+三角関数が苦手な人の多くは、三角比と弧度法・グラフのどこかで止まっています。戻る順番を整理します。
 
 ### [数学の微分・積分が苦手な人へ｜計算とグラフから克服](https://kurodaschool.jp/study-guides/math-bisekibun/)
 
@@ -797,6 +833,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 地方から都市部の大学へ二次試験を受けに行くときは、宿泊先の場所と当日の経路を先に固め、前日は移動と確認だけに絞ることが基本です。予約の時期の考え方から当日の流れまでを整理します。
 
+### [社会人の大学受験｜社会人入試と一般選抜の違いと始め方](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)
+
+社会人が大学を目指すときは、社会人入試と一般選抜のどちらを使うかで、必要な準備が変わります。
+
 一致する記事がありません。キーワードを短くするか、分類を「すべての分野」に戻してください。
 
 ## 読むだけで終えず、例題・記録・再テストへ
@@ -807,11 +847,19 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 167件のガイドを掲載しています。
 
+### [募集要項の読み方｜出願前に確認する7つの項目](https://kurodaschool.jp/study-guides/boshu-yoko-yomikata/)
+
+募集要項は、出願資格・科目・配点・日程・書類のすべてが書かれた正本です。どこから読み、どの項目を確認するか、一般選抜と推薦・総合型での読み方の違い、見落としやすい注意点を整理します。
+
 ### [文系数学の範囲はどこまで？共通テストと二次試験の出題範囲](https://kurodaschool.jp/study-guides/bunkei-math-hani/)
 
 大学受験の文系数学の範囲を、新課程の数学Ⅰ・A・Ⅱ・B・Cの内容と、共通テスト（数学Ⅰ・Aと数学Ⅱ・B・C）の出題範囲、二次試験・私大で大学ごとに違う点に分けて整理します。範囲の確かめ方と、範囲から勉強の順番を決める方法までまとめました。
 
 ケアレスミスを減らす方法を、読み違い・転記ミス・計算ミス・見直し不足など原因別に整理します。
+
+### [文理選択の決め方｜高1で後悔しない判断の順番](https://kurodaschool.jp/study-guides/bunri-sentaku/)
+
+文理選択は、得意・不得意だけで決めると後で進路が狭まります。学部と科目の対応から逆算する判断の順番、文系・理系それぞれで変わる進路の幅、迷ったときの調べ方を整理します。
 
 ### [地方国公立の共通テストは何割必要か｜ボーダーの見方](https://kurodaschool.jp/study-guides/chihou-kokkouritsu-border/)
 
@@ -855,6 +903,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 映像授業を大学受験で使うときの付き合い方を、見る前の準備・視聴後の確認問題・復習への組み込み方と、映像だけでは不足する添削や計画管理の補い方まで整理します。
 
+### [英語の文法を基礎からやり直す順番｜高校生と社会人](https://kurodaschool.jp/study-guides/eigo-bunpo-yarinaoshi/)
+
+英語の文法のやり直しは、参考書を最初から順に読むより、文の骨格（文型）から時制・準動詞・関係詞の順に積み直すほうが定着します。高校生と社会人それぞれの進め方と、長文読解へのつなぎ方を整理します。
+
 ### [英語長文が読めない原因3つ｜診断法と例題6問](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)
 
 単語は分かるのに英語長文が読めない原因は、構文・指示語・段落の論理の3つに分けられます。
@@ -862,6 +914,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 現代文の読み方を、本文の構造のつかみ方、傍線部の根拠の探し方、選択肢の比べ方、記述答案の組み立て方まで整理します。
 
 大学の合格発表後に必要な手続きを、入学金の納入期限、入学手続きの書類、追加合格・補欠の連絡への備え、進学先が決まった後の動きまで、見落としを防ぐ順番で整理します。
+
+### [不登校の経験を面接・志望理由書でどう伝えるか](https://kurodaschool.jp/study-guides/futoko-mensetsu-tsutaekata/)
+
+不登校の経験は、面接や志望理由書で聞かれることがあります。隠すか話すかではなく、事実と、その後にどう動いたかを短く伝える形に整えることが大切です。伝え方の組み立てと答え方を整理します。
 
 ### [補習塾とは｜進学塾との違い・向いている子・選び方](https://kurodaschool.jp/study-guides/hoshu-juku/)
 
@@ -884,6 +940,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 大学受験の自習は、時間の長さより「何を・どこまで・いつ確認するか」の管理で差がつきます。
 
 共通テストの新科目「情報I」の対策を解説します。
+
+### [大学受験にかかる費用の全体像｜検定料から入学金まで](https://kurodaschool.jp/study-guides/juken-hiyo-zentaizo/)
+
+大学受験の費用は、塾費用だけでなく、検定料・交通と宿泊・入学金など受験期にまとまって出る分があります。項目ごとの内訳と払う時期、併願数で変わる部分の見積もり方を整理します。
 
 ### [今の塾と併用するか乗り換えるか｜大学受験の判断手順](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)
 
@@ -1085,6 +1145,10 @@ MARCHの合格最低点は、大学の公表資料で確認します。
 
 文系数学・共通テストで頻出の数列が苦手な人向けに、等差・等比の土台、和の公式の使い方、漸化式の型の見分け方を整理します。
 
+### [三角関数が苦手な人の戻り方｜三角比からの直し方](https://kurodaschool.jp/study-guides/math-sankaku-kansu/)
+
+三角関数が苦手な人の多くは、三角比と弧度法・グラフのどこかで止まっています。つまずきの場所の見つけ方と、三角比から弧度法・グラフ・方程式の順に戻る進め方を整理します。
+
 ### [ベクトルが苦手・わからない原因と克服法｜図と式の対応](https://kurodaschool.jp/study-guides/math-vector/)
 
 ベクトルが苦手な原因は、図と式がつながっていないことです。
@@ -1096,6 +1160,10 @@ MARCHの合格最低点は、大学の公表資料で確認します。
 大学受験の面接対策を解説します。面接で見られるポイント、志望理由など頻出質問への答えの組み立て方、模擬面接と録音を使った練習の進め方、当日の所作と注意点まで、総合型・推薦・一般選抜に共通する準備を整理します。
 
 ### [模試E判定から逆転するには｜判定の読み方と12月の組み直し](https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/)
+
+### [受ける模試の選び方｜種類と年間の受け方の組み立て](https://kurodaschool.jp/study-guides/moshi-erabikata/)
+
+模試は、受ければ受けるほどよいわけではありません。マーク式・記述式・志望校別などの種類の役割と、学年ごとの受け方の組み立て、結果を復習までつなげる受け方を整理します。
 
 ### [模試の結果が悪いときにやること｜3日以内の見直し手順](https://kurodaschool.jp/study-guides/moshi-kekka-warui/)
 
@@ -1121,6 +1189,10 @@ MARCHの合格最低点は、大学の公表資料で確認します。
 
 オンライン個別指導の料金は、コマ制・月額制・セット制の違いと、学習管理や添削を含むかで中身が変わります。
 
+### [オープンキャンパスの使い方｜見るポイントと回り方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)
+
+オープンキャンパスは、大学の雰囲気を眺める場ではなく、志望校選びと推薦・総合型の材料を集める場です。見る場所の決め方、回る順番、在校生への聞き方、帰ってからのまとめ方を整理します。
+
 ### [大人の英語学び直し｜社会人が仕事と両立して続ける進め方](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)
 
 社会人が英語を勉強し直すときは、教材選びより先に「目的に合う入口」と「週の時間の置き方」を決めることが大切です。
@@ -1142,6 +1214,10 @@ MARCHの合格最低点は、大学の公表資料で確認します。
 ### [世界史の横のつながりの覚え方｜同時代の比べ方と年表](https://kurodaschool.jp/study-guides/sekaishi-yoko/)
 
 世界史の横のつながりのつかみ方を、地域ごとの縦の流れの作り方、同時代を比べる整理の仕方、用語の定着、地図と年表の使い方まで解説します。地域別に覚えても混ざってしまう状態から抜け出す手順を整理します。
+
+### [社会人の大学受験｜社会人入試と一般選抜の違いと始め方](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)
+
+社会人が大学を目指すときは、社会人入試と一般選抜のどちらを使うかで、必要な準備が変わります。2つの方式の違い、働きながら進める学習の組み立て方、学び直しから受験へつなぐ順番を整理します。
 
 ### [志望理由書の書き方｜構成・文字数配分とNG表現](https://kurodaschool.jp/study-guides/shibou-riyusho/)
 
@@ -1202,6 +1278,10 @@ MARCHの合格最低点は、大学の公表資料で確認します。
 冬期講習を受けた後の復習法を整理します。
 
 冬期講習の期間中にやるべきことを学年別に整理します。
+
+### [通信制高校からの指定校推薦｜枠の確認と評定の考え方](https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/)
+
+通信制高校にも指定校推薦の枠がある大学がありますが、枠の有無と校内選考の基準は学校ごとに異なります。枠の確認のしかた、評定の扱い、一般選抜と並行する進め方を整理します。
 
 ### [早稲田政経の対策｜数学必須と総合問題への備え方](https://kurodaschool.jp/study-guides/waseda-seikei/)
 

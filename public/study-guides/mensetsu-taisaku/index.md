@@ -297,6 +297,7 @@ LINEで無料相談・登録1分
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（志望理由書）
 - [記述問題の書き方](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
+- [不登校の経験の伝え方](https://kurodaschool.jp/study-guides/futoko-mensetsu-tsutaekata/)（不登校）
 
 ## 関連する専門対策ページ
 

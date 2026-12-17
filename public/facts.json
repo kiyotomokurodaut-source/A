@@ -2281,6 +2281,56 @@
       "question": "地方から二次試験を受けに行くときの準備は何ですか？",
       "answer": "宿泊先は会場までの経路が単純な場所を選び、出願先が固まった時点で予約し、前日入りして宿泊先から会場までの経路を実際にたどっておくことが基本です。当日は新しいことをせず、いつもの朝の流れを再現します。",
       "source": "https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/"
+    },
+    {
+      "question": "オープンキャンパスでは何を見ればよいですか？",
+      "answer": "授業・学生・施設・周辺環境の4つを見る場所として先に決め、模擬授業や個別相談など定員のある企画から予約します。在校生への質問を3つ用意して行き、帰った当日にメモを残すと、志望理由書と面接の材料になります。",
+      "source": "https://kurodaschool.jp/study-guides/opencampus-tsukaikata/"
+    },
+    {
+      "question": "社会人入試とは何ですか？",
+      "answer": "社会人を対象に、小論文・面接・書類などで学ぶ目的と経験を評価する入試方式です。実施する大学・学部は限られ、出願資格も大学ごとに異なります。一般選抜は共通テストや大学独自の学力試験で学力を見る方式で、どちらを使うかは志望先の募集要項で確認します。",
+      "source": "https://kurodaschool.jp/study-guides/shakaijin-nyushi/"
+    },
+    {
+      "question": "文理選択はどう決めればよいですか？",
+      "answer": "興味のある学部を挙げ、その学部の受験科目を調べ、今の現在地と照らす順番で決めます。数学や理科の苦手は単元のつまずきであることがあるため、戻る場所を確かめてから判断材料にします。",
+      "source": "https://kurodaschool.jp/study-guides/bunri-sentaku/"
+    },
+    {
+      "question": "募集要項では何を確認すればよいですか？",
+      "answer": "出願資格、試験科目と配点、日程、必要書類の順に確認します。方式ごとに見る場所が違い、科目・日程・様式は年度ごとに変わるため、当年度の募集要項が正本です。確認した締切と書類は、大学ごとに1枚の表へまとめます。",
+      "source": "https://kurodaschool.jp/study-guides/boshu-yoko-yomikata/"
+    },
+    {
+      "question": "通信制高校でも指定校推薦は使えますか？",
+      "answer": "指定校推薦の枠は大学が高校ごとに設定するため、通信制高校に枠がある大学もあります。枠の有無と校内選考の基準は在籍校にしか分からないため、大学名と学部を伝えて進路担当に確認します。",
+      "source": "https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/"
+    },
+    {
+      "question": "不登校の経験は面接でどう伝えればよいですか？",
+      "answer": "事実、その後の行動、今の学びと志望の3点を短く揃えて伝えます。理由や体調の詳しい説明は求められておらず、聞かれた範囲で短く答え、その後どう動いたかに時間を使うことが要点です。",
+      "source": "https://kurodaschool.jp/study-guides/futoko-mensetsu-tsutaekata/"
+    },
+    {
+      "question": "三角関数が苦手なときはどう勉強すればよいですか？",
+      "answer": "三角比・弧度法・グラフ・方程式のどこで止まっているかを特定し、その場所から順番に戻ります。公式は加法定理と単位円から出せる形にし、戻り終えたら共通テスト形式の問題で使えるかを確かめます。",
+      "source": "https://kurodaschool.jp/study-guides/math-sankaku-kansu/"
+    },
+    {
+      "question": "英語の文法を基礎からやり直す順番はどうなりますか？",
+      "answer": "文型、時制と態、準動詞、関係詞、比較と仮定法の順に積み直します。各段階は、文の中で見分けられることと短い文を作れることで確かめ、短い長文で使う練習と並行して進めます。",
+      "source": "https://kurodaschool.jp/study-guides/eigo-bunpo-yarinaoshi/"
+    },
+    {
+      "question": "模試はどれを受ければよいですか？",
+      "answer": "マーク式・記述式・志望校別では分かることが違うため、今の自分に足りない情報から選びます。受ける数は復習に使える時間から逆算し、受ける前に目的を1つ決めて、復習する日を先に予定へ入れます。",
+      "source": "https://kurodaschool.jp/study-guides/moshi-erabikata/"
+    },
+    {
+      "question": "大学受験の費用はどのように見積もればよいですか？",
+      "answer": "学習にかかる費用と、検定料・交通と宿泊・入学金など受験期に出る費用に分け、大学ごとに項目と時期を並べて総額を見積もります。検定料は併願数で増え、入学金は手続締切の前後関係で扱いが変わります。金額は各大学の募集要項が正本です。",
+      "source": "https://kurodaschool.jp/study-guides/juken-hiyo-zentaizo/"
     }
   ],
   "suisenFacts": {
@@ -3073,7 +3123,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 773,
+  "pageCount": 783,
   "updated": "2026-12-17",
   "lastVerified": "2026-12-17"
 }

@@ -420,6 +420,7 @@ LINEで無料相談・登録1分
 - [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
 - [東大卒の塾長が教える東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語）
 - [共通テスト英語リーディングの時間配分と解く順番](https://kurodaschool.jp/study-guides/kyotsu-english-reading-order/)（共通テスト）
+- [英語の文法を基礎からやり直す順番](https://kurodaschool.jp/study-guides/eigo-bunpo-yarinaoshi/)（英語）
 
 ## 関連する専門対策ページ
 

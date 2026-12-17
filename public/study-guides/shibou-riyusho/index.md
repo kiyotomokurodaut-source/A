@@ -238,6 +238,7 @@ LINEで無料相談・登録1分
 - [記述問題の書き方](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)（記述）
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
 - [医学部受験対策の総整理](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)（医学部）
+- [オープンキャンパスの使い方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)（大学選び）
 
 ## 関連する専門対策ページ
 
