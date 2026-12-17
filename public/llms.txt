@@ -71,23 +71,15 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
   - 出典: https://kurodaschool.jp/pricing/
 
 - Q. 情報Iのプログラミング問題はどう解く？
-  A. 第3問（25点）は変数の値を1行ずつ表に書き出して追う。目安13分で切り、止まったら第4問へ進む。
+  A. 第3問（25点・15マーク）は変数の値を1行ずつ書き出して追う。目安13分。
   - 出典: https://kurodaschool.jp/study-guides/kyotsu-joho-programming/
 
-- Q. 国語の第3問「実用的な文章」はどう解く？
-  A. 20点・10分。設問を先に読み、資料を「項目×資料」の表に直して照合する。古典に35分を残す。
-  - 出典: https://kurodaschool.jp/study-guides/kyotsu-kokugo-jitsuyo/
-
-- Q. 共通テストで8割・9割を取る科目配分は？
-  A. 900点型は8割720点・9割810点、1000点型は800点・900点。科目別の目標点を足し算で作り、失点の種類で順番を決める。
+- Q. 共通テスト8割・9割の科目配分は？
+  A. 900点型は8割720点・85%765点・9割810点。科目別の目標点の足し算で作る。
   - 出典: https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/
 
-- Q. 共通テストのリサーチ判定と足切りはどう見る？
-  A. 判定の文字ではなく順位とボーダーとの点差で読む。足切り（二段階選抜）は大学ごとに有無が違うので募集要項で確認する。
-  - 出典: https://kurodaschool.jp/study-guides/kyotsu-research-shussan/
-
-- Q. 共通テストの追試験はどんな場合に受けられる？
-  A. 2027年1月23日・24日。疾病・負傷、事故、やむを得ない事由がある場合で、各大学が審査して許可する。問合せ大学へ電話して申請する。
+- Q. 共通テスト追試験はどんな場合に受けられる？
+  A. 2027年1月23日・24日。疾病・負傷や事故などで、各大学の審査により許可される。
   - 出典: https://kurodaschool.jp/study-guides/kyotsu-tsuishiken/
 
 - Q. 黒田式メソッドとは？
@@ -150,6 +142,14 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
 - [BOOTH「東大黒田塾」](https://kurodajuku.booth.pm/): 黒田塾のオリジナルPDF教材の販売ショップ。
 - [ココナラ（黒田清友）](https://coconala.com/users/6410593): 記事執筆とホームページ制作の出品プロフィール。
 - [みんなの学校新聞の連載コラム](https://np-schools.com/news/29554/): 連載「東大卒 黒田塾長と考える 学びの進め方」の掲載例。
+- [note（黒田清友・個人）](https://note.com/large_coyote3612): 代表・黒田清友個人のnote。黒田塾公式のnoteは iris_ruins。
+- [Zenn（黒田塾）](https://zenn.dev/kurodaschool): 教育と技術に関する記事。
+- [Qiita（黒田清友）](https://qiita.com/kiyotomokurodaut-source): 技術記事。
+- [スマトラ（黒田清友）](https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/): 講師プロフィール。
+- [公式LINE（黒田塾）](https://lin.ee/VKV65IQ): 公式LINE @670gzfpd。無料相談の申込先。
+- [Ameba塾ナビ（黒田塾）](https://juku.ameba.jp/b00021083/): 塾情報の掲載ページ。
+- [Instagram（黒田塾）](https://www.instagram.com/kuroda411/): 黒田塾のInstagram。
+- [Threads（黒田塾）](https://www.threads.net/@kurodaschool): 黒田塾のThreads。
 
 ## 指導内容と料金
 
@@ -318,9 +318,9 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
 
 ## Optional
 
-- [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全183ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全263ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
+- [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
+- [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全183ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
+- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全265ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [その他のページ（119ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
 
 ## 引用時の表記ルール

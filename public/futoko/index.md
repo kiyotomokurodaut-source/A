@@ -90,7 +90,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 高校生 | 単位と転学の条件を確かめ、受験方式と使える時間から計画を組む | [不登校・保健室登校の大学受験](https://kurodaschool.jp/specialty/futoukou-hokenshitsu/) |
 | 通信制 | スクーリングと課題の日程を先に置き、残りの時間で受験勉強を組む | [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/) |
 
-大学受験の制度と出願の確認は、 [不登校から大学受験するとき](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)で順番に整理しています。
+大学受験の制度と出願の確認は、 [不登校から大学受験するとき](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)で順番に整理しています。勉強の遅れを取り戻す手順は、 [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)にまとめています。
 
 ## 通話が難しいときの進め方
 
@@ -144,6 +144,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 不登校の子のオンライン個別指導についてよくある質問
+
+不登校の間の勉強の遅れは、取り戻せますか？
+
+遅れの多くは、抜けた単元が後の単元を止めている状態です。戻る場所を学年ではなく単元で特定し、1日2時間から再開すれば、連鎖はほどけていきます。手順は [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)にまとめています。
 
 黒田塾は、不登校の子も受け入れていますか？
 

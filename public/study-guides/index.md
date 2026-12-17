@@ -363,6 +363,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 1月23日・24日。対象、申請手順、再試験との違い。
 
+### [模試で解けない理由｜定着の3段階](https://kurodaschool.jp/study-guides/moshi-de-tsukaenai/)
+
+解けなかった問題を、理解・再現・適用で仕分ける。
+
+### [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)
+
+抜けた単元の戻し方と、再開の最初の2週間。
+
 ### [評定平均の計算式と、足りないときの3択](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)
 
 出願資格の中心になる数字。計算のしかたと、届かないときの選び方。

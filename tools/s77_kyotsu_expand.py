@@ -271,6 +271,12 @@ def build_page(art: dict, template: str) -> str:
 # --------------------------------------------------------------------------- #
 # 配線（学習ガイド一覧のカード・共通テストハブのリンク節）
 # --------------------------------------------------------------------------- #
+EXTRA_CARDS = [
+    ("moshi-de-tsukaenai", "模試で解けない理由｜定着の3段階", "解けなかった問題を、理解・再現・適用で仕分ける。", "planning"),
+    ("futoko-benkyo-saikai", "不登校の勉強の遅れを取り戻す進め方", "抜けた単元の戻し方と、再開の最初の2週間。", "support"),
+]
+
+
 def cards_block() -> str:
     cards = "\n".join(
         f'<article class="r17-guide-card" data-r17-card data-category="kyotsu">'
@@ -278,7 +284,12 @@ def cards_block() -> str:
         f'<p>{esc(a["card_text"])}</p></article>'
         for a in ARTICLES
     )
-    return f"{START}\n{cards}\n{END}"
+    extra = "\n".join(
+        f'<article class="r17-guide-card" data-r17-card data-category="{cat}">'
+        f'<h3><a href="/study-guides/{slug}/">{esc(title)}</a></h3><p>{esc(text)}</p></article>'
+        for slug, title, text, cat in EXTRA_CARDS
+    )
+    return f"{START}\n{cards}\n{extra}\n{END}"
 
 
 def wire_guides_index() -> str:

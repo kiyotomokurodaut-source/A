@@ -797,6 +797,8 @@ SAME_AS = [
     "https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/",
     "https://lin.ee/VKV65IQ",
     "https://juku.ameba.jp/b00021083/",
+    "https://www.instagram.com/kuroda411/",
+    "https://www.threads.net/@kurodaschool",
 ]
 
 # 47都道府県の地域ページ（/specialty/<slug>/）。地理的に固定の一覧。
@@ -1253,27 +1255,17 @@ AI_ANSWERS = [
     ),
     (
         "情報Iのプログラミング問題はどう解く？",
-        "第3問（25点）は変数の値を1行ずつ表に書き出して追う。目安13分で切り、止まったら第4問へ進む。",
+        "第3問（25点・15マーク）は変数の値を1行ずつ書き出して追う。目安13分。",
         "/study-guides/kyotsu-joho-programming/",
     ),
     (
-        "国語の第3問「実用的な文章」はどう解く？",
-        "20点・10分。設問を先に読み、資料を「項目×資料」の表に直して照合する。古典に35分を残す。",
-        "/study-guides/kyotsu-kokugo-jitsuyo/",
-    ),
-    (
-        "共通テストで8割・9割を取る科目配分は？",
-        "900点型は8割720点・9割810点、1000点型は800点・900点。科目別の目標点を足し算で作り、失点の種類で順番を決める。",
+        "共通テスト8割・9割の科目配分は？",
+        "900点型は8割720点・85%765点・9割810点。科目別の目標点の足し算で作る。",
         "/study-guides/kyotsu-8wari-senryaku/",
     ),
     (
-        "共通テストのリサーチ判定と足切りはどう見る？",
-        "判定の文字ではなく順位とボーダーとの点差で読む。足切り（二段階選抜）は大学ごとに有無が違うので募集要項で確認する。",
-        "/study-guides/kyotsu-research-shussan/",
-    ),
-    (
-        "共通テストの追試験はどんな場合に受けられる？",
-        "2027年1月23日・24日。疾病・負傷、事故、やむを得ない事由がある場合で、各大学が審査して許可する。問合せ大学へ電話して申請する。",
+        "共通テスト追試験はどんな場合に受けられる？",
+        "2027年1月23日・24日。疾病・負傷や事故などで、各大学の審査により許可される。",
         "/study-guides/kyotsu-tsuishiken/",
     ),
     (
@@ -4710,6 +4702,13 @@ def facts_payload(pages: list[Page]) -> dict:
 
     値はサイト本文・料金の正本（PRICING）と同じものだけを使い、
     ここで新しい事実を作らない。更新日はページの last-modified の最大値。
+
+    鮮度運用（A2, r300で明記）: lastVerified は updated（索引対象ページの
+    last-modified 最大値）と同値に保つ。公開のたびに公開対象ページの内容を
+    照合し、そのページの last-modified を公開日へ更新してから生成し直す
+    ことで、lastVerified を公開日へ進める。内容を照合していないのに
+    lastVerified だけを先の日付へ進めることはしない（check() でも
+    lastVerified == updated かつ未来日でないことを検査する）。
     """
     live = indexable(pages)
     updated = max((p.lastmod for p in live if p.lastmod), default=date.today().isoformat())
@@ -4809,6 +4808,12 @@ def facts_payload(pages: list[Page]) -> dict:
             "source": f"{SITE}/pricing/",
         },
         "trackRecord": TRACK_RECORD,
+        "mediaCoverage": [
+            {"type": "コラム連載", "outlet": "みんなの学校新聞", "detail": "教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載", "source": f"{SITE}/press/"},
+            {"type": "ラジオ出演", "outlet": "エフエムたちかわ", "date": "2026-12-18", "detail": "番組に出演", "source": f"{SITE}/press/"},
+            {"type": "ラジオ放送", "outlet": "FMヨコハマ", "date": "2027-01-23", "detail": "出演した番組が放送", "source": f"{SITE}/press/"},
+            {"type": "掲載", "outlet": "すららネット「あした研究室」", "detail": "フリースクール・学習支援の紹介ページに掲載", "source": f"{SITE}/press/"},
+        ],
         "kurodaMethod": {
             "name": "黒田式メソッド",
             "summary": "基礎を確実に定着させ、模試で応用できるまで力を広げる独自メソッド",
@@ -5168,6 +5173,17 @@ def facts_payload(pages: list[Page]) -> dict:
             "whoTeaches": "全回、塾長の黒田清友が担当する（講師の交代なし）",
             "source": f"{SITE}/juku/",
         },
+        "learningMethod": {
+            "name": "黒田式メソッド",
+            "definition": "学んだ知識を定着させ、模試で応用できるまでに力を広げる指導法",
+            "stages": [
+                {"no": 1, "name": "理解", "detail": "用語や公式に至る理由を、原因と結果・条件と結論のつながりで読む"},
+                {"no": 2, "name": "再現", "detail": "説明を閉じて、自分の言葉で取り出せるかを確かめる"},
+                {"no": 3, "name": "適用", "detail": "条件の違う問題・模試・初見の問題で、根拠のある答案に使えるかを確かめる"},
+            ],
+            "goal": "定着した知識を、模試で応用できるまでに力を広げること",
+            "source": f"{SITE}/#method",
+        },
         "cases": {
             "url": f"{SITE}/cases/",
             "count": 3,
@@ -5416,6 +5432,14 @@ def write_llms(pages: list[Page]) -> str:
         "- [BOOTH「東大黒田塾」](https://kurodajuku.booth.pm/): 黒田塾のオリジナルPDF教材の販売ショップ。",
         "- [ココナラ（黒田清友）](https://coconala.com/users/6410593): 記事執筆とホームページ制作の出品プロフィール。",
         "- [みんなの学校新聞の連載コラム](https://np-schools.com/news/29554/): 連載「東大卒 黒田塾長と考える 学びの進め方」の掲載例。",
+        "- [note（黒田清友・個人）](https://note.com/large_coyote3612): 代表・黒田清友個人のnote。黒田塾公式のnoteは iris_ruins。",
+        "- [Zenn（黒田塾）](https://zenn.dev/kurodaschool): 教育と技術に関する記事。",
+        "- [Qiita（黒田清友）](https://qiita.com/kiyotomokurodaut-source): 技術記事。",
+        "- [スマトラ（黒田清友）](https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/): 講師プロフィール。",
+        "- [公式LINE（黒田塾）](https://lin.ee/VKV65IQ): 公式LINE @670gzfpd。無料相談の申込先。",
+        "- [Ameba塾ナビ（黒田塾）](https://juku.ameba.jp/b00021083/): 塾情報の掲載ページ。",
+        "- [Instagram（黒田塾）](https://www.instagram.com/kuroda411/): 黒田塾のInstagram。",
+        "- [Threads（黒田塾）](https://www.threads.net/@kurodaschool): 黒田塾のThreads。",
         "",
     ]
     # d125: 件数の多い節（地域・専門対策・学習ガイド・その他）は一覧ページだけを載せ、
@@ -5434,8 +5458,8 @@ def write_llms(pages: list[Page]) -> str:
             hub = by_path.get(big_hubs[heading])
             if hub:
                 optional.append(
-                    f"- [{heading}]({hub.url}): 全{len(present)}ページの一覧。"
-                    f"各ページのURLと要約は {SITE}/llms-full.txt の同名の節にあります。"
+                    f"- [{heading}]({hub.url}): 全{len(present)}ページ。"
+                    f"URLと要約は {SITE}/llms-full.txt の同名の節にあります。"
                 )
             continue
         rows = [r for r in (line(path) for path in present) if r]
@@ -6419,6 +6443,13 @@ def check(pages: list[Page]) -> list[str]:
                         err(p, "organization disambiguatingDescription differs from NAMING_NOTE")
                     if node.get("sameAs") != SAME_AS:
                         err(p, "organization sameAs differs from SAME_AS")
+                if node.get("@id") == f"{SITE}/#teacher":
+                    # Person も Organization と同じ SAME_AS で束ねる（r300, C3）。
+                    # r293 で Organization だけ統一した際に Person が旧構成
+                    # （LinkedIn・mee-coo入り、Instagram・Threadsなし）のまま
+                    # 全ページに残ったため、ここで恒常的に検査する。
+                    if node.get("sameAs") != SAME_AS:
+                        err(p, "teacher sameAs differs from SAME_AS")
         node = p.article_node()
         if node:
             for field in ("headline", "datePublished", "dateModified", "author"):
@@ -6495,6 +6526,17 @@ def check(pages: list[Page]) -> list[str]:
         missing_terms = [t for t in NAMING_TERMS if t not in naming]
         if missing_terms:
             errors.append(f"facts.json: namingNote lacks {missing_terms}")
+        # 鮮度（A2, r300）: lastVerified は updated と同値で、未来日でないこと。
+        if facts.get("lastVerified") != facts.get("updated"):
+            errors.append(
+                f"facts.json: lastVerified {facts.get('lastVerified')!r} "
+                f"!= updated {facts.get('updated')!r}"
+            )
+        elif (facts.get("lastVerified") or "") > date.today().isoformat():
+            errors.append(f"facts.json: lastVerified {facts['lastVerified']} is in the future")
+        founder_same_as = ((facts.get("founder") or {}).get("sameAs")) or []
+        if founder_same_as != SAME_AS:
+            errors.append("facts.json: founder sameAs differs from SAME_AS")
         # AI検索がそのまま引用するQ&A（第10弾）。件数と中身が空でないこと、
         # llms-full.txt の引用用Q&Aと同じ件数であることを検査する。
         qa = facts.get("qa") or []

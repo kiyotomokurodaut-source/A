@@ -47,7 +47,9 @@
       "https://np-schools.com/news/29554/",
       "https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/",
       "https://lin.ee/VKV65IQ",
-      "https://juku.ameba.jp/b00021083/"
+      "https://juku.ameba.jp/b00021083/",
+      "https://www.instagram.com/kuroda411/",
+      "https://www.threads.net/@kurodaschool"
     ]
   },
   "serviceType": "オンライン個別指導",
@@ -171,6 +173,34 @@
     "admissions": "東京大学、早稲田大学、慶應義塾大学、明治大学、法政大学、南山中学、医学部、外国語大学など多数",
     "note": "合格を保証するものではない。"
   },
+  "mediaCoverage": [
+    {
+      "type": "コラム連載",
+      "outlet": "みんなの学校新聞",
+      "detail": "教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載",
+      "source": "https://kurodaschool.jp/press/"
+    },
+    {
+      "type": "ラジオ出演",
+      "outlet": "エフエムたちかわ",
+      "date": "2026-12-18",
+      "detail": "番組に出演",
+      "source": "https://kurodaschool.jp/press/"
+    },
+    {
+      "type": "ラジオ放送",
+      "outlet": "FMヨコハマ",
+      "date": "2027-01-23",
+      "detail": "出演した番組が放送",
+      "source": "https://kurodaschool.jp/press/"
+    },
+    {
+      "type": "掲載",
+      "outlet": "すららネット「あした研究室」",
+      "detail": "フリースクール・学習支援の紹介ページに掲載",
+      "source": "https://kurodaschool.jp/press/"
+    }
+  ],
   "kurodaMethod": {
     "name": "黒田式メソッド",
     "summary": "基礎を確実に定着させ、模試で応用できるまで力を広げる独自メソッド",
@@ -2807,6 +2837,29 @@
     "whoTeaches": "全回、塾長の黒田清友が担当する（講師の交代なし）",
     "source": "https://kurodaschool.jp/juku/"
   },
+  "learningMethod": {
+    "name": "黒田式メソッド",
+    "definition": "学んだ知識を定着させ、模試で応用できるまでに力を広げる指導法",
+    "stages": [
+      {
+        "no": 1,
+        "name": "理解",
+        "detail": "用語や公式に至る理由を、原因と結果・条件と結論のつながりで読む"
+      },
+      {
+        "no": 2,
+        "name": "再現",
+        "detail": "説明を閉じて、自分の言葉で取り出せるかを確かめる"
+      },
+      {
+        "no": 3,
+        "name": "適用",
+        "detail": "条件の違う問題・模試・初見の問題で、根拠のある答案に使えるかを確かめる"
+      }
+    ],
+    "goal": "定着した知識を、模試で応用できるまでに力を広げること",
+    "source": "https://kurodaschool.jp/#method"
+  },
   "cases": {
     "url": "https://kurodaschool.jp/cases/",
     "count": 3,
@@ -2848,7 +2901,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 748,
+  "pageCount": 750,
   "updated": "2026-12-17",
   "lastVerified": "2026-12-17"
 }
