@@ -260,6 +260,54 @@ LINEで無料相談・登録1分
 
 電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
+## 科目別・場面別の対策ガイド（第77弾で16本を追加）
+
+2027年度の共通テストは7教科21科目です。科目ごとの配点と時間配分、目標点の作り方、出願と本番の手続きまで、無料の学習ガイドで確認できます。黒田塾の指導範囲は英語・数学・国語・社会・小論文・面接と、理科の基礎科目です（[料金・プラン](https://kurodaschool.jp/pricing/)）。
+
+### 情報I（新科目）
+
+- [共通テスト情報Iのプログラミング問題](https://kurodaschool.jp/study-guides/kyotsu-joho-programming/)
+- [共通テスト情報Iのデータ分析](https://kurodaschool.jp/study-guides/kyotsu-joho-data/)
+- [共通テスト情報Iの対策](https://kurodaschool.jp/study-guides/joho-1-taisaku/)
+- [共通テスト情報Iの直前対策](https://kurodaschool.jp/study-guides/joho-1-chokuzen/)
+
+### 国語（現代文・古文・漢文・実用的な文章）
+
+- [共通テスト現代文の読み方](https://kurodaschool.jp/study-guides/kyotsu-gendaibun/)
+- [共通テスト国語の実用的な文章](https://kurodaschool.jp/study-guides/kyotsu-kokugo-jitsuyo/)
+- [共通テスト古文の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kobun-chokuzen/)
+- [共通テスト漢文の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kanbun-chokuzen/)
+- [共通テスト国語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)
+
+### 地歴（日本史探究・世界史探究・地理探究）
+
+- [共通テスト日本史探究の資料問題](https://kurodaschool.jp/study-guides/kyotsu-nihonshi-shiryo/)
+- [共通テスト世界史探究の資料問題](https://kurodaschool.jp/study-guides/kyotsu-sekaishi-shiryo/)
+- [共通テスト地理探究の統計・地図](https://kurodaschool.jp/study-guides/kyotsu-chiri-tokei/)
+- [共通テスト社会（地歴公民）の対策](https://kurodaschool.jp/study-guides/kyotsu-shakai/)
+
+### 公民（公共・政治経済・倫理）
+
+- [共通テスト公共・政治経済の攻略](https://kurodaschool.jp/study-guides/kyotsu-koukyo-seikei/)
+- [共通テスト公共・倫理の攻略](https://kurodaschool.jp/study-guides/kyotsu-koukyo-rinri/)
+
+### 理科（基礎4科目の選択）
+
+- [共通テスト理科基礎の選択](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/)
+- [共通テスト理科の対策](https://kurodaschool.jp/study-guides/kyotsu-rika/)
+
+### 目標点別の設計（8割・85%・9割）
+
+- [共通テスト8割の科目配分](https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/)
+- [共通テスト85%・9割の設計](https://kurodaschool.jp/study-guides/kyotsu-9wari-senryaku/)
+
+### 出願・本番（リサーチ・追試験）
+
+- [共通テストリサーチと足切り](https://kurodaschool.jp/study-guides/kyotsu-research-shussan/)
+- [共通テスト追試験の条件と手続き](https://kurodaschool.jp/study-guides/kyotsu-tsuishiken/)
+- [自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)
+- [前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)
+
 ## あわせて読む学習ガイド（無料）
 
 このページの内容と関係の深い記事です。登録なしで読めます。

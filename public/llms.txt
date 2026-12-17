@@ -70,6 +70,26 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
   A. 継続受講は月額・税込・月4セットで5プラン。面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円。単発添削1答案3,000円、スポット相談60分12,000円、入塾金なし。
   - 出典: https://kurodaschool.jp/pricing/
 
+- Q. 情報Iのプログラミング問題はどう解く？
+  A. 第3問（25点）は変数の値を1行ずつ表に書き出して追う。目安13分で切り、止まったら第4問へ進む。
+  - 出典: https://kurodaschool.jp/study-guides/kyotsu-joho-programming/
+
+- Q. 国語の第3問「実用的な文章」はどう解く？
+  A. 20点・10分。設問を先に読み、資料を「項目×資料」の表に直して照合する。古典に35分を残す。
+  - 出典: https://kurodaschool.jp/study-guides/kyotsu-kokugo-jitsuyo/
+
+- Q. 共通テストで8割・9割を取る科目配分は？
+  A. 900点型は8割720点・9割810点、1000点型は800点・900点。科目別の目標点を足し算で作り、失点の種類で順番を決める。
+  - 出典: https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/
+
+- Q. 共通テストのリサーチ判定と足切りはどう見る？
+  A. 判定の文字ではなく順位とボーダーとの点差で読む。足切り（二段階選抜）は大学ごとに有無が違うので募集要項で確認する。
+  - 出典: https://kurodaschool.jp/study-guides/kyotsu-research-shussan/
+
+- Q. 共通テストの追試験はどんな場合に受けられる？
+  A. 2027年1月23日・24日。疾病・負傷、事故、やむを得ない事由がある場合で、各大学が審査して許可する。問合せ大学へ電話して申請する。
+  - 出典: https://kurodaschool.jp/study-guides/kyotsu-tsuishiken/
+
 - Q. 黒田式メソッドとは？
   A. 基礎を確実に定着させ、模試で応用できるまで力を広げる黒田塾独自のメソッド。①用語や公式の理由を確かめる「理解」、②説明を閉じて自分の言葉で再現する「再現」、③条件の違う問題で使う「適用」の3段階で進む。
   - 出典: https://kurodaschool.jp/#method
@@ -300,7 +320,7 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
 
 - [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全183ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全247ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
+- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全263ページの一覧。各ページのURLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [その他のページ（119ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
 
 ## 引用時の表記ルール

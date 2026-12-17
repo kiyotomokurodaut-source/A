@@ -33,7 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
-TODAY = "2026-12-01"
+TODAY = "2026-12-17"  # 第77弾で更新（NEWER_KEEP により、より新しい日付は巻き戻さない）
 
 START = "<!-- r31:related-guides:start -->"
 END = "<!-- r31:related-guides:end -->"
@@ -872,14 +872,24 @@ def insert(raw: str, chunk: str) -> str:
     return raw[:pos] + chunk + "\n" + raw[pos:]
 
 
+def _newer(cur: str) -> str:
+    """既存の日付が TODAY より新しければ、そのまま残す（更新日を巻き戻さない）。"""
+    return cur if cur > TODAY else TODAY
+
+
 def bump_date(raw: str) -> str:
-    raw = re.sub(r'(<meta content=")[0-9]{4}-[0-9]{2}-[0-9]{2}(" name="last-modified")',
-                 lambda m: m.group(1) + TODAY + m.group(2), raw)
-    raw = re.sub(r'("dateModified"\s*:\s*")[0-9]{4}-[0-9]{2}-[0-9]{2}(")',
-                 lambda m: m.group(1) + TODAY + m.group(2), raw)
-    raw = re.sub(r'(更新日：<time datetime=")[0-9]{4}-[0-9]{2}-[0-9]{2}(">)[0-9]{4}年[0-9]{1,2}月[0-9]{1,2}日',
-                 lambda m: m.group(1) + TODAY + m.group(2)
-                             + f"{int(TODAY[:4])}年{int(TODAY[5:7])}月{int(TODAY[8:10])}日", raw)
+    raw = re.sub(r'(<meta content=")([0-9]{4}-[0-9]{2}-[0-9]{2})(" name="last-modified")',
+                 lambda m: m.group(1) + _newer(m.group(2)) + m.group(3), raw)
+    raw = re.sub(r'("dateModified"\s*:\s*")([0-9]{4}-[0-9]{2}-[0-9]{2})(")',
+                 lambda m: m.group(1) + _newer(m.group(2)) + m.group(3), raw)
+
+    def _ja(m: re.Match) -> str:
+        stamp = _newer(m.group(2))
+        return (m.group(1) + stamp + m.group(3)
+                + f"{int(stamp[:4])}年{int(stamp[5:7])}月{int(stamp[8:10])}日")
+
+    raw = re.sub(r'(更新日：<time datetime=")([0-9]{4}-[0-9]{2}-[0-9]{2})(">)[0-9]{4}年[0-9]{1,2}月[0-9]{1,2}日',
+                 _ja, raw)
     return raw
 
 
