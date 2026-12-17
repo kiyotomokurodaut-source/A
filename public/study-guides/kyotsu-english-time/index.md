@@ -235,7 +235,7 @@ LINEで無料相談・登録1分
 - [共通テスト8割の科目配分](https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/)
 - [共通テスト85%・9割の設計](https://kurodaschool.jp/study-guides/kyotsu-9wari-senryaku/)
 
-**直前対策と得点の読み方：**本番前に確かめておきたいガイドです。
+**関連する学習ガイド：**あわせて読んでおきたい記事です。
 
 - [共通テスト英語リスニング直前1週間の仕上げ方](https://kurodaschool.jp/study-guides/kyotsu-listening-chokuzen/)
 

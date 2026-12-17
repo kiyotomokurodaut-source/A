@@ -110,7 +110,7 @@ LINEで無料相談・登録1分
 - [共通テスト現代文の読み方](https://kurodaschool.jp/study-guides/kyotsu-gendaibun/)
 - [共通テスト85%・9割の設計](https://kurodaschool.jp/study-guides/kyotsu-9wari-senryaku/)
 
-**直前対策と得点の読み方：**本番前に確かめておきたいガイドです。
+**関連する学習ガイド：**あわせて読んでおきたい記事です。
 
 - [共通テスト国語の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kokugo-chokuzen/)
 

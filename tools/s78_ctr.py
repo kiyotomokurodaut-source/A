@@ -48,6 +48,21 @@ DESC_FIXES = [
     ),
 ]
 
+# r310（Muse）が公開した2本の題名は表示幅68で、SERPで末尾が切れる（deep #121）。
+# 主題語（共通テスト後の保護者の関わり方／公立大学の中期日程）は先頭のまま、末尾だけ削る。
+TITLE_FIXES = [
+    (
+        "study-guides/parents-kyotsu-ato/index.html",
+        "共通テスト後の保護者の関わり方｜自己採点と出願判断の時期にできること",
+        "共通テスト後の保護者の関わり方｜自己採点と出願判断でできること",
+    ),
+    (
+        "study-guides/chuki-nittei-taisaku/index.html",
+        "公立大学の中期日程とは｜前期と別大学に出願できる仕組みと対策の進め方",
+        "公立大学の中期日程とは｜前期と別大学に出願できる仕組みと対策",
+    ),
+]
+
 MAIN_PAGES = [
     "/", "/online-tutoring/", "/pricing/", "/daigaku-juken/", "/junior-high-exam/",
     "/university-exam/", "/juku/", "/for-parents/", "/todai-juku/", "/futoko/",
@@ -126,6 +141,27 @@ def apply_fixes() -> list[str]:
     return done
 
 
+def apply_titles() -> list[str]:
+    done = []
+    for rel, old, new in TITLE_FIXES:
+        path = PUBLIC / rel
+        if not path.is_file():
+            continue
+        raw = path.read_text(encoding="utf-8")
+        if f"<title>{new}</title>" in raw:
+            continue
+        if f"<title>{old}</title>" not in raw:
+            raise SystemExit(f"{rel}: 題名の置換対象が見つかりません")
+        updated = raw.replace(old, new)
+        updated = re.sub(r'(<meta content=")\d{4}-\d{2}-\d{2}(" name="last-modified"/>)',
+                         lambda m: m.group(1) + TODAY + m.group(2), updated)
+        updated = re.sub(r'("dateModified"\s*:\s*")\d{4}-\d{2}-\d{2}(")',
+                         lambda m: m.group(1) + TODAY + m.group(2), updated)
+        path.write_text(updated, encoding="utf-8")
+        done.append(rel)
+    return done
+
+
 def inspect() -> tuple[int, list[str]]:
     problems: list[str] = []
     checked = 0
@@ -170,6 +206,8 @@ def main() -> int:
     if not args.check:
         done = apply_fixes()
         print(f"説明文に45分の無料相談を追記したページ: {len(done)} {done}")
+        titles = apply_titles()
+        print(f"題名の表示幅を66以内にしたページ: {len(titles)} {titles}")
 
     checked, problems = inspect()
     print(f"点検: {checked}ページ（主要20＋新規14）")

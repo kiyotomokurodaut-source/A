@@ -205,6 +205,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（推薦）
 - [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)（不登校）
 - [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（通信制）
+- [不登校・通信制からの出願スケジュール](https://kurodaschool.jp/study-guides/futoko-shutsugan-schedule/)（不登校）
 
 ## このページの作成者
 

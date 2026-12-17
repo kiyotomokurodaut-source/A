@@ -2,7 +2,7 @@
 title: "出願手続き・願書の実務ガイド｜大学受験｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/"
 description: "大学受験の出願手続きを、スケジュール管理・必要書類（調査書・写真・証明書）・Web出願の注意点・入金と郵送の確認まで実務の順番で整理します。直前の慌てを防ぐチェックリストとして使えます。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 出願手続き・願書の準備は、締切から逆算する実務
@@ -118,6 +118,10 @@ LINEで無料相談・登録1分
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+**関連する学習ガイド：**あわせて読んでおきたい記事です。
+
+- [公立大学の中期日程とは](https://kurodaschool.jp/study-guides/chuki-nittei-taisaku/)
+
 ## よくある質問
 
 調査書は何通必要ですか？
@@ -152,6 +156,8 @@ Web出願で登録しただけでは出願完了になりませんか？
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
 - [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)（出願）
 - [私立大学一般入試の直前1か月](https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/)（私立）
+- [不登校・通信制からの出願スケジュール](https://kurodaschool.jp/study-guides/futoko-shutsugan-schedule/)（出願）
+- [公立大学の中期日程とは](https://kurodaschool.jp/study-guides/chuki-nittei-taisaku/)（国公立）
 
 ## 関連する専門対策ページ
 

@@ -174,6 +174,10 @@ LINEで無料相談・登録1分
 - [共通テスト8割の科目配分](https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/)
 - [共通テストリサーチと足切り](https://kurodaschool.jp/study-guides/kyotsu-research-shussan/)
 
+**関連する学習ガイド：**あわせて読んでおきたい記事です。
+
+- [共通テスト後の保護者の関わり方](https://kurodaschool.jp/study-guides/parents-kyotsu-ato/)
+
 ## よくある質問
 
 ### 残り6週間で、保護者が教材を買い足してもよいですか？

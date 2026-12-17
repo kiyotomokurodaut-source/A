@@ -452,7 +452,8 @@ XLINK = {
 def xlink_block(slugs: list[str]) -> str:
     items = "".join(
         f'<li><a href="/study-guides/{s}/">{esc(label_of(s))}</a></li>'
-        for s in slugs if s in BY_SLUG
+        for s in slugs
+        if s in BY_SLUG or (PUBLIC / "study-guides" / s / "index.html").is_file()
     )
     return (
         f'{XSTART}<p class="s77-xlink"><strong>第78弾で追加したガイド：</strong>'
@@ -526,6 +527,14 @@ WEAK_LINKS = {
     "kyotsu-2weeks-left": ["kyotsu-kokugo-chokuzen", "kyotsu-shakai-chokuzen"],
     "kyotsu-chokuzen-kyozai": ["kyotsu-kokugo-chokuzen"],
     "kyotsu-test-final-stage": ["kyotsu-kokugo-chokuzen", "kyotsu-shakai-chokuzen"],
+    "shutsugan-tetsuzuki": ["chuki-nittei-taisaku"],
+    "kyotsu-after-switch": ["chuki-nittei-taisaku", "parents-kyotsu-ato"],
+    "chihou-kokuritsu-exam-guide": ["chuki-nittei-taisaku"],
+    "nijishiken-final-stage": ["nijishiken-ensei-junbi"],
+    "chihou-online-strategy": ["nijishiken-ensei-junbi"],
+    "parents-kyotsu-6-weeks": ["parents-kyotsu-ato"],
+    "parents-kyotsu-exam-day": ["parents-kyotsu-ato"],
+    "parents-ronin-handan": ["parents-kyotsu-ato"],
     "kyotsu-english-time": ["kyotsu-listening-chokuzen"],
     "kyotsu-test-last-week": ["kyotsu-listening-chokuzen"],
 }
@@ -536,8 +545,8 @@ WEND = "<!-- s78:wlink:end -->"
 def wlink_block(slugs: list[str]) -> str:
     items = "".join(f'<li><a href="/study-guides/{s}/">{esc(label_of(s))}</a></li>' for s in slugs)
     return (
-        f'{WSTART}<p class="s77-xlink"><strong>直前対策と得点の読み方：</strong>'
-        "本番前に確かめておきたいガイドです。</p>"
+        f'{WSTART}<p class="s77-xlink"><strong>関連する学習ガイド：</strong>'
+        "あわせて読んでおきたい記事です。</p>"
         f'<ul class="s77-xlink-list">{items}</ul>{WEND}'
     )
 
@@ -716,7 +725,7 @@ def slim_cards() -> str:
 
     第78弾で一覧に14本の導線を足すと 220KB を超えるため、
     (1) カードの紹介文は80字超を最初の1文（20〜50字）に、
-    (2) カード以外の長い紹介文は92字以上を最初の1文（20〜60字）に縮める。
+    (2) カード以外の長い紹介文は84字以上を最初の1文（20〜60字）に縮める。
     題名・リンク・分類は残す。何度実行しても同じ結果になる。
     """
     path = PUBLIC / "study-guides" / "index.html"
@@ -763,7 +772,7 @@ def slim_cards() -> str:
             blurb_change += 1
             return f"<p>{first}</p>"
 
-        main = re.sub(r'(<article class="r17-guide-card".*?</article>)|<p>([^<]{92,})</p>',
+        main = re.sub(r'(<article class="r17-guide-card".*?</article>)|<p>([^<]{84,})</p>',
                       combined, main, flags=re.S)
         new = head + main + tail
 
@@ -822,8 +831,8 @@ def validate() -> list[str]:
         if not (PUBLIC / "study-guides" / slug / "index.html").is_file():
             problems.append(f"XLINK: {slug} が存在しない")
         for t in targets:
-            if t not in BY_SLUG:
-                problems.append(f"XLINK: {slug} → {t} が新規記事にない")
+            if t not in BY_SLUG and not (PUBLIC / "study-guides" / t / "index.html").is_file():
+                problems.append(f"XLINK: {slug} → {t} が存在しない")
     return problems
 
 
