@@ -2,7 +2,7 @@
 title: "オンライン家庭教師の個人契約と会社経由の違い｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/online-tutoring-vs-agency/"
 description: "オンライン家庭教師を個人契約で頼む場合と、仲介会社を通す場合の違いを、料金の内訳・担当者の決まり方・交代・日程調整・トラブル時の窓口で比較し、契約前に確認する項目を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン家庭教師の個人契約と会社経由の違い
@@ -137,6 +137,11 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [オンライン家庭教師の選び方](https://kurodaschool.jp/study-guides/online-kateikyou-erabikata/)
+- [偏差値50からの逆転](https://kurodaschool.jp/study-guides/hensachi-50-gyakuten/)
 
 ## よくある質問
 

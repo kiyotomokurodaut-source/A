@@ -68,3 +68,19 @@
    - `/pricing/` の Course 5件に `@id`・`inLanguage`・`url`・`teaches`・`coursePrerequisites`・`courseWorkload`（PT2H/PT6H/PT8H/PT14H/PT20H）を追加（料金・offers の値は既存のまま）。
 - **監査**: `build.py --check` SEO checks passed（732 URL・733ページ・732 MD・feed 458・Q&A 312）／`seo_aio_meo_audit` **82 PASS・0 WARN・0 FAIL**／`seo_deep_audit_r32` **62 PASS・0 WARN・0 FAIL**／`seo_guard_r17` errors 0／`validate_release_r23` 733ページ PASS／既存の冪等 `--check`（s61〜s75・d122・r187 等）も未適用0。
 - **触っていないもの**: 料金の金額、合格実績の表記、`/legal/`・`/privacy/`、住所・電話の扱い、Muse の見出し・記事。
+
+## 第78弾（2026-12-17・1回push）— 共通テスト以外の記事14本とSEO・AIO・CTR・内部リンク・重量の5施策
+
+本人の「塾関係でどんな検索をされても上位に出るように」「夜を通してSEOとAIOをさらに強化する施策を10個以上」を受けた回。第77弾が共通テスト16本だったため、今回は共通テスト以外の検索流入軸を14本追加した。実装は `tools/s78_guides.py`（記事生成・配線・一覧の軽量化）・`tools/s78_articles_a〜e.py`（記事データ）・`tools/s78_ctr.py`（CTR点検）・`build.py`（AIO）。
+
+1. **記事の追加（14本）** — 中学受験国語の読解／中学受験算数の図形／中学の定期テスト／高校受験英語／高校受験数学／不登校からの高校受験／英検2級／英検準1級／東大国語／早慶英語／MARCH英語／偏差値50からの逆転／オンライン家庭教師の選び方／高2の冬休み。各記事は H2 5〜6節・各節の Answer Island（40〜60字）・表または箇条書き・FAQ4〜5問（FAQPage 同期）・Article/BreadcrumbList・45分無料相談の導線。数値は公表資料の範囲だけを使い、判断は「黒田塾の整理」と明記した。
+2. **AIO** — `facts_qa` 336→**364問**（28問を追加）。`AI_ANSWERS`（llms.txt の定番質問）に9問を追加。`llms.txt` は件数の多い7節の説明を先頭18字に切って **47,214バイト**（50KB以内・全行に説明を残す）。`llms-full.txt` と `facts.json` は自動同期（Q&A 364問）。
+3. **CTR** — 主要20ページ＋新規14ページの題名表示幅（≤66）・説明文（60〜130字）・H1の主題語一致・構造化データ（Article/FAQPage/BreadcrumbList）を `s78_ctr.py` で点検。`/pricing/`・`/about/`・`/hattatsu/`・`/study-coaching/` の説明文に「45分の無料相談」を追記（事実・料金は変更なし）。
+4. **内部リンク** — 既存36ページから新規記事へ文脈リンク（`<!-- s78:xlink -->`）、主要4ハブ（`/junior-high-exam/`・`/university-exam/`・`/juku/`・`/for-parents/`）に新規ガイド節、新規14本からは各カテゴリのハブへリンク。Muse の r308 後に被リンクが5本未満になっていた既存4本（`kyotsu-tokuten-chousei` ほか）へ8ページから補強し、監査 #35・#75 を PASS に戻した。`/study-guides/` の一覧には題名リンクの節を追加（重量対策のためカードは増やさない）。sitemap 769 URL・feed 495。
+5. **重量（Core Web Vitals）** — `/study-guides/` は14本の導線追加で220KBを超えるため、カード19件とリンク集48件の紹介文を最初の1文に短縮し、**216.6KB**へ（deep #110 を PASS に維持）。`/online-tutoring/` は新規ガイド節を置かず215KB台を維持。
+
+**監査**: `build.py --check` SEO checks passed（769 URL・770ページ・769 MD・feed 495・Q&A 364）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**／`s58_audit` PASS／`s59_audit` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 770ページ PASS／`s75_overnight`・`s76_*`・`s77_*`・`s78_guides` 未適用0。`public/` 内の4塾名は0件。
+
+**触っていないもの**: 料金の金額・合格実績の表記・`/legal/`・`/privacy/`・住所と電話の扱い・Muse の見出しと r305/r307 の内容。
+
+**既知のズレ（第78弾の前から）**: `tools/s70_serp_polish.py --check` と `tools/s74_strengths.py --check` は、Muse の r305〜r308 が `/online-tutoring/`・`/for-parents/` の説明文を書き換えたため「旧descriptionが見つからない」で未適用1〜2件を返す（HEAD 時点で同じ）。今回は新しい文面を正として触らず、監査本体（82観点・62観点）で確認した。

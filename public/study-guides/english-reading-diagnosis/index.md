@@ -2,7 +2,7 @@
 title: "共通テスト英語の長文が読めない｜読むスピードの測り方と原因｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/english-reading-diagnosis/"
 description: "共通テスト英語の長文が読めない原因を、語彙・構文・指示語・段落の論理に分けて診断します。80分で読み切るための読むスピード（語/分）の測り方、速くする練習の順番、例題6問と無料PDFまでまとめました。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 英単語は分かるのに長文が読めないときの確認法
@@ -378,6 +378,12 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [英検準1級の対策](https://kurodaschool.jp/study-guides/eiken-jun1kyu/)
+- [MARCH英語の対策](https://kurodaschool.jp/study-guides/march-eigo/)
+- [早慶英語の対策](https://kurodaschool.jp/study-guides/soukei-eigo/)
 
 ## よくある質問
 

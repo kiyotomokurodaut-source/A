@@ -185,6 +185,11 @@ LINEで無料相談・登録1分
 - [共通テスト8割の科目配分](https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/)
 - [共通テスト理科基礎の選択](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/)
 
+**直前対策と得点の読み方：**本番前に確かめておきたいガイドです。
+
+- [共通テストの得点調整とは](https://kurodaschool.jp/study-guides/kyotsu-tokuten-chousei/)
+- [共通テスト国語の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kokugo-chokuzen/)
+
 ## よくある質問
 
 ### 2027年度の共通テストはいつですか？

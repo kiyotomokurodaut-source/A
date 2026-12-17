@@ -2,7 +2,7 @@
 title: "大学受験に強い個別指導塾｜東大卒の塾長が全回担当する黒田塾"
 url: "https://kurodaschool.jp/university-exam/"
 description: "大学受験に強い黒田塾。東大文科二類入学・教育学部卒の黒田清友が、志望校から逆算した学習計画と英語・数学・国語・社会・小論文・面接の指導、答案添削を一人で担当。累計指導50名以上、合格先は東大・早慶・南山中学・医学部など。45分の無料相談。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の個別指導。志望校から逆算した学習計画と受験コーチング。
@@ -458,6 +458,18 @@ LINEで無料相談・登録1分
 - [日本史の流れのつかみ方](https://kurodaschool.jp/study-guides/nihonshi-nagare/)
 
 入試の方式名と手続きの言葉は、年度ごとの要項で定義が変わります。基本の意味は [共通テスト利用入試](https://kurodaschool.jp/terms/kyotsu-riyo/)・ [併願](https://kurodaschool.jp/terms/heigan/)・ [入学手続](https://kurodaschool.jp/terms/nyuugaku-tetsuzuki/)で確認できます。
+
+## 大学受験の科目別・大学別ガイド
+
+第78弾で追加した14本のうち、このページに関係するガイドです。無料で読めます。
+
+- [東大国語の対策｜配点と時間の使い方](https://kurodaschool.jp/study-guides/todai-kokugo/)
+- [早慶英語の対策｜長文と語彙の順番](https://kurodaschool.jp/study-guides/soukei-eigo/)
+- [MARCH英語の対策｜長文を安定させる順番](https://kurodaschool.jp/study-guides/march-eigo/)
+- [偏差値50からの逆転｜伸びる順番の作り方](https://kurodaschool.jp/study-guides/hensachi-50-gyakuten/)
+- [英検2級の対策｜合格ラインと勉強の順番](https://kurodaschool.jp/study-guides/eiken-2kyu/)
+- [英検準1級の対策｜社会人と高2からの順番](https://kurodaschool.jp/study-guides/eiken-jun1kyu/)
+- [高2の冬休み｜受験生に切り替える勉強](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
 
 ## 学習計画を、自分の状況に合わせて組み直す
 

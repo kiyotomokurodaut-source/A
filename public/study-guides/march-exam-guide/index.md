@@ -2,7 +2,7 @@
 title: "MARCH受験対策｜5大学の方式の違いと併願設計｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/march-exam-guide/"
 description: "MARCH5大学の一般選抜は方式も英語の扱いも大学ごとに大きく異なります。全学部日程・個別日程・共通テスト利用の違い、英語外部検定の使い方、早慶・日東駒専との併願設計まで、2027年度入試の確認済み情報をもとに整理します。（119字）"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCH受験対策｜5大学の方式の違いと併願設計
@@ -106,6 +106,11 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [MARCH英語の対策](https://kurodaschool.jp/study-guides/march-eigo/)
+- [早慶英語の対策](https://kurodaschool.jp/study-guides/soukei-eigo/)
 
 ## よくある質問
 

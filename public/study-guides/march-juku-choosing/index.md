@@ -2,7 +2,7 @@
 title: "MARCH対策の塾の選び方｜東大卒の塾長が教える判断基準｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/march-juku-choosing/"
 description: "明治・青山学院・立教・中央・法政の対策塾をどう選ぶかを、出題形式への対応、答案添削、併願と日程の計画、授業形態、料金の5項目で整理します。体験授業での確認点もまとめます。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCH対策の塾は、併願の計画まで任せられるかで選ぶ
@@ -95,6 +95,11 @@ LINEで無料相談・登録1分
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
 公的な情報源： [東京大学 入学案内（公式）](https://www.u-tokyo.ac.jp/ja/admissions/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [MARCH英語の対策](https://kurodaschool.jp/study-guides/march-eigo/)
+- [オンライン家庭教師の選び方](https://kurodaschool.jp/study-guides/online-kateikyou-erabikata/)
 
 ## よくある質問
 

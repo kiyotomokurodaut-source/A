@@ -2,7 +2,7 @@
 title: "高校受験の直前1か月の勉強計画｜公立入試に向けた仕上げ方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/"
 description: "高校受験の直前1か月の勉強計画を整理します。内申が固まった後の時間の使い方、志望校の過去問の回し方、教科別の仕上げ、面接・作文がある場合の備え、私立入試との両立と体調管理です。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校受験の直前1か月の勉強計画：内申から当日点へ、重心を移す仕上げ方
@@ -83,6 +83,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 3. 続ける場合は、過去問の解き直しと教科ごとの仕上げを一つの週間計画にまとめ、授業と面談で毎週確かめます。苦手な1教科だけの受講もできます。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [高校受験英語の勉強法](https://kurodaschool.jp/study-guides/koukou-juken-eigo/)
+- [高校受験数学の勉強法](https://kurodaschool.jp/study-guides/koukou-juken-sugaku/)
 
 ## よくある質問
 

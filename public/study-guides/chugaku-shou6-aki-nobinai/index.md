@@ -2,7 +2,7 @@
 title: "中学受験で小6の秋に伸びない｜原因と手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-shou6-aki-nobinai/"
 description: "中学受験の小6の秋（9〜12月）に成績が伸びないとき、原因を5つに分けて、優先順位の付け方、過去問の使い方、塾の先生との連携、志望校の見直し、家庭の役割を整理します。答案を見て「次に直す1点」を決める手順をまとめました。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 小6の秋に伸びないとき。
@@ -165,6 +165,11 @@ LINEで無料相談・登録1分
 3. 続ける場合は、いまの塾と併用しながら、宿題の優先順位と復習の範囲を週ごとに決め、塾の進度に合わせて計画を組み直します。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [中学受験国語の読解](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
+- [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
 
 ## 小6の秋に伸びないときのよくある質問
 

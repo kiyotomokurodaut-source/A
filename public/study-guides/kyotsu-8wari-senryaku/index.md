@@ -168,6 +168,11 @@ LINEで無料相談・登録1分
 
 模試の得点が目標に届かない原因を段階で見るには、 [模試で解けない理由](https://kurodaschool.jp/study-guides/moshi-de-tsukaenai/)が参考になります。
 
+**直前対策と得点の読み方：**本番前に確かめておきたいガイドです。
+
+- [共通テストの得点調整とは](https://kurodaschool.jp/study-guides/kyotsu-tokuten-chousei/)
+- [共通テスト国語の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kokugo-chokuzen/)
+
 ## よくある質問
 
 ### 共通テストの8割は何点ですか？

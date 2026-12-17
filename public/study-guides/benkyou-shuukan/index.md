@@ -2,7 +2,7 @@
 title: "勉強の習慣がつかないとき｜きっかけと記録で作る｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/benkyou-shuukan/"
 description: "勉強の習慣は、時間ではなく「きっかけ→行動→記録」の順で作ります。1日の固定点、1行の記録、週15分の見直し、崩れた日の戻し方を東大教育学部卒が整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 勉強の習慣は、時間ではなく「きっかけ」と「記録」で作る
@@ -169,6 +169,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
+- [高2の冬休みの勉強法](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
 
 ## 勉強の習慣についてよくある質問
 

@@ -2,7 +2,7 @@
 title: "中学受験のオンライン家庭教師｜通塾と併用する個別指導｜黒田塾"
 url: "https://kurodaschool.jp/junior-high-exam/"
 description: "中学受験のオンライン家庭教師なら黒田塾。東大卒の代表が算数の例題と解説、塾の宿題の整理、保護者との分担まで担当します。オンライン受講の流れと料金、45分の無料相談まで案内します。"
-updated: "2026-12-09"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の家庭教師・学習管理。塾の宿題と復習を支える。
@@ -272,6 +272,14 @@ LINEで無料相談・登録1分
 - [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)
 - [夏休みの勉強計画](https://kurodaschool.jp/study-guides/summer-break-study-plan/)
 - [冬休みの勉強計画の立て方](https://kurodaschool.jp/study-guides/winter-break-study-plan/)
+
+## 中学受験・中学の勉強ガイド
+
+第78弾で追加した14本のうち、このページに関係するガイドです。無料で読めます。
+
+- [中学受験国語の読解｜選択肢と記述の手順](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
+- [中学受験算数の図形｜相似と面積比の使い方](https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/)
+- [中学の定期テスト｜5教科の順番と内申](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
 
 ## 自分の場合、何を確かめるか迷ったら
 

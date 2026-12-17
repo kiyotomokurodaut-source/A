@@ -2,7 +2,7 @@
 title: "個別指導塾・オンライン塾の選び方｜東大卒の塾長が解説｜黒田塾"
 url: "https://kurodaschool.jp/juku/"
 description: "大学受験の塾選びを集団塾・個別指導・家庭教師・オンライン塾の違いと料金・添削体制で解説。黒田塾は東大文科二類入学・教育学部卒の塾長が全回担当、指導50人以上、合格先は東大・早稲田・慶應・明治・法政・南山中学・医学部など。45分の無料相談。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 個別指導塾・オンライン塾を探している方へ。
@@ -448,6 +448,14 @@ LINEで無料相談・登録1分
 - [個別指導と集団塾の違い](https://kurodaschool.jp/study-guides/kobetsu-vs-shudan/)
 - [「塾をやめたい」と思ったときの判断](https://kurodaschool.jp/study-guides/juku-yametai/)
 - [映像授業との付き合い方](https://kurodaschool.jp/study-guides/eizo-jugyo-tsukiaikata/)
+
+## 塾・家庭教師を選ぶ前のガイド
+
+第78弾で追加した14本のうち、このページに関係するガイドです。無料で読めます。
+
+- [オンライン家庭教師の選び方｜確認する7項目](https://kurodaschool.jp/study-guides/online-kateikyou-erabikata/)
+- [中学受験国語の読解｜選択肢と記述の手順](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
+- [中学受験算数の図形｜相似と面積比の使い方](https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/)
 
 ## 学校に通いにくい時期からの大学受験
 

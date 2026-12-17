@@ -2,7 +2,7 @@
 title: "中3から高校受験は間に合うか｜残り期間の組み直し方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-maniawanai/"
 description: "中3から高校受験の勉強を始める場合に、間に合うかを「現在地と志望校の差」で判断する方法、内申と当日点の配分の確認、範囲の絞り方、月別の進め方を整理します。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中3から間に合うかは、時期ではなく差の大きさで決まる
@@ -93,6 +93,11 @@ LINEで無料相談・登録1分
 3. 続ける場合は、定期テストの範囲と入試の準備を一つの週間計画にまとめ、授業と面談で毎週確かめます。苦手な1教科だけの受講もできます。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [高校受験数学の勉強法](https://kurodaschool.jp/study-guides/koukou-juken-sugaku/)
+- [高2の冬休みの勉強法](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
 
 ## よくある質問
 

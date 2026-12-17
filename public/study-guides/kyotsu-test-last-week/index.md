@@ -3157,6 +3157,10 @@ LINEで無料相談・登録1分
 - [共通テスト85%・9割の設計](https://kurodaschool.jp/study-guides/kyotsu-9wari-senryaku/)
 - [共通テスト追試験の条件と手続き](https://kurodaschool.jp/study-guides/kyotsu-tsuishiken/)
 
+**直前対策と得点の読み方：**本番前に確かめておきたいガイドです。
+
+- [共通テスト英語リスニング直前1週間の仕上げ方](https://kurodaschool.jp/study-guides/kyotsu-listening-chokuzen/)
+
 ## よくある質問
 
 ### 直前1週間で、新しい問題集に手を出してもよいですか？

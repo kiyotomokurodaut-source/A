@@ -2,7 +2,7 @@
 title: "現代文の読み方｜根拠を持って選択肢を選ぶ手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/gendaibun-yomikata/"
 description: "現代文の読み方を、本文の構造のつかみ方、傍線部の根拠の探し方、選択肢の比べ方、記述答案の組み立て方まで整理します。感覚で解く状態から、根拠を持って答える状態へ進める手順を解説します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 現代文は「感覚で読む」から「根拠で選ぶ」へ進める
@@ -124,6 +124,11 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [東大国語の対策](https://kurodaschool.jp/study-guides/todai-kokugo/)
+- [中学受験国語の読解](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
 
 ## よくある質問
 

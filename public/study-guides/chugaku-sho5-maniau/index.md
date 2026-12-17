@@ -2,7 +2,7 @@
 title: "中学受験は小5からで間に合うか｜残り1年の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/"
 description: "中学受験を小5から始める場合に、間に合うかを現在地で判断する方法、カリキュラムの遅れの埋め方、算数を中心にした科目の優先順位、志望校の置き方を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 小5からの中学受験は、現在地と志望校の距離で判断する
@@ -85,6 +85,11 @@ LINEで無料相談・登録1分
 3. 続ける場合は、いまの塾と併用しながら、宿題の優先順位と復習の範囲を週ごとに決め、塾の進度に合わせて計画を組み直します。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [中学受験国語の読解](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
+- [中学受験算数の図形](https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/)
 
 ## よくある質問
 

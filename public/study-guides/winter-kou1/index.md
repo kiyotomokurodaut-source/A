@@ -2,7 +2,7 @@
 title: "高1の冬休みの勉強法｜基礎固めと習慣づくり｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/winter-kou1/"
 description: "高1の冬休みの勉強法を整理します。英語・数学の基礎の穴埋めの進め方、1日の学習リズムの作り方、部活との両立、冬期講習の使い方と、年明け・高2へつなげる準備までをまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高1の冬休みは「先取り」より、基礎の穴を埋めて習慣を作る期間
@@ -111,6 +111,11 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [高2の冬休みの勉強法](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
+- [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
 
 ## よくある質問
 

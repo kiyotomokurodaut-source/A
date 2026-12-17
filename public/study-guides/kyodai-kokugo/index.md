@@ -2,7 +2,7 @@
 title: "東大卒の塾長が教える京大国語の対策｜記述答案の進め方"
 url: "https://kurodaschool.jp/study-guides/kyodai-kokugo/"
 description: "京都大学の国語対策を、記述答案を作成する手順、現代文・古文・漢文それぞれの進め方、字数への収め方、過去問と添削の回し方の順に整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大国語は、読解力より先に「記述答案の作り方」を決める
@@ -99,6 +99,11 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [東大国語の対策](https://kurodaschool.jp/study-guides/todai-kokugo/)
+- [中学受験国語の読解](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
 
 ## よくある質問
 

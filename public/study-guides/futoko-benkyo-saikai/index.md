@@ -2,7 +2,7 @@
 title: "不登校の勉強の遅れを取り戻す進め方｜東大卒の塾長が教える再開の手順"
 url: "https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/"
 description: "不登校の間の勉強の遅れは、抜けた単元の連鎖です。全部をやり直すのではなく、止まっている単元を特定して1日2時間から再開する手順、学校の進度と受験の配分、保護者の関わり方をまとめました。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校の勉強の遅れは、抜けた単元から戻れば取り戻せます
@@ -117,6 +117,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 3. 授業はビデオ通話でも、答案の写真と文章だけでも進められます。調子の波に合わせて、量を週ごとに見直します。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体は [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [不登校からの高校受験](https://kurodaschool.jp/study-guides/futoko-koukou-juken/)
+- [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
 
 ## 不登校の勉強の遅れについてよくある質問
 

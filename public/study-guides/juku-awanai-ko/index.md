@@ -2,7 +2,7 @@
 title: "塾が合わない子のタイプ別の合わせ方｜5類型｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-awanai-ko/"
 description: "塾が合わない子は、5つのタイプに分かれます。大人数が苦手・競争が苦手・マイペース・質問できない・先生と合わない。タイプ別の調整と、調整しても合わないときの代わりをまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾が合わない子は、5つのタイプに分けて合わせ方を変える
@@ -161,6 +161,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [中学受験国語の読解](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
+- [不登校からの高校受験](https://kurodaschool.jp/study-guides/futoko-koukou-juken/)
 
 ## 塾が合わない子のタイプ別の合わせ方についてよくある質問
 

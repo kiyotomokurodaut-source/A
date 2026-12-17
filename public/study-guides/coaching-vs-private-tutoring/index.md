@@ -2,7 +2,7 @@
 title: "受験コーチングと個別指導の違い｜判断例と契約前の確認｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/coaching-vs-private-tutoring/"
 description: "受験コーチングと個別指導の違いを、問題理解・自習計画・答案確認から比較。架空の三事例と、担当者・質問範囲・費用・振替など契約前の確認表で、自分に必要な支援を整理できます。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 受験コーチングと個別指導を、困りごとと支援内容で選ぶ
@@ -138,6 +138,11 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [オンライン家庭教師の選び方](https://kurodaschool.jp/study-guides/online-kateikyou-erabikata/)
+- [偏差値50からの逆転](https://kurodaschool.jp/study-guides/hensachi-50-gyakuten/)
 
 ## よくある質問
 

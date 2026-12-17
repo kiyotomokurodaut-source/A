@@ -2,7 +2,7 @@
 title: "冬休みの勉強計画の立て方｜高3・高2の過ごし方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/winter-break-study-plan/"
 description: "冬休みは共通テスト直前の仕上げと二次試験の土台固めが重なる時期です。高3は形式演習と解き直し、高2は苦手単元の先取りに絞り、2週間で回せる計画の立て方と崩れたときの立て直し方を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 冬休みの勉強計画は「やることを増やす」のではなく、優先順位を決めることから
@@ -3186,6 +3186,11 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [高2の冬休みの勉強法](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
+- [偏差値50からの逆転](https://kurodaschool.jp/study-guides/hensachi-50-gyakuten/)
 
 ## よくある質問
 

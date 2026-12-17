@@ -2764,3 +2764,12 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - `https://kurodaschool.jp/sitemap.xml` = **750 URL**（ローカルの `public/sitemap.xml` と一致）。
 - IndexNow: `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**（新規・更新26URLを差分送信し、その後にサイトマップ750 URLも送信）。
 - 残: GSC のサイトマップ再送信（732→750 URL）と主要URLの個別登録は本人の操作。
+
+### 第78弾（2026-12-17）— 共通テスト以外の記事14本と5施策（ローカル完了 → 1回push）
+
+- **狙い**: 第77弾が共通テスト16本だったため、今回は共通テスト以外の入口（中学受験・中学の定期テスト・高校受験・不登校からの高校受験・英検2級/準1級・東大国語・早慶英語・MARCH英語・偏差値50からの逆転・オンライン家庭教師の選び方・高2の冬休み）を14本追加。
+- **実装**: `tools/s78_articles_a〜e.py`（記事データ）＋`tools/s78_guides.py`（生成・配線・一覧軽量化）＋`tools/s78_ctr.py`（CTR点検）＋`build.py`（AIO）。
+- **AIO**: `facts_qa` 336→**364問**、`AI_ANSWERS` +9問、`llms.txt` **47,214バイト**（7節の説明を先頭18字に切って50KB以内・全行に説明を残す）。
+- **内部リンク**: 既存36ページ→新規14本、主要4ハブ→新規、新規→カテゴリハブ、被リンク不足だった既存4本（`kyotsu-tokuten-chousei`・`kyotsu-kokugo-chokuzen`・`kyotsu-shakai-chokuzen`・`kyotsu-listening-chokuzen`）へ8ページから補強（監査 #35・#75 を PASS に戻した）。
+- **重量**: `/study-guides/` はカード19件・リンク集48件の紹介文を短縮して **216.6KB**（220KB以内）。`/online-tutoring/` は新規ガイド節を置かず215KB台を維持。
+- **監査**: `build.py --check` SEO checks passed（**769 URL・770ページ**・769 MD・feed 495・Q&A 364）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**／`s58`・`s59` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 770ページ PASS／`public/` の4塾名0件。

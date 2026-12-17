@@ -2,7 +2,7 @@
 title: "中学受験に個別指導は必要か｜向く子・向かない場面｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-kobetsu-hitsuyo/"
 description: "中学受験で個別指導が必要になる場合と、集団塾で完結する場合の違いを整理します。併用と移行の判断、費用の考え方、体験で確認する点をまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の個別指導は、集団塾で埋まらない部分に使う
@@ -90,6 +90,11 @@ LINEで無料相談・登録1分
 3. 続ける場合は、いまの塾と併用しながら、宿題の優先順位と復習の範囲を週ごとに決め、塾の進度に合わせて計画を組み直します。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [中学受験算数の図形](https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/)
+- [中学受験国語の読解](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
 
 ## よくある質問
 

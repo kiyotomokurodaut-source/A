@@ -2,7 +2,7 @@
 title: "中学受験の本番直前対策｜1月入試と2月本番の過ごし方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-juken-chokuzen/"
 description: "中学受験の本番直前期の過ごし方を整理します。埼玉・千葉の1月入試の位置づけ、東京・神奈川の2月入試に向けた過去問の解き直しと時間配分の固定、睡眠と体調、連日受験の組み方と保護者の動き方です。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の本番直前対策：1月入試の使い方と、2月本番までの過ごし方
@@ -116,6 +116,11 @@ LINEで無料相談・登録1分
 3. 続ける場合は、いまの塾と併用しながら、過去問の解き直しと当日の時間配分を週ごとに決め、本番までの計画を組み直します。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [中学受験国語の読解](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
+- [中学受験算数の図形](https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/)
 
 ## よくある質問
 

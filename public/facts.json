@@ -2121,6 +2121,146 @@
       "question": "共通テストの情報Iは、独学で対策できますか？",
       "answer": "教科書の範囲と、2025・2026年度の過去問、試作問題で対策できます。過去問が2年分しかないため、解いた問題の追跡を書き直す復習の比率を高くしてください。志望校での配点が小さい場合は、英語・数学の穴を優先したほうが総点は上がります。",
       "source": "https://kurodaschool.jp/study-guides/joho-1-taisaku/"
+    },
+    {
+      "question": "中学受験の国語は、どう読めば点が上がりますか？",
+      "answer": "本文を読む前に設問を読み、聞かれている場所を本文に印をつけてから読みます。物語文は気持ちの変化、説明文は同じ・違うの関係を線で拾い、選択肢は正解を探さず本文と合わない語を先に消します。",
+      "source": "https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/"
+    },
+    {
+      "question": "中学受験の国語の記述は、何から書けばよいですか？",
+      "answer": "問いの形（理由・気持ち・要約）に対応する部品を先にメモし、指定字数の8割を目標に書きます。40字なら2部品、60字なら3部品が目安です。書き終えたら問いの言葉と文末が対応しているかを確認します。",
+      "source": "https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/"
+    },
+    {
+      "question": "中学受験の算数の図形は、何を覚えれば解けますか？",
+      "answer": "相似比は面積比の2乗・体積比の3乗、高さが同じ三角形は底辺の比が面積比、という3つの変換です。補助線は相似を作るために引き、平行線・共通角・円周角の順に探すと場所が決まります。",
+      "source": "https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/"
+    },
+    {
+      "question": "中学受験の算数で、補助線が思いつきません。",
+      "answer": "補助線はひらめきではなく、相似を作るために引きます。平行線があるか、共通角があるかを順に確認し、どちらもなければ平行線か共通角を作る線を1本だけ引きます。引いた線には理由を書き、言えない線は消します。",
+      "source": "https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/"
+    },
+    {
+      "question": "中学の定期テストは、何日前から勉強すればよいですか？",
+      "answer": "2週間前から始め、最初の3日で提出物を終わらせます。残りの11日を暗記科目と数学・英語の演習に使い、前日は新しい問題を解かず、印のついた問題と用語の確認だけに絞ります。",
+      "source": "https://kurodaschool.jp/study-guides/chugaku-teiki-test/"
+    },
+    {
+      "question": "中学の通知表（内申）は、テストの点だけで決まりますか？",
+      "answer": "テストの点だけではありません。多くの学校は提出物と授業中の取組も合わせて評定をつけます。提出物は期限に最後まで出す、授業では先生が強調した言葉をノートに書く、小テストを直すの3つでも変わります。",
+      "source": "https://kurodaschool.jp/study-guides/chugaku-teiki-test/"
+    },
+    {
+      "question": "高校受験の英語は、何から勉強すればよいですか？",
+      "answer": "英単語と基本文法からです。単語は1日20語を「読めて意味が分かる」で進め、文法は教科書の例文を音読して覚えます。この2つが抜けていると、長文も英作文も点になりません。",
+      "source": "https://kurodaschool.jp/study-guides/koukou-juken-eigo/"
+    },
+    {
+      "question": "高校入試の英語の長文が、時間内に読めません。",
+      "answer": "速く読むより、読む場所を減らします。設問を先に読み、聞かれている段落だけをていねいに読んでください。内容一致は本文に書かれていない選択肢を消すだけでも解けます。時間を計って過去問を解き、使っている大問を確認します。",
+      "source": "https://kurodaschool.jp/study-guides/koukou-juken-eigo/"
+    },
+    {
+      "question": "高校受験の数学は、どの大問から解けばよいですか？",
+      "answer": "計算・小問集合から入り、確率、関数、図形、証明の順に進めます。最初の10分で取れる点を確定させ、証明は部分点を狙って仮定とわかったことを書きます。配点と時間は都道府県の過去問で確認してください。",
+      "source": "https://kurodaschool.jp/study-guides/koukou-juken-sugaku/"
+    },
+    {
+      "question": "高校入試の数学の証明は、何を書けば点になりますか？",
+      "answer": "仮定・根拠・結論の3行です。等しいことの理由を括弧に書き、合同条件や相似条件を教科書の言葉で書きます。全部書けなくても、仮定と使えそうな等しい辺・角を書いておくと部分点が付きます。",
+      "source": "https://kurodaschool.jp/study-guides/koukou-juken-sugaku/"
+    },
+    {
+      "question": "不登校でも高校受験できますか？",
+      "answer": "出願資格は都道府県と学校で異なりますが、不登校を理由に出願できないとする規定は一般的ではありません。評定・出席日数の扱いが選抜に影響するため、中学校の進路担当と都道府県の募集案内で確認してください。",
+      "source": "https://kurodaschool.jp/study-guides/futoko-koukou-juken/"
+    },
+    {
+      "question": "不登校から高校受験するとき、最初に何を確認しますか？",
+      "answer": "評定・出席日数・出願資格の3つです。全日制は学力検査、定時制は面接と作文、通信制は書類と面接が中心で、選抜方法が制度ごとに違います。9月からでも、英数国の基礎と面接の準備なら間に合う場合があります。",
+      "source": "https://kurodaschool.jp/study-guides/futoko-koukou-juken/"
+    },
+    {
+      "question": "英検2級は、何点取れば合格ですか？",
+      "answer": "素点ではなくCSEスコアで判定され、基準は回ごとに公表されます。リーディング・リスニング・ライティングの偏りをなくし、一次・二次の両方で基準を超える必要があります。ライティングは型で安定するため先に固めます。",
+      "source": "https://kurodaschool.jp/study-guides/eiken-2kyu/"
+    },
+    {
+      "question": "英検2級のライティングは、どう書けば合格点になりますか？",
+      "answer": "賛否を1文で示し、理由を2段落、結論を1文で結ぶ4段落の型で書きます。理由は10個ほどストックし、お題に合う2つを選びます。見直しは主語と動詞・時制・複数形・つづりの4つに絞ります。",
+      "source": "https://kurodaschool.jp/study-guides/eiken-2kyu/"
+    },
+    {
+      "question": "英検準1級は、2級から何ヶ月で取れますか？",
+      "answer": "2級の語彙が8割方定着していれば6ヶ月が目安です。1日60分を単語と長文に使い、週1回ライティングを書きます。2級の語彙が半分程度なら、2級の復習を並行して8ヶ月見てください。",
+      "source": "https://kurodaschool.jp/study-guides/eiken-jun1kyu/"
+    },
+    {
+      "question": "英検準1級の単語は、書いて覚えるべきですか？",
+      "answer": "書く必要はありません。見て意味が分かる状態を作ります。1日150語を「見て分かる」で進め、分からない語に印をつけて翌日に印だけを見ます。長文で出会った語を単語帳に戻って確認すると定着します。",
+      "source": "https://kurodaschool.jp/study-guides/eiken-jun1kyu/"
+    },
+    {
+      "question": "東大国語の配点と時間は、どうなっていますか？",
+      "answer": "東京大学の二次試験の国語は、文科120点・理科80点、試験時間150分で、現代文2問・古文・漢文の4問構成です。配点と時間は入学者選抜要項で確認できます。目安は現代文に90分、古文30分、漢文25分、見直し5分です。",
+      "source": "https://kurodaschool.jp/study-guides/todai-kokugo/"
+    },
+    {
+      "question": "東大国語の記述は、どう書けば部分点が取れますか？",
+      "answer": "問いの形（理由・定義・要約）に対応する要素を分けて書き、要素ごとに文を切ります。本文の言葉を優先し、自分の言葉に置き換えすぎないことが大切です。書き終えたら問いの言葉と文末の対応を確認します。",
+      "source": "https://kurodaschool.jp/study-guides/todai-kokugo/"
+    },
+    {
+      "question": "早慶の英語は、学部で対策を変える必要がありますか？",
+      "answer": "変える必要があります。早稲田も慶應も学部ごとに配点・試験時間・大問構成が違います。まず募集要項で配点と時間を確認し、志望学部の過去問3年分で長文の本数や和訳・英作文の有無を見てください。",
+      "source": "https://kurodaschool.jp/study-guides/soukei-eigo/"
+    },
+    {
+      "question": "早慶の英語の長文が読めないとき、何から直しますか？",
+      "answer": "語彙と段落の読み方の両方です。志望学部の過去問に出た語から単語を増やし、段落ごとに主張・具体例・反論・結論の1行メモを書いてから設問を解きます。分からない語は飛ばし、前後の文から意味を推測します。",
+      "source": "https://kurodaschool.jp/study-guides/soukei-eigo/"
+    },
+    {
+      "question": "MARCHの英語は、どこから手をつければ点になりますか？",
+      "answer": "長文が配点の中心なので、まず長文を安定させます。設問を先に読み、聞かれている段落から読みます。次に中学〜高1の文法を例文ごと戻し、語彙を1冊に絞って長文の中で使えるか確かめます。",
+      "source": "https://kurodaschool.jp/study-guides/march-eigo/"
+    },
+    {
+      "question": "MARCHの英語は、12月から対策しても間に合いますか？",
+      "answer": "長文中心の対策なら間に合う可能性があります。1日90分のうち30分を単語、60分を長文に使い、文法は間違えた単元だけに絞ります。同じ長文を2回解き、2回目で全問正解できる状態を目指してください。",
+      "source": "https://kurodaschool.jp/study-guides/march-eigo/"
+    },
+    {
+      "question": "偏差値50から逆転するには、何から始めればよいですか？",
+      "answer": "志望校の配点から科目ごとの目標点を決め、正答率5〜7割の単元から潰します。0〜3割の単元は最後に回し、その分の時間を取れる問題に移します。模試は判定ではなく単元別の正答率を見てください。",
+      "source": "https://kurodaschool.jp/study-guides/hensachi-50-gyakuten/"
+    },
+    {
+      "question": "偏差値50から半年で逆転できますか？",
+      "answer": "科目と配点によりますが、暗記で届く単元（英語の語彙、社会の用語、数学の計算）に絞れば、半年で5〜10点動くことはあります。すべてを伸ばそうとすると間に合いません。正答率5〜7割の単元を1ヶ月に3つ潰す形が現実的です。",
+      "source": "https://kurodaschool.jp/study-guides/hensachi-50-gyakuten/"
+    },
+    {
+      "question": "オンライン家庭教師は、何を基準に選べばよいですか？",
+      "answer": "担当が固定されるか、週の進捗を誰が見るか、料金の総額の3つです。入会金・諸経費・教材費を足した総額で比べ、解約と振替の条件も確認します。体験授業では説明の順番と質問のしやすさを見てください。",
+      "source": "https://kurodaschool.jp/study-guides/online-kateikyou-erabikata/"
+    },
+    {
+      "question": "オンライン家庭教師とオンライン塾は、どちらがよいですか？",
+      "answer": "毎回の授業で分からないところを解消したいなら家庭教師、集団で進度をそろえたいなら塾です。オンライン塾にも個別指導型があります。担当の固定・週の進捗管理・料金の総額の3つで比べてください。",
+      "source": "https://kurodaschool.jp/study-guides/online-kateikyou-erabikata/"
+    },
+    {
+      "question": "高2の冬休みは、何時間勉強すればよいですか？",
+      "answer": "1日5〜6時間が目安です。90分勉強して15分休む形で、午前に演習（数学・英語長文）、午後に暗記を置きます。8時間を目標にすると集中が続きません。時間より解いた問題数と正答率を記録してください。",
+      "source": "https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/"
+    },
+    {
+      "question": "高2の冬休みに、英語と数学以外はやらなくてよいですか？",
+      "answer": "英数を優先しますが、国語の漢字・古文単語と、理科・社会の用語1周は入れてください。暗記系は短時間で土台が作れます。本格的な対策は高3の春からで間に合いますが、用語がゼロの状態から始めると春に時間が足りなくなります。",
+      "source": "https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/"
     }
   ],
   "suisenFacts": {
@@ -2901,7 +3041,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 755,
+  "pageCount": 769,
   "updated": "2026-12-17",
   "lastVerified": "2026-12-17"
 }

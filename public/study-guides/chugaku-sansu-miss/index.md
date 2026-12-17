@@ -2,7 +2,7 @@
 title: "中学受験の算数の計算ミスと単元のつまずきを減らす方法｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-sansu-miss/"
 description: "中学受験の算数で計算ミスが多い、図形や速さで手が止まる。ミスとつまずきは原因が違い、直し方も違います。ミスの種類の分け方、単元ごとの戻り方、家庭で回せる確認の手順を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 算数の計算ミスと単元のつまずきは、原因を分けると減らせる
@@ -105,6 +105,11 @@ LINEで無料相談・登録1分
 3. 続ける場合は、いまの塾と併用しながら、宿題の優先順位と復習の範囲を週ごとに決め、塾の進度に合わせて計画を組み直します。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [中学受験算数の図形](https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/)
+- [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
 
 ## よくある質問
 

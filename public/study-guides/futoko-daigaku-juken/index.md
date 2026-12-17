@@ -161,6 +161,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 学校に戻りながら遅れを取り戻す順番は、 [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)に教科別でまとめています。
 
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [不登校からの高校受験](https://kurodaschool.jp/study-guides/futoko-koukou-juken/)
+- [偏差値50からの逆転](https://kurodaschool.jp/study-guides/hensachi-50-gyakuten/)
+
 ## 不登校から大学受験するときについてよくある質問
 
 不登校でも、大学受験はできますか？

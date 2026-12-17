@@ -2,7 +2,7 @@
 title: "塾の探し方と決め方｜東大卒の塾長が教える絞り込み手順"
 url: "https://kurodaschool.jp/study-guides/juku-sagashikata/"
 description: "塾を探し始めたものの、候補が多くて決められない。探し方の順番、体験の回数の目安、比べるときの決め手、よくある後悔のパターンまで、迷いを減らす絞り込みの手順を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾探しは、比べる前に『決め方』を決める
@@ -109,6 +109,11 @@ LINEで無料相談・登録1分
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
 公的な情報源： [東京大学 入学案内（公式）](https://www.u-tokyo.ac.jp/ja/admissions/)・ [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [オンライン家庭教師の選び方](https://kurodaschool.jp/study-guides/online-kateikyou-erabikata/)
+- [中学受験国語の読解](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
 
 ## よくある質問
 

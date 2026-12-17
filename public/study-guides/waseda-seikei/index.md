@@ -2,7 +2,7 @@
 title: "早稲田政経の入試対策｜数学必須と総合問題の備え方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/waseda-seikei/"
 description: "早稲田大学政治経済学部の対策を整理します。共通テストと独自試験の組み合わせ、数学が必須であることの影響、総合問題の性格と備え方、計画の立て方です。要項の確認が前提です。"
-updated: "2026-12-09"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田政経の対策は、数学必須と総合問題を前提に組む
@@ -83,6 +83,11 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [早慶英語の対策](https://kurodaschool.jp/study-guides/soukei-eigo/)
+- [MARCH英語の対策](https://kurodaschool.jp/study-guides/march-eigo/)
 
 ## よくある質問
 

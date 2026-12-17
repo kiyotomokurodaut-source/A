@@ -2,7 +2,7 @@
 title: "自習の管理に強い黒田塾｜計画・記録・面談の仕組み"
 url: "https://kurodaschool.jp/study-guides/jishu-kanri/"
 description: "大学受験の自習は、時間の長さより「何を・どこまで・いつ確認するか」の管理で差がつきます。自習が計画倒れになる理由、塾が管理する範囲、1週間の管理サイクル、授業型との違いを整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 自習の管理は、計画・記録・面談の3点セットで回す
@@ -108,6 +108,11 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+
+- [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
+- [高2の冬休みの勉強法](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
 
 ## よくある質問
 
