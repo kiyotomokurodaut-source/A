@@ -340,7 +340,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "24641 chars",
+      "detail": "24619 chars",
       "samples": []
     },
     {
@@ -348,7 +348,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "298150 chars",
+      "detail": "298131 chars",
       "samples": []
     },
     {
@@ -484,7 +484,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "298150 chars に主要情報あり",
+      "detail": "298131 chars に主要情報あり",
       "samples": []
     },
     {

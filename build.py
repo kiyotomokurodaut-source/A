@@ -1100,6 +1100,11 @@ def write_robots() -> str:
         "Disallow: /*?*print=",
         "Disallow: /*?*plan=",
         "Disallow: /*?*sheet=",
+        "# 計測用・社内用のパラメータ（utm_* と、相談フォームのプリセット）は",
+        "# 同じ内容のURLを増やすだけなので、クロールさせない。",
+        "Disallow: /*?*utm_",
+        "Disallow: /*?*source=",
+        "Disallow: /*?*topic=",
         "",
     ]
     for agent in AI_CRAWLERS:

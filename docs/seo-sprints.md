@@ -140,3 +140,49 @@
 **触っていないもの**: 料金の金額・合格実績の表記・`/legal/`・`/privacy/`・住所と電話の扱い・Muse の見出しと記事・URL（773のまま）。
 
 **追加修正（同一スプリント内・比較メディア調査の指摘）**: `facts.json` の `contact.consultation.length` が「30分」、`contact.entryPoints[2].name` も「30分の相談の流れ…」のまま残っていた（本文・`/pricing/`・`/contact/` は45分）。`build.py` の `facts_payload()` の2か所を「45分」に統一し、`facts.json`・`llms-full.txt`・`llms.txt` を再生成した。あわせて `30分` が残る箇所を全数確認し、残りは「週1回の30分面談」「スポット相談30分無料（60分の半枠）」など正しい用法のみであることを確かめた。
+
+## 第80弾（2026-12-17・全ページ技術監査＋東大/早慶/MARCH強化）— 欠陥の全数検査と、手順書v2.0の追加観点
+
+本人の手順書（v1.0 P0-02/QAゲート、続く v2.0 P4-03・P5-02・P6-01/03/04/05・P8-01）を受け、第79弾までの実装と突き合わせて全ページを検査し、見つかった欠陥を直した回。実装は `tools/s80_tech_audit.py`（検査）・`tools/s80_tech_fix.py`（技術修正）・`tools/s80_pillars.py`（一次情報・FAQ・data-cite）。すべて冪等で `--check` を持つ。
+
+### 1. 全数検査の結果（修正前 → 修正後）
+
+| 観点 | 修正前 | 修正後 |
+| --- | --- | --- |
+| sitemap の `<loc>` に画像URL（`.webp` 等） | 0件（`.webp` は `<image:loc>` の12件のみ＝画像サイトマップとして正常） | 0件 |
+| sitemap の `<loc>` にクエリ付き・fragment URL | 0件 | 0件 |
+| `<loc>` の重複／lastmod 欠落／実ページとの差分 | 0件（783 loc＝783 indexable・404のみ対象外） | 0件 |
+| 空セル（`<td></td>`・空白のみ・`&nbsp;`・`<th>`） | **145セル／12ページ** | **0件** |
+| `<title>` の欠落・重複・表示幅66超 | 0件（最大表示幅66） | 0件（最大66） |
+| `rel="canonical"` の欠落・複数・自己参照でないもの | 0件 | 0件 |
+| `<h1>` が0個／2個以上のページ | 0件 | 0件 |
+| JSON-LD の構文エラー・`@type`/`@context` 欠落 | 0件（783ページ・延べ5,600ノード、`@graph` 展開して検査） | 0件 |
+| 内部リンクのリンク先なし（404・相対URL） | 0件（内部リンク76,502本） | 0件 |
+| オーファン（被内部リンク0）／被リンク1本以下 | 0件 | 0件 |
+| 題名の重複（完全一致） | 0件 | 0件 |
+| 題名の主語（｜より前）が同じ組 | **5組** | **0組** |
+| 別系列で題名が似ている組（2-gram Jaccard 0.71以上） | **1組**（中学受験/高校受験の「塾が意味ない」0.793） | **0組** |
+| 題名の類似 0.71以上の組（全体） | 379組（すべて同一系列のテンプレート：県・駅・大学の推薦ページなど） | 377組（同系列のみ・別系列0） |
+| `table-scroll` の外にある表・`guide-table` の無い表 | 15ページ／30箇所 | 0件 |
+
+- 空セルの内訳：`/specialty/hiroshima-daigaku/` 14・`/specialty/kanazawa-daigaku/` 27・`/specialty/osaka-kouritsu/` 7・`/specialty/tokyo-toritsu/` 16・`/specialty/okayama-daigaku/` 1・`/specialty/tokyo-gaigo/` 1・`/study-guides/kyotsu-english-time/` 50・`/study-guides/online-tutoring-fees/` 24・`/study-guides/kyotsu-english-reading-order/` 2・見出し行の空 `<th>` 3（`/`・`/study-guides/hoshu-juku/`・`/study-guides/otona-eigo-manabinaoshi/`）。
+- 直し方：①学部・学域・日付が縦に続く表は、上のセルに `rowspan` を付けて統合（HTMLとして正しい結合。表の見た目は変えない）②「合計」行の当てはまらない欄は `—` ③記入式の表（本文が「空欄を埋め」「書き写して」と案内している2表）は `（　）` ④見出し行の空セルは `項目`。
+- 題名の主語が同じ5組（`/specialty/kyodai/`〜`/specialty/kyodai-juku/`、`kyushu/kuushu-dai`、`tohoku/tohoku-dai`、`kankandoritsu/kankandoritsu-juku`、`kyutei/kyutei-juku`）は、勝負ページを触らず、別名ページの主語に略称を足して分けた（例：`九大（九州大学）の塾・黒田塾`）。H1 は3文字n-gramで題名の主題語を含む状態を維持（deep #123 PASS）。
+
+### 2. AIO・一次情報・E-E-A-T（手順書 P6-01/03・P8-01）
+
+- `/todai-juku/` の「東大文系数学の出題データ」節に、50年分データ（1977〜2026年・200問）の具体的な傾向を追加：主分野は図形と方程式49問（24.5%）・微積分42問（21.0%）・確率・場合の数31問（15.5%）で3分野61.0%、直近10年（40問）は微積分10問が最多で50年全体と順位が入れ替わること、年代別（1977〜89／1990〜99／2000〜10／2011〜20／2021〜26）の1〜3位、第1問は微積分18問・第4問は確率13問、文理共通39問。数値はすべて `/data/todai-bunkei-math-50years/` の掲載値のみを使い、新しい数値は作っていない。年代別の表（5行）も同じ出典で追加。
+- 4つの勝負ページ（`/todai-juku/` `/specialty/sokei-juku/` `/specialty/march-juku/` `/specialty/march/`）の既存26表と新設1表に `data-cite`（出典＋「2026年12月時点」）を付与し、ページ内に時点の注記を1つ置いた（料金は「黒田塾の公開料金」、配点・募集人員は「各大学の学生募集要項（2027年度）」、型の比較は「黒田塾の整理」）。
+- 未収録だった必須FAQ 12問を、画面の `details.answer-box` と FAQPage JSON-LD の同じ位置に追加（東大生講師と東大卒のプロ講師の違い＝`/todai-juku/`、地方在住＝4ページ、浪人・宅浪＝4ページ、1科目だけ＝`/todai-juku/`・`/specialty/sokei-juku/`・`/specialty/march/`）。FAQ数は /todai-juku/ 12→16、/sokei-juku/ 18→21、/march-juku/ 8→10、/march/ 14→17。
+- `/about/` の編集方針（`#editorial-policy`）に「一次情報と時点（募集要項を正本・公開データは資料2種以上で照合）」「指導対象外（大学二次試験レベルの理科）」「利益相反（黒田塾模試はBOOTHで自社販売・外部報酬は明記）」の3行を追加。あわせて同じ表の「オンライン専業のため…」を、第73弾以降の受講形態（オンライン標準＋都内対面は応相談）に合わせた文に直した。
+
+### 3. 内部リンク・robots・監査スクリプトの整合
+
+- 内部リンクグラフ：783ページ・76,502本を解析。オーファン0、被リンク1本以下0、リンク先なし0。主要ページの被リンクは `/todai-juku/` 1,450・`/specialty/sokei-juku/` 683・`/specialty/march-juku/` 670・`/specialty/march/` 115・`/online-tutoring/` 1,959・`/pricing/` 3,715・`/contact/` 3,750。
+- `robots.txt`（生成元は `build.py` の `write_robots`）に `Disallow: /*?*utm_`・`/*?*source=`・`/*?*topic=` を追加（既存の `print`/`plan`/`sheet`・`Allow: /`・AIクローラ26種・Sitemap 行はそのまま）。`/contact/?topic=` のリンクは `rel="nofollow"` のままなので、導線とJSプリセットの挙動は変わらない。
+- 旧期待値ズレの解消：`tools/s70_serp_polish.py --check`（未適用1→0）、`tools/s74_strengths.py --check`（未適用6→0）、`tools/s75_overnight.py --check`（H1・説明文の期待値3+3件→0）、`tools/d122_online_juku.py --check`（1→0）。いずれも第79弾が書き換えた現行文面を正として、ツール側の「新」値を合わせた（ページは巻き戻していない）。
+- `tools/table_class_r34.py` を適用し、表のラップ漏れ15ページ・30箇所を解消。
+
+**監査**: `build.py --check` SEO checks passed（783 URL・784ページ・783 MD・feed 509）／`seo_aio_meo_audit` **82 PASS・0 WARN・0 FAIL**／`seo_deep_audit_r32` **62 PASS・0 WARN・0 FAIL**／`s58_audit` PASS／`s59_audit` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 784ページ PASS／`s80_tech_audit --check` 0件／`s80_tech_fix --check`・`s80_pillars --check` 未適用0／`s70`・`s74`・`s75`・`d122` 未適用0／`public/` の4塾名0件／`llms.txt` 49,347B（50,000B以内）。
+
+**触っていないもの**: 料金の金額・合格実績の表記・`/legal/`・`/privacy/`・住所と電話の扱い・URL（783のまま）・Museの見出しと記事。
