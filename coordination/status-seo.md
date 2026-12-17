@@ -2773,3 +2773,12 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - **内部リンク**: 既存36ページ→新規14本、主要4ハブ→新規、新規→カテゴリハブ、被リンク不足だった既存4本（`kyotsu-tokuten-chousei`・`kyotsu-kokugo-chokuzen`・`kyotsu-shakai-chokuzen`・`kyotsu-listening-chokuzen`）へ8ページから補強（監査 #35・#75 を PASS に戻した）。
 - **重量**: `/study-guides/` はカード19件・リンク集48件の紹介文を短縮して **216.6KB**（220KB以内）。`/online-tutoring/` は新規ガイド節を置かず215KB台を維持。
 - **監査**: `build.py --check` SEO checks passed（**769 URL・770ページ**・769 MD・feed 495・Q&A 364）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**／`s58`・`s59` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 770ページ PASS／`public/` の4塾名0件。
+
+### 第78弾の本番確認（2026-12-17 19:5x JST）
+
+- push: `03380c8b..2470d5ee`（**1回**）。内訳は 第78弾 `201aeeae` と、Museの r310（`03380c8b`・共通テスト後4本＋facts_qa+4）を取り込んだ統合 `2470d5ee`。1回目の push は r310 の先行で拒否され、`git fetch`→`git merge`→冪等スクリプト再適用→全監査の後に1回だけ push した。
+- 代表・新規URLの HTTP 200: `/`・`/pricing/`・`/study-guides/`・`/junior-high-exam/`・`/university-exam/`・`/juku/`・`/for-parents/`・`/sitemap.xml`・`/llms.txt`・`/facts.json` と新規14本すべて（`chugaku-kokugo-dokkai`・`chugaku-sansu-zukei`・`chugaku-teiki-test`・`koukou-juken-eigo`・`koukou-juken-sugaku`・`futoko-koukou-juken`・`eiken-2kyu`・`eiken-jun1kyu`・`todai-kokugo`・`soukei-eigo`・`march-eigo`・`hensachi-50-gyakuten`・`online-kateikyou-erabikata`・`kou2-fuyuyasumi`）。
+- 本番の内容: `https://kurodaschool.jp/sitemap.xml` = **773 URL**（ローカルと一致）／`/facts.json` の `qa` **368問**・`pageCount` 773／`/study-guides/chugaku-kokugo-dokkai/` に Answer Island 6節。
+- IndexNow: 新規14本＋更新10本（25 URL）を差分送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。続けてサイトマップ773 URLも送信し、両方 **200 OK**。
+- 統合時の修正: Muse r310 の新規4本のうち、題名の表示幅が68だった2本（`parents-kyotsu-ato`・`chuki-nittei-taisaku`）を66以内に短縮し、被リンク5本未満だった3本に既存8ページから文脈リンクを追加した（Museの本文・見出し・事実は変更なし）。
+- 残: GSC のサイトマップ再送信（750→773 URL）と主要URLの個別登録は本人の操作。
