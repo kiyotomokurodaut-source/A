@@ -35,3 +35,11 @@
 
 # 旧URL・旧アイコン名（r134・技術監査P2）
 /apple-touch-icon-precomposed.png  /apple-touch-icon.png  301
+
+# r314: ピラー3本のURL移設（旧URL→新URL・301）
+/todai-juku/  /online-juku/todai/  301
+/todai-juku   /online-juku/todai/  301
+/specialty/sokei-juku/  /online-juku/sokei/  301
+/specialty/sokei-juku   /online-juku/sokei/  301
+/specialty/march-juku/  /online-juku/march/  301
+/specialty/march-juku   /online-juku/march/  301
