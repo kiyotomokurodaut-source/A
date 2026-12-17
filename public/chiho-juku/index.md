@@ -120,4 +120,4 @@ LINEで無料相談・登録1分
 
 オンライン塾のデメリットと、向かない子の特徴・始める前に確かめる5つは「 [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)」にまとめています。
 
-近くに塾がない地域から受講する場合の進め方も、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)（全国47都道府県対応）で確認できます。
+近くに塾がない地域から受講する場合の進め方も、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)（全国47都道府県対応）で確認できます。志望校が東大・早慶・MARCHの場合は、 [大学群別のオンライン塾](https://kurodaschool.jp/online-juku/)で対策の進め方を確認できます。

@@ -1,11 +1,11 @@
 ---
-title: "大学受験のオンライン塾｜おすすめの選び方と料金比較｜黒田塾"
+title: "大学受験の塾・個別指導の総合案内｜選び方と料金比較"
 url: "https://kurodaschool.jp/daigaku-juken/"
 description: "大学受験のオンライン塾は、任せる範囲で選びます。集団・映像・個別・コーチングの4形態を比べ、東大文科二類入学・教育学部卒の代表が全回担当する黒田塾の料金と進め方を整理。入塾金なし、45分の無料相談。"
 updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 大学受験のオンライン塾は、おすすめの前に「任せる範囲」で選ぶ。
+# 大学受験の塾は、おすすめの前に「任せる範囲」で選ぶ。
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月17日
 
@@ -282,6 +282,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [大学受験の個別指導（サービス）](https://kurodaschool.jp/university-exam/)
 - [大学受験の専門対策（志望校別）](https://kurodaschool.jp/specialty/)
+- [大学群別のオンライン塾（東大・早慶・MARCH）](https://kurodaschool.jp/online-juku/)
 - [大学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/juku-itsukara/)
 - [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)
 - [塾なし独学の進め方と限界](https://kurodaschool.jp/study-guides/dokugaku-susumekata/)

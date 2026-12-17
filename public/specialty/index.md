@@ -194,6 +194,7 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 | [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/) | 東大文科二類出身の代表が全回担当。答案と週次計画を直接見る |
 | [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/) | 学部・方式ごとの配点から、頼む範囲を1つに絞る |
 | [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/) | 5大学の配点から、塾に頼む範囲を決める |
+| [オンライン塾（大学群別）](https://kurodaschool.jp/online-juku/) | 東大・早慶・MARCHの対策を、大学群ごとに整理した入口 |
 | [MARCH 塾 どこがいい](https://kurodaschool.jp/specialty/march/) | 塾選びの5つの確認点と、費用の見方 |
 | [大学受験のオンライン塾 おすすめ](https://kurodaschool.jp/daigaku-juken/) | 集団・映像・個別・コーチングの4形態を比べる |
 | [オンライン塾の選び方と料金](https://kurodaschool.jp/online-tutoring/) | 受講形態・料金・45分の無料相談 |

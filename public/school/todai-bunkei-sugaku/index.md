@@ -233,4 +233,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
-東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。志望校が早慶・MARCHの場合は、 [オンライン塾（大学群別トップ）](https://kurodaschool.jp/online-juku/)から対策ページを選べます。

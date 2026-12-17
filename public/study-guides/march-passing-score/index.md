@@ -1,5 +1,5 @@
 ---
-title: "MARCHの合格最低点の見方｜得点調整と目標設定｜黒田塾"
+title: "MARCHの目標得点の置き方｜得点調整と素点の換算"
 url: "https://kurodaschool.jp/study-guides/march-passing-score/"
 description: "MARCHの合格最低点は、大学の公表資料で確認します。得点調整後の数字であること、素点への読み替え方、過去問演習での目標の置き方、公表されない場合の代替指標を整理します。"
 updated: "2026-12-01"

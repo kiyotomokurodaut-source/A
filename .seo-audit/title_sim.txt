@@ -1,0 +1,505 @@
+総ページ（titleあり） 785
+
+=== 類似度 0.71以上（不合格）: 115 件 ===
+0.88  /chugaku-juken/online/
+      /chugaku-juken/tenshuku/
+      A: 東大卒の塾長が教える中学受験のオンライン塾｜選び方の5点
+      B: 東大卒の塾長が教える中学受験の転塾｜判断の条件と時期
+0.83  /specialty/chugoku-chiho/
+      /specialty/shikoku-chiho/
+      A: 中国地方の大学受験に強い黒田塾｜5県から通えるオンライン個別指導
+      B: 四国地方の大学受験に強い黒田塾｜4県から通えるオンライン個別指導
+0.83  /koko-juken/chu1/
+      /koko-juken/chu2/
+      A: 東大卒の塾長が教える中1から塾に通う場合の設計｜高校受験
+      B: 東大卒の塾長が教える中2から塾に通う場合の設計｜高校受験
+0.82  /study-guides/kyodai-english/
+      /study-guides/todai-english-strategy/
+      A: 東大卒の塾長が教える京大英語の対策｜和訳と英作文の手順
+      B: 東大卒の塾長が教える東大英語の対策｜大問別の解き方と勉強法
+0.82  /school/kansai-eigo/
+      /study-guides/todai-english-strategy/
+      A: 東大卒の塾長が教える関大英語の対策｜90分200点と外部試験利用
+      B: 東大卒の塾長が教える東大英語の対策｜大問別の解き方と勉強法
+0.82  /chugaku-juken/kakomon/
+      /chugaku-juken/online/
+      A: 東大卒の塾長が教える中学受験の過去問｜いつから・何年分
+      B: 東大卒の塾長が教える中学受験のオンライン塾｜選び方の5点
+0.82  /chugaku-juken/juku-yasui/
+      /chugaku-juken/online/
+      A: 東大卒の塾長が教える中学受験の塾の費用｜安さと総額の比べ方
+      B: 東大卒の塾長が教える中学受験のオンライン塾｜選び方の5点
+0.82  /specialty/saga/
+      /specialty/shiga/
+      A: 佐賀県の大学受験に強い黒田塾｜佐賀大と福岡併願の設計
+      B: 滋賀県の大学受験に強い黒田塾｜滋賀大と京都・大阪併願
+0.82  /specialty/okayama/
+      /specialty/toyama/
+      A: 岡山県の大学受験に強い黒田塾｜岡山大と私立併願の設計
+      B: 富山県の大学受験に強い黒田塾｜富山大学の国公立設計
+0.82  /specialty/miyazaki/
+      /specialty/nagasaki/
+      A: 宮崎県の大学受験に強い黒田塾｜宮崎大と県内公立の対策
+      B: 長崎県の大学受験に強い黒田塾｜長崎大と離島からの受験
+0.82  /specialty/ishikawa/
+      /specialty/kagawa/
+      A: 石川県の大学受験に強い黒田塾｜金沢大と北陸の併願設計
+      B: 香川県の大学受験に強い黒田塾｜香川大と県内公立の設計
+0.82  /specialty/ibaraki/
+      /specialty/miyagi/
+      A: 茨城県の大学受験に強い黒田塾｜筑波大と都内併願の設計
+      B: 宮城県の大学受験に強い黒田塾｜仙台の東北大学・私大併願
+0.82  /specialty/hiroshima/
+      /specialty/tokushima/
+      A: 広島県の大学受験に強い黒田塾｜広島大と県内私立の設計
+      B: 徳島県の大学受験に強い黒田塾｜徳島大と県内国公立
+0.82  /specialty/fukushima/
+      /specialty/tokushima/
+      A: 福島県の大学受験に強い黒田塾｜福島大・会津大・医大の対策
+      B: 徳島県の大学受験に強い黒田塾｜徳島大と県内国公立
+0.82  /specialty/fukushima/
+      /specialty/hiroshima/
+      A: 福島県の大学受験に強い黒田塾｜福島大・会津大・医大の対策
+      B: 広島県の大学受験に強い黒田塾｜広島大と県内私立の設計
+0.82  /specialty/fukuoka/
+      /specialty/shizuoka/
+      A: 福岡県の大学受験に強い黒田塾｜九大と九州私大の併願
+      B: 静岡県の大学受験に強い黒田塾｜静岡大と東西併願の整理
+0.82  /specialty/aichi/
+      /specialty/kochi/
+      A: 愛知県の大学受験に強い黒田塾｜名大と私大併願の絞り方
+      B: 高知県の大学受験に強い黒田塾｜高知大と県内公立の対策
+0.80  /school/kyodai-eigo/
+      /school/kyodai-kokugo/
+      A: 東大卒の塾長が教える京大英語の時間配分｜120分4大問の順番
+      B: 東大卒の塾長が教える京大国語の時間配分｜記述の解答欄設計
+0.80  /chugaku-juken/sho4/
+      /chugaku-juken/sho6-maniau/
+      A: 東大卒の塾長が教える小4からの中学受験｜作る型と時間の使い方
+      B: 東大卒の塾長が教える小6からの中学受験｜間に合う月別の分岐
+0.79  /study-guides/todai-border/
+      /study-guides/tohoku-border/
+      A: 東京大学の共通テストボーダーは何割か｜科類別の得点率｜黒田塾
+      B: 東北大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.79  /study-guides/kyushu-border/
+      /study-guides/tohoku-border/
+      A: 九州大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 東北大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.79  /study-guides/kyushu-border/
+      /study-guides/todai-border/
+      A: 九州大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 東京大学の共通テストボーダーは何割か｜科類別の得点率｜黒田塾
+0.79  /study-guides/kyodai-border/
+      /study-guides/tohoku-border/
+      A: 京都大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 東北大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.79  /study-guides/kyodai-border/
+      /study-guides/todai-border/
+      A: 京都大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 東京大学の共通テストボーダーは何割か｜科類別の得点率｜黒田塾
+0.79  /study-guides/kyodai-border/
+      /study-guides/kyushu-border/
+      A: 京都大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 九州大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.79  /study-guides/handai-border/
+      /study-guides/tohoku-border/
+      A: 大阪大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 東北大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.79  /study-guides/handai-border/
+      /study-guides/todai-border/
+      A: 大阪大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 東京大学の共通テストボーダーは何割か｜科類別の得点率｜黒田塾
+0.79  /study-guides/handai-border/
+      /study-guides/kyushu-border/
+      A: 大阪大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 九州大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.79  /study-guides/handai-border/
+      /study-guides/kyodai-border/
+      A: 大阪大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 京都大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.79  /chugaku-juken/juku-yasui/
+      /daigaku-juken/juku-hiyou/
+      A: 東大卒の塾長が教える中学受験の塾の費用｜安さと総額の比べ方
+      B: 東大卒の塾長が教える大学受験の塾の費用｜年間の総額計算
+0.78  /study-guides/todai-english-strategy/
+      /study-guides/todai-english-summary/
+      A: 東大卒の塾長が教える東大英語の対策｜大問別の解き方と勉強法
+      B: 東大卒の塾長が教える東大英語の要約対策｜情報を削る順番
+0.78  /study-guides/kyodai-english/
+      /study-guides/kyodai-kokugo/
+      A: 東大卒の塾長が教える京大英語の対策｜和訳と英作文の手順
+      B: 東大卒の塾長が教える京大国語の対策｜記述答案の進め方
+0.78  /school/kansai-eigo/
+      /study-guides/kyodai-english/
+      A: 東大卒の塾長が教える関大英語の対策｜90分200点と外部試験利用
+      B: 東大卒の塾長が教える京大英語の対策｜和訳と英作文の手順
+0.78  /school/kansai-eigo/
+      /school/kwansei-gakuin-eigo/
+      A: 東大卒の塾長が教える関大英語の対策｜90分200点と外部試験利用
+      B: 東大卒の塾長が教える関学英語の対策｜傾斜配点から組む順番
+0.78  /data/osaka-rikei-math/
+      /data/todai-rikei-math/
+      A: 阪大理系数学データ｜2019〜2026年40問の分野別一覧｜黒田塾
+      B: 東大理系数学データ｜1998〜2026年174問の分野別一覧｜黒田塾
+0.78  /data/kyoto-rikei-math/
+      /data/todai-rikei-math/
+      A: 京大理系数学データ｜1998〜2026年174問の分野別一覧｜黒田塾
+      B: 東大理系数学データ｜1998〜2026年174問の分野別一覧｜黒田塾
+0.78  /data/kyoto-rikei-math/
+      /data/osaka-rikei-math/
+      A: 京大理系数学データ｜1998〜2026年174問の分野別一覧｜黒田塾
+      B: 阪大理系数学データ｜2019〜2026年40問の分野別一覧｜黒田塾
+0.78  /chugaku-juken/online/
+      /chugaku-juken/stress/
+      A: 東大卒の塾長が教える中学受験のオンライン塾｜選び方の5点
+      B: 東大卒の塾長が教える中学受験のストレス｜子どものサインと対処
+0.78  /chugaku-juken/mensetsu/
+      /chugaku-juken/online/
+      A: 東大卒の塾長が教える中学受験の面接対策｜質問の系統と答え方
+      B: 東大卒の塾長が教える中学受験のオンライン塾｜選び方の5点
+0.78  /chugaku-juken/kobetsu/
+      /chugaku-juken/online/
+      A: 東大卒の塾長が教える中学受験の個別指導｜向く条件と選び方
+      B: 東大卒の塾長が教える中学受験のオンライン塾｜選び方の5点
+0.76  /subject/kanbun/
+      /subject/kobun/
+      A: 東大卒の塾長が教える漢文の勉強法｜句法・返り点・再読文字の順序
+      B: 東大卒の塾長が教える古文の勉強法｜助動詞・敬語・主語補いの順序
+0.76  /subject/chiri/
+      /subject/rinri/
+      A: 東大卒の塾長が教える地理の勉強法｜統計・地形図から地誌への順
+      B: 東大卒の塾長が教える倫理の勉強法｜思想の対比表と読解の優先順
+0.76  /subject/butsuri/
+      /subject/rinri/
+      A: 東大卒の塾長が教える物理の勉強法｜力学・電磁気の立式手順
+      B: 東大卒の塾長が教える倫理の勉強法｜思想の対比表と読解の優先順
+0.76  /subject/butsuri/
+      /subject/chiri/
+      A: 東大卒の塾長が教える物理の勉強法｜力学・電磁気の立式手順
+      B: 東大卒の塾長が教える地理の勉強法｜統計・地形図から地誌への順
+0.76  /specialty/nihon-joshi-suisen/
+      /specialty/tokyo-joshi-suisen/
+      A: 日本女子大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 東京女子大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.75  /subject/math-2b/
+      /subject/math-3c/
+      A: 東大卒の塾長が教える数学Ⅱ・B・Cの勉強法｜単元の優先順と演習順
+      B: 東大卒の塾長が教える数学Ⅲ・Cの勉強法｜計算練習から標準題へ
+0.75  /study-guides/todai-study-plan/
+      /study-guides/university-study-plan/
+      A: 東大卒の塾長が教える東大受験の勉強計画｜学年別の優先順位
+      B: 東大卒の塾長が教える大学受験の勉強計画｜週間例と直し方
+0.75  /study-guides/nagoya-border/
+      /study-guides/tohoku-border/
+      A: 名古屋大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 東北大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.75  /study-guides/nagoya-border/
+      /study-guides/todai-border/
+      A: 名古屋大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 東京大学の共通テストボーダーは何割か｜科類別の得点率｜黒田塾
+0.75  /study-guides/kyushu-border/
+      /study-guides/nagoya-border/
+      A: 九州大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 名古屋大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.75  /study-guides/kyodai-border/
+      /study-guides/nagoya-border/
+      A: 京都大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 名古屋大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.75  /study-guides/hokudai-border/
+      /study-guides/tohoku-border/
+      A: 北海道大学の共通テストボーダーは何割か｜区分別の得点率｜黒田塾
+      B: 東北大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.75  /study-guides/hokudai-border/
+      /study-guides/todai-border/
+      A: 北海道大学の共通テストボーダーは何割か｜区分別の得点率｜黒田塾
+      B: 東京大学の共通テストボーダーは何割か｜科類別の得点率｜黒田塾
+0.75  /study-guides/hokudai-border/
+      /study-guides/kyushu-border/
+      A: 北海道大学の共通テストボーダーは何割か｜区分別の得点率｜黒田塾
+      B: 九州大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.75  /study-guides/hokudai-border/
+      /study-guides/kyodai-border/
+      A: 北海道大学の共通テストボーダーは何割か｜区分別の得点率｜黒田塾
+      B: 京都大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.75  /study-guides/handai-border/
+      /study-guides/nagoya-border/
+      A: 大阪大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 名古屋大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.75  /study-guides/handai-border/
+      /study-guides/hokudai-border/
+      A: 大阪大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+      B: 北海道大学の共通テストボーダーは何割か｜区分別の得点率｜黒田塾
+0.75  /specialty/toyama/
+      /specialty/wakayama/
+      A: 富山県の大学受験に強い黒田塾｜富山大学の国公立設計
+      B: 和歌山県の大学受験に強い黒田塾｜和歌山大と大阪併願
+0.75  /specialty/okayama/
+      /specialty/wakayama/
+      A: 岡山県の大学受験に強い黒田塾｜岡山大と私立併願の設計
+      B: 和歌山県の大学受験に強い黒田塾｜和歌山大と大阪併願
+0.75  /specialty/nihon-joshi-suisen/
+      /specialty/nihon-suisen/
+      A: 日本女子大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 日本大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.75  /specialty/kagoshima/
+      /specialty/tokushima/
+      A: 鹿児島県の大学受験に強い黒田塾｜鹿児島大と離島の受験
+      B: 徳島県の大学受験に強い黒田塾｜徳島大と県内国公立
+0.75  /specialty/kagawa/
+      /specialty/kanagawa/
+      A: 香川県の大学受験に強い黒田塾｜香川大と県内公立の設計
+      B: 神奈川県の大学受験に強い黒田塾｜横浜国大と都内併願
+0.75  /specialty/ishikawa/
+      /specialty/kanagawa/
+      A: 石川県の大学受験に強い黒田塾｜金沢大と北陸の併願設計
+      B: 神奈川県の大学受験に強い黒田塾｜横浜国大と都内併願
+0.75  /specialty/igakubu-juku/
+      /specialty/keio-igaku/
+      A: 医学部に強い塾・黒田塾｜医学部受験の個別指導・対策
+      B: 慶應医学部に強い塾・黒田塾｜500点配分と第2次小論文・面接対策
+0.75  /specialty/hiroshima/
+      /specialty/kagoshima/
+      A: 広島県の大学受験に強い黒田塾｜広島大と県内私立の設計
+      B: 鹿児島県の大学受験に強い黒田塾｜鹿児島大と離島の受験
+0.75  /specialty/fukushima/
+      /specialty/kagoshima/
+      A: 福島県の大学受験に強い黒田塾｜福島大・会津大・医大の対策
+      B: 鹿児島県の大学受験に強い黒田塾｜鹿児島大と離島の受験
+0.75  /plan/moshi-fukushuu/
+      /study-guides/mock-exam-review/
+      A: 東大卒の塾長が教える模試の復習の方法｜1週間で回す4段階
+      B: 東大卒の塾長が教える模試の復習のやり方｜失点原因の整理
+0.74  /subject/eigo-choubun/
+      /subject/eisakubun/
+      A: 東大卒の塾長が教える英語長文の勉強法｜精読から速読への順序
+      B: 東大卒の塾長が教える英作文の勉強法｜和文英訳・自由英作文の型
+0.74  /chugaku-juken/kokugo-kijutsu/
+      /chugaku-juken/online/
+      A: 東大卒の塾長が教える中学受験の国語の記述｜字数別の型
+      B: 東大卒の塾長が教える中学受験のオンライン塾｜選び方の5点
+0.74  /chugaku-juken/kakomon/
+      /chugaku-juken/tenshuku/
+      A: 東大卒の塾長が教える中学受験の過去問｜いつから・何年分
+      B: 東大卒の塾長が教える中学受験の転塾｜判断の条件と時期
+0.74  /chugaku-juken/juku-yasui/
+      /chugaku-juken/tenshuku/
+      A: 東大卒の塾長が教える中学受験の塾の費用｜安さと総額の比べ方
+      B: 東大卒の塾長が教える中学受験の転塾｜判断の条件と時期
+0.73  /suisen/aoyama-gakuin/
+      /suisen/kwansei-gakuin/
+      A: 青山学院大学の推薦・総合型選抜｜自己推薦5学科の要件｜黒田塾
+      B: 関西学院大学の推薦・総合型選抜｜探究評価型の書類と面接｜黒田塾
+0.73  /specialty/saitama-suisen/
+      /specialty/tohoku-suisen/
+      A: 埼玉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 東北大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/nihon-suisen/
+      /specialty/tohoku-suisen/
+      A: 日本大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 東北大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/nihon-suisen/
+      /specialty/saitama-suisen/
+      A: 日本大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 埼玉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/kobe-suisen/
+      /specialty/tohoku-suisen/
+      A: 神戸大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 東北大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/kobe-suisen/
+      /specialty/saitama-suisen/
+      A: 神戸大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 埼玉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/kobe-suisen/
+      /specialty/nihon-suisen/
+      A: 神戸大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 日本大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/kindai-suisen/
+      /specialty/tohoku-suisen/
+      A: 近畿大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 東北大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/kindai-suisen/
+      /specialty/saitama-suisen/
+      A: 近畿大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 埼玉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/kindai-suisen/
+      /specialty/nihon-suisen/
+      A: 近畿大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 日本大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/kindai-suisen/
+      /specialty/kobe-suisen/
+      A: 近畿大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 神戸大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/hitotsubashi-suisen/
+      /specialty/tohoku-suisen/
+      A: 一橋大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 東北大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/hitotsubashi-suisen/
+      /specialty/saitama-suisen/
+      A: 一橋大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 埼玉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/hitotsubashi-suisen/
+      /specialty/nihon-suisen/
+      A: 一橋大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 日本大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/hitotsubashi-suisen/
+      /specialty/kobe-suisen/
+      A: 一橋大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 神戸大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/hitotsubashi-suisen/
+      /specialty/kindai-suisen/
+      A: 一橋大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 近畿大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/chiba-suisen/
+      /specialty/tohoku-suisen/
+      A: 千葉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 東北大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/chiba-suisen/
+      /specialty/saitama-suisen/
+      A: 千葉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 埼玉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/chiba-suisen/
+      /specialty/nihon-suisen/
+      A: 千葉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 日本大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/chiba-suisen/
+      /specialty/kobe-suisen/
+      A: 千葉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 神戸大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/chiba-suisen/
+      /specialty/kindai-suisen/
+      A: 千葉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 近畿大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.73  /specialty/chiba-suisen/
+      /specialty/hitotsubashi-suisen/
+      A: 千葉大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+      B: 一橋大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策
+0.72  /subject/kobun/
+      /subject/shouronbun/
+      A: 東大卒の塾長が教える古文の勉強法｜助動詞・敬語・主語補いの順序
+      B: 東大卒の塾長が教える小論文の勉強法｜課題文読解と添削の手順
+0.72  /subject/kanbun/
+      /subject/shouronbun/
+      A: 東大卒の塾長が教える漢文の勉強法｜句法・返り点・再読文字の順序
+      B: 東大卒の塾長が教える小論文の勉強法｜課題文読解と添削の手順
+0.72  /subject/gendaibun/
+      /subject/kobun/
+      A: 東大卒の塾長が教える現代文の勉強法｜読み順と記述の根拠取り
+      B: 東大卒の塾長が教える古文の勉強法｜助動詞・敬語・主語補いの順序
+0.72  /subject/gendaibun/
+      /subject/kanbun/
+      A: 東大卒の塾長が教える現代文の勉強法｜読み順と記述の根拠取り
+      B: 東大卒の塾長が教える漢文の勉強法｜句法・返り点・再読文字の順序
+0.72  /subject/eisakubun/
+      /subject/kobun/
+      A: 東大卒の塾長が教える英作文の勉強法｜和文英訳・自由英作文の型
+      B: 東大卒の塾長が教える古文の勉強法｜助動詞・敬語・主語補いの順序
+0.72  /subject/eisakubun/
+      /subject/kanbun/
+      A: 東大卒の塾長が教える英作文の勉強法｜和文英訳・自由英作文の型
+      B: 東大卒の塾長が教える漢文の勉強法｜句法・返り点・再読文字の順序
+0.72  /study-guides/todai-english-review/
+      /study-guides/todai-english-strategy/
+      A: 東大卒の塾長が教える東大英語の復習法｜読解・要約・英作文
+      B: 東大卒の塾長が教える東大英語の対策｜大問別の解き方と勉強法
+0.72  /school/kwansei-gakuin-eigo/
+      /study-guides/todai-english-strategy/
+      A: 東大卒の塾長が教える関学英語の対策｜傾斜配点から組む順番
+      B: 東大卒の塾長が教える東大英語の対策｜大問別の解き方と勉強法
+0.71  /suisen/kansai/
+      /suisen/kwansei-gakuin/
+      A: 関西大学の推薦・総合型選抜｜AO入試の日程と書類から組む｜黒田塾
+      B: 関西学院大学の推薦・総合型選抜｜探究評価型の書類と面接｜黒田塾
+0.71  /study-guides/hokudai-border/
+      /study-guides/nagoya-border/
+      A: 北海道大学の共通テストボーダーは何割か｜区分別の得点率｜黒田塾
+      B: 名古屋大学の共通テストボーダーは何割か｜学部別の得点率｜黒田塾
+0.71  /specialty/nezu/
+      /specialty/yushima/
+      A: 根津エリアの大学受験に強い黒田塾｜東大卒講師のオンライン個別指導
+      B: 湯島エリアの大学受験に強い黒田塾｜東大卒講師のオンライン個別指導
+0.71  /specialty/aoyama-gakuin-suisen/
+      /specialty/kwansei-gakuin-suisen/
+      A: 青山学院の推薦・総合型対策塾｜自己推薦の条件確認から｜黒田塾
+      B: 関西学院の推薦・総合型対策塾｜総合型選抜の確認から｜黒田塾
+0.71  /school/todai-bunkei-sugaku/
+      /school/waseda-bunkei-sugaku/
+      A: 東大卒の塾長が教える東大文系数学の対策｜50年200問の分野別
+      B: 東大卒の塾長が教える早稲田文系数学の対策｜学部別の方式差
+0.71  /school/kyodai-kokugo/
+      /school/kyodai-sugaku/
+      A: 東大卒の塾長が教える京大国語の時間配分｜記述の解答欄設計
+      B: 東大卒の塾長が教える京大数学の時間配分｜完答と部分点の線引き
+0.71  /school/kyodai-eigo/
+      /school/kyodai-sugaku/
+      A: 東大卒の塾長が教える京大英語の時間配分｜120分4大問の順番
+      B: 東大卒の塾長が教える京大数学の時間配分｜完答と部分点の線引き
+0.71  /school/keio-eigo/
+      /school/kyodai-eigo/
+      A: 東大卒の塾長が教える慶應英語の時間配分｜学部別の形式一覧
+      B: 東大卒の塾長が教える京大英語の時間配分｜120分4大問の順番
+0.71  /school/hitotsubashi-sugaku/
+      /school/kyodai-sugaku/
+      A: 東大卒の塾長が教える一橋数学の時間配分｜部分点の積み方
+      B: 東大卒の塾長が教える京大数学の時間配分｜完答と部分点の線引き
+0.71  /school/hitotsubashi-eigo/
+      /school/kyodai-eigo/
+      A: 東大卒の塾長が教える一橋英語の時間配分｜自由英作文の順番
+      B: 東大卒の塾長が教える京大英語の時間配分｜120分4大問の順番
+0.71  /school/hitotsubashi-eigo/
+      /school/keio-eigo/
+      A: 東大卒の塾長が教える一橋英語の時間配分｜自由英作文の順番
+      B: 東大卒の塾長が教える慶應英語の時間配分｜学部別の形式一覧
+0.71  /school/hitotsubashi-eigo/
+      /school/hitotsubashi-sugaku/
+      A: 東大卒の塾長が教える一橋英語の時間配分｜自由英作文の順番
+      B: 東大卒の塾長が教える一橋数学の時間配分｜部分点の積み方
+0.71  /daigaku-juken/keikaku/
+      /study-guides/university-study-plan/
+      A: 東大卒の塾長が教える大学受験の学習計画｜4階層の立て方
+      B: 東大卒の塾長が教える大学受験の勉強計画｜週間例と直し方
+0.71  /chugaku-juken/kobetsu/
+      /koko-juken/kobetsu/
+      A: 東大卒の塾長が教える中学受験の個別指導｜向く条件と選び方
+      B: 東大卒の塾長が教える高校受験の個別指導｜向く条件と確認項目
+
+=== 類似度 0.56〜0.70（警告）: 1977 件 ===
+0.70  /subject/math-1a/  <->  /subject/math-3c/
+0.70  /specialty/kokkouritsu/  <->  /specialty/osaka-kouritsu/
+0.70  /school/kyodai-sugaku/  <->  /study-guides/kyodai-math/
+0.70  /school/kyodai-kokugo/  <->  /study-guides/kyodai-kokugo/
+0.70  /school/kyodai-eigo/  <->  /study-guides/kyodai-english/
+0.70  /data/todai-rikei-math/  <->  /data/tohoku-rikei-math/
+0.70  /data/osaka-rikei-math/  <->  /data/tohoku-rikei-math/
+0.70  /data/kyoto-rikei-math/  <->  /data/tohoku-rikei-math/
+0.70  /chugaku-juken/stress/  <->  /chugaku-juken/tenshuku/
+0.70  /chugaku-juken/online/  <->  /chugaku-juken/oya-support/
+0.70  /chugaku-juken/mensetsu/  <->  /chugaku-juken/tenshuku/
+0.70  /chugaku-juken/kobetsu/  <->  /chugaku-juken/tenshuku/
+0.70  /chugaku-juken/juku-yasui/  <->  /chugaku-juken/kakomon/
+0.70  /chugaku-juken/ganzho/  <->  /chugaku-juken/online/
+0.69  /suisen/sophia/  <->  /suisen/tsukuba/
+0.69  /suisen/rikkyo/  <->  /suisen/tsukuba/
+0.69  /suisen/rikkyo/  <->  /suisen/sophia/
+0.69  /suisen/meiji/  <->  /suisen/tsukuba/
+0.69  /suisen/meiji/  <->  /suisen/sophia/
+0.69  /suisen/meiji/  <->  /suisen/rikkyo/
+0.69  /suisen/kansai/  <->  /suisen/tsukuba/
+0.69  /suisen/kansai/  <->  /suisen/sophia/
+0.69  /suisen/kansai/  <->  /suisen/rikkyo/
+0.69  /suisen/kansai/  <->  /suisen/meiji/
+0.69  /suisen/hosei/  <->  /suisen/tsukuba/
+0.69  /suisen/hosei/  <->  /suisen/sophia/
+0.69  /suisen/hosei/  <->  /suisen/rikkyo/
+0.69  /suisen/hosei/  <->  /suisen/meiji/
+0.69  /suisen/hosei/  <->  /suisen/kansai/
+0.69  /suisen/chuo/  <->  /suisen/tsukuba/
+0.69  /suisen/chuo/  <->  /suisen/sophia/
+0.69  /suisen/chuo/  <->  /suisen/rikkyo/
+0.69  /suisen/chuo/  <->  /suisen/meiji/
+0.69  /suisen/chuo/  <->  /suisen/kansai/
+0.69  /suisen/chuo/  <->  /suisen/hosei/
+0.69  /study-guides/kyotsu-kanbun-chokuzen/  <->  /study-guides/kyotsu-kobun-chokuzen/
+0.69  /study-guides/joho-1-chokuzen/  <->  /study-guides/joho-1-taisaku/
+0.69  /specialty/shikoku-chiho/  <->  /specialty/tohoku-chiho/
+0.69  /specialty/senshu-suisen/  <->  /specialty/toyo-suisen/
+0.69  /specialty/seikei-suisen/  <->  /specialty/toyo-suisen/

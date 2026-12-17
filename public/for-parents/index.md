@@ -324,7 +324,7 @@ LINEで無料相談・登録1分
 
 ## お子さまの志望校に合わせた専門対策ページ
 
-黒田塾では、大学群・大学別・科目別・試験種別ごとに進め方を整理した専門対策ページを用意しています。 [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/)から、 [早稲田大学](https://kurodaschool.jp/specialty/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/specialty/keio/)・ [MARCH](https://kurodaschool.jp/specialty/march/)・ [共通テスト対策](https://kurodaschool.jp/specialty/kyotsu-test/)・ [総合型選抜](https://kurodaschool.jp/specialty/sogogata/)・ [英語の科目別対策](https://kurodaschool.jp/specialty/eigo/)など、状況に近いページをご覧ください。
+黒田塾では、大学群・大学別・科目別・試験種別ごとに進め方を整理した専門対策ページを用意しています。東大・早慶・MARCHを目指す場合は [大学群別のオンライン塾](https://kurodaschool.jp/online-juku/)が入口です。 [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/)から、 [早稲田大学](https://kurodaschool.jp/specialty/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/specialty/keio/)・ [MARCH](https://kurodaschool.jp/specialty/march/)・ [共通テスト対策](https://kurodaschool.jp/specialty/kyotsu-test/)・ [総合型選抜](https://kurodaschool.jp/specialty/sogogata/)・ [英語の科目別対策](https://kurodaschool.jp/specialty/eigo/)など、状況に近いページをご覧ください。
 
 ## 時期に合わせた塾選びで保護者の方が確認したいこと
 

@@ -1,5 +1,5 @@
 ---
-title: "大学受験で親ができること｜管理しすぎない支援の具体例｜黒田塾"
+title: "大学受験の保護者支援｜管理しすぎない支援の具体例"
 url: "https://kurodaschool.jp/study-guides/parents-university-exam/"
 description: "大学受験で保護者ができる支援を、学習の監視ではなく環境・費用・意思決定・振り返りの4領域で整理。本人の自立を崩さず、困ったときに早く相談できる関わり方を解説します。"
 updated: "2026-12-01"
