@@ -39,13 +39,13 @@ TOC_ANCHOR = '<nav aria-label="このページの目次" class="r7-toc">'
 
 BLOCK_A = """<!-- d122:hub --><section id="d122-hub"><h2>小学生から高校生まで｜オンライン塾で受けられる指導を学年・目的別に</h2>
 <p>黒田塾のオンライン塾は、大学受験だけでなく、小学生の中学受験、中学生の高校受験、学校の補習にも対応しています。学年と目的ごとに、扱う内容と詳しい案内をまとめました。</p>
-<div class="table-wrap"><table><thead><tr><th scope="col">学年・目的</th><th scope="col">黒田塾で扱うこと</th><th scope="col">詳しい案内</th></tr></thead><tbody>
+<div class="table-wrap"><div class="table-scroll"><table class="guide-table"><thead><tr><th scope="col">学年・目的</th><th scope="col">黒田塾で扱うこと</th><th scope="col">詳しい案内</th></tr></thead><tbody>
 <tr><td>小学生（中学受験）</td><td>塾の宿題と復習の優先順位、算数・国語・理科・社会の解き直し</td><td><a href="/chugaku-juken/online/">中学受験のオンライン塾</a></td></tr>
 <tr><td>小学生〜高校生（学校の補習）</td><td>学校の授業の復習、定期テストに向けた苦手単元の立て直し</td><td><a href="/hoshu/">補習のオンライン個別指導</a></td></tr>
 <tr><td>中学生（高校受験）</td><td>5教科の演習と、内申・当日点を見た週の計画（理科は全範囲）</td><td><a href="/koko-juken/online/">高校受験をオンラインで進める</a></td></tr>
 <tr><td>高校生・浪人生（大学受験）</td><td>英語・国語・社会・文系数学・小論文、理科は基礎科目まで</td><td><a href="/daigaku-juken/online/">大学受験のオンライン塾</a></td></tr>
 <tr><td>不登校・発達の特性がある子</td><td>通話が難しい時期はテキストだけで進める学習支援</td><td><a href="/futoko/">不登校の子の個別指導</a>・<a href="/hattatsu/">発達障害の学習支援</a></td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 <p>どの学年でも、授業・学習計画・添削は塾長の黒田清友（東京大学教育学部卒）が担当し、別の講師に替わることはありません。</p>
 </section><!-- /d122:hub -->
 """
