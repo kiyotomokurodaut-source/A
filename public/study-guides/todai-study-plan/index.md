@@ -55,7 +55,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の無料受験戦略診断では、現在の成績と使える時間を見て、次の7日で優先する課題まで具体化します。面談実施後、希望者に90日学習ロードマップ設計キットをお渡しします。
 
-[無料受験戦略診断へ](https://kurodaschool.jp/contact/?topic=todai-strategy&source=site#consultation-flow) [東大対策の個別指導を見る](https://kurodaschool.jp/todai-juku/)
+[無料受験戦略診断へ](https://kurodaschool.jp/contact/?topic=todai-strategy&source=site#consultation-flow) [東大対策の個別指導を見る](https://kurodaschool.jp/online-juku/todai/)
 
 ## 具体例：週25時間を、科目と予備時間に分ける
 
@@ -98,7 +98,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
-東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
+東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)のページにまとめています。
 
 ## 勉強計画には、リスニングと国語の枠を最初から入れる
 
@@ -187,4 +187,4 @@ LINEで無料相談・登録1分
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-todai-study-plan&source=site#consultation-flow)
 
-東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)にまとめています。
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。

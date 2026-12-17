@@ -63,7 +63,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾では、東大卒の黒田清友が個別授業・学習計画・答案添削を直接担当します。向いているかどうかは、公開している東大数学の解説と無料相談で確認できます。
 
-[東大受験の指導内容を見る](https://kurodaschool.jp/todai-juku/) [無料戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=todai&src=todai-juku-choosing#consultation-form)
+[東大受験の指導内容を見る](https://kurodaschool.jp/online-juku/todai/) [無料戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=todai&src=todai-juku-choosing#consultation-form)
 
 塾を選ぶ基準を整理したあと、実際に答案と計画を誰が見るかを確かめる段階は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)にまとめています。
 
@@ -109,7 +109,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
-東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
+東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)のページにまとめています。
 
 ほかの大学群の塾の選び方： [京大](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)・ [早慶](https://kurodaschool.jp/study-guides/sokei-juku-choosing/)・ [MARCH](https://kurodaschool.jp/study-guides/march-juku-choosing/)・ [関関同立](https://kurodaschool.jp/study-guides/kankandoritsu-juku-choosing/)
 
@@ -119,10 +119,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は、志望する大学群ごとに「塾の選び方・費用・いつから通うか・塾なしで進める場合」をまとめた塾ページを用意しています。出題傾向と対策は専門対策ページに分け、どのページも東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
 
-- [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
+- [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
 - [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。出題傾向と対策は [京大専門対策](https://kurodaschool.jp/specialty/kyodai/)に分けています。
-- [早慶の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
-- [MARCH塾（GMARCH）](https://kurodaschool.jp/specialty/march-juku/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
+- [早慶の塾](https://kurodaschool.jp/online-juku/sokei/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
+- [MARCH塾（GMARCH）](https://kurodaschool.jp/online-juku/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
 - [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)：関大・関学・同志社・立命館の形式の違いから逆算します。出題傾向と対策は [関関同立専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)に分けています。
 - [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)：7大学の配点と二次の性格の違いから、頼む範囲を決めます。出題傾向と対策は [旧帝大専門対策](https://kurodaschool.jp/specialty/kyutei/)に分けています。
 - [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)：理科の分担を決め、英語・数学・小論文を持つ形で設計します。
@@ -201,4 +201,4 @@ LINEで無料相談・登録1分
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-todai-juku-choosing&source=site#consultation-flow)
 
-東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)にまとめています。
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。

@@ -144,7 +144,7 @@ LINE・相談文・電話のいずれかで、学年と困りごとを送りま�
 
 面談のみ、授業のみ、面談＋授業のどれが必要かを説明します。相談後に検討できます。
 
-[料金と回数を比較する](https://kurodaschool.jp/pricing/) ／ [塾選びの考え方](https://kurodaschool.jp/juku/) ／ [東大受験の指導](https://kurodaschool.jp/todai-juku/)
+[料金と回数を比較する](https://kurodaschool.jp/pricing/) ／ [塾選びの考え方](https://kurodaschool.jp/juku/) ／ [東大受験の指導](https://kurodaschool.jp/online-juku/todai/)
 
 **面談実施後の特典**
 

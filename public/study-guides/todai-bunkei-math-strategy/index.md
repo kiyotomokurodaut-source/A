@@ -111,7 +111,7 @@ g(x) = (x − a)² + 2 − a² と平方完成します。a < 0 では x = 0 で
 
 答案に残すのは、条件から根拠をもって導いた内容です。部分点の配点は大学がこのページ向けに公表したものではなく、「この式で何点」と保証することはできません。無関係な式を大量に並べるより、到達した結論と未証明の箇所を区別してください。
 
-[必要条件と十分条件を点検する東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)へ進み、実際の過去問の見直しには [過去問復習の記録シート](https://kurodaschool.jp/study-guides/todai-kakomon-review/)を使えます。授業で方針の立て方を確認したい場合は [東大対策の個別指導案内](https://kurodaschool.jp/todai-juku/)を確認してください。
+[必要条件と十分条件を点検する東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)へ進み、実際の過去問の見直しには [過去問復習の記録シート](https://kurodaschool.jp/study-guides/todai-kakomon-review/)を使えます。授業で方針の立て方を確認したい場合は [東大対策の個別指導案内](https://kurodaschool.jp/online-juku/todai/)を確認してください。
 
 ## 相談したいことを、短いメモにする
 
@@ -167,7 +167,7 @@ g(x) = (x − a)² + 2 − a² と平方完成します。a < 0 では x = 0 で
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
-東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
+東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)のページにまとめています。
 
 文系数学の範囲（数学Ⅰ・A・Ⅱ・B・Cのどこまでが入試で出るか）と確かめ方は「 [文系数学の範囲はどこまで？](https://kurodaschool.jp/study-guides/bunkei-math-hani/)」にまとめています。
 
@@ -254,4 +254,4 @@ LINEで無料相談・登録1分
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-todai-bunkei-math-strategy&source=site#consultation-flow)
 
-東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)にまとめています。
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。

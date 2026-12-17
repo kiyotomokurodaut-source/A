@@ -1,6 +1,6 @@
 ---
-title: "オンライン塾で東大を目指す｜東大卒が答案と週次計画を見る｜黒田塾"
-url: "https://kurodaschool.jp/todai-juku/"
+title: "オンライン塾で東大を目指す｜東大卒が答案と週次計画を直接見る｜黒田塾"
+url: "https://kurodaschool.jp/online-juku/todai/"
 description: "オンライン塾で東大を目指すなら黒田塾。東大文科二類に入学し教育学部を卒業した代表が全回担当し、科目の時間配分・答案添削・週次計画を設計します。入塾金なし、45分の無料相談。"
 updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
@@ -11,7 +11,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜更新日：2026年12月17日
 
-## オンライン塾で東大を目指すとき、どこがいいかを決める
+## オンライン塾で東大を目指すとは、どういうことか
 
 オンライン塾で東大を目指すなら、答案の添削と科目配分を同じ担当者が見られるかを先に確かめます。
 
@@ -42,13 +42,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 向く人：学校や予備校の授業はあるが、書いた答案を見る人がいない。独学の計画が崩れやすい。近くに東大対策の教室がない。
 - 向かない人：大人数の講義を最初から最後まで通しで受けたい。校舎の自習室や毎日の声かけだけを求めている。
 
-## オンライン塾で東大を受ける場合の費用
+## 東大受験にオンライン塾を使う場合の費用
 
 東大を目指す場合の費用は、月額・回数・添削・入塾金に分けて並べると比べられます。
 
 料金は継続受講が月額24,000円（面談のみ）〜104,990円（面談＋授業・週3回、税込・月4セット）で、入塾金はありません。単発の添削（1答案3,000円）とスポット相談（60分12,000円）だけでも利用できます。
 
-[東大文系数学50年分の出題データ](https://kurodaschool.jp/data/todai-bunkei-math-50years/)・ [料金の5プラン](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=todai&source=s79#consultation-flow)・ [オンライン塾 早慶](https://kurodaschool.jp/specialty/sokei-juku/)・ [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)
+[東大文系数学50年分の出題データ](https://kurodaschool.jp/data/todai-bunkei-math-50years/)・ [料金の5プラン](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=todai&source=s79#consultation-flow)・ [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)・ [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)
 
 ## 東大の塾を選ぶとき、合格者数より先に見るのは答案の戻り方
 
@@ -74,6 +74,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 現在の成績、科目別の課題、過去問の進み方を整理し、次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
 [東大受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=todai-strategy&source=site#consultation-flow)
+
+## 東大のオンライン個別指導で、何を任せるか
+
+任せる範囲は、週次計画・答案添削・進捗の検知の3つに分けると決めやすくなります。
+
+1つ目は週次計画です。科目ごとの配分と、過去問をどの順番で解くかを週ごとに決めます。2つ目は答案添削です。東大形式の記述答案を採点の観点で直し、次に書く1枚で再現できる形にします。3つ目は進捗の検知で、計画と実行のずれを面談で早めに戻します。知識のインプットは学校や映像教材に任せ、個別指導はこの3点に絞る分担も可能です（面談のみのプラン）。
+
+## 東大に強いオンライン塾の選び方
+
+合格者数の広告より、毎週の添削と計画がどう回るかで選んでください。
+
+見る点は3つです。東大の出題形式に沿った記述添削が毎週あるか。計画を作る人と添削する人が同じで、記録が文章で残るか。料金と条件が公開されていて、途中で担当が替わらないか。黒田塾は代表が全回を担当し、東大文系数学50年分の出題データも [公開データ](https://kurodaschool.jp/data/todai-bunkei-math-50years/)として出しています。指導の考え方は、答案と計画の実物で確かめるのが確実です。
+
+## 早慶・MARCHとの併願をどう組むか
+
+東大志望の併願は、土台を共通にして、仕上げの配分だけを大学群ごとに分けます。
+
+英語・数学・国語の土台は東大の二次対策と共通にし、秋以降の過去問演習の配分を志望順に分けます。早慶は学部ごとに形式が大きく違い、MARCHは方式の数が多いため、併願校の形式確認を後回しにすると直前に崩れます。具体的な組み方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)と [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)のページで大学群ごとに整理しています。
 
 ## 東大対策を「科目ごとの勉強の足し算」にしない
 
@@ -155,7 +173,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は、東京大学教育学部卒の黒田清友が代表として一人で担当するオンライン個別指導です。累計指導人数は50人以上、合格実績は東大・早慶・明治・法政・医学部・難関中学などです。料金は継続受講5プラン（面談＋授業・週1回は月額54,990円など）で、入塾金はいただいていません。まずは無料相談で、相談だけでも歓迎します（無理な勧誘はしません。原則24時間以内に返信します）。
 
-他の志望校グループの対策は、 [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)、 [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)もあわせて確認できます。全体像は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)、入試用語の確認は [受験用語辞典](https://kurodaschool.jp/terms/)が使えます。
+他の志望校グループの対策は、 [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)、 [早慶対策の塾](https://kurodaschool.jp/online-juku/sokei/)、 [MARCH塾](https://kurodaschool.jp/online-juku/march/)、 [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)もあわせて確認できます。全体像は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)、入試用語の確認は [受験用語辞典](https://kurodaschool.jp/terms/)が使えます。
 
 - [学年・学校別の選び方](#grade-choice)
 
@@ -270,8 +288,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - **東大対策の塾**（このページ）：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
 - [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。出題傾向と対策は [京大専門対策](https://kurodaschool.jp/specialty/kyodai/)に分けています。
-- [早慶の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
-- [MARCH塾（GMARCH）](https://kurodaschool.jp/specialty/march-juku/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
+- [早慶の塾](https://kurodaschool.jp/online-juku/sokei/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
+- [MARCH塾（GMARCH）](https://kurodaschool.jp/online-juku/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
 - [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)：関大・関学・同志社・立命館の形式の違いから逆算します。出題傾向と対策は [関関同立専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)に分けています。
 - [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)：7大学の配点と二次の性格の違いから、頼む範囲を決めます。出題傾向と対策は [旧帝大専門対策](https://kurodaschool.jp/specialty/kyutei/)に分けています。
 - [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)：理科の分担を決め、英語・数学・小論文を持つ形で設計します。
@@ -417,6 +435,18 @@ LINEで無料相談・登録1分
 1科目だけ頼めますか？
 
 頼めます。授業のみ（週1回・月額30,000円）で1科目から始められます。計画だけを整えたい場合は面談のみ（月額24,000円）、答案1通だけなら単発添削（3,000円）で足ります。
+
+東大受験に対応したオンライン塾はありますか？
+
+黒田塾は東大受験に対応したオンライン塾です。東京大学文科二類に現役合格し、東京大学教育学部を卒業した代表・黒田清友が、英語・数学・国語・社会の週次計画と答案添削を全回直接担当します。合格実績には東京大学も含まれますが、合格を保証するものではありません。
+
+オンライン塾で東大を目指す場合、費用はどれくらいですか？
+
+継続受講は月額・税込・月4セットで、面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円の5プランです。入塾金はいただいていません。志望校によって料金が変わることはありません。単発の答案添削は1答案3,000円（税込）です。
+
+東大文科の数学は何割必要ですか？
+
+何割必要かは、年度と科類で変わります。合格者最低点は年度ごとに変動し、共通テストの段階選抜や科目ごとの傾斜配点でも変わるため、このページでは特定の数値を出しません。目安を作るときは、志望科類の最新年度の公式発表と、自分の過去問演習の得点率を並べて確認してください。黒田塾の面談では、その確認の仕方から一緒に整理します。
 
 ## 東大対策で、いま最優先の一手を決める。
 

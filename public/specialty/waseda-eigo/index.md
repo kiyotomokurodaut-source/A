@@ -135,4 +135,4 @@ LINEで無料相談・登録1分
 
 早稲田大学英語とあわせて、関連する専門対策ページもご覧ください。 [英語専門対策](https://kurodaschool.jp/specialty/eigo/)・ [早稲田大学専門対策](https://kurodaschool.jp/specialty/waseda/)・ [早稲田大学政治経済学部専門対策](https://kurodaschool.jp/specialty/waseda-seikei/)・ [MARCHの英語専門対策](https://kurodaschool.jp/specialty/march-eigo/)
 
-早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/specialty/sokei-juku/)にまとめています。
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。

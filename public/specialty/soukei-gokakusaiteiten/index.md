@@ -129,7 +129,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 最低点に届いても合格は保証されません。合計点と他の受験者の得点で決まります。
 - 黒田塾は合否を保証しません。大学二次試験レベルの理科は指導対象外です。
 
-このページとあわせて読みたい： [早慶の塾](https://kurodaschool.jp/specialty/sokei-juku/)・ [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)。
+このページとあわせて読みたい： [早慶の塾](https://kurodaschool.jp/online-juku/sokei/)・ [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)。
 
 LINEで無料相談・登録1分
 
@@ -195,4 +195,4 @@ LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診�
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
-早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/specialty/sokei-juku/)にまとめています。
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。

@@ -159,7 +159,7 @@ LINEで無料相談・登録1分
 - [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)
 - [国語の記述添削なら黒田塾](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)
 
-学年と科目の指導内容は [東大対策の指導内容](https://kurodaschool.jp/todai-juku/)、受講形態と料金は [料金・プラン](https://kurodaschool.jp/pricing/)にまとめています。
+学年と科目の指導内容は [東大対策の指導内容](https://kurodaschool.jp/online-juku/todai/)、受講形態と料金は [料金・プラン](https://kurodaschool.jp/pricing/)にまとめています。
 
 ## この記事の著者
 
@@ -175,4 +175,4 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
-東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)にまとめています。
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。

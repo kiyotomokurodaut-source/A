@@ -147,7 +147,7 @@ LINEで無料相談・登録1分
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)
 - [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
 
-学年と科目の指導内容は [MARCH対策](https://kurodaschool.jp/specialty/march-juku/)、受講形態と料金は [料金・プラン](https://kurodaschool.jp/pricing/)にまとめています。
+学年と科目の指導内容は [MARCH対策](https://kurodaschool.jp/online-juku/march/)、受講形態と料金は [料金・プラン](https://kurodaschool.jp/pricing/)にまとめています。
 
 ## この記事の著者
 
@@ -163,4 +163,4 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
-MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。

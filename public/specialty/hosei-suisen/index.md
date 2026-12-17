@@ -156,4 +156,4 @@ MARCHの推薦対策は、一般選抜の対策と切り離さず、志望校ど
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。プロ講師として累計50人以上の生徒を指導してきました。推薦入試での合格実績は早稲田大学・慶應義塾大学・明治大学・法政大学などです。教育メディア「みんなの学校新聞」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
-MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。

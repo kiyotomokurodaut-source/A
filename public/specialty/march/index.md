@@ -50,7 +50,7 @@ MARCH塾の費用は、月額・回数・添削・入塾金に分けて並べる
 
 料金は継続受講が月額24,000円（面談のみ）〜104,990円（面談＋授業・週3回、税込・月4セット）で、入塾金はありません。単発の添削（1答案3,000円）とスポット相談（60分12,000円）だけでも利用できます。
 
-[料金の5プラン](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=march&source=s79#consultation-flow)・ [オンライン塾でMARCHを目指す](https://kurodaschool.jp/specialty/march-juku/)
+[料金の5プラン](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=march&source=s79#consultation-flow)・ [オンライン塾でMARCHを目指す](https://kurodaschool.jp/online-juku/march/)
 
 **このページの要点**
 
@@ -59,7 +59,7 @@ MARCH塾の費用は、月額・回数・添削・入塾金に分けて並べる
 - 料金は志望校で変わらない。継続受講は月額24,000円（税込）から、入塾金なし
 - 計画から答案の確認まで、東大卒の代表が直接担当。オンラインで全国対応
 
-塾を探している場合は、 [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)に、塾の選び方・費用・いつから通うか・塾なしで進める場合をまとめています。このページは5大学の出題傾向と対策です。
+塾を探している場合は、 [MARCH塾](https://kurodaschool.jp/online-juku/march/)に、塾の選び方・費用・いつから通うか・塾なしで進める場合をまとめています。このページは5大学の出題傾向と対策です。
 
 **45分の無料「受験戦略診断」**
 
@@ -157,13 +157,13 @@ MARCHの対策は、集団塾や学校の授業を軸にしながら、答案の
 
 黒田塾は、東京大学教育学部卒の黒田清友が代表として一人で担当するオンライン個別指導です。累計指導人数は50人以上、合格実績は東大・早慶・明治・法政・医学部・難関中学などです。料金は継続受講5プラン（面談＋授業・週1回は月額54,990円など）で、入塾金はいただいていません。まずは無料相談で、相談だけでも歓迎します（無理な勧誘はしません。原則24時間以内に返信します）。
 
-他の志望校グループの対策は、 [東大受験の塾](https://kurodaschool.jp/todai-juku/)、 [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)もあわせて確認できます。全体像は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)、入試用語の確認は [受験用語辞典](https://kurodaschool.jp/terms/)が使えます。
+他の志望校グループの対策は、 [東大受験の塾](https://kurodaschool.jp/online-juku/todai/)、 [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)、 [早慶対策の塾](https://kurodaschool.jp/online-juku/sokei/)、 [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)もあわせて確認できます。全体像は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)、入試用語の確認は [受験用語辞典](https://kurodaschool.jp/terms/)が使えます。
 
 - [塾選びの確認点](#juku-choice)
 
 ## MARCHの塾選びの確認点は、MARCH塾のページに集約しています
 
-塾選びでは、学部・方式の確定を一緒にできるか、標準問題の取りこぼしを答案から分類できるか、併願全体の計画を1つにまとめられるか、の3点が確認点です。詳しい比べ方と費用・始める時期は [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)に集約しています。このページでは、5大学の出題傾向と対策に絞ります。
+塾選びでは、学部・方式の確定を一緒にできるか、標準問題の取りこぼしを答案から分類できるか、併願全体の計画を1つにまとめられるか、の3点が確認点です。詳しい比べ方と費用・始める時期は [MARCH塾](https://kurodaschool.jp/online-juku/march/)に集約しています。このページでは、5大学の出題傾向と対策に絞ります。
 
 あわせて読みたい：「 [MARCH文系数学の対策](https://kurodaschool.jp/study-guides/march-bunkei-math/)」
 
@@ -209,10 +209,10 @@ MARCHでは、明治大学・法政大学への合格実績があります。代
 
 黒田塾は、志望する大学群ごとに「塾の選び方・費用・いつから通うか・塾なしで進める場合」をまとめた塾ページを用意しています。出題傾向と対策は専門対策ページに分け、どのページも東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
 
-- [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
+- [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
 - [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。出題傾向と対策は [京大専門対策](https://kurodaschool.jp/specialty/kyodai/)に分けています。
-- [早慶の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
-- [MARCH塾（GMARCH）](https://kurodaschool.jp/specialty/march-juku/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
+- [早慶の塾](https://kurodaschool.jp/online-juku/sokei/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
+- [MARCH塾（GMARCH）](https://kurodaschool.jp/online-juku/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
 - [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)：関大・関学・同志社・立命館の形式の違いから逆算します。出題傾向と対策は [関関同立専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)に分けています。
 - [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)：7大学の配点と二次の性格の違いから、頼む範囲を決めます。出題傾向と対策は [旧帝大専門対策](https://kurodaschool.jp/specialty/kyutei/)に分けています。
 - [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)：理科の分担を決め、英語・数学・小論文を持つ形で設計します。
@@ -222,7 +222,7 @@ MARCHでは、明治大学・法政大学への合格実績があります。代
 
 ## MARCH対策で塾を使う場合の選び方
 
-MARCH対策を塾に頼む場合の選び方（担当の一貫性、過去問の添削で大学ごとの形式に合わせた直し方まで示されるか、料金と指導形態が事前に明示されているか）は、 [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)のページに集約しています。このページでは、5大学の出題傾向と対策に絞ります。
+MARCH対策を塾に頼む場合の選び方（担当の一貫性、過去問の添削で大学ごとの形式に合わせた直し方まで示されるか、料金と指導形態が事前に明示されているか）は、 [MARCH塾](https://kurodaschool.jp/online-juku/march/)のページに集約しています。このページでは、5大学の出題傾向と対策に絞ります。
 
 黒田塾は代表1人が最初から最後まで担当し、オンラインで全国対応、文京区では対面も可能です。継続受講は面談のみ月額24,000円からで、料金の正本は料金ページです。大学別の対策は、 [明治大学](https://kurodaschool.jp/specialty/meiji/)、 [青山学院大学](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [立教大学](https://kurodaschool.jp/specialty/rikkyo/)、 [中央大学](https://kurodaschool.jp/specialty/chuo/)、 [法政大学](https://kurodaschool.jp/specialty/hosei/)の各ページで確認できます。英語に絞った対策は [MARCH×英語のページ](https://kurodaschool.jp/specialty/march-eigo/)もあわせてご覧ください。
 
@@ -275,7 +275,7 @@ LINEで無料相談・登録1分
 
 各校の赤本の選び方は [赤本の使い方](https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/)、1年の流れは [高3の年間スケジュール](https://kurodaschool.jp/study-guides/kou3-nenkan-schedule/)で確認できます。
 
-MARCH志望で塾を探している場合は、 [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)に、頼む範囲の絞り方、集団・個別・オンラインの違い、費用と始める時期を整理しています。
+MARCH志望で塾を探している場合は、 [MARCH受験の塾](https://kurodaschool.jp/online-juku/march/)に、頼む範囲の絞り方、集団・個別・オンラインの違い、費用と始める時期を整理しています。
 
 志望学部の合格最低点は [MARCHの合格最低点](https://kurodaschool.jp/specialty/march-gokakusaiteiten/)で、公表資料の読み方と目標点への変換をまとめています。
 
@@ -285,7 +285,7 @@ MARCH志望で塾を探している場合は、 [MARCH受験の塾](https://kuro
 
 MARCHの対策は大学ごとの傾向差が大きいため、早慶を併願する場合も含めて、科目ごとの優先順位を早めに固めることが大切です。
 
-早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、慶應は「 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)」、早慶全体は「 [早慶対策の塾選び](https://kurodaschool.jp/specialty/sokei-juku/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、慶應は「 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)」、早慶全体は「 [早慶対策の塾選び](https://kurodaschool.jp/online-juku/sokei/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## MARCHは、一般と推薦の対策を並べて比べる
 

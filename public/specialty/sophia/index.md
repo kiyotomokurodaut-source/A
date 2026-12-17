@@ -283,7 +283,7 @@ TEAP方式なら英語の換算と選択科目、併用方式なら共通テス�
 
 黒田塾は、東京大学教育学部卒の黒田清友が代表として一人で担当するオンライン個別指導です。累計指導人数は50人以上、合格実績は東大・早慶・明治・法政・医学部・難関中学などです。料金は継続受講5プラン（面談＋授業・週1回は月額54,990円など）で、入塾金はいただいていません。まずは無料相談で、相談だけでも歓迎します（無理な勧誘はしません。原則24時間以内に返信します）。
 
-他の志望校グループの対策は、 [東大受験の塾](https://kurodaschool.jp/todai-juku/)、 [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)、 [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)もあわせて確認できます。全体像は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)、入試用語の確認は [受験用語辞典](https://kurodaschool.jp/terms/)が使えます。
+他の志望校グループの対策は、 [東大受験の塾](https://kurodaschool.jp/online-juku/todai/)、 [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)、 [早慶対策の塾](https://kurodaschool.jp/online-juku/sokei/)、 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)、 [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)もあわせて確認できます。全体像は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)、入試用語の確認は [受験用語辞典](https://kurodaschool.jp/terms/)が使えます。
 
 - [方式ごとの確認](#r90-hoshiki)
 - [併願の組み方](#r90-heigan)
@@ -322,7 +322,7 @@ TEAP方式なら英語の換算と選択科目、併用方式なら共通テス�
 
 ## 上智と併願されやすい大学と、計画のまとめ方
 
-上智を志望する受験生は、早稲田・慶應、ICU、MARCHなどを併願することが多く、英語の比重が高い大学どうしでも形式はそれぞれ違います。第一志望の上智の方式を軸に、併願校の過去問に触れる時期を先に決めておきます。大学ごとの進め方は [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)・ [ICUの専門対策](https://kurodaschool.jp/specialty/icu/)・ [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
+上智を志望する受験生は、早稲田・慶應、ICU、MARCHなどを併願することが多く、英語の比重が高い大学どうしでも形式はそれぞれ違います。第一志望の上智の方式を軸に、併願校の過去問に触れる時期を先に決めておきます。大学ごとの進め方は [早慶対策の塾](https://kurodaschool.jp/online-juku/sokei/)・ [ICUの専門対策](https://kurodaschool.jp/specialty/icu/)・ [MARCH塾](https://kurodaschool.jp/online-juku/march/)にまとめています。
 
 ## 上智の推薦・総合型選抜を目指す方へ
 

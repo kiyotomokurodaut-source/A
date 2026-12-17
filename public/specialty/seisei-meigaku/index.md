@@ -84,7 +84,7 @@ MARCHや日東駒専との併願では、形式の近い順に過去問演習を
 
 黒田塾は、東京大学教育学部卒の黒田清友が代表として一人で担当するオンライン個別指導です。累計指導人数は50人以上、合格実績は東大・早慶・明治・法政・医学部・難関中学などです。料金は継続受講5プラン（面談＋授業・週1回は月額54,990円など）で、入塾金はいただいていません。まずは無料相談で、相談だけでも歓迎します（無理な勧誘はしません。原則24時間以内に返信します）。
 
-他の志望校グループの対策は、 [東大受験の塾](https://kurodaschool.jp/todai-juku/)、 [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)、 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)、 [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)もあわせて確認できます。全体像は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)、入試用語の確認は [受験用語辞典](https://kurodaschool.jp/terms/)が使えます。
+他の志望校グループの対策は、 [東大受験の塾](https://kurodaschool.jp/online-juku/todai/)、 [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)、 [早慶対策の塾](https://kurodaschool.jp/online-juku/sokei/)、 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)、 [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)もあわせて確認できます。全体像は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)、入試用語の確認は [受験用語辞典](https://kurodaschool.jp/terms/)が使えます。
 
 - [3大学の基本](#r90-daigaku)
 - [併願の組み方](#r90-heigan)
@@ -105,7 +105,7 @@ MARCHや日東駒専との併願では、形式の近い順に過去問演習を
 
 ## 成成明学と併願されやすい大学と、計画のまとめ方
 
-成成明学を受ける人は、上にMARCH、同じ層に学習院大学や獨協・國學院・武蔵などの大学、安全校に日東駒専を組み合わせることがよくあります。大学ごとに形式が違うため、標準問題の精度を上げる演習を軸にしつつ、各大学の過去問に触れる時期を先に決めておきます。大学群ごとの進め方は [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)・ [学習院大学対策の塾](https://kurodaschool.jp/specialty/gakushuin/)・ [日東駒専対策の塾](https://kurodaschool.jp/specialty/nitto-komasen/)にまとめています。
+成成明学を受ける人は、上にMARCH、同じ層に学習院大学や獨協・國學院・武蔵などの大学、安全校に日東駒専を組み合わせることがよくあります。大学ごとに形式が違うため、標準問題の精度を上げる演習を軸にしつつ、各大学の過去問に触れる時期を先に決めておきます。大学群ごとの進め方は [MARCH塾](https://kurodaschool.jp/online-juku/march/)・ [学習院大学対策の塾](https://kurodaschool.jp/specialty/gakushuin/)・ [日東駒専対策の塾](https://kurodaschool.jp/specialty/nitto-komasen/)にまとめています。
 
 成成明学対策はいつから始めるべきですか？
 

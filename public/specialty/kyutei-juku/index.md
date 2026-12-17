@@ -209,7 +209,7 @@ LINEで無料相談・登録1分
 | 京都大学 | 前期日程のみ・記述中心。学部別の配点から逆算できるか。 | [京都大学の専門対策](https://kurodaschool.jp/specialty/kyodai/) |
 | 九州大学 | 学部ごとの配点と、後期日程の有無。共通テストとの配分を決められるか。 | [九州大学の専門対策](https://kurodaschool.jp/specialty/kyushu-dai/) |
 
-東大・京大は、専用の [東大の塾](https://kurodaschool.jp/todai-juku/)と [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)で、より細かい選び方を整理しています。大学二次試験レベルの理科（物理・化学・生物・地学）は指導対象外のため、理系は数学・英語・国語と学習計画の範囲で併用してください。
+東大・京大は、専用の [東大の塾](https://kurodaschool.jp/online-juku/todai/)と [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)で、より細かい選び方を整理しています。大学二次試験レベルの理科（物理・化学・生物・地学）は指導対象外のため、理系は数学・英語・国語と学習計画の範囲で併用してください。
 
 ## 旧帝大を塾なしで進める場合
 

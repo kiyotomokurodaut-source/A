@@ -166,10 +166,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は、志望する大学群ごとに「塾の選び方・費用・いつから通うか・塾なしで進める場合」をまとめた塾ページを用意しています。出題傾向と対策は専門対策ページに分け、どのページも東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
 
-- [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
+- [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
 - [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。出題傾向と対策は [京大専門対策](https://kurodaschool.jp/specialty/kyodai/)に分けています。
-- [早慶の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
-- [MARCH塾（GMARCH）](https://kurodaschool.jp/specialty/march-juku/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
+- [早慶の塾](https://kurodaschool.jp/online-juku/sokei/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
+- [MARCH塾（GMARCH）](https://kurodaschool.jp/online-juku/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
 - [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)：関大・関学・同志社・立命館の形式の違いから逆算します。出題傾向と対策は [関関同立専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)に分けています。
 - [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)：7大学の配点と二次の性格の違いから、頼む範囲を決めます。出題傾向と対策は [旧帝大専門対策](https://kurodaschool.jp/specialty/kyutei/)に分けています。
 - [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)：理科の分担を決め、英語・数学・小論文を持つ形で設計します。
@@ -204,7 +204,7 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
-慶應の小論文と英語を、塾でどう見てもらうかは [早慶の塾](https://kurodaschool.jp/specialty/sokei-juku/)にまとめています。学部ごとの形式差と、併願の組み方もあわせてご覧ください。
+慶應の小論文と英語を、塾でどう見てもらうかは [早慶の塾](https://kurodaschool.jp/online-juku/sokei/)にまとめています。学部ごとの形式差と、併願の組み方もあわせてご覧ください。
 
 小論文を含めた合格最低点の読み方は [早慶の合格最低点](https://kurodaschool.jp/specialty/soukei-gokakusaiteiten/)にまとめています。
 
@@ -216,7 +216,7 @@ LINEで無料相談・登録1分
 
 慶應は学部ごとに小論文や英語の比重が異なるため、早稲田やMARCHの併願先と並べて、どの科目に時間を割くかを先に決めることが大切です。
 
-早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、早慶全体の選び方は「 [早慶対策の塾選び](https://kurodaschool.jp/specialty/sokei-juku/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」、個別では「 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)」「 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)」「 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)」「 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)」「 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、早慶全体の選び方は「 [早慶対策の塾選び](https://kurodaschool.jp/online-juku/sokei/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」、個別では「 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)」「 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)」「 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)」「 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)」「 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 早慶上智は、一般と推薦の対策を並べて比べる
 
@@ -224,7 +224,7 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)、 [上智大学の専門対策](https://kurodaschool.jp/specialty/sophia/)、 [早稲田大学の推薦対策](https://kurodaschool.jp/specialty/waseda-suisen/)、 [慶應義塾大学の推薦対策](https://kurodaschool.jp/specialty/keio-suisen/)、 [上智大学の推薦対策](https://kurodaschool.jp/specialty/sophia-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
-慶應義塾大学の塾を選ぶときの5つの比較基準は、 [慶應義塾大学の塾](https://kurodaschool.jp/specialty/sokei-juku/#keio-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+慶應義塾大学の塾を選ぶときの5つの比較基準は、 [慶應義塾大学の塾](https://kurodaschool.jp/online-juku/sokei/#keio-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
 ## 慶應対策についてよくある質問
 
@@ -349,4 +349,4 @@ FIT入試の論述試験と口頭試問、文学部の総合考査Ⅰ・Ⅱ、SF
 
 学部別ページ： [慶應義塾大学医学部の専門対策。第1次500点と第2次の小論文・面接を、日程から逆算する専門対策です。](https://kurodaschool.jp/specialty/keio-igaku/)・ [慶應義塾大学経済学部の専門対策。方式を決め、英語と数学・地歴、小論文の配分を設計する専門対策です。](https://kurodaschool.jp/specialty/keio-keizai/)・ [慶應義塾大学法学部の専門対策。英語と地歴を固め、論述力の型を仕上げる専門対策です。](https://kurodaschool.jp/specialty/keio-hogaku/)・ [慶應義塾大学商学部の専門対策。A方式・B方式の選択から、論文テストまで含めて設計する専門対策です。](https://kurodaschool.jp/specialty/keio-shogaku/)・ [慶應義塾大学文学部の専門対策。英語と地歴の土台の上に、小論文を積む専門対策です。](https://kurodaschool.jp/specialty/keio-bungaku/)・ [慶應義塾大学SFC（総合政策・環境情報）の専門対策。小論文を軸に、問題発見から設計する専門対策です。](https://kurodaschool.jp/specialty/keio-sfc/)
 
-早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/specialty/sokei-juku/)にまとめています。
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。

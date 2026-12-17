@@ -73,7 +73,7 @@ MARCHは、同じ大学でも複数の方式があります。方式によって
 | 共通テスト利用 | 共通テストの得点で判定 | 科目数と配点、出願の締切 |
 | 英語外部検定の利用 | 基準を満たすと加点・みなし | 基準スコアと換算方法 |
 
-大学ごとの方式の違いは、 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)と各大学のページ（明治・青山学院・立教・中央・法政）に整理しています。塾で頼む範囲の絞り方は [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)をご覧ください。
+大学ごとの方式の違いは、 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)と各大学のページ（明治・青山学院・立教・中央・法政）に整理しています。塾で頼む範囲の絞り方は [MARCH受験の塾](https://kurodaschool.jp/online-juku/march/)をご覧ください。
 
 ## 目標点への変換
 
@@ -199,4 +199,4 @@ LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診�
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
-MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。

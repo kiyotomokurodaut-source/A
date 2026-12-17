@@ -158,7 +158,7 @@ T ＝ (x, y) が線分 PQ 上にあるための条件は、x² ＋ y² ≦ 25 �
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
-東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
+東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)のページにまとめています。
 
 - [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
 - [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
@@ -254,6 +254,6 @@ PとQの座標を別々に置く前に、重心の条件からRのz座標を先�
 
 ## この問題を、東大数学全体の復習につなげる
 
-一題の理解で終わらず、条件整理・方針・計算・論証・検算のどこで止まったかを分類します。 [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)と [東大受験の指導案内](https://kurodaschool.jp/todai-juku/)も参考にしてください。
+一題の理解で終わらず、条件整理・方針・計算・論証・検算のどこで止まったかを分類します。 [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)と [東大受験の指導案内](https://kurodaschool.jp/online-juku/todai/)も参考にしてください。
 
-東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)にまとめています。
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。

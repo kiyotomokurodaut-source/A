@@ -71,7 +71,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 合格最低点の確認は大学の公表資料で行い、得点調整の有無を分けて読みます。日々の演習では、素点ベースの目標と科目ごとの下限を記録し、公表値との対応を模試と過去問で確かめていく進め方です。
 
-MARCH受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)のページにまとめています。
+MARCH受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [MARCH塾](https://kurodaschool.jp/online-juku/march/)のページにまとめています。
 
 LINEで無料相談・登録1分
 
@@ -159,4 +159,4 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
-MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。

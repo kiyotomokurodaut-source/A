@@ -115,10 +115,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は、志望する大学群ごとに「塾の選び方・費用・いつから通うか・塾なしで進める場合」をまとめた塾ページを用意しています。出題傾向と対策は専門対策ページに分け、どのページも東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
 
-- [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
+- [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
 - [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。出題傾向と対策は [京大専門対策](https://kurodaschool.jp/specialty/kyodai/)に分けています。
-- [早慶の塾](https://kurodaschool.jp/specialty/sokei-juku/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
-- [MARCH塾（GMARCH）](https://kurodaschool.jp/specialty/march-juku/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
+- [早慶の塾](https://kurodaschool.jp/online-juku/sokei/)：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
+- [MARCH塾（GMARCH）](https://kurodaschool.jp/online-juku/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
 - [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)：関大・関学・同志社・立命館の形式の違いから逆算します。出題傾向と対策は [関関同立専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)に分けています。
 - [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)：7大学の配点と二次の性格の違いから、頼む範囲を決めます。出題傾向と対策は [旧帝大専門対策](https://kurodaschool.jp/specialty/kyutei/)に分けています。
 - [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)：理科の分担を決め、英語・数学・小論文を持つ形で設計します。
@@ -130,7 +130,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 中央大学を目指して塾を使う場合の結論は、過去問演習に入る前に、志望学部の試験方式を確定させ、併願校まで含めた計画を作ることです。学部数が多く方式も学部ごとに異なるため、志望学部の方式を先に確定させることが重要になるためです。
 
-進め方は、①募集要項で志望学部の方式・科目・日程を確認する、②模試や過去問で科目ごとの基礎の抜けを洗い出す、③週単位で計画を点検し併願校との配分を直す、の3点です。方式・科目・日程は年度で変わるため、募集要項が正本です。MARCH全体の選び方と比較の観点は [MARCH塾の選び方の節](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
+進め方は、①募集要項で志望学部の方式・科目・日程を確認する、②模試や過去問で科目ごとの基礎の抜けを洗い出す、③週単位で計画を点検し併願校との配分を直す、の3点です。方式・科目・日程は年度で変わるため、募集要項が正本です。MARCH全体の選び方と比較の観点は [MARCH塾の選び方の節](https://kurodaschool.jp/online-juku/march/)にまとめています。
 
 ## 黒田塾は、誰が・どう進める塾か
 
@@ -165,7 +165,7 @@ LINEで無料相談・登録1分
 
 中央は学部で出題の個性が強いため、早慶の併願先と並べて科目ごとの完成時期を決めると、過去問演習の配分を間違えません。
 
-早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、慶應は「 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)」、早慶全体は「 [早慶対策の塾選び](https://kurodaschool.jp/specialty/sokei-juku/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+早稲田は「 [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)」、慶應は「 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)」、早慶全体は「 [早慶対策の塾選び](https://kurodaschool.jp/online-juku/sokei/)」、MARCH全体は「 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)」で確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## MARCHは、一般と推薦の対策を並べて比べる
 
@@ -173,7 +173,7 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 
 関連する対策ページは [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)、 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)、 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)、 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)、 [学習院大学の専門対策](https://kurodaschool.jp/specialty/gakushuin/)、 [明治大学の推薦対策](https://kurodaschool.jp/specialty/meiji-suisen/)、 [立教大学の推薦対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)、 [青山学院大学の推薦対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)、 [中央大学の推薦対策](https://kurodaschool.jp/specialty/chuo-suisen/)、 [法政大学の推薦対策](https://kurodaschool.jp/specialty/hosei-suisen/)、 [学習院大学の推薦対策](https://kurodaschool.jp/specialty/gakushuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
-中央大学の塾を選ぶときの5つの比較基準は、 [MARCH塾の大学別の選び方](https://kurodaschool.jp/specialty/march-juku/#chuo-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+中央大学の塾を選ぶときの5つの比較基準は、 [MARCH塾の大学別の選び方](https://kurodaschool.jp/online-juku/march/#chuo-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
 ## 中央大学専門対策についてよくある質問
 
@@ -221,4 +221,4 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [MARCH専門対策。5大学の傾向に合わせ、併願まで設計する。](https://kurodaschool.jp/specialty/march/)・ [明治大学専門対策。学部ごとの違いを分け、合計点から逆算する。](https://kurodaschool.jp/specialty/meiji/)・ [立教大学専門対策。学部と方式を確定させ、英語を軸に設計する。](https://kurodaschool.jp/specialty/rikkyo/)・ [青山学院大学専門対策。学部と方式を確認し、合計点から配分する。](https://kurodaschool.jp/specialty/aoyama-gakuin/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
 
-MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。

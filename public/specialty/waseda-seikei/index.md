@@ -311,4 +311,4 @@ LINEで無料相談・登録1分
 
 早稲田大学の他の学部のページもあわせてご覧ください。 [早稲田大学法学部専門対策](https://kurodaschool.jp/specialty/waseda-hogaku/)・ [早稲田大学商学部専門対策](https://kurodaschool.jp/specialty/waseda-shogaku/)・ [早稲田大学国際教養学部専門対策](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/)・ [早稲田大学文学部専門対策](https://kurodaschool.jp/specialty/waseda-bungaku/)・ [早稲田大学社会科学部専門対策](https://kurodaschool.jp/specialty/waseda-shakai-kagaku/)・ [早稲田大学専門対策。学部ごとの違いを分け、合計点から逆算する。](https://kurodaschool.jp/specialty/waseda/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
 
-早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/specialty/sokei-juku/)にまとめています。
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。

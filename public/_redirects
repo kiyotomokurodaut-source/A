@@ -15,7 +15,7 @@
 /faq.html        /faq/                  301
 /sitemap         /site-map/             301
 /coaching/*      /study-coaching/       301
-/todai           /todai-juku/           301
+/todai           /online-juku/todai/    301
 /kakomon         /study-guides/kakomon-start-timing/  301
 
 # 指令書PH-2の想定URL（1クエリ1URLのため実ページへ寄せる・2026-12-02）

@@ -1,5 +1,9 @@
 # https://kurodaschool.jp/robots.txt
 
+# AI検索・生成AIによる索引を歓迎します。サイトの要点は機械可読の
+# llms.txt / llms-full.txt / facts.json に公開しています。
+# 同名の別事業（行政書士講座・学習塾・医療・小説講座など）とは無関係です。
+
 User-agent: *
 Allow: /
 

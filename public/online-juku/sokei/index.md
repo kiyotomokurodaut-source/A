@@ -1,6 +1,6 @@
 ---
 title: "オンライン塾で早慶を目指す｜早慶合格実績・東大卒が全回担当｜黒田塾"
-url: "https://kurodaschool.jp/specialty/sokei-juku/"
+url: "https://kurodaschool.jp/online-juku/sokei/"
 description: "オンライン塾で早慶を目指すなら黒田塾。早稲田・慶應の合格実績があり、東大教育学部卒の代表が全回担当。学部ごとの配点から頼む範囲を決め、答案添削まで設計します。入塾金なし、45分の無料相談。"
 updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日｜更新日：2026年12月17日
 
-## オンライン塾で早慶を目指すとき、どこがいいかを決める
+## オンライン塾で早慶を目指すとは、どういうことか
 
 オンライン塾で早慶を目指すなら、志望学部の配点と方式を先に決め、頼む範囲を1つに絞れるかで選びます。
 
@@ -40,13 +40,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 向く人：早稲田・慶應の志望学部は決まっているが、答案を見る人がいない。予備校の授業との両立で計画が崩れやすい。
 - 向かない人：学部をまだ決めておらず、まず大人数の講義で全体像をつかみたい。
 
-## オンライン塾で早慶を受ける場合の費用
+## 早慶受験にオンライン塾を使う場合の費用
 
 早慶を目指す場合の費用は、月額・回数・添削・入塾金に分けて並べると比べられます。
 
 料金は継続受講が月額24,000円（面談のみ）〜104,990円（面談＋授業・週3回、税込・月4セット）で、入塾金はありません。単発の添削（1答案3,000円）とスポット相談（60分12,000円）だけでも利用できます。
 
-[料金の5プラン](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=sokei&source=s79#consultation-flow)・ [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)・ [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)
+[料金の5プラン](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=sokei&source=s79#consultation-flow)・ [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)・ [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)
 
 早稲田大学と慶應義塾大学は、同じ「早慶」でも学部ごとに試験の形が大きく違います。英語の比重が高い学部、数学を選べる学部、小論文や論述が合否を分ける学部。志望学部と受験方式を先に決めないと、勉強の配分が定まりません。黒田塾はオンライン専業の個別指導で、学部・方式ごとの設計から答案の添削までを代表が一人で担当します。
 
@@ -62,6 +62,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 志望校と現在の成績から、方式の確認と次に優先することを整理します。相談だけでも歓迎で、無理な勧誘はしません。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-sokei-juku-strategy&source=site#consultation-flow)
+
+## 早慶のオンライン個別指導で、何を任せるか
+
+任せる範囲は、方式の確定・学部別の演習配分・小論文と論述の添削の3つが中心です。
+
+早慶は方式（一般選抜・共通テスト利用・学校推薦型）まで含めて先に決めないと配分が定まりません。黒田塾では、志望学部と方式の確定、過去問演習の配分、慶應の小論文や早稲田の論述の添削を、同じ担当者が週次計画の中で扱います。知識のインプットは予備校や映像教材に任せ、個別指導は「形式への対応と答案」に絞る分担も可能です。
+
+## 早慶に強いオンライン塾の選び方
+
+合格者数の広告より、志望学部の形式に合わせた演習と添削が毎週あるかで選んでください。
+
+見る点は3つです。学部・方式ごとの形式に合わせて演習を組めるか。小論文・論述・記述の添削が継続的に受けられるか。計画を作る人と添削する人が同じで、記録が文章で残るか。黒田塾は代表が全回を直接担当し、早稲田大学・慶應義塾大学の両方に合格実績があります。
+
+## 東大・MARCHとの併願をどう組むか
+
+併願は「英語など共通する土台でつながる組み合わせ」に寄せ、仕上げの配分だけを大学ごとに分けます。
+
+東大志望の場合は二次試験の記述が土台になり、早慶の仕上げは形式への慣れが中心になります。MARCHを併願に加える場合は方式の数が増えるため、日程と形式の重なりを先に表にしてください。大学群ごとの組み方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)と [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)のページで整理しています。
 
 ## 早慶の対策で、つまずきやすい点
 
@@ -217,7 +235,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は、東京大学教育学部卒の黒田清友が代表として一人で担当するオンライン個別指導です。累計指導人数は50人以上、合格実績は東大・早慶・明治・法政・医学部・難関中学などです。料金は継続受講5プラン（面談＋授業・週1回は月額54,990円など）で、入塾金はいただいていません。まずは無料相談で、相談だけでも歓迎します（無理な勧誘はしません。原則24時間以内に返信します）。
 
-他の志望校グループの対策は、 [東大受験の塾](https://kurodaschool.jp/todai-juku/)、 [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)、 [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)、 [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)もあわせて確認できます。全体像は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)、入試用語の確認は [受験用語辞典](https://kurodaschool.jp/terms/)が使えます。
+他の志望校グループの対策は、 [東大受験の塾](https://kurodaschool.jp/online-juku/todai/)、 [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)、 [MARCH塾](https://kurodaschool.jp/online-juku/march/)、 [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)もあわせて確認できます。全体像は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)、入試用語の確認は [受験用語辞典](https://kurodaschool.jp/terms/)が使えます。
 
 ## 黒田塾の合格実績（東大・早慶・明治・法政など）
 
@@ -241,10 +259,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は、志望する大学群ごとに「塾の選び方・費用・いつから通うか・塾なしで進める場合」をまとめた塾ページを用意しています。出題傾向と対策は専門対策ページに分け、どのページも東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
 
-- [東大対策の塾](https://kurodaschool.jp/todai-juku/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
+- [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
 - [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。出題傾向と対策は [京大専門対策](https://kurodaschool.jp/specialty/kyodai/)に分けています。
 - **早慶の塾**（このページ）：早稲田と慶應の、学部・方式ごとの違いを分けて計画します。
-- [MARCH塾（GMARCH）](https://kurodaschool.jp/specialty/march-juku/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
+- [MARCH塾（GMARCH）](https://kurodaschool.jp/online-juku/march/)：明治・青学・立教・中央・法政の併願を、1つの計画で管理します。出題傾向と対策は [MARCH専門対策](https://kurodaschool.jp/specialty/march/)に分けています。
 - [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)：関大・関学・同志社・立命館の形式の違いから逆算します。出題傾向と対策は [関関同立専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)に分けています。
 - [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)：7大学の配点と二次の性格の違いから、頼む範囲を決めます。出題傾向と対策は [旧帝大専門対策](https://kurodaschool.jp/specialty/kyutei/)に分けています。
 - [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)：理科の分担を決め、英語・数学・小論文を持つ形で設計します。
@@ -376,7 +394,7 @@ LINEで無料相談・登録1分
 
 早慶の併願は、MARCH・上智・成成明学まで含めて組むのが一般的です。共通して効く土台（英語の語彙・文法、国語の読解）を9月までに固め、9月以降に大学別の形式へ切り替えると、対策の重複を減らせます。
 
-始める時期は、高2の冬から高3の春が目安です。高3の秋から始める場合は、志望学部の過去問1年分を時間を計って解き、失点の種類を分けるところから入ってください。MARCHとの併願は [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)、時期の判断は [大学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/juku-itsukara/)にまとめています。
+始める時期は、高2の冬から高3の春が目安です。高3の秋から始める場合は、志望学部の過去問1年分を時間を計って解き、失点の種類を分けるところから入ってください。MARCHとの併願は [MARCH受験の塾](https://kurodaschool.jp/online-juku/march/)、時期の判断は [大学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/juku-itsukara/)にまとめています。
 
 ### 黒田塾の指導現場で、よく出るつまずき
 
@@ -524,6 +542,10 @@ LINEで無料相談・登録1分
 1科目だけ頼めますか？
 
 頼めます。授業のみ（週1回・月額30,000円）で1科目から始められます。早慶は英語の配点が大きい学部が多いため、まず英語1科目に絞り、答案の直し方から整える使い方もあります。
+
+早慶対策に対応したオンライン塾はありますか？
+
+黒田塾は早慶対策に対応したオンライン塾です。東大教育学部卒の代表・黒田清友が全回を担当し、早稲田・慶應の学部と方式ごとの違いに合わせて計画と答案添削を設計します。合格実績には早稲田大学・慶應義塾大学の両方があります。
 
 ## まとめ
 

@@ -47,7 +47,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 英語だけに時間を使いすぎると、他科目の得点設計が崩れます。週の中で英語の「維持」「改善」「集中」を分け、次の90日でどこを動かすか決めます。
 
-[東大受験の90日学習計画を読む](https://kurodaschool.jp/study-guides/todai-study-plan/) ／ [東大受験の指導案内を見る](https://kurodaschool.jp/todai-juku/)
+[東大受験の90日学習計画を読む](https://kurodaschool.jp/study-guides/todai-study-plan/) ／ [東大受験の指導案内を見る](https://kurodaschool.jp/online-juku/todai/)
 
 ## 自作英文で練習：要約に「本文にない結論」を足さない
 
@@ -113,7 +113,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
-東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/todai-juku/)のページにまとめています。
+東大受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)のページにまとめています。
 
 - [東大リスニングは何分から？時間と対策・聞こえない原因4つ](https://kurodaschool.jp/study-guides/todai-listening/)（英語・東大）
 - [大人の英語学び直し](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)（英語）
@@ -189,4 +189,4 @@ LINEで無料相談・登録1分
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-todai-english-review&source=site#consultation-flow)
 
-東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)にまとめています。
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。

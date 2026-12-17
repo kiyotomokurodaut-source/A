@@ -80,7 +80,7 @@ MARCH英語専門対策は、志望先の募集要項と現在の答案を並べ
 
 MARCHの英語対策の結論は、単語と文法の基礎を固めたうえで、志望大学ごとの出題形式に合わせた過去問演習で時間配分まで仕上げることです。大学ごとに長文・文法・英作文などの比重が異なるため、形式に合わせない演習では本番の得点に結びつきにくいためです。
 
-大学別の英語の扱いは、 [明治大学](https://kurodaschool.jp/specialty/meiji/)、 [青山学院大学](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [立教大学](https://kurodaschool.jp/specialty/rikkyo/)、 [中央大学](https://kurodaschool.jp/specialty/chuo/)、 [法政大学](https://kurodaschool.jp/specialty/hosei/)の各ページと、 [MARCH塾の選び方の節](https://kurodaschool.jp/specialty/march-juku/)で確認できます。形式と配点は年度で変わるため、各大学の募集要項と公表問題が正本です。
+大学別の英語の扱いは、 [明治大学](https://kurodaschool.jp/specialty/meiji/)、 [青山学院大学](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [立教大学](https://kurodaschool.jp/specialty/rikkyo/)、 [中央大学](https://kurodaschool.jp/specialty/chuo/)、 [法政大学](https://kurodaschool.jp/specialty/hosei/)の各ページと、 [MARCH塾の選び方の節](https://kurodaschool.jp/online-juku/march/)で確認できます。形式と配点は年度で変わるため、各大学の募集要項と公表問題が正本です。
 
 LINEで無料相談・登録1分
 
@@ -136,4 +136,4 @@ MARCHの中でも大学によって英語の対策は変わりますか？
 
 MARCH英語とあわせて、関連する専門対策ページもご覧ください。 [英語専門対策](https://kurodaschool.jp/specialty/eigo/)・ [MARCH専門対策](https://kurodaschool.jp/specialty/march/)・ [明治大学専門対策](https://kurodaschool.jp/specialty/meiji/)・ [立教大学専門対策](https://kurodaschool.jp/specialty/rikkyo/)・ [早稲田大学の英語専門対策](https://kurodaschool.jp/specialty/waseda-eigo/)
 
-MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。

@@ -58,7 +58,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 料金は継続受講が月額24,000円（面談のみ）〜104,990円（面談＋授業・週3回、税込・月4セット）で、入塾金はありません。単発の添削（1答案3,000円）とスポット相談（60分12,000円）だけでも利用できます。
 
-[料金の5プラン](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=daigaku&source=s79#consultation-flow)・ [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)・ [オンライン塾 早慶](https://kurodaschool.jp/specialty/sokei-juku/)・ [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)
+[料金の5プラン](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=daigaku&source=s79#consultation-flow)・ [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)・ [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)・ [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)
 
 ## 大学受験塾を選ぶときの確認点｜黒田塾の場合
 
@@ -272,10 +272,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 志望校の配点と日程を並べたうえで、塾に頼む範囲を決める手順を大学群ごとにまとめています。
 
-- [東大受験の塾](https://kurodaschool.jp/todai-juku/)
+- [東大受験の塾](https://kurodaschool.jp/online-juku/todai/)
 - [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)
-- [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)
-- [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)
+- [早慶対策の塾](https://kurodaschool.jp/online-juku/sokei/)
+- [MARCH受験の塾](https://kurodaschool.jp/online-juku/march/)
 - [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)
 
 ### あわせて読みたい（既存のページ）

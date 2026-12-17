@@ -121,7 +121,7 @@ MARCHの併願は、日程の重なりで決まります。5大学の試験日�
 
 MARCHの数学の答案添削と週の計画をオンラインで頼む場合、対応科目・進め方・月額の内訳は [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)にまとめています。
 
-このページとあわせて読みたい： [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)・ [大学受験の塾と学習設計](https://kurodaschool.jp/daigaku-juken/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)。
+このページとあわせて読みたい： [MARCH受験の塾](https://kurodaschool.jp/online-juku/march/)・ [大学受験の塾と学習設計](https://kurodaschool.jp/daigaku-juken/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)。
 
 ## 絞ると、1校あたりの対策が濃くなる
 
@@ -195,4 +195,4 @@ MARCHの文系数学は、1校ぶんを厚くするより、5大学の方式を�
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
-MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。

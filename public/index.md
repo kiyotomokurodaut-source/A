@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 # 受験の不安は、
 一人で抱えなくて大丈夫。
-大学受験のオンライン塾。
+大学受験のオンライン塾。東大・早慶・MARCH
 
 はじめまして。黒田塾 代表の黒田清友です。東京大学文科二類に入学し、教育学部を2026年3月に卒業しました。プロ講師として、1対1の個別指導で授業・学習管理・答案添削を、最初から最後まで一人で担当しています。担当が途中で変わることはありません。大手塾のような大人数の仕組みではなく、個人塾だからできる距離の近さで、一人ひとりに親身に寄り添います。
 いまの成績や、困っている教科を、そのまま聞かせてください。無理な勧誘はしません。相談だけでも歓迎します。
@@ -531,7 +531,7 @@ FIND BY GOAL
 
 志望校の出題に合わせて、計画と答案添削を組み立てます。
 
-[東大対策塾 →](https://kurodaschool.jp/todai-juku/) [早慶対策塾 →](https://kurodaschool.jp/specialty/sokei-juku/) [MARCH対策塾 →](https://kurodaschool.jp/specialty/march/) [京大対策塾 →](https://kurodaschool.jp/specialty/kyodai/) [関関同立対策塾 →](https://kurodaschool.jp/specialty/kankandoritsu/) [オンライン塾の受講案内 →](https://kurodaschool.jp/online-tutoring/)
+[東大対策塾 →](https://kurodaschool.jp/online-juku/todai/) [早慶対策塾 →](https://kurodaschool.jp/online-juku/sokei/) [MARCH対策塾 →](https://kurodaschool.jp/specialty/march/) [京大対策塾 →](https://kurodaschool.jp/specialty/kyodai/) [関関同立対策塾 →](https://kurodaschool.jp/specialty/kankandoritsu/) [オンライン塾の受講案内 →](https://kurodaschool.jp/online-tutoring/)
 
 ### 中学受験・補習・塾探し
 

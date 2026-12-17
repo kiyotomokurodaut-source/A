@@ -73,7 +73,7 @@ MARCHの文系数学は、標準問題の取りこぼしが合否を分けます
 
 MARCH文系数学の手順は、範囲と選択可否の確認、数学で受けるかの判断、頻出分野の優先順位づけ、計算精度の仕組み化、過去問での記録、の順です。黒田塾では、AIを活用して制作した教材も使いながら、分野ごとの完成度を答案で確認して進めます。
 
-MARCH受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [MARCH塾](https://kurodaschool.jp/specialty/march-juku/)のページにまとめています。
+MARCH受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [MARCH塾](https://kurodaschool.jp/online-juku/march/)のページにまとめています。
 
 LINEで無料相談・登録1分
 
@@ -165,4 +165,4 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
-MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。

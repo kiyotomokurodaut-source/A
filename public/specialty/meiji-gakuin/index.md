@@ -134,4 +134,4 @@ LINEで無料相談・登録1分
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [成成明学専門対策。標準問題の精度と、大学別の形式で差をつける。](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [成蹊大学専門対策。吉祥寺の少人数教育に届く、着実な得点設計を。](https://kurodaschool.jp/specialty/seikei/)・ [成城大学専門対策。文芸と少人数の学びに届く、読み書きの力を育てる。](https://kurodaschool.jp/specialty/seijo/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
 
-MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。

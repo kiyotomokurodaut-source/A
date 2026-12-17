@@ -86,7 +86,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 京大 | 国語・英語の記述を毎週書き続け、字数の感覚を保てる | 字数指定のない記述の筋道と、特色入試の書類 |
 | 共通 | 模試の答案を返却後1週間以内に見直せる | 答案を人に見せる機会（自分では甘く付ける） |
 
-東大の場合は [東大受験の塾](https://kurodaschool.jp/todai-juku/)、京大の場合は [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)で、配点と日程から頼む範囲を決める手順を書いています。塾なしのままなら、答案だけを単発で見てもらう使い方が現実的です。
+東大の場合は [東大受験の塾](https://kurodaschool.jp/online-juku/todai/)、京大の場合は [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)で、配点と日程から頼む範囲を決める手順を書いています。塾なしのままなら、答案だけを単発で見てもらう使い方が現実的です。
 
 ## 早慶・MARCH・関関同立は、併願の設計が要る
 
@@ -105,7 +105,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 関西学院 | 550点（全学部）・600点（学部個別） | 200〜300点 | 傾斜配点型は学部で英語200〜300点。資格利用の3教科型がある |
 | 関西 | 450点（全学日程1・2） | 200点／90分（全学日程1）・150点（全学日程2） | 2教科型［英語外部試験利用方式］はCEFR B1以上で加点 |
 
-大学群ごとの頼み方は、 [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)・ [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)・ [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)に、日程と配点の並べ方から書いています。塾なしで進める場合も、この並べ方だけは先に作ってください。併願校の過去問をどの順で使うかが決まります。
+大学群ごとの頼み方は、 [早慶対策の塾](https://kurodaschool.jp/online-juku/sokei/)・ [MARCH受験の塾](https://kurodaschool.jp/online-juku/march/)・ [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)に、日程と配点の並べ方から書いています。塾なしで進める場合も、この並べ方だけは先に作ってください。併願校の過去問をどの順で使うかが決まります。
 
 ## 医学部は、理科の分担を決める
 

@@ -205,6 +205,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [家庭教師と塾の比較](https://kurodaschool.jp/hikaku/kateikyoshi-juku/)
 - [オンライン個別指導の料金と総額の出し方](https://kurodaschool.jp/hikaku/online-ryoukin/)
 - [中学生の塾の選び方](https://kurodaschool.jp/hikaku/erabikata-chugakusei/)
+- [大学受験の塾の選び方](https://kurodaschool.jp/hikaku/erabikata-daigaku/)
 - [体験授業で聞くこと・面談の服装](https://kurodaschool.jp/hikaku/taiken-jugyo/)
 - [個別指導塾の月額相場と月謝の平均](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/)
 - [安いオンライン塾と費用を抑える順番](https://kurodaschool.jp/hikaku/yasui-online/)
