@@ -192,6 +192,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [模試の結果が悪いときの親の関わり方](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（模試）
 - [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（模試）
 - [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)（模試）
+- [受ける模試の選び方](https://kurodaschool.jp/study-guides/moshi-erabikata/)（模試）
 
 ## このページの作成者
 

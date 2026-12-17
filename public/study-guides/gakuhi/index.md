@@ -238,6 +238,7 @@ LINEで無料相談・登録1分
 - [公立中高一貫校の適性検査対策](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)（）
 - [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)（）
 - [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
+- [大学受験にかかる費用の全体像](https://kurodaschool.jp/study-guides/juken-hiyo-zentaizo/)（費用）
 
 ## 学費と塾費用を、1枚の表に並べる。
 

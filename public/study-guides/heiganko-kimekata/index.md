@@ -178,6 +178,7 @@ LINEで無料相談・登録1分
 - [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
 - [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)（出願）
+- [募集要項の読み方](https://kurodaschool.jp/study-guides/boshu-yoko-yomikata/)（出願）
 
 ## 関連する専門対策ページ
 

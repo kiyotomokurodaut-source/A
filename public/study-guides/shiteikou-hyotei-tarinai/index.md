@@ -240,6 +240,7 @@ LINEで無料相談・登録1分
 - [内申の計算方法](https://kurodaschool.jp/study-guides/naishin-keisan/)（内申）
 - [内申の上げ方](https://kurodaschool.jp/study-guides/naishin-agekata/)（内申）
 - [高校受験の定期テスト対策](https://kurodaschool.jp/study-guides/koukou-teiki-test/)（内申）
+- [通信制高校からの指定校推薦](https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/)（推薦）
 
 ## 推薦に残すか、一般に切り替えるかを、早めに決める。
 

@@ -150,6 +150,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [文系数学の範囲はどこまで？共通テストと二次試験の出題範囲](https://kurodaschool.jp/study-guides/bunkei-math-hani/)（数学・共通テスト）
 - [早稲田商学部の数学対策](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
 - [早稲田政経の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
+- [三角関数が苦手な人の戻り方](https://kurodaschool.jp/study-guides/math-sankaku-kansu/)（数学）
 
 LINEで無料相談・登録1分
 

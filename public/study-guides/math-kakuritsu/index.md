@@ -148,6 +148,7 @@ LINEで無料相談・登録1分
 - [東大理系数学2026第3問](https://kurodaschool.jp/study-guides/todai-math-2026-3/)（数学）
 - [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
 - [ベクトルが苦手な人の克服法](https://kurodaschool.jp/study-guides/math-vector/)（数学）
+- [三角関数が苦手な人の戻り方](https://kurodaschool.jp/study-guides/math-sankaku-kansu/)（数学）
 
 ## 関連する専門対策ページ
 

@@ -196,6 +196,7 @@ LINEで無料相談・登録1分
 - [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語・東大）
 - [東大卒の塾長が教える東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語・東大）
 - [東大卒の塾長が教える東大英語の対策](https://kurodaschool.jp/study-guides/todai-english-strategy/)（英語・東大）
+- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)（社会人）
 
 ## 関連する学習ガイド
 

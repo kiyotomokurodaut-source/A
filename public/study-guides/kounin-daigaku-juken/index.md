@@ -141,6 +141,7 @@ LINEで無料相談・登録1分
 - [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
 - [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
 - [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（東大・塾選び）
+- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)（社会人）
 
 ## 関連する学習ガイド
 

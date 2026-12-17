@@ -158,6 +158,7 @@ Web出願で登録しただけでは出願完了になりませんか？
 - [私立大学一般入試の直前1か月](https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/)（私立）
 - [不登校・通信制からの出願スケジュール](https://kurodaschool.jp/study-guides/futoko-shutsugan-schedule/)（出願）
 - [公立大学の中期日程とは](https://kurodaschool.jp/study-guides/chuki-nittei-taisaku/)（国公立）
+- [募集要項の読み方](https://kurodaschool.jp/study-guides/boshu-yoko-yomikata/)（出願）
 
 ## 関連する専門対策ページ
 
