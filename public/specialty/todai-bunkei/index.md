@@ -235,3 +235,5 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。](https://kurodaschool.jp/specialty/waseda/)・ [慶應専門対策。小論文と英語を、学部別に仕上げる。](https://kurodaschool.jp/specialty/keio/)・ [MARCH専門対策。5大学の傾向に合わせ、併願まで設計する。](https://kurodaschool.jp/specialty/march/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)・ [東大文系国語専門対策](https://kurodaschool.jp/specialty/todai-kokugo/)
+
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)にまとめています。

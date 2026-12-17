@@ -210,3 +210,5 @@ A方式とB方式のどちらで出るかで、英語・数学・小論文の配
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [慶應義塾大学の専門対策。学部に共通する形式対応を確認する。](https://kurodaschool.jp/specialty/keio/)・ [慶應×小論文の専門対策。要約と意見論述を仕上げる。](https://kurodaschool.jp/specialty/keio-shoronbun/)・ [数学の専門対策。文系数学を合計点から設計する。](https://kurodaschool.jp/specialty/sugaku/)
+
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/specialty/sokei-juku/)にまとめています。

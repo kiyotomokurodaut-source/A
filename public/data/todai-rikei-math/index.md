@@ -186,3 +186,5 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、教育学部を卒業。授業・学習計画・答案添削を一人で担当しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)にまとめています。

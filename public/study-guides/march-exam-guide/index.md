@@ -158,3 +158,5 @@ MARCHは大学ごとに方式が違い、全学部日程・個別日程・共通
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-march-exam-guide&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。

@@ -209,3 +209,5 @@ JCulPは英語で日本文化を学ぶプログラムで、独自の入試で入
 ## あわせて確認したい専門対策
 
 早稲田大学文化構想学部とあわせて、関連する専門対策ページもご覧ください。 [早稲田大学文学部専門対策](https://kurodaschool.jp/specialty/waseda-bungaku/)・ [早稲田大学専門対策](https://kurodaschool.jp/specialty/waseda/)・ [国語専門対策](https://kurodaschool.jp/specialty/kokugo/)・ [英語専門対策](https://kurodaschool.jp/specialty/eigo/)
+
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/specialty/sokei-juku/)にまとめています。

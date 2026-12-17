@@ -135,3 +135,5 @@ MARCHの中でも大学によって英語の対策は変わりますか？
 ## あわせて確認したい専門対策
 
 MARCH英語とあわせて、関連する専門対策ページもご覧ください。 [英語専門対策](https://kurodaschool.jp/specialty/eigo/)・ [MARCH専門対策](https://kurodaschool.jp/specialty/march/)・ [明治大学専門対策](https://kurodaschool.jp/specialty/meiji/)・ [立教大学専門対策](https://kurodaschool.jp/specialty/rikkyo/)・ [早稲田大学の英語専門対策](https://kurodaschool.jp/specialty/waseda-eigo/)
+
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。

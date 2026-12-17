@@ -205,3 +205,5 @@ SFCの数学は、数学Ⅲまで必要ですか？
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [慶應義塾大学の専門対策。](https://kurodaschool.jp/specialty/keio/)・ [小論文の専門対策。](https://kurodaschool.jp/specialty/shoronbun/)・ [総合型選抜の専門対策。](https://kurodaschool.jp/specialty/sogogata/)
+
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/specialty/sokei-juku/)にまとめています。

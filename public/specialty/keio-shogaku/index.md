@@ -160,3 +160,5 @@ A方式とB方式はどちらが受かりやすいですか？
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [慶應義塾大学の専門対策。](https://kurodaschool.jp/specialty/keio/)・ [慶應×小論文の専門対策。](https://kurodaschool.jp/specialty/keio-shoronbun/)・ [英語の専門対策。](https://kurodaschool.jp/specialty/eigo/)
+
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/specialty/sokei-juku/)にまとめています。

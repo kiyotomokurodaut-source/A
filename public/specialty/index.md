@@ -2,14 +2,14 @@
 title: "東大・早慶・MARCHに強い黒田塾｜大学別の専門対策"
 url: "https://kurodaschool.jp/specialty/"
 description: "大学別の専門対策なら黒田塾。東大・早慶・MARCHから地方国公立まで、大学ごとの出題傾向と配点から逆算した計画と答案添削を、東大教育学部卒の代表が全回担当します。45分の無料相談あり。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大・早慶・MARCHに強い黒田塾の専門対策。志望校ごとに、出題傾向から逆算する。
 
 同じ「英語の勉強」でも、志望校が違えば、やるべきことは変わります。長文の分量、記述の有無、知識問題の深さ、時間配分の厳しさは、大学ごと、学部ごとにまったく異なるからです。黒田塾の専門対策は、志望校の出題傾向を起点に学習計画を組み立てる個別指導です。東京大学教育学部を卒業した黒田清友が、計画から答案添削までを直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月16日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月17日
 
 **45分の無料「受験戦略診断」**
 
@@ -182,6 +182,24 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 - [早慶対策の塾](https://kurodaschool.jp/specialty/sokei-juku/)
 - [MARCH受験の塾](https://kurodaschool.jp/specialty/march-juku/)
 - [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)
+
+## 検索語から探す（大学別のオンライン塾）
+
+よく検索される言葉から、読むページを選べます。同じ語で複数のページが競合しないよう、語ごとに1ページへ集約しています。
+
+*検索語と読むページ*
+
+| 検索語 | その語で読むページの内容 |
+| --- | --- |
+| [オンライン塾 東大](https://kurodaschool.jp/todai-juku/) | 東大文科二類出身の代表が全回担当。答案と週次計画を直接見る |
+| [オンライン塾 早慶](https://kurodaschool.jp/specialty/sokei-juku/) | 学部・方式ごとの配点から、頼む範囲を1つに絞る |
+| [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/) | 5大学の配点から、塾に頼む範囲を決める |
+| [MARCH 塾 どこがいい](https://kurodaschool.jp/specialty/march/) | 塾選びの5つの確認点と、費用の見方 |
+| [大学受験のオンライン塾 おすすめ](https://kurodaschool.jp/daigaku-juken/) | 集団・映像・個別・コーチングの4形態を比べる |
+| [オンライン塾の選び方と料金](https://kurodaschool.jp/online-tutoring/) | 受講形態・料金・45分の無料相談 |
+| [不登校 オンライン塾](https://kurodaschool.jp/futoko/) | 自宅から学習を再開する支援と、確認する3点 |
+| [社会人 英語 オンライン塾](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/) | 独学の組み直しと、週の固定枠の作り方 |
+| [中学受験 オンライン塾](https://kurodaschool.jp/chugaku-juken/online/) | 週の設計と、答案の戻り方で選ぶ |
 
 科目を1つに絞った志望校別の対策（東大文系・早稲田・MARCH・医学部の数学、京大の英語・数学・国語、一橋の英語・数学、慶應の英語）は [志望校×科目の対策](https://kurodaschool.jp/school/)にまとめています。大学全体の配点・方式は、このページの一覧から選んでください。
 

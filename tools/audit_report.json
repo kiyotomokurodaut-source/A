@@ -340,7 +340,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "23680 chars",
+      "detail": "24641 chars",
       "samples": []
     },
     {
@@ -348,7 +348,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "290910 chars",
+      "detail": "293296 chars",
       "samples": []
     },
     {
@@ -484,7 +484,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "290910 chars に主要情報あり",
+      "detail": "293296 chars に主要情報あり",
       "samples": []
     },
     {
@@ -652,7 +652,7 @@
       "id": 78,
       "name": "facts.json の引用用Q&A（8問以上・出典つき）",
       "status": "PASS",
-      "detail": "368問",
+      "detail": "374問",
       "samples": []
     },
     {
@@ -684,7 +684,7 @@
       "id": 82,
       "name": "llms-full.txt の引用用Q&A節（facts.json と同件数）",
       "status": "PASS",
-      "detail": "Q&A 368問 / facts.json 368問",
+      "detail": "Q&A 374問 / facts.json 374問",
       "samples": []
     }
   ],

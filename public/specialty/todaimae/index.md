@@ -138,3 +138,5 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [文京区の大学受験対策。学校との両立を、計画から設計する。](https://kurodaschool.jp/specialty/bunkyo/)・ [本郷三丁目駅周辺の大学受験対策。乗り換え動線に合わせて計画を設計する。](https://kurodaschool.jp/specialty/hongo-sanchome/)・ [東大文系専門対策。全科目記述式の二次試験への対応。](https://kurodaschool.jp/specialty/todai-bunkei/)
+
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)にまとめています。

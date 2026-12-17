@@ -162,3 +162,5 @@ LINEで無料相談・登録1分
 [45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/specialty/march-juku/)にまとめています。

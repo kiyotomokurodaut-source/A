@@ -255,3 +255,5 @@ PとQの座標を別々に置く前に、重心の条件からRのz座標を先�
 ## この問題を、東大数学全体の復習につなげる
 
 一題の理解で終わらず、条件整理・方針・計算・論証・検算のどこで止まったかを分類します。 [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)と [東大受験の指導案内](https://kurodaschool.jp/todai-juku/)も参考にしてください。
+
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)にまとめています。

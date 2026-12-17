@@ -126,7 +126,7 @@
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
       "status": "PASS",
-      "detail": "超過 0件（最大 214KB / /online-tutoring/、中央値 131KB）",
+      "detail": "超過 0件（最大 212KB / /study-guides/、中央値 131KB）",
       "samples": [],
       "note": ""
     },
@@ -477,7 +477,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "368問中 不達 0件",
+      "detail": "374問中 不達 0件",
       "samples": [],
       "note": ""
     },

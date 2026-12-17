@@ -136,3 +136,5 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 東大文系国語とあわせて、関連する専門対策ページもご覧ください。 [国語専門対策](https://kurodaschool.jp/specialty/kokugo/)・ [東大文系専門対策](https://kurodaschool.jp/specialty/todai-bunkei/)・ [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [小論文専門対策](https://kurodaschool.jp/specialty/shoronbun/)
+
+東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/todai-juku/)にまとめています。
