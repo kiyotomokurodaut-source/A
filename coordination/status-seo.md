@@ -2827,3 +2827,26 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 本番の内容: `https://kurodaschool.jp/sitemap.xml` = **927 URL**（ローカルと一致）／`/facts.json` の `qa` **388問**・`pageCount` **927**／`/llms.txt` 49,292B／`/kyotsu/gendaibun/` の題名「共通テスト現代文の対策｜評論・小説の読み方と時間配分｜黒田塾」／`/specialty/todai/` に Answer Island 7本／`/specialty/sophia/` に第81弾の強化節（`s81:sophia-strengthen`）／origin の `/specialty/aichi-daigaku/`・`/study-guides/kyotsu-chiri/`・`/study-guides/goufugou-test/` に中盤LINEカードと Speakable が反映。
 - IndexNow: `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**（927 URL）。
 - 残: GSCのサイトマップ再送信（783→927 URL）と主要URLの個別登録は本人の操作。Muse の r347〜r349 と重複した大学13本（別slug）は当方分を削除して origin 側へ寄せ、同一slug37本は origin 版を維持。
+
+## 2026-12-20 03:00 JST 日次メンテナンス（第81弾の共通テスト科目別12・模試復習4ページを AIO 一次情報へ編み込み・ローカル待機／pushなし）
+
+- **稼働確認**: `https://kurodaschool.jp/` HTTP/2 200（Netlify正常）。
+- **5語のGoogle検索実測（2026-12-20 03:0x JST・日本語・Google検索1〜3ページ目）**:
+
+| 検索語 | 2026-12-20 の実測 | 前回（12/17 20:3x） | 担当ページ |
+| --- | --- | --- | --- |
+| オンライン塾 東大 | **13位**（2ページ目3番目・`/` の題名で表示）／AI概要の引用なし | 31位以下 | `/todai-juku/` |
+| オンライン塾 早慶 | **2位**（`/specialty/sokei-juku/`）／AI概要の引用なし | 21位以下 | `/specialty/sokei-juku/` |
+| オンライン塾 MARCH | **2位**（`/specialty/march-juku/`）＋9位に `/online-juku/` ハブ／AI概要の引用なし | 11位以下 | `/specialty/march-juku/` |
+| MARCH 塾 どこがいい | **3位**（`/specialty/march/`）＋AI概要が黒田塾を名指し引用（比較表に黒田塾の行） | 8位前後＋AI概要引用 | `/specialty/march/` |
+| オンライン塾 おすすめ 大学受験 | 31位以下（1〜3ページ目に無し）／AI概要の引用なし | 11位以下 | `/daigaku-juken/` |
+
+- 注: 実測はログイン済みGoogleアカウント（文京区）の検索結果。AI概要は表示部分の引用有無で判定（「+◯」の関連ソースは未展開）。
+- **テーマ**: 第81弾で新設した共通テスト科目別（`/kyotsu/` 12科目＋ハブ）と模試復習（`/moshi/` 3模試＋ハブ）の17ページを、AI検索の一次情報（`facts.json`・`facts_qa`・`llms-full.txt`）へ編み込んだ（AIO構造化補強）。
+  - `build.py`: `KYOTSU_SUBJECT_PAGES`（12科目：配点・時間配分の目安・対策の要点・URL）と `MOSHI_REVIEW`（4ページ：位置づけ・要点）を追加し、`facts.json` に `kyotsuSubjects`・`moshiReview` を出力（各ページの記載だけを使用し、新しい数値は作っていない）。
+  - `facts_qa` 388→**405問**（＋17問：ハブ1・12科目・模試4）。`llms-full.txt` に「## 共通テスト科目別の対策（12科目）」「## 模試を受けた後の復習（駿台全国・全統・進研）」の2節を追加（737,250→747,781B）。
+  - `llms.txt` の定番質問に2問（共通テストの科目別対策／模試を受けた後の復習）を追加し、**49,873B**（50,000B上限内・残り127B）。
+  - `build.py` の `check()` に kyotsuSubjects 12件・moshiReview 4件・llms-full 2節の存在検査を追加。
+- **監査（すべてPASS）**: `build.py --check`（SEO checks passed・927 URL・928ページ・Q&A 405問）／`seo_guard_r17.py` errors 0／`validate_release_r23.py` 928ページ PASS／`seo_aio_meo_audit.py` **PASS 82・WARN 0・FAIL 0**／`seo_deep_audit_r32.py` **PASS 62・WARN 0・FAIL 0**／`s58_audit.py` PASS／`s59_audit.py` PASS／`public/` の4塾名0件。
+- **触っていないもの**: ページのHTML/Markdown・題名・説明文・料金・購入条件・`/legal/`・`/privacy/`・`/materials/terms/`・オンライン専業方針・合格実績・更新日。
+- **状態**: ローカル `main` に1回コミット（**push なし**）。

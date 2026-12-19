@@ -507,7 +507,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "388問中 不達 0件",
+      "detail": "405問中 不達 0件",
       "samples": [],
       "note": ""
     },
