@@ -139,3 +139,7 @@ LINEで無料相談・登録1分
 同じ北海道・東北の都道府県ページです。料金・指導内容は地域で変わりません。
 
 [大学受験の専門対策トップ](https://kurodaschool.jp/specialty/)に全国47都道府県の一覧があります。
+
+[北海道教育大学対策のページはこちら](https://kurodaschool.jp/specialty/hokkaido-kyoiku/)
+
+[室蘭工業大学対策のページはこちら](https://kurodaschool.jp/specialty/muroran-kogyo/)

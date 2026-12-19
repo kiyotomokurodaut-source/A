@@ -302,3 +302,7 @@ LINEで無料相談・登録1分
 - [関西学院大学に強い黒田塾](https://kurodaschool.jp/specialty/kwansei-gakuin/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+[大阪教育大学対策のページはこちら](https://kurodaschool.jp/specialty/osaka-kyoiku/)
+
+[近畿大学対策のページはこちら](https://kurodaschool.jp/specialty/kindai/)

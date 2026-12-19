@@ -135,3 +135,7 @@ LINEで無料相談・登録1分
 近畿の他県からも探せるようにしています。どのページも指導内容と料金は同じです。
 
 [大学受験の専門対策トップ](https://kurodaschool.jp/specialty/)に全国47都道府県の一覧があります。
+
+[奈良女子大学対策のページはこちら](https://kurodaschool.jp/specialty/nara-joshi/)
+
+[奈良大学対策のページはこちら](https://kurodaschool.jp/specialty/nara-daigaku/)

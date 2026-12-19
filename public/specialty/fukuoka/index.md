@@ -139,3 +139,15 @@ LINEで無料相談・登録1分
 同じ九州・沖縄の都道府県ページです。料金・指導内容は地域で変わりません。
 
 [大学受験の専門対策トップ](https://kurodaschool.jp/specialty/)に全国47都道府県の一覧があります。
+
+[福岡教育大学対策のページはこちら](https://kurodaschool.jp/specialty/fukuoka-kyoiku/)
+
+[北九州市立大学対策のページはこちら](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/)
+
+[九州工業大学対策のページはこちら](https://kurodaschool.jp/specialty/kyushu-kogyo/)
+
+[福岡工業大学対策のページはこちら](https://kurodaschool.jp/specialty/fukuoka-kogyo/)
+
+[久留米大学対策のページはこちら](https://kurodaschool.jp/specialty/kurume/)
+
+[九州産業大学対策のページはこちら](https://kurodaschool.jp/specialty/kyushu-sangyo/)
