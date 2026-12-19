@@ -235,6 +235,8 @@ LINEで無料相談・登録1分
 - [推薦の不合格・辞退・合格取消](https://kurodaschool.jp/study-guides/suisen-fuan-fugoukaku/)（出願）
 - [出願手続き・願書の実務ガイド](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
 
+総合型と一般選抜を両立させる時期は、小論文の練習を週の計画に固定できるかが分かれ目になります。単発添削から試せる形も含めた案内は、 [小論文添削の塾の選び方](https://kurodaschool.jp/specialty/shoronbun/)で紹介しています。相談だけでも歓迎で、無理な勧誘はしません。
+
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

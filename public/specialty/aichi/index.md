@@ -147,3 +147,15 @@ LINEで無料相談・登録1分
 中部の大学受験事情は、各都道府県のページから確認できます。
 
 [大学受験の専門対策トップ](https://kurodaschool.jp/specialty/)に全国47都道府県の一覧があります。
+
+[愛知教育大学対策のページはこちら](https://kurodaschool.jp/specialty/aichi-kyoiku/)
+
+[名古屋工業大学対策のページはこちら](https://kurodaschool.jp/specialty/nagoya-kogyo/)
+
+[豊橋技術科学大学対策のページはこちら](https://kurodaschool.jp/specialty/toyohashi-gijutsu/)
+
+[中京大学対策のページはこちら](https://kurodaschool.jp/specialty/chukyo/)
+
+[愛知大学対策のページはこちら](https://kurodaschool.jp/specialty/aichi-daigaku/)
+
+[愛知学院大学対策のページはこちら](https://kurodaschool.jp/specialty/aichi-gakuin/)

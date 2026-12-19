@@ -141,3 +141,5 @@ LINEで無料相談・登録1分
 近畿の都道府県別ページ。どこから読んでも、案内しているのはオンライン受講です。
 
 [大学受験の専門対策トップ](https://kurodaschool.jp/specialty/)に全国47都道府県の一覧があります。
+
+[滋賀大学対策のページはこちら](https://kurodaschool.jp/specialty/shiga-daigaku/)

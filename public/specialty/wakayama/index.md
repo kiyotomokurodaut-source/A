@@ -139,3 +139,5 @@ LINEで無料相談・登録1分
 近畿の大学受験事情は、各都道府県のページから確認できます。
 
 [大学受験の専門対策トップ](https://kurodaschool.jp/specialty/)に全国47都道府県の一覧があります。
+
+[和歌山大学対策のページはこちら](https://kurodaschool.jp/specialty/wakayama-daigaku/)

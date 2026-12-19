@@ -143,3 +143,9 @@ LINEで無料相談・登録1分
 北海道・東北の大学受験事情は、各都道府県のページから確認できます。
 
 [大学受験の専門対策トップ](https://kurodaschool.jp/specialty/)に全国47都道府県の一覧があります。
+
+[宮城教育大学対策のページはこちら](https://kurodaschool.jp/specialty/miyagi-kyoiku/)
+
+[東北学院大学対策のページはこちら](https://kurodaschool.jp/specialty/tohoku-gakuin/)
+
+[東北福祉大学対策のページはこちら](https://kurodaschool.jp/specialty/tohoku-fukushi/)

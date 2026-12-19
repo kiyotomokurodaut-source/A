@@ -2,7 +2,7 @@
 title: "東大卒の塾長が教える受験勉強ガイド｜英語・数学・計画"
 url: "https://kurodaschool.jp/study-guides/"
 description: "受験勉強ガイドなら黒田塾。東大卒の塾長が書いた英語・数学の例題、模試復習、週間計画、塾選びの無料ガイドを一覧化。登録不要で読め、今の悩みに合う練習と記録シートを探せます。"
-updated: "2026-12-20"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 無料の受験勉強ガイドを、困りごとから探す
@@ -1333,9 +1333,8 @@ LINEで無料相談・登録1分
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides&source=site#consultation-flow)
 
-## 第81弾で追加した学習ガイド（定期テスト・小論文）
+## 大学別・科目別の対策ページ
 
-定期テストの勉強法と、総合型・学校推薦型の小論文対策を追加しました。無料で読めます。
+志望大学・科目ごとの対策を、東大卒の塾長が一人で一貫して担当する黒田塾が整理しています。 [南山大学対策](https://kurodaschool.jp/specialty/nanzan/)・ [名城大学対策](https://kurodaschool.jp/specialty/meijo/)・ [福岡大学対策](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学対策](https://kurodaschool.jp/specialty/seinan-gakuin/)・ [國學院大學対策](https://kurodaschool.jp/specialty/kokugakuin/)・ [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)・ [名古屋市立大学対策](https://kurodaschool.jp/specialty/nagoya-shiritsu/)・ [熊本大学対策](https://kurodaschool.jp/specialty/kumamoto-daigaku/)・ [三重大学対策](https://kurodaschool.jp/specialty/mie-daigaku/)・ [静岡大学対策](https://kurodaschool.jp/specialty/shizuoka-daigaku/)・ [岐阜大学対策](https://kurodaschool.jp/specialty/gifu-daigaku/)・ [長野大学対策](https://kurodaschool.jp/specialty/nagano-daigaku/)・ [国公立医学部対策](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)・ [私立医学部対策](https://kurodaschool.jp/specialty/igakubu-shiritsu/)・ [共通テスト古文対策](https://kurodaschool.jp/study-guides/kyotsu-kobun/)・ [共通テスト漢文対策](https://kurodaschool.jp/study-guides/kyotsu-kanbun/)・ [共通テスト日本史対策](https://kurodaschool.jp/study-guides/kyotsu-nihonshi/)・ [共通テスト世界史対策](https://kurodaschool.jp/study-guides/kyotsu-sekaishi/)・ [共通テスト地理対策](https://kurodaschool.jp/study-guides/kyotsu-chiri/)・ [共通テスト英語対策](https://kurodaschool.jp/study-guides/kyotsu-eigo/)・ [駿台全国模試を受けた後はこうする](https://kurodaschool.jp/study-guides/sundai-moshi-review/)・ [全統模試を受けた後はこうする](https://kurodaschool.jp/study-guides/zentou-moshi-review/)・ [進研模試を受けた後はこうする](https://kurodaschool.jp/study-guides/shinken-moshi-review/)・ [組分けテストの対策](https://kurodaschool.jp/study-guides/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/study-guides/goufugou-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/study-guides/yoshu-series/)
 
-- [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)
-- [小論文対策（総合型・学校推薦型）](https://kurodaschool.jp/study-guides/shoronbun-sogogata/)
+相談だけでも歓迎です。無理な勧誘はしません。公式LINEから無料相談できます（原則24時間以内に返信）。

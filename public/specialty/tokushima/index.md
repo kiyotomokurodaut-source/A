@@ -139,3 +139,9 @@ LINEで無料相談・登録1分
 同じ四国の都道府県ページです。料金・指導内容は地域で変わりません。
 
 [大学受験の専門対策トップ](https://kurodaschool.jp/specialty/)に全国47都道府県の一覧があります。
+
+[徳島大学対策のページはこちら](https://kurodaschool.jp/specialty/tokushima-daigaku/)
+
+[四国大学対策のページはこちら](https://kurodaschool.jp/specialty/shikoku-daigaku/)
+
+[徳島文理大学対策のページはこちら](https://kurodaschool.jp/specialty/tokushima-bunri/)

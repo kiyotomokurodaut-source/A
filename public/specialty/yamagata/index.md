@@ -139,3 +139,5 @@ LINEで無料相談・登録1分
 同じ北海道・東北の都道府県ページです。料金・指導内容は地域で変わりません。
 
 [大学受験の専門対策トップ](https://kurodaschool.jp/specialty/)に全国47都道府県の一覧があります。
+
+[山形大学対策のページはこちら](https://kurodaschool.jp/specialty/yamagata-daigaku/)
