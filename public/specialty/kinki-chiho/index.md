@@ -125,10 +125,10 @@ LINEで無料相談・登録1分
 
 - [三重大学に強い塾](https://kurodaschool.jp/specialty/mie-daigaku/)
 - [滋賀大学に強い塾](https://kurodaschool.jp/specialty/shiga-daigaku/)
-- [京都府立大学に強い塾](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku/)
+- [京都府立大学に強い塾](https://kurodaschool.jp/specialty/kyoto-furitsu/)
 - [神戸市外国語大学に強い塾](https://kurodaschool.jp/specialty/kobe-gaidai/)
 - [兵庫県立大学に強い塾](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku/)
-- [奈良女子大学に強い塾](https://kurodaschool.jp/specialty/nara-joshi-daigaku/)
+- [奈良女子大学に強い塾](https://kurodaschool.jp/specialty/nara-joshi/)
 - [和歌山大学に強い塾](https://kurodaschool.jp/specialty/wakayama-daigaku/)
 - [京都大学医学部 対策](https://kurodaschool.jp/specialty/kyodai-igaku/)
 - [大阪大学医学部 対策](https://kurodaschool.jp/specialty/osaka-igaku/)

@@ -132,9 +132,9 @@ LINEで無料相談・登録1分
 - [大分大学に強い塾](https://kurodaschool.jp/specialty/oita-daigaku/)
 - [宮崎大学に強い塾](https://kurodaschool.jp/specialty/miyazaki-daigaku/)
 - [鹿児島大学に強い塾](https://kurodaschool.jp/specialty/kagoshima-daigaku/)
-- [琉球大学に強い塾](https://kurodaschool.jp/specialty/ryukyu-daigaku/)
-- [九州工業大学に強い塾](https://kurodaschool.jp/specialty/kyushu-kogyo-daigaku/)
-- [北九州市立大学に強い塾](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku/)
+- [琉球大学に強い塾](https://kurodaschool.jp/specialty/ryukyu/)
+- [九州工業大学に強い塾](https://kurodaschool.jp/specialty/kyushu-kogyo/)
+- [北九州市立大学に強い塾](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/)
 - [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)
 
 ## 九州・沖縄の対策についてよくある質問

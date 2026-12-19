@@ -155,6 +155,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [予習シリーズの進め方](https://kurodaschool.jp/chugaku-juken/yoshushiriizu/)
 - [中学受験の学習計画の立て方](https://kurodaschool.jp/chugaku-juken/gakushu-keikaku/)
 
+**あわせて読む関連ガイド：** [組分けテストの対策](https://kurodaschool.jp/study-guides/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/study-guides/goufugou-test/)・ [予習シリーズの対策](https://kurodaschool.jp/study-guides/yoshu-series/)
+
 ## 中学受験の塾と進め方についてよくある質問
 
 中学受験の塾は、いつから通うのが一般的ですか？

@@ -30,6 +30,32 @@ UNI_PREF.update({u[0]: u[2] for u in IGAKU})
 UNI_SLUGS = [u[0] for u in UNIS]
 IGAKU_SLUGS = [u[0] for u in IGAKU]
 
+# origin/main の r347〜r349 と同じ大学のページ（別slug）がある場合は origin を正とし、
+# リンクは origin 側のURLへ向ける。
+DUP_MAP = {
+    "muroran-kogyo-daigaku": "muroran-kogyo",
+    "hirosaki-daigaku": "hirosaki",
+    "utsunomiya-daigaku": "utsunomiya",
+    "denki-tsushin-daigaku": "denki-tsushin",
+    "tokyo-noko-daigaku": "tokyo-noko",
+    "shinshu-daigaku": "shinshu",
+    "nagoya-shiritsu-daigaku": "nagoya-shiritsu",
+    "shizuoka-kenritsu-daigaku": "shizuoka-kenritsu",
+    "kyoto-furitsu-daigaku": "kyoto-furitsu",
+    "nara-joshi-daigaku": "nara-joshi",
+    "ryukyu-daigaku": "ryukyu",
+    "kyushu-kogyo-daigaku": "kyushu-kogyo",
+    "kitakyushu-shiritsu-daigaku": "kitakyushu-shiritsu",
+}
+
+
+def target_slug(slug: str) -> str:
+    return DUP_MAP.get(slug, slug)
+
+
+def exists_specialty(slug: str) -> bool:
+    return (PUBLIC / "specialty" / slug / "index.html").is_file()
+
 
 def read(path: Path) -> str:
     return path.read_text(encoding="utf-8")
@@ -79,7 +105,7 @@ def ul(items: list[tuple[str, str]]) -> str:
 # --------------------------------------------------------------------------- #
 def specialty_hub_block() -> str:
     old_tei = [("todai", f"{UNI_TEXT['todai']}に強い塾")]
-    igaku = [(f"/specialty/{s}/", f"{IGAKU_TEXT[s]} 対策") for s in IGAKU_SLUGS]
+    igaku = [(f"/specialty/{s}/", f"{IGAKU_TEXT[s]} 対策") for s in IGAKU_SLUGS if exists_specialty(s)]
     private = [("kokugakuin", "國學院大學に強い塾"), ("nanzan", "南山大学に強い塾"),
                ("meijo", "名城大学に強い塾"), ("fukuoka-daigaku", "福岡大学に強い塾"),
                ("seinan-gakuin", "西南学院大学に強い塾")]
@@ -96,8 +122,9 @@ def specialty_hub_block() -> str:
         "<h3>地域難関私大</h3>" + ul(private_items),
     ]
     for r in regions:
-        items = [(f"/specialty/{s}/", f"{UNI_TEXT[s]}に強い塾")
-                 for s in UNI_SLUGS if PREF.get(UNI_PREF.get(s, ""), (0, 0))[1] == r]
+        items = [(f"/specialty/{target_slug(s)}/", f"{UNI_TEXT[s]}に強い塾")
+                 for s in UNI_SLUGS if PREF.get(UNI_PREF.get(s, ""), (0, 0))[1] == r
+                 and exists_specialty(target_slug(s))]
         if items:
             parts.append(f"<h3>地方国公立（{REGION_LABEL[r]}）</h3>" + ul(items))
     parts.append(
@@ -117,10 +144,10 @@ def pref_block(pref_slug: str) -> str:
     pref_name = PREF[pref_slug][0]
     items = []
     for s in UNI_SLUGS:
-        if UNI_PREF.get(s) == pref_slug:
-            items.append((f"/specialty/{s}/", f"{UNI_TEXT[s]}に強い塾"))
+        if UNI_PREF.get(s) == pref_slug and exists_specialty(target_slug(s)):
+            items.append((f"/specialty/{target_slug(s)}/", f"{UNI_TEXT[s]}に強い塾"))
     for s in IGAKU_SLUGS:
-        if UNI_PREF.get(s) == pref_slug:
+        if UNI_PREF.get(s) == pref_slug and exists_specialty(s):
             items.append((f"/specialty/{s}/", f"{IGAKU_TEXT[s]} 対策"))
     if not items:
         return ""
@@ -138,11 +165,12 @@ def region_block(region_slug: str) -> str:
     label = REGION_LABEL[region_slug]
     items = []
     for s in UNI_SLUGS:
-        if PREF.get(UNI_PREF.get(s, ""), (None, None, None))[1] == region_slug:
-            items.append((f"/specialty/{s}/", f"{UNI_TEXT[s]}に強い塾"))
+        if PREF.get(UNI_PREF.get(s, ""), (None, None, None))[1] == region_slug \
+                and exists_specialty(target_slug(s)):
+            items.append((f"/specialty/{target_slug(s)}/", f"{UNI_TEXT[s]}に強い塾"))
     for s in IGAKU_SLUGS:
         p = UNI_PREF.get(s)
-        if p and PREF[p][1] == region_slug:
+        if p and PREF[p][1] == region_slug and exists_specialty(s):
             items.append((f"/specialty/{s}/", f"{IGAKU_TEXT[s]} 対策"))
     if not items:
         return ""
@@ -387,17 +415,27 @@ def wire_all(check: bool = False) -> None:
         p = PUBLIC / "specialty" / slug / "index.html"
         if not p.is_file():
             continue
+        mapped = []
+        for s, t in links:
+            if s.startswith("kyotsu"):
+                mapped.append((f"/{s}/", t))
+            elif exists_specialty(target_slug(s)):
+                mapped.append((f"/specialty/{target_slug(s)}/", t))
+        if not mapped:
+            continue
         block = (
             "<!-- s81:rel:start -->"
-            + paragraph_links("s81-rel", [(f"/specialty/{s}/" if not s.startswith("kyotsu") else f"/{s}/", t)
-                                          for s, t in links],
-                              "第81弾で追加・強化した関連ページ：")
+            + paragraph_links("s81-rel", mapped, "第81弾で追加・強化した関連ページ：")
             + "<!-- s81:rel:end -->"
         )
         do(p, "<!-- s81:rel:start -->", "<!-- s81:rel:end -->", block, "existing-uni")
 
     # 9) 上智の最強化
     do_sophia(check)
+
+    # 10) origin の学習ガイド12本への文脈リンク
+    if not check:
+        changed['origin-guide-links'] = wire_origin_guide_links()
 
     if check:
         print("check only:", changed)
@@ -484,6 +522,56 @@ def do_sophia(check: bool) -> None:
         print("sophia block chars:", len(block))
         return
     apply(p, SOPHIA_START, SOPHIA_END, block)
+
+
+
+# --------------------------------------------------------------------------- #
+# 10. origin の学習ガイド12本（r347〜r349）への文脈リンク（被リンク5本以上に）
+# --------------------------------------------------------------------------- #
+ORIGIN_GUIDE_LINKS = {
+    "kyotsu/chiri": [("kyotsu-chiri", "共通テスト地理対策（科目別ガイド）")],
+    "kyotsu/eigo": [("kyotsu-eigo", "共通テスト英語対策（科目別ガイド）")],
+    "kyotsu/kanbun": [("kyotsu-kanbun", "共通テスト漢文対策（科目別ガイド）")],
+    "kyotsu/kobun": [("kyotsu-kobun", "共通テスト古文対策（科目別ガイド）")],
+    "kyotsu/nihonshi": [("kyotsu-nihonshi", "共通テスト日本史対策（科目別ガイド）")],
+    "kyotsu/sekaishi": [("kyotsu-sekaishi", "共通テスト世界史対策（科目別ガイド）")],
+    "kyotsu": [("kyotsu-chiri", "共通テスト地理対策"), ("kyotsu-eigo", "共通テスト英語対策"),
+               ("kyotsu-kobun", "共通テスト古文対策"), ("kyotsu-kanbun", "共通テスト漢文対策")],
+    "moshi/sundai-zenkoku": [("sundai-moshi-review", "駿台全国模試を受けた後の復習")],
+    "moshi/zento": [("zentou-moshi-review", "全統模試を受けた後の復習")],
+    "moshi/shinken": [("shinken-moshi-review", "進研模試を受けた後の復習")],
+    "moshi": [("sundai-moshi-review", "駿台全国模試の復習"), ("zentou-moshi-review", "全統模試の復習"),
+              ("shinken-moshi-review", "進研模試の復習")],
+    "chugaku-juken/kumiwake-test": [("kumiwake-test", "組分けテストの対策と受けた後の進め方")],
+    "chugaku-juken/gouhei-handan-test": [("goufugou-test", "合不合判定テストの対策と受けた後の進め方")],
+    "chugaku-juken/yoshushiriizu": [("yoshu-series", "予習シリーズの対策と受けた後の進め方")],
+    "chugaku-juken/gakushu-keikaku": [("kumiwake-test", "組分けテストの対策"),
+                                       ("goufugou-test", "合不合判定テストの対策"),
+                                       ("yoshu-series", "予習シリーズの対策")],
+    "chugaku-juken": [("kumiwake-test", "組分けテストの対策"), ("goufugou-test", "合不合判定テストの対策"),
+                      ("yoshu-series", "予習シリーズの対策")],
+}
+
+
+def wire_origin_guide_links() -> int:
+    n = 0
+    for path, targets in ORIGIN_GUIDE_LINKS.items():
+        p = PUBLIC / path / "index.html"
+        if not p.is_file():
+            continue
+        links = [(f"/study-guides/{sg}/", label) for sg, label in targets
+                 if (PUBLIC / "study-guides" / sg / "index.html").is_file()]
+        if not links:
+            continue
+        block = ("<!-- s81:oglink:start -->"
+                 + paragraph_links("s81-oglink", links, "あわせて読む関連ガイド：")
+                 + "<!-- s81:oglink:end -->")
+        raw = p.read_text(encoding="utf-8")
+        new = insert_block(raw, "<!-- s81:oglink:start -->", "<!-- s81:oglink:end -->", block)
+        if new != raw:
+            p.write_text(new, encoding="utf-8")
+            n += 1
+    return n
 
 
 def main() -> int:

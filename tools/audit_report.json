@@ -1,6 +1,6 @@
 {
-  "total_pages": 883,
-  "indexable_pages": 882,
+  "total_pages": 928,
+  "indexable_pages": 927,
   "total_checks": 82,
   "summary": {
     "PASS": 56
@@ -22,7 +22,7 @@
       "id": 2,
       "name": "sitemap.xml 妥当性",
       "status": "PASS",
-      "detail": "882 URLs",
+      "detail": "927 URLs",
       "samples": []
     },
     {
@@ -214,7 +214,7 @@
       "id": 26,
       "name": "記事見出しへの質問形式（？付きH2/H3）導入",
       "status": "PASS",
-      "detail": "質問見出しなし 0/299本",
+      "detail": "質問見出しなし 0/311本",
       "samples": []
     },
     {
@@ -222,7 +222,7 @@
       "id": 27,
       "name": "学習ガイドへの比較表（table）設置",
       "status": "PASS",
-      "detail": "tableなし 48/299本",
+      "detail": "tableなし 48/311本",
       "samples": [
         "/study-guides/chihou-kokuritsu-exam-guide/",
         "/study-guides/chugaku-juken-chokuzen/",
@@ -316,7 +316,7 @@
       "id": 38,
       "name": "学習ガイドの datePublished/dateModified 明示",
       "status": "PASS",
-      "detail": "日付なし 0/299本",
+      "detail": "日付なし 0/311本",
       "samples": []
     },
     {
@@ -348,7 +348,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "314780 chars",
+      "detail": "321683 chars",
       "samples": []
     },
     {
@@ -356,7 +356,7 @@
       "id": 43,
       "name": "llms.txt＋llms-full.txt の全ページ網羅率",
       "status": "PASS",
-      "detail": "未掲載 0/882ページ",
+      "detail": "未掲載 0/927ページ",
       "samples": []
     },
     {
@@ -364,7 +364,7 @@
       "id": 44,
       "name": "FAQPage JSON-LD 展開率",
       "status": "PASS",
-      "detail": "実装 869/882ページ",
+      "detail": "実装 914/927ページ",
       "samples": []
     },
     {
@@ -410,7 +410,7 @@
       "id": 48,
       "name": "記事冒頭の結論・要点ブロック（AI引用向け）",
       "status": "PASS",
-      "detail": "冒頭要点なし 1/299本",
+      "detail": "冒頭要点なし 1/311本",
       "samples": [
         "/study-guides/otona-eigo-manabinaoshi/"
       ]
@@ -484,7 +484,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "314780 chars に主要情報あり",
+      "detail": "321683 chars に主要情報あり",
       "samples": []
     },
     {
@@ -540,7 +540,7 @@
       "id": 64,
       "name": "全ページの SpeakableSpecification（h1・要点ボックス）",
       "status": "PASS",
-      "detail": "未実装 0/882件",
+      "detail": "未実装 0/927件",
       "samples": []
     },
     {
@@ -564,7 +564,7 @@
       "id": 67,
       "name": "各ページのMarkdown版（.md）と head の alternate リンク",
       "status": "PASS",
-      "detail": "未整備 0/882件",
+      "detail": "未整備 0/927件",
       "samples": []
     },
     {
@@ -572,7 +572,7 @@
       "id": 68,
       "name": "全ページにLINE相談リンク（1本以上・法務ページを除く）",
       "status": "PASS",
-      "detail": "LINEリンクなし 0/882件",
+      "detail": "LINEリンクなし 0/927件",
       "samples": []
     },
     {
@@ -580,7 +580,7 @@
       "id": 69,
       "name": "1ページ内のLINE接点3本以上（ヘッダー・本文中・固定バー）",
       "status": "PASS",
-      "detail": "3本未満 0/882件",
+      "detail": "3本未満 0/927件",
       "samples": []
     },
     {
@@ -588,7 +588,7 @@
       "id": 70,
       "name": "記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策）",
       "status": "PASS",
-      "detail": "未設置 0/877件",
+      "detail": "未設置 0/922件",
       "samples": []
     },
     {
@@ -596,7 +596,7 @@
       "id": 71,
       "name": "スマホ追従バーがHTMLに静的設置（JS無効でも表示・初回表示から押せる）",
       "status": "PASS",
-      "detail": "未設置 0/879件",
+      "detail": "未設置 0/924件",
       "samples": []
     },
     {
@@ -604,7 +604,7 @@
       "id": 72,
       "name": "カテゴリ別の相談テンプレ（oaMessageで文言プリフィル）",
       "status": "PASS",
-      "detail": "プリフィルなし 0/882件",
+      "detail": "プリフィルなし 0/927件",
       "samples": []
     },
     {
@@ -620,7 +620,7 @@
       "id": 74,
       "name": "心理的ハードルを下げる事実ベースのマイクロコピー（勧誘なし・直接返信・返信目安）",
       "status": "PASS",
-      "detail": "明示なし 0/882件",
+      "detail": "明示なし 0/927件",
       "samples": []
     },
     {
@@ -628,7 +628,7 @@
       "id": 75,
       "name": "学習ガイドの被リンク5本以上（発見性・評価の分散）",
       "status": "PASS",
-      "detail": "5本未満 0/299本",
+      "detail": "5本未満 0/311本",
       "samples": []
     },
     {
@@ -644,7 +644,7 @@
       "id": 77,
       "name": "学習ガイド同士の関連リンク（記事末3本以上・テーマで接続）",
       "status": "PASS",
-      "detail": "3本未満 0/299本",
+      "detail": "3本未満 0/311本",
       "samples": []
     },
     {
@@ -660,7 +660,7 @@
       "id": 79,
       "name": "学習ガイド一覧の ItemList 構造化（全記事・件数一致）",
       "status": "PASS",
-      "detail": "ItemList 299件 / 記事 299本",
+      "detail": "ItemList 311件 / 記事 311本",
       "samples": []
     },
     {

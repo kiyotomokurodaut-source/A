@@ -112,7 +112,7 @@ LINEで無料相談・登録1分
 
 - [南山大学に強い塾](https://kurodaschool.jp/specialty/nanzan/)
 - [名城大学に強い塾](https://kurodaschool.jp/specialty/meijo/)
-- [名古屋市立大学に強い塾](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku/)
+- [名古屋市立大学に強い塾](https://kurodaschool.jp/specialty/nagoya-shiritsu/)
 - [愛知県立大学に強い塾](https://kurodaschool.jp/specialty/aichi-kenritsu-daigaku/)
 - [名古屋大学医学部 対策](https://kurodaschool.jp/specialty/nagoya-igaku/)
 

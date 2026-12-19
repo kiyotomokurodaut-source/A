@@ -114,8 +114,8 @@ LINEで無料相談・登録1分
 
 - [福岡大学に強い塾](https://kurodaschool.jp/specialty/fukuoka-daigaku/)
 - [西南学院大学に強い塾](https://kurodaschool.jp/specialty/seinan-gakuin/)
-- [九州工業大学に強い塾](https://kurodaschool.jp/specialty/kyushu-kogyo-daigaku/)
-- [北九州市立大学に強い塾](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku/)
+- [九州工業大学に強い塾](https://kurodaschool.jp/specialty/kyushu-kogyo/)
+- [北九州市立大学に強い塾](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/)
 - [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)
 
 ## 福岡県の大学受験対策についてよくある質問

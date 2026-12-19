@@ -74,6 +74,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+LINEで無料相談・登録1分
+
+## この内容を、自分の答案と計画で確かめる
+
+読んで分かったつもりになっていないかを、答案と計画で確認します。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
+
+[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%8F%A4%E6%96%87%E5%AF%BE%E7%AD%96%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%81%AE%E7%A7%91%E7%9B%AE%E5%88%A5%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E4%BB%8A%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+
+## 共通テスト古文は、どこから勉強すればいい？
+
+共通テスト古文は、助動詞・敬語・主語・和歌の4点に絞ると対策しやすくなります。助動詞は接続・活用・意味をセットで覚え、意味が複数ある助動詞は前後の文脈から意味を選ぶ練習をします。
+
+敬語は動作の向き（誰から誰へ）を押さえ、主語が省略された文を補う材料にします。和歌は掛詞・縁語・枕詞などの修辞と情景を押さえ、前後の地の文にヒントがないか確認します。過去問は18分の目安で時間を測って解いてください。
+
 ## 共通テスト古文対策についてよくある質問
 
 共通テスト古文はいつから対策すればいいですか？
@@ -103,3 +121,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## あわせて確認したい対策ページ
 
 [共通テスト対策の塾](https://kurodaschool.jp/specialty/kyotsu-test/)・ [共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)・ [オンライン塾の大学群別対策](https://kurodaschool.jp/online-juku/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [共通テスト国語対策](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [共通テスト漢文対策](https://kurodaschool.jp/study-guides/kyotsu-kanbun/)
+- [共通テスト国語の時間配分【大問別の目安表】90分の解く順](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)
+- [共通テスト国語の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kokugo-chokuzen/)
+- [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)

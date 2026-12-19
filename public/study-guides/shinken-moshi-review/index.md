@@ -74,6 +74,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+LINEで無料相談・登録1分
+
+## この内容を、自分の答案と計画で確かめる
+
+読んで分かったつもりになっていないかを、答案と計画で確認します。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
+
+[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E9%80%B2%E7%A0%94%E6%A8%A1%E8%A9%A6%E3%82%92%E5%8F%97%E3%81%91%E3%81%9F%E5%BE%8C%E3%81%AF%E3%81%93%E3%81%86%E3%81%99%E3%82%8B%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E4%BB%8A%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+
+## 進研模試の結果票は、どこを見ればいい？
+
+進研模試の結果票は、偏差値よりも科目別・分野別の正答率を見て、基礎で取りこぼしている分野を探します。進研模試は学校の学習範囲に合わせた出題が多いため、学校の授業の復習や定期テスト対策にもつながります。
+
+復習は基礎的な問題から順に、間違えた問題を解き直します。失点を「知識不足」「読み違い」「時間不足」に分け、知識不足なら教科書に戻って確認します。1週間後にもう一度解き、解けた問題はノートから外していきます。
+
 ## 進研模試対策についてよくある質問
 
 進研模試の結果が悪かったのですが、志望校を下げるべきですか？
@@ -103,3 +121,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## あわせて確認したい対策ページ
 
 [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)・ [模試結果の見方](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)・ [オンライン塾の大学群別対策](https://kurodaschool.jp/online-juku/)・ [料金とプラン](https://kurodaschool.jp/pricing/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東大卒の塾長が教える模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)
+- [模試の結果の見方](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)
+- [駿台全国模試を受けた後はこうする](https://kurodaschool.jp/study-guides/sundai-moshi-review/)
+- [全統模試を受けた後はこうする](https://kurodaschool.jp/study-guides/zentou-moshi-review/)

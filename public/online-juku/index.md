@@ -2,7 +2,7 @@
 title: "オンライン塾の大学群別対策｜東大・早慶・MARCH｜黒田塾"
 url: "https://kurodaschool.jp/online-juku/"
 description: "東大・早慶・MARCHを目指す受験生のための、黒田塾のオンライン塾案内です。大学群ごとに形式と対策が違う理由と、各大学群の対策ページへの入口、選び方と料金の考え方をまとめています。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大・早慶・MARCHを目指すオンライン塾。大学群別に、頼む範囲を決める。
@@ -36,6 +36,30 @@ MARCHは5大学で方式が大きく違います。大学ごとに頼む範囲�
 | 東大 | 記述答案の添削 | [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/) |
 | 早慶 | 学部ごとの形式対応 | [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/) |
 | MARCH | 方式の確定 | [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/) |
+
+## オンライン塾で大学群別の対策を始める手順
+
+大学群が決まったら、①志望校の配点と方式を募集要項で確認する、②模試の得点を配点で換算する、③伸ばす科目から週の計画に入れる、の順に進めます。黒田塾では、最初の45分の無料相談でこの3つを整理します。
+
+1. 志望大学群（東大・早慶・MARCH・地方国公立など）を決める
+2. 志望学部の方式と配点を募集要項で確認する
+3. 模試の得点を配点で換算し、科目の優先順位を決める
+4. 週単位の計画と答案添削を回す
+
+## オンライン塾を選ぶときの確認点
+
+オンライン塾を選ぶときは、担当が途中で変わらないか、答案添削があるか、料金が公開されているかを確認します。黒田塾は東大教育学部卒の黒田清友が全回を担当し、入塾金はなく、継続受講は月額24,000円（税込・月4セット）からです。
+
+- 担当する講師が最初から最後まで同じか
+- 答案添削と週次の面談があるか
+- 料金と条件が公開されているか
+- 無料相談で、売り込みより先に現在地を確認してくれるか
+
+## 無料相談（45分）で、次の7日を決める
+
+志望校と現在の成績を伺い、志望大学群の配点から次の7日の計画を一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
+
+[共通テスト科目別の対策（12科目）](https://kurodaschool.jp/kyotsu/)／ [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)／ [料金・プラン](https://kurodaschool.jp/pricing/)
 
 ## オンライン塾の選び方と料金
 
@@ -74,3 +98,15 @@ MARCHは5大学で方式が大きく違います。大学ごとに頼む範囲�
 ## 地方大学の大学別対策ページ
 
 [鳥取大学対策](https://kurodaschool.jp/specialty/tottori-daigaku/)・ [島根大学対策](https://kurodaschool.jp/specialty/shimane-daigaku/)・ [山口大学対策](https://kurodaschool.jp/specialty/yamaguchi-daigaku/)・ [徳島大学対策](https://kurodaschool.jp/specialty/tokushima-daigaku/)・ [香川大学対策](https://kurodaschool.jp/specialty/kagawa-daigaku/)・ [愛媛大学対策](https://kurodaschool.jp/specialty/ehime-daigaku/)・ [高知大学対策](https://kurodaschool.jp/specialty/kochi-daigaku/)・ [四国大学対策](https://kurodaschool.jp/specialty/shikoku-daigaku/)・ [徳島文理大学対策](https://kurodaschool.jp/specialty/tokushima-bunri/)・ [松山大学対策](https://kurodaschool.jp/specialty/matsuyama/)・ [広島修道大学対策](https://kurodaschool.jp/specialty/hiroshima-shudo/)・ [下関市立大学対策](https://kurodaschool.jp/specialty/shimonoseki-shiritsu/)・ [北海道教育大学対策](https://kurodaschool.jp/specialty/hokkaido-kyoiku/)・ [室蘭工業大学対策](https://kurodaschool.jp/specialty/muroran-kogyo/)・ [弘前大学対策](https://kurodaschool.jp/specialty/hirosaki/)・ [岩手大学対策](https://kurodaschool.jp/specialty/iwate-daigaku/)・ [秋田大学対策](https://kurodaschool.jp/specialty/akita-daigaku/)・ [山形大学対策](https://kurodaschool.jp/specialty/yamagata-daigaku/)・ [福島大学対策](https://kurodaschool.jp/specialty/fukushima-daigaku/)・ [宮城教育大学対策](https://kurodaschool.jp/specialty/miyagi-kyoiku/)・ [青森大学対策](https://kurodaschool.jp/specialty/aomori-daigaku/)・ [東北学院大学対策](https://kurodaschool.jp/specialty/tohoku-gakuin/)・ [東北福祉大学対策](https://kurodaschool.jp/specialty/tohoku-fukushi/)・ [新潟大学対策](https://kurodaschool.jp/specialty/niigata-daigaku/)・ [富山大学対策](https://kurodaschool.jp/specialty/toyama-daigaku/)・ [福井大学対策](https://kurodaschool.jp/specialty/fukui-daigaku/)・ [愛知教育大学対策](https://kurodaschool.jp/specialty/aichi-kyoiku/)・ [名古屋工業大学対策](https://kurodaschool.jp/specialty/nagoya-kogyo/)・ [豊橋技術科学大学対策](https://kurodaschool.jp/specialty/toyohashi-gijutsu/)・ [静岡県立大学対策](https://kurodaschool.jp/specialty/shizuoka-kenritsu/)・ [中京大学対策](https://kurodaschool.jp/specialty/chukyo/)・ [愛知大学対策](https://kurodaschool.jp/specialty/aichi-daigaku/)・ [愛知学院大学対策](https://kurodaschool.jp/specialty/aichi-gakuin/)・ [金沢工業大学対策](https://kurodaschool.jp/specialty/kanazawa-kogyo/)・ [茨城大学対策](https://kurodaschool.jp/specialty/ibaraki-daigaku/)・ [宇都宮大学対策](https://kurodaschool.jp/specialty/utsunomiya/)・ [群馬大学対策](https://kurodaschool.jp/specialty/gunma-daigaku/)・ [東京農工大学対策](https://kurodaschool.jp/specialty/tokyo-noko/)・ [電気通信大学対策](https://kurodaschool.jp/specialty/denki-tsushin/)・ [横浜市立大学対策](https://kurodaschool.jp/specialty/yokohama-shiritsu/)・ [神奈川大学対策](https://kurodaschool.jp/specialty/kanagawa-daigaku/)・ [文教大学対策](https://kurodaschool.jp/specialty/bunkyo-daigaku/)・ [大東文化大学対策](https://kurodaschool.jp/specialty/daito-bunka/)・ [帝京大学対策](https://kurodaschool.jp/specialty/teikyo/)・ [山梨大学対策](https://kurodaschool.jp/specialty/yamanashi-daigaku/)・ [信州大学対策](https://kurodaschool.jp/specialty/shinshu/)・ [滋賀大学対策](https://kurodaschool.jp/specialty/shiga-daigaku/)・ [京都府立大学対策](https://kurodaschool.jp/specialty/kyoto-furitsu/)・ [大阪教育大学対策](https://kurodaschool.jp/specialty/osaka-kyoiku/)・ [兵庫教育大学対策](https://kurodaschool.jp/specialty/hyogo-kyoiku/)・ [奈良女子大学対策](https://kurodaschool.jp/specialty/nara-joshi/)・ [和歌山大学対策](https://kurodaschool.jp/specialty/wakayama-daigaku/)・ [奈良大学対策](https://kurodaschool.jp/specialty/nara-daigaku/)・ [近畿大学対策](https://kurodaschool.jp/specialty/kindai/)・ [龍谷大学対策](https://kurodaschool.jp/specialty/ryukoku/)・ [甲南大学対策](https://kurodaschool.jp/specialty/konan/)・ [京都産業大学対策](https://kurodaschool.jp/specialty/kyoto-sangyo/)・ [北九州市立大学対策](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/)・ [九州工業大学対策](https://kurodaschool.jp/specialty/kyushu-kogyo/)・ [福岡教育大学対策](https://kurodaschool.jp/specialty/fukuoka-kyoiku/)・ [佐賀大学対策](https://kurodaschool.jp/specialty/saga-daigaku/)・ [長崎大学対策](https://kurodaschool.jp/specialty/nagasaki-daigaku/)・ [大分大学対策](https://kurodaschool.jp/specialty/oita-daigaku/)・ [宮崎大学対策](https://kurodaschool.jp/specialty/miyazaki-daigaku/)・ [鹿児島大学対策](https://kurodaschool.jp/specialty/kagoshima-daigaku/)・ [琉球大学対策](https://kurodaschool.jp/specialty/ryukyu/)・ [福岡工業大学対策](https://kurodaschool.jp/specialty/fukuoka-kogyo/)・ [久留米大学対策](https://kurodaschool.jp/specialty/kurume/)・ [九州産業大学対策](https://kurodaschool.jp/specialty/kyushu-sangyo/)
+
+LINEで無料相談・登録1分
+
+## この内容を、自分の答案と計画で確かめる
+
+読んで分かったつもりになっていないかを、答案と計画で確認します。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
+
+[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%AE%E5%A4%A7%E5%AD%A6%E7%BE%A4%E5%88%A5%E5%AF%BE%E7%AD%96%EF%BD%9C%E6%9D%B1%E5%A4%A7%E3%83%BB%E6%97%A9%E6%85%B6%E3%83%BBMARCH%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E4%BB%8A%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)

@@ -106,7 +106,7 @@ LINEで無料相談・登録1分
 
 栃木県にある大学のうち、第81弾で対策ページを追加した大学です。志望校の配点・科目は、各ページから2027年度の募集要項の確認手順を確かめられます。
 
-- [宇都宮大学に強い塾](https://kurodaschool.jp/specialty/utsunomiya-daigaku/)
+- [宇都宮大学に強い塾](https://kurodaschool.jp/specialty/utsunomiya/)
 
 ## 栃木県の大学受験対策についてよくある質問
 

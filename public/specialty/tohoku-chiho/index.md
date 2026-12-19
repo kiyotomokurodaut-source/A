@@ -122,7 +122,7 @@ LINEで無料相談・登録1分
 
 東北地方の大学のうち、第81弾で対策ページを追加した大学です。オンラインの個別指導なので、住んでいる場所に関係なく同じ条件で対策できます。
 
-- [弘前大学に強い塾](https://kurodaschool.jp/specialty/hirosaki-daigaku/)
+- [弘前大学に強い塾](https://kurodaschool.jp/specialty/hirosaki/)
 - [岩手大学に強い塾](https://kurodaschool.jp/specialty/iwate-daigaku/)
 - [秋田大学に強い塾](https://kurodaschool.jp/specialty/akita-daigaku/)
 - [山形大学に強い塾](https://kurodaschool.jp/specialty/yamagata-daigaku/)

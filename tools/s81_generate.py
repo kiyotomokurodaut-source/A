@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -49,6 +50,48 @@ for _u in IGAKU:
     NEW_UNI_PREF[_u[0]] = _u[2]
 
 
+
+# origin/main（r347〜r349 の Muse 先行分）に同じURLのページがある場合は origin を優先し、
+# 生成で上書きしない。別slugで同じ大学のページがある場合は重複を避けて取り込まない。
+DUP_SLUG = {
+    "muroran-kogyo-daigaku": "muroran-kogyo",
+    "hirosaki-daigaku": "hirosaki",
+    "utsunomiya-daigaku": "utsunomiya",
+    "denki-tsushin-daigaku": "denki-tsushin",
+    "tokyo-noko-daigaku": "tokyo-noko",
+    "shinshu-daigaku": "shinshu",
+    "nagoya-shiritsu-daigaku": "nagoya-shiritsu",
+    "shizuoka-kenritsu-daigaku": "shizuoka-kenritsu",
+    "kyoto-furitsu-daigaku": "kyoto-furitsu",
+    "nara-joshi-daigaku": "nara-joshi",
+    "ryukyu-daigaku": "ryukyu",
+    "kyushu-kogyo-daigaku": "kyushu-kogyo",
+    "kitakyushu-shiritsu-daigaku": "kitakyushu-shiritsu",
+}
+
+
+def origin_pages() -> set[str]:
+    try:
+        out = subprocess.check_output(
+            ["git", "ls-tree", "-r", "--name-only", "origin/main", "--", "public"],
+            text=True, cwd=ROOT,
+        )
+    except Exception:
+        return set()
+    return {
+        line[len("public/"):-len("/index.html")]
+        for line in out.splitlines()
+        if line.endswith("/index.html")
+    }
+
+
+def is_origin_page(path: str) -> bool:
+    slug = path.split("/")[-1]
+    return path in ORIGIN_PAGES or (path.startswith("specialty/") and slug in DUP_SLUG)
+
+
+ORIGIN_PAGES = origin_pages()
+
 def existing_label(slug: str) -> str:
     """既存ページの題名（｜の前）からリンク文言を作る。"""
     p = PUBLIC / "specialty" / slug / "index.html"
@@ -70,12 +113,17 @@ def region_link(region_slug: str) -> tuple[str, str]:
 
 def same_pref_links(pref_slug: str, exclude: str, limit: int = 4) -> list[tuple[str, str]]:
     out: list[tuple[str, str]] = []
+    seen = set()
     for slug in EXISTING_BY_PREF.get(pref_slug, []):
-        if slug != exclude and (PUBLIC / "specialty" / slug / "index.html").is_file():
+        if slug != exclude and slug not in seen and (PUBLIC / "specialty" / slug / "index.html").is_file():
             out.append((f"/specialty/{slug}/", existing_label(slug)))
+            seen.add(slug)
     for slug, pref in NEW_UNI_PREF.items():
-        if pref == pref_slug and slug != exclude:
-            out.append((f"/specialty/{slug}/", NEW_UNI_LABEL[slug]))
+        target = DUP_SLUG.get(slug, slug)
+        if pref == pref_slug and slug != exclude and target not in seen \
+                and (PUBLIC / "specialty" / target / "index.html").is_file():
+            out.append((f"/specialty/{target}/", NEW_UNI_LABEL[slug]))
+            seen.add(target)
     return out[:limit]
 
 
@@ -576,6 +624,7 @@ def main() -> int:
     except ImportError:
         print("s81_other_data はまだありません（大学ページのみ）")
 
+    specs = [sp for sp in specs if not is_origin_page(sp["path"])]
     problems: list[str] = []
     for spec in specs:
         if args.check:

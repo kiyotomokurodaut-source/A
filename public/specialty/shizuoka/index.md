@@ -107,7 +107,7 @@ LINEで無料相談・登録1分
 静岡県にある大学のうち、第81弾で対策ページを追加した大学です。志望校の配点・科目は、各ページから2027年度の募集要項の確認手順を確かめられます。
 
 - [静岡大学に強い塾](https://kurodaschool.jp/specialty/shizuoka-daigaku/)
-- [静岡県立大学に強い塾](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku/)
+- [静岡県立大学に強い塾](https://kurodaschool.jp/specialty/shizuoka-kenritsu/)
 
 ## 静岡県の大学受験対策についてよくある質問
 

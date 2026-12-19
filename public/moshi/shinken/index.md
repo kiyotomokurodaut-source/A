@@ -102,6 +102,8 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E9%80%B2%E7%A0%94%E6%A8%A1%E8%A9%A6%E3%81%AE%E5%BE%A9%E7%BF%92%E6%B3%95%EF%BD%9C%E5%8F%97%E3%81%91%E3%81%9F%E5%BE%8C%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%A8%E7%B5%90%E6%9E%9C%E3%81%AE%E8%AA%AD%E3%81%BF%E6%96%B9%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+**あわせて読む関連ガイド：** [進研模試を受けた後の復習](https://kurodaschool.jp/study-guides/shinken-moshi-review/)
+
 ## よくある質問
 
 進研模試を受けた当日に何をすればいいですか？

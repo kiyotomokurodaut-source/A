@@ -131,7 +131,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [名城大学に強い塾](https://kurodaschool.jp/specialty/meijo/)
 
-[名古屋市立大学に強い塾](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku/)
+[名古屋市立大学に強い塾](https://kurodaschool.jp/specialty/nagoya-shiritsu/)
 
 ## 愛知県立大学の対策で、確認しておきたいこと
 

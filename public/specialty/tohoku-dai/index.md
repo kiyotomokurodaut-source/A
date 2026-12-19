@@ -163,7 +163,7 @@ LINEで無料相談・登録1分
 
 東北大学の塾を選ぶときの5つの比較基準は、 [東北大学の塾](https://kurodaschool.jp/specialty/kyutei-juku/#tohoku-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
-**第81弾で追加・強化した関連ページ：** [東北大学医学部 対策](https://kurodaschool.jp/specialty/tohoku-igaku/)・ [弘前大学に強い塾](https://kurodaschool.jp/specialty/hirosaki-daigaku/)・ [岩手大学に強い塾](https://kurodaschool.jp/specialty/iwate-daigaku/)・ [秋田大学に強い塾](https://kurodaschool.jp/specialty/akita-daigaku/)・ [山形大学に強い塾](https://kurodaschool.jp/specialty/yamagata-daigaku/)・ [福島大学に強い塾](https://kurodaschool.jp/specialty/fukushima-daigaku/)
+**第81弾で追加・強化した関連ページ：** [東北大学医学部 対策](https://kurodaschool.jp/specialty/tohoku-igaku/)・ [弘前大学に強い塾](https://kurodaschool.jp/specialty/hirosaki/)・ [岩手大学に強い塾](https://kurodaschool.jp/specialty/iwate-daigaku/)・ [秋田大学に強い塾](https://kurodaschool.jp/specialty/akita-daigaku/)・ [山形大学に強い塾](https://kurodaschool.jp/specialty/yamagata-daigaku/)・ [福島大学に強い塾](https://kurodaschool.jp/specialty/fukushima-daigaku/)
 
 ## 東北大学の対策についてよくある質問
 

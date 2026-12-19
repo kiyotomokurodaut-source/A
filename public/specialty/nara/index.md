@@ -108,7 +108,7 @@ LINEで無料相談・登録1分
 
 奈良県にある大学のうち、第81弾で対策ページを追加した大学です。志望校の配点・科目は、各ページから2027年度の募集要項の確認手順を確かめられます。
 
-- [奈良女子大学に強い塾](https://kurodaschool.jp/specialty/nara-joshi-daigaku/)
+- [奈良女子大学に強い塾](https://kurodaschool.jp/specialty/nara-joshi/)
 
 ## 奈良県の大学受験対策についてよくある質問
 

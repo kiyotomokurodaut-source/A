@@ -113,7 +113,7 @@ LINEで無料相談・登録1分
 北海道にある大学のうち、第81弾で対策ページを追加した大学です。志望校の配点・科目は、各ページから2027年度の募集要項の確認手順を確かめられます。
 
 - [小樽商科大学に強い塾](https://kurodaschool.jp/specialty/otaru-shoka-daigaku/)
-- [室蘭工業大学に強い塾](https://kurodaschool.jp/specialty/muroran-kogyo-daigaku/)
+- [室蘭工業大学に強い塾](https://kurodaschool.jp/specialty/muroran-kogyo/)
 - [北海道大学医学部 対策](https://kurodaschool.jp/specialty/hokudai-igaku/)
 
 ## 北海道の大学受験対策についてよくある質問

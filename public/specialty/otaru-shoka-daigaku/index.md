@@ -129,7 +129,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [北海道大学の推薦・総合型に強い塾・黒田塾](https://kurodaschool.jp/specialty/hokudai-suisen/)
 
-[室蘭工業大学に強い塾](https://kurodaschool.jp/specialty/muroran-kogyo-daigaku/)
+[室蘭工業大学に強い塾](https://kurodaschool.jp/specialty/muroran-kogyo/)
 
 [北海道大学医学部 対策](https://kurodaschool.jp/specialty/hokudai-igaku/)
 

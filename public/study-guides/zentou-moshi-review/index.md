@@ -74,6 +74,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+LINEで無料相談・登録1分
+
+## この内容を、自分の答案と計画で確かめる
+
+読んで分かったつもりになっていないかを、答案と計画で確認します。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
+
+[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%A8%E7%B5%B1%E6%A8%A1%E8%A9%A6%E3%82%92%E5%8F%97%E3%81%91%E3%81%9F%E5%BE%8C%E3%81%AF%E3%81%93%E3%81%86%E3%81%99%E3%82%8B%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E4%BB%8A%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+
+## 全統模試の復習は、いつまでに終わらせればいい？
+
+全統模試の復習は、結果が返却されてから1週間以内に1回、さらに1週間後にもう一度解くのが目安です。間違えた問題と迷った問題を対象にし、「なぜ間違えたか」を1行で記録します。1週間後に正解できた問題はクリアにし、解けなかった問題だけを残します。
+
+復習が終わったら、次の模試までの期間で何をやるかを決めます。正答率の低い分野を優先し、毎週の計画に「復習する分野」と「解き直す問題」を入れます。計画は次の模試の1週間前までに終わるように立てると、余裕を持って進められます。
+
 ## 全統模試対策についてよくある質問
 
 全統模試の結果が悪かったのですが、志望校を下げるべきですか？
@@ -103,3 +121,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## あわせて確認したい対策ページ
 
 [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)・ [模試結果の見方](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)・ [オンライン塾の大学群別対策](https://kurodaschool.jp/online-juku/)・ [料金とプラン](https://kurodaschool.jp/pricing/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東大卒の塾長が教える模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)
+- [模試の結果の見方](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)
+- [駿台全国模試を受けた後はこうする](https://kurodaschool.jp/study-guides/sundai-moshi-review/)
+- [進研模試を受けた後はこうする](https://kurodaschool.jp/study-guides/shinken-moshi-review/)

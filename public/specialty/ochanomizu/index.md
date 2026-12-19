@@ -101,7 +101,7 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [獨協大学の専門対策](https://kurodaschool.jp/specialty/dokkyo/)、 [国際基督教大学の専門対策](https://kurodaschool.jp/specialty/icu/)、 [東京理科大学の専門対策](https://kurodaschool.jp/specialty/tokyo-rika/)、 [東京学芸大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)、 [獨協大学の推薦対策](https://kurodaschool.jp/specialty/dokkyo-suisen/)、 [国際基督教大学の推薦対策](https://kurodaschool.jp/specialty/icu-suisen/)、 [東京理科大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-rika-suisen/)、 [東京学芸大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/)、 [お茶の水女子大学の推薦対策](https://kurodaschool.jp/specialty/ochanomizu-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
-**第81弾で追加・強化した関連ページ：** [奈良女子大学に強い塾](https://kurodaschool.jp/specialty/nara-joshi-daigaku/)
+**第81弾で追加・強化した関連ページ：** [奈良女子大学に強い塾](https://kurodaschool.jp/specialty/nara-joshi/)
 
 ## よくある質問
 

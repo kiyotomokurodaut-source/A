@@ -239,7 +239,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 大阪府から受講する場合の授業・面談・料金は、 [オンライン塾の受講案内（全国47都道府県対応）](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
-**第81弾で追加・強化した関連ページ：** [大阪大学医学部 対策](https://kurodaschool.jp/specialty/osaka-igaku/)・ [滋賀大学に強い塾](https://kurodaschool.jp/specialty/shiga-daigaku/)・ [京都府立大学に強い塾](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku/)・ [和歌山大学に強い塾](https://kurodaschool.jp/specialty/wakayama-daigaku/)
+**第81弾で追加・強化した関連ページ：** [大阪大学医学部 対策](https://kurodaschool.jp/specialty/osaka-igaku/)・ [滋賀大学に強い塾](https://kurodaschool.jp/specialty/shiga-daigaku/)・ [京都府立大学に強い塾](https://kurodaschool.jp/specialty/kyoto-furitsu/)・ [和歌山大学に強い塾](https://kurodaschool.jp/specialty/wakayama-daigaku/)
 
 ## 大阪大学対策についてよくある質問
 
