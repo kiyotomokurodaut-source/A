@@ -201,6 +201,8 @@ LINEで無料相談・登録1分
 
 独学の計画の立て方は、 [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)・ [高3の1年間スケジュール](https://kurodaschool.jp/specialty/kou3-schedule/)で詳しく整理しています。あわせて、 [簡易AI診断](https://kurodaschool.jp/shindan/)で現在の状況に合う対策の方向も確認できます。
 
+独学でMARCHを目指し、計画や添削だけ外に出したい場合は、 [オンライン塾でMARCHを目指す](https://kurodaschool.jp/online-juku/march/)ページに、頼む範囲の絞り方がまとまっています。
+
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

@@ -156,6 +156,8 @@ LINEで無料相談・登録1分
 
 学校が止まる冬休みの使い方は [共通テスト冬休みの過ごし方（本番の時間割での演習と解き直し）](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)で、直前1週間の過ごし方は [共通テスト直前1週間の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)で、保護者向けの支え方は [共通テストまで残り6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)で整理しています。あわせて、 [簡易AI診断](https://kurodaschool.jp/shindan/)で現在の状況に合う対策の方向も確認できます。
 
+6週間前で置いた計画は、残り1ヶ月を切った時点で一度組み直してください。組み直しの順番は [共通テストまで1ヶ月でやること](https://kurodaschool.jp/study-guides/kyotsu-1month-left/)にまとめています。
+
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

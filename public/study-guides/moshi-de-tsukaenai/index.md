@@ -166,6 +166,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [復習が続かないとき](https://kurodaschool.jp/study-guides/fukushuu-dekinai/)（復習）
 - [英単語が定着しないとき](https://kurodaschool.jp/study-guides/eitango-teichaku/)（英語）
 
+模試で解けない原因が東大の二次試験形式への対応にある場合は、知識の追加より答案の作り方を直す順番になります。東大志望向けの直し方は [オンライン塾で東大を目指す](https://kurodaschool.jp/online-juku/todai/)に整理しています。
+
 ## このページの作成者
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、教育学部を卒業。授業・学習計画・答案添削を一人で担当し、累計50人以上を指導してきました。教室を持たないオンライン専業の個別指導として、全国47都道府県から相談を受けています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

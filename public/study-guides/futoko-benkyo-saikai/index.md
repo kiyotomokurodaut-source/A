@@ -159,6 +159,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [ブランクがある場合の学習計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（学習計画）
 - [不登校・通信制からの出願スケジュール](https://kurodaschool.jp/study-guides/futoko-shutsugan-schedule/)（出願）
 
+勉強を再開する量が決まったら、受験までの計画にどうつなげるかも見ておいてください。 [不登校から大学受験を目指す塾の選び方](https://kurodaschool.jp/specialty/futoukou-tsushin/)では、代表が一人で担当する個別指導で、現在地から逆算する進め方をまとめています。相談だけでも歓迎で、無理な勧誘はしません。
+
 ## このページの作成者
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、教育学部を卒業。授業・学習計画・答案添削を一人で担当し、累計50人以上を指導してきました。教室を持たないオンライン専業の個別指導として、全国47都道府県から相談を受けています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

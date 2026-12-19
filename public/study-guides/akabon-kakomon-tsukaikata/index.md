@@ -219,6 +219,8 @@ LINEで無料相談・登録1分
 
 解き始める時期の判断は [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)、点数が伸びないときの分類は [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)、共通テストの過去問は [共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)で整理しています。東大の過去問は [東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/)、直前期の仕上げは [二次試験直前期の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-final-stage/)もあわせてご覧ください。
 
+赤本の解き直しを東大の二次試験に合わせて回す場合は、科目の時間配分と答案の戻し方まで含めて設計する必要があります。東大志望向けの進め方は [オンライン塾で東大を目指す](https://kurodaschool.jp/online-juku/todai/)にまとめています。
+
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、大学受験の個別指導と答案添削を続けてきました。推薦・総合型では、書類に書いた内容を本人が説明できる状態まで仕上げることを重視しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

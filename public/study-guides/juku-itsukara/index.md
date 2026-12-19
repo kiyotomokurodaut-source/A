@@ -225,6 +225,10 @@ LINEで無料相談・登録1分
 - [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
 - [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
 
+塾を始める時期を東大志望で考える場合は、学年よりも答案添削と週次計画をいつから回すかで決めてください。黒田塾の東大対策は [オンライン塾で東大を目指す](https://kurodaschool.jp/online-juku/todai/)にまとめています。
+
+通い始める時期を決めたあとは、担当の固定と料金の透明性で候補を2〜3件に絞ると比較が進みます。その絞り方は [オンライン塾のおすすめの選び方（5つの基準）](https://kurodaschool.jp/online-tutoring/)をご覧ください。
+
 ## このページの作成者
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、中学受験・大学受験の個別指導を続けてきました。教室を持たないオンライン専業の個別指導として、全国47都道府県から計画と答案の相談を受けています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

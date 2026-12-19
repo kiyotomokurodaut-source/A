@@ -188,6 +188,8 @@ LINEで無料相談・登録1分
 
 冬休みに入ってからの1日の組み立ては [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)に、本番直前の動きは [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)に時系列でまとめています。共通テストが終わったあとの切り替えは [共通テスト後の切り替え方](https://kurodaschool.jp/study-guides/kyotsu-after-switch/)で、自己採点後の出願判断と分けて整理しています。
 
+最終段階の仕上げに入る前に、残り1ヶ月全体の優先順位を一度並べ直してください。並べ直しの手順は [共通テストまで1ヶ月でやること](https://kurodaschool.jp/study-guides/kyotsu-1month-left/)で確認できます。
+
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
