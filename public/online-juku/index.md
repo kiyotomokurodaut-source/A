@@ -64,3 +64,9 @@ MARCHは5大学で方式が大きく違います。大学ごとに頼む範囲�
 東大・早慶・MARCHのどこを目指す場合も、最初に「何を塾に頼むか」を1つに絞るところから始めます。相談だけでも歓迎です。無理な勧誘はしません。
 
 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 大学別・科目別の対策ページ
+
+志望大学・科目ごとの対策を、東大卒の塾長が一人で一貫して担当する黒田塾が整理しています。 [南山大学対策](https://kurodaschool.jp/specialty/nanzan/)・ [名城大学対策](https://kurodaschool.jp/specialty/meijo/)・ [福岡大学対策](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学対策](https://kurodaschool.jp/specialty/seinan-gakuin/)・ [國學院大學対策](https://kurodaschool.jp/specialty/kokugakuin/)・ [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)・ [名古屋市立大学対策](https://kurodaschool.jp/specialty/nagoya-shiritsu/)・ [熊本大学対策](https://kurodaschool.jp/specialty/kumamoto-daigaku/)・ [三重大学対策](https://kurodaschool.jp/specialty/mie-daigaku/)・ [静岡大学対策](https://kurodaschool.jp/specialty/shizuoka-daigaku/)・ [岐阜大学対策](https://kurodaschool.jp/specialty/gifu-daigaku/)・ [長野大学対策](https://kurodaschool.jp/specialty/nagano-daigaku/)・ [国公立医学部対策](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)・ [私立医学部対策](https://kurodaschool.jp/specialty/igakubu-shiritsu/)・ [共通テスト古文対策](https://kurodaschool.jp/study-guides/kyotsu-kobun/)・ [共通テスト漢文対策](https://kurodaschool.jp/study-guides/kyotsu-kanbun/)・ [共通テスト日本史対策](https://kurodaschool.jp/study-guides/kyotsu-nihonshi/)・ [共通テスト世界史対策](https://kurodaschool.jp/study-guides/kyotsu-sekaishi/)・ [共通テスト地理対策](https://kurodaschool.jp/study-guides/kyotsu-chiri/)・ [共通テスト英語対策](https://kurodaschool.jp/study-guides/kyotsu-eigo/)・ [駿台全国模試を受けた後はこうする](https://kurodaschool.jp/study-guides/sundai-moshi-review/)・ [全統模試を受けた後はこうする](https://kurodaschool.jp/study-guides/zentou-moshi-review/)・ [進研模試を受けた後はこうする](https://kurodaschool.jp/study-guides/shinken-moshi-review/)・ [組分けテストの対策](https://kurodaschool.jp/study-guides/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/study-guides/goufugou-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/study-guides/yoshu-series/)
+
+相談だけでも歓迎です。無理な勧誘はしません。公式LINEから無料相談できます（原則24時間以内に返信）。

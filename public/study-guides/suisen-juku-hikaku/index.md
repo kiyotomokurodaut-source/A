@@ -205,6 +205,8 @@ LINEで無料相談・登録1分
 
 料金の正本は [料金・プラン](https://kurodaschool.jp/pricing/)、推薦の対策全体は [学校推薦型選抜の専門対策](https://kurodaschool.jp/specialty/suisen/)・ [総合型選抜の専門対策](https://kurodaschool.jp/specialty/sogogata/)で確認できます。オンライン指導の費用の見方は [オンライン個別指導の料金の見方](https://kurodaschool.jp/study-guides/online-tutoring-fees/)、書類の準備時期は [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)にまとめています。
 
+推薦対策の塾を比べるときは、小論文の添削が構成の指摘まで返ってくるかを確認してください。黒田塾での見直し方は、 [小論文添削の塾の選び方](https://kurodaschool.jp/specialty/shoronbun/)で紹介しています。相談だけでも歓迎で、無理な勧誘はしません。
+
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、大学受験の個別指導と答案添削を続けてきました。推薦・総合型では、書類に書いた内容を本人が説明できる状態まで仕上げることを重視しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

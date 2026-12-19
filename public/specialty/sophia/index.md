@@ -399,6 +399,16 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)、 [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)、 [早稲田大学の推薦対策](https://kurodaschool.jp/specialty/waseda-suisen/)、 [慶應義塾大学の推薦対策](https://kurodaschool.jp/specialty/keio-suisen/)、 [上智大学の推薦対策](https://kurodaschool.jp/specialty/sophia-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## 上智大学の一般入試対策を、学部別に深掘りする
+
+上智大学の一般入試対策は、学部ごとの科目構成と形式を先に確定させることが結論です。共通テスト利用方式と個別試験を組み合わせる方式など、学部・方式によって科目の比重が変わるため、募集要項で条件を確認したうえで、科目ごとの目標点を合計から逆算します。詳細な科目・配点は年度で変わるため、必ず最新の募集要項で確認してください。
+
+英語は長文の処理速度と語彙の定着を並行させ、設問の根拠を本文から拾う型を固めます。国語は現代文の根拠の拾い方を答案で修正し、社会または数学は志望学部の科目構成に合わせて目標点を設定します。推薦・総合型を併用する場合は、 [上智の推薦・総合型対策](https://kurodaschool.jp/specialty/sophia-suisen/)と [上智大学の推薦・総合型選抜](https://kurodaschool.jp/suisen/sophia/)で書類・面接の準備を並行して進めます。
+
+黒田塾は東大卒の塾長・黒田清友が一人で一貫して担当する個人塾です。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数。大手より、親身に寄り添う個人塾として、計画から答案添削まで同じ目で見続けます。公式LINE（[無料相談](https://lin.ee/VKV65IQ)）は相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+併願先としては [國學院大學対策](https://kurodaschool.jp/specialty/kokugakuin/)・ [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)・ [成成明学専門対策](https://kurodaschool.jp/specialty/seisei-meigaku/)もあわせてご覧ください。共通テスト科目別では [共通テスト英語対策](https://kurodaschool.jp/study-guides/kyotsu-eigo/)・ [共通テスト古文対策](https://kurodaschool.jp/study-guides/kyotsu-kobun/)を用意しています。
+
 ## 上智対策についてよくある質問
 
 上智大学の2027年度一般選抜は、どんな方式がありますか？
