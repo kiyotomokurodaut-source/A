@@ -122,6 +122,8 @@ LINEで無料相談・登録1分
 
 ## 獨協大学対策で、いま最優先の一手を決める。
 
+公式LINE追加後は「獨協大学の専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-dokkyo-strategy&source=site#consultation-flow)

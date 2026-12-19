@@ -208,6 +208,8 @@ LINEで無料相談・登録1分
 
 ## 医学部の分担を、いまの答案から整理する。
 
+公式LINE追加後は「医学部の塾志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 45分で、英語・数学・小論文の配分と、理科の学習環境の組み方を決めます。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-igakubu-juku-strategy&source=site#consultation-flow)

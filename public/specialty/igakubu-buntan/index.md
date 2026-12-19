@@ -124,6 +124,8 @@ LINEで無料相談・登録1分
 
 ## 医学部受験の分担を、いま整理する。
 
+公式LINE追加後は「医学部受験の分担型志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-igakubu-buntan-strategy&source=site#consultation-flow)

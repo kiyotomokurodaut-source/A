@@ -144,6 +144,8 @@ LINEで無料相談・登録1分
 
 ## 関西の対策で、いま最優先の一手を決める。
 
+公式LINE追加後は「関西大学の推薦・総合型志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 45分で、志望校の方式・現在の成績・次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-kansai-suisen-strategy&source=seo-suisen#consultation-flow)

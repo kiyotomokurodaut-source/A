@@ -187,6 +187,8 @@ ICUの学費はどのくらいかかりますか？
 
 ## ICU（国際基督教大学）対策で、いま最優先の一手を決める。
 
+公式LINE追加後は「ICU（国際基督教大学）専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 45分で現在地・科目配分・次の7日を整理します。相談だけでも歓迎です。無理な勧誘はいたしません。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-icu-strategy&source=site#consultation-flow)

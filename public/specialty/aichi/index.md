@@ -136,6 +136,8 @@ LINEで無料相談・登録1分
 
 ## 愛知県の受験を、次の一手から動かす。
 
+公式LINE追加後は「愛知県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 志望校と答案を並べ、45分で科目ごとの優先順位を決めます。相談だけでも歓迎です。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-aichi-strategy&source=site#consultation-flow)

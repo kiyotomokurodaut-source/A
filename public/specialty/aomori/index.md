@@ -128,6 +128,8 @@ LINEで無料相談・登録1分
 
 ## 青森県の受験生へ：次の一手を45分で決める。
 
+公式LINE追加後は「青森県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 志望校と現在の答案を見て、科目配分と次の7日を整理します（無料）。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-aomori-strategy&source=site#consultation-flow)

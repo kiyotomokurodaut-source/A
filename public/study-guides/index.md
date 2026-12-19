@@ -1339,6 +1339,10 @@ LINEで無料相談・登録1分
 
 相談だけでも歓迎です。無理な勧誘はしません。公式LINEから無料相談できます（原則24時間以内に返信）。
 
+## 学部別・併願・逆引きの関連ページ
+
+[上智大学とMARCHの併願](https://kurodaschool.jp/study-guides/sophia-march-heigan/)・ [早慶とMARCHの併願](https://kurodaschool.jp/study-guides/sokei-march-heigan/)・ [国公立と私立の併願](https://kurodaschool.jp/study-guides/kokuritsu-shiritsu-heigan/)・ [医学部受験の併願](https://kurodaschool.jp/study-guides/igakubu-heigan/)・ [MARCH同士の併願](https://kurodaschool.jp/study-guides/march-heigan/)・ [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)・ [女子大学の併願](https://kurodaschool.jp/study-guides/joshi-dai-heigan/)・ [共通テスト得点率の逆引き表](https://kurodaschool.jp/study-guides/kyotsu-tokuten-ichiran/)
+
 ## 第81弾で追加した学習ガイド（定期テスト・小論文）
 
 定期テストの勉強法と、総合型・学校推薦型の小論文対策を追加しました。無料で読めます。

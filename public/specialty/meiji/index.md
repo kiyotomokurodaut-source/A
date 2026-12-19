@@ -253,6 +253,8 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 
 ## 明治大学対策で、いま最優先の一手を決める。
 
+公式LINE追加後は「明治大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-meiji-strategy&source=site#consultation-flow)
@@ -272,3 +274,7 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 志望校のグループや科目が近いページもあわせてご覧ください。 [MARCH専門対策。5大学の傾向に合わせ、併願まで設計する。](https://kurodaschool.jp/specialty/march/)・ [立教大学専門対策。学部と方式を確定させ、英語を軸に設計する。](https://kurodaschool.jp/specialty/rikkyo/)・ [青山学院大学専門対策。学部と方式を確認し、合計点から配分する。](https://kurodaschool.jp/specialty/aoyama-gakuin/)・ [中央大学専門対策。学部の形式に合わせ、科目配分を設計する。](https://kurodaschool.jp/specialty/chuo/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
 
 MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。
+
+## 学部別・併願・逆引きの関連ページ
+
+[明治大学政治経済学部対策](https://kurodaschool.jp/specialty/meiji-seikei/)・ [早慶とMARCHの併願](https://kurodaschool.jp/study-guides/sokei-march-heigan/)

@@ -402,6 +402,8 @@ LINEで無料相談・登録1分
 
 ## 横浜国立大学の配点から、いま最優先の一手を決める。
 
+公式LINE追加後は「横浜国立大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 45分の無料相談で、学部・学科・日程の選び方、記述答案、直近1か月の順番を一緒に決めます。答案1通と模試の結果があれば足ります。
 
 [無料の横国・学部診断へ](https://kurodaschool.jp/contact/?topic=specialty-yokohama-kokuritsu-strategy&source=site#consultation-flow)

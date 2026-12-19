@@ -140,6 +140,8 @@ LINEで無料相談・登録1分
 
 ## 不登校・保健室登校からの受験で、いま最優先の一手を決める。
 
+公式LINE追加後は「不登校・保健室登校の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 45分で、使える時間・出願条件・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-futoukou-hokenshitsu-strategy&source=site#consultation-flow)
