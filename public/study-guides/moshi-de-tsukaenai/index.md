@@ -2,7 +2,7 @@
 title: "模試で解けない理由｜東大卒の塾長が教える定着の3段階"
 url: "https://kurodaschool.jp/study-guides/moshi-de-tsukaenai/"
 description: "習った問題は解けるのに模試で解けない原因は、理解で止まり、再現と適用の段階が不足していることです。定着の3段階の見分け方と、模試の復習を応用力に変える手順をまとめました。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 習ったのに模試で解けないのは、「再現」と「適用」が不足しているからです
@@ -130,6 +130,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 3. 授業と面談で段階の上がり方を確認し、週の計画を少しずつ直していきます。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体は [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**模試を受けた後の復習ページ：** [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)・ [駿台全国模試の復習法](https://kurodaschool.jp/moshi/sundai-zenkoku/)・ [全統模試の復習法](https://kurodaschool.jp/moshi/zento/)・ [進研模試の復習法](https://kurodaschool.jp/moshi/shinken/)
 
 ## 模試で解けないときについてよくある質問
 

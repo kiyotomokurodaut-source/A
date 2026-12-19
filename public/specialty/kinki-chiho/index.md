@@ -2,7 +2,7 @@
 title: "近畿地方の大学受験に強い黒田塾｜2府5県から通えるオンライン個別指導"
 url: "https://kurodaschool.jp/specialty/kinki-chiho/"
 description: "近畿地方（2府5県）で大学受験の塾を探す方へ。京大・阪大・神戸大や関関同立を目指す受験生を、東大教育学部卒の代表がオンラインで全回担当します。通塾不要、体験授業は1時間3,000円。"
-updated: "2026-12-08"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 近畿地方で大学受験の塾を探している方へ
@@ -118,6 +118,20 @@ LINEで無料相談・登録1分
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/kinki-chiho/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-kinki-chiho&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 近畿地方の大学別・医学部対策（第81弾追加）
+
+近畿地方の大学のうち、第81弾で対策ページを追加した大学です。オンラインの個別指導なので、住んでいる場所に関係なく同じ条件で対策できます。
+
+- [三重大学に強い塾](https://kurodaschool.jp/specialty/mie-daigaku/)
+- [滋賀大学に強い塾](https://kurodaschool.jp/specialty/shiga-daigaku/)
+- [京都府立大学に強い塾](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku/)
+- [神戸市外国語大学に強い塾](https://kurodaschool.jp/specialty/kobe-gaidai/)
+- [兵庫県立大学に強い塾](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku/)
+- [奈良女子大学に強い塾](https://kurodaschool.jp/specialty/nara-joshi-daigaku/)
+- [和歌山大学に強い塾](https://kurodaschool.jp/specialty/wakayama-daigaku/)
+- [京都大学医学部 対策](https://kurodaschool.jp/specialty/kyodai-igaku/)
+- [大阪大学医学部 対策](https://kurodaschool.jp/specialty/osaka-igaku/)
 
 ## 近畿地方の対策についてよくある質問
 

@@ -2,7 +2,7 @@
 title: "慶應義塾大学に強い塾・黒田塾｜慶應合格実績多数の個別指導"
 url: "https://kurodaschool.jp/specialty/keio/"
 description: "慶應対策なら黒田塾。慶應義塾大学の小論文と答案添削をオンライン個別指導で行います。文学部・法学部の小論文は100点、SFCは200点と比重が大きいため、学部別の配点と科目から計画を組みます。東大卒の代表が全回担当、入塾金なし。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應義塾大学専門対策。
@@ -225,6 +225,8 @@ LINEで無料相談・登録1分
 関連する対策ページは [早稲田大学の専門対策](https://kurodaschool.jp/specialty/waseda/)、 [上智大学の専門対策](https://kurodaschool.jp/specialty/sophia/)、 [早稲田大学の推薦対策](https://kurodaschool.jp/specialty/waseda-suisen/)、 [慶應義塾大学の推薦対策](https://kurodaschool.jp/specialty/keio-suisen/)、 [上智大学の推薦対策](https://kurodaschool.jp/specialty/sophia-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 慶應義塾大学の塾を選ぶときの5つの比較基準は、 [慶應義塾大学の塾](https://kurodaschool.jp/online-juku/sokei/#keio-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+
+**第81弾で追加・強化した関連ページ：** [慶應医学部 対策](https://kurodaschool.jp/specialty/keio-igaku/)・ [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
 ## 慶應対策についてよくある質問
 

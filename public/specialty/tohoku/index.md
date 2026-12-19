@@ -2,7 +2,7 @@
 title: "東北大学に強い塾・黒田塾｜文系4学部の2次対策"
 url: "https://kurodaschool.jp/specialty/tohoku/"
 description: "東北大学の対策なら黒田塾。2027年度一般選抜を公式の募集要項から整理し、学部別の配点、文学部・法学部の2次科目と試験時間、記述で見る点、添削の進め方をまとめました。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東北大学専門対策。
@@ -258,6 +258,8 @@ LINEで無料相談・登録1分
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／単発添削は1答案3,000円（税込）／スポット相談は60分12,000円（税込）
 
 同じ旧帝大の中での併願や、共通テストの足切りの考え方は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)で7大学を並べて整理しています。あわせて、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もご覧ください。
+
+**第81弾で追加・強化した関連ページ：** [東北大学医学部 対策](https://kurodaschool.jp/specialty/tohoku-igaku/)・ [弘前大学に強い塾](https://kurodaschool.jp/specialty/hirosaki-daigaku/)・ [岩手大学に強い塾](https://kurodaschool.jp/specialty/iwate-daigaku/)・ [秋田大学に強い塾](https://kurodaschool.jp/specialty/akita-daigaku/)・ [山形大学に強い塾](https://kurodaschool.jp/specialty/yamagata-daigaku/)・ [福島大学に強い塾](https://kurodaschool.jp/specialty/fukushima-daigaku/)・ [会津大学に強い塾](https://kurodaschool.jp/specialty/aizu-daigaku/)
 
 ## 東北大学対策についてよくある質問
 

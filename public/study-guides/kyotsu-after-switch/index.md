@@ -2,7 +2,7 @@
 title: "共通テスト後の切り替え方｜二次対策への移行手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-after-switch/"
 description: "共通テストが終わった後の切り替え方を整理します。自己採点と出願判断を先に終わらせる手順、気持ちの整理の仕方、二次試験の記述形式へ戻す移行方法、出願と日程の実務までをまとめました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト後は「結果を引きずらない仕組み」で二次対策へ切り替える
@@ -120,6 +120,8 @@ LINEで無料相談・登録1分
 
 - [公立大学の中期日程とは](https://kurodaschool.jp/study-guides/chuki-nittei-taisaku/)
 - [共通テスト後の保護者の関わり方](https://kurodaschool.jp/study-guides/parents-kyotsu-ato/)
+
+**模試を受けた後の復習ページ：** [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)・ [駿台全国模試の復習法](https://kurodaschool.jp/moshi/sundai-zenkoku/)・ [全統模試の復習法](https://kurodaschool.jp/moshi/zento/)・ [進研模試の復習法](https://kurodaschool.jp/moshi/shinken/)
 
 ## よくある質問
 

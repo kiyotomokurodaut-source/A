@@ -32,6 +32,14 @@ from s59_generate import ISLAND_SKIP, ISLANDS, PAGES  # noqa: E402
 
 NEW_PAGES = [s["path"] for s in PAGES]
 
+# r314 でピラー3本が /online-juku/ 配下へ移設（旧URLは301）。監査は移設後を読む。
+MOVED_PAGES = {
+    "/todai-juku/": "/online-juku/todai/",
+    "/specialty/sokei-juku/": "/online-juku/sokei/",
+    "/specialty/march-juku/": "/online-juku/march/",
+}
+
+
 
 # CTA・リンク集・用語辞典への導線（答えを書く節ではない）
 NAV_SKIP = (
@@ -76,7 +84,7 @@ def check_islands(url: str, main: str, skip: set[str],
             skipped += 1
             continue
         tail = main[hm.end():hm.end() + 400]
-        im = re.match(r'\s*<p class="s58-island">(.*?)</p>', tail, re.S)
+        im = re.match(r'\s*<p class="s58-island"[^>]*>(.*?)</p>', tail, re.S)
         if not im:
             problems.append(f"{url}: 「{title}」の直下に Island がない")
             continue
@@ -112,7 +120,8 @@ def main() -> int:
     problems: list[str] = []
     print("== 5大学群の看板ページ ==")
     for url, mapping in ISLANDS.items():
-        raw = (PUBLIC / url.strip("/") / "index.html").read_text(encoding="utf-8")
+        page_url = MOVED_PAGES.get(url, url)
+        raw = (PUBLIC / page_url.strip("/") / "index.html").read_text(encoding="utf-8")
         main = main_block(raw)
         p, ok, skipped = check_islands(url, main, ISLAND_SKIP[url], only_sections=False)
         p += check_faq(url, raw)

@@ -2,7 +2,7 @@
 title: "共通テストに強い黒田塾｜時間配分と科目別の対策"
 url: "https://kurodaschool.jp/specialty/kyotsu-test/"
 description: "共通テスト対策なら黒田塾。東大文科二類入学・教育学部卒の塾長が、科目別の時間配分と2027年度の予想、過去問の使い方、狙われる単元、無料の戦略診断まで、志望校の配点に合わせて整理。黒田式メソッドで応用まで。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト対策は、科目別の時間配分と2027年度の予想から設計する。
@@ -209,6 +209,26 @@ LINEで無料相談・登録1分
 答案の直しまで見てもらえるかは、選択の軸になります。黒田塾は答案を撮影して共有し、失点原因を分類して返します。45分の無料相談から始められます。
 
 関連： [共通テスト対策の年間設計](https://kurodaschool.jp/daigaku-juken/kyotsu-test/)・ [共通テストの過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)・ [2027年度の予想](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/)
+
+## 共通テスト科目別の対策（12科目・第81弾追加）
+
+共通テストの12科目について、配点・時間配分・演習の順番を科目別にまとめました。
+
+- [共通テスト科目別の対策（一覧）](https://kurodaschool.jp/kyotsu/)
+- [共通テスト現代文の対策](https://kurodaschool.jp/kyotsu/gendaibun/)
+- [共通テスト古文の対策](https://kurodaschool.jp/kyotsu/kobun/)
+- [共通テスト漢文の対策](https://kurodaschool.jp/kyotsu/kanbun/)
+- [共通テスト日本史の対策](https://kurodaschool.jp/kyotsu/nihonshi/)
+- [共通テスト世界史の対策](https://kurodaschool.jp/kyotsu/sekaishi/)
+- [共通テスト地理の対策](https://kurodaschool.jp/kyotsu/chiri/)
+- [共通テスト公共・倫理の対策](https://kurodaschool.jp/kyotsu/rinri/)
+- [共通テスト公共・政治経済の対策](https://kurodaschool.jp/kyotsu/seikei/)
+- [共通テスト数学の対策](https://kurodaschool.jp/kyotsu/suugaku/)
+- [共通テスト理科の対策](https://kurodaschool.jp/kyotsu/rika/)
+- [共通テスト英語の対策](https://kurodaschool.jp/kyotsu/eigo/)
+- [共通テスト情報Iの対策](https://kurodaschool.jp/kyotsu/joho/)
+
+[模試を受けた後の復習法（駿台全国模試・全統模試・進研模試）](https://kurodaschool.jp/moshi/)も参考にしてください。
 
 ## 共通テスト対策についてよくある質問
 

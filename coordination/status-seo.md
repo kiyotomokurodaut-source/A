@@ -2803,3 +2803,18 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 比較表: 本番 `/specialty/march-juku/`・`/todai-juku/`・`/online-tutoring/`・`/specialty/sokei-juku/` で壊れた行 **0**、MARCH5大学の表は15セル・空セル0。
 - IndexNow: 変更11URL → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**、続けてサイトマップ783 URLも両方 **200 OK**。
 - 残: 順位の反映確認（Googleは数日〜数週間）。GSCのサイトマップ再送信（773→783 URL）と主要URLの個別登録は本人の操作。
+
+### 第81弾（2026-12-20）— 大学別・医学部・共通テスト科目別・模試・中学受験の大量追加と上智最強化（1回push）
+
+- **指示**: ユーザーからの大規模SEO強化・記事大量追加＆本番push指示（第81弾）。大学別（旧帝・難関国公立・医学部・私大・地方国公立ほぼ網羅）、共通テスト科目別12、模試受けた後3、定期テスト・内申・小論文、中学受験4。
+- **実装**: `tools/s81_common.py`（共通ビルダー：既存ページのhead・footer・sticky・LINE CTAを土台にJSON-LDを再生成）、`tools/s81_uni_data.py`（大学別58＋医学部16のデータ）、`tools/s81_other_data.py`（共通テスト12＋ハブ、模試3＋ハブ、中学受験4、学習ガイド2）、`tools/s81_generate.py`（生成・点検）、`tools/s81_wire.py`（内部リンク配線・上智最強化）、`tools/s81_fix_merge.py`（統合時のorigin未公開分の監査指摘を修正）。
+- **新規97URL（785→882 URL・883ページ）**:
+  - `/specialty/` 大学別 74本：東京大学 1、医学部 16（国公立医学部・私立医学部の総合＋東大・京大・阪大・東北・名大・九大・北大・東京科学・千葉・横浜市立・慈恵・順天堂・日本医科・昭和の14大学別）、地域難関私大 5（國學院・南山・名城・福岡・西南学院）、地方国公立 52（北海道・東北8、関東9、中部12、近畿6、中国四国8、九州沖縄9）。
+  - `/kyotsu/` 共通テスト科目別 13本：ハブ＋現代文・古文・漢文・日本史・世界史・地理・倫理・政経・数学・理科・英語・情報の12科目。
+  - `/moshi/` 模試受けた後 4本：ハブ＋駿台全国模試・全統模試（河合塾）・進研模試。
+  - `/chugaku-juken/` 中学受験 4本：組分けテスト対策・合不合判定テスト対策・予習シリーズの進め方・中学受験の学習計画の立て方。
+  - `/study-guides/` 学習ガイド 2本：定期テストの成績を上げる勉強法（`teiki-test-seiseki`）・小論文対策 総合型/学校推薦型（`shoronbun-sogogata`）。
+  - 各記事：H1・要点ブロック・目次・Answer Island（40〜60字）・確認表・FAQ6問（FAQPage同期）・LINE無料相談CTA・関連リンク・著者プロフィール。確認済み事実（黒田清友、2026年3月東京大学教育学部卒業、指導実績50名以上、合格実績＝東大・早慶・MARCH・南山中・医学部等、みんなの学校新聞連載、ロギカ書房出版予定）を明記。配点・科目は2027年度募集要項の確認を前提にし、具体的な合格最低点・偏差値・口コミ・Reviewは書かない。4塾名は0件。
+- **既存ページの強化**: `/specialty/sophia/`（上智）に4節（2027年度の方式確認・学部別の対策の重心表・英語外部検定・併願と推薦）を追加して最強化。主要36大学ページへ関連ページの導線、47都道府県のうち新設大学がある43県ページと地方7ページへ大学別リンク、`/specialty/` ハブへ新設74本の一覧、`/specialty/kyotsu-test/` へ12科目への導線、既存19本の共通テストガイド・9本の模試ガイド・中学受験ガイド5本・定期テスト/小論文ガイド各6本から関連リンク。
+- **統合（origin/main r314〜r345）**: `git fetch` で origin が5コミット先行（`bd12d9d2` r314、`df27726f`、`b6a82265`、`c50b10cd`、`448052ce` r345）。fast-forward で取り込み後、origin側の未公開分に残っていた監査指摘を `s81_fix_merge.py` で修正（Person knowsAbout を統合版に全881ページでそろえて #65、`/hikaku/erabikata-daigaku/`・`/online-juku/` へ中盤LINEカード #70/#72/#74、未使用 genba CSS 9ページで除去 #1051、`/about/`・`/press/` の画像srcsetで重量 #110、`/online-juku/march/`・`todai/` の題名幅 #121、`/hikaku/erabikata-daigaku/` の説明文 #122、`futoko-koukou-juken` のH1 #123、`/online-juku/` にH2 3節 #129、Course offers #138、短いIsland #59、WebPageのpublishingPrinciples/reviewedBy 2ページ）。移設後のURL（`/online-juku/todai/` 等）へ監査スクリプト（`seo_aio_meo_audit.py`・`s59_audit.py`・`s58_audit.py`）を追従。
+- **監査（統合後）**: `build.py --check` **SEO checks passed**（882 URL・883ページ・882 MD・Q&A 388問・llms.txt 49,292B）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**／`s58_audit` PASS／`s59_audit` PASS／`s61_editorial` 未適用0／`seo_guard_r17` errors 0／`validate_release_r23` 883ページ PASS。

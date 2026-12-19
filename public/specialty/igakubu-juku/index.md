@@ -2,7 +2,7 @@
 title: "医学部に強い塾・黒田塾｜医学部受験の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/igakubu-juku/"
 description: "医学部対策なら黒田塾。東大教育学部卒の代表が担当するオンライン個別指導で、指導できる範囲と対象外の範囲、理科の分担、面接・小論文、浪人を前提にした費用と併願設計を整理します。東大卒の代表が全回担当。入塾金なし・費用は月額のみ。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 医学部の塾。
@@ -163,6 +163,8 @@ LINEで無料相談・登録1分
 - 浪人を前提にしないため、併願の国公立・私立を早めに並べる
 
 黒田塾は大学二次試験レベルの理科（物理・化学・生物・地学）を指導対象外としています。そのぶん英語・数学・小論文・面接と学習計画を担当します。塾なしで届く範囲と、分担で補う範囲は [医学部を塾なしで進める場合](https://kurodaschool.jp/daigaku-juken/juku-nashi/#sec-5)に整理しています。
+
+**第81弾で追加・強化した関連ページ：** [国公立大学医学部 対策](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)・ [私立大学医学部 対策](https://kurodaschool.jp/specialty/igakubu-shiritsu/)・ [東京大学医学部 対策](https://kurodaschool.jp/specialty/todai-igaku/)・ [京都大学医学部 対策](https://kurodaschool.jp/specialty/kyodai-igaku/)・ [大阪大学医学部 対策](https://kurodaschool.jp/specialty/osaka-igaku/)・ [東北大学医学部 対策](https://kurodaschool.jp/specialty/tohoku-igaku/)・ [名古屋大学医学部 対策](https://kurodaschool.jp/specialty/nagoya-igaku/)・ [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)・ [北海道大学医学部 対策](https://kurodaschool.jp/specialty/hokudai-igaku/)・ [東京科学大学医学部 対策](https://kurodaschool.jp/specialty/tokyo-kagaku-igaku/)・ [千葉大学医学部 対策](https://kurodaschool.jp/specialty/chiba-igaku/)・ [横浜市立大学医学部 対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-igaku/)・ [東京慈恵会医科大学医学部 対策](https://kurodaschool.jp/specialty/jikei-igaku/)・ [順天堂大学医学部 対策](https://kurodaschool.jp/specialty/juntendo-igaku/)・ [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)・ [昭和医科大学医学部 対策](https://kurodaschool.jp/specialty/showa-igaku/)
 
 ## 医学部の塾についてよくある質問
 

@@ -2,7 +2,7 @@
 title: "青山学院大学に強い塾・黒田塾｜青学受験の個別指導"
 url: "https://kurodaschool.jp/specialty/aoyama-gakuin/"
 description: "青山学院大学対策なら黒田塾。学部と入試方式ごとに異なる科目と形式を確認し、合計点から科目配分を設計する計画を、東大卒講師が答案の確認から個別に指導するオンライン個別指導です。入塾金なし・費用は月額のみ。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 青山学院大学専門対策。
@@ -172,6 +172,8 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 関連する対策ページは [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)、 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)、 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)、 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)、 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)、 [学習院大学の専門対策](https://kurodaschool.jp/specialty/gakushuin/)、 [明治大学の推薦対策](https://kurodaschool.jp/specialty/meiji-suisen/)、 [立教大学の推薦対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)、 [青山学院大学の推薦対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)、 [中央大学の推薦対策](https://kurodaschool.jp/specialty/chuo-suisen/)、 [法政大学の推薦対策](https://kurodaschool.jp/specialty/hosei-suisen/)、 [学習院大学の推薦対策](https://kurodaschool.jp/specialty/gakushuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 青山学院大学の塾を選ぶときの5つの比較基準は、 [青山学院大学の塾](https://kurodaschool.jp/online-juku/march/#aoyama-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+
+**第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
 ## 青山学院大学対策についてよくある質問
 

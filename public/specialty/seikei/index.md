@@ -2,7 +2,7 @@
 title: "成蹊大学に強い塾・黒田塾｜成蹊受験の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/seikei/"
 description: "成蹊大学対策なら黒田塾。学部・方式ごとに異なる科目と形式を確認し、基礎を固めて英語を軸に目標点を逆算する計画を、東大卒講師が答案の確認から併願まで個別に設計するオンライン個別指導です。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 成蹊大学専門対策。
@@ -101,6 +101,8 @@ LINEで無料相談・登録1分
 成成明学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
 
 関連する対策ページは [成成明学の専門対策ハブ](https://kurodaschool.jp/specialty/seisei-meigaku/)、 [成城大学の専門対策](https://kurodaschool.jp/specialty/seijo/)、 [明治学院大学の専門対策](https://kurodaschool.jp/specialty/meiji-gakuin/)、 [成蹊大学の推薦対策](https://kurodaschool.jp/specialty/seikei-suisen/)、 [成城大学の推薦対策](https://kurodaschool.jp/specialty/seijo-suisen/)、 [明治学院大学の推薦対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+**第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
 ## 成蹊大学専門対策についてよくある質問
 

@@ -2,7 +2,7 @@
 title: "中学受験に強い黒田塾｜オンライン個別指導と週の設計"
 url: "https://kurodaschool.jp/chugaku-juken/"
 description: "中学受験対策なら黒田塾。塾の大小より授業・宿題・直しの3層と週の時間設計が要です。学年別の目安、塾4形態の比較、志望校別の進め方を東大教育学部卒の代表が整理します。入塾金なし・費用は月額のみ。"
-updated: "2026-12-07"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験は、塾を「増やす」前に週の設計を決める
@@ -145,6 +145,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 算数の単元の優先順と1問あたりの時間は [中学受験の算数の勉強法](https://kurodaschool.jp/subject/sansu/)にまとめています。
 
 中学受験をオンラインで進める場合の授業と面談は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
+
+## 中学受験のテスト・教材・学習計画（第81弾追加）
+
+組分けテスト・合不合判定テスト・予習シリーズ・学習計画の立て方をまとめました。
+
+- [組分けテストの対策](https://kurodaschool.jp/chugaku-juken/kumiwake-test/)
+- [合不合判定テストの対策](https://kurodaschool.jp/chugaku-juken/gouhei-handan-test/)
+- [予習シリーズの進め方](https://kurodaschool.jp/chugaku-juken/yoshushiriizu/)
+- [中学受験の学習計画の立て方](https://kurodaschool.jp/chugaku-juken/gakushu-keikaku/)
 
 ## 中学受験の塾と進め方についてよくある質問
 

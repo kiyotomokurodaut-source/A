@@ -2,7 +2,7 @@
 title: "東北大（東北大学）の塾・黒田塾｜東北大対策のオンライン個別指導"
 url: "https://kurodaschool.jp/specialty/tohoku-dai/"
 description: "東北大学対策なら黒田塾。文系4学部の2次配分から、答案添削・過去問の直し・計画管理のどれを頼むかを決めます。東大教育学部卒の代表が全回担当、東大卒の代表が全回担当。入塾金なし・費用は月額のみです。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東北大学の対策は、共通テストと二次の配分から設計する
@@ -129,6 +129,8 @@ LINEで無料相談・登録1分
 関連する対策ページは [旧帝大の専門対策ハブ](https://kurodaschool.jp/specialty/kyutei/)、 [京都大学の専門対策](https://kurodaschool.jp/specialty/kyodai/)、 [北海道大学の専門対策](https://kurodaschool.jp/specialty/hokudai/)、 [神戸大学の専門対策](https://kurodaschool.jp/specialty/kobe/)、 [北海道大学の推薦対策](https://kurodaschool.jp/specialty/hokudai-suisen/)、 [東北大学の推薦対策](https://kurodaschool.jp/specialty/tohoku-suisen/)、 [神戸大学の推薦対策](https://kurodaschool.jp/specialty/kobe-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 東北大学の塾を選ぶときの5つの比較基準は、 [東北大学の塾](https://kurodaschool.jp/specialty/kyutei-juku/#tohoku-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+
+**第81弾で追加・強化した関連ページ：** [東北大学医学部 対策](https://kurodaschool.jp/specialty/tohoku-igaku/)・ [弘前大学に強い塾](https://kurodaschool.jp/specialty/hirosaki-daigaku/)・ [岩手大学に強い塾](https://kurodaschool.jp/specialty/iwate-daigaku/)・ [秋田大学に強い塾](https://kurodaschool.jp/specialty/akita-daigaku/)・ [山形大学に強い塾](https://kurodaschool.jp/specialty/yamagata-daigaku/)・ [福島大学に強い塾](https://kurodaschool.jp/specialty/fukushima-daigaku/)
 
 ## 東北大学の対策についてよくある質問
 

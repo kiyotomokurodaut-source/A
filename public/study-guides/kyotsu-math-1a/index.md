@@ -2,7 +2,7 @@
 title: "共通テスト数学ⅠAの時間配分【70分の目安表】撤退ラインつき｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-math-1a/"
 description: "共通テスト（共テ）数学Ⅰ・数学Aの70分・100点をどう配るかを、大問別の目標時間と累計時刻で整理します。時間が足りないときの撤退ライン、解く順番、見直し5分の使い方、計算ミスを減らす手順までまとめました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト数学Ⅰ・Aは、取る大問を決めて70分の配分を固定する
@@ -179,6 +179,8 @@ LINEで無料相談・登録1分
 
 - [共通テスト8割の科目配分](https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/)
 - [共通テスト85%・9割の設計](https://kurodaschool.jp/study-guides/kyotsu-9wari-senryaku/)
+
+**共通テスト科目別の対策ページ：** [共通テスト数学の対策](https://kurodaschool.jp/kyotsu/suugaku/)・ [共通テスト科目別の対策（一覧）](https://kurodaschool.jp/kyotsu/)
 
 ## よくある質問
 

@@ -2,7 +2,7 @@
 title: "神戸大学に強い塾・黒田塾｜神戸大受験の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/kobe/"
 description: "神戸大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、2027年度の共通テストと2次の配点、経済・経営の選抜方式に合わせた計画と記述添削を行います。東大卒の代表が全回担当。入塾金なし・費用は月額のみ。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 神戸大学専門対策。
@@ -358,6 +358,8 @@ LINEで無料相談・登録1分
 旧帝大・難関国立の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
 
 関連する対策ページは [旧帝大の専門対策ハブ](https://kurodaschool.jp/specialty/kyutei/)、 [京都大学の専門対策](https://kurodaschool.jp/specialty/kyodai/)、 [北海道大学の専門対策](https://kurodaschool.jp/specialty/hokudai/)、 [東北大学の専門対策](https://kurodaschool.jp/specialty/tohoku-dai/)、 [北海道大学の推薦対策](https://kurodaschool.jp/specialty/hokudai-suisen/)、 [東北大学の推薦対策](https://kurodaschool.jp/specialty/tohoku-suisen/)、 [神戸大学の推薦対策](https://kurodaschool.jp/specialty/kobe-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+**第81弾で追加・強化した関連ページ：** [神戸市外国語大学に強い塾](https://kurodaschool.jp/specialty/kobe-gaidai/)・ [兵庫県立大学に強い塾](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku/)
 
 ## 神戸大学対策についてよくある質問
 

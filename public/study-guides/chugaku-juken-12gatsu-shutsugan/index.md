@@ -2,7 +2,7 @@
 title: "中学受験2027｜12月出願の学校一覧とチェックリスト｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-juken-12gatsu-shutsugan/"
 description: "2027年度中学入試で出願が12月に始まる学校を、千葉・埼玉・東京・神奈川の都県別に開始日順で一覧化しました。出願締切も併記。出願前のチェックリストとあわせて整理します。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験2027｜12月に出願が始まる学校一覧と出願チェックリスト
@@ -151,6 +151,8 @@ LINEで無料相談・登録1分
 3. 続ける場合は、いまの塾と併用しながら、宿題の優先順位と復習の範囲を週ごとに決め、塾の進度に合わせて計画を組み直します。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**中学受験のテスト・教材・計画のページ：** [組分けテストの対策](https://kurodaschool.jp/chugaku-juken/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/chugaku-juken/gouhei-handan-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/chugaku-juken/yoshushiriizu/)・ [中学受験の学習計画の立て方](https://kurodaschool.jp/chugaku-juken/gakushu-keikaku/)
 
 ## よくある質問
 

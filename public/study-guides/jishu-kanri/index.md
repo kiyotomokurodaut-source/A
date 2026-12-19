@@ -2,7 +2,7 @@
 title: "自習の管理に強い黒田塾｜計画・記録・面談の仕組み"
 url: "https://kurodaschool.jp/study-guides/jishu-kanri/"
 description: "大学受験の自習は、時間の長さより「何を・どこまで・いつ確認するか」の管理で差がつきます。自習が計画倒れになる理由、塾が管理する範囲、1週間の管理サイクル、授業型との違いを整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 自習の管理は、計画・記録・面談の3点セットで回す
@@ -113,6 +113,8 @@ LINEで無料相談・登録1分
 
 - [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
 - [高2の冬休みの勉強法](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
+
+**あわせて読むガイド：** [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)
 
 ## よくある質問
 

@@ -2,7 +2,7 @@
 title: "模試の結果の見方｜結果票の5つの数字の読み方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/moshi-kekka-mikata/"
 description: "模試の結果票は、得点・偏差値・順位・判定・領域別の5つに分けて読みます。判定の記号の意味、1回で判断しない理由、結果を次の計画に戻す手順をまとめました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試の結果は、結果票の5つの数字に分けて読む
@@ -153,6 +153,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
 結果票の数字から先に進めないときは、 [模試で解けない理由](https://kurodaschool.jp/study-guides/moshi-de-tsukaenai/)で、解けなかった問題の段階を確認してください。
+
+**模試を受けた後の復習ページ：** [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)・ [駿台全国模試の復習法](https://kurodaschool.jp/moshi/sundai-zenkoku/)・ [全統模試の復習法](https://kurodaschool.jp/moshi/zento/)・ [進研模試の復習法](https://kurodaschool.jp/moshi/shinken/)
 
 ## 模試の結果の見方についてよくある質問
 

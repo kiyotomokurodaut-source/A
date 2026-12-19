@@ -2,7 +2,7 @@
 title: "受ける模試の選び方｜種類と年間の受け方の組み立て"
 url: "https://kurodaschool.jp/study-guides/moshi-erabikata/"
 description: "模試は、受ければ受けるほどよいわけではありません。マーク式・記述式・志望校別などの種類の役割と、学年ごとの受け方の組み立て、結果を復習までつなげる受け方を整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 受ける模試の選び方。模試は「数」ではなく、種類の役割と復習の時間まで含めて選ぶと、成績に変わります
@@ -81,6 +81,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**模試を受けた後の復習ページ：** [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)・ [駿台全国模試の復習法](https://kurodaschool.jp/moshi/sundai-zenkoku/)・ [全統模試の復習法](https://kurodaschool.jp/moshi/zento/)・ [進研模試の復習法](https://kurodaschool.jp/moshi/shinken/)
 
 ## よくある質問
 

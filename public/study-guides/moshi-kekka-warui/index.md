@@ -2,7 +2,7 @@
 title: "模試の結果が悪いときにやること｜3日以内の見直し手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/moshi-kekka-warui/"
 description: "模試の結果が悪かったとき、受験生が3日以内にやる見直しの手順を整理します。最初にやらないこと、失点の4分類、判定と偏差値の読み方、時期別の考え方、次の模試までの計画への落とし込みまでまとめました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試の結果が悪かったら、判定より先に失点の内訳を3日以内に分ける
@@ -113,6 +113,8 @@ LINEで無料相談・登録1分
 
 - [偏差値50からの逆転](https://kurodaschool.jp/study-guides/hensachi-50-gyakuten/)
 - [高2の冬休みの勉強法](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
+
+**模試を受けた後の復習ページ：** [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)・ [駿台全国模試の復習法](https://kurodaschool.jp/moshi/sundai-zenkoku/)・ [全統模試の復習法](https://kurodaschool.jp/moshi/zento/)・ [進研模試の復習法](https://kurodaschool.jp/moshi/shinken/)
 
 ## よくある質問
 

@@ -2,7 +2,7 @@
 title: "九州大学に強い塾・黒田塾｜後期の小論文と配点対策"
 url: "https://kurodaschool.jp/specialty/kyushu/"
 description: "九州大学の対策なら黒田塾。2027年度一般選抜を公式の選抜概要から整理し、学部別の配点、文系3学部の2次科目と試験時間、後期の小論文、記述で見る点をまとめました。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 九州大学専門対策。
@@ -265,6 +265,8 @@ LINEで無料相談・登録1分
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／単発添削は1答案3,000円（税込）／スポット相談は60分12,000円（税込）
 
 同じ旧帝大の中での併願や、共通テストの足切りの考え方は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)で7大学を並べて整理しています。あわせて、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もご覧ください。
+
+**第81弾で追加・強化した関連ページ：** [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)・ [福岡大学に強い塾](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学に強い塾](https://kurodaschool.jp/specialty/seinan-gakuin/)・ [九州工業大学に強い塾](https://kurodaschool.jp/specialty/kyushu-kogyo-daigaku/)・ [北九州市立大学に強い塾](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku/)・ [佐賀大学に強い塾](https://kurodaschool.jp/specialty/saga-daigaku/)・ [長崎大学に強い塾](https://kurodaschool.jp/specialty/nagasaki-daigaku/)・ [熊本大学に強い塾](https://kurodaschool.jp/specialty/kumamoto-daigaku/)・ [大分大学に強い塾](https://kurodaschool.jp/specialty/oita-daigaku/)・ [宮崎大学に強い塾](https://kurodaschool.jp/specialty/miyazaki-daigaku/)・ [鹿児島大学に強い塾](https://kurodaschool.jp/specialty/kagoshima-daigaku/)・ [琉球大学に強い塾](https://kurodaschool.jp/specialty/ryukyu-daigaku/)
 
 ## 九州大学対策についてよくある質問
 

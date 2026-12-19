@@ -81,7 +81,7 @@ def check_page(url: str, pillar: bool) -> tuple[list[str], int, int]:
             skipped += 1
             continue
         tail = main[hm.end():hm.end() + 200]
-        im = re.match(r'\s*<p class="s58-island">(.*?)</p>', tail, re.S)
+        im = re.match(r'\s*<p class="s58-island"[^>]*>(.*?)</p>', tail, re.S)
         if not im:
             problems.append(f"{url}: 「{title}」の直下に Island がない")
             continue

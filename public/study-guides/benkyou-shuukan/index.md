@@ -2,7 +2,7 @@
 title: "勉強の習慣がつかないとき｜きっかけと記録で作る｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/benkyou-shuukan/"
 description: "勉強の習慣は、時間ではなく「きっかけ→行動→記録」の順で作ります。1日の固定点、1行の記録、週15分の見直し、崩れた日の戻し方を東大教育学部卒が整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 勉強の習慣は、時間ではなく「きっかけ」と「記録」で作る
@@ -174,6 +174,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
 - [高2の冬休みの勉強法](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
+
+**あわせて読むガイド：** [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)
 
 ## 勉強の習慣についてよくある質問
 

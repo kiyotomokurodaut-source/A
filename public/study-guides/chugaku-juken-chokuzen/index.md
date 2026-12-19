@@ -2,7 +2,7 @@
 title: "中学受験の本番直前対策｜1月入試と2月本番の過ごし方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-juken-chokuzen/"
 description: "中学受験の本番直前期の過ごし方を整理します。埼玉・千葉の1月入試の位置づけ、東京・神奈川の2月入試に向けた過去問の解き直しと時間配分の固定、睡眠と体調、連日受験の組み方と保護者の動き方です。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の本番直前対策：1月入試の使い方と、2月本番までの過ごし方
@@ -121,6 +121,8 @@ LINEで無料相談・登録1分
 
 - [中学受験国語の読解](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
 - [中学受験算数の図形](https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/)
+
+**中学受験のテスト・教材・計画のページ：** [組分けテストの対策](https://kurodaschool.jp/chugaku-juken/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/chugaku-juken/gouhei-handan-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/chugaku-juken/yoshushiriizu/)・ [中学受験の学習計画の立て方](https://kurodaschool.jp/chugaku-juken/gakushu-keikaku/)
 
 ## よくある質問
 

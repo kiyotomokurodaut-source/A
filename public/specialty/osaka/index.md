@@ -2,7 +2,7 @@
 title: "大阪大学に強い塾・黒田塾｜阪大受験の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/osaka/"
 description: "大阪大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、2027年度の文系5学部の配点と共通テスト比率に合わせた計画と記述添削を行います。東大卒の代表が全回担当。入塾金なし・費用は月額のみ。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大阪大学専門対策。
@@ -205,6 +205,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 大阪大学の塾を選ぶときの5つの比較基準は、 [大阪大学の塾](https://kurodaschool.jp/specialty/kyutei-juku/#osaka-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
 大阪府から受講する場合の授業・面談・料金は、 [オンライン塾の受講案内（全国47都道府県対応）](https://kurodaschool.jp/online-tutoring/)で確認できます。
+
+**第81弾で追加・強化した関連ページ：** [大阪大学医学部 対策](https://kurodaschool.jp/specialty/osaka-igaku/)・ [滋賀大学に強い塾](https://kurodaschool.jp/specialty/shiga-daigaku/)・ [京都府立大学に強い塾](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku/)・ [和歌山大学に強い塾](https://kurodaschool.jp/specialty/wakayama-daigaku/)
 
 ## 大阪大学対策についてよくある質問
 

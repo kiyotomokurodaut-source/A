@@ -2,7 +2,7 @@
 title: "共通テスト数学Ⅱ・B・C｜70分の時間配分と撤退ライン｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-math-2bc/"
 description: "共通テスト（共テ）数学Ⅱ・数学B・数学Cの70分・100点を、大問別の目標時間と累計時刻で整理します。選択3項目の決め方、時間が足りないときの撤退ライン、必答2問で止まらない手順、見直し3分の使い方までまとめました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト数学ⅡBCの時間配分は、最初の3分で選択3項目を決めると70分が足りる
@@ -182,6 +182,8 @@ LINEで無料相談・登録1分
 
 - [共通テスト8割の科目配分](https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/)
 - [共通テスト85%・9割の設計](https://kurodaschool.jp/study-guides/kyotsu-9wari-senryaku/)
+
+**共通テスト科目別の対策ページ：** [共通テスト数学の対策](https://kurodaschool.jp/kyotsu/suugaku/)・ [共通テスト科目別の対策（一覧）](https://kurodaschool.jp/kyotsu/)
 
 ## よくある質問
 

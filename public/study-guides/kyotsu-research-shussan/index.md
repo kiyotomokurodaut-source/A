@@ -2,7 +2,7 @@
 title: "共通テストリサーチの読み方｜足切りと出願判断｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-research-shussan/"
 description: "共通テストの自己採点後に受けるリサーチの結果を、判定・順位・ボーダーの3点で読む方法を整理します。足切り（二段階選抜）ラインの確認、国公立の出願先変更、私立の共通テスト利用の締切、二次対策への切り替えまでまとめました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストリサーチは、判定より順位とボーダーで読む
@@ -154,6 +154,8 @@ LINEで無料相談・登録1分
 **関連する学習ガイド：**あわせて読んでおきたい記事です。
 
 - [共通テストの得点調整とは](https://kurodaschool.jp/study-guides/kyotsu-tokuten-chousei/)
+
+**模試を受けた後の復習ページ：** [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)・ [駿台全国模試の復習法](https://kurodaschool.jp/moshi/sundai-zenkoku/)・ [全統模試の復習法](https://kurodaschool.jp/moshi/zento/)・ [進研模試の復習法](https://kurodaschool.jp/moshi/shinken/)
 
 ## よくある質問
 

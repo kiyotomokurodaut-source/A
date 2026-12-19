@@ -2,7 +2,7 @@
 title: "東京都の大学受験に強い黒田塾｜オンライン個別指導"
 url: "https://kurodaschool.jp/specialty/tokyo/"
 description: "東京都で大学受験の個別指導を探す受験生・保護者向けに、志望校の形式に合わせた科目配分と学習計画の作り方をまとめました。東大卒講師がオンラインで、答案確認から計画の管理まで直接担当します。"
-updated: "2026-12-08"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東京都の大学受験対策。
@@ -125,6 +125,22 @@ LINEで無料相談・登録1分
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 東京都から受講する場合の授業・面談・料金は、 [オンライン塾の受講案内（全国47都道府県対応）](https://kurodaschool.jp/online-tutoring/)で確認できます。
+
+## 東京都の大学別・医学部対策（第81弾追加）
+
+東京都にある大学のうち、第81弾で対策ページを追加した大学です。志望校の配点・科目は、各ページから2027年度の募集要項の確認手順を確かめられます。
+
+- [東京大学に強い塾](https://kurodaschool.jp/specialty/todai/)
+- [國學院大學に強い塾](https://kurodaschool.jp/specialty/kokugakuin/)
+- [東京海洋大学に強い塾](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku/)
+- [電気通信大学に強い塾](https://kurodaschool.jp/specialty/denki-tsushin-daigaku/)
+- [東京農工大学に強い塾](https://kurodaschool.jp/specialty/tokyo-noko-daigaku/)
+- [東京大学医学部 対策](https://kurodaschool.jp/specialty/todai-igaku/)
+- [東京科学大学医学部 対策](https://kurodaschool.jp/specialty/tokyo-kagaku-igaku/)
+- [東京慈恵会医科大学医学部 対策](https://kurodaschool.jp/specialty/jikei-igaku/)
+- [順天堂大学医学部 対策](https://kurodaschool.jp/specialty/juntendo-igaku/)
+- [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)
+- [昭和医科大学医学部 対策](https://kurodaschool.jp/specialty/showa-igaku/)
 
 ## 東京都の大学受験対策についてよくある質問
 

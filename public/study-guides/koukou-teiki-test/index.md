@@ -2,7 +2,7 @@
 title: "高校受験の定期テスト対策｜内申につながる勉強の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-teiki-test/"
 description: "高校受験では定期テストの結果が内申点につながります。テスト2週間前からの進め方、教科ごとの確認の順番、内申の仕組みの地域差まで、定期テストを受験勉強と両立させる手順を整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 定期テスト対策は、内申と受験勉強を分けない
@@ -106,6 +106,8 @@ LINEで無料相談・登録1分
 
 - [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
 - [高校受験英語の勉強法](https://kurodaschool.jp/study-guides/koukou-juken-eigo/)
+
+**あわせて読むガイド：** [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)
 
 ## よくある質問
 

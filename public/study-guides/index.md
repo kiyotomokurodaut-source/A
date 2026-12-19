@@ -2,7 +2,7 @@
 title: "東大卒の塾長が教える受験勉強ガイド｜英語・数学・計画"
 url: "https://kurodaschool.jp/study-guides/"
 description: "受験勉強ガイドなら黒田塾。東大卒の塾長が書いた英語・数学の例題、模試復習、週間計画、塾選びの無料ガイドを一覧化。登録不要で読め、今の悩みに合う練習と記録シートを探せます。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 無料の受験勉強ガイドを、困りごとから探す
@@ -1332,3 +1332,10 @@ LINEで無料相談・登録1分
 電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides&source=site#consultation-flow)
+
+## 第81弾で追加した学習ガイド（定期テスト・小論文）
+
+定期テストの勉強法と、総合型・学校推薦型の小論文対策を追加しました。無料で読めます。
+
+- [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)
+- [小論文対策（総合型・学校推薦型）](https://kurodaschool.jp/study-guides/shoronbun-sogogata/)

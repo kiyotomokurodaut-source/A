@@ -2,7 +2,7 @@
 title: "共通テスト英語の時間配分｜80分の大問別目安と足りない原因｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-english-time/"
 description: "共通テスト英語の時間配分を、大問別の目標時刻と80分の目安から整理。時間が足りない・余る・おかしいと感じたときの原因の分け方と見直しの使い方を、自作3問と復習シートつきで示します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト英語で時間が足りないとき：80分の配分を先に決め、止まる作業を分ける
@@ -238,6 +238,8 @@ LINEで無料相談・登録1分
 **関連する学習ガイド：**あわせて読んでおきたい記事です。
 
 - [共通テスト英語リスニング直前1週間の仕上げ方](https://kurodaschool.jp/study-guides/kyotsu-listening-chokuzen/)
+
+**共通テスト科目別の対策ページ：** [共通テスト英語の対策](https://kurodaschool.jp/kyotsu/eigo/)・ [共通テスト科目別の対策（一覧）](https://kurodaschool.jp/kyotsu/)
 
 ## よくある質問
 

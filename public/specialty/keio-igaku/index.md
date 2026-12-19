@@ -2,7 +2,7 @@
 title: "慶應医学部に強い塾・黒田塾｜500点配分と第2次小論文・面接対策"
 url: "https://kurodaschool.jp/specialty/keio-igaku/"
 description: "慶應義塾大学医学部の対策なら黒田塾。500点配分の取り方と第2次試験の小論文・面接の準備を、東大教育学部卒の代表が個別に設計します。45分の無料相談あり。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應義塾大学医学部の専門対策。
@@ -247,6 +247,8 @@ LINEで無料相談・登録1分
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 医学部の理科を外部に任せ、英語・数学・小論文を塾で見る分担の組み方は [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)にまとめています。
+
+**第81弾で追加・強化した関連ページ：** [東京大学医学部 対策](https://kurodaschool.jp/specialty/todai-igaku/)・ [東京慈恵会医科大学医学部 対策](https://kurodaschool.jp/specialty/jikei-igaku/)・ [順天堂大学医学部 対策](https://kurodaschool.jp/specialty/juntendo-igaku/)・ [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)・ [昭和医科大学医学部 対策](https://kurodaschool.jp/specialty/showa-igaku/)
 
 ## 慶應義塾大学医学部の対策についてよくある質問
 

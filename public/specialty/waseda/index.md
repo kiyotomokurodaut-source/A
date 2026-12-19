@@ -2,7 +2,7 @@
 title: "早稲田大学に強い塾・黒田塾｜早稲田受験の個別指導"
 url: "https://kurodaschool.jp/specialty/waseda/"
 description: "早稲田対策なら黒田塾。学部ごとに入試科目も出題傾向も大きく異なる早稲田大学に合わせ、東大卒講師が全回担当するオンライン個別指導で、過去問の使い方から学習計画まで一貫して設計します。入塾金なし・費用は月額のみ。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田専門対策。
@@ -281,6 +281,8 @@ LINEで無料相談・登録1分
 関連する対策ページは [慶應義塾大学の専門対策](https://kurodaschool.jp/specialty/keio/)、 [上智大学の専門対策](https://kurodaschool.jp/specialty/sophia/)、 [早稲田大学の推薦対策](https://kurodaschool.jp/specialty/waseda-suisen/)、 [慶應義塾大学の推薦対策](https://kurodaschool.jp/specialty/keio-suisen/)、 [上智大学の推薦対策](https://kurodaschool.jp/specialty/sophia-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 早稲田大学の塾を選ぶときの5つの比較基準は、 [早稲田大学の塾](https://kurodaschool.jp/online-juku/sokei/#waseda-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+
+**第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)・ [慶應医学部 対策](https://kurodaschool.jp/specialty/keio-igaku/)
 
 ## 早稲田対策についてよくある質問
 

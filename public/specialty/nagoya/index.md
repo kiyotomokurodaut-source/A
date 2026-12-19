@@ -2,7 +2,7 @@
 title: "名古屋大学に強い塾・黒田塾｜名大受験の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/nagoya/"
 description: "名古屋大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、2027年度の文系5学部の配点と2次の記述に合わせた計画と添削を行います。東大卒の代表が全回担当。入塾金なし・費用は月額のみ。45分の無料相談あり。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 名古屋大学専門対策。
@@ -255,6 +255,8 @@ LINEで無料相談・登録1分
 同じ旧帝大の中での併願や、共通テストの足切りの考え方は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)で7大学を並べて整理しています。あわせて、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もご覧ください。
 
 名古屋大学の塾を選ぶときの5つの比較基準は、 [名古屋大学の塾](https://kurodaschool.jp/specialty/kyutei-juku/#nagoya-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+
+**第81弾で追加・強化した関連ページ：** [名古屋大学医学部 対策](https://kurodaschool.jp/specialty/nagoya-igaku/)・ [名古屋市立大学に強い塾](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku/)・ [岐阜大学に強い塾](https://kurodaschool.jp/specialty/gifu-daigaku/)・ [三重大学に強い塾](https://kurodaschool.jp/specialty/mie-daigaku/)・ [南山大学に強い塾](https://kurodaschool.jp/specialty/nanzan/)・ [名城大学に強い塾](https://kurodaschool.jp/specialty/meijo/)
 
 ## 名古屋大学対策についてよくある質問
 

@@ -2,7 +2,7 @@
 title: "共通テスト情報Iの対策｜新科目の勉強法と進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/joho-1-taisaku/"
 description: "共通テストの新科目「情報I」の対策を解説します。出題の性格、基礎知識の固め方、プログラミング的思考と疑似言語の練習、データの活用の確認、他科目との時間配分の決め方まで、独学でも進められる手順を整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト情報Iの対策は、暗記ではなく手順と思考の型を身につける
@@ -155,6 +155,8 @@ LINEで無料相談・登録1分
 
 - [共通テスト情報Iのプログラミング問題](https://kurodaschool.jp/study-guides/kyotsu-joho-programming/)
 - [共通テスト情報Iのデータ分析](https://kurodaschool.jp/study-guides/kyotsu-joho-data/)
+
+**共通テスト科目別の対策ページ：** [共通テスト情報Iの対策](https://kurodaschool.jp/kyotsu/joho/)・ [共通テスト科目別の対策（一覧）](https://kurodaschool.jp/kyotsu/)
 
 ## よくある質問
 

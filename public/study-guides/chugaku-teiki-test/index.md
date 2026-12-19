@@ -2,7 +2,7 @@
 title: "中学の定期テスト対策｜5教科の順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-teiki-test/"
 description: "中学の定期テストは、2週間前からの教科の順番で結果が変わります。提出物と暗記科目を先に終わらせ、数学と英語を毎日少しずつ進める計画、通知表（内申）につながる直し方、テスト後の見直しまでを黒田塾が整理しました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学の定期テストは、2週間前からの5教科の順番で決まる
@@ -130,6 +130,10 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**中学受験のテスト・教材・計画のページ：** [組分けテストの対策](https://kurodaschool.jp/chugaku-juken/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/chugaku-juken/gouhei-handan-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/chugaku-juken/yoshushiriizu/)・ [中学受験の学習計画の立て方](https://kurodaschool.jp/chugaku-juken/gakushu-keikaku/)
+
+**あわせて読むガイド：** [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)
 
 ## よくある質問
 

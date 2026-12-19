@@ -2,7 +2,7 @@
 title: "共通テスト英語リスニングの対策｜聞き取り方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-listening/"
 description: "大学入学共通テストの英語リスニング対策。大問別の配点（2回読み40点・1回読み60点）、2026年度平均54.65点、2027年度の予想、聞き取れない原因の切り分け、先読みとメモの取り方まで整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト英語リスニングの対策は、「耳の良さ」より先読みと原因別の練習
@@ -160,6 +160,8 @@ LINEで無料相談・登録1分
 
 - [共通テスト8割の科目配分](https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/)
 - [共通テスト85%・9割の設計](https://kurodaschool.jp/study-guides/kyotsu-9wari-senryaku/)
+
+**共通テスト科目別の対策ページ：** [共通テスト英語の対策](https://kurodaschool.jp/kyotsu/eigo/)・ [共通テスト科目別の対策（一覧）](https://kurodaschool.jp/kyotsu/)
 
 ## よくある質問
 

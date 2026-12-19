@@ -2,7 +2,7 @@
 title: "小論文の書き方｜東大卒の塾長が教える4段階の進め方"
 url: "https://kurodaschool.jp/study-guides/shoronbun-kakikata/"
 description: "小論文は、テーマの把握→構成→根拠→推敲の4段階に分けると書き始められます。各段階で決めること、60分・90分の時間配分例、書き直しの回し方、添削で見る順番（単発添削1答案3,000円）までを整理します。"
-updated: "2026-12-01"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 小論文は、テーマ→構成→根拠→推敲の4段階で書く。
@@ -344,3 +344,5 @@ AIをテーマにする小論文は、技術の是非を言い切るより、使
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、小論文・面接を含む大学受験の指導を続けてきました。教室を持たないオンライン専業の個別指導として、総合型選抜・学校推薦型選抜の答案と志望理由書の添削を行っています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 小論文は、出願後にテーマが示される課題小論文として出る場合もあります。形式の違いは [小論文](https://kurodaschool.jp/terms/shoronbun/)と [課題小論文](https://kurodaschool.jp/terms/kadai-shoronbun/)の定義で整理できます。
+
+**あわせて読むガイド：** [小論文対策（総合型・学校推薦型）](https://kurodaschool.jp/study-guides/shoronbun-sogogata/)

@@ -2,7 +2,7 @@
 title: "共通テスト理科の時間配分と平均点｜物理・化学・生物・基礎｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-rika/"
 description: "共通テスト理科の科目選択と時間配分を、物理・化学・生物・地学、基礎4科目の配点と平均点から整理します。2科目130分の使い方、2026年度の難化、2027年度の狙い目、60分の解く順までまとめました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト理科は、2科目の選び方と60分の解く順で得点が変わる
@@ -188,6 +188,8 @@ LINEで無料相談・登録1分
 - [共通テスト理科基礎の選択](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/)
 - [共通テスト8割の科目配分](https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/)
 - [共通テスト85%・9割の設計](https://kurodaschool.jp/study-guides/kyotsu-9wari-senryaku/)
+
+**共通テスト科目別の対策ページ：** [共通テスト理科の対策](https://kurodaschool.jp/kyotsu/rika/)・ [共通テスト科目別の対策（一覧）](https://kurodaschool.jp/kyotsu/)
 
 ## よくある質問
 

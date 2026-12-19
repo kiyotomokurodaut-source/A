@@ -2,7 +2,7 @@
 title: "中学受験国語の読解｜選択肢と記述の手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/"
 description: "中学受験の国語で点が動くのは、本文の根拠を拾ってから選択肢を切る順番です。物語文と説明文の読み分け、選択肢の消し方、記述の組み立て、時間配分と家庭での直し方まで、黒田塾が指導で使う手順をまとめました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験国語の読解は、根拠を拾ってから選択肢を切る
@@ -151,6 +151,8 @@ LINEで無料相談・登録1分
 3. 続ける場合も、面談のみ・授業のみなど必要な分だけを選べます。入塾金はかからず、無理な勧誘はしません。
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+
+**中学受験のテスト・教材・計画のページ：** [組分けテストの対策](https://kurodaschool.jp/chugaku-juken/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/chugaku-juken/gouhei-handan-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/chugaku-juken/yoshushiriizu/)・ [中学受験の学習計画の立て方](https://kurodaschool.jp/chugaku-juken/gakushu-keikaku/)
 
 ## よくある質問
 

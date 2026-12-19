@@ -2,7 +2,7 @@
 title: "東大・早慶・MARCHに強い黒田塾｜大学別の専門対策"
 url: "https://kurodaschool.jp/specialty/"
 description: "大学別の専門対策なら黒田塾。東大・早慶・MARCHから地方国公立まで、大学ごとの出題傾向と配点から逆算した計画と答案添削を、東大教育学部卒の代表が全回担当します。45分の無料相談あり。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大・早慶・MARCHに強い黒田塾の専門対策。志望校ごとに、出題傾向から逆算する。
@@ -893,6 +893,125 @@ LINEで無料相談・登録1分
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 大学別・医学部・地方国公立の対策ページ（第81弾追加）
+
+第81弾で、旧帝大・難関国公立、医学部（国公立・私立・大学別）、地域難関私大、全国の地方国公立大学の対策ページを追加しました。志望校の配点と出題形式を確認する入口として使ってください。
+
+### 旧帝大・最難関国公立
+
+- [東京大学に強い塾](https://kurodaschool.jp/specialty/todai/)
+
+### 医学部（国公立・私立・大学別）
+
+- [国公立大学医学部 対策](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)
+- [私立大学医学部 対策](https://kurodaschool.jp/specialty/igakubu-shiritsu/)
+- [東京大学医学部 対策](https://kurodaschool.jp/specialty/todai-igaku/)
+- [京都大学医学部 対策](https://kurodaschool.jp/specialty/kyodai-igaku/)
+- [大阪大学医学部 対策](https://kurodaschool.jp/specialty/osaka-igaku/)
+- [東北大学医学部 対策](https://kurodaschool.jp/specialty/tohoku-igaku/)
+- [名古屋大学医学部 対策](https://kurodaschool.jp/specialty/nagoya-igaku/)
+- [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)
+- [北海道大学医学部 対策](https://kurodaschool.jp/specialty/hokudai-igaku/)
+- [東京科学大学医学部 対策](https://kurodaschool.jp/specialty/tokyo-kagaku-igaku/)
+- [千葉大学医学部 対策](https://kurodaschool.jp/specialty/chiba-igaku/)
+- [横浜市立大学医学部 対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-igaku/)
+- [東京慈恵会医科大学医学部 対策](https://kurodaschool.jp/specialty/jikei-igaku/)
+- [順天堂大学医学部 対策](https://kurodaschool.jp/specialty/juntendo-igaku/)
+- [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)
+- [昭和医科大学医学部 対策](https://kurodaschool.jp/specialty/showa-igaku/)
+
+### 地域難関私大
+
+- [國學院大學に強い塾](https://kurodaschool.jp/specialty/kokugakuin/)
+- [南山大学に強い塾](https://kurodaschool.jp/specialty/nanzan/)
+- [名城大学に強い塾](https://kurodaschool.jp/specialty/meijo/)
+- [福岡大学に強い塾](https://kurodaschool.jp/specialty/fukuoka-daigaku/)
+- [西南学院大学に強い塾](https://kurodaschool.jp/specialty/seinan-gakuin/)
+
+### 地方国公立（北海道）
+
+- [小樽商科大学に強い塾](https://kurodaschool.jp/specialty/otaru-shoka-daigaku/)
+- [室蘭工業大学に強い塾](https://kurodaschool.jp/specialty/muroran-kogyo-daigaku/)
+
+### 地方国公立（東北地方）
+
+- [弘前大学に強い塾](https://kurodaschool.jp/specialty/hirosaki-daigaku/)
+- [岩手大学に強い塾](https://kurodaschool.jp/specialty/iwate-daigaku/)
+- [秋田大学に強い塾](https://kurodaschool.jp/specialty/akita-daigaku/)
+- [山形大学に強い塾](https://kurodaschool.jp/specialty/yamagata-daigaku/)
+- [福島大学に強い塾](https://kurodaschool.jp/specialty/fukushima-daigaku/)
+- [会津大学に強い塾](https://kurodaschool.jp/specialty/aizu-daigaku/)
+
+### 地方国公立（関東地方）
+
+- [東京大学に強い塾](https://kurodaschool.jp/specialty/todai/)
+- [國學院大學に強い塾](https://kurodaschool.jp/specialty/kokugakuin/)
+- [茨城大学に強い塾](https://kurodaschool.jp/specialty/ibaraki-daigaku/)
+- [宇都宮大学に強い塾](https://kurodaschool.jp/specialty/utsunomiya-daigaku/)
+- [群馬大学に強い塾](https://kurodaschool.jp/specialty/gunma-daigaku/)
+- [高崎経済大学に強い塾](https://kurodaschool.jp/specialty/takasaki-keizai-daigaku/)
+- [横浜市立大学に強い塾](https://kurodaschool.jp/specialty/yokohama-shiritsu/)
+- [東京海洋大学に強い塾](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku/)
+- [電気通信大学に強い塾](https://kurodaschool.jp/specialty/denki-tsushin-daigaku/)
+- [東京農工大学に強い塾](https://kurodaschool.jp/specialty/tokyo-noko-daigaku/)
+
+### 地方国公立（中部地方）
+
+- [南山大学に強い塾](https://kurodaschool.jp/specialty/nanzan/)
+- [名城大学に強い塾](https://kurodaschool.jp/specialty/meijo/)
+- [都留文科大学に強い塾](https://kurodaschool.jp/specialty/tsuru-bunka-daigaku/)
+- [新潟大学に強い塾](https://kurodaschool.jp/specialty/niigata-daigaku/)
+- [富山大学に強い塾](https://kurodaschool.jp/specialty/toyama-daigaku/)
+- [福井大学に強い塾](https://kurodaschool.jp/specialty/fukui-daigaku/)
+- [山梨大学に強い塾](https://kurodaschool.jp/specialty/yamanashi-daigaku/)
+- [信州大学に強い塾](https://kurodaschool.jp/specialty/shinshu-daigaku/)
+- [長野大学に強い塾](https://kurodaschool.jp/specialty/nagano-daigaku/)
+- [岐阜大学に強い塾](https://kurodaschool.jp/specialty/gifu-daigaku/)
+- [静岡大学に強い塾](https://kurodaschool.jp/specialty/shizuoka-daigaku/)
+- [名古屋市立大学に強い塾](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku/)
+- [静岡県立大学に強い塾](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku/)
+- [愛知県立大学に強い塾](https://kurodaschool.jp/specialty/aichi-kenritsu-daigaku/)
+
+### 地方国公立（近畿地方）
+
+- [三重大学に強い塾](https://kurodaschool.jp/specialty/mie-daigaku/)
+- [滋賀大学に強い塾](https://kurodaschool.jp/specialty/shiga-daigaku/)
+- [京都府立大学に強い塾](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku/)
+- [神戸市外国語大学に強い塾](https://kurodaschool.jp/specialty/kobe-gaidai/)
+- [兵庫県立大学に強い塾](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku/)
+- [奈良女子大学に強い塾](https://kurodaschool.jp/specialty/nara-joshi-daigaku/)
+- [和歌山大学に強い塾](https://kurodaschool.jp/specialty/wakayama-daigaku/)
+
+### 地方国公立（中国地方）
+
+- [鳥取大学に強い塾](https://kurodaschool.jp/specialty/tottori-daigaku/)
+- [島根大学に強い塾](https://kurodaschool.jp/specialty/shimane-daigaku/)
+- [山口大学に強い塾](https://kurodaschool.jp/specialty/yamaguchi-daigaku/)
+
+### 地方国公立（四国地方）
+
+- [徳島大学に強い塾](https://kurodaschool.jp/specialty/tokushima-daigaku/)
+- [香川大学に強い塾](https://kurodaschool.jp/specialty/kagawa-daigaku/)
+- [愛媛大学に強い塾](https://kurodaschool.jp/specialty/ehime-daigaku/)
+- [高知大学に強い塾](https://kurodaschool.jp/specialty/kochi-daigaku/)
+- [高知工科大学に強い塾](https://kurodaschool.jp/specialty/kochi-koka-daigaku/)
+
+### 地方国公立（九州・沖縄地方）
+
+- [福岡大学に強い塾](https://kurodaschool.jp/specialty/fukuoka-daigaku/)
+- [西南学院大学に強い塾](https://kurodaschool.jp/specialty/seinan-gakuin/)
+- [佐賀大学に強い塾](https://kurodaschool.jp/specialty/saga-daigaku/)
+- [長崎大学に強い塾](https://kurodaschool.jp/specialty/nagasaki-daigaku/)
+- [熊本大学に強い塾](https://kurodaschool.jp/specialty/kumamoto-daigaku/)
+- [大分大学に強い塾](https://kurodaschool.jp/specialty/oita-daigaku/)
+- [宮崎大学に強い塾](https://kurodaschool.jp/specialty/miyazaki-daigaku/)
+- [鹿児島大学に強い塾](https://kurodaschool.jp/specialty/kagoshima-daigaku/)
+- [琉球大学に強い塾](https://kurodaschool.jp/specialty/ryukyu-daigaku/)
+- [九州工業大学に強い塾](https://kurodaschool.jp/specialty/kyushu-kogyo-daigaku/)
+- [北九州市立大学に強い塾](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku/)
+
+[共通テスト科目別の対策（12科目）](https://kurodaschool.jp/kyotsu/)／ [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)／ [組分けテスト対策](https://kurodaschool.jp/chugaku-juken/kumiwake-test/)／ [合不合判定テスト対策](https://kurodaschool.jp/chugaku-juken/gouhei-handan-test/)も追加しました。
 
 ## 専門対策についてよくある質問
 

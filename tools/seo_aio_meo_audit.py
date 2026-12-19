@@ -595,7 +595,7 @@ def main() -> int:
 
     hub_paths = ["/pricing/", "/university-exam/", "/junior-high-exam/", "/juku/",
                  "/for-parents/", "/online-tutoring/", "/study-coaching/",
-                 "/todai-juku/", "/specialty/"]
+                 "/online-juku/todai/", "/specialty/"]
     thin_hub = []
     for u in hub_paths:
         pg = indexable.get(u)
@@ -652,7 +652,7 @@ def main() -> int:
         il_bad[:5])
 
     sales = ["/", "/pricing/", "/online-tutoring/", "/study-coaching/", "/university-exam/",
-             "/junior-high-exam/", "/juku/", "/for-parents/", "/todai-juku/", "/materials/",
+             "/junior-high-exam/", "/juku/", "/for-parents/", "/online-juku/todai/", "/materials/",
              "/contact/", "/specialty/"]
     weak_desc = []
     for u in sales:

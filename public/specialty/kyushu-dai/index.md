@@ -2,7 +2,7 @@
 title: "九大（九州大学）の塾・黒田塾｜九大対策のオンライン個別指導"
 url: "https://kurodaschool.jp/specialty/kyushu-dai/"
 description: "九州大学対策なら黒田塾。共通テストと2次の配分から、答案添削・過去問の直し・計画管理のどれを頼むかを決めます。東大教育学部卒の代表が全回担当、東大卒の代表が全回担当。入塾金なし・費用は月額のみです。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 九州大学の対策は、共通テストと二次の配分から設計する
@@ -119,6 +119,8 @@ LINEで無料相談・登録1分
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
 九州大学の塾を選ぶときの5つの比較基準は、 [九州大学の塾](https://kurodaschool.jp/specialty/kyutei-juku/#kyushu-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+
+**第81弾で追加・強化した関連ページ：** [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)・ [福岡大学に強い塾](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学に強い塾](https://kurodaschool.jp/specialty/seinan-gakuin/)
 
 ## 九州大学の対策についてよくある質問
 

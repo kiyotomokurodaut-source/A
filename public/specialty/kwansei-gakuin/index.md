@@ -2,7 +2,7 @@
 title: "関西学院大学に強い塾・黒田塾｜関学受験の個別指導"
 url: "https://kurodaschool.jp/specialty/kwansei-gakuin/"
 description: "関西学院大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、全学部日程・学部個別日程・英数日程の配点に合わせた計画と添削を行います。東大卒の代表が全回担当。入塾金なし・費用は月額のみ。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関西学院大学の専門対策。
@@ -154,6 +154,8 @@ LINEで無料相談・登録1分
 あわせて「 [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)」「 [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)」「 [関西大学の専門対策](https://kurodaschool.jp/specialty/kansai/)」「 [同志社大学の推薦対策](https://kurodaschool.jp/specialty/doshisha-suisen/)」「 [立命館大学の推薦対策](https://kurodaschool.jp/specialty/ritsumeikan-suisen/)」「 [関西大学の推薦対策](https://kurodaschool.jp/specialty/kansai-suisen/)」「 [関西学院大学の推薦対策](https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/)」も確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 関西学院大学の塾を選ぶときの5つの比較基準は、 [関西学院大学の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/#kwansei-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+
+**第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
 ## 関西学院大学の対策についてよくある質問
 

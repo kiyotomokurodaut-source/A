@@ -2,7 +2,7 @@
 title: "北海道大学に強い塾・黒田塾｜北海道大学受験の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/hokudai/"
 description: "北海道大学対策なら黒田塾。東大教育学部卒の代表が全回担当するオンライン個別指導で、2027年度の総合入試と学部別入試の配点に合わせた計画と記述添削を行います。東大卒の代表が全回担当。入塾金なし・費用は月額のみ。45分の無料相談あり。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 北海道大学専門対策。
@@ -265,6 +265,8 @@ LINEで無料相談・登録1分
 関連する対策ページは [旧帝大の専門対策ハブ](https://kurodaschool.jp/specialty/kyutei/)、 [京都大学の専門対策](https://kurodaschool.jp/specialty/kyodai/)、 [東北大学の専門対策](https://kurodaschool.jp/specialty/tohoku-dai/)、 [神戸大学の専門対策](https://kurodaschool.jp/specialty/kobe/)、 [北海道大学の推薦対策](https://kurodaschool.jp/specialty/hokudai-suisen/)、 [東北大学の推薦対策](https://kurodaschool.jp/specialty/tohoku-suisen/)、 [神戸大学の推薦対策](https://kurodaschool.jp/specialty/kobe-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 北海道大学の塾を選ぶときの5つの比較基準は、 [北海道大学の塾](https://kurodaschool.jp/specialty/kyutei-juku/#hokudai-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
+
+**第81弾で追加・強化した関連ページ：** [北海道大学医学部 対策](https://kurodaschool.jp/specialty/hokudai-igaku/)・ [小樽商科大学に強い塾](https://kurodaschool.jp/specialty/otaru-shoka-daigaku/)・ [室蘭工業大学に強い塾](https://kurodaschool.jp/specialty/muroran-kogyo-daigaku/)
 
 ## 北海道大学対策についてよくある質問
 
