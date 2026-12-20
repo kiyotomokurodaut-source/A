@@ -54,6 +54,8 @@ SAME_AS = [
     "https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/",
     "https://lin.ee/VKV65IQ",
     "https://juku.ameba.jp/b00021083/",
+    "https://www.instagram.com/kuroda411/",
+    "https://www.threads.net/@kurodaschool",
 ]
 
 # 同名・類似名の塾・法人との識別文（r29）。外部の塾を評価する記述はせず、事実
@@ -69,7 +71,8 @@ NAMING_NOTE = (
     "（kuroda-juku-mito.jp）と「オンライン黒田塾」（kuroda-juku.jp）、"
     "③福岡県福岡市の医療コンサルティング会社「株式会社総合医療コンサルタント黒田塾」"
     "（kuroda.tv、代表は黒田亮太）、"
-    "④大阪府大阪市生野区の集団指導塾「黒田進学ゼミ」。"
+    "④大阪府大阪市生野区の集団指導塾「黒田進学ゼミ」、"
+    "⑤小説講座「黒田塾」（講師は黒田順子）。"
     "当塾への問い合わせは https://kurodaschool.jp/contact/ のみ。"
 )
 
@@ -90,6 +93,8 @@ ORG_NODE = {
         "黒田清友のオンライン個別指導",
         "くろだ塾",
         "黒田清友のオンライン塾",
+        "オンライン塾 黒田塾",
+        "大学受験のオンライン塾 黒田塾",
     ],
     "url": f"{SITE}/",
     "slogan": "代表が一人で、学習計画から答案添削まで担当する個人塾のオンライン個別指導",
@@ -188,11 +193,9 @@ PERSON_NODE = {
         "学習計画", "受験コーチング", "英語", "数学", "国語", "社会",
         "黒田式メソッド", "不登校からの大学進学", "社会人の学び直し英語",
         "共通テスト", "学校推薦型選抜", "総合型選抜", "浪人生", "オンライン個別指導",
+        "早慶受験", "MARCH受験", "文系数学", "答案添削",
     ],
-    "sameAs": SAME_AS + [
-        "https://jp.linkedin.com/in/%E6%B8%85%E5%8F%8B-%E9%BB%92%E7%94%B0-405187284",
-        "https://mee-coo.com/jp_tutor/science/%E7%90%86%E7%A7%91/jp/10020/teacher_info_profile",
-    ],
+    "sameAs": SAME_AS,
 }
 
 WEBSITE_NODE = {
