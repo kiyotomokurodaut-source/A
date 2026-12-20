@@ -1,11 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/terms/tokutaisei-seido/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/tekisei-kensa/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/terms/sogogata-senbatsu/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/terms/shutaisei-hyoka/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shorui-senko/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/scholarship-nyushi/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/satsukiame-toko/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/terms/presentation/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/nyuugaku-tetsuzuki/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/mensetsu-shido/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/keisha-haiten/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/kamen-ronin-term/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/jishu-shitsu/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/japan-e-portfolio/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/gakushu-coaching/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/gakuryoku-kensa/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/free-school/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -665,6 +725,10 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/kyotsu-6weeks-student/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/kyodai-kokugo/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -969,6 +1033,10 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/igakubu-ashikiri/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/homework-priorities/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -1051,6 +1119,18 @@
   <url>
     <loc>https://kurodaschool.jp/study-guides/futoko-daigaku-juken/</loc>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/fukushuu-dekinai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/english-reading-diagnosis/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/assets/english-handout-preview-ea4eb66dc61e.webp</image:loc>
+      <image:title>無料PDFの問題1ページ目。基本の例題1・2と解答記入欄の見本</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/eigo-gaibu-kansan-mikata/</loc>
@@ -6233,6 +6313,14 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/math-support/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
+      <image:title>担当講師・黒田清友</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/materials/terms/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -6813,6 +6901,14 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/english-support/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
+      <image:title>担当講師・黒田清友</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/data/tohoku-rikei-math/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -7241,10 +7337,6 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/kyotsu-6weeks-student/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/kyotsu-2weeks-left/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
@@ -7311,14 +7403,6 @@
   <url>
     <loc>https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/</loc>
     <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/english-reading-diagnosis/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/assets/english-handout-preview-ea4eb66dc61e.webp</image:loc>
-      <image:title>無料PDFの問題1ページ目。基本の例題1・2と解答記入欄の見本</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/eitango-teichaku/</loc>
@@ -7425,10 +7509,6 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/terms/shutaisei-hyoka/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/terms/shoronbun/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -7466,10 +7546,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/portfolio/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/terms/nyuugaku-tetsuzuki/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
@@ -7513,10 +7589,6 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/terms/keisha-haiten/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/terms/katsudo-jisseki/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -7525,15 +7597,7 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/terms/kamen-ronin-term/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/terms/kadai-shoronbun/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/terms/jishu-shitsu/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
@@ -7562,10 +7626,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/geneki-kisotsu/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/terms/gakuryoku-kensa/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
@@ -7653,10 +7713,6 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/igakubu-ashikiri/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/hokudai-border/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -7679,14 +7735,6 @@
   <url>
     <loc>https://kurodaschool.jp/specialty/futoukou-tsushin/</loc>
     <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/math-support/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
-      <image:title>担当講師・黒田清友</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/materials/roadmap/</loc>
@@ -7731,14 +7779,6 @@
   <url>
     <loc>https://kurodaschool.jp/hoshu/</loc>
     <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/english-support/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
-      <image:title>担当講師・黒田清友</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/eitango/</loc>
@@ -7953,19 +7993,7 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/terms/tokutaisei-seido/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/terms/tekisei-kensa/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/terms/tangan/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/terms/shorui-senko/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -7977,14 +8005,6 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/terms/scholarship-nyushi/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/terms/satsukiame-toko/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/terms/nijidankai-senbatsu/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
@@ -7993,15 +8013,7 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/terms/mensetsu-shido/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/terms/koto-shimon/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/terms/japan-e-portfolio/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -8010,14 +8022,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/heisetsu-shingaku/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/terms/gakushu-coaching/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/terms/free-school/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -8454,10 +8458,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/gakuhi/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/fukushuu-dekinai/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>

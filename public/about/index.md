@@ -339,7 +339,6 @@ LINEで無料相談・登録1分
 経歴や指導活動を、黒田塾のサイト内だけで完結させず、外部の公開プロフィールでも確認できるようにしています。各リンクは当該サービス上の公開情報です。
 
 - [X：@kurodaschool](https://x.com/kurodaschool)
-- [学習塾Shiok! 講師紹介：黒田清友](https://shiok.tokyo/teachers.php)
 - [スマートレーダー 講師プロフィール](https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/)
 - [LinkedIn：黒田清友](https://jp.linkedin.com/in/%E6%B8%85%E5%8F%8B-%E9%BB%92%E7%94%B0-405187284)
 - [note：黒田塾](https://note.com/iris_ruins)

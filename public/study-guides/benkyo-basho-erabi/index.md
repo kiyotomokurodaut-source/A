@@ -64,6 +64,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [週間学習計画の立て方](https://kurodaschool.jp/study-guides/weekly-study-plan/)
 - [オンライン家庭教師](https://kurodaschool.jp/online-tutoring/)
 - [学習管理・コーチング](https://kurodaschool.jp/study-coaching/)
+- [スマホの時間を減らす方法](https://kurodaschool.jp/study-guides/sumaho-jikan-herasu/)
 
 ## 黒田塾の進め方と料金
 

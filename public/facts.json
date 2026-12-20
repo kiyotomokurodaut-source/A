@@ -3425,89 +3425,89 @@
       "source": "https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/"
     },
     {
-      "question": "塾の費用は形態ごとにどう比べますか？",
-      "answer": "個別指導は回数と時間、集団塾は学年とコース、映像・通信は教材と添削の有無、家庭教師は時間と移動の扱いで総額が決まります。月額ではなく年間総額と、授業・計画・添削のうち任せる範囲をそろえて比べてください。他社の金額は公式の料金表と契約書面が正本です。",
-      "source": "https://kurodaschool.jp/hikaku/keitai-betsu-hiyo-kangaekata/"
+      "question": "特待生制度とは何ですか？",
+      "answer": "成績などの条件を満たした学生に対し、大学が奨学金の給付や学費の減免を行う制度です。判定時期・減免範囲・継続条件は大学ごとに異なるため、公式情報で確認します。",
+      "source": "https://kurodaschool.jp/terms/tokutaisei-seido/"
     },
     {
-      "question": "個別指導・集団塾・映像授業はどう選びますか？",
-      "answer": "個別は進度と質問、集団はカリキュラムと競争環境、映像は自分のペースの繰り返しが強みです。自走度と、答案添削・計画管理を外に任せる必要があるかで選び、足りない部分は併用で補います。",
-      "source": "https://kurodaschool.jp/hikaku/kobetsu-shudan-eizo-3keitai/"
+      "question": "スカラシップ入試とは何ですか？",
+      "answer": "奨学金給付や学費減免と結びついた選抜の形です。対象・金額・継続条件と、通常の合否との連動の有無は募集要項で確認します。",
+      "source": "https://kurodaschool.jp/terms/scholarship-nyushi/"
     },
     {
-      "question": "塾長直接指導と講師派遣型は何が違いますか？",
-      "answer": "担当が毎回同じか、合わなかったときに交代できるか、計画と添削を同じ目で見るかが違いです。個人塾は一貫性、派遣型は交代の選択肢が強みになる場合があります。黒田塾は東大教育学部卒の塾長一人が全回を担当し交代はありません。",
-      "source": "https://kurodaschool.jp/hikaku/jukucho-chokusei-vs-haken/"
+      "question": "傾斜配点とは何ですか？",
+      "answer": "教科・科目ごとに配点の比重を変える方式です。得意科目の比重が高い方式では対策の優先順位が変わるため、志望学部・学科の配点を募集要項で確認して学習時間を配分します。",
+      "source": "https://kurodaschool.jp/terms/keisha-haiten/"
     },
     {
-      "question": "無料相談と体験授業はどう使い分けますか？",
-      "answer": "無料相談では料金・担当・計画の立て方などの条件を、体験授業では説明の順番・宿題の出し方・答案の返し方といった運用を確かめます。相談で候補を絞ってから体験を受ける順番が比べやすくなります。",
-      "source": "https://kurodaschool.jp/hikaku/muryo-sodan-vs-taiken/"
+      "question": "適性検査と学力検査の違いは何ですか？",
+      "answer": "学力検査は教科の知識と技能を測る形式、適性検査は資料を読み取って考えをまとめる力を測る形式が中心です。志望校の形式は募集要項と公表資料で確認します。",
+      "source": "https://kurodaschool.jp/terms/tekisei-kensa/"
     },
     {
-      "question": "体験授業の後はどう判断すればいいですか？",
-      "answer": "担当・計画・添削・総額・解約条件の5点を表に書き出し、書面で確認できてから契約してください。迷う場合は単発添削やスポット相談で運用を確かめてから継続を決める使い方があります。",
-      "source": "https://kurodaschool.jp/hikaku/taiken-go-handan/"
+      "question": "学習コーチングとは何ですか？",
+      "answer": "授業で教えることではなく、学習計画の作成と進捗確認・振り返りで自学を回す支援です。黒田塾では面談のみのプランと授業を組み合わせるプランがあり、料金は料金・プランのページが正本です。",
+      "source": "https://kurodaschool.jp/terms/gakushu-coaching/"
     },
     {
-      "question": "兄弟姉妹2人分の塾費用はどう設計しますか？",
-      "answer": "子ごとに年間総額を年ごとに書き出し、受験時期が重なる年の総額を先に確認します。兄弟割引や自治体の助成は公式案内で条件を確認してから家計に組み込み、確認できない金額を前提にしません。",
-      "source": "https://kurodaschool.jp/hikaku/kyodai-juku-hiyo/"
+      "question": "五月雨登校でも受験は目指せますか？",
+      "answer": "目指せます。欠けた単元の補い方と志望校の入試科目を照らし、残り期間で回せる計画を組むことが前提です。黒田塾は不登校からの進学相談にも対応しています。",
+      "source": "https://kurodaschool.jp/terms/satsukiame-toko/"
     },
     {
-      "question": "季節講習の費用はどう確認しますか？",
-      "answer": "受講が必須か選択か、科目と日数の範囲、欠席時の振替や返金の扱いを契約前に確認し、月額の12か月分に足した年間総額で比べます。金額は各塾の公式案内と契約書面が正本です。",
-      "source": "https://kurodaschool.jp/hikaku/kisetsu-koshu-hiyo-kakunin/"
+      "question": "フリースクールから大学受験はできますか？",
+      "answer": "できます。出願資格は在籍校の卒業見込みなどで確認し、入試科目の学習計画を別に組むことが前提です。黒田塾は不登校からの大学進学相談にも対応しています。",
+      "source": "https://kurodaschool.jp/terms/free-school/"
     },
     {
-      "question": "塾の追加費用には何がありますか？",
-      "answer": "入塾金・教材費・模試代・設備費・季節講習などが考えられますが、項目は塾ごとに違います。項目の一覧を作り、公式の料金表と契約書面で有無と金額を1つずつ確認して年間総額に入れてください。",
-      "source": "https://kurodaschool.jp/hikaku/tsuika-hiyo-ichiran/"
+      "question": "金沢・新潟・岡山・静岡・北九州・宇都宮から黒田塾を受講できますか？",
+      "answer": "できます。黒田塾は教室・校舎を持たないオンライン専業で、全国47都道府県から同じ料金・同じ内容で受講できます。東京都内での対面授業・出講のみ応相談です。料金は料金・プランのページが正本です。",
+      "source": "https://kurodaschool.jp/area/"
     },
     {
-      "question": "塾の解約条件は契約前に何を確認しますか？",
-      "answer": "解約の申出期限、前払いした月額や講習費用の返金の扱い、教材費の扱い、休会制度の有無を契約書面で確認します。条件は塾ごとに違うため口頭ではなく書面が正本です。",
-      "source": "https://kurodaschool.jp/hikaku/kaiyaku-joken-kakunin/"
+      "question": "中学受験模試の復習はどうしますか？",
+      "answer": "失点を知識不足・読み違いや計算ミス・時間不足に分類し、知識不足だけを単元に戻って補い、ミスは解き直しの手順を決めます。判定の数字ではなく失点の内訳を次の1週間の課題に変えます。",
+      "source": "https://kurodaschool.jp/chugaku-juken/moshi-fukushu/"
     },
     {
-      "question": "塾を休んだら振替できますか？",
-      "answer": "形態と契約によります。欠席連絡の申出期限、振替できる回数、翌月への繰り越しの可否を契約書面で確認してください。集団塾では補習や映像で補う形が中心になることがあります。",
-      "source": "https://kurodaschool.jp/hikaku/furikae-kesseki/"
+      "question": "高校受験模試の復習はどうしますか？",
+      "answer": "失点を分類し、内申点の見込みと合わせて志望校との距離を科目ごとに確認します。内申の比重と換算方法は都道府県ごとに異なるため、教育委員会の公表資料で確認します。",
+      "source": "https://kurodaschool.jp/koko-juken/moshi/"
     },
     {
-      "question": "担当講師の固定は塾選びで重要ですか？",
-      "answer": "同じ担当が答案を見続けるほど癖を把握しやすく、計画も一貫します。一方で合わなかった場合の交代条件も大切です。固定の有無と交代条件を書面で確認し、体験で担当本人と話してから決めてください。",
-      "source": "https://kurodaschool.jp/hikaku/tanto-kotei-kotai/"
+      "question": "中1の夏休みは何をすべきですか？",
+      "answer": "高校受験の先取りより、1学期の英語・数学の穴を埋めて内申の土台を作る時期です。定期テストで間違えた単元を教科書の例題レベルまで戻って解き直します。",
+      "source": "https://kurodaschool.jp/koko-juken/chu1-natsu/"
     },
     {
-      "question": "塾の授業は週何回がいいですか？",
-      "answer": "使える自習時間と目的で決まります。授業の内容を解き直す時間を確保できる回数が目安で、回数を増やす前に計画と添削の不足を疑います。黒田塾は面談のみから面談＋授業週3回までの5プランから選べます。",
-      "source": "https://kurodaschool.jp/hikaku/jugyo-kaisu-kimekata/"
+      "question": "高校受験数学の証明はどう書きますか？",
+      "answer": "仮定・根拠・結論の順に書く型を固定し、使う合同条件・相似条件を先に決めて根拠を1行ずつ対応させます。途中まででも根拠が正しければ部分点の対象になる場合があります。",
+      "source": "https://kurodaschool.jp/koko-juken/sugaku-shomei/"
     },
     {
-      "question": "塾では何科目受けるのがいいですか？",
-      "answer": "志望校の配点、弱点、使える自習時間で決まります。配点が大きく独学で直しにくい科目を優先し、自習で回せる科目は自分で進める分け方が費用と時間の両方を抑えます。",
-      "source": "https://kurodaschool.jp/hikaku/kamokusuu-erabikata-hiyo/"
+      "question": "高校受験前日・当日は何をしますか？",
+      "answer": "前日は持ち物・会場・解く順番を固定して睡眠を守る日です。新しい問題集や未習単元には手を出さず、解き直し済みの問題の手順確認にとどめます。",
+      "source": "https://kurodaschool.jp/koko-juken/zenjitsu/"
     },
     {
-      "question": "塾の口コミや評判はどう読みますか？",
-      "answer": "口コミは候補を広げる材料にはなりますが判断の根拠にはなりません。投稿者の学年・目的・時期を確認し、料金や担当などは公式情報と体験授業・無料相談で確かめてから判断してください。",
-      "source": "https://kurodaschool.jp/hikaku/kuchikomi-yomikata/"
+      "question": "直前期1か月の優先順位はどう決めますか？",
+      "answer": "新規教材を増やさず、解いた過去問・模試の解き直しと失点補強を主役にします。科目の比重は配点と伸びしろで決め、睡眠と体調を計画に組み込みます。",
+      "source": "https://kurodaschool.jp/study-guides/chokuzen-1kagetsu-yuusenjunni/"
     },
     {
-      "question": "塾の合格実績はどう読めばいいですか？",
-      "answer": "人数の定義（延べ人数か実人数か）、年度、対象範囲を公式表記の注記で確認します。数字の大きさだけで比べず、担当・計画・添削・総額と合わせて判断してください。合格を保証するものではありません。",
-      "source": "https://kurodaschool.jp/hikaku/goukaku-jisseki-yomikata/"
+      "question": "過去問の点数はどう記録しますか？",
+      "answer": "合計点の推移より、大問別の失点分類（知識不足・ミス・時間不足）の推移を記録します。同じ分類の失点が減っているかを確認することが対策に使えます。",
+      "source": "https://kurodaschool.jp/study-guides/kakomon-tensuu-kiroku-houhou/"
     },
     {
-      "question": "塾から保護者への報告体制は何を確認しますか？",
-      "answer": "面談や報告の頻度、形（面談・文書・メッセージ）、進捗と失点の内訳・次の計画まで共有されるかを確認します。大切なのは量ではなく計画の見直しにつながるかどうかです。",
-      "source": "https://kurodaschool.jp/hikaku/hogosha-hokoku-taisei/"
+      "question": "子どもの成績が下がったら保護者は何をすべきですか？",
+      "answer": "叱る前に、テストの失点の内訳と睡眠・スマホ時間・提出物の状況を分けて確認します。原因が知識不足か復習の仕組みか生活リズムかで対応が変わります。",
+      "source": "https://kurodaschool.jp/study-guides/hogosha-seiseki-sagatta/"
     },
     {
-      "question": "塾の併用はどう設計すれば費用を抑えられますか？",
-      "answer": "役割分担を決めて同じ機能を2つ買わないことが原則です。集団で進度・個別で計画と添削、映像で授業・添削で答案確認のように不足だけを補い、年間総額を1つの表にまとめて家計の上限と比べてください。",
-      "source": "https://kurodaschool.jp/hikaku/heiyou-hiyo-sekkei/"
+      "question": "黒田塾の医学部対策で理科は対象ですか？",
+      "answer": "対象外です。黒田塾の医学部対策は英語・数学・国語・社会・小論文・面接と学習計画が対象で、大学二次試験レベルの理科は指導対象外のため、理科の演習は学校・予備校と分担してください。",
+      "source": "https://kurodaschool.jp/specialty/igakubu-juku/"
     }
   ],
   "suisenFacts": {
@@ -4442,7 +4442,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 2127,
+  "pageCount": 2110,
   "updated": "2026-12-20",
   "lastVerified": "2026-12-20"
 }
