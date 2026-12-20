@@ -3153,6 +3153,106 @@
       "question": "合格最低点は目標点にそのまま使えますか？",
       "answer": "年度・方式で変動し、得点調整や換算がある場合は素点合計と単純に対応しないため、一点の目標ではなく科目ごとの失点配分を決める材料として使うのが安全です。具体的な数値は大学公式の入試結果資料が正本です。",
       "source": "https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/"
+    },
+    {
+      "question": "高2の春は何を優先すべきですか？",
+      "answer": "英語と数学の土台（単語・文法と典型問題の解法）を固定することが優先です。他科目は学校の授業中心に進め、志望校は候補の科目構成を募集要項で確認する段階で十分です。",
+      "source": "https://kurodaschool.jp/study-guides/kou2-haru-benkyo/"
+    },
+    {
+      "question": "高2の夏休みの到達点は何ですか？",
+      "answer": "英語は単語・文法の1冊を解き直せる状態に、数学は既習単元の典型問題を条件から解法を選べる状態にすることが到達点です。範囲を先に決め、教材は増やしません。",
+      "source": "https://kurodaschool.jp/study-guides/kou2-natsu-benkyo/"
+    },
+    {
+      "question": "高3の春（4〜6月）にやることは何ですか？",
+      "answer": "夏に演習量を積める土台の最終確認です。配点の大きい科目と土台の穴を先に処理し、過去問は土台の1冊が解き直せる状態になってから本格化します。",
+      "source": "https://kurodaschool.jp/study-guides/kou3-haru-benkyo/"
+    },
+    {
+      "question": "高3の夏休みはどう管理すべきですか？",
+      "answer": "解いた量ではなく、復習まで終わった完了量で週単位に管理します。演習で出た間違いを解き直せる状態にするまでが1セットです。",
+      "source": "https://kurodaschool.jp/study-guides/kou3-natsu-benkyo/"
+    },
+    {
+      "question": "高1の夏休みにやることは何ですか？",
+      "answer": "数学と英語の土台を固め、1学期の間違いを解き直せる状態にすることが目的です。文理選択の材料として理解度の傾向も記録します。",
+      "source": "https://kurodaschool.jp/study-guides/kou1-natsu-benkyo/"
+    },
+    {
+      "question": "中3の春は内申と受験勉強をどう両立しますか？",
+      "answer": "定期テスト対策と受験の基礎固めを分けて管理します。内申の扱いは都道府県で異なるため自治体の案内で確認し、英語・数学の基礎の穴を春に埋めます。",
+      "source": "https://kurodaschool.jp/study-guides/chu3-haru-benkyo/"
+    },
+    {
+      "question": "中2の夏休みの復習範囲はどう決めますか？",
+      "answer": "全範囲ではなく、間違えた問題が解き直せない範囲に絞ります。英語・数学の基礎を優先し、学校の課題の完了が前提です。",
+      "source": "https://kurodaschool.jp/study-guides/chu2-natsu-benkyo/"
+    },
+    {
+      "question": "勉強が続かない原因は何ですか？",
+      "answer": "多くは1日の計画の単位が大きすぎることが原因です。最小単位を決め、崩れた日は最小単位だけに戻る仕組みに変えると、意志に頼らず続けられます。",
+      "source": "https://kurodaschool.jp/study-guides/benkyo-tsuzukanai/"
+    },
+    {
+      "question": "受験生がスマホの時間を減らす方法は何ですか？",
+      "answer": "禁止ではなく、勉強中は手の届かない場所に置き、確認する時刻を先に決めるルール化です。勉強の枠と確認の枠を分けます。",
+      "source": "https://kurodaschool.jp/study-guides/sumaho-jikan-herasu/"
+    },
+    {
+      "question": "受験期の睡眠と勉強はどう設計しますか？",
+      "answer": "就寝時刻を固定し、夜の勉強を切り上げて朝に回す設計です。必要な睡眠時間には個人差があるため、失点分類で読み違いが増えていないかを確認します。体調の不安は医療機関や学校に相談してください。",
+      "source": "https://kurodaschool.jp/study-guides/suimin-jikan-benkyo/"
+    },
+    {
+      "question": "朝勉強を習慣化するにはどうしますか？",
+      "answer": "登校前の固定枠に最小単位（前日の解き直し・単語確認など）を入れる設計です。就寝時刻の固定が前提で、睡眠を削って朝の時間を作りません。",
+      "source": "https://kurodaschool.jp/study-guides/asa-benkyo-shukan/"
+    },
+    {
+      "question": "暗記の基本は何ですか？",
+      "answer": "読んで覚えることではなく、間隔を空けて思い出す確認を繰り返すことです。間違えたものだけを短い間隔で回し、意味や背景と結び付けます。",
+      "source": "https://kurodaschool.jp/study-guides/anki-no-kihon/"
+    },
+    {
+      "question": "復習に使えるノートの取り方は何ですか？",
+      "answer": "間違えた理由と次の手順が残っているノートです。解説の全文写しは避け、問題の場所・理由の分類・解き直しの結果を残して解き直しの入口にします。",
+      "source": "https://kurodaschool.jp/study-guides/note-no-torikata/"
+    },
+    {
+      "question": "勉強場所はどう選ぶべきですか？",
+      "answer": "作業の種類で使い分けます。時間を測る演習は中断の少ない図書館・自習室、暗記や解き直しは自宅の固定枠が向いています。施設の利用条件は各施設の案内で確認してください。",
+      "source": "https://kurodaschool.jp/study-guides/benkyo-basho-erabi/"
+    },
+    {
+      "question": "計算ミスを減らす方法は何ですか？",
+      "answer": "ミスを符号・移項・展開・条件の読み落としなどに分類し、種類ごとに答案の書く場所と確認のタイミングを手順として固定します。見直しの時間は時間配分の中で先に確保します。",
+      "source": "https://kurodaschool.jp/study-guides/keisan-miss-herasu/"
+    },
+    {
+      "question": "塾の面談で保護者が聞くべき質問は何ですか？",
+      "answer": "誰が授業と計画を担当するか、計画の決め方、進捗報告の頻度と形、料金の総額と内訳・解約条件です。面談で即決せず、書面で持ち帰って比較します。",
+      "source": "https://kurodaschool.jp/study-guides/hogosha-juku-mendan-shitsumon/"
+    },
+    {
+      "question": "子どもの成績が下がったとき保護者は何をすべきですか？",
+      "answer": "結果を責める前に、失点の内訳を一緒に確認します。原因を知識・手順・時間・生活に分け、次に直す対象を1つに絞って合意します。",
+      "source": "https://kurodaschool.jp/study-guides/hogosha-seiseki-sagatta/"
+    },
+    {
+      "question": "志望校で親子が対立したときはどうしますか？",
+      "answer": "科目構成・入試形式・通学・費用・本人の学びたい分野という判断材料をそろえてから決めます。最終決定は本人の進学として本人が置き、保護者は条件の提示に回ります。",
+      "source": "https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/"
+    },
+    {
+      "question": "勉強しない子への対応は何ですか？",
+      "answer": "声かけの回数を増やすのではなく、環境（スマホの置き場所・勉強する場所と時刻）と約束（最小単位と確認の形）を変えます。約束は本人が決める形にします。",
+      "source": "https://kurodaschool.jp/study-guides/hogosha-benkyo-shinai-ko/"
+    },
+    {
+      "question": "子どもの勉強時間の目安はどう見ますか？",
+      "answer": "一律の時間ではなく、完了した範囲で見ます。最小単位が毎日残り、間違いの解き直しが終わっているかが基準です。",
+      "source": "https://kurodaschool.jp/study-guides/hogosha-benkyo-jikan-meyasu/"
     }
   ],
   "suisenFacts": {
@@ -4087,7 +4187,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 2064,
+  "pageCount": 2084,
   "updated": "2026-12-20",
   "lastVerified": "2026-12-20"
 }
