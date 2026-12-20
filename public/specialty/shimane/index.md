@@ -180,6 +180,21 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+## 島根県の進学事情と、併願の組み立て方（黒田塾の整理）
+
+松江市の島根大学（医学部は出雲市）と島根県立大学を軸に、鳥取・岡山・広島方面や関西への進学まで広げるかどうかが島根県の併願設計の要点です。県内の選択肢が限られる分、県外進学を前提にする場合は共通テストの科目を早めに固め、二次試験の形式に合わせた答案演習を秋以降に厚くする配分が合います。
+
+- [島根大学対策](https://kurodaschool.jp/specialty/shimane-daigaku/)
+- [鳥取県の大学受験対策](https://kurodaschool.jp/specialty/tottori/)
+- [国公立大学を目指すオンライン塾](https://kurodaschool.jp/online-juku/kokkoritsu/)
+- [推薦・総合型選抜のオンライン塾](https://kurodaschool.jp/online-juku/suisen/)
+- [対応エリア・全国47都道府県](https://kurodaschool.jp/area/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
+
+黒田塾は教室・校舎を持たないオンライン専業で、全国47都道府県から受講できます（東京都内での対面授業・出講は応相談）。料金は月額24,000〜104,990円（税込・月4セット）で入塾金はなく、 [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。志望校の組み立てや現在地の整理は、公式LINEからどうぞ。相談だけでも歓迎で、無理な勧誘はしない方針です。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 中国の都道府県ページ
 
 中国内の他の都道府県に移っても、同じ内容・同じ料金で受講できます。

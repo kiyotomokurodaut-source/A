@@ -178,6 +178,21 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+## 大分県の進学事情と、併願の組み立て方（黒田塾の整理）
+
+大分市の大分大学と別府市の立命館アジア太平洋大学（APU）を軸に、福岡方面の大学まで広げるかどうかが大分県の併願設計の分かれ目です。APUのように英語や総合型選抜の比重が大きい入試と、一般的な国公立入試では準備の配分が変わるため、募集要項で科目と選抜方法を確認してから計画を組み立ててください。
+
+- [大分大学対策](https://kurodaschool.jp/specialty/oita-daigaku/)
+- [福岡のオンライン塾](https://kurodaschool.jp/area/fukuoka/)
+- [国公立大学を目指すオンライン塾](https://kurodaschool.jp/online-juku/kokkoritsu/)
+- [推薦・総合型選抜のオンライン塾](https://kurodaschool.jp/online-juku/suisen/)
+- [対応エリア・全国47都道府県](https://kurodaschool.jp/area/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
+
+黒田塾は教室・校舎を持たないオンライン専業で、全国47都道府県から受講できます（東京都内での対面授業・出講は応相談）。料金は月額24,000〜104,990円（税込・月4セット）で入塾金はなく、 [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。志望校の組み立てや現在地の整理は、公式LINEからどうぞ。相談だけでも歓迎で、無理な勧誘はしない方針です。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 九州・沖縄の都道府県ページ
 
 九州・沖縄の大学受験事情は、各都道府県のページから確認できます。

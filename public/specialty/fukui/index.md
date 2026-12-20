@@ -177,6 +177,22 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+## 福井県の進学事情と、併願の組み立て方（黒田塾の整理）
+
+福井市の福井大学（医学部は永平寺町）と福井県立大学を軸に、金沢・京都方面の大学まで広げるかどうかが福井県の併願設計の分かれ目です。福井大学は学部ごとに二次試験の科目が異なるため、募集要項で配点を確認し、共通テストで取り切る科目と二次で伸ばす科目を分けて計画してください。
+
+- [福井大学対策](https://kurodaschool.jp/specialty/fukui-daigaku/)
+- [金沢のオンライン塾](https://kurodaschool.jp/area/kanazawa/)
+- [京都のオンライン塾](https://kurodaschool.jp/area/kyoto/)
+- [国公立大学を目指すオンライン塾](https://kurodaschool.jp/online-juku/kokkoritsu/)
+- [推薦・総合型選抜のオンライン塾](https://kurodaschool.jp/online-juku/suisen/)
+- [対応エリア・全国47都道府県](https://kurodaschool.jp/area/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
+
+黒田塾は教室・校舎を持たないオンライン専業で、全国47都道府県から受講できます（東京都内での対面授業・出講は応相談）。料金は月額24,000〜104,990円（税込・月4セット）で入塾金はなく、 [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。志望校の組み立てや現在地の整理は、公式LINEからどうぞ。相談だけでも歓迎で、無理な勧誘はしない方針です。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 中部の都道府県ページ
 
 中部の他県からも探せるようにしています。どのページも指導内容と料金は同じです。

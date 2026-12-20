@@ -184,6 +184,21 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+## 青森県の進学事情と、併願の組み立て方（黒田塾の整理）
+
+弘前市の弘前大学と青森市の青森公立大学を軸に、仙台・首都圏への進学まで視野に入れるかどうかが青森県の志望校設計の分かれ目です。弘前大学は学部ごとに二次試験の科目が異なるため、募集要項で配点を確認し、冬の通塾負担も考えて、自宅で完結する学習の仕組みを早めに整えることが大切です。
+
+- [弘前大学対策](https://kurodaschool.jp/specialty/hirosaki/)
+- [仙台のオンライン塾](https://kurodaschool.jp/area/sendai/)
+- [国公立大学を目指すオンライン塾](https://kurodaschool.jp/online-juku/kokkoritsu/)
+- [推薦・総合型選抜のオンライン塾](https://kurodaschool.jp/online-juku/suisen/)
+- [対応エリア・全国47都道府県](https://kurodaschool.jp/area/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
+
+黒田塾は教室・校舎を持たないオンライン専業で、全国47都道府県から受講できます（東京都内での対面授業・出講は応相談）。料金は月額24,000〜104,990円（税込・月4セット）で入塾金はなく、 [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。志望校の組み立てや現在地の整理は、公式LINEからどうぞ。相談だけでも歓迎で、無理な勧誘はしない方針です。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 北海道・東北の都道府県ページ
 
 北海道・東北の大学受験事情は、各都道府県のページから確認できます。

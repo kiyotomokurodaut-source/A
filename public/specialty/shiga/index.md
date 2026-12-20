@@ -184,6 +184,22 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+## 滋賀県の進学事情と、併願の組み立て方（黒田塾の整理）
+
+大津市・彦根市の滋賀大学と滋賀県立大学を軸に、京都・大阪の大学へ通学する選択肢が現実的なのが滋賀県の特徴です。関関同立など関西私立を併願する場合と、県内国公立に絞る場合では、共通テストの科目数と二次対策の配分が変わります。滋賀大学は学部で二次試験の科目が異なるため、募集要項の確認から始めてください。
+
+- [滋賀大学対策](https://kurodaschool.jp/specialty/shiga-daigaku/)
+- [京都のオンライン塾](https://kurodaschool.jp/area/kyoto/)
+- [関関同立を目指すオンライン塾](https://kurodaschool.jp/online-juku/kankandoritsu/)
+- [国公立大学を目指すオンライン塾](https://kurodaschool.jp/online-juku/kokkoritsu/)
+- [推薦・総合型選抜のオンライン塾](https://kurodaschool.jp/online-juku/suisen/)
+- [対応エリア・全国47都道府県](https://kurodaschool.jp/area/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
+
+黒田塾は教室・校舎を持たないオンライン専業で、全国47都道府県から受講できます（東京都内での対面授業・出講は応相談）。料金は月額24,000〜104,990円（税込・月4セット）で入塾金はなく、 [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。志望校の組み立てや現在地の整理は、公式LINEからどうぞ。相談だけでも歓迎で、無理な勧誘はしない方針です。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 近畿の都道府県ページ
 
 近畿の都道府県別ページ。どこから読んでも、案内しているのはオンライン受講です。
