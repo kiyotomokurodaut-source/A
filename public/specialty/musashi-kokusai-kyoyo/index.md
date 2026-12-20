@@ -200,6 +200,28 @@ LINEで無料相談・登録1分
 
 継続受講は月額24,000円（面談のみ）・30,000円（授業のみ・週1回）・54,990円〜104,990円（面談＋授業・週1〜3回）の5プラン（いずれも税込・月4セット）の5プランで、入塾金はありません。体験授業は60分3,000円、45分の無料相談はオンラインで受け付けています。まずは45分の無料相談で、いまの成績と志望校に合わせた進め方を確認できます。
 
+## 同じレベル帯の大学も見る（成成明学獨國武）
+
+併願や比較の候補として、成成明学獨國武の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [成蹊大学対策](https://kurodaschool.jp/specialty/seikei/)
+- [成城大学対策](https://kurodaschool.jp/specialty/seijo/)
+- [明治学院大学対策](https://kurodaschool.jp/specialty/meiji-gakuin/)
+- [獨協大学対策](https://kurodaschool.jp/specialty/dokkyo/)
+- [國學院大學対策](https://kurodaschool.jp/specialty/kokugakuin/)
+- [獨協大学国際教養学部対策](https://kurodaschool.jp/specialty/dokkyo-kokusai-kyoyo/)
+
+[成成明学獨國武の対策をまとめて見る](https://kurodaschool.jp/specialty/seisei-meigaku/)
+
+近いレベル帯もあわせて比べられます。
+
+- [日東駒専の対策](https://kurodaschool.jp/specialty/nitto-komasen/)
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 武蔵大学国際教養学部の対策を、現在地から組み直す。
 
 45分の無料相談（オンライン）で、志望学部の方式と配点、いまの成績、次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
@@ -213,3 +235,7 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 科目別対策への横リンク
+
+この学部の対策とあわせて、 [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)（区分全体）、 [武蔵英語の塾](https://kurodaschool.jp/specialty/musashi-eigo/)、区分×科目（[成成明学獨國武 英語](https://kurodaschool.jp/specialty/seisei-meigaku-eigo/)・ [成成明学獨國武 数学](https://kurodaschool.jp/specialty/seisei-meigaku-sugaku/)・ [成成明学獨國武 国語](https://kurodaschool.jp/specialty/seisei-meigaku-kokugo/)・ [成成明学獨國武 日本史](https://kurodaschool.jp/specialty/seisei-meigaku-nihonshi/)・ [成成明学獨國武 世界史](https://kurodaschool.jp/specialty/seisei-meigaku-sekaishi/)・ [成成明学獨國武 政治経済](https://kurodaschool.jp/specialty/seisei-meigaku-seikei/)・ [成成明学獨國武 小論文](https://kurodaschool.jp/specialty/seisei-meigaku-shoronbun/)）も確認できます。科目ごとの出題傾向の見方と年間計画は科目別ページにまとめています。

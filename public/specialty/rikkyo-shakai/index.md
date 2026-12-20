@@ -210,6 +210,28 @@ LINEで無料相談・登録1分
 
 継続受講は月額24,000円（面談のみ）・30,000円（授業のみ・週1回）・54,990円〜104,990円（面談＋授業・週1〜3回）の5プラン（いずれも税込・月4セット）の5プランで、入塾金はありません。体験授業は60分3,000円、45分の無料相談はオンラインで受け付けています。まずは45分の無料相談で、いまの成績と志望校に合わせた進め方を確認できます。
 
+## 同じレベル帯の大学も見る（MARCH）
+
+併願や比較の候補として、MARCHの他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [明治大学対策](https://kurodaschool.jp/specialty/meiji/)
+- [青山学院大学対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+- [中央大学対策](https://kurodaschool.jp/specialty/chuo/)
+- [法政大学対策](https://kurodaschool.jp/specialty/hosei/)
+- [法政大学社会学部対策](https://kurodaschool.jp/specialty/hosei-shakai/)
+
+[MARCHの対策をまとめて見る](https://kurodaschool.jp/specialty/march/)
+
+近いレベル帯もあわせて比べられます。
+
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [成成明学獨國武の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+- [早慶の対策](https://kurodaschool.jp/specialty/sokei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 立教大学社会学部の対策を、現在地から組み直す。
 
 45分の無料相談（オンライン）で、志望学部の方式と配点、いまの成績、次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
@@ -223,3 +245,16 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 科目別の対策ページ（MARCH）
+
+この学部を目指す人の科目ごとの出題傾向と年間計画は、MARCHの科目別ページにまとめています。塾で頼む範囲と料金（月額24,000円〜・入塾金なし）は各ページに明示しています。
+
+- [MARCH 英語の塾・対策](https://kurodaschool.jp/specialty/march-eigo/)
+- [MARCH 数学の塾・対策](https://kurodaschool.jp/specialty/march-sugaku/)
+- [MARCH 国語の塾・対策](https://kurodaschool.jp/specialty/march-kokugo/)
+- [MARCH 小論文の塾・対策](https://kurodaschool.jp/specialty/march-shoronbun/)
+
+公式LINEで「立教大学志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

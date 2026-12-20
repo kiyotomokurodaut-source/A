@@ -303,6 +303,23 @@ SFC（総合政策学部・環境情報学部）の対策もできますか？
 
 学部で大きく異なり年度でも改定されます。2026年度の公表値をもとにした目安では、初年度納入金は文系4学部で約150万円、SFCで約178万円、理工・看護医療で約209万円、薬学部で約245万〜276万円、医学部で約395万円です。最新額は公式要項で確認してください。
 
+## 同じレベル帯の大学も見る（早慶）
+
+併願や比較の候補として、早慶の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [早稲田大学対策](https://kurodaschool.jp/specialty/waseda/)
+
+[早慶の対策をまとめて見る](https://kurodaschool.jp/specialty/sokei/)
+
+近いレベル帯もあわせて比べられます。
+
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 慶應対策で、いま最優先の一手を決める。
 
 45分で現在地・科目配分・次の7日を整理します。
@@ -397,5 +414,26 @@ FIT入試の論述試験と口頭試問、文学部の総合考査Ⅰ・Ⅱ、SF
 学部別ページ： [慶應義塾大学医学部の専門対策。第1次500点と第2次の小論文・面接を、日程から逆算する専門対策です。](https://kurodaschool.jp/specialty/keio-igaku/)・ [慶應義塾大学経済学部の専門対策。方式を決め、英語と数学・地歴、小論文の配分を設計する専門対策です。](https://kurodaschool.jp/specialty/keio-keizai/)・ [慶應義塾大学法学部の専門対策。英語と地歴を固め、論述力の型を仕上げる専門対策です。](https://kurodaschool.jp/specialty/keio-hogaku/)・ [慶應義塾大学商学部の専門対策。A方式・B方式の選択から、論文テストまで含めて設計する専門対策です。](https://kurodaschool.jp/specialty/keio-shogaku/)・ [慶應義塾大学文学部の専門対策。英語と地歴の土台の上に、小論文を積む専門対策です。](https://kurodaschool.jp/specialty/keio-bungaku/)・ [慶應義塾大学SFC（総合政策・環境情報）の専門対策。小論文を軸に、問題発見から設計する専門対策です。](https://kurodaschool.jp/specialty/keio-sfc/)
 
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
+
+## 慶應×科目別の対策ページ
+
+慶應の科目別対策です。小論文の詳しい進め方は既存の慶應小論文専門対策もあわせてご覧ください。国語と政治経済は、慶應でどう扱われるかから確認できます。
+
+- [慶應英語対策の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [慶應数学対策の塾](https://kurodaschool.jp/specialty/keio-sugaku/)
+- [慶應国語対策の塾](https://kurodaschool.jp/specialty/keio-kokugo/)
+- [慶應日本史対策の塾](https://kurodaschool.jp/specialty/keio-nihonshi/)
+- [慶應世界史対策の塾](https://kurodaschool.jp/specialty/keio-sekaishi/)
+- [慶應政治経済対策の塾](https://kurodaschool.jp/specialty/keio-seikei/)
+- [慶應小論文対策の塾](https://kurodaschool.jp/specialty/keio-shoronbun/)
+- [早慶数学対策の塾](https://kurodaschool.jp/specialty/sokei-sugaku/)
+- [早慶国語対策の塾](https://kurodaschool.jp/specialty/sokei-kokugo/)
+- [早慶現代文対策の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)
+- [早慶古文対策の塾](https://kurodaschool.jp/specialty/sokei-kobun/)
+- [早慶漢文対策の塾](https://kurodaschool.jp/specialty/sokei-kanbun/)
+- [早慶日本史対策の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)
+- [早慶世界史対策の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)
+- [早慶政治経済対策の塾](https://kurodaschool.jp/specialty/sokei-seikei/)
+- [早慶小論文対策の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
 
 早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)・ [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)もご覧ください。

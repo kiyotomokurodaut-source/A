@@ -286,6 +286,16 @@ LINEで無料相談・登録1分
 
 黒田塾では、それぞれの大学の医学部対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。**ただし、二次試験の理科は除きます。**理科は学校・予備校で進めていただき、その演習時間を週の計画に組み込み、進み具合を面談で確認する形でご相談ください。
 
+## 慶應義塾大学医学部の科目別対策
+
+慶應義塾大学医学部の対策は、学部全体の方式と配分に加えて、科目ごとに失点の原因を分けて固めることが重要です。科目別の進め方は次のページにまとめました。
+
+- [大学受験英語の専門対策](https://kurodaschool.jp/specialty/eigo/)
+- [数学の専門対策](https://kurodaschool.jp/specialty/sugaku/)
+- [慶應義塾大学×小論文の専門対策](https://kurodaschool.jp/specialty/keio-shoronbun/)
+
+黒田塾では各大学の医学部対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
 ## 慶應義塾大学医学部の対策についてよくある質問
 
 慶應義塾大学医学部の一般選抜は、何点満点ですか？
@@ -342,8 +352,36 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
+
 ## 早慶の科目別対策
 
 早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
 
-早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
+## 同じレベル帯の大学も見る（早慶）
+
+併願や比較の候補として、早慶の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [早稲田大学対策](https://kurodaschool.jp/specialty/waseda/)
+- [秋田大学医学部対策](https://kurodaschool.jp/specialty/akita-daigaku-igaku/)
+- [防衛医科大学校医学科 対策](https://kurodaschool.jp/specialty/boei-ika/)
+- [千葉大学医学部 対策](https://kurodaschool.jp/specialty/chiba-igaku/)
+- [愛媛大学医学部対策](https://kurodaschool.jp/specialty/ehime-daigaku-igaku/)
+- [福井大学医学部対策](https://kurodaschool.jp/specialty/fukui-daigaku-igaku/)
+- [福岡大学医学部対策](https://kurodaschool.jp/specialty/fukuoka-daigaku-igaku/)
+- [岐阜大学医学部対策](https://kurodaschool.jp/specialty/gifu-daigaku-igaku/)
+- [群馬大学医学部対策](https://kurodaschool.jp/specialty/gunma-daigaku-igaku/)
+- [弘前大学医学部対策](https://kurodaschool.jp/specialty/hirosaki-daigaku-igaku/)
+- [広島大学医学部対策](https://kurodaschool.jp/specialty/hiroshima-daigaku-igaku/)
+- [北海道大学医学部 対策](https://kurodaschool.jp/specialty/hokudai-igaku/)
+
+[早慶の対策をまとめて見る](https://kurodaschool.jp/specialty/sokei/)
+
+近いレベル帯もあわせて比べられます。
+
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)

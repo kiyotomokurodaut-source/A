@@ -110,6 +110,16 @@ LINEで無料相談・登録1分
 
 - [女子大学の併願](https://kurodaschool.jp/study-guides/joshi-dai-heigan/)
 
+## 科目別の塾｜科目別・地域別の受け皿
+
+大学・学部全体の対策はこのページ、科目に絞った進め方は科目別ページで扱います。
+
+- [東京女子大学 英語 塾](https://kurodaschool.jp/specialty/tokyo-joshi-eigo/)
+
+公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
+
 ## 東京女子大学専門対策についてよくある質問
 
 専攻がまだ決まっていません。大丈夫ですか？
@@ -127,6 +137,26 @@ LINEで無料相談・登録1分
 オンラインだけでも対策はできますか？
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。
+
+## 同じレベル帯の大学も見る（女子大学）
+
+併願や比較の候補として、女子大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [津田塾大学対策](https://kurodaschool.jp/specialty/tsuda/)
+- [日本女子大学対策](https://kurodaschool.jp/specialty/nihon-joshi/)
+- [昭和女子大学対策](https://kurodaschool.jp/specialty/showa-joshi/)
+- [跡見学園女子大学対策](https://kurodaschool.jp/specialty/atomi/)
+- [共立女子大学対策](https://kurodaschool.jp/specialty/kyoritsu-joshi/)
+- [大妻女子大学対策](https://kurodaschool.jp/specialty/otsuma-joshi/)
+- [実践女子大学対策](https://kurodaschool.jp/specialty/jissen-joshi/)
+- [お茶の水女子大学対策](https://kurodaschool.jp/specialty/ochanomizu/)
+- [奈良女子大学対策](https://kurodaschool.jp/specialty/nara-joshi/)
+
+[女子大学の対策をまとめて見る](https://kurodaschool.jp/specialty/joshi/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 東京女子大学対策で、いま最優先の一手を決める。
 

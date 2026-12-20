@@ -170,6 +170,27 @@ S方式は全学部統一選抜で国語と英語を中心とするマーク式�
 
 総合型選抜は9月出願で学部ごとに時期が異なります。一般選抜の基礎固めと両立させる場合は、夏までに書類準備の比重を決めておく必要があります。方式ごとの条件は要項で確認してください。
 
+## 同じレベル帯の大学も見る（成成明学獨國武）
+
+併願や比較の候補として、成成明学獨國武の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [成蹊大学対策](https://kurodaschool.jp/specialty/seikei/)
+- [明治学院大学対策](https://kurodaschool.jp/specialty/meiji-gakuin/)
+- [獨協大学対策](https://kurodaschool.jp/specialty/dokkyo/)
+- [國學院大學対策](https://kurodaschool.jp/specialty/kokugakuin/)
+- [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)
+
+[成成明学獨國武の対策をまとめて見る](https://kurodaschool.jp/specialty/seisei-meigaku/)
+
+近いレベル帯もあわせて比べられます。
+
+- [日東駒専の対策](https://kurodaschool.jp/specialty/nitto-komasen/)
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 成城大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「成城大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
@@ -185,3 +206,7 @@ S方式は全学部統一選抜で国語と英語を中心とするマーク式�
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [成成明学専門対策。標準問題の精度と、大学別の形式で差をつける。](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [成蹊大学専門対策。吉祥寺の少人数教育に届く、着実な得点設計を。](https://kurodaschool.jp/specialty/seikei/)・ [明治学院大学専門対策。英語教育と国際系の学びに届く、英語中心の設計を。](https://kurodaschool.jp/specialty/meiji-gakuin/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 成城大学の科目別対策への進み方
+
+成城大学は成成明学獨國武の区分に含まれます。区分全体の併願と科目配分は [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)、英語に絞る場合は [成城英語の塾](https://kurodaschool.jp/specialty/seijo-eigo/)、科目ごとの年間計画は [成成明学獨國武 英語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-eigo/)・ [成成明学獨國武 数学の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sugaku/)・ [成成明学獨國武 国語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-kokugo/)・ [成成明学獨國武 日本史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-nihonshi/)・ [成成明学獨國武 世界史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sekaishi/)・ [成成明学獨國武 政治経済の塾](https://kurodaschool.jp/specialty/seisei-meigaku-seikei/)・ [成成明学獨國武 小論文の塾](https://kurodaschool.jp/specialty/seisei-meigaku-shoronbun/)で確認できます。近いレベル帯は [MARCHの塾](https://kurodaschool.jp/specialty/march/)・ [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)・ [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)です。

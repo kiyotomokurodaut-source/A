@@ -180,6 +180,10 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%A6%E7%B5%8C%E6%B8%88%E5%AD%A6%E9%83%A8%E5%AF%BE%E7%AD%96%EF%BD%9C%E6%9D%B1%E5%A4%A7%E5%8D%92%E5%A1%BE%E9%95%B7%E3%81%8C%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%B0%8E%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 京大経済学部の科目別対策ページ
+
+科目別では [京大経済学部 数学の塾](https://kurodaschool.jp/specialty/kyodai-keizai-sugaku/)・ [京大英語対策](https://kurodaschool.jp/school/kyodai-eigo/)・ [京大国語対策](https://kurodaschool.jp/school/kyodai-kokugo/)をご覧ください。
+
 ## よくある質問
 
 京都大学経済学部に強い塾はどこですか？
@@ -209,6 +213,29 @@ LINEで無料相談・登録1分
 料金はいくらですか？
 
 継続受講は月額24,000円（面談のみ）・30,000円（授業のみ・週1回）・54,990円〜104,990円（面談＋授業・週1〜3回）の5プラン（いずれも税込・月4セット）の5プランで、入塾金はありません。体験授業は60分3,000円、45分の無料相談はオンラインで受け付けています。まずは45分の無料相談で、いまの成績と志望校に合わせた進め方を確認できます。
+
+## 同じレベル帯の大学も見る（旧帝大）
+
+併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
+- [東北大学対策](https://kurodaschool.jp/specialty/tohoku-dai/)
+- [東京大学対策](https://kurodaschool.jp/specialty/todai/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [名古屋大学対策](https://kurodaschool.jp/specialty/nagoya/)
+- [九州大学対策](https://kurodaschool.jp/specialty/kyushu-dai/)
+- [北海道大学経済学部対策](https://kurodaschool.jp/specialty/hokudai-keizai/)
+- [東北大学経済学部対策](https://kurodaschool.jp/specialty/tohoku-keizai/)
+- [東京大学経済学部対策](https://kurodaschool.jp/specialty/todai-keizai/)
+- [大阪大学経済学部対策](https://kurodaschool.jp/specialty/osaka-keizai/)
+- [名古屋大学経済学部対策](https://kurodaschool.jp/specialty/nagoya-keizai/)
+- [九州大学経済学部対策](https://kurodaschool.jp/specialty/kyushu-keizai/)
+
+[旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 京都大学経済学部の対策を、現在地から組み直す。
 

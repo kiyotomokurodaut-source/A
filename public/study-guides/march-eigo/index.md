@@ -2,12 +2,12 @@
 title: "MARCH英語の対策｜長文の読み方と順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/march-eigo/"
 description: "MARCHの英語は、学部ごとに形式が違うものの、長文中心という点は共通です。配点の確認、長文を安定させる読み方、語彙と文法の戻し方、過去問の使い方を黒田塾が整理しました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCH英語は、長文を安定させる順番で点が伸びる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月17日 ｜ 更新日：2026年12月17日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月17日 ｜ 更新日：2026年12月20日
 
 MARCHの英語は、大学ごと・学部ごとに形式が違いますが、長文が配点の中心という点は共通しています。長文が安定すれば合格点に届き、不安定なままだと他の科目で埋めることになります。この記事では、配点の確認から長文の読み方、語彙と文法の戻し方、過去問の使い方までを整理します。
 
@@ -164,3 +164,18 @@ LINEで無料相談・登録1分
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。
+
+## 塾で頼む範囲と、大学別英語ページへの案内
+
+このページはMARCH英語の対策の進め方をまとめた学習ガイドです。「MARCH 英語 塾」として指導範囲や料金を確認したい場合は [MARCH英語に強い黒田塾](https://kurodaschool.jp/specialty/march-eigo/)をご覧ください。黒田塾では東大教育学部卒の塾長一人が計画と答案添削を担当し、料金は月額24,000円〜（税込・入塾金なし）です。
+
+- [明治大学 英語の塾・対策](https://kurodaschool.jp/specialty/meiji-eigo/)
+- [青山学院大学 英語の塾・対策](https://kurodaschool.jp/specialty/aoyama-gakuin-eigo/)
+- [立教大学 英語の塾・対策](https://kurodaschool.jp/specialty/rikkyo-eigo/)
+- [中央大学 英語の塾・対策](https://kurodaschool.jp/specialty/chuo-eigo/)
+- [法政大学 英語の塾・対策](https://kurodaschool.jp/specialty/hosei-eigo/)
+- [関関同立 英語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-eigo/)
+
+公式LINEで「MARCH 英語」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

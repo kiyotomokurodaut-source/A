@@ -58,7 +58,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 慶應法学部の対策は、英語の土台、地歴の完成度、論述力の型を、時期をずらしながら作ることです。論述力だけは直前の対策が効かないため、3つの中で最も早く始めてください。
 
-早慶受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [早慶対策の塾](https://kurodaschool.jp/online-juku/sokei/)のページにまとめています。
+早慶受験を塾で対策する場合の指導内容・料金・塾の選び方は、 [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)のページにまとめています。
 
 LINEで無料相談・登録1分
 
@@ -117,6 +117,14 @@ LINEで無料相談・登録1分
 ## 関連する学習ガイド
 
 この記事の内容とあわせて、次のガイドも参考にしてください。
+
+## 科目別の対策ページ
+
+この学部・方式に関係する科目別対策ページです。科目の扱いは学部・方式で違うため、最新の募集要項とあわせて確認してください。
+
+- [慶應日本史対策の塾](https://kurodaschool.jp/specialty/keio-nihonshi/)
+- [慶應世界史対策の塾](https://kurodaschool.jp/specialty/keio-sekaishi/)
+- [慶應国語対策の塾](https://kurodaschool.jp/specialty/keio-kokugo/)
 
 慶應法学部では、論述・小論文型の答案で設問への答え方そのものが見られます。学部形式に合わせた添削の考え方は、 [小論文添削の塾の選び方](https://kurodaschool.jp/specialty/shoronbun/)で紹介しています。相談だけでも歓迎で、無理な勧誘はしません。
 

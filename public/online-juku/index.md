@@ -23,7 +23,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)
 
-早慶は学部ごとに試験が別物です。学部と方式ごとの配点から、頼む範囲を1つに絞る考え方を整理しています。合格実績には早稲田大学・慶應義塾大学の両方があります。
+早慶は学部ごとに試験が別物です。学部と方式ごとの配点から、頼む範囲を1つに絞る考え方を整理しています。合格実績には早稲田大学・慶應義塾大学の両方があります。 [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)の選び方と費用も、同じページで整理しています。
 
 ### [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)
 
@@ -171,3 +171,34 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 | 何を | 英語・数学（算数）・国語・社会・小論文・面接、学習計画、答案添削。理科は中学受験・高校受験と大学受験の基礎科目まで（大学二次試験レベルの理科は除く） |
 | いくらで | 月額24,000円（面談のみ）／30,000円（授業のみ・週1回）／54,990円・79,990円・104,990円（面談＋授業・週1〜3回）。税込・月4セット・入塾金なし。単発の答案添削1答案3,000円、スポット相談60分12,000円 |
 | どう提供 | オンライン個別指導が標準（全国47都道府県・同じ料金）。オンライン集団授業と東京都内での対面授業・出講は応相談。45分の無料相談あり |
+
+## オンライン塾の選び方・地域から探す
+
+- [オンライン塾 おすすめの選び方](https://kurodaschool.jp/hikaku/online-juku-osusume/)
+- [オンライン家庭教師 おすすめ](https://kurodaschool.jp/hikaku/online-kateikyoshi-osusume/)
+- [札幌 オンライン塾](https://kurodaschool.jp/specialty/sapporo-online-juku/)
+- [仙台 オンライン塾](https://kurodaschool.jp/specialty/sendai-online-juku/)
+- [横浜 オンライン塾](https://kurodaschool.jp/specialty/yokohama-online-juku/)
+- [名古屋 オンライン塾](https://kurodaschool.jp/specialty/nagoya-online-juku/)
+- [京都 オンライン塾](https://kurodaschool.jp/specialty/kyoto-online-juku/)
+- [神戸 オンライン塾](https://kurodaschool.jp/specialty/kobe-online-juku/)
+- [広島 オンライン塾](https://kurodaschool.jp/specialty/hiroshima-online-juku/)
+- [福岡 オンライン塾](https://kurodaschool.jp/specialty/fukuoka-online-juku/)
+
+## よくある質問
+
+オンライン塾で東大・早慶・MARCHを目指せますか？
+
+目指せます。東大は記述答案の添削、早慶は学部ごとの形式対応、MARCHは方式の確定が対策の中心です。黒田塾は東京大学教育学部卒の代表・黒田清友が全回を担当し、週次計画と答案添削を同じ担当者が持ちます。
+
+大学群によって料金は変わりますか？
+
+変わりません。継続受講は月額・税込・月4セットで、面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円の5プランです。入塾金はありません。
+
+オンライン塾はどう選べばいいですか？
+
+答案の添削が毎回同じ担当者に返るか、科目の時間配分を一つの計画で決められるか、料金の総額が月額で読めるか、の3点を確認してください。
+
+相談だけでもできますか？
+
+できます。公式LINEから45分の無料面談・相談だけでも歓迎します。無理な勧誘はしません。

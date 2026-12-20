@@ -194,6 +194,27 @@ LINEで無料相談・登録1分
 
 継続受講は月額24,000円（面談のみ）・30,000円（授業のみ・週1回）・54,990円〜104,990円（面談＋授業・週1〜3回）の5プラン（いずれも税込・月4セット）の5プランで、入塾金はありません。体験授業は60分3,000円、45分の無料相談はオンラインで受け付けています。まずは45分の無料相談で、いまの成績と志望校に合わせた進め方を確認できます。
 
+## 同じレベル帯の大学も見る（教育系単科大学）
+
+併願や比較の候補として、教育系単科大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道教育大学対策](https://kurodaschool.jp/specialty/hokkaido-kyoiku/)
+- [宮城教育大学対策](https://kurodaschool.jp/specialty/miyagi-kyoiku/)
+- [愛知教育大学対策](https://kurodaschool.jp/specialty/aichi-kyoiku/)
+- [京都教育大学対策](https://kurodaschool.jp/specialty/kyoto-kyoiku/)
+- [大阪教育大学対策](https://kurodaschool.jp/specialty/osaka-kyoiku/)
+- [兵庫教育大学対策](https://kurodaschool.jp/specialty/hyogo-kyoiku/)
+- [福岡教育大学対策](https://kurodaschool.jp/specialty/fukuoka-kyoiku/)
+- [北海道教育大学教育学部対策](https://kurodaschool.jp/specialty/hokkaido-kyoiku-kyoiku/)
+- [宮城教育大学教育学部対策](https://kurodaschool.jp/specialty/miyagi-kyoiku-kyoiku/)
+- [愛知教育大学教育学部対策](https://kurodaschool.jp/specialty/aichi-kyoiku-kyoiku/)
+- [京都教育大学教育学部対策](https://kurodaschool.jp/specialty/kyoto-kyoiku-kyoiku/)
+- [大阪教育大学教育学部対策](https://kurodaschool.jp/specialty/osaka-kyoiku-kyoiku/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 東京学芸大学教育学部の対策を、現在地から組み直す。
 
 45分の無料相談（オンライン）で、志望学部の方式と配点、いまの成績、次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。

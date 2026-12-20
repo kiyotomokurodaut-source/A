@@ -309,6 +309,10 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 名大の科目別・学部別対策ページ
+
+科目別では [名大数学の塾](https://kurodaschool.jp/specialty/nagoya-sugaku/)、学部×科目では [名大医学部 英語の塾](https://kurodaschool.jp/specialty/nagoya-igaku-eigo/)を用意しています。旧帝大の比較は [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)、科目群では [旧帝大 数学の塾](https://kurodaschool.jp/specialty/kyutei-sugaku/)をご覧ください。
+
 ## 名古屋大学対策についてよくある質問
 
 名古屋大学の前期日程は、どんな募集人員と配点ですか？
@@ -360,6 +364,23 @@ LINEで無料相談・登録1分
 - 単発添削1答案3,000円、相談は60分12,000円のスポット相談から
 
 まずは、志望学部の配点表を開き、第2次試験の科目別配点を書き出してください。そのうえで、いま持っている答案を1通、設問の条件と並べてみる。どの科目の、どの段階で止まっているかが分かれば、次の1週間にやることは決まります。
+
+## 同じレベル帯の大学も見る（旧帝大）
+
+併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
+- [東北大学対策](https://kurodaschool.jp/specialty/tohoku-dai/)
+- [東京大学対策](https://kurodaschool.jp/specialty/todai/)
+- [京都大学対策](https://kurodaschool.jp/specialty/kyodai/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [九州大学対策](https://kurodaschool.jp/specialty/kyushu-dai/)
+
+[旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 名古屋大学の配点から、いま最優先の一手を決める。
 

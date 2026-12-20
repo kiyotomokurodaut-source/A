@@ -133,3 +133,14 @@ LINEで無料相談・登録1分
 - [札幌の塾](https://kurodaschool.jp/area/sapporo/)
 - [仙台の塾](https://kurodaschool.jp/area/sendai/)
 - [広島の塾](https://kurodaschool.jp/area/hiroshima/)
+
+## 主要都市のオンライン塾
+
+- [札幌 オンライン塾](https://kurodaschool.jp/specialty/sapporo-online-juku/)
+- [仙台 オンライン塾](https://kurodaschool.jp/specialty/sendai-online-juku/)
+- [横浜 オンライン塾](https://kurodaschool.jp/specialty/yokohama-online-juku/)
+- [名古屋 オンライン塾](https://kurodaschool.jp/specialty/nagoya-online-juku/)
+- [京都 オンライン塾](https://kurodaschool.jp/specialty/kyoto-online-juku/)
+- [神戸 オンライン塾](https://kurodaschool.jp/specialty/kobe-online-juku/)
+- [広島 オンライン塾](https://kurodaschool.jp/specialty/hiroshima-online-juku/)
+- [福岡 オンライン塾](https://kurodaschool.jp/specialty/fukuoka-online-juku/)

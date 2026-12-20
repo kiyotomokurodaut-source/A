@@ -123,6 +123,17 @@ LINEで無料相談・登録1分
 - [島根大学に強い塾](https://kurodaschool.jp/specialty/shimane-daigaku/)
 - [山口大学に強い塾](https://kurodaschool.jp/specialty/yamaguchi-daigaku/)
 
+## 中国・四国の国公立 塾｜科目別・地域別の受け皿
+
+このページは地域全体の大学受験の受け皿です。国公立大学に絞った配点設計と併願の組み方は、地域別国公立ハブで扱います。
+
+- [中国・四国の国公立 塾](https://kurodaschool.jp/specialty/chugoku-shikoku-kokkouritsu-juku/)
+- [地方国公立 塾（全体）](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)
+
+公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
+
 ## 中国地方の対策についてよくある質問
 
 中国地方から関関同立や首都圏の私大を併願できますか？

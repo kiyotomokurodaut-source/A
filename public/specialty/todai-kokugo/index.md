@@ -98,6 +98,10 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 東大国語と、旧帝大の国語対策
+
+区分では [旧帝大 国語の塾](https://kurodaschool.jp/specialty/kyutei-kokugo/)、大学別では [京大国語対策](https://kurodaschool.jp/school/kyodai-kokugo/)も比べられます。
+
 ## 東大文系国語専門対策についてよくある質問
 
 現代文の記述はどうすれば点が取れるようになりますか？
@@ -115,6 +119,23 @@ LINEで無料相談・登録1分
 オンラインだけでも対策はできますか？
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。
+
+## 同じレベル帯の大学も見る（旧帝大）
+
+併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
+- [東北大学対策](https://kurodaschool.jp/specialty/tohoku-dai/)
+- [京都大学対策](https://kurodaschool.jp/specialty/kyodai/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [名古屋大学対策](https://kurodaschool.jp/specialty/nagoya/)
+- [九州大学対策](https://kurodaschool.jp/specialty/kyushu-dai/)
+
+[旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 東大文系国語対策で、いま最優先の一手を決める。
 

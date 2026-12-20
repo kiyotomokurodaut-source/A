@@ -2,7 +2,7 @@
 title: "社会人の英語学び直し｜オンライン塾で独学を組み直す｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/"
 description: "社会人の英語学び直しは、独学の計画をオンライン塾で組み直すと続きます。中学英語の戻る範囲と週の固定枠を決め、東大文科二類入学・教育学部卒の塾長が答案と計画を確認。45分の無料相談、月額24,000円から。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 社会人の英語学び直しは、独学の組み直しをオンライン塾で支える。
@@ -153,6 +153,16 @@ LINEで無料相談・登録1分
 英会話やTOEICの前に、文を作るための文法を使える状態にすることが先です。答案の添削と週の計画の確認は、ビデオ通話が難しければテキストだけでも進められます。
 
 あわせて [英語長文と学び直し英語の個別指導](https://kurodaschool.jp/english-support/)、 [大人の数学学び直し](https://kurodaschool.jp/study-guides/otona-sugaku-manabinaoshi/)、 [料金](https://kurodaschool.jp/pricing/)も確認できます。
+
+## 社会人 塾・学び直し 塾として使う場合の設計
+
+社会人 塾として英語の学び直しを進める場合は、仕事で使う場面に合わせて読む・書く・話すの優先順位を決め、週単位の計画と記録で継続を設計することが要点です。黒田塾は東大教育学部卒の塾長一人が、計画から添削まで全回担当します。
+
+料金は月額24,000円（面談のみ）から104,990円（面談＋授業・週3回）の5プランで入塾金はありません。
+
+- [社会人 塾](https://kurodaschool.jp/study-guides/shakaijin-juku/)
+- [学び直し 塾](https://kurodaschool.jp/study-guides/manabinaoshi-juku/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
 
 ## よくある質問
 

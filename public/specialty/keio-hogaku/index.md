@@ -2,7 +2,7 @@
 title: "慶應法学部に強い塾・黒田塾｜英語・地歴と論述力の対策"
 url: "https://kurodaschool.jp/specialty/keio-hogaku/"
 description: "慶應義塾大学法学部の対策なら黒田塾。英語・地歴と論述力の配分を確認し、東大教育学部卒の代表が計画から答案添削まで一人で担当します。45分の無料相談あり。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應義塾大学法学部の専門対策。
@@ -153,6 +153,15 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 慶應義塾大学法学部の科目別対策
+
+慶應義塾大学法学部の対策は、学部全体の方式と配分に加えて、科目ごとに失点の原因を分けて固めることが重要です。科目別の進め方は次のページにまとめました。
+
+- [慶應法 英語の対策](https://kurodaschool.jp/specialty/keio-hogaku-eigo/)
+- [慶應法 小論文の対策](https://kurodaschool.jp/specialty/keio-hogaku-shoronbun/)
+- [慶應義塾大学×小論文の専門対策](https://kurodaschool.jp/specialty/keio-shoronbun/)
+- [社会（地歴・公民）の専門対策](https://kurodaschool.jp/specialty/shakai/)
+
 ## 慶應義塾大学法学部についてよくある質問
 
 論述力の対策は小論文の勉強と同じですか？
@@ -187,6 +196,24 @@ A方式は学業・文化芸術・スポーツ・リーダーシップ・ボラ�
 
 A方式には評定の数値基準がありません。B方式は、調査書の外国語・数学・国語・地理歴史・公民と「全体の学習成績の状況」がすべて4.0以上であることが必要で、1教科でも4.0未満だと原則として出願できません。B方式は全国を7つの地域ブロックに分け、各学科それぞれ最大10名程度を合格者とします。2028年度からは方式が統合され、全体3.7以上などの要件に変わる予告が出ています。
 
+## 同じレベル帯の大学も見る（早慶）
+
+併願や比較の候補として、早慶の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [早稲田大学対策](https://kurodaschool.jp/specialty/waseda/)
+- [早稲田法学部に強い塾・黒田塾](https://kurodaschool.jp/specialty/waseda-hogaku/)
+
+[早慶の対策をまとめて見る](https://kurodaschool.jp/specialty/sokei/)
+
+近いレベル帯もあわせて比べられます。
+
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 慶應法対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「慶應義塾大学法学部の専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
@@ -214,8 +241,17 @@ A方式には評定の数値基準がありません。B方式は、調査書の
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [慶應義塾大学の専門対策。](https://kurodaschool.jp/specialty/keio/)・ [社会の専門対策。地歴を答案の形に仕上げる。](https://kurodaschool.jp/specialty/shakai/)・ [慶應×小論文の専門対策。](https://kurodaschool.jp/specialty/keio-shoronbun/)
 
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
+
+## 科目別の対策ページ
+
+この学部・方式に関係する科目別対策ページです。科目の扱いは学部・方式で違うため、最新の募集要項とあわせて確認してください。
+
+- [慶應英語対策の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [慶應日本史対策の塾](https://kurodaschool.jp/specialty/keio-nihonshi/)
+- [慶應世界史対策の塾](https://kurodaschool.jp/specialty/keio-sekaishi/)
+- [慶應国語対策の塾](https://kurodaschool.jp/specialty/keio-kokugo/)
+
 ## 早慶の科目別対策
 
 早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
-
-早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。

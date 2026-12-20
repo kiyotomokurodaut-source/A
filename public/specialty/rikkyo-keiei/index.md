@@ -83,6 +83,30 @@ LINEで無料相談・登録1分
 
 料金は継続受講の5プラン（月額・税込・月4セット）で、面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円です。入塾金はいただいておらず、費用は月額のみで始められます。
 
+## 同じレベル帯の大学も見る（MARCH）
+
+併願や比較の候補として、MARCHの他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [明治大学対策](https://kurodaschool.jp/specialty/meiji/)
+- [青山学院大学対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+- [中央大学対策](https://kurodaschool.jp/specialty/chuo/)
+- [法政大学対策](https://kurodaschool.jp/specialty/hosei/)
+- [明治大学経営学部対策](https://kurodaschool.jp/specialty/meiji-keiei/)
+- [青山学院大学経営学部対策](https://kurodaschool.jp/specialty/aoyama-gakuin-keiei/)
+- [法政大学経営学部対策](https://kurodaschool.jp/specialty/hosei-keiei/)
+
+[MARCHの対策をまとめて見る](https://kurodaschool.jp/specialty/march/)
+
+近いレベル帯もあわせて比べられます。
+
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [成成明学獨國武の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+- [早慶の対策](https://kurodaschool.jp/specialty/sokei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 立教大学経営学部志望の、いま最優先の一手を決める。
 
 公式LINEから無料相談できます。追加後は「立教大学経営学部志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
@@ -94,3 +118,16 @@ LINEで無料相談・登録1分
 ## あわせて確認したい対策ページ
 
 [立教大学対策](https://kurodaschool.jp/specialty/rikkyo/)・ [上智大学外国語学部対策](https://kurodaschool.jp/specialty/sophia-gaikokugo/)・ [明治大学対策](https://kurodaschool.jp/specialty/meiji/)・ [法政大学対策](https://kurodaschool.jp/specialty/hosei/)・ [共通テスト英語対策](https://kurodaschool.jp/study-guides/kyotsu-eigo/)・ [料金とプラン](https://kurodaschool.jp/pricing/)
+
+## 科目別の対策ページ（MARCH）
+
+この学部を目指す人の科目ごとの出題傾向と年間計画は、MARCHの科目別ページにまとめています。塾で頼む範囲と料金（月額24,000円〜・入塾金なし）は各ページに明示しています。
+
+- [MARCH 英語の塾・対策](https://kurodaschool.jp/specialty/march-eigo/)
+- [MARCH 数学の塾・対策](https://kurodaschool.jp/specialty/march-sugaku/)
+- [MARCH 国語の塾・対策](https://kurodaschool.jp/specialty/march-kokugo/)
+- [MARCH 小論文の塾・対策](https://kurodaschool.jp/specialty/march-shoronbun/)
+
+公式LINEで「立教大学志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

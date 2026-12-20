@@ -78,6 +78,27 @@ LINEで無料相談・登録1分
 
 料金は継続受講の5プラン（月額・税込・月4セット）で、面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円です。入塾金はいただいておらず、費用は月額のみで始められます。
 
+## 同じレベル帯の大学も見る（関関同立）
+
+併願や比較の候補として、関関同立の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [関西大学対策](https://kurodaschool.jp/specialty/kansai/)
+- [関西学院大学対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)
+- [立命館大学対策](https://kurodaschool.jp/specialty/ritsumeikan/)
+- [関西大学商学部対策](https://kurodaschool.jp/specialty/kansai-shogaku/)
+- [関西学院大学商学部対策](https://kurodaschool.jp/specialty/kwansei-gakuin-shogaku/)
+
+[関関同立の対策をまとめて見る](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+近いレベル帯もあわせて比べられます。
+
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)
+- [早慶の対策](https://kurodaschool.jp/specialty/sokei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 同志社大学商学部志望の、いま最優先の一手を決める。
 
 公式LINEから無料相談できます。追加後は「同志社大学商学部志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
@@ -89,3 +110,16 @@ LINEで無料相談・登録1分
 ## あわせて確認したい対策ページ
 
 [同志社大学対策](https://kurodaschool.jp/specialty/doshisha/)・ [立命館大学対策](https://kurodaschool.jp/specialty/ritsumeikan/)・ [関西学院大学対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)・ [関西大学対策](https://kurodaschool.jp/specialty/kansai/)・ [関関同立の併願](https://kurodaschool.jp/study-guides/kankandoritsu-heigan/)・ [料金とプラン](https://kurodaschool.jp/pricing/)
+
+## 科目別の対策ページ（関関同立）
+
+この学部を目指す人の科目ごとの出題傾向と年間計画は、関関同立の科目別ページにまとめています。塾で頼む範囲と料金（月額24,000円〜・入塾金なし）は各ページに明示しています。
+
+- [関関同立 英語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-eigo/)
+- [関関同立 数学の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-sugaku/)
+- [関関同立 国語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-kokugo/)
+- [関関同立 小論文の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-shoronbun/)
+
+公式LINEで「同志社大学志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
