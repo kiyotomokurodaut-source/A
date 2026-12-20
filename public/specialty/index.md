@@ -26,6 +26,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 大学群×科目 | 大学群ごとに英語・数学などの科目別対策を整理 | 各大学群ハブ配下 |
 | 料金 | 志望校によって料金は変わらない。月額24,000円から、入塾金なし | [料金ページ](https://kurodaschool.jp/pricing/) |
 
+*大学群・目的別の入口ページ*
+
+| 大学群・目的 | 入口URL | 内容 |
+| --- | --- | --- |
+| 東京大学 | [/online-juku/todai/](https://kurodaschool.jp/online-juku/todai/) | 東大対策の結論・表・確認手順 |
+| 早慶 | [/online-juku/sokei/](https://kurodaschool.jp/online-juku/sokei/) | 早稲田・慶應の学部・方式別の対策 |
+| MARCH | [/online-juku/march/](https://kurodaschool.jp/online-juku/march/) | 明治・青山学院・立教・中央・法政の併願設計 |
+| 関関同立 | [/online-juku/kankandoritsu/](https://kurodaschool.jp/online-juku/kankandoritsu/) | 関西・関西学院・同志社・立命館の対策 |
+| 医学部 | [/specialty/igakubu-juku/](https://kurodaschool.jp/specialty/igakubu-juku/) | 医学部対策は可能ですが、二次試験の理科は除きます |
+| 推薦・総合型 | [/suisen/](https://kurodaschool.jp/suisen/) | 出願資格・志望理由書・小論文・面接の確認手順 |
+| 料金 | [/pricing/](https://kurodaschool.jp/pricing/) | 月額24,000円から（税込・月4セット）、入塾金なし。料金の正本 |
+
 表の数値・条件は黒田塾の公開情報（料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本）と、各大学・学校が公開する募集要項をもとに2026年12月時点で整理したものです。最新の要項が公表された場合はそちらを優先してください。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
 
 ### 判断するときの確認手順

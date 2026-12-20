@@ -156,6 +156,18 @@
         "price": 12000,
         "priceLabel": "12,000円",
         "includes": "60分のオンライン相談（税込。通話またはテキストのみ）"
+      },
+      {
+        "name": "体験授業",
+        "price": 3000,
+        "priceLabel": "3,000円",
+        "includes": "1時間のオンライン個別授業を1回（税込）"
+      },
+      {
+        "name": "教材のみの購入",
+        "price": 20000,
+        "priceLabel": "20,000円",
+        "includes": "科目別PDF教材1科目あたり20,000円から（税込）"
       }
     ],
     "annual": {
@@ -3727,6 +3739,606 @@
     {
       "question": "黒田塾の合格実績はどう表記されていますか？",
       "answer": "累計50人以上を指導し、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学への合格を含みます。",
+      "source": "https://kurodaschool.jp/about/"
+    },
+    {
+      "question": "黒田塾で東京大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は東京大学対策として、科類と二次科目の配点から逆算し、記述答案の添削と週の計画を代表が担当します。東大文系数学50年分・200問の公開データも演習順序の材料にできます。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/todai/",
+      "source": "https://kurodaschool.jp/specialty/todai/"
+    },
+    {
+      "question": "黒田塾で京都大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は京都大学対策として、志望学部・学科と方式を確定し、記述の答案を書いて添削まで回す設計にします。科目・配点は京都大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/kyodai/",
+      "source": "https://kurodaschool.jp/specialty/kyodai/"
+    },
+    {
+      "question": "黒田塾で一橋大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は一橋大学対策として、学部と方式を確定し、英語・数学・国語・社会の答案確認と時間配分を一つの計画にまとめます。配点は一橋大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/hitotsubashi/",
+      "source": "https://kurodaschool.jp/specialty/hitotsubashi/"
+    },
+    {
+      "question": "黒田塾で東京科学大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は東京科学大学対策として、志望する系・学院と方式を確認し、英語・数学と学習計画を担当します。大学二次試験レベルの理科は対象外のため学校・予備校と分担します。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/tokyo-kagaku/",
+      "source": "https://kurodaschool.jp/specialty/tokyo-kagaku/"
+    },
+    {
+      "question": "黒田塾で大阪大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は大阪大学対策として、志望学部・学科と方式を確定し、共通テストと二次の配分から科目の時間配分を決めます。配点は大阪大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/osaka/",
+      "source": "https://kurodaschool.jp/specialty/osaka/"
+    },
+    {
+      "question": "黒田塾で東北大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は東北大学対策として、志望学部・学科と方式を確定し、共通テストと二次の配分から演習の順番を決めます。配点は東北大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/tohoku/",
+      "source": "https://kurodaschool.jp/specialty/tohoku/"
+    },
+    {
+      "question": "黒田塾で名古屋大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は名古屋大学対策として、志望学部・学科と方式を確定し、記述答案の添削と週の計画を担当します。配点は名古屋大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/nagoya/",
+      "source": "https://kurodaschool.jp/specialty/nagoya/"
+    },
+    {
+      "question": "黒田塾で九州大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は九州大学対策として、志望学部・学科と方式を確定し、共通テストと二次の配分から科目配分を決めます。配点は九州大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/kyushu/",
+      "source": "https://kurodaschool.jp/specialty/kyushu/"
+    },
+    {
+      "question": "黒田塾で北海道大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は北海道大学対策として、志望学部と方式を確定し、共通テストと二次の配分から演習の順番を決めます。配点は北海道大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/hokkaido/",
+      "source": "https://kurodaschool.jp/specialty/hokkaido/"
+    },
+    {
+      "question": "黒田塾で神戸大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は神戸大学対策として、志望学部・学科と方式を確定し、科目ごとの失点配分から目標を置きます。配点は神戸大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/kobe/",
+      "source": "https://kurodaschool.jp/specialty/kobe/"
+    },
+    {
+      "question": "黒田塾で筑波大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は筑波大学対策として、志望学群・学類と選抜方式を確定し、科目と形式に合わせて答案確認を回します。条件は筑波大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/tsukuba/",
+      "source": "https://kurodaschool.jp/specialty/tsukuba/"
+    },
+    {
+      "question": "黒田塾で横浜国立大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は横浜国立大学対策として、志望学部と方式を確定し、共通テストと二次の配分から科目配分を決めます。配点は横浜国立大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/yokohama-kokuritsu/",
+      "source": "https://kurodaschool.jp/specialty/yokohama-kokuritsu/"
+    },
+    {
+      "question": "黒田塾で千葉大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は千葉大学対策として、志望学部・学科と方式を確定し、共通テストと二次の配分から演習の順番を決めます。配点は千葉大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/chiba/",
+      "source": "https://kurodaschool.jp/specialty/chiba/"
+    },
+    {
+      "question": "黒田塾で早稲田大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は早稲田大学対策として、志望学部と方式ごとに科目・配点・形式が違うため、学部を確定してから英語・国語・社会などの答案添削と計画を組みます。合格実績に早稲田大学を含みます。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/waseda/",
+      "source": "https://kurodaschool.jp/specialty/waseda/"
+    },
+    {
+      "question": "黒田塾で慶應義塾大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は慶應義塾大学対策として、志望学部と方式を確定し、小論文を含む学部の書いた答案への添削まで担当します。合格実績に慶應義塾大学を含みます。配点は慶應義塾大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/keio/",
+      "source": "https://kurodaschool.jp/specialty/keio/"
+    },
+    {
+      "question": "黒田塾で上智大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は上智大学対策として、志望学部・学科と方式（英語外部検定の扱いを含む）を確定してから科目配分を決めます。条件は上智大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/sophia/",
+      "source": "https://kurodaschool.jp/specialty/sophia/"
+    },
+    {
+      "question": "黒田塾で明治大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は明治大学対策として、志望学部と方式を確定し、合計点から逆算して科目配分を決めます。合格実績に明治大学（推薦入試での合格）を含みます。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/meiji/",
+      "source": "https://kurodaschool.jp/specialty/meiji/"
+    },
+    {
+      "question": "黒田塾で青山学院大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は青山学院大学対策として、志望学部と方式を確定し、英語を中心に科目ごとの失点配分から計画を組みます。配点は青山学院大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/aoyama-gakuin/",
+      "source": "https://kurodaschool.jp/specialty/aoyama-gakuin/"
+    },
+    {
+      "question": "黒田塾で立教大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は立教大学対策として、志望学部と方式、英語の扱いを確定してから科目配分を決めます。条件は立教大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/rikkyo/",
+      "source": "https://kurodaschool.jp/specialty/rikkyo/"
+    },
+    {
+      "question": "黒田塾で中央大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は中央大学対策として、志望学部と方式を確定し、科目ごとの配点から演習の順番を決めます。配点は中央大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/chuo/",
+      "source": "https://kurodaschool.jp/specialty/chuo/"
+    },
+    {
+      "question": "黒田塾で法政大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は法政大学対策として、志望学部と方式を確定し、科目ごとの配点から演習の順番を決めます。合格実績に法政大学（推薦入試での合格）を含みます。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/hosei/",
+      "source": "https://kurodaschool.jp/specialty/hosei/"
+    },
+    {
+      "question": "黒田塾で学習院大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は学習院大学対策として、志望学部と方式を確定し、科目ごとの配点から演習の順番を決めます。配点は学習院大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/gakushuin/",
+      "source": "https://kurodaschool.jp/specialty/gakushuin/"
+    },
+    {
+      "question": "黒田塾で同志社大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は同志社大学対策として、志望学部と方式を確定し、英語・国語・社会などの答案確認と計画を担当します。配点は同志社大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/doshisha/",
+      "source": "https://kurodaschool.jp/specialty/doshisha/"
+    },
+    {
+      "question": "黒田塾で立命館大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は立命館大学対策として、志望学部と方式を確定し、科目ごとの配点から演習の順番を決めます。配点は立命館大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/ritsumeikan/",
+      "source": "https://kurodaschool.jp/specialty/ritsumeikan/"
+    },
+    {
+      "question": "黒田塾で関西学院大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は関西学院大学対策として、志望学部と方式を確定し、英語の配点の違いを募集要項で確認してから科目配分を決めます。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/kwansei-gakuin/",
+      "source": "https://kurodaschool.jp/specialty/kwansei-gakuin/"
+    },
+    {
+      "question": "黒田塾で関西大学対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は関西大学対策として、志望学部と方式を確定し、科目ごとの配点から演習の順番を決めます。配点は関西大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/kansai/",
+      "source": "https://kurodaschool.jp/specialty/kansai/"
+    },
+    {
+      "question": "黒田塾で日本大学・東洋大学・駒澤大学・専修大学（日東駒専）対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は日本大学・東洋大学・駒澤大学・専修大学（日東駒専）対策として、志望大学・学部と方式を確定し、併願の科目の重なりと日程を並べて計画を組みます。配点は各大学の最新の募集要項が正本です。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/online-juku/nittokomasen/",
+      "source": "https://kurodaschool.jp/online-juku/nittokomasen/"
+    },
+    {
+      "question": "黒田塾で医学部対策はできますか？料金はいくらですか？",
+      "answer": "できます。黒田塾は医学部対策として、医学部対策は可能です。ただし二次試験の理科は除きます。英語・数学・国語・社会・小論文・面接と学習計画を担当し、理科は学校・予備校と分担します。合格実績に医学部を含みます。料金は志望校で変わらず、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。 詳細: https://kurodaschool.jp/specialty/igakubu-juku/",
+      "source": "https://kurodaschool.jp/specialty/igakubu-juku/"
+    },
+    {
+      "question": "黒田塾で大学受験の英語の対策はできますか？",
+      "answer": "できます。黒田塾は大学受験の英語について、長文・英作文・文法の失点を分け、書いた答案への添削と週の計画を同じ担当者が見ます。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/specialty/eigo/",
+      "source": "https://kurodaschool.jp/specialty/eigo/"
+    },
+    {
+      "question": "黒田塾で大学受験の数学の対策はできますか？",
+      "answer": "できます。黒田塾は大学受験の数学について、典型問題の解法選択を固め、記述答案の根拠の置き方まで添削します。文系数学を中心に、条件から解法を選ぶ手順を固定します。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/specialty/sugaku/",
+      "source": "https://kurodaschool.jp/specialty/sugaku/"
+    },
+    {
+      "question": "黒田塾で大学受験の国語（現代文・古文・漢文）の対策はできますか？",
+      "answer": "できます。黒田塾は大学受験の国語（現代文・古文・漢文）について、現代文は本文の根拠、古文は助動詞と敬語、漢文は句形という失点の型ごとに手順を固定し、記述答案を添削します。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/specialty/kokugo/",
+      "source": "https://kurodaschool.jp/specialty/kokugo/"
+    },
+    {
+      "question": "黒田塾で大学受験の社会（日本史・世界史・地理・政治経済・倫理）の対策はできますか？",
+      "answer": "できます。黒田塾は大学受験の社会（日本史・世界史・地理・政治経済・倫理）について、知識の暗記と資料・論述の読み取りを分け、志望校の配点に合わせて回す範囲を決めます。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/specialty/shakai/",
+      "source": "https://kurodaschool.jp/specialty/shakai/"
+    },
+    {
+      "question": "黒田塾で小論文の対策はできますか？",
+      "answer": "できます。黒田塾は小論文について、志望校の出題形式（課題文型・テーマ型・資料型）に合わせ、書いた答案への添削を毎回同じ担当者が返します。単発添削は1答案3,000円です。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/online-juku/shoronbun/",
+      "source": "https://kurodaschool.jp/online-juku/shoronbun/"
+    },
+    {
+      "question": "黒田塾で面接の対策はできますか？",
+      "answer": "できます。黒田塾は面接について、志望理由と活動の事実を整理し、質問への答えを自分の言葉で再現できる状態まで練習します。推薦・総合型の書類と合わせて見ます。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/daigaku-juken/",
+      "source": "https://kurodaschool.jp/daigaku-juken/"
+    },
+    {
+      "question": "黒田塾で共通テスト英語の対策はできますか？",
+      "answer": "できます。黒田塾は共通テスト英語について、リーディング80分100点・リスニング100点を前提に、大問ごとの目標時刻と先読み手順を決めてから演習します。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/kyotsu/eigo/",
+      "source": "https://kurodaschool.jp/kyotsu/eigo/"
+    },
+    {
+      "question": "黒田塾で共通テスト数学の対策はできますか？",
+      "answer": "できます。黒田塾は共通テスト数学について、数学Ⅰ・Aと数学Ⅱ・B・Cは各70分100点です。大問ごとの上限時間と撤退ラインを先に固定します。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/kyotsu/suugaku/",
+      "source": "https://kurodaschool.jp/kyotsu/suugaku/"
+    },
+    {
+      "question": "黒田塾で共通テスト国語の対策はできますか？",
+      "answer": "できます。黒田塾は共通テスト国語について、国語90分200点の配分を前提に、評論・小説・実用的な文章・古文・漢文の時間配分と選択肢の切り方を固定します。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/kyotsu/gendaibun/",
+      "source": "https://kurodaschool.jp/kyotsu/gendaibun/"
+    },
+    {
+      "question": "黒田塾で共通テスト社会の対策はできますか？",
+      "answer": "できます。黒田塾は共通テスト社会について、60分100点の科目ごとに、資料問題の読み取り手順と失点の記録方法を固定します。科目選択は志望校の募集要項で決めます。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/kyotsu/nihonshi/",
+      "source": "https://kurodaschool.jp/kyotsu/nihonshi/"
+    },
+    {
+      "question": "黒田塾で共通テスト情報Iの対策はできますか？",
+      "answer": "できます。黒田塾は共通テスト情報Iについて、情報Iは60分100点で、プログラミングとデータの分析の手順を手で追う練習から固めます。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/kyotsu/joho/",
+      "source": "https://kurodaschool.jp/kyotsu/joho/"
+    },
+    {
+      "question": "黒田塾で英検の対策はできますか？",
+      "answer": "できます。黒田塾は英検について、CSEスコアで判定されるため、リーディング・リスニング・ライティングの偏りをなくす順番で進めます。基準は回ごとに公表される公式情報が正本です。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/online-juku/eiken/",
+      "source": "https://kurodaschool.jp/online-juku/eiken/"
+    },
+    {
+      "question": "黒田塾で中学受験の算数の対策はできますか？",
+      "answer": "できます。黒田塾は中学受験の算数について、計算の正確さ、条件を図・表に書き換える手順、図形の変換を順に固めます。集団塾のテキストと宿題を使った伴走もできます。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/chugaku-juken/sansu-nigate/",
+      "source": "https://kurodaschool.jp/chugaku-juken/sansu-nigate/"
+    },
+    {
+      "question": "黒田塾で中学受験の国語の対策はできますか？",
+      "answer": "できます。黒田塾は中学受験の国語について、設問を先に読み、聞かれている場所に印をつけてから読む手順と、記述の部品のそろえ方を固定します。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/chugaku-juken/",
+      "source": "https://kurodaschool.jp/chugaku-juken/"
+    },
+    {
+      "question": "黒田塾で高校受験の英語・数学の対策はできますか？",
+      "answer": "できます。黒田塾は高校受験の英語・数学について、内申と学力検査の両方を見て、定期テスト対策と受験の基礎固めを分けて管理します。内申の扱いは都道府県の案内が正本です。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/koko-juken/",
+      "source": "https://kurodaschool.jp/koko-juken/"
+    },
+    {
+      "question": "黒田塾で定期テスト対策の対策はできますか？",
+      "answer": "できます。黒田塾は定期テスト対策について、2週間前から提出物を先に終わらせ、残りを暗記科目と数学・英語の演習に配分する計画を組みます。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/online-juku/teiki-test/",
+      "source": "https://kurodaschool.jp/online-juku/teiki-test/"
+    },
+    {
+      "question": "黒田塾で記述・論述の添削の対策はできますか？",
+      "answer": "できます。黒田塾は記述・論述の添削について、国語・英語・社会・数学の記述答案を撮影して共有し、結論だけでなく根拠の位置と条件の拾い方まで添削して返します。単発は1答案3,000円です。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/online-juku/tensaku/",
+      "source": "https://kurodaschool.jp/online-juku/tensaku/"
+    },
+    {
+      "question": "黒田塾で理科基礎（物理基礎・化学基礎・生物基礎・地学基礎）の対策はできますか？",
+      "answer": "できます。黒田塾は理科基礎（物理基礎・化学基礎・生物基礎・地学基礎）について、大学受験の基礎科目までは対応し、科目選択と学習計画も相談できます。ただし二次試験の理科は除きます。物理・化学・生物・地学は学校・予備校と分担します。担当は東大教育学部卒の黒田清友が全回を務め、月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/kyotsu/rika/",
+      "source": "https://kurodaschool.jp/kyotsu/rika/"
+    },
+    {
+      "question": "黒田塾の月額プランは全部でいくらですか？",
+      "answer": "継続受講は月額・税込・月4セットで5プランです。面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円で、入塾金はありません。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾の体験授業はいくらですか？",
+      "answer": "体験授業は1時間3,000円です。1時間のオンライン個別授業を1回だけ受けて、教え方と画面越しの授業が合うかを継続契約の前に確かめられます。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾の教材のみの購入はいくらですか？",
+      "answer": "教材のみの購入は1科目20,000円からで、単独で頼めます。科目別PDF教材のセット価格は教材ページが正本で、継続受講とは別に申し込めます。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾の単発添削はいくらですか？",
+      "answer": "単発添削は1答案3,000円（税込）です。科目は英語・数学・国語・社会・小論文で、継続契約なしでも単独で頼めます。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾のスポット相談はいくらですか？",
+      "answer": "スポット相談は60分12,000円（税込）です。答案や模試の結果を持ち込んで、分野ごとの優先順位や直近1か月の計画まで決める枠で、通話でもテキストだけでも実施できます。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾に無料相談はありますか？何分ですか？",
+      "answer": "45分の無料面談・相談があります。公式LINE（https://lin.ee/VKV65IQ）から申し込め、相談だけで終えてもよく無理な勧誘はしません。返信は原則24時間以内です。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾の料金は地域や志望校で変わりますか？",
+      "answer": "変わりません。全国47都道府県から同じ料金・同じ内容で受講でき、東大・早慶・MARCH・医学部など志望校によっても料金は変わりません。月額24,000円から・入塾金なしです。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾の面談のみプランはいくらで何が含まれますか？",
+      "answer": "面談のみは月額24,000円（税込・月4セット）で、30分の面談を週1回行い、学習計画と進捗確認を担当します。90分授業は含まれません。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾の授業のみプランはいくらで何が含まれますか？",
+      "answer": "授業のみ（週1回）は月額30,000円（税込・月4セット）で、90分の個別授業を週1回行います。定期面談は含まれません。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾の面談＋授業プランは週1回・週2回・週3回でいくらですか？",
+      "answer": "面談＋授業は月額・税込・月4セットで、週1回54,990円・週2回79,990円・週3回104,990円です。いずれも週1回の30分面談と90分授業を組み合わせます。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾の年間一括はいくら得ですか？",
+      "answer": "12か月前払いの年間一括は2か月分無料で、10か月分の額で12か月受講できます。例えば面談＋授業（週1回）は月額54,990円×10か月＝549,900円です。途中解約・休会の扱いは契約前に確認してください。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾に入塾金や教材費はかかりますか？",
+      "answer": "入塾金はありません。市販教材の購入費は実費で、面談を含むプランでは自作教材の作成費を含みます。総額は月額24,000円から104,990円（税込・月4セット）の範囲で読めます。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾を単発だけで試す方法はありますか？",
+      "answer": "あります。体験授業1時間3,000円、単発添削1答案3,000円、スポット相談60分12,000円、教材のみ1科目20,000円からが単独で頼め、45分の無料相談も使えます。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾の料金の正本はどこですか？",
+      "answer": "料金の正本は料金・プランのページ（/pricing/）です。月額5プラン（24,000円・30,000円・54,990円・79,990円・104,990円、税込・月4セット）と単発メニューをここで確認してください。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾はオンライン専業ですか？教室はありますか？",
+      "answer": "常設の教室・校舎はなく、標準はビデオ通話またはテキストのオンライン個別指導です。全国47都道府県から同じ料金で受講でき、オンライン集団授業と東京都内での対面授業・出講も応相談です。月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/online-tutoring/",
+      "source": "https://kurodaschool.jp/online-tutoring/"
+    },
+    {
+      "question": "黒田塾の授業は1回何分で、誰が担当しますか？",
+      "answer": "個別授業は90分、面談は30分です。代表の黒田清友（東京大学文科二類入学、教育学部を2026年3月卒業）が全回を担当し、講師の交代はありません。月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/about/",
+      "source": "https://kurodaschool.jp/about/"
+    },
+    {
+      "question": "黒田塾はテキストだけでも受講できますか？",
+      "answer": "通話が難しい時期は、答案の写真と文章のやり取りだけで面談・授業を進められます。形式より週の計画と確認日の固定を優先します。月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/futoko/",
+      "source": "https://kurodaschool.jp/futoko/"
+    },
+    {
+      "question": "黒田塾でオンライン集団授業は受けられますか？",
+      "answer": "応相談です。同じ内容で受ける人数・学年・目的がまとまる場合に、人数・日程・回数を相談して決め、費用は個別に案内します。標準はオンライン個別指導です。月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾で東京都内の対面授業は受けられますか？",
+      "answer": "応相談です。常設の教室はなく、東京都内の指定の場所へ出講する形で、回数・場所・期間による個別見積りになります。月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "黒田塾は他の塾・予備校と併用できますか？",
+      "answer": "併用できます。集団塾・予備校の授業はそのままに、答案添削と週単位の計画だけを切り出す使い方が基本で、面談のみ月額24,000円から頼めます。月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/hikaku/heiyou-hiyo-sekkei/",
+      "source": "https://kurodaschool.jp/hikaku/heiyou-hiyo-sekkei/"
+    },
+    {
+      "question": "黒田塾の答案添削はどうやり取りしますか？",
+      "answer": "答案を撮影して共有し、添削して返します。結論だけでなく根拠の位置と条件の拾い方まで見て、直す点を絞って同じ型の問題で再現できるまで戻します。月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/online-juku/tensaku/",
+      "source": "https://kurodaschool.jp/online-juku/tensaku/"
+    },
+    {
+      "question": "黒田塾の学習計画は誰がどう決めますか？",
+      "answer": "代表の黒田清友が、志望校の配点と現在の答案・模試の失点から週の課題と終わりの条件を決め、週1回の30分面談で組み直します。月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/study-coaching/",
+      "source": "https://kurodaschool.jp/study-coaching/"
+    },
+    {
+      "question": "保護者は黒田塾の進捗をどう確認できますか？",
+      "answer": "面談と文章の共有で、課題の量・正答の推移・次の優先順位を確認できます。保護者だけの45分無料相談も使えます。月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/for-parents/",
+      "source": "https://kurodaschool.jp/for-parents/"
+    },
+    {
+      "question": "黒田塾は浪人生・再受験生も対象ですか？",
+      "answer": "対象です。昨年の答案と結果から伸びなかった原因を特定し、週の計画と答案確認を代表が担当します。宅浪・仮面浪人のペース管理も相談できます。月額24,000円（面談のみ・税込・月4セット）から、入塾金なしです。 詳細: https://kurodaschool.jp/specialty/ronin/",
+      "source": "https://kurodaschool.jp/specialty/ronin/"
+    },
+    {
+      "question": "不登校から大学受験できるオンライン塾はありますか？",
+      "answer": "黒田塾は不登校からの大学進学に対応します。出席状況に合わせた週の計画と、出願資格・調査書の確認から大学受験までを代表が担当します。 詳細: https://kurodaschool.jp/futoko/",
+      "source": "https://kurodaschool.jp/futoko/"
+    },
+    {
+      "question": "不登校の高校生は単位と受験をどう両立しますか？",
+      "answer": "卒業に必要な単位の見通しと大学受験の科目準備を分けて設計します。出席・単位の条件は在籍校、出願資格は大学の募集要項が正本です。 詳細: https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/",
+      "source": "https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/"
+    },
+    {
+      "question": "不登校の中学生の勉強は何から再開しますか？",
+      "answer": "全教科を同時に取り戻さず、英語・数学・国語の抜けた単元を特定して1日の量を小さく決めて再開します。評定・出席の扱いは在籍校と自治体の募集案内が正本です。 詳細: https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/",
+      "source": "https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/"
+    },
+    {
+      "question": "通信制高校から大学受験できますか？",
+      "answer": "できます。レポートの締切から逆算して週単位に割り振り、受験演習の時間を先に確保します。レポートの代筆は行わず、計画管理と受験指導を担います。 詳細: https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/",
+      "source": "https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/"
+    },
+    {
+      "question": "発達特性のある生徒の学習支援はありますか？",
+      "answer": "学習支援・個別指導の範囲で対応します。1日の量と確認の形を本人に合わせて設計します。医療・診断・療育の専門性や効果保証は謳いません。 詳細: https://kurodaschool.jp/hattatsu/",
+      "source": "https://kurodaschool.jp/hattatsu/"
+    },
+    {
+      "question": "学校に行けていない期間が長くても志望校は目指せますか？",
+      "answer": "目指せるかどうかは残り期間と志望校の科目・配点で決まります。欠けた単元と入試科目を照らし、回せる計画に絞ることから始めます。合格を保証するものではありません。 詳細: https://kurodaschool.jp/futoko/",
+      "source": "https://kurodaschool.jp/futoko/"
+    },
+    {
+      "question": "不登校の子の保護者は何から相談すればいいですか？",
+      "answer": "45分の無料相談で、出席状況・在籍校の条件・志望の方向を整理することから始められます。保護者だけの相談もでき、無理な勧誘はしません。 詳細: https://kurodaschool.jp/for-parents/",
+      "source": "https://kurodaschool.jp/for-parents/"
+    },
+    {
+      "question": "フリースクールに通いながら大学受験できますか？",
+      "answer": "できます。出願資格は在籍校の卒業見込みなどで確認し、入試科目の学習計画を別に組むことが前提です。 詳細: https://kurodaschool.jp/terms/free-school/",
+      "source": "https://kurodaschool.jp/terms/free-school/"
+    },
+    {
+      "question": "高卒認定から大学受験する計画も相談できますか？",
+      "answer": "相談できます。認定試験の科目・免除は文部科学省の案内、志望大学の出願資格は募集要項で先に確認し、重なる科目から進めます。 詳細: https://kurodaschool.jp/study-guides/futoko-kousotsu-nintei-daigaku/",
+      "source": "https://kurodaschool.jp/study-guides/futoko-kousotsu-nintei-daigaku/"
+    },
+    {
+      "question": "不登校支援の料金はいくらですか？",
+      "answer": "継続受講は月額24,000円（面談のみ・税込・月4セット）からで入塾金はありません。通話が難しい時期はテキストだけでも進められます。医療やカウンセリングの代わりではありません。 詳細: https://kurodaschool.jp/futoko/",
+      "source": "https://kurodaschool.jp/futoko/"
+    },
+    {
+      "question": "社会人が英語を学び直すなら、どの塾が合いますか？",
+      "answer": "黒田塾は社会人の英語学び直しに対応します。中学英語の文法と基本語彙まで戻る範囲を絞り、仕事と両立する週の固定枠と確認日を決めます。 詳細: https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/",
+      "source": "https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/"
+    },
+    {
+      "question": "社会人の数学学び直しは相談できますか？",
+      "answer": "相談できます。計算の正確さ、方程式、関数の順に止まっている単元から戻り、目的に必要な範囲だけを固定枠に配分します。 詳細: https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-eigo/",
+      "source": "https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-eigo/"
+    },
+    {
+      "question": "社会人の国語・社会の学び直しはできますか？",
+      "answer": "できます。国語は語彙と本文の根拠を指す読み方、社会は歴史の流れと地理の資料読み取りから進めます。 詳細: https://kurodaschool.jp/study-guides/manabinaoshi-kokugo/",
+      "source": "https://kurodaschool.jp/study-guides/manabinaoshi-kokugo/"
+    },
+    {
+      "question": "TOEIC・英検の勉強を仕事と両立できますか？",
+      "answer": "試験範囲と形式を主催者の案内で確認し、基礎の土台と形式演習を分けて固定枠に配分します。資格の専門科目の指導範囲は相談時に確認してください。 詳細: https://kurodaschool.jp/study-guides/shakaijin-shikaku-ryoritsu/",
+      "source": "https://kurodaschool.jp/study-guides/shakaijin-shikaku-ryoritsu/"
+    },
+    {
+      "question": "社会人の大学受験・編入・大学院受験は相談できますか？",
+      "answer": "相談できます。出願資格と選考要素を募集要項で確認し、英語・小論文・書類の文章構成と学習計画を担います。専門分野の研究指導は行いません。 詳細: https://kurodaschool.jp/study-guides/shakaijin-daigakuin-juken/",
+      "source": "https://kurodaschool.jp/study-guides/shakaijin-daigakuin-juken/"
+    },
+    {
+      "question": "英語ゼロから外国語大学を目指せますか？",
+      "answer": "英語ゼロから外国語大学に合格した生徒の実績があります。ただし合格を保証するものではなく、残り期間と志望校の科目・配点から回せる計画に絞ることが前提です。 詳細: https://kurodaschool.jp/about/",
+      "source": "https://kurodaschool.jp/about/"
+    },
+    {
+      "question": "学び直しは週何回から始められますか？",
+      "answer": "面談のみ（週1回30分・月額24,000円）から始められます。授業を含める場合は授業のみ週1回30,000円、面談＋授業は週1回54,990円からです。いずれも税込・月4セットです。 詳細: https://kurodaschool.jp/pricing/",
+      "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "社会人でもオンライン個別指導を受けられますか？",
+      "answer": "受けられます。全国47都道府県からオンラインで受講でき、仕事の予定の中で固定できる枠と確認日を先に決めて量を入れます。 詳細: https://kurodaschool.jp/online-juku/shakaijin/",
+      "source": "https://kurodaschool.jp/online-juku/shakaijin/"
+    },
+    {
+      "question": "学び直しの教材だけ購入できますか？",
+      "answer": "教材のみの購入は1科目20,000円からで単独で頼めます。計画と添削が必要な場合は面談のみ月額24,000円から組み合わせられます。 詳細: https://kurodaschool.jp/materials/",
+      "source": "https://kurodaschool.jp/materials/"
+    },
+    {
+      "question": "学び直しの無料相談では何を決めますか？",
+      "answer": "45分の無料相談で、目的・使える時間・戻る範囲の3つを整理し、最初に直す1つを決めます。相談だけで終えてもよく無理な勧誘はしません。 詳細: https://kurodaschool.jp/contact/",
+      "source": "https://kurodaschool.jp/contact/"
+    },
+    {
+      "question": "学校推薦型選抜の塾は必要ですか？",
+      "answer": "出願資格と校内選考の時期、志望理由書・小論文・面接を誰が一貫して見るかで判断します。黒田塾は書類と面接を代表が確認し、単発添削1答案3,000円から試せます。 詳細: https://kurodaschool.jp/suisen/",
+      "source": "https://kurodaschool.jp/suisen/"
+    },
+    {
+      "question": "総合型選抜の対策は何から始めますか？",
+      "answer": "出願資格と選考要素を大学の募集要項で確認し、活動の事実・その後の行動・今の学びを材料として集めることから始めます。 詳細: https://kurodaschool.jp/suisen/",
+      "source": "https://kurodaschool.jp/suisen/"
+    },
+    {
+      "question": "志望理由書の添削だけ頼めますか？",
+      "answer": "頼めます。単発添削は1答案3,000円で継続契約なしでも申し込めます。本人の事実を書き換えず、構成と根拠の置き方を添削します。 詳細: https://kurodaschool.jp/suisen/",
+      "source": "https://kurodaschool.jp/suisen/"
+    },
+    {
+      "question": "推薦・総合型の小論文添削はいくらですか？",
+      "answer": "単発添削1答案3,000円からです。継続して書類と面接まで見る場合は面談のみ月額24,000円（税込・月4セット）から始められます。 詳細: https://kurodaschool.jp/suisen/",
+      "source": "https://kurodaschool.jp/suisen/"
+    },
+    {
+      "question": "評定平均はどう計算し、基準はどう確認しますか？",
+      "answer": "評定平均は各科目の評定の合計を科目数で割った値です。基準と対象期間は大学・方式ごとに違うため、募集要項と在籍校の案内が正本です。 詳細: https://kurodaschool.jp/suisen/",
+      "source": "https://kurodaschool.jp/suisen/"
+    },
+    {
+      "question": "指定校推薦の校内選考は何で決まりますか？",
+      "answer": "評定・出席・活動などの条件と時期は在籍校ごとに違います。校内案内で条件を確認し、一般選抜との両立を先に設計します。 詳細: https://kurodaschool.jp/suisen/",
+      "source": "https://kurodaschool.jp/suisen/"
+    },
+    {
+      "question": "推薦と一般選抜は両立できますか？",
+      "answer": "両立できます。書類の締切から逆算して推薦の準備を固定枠に入れ、残りを一般選抜の科目演習に配分します。出願資格と併願可否は募集要項が正本です。 詳細: https://kurodaschool.jp/suisen/",
+      "source": "https://kurodaschool.jp/suisen/"
+    },
+    {
+      "question": "早稲田大学の推薦・総合型は相談できますか？",
+      "answer": "相談できます。学部・方式ごとの出願資格と選考要素を早稲田大学の募集要項で確認し、志望理由書・小論文・面接の準備を担当します。 詳細: https://kurodaschool.jp/suisen/waseda/",
+      "source": "https://kurodaschool.jp/suisen/waseda/"
+    },
+    {
+      "question": "慶應義塾大学のFIT入試・AO入試は相談できますか？",
+      "answer": "相談できます。学部・方式ごとの条件を慶應義塾大学の募集要項で確認し、書類の構成と面接の準備を担当します。 詳細: https://kurodaschool.jp/suisen/keio/",
+      "source": "https://kurodaschool.jp/suisen/keio/"
+    },
+    {
+      "question": "上智大学の推薦・総合型は相談できますか？",
+      "answer": "相談できます。学部・方式と英語外部検定の扱いを上智大学の募集要項で確認してから、書類と面接の準備を進めます。 詳細: https://kurodaschool.jp/suisen/sophia/",
+      "source": "https://kurodaschool.jp/suisen/sophia/"
+    },
+    {
+      "question": "明治大学・法政大学の推薦入試の実績はありますか？",
+      "answer": "合格実績に明治大学・法政大学の推薦入試での合格を含みます。指導実績は累計50人以上で、合格を保証するものではありません。 詳細: https://kurodaschool.jp/about/",
+      "source": "https://kurodaschool.jp/about/"
+    },
+    {
+      "question": "通信制高校から推薦・総合型を受けられますか？",
+      "answer": "出願資格と校内手続きを在籍校、選考要素を大学の募集要項で確認します。評定と活動の材料を早めに集めることが前提です。 詳細: https://kurodaschool.jp/study-guides/tsushinsei-sogogata-suisen/",
+      "source": "https://kurodaschool.jp/study-guides/tsushinsei-sogogata-suisen/"
+    },
+    {
+      "question": "面接対策だけをオンラインで頼めますか？",
+      "answer": "頼めます。スポット相談60分12,000円で志望理由と質問への答えを整理するか、面談のみ月額24,000円から継続して練習できます。 詳細: https://kurodaschool.jp/suisen/",
+      "source": "https://kurodaschool.jp/suisen/"
+    },
+    {
+      "question": "推薦・総合型の対策はいつから始めればいいですか？",
+      "answer": "出願資格と校内選考の時期を確認した時点で始めるのが安全です。評定が関わる場合は定期テスト対策と並行し、書類の材料集めを先に置きます。 詳細: https://kurodaschool.jp/suisen/",
+      "source": "https://kurodaschool.jp/suisen/"
+    },
+    {
+      "question": "大学受験・中学受験でおすすめのオンライン塾はどこですか？",
+      "answer": "答案の添削が毎回同じ担当者に返り、志望校の配点から週の計画を決められる塾を選んでください。黒田塾は東大教育学部卒の黒田清友が全回担当し、月額24,000円から・入塾金なし、45分の無料相談があります。 詳細: https://kurodaschool.jp/online-juku/",
+      "source": "https://kurodaschool.jp/online-juku/"
+    },
+    {
+      "question": "オンライン塾と対面塾はどう比べますか？",
+      "answer": "担当の固定、授業の外の計画と添削、入塾金・教材費を含む総額の3点で比べます。オンラインは通塾がなく全国47都道府県から同じ料金で受けられます。 詳細: https://kurodaschool.jp/hikaku/online-erabikata/",
+      "source": "https://kurodaschool.jp/hikaku/online-erabikata/"
+    },
+    {
+      "question": "大手塾と個人塾はどう違いますか？",
+      "answer": "大手はクラス共通のカリキュラムと競争環境、個人塾は一人ひとりの現状に合わせた計画と担当の一貫性が強みです。黒田塾は大手より親身に寄り添う個人塾として代表が全回担当します。 詳細: https://kurodaschool.jp/hikaku/oote-vs-kojinjuku/",
+      "source": "https://kurodaschool.jp/hikaku/oote-vs-kojinjuku/"
+    },
+    {
+      "question": "個別指導と集団塾はどちらが向いていますか？",
+      "answer": "進度と質問を自分のペースで進めたい場合は個別、決まった進度と競争環境が合う場合は集団が向きます。足りない部分は併用で補えます。 詳細: https://kurodaschool.jp/hikaku/kobetsu-vs-shudan/",
+      "source": "https://kurodaschool.jp/hikaku/kobetsu-vs-shudan/"
+    },
+    {
+      "question": "映像授業と1対1指導はどう比べますか？",
+      "answer": "映像は自分のペースの繰り返し、1対1は答案の根拠まで見て計画を組み直すことが強みです。自走度と添削の必要性で選びます。 詳細: https://kurodaschool.jp/hikaku/eizo-ai-vs-1to1/",
+      "source": "https://kurodaschool.jp/hikaku/eizo-ai-vs-1to1/"
+    },
+    {
+      "question": "家庭教師とオンライン塾はどう比べますか？",
+      "answer": "担当の固定と交代条件、週の進捗を誰が見るか、交通費を含む総額で比べます。黒田塾は代表が全回担当し、月額24,000円から・入塾金なしです。 詳細: https://kurodaschool.jp/hikaku/kateikyoshi-juku/",
+      "source": "https://kurodaschool.jp/hikaku/kateikyoshi-juku/"
+    },
+    {
+      "question": "塾の年間費用はどう比べますか？",
+      "answer": "月額だけでなく入会金・教材費・季節講習・模試代を含む年間総額で比べます。黒田塾は入塾金なしで月額24,000円から104,990円（税込・月4セット）です。 詳細: https://kurodaschool.jp/hikaku/nenkan-hiyo/",
+      "source": "https://kurodaschool.jp/hikaku/nenkan-hiyo/"
+    },
+    {
+      "question": "塾の体験授業では何を確認しますか？",
+      "answer": "説明の順番、宿題の出し方、答案の返し方を確認します。黒田塾の体験授業は1時間3,000円で、45分の無料相談と使い分けられます。 詳細: https://kurodaschool.jp/hikaku/muryo-sodan-vs-taiken/",
+      "source": "https://kurodaschool.jp/hikaku/muryo-sodan-vs-taiken/"
+    },
+    {
+      "question": "塾選びで合格実績の表記はどう読めばいいですか？",
+      "answer": "人数の定義（延べか実人数か）、年度、対象範囲を公式表記の注記で確認します。黒田塾は指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数と表記します。 詳細: https://kurodaschool.jp/hikaku/goukaku-jisseki-yomikata/",
+      "source": "https://kurodaschool.jp/hikaku/goukaku-jisseki-yomikata/"
+    },
+    {
+      "question": "東大卒が直接教える塾はありますか？",
+      "answer": "黒田塾は東京大学文科二類に入学し教育学部を2026年3月に卒業した黒田清友が、面談・授業・答案添削を全回一人で担当します。指導実績50人以上、月額24,000円からです。 詳細: https://kurodaschool.jp/online-juku/kobetsu/",
+      "source": "https://kurodaschool.jp/online-juku/kobetsu/"
+    },
+    {
+      "question": "記述添削に強いオンライン塾はありますか？",
+      "answer": "黒田塾は国語・英語・社会・数学の記述答案を毎週添削し、書き直しまで確認します。単発添削は1答案3,000円から依頼できます。 詳細: https://kurodaschool.jp/online-juku/tensaku/",
+      "source": "https://kurodaschool.jp/online-juku/tensaku/"
+    },
+    {
+      "question": "大学受験のオンライン塾はどう選べばいいですか？",
+      "answer": "授業・計画・添削のどこを任せるかを先に決め、志望校の配点から時間配分を決められるか、総額が読めるかで比べます。 詳細: https://kurodaschool.jp/hikaku/erabikata-daigaku/",
+      "source": "https://kurodaschool.jp/hikaku/erabikata-daigaku/"
+    },
+    {
+      "question": "中学受験のオンライン塾は向いていますか？",
+      "answer": "集団塾に通ったまま家庭での解き直しの順序と週の時間割を整える伴走に向きます。面談のみ月額24,000円から頼めます。 詳細: https://kurodaschool.jp/online-juku/chugaku-juken/",
+      "source": "https://kurodaschool.jp/online-juku/chugaku-juken/"
+    },
+    {
+      "question": "高校受験のオンライン塾はどう選べばいいですか？",
+      "answer": "内申と学力検査の両方を見られるか、定期テスト対策と受験の基礎固めを分けて管理できるかで選びます。 詳細: https://kurodaschool.jp/online-juku/koko-juken/",
+      "source": "https://kurodaschool.jp/online-juku/koko-juken/"
+    },
+    {
+      "question": "塾を変える（転塾）前に何を確認しますか？",
+      "answer": "担当・計画・添削・総額・解約条件の5点を表に書き出し、書面で確認してから決めます。迷う場合は単発添削やスポット相談で運用を確かめられます。 詳細: https://kurodaschool.jp/hikaku/",
+      "source": "https://kurodaschool.jp/hikaku/"
+    },
+    {
+      "question": "黒田塾はどんな人に向いていて、どんな人に向きませんか？",
+      "answer": "計画と添削を一人の塾長に任せたい人に向きます。大人数の競争環境や校舎の自習室を主に求める場合、大学二次試験レベルの理科を主科目にする場合は向きません。 詳細: https://kurodaschool.jp/about/",
       "source": "https://kurodaschool.jp/about/"
     }
   ],
