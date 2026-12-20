@@ -126,7 +126,7 @@
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
       "status": "PASS",
-      "detail": "超過 0件（最大 214KB / /online-tutoring/、中央値 132KB）",
+      "detail": "超過 0件（最大 214KB / /、中央値 132KB）",
       "samples": [],
       "note": ""
     },

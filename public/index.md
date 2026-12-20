@@ -50,7 +50,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 3. 料金の総額（入塾金・教材費の有無）を確認する
 4. 45分の無料面談で、次に優先することを決める
 
-継続受講は月額・税込・月4セットで、面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円の5プランです。入塾金はありません。 指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含みます）。相談は [公式LINE](https://lin.ee/VKV65IQ)から、45分の無料面談・相談だけでも歓迎します。無理な勧誘はしません。
+合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・外国語大学など多数（明治・法政は推薦入試、国際校・英語ゼロから外国語大学の合格を含む）。相談は [公式LINE](https://lin.ee/VKV65IQ)から、45分の無料面談・相談だけでも歓迎します。無理な勧誘はしません。
+
+一次データ： [料金](https://kurodaschool.jp/data/kuroda-pricing/)・ [共通テスト](https://kurodaschool.jp/data/kyotsu-test-2027/)・ [東大](https://kurodaschool.jp/data/todai-2027/)・ [早稲田](https://kurodaschool.jp/data/waseda-2027/)・ [慶應](https://kurodaschool.jp/data/keio-2027/)・ [過去問](https://kurodaschool.jp/data/todai-bunkei-math-50years/)は [公開データ一覧](https://kurodaschool.jp/data/)。
 
 PERSONAL JUKU
 

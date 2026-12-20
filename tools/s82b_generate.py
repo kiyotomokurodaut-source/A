@@ -725,7 +725,16 @@ def main() -> int:
     if hspec["description"] in seen_d:
         problems.append("ハブのdescが重複")
     if args.check:
-        _validate_spec(hspec, problems)
+        # ハブは生成時点で残っている新規ページの分だけ節が作られる（全ページ公開済みなら節は3つ）。
+        # 節数は新規ページの有無で変わるため、最低1節とし、代わりに公開済みハブ本体の H2 数を別途点検する。
+        _validate_spec(hspec, problems, min_sections=1)
+        hub_file = PUBLIC / HUB_PATH / "index.html"
+        if not hub_file.is_file():
+            problems.append(f"{HUB_PATH}: ハブのページがない")
+        else:
+            hub_h2 = len(re.findall(r"<h2[\s>]", hub_file.read_text(encoding="utf-8")))
+            if hub_h2 < 5:
+                problems.append(f"{HUB_PATH}: ハブのH2が{hub_h2}個")
 
     if problems:
         print("\n".join(problems[:60]))
@@ -748,7 +757,7 @@ def main() -> int:
     return 0
 
 
-def _validate_spec(spec: dict, problems: list[str]) -> None:
+def _validate_spec(spec: dict, problems: list[str], min_sections: int = 5) -> None:
     title, desc, h1 = spec["title"], spec["description"], spec["h1"]
     if not 12 <= len(title) <= 42:
         problems.append(f"{spec['path']}: title {len(title)}字")
@@ -765,7 +774,7 @@ def _validate_spec(spec: dict, problems: list[str]) -> None:
     h2s = [s["h2"] for s in spec["sections"]] + ["よくある質問"]
     if len(h2s) != len(set(h2s)):
         problems.append(f"{spec['path']}: H2重複")
-    if len(spec["sections"]) < 5:
+    if len(spec["sections"]) < min_sections:
         problems.append(f"{spec['path']}: H2が{len(spec['sections'])}個")
     for sec in spec["sections"]:
         if sec.get("island") and not island_ok(sec["island"]):
