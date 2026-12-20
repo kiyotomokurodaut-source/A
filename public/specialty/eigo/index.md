@@ -342,3 +342,15 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 英語のつまずき別ガイド
+
+つまずきの原因別に整理した学習ガイドです。当てはまるものから読んでください。
+
+- [英語長文が読めない原因と直し方](https://kurodaschool.jp/study-guides/eigo-chobun-yomenai/)
+- [自由英作文の書き方と添削の受け方](https://kurodaschool.jp/study-guides/eigo-jiyu-eisakubun/)
+- [英語リスニング対策の進め方](https://kurodaschool.jp/study-guides/eigo-listening-taisaku/)
+
+読んでも自分の場合に当てはまるか迷うときは、 [簡易AI診断](https://kurodaschool.jp/shindan/)か無料相談で整理できます。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)

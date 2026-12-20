@@ -246,3 +246,16 @@ LINEで無料相談・登録1分
 **著者・監修： [黒田清友](https://kurodaschool.jp/about/)**（黒田塾代表）
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+
+## 国語のつまずき別ガイド
+
+つまずきの原因別に整理した学習ガイドです。当てはまるものから読んでください。
+
+- [現代文の点数が伸びない原因](https://kurodaschool.jp/study-guides/kokugo-gendaibun-tensu/)
+- [古文の主語把握の方法](https://kurodaschool.jp/study-guides/kobun-shugo-hakaku/)
+- [漢文の読み方と対策](https://kurodaschool.jp/study-guides/kanbun-yomikata-taisaku/)
+- [国語の時間配分の決め方](https://kurodaschool.jp/study-guides/kokugo-jikan-haibun/)
+
+読んでも自分の場合に当てはまるか迷うときは、 [簡易AI診断](https://kurodaschool.jp/shindan/)か無料相談で整理できます。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)

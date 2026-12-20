@@ -392,3 +392,13 @@ LINEで無料相談・登録1分
 - [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)
 - [勉強しない子への対応](https://kurodaschool.jp/study-guides/hogosha-benkyo-shinai-ko/)
 - [子どもの勉強時間の目安](https://kurodaschool.jp/study-guides/hogosha-benkyo-jikan-meyasu/)
+
+## 保護者の方へ：塾選びで失敗しないために
+
+つまずきの原因別に整理した学習ガイドです。当てはまるものから読んでください。
+
+- [保護者の塾選びで起きやすい失敗](https://kurodaschool.jp/study-guides/hogosha-juku-erabi-shippai/)
+
+読んでも自分の場合に当てはまるか迷うときは、 [簡易AI診断](https://kurodaschool.jp/shindan/)か無料相談で整理できます。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
