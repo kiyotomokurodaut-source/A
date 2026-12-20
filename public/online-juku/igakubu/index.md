@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # オンライン塾で医学部を目指す。英語・数学・面接と計画を担当し、二次試験の理科は学校・予備校と分担する。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 医学部受験は、共通テストと二次試験の配点、面接・小論文の有無、科目ごとの配点が大学で大きく違います。黒田塾では、各大学の医学部対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
 
@@ -168,6 +168,83 @@ LINEで無料相談・登録1分
 
 このページはオンライン塾で医学部を目指す指導形態の案内です。国公立医学部の共通テストと個別試験の配分を確認したい場合は、 [国公立医学部 配点データ](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)、私立医学部の併願の組み方を確認したい場合は、 [私立医学部 併願の判断](https://kurodaschool.jp/specialty/igakubu-shiritsu/)をご覧ください。黒田塾の医学部対策は、二次試験の理科は除きます。
 
+## 医学部の対策ページの探し方（科目・方式・大学別）
+
+医学部の対策は、大学ごとに違う配点・面接・小論文の有無と、英語・数学の記述答案のように大学をまたいで共通する部分に分けて進めます。苦手科目や面接・小論文の準備が課題の場合は科目・方式別のページへ、志望大学が決まっている場合は大学別のページへ進んでください。黒田塾では各大学の医学部対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。出願方式・科目選択・配点は年度で変わるため、最新の学生募集要項で確認する前提です。どのページから進めるか迷う場合は、 [簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認するか、 [公式LINE](https://lin.ee/VKV65IQ)でご相談ください。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です（月額24,000円〜、入塾金なし）。
+
+### 科目・方式別に探す
+
+- [医学部英語の参考書ルート｜長文と英作文の仕上げ](https://kurodaschool.jp/specialty/igakubu-eigo/)
+- [医学部数学の過去問対策｜大問の取捨と部分点設計](https://kurodaschool.jp/specialty/igakubu-sugaku/)
+- [医学部面接対策｜志望理由と深掘り質問の準備法](https://kurodaschool.jp/specialty/igakubu-mensetsu/)
+- [医学部 小論文 塾｜黒田塾・東大卒塾長が直接指導](https://kurodaschool.jp/specialty/igakubu-shouronbun/)
+- [医学部 小論文と面接｜生命倫理の論点](https://kurodaschool.jp/shoronbun-gakubu/igakubu/)
+- [医学部受験 分担の判断｜文系科目と面接、二次理科は除く](https://kurodaschool.jp/specialty/igakubu-buntan/)
+- [医学部の足切り（二段階選抜）の仕組みと出願判断](https://kurodaschool.jp/study-guides/igakubu-ashikiri/)
+- [医学部受験の併願｜組み方の原則と具体例・黒田塾](https://kurodaschool.jp/study-guides/igakubu-heigan/)
+- [医学部の併願戦略｜国公立と私立の組み方](https://kurodaschool.jp/heigan-senryaku/igakubu/)
+- [E判定から医学部｜二次と共通テストの立て直し](https://kurodaschool.jp/juku/gyakuten-igakubu/)
+- [地方から医学部を目指す｜オンラインで英語と面接を補う](https://kurodaschool.jp/chiho-juku/igakubu-online/)
+- [医学部 再受験｜英語・数学・面接の準備](https://kurodaschool.jp/study-guides/saijuken-igaku/)
+
+### 大学別に探す（医学部・医学科）
+
+- [秋田大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/akita-daigaku-igaku/)
+- [千葉大学医学部数学の過去問対策｜部分点の積み方](https://kurodaschool.jp/specialty/chiba-igaku-sugaku/)
+- [千葉大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/chiba-igaku/)
+- [愛媛大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/ehime-daigaku-igaku/)
+- [福井大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/fukui-daigaku-igaku/)
+- [福岡大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/fukuoka-daigaku-igaku/)
+- [岐阜大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/gifu-daigaku-igaku/)
+- [群馬大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/gunma-daigaku-igaku/)
+- [弘前大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/hirosaki-daigaku-igaku/)
+- [広島大学医学部対策（ひろしまだい・面接）｜東大卒の塾長](https://kurodaschool.jp/specialty/hiroshima-daigaku-igaku/)
+- [広島大学医学部英語の参考書ルート｜記述の仕上げ](https://kurodaschool.jp/specialty/hiroshima-igaku-eigo/)
+- [北海道大学医学部対策（ほっかいどうだい・面接）](https://kurodaschool.jp/specialty/hokudai-igaku/)
+- [東京慈恵会医科大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/jikei-igaku/)
+- [順天堂大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/juntendo-igaku/)
+- [香川大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/kagawa-daigaku-igaku/)
+- [鹿児島大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/kagoshima-daigaku-igaku/)
+- [慶應医学部の参考書ルート｜1次500点の科目配分](https://kurodaschool.jp/specialty/keio-igaku/)
+- [北里大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/kitasato-igaku/)
+- [神戸大学医学部英語対策｜共テと二次の両立設計](https://kurodaschool.jp/specialty/kobe-igaku-eigo/)
+- [神戸大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/kobe-igaku/)
+- [高知大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/kochi-daigaku-igaku/)
+- [熊本大学医学部対策（くまもとだい・面接）｜東大卒の塾長](https://kurodaschool.jp/specialty/kumamoto-daigaku-igaku/)
+- [京大医学部対策｜二次1,000点と面接の配分設計](https://kurodaschool.jp/specialty/kyodai-igaku/)
+- [九州大学医学部対策（きゅうしゅうだい・面接）｜東大卒の塾長](https://kurodaschool.jp/specialty/kyushu-igaku/)
+- [三重大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/mie-daigaku-igaku/)
+- [宮崎大学医学部対策（みやざきだい・面接）｜東大卒の塾長](https://kurodaschool.jp/specialty/miyazaki-daigaku-igaku/)
+- [長崎大学医学部対策（ながさきだい・面接）｜東大卒の塾長](https://kurodaschool.jp/specialty/nagasaki-daigaku-igaku/)
+- [名大医学部英語の方式｜前期・後期と合計設計](https://kurodaschool.jp/specialty/nagoya-igaku-eigo/)
+- [名古屋大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/nagoya-igaku/)
+- [名古屋市立大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/nagoya-shiritsu-igaku/)
+- [日本大学医学部対策（にほんだい・面接）｜東大卒の塾長](https://kurodaschool.jp/specialty/nihon-igaku/)
+- [日本医科大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/nihon-ika-igaku/)
+- [新潟大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/niigata-daigaku-igaku/)
+- [大分大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/oita-daigaku-igaku/)
+- [岡山大学医学部対策（おかやまだい・面接）｜東大卒の塾長](https://kurodaschool.jp/specialty/okayama-daigaku-igaku/)
+- [岡山大学医学部 面接 塾｜黒田塾・東大卒塾長が直接指導](https://kurodaschool.jp/specialty/okayama-igaku-mensetsu/)
+- [阪大医学部の過去問対策｜総点2,000点の配分読み](https://kurodaschool.jp/specialty/osaka-igaku/)
+- [大阪公立大学医学部数学の方式｜記述と合計設計](https://kurodaschool.jp/specialty/osaka-kouritsu-igaku-sugaku/)
+- [大阪公立大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/osaka-kouritsu-igaku/)
+- [琉球大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/ryukyu-daigaku-igaku/)
+- [佐賀大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/saga-daigaku-igaku/)
+- [島根大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/shimane-daigaku-igaku/)
+- [信州大学医学部対策（しんしゅうだい・面接）｜東大卒の塾長](https://kurodaschool.jp/specialty/shinshu-daigaku-igaku/)
+- [昭和医科大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/showa-igaku/)
+- [帝京大学医学部対策（ていきょうだい・面接）｜東大卒の塾長](https://kurodaschool.jp/specialty/teikyo-igaku/)
+- [東大医学部の方式｜理科三類550点と面接の扱い](https://kurodaschool.jp/specialty/todai-igaku/)
+- [東北大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/tohoku-igaku/)
+- [徳島大学医学部対策（とくしまだい・面接）｜東大卒の塾長](https://kurodaschool.jp/specialty/tokushima-daigaku-igaku/)
+- [東京科学大医学部の方式｜前期540点後期700点](https://kurodaschool.jp/specialty/tokyo-kagaku-igaku/)
+- [鳥取大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/tottori-daigaku-igaku/)
+- [富山大学医学部対策（とやまだい・面接）｜東大卒の塾長](https://kurodaschool.jp/specialty/toyama-daigaku-igaku/)
+- [山形大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/yamagata-daigaku-igaku/)
+- [山口大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/yamaguchi-daigaku-igaku/)
+- [山梨大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/yamanashi-daigaku-igaku/)
+- [横浜市立大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/yokohama-shiritsu-igaku/)
+
 ## よくある質問
 
 医学部の二次試験の理科も指導してもらえますか？
@@ -182,7 +259,7 @@ LINEで無料相談・登録1分
 
 高3の夏までに志望理由と自己PRの型を作り、秋から模擬面接を重ねるのが一つの目安です。志望大学の面接の形式は募集要項で確認します。
 
-医学部の塾はどこがいいですか？
+医学部の塾選びで確認すべき点は何ですか？
 
 答案の添削が毎回同じ担当者に返り、医学部の配点と形式から学習計画を決められる塾を選びます。黒田塾は東京大学教育学部卒の黒田清友が全回を担当し、45分の無料相談を受け付けています。
 

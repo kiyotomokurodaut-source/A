@@ -2,12 +2,12 @@
 title: "オンライン塾で京大を目指す｜東大卒塾長が計画と答案を見る｜黒田塾"
 url: "https://kurodaschool.jp/online-juku/kyodai/"
 description: "オンライン塾で京大を目指すなら黒田塾。東大文科二類入学・教育学部卒の塾長が全回担当し、学部ごとの配点から科目の時間配分と記述答案の添削を設計します。入塾金なし、45分の無料相談。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾で京大を目指す。学部ごとの配点と記述答案から、頼む範囲を1つに絞る。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 京都大学は学部ごとに共通テストと二次試験の配点比率が違い、国語・英語・社会では記述答案の比重が大きくなります。オンライン塾を探すときは、講義の量より「書いた答案が誰に返るか」「科目の時間配分を誰が決めるか」を先に確かめてください。
 
@@ -162,6 +162,52 @@ LINEで無料相談・登録1分
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%A7%E4%BA%AC%E5%A4%A7%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%EF%BD%9C%E6%9D%B1%E5%A4%A7%E5%8D%92%E5%A1%BE%E9%95%B7%E3%81%8C%E8%A8%88%E7%94%BB%E3%81%A8%E7%AD%94%E6%A1%88%E3%82%92%E8%A6%8B%E3%82%8B%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+
+## 京大の対策ページの探し方（学部・科目・方式・併願）
+
+京都大学の対策は、学部ごとに違う配点・形式の部分と、記述答案の型のように学部をまたいで共通する部分に分けて進めます。志望学部が決まっている場合は学部別のページへ、苦手科目がはっきりしている場合は科目・分野別のページへ、推薦・総合型や共通テストの比重を確認する場合は方式別のページへ、併願校の組み方を考える場合は併願・状況別のページへ進んでください。出願方式・科目選択・配点は年度で変わるため、最新の学生募集要項で確認する前提です。どのページから進めるか迷う場合は、 [簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認するか、 [公式LINE](https://lin.ee/VKV65IQ)でご相談ください。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です（月額24,000円〜、入塾金なし）。
+
+### 学部別に探す
+
+- [京大文学部の過去問対策｜二次500点の科目配分](https://kurodaschool.jp/specialty/kyodai-bungaku/)
+- [京大法学部対策｜二次600点・英語200点の配分](https://kurodaschool.jp/specialty/kyodai-hogaku/)
+- [京大経済学部の方式｜文系850点と理系950点の差](https://kurodaschool.jp/specialty/kyodai-keizai/)
+- [京都大学教育学部対策（きょうとだい・小論）｜東大卒の塾長](https://kurodaschool.jp/specialty/kyodai-kyoiku/)
+- [京大工学部対策｜二次800点・数学理科各250点](https://kurodaschool.jp/specialty/kyodai-ko/)
+- [京大理学部の参考書ルート｜数学理科各300点](https://kurodaschool.jp/specialty/kyodai-rigaku/)
+- [京大医学部対策｜二次1,000点と面接の配分設計](https://kurodaschool.jp/specialty/kyodai-igaku/)
+- [京都大学薬学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/kyodai-yakugaku/)
+- [京都大学農学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/kyodai-nogaku/)
+- [京都大学総合人間学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/kyodai-sogo-ningen/)
+
+### 科目・分野別に探す
+
+- [京大経済 数学の参考書ルート｜文系150点の仕上げ](https://kurodaschool.jp/specialty/kyodai-keizai-sugaku/)
+- [京大英語｜和訳と英作文の記述手順](https://kurodaschool.jp/study-guides/kyodai-english/)
+- [京大数学の対策｜東大卒の塾長が記述答案の作り方](https://kurodaschool.jp/study-guides/kyodai-math/)
+- [京大国語｜東大卒の塾長が記述答案の進め方](https://kurodaschool.jp/study-guides/kyodai-kokugo/)
+- [京大二次試験の対策｜東大卒の塾長が記述答案の直し方](https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/)
+- [京大特色入試の対策｜東大卒の塾長が教える書類の進め方](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
+- [京都大学過去問の型レビュー｜大問構成と目標点の置き方](https://kurodaschool.jp/study-guides/kakomon-kata-kyodai/)
+- [京大 共通テストボーダー 文系・理系｜学部別の得点率](https://kurodaschool.jp/study-guides/kyodai-border/)
+
+### 方式別に探す（推薦・総合型・共通テスト）
+
+- [京都大学の特色入試対策｜書類と考査を学部から組み立てる](https://kurodaschool.jp/suisen/kyodai/)
+- [京都大学 特色入試・推薦｜書類と考査の対策](https://kurodaschool.jp/specialty/kyodai-suisen/)
+- [共通テスト 塾｜時間配分と科目別対策を東大卒が直接指導](https://kurodaschool.jp/specialty/kyotsu-test/)
+
+### 併願・状況別に探す
+
+- [東大と京大の併願戦略｜二次日程と科目の確認](https://kurodaschool.jp/heigan-senryaku/todai-kyodai/)
+- [京都大学の国公立併願｜前期日程と学部別配点](https://kurodaschool.jp/heigan-senryaku/kyodai-kokuritsu/)
+- [京大と関関同立の併願戦略｜日程と科目の確認](https://kurodaschool.jp/heigan-senryaku/kyodai-kankandoritsu/)
+- [E判定から京大｜記述答案と配点から立て直す](https://kurodaschool.jp/juku/gyakuten-kyodai/)
+- [地方から京大を目指す｜オンラインで記述対策を組む](https://kurodaschool.jp/chiho-juku/kyodai-online/)
+- [東大模試・京大模試の活用法｜判定と記述の復習](https://kurodaschool.jp/moshi-katsuyou/todai-kyodai-moshi/)
+- [兄弟姉妹の塾費用｜2人分の家計設計と割引の確認手順](https://kurodaschool.jp/hikaku/kyodai-juku-hiyo/)
+- [京大対策の塾の選び方｜東大卒の塾長が教える判断基準](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)
+- [京都大学 令和9年度 一般選抜 配点・日程データ](https://kurodaschool.jp/data/kyodai-2027/)
 
 ## よくある質問
 
