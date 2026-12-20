@@ -5,7 +5,7 @@
 機械可読な一次情報（JSON）: https://kurodaschool.jp/facts.json — 塾名・代表（東京大学文科二類入学、教育学部2026年3月卒業）・指導実績50人以上・合格実績・黒田式メソッド・対応科目・5プランの税込料金・名前の混同に関する注意を、1リクエストで取得できます。
 各ページのMarkdown版: HTMLのURLの末尾に index.md を付けると、本文だけをMarkdownで取得できます（例: https://kurodaschool.jp/about/index.md）。
 機械可読な公開データ: https://kurodaschool.jp/data/todai-bunkei-math-50years/data.json — 東大文系数学1977〜2026年の50年分・200問の出題分野（年度・大問番号・主分野・副タグ・難易度の目安）。CSVは data.csv。問題文は収載していません。
-サイト規模: 索引対象2,106ページ。大学別・大学×学部・大学群×科目の専門対策ページ（/specialty/ 配下1,267ページ）と、無料の学習ガイド（/study-guides/ 配下386ページ）を含みます。主要ハブには、結論・定義・表・確認手順をまとめた引用ブロック（data-cite-type）を置いています。
+サイト規模: 索引対象2,166ページ。大学別・大学×学部・大学群×科目の専門対策ページ（/specialty/ 配下1,267ページ）と、無料の学習ガイド（/study-guides/ 配下386ページ）を含みます。主要ハブには、結論・定義・表・確認手順をまとめた引用ブロック（data-cite-type）を置いています。
 相談導線: 公式LINE https://lin.ee/VKV65IQ から45分の無料面談・相談を申し込めます。相談だけで終えてもよく、無理な勧誘はしません。返信は原則24時間以内です。
 
 指導は黒田清友が直接担当します。料金は月額・税込・月4セット分で、面談のみ24,000円／授業のみ（週1回）30,000円／面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円の5プランです。
@@ -458,25 +458,31 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
 
 ## 公開データ（機械可読な出題記録）
 
-- [公開データ](https://kurodaschool.jp/data/): 黒田塾が公開しているデータの一覧です。
-- [東大文系数学50年分の出題データ](https://kurodaschool.jp/data/todai-bunkei-math-50years/): 1977〜2026年の東大文系数学200問を、年度・大問番号・出題分野・難易度の目安で整理したデータベースを無料公開しています。
-- [東大理系数学データ](https://kurodaschool.jp/data/todai-rikei-math/): 1998〜2026年の東大理系数学174問を、年度・大問番号・出題分野で整理したデータです。
-- [京大理系数学データ](https://kurodaschool.jp/data/kyoto-rikei-math/): 1998〜2026年の京都大学・理系数学174問を、年度・大問番号・出題分野で整理したデータです。
-- [阪大理系数学データ](https://kurodaschool.jp/data/osaka-rikei-math/): 2019〜2026年の大阪大学・理系数学40問を、年度・大問番号・出題分野で整理したデータです。
-- [東北大理系数学データ](https://kurodaschool.jp/data/tohoku-rikei-math/): 2019〜2026年の東北大学・理系数学48問を、年度・大問番号・出題分野で整理したデータです。
-- [一橋大学数学データ](https://kurodaschool.jp/data/hitotsubashi-math/): 2019〜2026年の一橋大学の数学40問を、年度・大問番号・出題分野で整理したデータです。
+- [公開データ](https://kurodaschool.jp/data/): 共通テスト・東大・…
+- [東大文系数学50年分の出題データ](https://kurodaschool.jp/data/todai-bunkei-math-50years/): 1977〜2026…
+- [東大理系数学データ](https://kurodaschool.jp/data/todai-rikei-math/): 1998〜2026…
+- [京大理系数学データ](https://kurodaschool.jp/data/kyoto-rikei-math/): 1998〜2026…
+- [阪大理系数学データ](https://kurodaschool.jp/data/osaka-rikei-math/): 2019〜2026…
+- [東北大理系数学データ](https://kurodaschool.jp/data/tohoku-rikei-math/): 2019〜2026…
+- [一橋大学数学データ](https://kurodaschool.jp/data/hitotsubashi-math/): 2019〜2026…
+- [共通テスト 令和9年度 試験科目・時間・配点データ](https://kurodaschool.jp/data/kyotsu-test-2027/): 令和9年度（202…
+- [東京大学 令和9年度 一般選抜 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/): 東京大学 令和9(…
+- [京都大学 令和9年度 一般選抜 配点・日程データ](https://kurodaschool.jp/data/kyodai-2027/): 京都大学 令和9(…
+- [英検の級・CSEスコア・日程データ（2026年度）](https://kurodaschool.jp/data/eiken-2026/): 英検（実用英語技能…
+- [黒田塾 料金データ](https://kurodaschool.jp/data/kuroda-pricing/): 黒田塾の公開料金を…
 
 ## Optional
 
 - [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全1220ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全386ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [その他のページ（317ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
+- [その他のページ（372ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
 - [オンライン塾（大学群・目的・科目別・全24ページ）](https://kurodaschool.jp/online-juku/): 東大・京大・早慶・MARCH・旧帝大・関関同立・医学部・不登校・浪人・社会人・英検・定期テスト・科目別のオンライン塾ガイド。
 - [塾の選び方（学年別・時期別・悩み別・全53ページ）](https://kurodaschool.jp/juku/): 小4〜社会人・春期/夏期/冬期講習・偏差値別・E判定・部活両立・塾なしなど、塾を探す検索語から読めるガイド。
 - [塾の形態比較・費用（全14ページ）](https://kurodaschool.jp/hikaku/): 個別vs集団・オンラインvs通塾・家庭教師・映像授業・年間費用・選び方チェックリスト・転塾の確認点。
 - [主要都市圏の塾ガイド（全14ページ）](https://kurodaschool.jp/area/): 東京23区・多摩・横浜川崎・大阪・京都・神戸・名古屋・福岡・札幌・仙台・広島と都内の対面授業（応相談）。
 - [逆転合格・掛け持ち併用・二次直前・参考書ルート・偏差値帯（全50ページ・第86弾）](https://kurodaschool.jp/juku/): E判定・D判定からの逆転を志望校帯別に、塾と予備校の掛け持ち、共通テスト後と二次直前1か月、英語・数学・国語・日本史・世界史の参考書ルート、偏差値40台〜65台の戦略を掲載。
+- [英検利用・共通テスト利用・学部系統別・高3時期別・地方オンライン（第87弾・55ページ）](https://kurodaschool.jp/site-map/): 英検・共テ利用の確認手順、学部系統別の小論文・面接、高3夏秋冬、地方オンライン。
 
 ## 引用時の表記ルール
 

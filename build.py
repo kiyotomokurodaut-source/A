@@ -5800,12 +5800,20 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/chugaku-juken/",
         },
-    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa()
+    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _s87_extra_qa()
 
 
 def _s86_extra_qa() -> list[dict]:
     """第86弾で新設した50ページのQ&A＋AI検索の自然な質問（tools/s86_facts_qa.json、生成器が出力）。"""
     path = ROOT / "tools" / "s86_facts_qa.json"
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _s87_extra_qa() -> list[dict]:
+    """第87弾で新設した55ページ＋公開データ5ページのQ&A（tools/s87_facts_qa.json、生成器が出力）。"""
+    path = ROOT / "tools" / "s87_facts_qa.json"
     if not path.is_file():
         return []
     return json.loads(path.read_text(encoding="utf-8"))
@@ -6459,7 +6467,9 @@ def write_llms(pages: list[Page]) -> str:
             "公開データ（機械可読な出題記録）",
             ["/data/", "/data/todai-bunkei-math-50years/", "/data/todai-rikei-math/",
              "/data/kyoto-rikei-math/", "/data/osaka-rikei-math/",
-             "/data/tohoku-rikei-math/", "/data/hitotsubashi-math/"],
+             "/data/tohoku-rikei-math/", "/data/hitotsubashi-math/",
+             "/data/kyotsu-test-2027/", "/data/todai-2027/", "/data/kyodai-2027/",
+             "/data/eiken-2026/", "/data/kuroda-pricing/"],
         ),
     ]
 
@@ -6609,6 +6619,7 @@ def write_llms(pages: list[Page]) -> str:
         "大学別の推薦・総合型（15大学）",
         "塾の形態比較・費用（個別・集団・オンライン・家庭教師）",
         "科目別の学習法（単元の優先順・時間配分・復習）",
+        "公開データ（機械可読な出題記録）",
     }
     for heading, paths in groups:
         present = [path for path in paths if path in by_path]
@@ -6647,6 +6658,7 @@ def write_llms(pages: list[Page]) -> str:
             f"- [逆転合格・掛け持ち併用・二次直前・参考書ルート・偏差値帯（全50ページ・第86弾）]({SITE}/juku/): "
             "E判定・D判定からの逆転を志望校帯別に、塾と予備校の掛け持ち、共通テスト後と二次直前1か月、"
             "英語・数学・国語・日本史・世界史の参考書ルート、偏差値40台〜65台の戦略を掲載。",
+            f"- [英検利用・共通テスト利用・学部系統別・高3時期別・地方オンライン（第87弾・55ページ）]({SITE}/site-map/): 英検・共テ利用の確認手順、学部系統別の小論文・面接、高3夏秋冬、地方オンライン。",
         ]
     if optional:
         out += ["## Optional", ""] + optional + [""]
@@ -7014,6 +7026,47 @@ def s86_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
         "",
     ]
     for p in S86_LLMS_PATHS:
+        pg = by_path.get(p)
+        if pg is not None:
+            out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
+    out.append("")
+    return out
+
+
+S87_LLMS_PATHS = [
+    "/eiken-riyou/", "/eiken-riyou/waseda/", "/eiken-riyou/keio/", "/eiken-riyou/meiji/",
+    "/eiken-riyou/aoyama-gakuin/", "/eiken-riyou/rikkyo/", "/eiken-riyou/chuo/", "/eiken-riyou/hosei/",
+    "/eiken-riyou/kansai/", "/eiken-riyou/kwansei-gakuin/", "/eiken-riyou/doshisha/", "/eiken-riyou/ritsumeikan/",
+    "/eiken-riyou/sophia/", "/eiken-riyou/tokyo-rika/", "/eiken-riyou/nittokomasen/", "/eiken-riyou/jun1kyu-2kyu/",
+    "/kyotsu-riyou/", "/kyotsu-riyou/waseda/", "/kyotsu-riyou/keio/", "/kyotsu-riyou/sophia/",
+    "/kyotsu-riyou/march/", "/kyotsu-riyou/meiji/", "/kyotsu-riyou/aoyama-gakuin/", "/kyotsu-riyou/rikkyo/",
+    "/kyotsu-riyou/chuo/", "/kyotsu-riyou/hosei/", "/kyotsu-riyou/kankandoritsu/", "/kyotsu-riyou/nittokomasen/",
+    "/shoronbun-gakubu/", "/shoronbun-gakubu/keizai/", "/shoronbun-gakubu/shogaku/", "/shoronbun-gakubu/hogaku/",
+    "/shoronbun-gakubu/bungaku/", "/shoronbun-gakubu/kyoiku/", "/shoronbun-gakubu/kokusai/", "/shoronbun-gakubu/shakai/",
+    "/shoronbun-gakubu/riko/", "/shoronbun-gakubu/igakubu/", "/shoronbun-gakubu/kango/",
+    "/daigaku-juken/kou3-natsu-plan/", "/daigaku-juken/kou3-natsu-eigo/", "/daigaku-juken/kou3-natsu-sugaku/",
+    "/daigaku-juken/kou3-aki-ketsui/", "/daigaku-juken/kou3-aki-kyotsu/", "/daigaku-juken/kou3-aki-niji/",
+    "/daigaku-juken/kou3-fuyu-ketsui/", "/daigaku-juken/kou3-fuyu-kyotsu/",
+    "/chiho-juku/todai-online/", "/chiho-juku/kyodai-online/", "/chiho-juku/sokei-online/",
+    "/chiho-juku/kokkoritsu-online/", "/chiho-juku/march-online/", "/chiho-juku/igakubu-online/",
+    "/chiho-juku/ritou-online/", "/chiho-juku/shinkoukou-online/",
+    "/data/kyotsu-test-2027/", "/data/todai-2027/", "/data/kyodai-2027/", "/data/eiken-2026/", "/data/kuroda-pricing/",
+]
+
+
+def s87_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
+    """第87弾: 公開データ5本＋英検利用・共通テスト利用・学部系統別・高3の時期別・地方オンライン（60ページ）。"""
+    out: list[str] = [
+        "## 第87弾：公開データ（共通テスト・東大・京大・英検・料金）と、英検利用・共通テスト利用・学部系統別・高3の時期別・地方オンライン",
+        "",
+        "公開データとして、令和9年度大学入学共通テストの教科・科目・試験時間・配点、東京大学と京都大学の令和9年度一般選抜の配点・日程、",
+        "英検の級・合格基準CSEスコア・日程、黒田塾の公開料金データを、公式要項・自社の正本で確認した内容で追加しています（時点：2026年12月時点）。",
+        "配点・必要級・スコアなどの数値は掲載ページに明記し、未確認の細目は「最新年度の学生募集要項で確認」としています。",
+        "あわせて、英検利用入試（早慶・MARCH・関関同立・上智・東京理科・日東駒専）、共通テスト利用入試（私大併願）、",
+        "学部系統別の小論文・志望理由書・面接（10学部）、高3の夏・秋・冬スタート、地方からオンラインで難関大を目指す戦略を追加しました。",
+        "",
+    ]
+    for p in S87_LLMS_PATHS:
         pg = by_path.get(p)
         if pg is not None:
             out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
@@ -7473,6 +7526,7 @@ def write_llms_full(pages: list[Page]) -> str:
     out += s84_llms_sections(by_path)
     out += s85_llms_sections(by_path)
     out += s86_llms_sections(by_path)
+    out += s87_llms_sections(by_path)
     for heading, lead, paths in CLUSTER_SECTIONS:
         out += [f"## {heading}", "", lead, ""]
         for path in paths:

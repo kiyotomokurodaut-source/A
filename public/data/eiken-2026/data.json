@@ -1,0 +1,102 @@
+{
+  "title": "英検の級・合格基準CSEスコア・日程",
+  "asOf": "2026年12月時点・公式要項確認",
+  "source": "https://www.eiken.or.jp/cse/",
+  "grades": [
+    {
+      "grade": "1級",
+      "level": "大学上級程度",
+      "firstStageCSE": 2028,
+      "secondStageCSE": 602
+    },
+    {
+      "grade": "準1級",
+      "level": "大学中級程度",
+      "firstStageCSE": 1792,
+      "secondStageCSE": 512
+    },
+    {
+      "grade": "2級",
+      "level": "高校卒業程度",
+      "firstStageCSE": 1520,
+      "secondStageCSE": 460
+    },
+    {
+      "grade": "準2級プラス",
+      "level": "高校上級程度",
+      "firstStageCSE": 1402,
+      "secondStageCSE": 427
+    },
+    {
+      "grade": "準2級",
+      "level": "高校中級程度",
+      "firstStageCSE": 1322,
+      "secondStageCSE": 406
+    },
+    {
+      "grade": "3級",
+      "level": "中学卒業程度",
+      "firstStageCSE": 1103,
+      "secondStageCSE": 353
+    },
+    {
+      "grade": "4級",
+      "level": "中学中級程度",
+      "firstStageCSE": 622,
+      "secondStageCSE": 324
+    },
+    {
+      "grade": "5級",
+      "level": "中学初級程度",
+      "firstStageCSE": 419,
+      "secondStageCSE": 266
+    }
+  ],
+  "schedule": [
+    {
+      "round": "第1回",
+      "firstExam": "5月下旬〜7月中旬",
+      "secondExam": "9月下旬〜11月下旬",
+      "application": "4月上旬〜5月上旬"
+    },
+    {
+      "round": "第2回",
+      "firstExam": "9月下旬〜11月下旬",
+      "secondExam": "11月上旬〜11月下旬",
+      "application": "8月上旬〜9月上旬"
+    },
+    {
+      "round": "第3回",
+      "firstExam": "翌年1月中旬〜3月上旬",
+      "secondExam": "翌年2月中旬〜3月上旬",
+      "application": "11月上旬〜12月中旬"
+    }
+  ],
+  "cefr": [
+    {
+      "cefr": "C1",
+      "grades": "1級",
+      "totalCSE": "2600以上"
+    },
+    {
+      "cefr": "B2",
+      "grades": "準1級・1級",
+      "totalCSE": "2300以上"
+    },
+    {
+      "cefr": "B1",
+      "grades": "2級・準1級",
+      "totalCSE": "1950以上"
+    },
+    {
+      "cefr": "A2",
+      "grades": "準2級・準2級プラス・2級",
+      "totalCSE": "1700以上"
+    },
+    {
+      "cefr": "A1",
+      "grades": "3級・準2級・準2級プラス",
+      "totalCSE": "1400以上"
+    }
+  ]
+}

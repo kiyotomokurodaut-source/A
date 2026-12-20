@@ -3648,6 +3648,331 @@
       "question": "黒田塾と同名の塾や法人の違いは？",
       "answer": "黒田塾（kurodaschool.jp）は東京都の黒田清友が運営するオンライン個別指導塾です。行政書士向け講座の「黒田塾」、茨城県水戸市の「黒田学習塾」「オンライン黒田塾」、福岡市の「株式会社総合医療コンサルタント黒田塾」、大阪市の「黒田進学ゼミ」とは資本・運営・提携関係がありません。",
       "source": "https://kurodaschool.jp/about/"
+    },
+    {
+      "question": "英検利用入試とは何ですか？",
+      "answer": "大学入試で英検などの英語外部検定の級やスコアを、出願資格・得点換算・加点として使う方式です。利用できるか、必要級・スコア・取得時期は大学・学部・方式ごとに異なり、学生募集要項で確認します。",
+      "source": "https://kurodaschool.jp/eiken-riyou/"
+    },
+    {
+      "question": "早稲田大学の英検利用は何級が必要ですか？",
+      "answer": "早稲田大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/waseda/"
+    },
+    {
+      "question": "慶應義塾大学の英検利用は何級が必要ですか？",
+      "answer": "慶應義塾大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/keio/"
+    },
+    {
+      "question": "明治大学の英検利用は何級が必要ですか？",
+      "answer": "明治大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/meiji/"
+    },
+    {
+      "question": "青山学院大学の英検利用は何級が必要ですか？",
+      "answer": "青山学院大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/aoyama-gakuin/"
+    },
+    {
+      "question": "立教大学の英検利用は何級が必要ですか？",
+      "answer": "立教大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/rikkyo/"
+    },
+    {
+      "question": "中央大学の英検利用は何級が必要ですか？",
+      "answer": "中央大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/chuo/"
+    },
+    {
+      "question": "法政大学の英検利用は何級が必要ですか？",
+      "answer": "法政大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/hosei/"
+    },
+    {
+      "question": "関西大学の英検利用は何級が必要ですか？",
+      "answer": "関西大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/kansai/"
+    },
+    {
+      "question": "関西学院大学の英検利用は何級が必要ですか？",
+      "answer": "関西学院大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/kwansei-gakuin/"
+    },
+    {
+      "question": "同志社大学の英検利用は何級が必要ですか？",
+      "answer": "同志社大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/doshisha/"
+    },
+    {
+      "question": "立命館大学の英検利用は何級が必要ですか？",
+      "answer": "立命館大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/ritsumeikan/"
+    },
+    {
+      "question": "上智大学の英検利用は何級が必要ですか？",
+      "answer": "上智大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/sophia/"
+    },
+    {
+      "question": "東京理科大学の英検利用は何級が必要ですか？",
+      "answer": "東京理科大学の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/tokyo-rika/"
+    },
+    {
+      "question": "日東駒専の英検利用は何級が必要ですか？",
+      "answer": "日東駒専の必要級は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要級・CSEスコア・取得時期を確認してください。英検の目安は2級が高校卒業程度、準1級が大学中級程度です。",
+      "source": "https://kurodaschool.jp/eiken-riyou/nittokomasen/"
+    },
+    {
+      "question": "英検2級と準1級の難易度の違いは？",
+      "answer": "英検の公式な目安では、2級は高校卒業程度、準1級は大学中級程度です。一次試験の合格基準CSEスコアは2級1520、準1級1792とされています。",
+      "source": "https://kurodaschool.jp/eiken-riyou/jun1kyu-2kyu/"
+    },
+    {
+      "question": "共通テスト利用入試とは何ですか？",
+      "answer": "私立大の入試で、大学入学共通テストの成績によって合否を判定する方式です。大学・学部・方式ごとに、必要教科・科目・配点・併願条件が定められています。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/"
+    },
+    {
+      "question": "早稲田大学の共通テスト利用入試の配点は？",
+      "answer": "早稲田大学の共通テスト利用入試の配点は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要教科・科目と配点を確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/waseda/"
+    },
+    {
+      "question": "慶應義塾大学の共通テスト利用入試の配点は？",
+      "answer": "慶應義塾大学の共通テスト利用入試の配点は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要教科・科目と配点を確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/keio/"
+    },
+    {
+      "question": "上智大学の共通テスト利用入試の配点は？",
+      "answer": "上智大学の共通テスト利用入試の配点は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要教科・科目と配点を確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/sophia/"
+    },
+    {
+      "question": "MARCHの共通テスト利用入試の配点は？",
+      "answer": "MARCHの共通テスト利用入試の配点は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要教科・科目と配点を確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/march/"
+    },
+    {
+      "question": "明治大学の共通テスト利用入試の配点は？",
+      "answer": "明治大学の共通テスト利用入試の配点は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要教科・科目と配点を確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/meiji/"
+    },
+    {
+      "question": "青山学院大学の共通テスト利用入試の配点は？",
+      "answer": "青山学院大学の共通テスト利用入試の配点は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要教科・科目と配点を確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/aoyama-gakuin/"
+    },
+    {
+      "question": "立教大学の共通テスト利用入試の配点は？",
+      "answer": "立教大学の共通テスト利用入試の配点は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要教科・科目と配点を確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/rikkyo/"
+    },
+    {
+      "question": "中央大学の共通テスト利用入試の配点は？",
+      "answer": "中央大学の共通テスト利用入試の配点は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要教科・科目と配点を確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/chuo/"
+    },
+    {
+      "question": "法政大学の共通テスト利用入試の配点は？",
+      "answer": "法政大学の共通テスト利用入試の配点は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要教科・科目と配点を確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/hosei/"
+    },
+    {
+      "question": "関関同立の共通テスト利用入試の配点は？",
+      "answer": "関関同立の共通テスト利用入試の配点は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要教科・科目と配点を確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/kankandoritsu/"
+    },
+    {
+      "question": "日東駒専の共通テスト利用入試の配点は？",
+      "answer": "日東駒専の共通テスト利用入試の配点は学部・方式ごとに異なります。推測で決めず、志望学部の最新年度の学生募集要項で、必要教科・科目と配点を確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/nittokomasen/"
+    },
+    {
+      "question": "小論文・志望理由書・面接は何から対策すればいいですか？",
+      "answer": "まず志望校の学生募集要項で選考形式を確認し、志望理由書→小論文→面接の順に、書いたものと話したものを添削・模擬面接で直していきます。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/"
+    },
+    {
+      "question": "経済学部の小論文でよく出るテーマは？",
+      "answer": "働き方・物価・環境・人口など、経済と社会に関わるテーマが中心です。志望校の過去問で年度ごとの出題を確認してください。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/keizai/"
+    },
+    {
+      "question": "商学部・経営学部の小論文でよく出るテーマは？",
+      "answer": "企業の活動、マーケティング、働き方、会計など、ビジネスと社会に関わるテーマが中心です。志望校の過去問で確認してください。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/shogaku/"
+    },
+    {
+      "question": "法学部の小論文でよく出るテーマは？",
+      "answer": "法・権利・公平・ルールに関わるテーマが中心です。志望校の過去問で年度ごとの出題を確認してください。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/hogaku/"
+    },
+    {
+      "question": "文学部の小論文でよく出るテーマは？",
+      "answer": "読解・比較・表現に関わるテーマが中心です。志望校の過去問で年度ごとの出題を確認してください。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/bungaku/"
+    },
+    {
+      "question": "教育学部の小論文でよく出るテーマは？",
+      "answer": "教育・子ども・学びに関わるテーマが中心です。志望校の過去問で年度ごとの出題を確認してください。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/kyoiku/"
+    },
+    {
+      "question": "国際学部・外国語学部の小論文でよく出るテーマは？",
+      "answer": "国際関係・異文化・語学に関わるテーマが中心です。志望校の過去問で年度ごとの出題を確認してください。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/kokusai/"
+    },
+    {
+      "question": "社会学部の小論文でよく出るテーマは？",
+      "answer": "家族・働き方・SNS・地域など、身近な社会現象に関わるテーマが中心です。志望校の過去問で確認してください。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/shakai/"
+    },
+    {
+      "question": "理工学部の小論文でよく出るテーマは？",
+      "answer": "科学技術と社会、環境、情報などに関わるテーマが中心です。志望校の過去問で確認してください。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/riko/"
+    },
+    {
+      "question": "医学部の小論文でよく出るテーマは？",
+      "answer": "医療・生命倫理・チーム医療に関わるテーマが中心です。志望校の過去問で年度ごとの出題を確認してください。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/igakubu/"
+    },
+    {
+      "question": "看護学部の小論文でよく出るテーマは？",
+      "answer": "看護・福祉・チーム医療に関わるテーマが中心です。志望校の過去問で年度ごとの出題を確認してください。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/kango/"
+    },
+    {
+      "question": "高3の夏から受験勉強を始めても間に合いますか？",
+      "answer": "志望校と科目を絞り、配点の高い科目から毎週の計画で進めれば、夏から伸ばせる余地があります。45分の無料相談で現在地を整理できます。",
+      "source": "https://kurodaschool.jp/daigaku-juken/kou3-natsu-plan/"
+    },
+    {
+      "question": "高3の夏から英語を間に合わせるには何からやればいいですか？",
+      "answer": "単語と文法の確認から始め、夏の後半に長文読解、秋から過去問に移ります。志望校の英語の配点と形式を先に確認してください。",
+      "source": "https://kurodaschool.jp/daigaku-juken/kou3-natsu-eigo/"
+    },
+    {
+      "question": "高3の夏から数学を間に合わせるには？",
+      "answer": "基礎の確認→典型問題→過去問の順番で進めます。志望校の出題分野を過去問で確認し、出題の多い分野から優先します。",
+      "source": "https://kurodaschool.jp/daigaku-juken/kou3-natsu-sugaku/"
+    },
+    {
+      "question": "高3の秋から志望校を下げるべきですか？",
+      "answer": "判定だけで決めず、志望校の配点と失点の内訳を見てから判断します。配点の高い科目で失点の原因がはっきりしている場合は、志望校を保つ選択肢があります。",
+      "source": "https://kurodaschool.jp/daigaku-juken/kou3-aki-ketsui/"
+    },
+    {
+      "question": "高3の秋から共通テスト対策を始めても間に合いますか？",
+      "answer": "配点と時間配分を確認し、過去問を回す回数を決めれば、秋からでも間に合う余地があります。新しい教材は増やさず、過去問と解き直しを中心にします。",
+      "source": "https://kurodaschool.jp/daigaku-juken/kou3-aki-kyotsu/"
+    },
+    {
+      "question": "二次試験の対策はいつから始めればいいですか？",
+      "answer": "記述答案の練習は秋から週1本ずつ始めるのがおすすめです。志望校の過去問で出題傾向を確認し、よく出る分野から手をつけます。",
+      "source": "https://kurodaschool.jp/daigaku-juken/kou3-aki-niji/"
+    },
+    {
+      "question": "高3の冬から志望校を決めても間に合いますか？",
+      "answer": "間に合います。募集要項で出願資格と必要科目を確認し、共通テストの自己採点から出願校を決めます。候補校の表を先に作っておくと動きやすくなります。",
+      "source": "https://kurodaschool.jp/daigaku-juken/kou3-fuyu-ketsui/"
+    },
+    {
+      "question": "高3の冬から共通テストで7割を超えるには？",
+      "answer": "7割取れている科目を8割に伸ばす勉強に切り替えます。過去問を時間を計って解き、時間配分と解き直しで得点を伸ばします。",
+      "source": "https://kurodaschool.jp/daigaku-juken/kou3-fuyu-kyotsu/"
+    },
+    {
+      "question": "地方から東大を目指すことはできますか？",
+      "answer": "できます。東大の公式要項と過去問を揃え、答案添削をオンラインで受ければ、必要な対策は進められます。黒田塾は全国47都道府県から受講できます。",
+      "source": "https://kurodaschool.jp/chiho-juku/todai-online/"
+    },
+    {
+      "question": "地方から京大を目指すことはできますか？",
+      "answer": "できます。京大の一般選抜学生募集要項で配点を確認し、記述答案の添削をオンラインで受ければ対策を組めます。黒田塾は全国47都道府県から受講できます。",
+      "source": "https://kurodaschool.jp/chiho-juku/kyodai-online/"
+    },
+    {
+      "question": "地方から早慶を目指すことはできますか？",
+      "answer": "できます。募集要項で志望学部の科目・配点を確認し、過去問と英語の添削をオンラインで進めれば対策を組めます。黒田塾は全国47都道府県から受講できます。",
+      "source": "https://kurodaschool.jp/chiho-juku/sokei-online/"
+    },
+    {
+      "question": "地方から国公立大を目指せますか？",
+      "answer": "目指せます。志望校の募集要項で共通テストと二次の配点を確認し、記述答案の添削をオンラインで受ければ対策を組めます。",
+      "source": "https://kurodaschool.jp/chiho-juku/kokkoritsu-online/"
+    },
+    {
+      "question": "地方からMARCHを目指すことはできますか？",
+      "answer": "できます。各大学の募集要項で志望学部の科目・配点を確認し、過去問と添削をオンラインで進めれば併願校を設計できます。",
+      "source": "https://kurodaschool.jp/chiho-juku/march-online/"
+    },
+    {
+      "question": "地方から医学部を目指すことはできますか？",
+      "answer": "目指せます。二次試験の理科は学校・予備校と分担し、英語・面接・小論文・共通テストをオンラインで補う形があります。黒田塾では二次試験の理科は除きます。",
+      "source": "https://kurodaschool.jp/chiho-juku/igakubu-online/"
+    },
+    {
+      "question": "離島に住んでいてもオンライン塾は使えますか？",
+      "answer": "使えます。黒田塾は教室を持たないオンライン個別指導で、全国47都道府県から受講できます。授業はビデオ通話で、答案は撮影して共有します。",
+      "source": "https://kurodaschool.jp/chiho-juku/ritou-online/"
+    },
+    {
+      "question": "地方の進学校に通いながらオンライン塾は併用できますか？",
+      "answer": "併用できます。学校の予習・課題を先に確認し、塾には週の計画の修正と答案添削を頼む形が動きやすいです。黒田塾は面談のみ月額24,000円からです。",
+      "source": "https://kurodaschool.jp/chiho-juku/shinkoukou-online/"
+    },
+    {
+      "question": "英検利用入試とは？仕組みを教えて",
+      "answer": "英検などの英語外部検定の級やスコアを、大学入試の出願資格・得点換算・加点として使う方式です。大学・学部・方式ごとに扱いが異なり、必要級・CSEスコア・取得時期は学生募集要項で確認します。英検の一次試験の合格基準CSEスコアは2級1520、準1級1792です（日本英語検定協会）。",
+      "source": "https://kurodaschool.jp/eiken-riyou/"
+    },
+    {
+      "question": "英検準1級はいつまでに取ればいい？",
+      "answer": "出願の締切と、英検の合格発表・証明書発行の時期から逆算します。英検は年3回（第1回5月下旬〜7月中旬、第2回9月下旬〜11月下旬、第3回翌年1月中旬〜3月上旬）実施されるので、志望校の要件を確認したら間に合う回を1つに決めて準備します。",
+      "source": "https://kurodaschool.jp/eiken-riyou/jun1kyu-2kyu/"
+    },
+    {
+      "question": "英検利用入試に向けて塾では何を教えてもらえますか？",
+      "answer": "黒田塾では、志望校の募集要項の要件整理から、英検の受検回の逆算、大学英語の過去問・英作文・リスニングまで、東大教育学部卒の黒田清友が同じ担当で見ます。月額24,000円（面談のみ）から・入塾金なし、45分の無料相談があります。",
+      "source": "https://kurodaschool.jp/eiken-riyou/"
+    },
+    {
+      "question": "共通テスト利用入試とは？私立大の併願はどう組む？",
+      "answer": "私立大で共通テストの成績によって合否を判定する方式です。出願資格・必要教科・科目・配点・併願条件は大学・学部・方式ごとに異なるため、学生募集要項で確認してから、第一志望・実力相応・安全校のバランスで出願校を並べます。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/"
+    },
+    {
+      "question": "共通テスト利用入試と一般選抜はどちらが有利？",
+      "answer": "有利不利ではなく、必要教科・科目と配点、併願の条件で決めます。共通テストの得点と二次の得点の比率を見て、募集要項から出願校を選びます。地歴・公民・理科の選択条件は要項で確認してください。",
+      "source": "https://kurodaschool.jp/kyotsu-riyou/"
+    },
+    {
+      "question": "経済学部の小論文は何を書けばいい？",
+      "answer": "経済学部の小論文は、働き方・物価・環境などの論点を、原因→影響→対策の順に、資料や数字を根拠にして書きます。志望校の過去問で出題テーマを確認し、書いた答案は添削で直します。黒田塾の単発添削は1答案3,000円からです。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/keizai/"
+    },
+    {
+      "question": "法学部の志望理由書はどう書く？",
+      "answer": "法学部の志望理由書は、ニュースや判例で考えた経験から、法学部で学びたい法的な問いと将来の目標を結び付けて書きます。小論文は賛成・反対の両方の理由を書いてから自分の立場を決めると、論証が強くなります。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/hogaku/"
+    },
+    {
+      "question": "医学部の面接で聞かれることは？",
+      "answer": "志望動機、医療ニュースへの考え、高校で力を入れたこと、将来の目標などが聞かれます。黒田塾では医学部の小論文・面接・志望理由書・英語・数学・国語・共通テスト等に対応します。ただし、二次試験の理科は除きます。",
+      "source": "https://kurodaschool.jp/shoronbun-gakubu/igakubu/"
+    },
+    {
+      "question": "高3の秋から共通テスト対策を始めても間に合う？",
+      "answer": "配点と時間配分を確認し、過去問を回す回数を決めれば、秋からでも間に合う余地があります。新しい教材は増やさず、年度ごとの過去問と解き直しを中心にします。共通テストは国語90分200点、英語はリーディング80分100点＋リスニング60分（解答30分）100点です。",
+      "source": "https://kurodaschool.jp/daigaku-juken/kou3-aki-kyotsu/"
+    },
+    {
+      "question": "高3の秋から志望校を下げるべき？",
+      "answer": "判定だけで決めず、志望校の配点と失点の内訳を見てから判断します。配点の高い科目で失点の原因がはっきりしている場合は、志望校を保つ選択肢があります。黒田塾では45分の無料相談で立て直しの順番を整理します。",
+      "source": "https://kurodaschool.jp/daigaku-juken/kou3-aki-ketsui/"
     }
   ],
   "suisenFacts": {
@@ -4582,7 +4907,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 2106,
+  "pageCount": 2166,
   "updated": "2026-12-20",
   "lastVerified": "2026-12-20"
 }

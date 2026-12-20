@@ -1,0 +1,68 @@
+{
+  "title": "黒田塾 公開料金データ（税込・月4セット）",
+  "asOf": "2026年12月時点",
+  "source": "https://kurodaschool.jp/pricing/",
+  "monthlyPlans": [
+    {
+      "plan": "面談のみ",
+      "monthly": 24000,
+      "description": "面談30分・月4セット。学習計画と進捗確認のみ",
+      "annualPrepay": 240000
+    },
+    {
+      "plan": "授業のみ（週1回）",
+      "monthly": 30000,
+      "description": "90分の個別授業を週1回（定期面談なし）",
+      "annualPrepay": 300000
+    },
+    {
+      "plan": "面談＋授業（週1回）",
+      "monthly": 54990,
+      "description": "週1回の30分面談＋90分授業を週1回",
+      "annualPrepay": 549900
+    },
+    {
+      "plan": "面談＋授業（週2回）",
+      "monthly": 79990,
+      "description": "週1回の30分面談＋90分授業を週2回",
+      "annualPrepay": 799900
+    },
+    {
+      "plan": "面談＋授業（週3回）",
+      "monthly": 104990,
+      "description": "週1回の30分面談＋90分授業を週3回",
+      "annualPrepay": 1049900
+    }
+  ],
+  "singleMenus": [
+    {
+      "menu": "単発添削",
+      "price": "3,000円",
+      "description": "答案1通を添削して返却（税込）",
+      "note": "継続契約は不要"
+    },
+    {
+      "menu": "スポット相談",
+      "price": "12,000円",
+      "description": "60分のオンライン相談（通話またはテキストのみ）",
+      "note": "継続契約は不要"
+    },
+    {
+      "menu": "体験授業",
+      "price": "3,000円",
+      "description": "60分の体験授業（税込）",
+      "note": "無料相談のあとに受講"
+    },
+    {
+      "menu": "無料相談",
+      "price": "0円",
+      "description": "45分のオンライン相談",
+      "note": "公式LINEまたはフォームから申し込み"
+    }
+  ],
+  "notes": [
+    "入塾金なし",
+    "税込・月4セット",
+    "年間一括は12か月前払いで2か月分無料"
+  ]
+}

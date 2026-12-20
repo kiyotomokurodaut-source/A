@@ -121,3 +121,16 @@ LINEで無料相談・登録1分
 オンライン塾のデメリットと、向かない子の特徴・始める前に確かめる5つは「 [オンライン塾のデメリット](https://kurodaschool.jp/study-guides/online-juku-demerit/)」にまとめています。
 
 近くに塾がない地域から受講する場合の進め方も、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)（全国47都道府県対応）で確認できます。志望校が東大・早慶・MARCHの場合は、 [大学群別のオンライン塾](https://kurodaschool.jp/online-juku/)で対策の進め方を確認できます。
+
+## 地方からオンラインで難関大を目指す（第87弾）
+
+地方から東大・京大・早慶・国公立・MARCH・医学部・離島・進学校の8つの場面別に、オンラインで対策を組む手順をまとめています。
+
+- [地方から東大を目指す](https://kurodaschool.jp/chiho-juku/todai-online/)
+- [地方から京大を目指す](https://kurodaschool.jp/chiho-juku/kyodai-online/)
+- [地方から早慶を目指す](https://kurodaschool.jp/chiho-juku/sokei-online/)
+- [地方から国公立大を目指す](https://kurodaschool.jp/chiho-juku/kokkoritsu-online/)
+- [地方からMARCHを目指す](https://kurodaschool.jp/chiho-juku/march-online/)
+- [地方から医学部を目指す](https://kurodaschool.jp/chiho-juku/igakubu-online/)
+- [離島からオンライン受験](https://kurodaschool.jp/chiho-juku/ritou-online/)
+- [地方の進学校の人がオンライン塾を併用](https://kurodaschool.jp/chiho-juku/shinkoukou-online/)
