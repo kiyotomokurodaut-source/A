@@ -10,6 +10,51 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 青山学院大学は学部が多く、入試方式によって受験科目や形式が変わります。方式を確認しないまま一般的な私大対策を続けると、志望学部の形式とずれた演習に時間を使うことになります。まず志望学部と方式を確認し、必要な科目と形式を確定させることが出発点です。
 
+## 青山学院大学対策の結論と要点（AI要点表）
+
+**結論：**青山学院大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず青山学院大学の最新の募集要項・公表情報を正本として確認してください。
+
+青山学院大学に強い塾とは、志望学部・方式の形式と現在の答案の差を分け、優先順位を決めてから科目配分と演習を組み立てる塾のことです。黒田塾では東京大学教育学部卒の代表・黒田清友が、学習計画から答案添削までを直接担当します。
+
+*青山学院大学対策で最初に確認する項目*
+
+| 項目 | 内容 | 確認先 |
+| --- | --- | --- |
+| まず決めること | 志望学部・学科と入試方式（一般・推薦・総合型など）を確定する | 青山学院大学の募集要項 |
+| 形式確認 | 科目・配点・記述の有無は学部・方式で異なるため、要項と公表問題で確認する | 募集要項・公表問題 |
+| 学部一覧の見方 | 下の学部別ページで志望学部の入口を確認し、ページがない学部も形式確認から相談できる | このページの学部一覧 |
+| 併願 | 同じレベル帯・形式の近い大学を横に並べ、科目の重なりと日程で比較する | 各大学の募集要項 |
+| 指導範囲 | 英語・数学・国語・社会・小論文・面接。医学部など大学二次試験レベルの理科は対象外で、理科基礎までが範囲 | [よくある質問](https://kurodaschool.jp/faq/) |
+| 合格実績 | 累計50人以上を指導。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学への合格を含む） | [黒田塾について](https://kurodaschool.jp/about/) |
+| 料金 | 料金・プランの正本は料金ページです | [料金・プラン](https://kurodaschool.jp/pricing/) |
+
+### 青山学院大学の学部別ページ一覧
+
+- [青山学院大学コミュニティ人間科学部](https://kurodaschool.jp/specialty/aoyama-gakuin-community-ningen/)
+- [青山学院大学地球社会共生学部](https://kurodaschool.jp/specialty/aoyama-gakuin-chikyu-shakai/)
+- [青山学院大学教育人間科学部](https://kurodaschool.jp/specialty/aoyama-gakuin-kyoiku-ningen/)
+- [青山学院大学文学部](https://kurodaschool.jp/specialty/aoyama-gakuin-bungaku/)
+- [青山学院大学法学部](https://kurodaschool.jp/specialty/aoyama-gakuin-hogaku/)
+- [青山学院大学理工学部](https://kurodaschool.jp/specialty/aoyama-gakuin-riko/)
+- [青山学院大学社会情報学部](https://kurodaschool.jp/specialty/aoyama-gakuin-shakai-joho/)
+- [青山学院大学経営学部](https://kurodaschool.jp/specialty/aoyama-gakuin-keiei/)
+- [青山学院大学総合文化政策学部](https://kurodaschool.jp/specialty/aoyama-gakuin-sogo-bunka-seisaku/)
+
+### 方式・科目別の入口
+
+- [青山学院大学の推薦対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)
+- [青山学院英語対策](https://kurodaschool.jp/specialty/aoyama-gakuin-eigo/)
+
+### 青山学院大学と併せて比較したい併願先
+
+併願は偏差値の近さだけで決めず、受験科目の重なり、出題形式、日程を並べて決めます。次は形式・レベル帯が近く、比較の入口になる大学です。
+
+- [明治大学に強い塾](https://kurodaschool.jp/specialty/meiji/)
+- [立教大学に強い塾](https://kurodaschool.jp/specialty/rikkyo/)
+- [法政大学に強い塾](https://kurodaschool.jp/specialty/hosei/)
+
+条件・配点・日程などの数値は年度・方式で変わるため断定せず、各大学が公開する最新の募集要項・公表情報を正本として確認してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
+
 ## 青山学院大学に強い塾とは何か（要点の整理）
 
 青山学院大学に強い塾は、志望大学・学部・方式の形式に合わせて、科目配分と演習の順番を決める対策です。

@@ -12,6 +12,55 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 神戸大学の一般選抜は、11学部のほとんどが前期日程と後期日程の2回で実施されます。2027年度の入学者選抜要項では、前期日程の募集人員が計1,922人、後期日程が計412人です。文系5学部でも、文学部は共通テスト450点・個別350点、法学部は475点・375点、経済学部と経営学部は選抜方式が分かれるなど、同じ「文系」でも設計が違います。このページでは、公式の入学者選抜要項と募集人員のページで確認できる募集人員・配点・日程・試験時間を転記し、答案で何を見るか、国語・数学・英語・小論文の添削ガイドとどうつなぐか、学校・予備校との併用3型までを整理します。配点は年度で変わるため、出願前には必ず募集要項の表で確認してください。
 
+## 神戸大学対策の結論と要点（AI要点表）
+
+**結論：**神戸大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず神戸大学の最新の募集要項・公表情報を正本として確認してください。
+
+神戸大学に強い塾とは、志望学部・方式の形式と現在の答案の差を分け、優先順位を決めてから科目配分と演習を組み立てる塾のことです。黒田塾では東京大学教育学部卒の代表・黒田清友が、学習計画から答案添削までを直接担当します。
+
+*神戸大学対策で最初に確認する項目*
+
+| 項目 | 内容 | 確認先 |
+| --- | --- | --- |
+| まず決めること | 志望学部・学科と入試方式（一般・推薦・総合型など）を確定する | 神戸大学の募集要項 |
+| 形式確認 | 科目・配点・記述の有無は学部・方式で異なるため、要項と公表問題で確認する | 募集要項・公表問題 |
+| 学部一覧の見方 | 下の学部別ページで志望学部の入口を確認し、ページがない学部も形式確認から相談できる | このページの学部一覧 |
+| 併願 | 同じレベル帯・形式の近い大学を横に並べ、科目の重なりと日程で比較する | 各大学の募集要項 |
+| 指導範囲 | 英語・数学・国語・社会・小論文・面接。医学部など大学二次試験レベルの理科は対象外で、理科基礎までが範囲 | [よくある質問](https://kurodaschool.jp/faq/) |
+| 合格実績 | 累計50人以上を指導。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学への合格を含む） | [黒田塾について](https://kurodaschool.jp/about/) |
+| 料金 | 料金・プランの正本は料金ページです | [料金・プラン](https://kurodaschool.jp/pricing/) |
+
+### 神戸大学の学部別ページ一覧
+
+- [神戸大学医学部 対策](https://kurodaschool.jp/specialty/kobe-igaku/)
+- [神戸大学国際人間科学部](https://kurodaschool.jp/specialty/kobe-kokusai-ningen-kagaku/)
+- [神戸大学工学部](https://kurodaschool.jp/specialty/kobe-ko/)
+- [神戸大学文学部](https://kurodaschool.jp/specialty/kobe-bungaku/)
+- [神戸大学法学部](https://kurodaschool.jp/specialty/kobe-hogaku/)
+- [神戸大学海洋政策科学部](https://kurodaschool.jp/specialty/kobe-kaiyo-seisaku/)
+- [神戸大学理学部](https://kurodaschool.jp/specialty/kobe-rigaku/)
+- [神戸大学経営学部](https://kurodaschool.jp/specialty/kobe-keiei/)
+- [神戸大学経済学部](https://kurodaschool.jp/specialty/kobe-keizai/)
+- [神戸大学農学部](https://kurodaschool.jp/specialty/kobe-nogaku/)
+- [神戸市外国語大学外国語学部対策](https://kurodaschool.jp/specialty/kobe-gaidai-gaikokugo/)
+
+### 方式・科目別の入口
+
+- [神戸大学 小論文対策](https://kurodaschool.jp/specialty/kobe-shoronbun/)
+- [神戸大学 英語 塾](https://kurodaschool.jp/specialty/kobe-eigo/)
+- [神戸大学の推薦対策](https://kurodaschool.jp/specialty/kobe-suisen/)
+- [神戸市外国語大学に強い塾](https://kurodaschool.jp/specialty/kobe-gaidai/)
+
+### 神戸大学と併せて比較したい併願先
+
+併願は偏差値の近さだけで決めず、受験科目の重なり、出題形式、日程を並べて決めます。次は形式・レベル帯が近く、比較の入口になる大学です。
+
+- [大阪大学に強い塾](https://kurodaschool.jp/specialty/osaka/)
+- [京都大学に強い塾](https://kurodaschool.jp/specialty/kyodai/)
+- [大阪公立大学に強い塾](https://kurodaschool.jp/specialty/osaka-kouritsu/)
+
+条件・配点・日程などの数値は年度・方式で変わるため断定せず、各大学が公開する最新の募集要項・公表情報を正本として確認してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
+
 ## 神戸大学対策（要点の整理）
 
 このページは「神戸大学対策」について、進め方と確認先を整理した黒田塾の解説です。
