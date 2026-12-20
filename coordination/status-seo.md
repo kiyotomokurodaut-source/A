@@ -3515,4 +3515,8 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 5. 内部リンク：大学群ハブ以外の中間ハブ（`/specialty/keio-eigo/` 等の科目別ハブ、`/specialty/toyo-*/` 等）でも jump-links 3〜5本のものが多い。
 6. 既知の未適用：`s87_data_pages` 2件・`s83_generate` 8件・`s82b_generate` 1件。GSCサイトマップ再送信（2,415 URL）は本人操作。
 
-### 10. 本番公開と確認（push後に追記）
+### 10. 本番公開と確認（2026-12-21 03:2x JST）
+- push：`baaa2723..e00dccee`（**1回**・push前fetchで origin 追加コミットなし・第93弾の記録 `98192a6c` と第94弾 `e00dccee` をまとめて公開）。Netlifyデプロイ1回。
+- push約45秒後の HTTP 200（18本）：`/`・`/online-juku/`・`/online-juku/sokei/`・`/specialty/waseda/`・`/specialty/keio/`・`/specialty/march/`・`/specialty/keio-shoronbun/`・`/specialty/keio-hogaku-shoronbun/`・`/specialty/ochanomizu-eigo/`・`/specialty/ochanomizu/`・`/specialty/toyo-suisen/`・`/specialty/senshu-eigo/`・`/specialty/nitto-komasen/`・`/pricing/`・`/sitemap.xml`・`/facts.json`・`/llms.txt`・`/llms-full.txt`。
+- ライブ内容：`sitemap.xml` **2,415 URL**（2026-12-21=108 URL／2026-12-20=1,775 URL）・`/facts.json` pageCount 2,415・updated 2026-12-21・`/llms.txt` **47,657B**（≤50,000）／`/online-juku/` 題名「オンライン塾 早慶・東大・MARCHの大学群別対策｜黒田塾」・FAQ「オンライン塾 早慶はどこがいいですか？」・Course あり／`/online-juku/sokei/` FAQ「オンライン塾早慶を探すとき、何を確認すればいいですか？」・Course offers 5プラン（24000 ほか）／`/specialty/waseda/` jump-links に「オンライン塾 早慶」／`/specialty/toyo-suisen/` 題名「東洋の推薦・総合型｜指定校と総合型の確認順｜黒田塾」・last-modified 2026-12-21／`/specialty/ochanomizu-eigo/` 題名「お茶の水女子大学 英語の塾｜二次記述と共通テストの配点｜黒田塾」／`/specialty/keio-shoronbun/` H1「慶應義塾大学の小論文対策。法学部と文学部の形式と配点の違いを比べ、学部別のページへつなぐ。」。
+- IndexNow：サイトマップ2,415 URLを送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。
