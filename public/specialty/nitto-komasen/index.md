@@ -206,3 +206,15 @@ MARCHとの併願にも対応できますか？
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [日本大学専門対策。学部ごとの形式を分け、基礎から合計点を積む。](https://kurodaschool.jp/specialty/nihon/)・ [東洋大学専門対策。方式の選び方から、科目配分を設計する。](https://kurodaschool.jp/specialty/toyo/)・ [駒澤大学専門対策。基礎の完成度を上げ、形式に合わせて仕上げる。](https://kurodaschool.jp/specialty/komazawa/)・ [専修大学専門対策。方式と科目を整理し、得点源を先に固める。](https://kurodaschool.jp/specialty/senshu/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### 大学群・区分の対策ページとあわせて見る
+
+- [オンライン塾で日東駒専を目指す](https://kurodaschool.jp/online-juku/nittokomasen/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

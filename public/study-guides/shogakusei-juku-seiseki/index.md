@@ -2,7 +2,7 @@
 title: "小学生の塾の成績が上がらないとき｜原因の切り分け｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/"
 description: "小学生で塾の成績が上がらないときは、学校の成績か塾のテストかを分け、読む・計算・書くの土台を点検します。宿題の扱いと親の関わり方、中学受験に切り替える判断を整理します。"
-updated: "2026-11-29"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 小学生の塾の成績が上がらないときは、まず「どの成績か」を分ける
@@ -233,3 +233,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [塾で成績が下がったとき](https://kurodaschool.jp/study-guides/seiseki-sagatta/)
+- [小学生 塾の選び方](https://kurodaschool.jp/study-guides/shogakusei-juku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

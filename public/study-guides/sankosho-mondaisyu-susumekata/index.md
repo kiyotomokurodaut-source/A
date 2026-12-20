@@ -2,7 +2,7 @@
 title: "大学受験の参考書の選び方と問題集の進め方｜1冊を繰り返す｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/"
 description: "大学受験の参考書は、評判ではなく今の学力・目的・残り期間で選びます。何冊も手を出さず1冊を繰り返す進め方、周回の記録方法、買い替える判断基準を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 参考書は増やすほど伸びるのではなく、1冊を繰り返して仕上げるほど力になります
@@ -120,3 +120,15 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-sankosho-mondaisyu-susumekata&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [学び直し 塾の選び方](https://kurodaschool.jp/study-guides/manabinaoshi-juku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

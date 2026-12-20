@@ -2,7 +2,7 @@
 title: "東大卒の塾長が教える家庭教師と塾の比較｜費用と進度の違い"
 url: "https://kurodaschool.jp/hikaku/kateikyoshi-juku/"
 description: "家庭教師と塾は、費用の作り方と任せられる範囲が違います。時給型と月謝型の費用を同じ条件に直す計算、進度と受験情報の持ち方、併用の組み方、契約前の確認6項目を整理します。"
-updated: "2026-12-08"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 家庭教師と塾は、任せる範囲と費用の作り方が違う
@@ -208,3 +208,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [塾 比較サイトの使い方](https://kurodaschool.jp/hikaku/juku-hikaku-site/)
+- [家庭学習だけで足りるか](https://kurodaschool.jp/hikaku/katei-vs-juku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

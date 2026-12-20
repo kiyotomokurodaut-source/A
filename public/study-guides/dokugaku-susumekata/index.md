@@ -2,7 +2,7 @@
 title: "塾なし独学の進め方と限界｜東大卒の塾長が教える大学受験"
 url: "https://kurodaschool.jp/study-guides/dokugaku-susumekata/"
 description: "塾なし独学で大学受験を進める方法を、計画・教材・復習・模試の使い方と、独学が難しくなる場面・部分的な支援の使い方まで整理します。東大卒講師が解説します。"
-updated: "2026-12-01"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾なし独学で大学受験を進めるには、計画と確認の仕組みを自分で持つことが鍵になる
@@ -218,3 +218,15 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-dokugaku-susumekata&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [独学の限界を感じたら](https://kurodaschool.jp/study-guides/dokugaku-genkai/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

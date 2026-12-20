@@ -2,7 +2,7 @@
 title: "勉強しても成績が上がらない理由｜原因の切り分け方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/seiseki-agaranai/"
 description: "勉強しても成績が上がらない理由を、インプット過多・復習なし・レベル不一致・計画なしなど原因別に切り分け、科目別の見直し方と次にやることの決め方まで整理します。東大卒講師が解説します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 勉強しても成績が上がらないときは、量ではなく原因の切り分けから始める
@@ -189,3 +189,15 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-seiseki-agaranai&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

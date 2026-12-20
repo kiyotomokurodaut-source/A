@@ -156,3 +156,21 @@ LINEで無料相談・登録1分
 ## 大東文化大学の科目別対策への進み方
 
 大東文化大学は大東亜帝国の区分に含まれます。区分全体の併願と科目配分は [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)、英語に絞る場合は [大東文化英語の塾](https://kurodaschool.jp/specialty/daito-bunka-eigo/)、科目ごとの年間計画は [大東亜帝国 英語の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-eigo/)・ [大東亜帝国 数学の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-sugaku/)・ [大東亜帝国 国語の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-kokugo/)・ [大東亜帝国 日本史の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-nihonshi/)・ [大東亜帝国 世界史の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-sekaishi/)・ [大東亜帝国 政治経済の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-seikei/)・ [大東亜帝国 小論文の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-shoronbun/)で確認できます。近いレベル帯は [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)・ [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [MARCHの塾](https://kurodaschool.jp/specialty/march/)です。
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### 配下の学部・科目・方式ページへ進む
+
+- [大東文化大学経済学部対策](https://kurodaschool.jp/specialty/daito-bunka-keizai/)
+- [大東文化大学文学部対策](https://kurodaschool.jp/specialty/daito-bunka-bungaku/)
+- [大東文化大学法学部対策](https://kurodaschool.jp/specialty/daito-bunka-hogaku/)
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [静岡文化芸術大学に強い塾](https://kurodaschool.jp/specialty/shizuoka-bunka-geijutsu-daigaku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

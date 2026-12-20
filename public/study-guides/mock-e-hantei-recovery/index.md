@@ -2,7 +2,7 @@
 title: "模試E判定から逆転する方法｜失点の内訳と優先順位の決め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/"
 description: "模試でE判定が出たときの巻き返し方を解説します。判定を科目ごとの失点の内訳として読み直す方法、失点原因の分類、優先順位の決め方、週単位の計画への落とし込みまで、逆転に向けた手順を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試E判定から逆転するには、判定を「距離の内訳」として読む
@@ -225,3 +225,16 @@ E判定からの巻き返しは、失点の内訳を出して優先順位を決�
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-mock-e-hantei-recovery&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [模試 C判定からの巻き返し](https://kurodaschool.jp/study-guides/c-hantei/)
+- [模試 D判定からの立て直し](https://kurodaschool.jp/study-guides/d-hantei/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

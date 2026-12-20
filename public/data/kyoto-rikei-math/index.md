@@ -2,7 +2,7 @@
 title: "京大理系数学データ｜1998〜2026年174問の分野別一覧｜黒田塾"
 url: "https://kurodaschool.jp/data/kyoto-rikei-math/"
 description: "1998〜2026年の京都大学・理系数学174問を、年度・大問番号・出題分野で整理したデータです。主分野は微積分31問（17.8%）、確率・場合の数23問、ベクトル19問の順で、全問を複数の出典で照合しています。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大理系数学の出題データ。
@@ -186,3 +186,17 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、教育学部を卒業。授業・学習計画・答案添削を一人で担当しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [一橋大学数学データ](https://kurodaschool.jp/data/hitotsubashi-math/)
+- [阪大理系数学データ](https://kurodaschool.jp/data/osaka-rikei-math/)
+- [東北大理系数学データ](https://kurodaschool.jp/data/tohoku-rikei-math/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

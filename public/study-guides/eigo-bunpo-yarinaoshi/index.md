@@ -2,7 +2,7 @@
 title: "英語の文法を基礎からやり直す順番｜高校生と社会人"
 url: "https://kurodaschool.jp/study-guides/eigo-bunpo-yarinaoshi/"
 description: "英語の文法のやり直しは、参考書を最初から順に読むより、文の骨格（文型）から時制・準動詞・関係詞の順に積み直すほうが定着します。高校生と社会人それぞれの進め方と、長文読解へのつなぎ方を整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 英語の文法は、文型→時制→準動詞→関係詞の順に積み直すと、長文の中で使える形になります
@@ -164,3 +164,15 @@ LINEで無料相談・登録1分
 長文が読めない原因の切り分けは [英語長文が読めない原因](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)、単語の定着は [英単語の定着のさせ方](https://kurodaschool.jp/study-guides/eitango-teichaku/)にまとめています。3つを並行させることが、英語全体の土台になります。
 
 社会人の場合は、 [社会人の英語学び直し](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)の進め方と合わせ、目的に合わせて範囲を絞ってください。
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [理科基礎 塾](https://kurodaschool.jp/study-guides/rika-kiso-juku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

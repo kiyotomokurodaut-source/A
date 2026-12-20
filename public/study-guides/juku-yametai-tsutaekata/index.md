@@ -2,7 +2,7 @@
 title: "塾を辞めたいときの伝え方｜親と先生への例文｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/"
 description: "塾を辞めたいと思ったときの、親・塾の先生・担任への伝え方を例文つきで整理します。伝える前に決める3つ、引き止めへの返事、退塾届と授業料の締め日、辞めた後の3週間の過ごし方まで、契約の確認点とあわせてまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾を辞めたい。
@@ -270,3 +270,15 @@ LINEで無料相談・登録1分
 LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/)／ [通話なしのフォーム相談](https://kurodaschool.jp/contact/?topic=study-guides-juku-yametai-tsutaekata&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [東大卒の塾長が教える中学生が塾を辞めたいときの判断と伝え方](https://kurodaschool.jp/koko-juken/yametai/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

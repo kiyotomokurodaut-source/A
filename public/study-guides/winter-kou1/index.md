@@ -2,7 +2,7 @@
 title: "高1の冬休みの勉強法｜基礎固めと習慣づくり｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/winter-kou1/"
 description: "高1の冬休みの勉強法を整理します。英語・数学の基礎の穴埋めの進め方、1日の学習リズムの作り方、部活との両立、冬期講習の使い方と、年明け・高2へつなげる準備までをまとめました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高1の冬休みは「先取り」より、基礎の穴を埋めて習慣を作る期間
@@ -171,3 +171,15 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-winter-kou1&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [受験後の勉強](https://kurodaschool.jp/study-guides/juken-go-benkyo/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

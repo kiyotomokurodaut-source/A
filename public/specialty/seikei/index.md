@@ -221,3 +221,15 @@ LINEで無料相談・登録1分
 ## 成蹊大学の科目別対策への進み方
 
 成蹊大学は成成明学獨國武の区分に含まれます。区分全体の併願と科目配分は [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)、英語に絞る場合は [成蹊英語の塾](https://kurodaschool.jp/specialty/seikei-eigo/)、科目ごとの年間計画は [成成明学獨國武 英語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-eigo/)・ [成成明学獨國武 数学の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sugaku/)・ [成成明学獨國武 国語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-kokugo/)・ [成成明学獨國武 日本史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-nihonshi/)・ [成成明学獨國武 世界史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sekaishi/)・ [成成明学獨國武 政治経済の塾](https://kurodaschool.jp/specialty/seisei-meigaku-seikei/)・ [成成明学獨國武 小論文の塾](https://kurodaschool.jp/specialty/seisei-meigaku-shoronbun/)で確認できます。近いレベル帯は [MARCHの塾](https://kurodaschool.jp/specialty/march/)・ [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)・ [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)です。
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [広島修道大学に強い塾](https://kurodaschool.jp/specialty/hiroshima-shudo/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

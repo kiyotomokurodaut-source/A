@@ -284,3 +284,19 @@ LINEで無料相談・登録1分
 志望校のグループや科目が近いページもあわせてご覧ください。 [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)・ [国語専門対策。感覚ではなく、手順で読み、手順で書く。](https://kurodaschool.jp/specialty/kokugo/)・ [社会専門対策。流れで理解し、用語を点に変える。](https://kurodaschool.jp/specialty/shakai/)・ [早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。](https://kurodaschool.jp/specialty/waseda/)・ [慶應専門対策。小論文と英語を、学部別に仕上げる。](https://kurodaschool.jp/specialty/keio/)
 
 早慶の小論文の科目別対策は、 [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [慶應義塾大学小論文専門対策](https://kurodaschool.jp/specialty/keio-shoronbun/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### 大学群・区分の対策ページとあわせて見る
+
+- [オンライン塾で小論文を書く](https://kurodaschool.jp/online-juku/shoronbun/)
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [慶應文 小論文に強い塾](https://kurodaschool.jp/specialty/keio-bungaku-shoronbun/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

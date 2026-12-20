@@ -385,3 +385,15 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 塾の年間費用の見方や形態比較、学年別の塾選びは、料金とあわせて確認できます。
 
 [塾の年間費用の見方](https://kurodaschool.jp/hikaku/nenkan-hiyo/)・ [個別指導と集団塾の違い](https://kurodaschool.jp/hikaku/kobetsu-vs-shudan/)・ [オンライン塾と対面・通塾の違い](https://kurodaschool.jp/hikaku/online-vs-tsugaku/)・ [単発と通年契約の使い分け](https://kurodaschool.jp/hikaku/tanki-vs-tsunen/)・ [オンライン個別指導](https://kurodaschool.jp/online-juku/kobetsu/)・ [塾の選び方（学年別・時期別・悩み別）](https://kurodaschool.jp/juku/)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [無料教材ロードマップ](https://kurodaschool.jp/materials/roadmap/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

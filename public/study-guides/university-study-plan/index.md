@@ -2,7 +2,7 @@
 title: "東大卒の塾長が教える大学受験の勉強計画｜週間例と直し方"
 url: "https://kurodaschool.jp/study-guides/university-study-plan/"
 description: "大学受験の勉強計画を、目標との差・課題・使える時間・終了条件から設計。自習24時間を仮定した週間例で、課題19時間と余白5時間の計算、曜日別の過密、予定が崩れたときの修正を解説します。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の勉強計画を、時間の見積もりと週間例から作る
@@ -218,3 +218,16 @@ LINEで無料相談・登録1分
 電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-university-study-plan&source=site#consultation-flow)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [合格後・入学前の勉強](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)
+- [受験後の勉強](https://kurodaschool.jp/study-guides/juken-go-benkyo/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

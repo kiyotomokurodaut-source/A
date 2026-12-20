@@ -2,7 +2,7 @@
 title: "冬期講習の選び方｜学年別の比較ポイントを東大卒が解説"
 url: "https://kurodaschool.jp/study-guides/touki-koshu-erabikata/"
 description: "冬期講習の選び方を、受験生・高2・高1の学年別に整理します。講座数を増やす前に目的を一つに絞る考え方、普段の学習との重複チェック、費用と日程の確認点、申し込み前に比べるべき項目をまとめました。"
-updated: "2026-12-10"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 冬期講習の選び方は「たくさん取る」ではなく「目的を一つに絞る」ことから
@@ -162,3 +162,16 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-touki-koshu-erabikata&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [春期講習の選び方](https://kurodaschool.jp/study-guides/haruki-koshu/)
+- [夏期講習 塾の選び方](https://kurodaschool.jp/study-guides/natsuki-koshu-juku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

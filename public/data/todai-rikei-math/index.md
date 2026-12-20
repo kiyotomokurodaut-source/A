@@ -2,7 +2,7 @@
 title: "東大理系数学データ｜1998〜2026年174問の分野別一覧｜黒田塾"
 url: "https://kurodaschool.jp/data/todai-rikei-math/"
 description: "1998〜2026年の東大理系数学174問を、年度・大問番号・出題分野で整理したデータです。分野別の出題頻度、大問番号ごとの傾向、同じ期間の文系数学との比較、確認した出典を掲載します。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大理系数学の出題データ。
@@ -188,3 +188,17 @@ LINEで無料相談・登録1分
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [一橋大学数学データ](https://kurodaschool.jp/data/hitotsubashi-math/)
+- [京大理系数学データ](https://kurodaschool.jp/data/kyoto-rikei-math/)
+- [阪大理系数学データ](https://kurodaschool.jp/data/osaka-rikei-math/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

@@ -179,3 +179,19 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [女子大専門対策。大学ごとの個性に合わせ、形式から逆算する。](https://kurodaschool.jp/specialty/joshi/)・ [津田塾大学専門対策。小平の少人数教育に届く、英語を深める設計を。](https://kurodaschool.jp/specialty/tsuda/)・ [東京女子大学専門対策。リベラルアーツの学びに届く、幅と深さの設計を。](https://kurodaschool.jp/specialty/tokyo-joshi/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### 配下の学部・科目・方式ページへ進む
+
+- [日本女子大学文学部対策](https://kurodaschool.jp/specialty/nihon-joshi-bungaku/)
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [共立女子大学文芸学部対策](https://kurodaschool.jp/specialty/kyoritsu-joshi-bungei/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

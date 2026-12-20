@@ -2,7 +2,7 @@
 title: "MARCH合格最低点の公表資料の読み方｜学部・方式別の確認"
 url: "https://kurodaschool.jp/specialty/march-gokakusaiteiten/"
 description: "MARCH（明治・青山学院・立教・中央・法政）の合格最低点を、どこで確認し、どう目標点に変えるかを整理します。方式ごとの違い、得点調整と補欠、過去問との突き合わせ、学部別の使い方までまとめました。"
-updated: "2026-11-29"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCHの合格最低点。
@@ -200,3 +200,15 @@ LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診�
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [早慶合格最低点の公表資料の読み方](https://kurodaschool.jp/specialty/soukei-gokakusaiteiten/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

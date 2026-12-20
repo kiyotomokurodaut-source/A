@@ -2,7 +2,7 @@
 title: "東大国語に強い黒田塾｜記述・古文漢文の個別指導"
 url: "https://kurodaschool.jp/specialty/todai-kokugo/"
 description: "東大国語の対策なら黒田塾。現代文の記述の型と古文・漢文の土台を分け、制限時間の中で根拠を示して書く力を仕上げます。東大卒講師が答案を直接確認し、配点意識を持った答案の作り方を設計します。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大国語に強い黒田塾。東大文系の国語専門対策として、現代文の記述の型と古文・漢文の土台を分け、根拠を示して書く力を仕上げる。
@@ -159,3 +159,19 @@ LINEで無料相談・登録1分
 東大文系国語とあわせて、関連する専門対策ページもご覧ください。 [国語専門対策](https://kurodaschool.jp/specialty/kokugo/)・ [東大文系専門対策](https://kurodaschool.jp/specialty/todai-bunkei/)・ [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [小論文専門対策](https://kurodaschool.jp/specialty/shoronbun/)
 
 東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### 大学全体・上位の対策ページへ戻る
+
+- [東京大学に強い塾](https://kurodaschool.jp/specialty/todai/)
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [國學院文学部国語に強い塾](https://kurodaschool.jp/specialty/kokugakuin-bungaku-kokugo/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

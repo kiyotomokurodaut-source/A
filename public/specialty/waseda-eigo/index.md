@@ -2,7 +2,7 @@
 title: "早稲田英語に強い塾・黒田塾｜学部別の長文・英作文対策"
 url: "https://kurodaschool.jp/specialty/waseda-eigo/"
 description: "早稲田大学の英語対策なら黒田塾。学部ごとに違う長文と英作文の形式を確認し、東大教育学部卒の代表が答案から弱点を特定して個別に指導します。45分の無料相談あり。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田大学の英語専門対策。
@@ -172,3 +172,19 @@ LINEで無料相談・登録1分
 ## 早慶の科目別対策
 
 早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### 同じ大学の学部・科目ページを見比べる
+
+- [早稲田人間科学部に強い塾](https://kurodaschool.jp/specialty/waseda-ningen-kagaku/)
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [北海道・東北の国公立 英語 塾](https://kurodaschool.jp/specialty/hokkaido-tohoku-kokkouritsu-eigo/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

@@ -2,7 +2,7 @@
 title: "東大文系に強い塾・黒田塾｜4科目の専門対策と個別指導"
 url: "https://kurodaschool.jp/specialty/todai-bunkei/"
 description: "東大文系の対策なら黒田塾。二次試験は国語・数学・英語・地歴2科目のすべてが記述式です。東大文科二類に現役合格した講師が、科目配分から答案添削まで専門対策を行います。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大文系専門対策。
@@ -258,3 +258,11 @@ LINEで無料相談・登録1分
 志望校のグループや科目が近いページもあわせてご覧ください。 [早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。](https://kurodaschool.jp/specialty/waseda/)・ [慶應専門対策。小論文と英語を、学部別に仕上げる。](https://kurodaschool.jp/specialty/keio/)・ [MARCH専門対策。5大学の傾向に合わせ、併願まで設計する。](https://kurodaschool.jp/specialty/march/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)・ [東大文系国語専門対策](https://kurodaschool.jp/specialty/todai-kokugo/)
 
 東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

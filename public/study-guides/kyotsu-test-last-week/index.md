@@ -2,7 +2,7 @@
 title: "共通テスト直前1週間の過ごし方｜最終確認リスト｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-test-last-week/"
 description: "共通テスト直前の1週間は、新しいことを覚える時期ではなく、今ある力を本番で出し切るための調整の時期です。科目ごとの最終確認、解く順番と時間配分の固定、持ち物と当日の動き、生活リズムの整え方を整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト直前1週間は、実力を上げる週ではなく「出し切る準備」の週
@@ -3226,3 +3226,11 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-test-last-week&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

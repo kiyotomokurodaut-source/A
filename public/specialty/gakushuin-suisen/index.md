@@ -2,7 +2,7 @@
 title: "学習院の推薦・総合型に強い塾・黒田塾｜方式確認と対策"
 url: "https://kurodaschool.jp/specialty/gakushuin-suisen/"
 description: "学習院大学の学校推薦型選抜（指定校推薦）と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 学習院の推薦・総合型対策は、学部の方式確認から始める
@@ -169,3 +169,19 @@ MARCHの推薦対策は、一般選抜の対策と切り離さず、志望校ど
 ## このページの作成者
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。プロ講師として累計50人以上の生徒を指導してきました。推薦入試での合格実績は早稲田大学・慶應義塾大学・明治大学・法政大学などです。教育メディア「みんなの学校新聞」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### 同じ大学の学部・科目ページを見比べる
+
+- [学習院大学文学部対策](https://kurodaschool.jp/specialty/gakushuin-bungaku/)
+- [学習院大学法学部対策](https://kurodaschool.jp/specialty/gakushuin-hogaku/)
+- [学習院大学経済学部対策](https://kurodaschool.jp/specialty/gakushuin-keizai/)
+- [学習院大学国際社会科学部対策](https://kurodaschool.jp/specialty/gakushuin-kokusai-shakai-kagaku/)
+- [学習院大学教育学部対策](https://kurodaschool.jp/specialty/gakushuin-kyoiku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

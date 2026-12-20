@@ -216,3 +216,16 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [千葉大学専門対策。学部ごとの配分から、科目の優先順位を決める。](https://kurodaschool.jp/specialty/chiba/)・ [横浜国立大学専門対策。共通テストと二次を、配分どおりに両立させる。](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)・ [筑波大学専門対策。学群・学類ごとに違う配分を、先に読み解く。](https://kurodaschool.jp/specialty/tsukuba/)・ [東京都立大学専門対策。7学部の前期・後期の配点と、外部英語検定の使える学科を確認する。](https://kurodaschool.jp/specialty/tokyo-toritsu/)・ [埼玉大学専門対策。共通テストと二次の配分から、科目ごとの目標点を逆算する。](https://kurodaschool.jp/specialty/saitama/)・ [大阪公立大学専門対策。12学部・学域の配点と、中期日程の工学部を確認する。](https://kurodaschool.jp/specialty/osaka-kouritsu/)・ [広島大学専門対策。12学部の前期・後期配点と、光り輝き入試の募集人員を確認する。](https://kurodaschool.jp/specialty/hiroshima-daigaku/)・ [岡山大学専門対策。10学部の共通テスト満点と、医学科の足切りを確認する。](https://kurodaschool.jp/specialty/okayama-daigaku/)・ [金沢大学専門対策。4学域20学類の前期配点と、医学類の第1段階選抜を確認する。](https://kurodaschool.jp/specialty/kanazawa-daigaku/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [麗澤大学に強い塾](https://kurodaschool.jp/specialty/reitaku-daigaku/)
+- [福知山公立大学に強い塾](https://kurodaschool.jp/specialty/fukuchiyama-koritsu-daigaku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

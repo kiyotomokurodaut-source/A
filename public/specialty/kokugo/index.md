@@ -2,7 +2,7 @@
 title: "国語に強い黒田塾｜現代文・古文・漢文の専門対策"
 url: "https://kurodaschool.jp/specialty/kokugo/"
 description: "国語の専門対策なら黒田塾。現代文の読み方、古文の基礎、漢文の句法を分けて設計し、感覚に頼らない読解の手順と記述の型を、東大卒講師が答案から個別に指導します。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 国語に強い黒田塾の国語専門対策。感覚ではなく、手順で読み、手順で書く。
@@ -168,3 +168,20 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)・ [社会専門対策。流れで理解し、用語を点に変える。](https://kurodaschool.jp/specialty/shakai/)・ [小論文専門対策。型と材料を積み、書けるテーマを増やす。](https://kurodaschool.jp/specialty/shoronbun/)・ [早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。](https://kurodaschool.jp/specialty/waseda/)・ [慶應専門対策。小論文と英語を、学部別に仕上げる。](https://kurodaschool.jp/specialty/keio/)
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### 大学群・区分の対策ページとあわせて見る
+
+- [オンライン塾で国語を伸ばす](https://kurodaschool.jp/online-juku/kokugo/)
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [早稲田法 国語に強い塾](https://kurodaschool.jp/specialty/waseda-hogaku-kokugo/)
+- [早稲田文 国語に強い塾](https://kurodaschool.jp/specialty/waseda-bungaku-kokugo/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

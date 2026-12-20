@@ -280,3 +280,20 @@ LINEで無料相談・登録1分
 志望校のグループや科目が近いページもあわせてご覧ください。 [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [国語専門対策。感覚ではなく、手順で読み、手順で書く。](https://kurodaschool.jp/specialty/kokugo/)・ [社会専門対策。流れで理解し、用語を点に変える。](https://kurodaschool.jp/specialty/shakai/)・ [小論文専門対策。型と材料を積み、書けるテーマを増やす。](https://kurodaschool.jp/specialty/shoronbun/)・ [早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。](https://kurodaschool.jp/specialty/waseda/)・ [慶應専門対策。小論文と英語を、学部別に仕上げる。](https://kurodaschool.jp/specialty/keio/)
 
 早慶の数学の科目別対策は、 [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### 大学群・区分の対策ページとあわせて見る
+
+- [オンライン塾で数学を伸ばす](https://kurodaschool.jp/online-juku/sugaku/)
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [一橋商学部 数学の塾](https://kurodaschool.jp/specialty/hitotsubashi-shogaku-sugaku/)
+- [京大経済学部 数学の塾](https://kurodaschool.jp/specialty/kyodai-keizai-sugaku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

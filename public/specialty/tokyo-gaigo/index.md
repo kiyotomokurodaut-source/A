@@ -477,3 +477,15 @@ LINEで無料相談・登録1分
 英語・国語・地歴の記述は、それぞれのガイドで詳しく扱っています。 [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [地歴の論述答案の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [英語の専門対策](https://kurodaschool.jp/specialty/eigo/)です。英語を軸にした私大の設計は [津田塾大学専門対策](https://kurodaschool.jp/specialty/tsuda/)・ [ICU専門対策](https://kurodaschool.jp/specialty/icu/)にまとめました。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [神戸市外国語大学に強い塾](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

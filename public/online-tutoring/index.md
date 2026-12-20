@@ -654,3 +654,11 @@ LINEで無料相談・登録1分
 黒田塾は東大教育学部卒の塾長が全回担当するオンライン個別指導。月額24,000円からです。
 
 [オンライン塾（大学群・目的別トップ）](https://kurodaschool.jp/online-juku/)・ [オンライン個別指導](https://kurodaschool.jp/online-juku/kobetsu/)・ [記述添削](https://kurodaschool.jp/online-juku/tensaku/)・ [塾の選び方（学年別・時期別・悩み別）](https://kurodaschool.jp/juku/)・ [オンライン塾の選び方](https://kurodaschool.jp/hikaku/online-erabikata/)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

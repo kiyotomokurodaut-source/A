@@ -2,7 +2,7 @@
 title: "東大卒の塾長が教える中学生の塾の選び方｜定期テストと内申"
 url: "https://kurodaschool.jp/hikaku/erabikata-chugakusei/"
 description: "中学生の塾は、定期テスト・内申・高校入試のどれを目標にするかで選び方が変わります。学年別の優先順位、5教科か得意科目か、部活との両立、体験前に渡す情報、選ぶときの7つのチェックを整理します。"
-updated: "2026-12-08"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学生の塾の選び方は、定期テストと内申から逆算する
@@ -192,3 +192,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [中学生 塾の選び方](https://kurodaschool.jp/study-guides/chuugakusei-juku/)
+- [小学生 塾の選び方](https://kurodaschool.jp/study-guides/shogakusei-juku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

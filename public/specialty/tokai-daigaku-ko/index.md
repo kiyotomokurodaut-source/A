@@ -260,3 +260,15 @@ LINEで無料相談・登録1分
 学部×科目の受け皿として [東海工学部 数学の塾](https://kurodaschool.jp/specialty/tokai-daigaku-ko-sugaku/)も用意しています。
 
 区分全体は [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)、 [東海英語の塾](https://kurodaschool.jp/specialty/tokai-daigaku-eigo/)、 [大東亜帝国 数学の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-sugaku/)も確認できます。
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### 大学全体・上位の対策ページへ戻る
+
+- [東海大学対策](https://kurodaschool.jp/specialty/tokai-daigaku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

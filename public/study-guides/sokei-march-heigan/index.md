@@ -109,3 +109,16 @@ LINEで無料相談・登録1分
 [早慶対策](https://kurodaschool.jp/online-juku/sokei/)・ [MARCH対策](https://kurodaschool.jp/online-juku/march/)・ [早稲田大学政治経済学部対策](https://kurodaschool.jp/specialty/waseda-seikei/)・ [慶應義塾大学経済学部対策](https://kurodaschool.jp/specialty/keio-keizai/)・ [明治大学政治経済学部対策](https://kurodaschool.jp/specialty/meiji-seikei/)・ [料金とプラン](https://kurodaschool.jp/pricing/)
 
 早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [MARCH同士の併願](https://kurodaschool.jp/study-guides/march-heigan/)
+- [上智大学とMARCHの併願](https://kurodaschool.jp/study-guides/sophia-march-heigan/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

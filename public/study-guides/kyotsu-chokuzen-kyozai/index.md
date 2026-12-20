@@ -2,7 +2,7 @@
 title: "共通テスト直前に参考書を買わない理由｜手持ち教材の回し方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-chokuzen-kyozai/"
 description: "共通テスト直前期に新しい参考書・問題集に手を出すと、なぜ解き直しの時間が奪われるのか。例外になる場合の線引きと、手持ちの教材・模試・過去問を残り期間でどう回すかを整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト直前に新しい参考書を買わない理由：手持ち教材の回し方
@@ -160,3 +160,15 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-chokuzen-kyozai&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [受験直前に塾へ入る判断](https://kurodaschool.jp/study-guides/juken-chokuzen-juku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

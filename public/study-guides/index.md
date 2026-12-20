@@ -1456,3 +1456,54 @@ LINEで無料相談・登録1分
 - [理科基礎の塾の使い方](https://kurodaschool.jp/study-guides/rika-kiso-juku/)：共通テスト理科基礎を、暗記と計算のどちらから固めるか。
 
 迷う場合は、 [無料相談を申し込む](https://lin.ee/VKV65IQ)（相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信）。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、現在地の確認は [簡易AI診断](https://kurodaschool.jp/shindan/)からどうぞ。
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### この一覧から探せる関連ページ
+
+- [模試 C判定からの巻き返し](https://kurodaschool.jp/study-guides/c-hantei/)
+- [模試 D判定からの立て直し](https://kurodaschool.jp/study-guides/d-hantei/)
+- [塾で成績が下がったとき](https://kurodaschool.jp/study-guides/seiseki-sagatta/)
+- [通信制高校 塾選び](https://kurodaschool.jp/study-guides/tsushinsei-juku-erabi/)
+- [不登校 塾選びの基準](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
+- [子どもが塾を嫌がるとき](https://kurodaschool.jp/study-guides/kodomo-juku-iyagaru/)
+- [関関同立の受験対策](https://kurodaschool.jp/study-guides/kankandoritsu-exam-guide/)
+- [高校受験の直前1か月の勉強計画](https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/)
+- [共通テスト2027まで残り1か月](https://kurodaschool.jp/study-guides/kyotsu-2027-last-month-subjects/)
+- [共通テスト直前に参考書を買わない理由](https://kurodaschool.jp/study-guides/kyotsu-chokuzen-kyozai/)
+- [共通テスト2日目への切り替え方](https://kurodaschool.jp/study-guides/kyotsu-day2-kirikae/)
+- [共通テスト当日の休み時間の使い方](https://kurodaschool.jp/study-guides/kyotsu-kyukei-jikan/)
+- [名古屋大学の共通テストボーダーは何割か](https://kurodaschool.jp/study-guides/nagoya-border/)
+- [地方国立大学の受験対策](https://kurodaschool.jp/study-guides/chihou-kokuritsu-exam-guide/)
+- [医学部受験対策の総整理](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)
+- [活動報告書の書き方](https://kurodaschool.jp/study-guides/katsudo-houkokusho/)
+- [国公立大学の後期日程対策](https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/)
+- [共通テスト英語リーディングの時間配分と解く順番](https://kurodaschool.jp/study-guides/kyotsu-english-reading-order/)
+- [共通テスト直前に体調を崩したら](https://kurodaschool.jp/study-guides/kyotsu-taicho-furyo/)
+- [共通テスト当日のトラブル対処法](https://kurodaschool.jp/study-guides/kyotsu-tojitsu-trouble/)
+- [MARCH受験対策](https://kurodaschool.jp/study-guides/march-exam-guide/)
+- [面接対策 塾](https://kurodaschool.jp/study-guides/mensetsu-taisaku-juku/)
+- [内申点 塾で上げられるか](https://kurodaschool.jp/study-guides/naishin-ten-juku/)
+- [旧帝大・一橋の理系数学](https://kurodaschool.jp/study-guides/nijishiken-math-data-kyuteidai/)
+- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)
+- [私立大学一般入試の直前1か月](https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/)
+- [定期テスト 塾の使い方](https://kurodaschool.jp/study-guides/teiki-test-juku/)
+- [東京大学の共通テストボーダーは何割か](https://kurodaschool.jp/study-guides/todai-border/)
+- [東北大学の共通テストボーダーは何割か](https://kurodaschool.jp/study-guides/tohoku-border/)
+- [大阪大学の共通テストボーダーは何割か](https://kurodaschool.jp/study-guides/handai-border/)
+- [北海道大学の共通テストボーダーは何割か](https://kurodaschool.jp/study-guides/hokudai-border/)
+- [京都大学の共通テストボーダーは何割か](https://kurodaschool.jp/study-guides/kyodai-border/)
+- [共通テストのマークミスを防ぐ](https://kurodaschool.jp/study-guides/kyotsu-mark-sheet/)
+- [九州大学の共通テストボーダーは何割か](https://kurodaschool.jp/study-guides/kyushu-border/)
+- [成成明学の受験対策](https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/)
+- [共通テスト情報Iの直前対策](https://kurodaschool.jp/study-guides/joho-1-chokuzen/)
+- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)
+- [中学受験の本番直前対策](https://kurodaschool.jp/study-guides/chugaku-juken-chokuzen/)
+
+医学部対策は可能ですが、二次試験の理科は除きます。対応できる科目と範囲は、相談のときに確認してください。
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

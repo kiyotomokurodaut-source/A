@@ -508,3 +508,15 @@ LINEで無料相談・登録1分
 共通テストと二次の配点から計画を立てる考え方は [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、二次の記述は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)、共通テストは [共通テスト専門対策](https://kurodaschool.jp/specialty/kyotsu-test/)にまとめました。関東の国公立では [横浜国立大学専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)・ [筑波大学専門対策](https://kurodaschool.jp/specialty/tsukuba/)・ [東京都立大学専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)・ [東京外国語大学専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)もあわせてご覧ください。科目別は [英語専門対策](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策](https://kurodaschool.jp/specialty/sugaku/)です。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [城西大学に強い塾](https://kurodaschool.jp/specialty/josai-daigaku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

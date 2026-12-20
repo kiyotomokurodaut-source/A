@@ -315,3 +315,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [入塾金 相場と入塾金なしの塾](https://kurodaschool.jp/hikaku/nyujukukin-souba/)
 - [塾 比較サイトの使い方](https://kurodaschool.jp/hikaku/juku-hikaku-site/)
 - [塾見学・体験授業の質問リスト](https://kurodaschool.jp/hikaku/juku-kengaku-shitsumon/)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

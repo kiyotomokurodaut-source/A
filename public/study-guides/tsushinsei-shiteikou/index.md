@@ -2,7 +2,7 @@
 title: "通信制高校からの指定校推薦｜枠の確認と評定の考え方"
 url: "https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/"
 description: "通信制高校にも指定校推薦の枠がある大学がありますが、枠の有無と校内選考の基準は学校ごとに異なります。枠の確認のしかた、評定の扱い、一般選抜と並行する進め方を整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 通信制高校からの指定校推薦は、まず在籍校に「枠があるか」を確認するところから始まります
@@ -164,3 +164,15 @@ LINEで無料相談・登録1分
 通信制では登校の機会が限られるため、進路の情報は待っていても届きません。受験全体の流れは [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)、書類と締切の管理は [不登校・通信制からの出願スケジュール](https://kurodaschool.jp/study-guides/futoko-shutsugan-schedule/)で確認できます。
 
 評定の立て直しが必要な場合は、 [指定校推薦の評定が足りない](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)の手順で、残りの期間で動かせる部分を整理してください。
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [通信制高校 塾選び](https://kurodaschool.jp/study-guides/tsushinsei-juku-erabi/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

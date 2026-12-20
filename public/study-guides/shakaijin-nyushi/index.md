@@ -2,7 +2,7 @@
 title: "社会人の大学受験｜社会人入試と一般選抜の違いと始め方"
 url: "https://kurodaschool.jp/study-guides/shakaijin-nyushi/"
 description: "社会人が大学を目指すときは、社会人入試と一般選抜のどちらを使うかで、必要な準備が変わります。2つの方式の違い、働きながら進める学習の組み立て方、学び直しから受験へつなぐ順番を整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 社会人の大学受験は、社会人入試と一般選抜のどちらを使うかを決めるところから始まります
@@ -168,3 +168,15 @@ LINEで無料相談・登録1分
 学び直しの土台づくりは、英語は [社会人の英語学び直し](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)、数学は [大人の数学学び直し](https://kurodaschool.jp/study-guides/otona-sugaku-manabinaoshi/)の手順で進めます。文法の積み直しは [英語の文法を基礎からやり直す順番](https://kurodaschool.jp/study-guides/eigo-bunpo-yarinaoshi/)が使えます。
 
 出願資格に学歴の条件がある場合は、 [高認からの大学受験](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/)の手順で認定試験の計画を先に置きます。
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [社会人 塾の選び方](https://kurodaschool.jp/study-guides/shakaijin-juku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

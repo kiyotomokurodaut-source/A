@@ -2,7 +2,7 @@
 title: "共通テスト直前に体調を崩したら｜追試験と当日の判断｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-taicho-furyo/"
 description: "共通テスト本番（2027年1月16日・17日）直前に体調を崩したときの判断の進め方と、追試験・再試験（1月23日・24日）の仕組み、回復までの勉強の切り替え方を整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト直前に体調を崩したら：受ける・休むの判断と、追試験までの進め方
@@ -152,3 +152,15 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-taicho-furyo&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [受験直前に塾へ入る判断](https://kurodaschool.jp/study-guides/juken-chokuzen-juku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

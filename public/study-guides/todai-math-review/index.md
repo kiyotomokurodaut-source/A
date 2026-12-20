@@ -2,7 +2,7 @@
 title: "東大卒の塾長が教える東大数学の復習法｜白紙で再現する"
 url: "https://kurodaschool.jp/study-guides/todai-math-review/"
 description: "東大数学の過去問・模試の復習を、条件整理、方針選択、計算、論証、検算に分けて分析。解説を読めば分かる状態から、白紙で方針を立てられる状態へ変える復習手順を東大卒講師が解説します。"
-updated: "2026-12-01"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大数学の復習法：解法暗記ではなく「方針を選ぶ理由」を残す
@@ -205,3 +205,15 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-todai-math-review&source=site#consultation-flow)
 
 東大を目指す場合の塾の選び方は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [東大国語の対策](https://kurodaschool.jp/study-guides/todai-kokugo/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

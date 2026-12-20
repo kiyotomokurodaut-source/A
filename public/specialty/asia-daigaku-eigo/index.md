@@ -133,3 +133,22 @@ LINEで無料相談・登録1分
 - [大東亜帝国 小論文の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-shoronbun/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
+
+### 同じ大学の学部・科目ページを見比べる
+
+- [亜細亜大学経営学部対策](https://kurodaschool.jp/specialty/asia-daigaku-keiei/)
+- [亜細亜大学国際関係学部対策](https://kurodaschool.jp/specialty/asia-daigaku-kokusai-kankei/)
+- [亜細亜大学経済学部対策](https://kurodaschool.jp/specialty/asia-daigaku-keizai/)
+- [亜細亜大学法学部対策](https://kurodaschool.jp/specialty/asia-daigaku-hogaku/)
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [明治学院国際学部英語に強い塾](https://kurodaschool.jp/specialty/meiji-gakuin-kokusai-eigo/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

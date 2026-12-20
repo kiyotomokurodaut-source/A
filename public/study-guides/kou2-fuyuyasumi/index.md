@@ -2,7 +2,7 @@
 title: "高2の冬休みの勉強法｜受験生への切り替え｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/"
 description: "高2の冬休みは、受験生に切り替える最初の期間です。志望校と配点を確認し、英語と数学の基礎を戻す順番、1日の時間割、1月からの計画の作り方を黒田塾が整理しました。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高2の冬休みは、受験生に切り替える最初の2週間
@@ -174,3 +174,15 @@ LINEで無料相談・登録1分
 [45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [高校受験数学の勉強法](https://kurodaschool.jp/study-guides/koukou-juken-sugaku/)
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

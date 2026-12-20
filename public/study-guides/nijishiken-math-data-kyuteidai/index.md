@@ -2,7 +2,7 @@
 title: "旧帝大・一橋の理系数学｜29年・640問の出題分野データ｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/nijishiken-math-data-kyuteidai/"
 description: "京大・阪大・東北大・一橋の数学、1998〜2026年の全640問を大問ごとに集計。微積分が4大学すべてで最多など、出題分野の偏りと対策の優先順位をデータで示します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 旧帝大・一橋の数学は、まず微積分から固める：過去29年・640問の出題データを集計した
@@ -200,3 +200,11 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-math-data-kyuteidai&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
