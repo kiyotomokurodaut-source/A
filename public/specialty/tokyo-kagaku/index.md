@@ -344,6 +344,10 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 東京科学大の科目別対策ページ
+
+科目別では [東京科学大 数学の塾](https://kurodaschool.jp/specialty/tokyo-kagaku-sugaku/)を用意しています。大学二次試験レベルの理科は分担前提で、数学・英語・学習計画を担当します。東京一科の比較は [東京一科の塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)、科目群では [東京一科 数学の塾](https://kurodaschool.jp/specialty/tokyo-ichi-sugaku/)をご覧ください。
+
 ## 東京科学大学の対策についてよくある質問
 
 東京科学大学は、理工学系と医歯学系で入試が違いますか？

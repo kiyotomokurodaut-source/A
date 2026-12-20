@@ -309,6 +309,10 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 名大の科目別・学部別対策ページ
+
+科目別では [名大数学の塾](https://kurodaschool.jp/specialty/nagoya-sugaku/)、学部×科目では [名大医学部 英語の塾](https://kurodaschool.jp/specialty/nagoya-igaku-eigo/)を用意しています。旧帝大の比較は [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)、科目群では [旧帝大 数学の塾](https://kurodaschool.jp/specialty/kyutei-sugaku/)をご覧ください。
+
 ## 名古屋大学対策についてよくある質問
 
 名古屋大学の前期日程は、どんな募集人員と配点ですか？

@@ -261,6 +261,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 阪大の科目別・学部別対策ページ
+
+科目別では [阪大英語の塾](https://kurodaschool.jp/specialty/osaka-eigo/)、学部×科目では [阪大工学部 数学の塾](https://kurodaschool.jp/specialty/osaka-ko-sugaku/)を用意しています。旧帝大の比較は [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)、科目群では [旧帝大 英語の塾](https://kurodaschool.jp/specialty/kyutei-eigo/)をご覧ください。
+
 ## 大阪大学対策についてよくある質問
 
 大阪大学に後期日程はありますか？

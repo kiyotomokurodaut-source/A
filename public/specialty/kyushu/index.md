@@ -317,6 +317,10 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 九大の科目別対策ページ
+
+科目別では [九大英語の塾](https://kurodaschool.jp/specialty/kyushu-eigo/)・ [九州大学 小論文対策](https://kurodaschool.jp/specialty/kyushu-shoronbun/)を用意しています。旧帝大の比較は [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)、科目群では [旧帝大 英語の塾](https://kurodaschool.jp/specialty/kyutei-eigo/)をご覧ください。
+
 ## 九州大学対策についてよくある質問
 
 九州大学の2027年度・前期日程は、どんな募集人員と配点ですか？

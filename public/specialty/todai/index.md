@@ -179,6 +179,10 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 東大の科目別対策ページ
+
+科目別では [東大英語の塾](https://kurodaschool.jp/specialty/todai-eigo/)・ [東大数学の塾](https://kurodaschool.jp/specialty/todai-sugaku/)・ [東大国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)・ [東大文系 英語の塾](https://kurodaschool.jp/specialty/todai-bunkei-eigo/)を用意しています。区分の比較は [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)と [東京一科の塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)をご覧ください。
+
 ## よくある質問
 
 東京大学に強い塾はどこですか？

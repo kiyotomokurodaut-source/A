@@ -293,6 +293,10 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 京大の科目別・学部別対策ページ
+
+科目別では [京大英語対策](https://kurodaschool.jp/school/kyodai-eigo/)・ [京大数学対策](https://kurodaschool.jp/school/kyodai-sugaku/)・ [京大国語対策](https://kurodaschool.jp/school/kyodai-kokugo/)、学部×科目では [京大経済学部 数学の塾](https://kurodaschool.jp/specialty/kyodai-keizai-sugaku/)を用意しています。区分の比較は [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)と [東京一科の塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)をご覧ください。
+
 ## 京都大学専門対策についてよくある質問
 
 京都大学は、後期日程を受験できますか？

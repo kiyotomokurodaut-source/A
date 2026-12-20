@@ -167,6 +167,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+## 一橋数学と、東京一科の数学対策
+
+区分では [東京一科 数学の塾](https://kurodaschool.jp/specialty/tokyo-ichi-sugaku/)、学部別では [一橋商学部 数学の塾](https://kurodaschool.jp/specialty/hitotsubashi-shogaku-sugaku/)もご覧ください。
+
 ## 一橋数学の時間配分についてよくある質問
 
 一橋大学は、文系でも数学が必須ですか？

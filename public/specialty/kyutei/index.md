@@ -150,6 +150,10 @@ LINEで無料相談・登録1分
 
 - [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)
 
+## 旧帝大の塾選びは専用ページへ、ここは7大学の比較
+
+「旧帝大 塾」で塾選びをしている方は [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)が主受けです。このページは7大学の配点・記述の性格を比べる役割で、科目別では [旧帝大 英語](https://kurodaschool.jp/specialty/kyutei-eigo/)・ [旧帝大 数学](https://kurodaschool.jp/specialty/kyutei-sugaku/)・ [旧帝大 国語](https://kurodaschool.jp/specialty/kyutei-kokugo/)・ [旧帝大 小論文](https://kurodaschool.jp/specialty/kyutei-shoronbun/)、東京一科との比較は [東京一科の塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)をご覧ください。
+
 ## 旧帝大の対策についてよくある質問
 
 旧帝大対策の塾はどう選べばいいですか？

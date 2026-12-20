@@ -101,6 +101,10 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%B9%9D%E5%B7%9E%E5%A4%A7%E5%AD%A6%20%E5%B0%8F%E8%AB%96%E6%96%87%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E5%9C%A8%E3%81%AE%E7%AD%94%E6%A1%88%E3%81%AE%E7%8A%B6%E6%B3%81%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [無料診断を受ける](https://kurodaschool.jp/shindan/?target=kyushu-shoronbun)
 
+## 九大小論文と、旧帝大の小論文対策
+
+区分では [旧帝大 小論文の塾](https://kurodaschool.jp/specialty/kyutei-shoronbun/)、大学別では [九大英語の塾](https://kurodaschool.jp/specialty/kyushu-eigo/)もご覧ください。
+
 ## よくある質問
 
 九州大学の小論文は、どの学部・日程で課されますか？

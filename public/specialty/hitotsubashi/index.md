@@ -251,6 +251,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 一橋の科目別・学部別対策ページ
+
+科目別では [一橋大学 英語対策](https://kurodaschool.jp/school/hitotsubashi-eigo/)・ [一橋大学 数学対策](https://kurodaschool.jp/school/hitotsubashi-sugaku/)・ [一橋大学 小論文対策](https://kurodaschool.jp/specialty/hitotsubashi-shoronbun/)、学部×科目では [一橋商学部 数学の塾](https://kurodaschool.jp/specialty/hitotsubashi-shogaku-sugaku/)を用意しています。東京一科の比較は [東京一科の塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)をご覧ください。
+
 ## 一橋大学対策についてよくある質問
 
 一橋大学は、何学部ありますか？

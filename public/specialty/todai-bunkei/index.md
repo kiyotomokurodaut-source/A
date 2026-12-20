@@ -155,6 +155,10 @@ LINEで無料相談・登録1分
 
 数学だけを50年分の出題分野から組み立てる場合は [東大文系数学の対策](https://kurodaschool.jp/school/todai-bunkei-sugaku/)を参照してください。
 
+## 東大文系の科目別対策ページ
+
+科目別では [東大文系 英語の塾](https://kurodaschool.jp/specialty/todai-bunkei-eigo/)・ [東大文系数学対策](https://kurodaschool.jp/school/todai-bunkei-sugaku/)・ [東大国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)をご覧ください。
+
 ## 東大文系対策についてよくある質問
 
 文系数学が苦手です。今からでも間に合いますか？
