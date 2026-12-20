@@ -115,6 +115,23 @@ LINEで無料相談・登録1分
 
 長文・英文の要約の正確さと、180分の中での時間配分が中心です。文学部と経済学部では英文が素材に含まれるため、英文の主張を日本語で要約する練習も並行してください。
 
+## 同じレベル帯の大学も見る（旧帝大）
+
+併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
+- [東北大学対策](https://kurodaschool.jp/specialty/tohoku-dai/)
+- [東京大学対策](https://kurodaschool.jp/specialty/todai/)
+- [京都大学対策](https://kurodaschool.jp/specialty/kyodai/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [名古屋大学対策](https://kurodaschool.jp/specialty/nagoya/)
+
+[旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 九州大学の小論文対策を、現在地から組み直す。
 
 45分の無料相談（オンライン）で、志望学部・学科の形式、いまの答案、次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。

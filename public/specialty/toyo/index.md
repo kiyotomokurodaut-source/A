@@ -183,6 +183,25 @@ LINEで無料相談・登録1分
 
 最新の募集要項で利用科目と比重を確認し、一般選抜の対策と科目が重なる範囲で併用するのが基本です。共通テスト対策に寄せすぎて一般選抜の形式演習が遅れないよう、時期ごとに配分を決めてください。
 
+## 同じレベル帯の大学も見る（日東駒専）
+
+併願や比較の候補として、日東駒専の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [日本大学対策](https://kurodaschool.jp/specialty/nihon/)
+- [駒澤大学対策](https://kurodaschool.jp/specialty/komazawa/)
+- [専修大学対策](https://kurodaschool.jp/specialty/senshu/)
+
+[日東駒専の対策をまとめて見る](https://kurodaschool.jp/specialty/nitto-komasen/)
+
+近いレベル帯もあわせて比べられます。
+
+- [成成明学獨國武の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+- [大東亜帝国の対策](https://kurodaschool.jp/specialty/daitoa-teikoku/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 東洋大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「東洋大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

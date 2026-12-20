@@ -92,6 +92,31 @@ LINEで無料相談・登録1分
 
 国語と英語の両方を200点分仕上げるには時間がかかります。現在の答案と模試の記録を持って無料相談に来ていただければ、優先順位を整理します。
 
+## 同じレベル帯の大学も見る（MARCH）
+
+併願や比較の候補として、MARCHの他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [明治大学対策](https://kurodaschool.jp/specialty/meiji/)
+- [青山学院大学対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+- [中央大学対策](https://kurodaschool.jp/specialty/chuo/)
+- [法政大学対策](https://kurodaschool.jp/specialty/hosei/)
+- [明治大学文学部対策](https://kurodaschool.jp/specialty/meiji-bungaku/)
+- [青山学院大学文学部対策](https://kurodaschool.jp/specialty/aoyama-gakuin-bungaku/)
+- [中央大学文学部対策](https://kurodaschool.jp/specialty/chuo-bungaku/)
+- [法政大学文学部対策](https://kurodaschool.jp/specialty/hosei-bungaku/)
+
+[MARCHの対策をまとめて見る](https://kurodaschool.jp/specialty/march/)
+
+近いレベル帯もあわせて比べられます。
+
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [成成明学獨國武の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+- [早慶の対策](https://kurodaschool.jp/specialty/sokei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 立教大学文学部志望の、いま最優先の一手を決める。
 
 公式LINEから無料相談できます。追加後は「立教大学文学部志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。

@@ -118,6 +118,21 @@ LINEで無料相談・登録1分
 
 料金は継続受講の5プラン（月額・税込・月4セット）で、面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円です。入塾金はいただいておらず、費用は月額のみで始められます。
 
+## 同じレベル帯の大学も見る（九州・沖縄の国公立大学）
+
+併願や比較の候補として、九州・沖縄の国公立大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [長崎大学対策](https://kurodaschool.jp/specialty/nagasaki-daigaku/)
+- [鹿児島大学対策](https://kurodaschool.jp/specialty/kagoshima-daigaku/)
+- [佐賀大学対策](https://kurodaschool.jp/specialty/saga-daigaku/)
+- [大分大学対策](https://kurodaschool.jp/specialty/oita-daigaku/)
+- [宮崎大学対策](https://kurodaschool.jp/specialty/miyazaki-daigaku/)
+- [琉球大学対策](https://kurodaschool.jp/specialty/ryukyu/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 熊本大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「熊本大学志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

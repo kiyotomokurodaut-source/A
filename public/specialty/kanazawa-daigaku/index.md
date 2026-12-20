@@ -370,3 +370,16 @@ KUGS特別入試の総合型選抜が133人（Ⅰ型25人・Ⅱ型108人）、�
 ## あわせて確認したい専門対策
 
 北陸・東海の国公立と、共通テストの配点もあわせてご覧ください。 [石川県の受験環境。金沢大学への進学と県内・近県の私立併願を、地域から確かめる。](https://kurodaschool.jp/specialty/ishikawa/)・ [国公立専門対策。共通テストと二次の配点から、逆算して仕上げる。](https://kurodaschool.jp/specialty/kokkouritsu/)・ [共通テスト専門対策。6教科8科目の配点と情報Ⅰの扱いを確かめる。](https://kurodaschool.jp/specialty/kyotsu-test/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 同じレベル帯の大学も見る（北陸・甲信越の国公立大学）
+
+併願や比較の候補として、北陸・甲信越の国公立大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [新潟大学対策](https://kurodaschool.jp/specialty/niigata-daigaku/)
+- [信州大学対策](https://kurodaschool.jp/specialty/shinshu/)
+- [富山大学対策](https://kurodaschool.jp/specialty/toyama-daigaku/)
+- [福井大学対策](https://kurodaschool.jp/specialty/fukui-daigaku/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)

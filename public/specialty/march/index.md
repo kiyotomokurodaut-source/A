@@ -353,6 +353,18 @@ MARCH塾はどこがいいですか？
 
 頼めます。授業のみ（週1回・月額30,000円）で1科目から始められます。MARCHは英語の配点が大きい大学が多いため、英語1科目から始めて、必要になった科目を足す使い方ができます。
 
+## MARCH：区分内の大学・学部一覧
+
+MARCHの各大学ページから、学部別の対策ページへ進めます。同じレベル帯で横に比べ、併願の組み立てに使ってください。比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+- [明治大学対策](https://kurodaschool.jp/specialty/meiji/)（学部別17ページ）
+- [青山学院大学対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)（学部別9ページ）
+- [立教大学対策](https://kurodaschool.jp/specialty/rikkyo/)（学部別11ページ）
+- [中央大学対策](https://kurodaschool.jp/specialty/chuo/)（学部別8ページ）
+- [法政大学対策](https://kurodaschool.jp/specialty/hosei/)（学部別14ページ）
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## MARCH対策で、いま最優先の一手を決める。
 
 45分で現在地・科目配分・次の7日を整理します。

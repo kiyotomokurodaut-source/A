@@ -339,6 +339,23 @@ LINEで無料相談・登録1分
 
 京大の一般選抜は前期日程のみで後期はありません。後期は神戸大学・大阪公立大学など後期を実施する国公立、私立は同志社・立命館・関西学院など、京大の二次科目と重なる科目構成の学部で組むのが基本です。併願校の形式に合わせた仕上げは直前期に寄せ、秋までは京大の記述対策を中心にしてください。
 
+## 同じレベル帯の大学も見る（旧帝大）
+
+併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
+- [東北大学対策](https://kurodaschool.jp/specialty/tohoku-dai/)
+- [東京大学対策](https://kurodaschool.jp/specialty/todai/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [名古屋大学対策](https://kurodaschool.jp/specialty/nagoya/)
+- [九州大学対策](https://kurodaschool.jp/specialty/kyushu-dai/)
+
+[旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 京都大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「京都大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

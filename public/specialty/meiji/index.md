@@ -273,6 +273,27 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 
 学部と方式を決めるのが先で、時期はその次です。春〜夏に英語・国語・選択科目の基礎、秋に志望学部の過去問で型に慣れる流れが基本です。学部未定のまま汎用演習を続けると形式に合わない勉強が増えるため、まずは第一志望の学部を軸に置いてください。
 
+## 同じレベル帯の大学も見る（MARCH）
+
+併願や比較の候補として、MARCHの他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [青山学院大学対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+- [立教大学対策](https://kurodaschool.jp/specialty/rikkyo/)
+- [中央大学対策](https://kurodaschool.jp/specialty/chuo/)
+- [法政大学対策](https://kurodaschool.jp/specialty/hosei/)
+
+[MARCHの対策をまとめて見る](https://kurodaschool.jp/specialty/march/)
+
+近いレベル帯もあわせて比べられます。
+
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [成成明学獨國武の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+- [早慶の対策](https://kurodaschool.jp/specialty/sokei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 明治大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「明治大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

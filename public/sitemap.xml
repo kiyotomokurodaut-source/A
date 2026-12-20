@@ -425,10 +425,6 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/waseda-kokugo/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/wakayama/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -526,6 +522,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/tsuda/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tsuda-gakugei/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -745,6 +745,10 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/tokyo-joshi-gendai-kyoyo/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/tokyo-ika/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -802,6 +806,26 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/tokushima-bunri/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokai-daigaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokai-daigaku-ko/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokai-daigaku-keizai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokai-daigaku-hogaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokai-daigaku-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -917,7 +941,19 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/teikyo-keizai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/teikyo-igaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/teikyo-hogaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/teikyo-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -949,43 +985,19 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/sokei-shoronbun/</loc>
+    <loc>https://kurodaschool.jp/specialty/sokei/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/sokei-sekaishi/</loc>
+    <loc>https://kurodaschool.jp/specialty/showa-joshi/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/sokei-seikei/</loc>
+    <loc>https://kurodaschool.jp/specialty/showa-joshi-ningen-bunka/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/sokei-rikou-sugaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/sokei-nihonshi/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/sokei-kobun/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/sokei-gendaibun/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/sokei-eiken/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/sokei-eigo/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/</loc>
+    <loc>https://kurodaschool.jp/specialty/showa-joshi-global-business/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -1349,6 +1361,22 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/ryukoku-keizai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/ryukoku-keiei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/ryukoku-hogaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/ryukoku-bungaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/ritsumeikan/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -1458,6 +1486,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/rikkyo-bungaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/otsuma-joshi/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/otsuma-joshi-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -1673,6 +1709,14 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/obihiro-chikusan/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/obihiro-chikusan-chikusan/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/niigata/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -1746,6 +1790,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/nihon-joshi/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nihon-joshi-ningen-shakai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nihon-joshi-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -1942,6 +1994,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/nagasaki-daigaku-igaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nagaoka-gijutsu/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nagaoka-gijutsu-ko/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -2285,6 +2345,38 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/kyoto-sangyo-kokusai-kankei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyoto-sangyo-keizai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyoto-sangyo-keiei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyoto-sangyo-hogaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyoto-kyoiku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyoto-kyoiku-kyoiku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyoto-kogei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyoto-kogei-kogei-kagaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/kyoto-furitsu/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -2302,6 +2394,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku-bungaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyoritsu-joshi/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kyoritsu-joshi-bungei/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -2445,6 +2545,22 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/konan-keizai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/konan-keiei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/konan-hogaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/konan-bungaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/komazawa/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -2474,6 +2590,26 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/komazawa-bukkyo/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kokushikan/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kokushikan-seikei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kokushikan-keiei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kokushikan-hogaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kokushikan-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -2609,6 +2745,14 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/kitami-kogyo/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kitami-kogyo-ko/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/kitakyushu-shiritsu/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -2641,15 +2785,27 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/kindai-keizai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kindai-keiei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kindai-hogaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kindai-bungei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/keio/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/keio-igaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/keio-eigo/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -2806,6 +2962,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/joshi/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/jissen-joshi/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/jissen-joshi-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -3461,6 +3625,18 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/daito-bunka-keizai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/daito-bunka-hogaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/daito-bunka-bungaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/chuo/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -3498,6 +3674,22 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/chukyo/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chukyo-keizai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chukyo-keiei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chukyo-hogaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chukyo-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -3558,6 +3750,34 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/boei-ika/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/atomi/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/atomi-bungaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/asia-daigaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/asia-daigaku-kokusai-kankei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/asia-daigaku-keizai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/asia-daigaku-keiei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/asia-daigaku-hogaku/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>

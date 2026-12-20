@@ -241,6 +241,27 @@ LINEで無料相談・登録1分
 
 課されるかどうかと扱いは方式・年度で異なるため、最新の募集要項で確認してください。課される場合は志望理由の言語化から早めに始め、学力試験の演習と並行して時期を分けて準備することが大切です。
 
+## 同じレベル帯の大学も見る（近畿の国公立大学）
+
+併願や比較の候補として、近畿の国公立大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [大阪公立大学対策](https://kurodaschool.jp/specialty/osaka-kouritsu/)
+- [滋賀大学対策](https://kurodaschool.jp/specialty/shiga-daigaku/)
+- [和歌山大学対策](https://kurodaschool.jp/specialty/wakayama-daigaku/)
+- [奈良大学対策](https://kurodaschool.jp/specialty/nara-daigaku/)
+- [大阪公立大学医学部 対策](https://kurodaschool.jp/specialty/osaka-kouritsu-igaku/)
+- [秋田大学医学部対策](https://kurodaschool.jp/specialty/akita-daigaku-igaku/)
+- [防衛医科大学校医学科 対策](https://kurodaschool.jp/specialty/boei-ika/)
+- [千葉大学医学部 対策](https://kurodaschool.jp/specialty/chiba-igaku/)
+- [愛媛大学医学部対策](https://kurodaschool.jp/specialty/ehime-daigaku-igaku/)
+- [福井大学医学部対策](https://kurodaschool.jp/specialty/fukui-daigaku-igaku/)
+- [福岡大学医学部対策](https://kurodaschool.jp/specialty/fukuoka-daigaku-igaku/)
+- [岐阜大学医学部対策](https://kurodaschool.jp/specialty/gifu-daigaku-igaku/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 神戸大学医学部の対策を、現在地から組み直す。
 
 45分の無料相談（オンライン）で、志望校の方式と配点、いまの成績、次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。

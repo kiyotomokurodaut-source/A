@@ -283,3 +283,22 @@ AO入試は、何学部で実施されますか？
 黒田清友（東京大学教育学部卒・黒田塾代表）。関西大学は、全学日程1と全学日程2で総点は同じ450点でも英語の配点が200点と150点で変わります。日程ごとの配点と英語外部試験の扱いを並べ、合計点から逆算する計画を取っています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 同じレベル帯の大学も見る（関関同立）
+
+併願や比較の候補として、関関同立の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [関西学院大学対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)
+- [同志社大学対策](https://kurodaschool.jp/specialty/doshisha/)
+- [立命館大学対策](https://kurodaschool.jp/specialty/ritsumeikan/)
+
+[関関同立の対策をまとめて見る](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+近いレベル帯もあわせて比べられます。
+
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)
+- [早慶の対策](https://kurodaschool.jp/specialty/sokei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)

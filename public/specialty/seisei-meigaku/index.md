@@ -159,6 +159,19 @@ MARCHと併願する場合の進め方は？
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。
 
+## 成成明学獨國武：区分内の大学・学部一覧
+
+成成明学獨國武の各大学ページから、学部別の対策ページへ進めます。同じレベル帯で横に比べ、併願の組み立てに使ってください。比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+- [成蹊大学対策](https://kurodaschool.jp/specialty/seikei/)（学部別5ページ）
+- [成城大学対策](https://kurodaschool.jp/specialty/seijo/)（学部別5ページ）
+- [明治学院大学対策](https://kurodaschool.jp/specialty/meiji-gakuin/)（学部別6ページ）
+- [獨協大学対策](https://kurodaschool.jp/specialty/dokkyo/)（学部別4ページ）
+- [國學院大學対策](https://kurodaschool.jp/specialty/kokugakuin/)（学部別6ページ）
+- [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)（学部別4ページ）
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 成成明学対策で、いま最優先の一手を決める。
 
 45分で現在地・科目配分・次の7日を整理します。

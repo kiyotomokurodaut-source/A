@@ -435,3 +435,14 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、大学受験の個別指導と答案添削を続けています。関関同立は、同じ関西の難関私大でも3教科の配点が300点台から600点まで開き、英語1科目の重みも大学で違います。配点と日程を並べたうえで、第一志望の形式から逆算する計画を取っています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 関関同立：区分内の大学・学部一覧
+
+関関同立の各大学ページから、学部別の対策ページへ進めます。同じレベル帯で横に比べ、併願の組み立てに使ってください。比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+- [関西大学対策](https://kurodaschool.jp/specialty/kansai/)（学部別13ページ）
+- [関西学院大学対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)（学部別14ページ）
+- [同志社大学対策](https://kurodaschool.jp/specialty/doshisha/)（学部別14ページ）
+- [立命館大学対策](https://kurodaschool.jp/specialty/ritsumeikan/)（学部別15ページ）
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)

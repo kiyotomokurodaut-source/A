@@ -271,6 +271,27 @@ T日程は2月5日に英語150点と国語または数学100点の2科目で判�
 
 T日程は複数学部を併願できますが、募集人員はA方式のほうが大きい学科が多くなります。第一志望はA方式を軸にし、T日程は併願の道具として使う設計が現実的です。
 
+## 同じレベル帯の大学も見る（MARCH）
+
+併願や比較の候補として、MARCHの他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [明治大学対策](https://kurodaschool.jp/specialty/meiji/)
+- [青山学院大学対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+- [立教大学対策](https://kurodaschool.jp/specialty/rikkyo/)
+- [中央大学対策](https://kurodaschool.jp/specialty/chuo/)
+
+[MARCHの対策をまとめて見る](https://kurodaschool.jp/specialty/march/)
+
+近いレベル帯もあわせて比べられます。
+
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [成成明学獨國武の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+- [早慶の対策](https://kurodaschool.jp/specialty/sokei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 法政大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「法政大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

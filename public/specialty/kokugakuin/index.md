@@ -163,6 +163,27 @@ LINEで無料相談・登録1分
 
 A日程は2月上旬の全学部統一で型の選択肢が多く地方会場もあります。B日程は3月上旬・本学キャンパスのみで、地理歴史・数学が記述式になるなど形式が変わるため、残す場合は記述練習の時間を別に確保してください。
 
+## 同じレベル帯の大学も見る（成成明学獨國武）
+
+併願や比較の候補として、成成明学獨國武の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [成蹊大学対策](https://kurodaschool.jp/specialty/seikei/)
+- [成城大学対策](https://kurodaschool.jp/specialty/seijo/)
+- [明治学院大学対策](https://kurodaschool.jp/specialty/meiji-gakuin/)
+- [獨協大学対策](https://kurodaschool.jp/specialty/dokkyo/)
+- [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)
+
+[成成明学獨國武の対策をまとめて見る](https://kurodaschool.jp/specialty/seisei-meigaku/)
+
+近いレベル帯もあわせて比べられます。
+
+- [日東駒専の対策](https://kurodaschool.jp/specialty/nitto-komasen/)
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 國學院大學対策で、いま最優先の一手を決める。
 
 公式LINEから無料相談できます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。

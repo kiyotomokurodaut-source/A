@@ -241,6 +241,33 @@ LINEで無料相談・登録1分
 
 できます。私立医学部の複数日程と国公立医学部の前期・後期を並べ、試験日が重ならないように組みます。面接・小論文の準備が重なるため、日程と科目を一覧にして絞ってください。
 
+## 同じレベル帯の大学も見る（大東亜帝国）
+
+併願や比較の候補として、大東亜帝国の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [大東文化大学対策](https://kurodaschool.jp/specialty/daito-bunka/)
+- [東海大学対策](https://kurodaschool.jp/specialty/tokai-daigaku/)
+- [亜細亜大学対策](https://kurodaschool.jp/specialty/asia-daigaku/)
+- [国士舘大学対策](https://kurodaschool.jp/specialty/kokushikan/)
+- [秋田大学医学部対策](https://kurodaschool.jp/specialty/akita-daigaku-igaku/)
+- [防衛医科大学校医学科 対策](https://kurodaschool.jp/specialty/boei-ika/)
+- [千葉大学医学部 対策](https://kurodaschool.jp/specialty/chiba-igaku/)
+- [愛媛大学医学部対策](https://kurodaschool.jp/specialty/ehime-daigaku-igaku/)
+- [福井大学医学部対策](https://kurodaschool.jp/specialty/fukui-daigaku-igaku/)
+- [福岡大学医学部対策](https://kurodaschool.jp/specialty/fukuoka-daigaku-igaku/)
+- [岐阜大学医学部対策](https://kurodaschool.jp/specialty/gifu-daigaku-igaku/)
+- [群馬大学医学部対策](https://kurodaschool.jp/specialty/gunma-daigaku-igaku/)
+
+[大東亜帝国の対策をまとめて見る](https://kurodaschool.jp/specialty/daitoa-teikoku/)
+
+近いレベル帯もあわせて比べられます。
+
+- [日東駒専の対策](https://kurodaschool.jp/specialty/nitto-komasen/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 帝京大学医学部の対策を、現在地から組み直す。
 
 45分の無料相談（オンライン）で、志望校の方式と配点、いまの成績、次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
