@@ -5796,7 +5796,7 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/chugaku-juken/",
         },
-    ] + _s84_extra_qa() + _r371c_qa() + _r372b_qa() + _r373a_qa() + _r373c_qa() + _r374a_qa() + _r374b_qa() + _r374c_qa() + _r375a_qa() + _r376b_qa()
+    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _r371c_qa() + _r372b_qa() + _r373a_qa() + _r373c_qa() + _r374a_qa() + _r374b_qa() + _r374c_qa() + _r375a_qa() + _r376b_qa()
 
 
 def _r374c_qa() -> list[dict]:
@@ -5893,6 +5893,22 @@ def _r374b_qa() -> list[dict]:
         {"question": q, "answer": a, "source": f"{SITE}/hikaku/{slug}/"}
         for q, slug, a in items
     ]
+
+def _s85_extra_qa() -> list[dict]:
+    """第85弾で新設した50ページのQ&A（tools/s85_facts_qa.json、生成器が出力）。"""
+    path = ROOT / "tools" / "s85_facts_qa.json"
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _s86_extra_qa() -> list[dict]:
+    """第86弾で新設した50ページのQ&A＋AI検索の自然な質問（tools/s86_facts_qa.json、生成器が出力）。"""
+    path = ROOT / "tools" / "s86_facts_qa.json"
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
+
 
 def _s84_extra_qa() -> list[dict]:
     """第84弾で新設した105ページのQ&A（tools/s84_facts_qa.json、生成器が出力）。"""
@@ -7012,9 +7028,9 @@ def write_llms(pages: list[Page]) -> str:
         # llms.txt は地図なので、説明は最初の1文に絞る（全文は llms-full.txt）。
         desc = p.description.split("。")[0].rstrip("。") + "。"
         if short and len(desc) > 9:
-            # 件数の多い一覧（中学受験・科目別など）は先頭9字に切って、
+            # 件数の多い一覧（中学受験・科目別など）は先頭7字に切って、
             # 50KB上限を保ちながら各行に説明を残す（deep #141・第84弾）。
-            desc = desc[:9] + "…"
+            desc = desc[:7] + "…"
         return f"- [{title}]({p.url}): {desc}"
 
     price_lines = [
@@ -7258,6 +7274,9 @@ def write_llms(pages: list[Page]) -> str:
             "個別vs集団・オンラインvs通塾・家庭教師・映像授業・年間費用・選び方チェックリスト・転塾の確認点。",
             f"- [主要都市圏の塾ガイド（全20ページ）]({SITE}/area/): "
             "東京23区・多摩・横浜川崎・大阪・京都・神戸・名古屋・福岡・札幌・仙台・広島と都内の対面授業（応相談）。",
+            f"- [逆転合格・掛け持ち併用・二次直前・参考書ルート・偏差値帯（全50ページ・第86弾）]({SITE}/juku/): "
+            "E判定・D判定からの逆転を志望校帯別に、塾と予備校の掛け持ち、共通テスト後と二次直前1か月、"
+            "英語・数学・国語・日本史・世界史の参考書ルート、偏差値40台〜65台の戦略を掲載。",
         ]
     if optional:
         out += ["## Optional", ""] + optional + [""]
@@ -7549,6 +7568,86 @@ def s84_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
             pg = by_path[p]
             out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
         out.append("")
+    return out
+
+
+S85_LLMS_PATHS = [
+    "/online-juku/osusume/", "/online-juku/erabikata/", "/online-juku/hiyou/", "/online-juku/hikaku/",
+    "/online-juku/kou1-kara/", "/online-juku/kou2-kara/", "/online-juku/kou3-kara/", "/online-juku/saijuken/",
+    "/online-juku/kisotsu/", "/online-juku/kamen-ronin/", "/online-juku/chokuzen/", "/online-juku/oya/",
+    "/study-guides/saijuken-juku/", "/study-guides/saijuken-benkyo/", "/study-guides/saijuken-igaku/",
+    "/study-guides/saijuken-kyotsu/", "/study-guides/saijuken-hiyou/", "/study-guides/kisotsu-juku/",
+    "/study-guides/kamen-ronin-study/", "/study-guides/kou1-eigo/", "/study-guides/kou1-sugaku/",
+    "/study-guides/kou2-eigo/", "/study-guides/kou2-sugaku/", "/study-guides/kou1-teiki-test/",
+    "/study-guides/kou2-teiki-test/", "/study-guides/oya-juku-mensetsu/", "/study-guides/oya-juku-hiyou/",
+    "/study-guides/oya-juku-erabi/",
+    "/hikaku/ichikamoku-juku/", "/hikaku/shudan-kara-kobetsu/", "/hikaku/juku-taikai/",
+    "/hikaku/juku-awanai/", "/hikaku/tenseki-online/", "/hikaku/mensetsu-shitsumon/",
+    "/juku/saijuken/", "/juku/kisotsu/", "/juku/kamen-ronin/", "/juku/oya-mensetsu/",
+    "/juku/teiki-test/", "/juku/sogo-suisen/",
+    "/specialty/nagoya-suisen/", "/specialty/osaka-suisen/", "/specialty/kyushu-suisen/",
+    "/specialty/tokyo-kagaku-suisen/", "/specialty/kyodai-suisen/", "/specialty/hiroshima-suisen/",
+    "/specialty/okayama-suisen/", "/specialty/kanazawa-suisen/", "/specialty/kumamoto-suisen/",
+    "/specialty/niigata-suisen/",
+]
+
+
+def s85_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
+    """第85弾: 検索実測にもとづく追加50ページ（オンライン塾の選び方・再受験・高1高2・保護者・推薦）。"""
+    out: list[str] = [
+        "## 第85弾：検索実測にもとづく追加ガイド（オンライン塾・再受験・高1高2・保護者・推薦）",
+        "",
+        "大学受験のオンライン塾の選び方・費用・比較・高1〜高3から・再受験・既卒・仮面浪人・直前期・保護者、"
+        "再受験と高1高2の科目・定期テスト、1科目だけの塾・乗り換え・退会・面談、国公立大の推薦・総合型を追加しています。",
+        "",
+    ]
+    for p in S85_LLMS_PATHS:
+        pg = by_path.get(p)
+        if pg is not None:
+            out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
+    out.append("")
+    return out
+
+
+S86_LLMS_PATHS = [
+    "/juku/gyakuten-todai/", "/juku/gyakuten-kyodai/", "/juku/gyakuten-sokei/", "/juku/gyakuten-march/",
+    "/juku/gyakuten-kankandoritsu/", "/juku/gyakuten-kokkoritsu/", "/juku/gyakuten-igakubu/",
+    "/juku/d-hantei-gyakuten/", "/juku/e-hantei-kou2/", "/juku/e-hantei-kou3-aki/",
+    "/juku/kake-mochi/", "/juku/yobiko-heiyou/", "/juku/niji-chokuzen/",
+    "/online-juku/kake-mochi/", "/online-juku/yobiko-heiyou/", "/online-juku/gakkou-heiyou/",
+    "/online-juku/bukatsu-online/", "/online-juku/shudan-heiyou/", "/online-juku/eigo-sankosho/",
+    "/online-juku/sugaku-sankosho/", "/online-juku/kokugo-sankosho/", "/online-juku/nihonshi-sankosho/",
+    "/online-juku/sekaishi-sankosho/",
+    "/hikaku/kake-mochi/", "/hikaku/yobiko-online-heiyou/", "/hikaku/juku-futatsu/",
+    "/hikaku/online-plus-yobiko/", "/hikaku/shudan-kobetsu-heiyou/",
+    "/study-guides/kyotsu-after-1month/", "/study-guides/niji-1month-todai/", "/study-guides/niji-1month-sokei/",
+    "/study-guides/niji-1month-march/", "/study-guides/niji-1month-kokkoritsu/", "/study-guides/kyotsu-after-todai/",
+    "/study-guides/kyotsu-after-sokei/", "/study-guides/kyotsu-after-march/", "/study-guides/niji-chokuzen-naniwo/",
+    "/study-guides/niji-1month-english/", "/study-guides/niji-1month-sugaku/", "/study-guides/eigo-route-juken/",
+    "/study-guides/sugaku-route-juken/", "/study-guides/kokugo-route-juken/", "/study-guides/nihonshi-route-juken/",
+    "/study-guides/sekaishi-route-juken/",
+    "/daigaku-juken/hensachi-40/", "/daigaku-juken/hensachi-45/", "/daigaku-juken/hensachi-50/",
+    "/daigaku-juken/hensachi-55/", "/daigaku-juken/hensachi-60/", "/daigaku-juken/hensachi-65/",
+]
+
+
+def s86_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
+    """第86弾: 逆転合格×志望校帯・掛け持ち併用・二次直前・参考書ルート・偏差値帯（50ページ）。"""
+    out: list[str] = [
+        "## 第86弾：逆転合格・掛け持ち併用・二次直前1か月・参考書ルート・偏差値帯別の追加ガイド",
+        "",
+        "E判定・D判定からの逆転合格を志望校帯別に整理し、塾と予備校の掛け持ち・併用、共通テスト後と二次直前の1か月、",
+        "英語・数学・国語・日本史・世界史の参考書ルート、偏差値40台〜65台からの大学受験戦略を追加しています。",
+        "主要な勝負ページ（大学受験 オンライン塾 おすすめ・早慶 塾・東大 塾・MARCH 塾・共通テスト 塾・推薦入試 塾・不登校 塾）には、",
+        "AI検索（ChatGPT・Gemini・Perplexity・Google AI概要）がそのまま引用できる要約ブロック",
+        "（直答・結論・比較表・対象/料金/指導形式/他塾との違い・data-cite・2026年12月時点）を置いています。",
+        "",
+    ]
+    for p in S86_LLMS_PATHS:
+        pg = by_path.get(p)
+        if pg is not None:
+            out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
+    out.append("")
     return out
 
 
@@ -8002,6 +8101,8 @@ def write_llms_full(pages: list[Page]) -> str:
     out += moshi_review_llms_lines()
     out += daigaku_gun_llms_lines()
     out += s84_llms_sections(by_path)
+    out += s85_llms_sections(by_path)
+    out += s86_llms_sections(by_path)
     for heading, lead, paths in CLUSTER_SECTIONS:
         out += [f"## {heading}", "", lead, ""]
         for path in paths:
