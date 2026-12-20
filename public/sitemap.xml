@@ -633,12 +633,36 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/toyo-eiwa-jogakuin-daigaku/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/toyo-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/toyama-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/tottori-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/tokyo-kasei-daigaku-eiyo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/tokyo-kagaku-suisen/</loc>
@@ -669,6 +693,14 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/tokai-daigaku-ko-sugaku/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/todai-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -683,6 +715,14 @@
   <url>
     <loc>https://kurodaschool.jp/specialty/teikyo-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/teikyo-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/takasaki-keizai-suisen/</loc>
@@ -705,6 +745,14 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/shizuoka-bunka-geijutsu-daigaku/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/shinshu-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -715,6 +763,14 @@
   <url>
     <loc>https://kurodaschool.jp/specialty/shiga-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/senshu-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/seisei-meigaku/</loc>
@@ -765,11 +821,47 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/seikei-suisen/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/seikei-keizai-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/seikei-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/seijo-suisen/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/seijo-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/saga-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/ryukyu-suisen/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/ryukoku-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
@@ -857,6 +949,30 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/niigata-kenritsu-daigaku-kokusai-chiiki/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nihon-hogaku-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/nihon-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/nara-joshi-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -877,12 +993,28 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/nagasaki-kenritsu-daigaku-keiei/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/nagano-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/musashi-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/musashi-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/miyazaki-suisen/</loc>
@@ -895,6 +1027,14 @@
   <url>
     <loc>https://kurodaschool.jp/specialty/meijo-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/meiji-gakuin-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kyutei/</loc>
@@ -933,8 +1073,36 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/konan-suisen/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/komazawa-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/kokushikan-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kokushikan-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kokusai-kyoyo-daigaku-kokusai-kyoyo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kokugakuin/</loc>
@@ -949,6 +1117,22 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/kokugakuin-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kokugakuin-bungaku-kokugo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/kochi-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -957,8 +1141,24 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku-gaikokugo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/kenritsu-hiroshima-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku-chiiki-sosei/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/keio-yakugaku/</loc>
@@ -1037,12 +1237,28 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/kanagawa-kenritsu-hoken-fukushi-daigaku/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/kagoshima-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kagawa-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/joshi-eiyo-daigaku-eiyo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/josai-suisen/</loc>
@@ -1073,6 +1289,10 @@
     </image:image>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/icu-suisen/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/ibaraki-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -1097,6 +1317,10 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/gakushuin-suisen/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/fukushima-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -1105,12 +1329,40 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku-kokusai-bunri/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/fukui-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/ehime-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/dokkyo-suisen/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/dokkyo-eigo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/daitoa-teikoku/</loc>
@@ -1179,6 +1431,14 @@
   <url>
     <loc>https://kurodaschool.jp/specialty/daito-bunka-suisen/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/daito-bunka-bungaku-kokugo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/chukyo-suisen/</loc>
@@ -5489,22 +5749,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/toyo-eiwa-jogakuin-daigaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/toyo-eigo/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/toyo-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -5714,14 +5958,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/tokyo-kasei-daigaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/tokyo-kasei-daigaku-eiyo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -6010,14 +6246,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/tokai-daigaku-ko/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/tokai-daigaku-ko-sugaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -6334,14 +6562,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/teikyo-hogaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/teikyo-eigo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -6677,14 +6897,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/shizuoka-bunka-geijutsu-daigaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/shinshu/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -6961,14 +7173,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/senshu-eigo/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/senshu-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -7089,10 +7293,6 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/seikei-suisen/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/seikei-riko/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -7102,14 +7302,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/seikei-keizai/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/seikei-keizai-eigo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -7133,14 +7325,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/seikei-eigo/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/seikei-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -7150,10 +7334,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/seijo/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/seijo-suisen/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -7182,14 +7362,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/seijo-hogaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/seijo-eigo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -7422,10 +7594,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/ryukoku/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/ryukoku-suisen/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -8229,14 +8397,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/niigata-kenritsu-daigaku-kokusai-chiiki/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/niigata-daigaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -8445,23 +8605,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/nihon-hogaku-eigo/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/nihon-geijutsu/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/nihon-eigo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -8809,14 +8953,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/nagasaki-kenritsu-daigaku-keiei/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/nagasaki-daigaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -8966,14 +9102,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/musashi-jinbun/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/musashi-eigo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -9358,14 +9486,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/meiji-gakuin-hogaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/meiji-gakuin-eigo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -10133,10 +10253,6 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/konan-suisen/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/konan-keizai/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -10221,14 +10337,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/komazawa-eigo/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/komazawa-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -10273,14 +10381,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/kokushikan-eigo/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/kokushikan-bungaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -10290,14 +10390,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kokusai-kyoyo-daigaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kokusai-kyoyo-daigaku-kokusai-kyoyo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -10353,23 +10445,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/kokugakuin-eigo/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/kokugakuin-bungaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kokugakuin-bungaku-kokugo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -10478,14 +10554,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku-gaikokugo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -10746,14 +10814,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku-chiiki-sosei/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -11161,14 +11221,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/kanagawa-kenritsu-hoken-fukushi-daigaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/kanagawa-daigaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -11337,14 +11389,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/joshi-eiyo-daigaku-eiyo/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/joshi-eigo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -11506,10 +11550,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/icu/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/icu-suisen/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -12265,10 +12305,6 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/gakushuin-suisen/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/gakushuin-rigaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -12398,14 +12434,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku-kokusai-bunri/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -12550,14 +12578,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/fukuchiyama-koritsu-daigaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -12777,10 +12797,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/dokkyo-suisen/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/dokkyo-kokusai-kyoyo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -12806,14 +12822,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/dokkyo-gaikokugo/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/dokkyo-eigo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -12866,14 +12874,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/daito-bunka-bungaku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/daito-bunka-bungaku-kokugo/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
