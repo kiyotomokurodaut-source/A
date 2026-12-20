@@ -176,7 +176,7 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [成成明学の専門対策ハブ](https://kurodaschool.jp/specialty/seisei-meigaku/)、 [成蹊大学の専門対策](https://kurodaschool.jp/specialty/seikei/)、 [成城大学の専門対策](https://kurodaschool.jp/specialty/seijo/)、 [成蹊大学の推薦対策](https://kurodaschool.jp/specialty/seikei-suisen/)、 [成城大学の推薦対策](https://kurodaschool.jp/specialty/seijo-suisen/)、 [明治学院大学の推薦対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
-**第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
+**追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
 ## 明治学院大学の学部別対策ページ
 

@@ -462,7 +462,7 @@ LINEで無料相談・登録1分
 
 千葉県から受講する場合の授業・面談・料金は、 [オンライン塾の受講案内（全国47都道府県対応）](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
-**第81弾で追加・強化した関連ページ：** [千葉大学医学部 対策](https://kurodaschool.jp/specialty/chiba-igaku/)・ [東京科学大学に強い塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)
+**追加・強化した関連ページ：** [千葉大学医学部 対策](https://kurodaschool.jp/specialty/chiba-igaku/)・ [東京科学大学に強い塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)
 
 ## 千葉大学の学部別対策ページ
 

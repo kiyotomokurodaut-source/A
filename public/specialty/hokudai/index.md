@@ -373,7 +373,7 @@ LINEで無料相談・登録1分
 
 北海道大学の塾を選ぶときの5つの比較基準は、 [北海道大学の塾](https://kurodaschool.jp/specialty/kyutei-juku/#hokudai-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
-**第81弾で追加・強化した関連ページ：** [北海道大学医学部 対策](https://kurodaschool.jp/specialty/hokudai-igaku/)・ [小樽商科大学に強い塾](https://kurodaschool.jp/specialty/otaru-shoka-daigaku/)・ [室蘭工業大学に強い塾](https://kurodaschool.jp/specialty/muroran-kogyo/)
+**追加・強化した関連ページ：** [北海道大学医学部 対策](https://kurodaschool.jp/specialty/hokudai-igaku/)・ [小樽商科大学に強い塾](https://kurodaschool.jp/specialty/otaru-shoka-daigaku/)・ [室蘭工業大学に強い塾](https://kurodaschool.jp/specialty/muroran-kogyo/)
 
 ## 北海道大学の学部別対策ページ
 

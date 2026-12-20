@@ -2,12 +2,12 @@
 title: "オンライン塾で関関同立を目指す｜関大・関学・同志社・立命館｜黒田塾"
 url: "https://kurodaschool.jp/online-juku/kankandoritsu/"
 description: "関関同立（関西・関西学院・同志社・立命館）のオンライン塾なら黒田塾。東大教育学部卒の塾長が、4大学の方式と配点の違いに合わせて計画と答案添削を全回担当します。入塾金なし、45分の無料相談。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾で関関同立を目指す。4大学で違う方式と配点から、受ける科目と順番を決める。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 関西大学・関西学院大学・同志社大学・立命館大学は、同じ関関同立でも入試方式と科目・配点が大学ごとに違います。併願する場合は、第一志望の方式を確定させてから、共通して使える科目と個別に必要な科目を分けて対策します。
 
@@ -162,6 +162,31 @@ LINEで無料相談・登録1分
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%A7%E9%96%A2%E9%96%A2%E5%90%8C%E7%AB%8B%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%EF%BD%9C%E9%96%A2%E5%A4%A7%E3%83%BB%E9%96%A2%E5%AD%A6%E3%83%BB%E5%90%8C%E5%BF%97%E7%A4%BE%E3%83%BB%E7%AB%8B%E5%91%BD%E9%A4%A8%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+
+## 関関同立の対策ページの探し方（対象大学・科目・方式）
+
+関関同立の対策は、大学群として共通する部分と、大学・学部ごとに違う配点・形式の部分に分けて進めます。志望大学が決まっている場合は大学別のページへ、苦手科目がはっきりしている場合は科目別のページへ、推薦・共通テスト利用を併用する場合は方式別のページへ進んでください。出願方式・科目選択は年度で変わるため、最新の募集要項で確認する前提です。
+
+### 対象大学から探す
+
+- [関西大学の専門対策](https://kurodaschool.jp/specialty/kansai/)
+- [関西学院大学の専門対策](https://kurodaschool.jp/specialty/kwansei-gakuin/)
+- [同志社大学の専門対策](https://kurodaschool.jp/specialty/doshisha/)
+- [立命館大学の専門対策](https://kurodaschool.jp/specialty/ritsumeikan/)
+
+### 科目別に探す
+
+- [関関同立の英語対策](https://kurodaschool.jp/specialty/kankandoritsu-eigo/)
+- [関関同立の国語対策](https://kurodaschool.jp/specialty/kankandoritsu-kokugo/)
+- [関関同立の数学対策](https://kurodaschool.jp/specialty/kankandoritsu-sugaku/)
+- [関関同立の小論文対策](https://kurodaschool.jp/specialty/kankandoritsu-shoronbun/)
+
+### 方式別に探す（推薦・共通テスト利用）
+
+- [関西大学の推薦・総合型対策](https://kurodaschool.jp/suisen/kansai/)
+- [関西学院大学の推薦・総合型対策](https://kurodaschool.jp/suisen/kwansei-gakuin/)
+- [同志社大学の推薦・総合型対策](https://kurodaschool.jp/suisen/doshisha/)
+- [立命館大学の推薦・総合型対策](https://kurodaschool.jp/suisen/ritsumeikan/)
 
 ## よくある質問
 

@@ -456,7 +456,7 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 
 関連する対策ページは [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)、 [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)、 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)、 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)、 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)、 [明治大学の推薦対策](https://kurodaschool.jp/specialty/meiji-suisen/)、 [立教大学の推薦対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)、 [青山学院大学の推薦対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)、 [中央大学の推薦対策](https://kurodaschool.jp/specialty/chuo-suisen/)、 [法政大学の推薦対策](https://kurodaschool.jp/specialty/hosei-suisen/)、 [学習院大学の推薦対策](https://kurodaschool.jp/specialty/gakushuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
-**第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
+**追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
 ## 学習院大学の学部別対策ページ
 

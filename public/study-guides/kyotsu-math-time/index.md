@@ -170,7 +170,7 @@ LINEで無料相談・登録1分
 
 取る大問と撤退ラインを決めたあと、70分で回せるかを答案で確かめる形は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
-**第77弾で追加した共通テストのガイド：**科目別の配点と時間配分、目標点の設計までを次の記事で扱っています。
+**共通テストのガイド：**科目別の配点と時間配分、目標点の設計までを次の記事で扱っています。
 
 - [共通テスト8割の科目配分](https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/)
 - [共通テスト85%・9割の設計](https://kurodaschool.jp/study-guides/kyotsu-9wari-senryaku/)

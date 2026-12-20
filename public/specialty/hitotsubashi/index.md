@@ -299,7 +299,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
-**第81弾で追加・強化した関連ページ：** [東京大学に強い塾](https://kurodaschool.jp/specialty/todai/)・ [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
+**追加・強化した関連ページ：** [東京大学に強い塾](https://kurodaschool.jp/specialty/todai/)・ [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
 ## 一橋大学の小論文対策
 

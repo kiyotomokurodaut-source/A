@@ -2,12 +2,12 @@
 title: "オンライン塾で成成明学獨國武を目指す｜成蹊・成城・明学など｜黒田塾"
 url: "https://kurodaschool.jp/online-juku/seiseimeigaku/"
 description: "成成明学獨國武（成蹊・成城・明治学院・獨協・國學院・武蔵）のオンライン塾なら黒田塾。大学ごとの科目・配点の違いに合わせて、東大教育学部卒の塾長が計画と答案添削を担当します。45分の無料相談。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾で成成明学獨國武を目指す。6大学の科目と配点の違いから、受ける科目をしぼる。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 成蹊大学・成城大学・明治学院大学・獨協大学・國學院大學・武蔵大学は、難関私大の併願先としても検討される大学群です。大学ごとに英語の配点や選択科目の扱いが違うため、志望校の方式と配点を募集要項で確認します。
 
@@ -162,6 +162,31 @@ LINEで無料相談・登録1分
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%A7%E6%88%90%E6%88%90%E6%98%8E%E5%AD%A6%E7%8D%A8%E5%9C%8B%E6%AD%A6%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%EF%BD%9C%E6%88%90%E8%B9%8A%E3%83%BB%E6%88%90%E5%9F%8E%E3%83%BB%E6%98%8E%E5%AD%A6%E3%81%AA%E3%81%A9%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+
+## 成成明学獨國武の対策ページの探し方（対象大学・科目・方式）
+
+成成明学獨國武の対策は、大学群として共通する部分と、大学・学部ごとに違う配点・形式の部分に分けて進めます。志望大学が決まっている場合は大学別のページへ、苦手科目がはっきりしている場合は科目別のページへ、推薦・共通テスト利用を併用する場合は方式別のページへ進んでください。出願方式・科目選択は年度で変わるため、最新の募集要項で確認する前提です。
+
+### 対象大学から探す
+
+- [成蹊大学の専門対策](https://kurodaschool.jp/specialty/seikei/)
+- [成城大学の専門対策](https://kurodaschool.jp/specialty/seijo/)
+- [明治学院大学の専門対策](https://kurodaschool.jp/specialty/meiji-gakuin/)
+- [獨協大学の専門対策](https://kurodaschool.jp/specialty/dokkyo/)
+- [國學院大學の専門対策](https://kurodaschool.jp/specialty/kokugakuin/)
+- [武蔵大学の専門対策](https://kurodaschool.jp/specialty/musashi/)
+
+### 科目別に探す
+
+- [成成明学獨國武の英語対策](https://kurodaschool.jp/specialty/seisei-meigaku-eigo/)
+- [成成明学獨國武の国語対策](https://kurodaschool.jp/specialty/seisei-meigaku-kokugo/)
+- [成成明学獨國武の数学対策](https://kurodaschool.jp/specialty/seisei-meigaku-sugaku/)
+- [成成明学獨國武の小論文対策](https://kurodaschool.jp/specialty/seisei-meigaku-shoronbun/)
+
+### 方式別に探す（推薦・共通テスト利用）
+
+- [推薦・総合型選抜の対策ハブ](https://kurodaschool.jp/suisen/)
+- [共通テスト専門対策](https://kurodaschool.jp/specialty/kyotsu-test/)
 
 ## よくある質問
 

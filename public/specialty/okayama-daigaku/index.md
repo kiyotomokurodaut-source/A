@@ -307,7 +307,7 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
-**第81弾で追加・強化した関連ページ：** [鳥取大学に強い塾](https://kurodaschool.jp/specialty/tottori-daigaku/)・ [島根大学に強い塾](https://kurodaschool.jp/specialty/shimane-daigaku/)・ [山口大学に強い塾](https://kurodaschool.jp/specialty/yamaguchi-daigaku/)
+**追加・強化した関連ページ：** [鳥取大学に強い塾](https://kurodaschool.jp/specialty/tottori-daigaku/)・ [島根大学に強い塾](https://kurodaschool.jp/specialty/shimane-daigaku/)・ [山口大学に強い塾](https://kurodaschool.jp/specialty/yamaguchi-daigaku/)
 
 ## 岡山大学対策の相談は、公式LINEから
 

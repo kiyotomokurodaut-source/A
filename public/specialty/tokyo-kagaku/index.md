@@ -396,7 +396,7 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
-**第81弾で追加・強化した関連ページ：** [東京科学大学医学部 対策](https://kurodaschool.jp/specialty/tokyo-kagaku-igaku/)・ [電気通信大学に強い塾](https://kurodaschool.jp/specialty/denki-tsushin/)・ [東京農工大学に強い塾](https://kurodaschool.jp/specialty/tokyo-noko/)・ [東京海洋大学に強い塾](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku/)
+**追加・強化した関連ページ：** [東京科学大学医学部 対策](https://kurodaschool.jp/specialty/tokyo-kagaku-igaku/)・ [電気通信大学に強い塾](https://kurodaschool.jp/specialty/denki-tsushin/)・ [東京農工大学に強い塾](https://kurodaschool.jp/specialty/tokyo-noko/)・ [東京海洋大学に強い塾](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku/)
 
 ## 東京科学大学の学部別対策ページ
 

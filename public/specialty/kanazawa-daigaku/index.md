@@ -348,7 +348,7 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
-**第81弾で追加・強化した関連ページ：** [富山大学に強い塾](https://kurodaschool.jp/specialty/toyama-daigaku/)・ [福井大学に強い塾](https://kurodaschool.jp/specialty/fukui-daigaku/)・ [新潟大学に強い塾](https://kurodaschool.jp/specialty/niigata-daigaku/)
+**追加・強化した関連ページ：** [富山大学に強い塾](https://kurodaschool.jp/specialty/toyama-daigaku/)・ [福井大学に強い塾](https://kurodaschool.jp/specialty/fukui-daigaku/)・ [新潟大学に強い塾](https://kurodaschool.jp/specialty/niigata-daigaku/)
 
 ## 金沢大学対策の相談は、公式LINEから
 

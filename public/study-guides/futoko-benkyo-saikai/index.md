@@ -129,7 +129,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体は [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
-**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+**ガイド：**学年と科目から、次に読む1本を選べます。
 
 - [不登校からの高校受験](https://kurodaschool.jp/study-guides/futoko-koukou-juken/)
 - [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)

@@ -204,7 +204,7 @@ LINEで無料相談・登録1分
 
 解いた年度の記録と失点の内訳を、次の1週間の計画に反映させる形は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)にまとめています。
 
-**第77弾で追加した共通テストのガイド：**科目別の配点と時間配分、目標点の設計までを次の記事で扱っています。
+**共通テストのガイド：**科目別の配点と時間配分、目標点の設計までを次の記事で扱っています。
 
 - [共通テスト現代文の読み方](https://kurodaschool.jp/study-guides/kyotsu-gendaibun/)
 - [共通テスト8割の科目配分](https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/)

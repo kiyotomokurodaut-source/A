@@ -165,7 +165,7 @@ LINEで無料相談・登録1分
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
-**第78弾で追加したガイド：**学年と科目から、次に読む1本を選べます。
+**ガイド：**学年と科目から、次に読む1本を選べます。
 
 - [オンライン家庭教師の選び方](https://kurodaschool.jp/study-guides/online-kateikyou-erabikata/)
 - [偏差値50からの逆転](https://kurodaschool.jp/study-guides/hensachi-50-gyakuten/)

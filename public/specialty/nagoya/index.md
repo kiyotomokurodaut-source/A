@@ -361,7 +361,7 @@ LINEで無料相談・登録1分
 
 名古屋大学の塾を選ぶときの5つの比較基準は、 [名古屋大学の塾](https://kurodaschool.jp/specialty/kyutei-juku/#nagoya-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
-**第81弾で追加・強化した関連ページ：** [名古屋大学医学部 対策](https://kurodaschool.jp/specialty/nagoya-igaku/)・ [名古屋市立大学に強い塾](https://kurodaschool.jp/specialty/nagoya-shiritsu/)・ [岐阜大学に強い塾](https://kurodaschool.jp/specialty/gifu-daigaku/)・ [三重大学に強い塾](https://kurodaschool.jp/specialty/mie-daigaku/)・ [南山大学に強い塾](https://kurodaschool.jp/specialty/nanzan/)・ [名城大学に強い塾](https://kurodaschool.jp/specialty/meijo/)
+**追加・強化した関連ページ：** [名古屋大学医学部 対策](https://kurodaschool.jp/specialty/nagoya-igaku/)・ [名古屋市立大学に強い塾](https://kurodaschool.jp/specialty/nagoya-shiritsu/)・ [岐阜大学に強い塾](https://kurodaschool.jp/specialty/gifu-daigaku/)・ [三重大学に強い塾](https://kurodaschool.jp/specialty/mie-daigaku/)・ [南山大学に強い塾](https://kurodaschool.jp/specialty/nanzan/)・ [名城大学に強い塾](https://kurodaschool.jp/specialty/meijo/)
 
 ## 名古屋大学の学部別対策ページ
 

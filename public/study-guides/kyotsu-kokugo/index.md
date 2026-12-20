@@ -179,7 +179,7 @@ LINEで無料相談・登録1分
 
 大問ごとの目標時刻を守れない原因は、演習の記録と答案で確かめられます。共通テスト国語の配分を週の計画に落とす形は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
-**第77弾で追加した共通テストのガイド：**科目別の配点と時間配分、目標点の設計までを次の記事で扱っています。
+**共通テストのガイド：**科目別の配点と時間配分、目標点の設計までを次の記事で扱っています。
 
 - [共通テスト国語の実用的な文章](https://kurodaschool.jp/study-guides/kyotsu-kokugo-jitsuyo/)
 - [共通テスト現代文の読み方](https://kurodaschool.jp/study-guides/kyotsu-gendaibun/)

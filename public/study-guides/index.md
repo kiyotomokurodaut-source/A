@@ -349,7 +349,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 総合型・学校推薦型と一般選抜の両立を、専願か併願かの確認、…
 
-## 第78弾で追加した学習ガイド（14本）
+## 学習ガイド（14本）
 
 中学受験・高校受験・英検・大学別の英語・計画の入口を追加しました。すべて無料で読めます。
 
@@ -1398,7 +1398,7 @@ LINEで無料相談・登録1分
 - [高校受験の内申｜計算の手順と推薦との関係](https://kurodaschool.jp/study-guides/koukou-naishin/)
 - [内申点が足りないとき｜方式ごとの比較と判断](https://kurodaschool.jp/study-guides/naishin-tarinai/)
 
-## 第81弾で追加した学習ガイド（定期テスト・小論文）
+## 学習ガイド（定期テスト・小論文）
 
 定期テストの勉強法と、総合型・学校推薦型の小論文対策を追加しました。無料で読めます。
 
@@ -1685,7 +1685,7 @@ LINEで無料相談・登録1分
 - [小論文の時間配分と構成の作り方](https://kurodaschool.jp/study-guides/shoronbun-jikan-haibun/)
 - [塾選びで失敗しないための確認点](https://kurodaschool.jp/study-guides/hogosha-juku-erabi-shippai/)
 
-## 再受験・高1高2・定期テスト・保護者の学習ガイド（第85弾）
+## 再受験・高1高2・定期テスト・保護者の学習ガイド
 
 [再受験 塾](https://kurodaschool.jp/study-guides/saijuken-juku/)・ [再受験 勉強法](https://kurodaschool.jp/study-guides/saijuken-benkyo/)・ [医学部 再受験](https://kurodaschool.jp/study-guides/saijuken-igaku/)・ [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)・ [再受験 費用](https://kurodaschool.jp/study-guides/saijuken-hiyou/)・ [既卒 塾](https://kurodaschool.jp/study-guides/kisotsu-juku/)・ [仮面浪人 勉強法](https://kurodaschool.jp/study-guides/kamen-ronin-study/)・ [高1 英語 塾](https://kurodaschool.jp/study-guides/kou1-eigo/)・ [高1 数学 塾](https://kurodaschool.jp/study-guides/kou1-sugaku/)・ [高2 英語 塾](https://kurodaschool.jp/study-guides/kou2-eigo/)・ [高2 数学 塾](https://kurodaschool.jp/study-guides/kou2-sugaku/)・ [高1 定期テスト](https://kurodaschool.jp/study-guides/kou1-teiki-test/)・ [高2 定期テスト](https://kurodaschool.jp/study-guides/kou2-teiki-test/)・ [保護者 塾 面談](https://kurodaschool.jp/study-guides/oya-juku-mensetsu/)・ [保護者 塾 費用](https://kurodaschool.jp/study-guides/oya-juku-hiyou/)・ [保護者 塾選び](https://kurodaschool.jp/study-guides/oya-juku-erabi/)
 

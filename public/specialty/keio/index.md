@@ -341,7 +341,7 @@ LINEで無料相談・登録1分
 
 慶應義塾大学の塾を選ぶときの5つの比較基準は、 [慶應義塾大学の塾](https://kurodaschool.jp/online-juku/sokei/#keio-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
-**第81弾で追加・強化した関連ページ：** [慶應医学部 対策](https://kurodaschool.jp/specialty/keio-igaku/)・ [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
+**追加・強化した関連ページ：** [慶應医学部 対策](https://kurodaschool.jp/specialty/keio-igaku/)・ [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
 ## 慶應対策についてよくある質問
 

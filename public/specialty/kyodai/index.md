@@ -346,7 +346,7 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [旧帝大の専門対策ハブ](https://kurodaschool.jp/specialty/kyutei/)、 [北海道大学の専門対策](https://kurodaschool.jp/specialty/hokudai/)、 [東北大学の専門対策](https://kurodaschool.jp/specialty/tohoku-dai/)、 [神戸大学の専門対策](https://kurodaschool.jp/specialty/kobe/)、 [北海道大学の推薦対策](https://kurodaschool.jp/specialty/hokudai-suisen/)、 [東北大学の推薦対策](https://kurodaschool.jp/specialty/tohoku-suisen/)、 [神戸大学の推薦対策](https://kurodaschool.jp/specialty/kobe-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
-**第81弾で追加・強化した関連ページ：** [京都大学医学部 対策](https://kurodaschool.jp/specialty/kyodai-igaku/)
+**追加・強化した関連ページ：** [京都大学医学部 対策](https://kurodaschool.jp/specialty/kyodai-igaku/)
 
 ## 京都大学の学部別対策ページ
 

@@ -2,12 +2,12 @@
 title: "オンライン塾で旧帝大を目指す｜東大卒塾長が全回担当｜黒田塾"
 url: "https://kurodaschool.jp/online-juku/kyutei/"
 description: "旧帝大（北海道・東北・名古屋・大阪・九州）のオンライン塾なら黒田塾。東大教育学部卒の塾長が全回担当し、大学ごとの配点と二次試験の記述答案から科目の時間配分を決めます。入塾金なし、45分の無料相談。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾で旧帝大を目指す。大学ごとに違う配点と二次試験の形式から、計画を組み直す。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 旧帝大は北海道・東北・名古屋・大阪・九州の5大学で、同じ「旧帝大」でも共通テストと二次試験の配点比率、記述の出題形式、選択科目の条件が大学・学部ごとに異なります。志望する大学の募集要項を先に開くことが出発点です。
 
@@ -162,6 +162,32 @@ LINEで無料相談・登録1分
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%A7%E6%97%A7%E5%B8%9D%E5%A4%A7%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%EF%BD%9C%E6%9D%B1%E5%A4%A7%E5%8D%92%E5%A1%BE%E9%95%B7%E3%81%8C%E5%85%A8%E5%9B%9E%E6%8B%85%E5%BD%93%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+
+## 旧帝大の対策ページの探し方（対象大学・科目・方式）
+
+旧帝大の対策は、大学群として共通する部分と、大学・学部ごとに違う配点・形式の部分に分けて進めます。志望大学が決まっている場合は大学別のページへ、苦手科目がはっきりしている場合は科目別のページへ、推薦・共通テスト利用を併用する場合は方式別のページへ進んでください。出願方式・科目選択は年度で変わるため、最新の募集要項で確認する前提です。
+
+### 対象大学から探す
+
+- [北海道大学の専門対策](https://kurodaschool.jp/specialty/hokkaido/)
+- [東北大学の専門対策](https://kurodaschool.jp/specialty/tohoku/)
+- [東京大学の専門対策](https://kurodaschool.jp/specialty/todai/)
+- [名古屋大学の専門対策](https://kurodaschool.jp/specialty/nagoya/)
+- [京都大学の専門対策](https://kurodaschool.jp/specialty/kyodai/)
+- [大阪大学の専門対策](https://kurodaschool.jp/specialty/osaka/)
+- [九州大学の専門対策](https://kurodaschool.jp/specialty/kyushu/)
+
+### 科目別に探す
+
+- [旧帝大の英語対策](https://kurodaschool.jp/specialty/kyutei-eigo/)
+- [旧帝大の国語対策](https://kurodaschool.jp/specialty/kyutei-kokugo/)
+- [旧帝大の数学対策](https://kurodaschool.jp/specialty/kyutei-sugaku/)
+- [旧帝大の小論文対策](https://kurodaschool.jp/specialty/kyutei-shoronbun/)
+
+### 方式別に探す（推薦・共通テスト利用）
+
+- [京都大学の推薦・総合型対策](https://kurodaschool.jp/suisen/kyodai/)
+- [共通テスト専門対策](https://kurodaschool.jp/specialty/kyotsu-test/)
 
 ## よくある質問
 

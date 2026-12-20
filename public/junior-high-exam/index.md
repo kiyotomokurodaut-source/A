@@ -298,13 +298,13 @@ LINEで無料相談・登録1分
 
 ## 中学受験・中学の勉強ガイド
 
-第78弾で追加した14本のうち、このページに関係するガイドです。無料で読めます。
+14本のうち、このページに関係するガイドです。無料で読めます。
 
 - [中学受験国語の読解｜選択肢と記述の手順](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
 - [中学受験算数の図形｜相似と面積比の使い方](https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/)
 - [中学の定期テスト｜5教科の順番と内申](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
 
-## 中学受験のテスト・教材・学習計画（第81弾追加）
+## 中学受験のテスト・教材・学習計画
 
 組分けテスト・合不合判定テスト・予習シリーズ・学習計画の立て方をまとめました。
 

@@ -320,7 +320,7 @@ LINEで無料相談・登録1分
 
 医学部の理科を外部に任せ、英語・数学・小論文を塾で見る分担の組み方は [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)にまとめています。
 
-**第81弾で追加・強化した関連ページ：** [東京大学医学部 対策](https://kurodaschool.jp/specialty/todai-igaku/)・ [東京慈恵会医科大学医学部 対策](https://kurodaschool.jp/specialty/jikei-igaku/)・ [順天堂大学医学部 対策](https://kurodaschool.jp/specialty/juntendo-igaku/)・ [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)・ [昭和医科大学医学部 対策](https://kurodaschool.jp/specialty/showa-igaku/)
+**追加・強化した関連ページ：** [東京大学医学部 対策](https://kurodaschool.jp/specialty/todai-igaku/)・ [東京慈恵会医科大学医学部 対策](https://kurodaschool.jp/specialty/jikei-igaku/)・ [順天堂大学医学部 対策](https://kurodaschool.jp/specialty/juntendo-igaku/)・ [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)・ [昭和医科大学医学部 対策](https://kurodaschool.jp/specialty/showa-igaku/)
 
 ## 黒田塾の医学部対策の対応範囲
 

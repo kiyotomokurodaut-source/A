@@ -268,7 +268,7 @@ LINEで無料相談・登録1分
 
 関西学院大学の塾を選ぶときの5つの比較基準は、 [関西学院大学の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/#kwansei-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
-**第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
+**追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
 ## 関西学院大学の学部別対策ページ
 

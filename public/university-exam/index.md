@@ -486,7 +486,7 @@ LINEで無料相談・登録1分
 
 ## 大学受験の科目別・大学別ガイド
 
-第78弾で追加した14本のうち、このページに関係するガイドです。無料で読めます。
+14本のうち、このページに関係するガイドです。無料で読めます。
 
 - [東大国語の対策｜配点と時間の使い方](https://kurodaschool.jp/study-guides/todai-kokugo/)
 - [早慶英語の対策｜長文と語彙の順番](https://kurodaschool.jp/study-guides/soukei-eigo/)

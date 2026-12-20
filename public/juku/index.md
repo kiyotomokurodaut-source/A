@@ -490,7 +490,7 @@ LINEで無料相談・登録1分
 
 ## 塾・家庭教師を選ぶ前のガイド
 
-第78弾で追加した14本のうち、このページに関係するガイドです。無料で読めます。
+14本のうち、このページに関係するガイドです。無料で読めます。
 
 - [オンライン家庭教師の選び方｜確認する7項目](https://kurodaschool.jp/study-guides/online-kateikyou-erabikata/)
 - [中学受験国語の読解｜選択肢と記述の手順](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
@@ -597,11 +597,11 @@ LINEで無料相談・登録1分
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
-## 再受験・既卒・仮面浪人・定期テスト・総合型推薦の塾ガイド（第85弾）
+## 再受験・既卒・仮面浪人・定期テスト・総合型推薦の塾ガイド
 
 [再受験の塾](https://kurodaschool.jp/juku/saijuken/)・ [既卒の塾](https://kurodaschool.jp/juku/kisotsu/)・ [仮面浪人の塾](https://kurodaschool.jp/juku/kamen-ronin/)・ [保護者の塾面談](https://kurodaschool.jp/juku/oya-mensetsu/)・ [定期テスト 塾](https://kurodaschool.jp/juku/teiki-test/)・ [総合型・推薦 塾](https://kurodaschool.jp/juku/sogo-suisen/)
 
-## E判定・D判定からの逆転合格と塾の掛け持ち・二次直前（第86弾）
+## E判定・D判定からの逆転合格と塾の掛け持ち・二次直前
 
 逆転合格を志望校帯別に10ページ、塾の掛け持ちと二次直前を3ページで整理しています。
 

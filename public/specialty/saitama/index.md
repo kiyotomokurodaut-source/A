@@ -181,7 +181,7 @@ LINEで無料相談・登録1分
 
 埼玉県から受講する場合の授業・面談・料金は、 [オンライン塾の受講案内（全国47都道府県対応）](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
-**第81弾で追加・強化した関連ページ：** [都留文科大学に強い塾](https://kurodaschool.jp/specialty/tsuru-bunka-daigaku/)
+**追加・強化した関連ページ：** [都留文科大学に強い塾](https://kurodaschool.jp/specialty/tsuru-bunka-daigaku/)
 
 ## 埼玉大学の学部別対策ページ
 

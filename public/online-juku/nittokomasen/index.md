@@ -2,12 +2,12 @@
 title: "オンライン塾で日東駒専を目指す｜日本・東洋・駒澤・専修｜黒田塾"
 url: "https://kurodaschool.jp/online-juku/nittokomasen/"
 description: "日東駒専（日本・東洋・駒澤・専修）のオンライン塾なら黒田塾。4大学の学部ごとの方式と配点に合わせて、東大教育学部卒の塾長が英語・国語・選択科目の計画と答案添削を全回担当します。45分の無料相談。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾で日東駒専を目指す。4大学の方式と配点を確認し、英語と選択科目を仕上げる。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 日本大学・東洋大学・駒澤大学・専修大学は、学部数が多く、同じ大学でも学部によって入試方式と配点が変わります。まず志望学部の方式を募集要項で確定し、英語・国語・選択科目のどこで点を取るかを決めます。
 
@@ -162,6 +162,29 @@ LINEで無料相談・登録1分
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%A7%E6%97%A5%E6%9D%B1%E9%A7%92%E5%B0%82%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%EF%BD%9C%E6%97%A5%E6%9C%AC%E3%83%BB%E6%9D%B1%E6%B4%8B%E3%83%BB%E9%A7%92%E6%BE%A4%E3%83%BB%E5%B0%82%E4%BF%AE%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+
+## 日東駒専の対策ページの探し方（対象大学・科目・方式）
+
+日東駒専の対策は、大学群として共通する部分と、大学・学部ごとに違う配点・形式の部分に分けて進めます。志望大学が決まっている場合は大学別のページへ、苦手科目がはっきりしている場合は科目別のページへ、推薦・共通テスト利用を併用する場合は方式別のページへ進んでください。出願方式・科目選択は年度で変わるため、最新の募集要項で確認する前提です。
+
+### 対象大学から探す
+
+- [日本大学の専門対策](https://kurodaschool.jp/specialty/nihon/)
+- [東洋大学の専門対策](https://kurodaschool.jp/specialty/toyo/)
+- [駒澤大学の専門対策](https://kurodaschool.jp/specialty/komazawa/)
+- [専修大学の専門対策](https://kurodaschool.jp/specialty/senshu/)
+
+### 科目別に探す
+
+- [日東駒専の英語対策](https://kurodaschool.jp/specialty/nitto-komasen-eigo/)
+- [日東駒専の国語対策](https://kurodaschool.jp/specialty/nitto-komasen-kokugo/)
+- [日東駒専の数学対策](https://kurodaschool.jp/specialty/nitto-komasen-sugaku/)
+- [日東駒専の小論文対策](https://kurodaschool.jp/specialty/nitto-komasen-shoronbun/)
+
+### 方式別に探す（推薦・共通テスト利用）
+
+- [推薦・総合型選抜の対策ハブ](https://kurodaschool.jp/suisen/)
+- [共通テスト専門対策](https://kurodaschool.jp/specialty/kyotsu-test/)
 
 ## よくある質問
 
