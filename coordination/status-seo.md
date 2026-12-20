@@ -2967,3 +2967,11 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - **監査（すべてPASS）**: `build.py --check` SEO checks passed（**2,056 URL・2,057ページ・2,056 MD・feed 1,564・Q&A 574問**）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**／`s58_audit` PASS／`s59_audit` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 2,057ページ PASS／`scripts/linkgraph.py` 被リンク2以下 0／`scripts/cite_lint.py` 40ページ 欠落0／`s85_generate --check` 未適用0／`s85_baseline_fix --check` 全0／`s84_generate --check` PASS／`public/` の4塾名0件。
 - **触っていないもの**: 料金の金額・合格実績の表記・`/legal/`・`/privacy/`・住所と電話の扱い・Museの見出しと本文。
 - **状態**: ローカル `main` にコミット（pushは次項）。
+
+### 第85弾の本番確認（2026-12-20 22:0x JST）
+
+- push: `7ce05c15..a52b20bd`（**1回**・前処理 `a571d330` と第85弾 `a52b20bd`）。push直前の `git fetch origin` で origin 追加コミットなし（origin/main = `7ce05c15`）。
+- HTTP 200（push約50秒後・全32本）: `/`・`/online-juku/`・`/online-juku/osusume/`・`/online-juku/erabikata/`・`/online-juku/hiyou/`・`/online-juku/hikaku/`・`/online-juku/kou1-kara/`・`/online-juku/kou2-kara/`・`/online-juku/kou3-kara/`・`/online-juku/saijuken/`・`/online-juku/kisotsu/`・`/online-juku/kamen-ronin/`・`/online-juku/chokuzen/`・`/online-juku/oya/`・`/study-guides/saijuken-juku/`・`/study-guides/saijuken-igaku/`・`/study-guides/kou1-eigo/`・`/study-guides/kou2-teiki-test/`・`/study-guides/oya-juku-erabi/`・`/hikaku/ichikamoku-juku/`・`/hikaku/tenseki-online/`・`/juku/saijuken/`・`/juku/sogo-suisen/`・`/specialty/nagoya-suisen/`・`/specialty/kyodai-suisen/`・`/specialty/niigata-suisen/`・`/sitemap.xml`・`/llms.txt`・`/facts.json`・`/online-juku/sokei/`・`/specialty/march/`・`/study-guides/`。
+- 本番の内容: `https://kurodaschool.jp/sitemap.xml` = **2,056 URL**（ローカルと一致）／`/facts.json` の `pageCount` **2,056**・`qa` **574問**／`/llms.txt` **45,602B**（50,000B以内）／`/online-juku/osusume/` の題名「大学受験 オンライン塾 おすすめ｜選び方と注意点｜黒田塾」・FAQPage・Answer Island を確認／`/specialty/kyodai-suisen/` の題名「京都大学 特色入試・推薦｜書類と考査の対策｜黒田塾」／`/study-guides/saijuken-igaku/` に「二次試験の理科は除きます」／`/online-juku/` ハブに `s85-hub-links` 節。
+- IndexNow: 新規・更新60 URLを差分送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。続けてサイトマップ2,056 URLも送信し、両方 **200 OK**。
+- 残: GSCのサイトマップ再送信（1,563→2,056 URL）と主要URLの個別登録は本人の操作。Google索引・順位への反映は数日〜数週間。
