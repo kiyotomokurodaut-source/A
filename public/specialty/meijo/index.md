@@ -230,3 +230,9 @@ C方式前期は共通テスト前に出願が締め切られるため、自己�
 ## あわせて確認したい対策ページ
 
 [オンライン塾の大学群別対策](https://kurodaschool.jp/online-juku/)・ [共通テスト対策](https://kurodaschool.jp/specialty/kyotsu-test/)・ [小論文対策](https://kurodaschool.jp/specialty/shoronbun/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [南山大学対策](https://kurodaschool.jp/specialty/nanzan/)・ [名古屋大学対策](https://kurodaschool.jp/specialty/nagoya/)
+
+## 名城大学の推薦・総合型を目指す方へ
+
+名城大学は専願・併願の区分がある公募制推薦と総合型選抜を実施し、出願基準と選考方法は要項で学部ごとに示されます。方式の確認手順と書類・小論文・面接の準備は、 [名城大学の推薦・総合型対策](https://kurodaschool.jp/specialty/meijo-suisen/)で整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)

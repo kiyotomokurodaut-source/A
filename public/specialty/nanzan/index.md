@@ -232,3 +232,9 @@ LINEで無料相談・登録1分
 ## あわせて確認したい対策ページ
 
 [オンライン塾の大学群別対策](https://kurodaschool.jp/online-juku/)・ [共通テスト対策](https://kurodaschool.jp/specialty/kyotsu-test/)・ [小論文対策](https://kurodaschool.jp/specialty/shoronbun/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [名古屋大学対策](https://kurodaschool.jp/specialty/nagoya/)・ [名城大学対策](https://kurodaschool.jp/specialty/meijo/)
+
+## 南山大学の推薦・総合型を目指す方へ
+
+南山大学は長期留学経験者を対象とする学校推薦型選抜などを実施し、学科ごとの追加要件は学生募集要項で示されます。方式の確認手順と書類・小論文・面接の準備は、 [南山大学の推薦・総合型対策](https://kurodaschool.jp/specialty/nanzan-suisen/)で整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
