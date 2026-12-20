@@ -1665,3 +1665,22 @@ LINEで無料相談・登録1分
 - [推薦入試の書類の書き方と注意点](https://kurodaschool.jp/study-guides/suisen-shorui-kakikata/)
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
+
+## 科目別ロングテールガイド
+
+英語・数学・国語・社会・小論文の原因別対策と、保護者の塾選びの確認点をまとめたガイドです。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は料金・プランのページが正本です。
+
+- [英語の長文が読めない原因と対策](https://kurodaschool.jp/study-guides/eigo-chobun-yomenai/)
+- [自由英作文の書き方と型](https://kurodaschool.jp/study-guides/eigo-jiyu-eisakubun/)
+- [数学の計算ミスを減らす書き方](https://kurodaschool.jp/study-guides/sugaku-keisan-miss-herasu/)
+- [現代文の点数が上がらない原因と対策](https://kurodaschool.jp/study-guides/kokugo-gendaibun-tensu/)
+- [古文の主語把握のコツ](https://kurodaschool.jp/study-guides/kobun-shugo-hakaku/)
+- [漢文の読み方と対策の進め方](https://kurodaschool.jp/study-guides/kanbun-yomikata-taisaku/)
+- [日本史論述の書き方と対策](https://kurodaschool.jp/study-guides/nihonshi-ronjutsu-taisaku/)
+- [世界史論述の書き方と対策](https://kurodaschool.jp/study-guides/sekaishi-ronjutsu-taisaku/)
+- [日本史と世界史どちらを選ぶか](https://kurodaschool.jp/study-guides/nihonshi-sekaishi-erabikata/)
+- [英語リスニング対策の進め方](https://kurodaschool.jp/study-guides/eigo-listening-taisaku/)
+- [数学の分野を勉強する順番](https://kurodaschool.jp/study-guides/sugaku-bunya-junban/)
+- [国語の時間配分の決め方](https://kurodaschool.jp/study-guides/kokugo-jikan-haibun/)
+- [小論文の時間配分と構成の作り方](https://kurodaschool.jp/study-guides/shoronbun-jikan-haibun/)
+- [塾選びで失敗しないための確認点](https://kurodaschool.jp/study-guides/hogosha-juku-erabi-shippai/)

@@ -154,6 +154,24 @@
       <content:encoded><![CDATA[結論として、受験期の勉強時間は睡眠を削って作るのではなく、就寝時刻を固定し、夜の勉強を切り上げて朝に回す設計で確保してください。睡眠不足の状態では、演習の失点が知識不足なのか集中の問題なのか切り分けられなくなります。体調に不安がある場合は、医療機関や学校の相談窓口に相談してください。本ページは学習計画の範囲の整理です。]]></content:encoded>
     </item>
     <item>
+      <title>数学の計算ミスを減らす書き方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/sugaku-keisan-miss-herasu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/sugaku-keisan-miss-herasu/</guid>
+      <description>数学の計算ミスは、途中式の書き方と見直しの型で減らせます。ミスの分類、検算の方法、演習記録の付け方を整理します。志望校の形式に合わせた進め方まで含めて解説します。</description>
+      <category>数学</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[数学の計算ミスは、注意力の問題として片付けず、符号・係数・移項などミスの型を分類して対策することが有効です。途中式を1行ごとに分け、変化を追える形にすると、見直しで発見しやすくなります。]]></content:encoded>
+    </item>
+    <item>
+      <title>数学の分野を勉強する順番｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/sugaku-bunya-junban/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/sugaku-bunya-junban/</guid>
+      <description>数学の分野の順番は、前提関係と志望学部の頻出分野で決まります。基礎の積み上げ方、分野の接続、過去問への移行を整理します。</description>
+      <category>数学</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[数学の分野は前提関係があり、関数・図形・確率などの基礎が他の分野の土台になります。志望学部の頻出分野を優先しつつ、前提になる基礎を先に固める順番が原則です。分野ごとの完成度は標準問題を自力で再現できるかで測ってください。]]></content:encoded>
+    </item>
+    <item>
       <title>数学で部分点を狙う書き方｜記述の型｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/sugaku-bubunten-nerai/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/sugaku-bubunten-nerai/</guid>
@@ -224,6 +242,15 @@
       <category>学習ガイド</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[総合型選抜や学校推薦型選抜の小論文は、一般選抜の小論文とは違う準備が必要です。志望理由や自分の経験を、根拠とともに筋道立てて書く力が問われます。この記事では、小論文の書き方を構成から順番に整理します。]]></content:encoded>
+    </item>
+    <item>
+      <title>小論文の時間配分と構成の作り方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/shoronbun-jikan-haibun/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/shoronbun-jikan-haibun/</guid>
+      <description>小論文の時間配分は、課題文の読み取り、構成、執筆、見直しの配分で決まります。字数と時間から逆算する型を整理します。志望校の形式に合わせた進め方まで含めて解説します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[小論文は、課題文の読み取り、構成の作成、執筆、見直しに時間を配分し、構成を決めてから書くことが原則です。字数と制限時間は方式で異なるため、要項で確認し、配分を逆算してください。]]></content:encoded>
     </item>
     <item>
       <title>小学生 塾の選び方｜中学受験しない場合の補習と先取り</title>
@@ -343,6 +370,15 @@
       <content:encoded><![CDATA[社会学部志望の小論文では、社会課題について資料やデータを読み取り、根拠を示して論じることが中心です。自分の意見だけを述べるのではなく、資料の読み取りと主張を分けて書く型を固めてください。形式は要項で確認します。]]></content:encoded>
     </item>
     <item>
+      <title>世界史論述の書き方と対策｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/sekaishi-ronjutsu-taisaku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/sekaishi-ronjutsu-taisaku/</guid>
+      <description>世界史論述は、地域と時代を横断する理解と構成で決まります。テーマ整理、比較の視点、字数配分を整理します。志望校の形式に合わせた進め方まで含めて解説します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[世界史論述では、一国史の暗記だけでなく、地域間のつながりや同時代の比較を理解し、問いに答える構成で書くことが中心です。テーマごとに地域と時代を横断して整理してください。形式は志望学部の要項と過去問の傾向で確認します。]]></content:encoded>
+    </item>
+    <item>
       <title>塾で成績が下がったとき｜原因の分け方と立て直し方</title>
       <link>https://kurodaschool.jp/study-guides/seiseki-sagatta/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/seiseki-sagatta/</guid>
@@ -404,6 +440,24 @@
       <category>学習ガイド</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[結論として、復習に使えるノートの条件は「間違えた理由と、次にどうするか」が残っていることです。板書や解説をきれいに写す作業は、書いた満足感の割に復習では使われません。書く情報を間違い・根拠・手順に絞り、それ以外は捨てる線引きがノートの取り方の基本です。]]></content:encoded>
+    </item>
+    <item>
+      <title>日本史と世界史どちらを選ぶか｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/nihonshi-sekaishi-erabikata/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/nihonshi-sekaishi-erabikata/</guid>
+      <description>日本史と世界史の選択は、履修状況、暗記の型、志望学部の科目条件で決まります。完成までの距離の測り方を整理します。志望校の形式に合わせた進め方まで含めて解説します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[日本史と世界史のどちらが有利かは一律ではなく、学校での履修状況、通史を一度終えられるか、志望学部の科目条件で決まります。科目名の評判ではなく、完成までの距離が短い方を選んでください。]]></content:encoded>
+    </item>
+    <item>
+      <title>日本史論述の書き方と対策｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/nihonshi-ronjutsu-taisaku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/nihonshi-ronjutsu-taisaku/</guid>
+      <description>日本史論述は、時代の流れの理解と、問いに答える構成で決まります。テーマ整理、字数配分、添削の受け方を整理します。志望校の形式に合わせた進め方まで含めて解説します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[日本史論述では、出来事の暗記だけでなく、背景・経過・影響の流れを理解し、問いに直接答える構成で書くことが中心です。テーマごとに因果関係を整理し、字数の中で要素を配分する型を固めてください。形式は志望学部の要項と過去問の傾向で確認します。]]></content:encoded>
     </item>
     <item>
       <title>夏期講習 塾の選び方｜受験学年と非受験学年の使い方</title>
@@ -721,6 +775,24 @@
       <content:encoded><![CDATA[国語 塾を探す方は、現代文の点が安定しない、古文・漢文の土台が崩れている、記述で点が取れない、といった悩みを持っています。国語はセンスの科目ではなく、根拠を指して答える手順と、土台の知識で得点が決まる科目です。黒田塾は東大教育学部卒の塾長一人が、答案添削まで全回担当します。]]></content:encoded>
     </item>
     <item>
+      <title>国語の時間配分の決め方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kokugo-jikan-haibun/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kokugo-jikan-haibun/</guid>
+      <description>国語の時間配分は、大問ごとの目標時間と見切りの条件で決まります。演習記録の使い方、解く順番の決め方を整理します。志望校の形式に合わせた進め方まで含めて解説します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[国語の時間配分は、大問ごとに目標時間を決め、目標を超えたら次へ進む見切りの条件とセットで設計します。得意な大問から解く順番も、演習記録に基づいて決めてください。形式と時間は志望学部の要項で確認します。]]></content:encoded>
+    </item>
+    <item>
+      <title>現代文の点数が上がらない原因と対策｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kokugo-gendaibun-tensu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kokugo-gendaibun-tensu/</guid>
+      <description>現代文の点数が上がらない原因は、本文の読み取りと設問処理のどちらで落とすかで対策が変わります。根拠の求め方、選択肢の切り方を整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[現代文の点数が安定しない場合、本文の要点が取れていないのか、選択肢の根拠確認で落とすのかを切り分けてください。選択肢は感覚で選ばず、本文のどこが根拠かを示せる状態で選ぶ型を固めます。]]></content:encoded>
+    </item>
+    <item>
       <title>子どもが塾を嫌がるとき｜原因の分け方と親の対応</title>
       <link>https://kurodaschool.jp/study-guides/kodomo-juku-iyagaru/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kodomo-juku-iyagaru/</guid>
@@ -728,6 +800,15 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[子どもが塾を嫌がるとき、無理に通わせ続けるか、すぐに辞めるかの二択で考える必要はありません。原因は授業の進度、担当との相性、宿題の量、生活リズムの崩れに分かれ、原因ごとに打つ手が違います。このページでは原因の分け方と親の対応を整理します。黒田塾は東大教育学部卒の塾長一人が全回担当します。]]></content:encoded>
+    </item>
+    <item>
+      <title>古文の主語把握のコツ｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kobun-shugo-hakaku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kobun-shugo-hakaku/</guid>
+      <description>古文の主語把握は、敬語・助動詞・会話文の手がかりで安定します。主語を補いながら読む型と演習の進め方を整理します。志望校の形式に合わせた進め方まで含めて解説します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[古文では主語が省略されるため、敬語の種類、助動詞、会話文の前後を手がかりに主語を補いながら読むことが中心です。単語と文法の土台のうえに、主語を書き込む読み方を習慣化してください。]]></content:encoded>
     </item>
     <item>
       <title>公募推薦と一般選抜の併願の組み方｜黒田塾</title>
@@ -809,6 +890,15 @@
       <category>学習計画・復習</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[結論として、看護学部の併願は、英語・数学・国語などの科目構成に加え、面接と小論文の有無、理科科目が必要かどうかを先に確認して組むのが原則です。大学によって科目構成は大きく異なるため、最新の募集要項で必ず確認してください。なお、黒田塾の指導は英語・数学・国語・社会・小論文・面接が対象で、理科の二次試験対策は指導対象外です。]]></content:encoded>
+    </item>
+    <item>
+      <title>漢文の読み方と対策の進め方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kanbun-yomikata-taisaku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kanbun-yomikata-taisaku/</guid>
+      <description>漢文は、句法と漢字の意味の土台で得点が安定します。再読文字・否定・疑問などの句法整理と読解演習を整理します。志望校の形式に合わせた進め方まで含めて解説します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[漢文は、句法（再読文字、否定、疑問・反語、使役・受身など）と漢字の意味を整理することで得点が安定しやすい科目です。句法を例文とセットで覚え、読解演習で主語と述語を確認しながら読む型を固めてください。]]></content:encoded>
     </item>
     <item>
       <title>過去問の解き直しは何日後がよいか｜黒田塾</title>
@@ -1081,6 +1171,15 @@
       <content:encoded><![CDATA[結論として、塾の面談で保護者が確認すべき中心は、誰が・何を・どの順序で指導し、進捗がどう報告されるかです。料金は総額と内訳を確認し、契約条件は書面で確かめてください。面談の場で即決せず、確認した項目を持ち帰って比較することが、後悔しない塾選びの手順です。]]></content:encoded>
     </item>
     <item>
+      <title>塾選びで失敗しないための確認点｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/hogosha-juku-erabi-shippai/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/hogosha-juku-erabi-shippai/</guid>
+      <description>保護者が塾選びで失敗しないためには、担当者、料金の総額、学習計画の具体性を確認することが重要です。面談で聞くべき質問を整理します。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[塾選びでは、誰が担当するのか、料金の総額はいくらか、学習計画が具体的に示されるかを確認してください。大手より親身に寄り添う個人塾という選択肢も含め、お子さんの現在地と志望校に合うかどうかで判断することが重要です。料金は各塾の公式ページが正本です。]]></content:encoded>
+    </item>
+    <item>
       <title>勉強しない子への対応｜保護者が変える環境と約束</title>
       <link>https://kurodaschool.jp/study-guides/hogosha-benkyo-shinai-ko/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/hogosha-benkyo-shinai-ko/</guid>
@@ -1234,6 +1333,24 @@
       <content:encoded><![CDATA[英語検定の扱いは、出願資格、加点、得点換算など大学・方式で異なります。対象の級・スコアと取得期限は要項で確認し、出願時期から逆算して取得計画を立ててください。]]></content:encoded>
     </item>
     <item>
+      <title>英語リスニング対策の進め方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/eigo-listening-taisaku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/eigo-listening-taisaku/</guid>
+      <description>英語リスニングは、音の聞き取りと設問処理の型で安定します。シャドーイングの使い方、先読みの型、演習記録を整理します。志望校の形式に合わせた進め方まで含めて解説します。</description>
+      <category>英語</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[英語リスニングは、音を聞き取る力と、設問を先読みして聞く場所を絞る処理の型の両方が必要です。聞き取れない部分はスクリプトで確認し、音と文字の対応を埋めてください。形式は志望校・試験の要項で確認します。]]></content:encoded>
+    </item>
+    <item>
+      <title>自由英作文の書き方と型｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/eigo-jiyu-eisakubun/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/eigo-jiyu-eisakubun/</guid>
+      <description>自由英作文は、主張・理由・具体例の型と、使える表現のストックで安定します。構成の作り方、添削の受け方、時間配分を整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[自由英作文は、主張・理由・具体例の型を固定し、自分が正確に使える表現のストックで書くことが原則です。難しい表現を狙うより、文法的に正確な文を積み上げる方が得点は安定します。字数と形式は志望学部の要項と過去問の傾向で確認してください。]]></content:encoded>
+    </item>
+    <item>
       <title>英語外部試験の換算方式の見方｜みなし満点と加点｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/eigo-gaibu-kansan-mikata/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/eigo-gaibu-kansan-mikata/</guid>
@@ -1241,6 +1358,15 @@
       <category>英語</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[結論として、英語外部試験利用の判断は「換算後の英語得点が、一般方式で取る見込みより安定して高いか」で行います。みなし満点型、スコアに応じた換算型、加点型、出願資格型では効き方がまったく違います。対象試験・基準スコア・有効期限は大学ごとに異なるため、最新の募集要項で確認してください。]]></content:encoded>
+    </item>
+    <item>
+      <title>英語の長文が読めない原因と対策｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/eigo-chobun-yomenai/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/eigo-chobun-yomenai/</guid>
+      <description>英語の長文が読めない原因は、語彙・文法・読み方のどこで止まっているかで対策が変わります。原因の切り分け、段落ごとの読み方、演習の進め方を整理します。</description>
+      <category>英語</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[英語の長文が読めない場合、単語を知らないのか、文の構造が取れないのか、読めても設問で落とすのかを切り分けることが先です。原因が違えば対策も変わります。段落の要点を一文で言えるかを確認しながら読む型を固めてください。]]></content:encoded>
     </item>
     <item>
       <title>独学の限界を感じたら｜塾・添削・計画の使い分け</title>

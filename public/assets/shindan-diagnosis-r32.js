@@ -40,6 +40,20 @@ if(!root||!resultEl)return;
    未知の値は無視して従来動作。表示は対応表の固定文字列だけを使い、
    URLの生値はDOMへ入れない（XSS対策）。 */
 var TARGET_PREFILL={
+ 'eigo-chobun-yomenai':{label:'英語 長文 読めない',level:null},
+ 'eigo-jiyu-eisakubun':{label:'自由英作文 書き方',level:null},
+ 'sugaku-keisan-miss-herasu':{label:'数学 計算ミス 減らす',level:null},
+ 'kokugo-gendaibun-tensu':{label:'現代文 点数 上がらない',level:null},
+ 'kobun-shugo-hakaku':{label:'古文 主語 把握',level:null},
+ 'kanbun-yomikata-taisaku':{label:'漢文 読み方 対策',level:null},
+ 'nihonshi-ronjutsu-taisaku':{label:'日本史 論述 対策',level:null},
+ 'sekaishi-ronjutsu-taisaku':{label:'世界史 論述 対策',level:null},
+ 'nihonshi-sekaishi-erabikata':{label:'日本史 世界史 どちら',level:null},
+ 'eigo-listening-taisaku':{label:'英語 リスニング 対策',level:null},
+ 'sugaku-bunya-junban':{label:'数学 分野 順番 勉強',level:null},
+ 'kokugo-jikan-haibun':{label:'国語 時間配分',level:null},
+ 'shoronbun-jikan-haibun':{label:'小論文 時間配分',level:null},
+ 'hogosha-juku-erabi-shippai':{label:'保護者 塾選び 失敗',level:null},
  'kokuritsu-suisen-ippan-heigan':{label:'国公立 推薦 一般選抜 併願',level:null},
  'sogogata-kokuritsu-heigan':{label:'総合型選抜 国公立 併願',level:null},
  'suisen-sengan-heigan':{label:'推薦 専願 併願 違い',level:null},
