@@ -612,6 +612,34 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+## 早慶×科目別の対策ページ
+
+「早慶 英語 塾」「早慶 数学 塾」のように科目で探している方は、科目別のページから志望学部・方式ごとの扱いを確認できます。英語は既存の早慶英語ガイドが担当します。
+
+- [早慶英語対策の塾（学習ガイド）](https://kurodaschool.jp/study-guides/soukei-eigo/)
+- [早稲田英語対策の塾](https://kurodaschool.jp/specialty/waseda-eigo/)
+- [慶應英語対策の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [早慶数学対策の塾](https://kurodaschool.jp/specialty/sokei-sugaku/)
+- [早慶国語対策の塾](https://kurodaschool.jp/specialty/sokei-kokugo/)
+- [早慶現代文対策の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)
+- [早慶古文対策の塾](https://kurodaschool.jp/specialty/sokei-kobun/)
+- [早慶漢文対策の塾](https://kurodaschool.jp/specialty/sokei-kanbun/)
+- [早慶日本史対策の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)
+- [早慶世界史対策の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)
+- [早慶政治経済対策の塾](https://kurodaschool.jp/specialty/sokei-seikei/)
+- [早慶小論文対策の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
+- [早稲田数学対策の塾](https://kurodaschool.jp/specialty/waseda-sugaku/)
+- [早稲田国語対策の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)
+- [早稲田日本史対策の塾](https://kurodaschool.jp/specialty/waseda-nihonshi/)
+- [早稲田世界史対策の塾](https://kurodaschool.jp/specialty/waseda-sekaishi/)
+- [早稲田政治経済対策の塾](https://kurodaschool.jp/specialty/waseda-seikei-kamoku/)
+- [早稲田小論文対策の塾](https://kurodaschool.jp/specialty/waseda-shoronbun/)
+- [慶應数学対策の塾](https://kurodaschool.jp/specialty/keio-sugaku/)
+- [慶應国語対策の塾](https://kurodaschool.jp/specialty/keio-kokugo/)
+- [慶應日本史対策の塾](https://kurodaschool.jp/specialty/keio-nihonshi/)
+- [慶應世界史対策の塾](https://kurodaschool.jp/specialty/keio-sekaishi/)
+- [慶應政治経済対策の塾](https://kurodaschool.jp/specialty/keio-seikei/)
+
 ## このページの作成者
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学など多数です。教育メディア「みんなの学校新聞」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

@@ -1112,3 +1112,31 @@ LINEで無料相談・登録1分
 ## 学部別対策ページ（第2弾）
 
 [明治大学法学部対策](https://kurodaschool.jp/specialty/meiji-hogaku/)・ [明治大学経営学部対策](https://kurodaschool.jp/specialty/meiji-keiei/)・ [立教大学文学部対策](https://kurodaschool.jp/specialty/rikkyo-bungaku/)・ [青山学院大学経済学部対策](https://kurodaschool.jp/specialty/aoyama-keizai/)・ [中央大学経済学部対策](https://kurodaschool.jp/specialty/chuo-keizai/)・ [法政大学法学部対策](https://kurodaschool.jp/specialty/hosei-hogaku/)・ [同志社大学経済学部対策](https://kurodaschool.jp/specialty/doshisha-keizai/)・ [立命館大学経営学部対策](https://kurodaschool.jp/specialty/ritsumeikan-keiei/)
+
+## 早慶・早稲田・慶應×科目別の専門対策ページ
+
+早慶、早稲田、慶應の科目別対策ページです。学部・方式ごとに科目の扱いが違うため、志望方式から確認してください。
+
+- [早慶英語対策の塾（学習ガイド）](https://kurodaschool.jp/study-guides/soukei-eigo/)
+- [早稲田英語対策の塾](https://kurodaschool.jp/specialty/waseda-eigo/)
+- [慶應英語対策の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [早慶数学対策の塾](https://kurodaschool.jp/specialty/sokei-sugaku/)
+- [早慶国語対策の塾](https://kurodaschool.jp/specialty/sokei-kokugo/)
+- [早慶現代文対策の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)
+- [早慶古文対策の塾](https://kurodaschool.jp/specialty/sokei-kobun/)
+- [早慶漢文対策の塾](https://kurodaschool.jp/specialty/sokei-kanbun/)
+- [早慶日本史対策の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)
+- [早慶世界史対策の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)
+- [早慶政治経済対策の塾](https://kurodaschool.jp/specialty/sokei-seikei/)
+- [早慶小論文対策の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
+- [早稲田数学対策の塾](https://kurodaschool.jp/specialty/waseda-sugaku/)
+- [早稲田国語対策の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)
+- [早稲田日本史対策の塾](https://kurodaschool.jp/specialty/waseda-nihonshi/)
+- [早稲田世界史対策の塾](https://kurodaschool.jp/specialty/waseda-sekaishi/)
+- [早稲田政治経済対策の塾](https://kurodaschool.jp/specialty/waseda-seikei-kamoku/)
+- [早稲田小論文対策の塾](https://kurodaschool.jp/specialty/waseda-shoronbun/)
+- [慶應数学対策の塾](https://kurodaschool.jp/specialty/keio-sugaku/)
+- [慶應国語対策の塾](https://kurodaschool.jp/specialty/keio-kokugo/)
+- [慶應日本史対策の塾](https://kurodaschool.jp/specialty/keio-nihonshi/)
+- [慶應世界史対策の塾](https://kurodaschool.jp/specialty/keio-sekaishi/)
+- [慶應政治経済対策の塾](https://kurodaschool.jp/specialty/keio-seikei/)

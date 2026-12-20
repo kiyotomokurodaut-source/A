@@ -157,3 +157,16 @@ LINEで無料相談・登録1分
 早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
 
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
+
+## 早慶・早稲田の小論文と慶應の他科目
+
+早慶全体の小論文と早稲田の総合問題、慶應の他科目の対策は次のページにまとめました。
+
+- [早慶小論文対策の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
+- [早稲田小論文対策の塾](https://kurodaschool.jp/specialty/waseda-shoronbun/)
+- [慶應英語対策の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [慶應数学対策の塾](https://kurodaschool.jp/specialty/keio-sugaku/)
+- [慶應国語対策の塾](https://kurodaschool.jp/specialty/keio-kokugo/)
+- [慶應日本史対策の塾](https://kurodaschool.jp/specialty/keio-nihonshi/)
+- [慶應世界史対策の塾](https://kurodaschool.jp/specialty/keio-sekaishi/)
+- [慶應政治経済対策の塾](https://kurodaschool.jp/specialty/keio-seikei/)

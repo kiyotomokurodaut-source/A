@@ -118,6 +118,14 @@ LINEで無料相談・登録1分
 
 この記事の内容とあわせて、次のガイドも参考にしてください。
 
+## 科目別の対策ページ
+
+この学部・方式に関係する科目別対策ページです。科目の扱いは学部・方式で違うため、最新の募集要項とあわせて確認してください。
+
+- [慶應日本史対策の塾](https://kurodaschool.jp/specialty/keio-nihonshi/)
+- [慶應世界史対策の塾](https://kurodaschool.jp/specialty/keio-sekaishi/)
+- [慶應国語対策の塾](https://kurodaschool.jp/specialty/keio-kokugo/)
+
 慶應法学部では、論述・小論文型の答案で設問への答え方そのものが見られます。学部形式に合わせた添削の考え方は、 [小論文添削の塾の選び方](https://kurodaschool.jp/specialty/shoronbun/)で紹介しています。相談だけでも歓迎で、無理な勧誘はしません。
 
 ## この記事の著者

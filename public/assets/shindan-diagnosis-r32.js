@@ -71,7 +71,28 @@ var TARGET_PREFILL={
  'march-heigan':{label:'MARCH併願',level:'t4'},
  'sokei-march-heigan':{label:'早慶・MARCH併願',level:null},
  'sophia-march-heigan':{label:'上智・MARCH併願',level:null},
- 'teidai-chiho-heigan':{label:'旧帝大・地方国公立併願',level:null}
+ 'teidai-chiho-heigan':{label:'旧帝大・地方国公立併願',level:null},
+ 'sokei-sugaku':{label:'早慶数学対策',level:'t3'},
+ 'sokei-kokugo':{label:'早慶国語対策',level:'t3'},
+ 'sokei-gendaibun':{label:'早慶現代文対策',level:'t3'},
+ 'sokei-kobun':{label:'早慶古文対策',level:'t3'},
+ 'sokei-kanbun':{label:'早慶漢文対策',level:'t3'},
+ 'sokei-nihonshi':{label:'早慶日本史対策',level:'t3'},
+ 'sokei-sekaishi':{label:'早慶世界史対策',level:'t3'},
+ 'sokei-seikei':{label:'早慶政治経済対策',level:'t3'},
+ 'sokei-shoronbun':{label:'早慶小論文対策',level:'t3'},
+ 'waseda-sugaku':{label:'早稲田数学対策',level:'t3'},
+ 'waseda-kokugo':{label:'早稲田国語対策',level:'t3'},
+ 'waseda-nihonshi':{label:'早稲田日本史対策',level:'t3'},
+ 'waseda-sekaishi':{label:'早稲田世界史対策',level:'t3'},
+ 'waseda-seikei-kamoku':{label:'早稲田政治経済対策',level:'t3'},
+ 'waseda-shoronbun':{label:'早稲田小論文対策',level:'t3'},
+ 'keio-eigo':{label:'慶應英語対策',level:'t3'},
+ 'keio-sugaku':{label:'慶應数学対策',level:'t3'},
+ 'keio-kokugo':{label:'慶應国語対策',level:'t3'},
+ 'keio-nihonshi':{label:'慶應日本史対策',level:'t3'},
+ 'keio-sekaishi':{label:'慶應世界史対策',level:'t3'},
+ 'keio-seikei':{label:'慶應政治経済対策',level:'t3'}
 };
 var prefill=null;
 try{
