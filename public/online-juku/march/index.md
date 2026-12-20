@@ -2,12 +2,12 @@
 title: "オンライン塾でMARCHを目指す｜5大学の配点で頼む範囲を決める｜黒田塾"
 url: "https://kurodaschool.jp/online-juku/march/"
 description: "オンライン塾でMARCH（マーチ）を目指すなら黒田塾。明治・青山学院・立教・中央・法政の配点から頼む範囲を1つに絞り、東大文科二類入学・教育学部卒の代表が答案添削まで全回担当。入塾金なし、45分の無料相談。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾でMARCHを目指す。5大学の形式差から、頼む範囲を決める。
 
-指導： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月20日
+指導： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月21日
 
 MARCH（明治・青山学院・立教・中央・法政）は、同じ偏差値帯でも入試の形が違います。学部ごとに科目と配点が変わり、英語の比重、選択科目の扱い、共通テスト利用の有無も異なります。塾を選ぶときも、この違いを踏まえて「どこを任せるか」を決める必要があります。
 
@@ -246,6 +246,8 @@ LINEで無料相談・登録1分
 [先に料金と受講形態を見る](https://kurodaschool.jp/pricing/#formats) [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8CMARCH%E5%8F%97%E9%A8%93%E3%81%AE%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-march-juku&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+相談の前に現在地だけ確かめたい場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で教材と次の一手を確認できます。電話での無料相談も受け付けています： [090-8473-2403](tel:09084732403)（無理な勧誘はしません・返信は原則24時間以内）。
 
 合格最低点の読み方と目標点への変換は [MARCHの合格最低点](https://kurodaschool.jp/specialty/march-gokakusaiteiten/)にまとめています。
 

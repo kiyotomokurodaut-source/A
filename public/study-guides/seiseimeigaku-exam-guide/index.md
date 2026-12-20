@@ -2,7 +2,7 @@
 title: "成成明学の受験対策｜成蹊・成城・明治学院の方式の違いと対策｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/"
 description: "成蹊・成城・明治学院の一般選抜を比較。2教科型・3教科型・共通テスト利用の違い、英語と国語の対策、MARCHや日東駒専との併願設計まで解説します。"
-updated: "2026-12-12"
+updated: "2026-12-13"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 成成明学の受験対策｜成蹊・成城・明治学院の方式の違いと対策

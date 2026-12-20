@@ -8966,6 +8966,33 @@ def check(pages: list[Page]) -> list[str]:
                     f"Article dateModified {node['dateModified']} != "
                     f"meta last-modified {p.lastmod}",
                 )
+            # r388c: 鮮度・Discover の恒常検査。公開日が更新日より後ろの
+            # ページ（lastmod が実更新日でない兆候）と、Article と
+            # article:* メタの食い違い、max-image-preview の欠落を止める。
+            if (
+                node.get("datePublished")
+                and node.get("dateModified")
+                and node["datePublished"] > node["dateModified"]
+            ):
+                err(
+                    p,
+                    f"Article datePublished {node['datePublished']} > "
+                    f"dateModified {node['dateModified']}",
+                )
+            for meta_key, field in (
+                ("article:published_time", "datePublished"),
+                ("article:modified_time", "dateModified"),
+            ):
+                if p.meta.get(meta_key) and p.meta[meta_key] != node.get(field):
+                    err(
+                        p,
+                        f"{meta_key} {p.meta[meta_key]} != Article {field} "
+                        f"{node.get(field)}",
+                    )
+        if not p.noindex and "max-image-preview:large" not in p.meta.get(
+            "robots", ""
+        ):
+            err(p, "robots meta has no max-image-preview:large (Discover)")
 
         # --- images ---
         for img in p.imgs:
