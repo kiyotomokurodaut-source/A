@@ -1,5 +1,5 @@
 ---
-title: "産近甲龍に強い塾・黒田塾｜産近甲龍受験の個別指導"
+title: "産近甲龍 併願の判断｜方式の選び方と標準問題の精度｜黒田塾"
 url: "https://kurodaschool.jp/specialty/sankinkoryu/"
 description: "産近甲龍対策なら黒田塾。京都産業大学・近畿大学・甲南大学・龍谷大学を目指す受験生向けのオンライン個別指導です。大学ごとの方式選び、標準問題の精度、関関同立との併願設計までを、東大教育学部卒の代表が担当します。東大卒の代表が担当します。"
 updated: "2026-12-12"
@@ -164,6 +164,10 @@ LINEで無料相談・登録1分
 - [湯島エリアの大学受験に強い](https://kurodaschool.jp/specialty/yushima/)
 - [早稲田スポーツ科学部に強い塾](https://kurodaschool.jp/specialty/waseda-sports/)
 - [滋賀県の大学受験に強い](https://kurodaschool.jp/specialty/shiga/)
+
+## 科目別の対策ページへの案内
+
+このページは産近甲龍の併願・方式の判断を扱います。科目ごとの対策は [産近甲龍の入試対策（科目別・大学別の入口）](https://kurodaschool.jp/sankinkoryu-taisaku/)から確認できます。
 
 ## 産近甲龍の対策についてよくある質問
 
