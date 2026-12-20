@@ -2,7 +2,7 @@
 title: "日東駒専の受験対策｜4大学の方式の違いと科目別の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/"
 description: "日東駒専（日本・東洋・駒澤・専修）の一般選抜は、大学ごと・学部ごとに方式が大きく異なります。4大学の方式の違い、科目別の基礎固め、MARCH・成成明学との併願設計、過去問演習の進め方を整理しました。"
-updated: "2026-12-12"
+updated: "2026-12-13"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 日東駒専の受験対策｜4大学の方式の違いと科目別の進め方
