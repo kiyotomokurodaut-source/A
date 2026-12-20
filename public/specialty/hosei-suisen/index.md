@@ -191,3 +191,18 @@ MARCHの推薦対策は、一般選抜の対策と切り離さず、志望校ど
 黒田清友（東京大学教育学部卒、黒田塾代表）。プロ講師として累計50人以上の生徒を指導してきました。推薦入試での合格実績は早稲田大学・慶應義塾大学・明治大学・法政大学などです。教育メディア「みんなの学校新聞」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。
+
+## 推薦・総合型の併願・書類・面接ガイド
+
+専願と併願の違い、書類の書き方、面接対策、評定の見方をまとめたガイドです。方式・出願条件の確定は受験年度の学生募集要項が正本で、未確認の配点・最低点・倍率では判断しません。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
+
+- [国公立の推薦と一般選抜は併願できるか](https://kurodaschool.jp/study-guides/kokuritsu-suisen-ippan-heigan/)
+- [推薦入試の専願と併願の違いと選び方](https://kurodaschool.jp/study-guides/suisen-sengan-heigan/)
+- [推薦入試の書類の書き方と注意点](https://kurodaschool.jp/study-guides/suisen-shorui-kakikata/)
+- [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
+- [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
+- [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
+- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)

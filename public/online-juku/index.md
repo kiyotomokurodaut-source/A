@@ -246,3 +246,16 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 地方都市からのオンライン個別指導
+
+黒田塾はオンラインで全国に対応する個人塾です。地方国公立・私立の推薦・総合型も含め、志望校に合わせた学習計画と答案添削を東大卒の塾長が一人で担当します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
+
+- [金沢のオンライン塾・個別指導](https://kurodaschool.jp/area/kanazawa/)
+- [北九州のオンライン塾・個別指導](https://kurodaschool.jp/area/kitakyushu/)
+- [新潟のオンライン塾・個別指導](https://kurodaschool.jp/area/niigata/)
+- [岡山のオンライン塾・個別指導](https://kurodaschool.jp/area/okayama/)
+- [静岡のオンライン塾・個別指導](https://kurodaschool.jp/area/shizuoka/)
+- [宇都宮のオンライン塾・個別指導](https://kurodaschool.jp/area/utsunomiya/)
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
