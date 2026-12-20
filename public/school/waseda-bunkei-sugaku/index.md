@@ -197,3 +197,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
+
+早慶の文系数学の対策は、 [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。

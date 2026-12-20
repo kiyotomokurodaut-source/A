@@ -574,3 +574,5 @@ LINEで無料相談・登録1分
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
+
+早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。

@@ -346,3 +346,5 @@ AIをテーマにする小論文は、技術の是非を言い切るより、使
 小論文は、出願後にテーマが示される課題小論文として出る場合もあります。形式の違いは [小論文](https://kurodaschool.jp/terms/shoronbun/)と [課題小論文](https://kurodaschool.jp/terms/kadai-shoronbun/)の定義で整理できます。
 
 **あわせて読むガイド：** [小論文対策（総合型・学校推薦型）](https://kurodaschool.jp/study-guides/shoronbun-sogogata/)
+
+早慶の小論文の対策は、 [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [慶應義塾大学小論文専門対策](https://kurodaschool.jp/specialty/keio-shoronbun/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。

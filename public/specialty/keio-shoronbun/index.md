@@ -135,4 +135,8 @@ LINEで無料相談・登録1分
 
 慶應義塾大学小論文とあわせて、関連する専門対策ページもご覧ください。 [小論文専門対策](https://kurodaschool.jp/specialty/shoronbun/)・ [慶應義塾大学専門対策](https://kurodaschool.jp/specialty/keio/)・ [総合型選抜専門対策](https://kurodaschool.jp/specialty/sogogata/)・ [国語専門対策](https://kurodaschool.jp/specialty/kokugo/)
 
+## 早慶の科目別対策
+
+早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
+
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。

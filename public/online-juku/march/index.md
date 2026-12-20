@@ -391,3 +391,5 @@ MARCH対策の塾選びでは、併願5大学の配分を一つの計画で扱�
 [料金（単発添削3,000円・スポット相談12,000円）を見る](https://kurodaschool.jp/pricing/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。

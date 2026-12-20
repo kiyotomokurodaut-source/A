@@ -1362,3 +1362,5 @@ LINEで無料相談・登録1分
 
 - [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)
 - [小論文対策（総合型・学校推薦型）](https://kurodaschool.jp/study-guides/shoronbun-sogogata/)
+
+早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)をご覧ください。

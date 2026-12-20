@@ -171,3 +171,5 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kobun-tango-bunpo&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+早慶の古文・漢文の対策は、 [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。

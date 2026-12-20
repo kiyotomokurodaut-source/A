@@ -173,3 +173,5 @@ LINEで無料相談・登録1分
 [45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+早慶の英検利用の対策は、 [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。

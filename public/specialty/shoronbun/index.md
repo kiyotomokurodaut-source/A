@@ -201,3 +201,5 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)・ [国語専門対策。感覚ではなく、手順で読み、手順で書く。](https://kurodaschool.jp/specialty/kokugo/)・ [社会専門対策。流れで理解し、用語を点に変える。](https://kurodaschool.jp/specialty/shakai/)・ [早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。](https://kurodaschool.jp/specialty/waseda/)・ [慶應専門対策。小論文と英語を、学部別に仕上げる。](https://kurodaschool.jp/specialty/keio/)
+
+早慶の小論文の科目別対策は、 [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [慶應義塾大学小論文専門対策](https://kurodaschool.jp/specialty/keio-shoronbun/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。

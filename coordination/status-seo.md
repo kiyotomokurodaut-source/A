@@ -2875,3 +2875,23 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 本番の内容: `https://kurodaschool.jp/sitemap.xml` = **1,551 URL**（ローカルと一致）／`/facts.json` の `pageCount` 1551・`qa` 405問／`/llms.txt` **49,873B**（50,000B以内）／`/specialty/kochi-daigaku-igaku/` に「ただし、二次試験の理科は除きます」が冒頭・要点・本文・専用節・FAQに反映。
 - IndexNow: サイトマップ1,551 URLを送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。
 - 残: GSCのサイトマップ再送信（927→1,551 URL）と主要URLの個別登録は本人の操作。Googleの索引・順位への反映は数日〜数週間。
+
+### 第83弾（2026-12-20）— 早慶SEO徹底強化（早慶×科目別12ページ新設・早慶ピラー強化・双方向リンク）
+
+- **指示**: 黒田清友さんから「早慶　塾　と調べても黒田塾が出てこなかった　もっとSEO強くして　学部別にするとか　早慶　英語(あるいは他の教科) 塾なら出るようにするとか工夫を凝らして」。
+- **実装**:
+  - `tools/s83_generate.py`（冪等・`--check`）: 早慶×科目別の独立記事12本を s81_common 規約（Answer Island 40〜60字・FAQPage同期・中盤LINEカード oaMessageプリフィル・Article/BreadcrumbList/Speakable・著者プロフィール）で新設。**+12 URL（1,551 → 1,563 URL・1,564ページ）**。
+    - `/specialty/sokei-eigo/` 早慶英語の塾／`/specialty/keio-eigo/` 慶應英語の塾／`/specialty/sokei-gendaibun/` 早慶現代文の塾／`/specialty/sokei-kobun/` 早慶古文・漢文の塾／`/specialty/waseda-kokugo/` 早稲田国語の塾／`/specialty/sokei-shoronbun/` 早慶小論文の塾／`/specialty/sokei-nihonshi/` 早慶日本史の塾／`/specialty/sokei-sekaishi/` 早慶世界史の塾／`/specialty/sokei-seikei/` 早慶政治経済の塾／`/specialty/sokei-bunkei-sugaku/` 早慶文系数学の塾／`/specialty/sokei-rikou-sugaku/` 早慶理系数学の塾／`/specialty/sokei-eiken/` 早慶の英検・英語外部試験利用の塾
+    - 各ページ: 学部別の出題の違い（一般的事実ベース・配点/偏差値/倍率の数値は書かず2027年度募集要項で確認と明記）→ 点が取れない3つの原因 → 黒田塾の1対1添削（東大卒塾長・全回担当）→ 勉強スケジュール → 塾の選び方 → 早慶の学部別ページ・科目別ページ → 料金と45分の無料相談 → 確認事項。FAQ6〜7問。本文は約5,600字。
+  - 早慶ピラー `/online-juku/sokei/` 強化:
+    - 題名を「オンライン塾で早慶を目指す｜早慶塾・早慶専門の個別指導｜黒田塾」（表示幅62）へ。説明文・H1も「早慶塾・早慶専門」に寄せた。旧題名の「オンライン塾で早慶を目指す」は維持し、上位の検索語を落とさない。
+    - 「早慶の科目別対策（英語・国語・小論文・地歴・数学・英検）」節（island付き・12ページへのリンク）をFAQ前に新設。
+    - FAQ2問追加（早慶塾と早慶専門塾は、どう違いますか？／早慶の英語塾は、どう選べばいいですか？）を画面とFAQPage JSON-LDへ同順で追加（FAQ 24問）。
+  - 配線 `tools/s83_wire.py`（冪等・`--check`）:
+    - ハブ: `/specialty/`「早慶の科目別対策（12分野）」節、`/specialty/zenkoku-gakubu/`「早慶（早稲田・慶應）の科目別対策」節、`/online-juku/`「早慶の科目別対策（オンライン塾）」節、`/online-tutoring/` 既存の大学群別段落に1文、`/pricing/`「早慶の科目別対策と料金」節、`/study-guides/` に1段落。
+    - 早慶の学部別ページ22本（早稲田11・慶應9・早稲田英語・慶應小論文）に「早慶の科目別対策」節を追加し、学部に対応する科目別ページ＋ピラーへ双方向リンク。
+    - 関連30ページ（早稲田・慶應ハブ、英語・小論文・数学・地歴の関連ページ、school 3本、学習ガイド、online-juku/todai・march）に文脈リンクを追加。
+    - 新規12ページの被リンク: 15〜59本（最小 sokei-rikou-sugaku 15）、トップからの深度2。
+- **監査（すべてPASS）**: `build.py --check` SEO checks passed（**1,563 URL・1,564ページ・1,563 MD・feed 1,169・Q&A 405問・llms.txt 49,873B**）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**（#110 最大213KB／/online-tutoring/・#111 到達不能0・#120 2本未満0・#121/122/123 0件）／`s58_audit` PASS／`s59_audit` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 1,564ページ PASS／`scripts/linkgraph.py` 被リンク2以下0（0/1/2 = 0）／`scripts/cite_lint.py` 欠落0／`scripts/title_sim.py` 0.71以上198件（第82弾と同数・新規ペア0）／`public/` の4塾名0件。
+- **触っていないもの**: 料金の金額・合格実績の表記・`/legal/`・`/privacy/`・住所と電話の扱い・他ページの見出し・本文（Muse分）。
+- **状態**: ローカル `main` にコミット。**push は次項（本番確認）**。

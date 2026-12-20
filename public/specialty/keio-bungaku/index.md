@@ -206,4 +206,8 @@ LINEで無料相談・登録1分
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [慶應義塾大学の専門対策。](https://kurodaschool.jp/specialty/keio/)・ [国語の専門対策。](https://kurodaschool.jp/specialty/kokugo/)・ [慶應×小論文の専門対策。](https://kurodaschool.jp/specialty/keio-shoronbun/)
 
+## 早慶の科目別対策
+
+早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
+
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。

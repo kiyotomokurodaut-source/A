@@ -49,6 +49,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 大学群別の対策は、 [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)、 [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)、 [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)の各ページで整理しています。
 
+早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)など12分野で整理しています。
+
 ## オンライン塾とは｜教室に通わず、授業・計画・添削までをオンラインで受ける塾
 
 **この記事の要点**

@@ -144,3 +144,5 @@ A方式は英語・数学・地理歴史、B方式は英語・地理歴史・論
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
+
+慶應商学A方式の科目別対策は、 [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。

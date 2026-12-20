@@ -1,13 +1,13 @@
 ---
-title: "オンライン塾で早慶を目指す｜早慶合格実績・東大卒が全回担当｜黒田塾"
+title: "オンライン塾で早慶を目指す｜早慶塾・早慶専門の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/online-juku/sokei/"
-description: "オンライン塾で早慶を目指すなら黒田塾。早稲田・慶應の合格実績があり、東大教育学部卒の代表が全回担当。学部ごとの配点から頼む範囲を決め、答案添削まで設計します。入塾金なし、45分の無料相談。"
+description: "早慶塾・早慶専門のオンライン個別指導なら黒田塾。早稲田・慶應の合格実績があり、東大教育学部卒の代表が全回担当。学部ごとの配点から頼む範囲を決め、答案添削まで設計します。入塾金なし、45分の無料相談。"
 updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# オンライン塾で早慶を目指す。学部ごとの配点から、頼む範囲を1つに絞る。
+# 早慶塾・早慶専門のオンライン塾。学部ごとの配点から、早慶の頼む範囲を1つに絞る。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日｜更新日：2026年12月17日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日｜更新日：2026年12月20日
 
 ## オンライン塾で早慶を目指すとは、どういうことか
 
@@ -469,6 +469,25 @@ LINEで無料相談・登録1分
 
 - [早慶とMARCHの併願](https://kurodaschool.jp/study-guides/sokei-march-heigan/)
 
+## 早慶の科目別対策（英語・国語・小論文・地歴・数学・英検）
+
+早慶の科目別対策は、英語・現代文・古文漢文・小論文・地歴・数学・英検の12分野に分けてまとめています。
+
+早慶は同じ「早慶」でも、学部と科目ごとに出題の形式が違います。志望学部が決まっている場合は、下の科目別ページから、いまの答案で確かめる順番を決めてください。
+
+- [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)
+- [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)
+- [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)
+- [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)
+- [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
+- [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)
+- [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)
+- [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)
+- [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)
+- [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)
+- [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)
+
 ## 早慶の対策についてよくある質問
 
 早慶対策はいつから始めるべきですか？
@@ -554,6 +573,14 @@ LINEで無料相談・登録1分
 早慶対策に対応したオンライン塾はありますか？
 
 黒田塾は早慶対策に対応したオンライン塾です。東大教育学部卒の代表・黒田清友が全回を担当し、早稲田・慶應の学部と方式ごとの違いに合わせて計画と答案添削を設計します。合格実績には早稲田大学・慶應義塾大学の両方があります。
+
+早慶塾と早慶専門塾は、どう違いますか？
+
+「早慶塾」は早慶を目指す塾の呼び方、「早慶専門塾」は早慶対策を看板にした塾の呼び方です。呼び方より、志望学部の配点と形式に合わせて計画と添削を組めるか、答案を毎回同じ担当者が見るかで選んでください。黒田塾は東大教育学部卒の代表が全回を担当します。
+
+早慶の英語塾は、どう選べばいいですか？
+
+早慶の英語は学部ごとに大問構成も設問形式も違うため、志望学部の過去問に合わせた長文・英作文・要約の添削が毎週返るかを確認します。慶應義塾大学は学部・方式により小論文や地歴を組み合わせるため、英語以外の科目配分も見られるかが選ぶ基準です。
 
 ## まとめ
 

@@ -788,6 +788,27 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%A8%E5%9B%BD%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AD%A6%E9%83%A8%E5%88%A5%E5%AF%BE%E7%AD%96%E4%B8%80%E8%A6%A7%EF%BD%9C%E5%A4%A7%E5%AD%A6%C3%97%E5%AD%A6%E9%83%A8%E3%81%8B%E3%82%89%E6%8E%A2%E3%81%99%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 早慶（早稲田・慶應）の科目別対策
+
+早慶（早稲田・慶應）の科目別対策を、英語・国語・小論文・地歴・数学・英検の12分野にまとめています。
+
+早慶は学部ごとに科目・配点・出題形式が違います。大学×学部のページとあわせて、科目別のページで対策の順番を確認してください。
+
+- [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)
+- [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)
+- [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)
+- [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)
+- [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
+- [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)
+- [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)
+- [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)
+- [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)
+- [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)
+- [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)
+
+[オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
+
 ## よくある質問
 
 全国の大学×学部別の対策ページはどこから探せますか？

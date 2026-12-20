@@ -107,3 +107,5 @@ LINEで無料相談・登録1分
 ## あわせて確認したい対策ページ
 
 [早慶対策](https://kurodaschool.jp/online-juku/sokei/)・ [MARCH対策](https://kurodaschool.jp/online-juku/march/)・ [早稲田大学政治経済学部対策](https://kurodaschool.jp/specialty/waseda-seikei/)・ [慶應義塾大学経済学部対策](https://kurodaschool.jp/specialty/keio-keizai/)・ [明治大学政治経済学部対策](https://kurodaschool.jp/specialty/meiji-seikei/)・ [料金とプラン](https://kurodaschool.jp/pricing/)
+
+早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。

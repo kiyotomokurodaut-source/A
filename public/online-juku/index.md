@@ -37,6 +37,12 @@ MARCHは5大学で方式が大きく違います。大学ごとに頼む範囲�
 | 早慶 | 学部ごとの形式対応 | [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/) |
 | MARCH | 方式の確定 | [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/) |
 
+## 早慶の科目別対策（オンライン塾）
+
+オンライン塾で早慶を目指す場合も、英語・現代文・古文漢文・小論文・地歴・数学・英検の科目別に、対策の順番を確認できます。
+
+[早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)・ [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)／ [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)
+
 ## オンライン塾で大学群別の対策を始める手順
 
 大学群が決まったら、①志望校の配点と方式を募集要項で確認する、②模試の得点を配点で換算する、③伸ばす科目から週の計画に入れる、の順に進めます。黒田塾では、最初の45分の無料相談でこの3つを整理します。
