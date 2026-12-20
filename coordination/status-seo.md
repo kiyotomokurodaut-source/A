@@ -3448,3 +3448,9 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 3. 重複候補の残り：/specialty/keio-shoronbun 系3ページ、/specialty/ochanomizu-eigo ↔ /specialty/ochanomizu/、/suisen/15 ↔ /specialty/*-suisen/53（重複16組）の正本決定は本人判断。
 4. GSCは未ログインのため今回も開けず。GSCサイトマップ再送信（2,415 URL）は本人操作。
 5. 既知の未適用：s87_data_pages 2件・s83_generate 8件・s82b_generate 1件。
+
+### 9. 本番公開と確認（2026-12-21 02:5x JST）
+- push：`dfad7606..baaa2723`（**1回**・push前fetchで origin 追加コミットなし・第92弾の記録 `9f866b57` と第93弾 `baaa2723` をまとめて公開）。Netlifyデプロイ1回。
+- push約45秒後の HTTP 200（16本）：`/`・`/about/`・`/specialty/keio-hogaku-eigo/`・`/specialty/waseda-seikei-eigo/`・`/specialty/keio-kango/`・`/specialty/nitto-komasen-eigo/`・`/specialty/daitoa-teikoku-sugaku/`・`/specialty/seisei-meigaku-shoronbun/`・`/specialty/kinoka-senko/`・`/kyotsu/kobun/`・`/study-guides/kyotsu-kobun/`・`/specialty/march/`・`/sitemap.xml`・`/facts.json`・`/llms.txt`・`/llms-full.txt`。
+- ライブ内容：`sitemap.xml` **2,415 URL**（18日付・2026-12-21=55 URL／2026-12-20=1,816 URL）・`/facts.json` pageCount 2,415・updated 2026-12-21・`/llms.txt` **47,657B**（≤50,000）／`/about/` に `career-timeline` あり・shiok 0件／`/specialty/keio-hogaku-eigo/` 題名「慶應法学部 英語 2027年度 80分200点の配点｜黒田塾」・last-modified 2026-12-21／`/study-guides/kyotsu-kobun/` 題名「共通テスト古文 単語・文法の土台と年間計画｜黒田塾」・正本案内ボックスあり。
+- IndexNow：サイトマップ2,415 URLを送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。
