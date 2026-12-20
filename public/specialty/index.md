@@ -1342,3 +1342,32 @@ LINEで無料相談・登録1分
 - [山口大学の推薦・総合型対策](https://kurodaschool.jp/specialty/yamaguchi-suisen/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 大学別 推薦・総合型対策（地方国公立）
+
+地方国公立大学の推薦・総合型は、地域枠の有無、共通テストの要否、評定などの出願条件が募集単位ごとに異なります。各ページで公式学生募集要項の確認手順、志望理由書・小論文・面接の準備を整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
+
+- [秋田大学の推薦・総合型対策](https://kurodaschool.jp/specialty/akita-suisen/)
+- [岩手大学の推薦・総合型対策](https://kurodaschool.jp/specialty/iwate-suisen/)
+- [弘前大学の推薦・総合型対策](https://kurodaschool.jp/specialty/hirosaki-suisen/)
+- [山形大学の推薦・総合型対策](https://kurodaschool.jp/specialty/yamagata-suisen/)
+- [福島大学の推薦・総合型対策](https://kurodaschool.jp/specialty/fukushima-suisen/)
+- [三重大学の推薦・総合型対策](https://kurodaschool.jp/specialty/mie-suisen/)
+- [富山大学の推薦・総合型対策](https://kurodaschool.jp/specialty/toyama-suisen/)
+- [山梨大学の推薦・総合型対策](https://kurodaschool.jp/specialty/yamanashi-suisen/)
+- [岐阜大学の推薦・総合型対策](https://kurodaschool.jp/specialty/gifu-suisen/)
+- [福井大学の推薦・総合型対策](https://kurodaschool.jp/specialty/fukui-suisen/)
+- [滋賀大学の推薦・総合型対策](https://kurodaschool.jp/specialty/shiga-suisen/)
+- [和歌山大学の推薦・総合型対策](https://kurodaschool.jp/specialty/wakayama-suisen/)
+- [鳥取大学の推薦・総合型対策](https://kurodaschool.jp/specialty/tottori-suisen/)
+- [島根大学の推薦・総合型対策](https://kurodaschool.jp/specialty/shimane-suisen/)
+- [徳島大学の推薦・総合型対策](https://kurodaschool.jp/specialty/tokushima-suisen/)
+- [香川大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kagawa-suisen/)
+- [高知大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kochi-suisen/)
+- [佐賀大学の推薦・総合型対策](https://kurodaschool.jp/specialty/saga-suisen/)
+- [大分大学の推薦・総合型対策](https://kurodaschool.jp/specialty/oita-suisen/)
+- [宮崎大学の推薦・総合型対策](https://kurodaschool.jp/specialty/miyazaki-suisen/)
+- [琉球大学の推薦・総合型対策](https://kurodaschool.jp/specialty/ryukyu-suisen/)
+- [奈良女子大学の推薦・総合型対策](https://kurodaschool.jp/specialty/nara-joshi-suisen/)
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
