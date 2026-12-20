@@ -23,6 +23,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 志望校は「私立か公立中高一貫か」「面接・作文の有無」で対策の中心が変わる
 - 黒田塾は塾と併用できる。面談のみ24,000円から、単発添削1答案3,000円でも使える
 
+## 引用ブロック：中学受験 オンライン塾の要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 根拠・確認先 |
+| --- | --- | --- |
+| 要点1 | 中学受験の塾は「授業・宿題・直し」の3層。成績が動かないときは宿題か直しが抜けている | 詳細は本文とFAQで確認 |
+| 要点2 | 週の学習時間の目安は、小4で6〜8時間、小5で10〜12時間、小6で15〜20時間（授業込み） | 詳細は本文とFAQで確認 |
+| 要点3 | 塾は集団・個別・オンライン・家庭教師の4形態。志望校と苦手科目で使い分ける | 詳細は本文とFAQで確認 |
+| 要点4 | 志望校は「私立か公立中高一貫か」「面接・作文の有無」で対策の中心が変わる | 詳細は本文とFAQで確認 |
+
 ## 中学受験の学習管理とは何か（要点の整理）
 
 中学受験の伴走は、塾の宿題と家庭での解き直しを整える支援です。
@@ -298,3 +309,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 中学受験の科目別・時期別ガイド
+
+- [中学受験算数の計算](https://kurodaschool.jp/chugaku-juken/sansu-keisan/)
+- [中学受験算数の文章題](https://kurodaschool.jp/chugaku-juken/sansu-bunshodai/)
+- [中学受験国語の漢字・語彙](https://kurodaschool.jp/chugaku-juken/kokugo-kanji-goi/)
+- [中学受験理科の勉強法](https://kurodaschool.jp/chugaku-juken/rika/)
+- [中学受験社会の勉強法](https://kurodaschool.jp/chugaku-juken/shakai/)
+- [小4の夏休みの中学受験対策](https://kurodaschool.jp/chugaku-juken/sho4-natsu/)
+- [小5の夏休みの中学受験対策](https://kurodaschool.jp/chugaku-juken/sho5-natsu/)
+- [小6の夏休みの中学受験対策](https://kurodaschool.jp/chugaku-juken/sho6-natsu/)
+- [小6の冬休みの中学受験対策](https://kurodaschool.jp/chugaku-juken/sho6-fuyu/)
+- [中学受験模試の復習](https://kurodaschool.jp/chugaku-juken/moshi-fukushu/)

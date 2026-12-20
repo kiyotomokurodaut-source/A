@@ -113,7 +113,7 @@ LINEで無料相談・登録1分
 
 受講の進め方・料金・必要な機材は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
-## 主要都市圏の塾ガイド（全14ページ）
+## 主要都市圏の塾ガイド（全20ページ）
 
 東京23区・多摩・横浜川崎・大阪・京都など主要都市圏からオンラインで受講する案内をまとめています。
 
@@ -167,3 +167,12 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 主要都市のオンライン塾ガイド（新規6都市）
+
+- [新潟のオンライン塾](https://kurodaschool.jp/area/niigata/)
+- [岡山のオンライン塾](https://kurodaschool.jp/area/okayama/)
+- [静岡のオンライン塾](https://kurodaschool.jp/area/shizuoka/)
+- [金沢のオンライン塾](https://kurodaschool.jp/area/kanazawa/)
+- [宇都宮のオンライン塾](https://kurodaschool.jp/area/utsunomiya/)
+- [北九州のオンライン塾](https://kurodaschool.jp/area/kitakyushu/)

@@ -18,6 +18,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 黒田塾は東大教育学部卒の塾長一人が、計画・授業・答案添削を全回担当する
 - 料金は月額24,000円〜・入塾金なし。45分の無料相談で進め方を確認できる
 
+## 引用ブロック：オンライン塾で高校受験の要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 根拠・確認先 |
+| --- | --- | --- |
+| 要点1 | 高校受験の塾選びは、「内申点と当日点の配点確認」の観点で比べると決めやすい | 詳細は本文とFAQで確認 |
+| 要点2 | 確認点: 都道府県・志望校の配点比率を確認する | 詳細は本文とFAQで確認 |
+| 要点3 | 黒田塾は東大教育学部卒の塾長一人が、計画・授業・答案添削を全回担当する | 詳細は本文とFAQで確認 |
+| 要点4 | 料金は月額24,000円〜・入塾金なし。45分の無料相談で進め方を確認できる | 詳細は本文とFAQで確認 |
+
 ## 高校受験の塾を探す前に、最初に決めること
 
 高校受験の塾選びは、「内申点と当日点の配点確認」の観点で比べると決めやすくなります。
@@ -181,8 +192,23 @@ LINEで無料相談・登録1分
 
 [45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)
 
+[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=online-juku-koko-juken)
+
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 高校受験の科目別・時期別ガイド
+
+- [高校受験国語の勉強法](https://kurodaschool.jp/koko-juken/kokugo/)
+- [高校受験理科の勉強法](https://kurodaschool.jp/koko-juken/rika/)
+- [高校受験社会の勉強法](https://kurodaschool.jp/koko-juken/shakai/)
+- [高校受験英語リスニング](https://kurodaschool.jp/koko-juken/eigo-listening/)
+- [高校受験数学の証明](https://kurodaschool.jp/koko-juken/sugaku-shomei/)
+- [中1の夏休みの高校受験対策](https://kurodaschool.jp/koko-juken/chu1-natsu/)
+- [中2の秋の高校受験対策](https://kurodaschool.jp/koko-juken/chu2-aki/)
+- [中3の冬休みの高校受験対策](https://kurodaschool.jp/koko-juken/chu3-fuyu/)
+- [高校受験模試の復習](https://kurodaschool.jp/koko-juken/moshi/)
+- [高校受験前日・当日の過ごし方](https://kurodaschool.jp/koko-juken/zenjitsu/)

@@ -3253,6 +3253,76 @@
       "question": "子どもの勉強時間の目安はどう見ますか？",
       "answer": "一律の時間ではなく、完了した範囲で見ます。最小単位が毎日残り、間違いの解き直しが終わっているかが基準です。",
       "source": "https://kurodaschool.jp/study-guides/hogosha-benkyo-jikan-meyasu/"
+    },
+    {
+      "question": "新潟・岡山・静岡・金沢・宇都宮・北九州から黒田塾を受講できますか？",
+      "answer": "できます。黒田塾は教室・校舎を持たないオンライン専業の個別指導で、新潟・岡山・静岡・金沢・宇都宮・北九州を含む全国47都道府県から同じ料金・同じ内容で受講できます。東京都内での対面授業・出講のみ応相談です。料金は料金・プランのページが正本です。",
+      "source": "https://kurodaschool.jp/area/"
+    },
+    {
+      "question": "中学受験算数の計算はどう練習すべきですか？",
+      "answer": "速さより先に、ミスを符号・桁・写し間違いなどに分類し、途中式の書き方を固定します。正確に解ける状態を作ってから、時間を測る練習へ進みます。",
+      "source": "https://kurodaschool.jp/chugaku-juken/sansu-keisan/"
+    },
+    {
+      "question": "中学受験算数の文章題で式が立てられない場合はどうしますか？",
+      "answer": "計算の前に、条件を図・表・線分図に書き換え、分かっていることと求めるものを分けます。関係を言葉で言える状態にしてから式を立てます。",
+      "source": "https://kurodaschool.jp/chugaku-juken/sansu-bunshodai/"
+    },
+    {
+      "question": "中学受験国語の漢字・語彙はどう覚えますか？",
+      "answer": "読み・意味・使い方をセットにして、間違えた語だけを短い間隔で回します。読解で出会った未知の語も、意味を確認して回す対象に加えます。",
+      "source": "https://kurodaschool.jp/chugaku-juken/kokugo-kanji-goi/"
+    },
+    {
+      "question": "中学受験の理科・社会は暗記科目ですか？",
+      "answer": "知識の暗記は土台ですが、理科は計算・実験の読み取り、社会は地図・表・年表などの資料読み取りも必要です。覚える部分と読み取る部分を分けて進めます。理科は中学受験・高校受験の範囲で指導対象です。",
+      "source": "https://kurodaschool.jp/chugaku-juken/rika/"
+    },
+    {
+      "question": "小4・小5の夏休みに中学受験でやることは何ですか？",
+      "answer": "小4は算数・国語の基礎と毎日の学習習慣作り、小5は弱点単元の特定と補強が中心です。どちらも新しい範囲を広げるより、間違いを解き直せる状態にすることが到達点です。",
+      "source": "https://kurodaschool.jp/chugaku-juken/sho5-natsu/"
+    },
+    {
+      "question": "小6の夏休みと冬休みの中学受験対策の違いは何ですか？",
+      "answer": "夏は過去問演習と弱点補強を週単位で配分し、復習まで終わった完了量で管理します。冬は新しい範囲ではなく、失点の再発防止と時間配分の最終確認を仕上げる時期です。出願手続きは志望校の募集要項で確認します。",
+      "source": "https://kurodaschool.jp/chugaku-juken/sho6-natsu/"
+    },
+    {
+      "question": "中学受験模試の判定が悪かったら志望校を下げるべきですか？",
+      "answer": "1回の判定だけで下げる判断は早すぎます。失点を知識・手順・時間・読み違いに分類し、過去問の得点推移と合わせて判断します。判定の基準は模試主催者の案内で確認します。",
+      "source": "https://kurodaschool.jp/chugaku-juken/moshi-fukushu/"
+    },
+    {
+      "question": "高校受験の国語・理科・社会はどう勉強しますか？",
+      "answer": "国語は本文の根拠を指して答える手順の固定、理科は知識と計算・実験の読み取りの分離、社会は分野ごとの整理と資料読み取りの接続が中心です。内申の扱いと出題形式は自治体・学校の案内で確認します。",
+      "source": "https://kurodaschool.jp/koko-juken/kokugo/"
+    },
+    {
+      "question": "高校受験英語リスニングはどう練習しますか？",
+      "answer": "聞き取れなかった理由を単語・音・内容整理に分類し、スクリプト確認を復習にセットにします。聞き流しだけでは理由が残りません。出題形式は自治体・学校の案内と過去問で確認します。",
+      "source": "https://kurodaschool.jp/koko-juken/eigo-listening/"
+    },
+    {
+      "question": "高校受験数学の証明が書けない場合はどうしますか？",
+      "answer": "図に情報を書き込み、結論から逆算して必要な根拠を並べてから答案を書きます。各主張に根拠を1つずつ付けます。配点・部分点の扱いは自治体・学校で異なるため案内で確認します。",
+      "source": "https://kurodaschool.jp/koko-juken/sugaku-shomei/"
+    },
+    {
+      "question": "中1の夏・中2の秋に高校受験でやることは何ですか？",
+      "answer": "中1の夏は英語・数学の基礎と学習習慣作り、中2の秋は定期テスト対策と受験の基礎固めを分けて管理することが中心です。内申の扱いは都道府県で異なるため自治体の案内で確認します。",
+      "source": "https://kurodaschool.jp/koko-juken/chu2-aki/"
+    },
+    {
+      "question": "中3の冬休みと入試前日・当日はどう過ごしますか？",
+      "answer": "冬休みは新しい範囲ではなく失点の再発防止と時間配分の最終確認、前日・当日は持ち物・移動・手順の確認と生活リズムを優先します。日程・持ち物・集合時刻は自治体・学校の案内が正本です。",
+      "source": "https://kurodaschool.jp/koko-juken/chu3-fuyu/"
+    },
+    {
+      "question": "高校受験模試の判定が悪かったら志望校を下げるべきですか？",
+      "answer": "1回の判定だけで下げる判断は早すぎます。失点の内訳、内申の扱い、過去問の推移を合わせて判断します。判定の基準は模試主催者の案内で確認します。",
+      "source": "https://kurodaschool.jp/koko-juken/moshi/"
     }
   ],
   "suisenFacts": {
@@ -4187,7 +4257,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 2084,
+  "pageCount": 2110,
   "updated": "2026-12-20",
   "lastVerified": "2026-12-20"
 }

@@ -23,6 +23,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 塾は集団・個別・オンライン・家庭教師の4形態。内申対策は塾だけでは完結しない
 - 黒田塾は中学生の学習管理・オンライン指導・作文面接の相談として受けられる
 
+## 引用ブロック：高校受験 オンライン塾の要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 根拠・確認先 |
+| --- | --- | --- |
+| 要点1 | 高校受験は内申・当日点・制度の3層。動く時期が違うので学年で見る場所を変える | 詳細は本文とFAQで確認 |
+| 要点2 | 内申は中1から積み上がる。中3の2学期で確定する県が多い | 詳細は本文とFAQで確認 |
+| 要点3 | 中1は提出物と定期テスト、中2は苦手の特定、中3は入試範囲と出願 | 詳細は本文とFAQで確認 |
+| 要点4 | 塾は集団・個別・オンライン・家庭教師の4形態。内申対策は塾だけでは完結しない | 詳細は本文とFAQで確認 |
+
 ## 高校受験の塾選びとは何か（要点の整理）
 
 高校受験の塾選びは、内申と当日の学力検査の両方を見られるかで決まります。
@@ -288,3 +299,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学生 塾の選び方](https://kurodaschool.jp/study-guides/chuugakusei-juku/)
 
 <
+
+## 高校受験の科目別・時期別ガイド
+
+- [高校受験国語の勉強法](https://kurodaschool.jp/koko-juken/kokugo/)
+- [高校受験理科の勉強法](https://kurodaschool.jp/koko-juken/rika/)
+- [高校受験社会の勉強法](https://kurodaschool.jp/koko-juken/shakai/)
+- [高校受験英語リスニング](https://kurodaschool.jp/koko-juken/eigo-listening/)
+- [高校受験数学の証明](https://kurodaschool.jp/koko-juken/sugaku-shomei/)
+- [中1の夏休みの高校受験対策](https://kurodaschool.jp/koko-juken/chu1-natsu/)
+- [中2の秋の高校受験対策](https://kurodaschool.jp/koko-juken/chu2-aki/)
+- [中3の冬休みの高校受験対策](https://kurodaschool.jp/koko-juken/chu3-fuyu/)
+- [高校受験模試の復習](https://kurodaschool.jp/koko-juken/moshi/)
+- [高校受験前日・当日の過ごし方](https://kurodaschool.jp/koko-juken/zenjitsu/)
