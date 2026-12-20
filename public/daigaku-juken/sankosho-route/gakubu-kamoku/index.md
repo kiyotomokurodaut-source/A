@@ -43,6 +43,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 慶應義塾大学 経済学部 数学 | 計算の正確さと記述の根拠の書き方 | [慶應経済 数学ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/keio-keizai-sugaku/) |
 | 慶應義塾大学 法学部 英語 | 論理の追い方と英作文への接続 | [慶應法学部 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/keio-hogaku-eigo/) |
 | 早稲田大学 国際教養学部 英語 | 多様な形式への対応と時間配分 | [早稲田国際教養 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/waseda-kokusai-kyoyo-eigo/) |
+| 早稲田大学 法学部 英語 | 長文の論理展開と根拠特定 | [早稲田法 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/waseda-hogaku-eigo/) |
+| 慶應義塾大学 商学部 英語 | 処理速度と語彙の正確さ | [慶應商 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/keio-shogaku-eigo/) |
+| 明治大学 政治経済学部 英語 | 標準問題の取りこぼし防止 | [明治政経 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/meiji-seikei-eigo/) |
+| 東京大学 文科 英語 | 要約・英作文・リスニングの統合 | [東大文科 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/todai-bunkei-eigo/) |
 
 科目別の総論は [参考書ルートの組み方](https://kurodaschool.jp/daigaku-juken/sankosho-route/)、学部対策の全体像は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)と各学部の対策ページで確認できます。配点・出題形式は年度で変わるため、最新の募集要項で確認してください。
 
