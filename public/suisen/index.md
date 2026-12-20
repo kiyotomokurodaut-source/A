@@ -310,3 +310,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 総合型選抜の3要素と一般入試の並行設計
+
+大学別の対策に入る前に、 [総合型選抜3要素（自己理解・大学研究・表現力）×一般入試並行設計](https://kurodaschool.jp/suisen/sogogata-sekkei/)で、書類作成と一般科目の配分の考え方を確認できます。答案の定着判定は [定着チェックの仕組み](https://kurodaschool.jp/nagare/teichaku-check/)にまとめています。
+
+迷う場合は、 [無料相談を申し込む](https://lin.ee/VKV65IQ)（相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信）。
