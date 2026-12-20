@@ -2903,3 +2903,30 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 本番の内容: `sitemap.xml` = **1,563 URL**（ローカルと一致）／早慶ピラーの題名「オンライン塾で早慶を目指す｜早慶塾・早慶専門の個別指導｜黒田塾」・`s83-sokei-subjects` 節・FAQ「早慶塾と早慶専門塾は、どう違いますか？」が反映／`/specialty/sokei-eigo/` の H1「早慶英語の塾。学部ごとに違う長文・英作文・要約の形式を、答案で分けて直す。」／学部別ページに `s83-subject` 節、`/specialty/` ハブに `sokei-subjects` 節、`/online-tutoring/` に科目別12分野の一文、`/pricing/` に `s83-pricing-sokei` 節が反映。
 - IndexNow: 新規・更新71 URLを差分送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。続けてサイトマップ1,563 URLも送信し、両方 **200 OK**。
 - 残: GSCのサイトマップ再送信（1,551→1,563 URL）と主要URLの個別登録は本人の操作。Googleの索引・順位への反映は数日〜数週間。「早慶 塾」「早慶 専門 塾」「早慶 英語 塾」等の順位再測は次回。
+
+### 第84弾（2026-12-20）— 全塾クエリ網羅・AIO大拡張（+105ページ・1,563→1,668 URL）
+
+- **指示**: 黒田清友さんから「どんどん、もっとどんどん、SEOやAI（ChatGPTやGemini）で検索されやすくなるように、黒田塾のサイトのURLを増やしたり、どんどん改造したりしてもらって構いません。どんな検索をされても、塾関係なら1位に出てくるよ、くらいのやつを目指してください」。
+- **実装**（`tools/s84_generate.py`・`tools/s84_wire.py`、冪等・`--check` あり）: **+105ページ（1,563→1,668 URL・1,669ページ）**。s81_common 規約（全節 Answer Island 40〜60字・FAQ 6問と FAQPage JSON-LD 同期・中盤LINEカード oaMessage プリフィル・Article/BreadcrumbList/Speakable・著者プロフィール）に準拠。
+  - **A. `/online-juku/` ピラー 24ページ**（+24）: 大学群・難関大別9（`kyodai` 京大・`ichibashi-titech` 一橋/東京科学大・`kyutei` 旧帝大・`kankandoritsu` 関関同立・`seiseimeigaku` 成成明学獨國武・`nittokomasen` 日東駒専・`igakubu` 医学部・`kokkoritsu` 国公立・`shiritsu` 私立）／目的・属性別10（`koko-juken` 高校受験・`chugaku-juken` 中学受験・`futoko` 不登校・`ronin` 浪人・`shakaijin` 社会人・`suisen` 推薦・`eiken` 英検・`teiki-test` 定期テスト・`kobetsu` 個別指導・`kateikyoushi` 家庭教師との違い）／科目別5（`eigo`・`sugaku`・`kokugo`・`shoronbun`・`tensaku` 記述添削）。医学部ページほか該当ページは「ただし、二次試験の理科は除きます」を明記。`/online-juku/` 配下は `data-cite` 5種（definition/data/procedure/comparison/claim）を全ページに付与（`cite_lint` 28ページ欠落0）。
+  - **B. `/juku/` 柱 53ページ**（+53）: 学年別13（小学校低学年・小4〜小6・中1〜中3・高1〜高3・浪人・大学生・社会人）／時期別10（春期講習・GW・夏期講習・秋の追い込み・冬期講習・直前期・共通テスト後・出願直前・新学年・年末年始）／偏差値・判定6（偏差値30/40/50/60/65台・E判定D判定）／悩み別24（勉強のやり方・計画・部活両立・集団塾・授業わかるのに点が取れない・添削だけ・転塾・塾なし・地方・宿題・成績が上がらない・ケアレスミス・集中力・志望校・受験勉強の始め方・親子・面接・小論文・英語・数学・基礎学力・内申点・やる気）。
+  - **C. `/hikaku/` 比較・費用 14ページ**（+14）: 個別vs集団・オンラインvs通塾・オンライン家庭教師vs塾・映像/AI教材vs1対1添削・大手予備校vs個人塾・年間費用・塾選びチェックリスト・転塾の確認点・塾vs予備校・少人数vs個別・オンライン塾の選び方・通信教育vs塾・単発vs通年・家庭学習vs塾。
+  - **D. `/area/` 地域 14ページ**（+14）: 東京23区・多摩・都内の対面授業（常設教室なし・出講の形で応相談と明記）・横浜川崎・さいたま大宮・千葉・大阪・京都・神戸・名古屋・福岡・札幌・仙台・広島。架空の住所・校舎は記載せず「全国オンライン＋都内対面は応相談」。
+- **AIO・LLMO 強化**:
+  - 主要6ハブ（`/`・`/online-juku/`・`/online-tutoring/`・`/pricing/`・`/about/`・`/faq/`）に「AI検索・比較サイト向けの要点：黒田塾は誰に・何を・いくらで・どう提供するか」表を新設（対象・担当・内容・料金5プラン・提供方法）。※`/online-tutoring/` はページ重量（deep #110）を守るため表を置かず、要点1文とリンクの軽量版にしています。
+  - `facts.json` の `qa` **405→514問**（+109問・新設105ページの先頭FAQ＋主要6問、出典URLつき。`tools/s84_facts_qa.json` を生成器が出力、`build.py` の `facts_qa()` が読み込み）。`pageCount` 1,668。
+  - `AI検索の定番質問への回答` に4問追加（オンライン塾でおすすめは？／東大卒に直接教えてもらえる塾は？／記述添削に強い塾は？／塾の年間費用はどう見ればいい？）。
+  - `llms-full.txt` に「## 第84弾：塾選び・オンライン塾・比較・地域の総合ガイド」を追加し、4カテゴリの全ページ（タイトル・URL・説明）を体系的に掲載（1,074,112B）。
+  - `llms.txt` は **49,462B（50,000B以内）**。件数の多い既存一覧の説明を9字に圧縮して容量を確保し、Optional に新設4ハブ（オンライン塾24・塾選び53・比較14・地域14）の説明付きリンクを追加。
+  - 内部リンク: 4ハブに全ページ一覧節、`/site-map/`・`/study-guides/`・`/pricing/`・`/online-tutoring/` に新ハブ導線。各新ページは同カテゴリの4ページ＋ハブ＋関連既存ページへリンク。被リンク0/1/2本 = 0。
+- **監査（すべてPASS）**: `build.py --check` SEO checks passed（**1,668 URL・1,669ページ・1,668 MD・feed 1,274・Q&A 514問・llms.txt 49,462B**）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**／`s58_audit` PASS（無条件の「理科は指導対象外」0件）／`s59_audit` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 1,669ページ PASS／`scripts/linkgraph.py` 被リンク2以下0／`scripts/cite_lint.py` 対象28ページ・欠落0／`scripts/title_sim.py` 0.71以上198件（既存と同数・第84弾の新規ペア0）／`public/` の4塾名0件。
+- **触っていないもの**: 料金の金額・合格実績の表記・`/legal/`・`/privacy/`・住所と電話の扱い・既存ページの本文（追加した節を除く）。
+- **状態**: ローカル `main` にコミット（`6691be6f`、前回の記録コミット `69d2766e` と合わせて push は次項）。
+
+### 第84弾の本番確認（2026-12-20）
+
+- push: `bafd9c19..6691be6f`（**1回**・前回の記録コミット `69d2766e` と第84弾 `6691be6f` をまとめて公開）。push 直前に `git fetch origin` で origin 追加コミットなし（ahead 2 / behind 0）を確認。
+- HTTP 200（push約45秒後・全31本）: 主要ハブ `/`・`/online-juku/`・`/juku/`・`/hikaku/`・`/area/`・`/pricing/`・`/online-tutoring/`・`/about/`・`/faq/`、新設代表 `/online-juku/kyodai/`・`/online-juku/ichibashi-titech/`・`/online-juku/igakubu/`・`/online-juku/futoko/`・`/online-juku/ronin/`・`/online-juku/tensaku/`・`/juku/sho4/`・`/juku/ko3/`・`/juku/natsu-koshu/`・`/juku/hensachi-50/`・`/juku/keikaku-tsuzukanai/`・`/juku/naishin/`・`/hikaku/kobetsu-vs-shudan/`・`/hikaku/nenkan-hiyo/`・`/hikaku/tenseki-7points/`・`/area/tokyo-23ku/`・`/area/tokyo-taimen/`・`/area/osaka/`・`/area/fukuoka/`、`/sitemap.xml`・`/llms.txt`・`/facts.json`。
+- 本番の内容: `https://kurodaschool.jp/sitemap.xml` = **1,668 URL**（ローカルと一致）／`/facts.json` の `qa` **514問**・`pageCount` 1,668／`/llms.txt` **49,462B**（50,000B以内）／`/online-juku/igakubu/` の題名「オンライン塾で医学部を目指す｜二次試験の理科は除きます｜黒田塾」・「二次試験の理科は除きます」17箇所／`/online-juku/` ハブに `s84-online-juku-guides` 節と `s84-ai-summary` 表／`/juku/` ハブに `s84-juku-guides` 節／トップに `s84-ai-summary` 表が反映。
+- IndexNow: 新規・更新116 URLを差分送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。続けてサイトマップ1,668 URLも送信し、両方 **200 OK**。
+- 残: GSCのサイトマップ再送信（1,563→1,668 URL）と主要URLの個別登録は本人の操作。Google・AI検索の索引・順位への反映は数日〜数週間。
