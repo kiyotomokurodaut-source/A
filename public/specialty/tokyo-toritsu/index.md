@@ -345,6 +345,10 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## 東京都立大学対策の相談は、公式LINEから
+
+東大卒の塾長・黒田清友が一人で計画から答案添削まで担当します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信しますので、 [公式LINEから無料相談](https://lin.ee/VKV65IQ)してください。公式LINE追加後は「東京都立大学志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 ## 東京都立大学の対策についてよくある質問
 
 東京都立大学の2027年度一般選抜は、何学部で何名を募集しますか？

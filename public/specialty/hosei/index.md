@@ -272,4 +272,4 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 
 ## 学部別・併願・逆引きの関連ページ
 
-[法政大学経済学部対策](https://kurodaschool.jp/specialty/hosei-keizai/)
+[法政大学経済学部対策](https://kurodaschool.jp/specialty/hosei-keizai/)・ [法政大学法学部対策](https://kurodaschool.jp/specialty/hosei-hogaku/)

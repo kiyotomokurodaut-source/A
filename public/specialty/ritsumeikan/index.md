@@ -266,3 +266,7 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒・黒田塾代表）。立命館大学は、全学統一方式と学部個別配点方式で出題は同じまま配点が変わり、基準点を設けず総合点で判定します。方式ごとの配点を並べ、選択科目の得意不得意から方式を決める計画を取っています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 学部別対策ページ
+
+[立命館大学経営学部対策](https://kurodaschool.jp/specialty/ritsumeikan-keiei/)

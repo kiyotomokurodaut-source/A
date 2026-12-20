@@ -277,4 +277,4 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 
 ## 学部別・併願・逆引きの関連ページ
 
-[明治大学政治経済学部対策](https://kurodaschool.jp/specialty/meiji-seikei/)・ [早慶とMARCHの併願](https://kurodaschool.jp/study-guides/sokei-march-heigan/)
+[明治大学政治経済学部対策](https://kurodaschool.jp/specialty/meiji-seikei/)・ [早慶とMARCHの併願](https://kurodaschool.jp/study-guides/sokei-march-heigan/)・ [明治大学法学部対策](https://kurodaschool.jp/specialty/meiji-hogaku/)・ [明治大学経営学部対策](https://kurodaschool.jp/specialty/meiji-keiei/)

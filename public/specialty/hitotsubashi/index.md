@@ -234,6 +234,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **第81弾で追加・強化した関連ページ：** [東京大学に強い塾](https://kurodaschool.jp/specialty/todai/)・ [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
+## 一橋大学の小論文対策
+
+一橋大学で小論文が課される学部・方式と、出題形式・対策の進め方・年間計画は [一橋大学 小論文対策](https://kurodaschool.jp/specialty/hitotsubashi-shoronbun/)にまとめました。志望学部・学科の形式を確認してから演習に入ってください。
+
 ## 一橋大学対策についてよくある質問
 
 一橋大学は、何学部ありますか？

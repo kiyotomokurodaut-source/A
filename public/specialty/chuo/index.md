@@ -263,4 +263,4 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 
 ## 学部別・併願・逆引きの関連ページ
 
-[中央大学法学部対策](https://kurodaschool.jp/specialty/chuo-hogaku/)
+[中央大学法学部対策](https://kurodaschool.jp/specialty/chuo-hogaku/)・ [中央大学経済学部対策](https://kurodaschool.jp/specialty/chuo-keizai/)

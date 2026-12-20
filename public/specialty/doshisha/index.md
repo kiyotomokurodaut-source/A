@@ -280,4 +280,4 @@ LINEで無料相談・登録1分
 
 ## 学部別・併願・逆引きの関連ページ
 
-[同志社大学商学部対策](https://kurodaschool.jp/specialty/doshisha-shogaku/)
+[同志社大学商学部対策](https://kurodaschool.jp/specialty/doshisha-shogaku/)・ [同志社大学経済学部対策](https://kurodaschool.jp/specialty/doshisha-keizai/)

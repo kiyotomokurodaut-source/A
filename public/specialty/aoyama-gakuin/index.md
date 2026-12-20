@@ -261,4 +261,4 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 
 ## 学部別・併願・逆引きの関連ページ
 
-[青山学院大学国際政治経済学部対策](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei/)
+[青山学院大学国際政治経済学部対策](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei/)・ [青山学院大学経済学部対策](https://kurodaschool.jp/specialty/aoyama-keizai/)

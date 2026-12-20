@@ -265,4 +265,4 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 
 ## 学部別・併願・逆引きの関連ページ
 
-[立教大学経営学部対策](https://kurodaschool.jp/specialty/rikkyo-keiei/)
+[立教大学経営学部対策](https://kurodaschool.jp/specialty/rikkyo-keiei/)・ [立教大学文学部対策](https://kurodaschool.jp/specialty/rikkyo-bungaku/)

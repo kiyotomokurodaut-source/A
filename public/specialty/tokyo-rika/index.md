@@ -282,6 +282,10 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [獨協大学の専門対策](https://kurodaschool.jp/specialty/dokkyo/)、 [国際基督教大学の専門対策](https://kurodaschool.jp/specialty/icu/)、 [東京学芸大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)、 [お茶の水女子大学の専門対策](https://kurodaschool.jp/specialty/ochanomizu/)、 [獨協大学の推薦対策](https://kurodaschool.jp/specialty/dokkyo-suisen/)、 [国際基督教大学の推薦対策](https://kurodaschool.jp/specialty/icu-suisen/)、 [東京理科大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-rika-suisen/)、 [東京学芸大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/)、 [お茶の水女子大学の推薦対策](https://kurodaschool.jp/specialty/ochanomizu-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## 東京理科大学対策の相談は、公式LINEから
+
+東大卒の塾長・黒田清友が一人で計画から答案添削まで担当します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信しますので、 [公式LINEから無料相談](https://lin.ee/VKV65IQ)してください。公式LINE追加後は「東京理科大学志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 ## 東京理科大対策についてよくある質問
 
 東京理科大学の2027年度一般選抜は、どんな方式がありますか？

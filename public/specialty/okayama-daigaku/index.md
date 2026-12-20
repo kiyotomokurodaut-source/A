@@ -242,6 +242,10 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [鳥取大学に強い塾](https://kurodaschool.jp/specialty/tottori-daigaku/)・ [島根大学に強い塾](https://kurodaschool.jp/specialty/shimane-daigaku/)・ [山口大学に強い塾](https://kurodaschool.jp/specialty/yamaguchi-daigaku/)
 
+## 岡山大学対策の相談は、公式LINEから
+
+東大卒の塾長・黒田清友が一人で計画から答案添削まで担当します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信しますので、 [公式LINEから無料相談](https://lin.ee/VKV65IQ)してください。公式LINE追加後は「岡山大学志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 ## 岡山大学の対策についてよくある質問
 
 岡山大学の2027年度一般選抜は、何学部で何名を募集しますか？

@@ -384,6 +384,10 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [神戸市外国語大学に強い塾](https://kurodaschool.jp/specialty/kobe-gaidai/)・ [兵庫県立大学に強い塾](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku/)
 
+## 神戸大学の小論文対策
+
+神戸大学で小論文が課される学部・方式と、出題形式・対策の進め方・年間計画は [神戸大学 小論文対策](https://kurodaschool.jp/specialty/kobe-shoronbun/)にまとめました。志望学部・学科の形式を確認してから演習に入ってください。
+
 ## 神戸大学対策についてよくある質問
 
 神戸大学の2027年度・前期日程は、どんな募集人員と配点ですか？

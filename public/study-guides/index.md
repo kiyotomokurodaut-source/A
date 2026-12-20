@@ -1343,6 +1343,19 @@ LINEで無料相談・登録1分
 
 [上智大学とMARCHの併願](https://kurodaschool.jp/study-guides/sophia-march-heigan/)・ [早慶とMARCHの併願](https://kurodaschool.jp/study-guides/sokei-march-heigan/)・ [国公立と私立の併願](https://kurodaschool.jp/study-guides/kokuritsu-shiritsu-heigan/)・ [医学部受験の併願](https://kurodaschool.jp/study-guides/igakubu-heigan/)・ [MARCH同士の併願](https://kurodaschool.jp/study-guides/march-heigan/)・ [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)・ [女子大学の併願](https://kurodaschool.jp/study-guides/joshi-dai-heigan/)・ [共通テスト得点率の逆引き表](https://kurodaschool.jp/study-guides/kyotsu-tokuten-ichiran/)
 
+## 定期テスト・内申の対策ガイド
+
+テスト2週間前からの計画表、科目別の対策、提出物と平常点、内申の仕組みの読み方、推薦入試との関係までをまとめたガイドです。内申の計算方法は自治体・学校で異なるため、各記事では一般的な考え方と確認先を示しています。
+
+- [中学の定期テスト対策｜2週間の計画表と科目別](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
+- [定期テストの成績を上げる勉強法｜科目別点検表](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)
+- [高校受験の定期テスト対策｜内申と推薦まで見据える](https://kurodaschool.jp/study-guides/koukou-teiki-test/)
+- [定期テストと受験勉強の両立｜切り替えの配分](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)
+- [内申の計算方法｜自治体で異なる換算の読み方](https://kurodaschool.jp/study-guides/naishin-keisan/)
+- [内申の上げ方｜提出物・平常点の点検表](https://kurodaschool.jp/study-guides/naishin-agekata/)
+- [高校受験の内申｜計算の手順と推薦との関係](https://kurodaschool.jp/study-guides/koukou-naishin/)
+- [内申点が足りないとき｜方式ごとの比較と判断](https://kurodaschool.jp/study-guides/naishin-tarinai/)
+
 ## 第81弾で追加した学習ガイド（定期テスト・小論文）
 
 定期テストの勉強法と、総合型・学校推薦型の小論文対策を追加しました。無料で読めます。

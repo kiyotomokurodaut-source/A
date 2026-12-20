@@ -292,6 +292,10 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)・ [福岡大学に強い塾](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学に強い塾](https://kurodaschool.jp/specialty/seinan-gakuin/)・ [九州工業大学に強い塾](https://kurodaschool.jp/specialty/kyushu-kogyo/)・ [北九州市立大学に強い塾](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/)・ [佐賀大学に強い塾](https://kurodaschool.jp/specialty/saga-daigaku/)・ [長崎大学に強い塾](https://kurodaschool.jp/specialty/nagasaki-daigaku/)・ [熊本大学に強い塾](https://kurodaschool.jp/specialty/kumamoto-daigaku/)・ [大分大学に強い塾](https://kurodaschool.jp/specialty/oita-daigaku/)・ [宮崎大学に強い塾](https://kurodaschool.jp/specialty/miyazaki-daigaku/)・ [鹿児島大学に強い塾](https://kurodaschool.jp/specialty/kagoshima-daigaku/)・ [琉球大学に強い塾](https://kurodaschool.jp/specialty/ryukyu/)
 
+## 九州大学の小論文対策
+
+九州大学で小論文が課される学部・方式と、出題形式・対策の進め方・年間計画は [九州大学 小論文対策](https://kurodaschool.jp/specialty/kyushu-shoronbun/)にまとめました。志望学部・学科の形式を確認してから演習に入ってください。
+
 ## 九州大学対策についてよくある質問
 
 九州大学の2027年度・前期日程は、どんな募集人員と配点ですか？

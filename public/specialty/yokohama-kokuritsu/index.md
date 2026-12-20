@@ -342,6 +342,10 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [横浜市立大学に強い塾](https://kurodaschool.jp/specialty/yokohama-shiritsu/)・ [横浜市立大学医学部 対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-igaku/)
 
+## 横浜国立大学の小論文対策
+
+横浜国立大学で小論文が課される学部・方式と、出題形式・対策の進め方・年間計画は [横浜国立大学 小論文対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-shoronbun/)にまとめました。志望学部・学科の形式を確認してから演習に入ってください。
+
 ## 横浜国立大学対策についてよくある質問
 
 横浜国立大学の2027年度・一般選抜は、どんな募集人員と日程ですか？
