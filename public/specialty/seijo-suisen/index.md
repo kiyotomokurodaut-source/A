@@ -118,6 +118,19 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [成成明学の専門対策ハブ](https://kurodaschool.jp/specialty/seisei-meigaku/)、 [成蹊大学の専門対策](https://kurodaschool.jp/specialty/seikei/)、 [成城大学の専門対策](https://kurodaschool.jp/specialty/seijo/)、 [明治学院大学の専門対策](https://kurodaschool.jp/specialty/meiji-gakuin/)、 [成蹊大学の推薦対策](https://kurodaschool.jp/specialty/seikei-suisen/)、 [明治学院大学の推薦対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## 引用ブロック：推薦・総合型の確認要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 確認先 |
+| --- | --- | --- |
+| 対象 | 成城の推薦・総合型対策は、学部の方式確認から始める | 志望する募集単位の学生募集要項 |
+| 最初に確認すること | 実施方式・出願条件（評定・推薦の要否）・選考方法・共通テストの要否 | 受験年度の公式要項 |
+| 準備の中心 | 志望理由書・小論文・面接と、共通テストを課す方式では学力 | 要項の選抜方法 |
+| 料金 | 志望校で変わらない。料金・プランのページが正本 | [料金・プラン](https://kurodaschool.jp/pricing/) |
+
+相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 成城の対策についてよくある質問
 
 成城大学の指定校推薦と総合型選抜はどう違いますか？

@@ -176,6 +176,19 @@ LINEで無料相談・登録1分
 - [甲南大の推薦・総合型対策](https://kurodaschool.jp/specialty/konan-suisen/)：学部の学びと自分の関心の接続の言語化。
 - [龍谷大の推薦・総合型対策](https://kurodaschool.jp/specialty/ryukoku-suisen/)：学部の学びと自分の関心の接続の言語化。
 
+## 引用ブロック：推薦・総合型の確認要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 確認先 |
+| --- | --- | --- |
+| 対象 | 公募推薦対策は、出願条件の確認と一般選抜との両立が軸 | 志望する募集単位の学生募集要項 |
+| 最初に確認すること | 実施方式・出願条件（評定・推薦の要否）・選考方法・共通テストの要否 | 受験年度の公式要項 |
+| 準備の中心 | 志望理由書・小論文・面接と、共通テストを課す方式では学力 | 要項の選抜方法 |
+| 料金 | 志望校で変わらない。料金・プランのページが正本 | [料金・プラン](https://kurodaschool.jp/pricing/) |
+
+相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 公募推薦の対策についてよくある質問
 
 公募推薦と指定校推薦は何が違いますか？
@@ -215,3 +228,30 @@ LINEで無料相談・登録1分
 答案の型は、課題の問いに対して自分の立場を早めに示し、根拠を本文や資料と自分の経験・知識の両方から置き、反対側の見方に触れてから結論に戻る、という骨格が基本です。公募推薦の小論文では、志望分野への関心と結びついた書き方が求められる場合もあるため、志望理由書で書いた学びの方向と矛盾しない内容にそろえます。
 
 練習は、書いて終わりにせず、問いに答えているか、根拠が本文に戻れるか、段落の役割が分かれているか、の3点で見直すサイクルにします。添削を受ける場合は、直された答案を自分の型として書き直すところまで行うと、次の答案に残ります。
+
+## 大学別 推薦・総合型対策（旧帝大・主要国公立）
+
+志望する募集単位が実施している方式、出願条件、共通テストの要否は大学・学部ごとに異なります。各ページで公式学生募集要項の確認手順、評定の見方、志望理由書・小論文・面接の準備を整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
+
+- [東京大学の推薦・総合型対策](https://kurodaschool.jp/specialty/todai-suisen/)
+- [京都大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kyoto-suisen/)
+- [大阪大学の推薦・総合型対策](https://kurodaschool.jp/specialty/osaka-suisen/)
+- [名古屋大学の推薦・総合型対策](https://kurodaschool.jp/specialty/nagoya-suisen/)
+- [九州大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kyushu-suisen/)
+- [広島大学の推薦・総合型対策](https://kurodaschool.jp/specialty/hiroshima-suisen/)
+- [岡山大学の推薦・総合型対策](https://kurodaschool.jp/specialty/okayama-suisen/)
+- [金沢大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kanazawa-suisen/)
+- [新潟大学の推薦・総合型対策](https://kurodaschool.jp/specialty/niigata-suisen/)
+- [静岡大学の推薦・総合型対策](https://kurodaschool.jp/specialty/shizuoka-suisen/)
+- [信州大学の推薦・総合型対策](https://kurodaschool.jp/specialty/shinshu-suisen/)
+- [群馬大学の推薦・総合型対策](https://kurodaschool.jp/specialty/gunma-suisen/)
+- [茨城大学の推薦・総合型対策](https://kurodaschool.jp/specialty/ibaraki-suisen/)
+- [宇都宮大学の推薦・総合型対策](https://kurodaschool.jp/specialty/utsunomiya-suisen/)
+- [大阪公立大学の推薦・総合型対策](https://kurodaschool.jp/specialty/osaka-kouritsu-suisen/)
+- [熊本大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kumamoto-suisen/)
+- [鹿児島大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kagoshima-suisen/)
+- [長崎大学の推薦・総合型対策](https://kurodaschool.jp/specialty/nagasaki-suisen/)
+- [愛媛大学の推薦・総合型対策](https://kurodaschool.jp/specialty/ehime-suisen/)
+- [山口大学の推薦・総合型対策](https://kurodaschool.jp/specialty/yamaguchi-suisen/)
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)

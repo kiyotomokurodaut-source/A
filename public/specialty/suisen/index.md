@@ -521,3 +521,30 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 大学別 推薦・総合型対策（旧帝大・主要国公立）
+
+志望する募集単位が実施している方式、出願条件、共通テストの要否は大学・学部ごとに異なります。各ページで公式学生募集要項の確認手順、評定の見方、志望理由書・小論文・面接の準備を整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
+
+- [東京大学の推薦・総合型対策](https://kurodaschool.jp/specialty/todai-suisen/)
+- [京都大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kyoto-suisen/)
+- [大阪大学の推薦・総合型対策](https://kurodaschool.jp/specialty/osaka-suisen/)
+- [名古屋大学の推薦・総合型対策](https://kurodaschool.jp/specialty/nagoya-suisen/)
+- [九州大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kyushu-suisen/)
+- [広島大学の推薦・総合型対策](https://kurodaschool.jp/specialty/hiroshima-suisen/)
+- [岡山大学の推薦・総合型対策](https://kurodaschool.jp/specialty/okayama-suisen/)
+- [金沢大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kanazawa-suisen/)
+- [新潟大学の推薦・総合型対策](https://kurodaschool.jp/specialty/niigata-suisen/)
+- [静岡大学の推薦・総合型対策](https://kurodaschool.jp/specialty/shizuoka-suisen/)
+- [信州大学の推薦・総合型対策](https://kurodaschool.jp/specialty/shinshu-suisen/)
+- [群馬大学の推薦・総合型対策](https://kurodaschool.jp/specialty/gunma-suisen/)
+- [茨城大学の推薦・総合型対策](https://kurodaschool.jp/specialty/ibaraki-suisen/)
+- [宇都宮大学の推薦・総合型対策](https://kurodaschool.jp/specialty/utsunomiya-suisen/)
+- [大阪公立大学の推薦・総合型対策](https://kurodaschool.jp/specialty/osaka-kouritsu-suisen/)
+- [熊本大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kumamoto-suisen/)
+- [鹿児島大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kagoshima-suisen/)
+- [長崎大学の推薦・総合型対策](https://kurodaschool.jp/specialty/nagasaki-suisen/)
+- [愛媛大学の推薦・総合型対策](https://kurodaschool.jp/specialty/ehime-suisen/)
+- [山口大学の推薦・総合型対策](https://kurodaschool.jp/specialty/yamaguchi-suisen/)
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)

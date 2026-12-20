@@ -490,3 +490,9 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 国語・数学・英語・小論文の記述は、それぞれのガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [小論文の書き方（4段階）](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [小論文の専門対策](https://kurodaschool.jp/specialty/shoronbun/)・ [東北大学専門対策](https://kurodaschool.jp/specialty/tohoku/)・ [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)です。 共通テストのボーダーは [九州大学の共通テストボーダー](https://kurodaschool.jp/study-guides/kyushu-border/)にまとめています。
+
+## 九州大学の推薦・総合型を目指す方へ
+
+九州大学は共通テストを課さない総合型選抜Ⅰ、課す総合型選抜Ⅱ、学校推薦型選抜を実施し、実施する学部・学科は方式ごとに異なります。方式の確認手順と書類・小論文・面接の準備は、 [九州大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kyushu-suisen/)で整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
