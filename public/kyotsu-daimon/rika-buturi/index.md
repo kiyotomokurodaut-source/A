@@ -2,7 +2,7 @@
 title: "共通テスト物理の大問攻略｜力学と電磁気｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-daimon/rika-buturi/"
 description: "共通テスト物理の大問構成と、力学・電磁気・波動・熱の解き方を整理しました。図とグラフの読み方、時間配分の決め方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト物理の大問攻略。力学と電磁気から順に取る

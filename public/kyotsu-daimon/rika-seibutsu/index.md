@@ -2,7 +2,7 @@
 title: "共通テスト生物の大問攻略｜考察問題の読み方｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-daimon/rika-seibutsu/"
 description: "共通テスト生物の大問構成と、考察問題・実験問題の読み方、知識問題の確認手順を整理しました。時間配分と見直しの点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト生物の大問攻略。考察問題は条件と図表から読む

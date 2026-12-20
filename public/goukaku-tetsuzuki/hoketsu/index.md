@@ -2,7 +2,7 @@
 title: "補欠合格とは｜繰り上げとの違いと待ち方｜黒田塾"
 url: "https://kurodaschool.jp/goukaku-tetsuzuki/hoketsu/"
 description: "補欠合格の仕組みと、繰り上げ合格との違い、待つ間の動きを整理しました。補欠の通知が来たときに確認する項目をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 補欠合格とは。繰り上げとの違いと待ち方を整理する

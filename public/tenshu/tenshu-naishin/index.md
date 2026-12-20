@@ -2,7 +2,7 @@
 title: "転塾と内申｜推薦・調査書への影響を確認｜黒田塾"
 url: "https://kurodaschool.jp/tenshu/tenshu-naishin/"
 description: "塾の転塾が内申点や推薦・調査書に影響するかを、高校受験と大学受験の違い、定期テストとの関係、転塾の前に確認することを東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 転塾と内申のかかわりは、定期テストと推薦の条件を確認する

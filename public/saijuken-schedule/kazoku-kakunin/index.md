@@ -2,7 +2,7 @@
 title: "再受験を家族に伝える｜話し合う3つのこと｜黒田塾"
 url: "https://kurodaschool.jp/saijuken-schedule/kazoku-kakunin/"
 description: "社会人・子育て中の再受験を家族に伝えるときに話し合っておくことを、時間・費用・日程の3点で整理しました。家族の協力を得るための伝え方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 再受験を家族に伝える。話し合う3つのことを整理する

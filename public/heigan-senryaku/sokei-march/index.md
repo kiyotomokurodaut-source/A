@@ -2,7 +2,7 @@
 title: "早慶×MARCHの併願戦略｜滑り止めの設計｜黒田塾"
 url: "https://kurodaschool.jp/heigan-senryaku/sokei-march/"
 description: "早慶（早稲田・慶應）とMARCHの併願を、入試日程、科目・配点、過去問の配分の観点から整理しました。早慶を第一志望にする人が、MARCHの併願校を選ぶときに確認する点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早慶とMARCHの併願戦略。日程・科目・配点の重なりを確認する

@@ -2,7 +2,7 @@
 title: "東大の国公立併願｜後期日程・共通テスト利用｜黒田塾"
 url: "https://kurodaschool.jp/heigan-senryaku/todai-kokuritsu/"
 description: "東京大学と他の国公立大学の併願を、前期日程、後期日程、共通テストの配分の観点から整理しました。東大を第一志望にする人が、国公立の併願校を検討するときに確認する点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大と国公立の併願戦略。前期日程と後期日程の使い方を確認する

@@ -2,7 +2,7 @@
 title: "共通テスト数学のベクトル｜内積と位置｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-daimon/math-bekutoru/"
 description: "共通テスト数学の「ベクトル」を、ベクトルの設定と内積の使い方、位置ベクトルの処理手順で整理しました。計算の確認点と時間配分をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト数学のベクトル。設定と内積の使い方を手順で整理する

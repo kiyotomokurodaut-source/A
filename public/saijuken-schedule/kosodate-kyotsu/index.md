@@ -2,7 +2,7 @@
 title: "子育て中に共通テスト｜科目の絞り方と当日の段取り｜黒田塾"
 url: "https://kurodaschool.jp/saijuken-schedule/kosodate-kyotsu/"
 description: "子育てをしながら共通テストを受ける場合の、科目の絞り方と当日の段取り、出願の準備を整理しました。試験日の子どもの預け先など当日の動きをまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 子育て中に共通テストを受ける。科目の絞り方と当日の段取りを整理する

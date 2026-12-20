@@ -2,7 +2,7 @@
 title: "計算ミスを減らす方法｜大学受験の数学で失点を止める"
 url: "https://kurodaschool.jp/study-guides/keisan-miss-herasu/"
 description: "大学受験の数学で計算ミスを減らす方法を、ミスの分類と答案の書き方として整理します。符号・移項・条件の読み落としの止め方、見直しの手順を東大卒の塾長が解説します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 計算ミスは、注意力ではなく答案の手順で減らします

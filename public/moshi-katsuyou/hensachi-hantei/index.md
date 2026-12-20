@@ -2,7 +2,7 @@
 title: "模試の偏差値と判定の読み方｜A〜E判定の使い方｜黒田塾"
 url: "https://kurodaschool.jp/moshi-katsuyou/hensachi-hantei/"
 description: "模試の偏差値と判定（A〜E判定）の読み方を、判定を決める要因、科目別の見方、志望校の判断への使い方の順に整理しました。判定に一喜一憂しないための見方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試の偏差値と判定の読み方。判定を決める科目と配点から見る

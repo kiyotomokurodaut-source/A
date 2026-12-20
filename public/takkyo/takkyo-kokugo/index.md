@@ -2,7 +2,7 @@
 title: "宅浪の国語｜現代文・古文・漢文の順番｜黒田塾"
 url: "https://kurodaschool.jp/takkyo/takkyo-kokugo/"
 description: "宅浪の国語の独学を、現代文・古文・漢文の順番と、共通テストと二次・私大の記述の違い、答案添削の受け方まで東大卒の塾長が整理しました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 宅浪の国語は、現代文・古文・漢文を分けて順番に固める

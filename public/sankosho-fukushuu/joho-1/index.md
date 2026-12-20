@@ -2,7 +2,7 @@
 title: "情報Iの参考書の進め方｜共通テスト対策の順番｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/joho-1/"
 description: "情報Iの参考書を、共通テストの対策の順番と復習の仕方で整理しました。プログラミング・データ分析・ネットワーク・情報デザインの確認点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 情報Iの参考書の進め方。4分野を順番に確認して過去問で慣れる

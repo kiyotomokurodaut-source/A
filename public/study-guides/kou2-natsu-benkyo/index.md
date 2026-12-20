@@ -2,7 +2,7 @@
 title: "高2の夏休みの勉強法｜部活と両立する基礎固めの順番"
 url: "https://kurodaschool.jp/study-guides/kou2-natsu-benkyo/"
 description: "高2の夏休みは、部活や学校行事と両立しながら英語・数学の基礎を固める時期です。夏に終わらせる範囲、1日の組み立て、夏明けの模試へのつなげ方を東大卒の塾長が整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高2の夏は、基礎固めの範囲を先に決めてから始める

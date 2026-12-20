@@ -2,7 +2,7 @@
 title: "模試当日の受け方｜時間の切り方と見直し｜黒田塾"
 url: "https://kurodaschool.jp/moshi-katsuyou/tojitsu/"
 description: "模試当日に気をつけることを、会場到着、解く順番、時間の切り方、見直しの順に整理しました。実力を出し切るための当日の動き方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試当日の受け方。解く順番と時間の切り方を決めておく

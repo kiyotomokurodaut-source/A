@@ -2,7 +2,7 @@
 title: "共通テスト文系数学のⅡBC｜数列とベクトルの対策｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-taisaku/bunkei-math-2bc/"
 description: "共通テスト文系数学の数学ⅡBCの対策を、数列・ベクトル・微分積分・統計的な推測の優先順位と、大問の選び方、過去問の使い方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト文系数学のⅡBCは、数列とベクトルの対策から進める

@@ -2,7 +2,7 @@
 title: "大学の入学手続きの流れ｜書類・納付・期限｜黒田塾"
 url: "https://kurodaschool.jp/goukaku-tetsuzuki/tetsuzuki-nagare/"
 description: "大学の入学手続きの流れを、手続きの確認・書類の準備・納付・提出の順に整理しました。手続きを進める前に確認することをまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学の入学手続きの流れ。書類・納付・期限の順番を整理する

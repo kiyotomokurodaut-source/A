@@ -2,7 +2,7 @@
 title: "宅浪の数学｜基礎から過去問までの順番｜黒田塾"
 url: "https://kurodaschool.jp/takkyo/takkyo-sugaku/"
 description: "宅浪の数学の独学を、基礎の確認→典型問題→過去問の順番、分野ごとの優先順位、記述答案の書き方と添削の受け方まで東大卒の塾長が整理しました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 宅浪の数学は、基礎から典型問題、過去問の順番で積む

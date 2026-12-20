@@ -2,7 +2,7 @@
 title: "世界史の参考書の進め方｜通史と論述のつなげ方｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/sekaishi/"
 description: "世界史の参考書を、通史・用語・論述の順番と復習の仕方で整理しました。地域と時代を横断する整理の仕方、地図と資料の使い方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 世界史の参考書の進め方。通史で地域を横断してから論述につなげる

@@ -2,7 +2,7 @@
 title: "志望理由書の例文｜そのまま使わない型と字数配分｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/"
 description: "志望理由書の例文を、使える型と字数配分の形で示します。400字・800字の構成例、よくあるNG例と直し方、学部別の材料の作り方、書き出せないときの質問リストまでまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 志望理由書の例文。

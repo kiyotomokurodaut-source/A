@@ -2,7 +2,7 @@
 title: "東大と京大の併願戦略｜二次日程と科目の確認｜黒田塾"
 url: "https://kurodaschool.jp/heigan-senryaku/todai-kyodai/"
 description: "東京大学と京都大学の併願を、二次試験の日程、科目・配点、過去問の配分の観点から整理しました。東大・京大を両方受けるときに確認する点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大と京大の併願戦略。二次日程と科目・配点を確認する

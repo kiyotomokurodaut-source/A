@@ -2,7 +2,7 @@
 title: "過去問で点が取れないとき｜原因と戻る場所｜黒田塾"
 url: "https://kurodaschool.jp/kakomon-taisaku/tokorenai/"
 description: "過去問を解いても点が取れないときの原因を、基礎の穴、出題形式への不慣れ、時間配分、記述の型の観点から整理しました。どこに戻って対策するかを決める手順をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 過去問で点が取れないとき。原因を分け、戻る場所を決める

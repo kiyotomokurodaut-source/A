@@ -2,7 +2,7 @@
 title: "中高一貫校の高3でMARCH対策｜学部選びと過去問｜黒田塾"
 url: "https://kurodaschool.jp/chuko/kou3-march/"
 description: "中高一貫校の高3からMARCHを目指す場合の学部選びと過去問の進め方を、配点・出題形式・共通テスト利用・併願の組み方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中高一貫校の高3からのMARCH対策は、学部選びと過去問の進め方から決める

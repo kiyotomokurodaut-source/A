@@ -2,7 +2,7 @@
 title: "推薦入試の理系｜小論文と面接の準備｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/suisen-riko/"
 description: "理系の推薦入試（公募推薦・総合型選抜）の準備を、小論文・面接・プレゼンの対策、理科の口頭試問・基礎学力検査への備え、出願条件の確認まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 推薦入試の理系は、小論文と面接の準備を出願条件の確認から始める

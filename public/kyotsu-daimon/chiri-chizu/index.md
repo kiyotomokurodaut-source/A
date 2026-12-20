@@ -2,7 +2,7 @@
 title: "共通テスト地理の地図・統計｜図表の読み方｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-daimon/chiri-chizu/"
 description: "共通テスト地理の地図・統計問題を、図表の読み取り手順とデータの確認点、時間配分の順に整理しました。統計資料から選択肢を絞る手順をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト地理の地図・統計問題。図表から選択肢を絞る

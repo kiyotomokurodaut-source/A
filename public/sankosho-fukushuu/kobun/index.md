@@ -2,7 +2,7 @@
 title: "古文の参考書の進め方｜単語・文法・読解の順番｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/kobun/"
 description: "古文の参考書を、単語・文法・読解の順番と復習の仕方で整理しました。助動詞・敬語の確認、主語の補い、問題集の回し方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 古文の参考書の進め方。単語と文法を固めてから読解に入る

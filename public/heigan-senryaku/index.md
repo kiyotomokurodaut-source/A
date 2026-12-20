@@ -2,7 +2,7 @@
 title: "併願戦略の塾｜志望校別の日程と配分の設計｜黒田塾"
 url: "https://kurodaschool.jp/heigan-senryaku/"
 description: "第一志望と併願校の組み合わせ（東大×早慶、京大×関関同立、早慶×MARCH、MARCH×日東駒専、国公立×私大など）を、日程・配点・出願校数の観点から整理しました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 併願戦略の塾。志望校と併願校の日程・配点を、同じ表で設計する

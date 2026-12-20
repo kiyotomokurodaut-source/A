@@ -2,7 +2,7 @@
 title: "中学受験の算数の苦手克服｜東大卒の塾長が3層の原因"
 url: "https://kurodaschool.jp/chugaku-juken/sansu-nigate/"
 description: "中学受験の算数が苦手なときは、計算・意味理解・解法暗記の3層に分けて原因を特定します。単元別の戻り方、線分図の使い方、1問にかける時間を東大教育学部卒が整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の算数は、苦手を「3層」に分けると戻せる

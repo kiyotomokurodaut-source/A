@@ -2,7 +2,7 @@
 title: "共通テスト数学の数列｜漸化式と群数列｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-daimon/math-suuretsu/"
 description: "共通テスト数学の「数列」を、漸化式の型分けと群数列の処理手順で整理しました。小問の順番と時間配分、見直しで確認する計算点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト数学の数列。漸化式の型を見分けて処理する

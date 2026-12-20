@@ -2,7 +2,7 @@
 title: "過去問は何年分解くか｜年数と優先順位｜黒田塾"
 url: "https://kurodaschool.jp/kakomon-taisaku/nansuunen/"
 description: "過去問を何年分解くかを、志望校の出題傾向の変化、科目ごとの優先順位、時間の配分から整理しました。年数を決めるときに確認する点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 過去問は何年分解くか。志望校の形式の変化を確認して年数を決める

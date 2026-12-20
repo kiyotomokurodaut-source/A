@@ -2,7 +2,7 @@
 title: "一橋大学の数学攻略｜文系数学の記述と配点｜黒田塾"
 url: "https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/"
 description: "一橋大学の数学（前期日程）を、出題範囲・試験時間・学部別配点から整理しました。2027年度要項の数学の範囲と、記述答案の書き方、時間配分の決め方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 一橋大学の数学攻略。文系数学の記述答案を、配点と時間配分から組み立てる

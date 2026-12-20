@@ -2,7 +2,7 @@
 title: "高卒認定の数学｜出題範囲の数学Ⅰを確認する｜黒田塾"
 url: "https://kurodaschool.jp/kousotsu-nintei/sugaku/"
 description: "高卒認定試験の数学について、出題範囲（数学Ⅰ）と独学の進め方を整理しました。計算と基本問題の確認、過去問の使い方、つまずきやすい単元をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高卒認定の数学。数学Ⅰの範囲を計算から順に確認する

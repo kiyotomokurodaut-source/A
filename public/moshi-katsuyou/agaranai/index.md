@@ -2,7 +2,7 @@
 title: "模試の成績が上がらないとき｜原因と次の手順｜黒田塾"
 url: "https://kurodaschool.jp/moshi-katsuyou/agaranai/"
 description: "模試の成績が上がらないときの原因を、勉強量・解き方・復習・時間配分の観点から整理し、次の模試までにやることを決める手順をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試の成績が上がらないとき。勉強量より先に、失点と解き方を見直す

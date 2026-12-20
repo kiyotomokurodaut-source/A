@@ -2,7 +2,7 @@
 title: "総合型選抜の書類｜活動報告書と調査書｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/sogogata-shorui/"
 description: "総合型選抜の書類（活動報告書・エントリーシート・調査書）の準備を、書く前に整理すること、提出期限、学校への依頼まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 総合型選抜の書類は、活動報告書と調査書の準備を期限から逆算する

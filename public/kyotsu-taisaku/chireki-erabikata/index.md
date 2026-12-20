@@ -2,7 +2,7 @@
 title: "共通テスト地歴公民の科目選択｜日本史・世界史・地理・公民｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-taisaku/chireki-erabikata/"
 description: "共通テスト地歴公民の科目選択を、日本史・世界史・地理・公共倫理・政治経済の特徴と、志望校の指定科目の確認、選び方の手順まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト地歴公民の科目選択は、志望校の指定科目と自分の得意分野で決める

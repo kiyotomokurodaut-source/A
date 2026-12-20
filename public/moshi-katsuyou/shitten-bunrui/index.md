@@ -2,7 +2,7 @@
 title: "模試の失点分類｜間違いの原因を5つに分ける｜黒田塾"
 url: "https://kurodaschool.jp/moshi-katsuyou/shitten-bunrui/"
 description: "模試の失点を、知識・理解・手順・時間・ケアレスの5つに分けて記録する方法を整理しました。同じ間違いを繰り返さないための分類の仕方と、補強の順番をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試の失点分類。間違いを5つの原因に分けて記録する

@@ -2,7 +2,7 @@
 title: "公募推薦の小論文｜型と練習の順番｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/kobo-shoronbun/"
 description: "公募推薦の小論文の対策を、出題テーマの確認、構成の型（原因→影響→対策）、書く練習の順番、添削の受け方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 公募推薦の小論文は、型を決めて書く練習を重ねる

@@ -2,7 +2,7 @@
 title: "MARCH 共通テスト利用入試｜5大学の科目を並べて確認｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-riyou/march/"
 description: "MARCHの共通テスト利用入試について、MARCHで確認したい利用方式・必要教科・科目・配点・併願条件・出願手続を東大卒の塾長が整理しました。最新年度の学生募集要項で確認してください。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCHの共通テスト利用入試。必要科目と併願条件を募集要項で確認する

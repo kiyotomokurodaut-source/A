@@ -2,7 +2,7 @@
 title: "英文解釈の参考書の進め方｜1文を精密に読む順番｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/eigo-kaishaku/"
 description: "英文解釈の参考書を、1文を精密に読む手順と復習の仕方で整理しました。構造の取り方、和訳の作り方、長文につなげる確認点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 英文解釈の参考書の進め方。1文の構造を取ってから和訳する

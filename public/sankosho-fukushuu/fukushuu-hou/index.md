@@ -2,7 +2,7 @@
 title: "復習の間隔と回し方｜忘れないための解き直し手順｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/fukushuu-hou/"
 description: "復習の間隔と回し方を、忘れないための解き直しの手順として整理しました。翌日・1週間後・1か月後の確認の仕方と、印の使い方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 復習の間隔と回し方。翌日・1週間後・1か月後に解き直す

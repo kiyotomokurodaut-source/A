@@ -2,7 +2,7 @@
 title: "指定校推薦の書類｜願書と推薦書の準備｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/shiteikou-shorui/"
 description: "指定校推薦の出願書類を、願書・推薦書・調査書・志望理由書の準備の順番、記入前に確認する項目、提出期限までの進め方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 指定校推薦の書類は、願書と推薦書の準備を期限から逆算する

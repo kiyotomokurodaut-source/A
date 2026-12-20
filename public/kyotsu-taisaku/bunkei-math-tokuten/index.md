@@ -2,7 +2,7 @@
 title: "共通テスト文系数学の目標点｜配点から決める対策｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-taisaku/bunkei-math-tokuten/"
 description: "共通テスト文系数学の目標点の決め方を、志望校の配点と共通テストの得点比率、目標点から逆算する大問別の対策まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト文系数学の目標点は、志望校の配点から逆算して決める

@@ -2,7 +2,7 @@
 title: "産近甲龍の世界史対策｜文化史と近現代｜黒田塾"
 url: "https://kurodaschool.jp/sankinkoryu-taisaku/sekaishi/"
 description: "産近甲龍（京都産業・近畿・甲南・龍谷）の世界史対策を、出題範囲・文化史・近現代の整理手順でまとめました。過去問の使い方と時間配分を整理しています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 産近甲龍の世界史対策。出題範囲と近現代・文化史を確認する

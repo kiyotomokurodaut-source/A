@@ -2,7 +2,7 @@
 title: "中高一貫の数学先取り｜数ⅠAから数Ⅲまでの順番｜黒田塾"
 url: "https://kurodaschool.jp/chuko/sugaku-saki/"
 description: "中高一貫校の数学の先取りを、数ⅠA・ⅡB・Ⅲの順番と学年別の目安、学校の進度に合わせた進め方、定期テストとの両立まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中高一貫の数学先取りは、数ⅠAから数Ⅲまでの順番で進める

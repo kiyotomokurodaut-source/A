@@ -2,7 +2,7 @@
 title: "共通テスト模試の使い方｜得点率と時間配分｜黒田塾"
 url: "https://kurodaschool.jp/moshi-katsuyou/kyotsu-moshi/"
 description: "共通テスト模試（共通テスト模試・共テパックなど）の使い方を、目標得点率の決め方、時間配分の練習、大学入学共通テスト本番へのつなぎ方の順に整理しました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト模試の使い方。目標得点率を決め、時間配分を本番と同じにする

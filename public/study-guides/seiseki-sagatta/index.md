@@ -2,7 +2,7 @@
 title: "塾で成績が下がったとき｜原因の分け方と立て直し方"
 url: "https://kurodaschool.jp/study-guides/seiseki-sagatta/"
 description: "塾で成績が下がった原因は、進度のズレ、宿題の過剰、直しの不足、生活リズムに分かれます。立て直しの順番と、東大卒塾長一人が担当する黒田塾の料金を公開します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾で成績が下がった原因は、進度・宿題・直し・生活に分ける。

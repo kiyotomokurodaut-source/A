@@ -2,7 +2,7 @@
 title: "関関同立とMARCHの併願戦略｜日程と科目の確認｜黒田塾"
 url: "https://kurodaschool.jp/heigan-senryaku/kankandoritsu-march/"
 description: "関関同立（関大・関学・同志社・立命館）とMARCHの併願を、入試日程、科目・配点、過去問の配分の観点から整理しました。関東・関西の私大を併願するときに確認する点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立とMARCHの併願戦略。日程・科目・配点の重なりを確認する

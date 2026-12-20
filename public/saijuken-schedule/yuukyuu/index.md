@@ -2,7 +2,7 @@
 title: "再受験の有給の使い方｜休む日と試験日の決め方｜黒田塾"
 url: "https://kurodaschool.jp/saijuken-schedule/yuukyuu/"
 description: "働きながら再受験する場合の有給の使い方を、試験当日・直前の調整・模試の日の3つの場面で整理しました。仕事と試験の日程を両立させる考え方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 再受験の有給の使い方。試験当日と直前の調整を決める

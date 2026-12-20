@@ -2,7 +2,7 @@
 title: "北海道大学の英語攻略｜長文と英作文の対策｜黒田塾"
 url: "https://kurodaschool.jp/kokuritsu-koryaku/hokkaido-eigo/"
 description: "北海道大学の英語（一般選抜）を、配点・出題形式・時間配分の観点で整理しました。長文読解と英作文の確認点、過去問の使い方をまとめています。数値は最新年度の学生募集要項で確認してください。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 北海道大学の英語攻略。長文と英作文を、配点から組み立てる

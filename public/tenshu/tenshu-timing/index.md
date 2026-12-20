@@ -2,7 +2,7 @@
 title: "塾の転塾タイミング｜見直す3つのサイン｜黒田塾"
 url: "https://kurodaschool.jp/tenshu/tenshu-timing/"
 description: "塾の転塾を考えるタイミングを、見直す3つのサイン（成績・相性・負担）、学年別の転塾の時期、転塾前の確認点まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾の転塾タイミングは、見直す3つのサインから判断する

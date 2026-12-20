@@ -2,7 +2,7 @@
 title: "塾の形態別費用の考え方｜個別・集団・映像・家庭教師"
 url: "https://kurodaschool.jp/hikaku/keitai-betsu-hiyo-kangaekata/"
 description: "塾の費用は形態ごとに作り方が違います。個別指導・集団塾・映像授業・通信教育・家庭教師を、月額ではなく年間総額と任せる範囲で比べる計算手順を東大教育学部卒の塾長が解説します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾の形態別費用は、月額ではなく「何に払うか」と年間総額で比べる。

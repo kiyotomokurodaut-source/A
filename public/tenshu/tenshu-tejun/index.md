@@ -2,7 +2,7 @@
 title: "塾の転塾の手順｜退塾の連絡と引き継ぎ｜黒田塾"
 url: "https://kurodaschool.jp/tenshu/tenshu-tejun/"
 description: "塾の転塾の手順を、退塾の連絡、引き落としと教材の整理、新しい塾の体験と引き継ぎの進め方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾の転塾の手順は、退塾の連絡と引き継ぎを順番に行う

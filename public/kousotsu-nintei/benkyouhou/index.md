@@ -2,7 +2,7 @@
 title: "高卒認定の勉強法｜独学で科目を絞る順番｜黒田塾"
 url: "https://kurodaschool.jp/kousotsu-nintei/benkyouhou/"
 description: "高卒認定試験の勉強法を、独学で科目を絞る順番と過去問の使い方で整理しました。1回分の過去問から始める手順、科目ごとの時間の配分、解き直しの仕方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高卒認定の勉強法。過去問から科目を絞り、独学で順番に進める

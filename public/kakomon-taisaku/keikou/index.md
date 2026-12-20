@@ -2,7 +2,7 @@
 title: "過去問の出題傾向の分析｜分野と形式の見方｜黒田塾"
 url: "https://kurodaschool.jp/kakomon-taisaku/keikou/"
 description: "過去問の出題傾向を分析する方法を、分野の頻出、設問の形式、配点の偏りの見方に分けて整理しました。分析を対策に結びつける手順をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 過去問の出題傾向の分析。分野の頻出と設問の形式を表にまとめる

@@ -2,7 +2,7 @@
 title: "学士入試とは｜社会人の再受験での確認点｜黒田塾"
 url: "https://kurodaschool.jp/saijuken-schedule/gakushi/"
 description: "学士入試（学士編入学）の仕組みと、社会人の再受験で使う場合の確認点を、出願資格・試験内容・通常の入試との違いで整理しました。募集要項で確認する項目をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 学士入試とは。社会人の再受験で使うときの確認点を整理する

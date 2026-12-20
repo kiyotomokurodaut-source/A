@@ -2,7 +2,7 @@
 title: "宅浪の社会｜日本史・世界史の進め方｜黒田塾"
 url: "https://kurodaschool.jp/takkyo/takkyo-shakai/"
 description: "宅浪の社会（日本史・世界史）の独学を、通史→一問一答→論述の順番と、共通テストと二次の違い、論述答案の添削の受け方まで東大卒の塾長が整理しました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 宅浪の社会は、通史・一問一答・論述の順番で進める

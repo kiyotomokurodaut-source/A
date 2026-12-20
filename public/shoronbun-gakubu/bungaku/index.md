@@ -2,7 +2,7 @@
 title: "文学部 小論文｜読解と論証の書き方｜黒田塾"
 url: "https://kurodaschool.jp/shoronbun-gakubu/bungaku/"
 description: "文学部の小論文・志望理由書・面接の対策を整理。読解・比較・表現の論点、志望理由書の構成、面接で聞かれる質問と練習法を東大卒の塾長がまとめました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 文学部の小論文・志望理由書・面接は、読解と論証から組み立てる

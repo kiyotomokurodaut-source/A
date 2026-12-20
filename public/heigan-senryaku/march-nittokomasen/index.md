@@ -2,7 +2,7 @@
 title: "MARCHと日東駒専の併願戦略｜日程と配点の確認｜黒田塾"
 url: "https://kurodaschool.jp/heigan-senryaku/march-nittokomasen/"
 description: "MARCHと日東駒専（日本・東洋・駒澤・専修）の併願を、入試日程、科目・配点、過去問の配分の観点から整理しました。MARCHを第一志望にする人が、日東駒専の併願校を選ぶときに確認する点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCHと日東駒専の併願戦略。日程・科目・配点の重なりを確認する

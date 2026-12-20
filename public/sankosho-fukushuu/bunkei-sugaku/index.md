@@ -2,7 +2,7 @@
 title: "文系数学の問題集の進め方｜典型問題と解き直し｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/bunkei-sugaku/"
 description: "文系数学の参考書を、典型問題の確認と解き直しの仕方で整理しました。数学Ⅰ・A・Ⅱ・Bの順番、記述の書き方、挫折しない進め方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 文系数学の問題集の進め方。典型問題を解き直して型を固める

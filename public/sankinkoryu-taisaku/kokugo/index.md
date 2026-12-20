@@ -2,7 +2,7 @@
 title: "産近甲龍の国語対策｜現代文と古文の傾向｜黒田塾"
 url: "https://kurodaschool.jp/sankinkoryu-taisaku/kokugo/"
 description: "産近甲龍（京都産業・近畿・甲南・龍谷）の国語対策を、現代文・古文・漢文の配分と出題傾向の順に整理しました。時間配分と過去問の使い方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 産近甲龍の国語対策。現代文・古文・漢文の配分を決める

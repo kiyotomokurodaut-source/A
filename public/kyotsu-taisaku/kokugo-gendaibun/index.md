@@ -2,7 +2,7 @@
 title: "共通テスト国語の現代文｜時間配分と傍線部の解き方｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-taisaku/kokugo-gendaibun/"
 description: "共通テスト国語の現代文の対策を、時間配分、傍線部の解き方、選択肢の切り方、過去問の復習まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト国語の現代文は、時間配分と傍線部の解き方から固める

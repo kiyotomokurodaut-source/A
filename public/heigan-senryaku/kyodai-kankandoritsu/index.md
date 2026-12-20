@@ -2,7 +2,7 @@
 title: "京大と関関同立の併願戦略｜日程と科目の確認｜黒田塾"
 url: "https://kurodaschool.jp/heigan-senryaku/kyodai-kankandoritsu/"
 description: "京都大学と関関同立（関大・関学・同志社・立命館）の併願を、入試日程、科目・配点、過去問の配分の観点から整理しました。京大を第一志望にする人が、関関同立の併願校を選ぶときに確認する点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大と関関同立の併願戦略。日程・科目の重なりを確認して決める

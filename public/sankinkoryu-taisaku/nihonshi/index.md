@@ -2,7 +2,7 @@
 title: "産近甲龍の日本史対策｜近現代と用語整理｜黒田塾"
 url: "https://kurodaschool.jp/sankinkoryu-taisaku/nihonshi/"
 description: "産近甲龍（京都産業・近畿・甲南・龍谷）の日本史対策を、出題範囲と近現代の頻出、用語整理の手順で整理しました。過去問の使い方と時間配分をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 産近甲龍の日本史対策。出題範囲と近現代の頻出を確認する

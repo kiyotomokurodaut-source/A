@@ -2,7 +2,7 @@
 title: "通信制大学から再受験｜単位と受験勉強の両立｜黒田塾"
 url: "https://kurodaschool.jp/saijuken-schedule/tsushin-daigaku/"
 description: "通信制大学に在籍しながら大学再受験を目指す場合の、単位と受験勉強の両立、出願資格の確認を整理しました。スクーリングと試験日程の組み方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 通信制大学から再受験。単位と受験勉強の両立を整理する

@@ -2,7 +2,7 @@
 title: "模試の復習手順｜返却後1週間で回す順番｜黒田塾"
 url: "https://kurodaschool.jp/moshi-katsuyou/fukushuu/"
 description: "模試の復習を、返却直後、1週間以内、次の模試までの3段階に分けて整理しました。得点の確認から解き直し、弱点の補強までの手順をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試の復習手順。返却直後に失点を確認し、1週間以内に解き直す

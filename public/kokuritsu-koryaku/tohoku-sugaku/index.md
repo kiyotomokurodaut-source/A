@@ -2,7 +2,7 @@
 title: "東北大学の数学攻略｜理系と文系の記述対策｜黒田塾"
 url: "https://kurodaschool.jp/kokuritsu-koryaku/tohoku-sugaku/"
 description: "東北大学の数学（一般選抜）を、2027年度要項の配点・試験時間・出題範囲から整理しました。前期日程の学部別配点と、理系数学・文系数学の記述答案の書き方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東北大学の数学攻略。理系と文系の記述を、配点と時間から組み立てる

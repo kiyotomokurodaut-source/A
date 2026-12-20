@@ -2,7 +2,7 @@
 title: "オンライン塾の契約前確認｜選び方で見る5点｜黒田塾"
 url: "https://kurodaschool.jp/tenshu/online-erabikata/"
 description: "オンライン塾の選び方を、担当が変わるか、答案添削の有無、料金と回数、通信環境、体験授業の5つの確認点で整理しました。東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾の選び方は、契約前に確認する5点で比べる

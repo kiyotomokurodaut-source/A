@@ -2,7 +2,7 @@
 title: "入学手続きの提出書類リスト｜調査書と証明書｜黒田塾"
 url: "https://kurodaschool.jp/goukaku-tetsuzuki/shorui-list/"
 description: "大学の入学手続きで必要になる提出書類を、事前に準備するもの・合格後に準備するもの・提出方法で整理しました。書類の準備を済ませるための手順をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 入学手続きの提出書類。事前に準備するものを整理する

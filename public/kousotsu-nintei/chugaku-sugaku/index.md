@@ -2,7 +2,7 @@
 title: "中学数学のやり直し｜計算から順に戻る手順｜黒田塾"
 url: "https://kurodaschool.jp/kousotsu-nintei/chugaku-sugaku/"
 description: "中学範囲の数学をやり直す順番を、計算・方程式・関数・図形の4つに分けて整理しました。どこから始めるか、1日の量、つまずきやすい点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学数学のやり直し。計算から順に戻って高校数学につなげる
