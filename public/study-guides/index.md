@@ -1533,3 +1533,39 @@ LINEで無料相談・登録1分
 - [試験の時間配分の決め方｜大問ごとの設計](https://kurodaschool.jp/study-guides/shiken-jikan-haibun-senryaku/)
 - [数学で部分点を狙う書き方｜記述の型](https://kurodaschool.jp/study-guides/sugaku-bubunten-nerai/)
 - [参考書が終わらないときの優先順位](https://kurodaschool.jp/study-guides/sankosho-owaranai-yuusen/)
+
+## 入試方式・併願・入試変更点・直前期の判断ガイド
+
+方式選択、併願設計、入試変更点の確認方法、過去問と直前期の優先順位を整理したガイドです。確定情報は各大学の最新の募集要項で確認してください。
+
+### 入試方式の選び方（L3）
+
+- [入試方式の選び方](https://kurodaschool.jp/study-guides/nyushi-hoshiki-erabikata/)
+- [共通テスト利用の科目数の選び方](https://kurodaschool.jp/study-guides/kyotsu-riyo-kamokusuu-erabikata/)
+- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)
+- [得意科目重視方式の仕組み](https://kurodaschool.jp/study-guides/tokui-kamoku-jushi-nyushi/)
+- [英語外部試験の換算方式の見方](https://kurodaschool.jp/study-guides/eigo-gaibu-kansan-mikata/)
+
+### 併願パターン（L5）
+
+- [MARCHと日東駒専の併願](https://kurodaschool.jp/study-guides/march-nittokomasen-heigan/)
+- [成成明学獨國武の併願](https://kurodaschool.jp/study-guides/seiseimeigaku-heigan/)
+- [国公立前期・後期と私立併願](https://kurodaschool.jp/study-guides/kokuritsu-zenki-koki-shiritsu-heigan/)
+- [私立大学併願は何校までか](https://kurodaschool.jp/study-guides/shiritsu-heigan-nankou/)
+- [看護学部の併願](https://kurodaschool.jp/study-guides/kango-gakubu-heigan/)
+
+### 入試変更点の確認（L6）
+
+- [入試変更点の確認方法](https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/)
+- [早稲田大学 入試変更点の確認方法](https://kurodaschool.jp/study-guides/waseda-nyushi-henkoten-kakunin/)
+- [慶應義塾大学 入試変更点の確認方法](https://kurodaschool.jp/study-guides/keio-nyushi-henkoten-kakunin/)
+- [MARCH 入試変更点の確認方法](https://kurodaschool.jp/study-guides/march-nyushi-henkoten-kakunin/)
+- [国公立大学 入試変更点の確認方法](https://kurodaschool.jp/study-guides/kokuritsu-nyushi-henkoten-kakunin/)
+
+### 直前期・過去問の判断（L7）
+
+- [過去問は何年分やるべきか](https://kurodaschool.jp/study-guides/kakomon-nannenbun-yarubeki/)
+- [過去問の点数の記録方法](https://kurodaschool.jp/study-guides/kakomon-tensuu-kiroku-houhou/)
+- [直前期1か月の優先順位](https://kurodaschool.jp/study-guides/chokuzen-1kagetsu-yuusenjunni/)
+- [出願ミスを防ぐ確認リスト](https://kurodaschool.jp/study-guides/shutsugan-miss-boshi-checklist/)
+- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)
