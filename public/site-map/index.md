@@ -535,3 +535,9 @@ LINEで無料相談・登録1分
 - [法政大学の推薦・総合型対策](https://kurodaschool.jp/suisen/hosei/)
 - [東京理科大学の推薦・総合型対策](https://kurodaschool.jp/suisen/tokyo-rika/)
 - [筑波大学の推薦・総合型対策](https://kurodaschool.jp/suisen/tsukuba/)
+
+## 塾選び・オンライン塾・比較・地域の総合ガイド
+
+学年別・時期別・悩み別の塾選び、オンライン塾の大学群別、形態比較、地域別の案内をまとめています。
+
+[オンライン塾（大学群・目的・科目別）](https://kurodaschool.jp/online-juku/)・ [塾の選び方（学年別・時期別・悩み別）](https://kurodaschool.jp/juku/)・ [塾の形態比較・費用](https://kurodaschool.jp/hikaku/)・ [主要都市圏・地域別の案内](https://kurodaschool.jp/area/)

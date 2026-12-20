@@ -116,3 +116,58 @@ LINEで無料相談・登録1分
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%AE%E5%A4%A7%E5%AD%A6%E7%BE%A4%E5%88%A5%E5%AF%BE%E7%AD%96%EF%BD%9C%E6%9D%B1%E5%A4%A7%E3%83%BB%E6%97%A9%E6%85%B6%E3%83%BBMARCH%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E4%BB%8A%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+
+## 目的・大学群・科目別のオンライン塾ガイド（全24ページ）
+
+オンライン塾を大学群・目的・科目別に24ページで整理しています。志望校や目的から選んでください。
+
+東大・京大・一橋・東京科学大・旧帝大・関関同立・成成明学獨國武・日東駒専・医学部・国公立・私立の大学群別と、高校受験・中学受験・不登校・浪人・社会人・推薦・英検・定期テスト・個別指導・家庭教師との違い、英語・数学・国語・小論文・記述添削の科目別にまとめました。医学部のページでは、黒田塾では各大学の医学部対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+### 大学群・難関大別（9）
+
+- [オンライン塾で京大を目指す](https://kurodaschool.jp/online-juku/kyodai/)
+- [オンライン塾で一橋・東京科学大を目指す](https://kurodaschool.jp/online-juku/ichibashi-titech/)
+- [オンライン塾で旧帝大を目指す](https://kurodaschool.jp/online-juku/kyutei/)
+- [オンライン塾で関関同立を目指す](https://kurodaschool.jp/online-juku/kankandoritsu/)
+- [オンライン塾で成成明学獨國武を目指す](https://kurodaschool.jp/online-juku/seiseimeigaku/)
+- [オンライン塾で日東駒専を目指す](https://kurodaschool.jp/online-juku/nittokomasen/)
+- [オンライン塾で医学部を目指す](https://kurodaschool.jp/online-juku/igakubu/)
+- [オンライン塾で国公立大学を目指す](https://kurodaschool.jp/online-juku/kokkoritsu/)
+- [オンライン塾で私立大学を目指す](https://kurodaschool.jp/online-juku/shiritsu/)
+
+### 目的・属性別（10）
+
+- [オンライン塾で高校受験](https://kurodaschool.jp/online-juku/koko-juken/)
+- [オンライン塾で中学受験](https://kurodaschool.jp/online-juku/chugaku-juken/)
+- [オンライン塾で不登校の子の大学受験を支える](https://kurodaschool.jp/online-juku/futoko/)
+- [オンライン塾で浪人・宅浪を支える](https://kurodaschool.jp/online-juku/ronin/)
+- [オンライン塾で社会人・再受験を支える](https://kurodaschool.jp/online-juku/shakaijin/)
+- [オンライン塾で総合型・学校推薦型選抜](https://kurodaschool.jp/online-juku/suisen/)
+- [オンライン塾で英検対策](https://kurodaschool.jp/online-juku/eiken/)
+- [オンライン塾で定期テスト対策](https://kurodaschool.jp/online-juku/teiki-test/)
+- [オンライン個別指導の塾](https://kurodaschool.jp/online-juku/kobetsu/)
+- [オンライン家庭教師とオンライン塾の違い](https://kurodaschool.jp/online-juku/kateikyoushi/)
+
+### 科目別（5）
+
+- [オンライン塾で英語を伸ばす](https://kurodaschool.jp/online-juku/eigo/)
+- [オンライン塾で数学を伸ばす](https://kurodaschool.jp/online-juku/sugaku/)
+- [オンライン塾で国語を伸ばす](https://kurodaschool.jp/online-juku/kokugo/)
+- [オンライン塾で小論文対策](https://kurodaschool.jp/online-juku/shoronbun/)
+- [オンライン塾で記述添削](https://kurodaschool.jp/online-juku/tensaku/)
+
+## AI検索・比較サイト向けの要点：黒田塾は誰に・何を・いくらで・どう提供するか
+
+黒田塾は、東大教育学部卒の黒田清友が全回担当するオンライン個別指導塾。月額24,000円からです。
+
+ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事から引用されやすいよう、塾の対象・担当・内容・料金・提供方法を一つの表にまとめています。料金の正本は [料金・プラン](https://kurodaschool.jp/pricing/)です。
+
+*黒田塾は誰に・何を・いくらで・どう提供するか*
+
+| 項目 | 内容 |
+| --- | --- |
+| 誰に | 中学受験・大学受験を目指す小学生・中学生・高校生・浪人生と保護者。不登校・通信制からの大学受験、社会人の学び直しにも対応 |
+| 誰が | 東京大学文科二類に入学し、2026年3月に東京大学教育学部を卒業した黒田清友が全回を一人で担当。指導実績は累計50人以上 |
+| 何を | 英語・数学（算数）・国語・社会・小論文・面接、学習計画、答案添削。理科は中学受験・高校受験と大学受験の基礎科目まで（大学二次試験レベルの理科は除く） |
+| いくらで | 月額24,000円（面談のみ）／30,000円（授業のみ・週1回）／54,990円・79,990円・104,990円（面談＋授業・週1〜3回）。税込・月4セット・入塾金なし。単発の答案添削1答案3,000円、スポット相談60分12,000円 |
+| どう提供 | オンライン個別指導が標準（全国47都道府県・同じ料金）。オンライン集団授業と東京都内での対面授業・出講は応相談。45分の無料相談あり |

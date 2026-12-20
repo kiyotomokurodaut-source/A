@@ -1364,3 +1364,9 @@ LINEで無料相談・登録1分
 - [小論文対策（総合型・学校推薦型）](https://kurodaschool.jp/study-guides/shoronbun-sogogata/)
 
 早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)をご覧ください。
+
+## 塾選び・オンライン塾・比較・地域の総合ガイド
+
+学年別・時期別・悩み別の塾選び、オンライン塾の大学群別、形態比較、地域別の案内をまとめています。
+
+[オンライン塾（大学群・目的・科目別）](https://kurodaschool.jp/online-juku/)・ [塾の選び方（学年別・時期別・悩み別）](https://kurodaschool.jp/juku/)・ [塾の形態比較・費用](https://kurodaschool.jp/hikaku/)・ [主要都市圏・地域別の案内](https://kurodaschool.jp/area/)

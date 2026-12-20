@@ -112,3 +112,24 @@ LINEで無料相談・登録1分
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 受講の進め方・料金・必要な機材は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
+
+## 主要都市圏の塾ガイド（全14ページ）
+
+東京23区・多摩・横浜川崎・大阪・京都など主要都市圏からオンラインで受講する案内をまとめています。
+
+各ページは「その地域からオンラインで受講できる」という案内です。常設の教室・校舎はなく、東京都内に限り対面授業・出講を応相談で行います。
+
+- [東京23区の塾](https://kurodaschool.jp/area/tokyo-23ku/)
+- [多摩地域の塾](https://kurodaschool.jp/area/tokyo-tama/)
+- [都内で対面もできる東大卒塾長の個別指導](https://kurodaschool.jp/area/tokyo-taimen/)
+- [横浜・川崎の塾](https://kurodaschool.jp/area/yokohama-kawasaki/)
+- [さいたま・大宮の塾](https://kurodaschool.jp/area/saitama-omiya/)
+- [千葉の塾](https://kurodaschool.jp/area/chiba/)
+- [大阪の塾](https://kurodaschool.jp/area/osaka/)
+- [京都の塾](https://kurodaschool.jp/area/kyoto/)
+- [神戸の塾](https://kurodaschool.jp/area/kobe/)
+- [名古屋の塾](https://kurodaschool.jp/area/nagoya/)
+- [福岡の塾](https://kurodaschool.jp/area/fukuoka/)
+- [札幌の塾](https://kurodaschool.jp/area/sapporo/)
+- [仙台の塾](https://kurodaschool.jp/area/sendai/)
+- [広島の塾](https://kurodaschool.jp/area/hiroshima/)

@@ -255,3 +255,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 形態比較・費用・選び方の比較ガイド（全14ページ）
+
+個別と集団、オンラインと通塾、家庭教師と塾など、塾の形態と費用の比較を14ページでまとめています。
+
+塾の形態ごとの違い、年間費用の見方、大学受験の塾選びチェックリスト、転塾の確認点を比較ページとして整理しました。
+
+- [個別指導と集団塾の違い](https://kurodaschool.jp/hikaku/kobetsu-vs-shudan/)
+- [オンライン塾と対面・通塾の違い](https://kurodaschool.jp/hikaku/online-vs-tsugaku/)
+- [オンライン家庭教師とオンライン塾の違い](https://kurodaschool.jp/hikaku/online-katei-vs-juku/)
+- [映像授業・AI教材と1対1添削指導の違い](https://kurodaschool.jp/hikaku/eizo-ai-vs-1to1/)
+- [大手予備校と個人・少人数の塾](https://kurodaschool.jp/hikaku/daiyo-yobiko-vs-kobetsu/)
+- [塾の年間費用の見方](https://kurodaschool.jp/hikaku/nenkan-hiyo/)
+- [大学受験の塾選びチェックリスト](https://kurodaschool.jp/hikaku/erabikata-checklist/)
+- [転塾で失敗しない7つの確認点](https://kurodaschool.jp/hikaku/tenseki-7points/)
+- [塾と予備校の違い](https://kurodaschool.jp/hikaku/juku-vs-yobiko/)
+- [少人数塾と個別指導の違い](https://kurodaschool.jp/hikaku/shoninsu-vs-kobetsu/)
+- [オンライン塾の選び方](https://kurodaschool.jp/hikaku/online-erabikata/)
+- [通信教育・タブレット教材と塾の違い](https://kurodaschool.jp/hikaku/tsushin-vs-juku/)
+- [単発・短期の添削と通年契約の違い](https://kurodaschool.jp/hikaku/tanki-vs-tsunen/)
+- [家庭学習だけで足りるか](https://kurodaschool.jp/hikaku/katei-vs-juku/)

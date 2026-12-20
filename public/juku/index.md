@@ -472,3 +472,74 @@ LINEで無料相談・登録1分
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
+
+## 学年別・時期別・悩み別の塾ガイド（全53ページ）
+
+塾の選び方を学年別13・時期別10・偏差値別6・悩み別24の53ページに分けてまとめています。
+
+「小4の塾」「夏期講習」「偏差値50台からの逆転」「計画が続かない」など、塾を探すときの検索語から読めるページを学年・時期・偏差値・悩みの4つの柱で整理しました。どのページも、東大教育学部卒の黒田清友が全回を担当するオンライン個別指導の進め方と、料金・45分の無料相談への案内をまとめています。
+
+### 学年別（13）
+
+- [小学校低学年の塾](https://kurodaschool.jp/juku/sho-gakunen/)
+- [小4の塾](https://kurodaschool.jp/juku/sho4/)
+- [小5の塾](https://kurodaschool.jp/juku/sho5/)
+- [小6の塾](https://kurodaschool.jp/juku/sho6/)
+- [中1の塾](https://kurodaschool.jp/juku/chu1/)
+- [中2の塾](https://kurodaschool.jp/juku/chu2/)
+- [中3の塾](https://kurodaschool.jp/juku/chu3/)
+- [高1の塾](https://kurodaschool.jp/juku/ko1/)
+- [高2の塾](https://kurodaschool.jp/juku/ko2/)
+- [高3の塾](https://kurodaschool.jp/juku/ko3/)
+- [浪人の塾](https://kurodaschool.jp/juku/ronin/)
+- [大学生の塾](https://kurodaschool.jp/juku/daigaku/)
+- [社会人の塾](https://kurodaschool.jp/juku/shakaijin/)
+
+### 時期・季節講習別（10）
+
+- [春期講習の塾](https://kurodaschool.jp/juku/haru-koshu/)
+- [ゴールデンウィークの塾](https://kurodaschool.jp/juku/gw/)
+- [夏期講習の塾](https://kurodaschool.jp/juku/natsu-koshu/)
+- [秋からの追い込み](https://kurodaschool.jp/juku/aki/)
+- [冬期講習の塾](https://kurodaschool.jp/juku/fuyu-koshu/)
+- [直前期の塾](https://kurodaschool.jp/juku/chokuzen/)
+- [共通テスト後の塾](https://kurodaschool.jp/juku/kyotsu-after/)
+- [出願直前の塾](https://kurodaschool.jp/juku/shutsugan/)
+- [新学年の塾](https://kurodaschool.jp/juku/shingakki/)
+- [年末年始の塾](https://kurodaschool.jp/juku/nenmatsu/)
+
+### 偏差値・判定別（6）
+
+- [偏差値30台からの塾](https://kurodaschool.jp/juku/hensachi-30/)
+- [偏差値40台からの塾](https://kurodaschool.jp/juku/hensachi-40/)
+- [偏差値50台からの塾](https://kurodaschool.jp/juku/hensachi-50/)
+- [偏差値60台からの塾](https://kurodaschool.jp/juku/hensachi-60/)
+- [偏差値65以上の塾](https://kurodaschool.jp/juku/hensachi-65/)
+- [E判定・D判定からの巻き返し](https://kurodaschool.jp/juku/e-d-hantei/)
+
+### 悩み別（24）
+
+- [勉強のやり方がわからないときの塾](https://kurodaschool.jp/juku/benkyou-hou-wakaranai/)
+- [計画が立てられないときの塾](https://kurodaschool.jp/juku/keikaku-tatenai/)
+- [計画が続かないときの塾](https://kurodaschool.jp/juku/keikaku-tsuzukanai/)
+- [部活と受験の両立](https://kurodaschool.jp/juku/bukatsu-ryouritsu/)
+- [集団塾についていけないときの塾](https://kurodaschool.jp/juku/shudan-tsuiteikenai/)
+- [授業はわかるのに模試で点が取れない](https://kurodaschool.jp/juku/jugyou-wakaru-moshi-dame/)
+- [記述・添削だけ見てもらいたい](https://kurodaschool.jp/juku/kijutsu-tensaku-dake/)
+- [転塾のタイミング](https://kurodaschool.jp/juku/tenseki-timing/)
+- [塾なしで合格できるか](https://kurodaschool.jp/juku/juku-nashi/)
+- [地方在住で近くに塾がないときの選択肢](https://kurodaschool.jp/juku/chiho-juku-nai/)
+- [塾の宿題が終わらないときの対処](https://kurodaschool.jp/juku/shukudai-owaranai/)
+- [塾に行っても成績が上がらない](https://kurodaschool.jp/juku/seiseki-agaranai/)
+- [ケアレスミスが直らないときの塾](https://kurodaschool.jp/juku/carelessness/)
+- [集中力が続かないときの塾](https://kurodaschool.jp/juku/shuuchuu/)
+- [志望校が決められないときの選び方](https://kurodaschool.jp/juku/shibouko-kimenai/)
+- [受験勉強の始め方がわからない](https://kurodaschool.jp/juku/juken-hajimekata/)
+- [塾選びの親子の話し方](https://kurodaschool.jp/juku/oya-soudan/)
+- [面接が不安なときの対策](https://kurodaschool.jp/juku/mensetsu-fuan/)
+- [小論文が書けないときの対策](https://kurodaschool.jp/juku/shoronbun-nigate/)
+- [英語が苦手な人の塾](https://kurodaschool.jp/juku/eigo-nigate/)
+- [数学・算数が苦手な人の塾](https://kurodaschool.jp/juku/sansu-nigate/)
+- [基礎学力が足りないと感じたら](https://kurodaschool.jp/juku/kiso-gakuryoku/)
+- [内申点が上がらないときの対策](https://kurodaschool.jp/juku/naishin/)
+- [やる気が出ないときの勉強](https://kurodaschool.jp/juku/yaruki/)

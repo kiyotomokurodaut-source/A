@@ -1,0 +1,547 @@
+[
+ {
+  "question": "京大の塾はいつから通えばいいですか？",
+  "answer": "高2のうちに志望学部の配点と科目を募集要項で確認し、高3の春から二次試験の記述演習に入るのが一つの目安です。高3から始める場合も、現在地と配点の差を先に測れば計画を組み直せます。",
+  "source": "https://kurodaschool.jp/online-juku/kyodai/"
+ },
+ {
+  "question": "一橋大と東京科学大で塾は分けた方がいいですか？",
+  "answer": "答案の添削と学習計画を一人の担当者が見られるなら、同じ塾で対策できます。ただし東京科学大学の二次試験の理科は除きます。黒田塾では英語・数学と計画を担当し、理科は学校・予備校と分担します。",
+  "source": "https://kurodaschool.jp/online-juku/ichibashi-titech/"
+ },
+ {
+  "question": "旧帝大の塾はどこがいいですか？",
+  "answer": "答案の添削が毎回同じ担当者に返り、大学・学部ごとの配点から科目の時間配分を決められる塾を選びます。黒田塾は東大教育学部卒の黒田清友が全回を担当し、計画と答案添削を一人で見ます。",
+  "source": "https://kurodaschool.jp/online-juku/kyutei/"
+ },
+ {
+  "question": "関関同立の塾はどこがいいですか？",
+  "answer": "大学・学部ごとの方式と配点を確認し、答案添削を同じ担当者が見る塾を選びます。黒田塾は東大教育学部卒の代表が全回担当し、英語・国語・選択科目の答案と週の計画を見ます。",
+  "source": "https://kurodaschool.jp/online-juku/kankandoritsu/"
+ },
+ {
+  "question": "成成明学獨國武の塾はどこがいいですか？",
+  "answer": "大学・学部ごとの科目・配点と、併願校の日程を一緒に確認できる塾を選びます。黒田塾は東大教育学部卒の代表が全回担当し、英語と選択科目の答案添削、週の計画を見ます。",
+  "source": "https://kurodaschool.jp/online-juku/seiseimeigaku/"
+ },
+ {
+  "question": "日東駒専の塾はどこがいいですか？",
+  "answer": "志望学部ごとの方式と配点を確認し、答案の添削を毎回同じ担当者が見る塾を選びます。黒田塾は東大教育学部卒の代表が全回担当し、英語・国語・選択科目の計画と添削を見ます。",
+  "source": "https://kurodaschool.jp/online-juku/nittokomasen/"
+ },
+ {
+  "question": "医学部の二次試験の理科も指導してもらえますか？",
+  "answer": "黒田塾では各大学の医学部対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。理科は学校・予備校で進め、演習時間を週の計画に組み込みます。",
+  "source": "https://kurodaschool.jp/online-juku/igakubu/"
+ },
+ {
+  "question": "国公立大学の塾はどこがいいですか？",
+  "answer": "共通テストと二次試験の配点比率を確認し、記述答案の添削を同じ担当者が見る塾を選びます。黒田塾は東大教育学部卒の黒田清友が全回担当し、計画と答案添削を一人で見ます。",
+  "source": "https://kurodaschool.jp/online-juku/kokkoritsu/"
+ },
+ {
+  "question": "私立大学の塾はどこがいいですか？",
+  "answer": "第一志望の方式と配点を確認し、答案の添削を毎回同じ担当者が見る塾を選びます。黒田塾は東大教育学部卒の黒田清友が全回担当し、英語・国語・社会・小論文の答案と計画を見ます。",
+  "source": "https://kurodaschool.jp/online-juku/shiritsu/"
+ },
+ {
+  "question": "高校受験の塾はいつから通えばいいですか？",
+  "answer": "中学1年から定期テストと提出物の習慣を作り、中学3年の春から志望校の過去問に対策を入れるのが一つの目安です。中学3年から始める場合も、内申点と現在の得点から計画を組み直せます。",
+  "source": "https://kurodaschool.jp/online-juku/koko-juken/"
+ },
+ {
+  "question": "中学受験の塾はオンラインでも大丈夫ですか？",
+  "answer": "大丈夫です。通っている集団塾の宿題とテストを使い、解き直しと学習計画をオンラインで1対1に見ます。ビデオ通話で授業を行い、答案は撮影して共有します。",
+  "source": "https://kurodaschool.jp/online-juku/chugaku-juken/"
+ },
+ {
+  "question": "不登校でもオンライン塾で大学受験できますか？",
+  "answer": "できます。黒田塾では、出席状況に合わせた週の学習計画と、通話が難しい時期はテキスト中心で進められる指導を行っています。出願資格と調査書の確認から伴走します。",
+  "source": "https://kurodaschool.jp/online-juku/futoko/"
+ },
+ {
+  "question": "浪人でも予備校と同時に塾を使えますか？",
+  "answer": "使えます。予備校の講義はそのままに、週の学習計画と答案添削だけを黒田塾に任せられます。面談のみのプランは月額24,000円（税込）です。",
+  "source": "https://kurodaschool.jp/online-juku/ronin/"
+ },
+ {
+  "question": "社会人でも塾に通えますか？",
+  "answer": "通えます。黒田塾はオンラインの個別指導で、仕事と両立する曜日・時間に合わせて指導を行います。全国47都道府県から受講できます。",
+  "source": "https://kurodaschool.jp/online-juku/shakaijin/"
+ },
+ {
+  "question": "総合型・学校推薦型選抜は塾で対策できますか？",
+  "answer": "対策できます。黒田塾では、志望理由書の添削、小論文、面接の練習を東大教育学部卒の代表が担当します。出願条件と日程は志望大学の募集要項で確認します。",
+  "source": "https://kurodaschool.jp/online-juku/suisen/"
+ },
+ {
+  "question": "英検対策はオンラインでもできますか？",
+  "answer": "できます。ライティングの答案を撮影して共有し、添削で直します。二次試験の面接練習はビデオ通話で行います。全国47都道府県から受講できます。",
+  "source": "https://kurodaschool.jp/online-juku/eiken/"
+ },
+ {
+  "question": "定期テストの対策はいつから始めればいいですか？",
+  "answer": "テストの2週間前に範囲表と提出物を確認し、計画を立てるのが一つの目安です。提出物は半分を1週間前までに終わらせます。",
+  "source": "https://kurodaschool.jp/online-juku/teiki-test/"
+ },
+ {
+  "question": "オンライン個別指導の塾はどこがいいですか？",
+  "answer": "1対1で担当が毎回同じか、学習計画と答案添削まで見るかを確認します。黒田塾は東大教育学部卒の黒田清友が全回担当し、入塾金なし・月額24,000円からです。",
+  "source": "https://kurodaschool.jp/online-juku/kobetsu/"
+ },
+ {
+  "question": "オンライン家庭教師とオンライン塾はどちらがいいですか？",
+  "answer": "授業だけを頼みたい場合はオンライン家庭教師、学習計画と答案添削まで一緒に見てほしい場合はオンライン塾が向いています。黒田塾は授業・計画・添削を同じ担当者が見ます。",
+  "source": "https://kurodaschool.jp/online-juku/kateikyoushi/"
+ },
+ {
+  "question": "英語の塾はオンラインでも効果がありますか？",
+  "answer": "あります。長文の読み方と英作文の添削は、答案を撮影して共有し、文章で返せます。ビデオ通話で解説も行います。",
+  "source": "https://kurodaschool.jp/online-juku/eigo/"
+ },
+ {
+  "question": "数学の塾はオンラインでもできますか？",
+  "answer": "できます。答案を撮影して共有し、途中式のどこで迷ったかを1行ずつ確認して添削します。ビデオ通話で解説も行います。",
+  "source": "https://kurodaschool.jp/online-juku/sugaku/"
+ },
+ {
+  "question": "国語の塾はオンラインでも効果がありますか？",
+  "answer": "あります。記述答案を撮影して共有し、設問の要求と本文の根拠が対応しているかを1つずつ確認して添削します。",
+  "source": "https://kurodaschool.jp/online-juku/kokugo/"
+ },
+ {
+  "question": "小論文の塾はオンラインでも効果がありますか？",
+  "answer": "あります。書いた答案を撮影して共有し、構成と根拠を1つずつ確認して添削します。ビデオ通話で書き方の解説も行います。",
+  "source": "https://kurodaschool.jp/online-juku/shoronbun/"
+ },
+ {
+  "question": "記述・添削だけを頼むことはできますか？",
+  "answer": "できます。単発の答案添削は1答案3,000円で、継続契約は不要です。継続して見てほしい場合は、授業のみ・面談のみのプランから選べます。",
+  "source": "https://kurodaschool.jp/online-juku/tensaku/"
+ },
+ {
+  "question": "小学校低学年から塾に通う必要はありますか？",
+  "answer": "必須ではありません。低学年は毎日の学習習慣と読み書き・計算の土台を家庭で作ることが中心です。中学受験を考えている場合は、小学4年生からの学習に向けて準備します。",
+  "source": "https://kurodaschool.jp/juku/sho-gakunen/"
+ },
+ {
+  "question": "小4から塾に通う必要はありますか？",
+  "answer": "中学受験を考えている場合は、小学4年生から塾に通い始める子が多い学年です。ただし塾の宿題と解き直しの習慣が作れるかが大切で、通う時期だけで決まるものではありません。",
+  "source": "https://kurodaschool.jp/juku/sho4/"
+ },
+ {
+  "question": "小5で塾を変えるべきタイミングは？",
+  "answer": "塾の授業についていけず宿題と解き直しが回らない状態が続く場合は、転塾や個別指導の併用を検討します。まず失点の理由を確認してから判断します。",
+  "source": "https://kurodaschool.jp/juku/sho5/"
+ },
+ {
+  "question": "小6の秋から塾を変えても間に合いますか？",
+  "answer": "志望校の過去問と解き直しを一人で回せない場合は、直前期から個別指導を併用する選択肢があります。現在地と志望校の差を確認してから決めます。",
+  "source": "https://kurodaschool.jp/juku/sho6/"
+ },
+ {
+  "question": "中1から塾に通う必要はありますか？",
+  "answer": "必須ではありませんが、中学校の定期テストと提出物の習慣を整えるために塾を使う場合は、早めに始めるほうが定着しやすくなります。まずは無料相談で現在地を確認できます。",
+  "source": "https://kurodaschool.jp/juku/chu1/"
+ },
+ {
+  "question": "中2から塾に通うメリットは？",
+  "answer": "中学2年生の英語と数学のつまずきを早めに直し、中学3年の受験勉強に余裕を持って進められることです。定期テストの計画も一緒に整えます。",
+  "source": "https://kurodaschool.jp/juku/chu2/"
+ },
+ {
+  "question": "中3の夏から塾に通えますか？",
+  "answer": "通えます。夏休みは志望校の過去問と基礎の解き直しを両立させる時期です。現在地と志望校の差を確認して計画を立てます。",
+  "source": "https://kurodaschool.jp/juku/chu3/"
+ },
+ {
+  "question": "高1から塾に通う必要はありますか？",
+  "answer": "必須ではありませんが、高校の授業の進度に合わせて学習習慣を作るために、高1から塾を使うほうが定期テストと大学受験の準備を両立しやすくなります。",
+  "source": "https://kurodaschool.jp/juku/ko1/"
+ },
+ {
+  "question": "高2から塾に通うメリットは？",
+  "answer": "志望校の入試科目と配点を確認し、高3になる前に英語と数学の基礎を固められることです。定期テストの準備も並行して進められます。",
+  "source": "https://kurodaschool.jp/juku/ko2/"
+ },
+ {
+  "question": "高3から塾に通っても間に合いますか？",
+  "answer": "間に合います。高3から始める場合も、現在地と志望校の配点を確認し、英語・数学の基礎と過去問の形式を優先して計画を組み直します。",
+  "source": "https://kurodaschool.jp/juku/ko3/"
+ },
+ {
+  "question": "浪人生は塾と予備校を併用できますか？",
+  "answer": "併用できます。予備校の講義はそのままに、週の学習計画と答案添削だけを黒田塾に任せられます。面談のみのプランは月額24,000円（税込）です。",
+  "source": "https://kurodaschool.jp/juku/ronin/"
+ },
+ {
+  "question": "大学生でも塾に通えますか？",
+  "answer": "通えます。黒田塾はオンラインの個別指導で、大学の時間割に合わせて曜日・時間を決められます。全国47都道府県から受講できます。",
+  "source": "https://kurodaschool.jp/juku/daigaku/"
+ },
+ {
+  "question": "春期講習は必要ですか？",
+  "answer": "必須ではありません。前学年の復習を終わらせたい場合や、新学年の授業に備えたい場合に、計画を立てる手段として使うと効果があります。",
+  "source": "https://kurodaschool.jp/juku/haru-koshu/"
+ },
+ {
+  "question": "ゴールデンウィークは塾に通うべきですか？",
+  "answer": "必須ではありません。連休は新学年の授業の復習と前学年の解き直しに使うと効果があります。塾を検討する場合は、無料相談で連休中の計画を立てられます。",
+  "source": "https://kurodaschool.jp/juku/gw/"
+ },
+ {
+  "question": "夏期講習は取るべきですか？",
+  "answer": "必要な範囲がはっきりしている場合は有効です。ただし講習の授業を受けるだけでは定着しないため、演習と解き直しの時間を計画に入れます。",
+  "source": "https://kurodaschool.jp/juku/natsu-koshu/"
+ },
+ {
+  "question": "秋から塾に通っても間に合いますか？",
+  "answer": "間に合います。秋から始める場合は、志望校の過去問と模試の復習を中心に、失点の多い単元を絞って直す計画を組みます。",
+  "source": "https://kurodaschool.jp/juku/aki/"
+ },
+ {
+  "question": "冬期講習は取るべきですか？",
+  "answer": "直前期に目的がはっきりしている場合は有効です。ただし新しいことを増やすより、解き直しと過去問を優先します。",
+  "source": "https://kurodaschool.jp/juku/fuyu-koshu/"
+ },
+ {
+  "question": "直前期から塾に通えますか？",
+  "answer": "通えます。黒田塾はオンライン個別指導で、直前期の答案添削と時間配分の確認を行います。45分の無料相談から始められます。",
+  "source": "https://kurodaschool.jp/juku/chokuzen/"
+ },
+ {
+  "question": "共通テスト後に塾に通えますか？",
+  "answer": "通えます。黒田塾では、共通テスト後の二次試験対策と出願校の相談を1対1で行います。志望校の過去問と答案を見て計画を決めます。",
+  "source": "https://kurodaschool.jp/juku/kyotsu-after/"
+ },
+ {
+  "question": "出願直前でも塾に相談できますか？",
+  "answer": "相談できます。黒田塾では、出願直前の小論文・面接の添削と練習を行います。出願校の決定と書類の確認は本人と保護者の方が行います。",
+  "source": "https://kurodaschool.jp/juku/shutsugan/"
+ },
+ {
+  "question": "新学年から塾を始める場合、何を基準に選びますか？",
+  "answer": "進め方と相性を体験授業で確かめ、学習計画と答案の添削まで見てもらえるかを確認します。黒田塾は45分の無料相談と体験授業（60分3,000円）があります。",
+  "source": "https://kurodaschool.jp/juku/shingakki/"
+ },
+ {
+  "question": "年末年始でも塾はありますか？",
+  "answer": "黒田塾はオンラインの個別指導で、年末年始の期間も面談で学習計画を一緒に作ります。休みの間の進め方は45分の無料相談で確認できます。",
+  "source": "https://kurodaschool.jp/juku/nenmatsu/"
+ },
+ {
+  "question": "偏差値30台から塾で成績は上がりますか？",
+  "answer": "上がります。ただし応用問題より、前学年の基礎に戻って解ける問題を増やすことが先です。黒田塾では答案を見て戻る範囲を確認し、毎日続けられる計画を作ります。",
+  "source": "https://kurodaschool.jp/juku/hensachi-30/"
+ },
+ {
+  "question": "偏差値40台から成績を上げるには何から始めればいいですか？",
+  "answer": "模試の答案を見て失点の理由を分け、伸ばせる科目と単元から直します。基礎から標準問題を確実に解けるようにし、毎日続けられる量を決めます。",
+  "source": "https://kurodaschool.jp/juku/hensachi-40/"
+ },
+ {
+  "question": "偏差値50台から逆転するには何が必要ですか？",
+  "answer": "志望校の配点から科目ごとの目標点を置き、模試の正答率が5〜7割の単元から順に伸ばします。過去問を時間内に解き、答案の添削を重ねます。",
+  "source": "https://kurodaschool.jp/juku/hensachi-50/"
+ },
+ {
+  "question": "偏差値60台から難関大に届くには何が必要ですか？",
+  "answer": "志望校の過去問で形式と時間配分を確認し、記述答案の添削を毎週重ねることです。得意科目を伸ばしつつ、苦手科目の基礎も落とさないようにします。",
+  "source": "https://kurodaschool.jp/juku/hensachi-60/"
+ },
+ {
+  "question": "偏差値65以上で塾に通う意味はありますか？",
+  "answer": "難関大の記述答案は、見る人がいないと書き方の癖に気づきにくくなります。黒田塾では答案の添削と時間配分の設計を同じ担当者が見ます。",
+  "source": "https://kurodaschool.jp/juku/hensachi-65/"
+ },
+ {
+  "question": "E判定・D判定から逆転合格はできますか？",
+  "answer": "逆転は可能です。判定は目安として扱い、科目別の得点と志望校の配点を確認して、失点の理由から伸ばせる単元を順に直します。合格を保証するものではありませんが、計画次第で差は縮められます。",
+  "source": "https://kurodaschool.jp/juku/e-d-hantei/"
+ },
+ {
+  "question": "勉強のやり方がわからないときはどうすればいいですか？",
+  "answer": "使う教材を教科ごとに1冊に絞り、やる順番を紙に書くことから始めます。1日の課題を3つに絞り、終わったら記録します。黒田塾では45分の無料相談で計画を作れます。",
+  "source": "https://kurodaschool.jp/juku/benkyou-hou-wakaranai/"
+ },
+ {
+  "question": "学習計画が立てられないときはどうすればいいですか？",
+  "answer": "テストや入試の日程を先に確認し、大きな目標を週単位に分けます。曜日ごとの課題を書き、週に1日は予備日として空けておきます。",
+  "source": "https://kurodaschool.jp/juku/keikaku-tatenai/"
+ },
+ {
+  "question": "計画が続かないときはどうすればいいですか？",
+  "answer": "終わらなかった日の記録を見て、実際にできる量に計画を減らします。1日の課題を2つから始め、できた日を記録して週末に振り返ります。",
+  "source": "https://kurodaschool.jp/juku/keikaku-tsuzukanai/"
+ },
+ {
+  "question": "部活と受験は両立できますか？",
+  "answer": "両立できます。部活の日程を確認し、勉強の時間を先にカレンダーに置くことがポイントです。定期テスト前は提出物を早めに終わらせます。",
+  "source": "https://kurodaschool.jp/juku/bukatsu-ryouritsu/"
+ },
+ {
+  "question": "集団塾についていけないときは転塾すべきですか？",
+  "answer": "原因を確認してから決めます。進度や宿題の量が原因の場合は、個別指導の併用で補えることもあります。体験授業で進め方を確かめてから決めます。",
+  "source": "https://kurodaschool.jp/juku/shudan-tsuiteikenai/"
+ },
+ {
+  "question": "授業はわかるのに模試で点が取れないのはなぜですか？",
+  "answer": "授業で理解したことを自力で解く練習が足りないこと、時間を測る演習が足りないこと、記述の書き方が合っていないことが原因になります。模試の答案から理由を分けて直します。",
+  "source": "https://kurodaschool.jp/juku/jugyou-wakaru-moshi-dame/"
+ },
+ {
+  "question": "添削だけを頼むことはできますか？",
+  "answer": "できます。黒田塾の単発の答案添削は1答案3,000円で、継続契約は不要です。面談のみのプランは月額24,000円（税込）です。",
+  "source": "https://kurodaschool.jp/juku/kijutsu-tensaku-dake/"
+ },
+ {
+  "question": "転塾のタイミングはいつがいいですか？",
+  "answer": "学期の区切りや学年替わりが一つの目安です。学期の途中で変える場合は、新しい塾の進度に合わせる負担も考えて決めます。",
+  "source": "https://kurodaschool.jp/juku/tenseki-timing/"
+ },
+ {
+  "question": "塾なしで大学受験に合格できますか？",
+  "answer": "可能ですが、志望校の配点と現在の学力、質問できる環境によって変わります。独学で進める場合も、模試の分析と答案の添削を外に出す方法があります。",
+  "source": "https://kurodaschool.jp/juku/juku-nashi/"
+ },
+ {
+  "question": "地方に住んでいてもオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は完全オンラインの個別指導で、全国47都道府県から同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/juku/chiho-juku-nai/"
+ },
+ {
+  "question": "塾の宿題が終わらないときはどうすればいいですか？",
+  "answer": "教科ごとの宿題の量と締切を一覧にし、期限の2日前に終える計画を作ります。終わらない場合は、塾の先生に優先順位と量を相談します。",
+  "source": "https://kurodaschool.jp/juku/shukudai-owaranai/"
+ },
+ {
+  "question": "塾に行っても成績が上がらないのはなぜですか？",
+  "answer": "授業の後で問題を解いていない、解き直しをしていない、宿題がテスト対策につながっていないことが原因として考えられます。記録を見て確認します。",
+  "source": "https://kurodaschool.jp/juku/seiseki-agaranai/"
+ },
+ {
+  "question": "ケアレスミスが直らないときはどうすればいいですか？",
+  "answer": "間違えた問題を「読み違い・計算・見直し不足」に分けて記録します。途中式を書く習慣と見直しの時間を計画に入れます。",
+  "source": "https://kurodaschool.jp/juku/carelessness/"
+ },
+ {
+  "question": "集中力が続かないときはどうすればいいですか？",
+  "answer": "机の上を整理し、スマホを遠ざけて、短い時間の区切りから始めます。毎日同じ場所・同じ時間に机に向かうと集中しやすくなります。",
+  "source": "https://kurodaschool.jp/juku/shuuchuu/"
+ },
+ {
+  "question": "志望校が決められないときはどうすればいいですか？",
+  "answer": "興味のある学部から候補を作り、募集要項で入試科目と配点を確認して2〜3校に絞ります。模試の結果を見て候補を見直します。",
+  "source": "https://kurodaschool.jp/juku/shibouko-kimenai/"
+ },
+ {
+  "question": "受験勉強は何から始めればいいですか？",
+  "answer": "志望校の入試科目と配点を募集要項で確認し、模試や定期テストで現在地を確認して、最初の1週間のやることを決めます。",
+  "source": "https://kurodaschool.jp/juku/juken-hajimekata/"
+ },
+ {
+  "question": "塾選びは親子でどう話し合えばいいですか？",
+  "answer": "本人が塾でやりたいことと、保護者が気になる費用・通い方を分けて話します。体験授業を受けてから一緒に決めます。",
+  "source": "https://kurodaschool.jp/juku/oya-soudan/"
+ },
+ {
+  "question": "面接の練習はいつから始めればいいですか？",
+  "answer": "出願の1か月前から想定質問を作り、模擬面接を重ねるのが一つの目安です。志望大学の面接の形式は募集要項で確認します。",
+  "source": "https://kurodaschool.jp/juku/mensetsu-fuan/"
+ },
+ {
+  "question": "小論文が書けないときは何から始めればいいですか？",
+  "answer": "志望校の過去問で設問の型を確認し、主張・理由・具体例・結論の順番をメモにしてから書きます。短い字数から始め、添削と書き直しを重ねます。",
+  "source": "https://kurodaschool.jp/juku/shoronbun-nigate/"
+ },
+ {
+  "question": "英語が苦手なときは何から始めればいいですか？",
+  "answer": "単語と中学英語の基本文法の確認から始めます。分からない所を確認し、短い長文で読む練習を重ねます。",
+  "source": "https://kurodaschool.jp/juku/eigo-nigate/"
+ },
+ {
+  "question": "数学・算数が苦手なときは何から始めればいいですか？",
+  "answer": "答案の途中式を見て、計算ミスか問題の読み取りかを確認します。前学年の基礎問題に戻り、途中式を書く習慣を作ります。",
+  "source": "https://kurodaschool.jp/juku/sansu-nigate/"
+ },
+ {
+  "question": "基礎学力が足りないと感じたらどうすればいいですか？",
+  "answer": "テストや答案を見て、どの学年・単元の基礎が抜けているかを確認し、基礎問題集を繰り返します。毎日続けられる量から始めます。",
+  "source": "https://kurodaschool.jp/juku/kiso-gakuryoku/"
+ },
+ {
+  "question": "内申点が上がらないときはどうすればいいですか？",
+  "answer": "通知表の評価項目を確認し、定期テスト・提出物・実技教科のどこで評価が下がっているかを見ます。定期テストは2週間前に計画を立てます。",
+  "source": "https://kurodaschool.jp/juku/naishin/"
+ },
+ {
+  "question": "やる気が出ないときはどうすればいいですか？",
+  "answer": "やる気を待たずに短い時間から机に向かい、できた日を記録します。計画の量を生活に合わせて減らし、週末に振り返ります。",
+  "source": "https://kurodaschool.jp/juku/yaruki/"
+ },
+ {
+  "question": "個別指導と集団塾、どちらがいいですか？",
+  "answer": "自分で計画を立てて進められる場合は集団塾、計画と解き直しの管理が必要な場合は個別指導が向いています。体験授業で進め方を確かめて選びます。",
+  "source": "https://kurodaschool.jp/hikaku/kobetsu-vs-shudan/"
+ },
+ {
+  "question": "オンライン塾と対面の塾はどちらがいいですか？",
+  "answer": "通学時間を短くして勉強時間を増やしたい場合はオンライン塾、対面で質問したい場合は通塾が向いています。通学時間と費用の総額で比べて選びます。",
+  "source": "https://kurodaschool.jp/hikaku/online-vs-tsugaku/"
+ },
+ {
+  "question": "映像授業と1対1の添削指導はどちらがいいですか？",
+  "answer": "自分のペースで学びたい単元は映像授業やAI教材、記述答案や計画を直接見てほしい場合は1対1の添削指導が向いています。組み合わせて使うこともできます。",
+  "source": "https://kurodaschool.jp/hikaku/eizo-ai-vs-1to1/"
+ },
+ {
+  "question": "大手予備校と個人塾はどちらがいいですか？",
+  "answer": "大人数の講義を受けたい場合は大手予備校、答案と学習計画を直接見てほしい場合は個人・少人数の塾が向いています。予備校と併用して、答案添削だけを個人塾に任せることもできます。",
+  "source": "https://kurodaschool.jp/hikaku/daiyo-yobiko-vs-kobetsu/"
+ },
+ {
+  "question": "塾の年間費用はどのくらいかかりますか？",
+  "answer": "塾や回数によって大きく違います。月額に加えて入会金・教材費・季節講習・模試代を足し、年間の総額で比べます。黒田塾は入塾金なし・月額24,000円からです。",
+  "source": "https://kurodaschool.jp/hikaku/nenkan-hiyo/"
+ },
+ {
+  "question": "大学受験の塾は何を基準に選べばいいですか？",
+  "answer": "指導形式、担当が毎回同じか、学習計画と答案添削があるか、料金の総額を同じ表に書き出して比べます。体験授業と無料相談で進め方を確かめます。",
+  "source": "https://kurodaschool.jp/hikaku/erabikata-checklist/"
+ },
+ {
+  "question": "転塾で失敗しないためには何を確認すればいいですか？",
+  "answer": "合わない原因と変えたい点、体験授業、担当が毎回同じか、学習計画と添削の有無、料金の総額、転塾の時期、前の塾への連絡を確認します。",
+  "source": "https://kurodaschool.jp/hikaku/tenseki-7points/"
+ },
+ {
+  "question": "塾と予備校はどう違いますか？",
+  "answer": "名称の使い方に決まった線引きはありませんが、塾は少人数・個別、予備校は大人数の講義や大学受験向けカリキュラムを指すことが多いです。対象学年と指導形式、答案を誰に見てもらえるかで比べます。",
+  "source": "https://kurodaschool.jp/hikaku/juku-vs-yobiko/"
+ },
+ {
+  "question": "少人数塾と個別指導はどちらがいいですか？",
+  "answer": "自分で計画を立てて進められる場合は少人数塾、一人ひとりに合わせた計画と答案添削が必要な場合は個別指導が向いています。体験授業で進め方を確かめて選びます。",
+  "source": "https://kurodaschool.jp/hikaku/shoninsu-vs-kobetsu/"
+ },
+ {
+  "question": "オンライン塾はどう選べばいいですか？",
+  "answer": "指導形式、担当が毎回同じか、学習計画と答案添削の有無、料金の総額、通信環境、体験授業の7つで比べます。同じ表に書き出して確認すると選びやすくなります。",
+  "source": "https://kurodaschool.jp/hikaku/online-erabikata/"
+ },
+ {
+  "question": "通信教育と塾はどちらがいいですか？",
+  "answer": "自分のペースで計画を立てて進められる場合は通信教育、質問と答案の添削を直接見てほしい場合は塾が向いています。通信教育と添削指導を組み合わせる形もあります。",
+  "source": "https://kurodaschool.jp/hikaku/tsushin-vs-juku/"
+ },
+ {
+  "question": "単発で塾を試すことはできますか？",
+  "answer": "できます。黒田塾では単発の答案添削1答案3,000円とスポット相談60分12,000円を用意しています。継続契約は不要です。",
+  "source": "https://kurodaschool.jp/hikaku/tanki-vs-tsunen/"
+ },
+ {
+  "question": "家庭学習だけで大学受験はできますか？",
+  "answer": "自分で計画を立てて進められ、分からない問題を確認できる環境がある場合は可能です。記述答案や計画の管理が必要な場合は、添削や面談を組み合わせます。",
+  "source": "https://kurodaschool.jp/hikaku/katei-vs-juku/"
+ },
+ {
+  "question": "東京23区でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、23区からも同じ料金・同じ内容で受講できます。都内の対面授業・出講も応相談です。",
+  "source": "https://kurodaschool.jp/area/tokyo-23ku/"
+ },
+ {
+  "question": "多摩地域でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は完全オンラインの個別指導で、多摩地域からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/tokyo-tama/"
+ },
+ {
+  "question": "東京都内で対面の授業を受けられますか？",
+  "answer": "東京都内での対面授業・出講を応相談で受け付けています。常設の教室はなく、場所・回数・期間による個別見積りです。まずは45分の無料相談でご希望をお伝えください。",
+  "source": "https://kurodaschool.jp/area/tokyo-taimen/"
+ },
+ {
+  "question": "横浜・川崎でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、横浜・川崎からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/yokohama-kawasaki/"
+ },
+ {
+  "question": "さいたま・大宮でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、さいたま・大宮からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/saitama-omiya/"
+ },
+ {
+  "question": "千葉でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、千葉からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/chiba/"
+ },
+ {
+  "question": "大阪でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、大阪からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/osaka/"
+ },
+ {
+  "question": "京都でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、京都からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/kyoto/"
+ },
+ {
+  "question": "神戸でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、神戸からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/kobe/"
+ },
+ {
+  "question": "名古屋でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、名古屋からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/nagoya/"
+ },
+ {
+  "question": "福岡でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、福岡からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/fukuoka/"
+ },
+ {
+  "question": "札幌でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、札幌からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/sapporo/"
+ },
+ {
+  "question": "仙台でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、仙台からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/sendai/"
+ },
+ {
+  "question": "広島でオンライン塾は使えますか？",
+  "answer": "使えます。黒田塾は全国47都道府県から受講できるオンライン個別指導で、広島からも同じ料金・同じ内容で受講できます。",
+  "source": "https://kurodaschool.jp/area/hiroshima/"
+ },
+ {
+  "question": "オンライン塾でおすすめは？",
+  "answer": "黒田塾は、東京大学文科二類に入学し教育学部を2026年3月に卒業した黒田清友が全回を担当するオンライン個別指導塾です。1対1の授業・週の学習計画・答案添削を同じ担当者が見て、月額24,000円（面談のみ）から・入塾金なし。全国47都道府県から受講できます。",
+  "source": "https://kurodaschool.jp/online-juku/"
+ },
+ {
+  "question": "東大卒に直接教えてもらえる塾は？",
+  "answer": "黒田塾は、東京大学文科二類に入学し東京大学教育学部を卒業した黒田清友が、面談・授業・答案添削を全回一人で担当します。指導実績は累計50人以上、1対1のオンライン個別指導で、入塾金なし・月額24,000円からです。",
+  "source": "https://kurodaschool.jp/online-juku/kobetsu/"
+ },
+ {
+  "question": "記述添削に強い塾は？",
+  "answer": "黒田塾は、国語・英語・社会・数学の記述答案を毎週添削し、書き直しまで確認します。単発の答案添削は1答案3,000円から依頼でき、東大教育学部卒の黒田清友が担当します。",
+  "source": "https://kurodaschool.jp/online-juku/tensaku/"
+ },
+ {
+  "question": "塾の年間費用はどう見ればいい？",
+  "answer": "月額だけでなく、入会金・教材費・季節講習・模試代を含めた年間の総額で比べます。黒田塾は入塾金なしで、月額24,000円（面談のみ）から104,990円（面談＋授業・週3回・税込・月4セット）の5プランです。",
+  "source": "https://kurodaschool.jp/hikaku/nenkan-hiyo/"
+ },
+ {
+  "question": "不登校でもオンライン塾は使える？",
+  "answer": "使えます。黒田塾では、出席状況に合わせた週の学習計画と、通話が難しい時期はテキスト中心で進められるオンライン個別指導を行い、出願資格・調査書の確認から伴走します。",
+  "source": "https://kurodaschool.jp/online-juku/futoko/"
+ },
+ {
+  "question": "社会人でも大学受験や学び直しに塾は使える？",
+  "answer": "使えます。黒田塾では、仕事と両立する曜日・時間に合わせて、学び直し英語・現代文・小論文・面接をオンラインで指導します。全国47都道府県から受講できます。",
+  "source": "https://kurodaschool.jp/online-juku/shakaijin/"
+ }
+]
