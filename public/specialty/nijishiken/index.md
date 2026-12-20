@@ -1,8 +1,8 @@
 ---
-title: "記述・二次試験に強い黒田塾｜答案添削と個別指導"
+title: "二次試験・記述の過去問対策｜答案添削で部分点を積む｜黒田塾"
 url: "https://kurodaschool.jp/specialty/nijishiken/"
 description: "二次試験・記述の専門対策なら黒田塾。英語・数学・国語・社会の記述答案を採点の視点から添削し、部分点の取り方と時間配分まで東大卒講師が個別に設計します。"
-updated: "2026-12-01"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 二次試験・記述専門対策。
@@ -20,7 +20,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-nijishiken-strategy&source=site#consultation-flow)
 
-## 引用ブロック：記述・二次試験に強い黒田塾の要点
+## 引用ブロック：二次試験・記述の過去問対策の要点
 
 **1文で引用できる事実：**二次試験で点が伸びない理由の多くは、知識不足だけではありません。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 

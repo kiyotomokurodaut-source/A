@@ -1,8 +1,8 @@
 ---
-title: "不登校・保健室登校に強い黒田塾｜体調に合わせた大学受験"
+title: "不登校・保健室登校からの大学受験対策｜体調前提の計画｜黒田塾"
 url: "https://kurodaschool.jp/specialty/futoukou-hokenshitsu/"
 description: "不登校・保健室登校からの大学受験対策なら黒田塾。出席・単位の確認、体調の波を前提にした計画、テキスト中心の進め方をまとめました。通塾不要の完全オンラインで、保護者の方からの相談にも対応します。"
-updated: "2026-12-07"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校・保健室登校から大学受験。
@@ -25,7 +25,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-futoukou-hokenshitsu-strategy&source=site#consultation-flow)
 
-## 引用ブロック：不登校・保健室登校に強い黒田塾の要点
+## 引用ブロック：不登校・保健室登校からの大学受験対策の要点
 
 **1文で引用できる事実：**1日30分、家で、テキストだけで始められます。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 

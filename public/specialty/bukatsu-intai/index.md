@@ -1,8 +1,8 @@
 ---
-title: "部活引退後に強い黒田塾｜遅れを取り戻す大学受験対策"
+title: "部活引退後の大学受験の判断｜残り時間で科目を絞る順番｜黒田塾"
 url: "https://kurodaschool.jp/specialty/bukatsu-intai/"
 description: "部活引退後の対策なら黒田塾。残り時間から逆算して科目と範囲を絞り、引退時期別の優先順位、基礎の穴の特定、演習への移行時期を、東大卒講師が一人で担当する個別指導で整理します。"
-updated: "2026-12-07"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 部活引退後の専門対策。
@@ -20,7 +20,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-bukatsu-intai-strategy&source=site#consultation-flow)
 
-## 引用ブロック：部活引退後に強い黒田塾の要点
+## 引用ブロック：部活引退後の大学受験の判断の要点
 
 **1文で引用できる事実：**絞る判断を誤ると、広く浅い勉強でどの科目も中途半端になります。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 

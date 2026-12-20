@@ -1,8 +1,8 @@
 ---
-title: "仮面浪人に強い黒田塾｜単位と両立する学習管理"
+title: "仮面浪人の判断｜在籍と受験を両立する学習管理｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kamen-ronin/"
 description: "仮面浪人の対策なら黒田塾。大学に在籍しながら再受験を目指す人向けに、履修と両立する週次ルーティン、予備校か宅浪かの判断軸、面談のみ月額24,000円でのペース管理、休学・退学を決める時期を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 仮面浪人。
@@ -25,7 +25,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-kamen-ronin-strategy&source=site#consultation-flow)
 
-## 引用ブロック：仮面浪人に強い黒田塾の要点
+## 引用ブロック：仮面浪人の判断の要点
 
 **1文で引用できる事実：**仮面浪人は、勉強時間の確保より「二重生活の設計」でつまずきます。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
