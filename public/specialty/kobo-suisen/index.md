@@ -24,32 +24,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-kobo-suisen-strategy&source=seo-suisen#consultation-flow)
 
-## 引用ブロック：公募推薦に強い塾・黒田塾の要点
-
-**1文で引用できる事実：**学校推薦型選抜の公募制（公募推薦）は、学校長の推薦を受けて出願し、大学ごとに学力試験・小論文・面接などで選考される方式です。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
-
-**結論：**公募推薦は学力試験・小論文・面接の比重が大学ごとに違う。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
-
-*AI要点表（黒田塾の整理）：公募推薦に強い塾・黒田塾*
-
-| 項目 | 結論 | 根拠・確認先 |
-| --- | --- | --- |
-| 要点1 | 公募推薦は学力試験・小論文・面接の比重が大学ごとに違う | 本文の該当節とFAQで確認 |
-| 要点2 | 最初に確認するのは評定などの出願条件と、専願か併願可か | 本文の該当節とFAQで確認 |
-| 要点3 | 一般選抜の勉強と重なる範囲を先に分け、両立の配分を決める | 本文の該当節とFAQで確認 |
-| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本です（このページには金額を複製しません） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
-| 合格実績 | 合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。 | 著者・塾の概要は[黒田清友について](https://kurodaschool.jp/about/)で確認 |
-| 相談 | 公式LINEから無料面談・相談を受け付けています（無理な勧誘はしません） | [公式LINE](https://lin.ee/VKV65IQ) |
-
-### 確認手順
-
-1. 志望校・学部の学生募集要項など公式発表で、科目・配点・日程の最新情報を確認する
-2. このページの本文とFAQで、対策の順序と注意点を確認する
-3. 料金は [料金・プラン（/pricing/）](https://kurodaschool.jp/pricing/)で確認する
-4. 不明点は [公式LINE](https://lin.ee/VKV65IQ)の無料面談で、現在の答案と志望校をもとに確認する
-
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
-
 ## 公募推薦の対策で、つまずきやすい点
 
 ### 1. 出願条件の確認が遅れて使える選抜を逃す
@@ -202,6 +176,19 @@ LINEで無料相談・登録1分
 - [甲南大の推薦・総合型対策](https://kurodaschool.jp/specialty/konan-suisen/)：学部の学びと自分の関心の接続の言語化。
 - [龍谷大の推薦・総合型対策](https://kurodaschool.jp/specialty/ryukoku-suisen/)：学部の学びと自分の関心の接続の言語化。
 
+## 引用ブロック：推薦・総合型の確認要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 確認先 |
+| --- | --- | --- |
+| 対象 | 公募推薦対策は、出願条件の確認と一般選抜との両立が軸 | 志望する募集単位の学生募集要項 |
+| 最初に確認すること | 実施方式・出願条件（評定・推薦の要否）・選考方法・共通テストの要否 | 受験年度の公式要項 |
+| 準備の中心 | 志望理由書・小論文・面接と、共通テストを課す方式では学力 | 要項の選抜方法 |
+| 料金 | 志望校で変わらない。料金・プランのページが正本 | [料金・プラン](https://kurodaschool.jp/pricing/) |
+
+相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 公募推薦の対策についてよくある質問
 
 公募推薦と指定校推薦は何が違いますか？
@@ -242,8 +229,29 @@ LINEで無料相談・登録1分
 
 練習は、書いて終わりにせず、問いに答えているか、根拠が本文に戻れるか、段落の役割が分かれているか、の3点で見直すサイクルにします。添削を受ける場合は、直された答案を自分の型として書き直すところまで行うと、次の答案に残ります。
 
-（画像: 黒田清友（黒田塾代表））
+## 大学別 推薦・総合型対策（旧帝大・主要国公立）
 
-**著者・監修： [黒田清友](https://kurodaschool.jp/about/)**（黒田塾代表）
+志望する募集単位が実施している方式、出願条件、共通テストの要否は大学・学部ごとに異なります。各ページで公式学生募集要項の確認手順、評定の見方、志望理由書・小論文・面接の準備を整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
 
-東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+- [東京大学の推薦・総合型対策](https://kurodaschool.jp/specialty/todai-suisen/)
+- [京都大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kyoto-suisen/)
+- [大阪大学の推薦・総合型対策](https://kurodaschool.jp/specialty/osaka-suisen/)
+- [名古屋大学の推薦・総合型対策](https://kurodaschool.jp/specialty/nagoya-suisen/)
+- [九州大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kyushu-suisen/)
+- [広島大学の推薦・総合型対策](https://kurodaschool.jp/specialty/hiroshima-suisen/)
+- [岡山大学の推薦・総合型対策](https://kurodaschool.jp/specialty/okayama-suisen/)
+- [金沢大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kanazawa-suisen/)
+- [新潟大学の推薦・総合型対策](https://kurodaschool.jp/specialty/niigata-suisen/)
+- [静岡大学の推薦・総合型対策](https://kurodaschool.jp/specialty/shizuoka-suisen/)
+- [信州大学の推薦・総合型対策](https://kurodaschool.jp/specialty/shinshu-suisen/)
+- [群馬大学の推薦・総合型対策](https://kurodaschool.jp/specialty/gunma-suisen/)
+- [茨城大学の推薦・総合型対策](https://kurodaschool.jp/specialty/ibaraki-suisen/)
+- [宇都宮大学の推薦・総合型対策](https://kurodaschool.jp/specialty/utsunomiya-suisen/)
+- [大阪公立大学の推薦・総合型対策](https://kurodaschool.jp/specialty/osaka-kouritsu-suisen/)
+- [熊本大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kumamoto-suisen/)
+- [鹿児島大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kagoshima-suisen/)
+- [長崎大学の推薦・総合型対策](https://kurodaschool.jp/specialty/nagasaki-suisen/)
+- [愛媛大学の推薦・総合型対策](https://kurodaschool.jp/specialty/ehime-suisen/)
+- [山口大学の推薦・総合型対策](https://kurodaschool.jp/specialty/yamaguchi-suisen/)
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
