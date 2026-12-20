@@ -3194,3 +3194,68 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 3. `s83_generate --check` 8件・`s82b_generate --check` 1件・`s83_wire --check` は既知の未適用（r364優先・ハブH2不足・対象0）。棚卸しするなら r364 の題名/説明文/H1 を s83 側へ移植してから。
 4. 公開データの追加候補：既存4大学データ（早慶上智明治・MARCH4）の出願期間・変更点の更新、共通テスト情報Iの公式配点・試作問題の確認、国公立二次の配点データ。
 5. GSCのサイトマップ再送信（2,233→2,289 URL）と主要URLの個別登録は本人の操作。
+
+## 2026-12-21 02:0x〜03:3x JST 第90弾（残カニバリ解消＋GSC/検索実測＋/data/関関同立＋検索網羅59ページ・本番push）
+
+### 1. 事前同期とGSC/検索実測
+- 開始時 `git fetch origin`：origin 追加コミットなし（origin/main `6fd303b4`、ローカルは第89弾記録 `7afac5fb` が1リード）。
+- **GSC**：ブラウザで `https://search.google.com/search-console` を開いたが、未ログインの紹介ページ（`/about`）に遷移しログイン画面に到達しなかったため、深追いせず未ログイン条件の検索実測へ切り替え（`browser_close` 済み）。
+- **未ログインGoogle検索（文京区・日本語・1ページ目のみ確認）**：
+  - 「大学受験 オンライン塾 おすすめ」→ 1ページ目に黒田塾なし（11位以下）。AI概要は個別指導・コーチング・映像の3タイプを比較し、黒田塾の引用なし。
+  - 「記述 添削」→ 1ページ目に黒田塾なし（11位以下）。AI概要に黒田塾の引用なし。
+  （ログイン状態が異なるため第89弾以前の数値とは直接比較せず、条件付きの実測として記録）
+
+### 2. 残カニバリ解消（title_sim 93件→0件・新規ペア0）
+- `tools/s90_title_dedupe.py`（新規・冪等・`--check` あり）。対象は title_sim 0.71以上の132ページに限定。
+- 大学×学部テンプレ（s82b等）: 大学名の読み（ひらがな）＋学部系統2字タグを主題語へ追加。
+  例: `佐賀大学教育学部対策（さがだい・小論）｜東大卒の塾長｜黒田塾`。同一大学内の複数学部はタグを重複させない（日本大学は工学部=設計、理工学部=実験 等）。s82b以外のテンプレ（中京・帝京・京都教育・長岡技科大）も同じ規則。
+- その他（地方ページ・データ・論文・推薦・模試・英語等）は OVERRIDES で個別に差別化。
+- 保護対象（`tools/s8*_facts_qa.json` の source）には触れず、`/juku/kamen-ronin/`・`/online-juku/kamen-ronin/` は `s85_data_juku.py`・`s85_data_online.py` の title を差し替え、`s85_generate` → `s85_wire` を再適用（s85 --check PASS）。
+- 結果：**title_sim 0.71以上 93件→0件（124ページ変更＋s85データ2件）**。新規ペア0。
+
+### 3. /data/ 公開データ拡張（関関同立4大学・2026年12月時点・公式要項確認）
+- `/data/kansai-2027/`（関西大学：3方式・全学日程1/学部独自/全学日程2・出願1/7〜1/19・合格発表2/16・学部区分と科目型・2027年度の8科目型新設）
+- `/data/kwansei-2027/`（関西学院大学：一般入試の全学部/学部個別(傾斜・均等)/英数/共テ併用の日程、共通テスト利用入試1月出願（1/15締切）・3月出願（2/15〜3/10）の科目型、検定料35,000円・併願減額10,000円、CEFR B1以上）
+- `/data/doshisha-2027/`（同志社大学：全学部日程 理系2/4・文系2/5、学部個別2/6〜2/10、文系500点/理系550点/生命医科600点、法学部・経済学部の英語基準点80点、英語外部試験利用制度なし、出願12/21〜1/7、検定料35,000円）
+- `/data/ritsumeikan-2027/`（立命館大学：全学統一方式 文系320点・理系300点、学部個別配点方式 文系型370点、共通テスト方式2月・3月選考、英語外部資格スコアの特例措置とIR方式、出願期間、検定料35,000円×出願数）
+- 各ページ HTML＋data.json＋data.csv（12ファイル）。`/data/` ハブに s90 カード4枚（`tools/s90_data_hub.py`）、`tools/s90_data_pages.py`。
+- `facts.json` の datasets 9→**13件**（`_s90_facts_datasets`）。未確認の配点・合格最低点・偏差値は書かず「最新年度の学生募集要項で確認」。
+
+### 4. 新規59ページ（2,289→2,352 URL）
+- **A. `/kyotsu-daimon/` 12**：共通テスト大問別の解き方ハブ＋英語語彙文法・英語長文・数学確率・数学図形・数学数列・数学ベクトル・数学微分積分・物理・化学・生物・地理地図統計。
+- **B. `/sankinkoryu-taisaku/` 12**：産近甲龍ハブ＋英語・国語・数学・日本史・世界史・小論文・経済学部・京都産業大学・近畿大学・甲南大学・龍谷大学。
+- **C. `/honban/` 12**：大学受験本番の過ごし方ハブ＋当日の流れ・持ち物・睡眠・食事・会場への行き方・緊張・休み時間・2日目・体調不良・親の声かけ・答案見直し。
+- **D. `/saijuken-schedule/` 12**：社会人・子育てしながらの再受験ハブ＋働きながら年間計画・週10時間・子育てしながら・子育て×共通テスト・家族との話し合い・有給・朝型夜型・通信制大学から・学士入試・社会人入試併用・出願書類。
+- **E. `/goukaku-tetsuzuki/` 11**：合格発表から入学手続きまでハブ＋合格発表の見方・手続きの流れ・入学金・繰り上げ合格・補欠合格・辞退・併願校・国公立と私立・提出書類・一人暮らし。
+- 生成 `tools/s90_generate.py`＋`s90_data_a.py`・`s90_data_b.py`、配線 `tools/s90_wire.py`（/site-map/ に s90:hub-links、既存17ページに s90:rel）。s81_common規約（Answer Island・FAQPage・中段LINEカード・data-cite・Article・guide-table+table-scroll）に準拠。
+
+### 5. AIO／LLMO
+- `facts.json` qa 836→**903問**（新設59ページのFAQ＋自然なAI質問8問、`tools/s90_facts_qa.json`）。
+- `llms-full.txt` に「第90弾」節（4データ＋59ページ）を追記（1,508,905B）。
+- `llms.txt` **45,942B → 46,696B**（公開データ4パス追加＋第90弾Optional行、50,000B以内）。
+- `build.py` の check() に s90 datasets 4本・datasetファイル・llms-full 第90弾節の検査を追加。
+
+### 6. 全監査（すべてPASS）
+- `build.py --check` → SEO checks passed（2,352 URL・2,353ページ・2,352 MD・feed 1,860・facts_qa 903・datasets 13・llms.txt 46,696B）
+- `tools/seo_aio_meo_audit.py` → **PASS 82 / WARN 0 / FAIL 0**
+- `tools/seo_deep_audit_r32.py` → **PASS 62 / WARN 0 / FAIL 0**
+- `tools/s58_audit.py` PASS／`tools/s59_audit.py` PASS
+- `tools/seo_guard_r17.py` errors 0／`tools/validate_release_r23.py` 2,353ページ通過
+- `scripts/linkgraph.py` 被リンク0/1/2 = 0
+- `tools/table_class_r34.py --check` 0ページ/0箇所
+- `scripts/title_sim.py` 0.71以上 **0件**（本弾前93件）
+- `scripts/cite_lint.py` 欠落0
+- s84〜s90 の generate／data_pages／data_hub／wire／title_dedupe すべて `--check` PASS。`public/` の4塾名 0件。医学部系の新設ページなし。
+
+### 7. 本番公開と確認（2026-12-21 03:3x JST）
+- push：`6fd303b4..8b007f92`（**1回**・push前fetch追加コミットなし）。Netlifyデプロイ1回。
+- push約45秒後、代表22URL HTTP 200：`/`・`/data/`・`/data/kansai-2027/`・`/data/kwansei-2027/`・`/data/doshisha-2027/`・`/data/ritsumeikan-2027/`・`/kyotsu-daimon/`・`/kyotsu-daimon/math-baai/`・`/sankinkoryu-taisaku/`・`/sankinkoryu-taisaku/konan/`・`/honban/`・`/honban/mochimono/`・`/saijuken-schedule/`・`/saijuken-schedule/shigoto-10jikan/`・`/goukaku-tetsuzuki/`・`/goukaku-tetsuzuki/kurilage/`・`/site-map/`・`/specialty/saga-daigaku-kyoiku/`・`/sitemap.xml`・`/facts.json`・`/llms.txt`・`/llms-full.txt`。
+- ライブ内容：`sitemap.xml` **2,352 URL**・`/facts.json` pageCount 2,352・qa **903問**・datasets **13件**（末尾4件が関西大学・関西学院大学・同志社大学・立命館大学）・`/llms.txt` **46,696B**・`/llms-full.txt` に第90弾節・`/data/kansai-2027/` に「2026年12月時点・公式要項確認」・`/specialty/saga-daigaku-kyoiku/` が新題名「佐賀大学教育学部対策（さがだい・小論）｜東大卒の塾長｜黒田塾」を確認。
+- IndexNow：サイトマップ2,352 URLを送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。
+
+### 8. 第91弾への申し送り
+1. GSCは未ログインで開けなかった。サイトマップ再送信（2,289→2,352）と主要URLの個別登録は引き続き本人の操作。GSC実測が取れる状態になったら、未ログイン検索より先にGSCのクエリ（11〜30位・高表示低CTR）を見る。
+2. タイトルの「大学名の読み＋学部タグ」規則は `s90_title_dedupe.py` の READ / TAG / EXTRA に集約。大学を追加するときは同じ規則で追記する（s82b_generate 側は未改修なので、s82b_generate を再実行すると題名が元に戻る点に注意）。
+3. 未ログイン検索の実測語（大学受験 オンライン塾 おすすめ／記述 添削）は1ページ目に不在。勝負語の再測と、新設クラスタ（共通テスト大問別・産近甲龍・本番の過ごし方・社会人再受験・入学手続き）のクエリ反応を見る。
+4. 残課題：既知の未適用（s83_generate 8件・s82b_generate 1件・s83_wire）、GSCサイトマップ再送信、公開データの更新（既存2027データの出願期間・変更点）。
+5. `/data/` の一次データは2026年12月時点の公式発表ベース。出願期間・試験日程は変更され得るため、公開前に各大学公式の最新年度募集要項で再確認する注記をページ内に置いている。
