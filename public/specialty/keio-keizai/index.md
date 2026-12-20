@@ -239,10 +239,6 @@ A方式とB方式のどちらで出るかで、英語・数学・小論文の配
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [慶應義塾大学の専門対策。学部に共通する形式対応を確認する。](https://kurodaschool.jp/specialty/keio/)・ [慶應×小論文の専門対策。要約と意見論述を仕上げる。](https://kurodaschool.jp/specialty/keio-shoronbun/)・ [数学の専門対策。文系数学を合計点から設計する。](https://kurodaschool.jp/specialty/sugaku/)
 
-## 早慶の科目別対策
-
-早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
-
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
 
 ## 科目別の対策ページ
@@ -254,3 +250,7 @@ A方式とB方式のどちらで出るかで、英語・数学・小論文の配
 - [慶應日本史対策の塾](https://kurodaschool.jp/specialty/keio-nihonshi/)
 - [慶應世界史対策の塾](https://kurodaschool.jp/specialty/keio-sekaishi/)
 - [慶應政治経済対策の塾](https://kurodaschool.jp/specialty/keio-seikei/)
+
+## 早慶の科目別対策
+
+早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)

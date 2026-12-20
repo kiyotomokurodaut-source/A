@@ -259,11 +259,11 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
+
 ## 早慶の科目別対策
 
 早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
-
-早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
 
 ## 同じレベル帯の大学も見る（早慶）
 

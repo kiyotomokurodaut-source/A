@@ -638,3 +638,22 @@ LINEで無料相談・登録1分
 ## このページの作成者
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学など多数です。教育メディア「みんなの学校新聞」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
+
+## 早慶の科目別対策（英語・国語・小論文・地歴・数学・英検）
+
+早慶の科目別対策は、英語・現代文・古文漢文・小論文・地歴・数学・英検の12分野に分けてまとめています。
+
+早慶は同じ「早慶」でも、学部と科目ごとに出題の形式が違います。志望学部が決まっている場合は、下の科目別ページから、いまの答案で確かめる順番を決めてください。
+
+- [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)
+- [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)
+- [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)
+- [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)
+- [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
+- [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)
+- [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)
+- [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)
+- [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)
+- [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)
+- [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)

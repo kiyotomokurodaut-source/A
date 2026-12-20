@@ -435,3 +435,5 @@ FIT入試の論述試験と口頭試問、文学部の総合考査Ⅰ・Ⅱ、SF
 - [早慶世界史対策の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)
 - [早慶政治経済対策の塾](https://kurodaschool.jp/specialty/sokei-seikei/)
 - [早慶小論文対策の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
+
+早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)・ [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)もご覧ください。

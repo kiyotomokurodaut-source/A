@@ -233,10 +233,6 @@ LINEで無料相談・登録1分
 
 早稲田大学の他の学部のページもあわせてご覧ください。 [早稲田大学政治経済学部専門対策](https://kurodaschool.jp/specialty/waseda-seikei/)・ [早稲田大学法学部専門対策](https://kurodaschool.jp/specialty/waseda-hogaku/)・ [早稲田大学国際教養学部専門対策](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/)・ [早稲田大学文学部専門対策](https://kurodaschool.jp/specialty/waseda-bungaku/)・ [早稲田大学社会科学部専門対策](https://kurodaschool.jp/specialty/waseda-shakai-kagaku/)・ [早稲田大学専門対策。学部ごとの違いを分け、合計点から逆算する。](https://kurodaschool.jp/specialty/waseda/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
 
-## 早慶の科目別対策
-
-早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
-
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
 
 ## 科目別の対策ページ
@@ -246,3 +242,7 @@ LINEで無料相談・登録1分
 - [早稲田数学対策の塾](https://kurodaschool.jp/specialty/waseda-sugaku/)
 - [早稲田国語対策の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)
 - [早稲田政治経済対策の塾](https://kurodaschool.jp/specialty/waseda-seikei-kamoku/)
+
+## 早慶の科目別対策
+
+早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
