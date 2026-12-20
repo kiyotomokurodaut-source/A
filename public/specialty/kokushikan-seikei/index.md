@@ -254,3 +254,7 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 科目別対策への横リンク
+
+この学部の対策とあわせて、 [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)（区分全体）、 [国士舘英語の塾](https://kurodaschool.jp/specialty/kokushikan-eigo/)、区分×科目（[大東亜帝国 英語](https://kurodaschool.jp/specialty/daitoa-teikoku-eigo/)・ [大東亜帝国 数学](https://kurodaschool.jp/specialty/daitoa-teikoku-sugaku/)・ [大東亜帝国 国語](https://kurodaschool.jp/specialty/daitoa-teikoku-kokugo/)・ [大東亜帝国 日本史](https://kurodaschool.jp/specialty/daitoa-teikoku-nihonshi/)・ [大東亜帝国 世界史](https://kurodaschool.jp/specialty/daitoa-teikoku-sekaishi/)・ [大東亜帝国 政治経済](https://kurodaschool.jp/specialty/daitoa-teikoku-seikei/)・ [大東亜帝国 小論文](https://kurodaschool.jp/specialty/daitoa-teikoku-shoronbun/)）も確認できます。科目ごとの出題傾向の見方と年間計画は科目別ページにまとめています。

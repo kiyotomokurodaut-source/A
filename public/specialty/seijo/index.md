@@ -206,3 +206,7 @@ S方式は全学部統一選抜で国語と英語を中心とするマーク式�
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [成成明学専門対策。標準問題の精度と、大学別の形式で差をつける。](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [成蹊大学専門対策。吉祥寺の少人数教育に届く、着実な得点設計を。](https://kurodaschool.jp/specialty/seikei/)・ [明治学院大学専門対策。英語教育と国際系の学びに届く、英語中心の設計を。](https://kurodaschool.jp/specialty/meiji-gakuin/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 成城大学の科目別対策への進み方
+
+成城大学は成成明学獨國武の区分に含まれます。区分全体の併願と科目配分は [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)、英語に絞る場合は [成城英語の塾](https://kurodaschool.jp/specialty/seijo-eigo/)、科目ごとの年間計画は [成成明学獨國武 英語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-eigo/)・ [成成明学獨國武 数学の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sugaku/)・ [成成明学獨國武 国語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-kokugo/)・ [成成明学獨國武 日本史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-nihonshi/)・ [成成明学獨國武 世界史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sekaishi/)・ [成成明学獨國武 政治経済の塾](https://kurodaschool.jp/specialty/seisei-meigaku-seikei/)・ [成成明学獨國武 小論文の塾](https://kurodaschool.jp/specialty/seisei-meigaku-shoronbun/)で確認できます。近いレベル帯は [MARCHの塾](https://kurodaschool.jp/specialty/march/)・ [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)・ [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)です。

@@ -220,3 +220,7 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [日東駒専専門対策。基礎の取りこぼしをなくし、確実に点にする。](https://kurodaschool.jp/specialty/nitto-komasen/)・ [東洋大学専門対策。方式の選び方から、科目配分を設計する。](https://kurodaschool.jp/specialty/toyo/)・ [駒澤大学専門対策。基礎の完成度を上げ、形式に合わせて仕上げる。](https://kurodaschool.jp/specialty/komazawa/)・ [専修大学専門対策。方式と科目を整理し、得点源を先に固める。](https://kurodaschool.jp/specialty/senshu/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 日本大学の科目別対策への進み方
+
+日本大学は日東駒専の区分に含まれます。区分全体の併願と科目配分は [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)、英語に絞る場合は [日大英語の塾](https://kurodaschool.jp/specialty/nihon-eigo/)、科目ごとの年間計画は [日東駒専 英語の塾](https://kurodaschool.jp/specialty/nitto-komasen-eigo/)・ [日東駒専 数学の塾](https://kurodaschool.jp/specialty/nitto-komasen-sugaku/)・ [日東駒専 国語の塾](https://kurodaschool.jp/specialty/nitto-komasen-kokugo/)・ [日東駒専 日本史の塾](https://kurodaschool.jp/specialty/nitto-komasen-nihonshi/)・ [日東駒専 世界史の塾](https://kurodaschool.jp/specialty/nitto-komasen-sekaishi/)・ [日東駒専 政治経済の塾](https://kurodaschool.jp/specialty/nitto-komasen-seikei/)・ [日東駒専 小論文の塾](https://kurodaschool.jp/specialty/nitto-komasen-shoronbun/)で確認できます。近いレベル帯は [MARCHの塾](https://kurodaschool.jp/specialty/march/)・ [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)です。

@@ -195,3 +195,7 @@ A日程は2月上旬の全学部統一で型の選択肢が多く地方会場も
 ## あわせて確認したい対策ページ
 
 [オンライン塾の大学群別対策](https://kurodaschool.jp/online-juku/)・ [共通テスト対策](https://kurodaschool.jp/specialty/kyotsu-test/)・ [小論文対策](https://kurodaschool.jp/specialty/shoronbun/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [成成明学専門対策](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)・ [獨協大学対策](https://kurodaschool.jp/specialty/dokkyo/)
+
+## 國學院大學の科目別対策への進み方
+
+國學院大學は成成明学獨國武の区分に含まれます。区分全体の併願と科目配分は [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)、英語に絞る場合は [國學院英語の塾](https://kurodaschool.jp/specialty/kokugakuin-eigo/)、科目ごとの年間計画は [成成明学獨國武 英語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-eigo/)・ [成成明学獨國武 数学の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sugaku/)・ [成成明学獨國武 国語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-kokugo/)・ [成成明学獨國武 日本史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-nihonshi/)・ [成成明学獨國武 世界史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sekaishi/)・ [成成明学獨國武 政治経済の塾](https://kurodaschool.jp/specialty/seisei-meigaku-seikei/)・ [成成明学獨國武 小論文の塾](https://kurodaschool.jp/specialty/seisei-meigaku-shoronbun/)で確認できます。近いレベル帯は [MARCHの塾](https://kurodaschool.jp/specialty/march/)・ [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)・ [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)です。

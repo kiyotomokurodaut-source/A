@@ -211,3 +211,7 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [成成明学の専門対策。標準問題の精度と大学別の形式対応を整理する。](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [埼玉大学の専門対策。同じ埼玉県内の国公立大学の対策。](https://kurodaschool.jp/specialty/saitama/)
+
+## 獨協大学の科目別対策への進み方
+
+獨協大学は成成明学獨國武の区分に含まれます。区分全体の併願と科目配分は [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)、英語に絞る場合は [獨協英語の塾](https://kurodaschool.jp/specialty/dokkyo-eigo/)、科目ごとの年間計画は [成成明学獨國武 英語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-eigo/)・ [成成明学獨國武 数学の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sugaku/)・ [成成明学獨國武 国語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-kokugo/)・ [成成明学獨國武 日本史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-nihonshi/)・ [成成明学獨國武 世界史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sekaishi/)・ [成成明学獨國武 政治経済の塾](https://kurodaschool.jp/specialty/seisei-meigaku-seikei/)・ [成成明学獨國武 小論文の塾](https://kurodaschool.jp/specialty/seisei-meigaku-shoronbun/)で確認できます。近いレベル帯は [MARCHの塾](https://kurodaschool.jp/specialty/march/)・ [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)・ [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)です。

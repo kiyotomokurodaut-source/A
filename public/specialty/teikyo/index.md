@@ -140,3 +140,7 @@ LINEで無料相談・登録1分
 ## あわせて確認したい対策ページ
 
 [オンライン塾の大学群別対策](https://kurodaschool.jp/online-juku/)・ [共通テスト対策](https://kurodaschool.jp/specialty/kyotsu-test/)・ [小論文対策](https://kurodaschool.jp/specialty/shoronbun/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [東京都立大学対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)・ [学校推薦型選抜に強い黒田塾](https://kurodaschool.jp/specialty/suisen/)・ [小論文に強い黒田塾](https://kurodaschool.jp/specialty/shoronbun/)
+
+## 帝京大学の科目別対策への進み方
+
+帝京大学は大東亜帝国の区分に含まれます。区分全体の併願と科目配分は [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)、英語に絞る場合は [帝京英語の塾](https://kurodaschool.jp/specialty/teikyo-eigo/)、科目ごとの年間計画は [大東亜帝国 英語の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-eigo/)・ [大東亜帝国 数学の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-sugaku/)・ [大東亜帝国 国語の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-kokugo/)・ [大東亜帝国 日本史の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-nihonshi/)・ [大東亜帝国 世界史の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-sekaishi/)・ [大東亜帝国 政治経済の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-seikei/)・ [大東亜帝国 小論文の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-shoronbun/)で確認できます。近いレベル帯は [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)・ [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [MARCHの塾](https://kurodaschool.jp/specialty/march/)です。

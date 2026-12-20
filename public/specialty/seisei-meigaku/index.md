@@ -1,11 +1,11 @@
 ---
-title: "成成明学に強い塾・黒田塾｜成成明学受験の個別指導"
+title: "成成明学獨國武に強い塾・黒田塾｜個別指導"
 url: "https://kurodaschool.jp/specialty/seisei-meigaku/"
-description: "成成明学対策なら黒田塾。成蹊大学・成城大学・明治学院大学は標準問題の精度と大学ごとの形式対応が鍵です。MARCHとの併願設計も含め、東大卒講師が全回担当するオンライン個別指導で計画と答案確認を行います。"
-updated: "2026-12-12"
+description: "成成明学獨國武の塾なら黒田塾。成蹊・成城・明治学院・獨協・國學院・武蔵は標準問題の精度と大学ごとの形式対応が鍵です。東大卒塾長が一人で担当するオンライン個別指導で計画を設計します。"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 成成明学専門対策。
+# 成成明学獨國武の塾。
 標準問題の精度と、大学別の形式で差をつける。
 
 成成明学——成蹊大学・成城大学・明治学院大学を中心とする大学群の入試は、奇問・難問ではなく、標準問題をどれだけ正確に取り切れるかで差がつく入試です。同時に、大学ごとに英語の形式や国語の出題範囲が異なり、MARCHとの併願も多いため、「どの大学の形式に、どの順番で慣れるか」という設計が欠かせません。
@@ -19,6 +19,19 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 志望大学と現在の成績、併願校の組み合わせを整理し、成成明学対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-seisei-meigaku-strategy&source=site#consultation-flow)
+
+## 成成明学獨國武の塾は、区分全体・科目・大学・学部で役割を分けて選ぶ
+
+成成明学獨國武の塾を探す場合、このページが区分全体の主受けです。成蹊大学・成城大学・明治学院大学・獨協大学・國學院大學・武蔵大学を目指す受験生について、標準問題の精度と、大学・学部ごとの形式への対応を軸に、併願の組み方と科目配分をここで整理します。科目に絞る場合は科目別ページ、志望大学が決まっている場合は大学別・学部別ページへ進んでください。東大卒の塾長が一人で直接指導し、相談だけでも歓迎で無理な勧誘はしません。LINE（[https://lin.ee/VKV65IQ](https://lin.ee/VKV65IQ)）では「成成明学獨國武について相談したいです。学年・志望校・今の悩みを送ります」と送ってください。返信は原則24時間以内です。
+
+| ページの役割 | 向いている検索・悩み | 進み先 |
+| --- | --- | --- |
+| 区分ハブ（このページ） | 「成成明学獨國武 塾」「成成明学獨國武 英語 塾」の入口、併願と科目配分 | 科目別・大学別へ分岐 |
+| 区分×科目 | 科目ごとの出題傾向の見方と年間計画 | [成成明学獨國武 英語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-eigo/)・[成成明学獨國武 数学の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sugaku/)・[成成明学獨國武 国語の塾](https://kurodaschool.jp/specialty/seisei-meigaku-kokugo/)・[成成明学獨國武 日本史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-nihonshi/)・[成成明学獨國武 世界史の塾](https://kurodaschool.jp/specialty/seisei-meigaku-sekaishi/)・[成成明学獨國武 政治経済の塾](https://kurodaschool.jp/specialty/seisei-meigaku-seikei/)・[成成明学獨國武 小論文の塾](https://kurodaschool.jp/specialty/seisei-meigaku-shoronbun/) |
+| 大学×英語 | 志望大学の英語形式に合わせた仕上げ | [成蹊英語の塾](https://kurodaschool.jp/specialty/seikei-eigo/)・[成城英語の塾](https://kurodaschool.jp/specialty/seijo-eigo/)・[明治学院英語の塾](https://kurodaschool.jp/specialty/meiji-gakuin-eigo/)・[獨協英語の塾](https://kurodaschool.jp/specialty/dokkyo-eigo/)・[國學院英語の塾](https://kurodaschool.jp/specialty/kokugakuin-eigo/)・[武蔵英語の塾](https://kurodaschool.jp/specialty/musashi-eigo/) |
+| 近いレベル帯 | 併願先の比較と計画のまとめ方 | [MARCHの塾](https://kurodaschool.jp/specialty/march/)・[日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)・[大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/) |
+
+料金は月額24,000円〜（税込・月4セット）で入塾金はなく、正本は [料金ページ](https://kurodaschool.jp/pricing/)です。まず [簡易AI診断（成成明学獨國武）](https://kurodaschool.jp/shindan/?target=seisei-meigaku)で現在地を整理することもできます。
 
 ## 成成明学を目指す受験生の課題
 
@@ -158,6 +171,10 @@ MARCHと併願する場合の進め方は？
 オンラインだけでも対策はできますか？
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。
+
+成成明学獨國武の塾は、科目別・大学別のページとどう使い分けますか？
+
+この区分ハブは成成明学獨國武全体の併願と科目配分の主受けです。英語など科目に絞る場合は区分×科目ページ、志望大学・学部が決まっている場合は大学別・学部別ページで形式を確認してください。黒田塾では東大卒の塾長が一人で、答案から穴を特定して計画を設計します。
 
 ## 成成明学獨國武：区分内の大学・学部一覧
 
