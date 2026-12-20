@@ -2,7 +2,7 @@
 title: "一橋大学の地理歴史攻略｜論述の書き方と配点｜黒田塾"
 url: "https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/"
 description: "一橋大学の地理歴史（前期日程）を、選択科目・試験時間・学部別配点から整理しました。2027年度要項の選択方法（地理探究・日本史探究・世界史探究から1科目）と論述の書き方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 一橋大学の地理歴史攻略。論述の答案を、選択科目と配点から組み立てる

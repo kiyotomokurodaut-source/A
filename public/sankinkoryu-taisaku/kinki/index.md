@@ -2,7 +2,7 @@
 title: "近畿大学の入試対策｜一般選抜の日程と科目｜黒田塾"
 url: "https://kurodaschool.jp/sankinkoryu-taisaku/kinki/"
 description: "近畿大学の一般選抜について、方式・日程・科目・配点の確認順と、学部別の対策の入口を整理しました。出願前に募集要項で確認する項目をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 近畿大学の入試対策。一般選抜の日程と科目を確認する

@@ -2,7 +2,7 @@
 title: "共通テスト化学の大問攻略｜理論・無機・有機｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-daimon/rika-kagaku/"
 description: "共通テスト化学の大問構成と、理論化学・無機化学・有機化学の解き方、計算問題の処理手順を整理しました。時間配分と見直しの点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト化学の大問攻略。理論・無機・有機の順番で整理する

@@ -2,7 +2,7 @@
 title: "社会人の再受験の出願書類｜証明書の取り方｜黒田塾"
 url: "https://kurodaschool.jp/saijuken-schedule/shorui/"
 description: "社会人の大学再受験で必要になる出願書類と証明書の取り方を、卒業証明書・成績証明書・調査書の確認手順で整理しました。出願期間から逆算した準備の順番をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 社会人の再受験の出願書類。証明書の取り方を整理する

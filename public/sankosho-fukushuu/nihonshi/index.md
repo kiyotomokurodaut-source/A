@@ -2,7 +2,7 @@
 title: "日本史の参考書の進め方｜通史と一問一答の回し方｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/nihonshi/"
 description: "日本史の参考書を、通史・一問一答・論述の順番と復習の仕方で整理しました。流れのつかみ方、年表の使い方、問題集の回し方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 日本史の参考書の進め方。通史で流れをつかんでから一問一答を回す

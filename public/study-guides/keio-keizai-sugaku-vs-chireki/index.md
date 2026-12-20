@@ -2,7 +2,7 @@
 title: "慶應経済 数学型と地歴型どちらを選ぶか｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/keio-keizai-sugaku-vs-chireki/"
 description: "慶應経済学部の数学で受ける方式と地歴で受ける方式は、英語との合計の振れ幅で比べます。得点期待値の測り方、論述の有無、入学後の学びとの相性、併願先との科目一致まで整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應経済は数学型と地歴型、合計の振れ幅で選ぶ

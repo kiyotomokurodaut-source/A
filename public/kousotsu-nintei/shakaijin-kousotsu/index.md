@@ -2,7 +2,7 @@
 title: "社会人からの高卒認定｜働きながら受験する計画｜黒田塾"
 url: "https://kurodaschool.jp/kousotsu-nintei/shakaijin-kousotsu/"
 description: "社会人が高卒認定試験を受けるときの、科目の絞り方と働きながらの勉強計画を整理しました。出願資格の確認、平日・休日の時間の使い方、大学受験への接続をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 社会人からの高卒認定。働きながら科目を絞って受験する

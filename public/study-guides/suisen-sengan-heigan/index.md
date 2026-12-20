@@ -2,7 +2,7 @@
 title: "推薦入試の専願と併願の違いと選び方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/suisen-sengan-heigan/"
 description: "学校推薦型選抜・総合型選抜の専願と併願の違い、合格後の入学確約、併願可でも注意すべき手続き期限、第一志望でない場合の判断を整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 専願と併願は、合格したときに進学できるかで選ぶ

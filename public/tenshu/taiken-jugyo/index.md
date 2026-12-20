@@ -2,7 +2,7 @@
 title: "オンライン塾の体験授業｜準備と見る点｜黒田塾"
 url: "https://kurodaschool.jp/tenshu/taiken-jugyo/"
 description: "オンライン塾の体験授業の準備と見る点を、当日までの準備、授業中に確認すること、体験後の判断まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾の体験授業は、準備と見る点を決めてから受ける

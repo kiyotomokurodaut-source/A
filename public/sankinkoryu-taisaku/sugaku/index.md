@@ -2,7 +2,7 @@
 title: "産近甲龍の数学対策｜文系・理系の頻出分野｜黒田塾"
 url: "https://kurodaschool.jp/sankinkoryu-taisaku/sugaku/"
 description: "産近甲龍（京都産業・近畿・甲南・龍谷）の数学対策を、文系数学・理系数学の頻出分野と配点の確認順で整理しました。基礎の固め方と過去問の使い方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 産近甲龍の数学対策。文系・理系の頻出分野を配点から確認する

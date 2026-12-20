@@ -2,7 +2,7 @@
 title: "不登校から高卒認定と大学受験｜進め方の順番｜黒田塾"
 url: "https://kurodaschool.jp/kousotsu-nintei/futoko-kousotsu/"
 description: "不登校の経験がある方が高卒認定と大学受験へ進むときの順番を整理しました。高卒認定の科目・免除、出願資格の確認、大学受験の準備をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校から高卒認定と大学受験。進め方の順番を確認する

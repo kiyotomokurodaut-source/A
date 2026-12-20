@@ -2,7 +2,7 @@
 title: "合格した大学を辞退するとき｜連絡の手順と期限｜黒田塾"
 url: "https://kurodaschool.jp/goukaku-tetsuzuki/jitai/"
 description: "合格した大学を辞退する場合の連絡の手順と、期限・書類・注意点を整理しました。複数の合格校があるときの手続きの順番をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 合格した大学を辞退するとき。連絡の手順と期限を整理する

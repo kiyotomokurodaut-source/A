@@ -2,7 +2,7 @@
 title: "共通テスト情報Iのネットワーク｜セキュリティの対策｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-taisaku/joho-network/"
 description: "共通テスト情報Iのネットワーク・セキュリティ分野の対策を、プロトコル・IPアドレス・暗号化・情報セキュリティの順番と、過去問での確認まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト情報Iのネットワークとセキュリティは、用語と仕組みの順番で確認する

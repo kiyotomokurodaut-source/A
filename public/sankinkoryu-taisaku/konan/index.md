@@ -2,7 +2,7 @@
 title: "甲南大学の入試対策｜一般選抜の科目と英語｜黒田塾"
 url: "https://kurodaschool.jp/sankinkoryu-taisaku/konan/"
 description: "甲南大学の一般選抜について、方式・日程・科目・配点と英語外部試験の扱いの確認順を整理しました。出願前に募集要項で確認する項目をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 甲南大学の入試対策。一般選抜の科目と英語の扱いを確認する

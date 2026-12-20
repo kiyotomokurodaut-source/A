@@ -2,7 +2,7 @@
 title: "共通テスト文系数学のⅠA｜大問別の配分と対策｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-taisaku/bunkei-math-1a/"
 description: "共通テスト文系数学の数学ⅠAの対策を、大問ごとの配分、取る問題と撤退ラインの決め方、過去問の使い方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト文系数学のⅠAは、大問別の配分と撤退ラインから決める

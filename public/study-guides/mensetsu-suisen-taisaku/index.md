@@ -2,7 +2,7 @@
 title: "推薦・総合型の面接対策の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/"
 description: "学校推薦型選抜・総合型選抜の面接は、書類の内容を自分の言葉で説明できることが中心です。想定問答の作り方、模擬面接の使い方を整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 推薦・総合型の面接は、書類の説明力で決まる

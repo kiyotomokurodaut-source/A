@@ -2,7 +2,7 @@
 title: "教育学部 小論文｜教育と学びの論点｜黒田塾"
 url: "https://kurodaschool.jp/shoronbun-gakubu/kyoiku/"
 description: "教育学部の小論文・志望理由書・面接の対策を整理。教育・子ども・学びの論点、志望理由書の構成、面接で聞かれる質問と練習法を東大卒の塾長がまとめました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 教育学部の小論文・志望理由書・面接は、教育と学びの論点から書く

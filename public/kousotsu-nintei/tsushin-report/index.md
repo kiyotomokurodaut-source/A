@@ -2,7 +2,7 @@
 title: "通信制高校のレポートと試験｜単位修得と受験の両立｜黒田塾"
 url: "https://kurodaschool.jp/kousotsu-nintei/tsushin-report/"
 description: "通信制高校のレポート（添削指導）と試験、スクーリングによる単位修得の仕組みを整理しました。提出の締切の管理と、受験勉強と両立させるコツをまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 通信制高校のレポートと試験。単位修得の締切を受験勉強と両立させる

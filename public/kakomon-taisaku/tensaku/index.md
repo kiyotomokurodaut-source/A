@@ -2,7 +2,7 @@
 title: "過去問の答案添削｜出し方と書き直しまで｜黒田塾"
 url: "https://kurodaschool.jp/kakomon-taisaku/tensaku/"
 description: "過去問の答案を添削に出すときの準備、送り方、返却後の書き直しの順に整理しました。記述答案の減点を減らすための添削の使い方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 過去問の答案添削。答案・設問・自分の考えをセットで出し、書き直しまで行う

@@ -2,7 +2,7 @@
 title: "産近甲龍の小論文対策｜テーマ型と課題文型｜黒田塾"
 url: "https://kurodaschool.jp/sankinkoryu-taisaku/shoronbun/"
 description: "産近甲龍（京都産業・近畿・甲南・龍谷）の小論文・総合型選抜の対策を、テーマ型と課題文型の書き方、添削の受け方で整理しました。字数配分と書き直しの手順をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 産近甲龍の小論文対策。テーマ型と課題文型の書き方を分ける

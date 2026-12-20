@@ -2,7 +2,7 @@
 title: "塾の面談で保護者が聞く質問｜契約前に確認する項目"
 url: "https://kurodaschool.jp/study-guides/hogosha-juku-mendan-shitsumon/"
 description: "塾の面談で保護者が聞くべき質問を、契約前に確認する項目として整理します。指導体制・計画・報告・料金の確認点と、面談後の判断基準を東大卒の塾長が解説します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾の面談では、指導の中身と報告の形を先に確認する

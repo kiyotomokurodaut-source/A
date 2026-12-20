@@ -2,7 +2,7 @@
 title: "大学の合格発表の見方｜発表日時と確認場所｜黒田塾"
 url: "https://kurodaschool.jp/goukaku-tetsuzuki/happyou/"
 description: "大学受験の合格発表の見方を、発表日時の確認・受験番号の照合・発表後の動きの順に整理しました。Web発表と郵送の違いもまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学の合格発表の見方。発表日時と確認場所を整理する

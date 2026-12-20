@@ -2,7 +2,7 @@
 title: "試験の時間配分の決め方｜大問ごとの設計｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shiken-jikan-haibun-senryaku/"
 description: "試験の時間配分は、大問ごとの目標時間と見切りの条件を先に決めることで設計できます。過去問演習の記録の使い方、見直し時間の置き方、科目別の注意点を整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 時間配分は、大問ごとの目標と見切りで決める

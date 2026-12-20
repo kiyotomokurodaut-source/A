@@ -2,7 +2,7 @@
 title: "東京科学大学 推薦・総合型｜確認点と準備｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tokyo-kagaku-suisen/"
 description: "東京科学大学の推薦・総合型選抜の対策を、募集要項の確認・志望理由書・面接の順に解説します。東大教育学部卒の塾長が確認点をまとめました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東京科学大学の推薦・総合型は、学院ごとの方式を募集要項で確認し、書類と面接を準備する。

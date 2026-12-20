@@ -2,7 +2,7 @@
 title: "社会人入試と一般選抜の併用｜日程と出願の組み方｜黒田塾"
 url: "https://kurodaschool.jp/saijuken-schedule/shakaijin-nyushi/"
 description: "社会人入試と一般選抜を併用する場合の、日程と出願の組み方、募集要項での確認点を整理しました。志望校ごとの制度の違いをまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 社会人入試と一般選抜の併用。日程と出願の組み方を整理する

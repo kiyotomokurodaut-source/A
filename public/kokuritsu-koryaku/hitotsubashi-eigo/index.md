@@ -2,7 +2,7 @@
 title: "一橋大学の英語攻略｜長文読解と自由英作文の手順｜黒田塾"
 url: "https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/"
 description: "一橋大学の英語（前期日程）を、長文読解・自由英作文・リスニングの構成と配点から整理しました。2027年度要項の試験時間と配点、読む順番、答案の書き直し方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 一橋大学の英語攻略。長文読解と自由英作文を、時間配分から組み立てる

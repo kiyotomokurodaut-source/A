@@ -2,7 +2,7 @@
 title: "合格後の一人暮らし準備｜部屋探しと契約の段取り｜黒田塾"
 url: "https://kurodaschool.jp/goukaku-tetsuzuki/hitorigurashi/"
 description: "大学合格後の一人暮らしの準備を、部屋探しの時期・契約の流れ・入学までの段取りで整理しました。進学先が決まってから動く手順をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 合格後の一人暮らし準備。部屋探しと契約の段取りを整理する

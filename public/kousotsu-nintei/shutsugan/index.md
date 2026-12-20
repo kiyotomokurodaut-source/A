@@ -2,7 +2,7 @@
 title: "高卒認定の出願と日程｜令和8年度の流れ｜黒田塾"
 url: "https://kurodaschool.jp/kousotsu-nintei/shutsugan/"
 description: "高卒認定試験の出願期間と試験日程を、文部科学省が公表した令和8年度の情報で整理しました。受験案内の配布時期、出願書類の送り方、合格発表までの流れをまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高卒認定の出願と日程。令和8年度の流れを確認して準備する

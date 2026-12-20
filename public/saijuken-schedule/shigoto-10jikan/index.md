@@ -2,7 +2,7 @@
 title: "働きながら受験勉強 週10時間の作り方｜平日と休日の配分｜黒田塾"
 url: "https://kurodaschool.jp/saijuken-schedule/shigoto-10jikan/"
 description: "働きながら大学受験の勉強時間を週10時間作る方法を、平日の短時間と休日のまとまった時間の配分で整理しました。続けられる時間割の組み方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 働きながら受験勉強 週10時間の作り方。平日と休日の配分を決める

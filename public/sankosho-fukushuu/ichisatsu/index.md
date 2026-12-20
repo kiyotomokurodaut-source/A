@@ -2,7 +2,7 @@
 title: "参考書を1冊完璧にする進め方｜4回転の回し方｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/ichisatsu/"
 description: "参考書を1冊完璧にするための進め方を、4回転の回し方として整理しました。1回目から4回目までの確認点と、仕上がりの基準をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 参考書を1冊完璧にする進め方。4回転で確認して仕上がりを決める

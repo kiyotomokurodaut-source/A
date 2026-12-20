@@ -2,7 +2,7 @@
 title: "中学英語のやり直し｜大人の学び直しの順番｜黒田塾"
 url: "https://kurodaschool.jp/kousotsu-nintei/chugaku-eigo/"
 description: "中学範囲の英語をやり直す順番を、単語・文法・読解の3つに分けて整理しました。どこから始めるか、1日の量、つまずきやすい点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学英語のやり直し。単語と文法を順番に戻る

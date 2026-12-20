@@ -2,7 +2,7 @@
 title: "看護・医療系の推薦入試｜小論文と面接の対策｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/suisen-kango/"
 description: "看護・医療系の推薦入試の準備を、小論文・面接・志望理由書の対策、出願条件と選考の確認、練習の順番まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 看護・医療系の推薦入試は、小論文と面接の対策を順番に進める

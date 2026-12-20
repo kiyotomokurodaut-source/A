@@ -2,7 +2,7 @@
 title: "評定平均3.5で推薦・総合型は狙えるか｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/"
 description: "評定平均3.5前後で学校推薦型選抜・総合型選抜を狙えるかどうかは、募集単位の出願条件で決まります。条件の確認方法、評定を上げる時期、一般選抜との両立を整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 評定3.5で狙えるかは、募集単位の条件で決まる

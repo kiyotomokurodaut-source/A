@@ -2,7 +2,7 @@
 title: "契約前チェック｜オンライン塾の解約・支払い・回数｜黒田塾"
 url: "https://kurodaschool.jp/tenshu/online-juku-konyu/"
 description: "オンライン塾の契約前に確認することを、料金と回数、支払い方法、解約・休会の条件、指導範囲の確認まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾の契約前チェックは、解約・支払い・回数の条件を先に確認する

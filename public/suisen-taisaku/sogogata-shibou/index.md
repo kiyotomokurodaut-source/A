@@ -2,7 +2,7 @@
 title: "総合型選抜の志望理由書｜構成と添削の順番｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/sogogata-shibou/"
 description: "総合型選抜の志望理由書の書き方を、構成（経験→問題意識→大学で学ぶこと→将来像）、書く前の準備、添削の受け方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 総合型選抜の志望理由書は、構成を決めてから書き、添削で磨く

@@ -2,7 +2,7 @@
 title: "現代文の問題集の進め方｜根拠を拾う復習の手順｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/gendai-bun/"
 description: "現代文の問題集を、根拠を拾う手順と復習の仕方で整理しました。選択肢の切り方、記述の根拠確認、読めないときの戻り方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 現代文の問題集の進め方。本文の根拠を確認して復習する

@@ -2,7 +2,7 @@
 title: "英単語帳の進め方｜1冊を回す回数と復習の間隔｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/eigo-tango/"
 description: "英単語帳を1冊に絞り、回数と復習の間隔を決めて進める方法を整理しました。覚えられない単語の切り分け、例文と音声の使い方、毎日の確認手順をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 英単語帳の進め方。1冊を決め、回数と復習の間隔から覚える

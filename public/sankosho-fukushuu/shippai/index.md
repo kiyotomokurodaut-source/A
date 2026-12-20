@@ -2,7 +2,7 @@
 title: "参考書が進まないとき｜挫折しない計画の立て直し｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/shippai/"
 description: "参考書が進まないときの原因と立て直し方を整理しました。量の設定ミス、分からない問題での停止、復習の後回しを分けて直します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 参考書が進まないとき。止まった原因を分けて計画を立て直す

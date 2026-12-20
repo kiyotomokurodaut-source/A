@@ -2,7 +2,7 @@
 title: "東北大学の英語攻略｜記述式読解と英作文の対策｜黒田塾"
 url: "https://kurodaschool.jp/kokuritsu-koryaku/tohoku-eigo/"
 description: "東北大学の英語（一般選抜）を、2027年度要項の配点・試験時間・出題形式から整理しました。前期日程の英語の配点と、記述式の読解・英作文の答案の作り方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東北大学の英語攻略。記述式の読解と英作文を、配点から組み立てる

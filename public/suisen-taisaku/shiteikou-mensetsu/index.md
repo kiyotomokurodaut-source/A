@@ -2,7 +2,7 @@
 title: "指定校推薦の面接｜聞かれることと答え方｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/shiteikou-mensetsu/"
 description: "指定校推薦の面接で聞かれやすいこと（志望動機・高校生活・将来の目標）と答え方の作り方、練習の順番、面接当日の注意点まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 指定校推薦の面接は、聞かれることを整理して答えを作る

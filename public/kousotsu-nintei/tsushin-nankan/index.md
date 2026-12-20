@@ -2,7 +2,7 @@
 title: "通信制高校から難関大を目指す｜計画と勉強量の作り方｜黒田塾"
 url: "https://kurodaschool.jp/kousotsu-nintei/tsushin-nankan/"
 description: "通信制高校から難関大学を目指すときの、計画と勉強量の作り方を整理しました。学校の単位と受験勉強の両立、共通テストと二次試験の順番、過去問の使い方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 通信制高校から難関大を目指す。単位と受験勉強の計画を先に作る

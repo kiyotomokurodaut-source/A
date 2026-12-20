@@ -2,7 +2,7 @@
 title: "国公立と私立の併願｜組み方の原則と具体例・黒田塾"
 url: "https://kurodaschool.jp/study-guides/kokuritsu-shiritsu-heigan/"
 description: "国公立と私立の併願なら黒田塾。日程・科目の重なりと対策の共通化から併願を設計し、東大卒塾長が一人で計画から答案添削まで担当します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 国公立と私立の併願。

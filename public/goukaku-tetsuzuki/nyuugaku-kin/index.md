@@ -2,7 +2,7 @@
 title: "入学金の納付期限｜金額と注意点の確認｜黒田塾"
 url: "https://kurodaschool.jp/goukaku-tetsuzuki/nyuugaku-kin/"
 description: "大学の入学金・納付期限の確認方法を、募集要項で見る項目・納付方法・期限に遅れた場合の対応で整理しました。合格後に慌てないための準備をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 入学金の納付期限。金額と注意点を募集要項で確認する

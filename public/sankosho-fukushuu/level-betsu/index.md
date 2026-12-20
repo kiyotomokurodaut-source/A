@@ -2,7 +2,7 @@
 title: "参考書のレベル別選び方｜基礎・標準・応用の見分け方｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/level-betsu/"
 description: "参考書をレベル別に選ぶときの見方と、いまの実力に合う1冊の探し方を整理しました。問題数・解説の詳しさ・目次の確認点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 参考書のレベル別選び方。目次と問題数から自分に合う1冊を探す

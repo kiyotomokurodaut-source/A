@@ -2,7 +2,7 @@
 title: "繰り上げ合格の連絡｜いつ来るかと待つ間の動き｜黒田塾"
 url: "https://kurodaschool.jp/goukaku-tetsuzuki/kurilage/"
 description: "大学の繰り上げ合格について、連絡の仕組み・待つ間の動き・連絡が来たときの手続きを整理しました。補欠合格との違いと、待つ間の準備をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 繰り上げ合格の連絡。いつ来るかと待つ間の動きを整理する

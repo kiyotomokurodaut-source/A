@@ -2,7 +2,7 @@
 title: "東大模試・京大模試の活用法｜判定と記述の復習｜黒田塾"
 url: "https://kurodaschool.jp/moshi-katsuyou/todai-kyodai-moshi/"
 description: "東大模試・京大模試（東大オープン・東大実戦・京大オープン・京大実戦など）の活用法を、判定の読み方、記述答案の復習、本番までの使い方の順に整理しました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大模試・京大模試の活用法。判定より記述答案の復習を優先する

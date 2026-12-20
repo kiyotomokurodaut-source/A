@@ -2,7 +2,7 @@
 title: "転塾時の引き止め｜断り方と注意点｜黒田塾"
 url: "https://kurodaschool.jp/tenshu/tenshu-hikitome/"
 description: "塾の転塾のときに受ける引き止めへの対応を、断り方の例、引き止めの前に確認すること、退塾の規程と引き落としの確認まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 転塾時の引き止めは、断り方と確認事項を先に決めておく

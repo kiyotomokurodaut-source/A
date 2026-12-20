@@ -2,7 +2,7 @@
 title: "共通テスト国語の漢文｜句法と読解の手順｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-taisaku/kokugo-kanbun/"
 description: "共通テスト国語の漢文の対策を、句法・返り点・書き下しの順番、内容把握の手順、過去問の使い方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト国語の漢文は、句法と読解の手順を順番に確認する

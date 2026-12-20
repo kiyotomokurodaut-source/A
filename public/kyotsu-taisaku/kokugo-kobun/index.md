@@ -2,7 +2,7 @@
 title: "共通テスト国語の古文｜単語と文法の順番｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-taisaku/kokugo-kobun/"
 description: "共通テスト国語の古文の対策を、単語・文法（助動詞・敬語）・読解の順番、人物関係の読み取り、過去問の使い方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト国語の古文は、単語と文法の順番で固める

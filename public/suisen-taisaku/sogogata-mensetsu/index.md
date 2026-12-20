@@ -2,7 +2,7 @@
 title: "総合型選抜の面接｜プレゼンと質疑の対策｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/sogogata-mensetsu/"
 description: "総合型選抜の面接とプレゼンテーションの対策を、話す内容の整理、質疑応答の準備、練習の順番、当日の注意点まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 総合型選抜の面接は、プレゼンと質疑の対策を順番に進める

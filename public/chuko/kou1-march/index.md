@@ -2,7 +2,7 @@
 title: "中高一貫校 高1のMARCH対策｜定期テストと両立する勉強｜黒田塾"
 url: "https://kurodaschool.jp/chuko/kou1-march/"
 description: "中高一貫校の高1からMARCHを目指す準備を、学校の定期テストとの両立、英語の土台づくり、高1のうちに確認する志望校の情報まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中高一貫校の高1からのMARCH対策は、定期テストとの両立から始める

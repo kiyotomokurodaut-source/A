@@ -2,7 +2,7 @@
 title: "オンライン塾の無料相談｜流れと聞くこと｜黒田塾"
 url: "https://kurodaschool.jp/tenshu/muryou-soudan/"
 description: "オンライン塾の無料相談の流れと聞くことを、申し込みから当日までの流れ、相談で伝えること、相談後に確認する点まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾の無料相談は、流れと聞くことを先に決めておく

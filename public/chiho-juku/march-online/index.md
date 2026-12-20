@@ -2,7 +2,7 @@
 title: "地方からMARCHを目指す｜オンラインで併願校を設計｜黒田塾"
 url: "https://kurodaschool.jp/chiho-juku/march-online/"
 description: "地方からMARCH（明治・青山学院・立教・中央・法政）を目指す人向けに、学部別の科目・配点の確認、併願校の組み方、共通テスト利用の併用をオンラインで組む手順を東大卒の塾長がまとめました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 地方からMARCHを目指す。学部別の科目と配点を確認し、併願校を設計する

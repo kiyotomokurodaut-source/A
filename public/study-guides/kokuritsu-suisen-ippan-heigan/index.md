@@ -2,7 +2,7 @@
 title: "国公立の推薦と一般選抜は併願できるか｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kokuritsu-suisen-ippan-heigan/"
 description: "国公立大学の学校推薦型選抜・総合型選抜と一般選抜の併願は、方式ごとに専願の扱いが異なります。合格後の入学確約、共通テストの要否、一般選抜への切り替え設計を整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 国公立の推薦と一般選抜の併願は、専願の扱いで決まる

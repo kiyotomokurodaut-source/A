@@ -2,7 +2,7 @@
 title: "産近甲龍の経済学部対策｜入試科目と配点｜黒田塾"
 url: "https://kurodaschool.jp/sankinkoryu-taisaku/keizai/"
 description: "産近甲龍（京都産業・近畿・甲南・龍谷）の経済学部対策を、一般選抜の科目・配点の確認と、数学選択の考え方で整理しました。経済学部を受けるときの科目の選び方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 産近甲龍の経済学部対策。入試科目と数学選択を確認する

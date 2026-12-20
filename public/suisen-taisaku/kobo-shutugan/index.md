@@ -2,7 +2,7 @@
 title: "公募推薦の出願条件｜評定・資格・専願の確認｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/kobo-shutugan/"
 description: "公募推薦（学校推薦型選抜）の出願条件を、評定平均・資格・専願併願の確認、推薦の出し方、出願書類の準備まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 公募推薦の出願条件は、評定・資格・専願の確認から始める

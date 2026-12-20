@@ -2,7 +2,7 @@
 title: "高卒認定の理科と社会｜科目の組み合わせ方｜黒田塾"
 url: "https://kurodaschool.jp/kousotsu-nintei/rika-shakai/"
 description: "高卒認定試験の理科と社会（地理歴史・公民）の科目の組み合わせ方を整理しました。理科の2通りの選択方法、地理・歴史・公共の必修、過去問での確認の仕方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高卒認定の理科と社会。科目の組み合わせを確認して選ぶ

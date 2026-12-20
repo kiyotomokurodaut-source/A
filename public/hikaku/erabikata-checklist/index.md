@@ -2,7 +2,7 @@
 title: "大学受験の塾選びチェックリスト｜確認項目一覧｜黒田塾"
 url: "https://kurodaschool.jp/hikaku/erabikata-checklist/"
 description: "大学受験の塾を選ぶときのチェックリスト。指導形式・担当・学習計画・答案添削・料金・体験授業の確認項目を東大教育学部卒の塾長がまとめます。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の塾選びチェックリスト。指導形式・担当・計画・添削・料金を同じ表で確認する。

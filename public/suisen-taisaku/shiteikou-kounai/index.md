@@ -2,7 +2,7 @@
 title: "校内選考｜指定校推薦の評定と志望理由の準備｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/shiteikou-kounai/"
 description: "指定校推薦の校内選考に向けて、評定平均の確認、志望理由書・校内の書類の準備、選考の時期と併願の注意点まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 指定校推薦の校内選考は、評定と志望理由の準備から始める

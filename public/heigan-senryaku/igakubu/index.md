@@ -2,7 +2,7 @@
 title: "医学部の併願戦略｜国公立と私立の組み方｜黒田塾"
 url: "https://kurodaschool.jp/heigan-senryaku/igakubu/"
 description: "医学部の併願を、国公立と私立の日程、科目・配点、出願校の絞り方の観点から整理しました。医学部を目指す人が併願校を決めるときに確認する点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 医学部の併願戦略。国公立と私立の日程・科目・配点を確認する

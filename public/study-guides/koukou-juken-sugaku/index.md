@@ -2,7 +2,7 @@
 title: "高校受験数学の勉強法｜関数と図形の順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-juken-sugaku/"
 description: "高校受験の数学は、計算・関数・図形・証明の4つに分けると点が動きます。大問ごとの解く順番、関数の式の作り方、図形の証明で書くこと、ケアレスミスを減らす途中式の書き方を黒田塾が整理しました。"
-updated: "2026-12-17"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校受験数学は、計算・関数・図形・証明に分けて順に解く

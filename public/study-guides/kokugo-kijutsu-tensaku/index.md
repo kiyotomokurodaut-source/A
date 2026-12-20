@@ -2,7 +2,7 @@
 title: "国語の記述添削なら黒田塾｜現代文・古文・漢文の直し方"
 url: "https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/"
 description: "国公立二次・私大の国語記述で点が動かない原因を、設問の条件分解・採点観点・減点パターン別に整理します。単発添削1答案3,000円の出し方と、返却後の書き直しサイクルまでまとめました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 国語の記述答案は、設問の条件を分けてから書く

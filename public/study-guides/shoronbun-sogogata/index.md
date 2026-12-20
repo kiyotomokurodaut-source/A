@@ -2,7 +2,7 @@
 title: "小論文対策｜総合型・学校推薦型の書き方と構成｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shoronbun-sogogata/"
 description: "大学受験の小論文対策を、総合型選抜・学校推薦型選抜の書き方に絞り、構成の作り方、段落の組み立て、資料の使い方、添削の受け方、面接とのつながりまで整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 小論文は、総合型・学校推薦型でも「構成」と「根拠」で差がつく。

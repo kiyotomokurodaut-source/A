@@ -2,7 +2,7 @@
 title: "英語長文の参考書の進め方｜レベル別と復習の手順｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/eigo-choubun/"
 description: "英語長文の参考書を、レベル別の選び方と復習の手順で整理しました。音読・設問の確認・根拠の探し方、長文が読めないときの戻り方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 英語長文の参考書の進め方。レベル別に選び、根拠を確認して復習する

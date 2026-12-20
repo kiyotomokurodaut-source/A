@@ -2,7 +2,7 @@
 title: "宅浪の生活リズム｜勉強時間と模試の使い方｜黒田塾"
 url: "https://kurodaschool.jp/takkyo/takkyo-shitsumon/"
 description: "宅浪の生活リズムの作り方を、起床・就寝の時間、勉強時間の区切り、模試の受け方、体調と気分の整え方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 宅浪の生活リズムは、起床・就寝と勉強の区切りから作る

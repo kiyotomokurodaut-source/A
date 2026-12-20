@@ -2,7 +2,7 @@
 title: "一橋大学の国語攻略｜現代文・古文・漢文の対策｜黒田塾"
 url: "https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/"
 description: "一橋大学の国語（前期日程）を、出題範囲・試験時間・学部別配点から整理しました。2027年度要項の国語の範囲（現代の国語・言語文化）と、記述答案の書き方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 一橋大学の国語攻略。現代文・古文・漢文の記述を、配点から組み立てる

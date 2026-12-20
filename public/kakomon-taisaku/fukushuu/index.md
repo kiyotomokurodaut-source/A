@@ -2,7 +2,7 @@
 title: "過去問の復習｜解き直しと失点分類の順番｜黒田塾"
 url: "https://kurodaschool.jp/kakomon-taisaku/fukushuu/"
 description: "過去問の復習を、間違えた問題の分類、解き直し、類題での確認、記述答案の書き直しの順に整理しました。解いた過去問を点に結びつける復習の手順をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 過去問の復習。間違えた問題を分類し、解き直して類題で確かめる

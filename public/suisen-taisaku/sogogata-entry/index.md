@@ -2,7 +2,7 @@
 title: "総合型選抜のエントリー｜時期と準備するもの｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/sogogata-entry/"
 description: "総合型選抜のエントリーの時期と準備するもの（志望理由・活動報告・エントリーシート）を、出願までのスケジュールと確認事項で整理しました。東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 総合型選抜のエントリーは、時期と準備するものを先に確認する

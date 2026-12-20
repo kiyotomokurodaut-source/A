@@ -2,7 +2,7 @@
 title: "解き直しノートの作り方｜問題集の復習を分ける｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/toku-note/"
 description: "解き直しノートの作り方と、問題集の復習を分けるコツを整理しました。書く項目、ページの分け方、見返すタイミングをまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 解き直しノートの作り方。間違えた理由を1行で残して復習に使う

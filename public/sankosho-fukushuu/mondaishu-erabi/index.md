@@ -2,7 +2,7 @@
 title: "問題集の選び方｜レベルと量と解説の見方｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-fukushuu/mondaishu-erabi/"
 description: "問題集の選び方を、レベル・量・解説の3つの見方で整理しました。目的別の問題集の選び方と、買う前に確認する点をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 問題集の選び方。レベルと量と解説を確認してから買う

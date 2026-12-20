@@ -2,7 +2,7 @@
 title: "国語の参考書｜現代文・古文漢文の進め方｜黒田塾"
 url: "https://kurodaschool.jp/online-juku/kokugo-sankosho/"
 description: "大学受験国語の参考書ルートを、現代文・古文・漢文の順に整理し、独学で止まりやすい点と個別指導で見てもらう範囲を東大卒の塾長がまとめました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 国語の参考書ルートは、現代文・古文・漢文を分け、解いた答案の根拠を添削で確認する。

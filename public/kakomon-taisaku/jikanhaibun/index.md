@@ -2,7 +2,7 @@
 title: "過去問の時間配分｜大問ごとの時間の決め方｜黒田塾"
 url: "https://kurodaschool.jp/kakomon-taisaku/jikanhaibun/"
 description: "過去問を時間内に解くための時間配分を、大問ごとの配分の決め方、解く順番、見直しの順に整理しました。東大・京大・私大の過去問に共通する考え方です。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 過去問の時間配分。大問ごとの時間を決め、解く順番を固定する

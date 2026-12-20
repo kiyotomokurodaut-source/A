@@ -2,7 +2,7 @@
 title: "オンライン塾の体験授業の持ち物｜準備の手順｜黒田塾"
 url: "https://kurodaschool.jp/tenshu/taiken-mochimono/"
 description: "オンライン塾の体験授業の持ち物と事前の準備を、機材（カメラ・マイク）、教材・答案、通信環境の確認まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # オンライン塾の体験授業の持ち物は、機材と教材・答案を先に準備する

@@ -2,7 +2,7 @@
 title: "黒田塾 どれ？同名の塾・法人の見分け方｜黒田塾"
 url: "https://kurodaschool.jp/about/naming/"
 description: "「黒田塾」は全国に複数あります。このサイトの黒田塾（kurodaschool.jp）と、水戸の黒田学習塾・行政書士講座・黒田進学ゼミなどとの違いを、確認項目つきで整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 「黒田塾」は複数あります。このサイトの黒田塾の見分け方

@@ -2,7 +2,7 @@
 title: "共通テスト数学の微分積分｜接線と面積｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-daimon/math-bibun/"
 description: "共通テスト数学の「微分積分」を、微分の接線・増減表と積分の面積の手順で整理しました。計算の確認点と時間配分をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト数学の微分積分。接線と面積の計算手順を整理する

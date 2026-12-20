@@ -2,7 +2,7 @@
 title: "MARCH対策を高2から｜中高一貫校の英語の土台作り｜黒田塾"
 url: "https://kurodaschool.jp/chuko/kou2-march/"
 description: "中高一貫校の高2からMARCHを目指す準備を、英語の土台の作り方、定期テストと過去問の両立、志望校の方式の絞り方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中高一貫校の高2からのMARCH対策は、英語の土台を作ってから過去問へ進む

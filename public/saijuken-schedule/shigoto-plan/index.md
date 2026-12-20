@@ -2,7 +2,7 @@
 title: "働きながら再受験｜年間スケジュールの組み方｜黒田塾"
 url: "https://kurodaschool.jp/saijuken-schedule/shigoto-plan/"
 description: "働きながら大学再受験を目指す場合の年間スケジュールを、4月〜12月の準備と共通テスト前後の動きで整理しました。仕事と勉強の両立を崩さない計画の立て方をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 働きながら再受験。年間スケジュールの組み方を整理する

@@ -2,7 +2,7 @@
 title: "全統模試と駿台模試の違い｜判定と復習の使い分け｜黒田塾"
 url: "https://kurodaschool.jp/moshi-katsuyou/zenshin-sundai/"
 description: "全統模試・駿台模試・進研模試などの違いを、実施時期、判定の見方、復習の使い分けの観点から整理しました。複数の模試をどう使い分けるかをまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 全統模試と駿台模試の違い。時期と判定の傾向を確認して使い分ける

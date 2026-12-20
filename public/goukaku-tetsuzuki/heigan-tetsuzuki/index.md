@@ -2,7 +2,7 @@
 title: "併願校の入学手続き｜複数合格したときの順番｜黒田塾"
 url: "https://kurodaschool.jp/goukaku-tetsuzuki/heigan-tetsuzuki/"
 description: "複数の大学・学部に合格した場合の、併願校の入学手続きの順番と期限の管理を整理しました。入学金の納付と手続きの優先順位をまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 併願校の入学手続き。複数合格したときの順番を整理する

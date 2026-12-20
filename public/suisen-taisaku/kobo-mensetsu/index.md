@@ -2,7 +2,7 @@
 title: "公募推薦の面接｜志望動機と質問対策｜黒田塾"
 url: "https://kurodaschool.jp/suisen-taisaku/kobo-mensetsu/"
 description: "公募推薦の面接の対策を、志望動機の組み立て、よく聞かれる質問、面接の形式（個人・グループ）、練習の順番まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 公募推薦の面接は、志望動機と質問対策を順番に準備する

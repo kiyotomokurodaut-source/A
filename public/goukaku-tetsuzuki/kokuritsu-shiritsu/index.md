@@ -2,7 +2,7 @@
 title: "国公立と私立の入学手続きの違い｜お金と期限｜黒田塾"
 url: "https://kurodaschool.jp/goukaku-tetsuzuki/kokuritsu-shiritsu/"
 description: "国公立大学と私立大学の入学手続きの違いを、手続きの時期・納付金・期限の順で整理しました。国公立の結果を待つ間の私立の手続きについてまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 国公立と私立の入学手続きの違い。時期とお金と期限を整理する

@@ -2,7 +2,7 @@
 title: "情報Iのプログラミング｜変数・分岐・配列の追い方｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu-taisaku/joho-program/"
 description: "共通テスト情報Iのプログラミング分野の対策を、変数・条件分岐・繰り返し・配列の順番、擬似言語の読み方、過去問の使い方まで東大卒の塾長がまとめています。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト情報Iのプログラミングは、変数・分岐・配列の順番で確認する

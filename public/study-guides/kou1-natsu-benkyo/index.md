@@ -2,7 +2,7 @@
 title: "高1の夏休みの勉強法｜数学・英語の土台と文理選択の準備"
 url: "https://kurodaschool.jp/study-guides/kou1-natsu-benkyo/"
 description: "高1の夏休みは、高校の勉強の土台を作り、文理選択の材料を集める時期です。数学・英語で終わらせる範囲、学校の課題の扱い、秋へのつなげ方を東大卒の塾長が整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高1の夏は、数学と英語の土台を学校の進度より少し先に置く
