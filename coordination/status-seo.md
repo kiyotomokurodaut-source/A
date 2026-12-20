@@ -3131,3 +3131,66 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 3. 公開データの追加候補：MARCH残り（青山学院・立教・中央・法政）の令和9年度要項、共通テスト情報Iの公式配点・試作問題の確認、既存4データの出願期間・変更点の更新。未確認数値は書かない方針を継続。
 4. 第88弾の新設ページへの内部リンク受け入れ（s88:rel）と、`/takkyo/`・`/chuko/`・`/suisen-taisaku/`・`/kyotsu-taisaku/`・`/tenshu/` のハブからの導線が実測で効いているかの確認。`/online-tutoring/` は重量上限（214KB）に近いため、これ以上の追記は避ける。
 5. 本弾前からの未適用（`s83_generate` 8件・`s82b_generate` 1件・`s83_wire`）は別途の棚卸し対象。title_sim 0.71以上223件も既存分の整理余地あり。
+
+
+## 第89弾（2026-12-20 23:0x〜翌01:0x JST・8時間SEOマラソン第5走者・本番push）
+
+### 1. 前提同期
+- `repos/A` で `git fetch origin`（origin/main = `52b7f56c`・behind 0）。ローカル `a195ccd6`（第88弾記録）の上に作業し、push直前にも再fetch（origin追加コミットなし）。
+- `coordination/status-seo.md` 第88弾記録と `scheduled-actions/🚀-黒田塾サイト継続改善/notes.md` を確認。
+
+### 2. キーワードカニバリ解消（title_sim 0.71以上 223件 → 93件・130ペア解消）
+- `tools/s89_title_dedupe.py`（冪等・`--check`）で354ページの `<title>`／`og:title`／`twitter:title`／JSON-LD `name`・`headline` を差別化。
+  - 「東大卒の塾長が教えるX｜Y」→「X｜東大卒の塾長がY」（109ページ）
+  - 「◯◯大学に強い塾・黒田塾｜SUB」→「◯◯大学｜SUB｜黒田塾」（175ページ）
+  - 「◯◯大学の推薦・総合型に強い塾・黒田塾｜方式確認と対策」→「◯◯大学 推薦・総合型｜方式確認と対策｜黒田塾」（17ページ）
+  - 「◯◯県の大学受験に強い黒田塾｜SUB」→「◯◯県｜SUB｜大学受験の黒田塾」（47ページ）
+  - 大学別共通テストボーダー7ページは大学固有の語（科類別・総合入試・川内/青葉山など）を頭に置いて差別化。同一テーマ1.00の重複5組（神戸市外大、情報I、再受験、既卒、保護者面談、京大国語）も差別化。
+- 残る93件は主に第82弾の大学×学部テンプレ（「◯◯大学△△学部対策｜東大卒塾長が直接指導｜黒田塾」）で、大学名の2文字が重なるもの（山大・賀大・岡大など）。大学名を変えると検索対象が変わるため今回は据え置き、第90弾以降の棚卸し対象。
+- title_sim の新規ペアは0（第89弾の新設56ページを含む）。Muse r364 の勝負ページの前方一致タイトルは変更せず維持。
+- 未適用残の棚卸し: `s83_generate --check` 8件は Muse r364 の title/description/H1 改稿により旧仕様の生成物と不一致（再適用すると r364 を巻き戻すため未適用を維持）、`s82b_generate --check` 1件（zenkoku-gakubu ハブH2が3個）も既知の残、`s83_wire --check` は対象0件。`s85_generate` の `juku/saijuken・kisotsu・oya-mensetsu` はデータを更新して整合（50ページ PASS）。
+
+### 3. /data/ 公開データ拡張（MARCH残り4大学・公式要項の一次確認）
+- `/data/aoyama-2027/`（青山学院大学 令和9年度 一般選抜：全学部日程=2/7・マークシート・文系350点/理工400点、個別学部日程の4形態、共テ利用=3〜6科目型、出願日程。出典：2027年度入学者選抜要項・公式ページ）
+- `/data/rikkyo-2027/`（立教大学 令和9年度 一般入試・共通テスト利用：英語資格・検定試験6種類（2025年1月以降の4技能）、共テ利用は3・4・6科目型で独自試験なし、共テ英語R:L=1:1、出願は1/6 10:00から。出典：2027年度入学試験要項・公式Q&A）
+- `/data/chuo-2027/`（中央大学 令和9年度 一般選抜：5学部共通選抜2/9・3教科350点/4教科450点、学部別の一般・英語外部試験利用・共テ併用、英語外部試験利用9学部の出願要件（経済=英検CSE2.0 1728以上等）、共テ利用単独方式の前期・後期。出典：2027年度入学試験要項・入学試験概要・入試日程PDF）
+- `/data/hosei-2027/`（法政大学 令和9年度 一般選抜：A方式=3科目・2/7〜16・全15学部、T日程=2/5・2科目・14学部、英語外部試験利用=英語免除で1科目、共テ利用B方式3教科型・C方式6教科7科目型、2027年度の変更点（GISのA方式英語120点・外部利用廃止・C方式新設等）。出典：2027年度一般選抜入学試験要項・入試情報サイト）
+- 各ページ HTML＋data.json＋data.csv（計12ファイル）、`/data/` ハブに s89 カード4枚（`tools/s89_data_hub.py`）。`facts.json` の `datasets` 5→**9件**。未確認の配点・合格最低点・偏差値は書かず「最新年度の学生募集要項で確認」。
+
+### 4. 新規52ページ（2,233→2,289 URL・+56）
+- **A. `/kijutsu/` 13**：記述・論述対策ハブ＋英語長文の記述・自由英作文・和文英訳・英文和訳・要約・現代文・古文漢文・文系数学・理系数学・理科・地歴・小論文。
+- **B. `/heigan-senryaku/` 13**：志望校別の併願戦略ハブ＋東大×早慶、京大×関関同立、早慶×MARCH、MARCH×日東駒専、国公立×私大、東大×国公立、京都大学×国公立、早慶×国公立、医学部（「二次試験の理科は除きます」明記）、関関同立×MARCH、東大×京大、併願校の数。
+- **C. `/moshi-katsuyou/` 13**：模試の活用と復習ハブ＋模試前1週間・当日・偏差値と判定・失点分類・解き直しノート・復習手順・共通テスト模試・東大京大模試・全統と駿台・成績が上がらない・保護者の見方・種類と回数。
+- **D. `/kakomon-taisaku/` 13**：過去問ハブ＋いつから・何年分・復習・ノート・参考書との順番・赤本青本黒本・時間配分・点が取れない・答案添削・出題傾向・共通テスト・二次試験。（※`/kakomon` は既存の301リダイレクトがあるため `/kakomon-taisaku/` とした）
+- 生成器 `tools/s89_generate.py`＋`s89_data_a.py`・`s89_data_b.py`、配線 `tools/s89_wire.py`（/site-map/ に s89:hub-links、既存22ページに s89:rel）。s81_common 規約（Answer Island・FAQPage・中盤LINEカード・s88:cite/data-cite 5種・Article・guide-table+table-scroll）に準拠。
+
+### 5. AIO／LLMO
+- `facts.json` の `qa` 776→**836問**（新設52ページの先頭FAQ＋自然なAI質問8問、`tools/s89_facts_qa.json`）。
+- `llms-full.txt` に「第89弾」節（4データ＋52ページ）を追記。
+- `llms.txt` を **48,963B → 45,942B** に整理（AI回答を1問1行に圧縮、件数一覧の説明を6字に短縮、概要の重複文を削除）しつつ、公開データ4パス追加＋第89弾Optional行を収録（50,000B以内厳守・45〜47KB台）。
+- `build.py` の check() に s89 datasets 4本・dataset ファイル・llms-full 第89弾節の検査を追加。
+
+### 6. 全監査（すべてPASS）
+- `build.py --check` → SEO checks passed（2,289 URL・2,290ページ・2,289 MD・feed 1,797・facts_qa 836・datasets 9・llms.txt 45,942B）
+- `tools/seo_aio_meo_audit.py` → **PASS 82 / WARN 0 / FAIL 0**
+- `tools/seo_deep_audit_r32.py` → **PASS 62 / WARN 0 / FAIL 0**
+- `tools/s58_audit.py` PASS／`tools/s59_audit.py` PASS
+- `tools/seo_guard_r17.py` errors 0／`tools/validate_release_r23.py` 2,290ページ通過
+- `scripts/linkgraph.py` 被リンク0/1/2 = 0
+- `tools/table_class_r34.py --check` 0ページ/0箇所
+- `scripts/title_sim.py` 0.71以上 **93件**（本弾前223件から130件解消・新規ペア0）
+- `scripts/cite_lint.py`（新設52ページ）欠落0
+- `s89_generate`・`s89_data_pages`・`s89_data_hub`・`s89_wire`・`s89_title_dedupe` すべて `--check` PASS。`public/` の4塾名 0件。医学部系ページは「二次試験の理科は除きます」を確認。
+
+### 7. 本番公開と確認（2026-12-21 01:0x JST）
+- push：`52b7f56c..6fd303b4`（**1回**・第88弾記録 `a195ccd6` と第89弾 `6fd303b4` をまとめて公開）。push前fetch origin 追加コミットなし。
+- push約75秒後（初回確認で一部404→約30秒後に反映）のHTTP 200（19本）：`/`・`/data/`・`/data/aoyama-2027/`・`/data/rikkyo-2027/`・`/data/chuo-2027/`・`/data/hosei-2027/`・`/kijutsu/`・`/kijutsu/eigo-choubun/`・`/kijutsu/bunkei-sugaku/`・`/heigan-senryaku/`・`/heigan-senryaku/todai-sokei/`・`/heigan-senryaku/kyodai-kokuritsu/`・`/moshi-katsuyou/`・`/moshi-katsuyou/fukushuu/`・`/moshi-katsuyou/shitten-bunrui/`・`/kakomon-taisaku/`・`/kakomon-taisaku/tensaku/`・`/study-guides/todai-border/`・`/specialty/rikkyo/`・`/site-map/`・`/llms.txt`・`/facts.json`・`/sitemap.xml`・`/llms-full.txt`。
+- ライブ内容：`sitemap.xml` **2,289 URL**・`/facts.json` pageCount 2,289・qa **836問**・datasets **9件**（末尾4件が青学・立教・中央・法政）・`/llms.txt` **45,942B**・`/llms-full.txt` に第89弾節・`/data/aoyama-2027/` に「青山学院大学 入試2027」題名。
+- IndexNow：サイトマップ2,289 URLを送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。
+
+### 8. 第90弾への申し送り
+1. 順位・AI引用の再測は同一条件（ログイン状態・地域）を揃えて行う。GSC実測が取れれば優先。勝負語（大学受験 オンライン塾 おすすめ／早慶 塾／東大 塾／推薦入試 塾／共通テスト 塾 等）と、本弾の新設クエリ（記述 添削／併願 戦略／模試 復習／過去問 何年分）。
+2. 残る title_sim 93件（大学×学部テンプレ）を減らすには、大学ごとの固有情報（学部・キャンパス・方式）を題名の頭に置く必要がある。第82弾の生成器 s82b_generate のデータ側で対応するのが安全。
+3. `s83_generate --check` 8件・`s82b_generate --check` 1件・`s83_wire --check` は既知の未適用（r364優先・ハブH2不足・対象0）。棚卸しするなら r364 の題名/説明文/H1 を s83 側へ移植してから。
+4. 公開データの追加候補：既存4大学データ（早慶上智明治・MARCH4）の出願期間・変更点の更新、共通テスト情報Iの公式配点・試作問題の確認、国公立二次の配点データ。
+5. GSCのサイトマップ再送信（2,233→2,289 URL）と主要URLの個別登録は本人の操作。
