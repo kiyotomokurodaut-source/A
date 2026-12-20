@@ -67,6 +67,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：名桜大学に強い塾と合わせて確認する
+
+- [東海工学部数学に強い塾](https://kurodaschool.jp/specialty/tokai-daigaku-ko-sugaku/)
+- [静岡文化芸術大学に強い塾](https://kurodaschool.jp/specialty/shizuoka-bunka-geijutsu-daigaku/)
+- [四国大学に強い塾](https://kurodaschool.jp/specialty/shikoku-daigaku/)
+- [滋賀大学教育学部対策](https://kurodaschool.jp/specialty/shiga-daigaku-kyoiku/)
+
 ## 名桜大学対策についてよくある質問
 
 名桜大学の対策はいつから始めればいいですか？

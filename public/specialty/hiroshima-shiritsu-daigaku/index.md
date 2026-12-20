@@ -68,6 +68,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：広島市立大学に強い塾と合わせて確認する
+
+- [札幌市立大学に強い塾](https://kurodaschool.jp/specialty/sapporo-shiritsu-daigaku/)
+- [札幌市立大学看護学部に強い塾](https://kurodaschool.jp/specialty/sapporo-shiritsu-daigaku-kango/)
+- [県立広島大学に強い塾](https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku/)
+- [県立広島大学地域創生学部に強い塾](https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku-chiiki-sosei/)
+
 ## 広島市立大学対策についてよくある質問
 
 広島市立大学の対策はいつから始めればいいですか？

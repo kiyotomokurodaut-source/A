@@ -66,6 +66,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：恵泉女学園大学に強い塾と合わせて確認する
+
+- [東京家政大学に強い塾](https://kurodaschool.jp/specialty/tokyo-kasei-daigaku/)
+- [東京海洋大学海洋資源環境学部対策](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku-kaiyo-shigen/)
+- [東京海洋大学海洋生命科学部対策](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku-kaiyo-seimei/)
+- [東京海洋大学海洋工学部対策](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku-kaiyo-ko/)
+
 ## 恵泉女学園大学対策についてよくある質問
 
 恵泉女学園大学の対策はいつから始めればいいですか？

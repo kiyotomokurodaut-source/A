@@ -181,6 +181,12 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：慶應SFC 英語の方式選択と合わせて確認する
+
+- [慶應法 英語の過去問対策](https://kurodaschool.jp/specialty/keio-hogaku-eigo/)
+- [慶應経済 英語対策](https://kurodaschool.jp/specialty/keio-keizai-eigo/)
+- [早稲田政経 英語の過去問対策](https://kurodaschool.jp/specialty/waseda-seikei-eigo/)
+
 ## よくある質問
 
 慶應SFCで英語を選ぶ場合の形式は？

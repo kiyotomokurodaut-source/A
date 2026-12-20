@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾代 相場](https://kurodaschool.jp/hikaku/juku-dai-souba/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：夏期講習 塾の選び方と合わせて確認する
+
+- [冬期講習後の復習法](https://kurodaschool.jp/study-guides/touki-koshu-fukushu/)
+- [出願ミスを防ぐ確認リスト](https://kurodaschool.jp/study-guides/shutsugan-miss-boshi-checklist/)
+- [試験の時間配分の決め方](https://kurodaschool.jp/study-guides/shiken-jikan-haibun-senryaku/)
+
 ## よくある質問
 
 夏期講習は塾で受けるべきですか？

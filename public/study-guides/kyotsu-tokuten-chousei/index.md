@@ -78,6 +78,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：共通テストの得点調整とはと合わせて確認する
+
+- [共通テストまであと2週間でやること](https://kurodaschool.jp/study-guides/kyotsu-2weeks-left/)
+- [共通テスト得点率の目安一覧](https://kurodaschool.jp/study-guides/kyotsu-tokuten-ichiran/)
+
 ## よくある質問
 
 ### 得点調整は毎年行われますか？

@@ -165,6 +165,11 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 関連テーマ：都留文科大学に強い塾と合わせて確認する
+
+- [山形大学地域教育文化学部対策](https://kurodaschool.jp/specialty/yamagata-daigaku-chiiki-kyoiku-bunka/)
+- [静岡文化芸術大学に強い塾](https://kurodaschool.jp/specialty/shizuoka-bunka-geijutsu-daigaku/)
+
 ## よくある質問
 
 都留文科大学に強い塾はどこですか？

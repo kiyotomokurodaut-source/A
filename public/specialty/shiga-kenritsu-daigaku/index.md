@@ -69,6 +69,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：滋賀県立大学に強い塾と合わせて確認する
+
+- [滋賀大学教育学部対策](https://kurodaschool.jp/specialty/shiga-daigaku-kyoiku/)
+- [滋賀大学データサイエンス学部対策](https://kurodaschool.jp/specialty/shiga-daigaku-data-science/)
+- [長崎県立大学に強い塾](https://kurodaschool.jp/specialty/nagasaki-kenritsu-daigaku/)
+
 ## 滋賀県立大学対策についてよくある質問
 
 滋賀県立大学の対策はいつから始めればいいですか？

@@ -68,6 +68,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：福岡女子大学に強い塾と合わせて確認する
+
+- [鎌倉女子大学に強い塾](https://kurodaschool.jp/specialty/kamakura-joshi-daigaku/)
+- [女子栄養大学に強い塾](https://kurodaschool.jp/specialty/joshi-eiyo-daigaku/)
+- [女子栄養大学栄養学部に強い塾](https://kurodaschool.jp/specialty/joshi-eiyo-daigaku-eiyo/)
+
 ## 福岡女子大学対策についてよくある質問
 
 福岡女子大学の対策はいつから始めればいいですか？

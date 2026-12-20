@@ -68,6 +68,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：福岡女子大学国際文理学部に強い塾と合わせて確認する
+
+- [フェリス女学院大学国際交流学部対策](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku-kokusai-koryu/)
+- [新潟県立大学国際地域学部に強い塾](https://kurodaschool.jp/specialty/niigata-kenritsu-daigaku-kokusai-chiiki/)
+
 ## 福岡女子大学国際文理学部対策についてよくある質問
 
 福岡女子大学国際文理学部の対策はいつから始めればいいですか？

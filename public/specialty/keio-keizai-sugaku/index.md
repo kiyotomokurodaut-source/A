@@ -181,6 +181,12 @@ A方式の数学は100分・200点です（慶應義塾大学「2027年度 一�
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：慶應経済 数学の参考書ルートと合わせて確認する
+
+- [慶應商 数学の参考書ルート](https://kurodaschool.jp/specialty/keio-shogaku-sugaku/)
+- [慶應経済 数学型と地歴型どちらを選ぶか](https://kurodaschool.jp/study-guides/keio-keizai-sugaku-vs-chireki/)
+- [京大経済 数学の参考書ルート](https://kurodaschool.jp/specialty/kyodai-keizai-sugaku/)
+
 ## よくある質問
 
 慶應経済学部の数学の配点と時間は？

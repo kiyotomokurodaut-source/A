@@ -81,6 +81,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：地方から二次試験を受けに行く準備と合わせて確認する
+
+- [旧帝大・一橋の理系数学](https://kurodaschool.jp/study-guides/nijishiken-math-data-kyuteidai/)
+- [京大二次試験の対策](https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/)
+
 ## よくある質問
 
 ### 宿泊先の予約はいつ頃がよいですか？

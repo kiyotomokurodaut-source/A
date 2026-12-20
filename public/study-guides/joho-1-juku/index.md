@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [情報Ⅰ対策の進め方](https://kurodaschool.jp/study-guides/joho-1-taisaku/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：情報Ⅰ 塾・共通テスト情報の対策と合わせて確認する
+
+- [共通テスト情報Iの直前対策](https://kurodaschool.jp/study-guides/joho-1-chokuzen/)
+- [共通テスト情報Iのプログラミング問題](https://kurodaschool.jp/study-guides/kyotsu-joho-programming/)
+- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
+
 ## よくある質問
 
 情報Ⅰは塾で対策できますか？

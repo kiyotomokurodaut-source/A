@@ -68,6 +68,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：相模女子大学に強い塾と合わせて確認する
+
+- [奈良女子大学工学部対策](https://kurodaschool.jp/specialty/nara-joshi-daigaku-ko/)
+- [奈良女子大学文学部対策](https://kurodaschool.jp/specialty/nara-joshi-daigaku-bungaku/)
+- [鎌倉女子大学に強い塾](https://kurodaschool.jp/specialty/kamakura-joshi-daigaku/)
+- [女子栄養大学に強い塾](https://kurodaschool.jp/specialty/joshi-eiyo-daigaku/)
+
 ## 相模女子大学対策についてよくある質問
 
 相模女子大学の対策はいつから始めればいいですか？

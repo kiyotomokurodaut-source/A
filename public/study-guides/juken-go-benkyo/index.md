@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [浪人生の塾の選び方](https://kurodaschool.jp/daigaku-juken/ronin/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：受験後の勉強と合わせて確認する
+
+- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)
+- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)
+- [MARCHで数学受験できる学部と選び方](https://kurodaschool.jp/study-guides/march-sugaku-juken-gakubu/)
+
 ## よくある質問
 
 受験が終わったら勉強はやめていいですか？

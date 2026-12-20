@@ -181,6 +181,13 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：早稲田法 国語対策と合わせて確認する
+
+- [早稲田スポーツ科学部に強い塾](https://kurodaschool.jp/specialty/waseda-sports/)
+- [早稲田大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/waseda-nyushi-henkoten-kakunin/)
+- [日大法学部英語に強い塾](https://kurodaschool.jp/specialty/nihon-hogaku-eigo/)
+- [関東学院大学法学部に強い塾](https://kurodaschool.jp/specialty/kanto-gakuin-daigaku-hogaku/)
+
 ## よくある質問
 
 早稲田法学部の国語の配点と時間は？

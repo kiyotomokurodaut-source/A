@@ -69,6 +69,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：新潟県立大学に強い塾と合わせて確認する
+
+- [静岡県立大学看護学部対策](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku-kango/)
+- [島根県立大学に強い塾](https://kurodaschool.jp/specialty/shimane-kenritsu-daigaku/)
+
 ## 新潟県立大学対策についてよくある質問
 
 新潟県立大学の対策はいつから始めればいいですか？

@@ -92,6 +92,12 @@ LINEで無料相談・登録1分
 
 復習が終わったら、次の模試までの期間で何をやるかを決めます。正答率の低い分野を優先し、毎週の計画に「復習する分野」と「解き直す問題」を入れます。計画は次の模試の1週間前までに終わるように立てると、余裕を持って進められます。
 
+## 関連テーマ：全統模試を受けた後はこうすると合わせて確認する
+
+- [模試と過去問どちらを優先すべきか](https://kurodaschool.jp/study-guides/moshi-to-kakomon-yuusen/)
+- [受ける模試の選び方](https://kurodaschool.jp/study-guides/moshi-erabikata/)
+- [模試の結果が悪いときにやること](https://kurodaschool.jp/study-guides/moshi-kekka-warui/)
+
 ## 全統模試対策についてよくある質問
 
 全統模試の結果が悪かったのですが、志望校を下げるべきですか？

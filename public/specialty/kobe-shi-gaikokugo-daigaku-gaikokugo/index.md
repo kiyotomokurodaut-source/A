@@ -68,6 +68,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：神戸市外国語大学外国語学部に強い塾と合わせて確認する
+
+- [神戸市外国語大学外国語学部対策](https://kurodaschool.jp/specialty/kobe-gaidai-gaikokugo/)
+- [北九州市立大学外国語学部対策](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-gaikokugo/)
+- [愛知県立大学外国語学部対策](https://kurodaschool.jp/specialty/aichi-kenritsu-daigaku-gaikokugo/)
+
 ## 神戸市外国語大学外国語学部対策についてよくある質問
 
 神戸市外国語大学外国語学部の対策はいつから始めればいいですか？

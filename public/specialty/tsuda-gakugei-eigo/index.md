@@ -86,6 +86,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：津田塾大学学芸学部 英語 塾と合わせて確認する
+
+- [津田塾大学 英語 塾](https://kurodaschool.jp/specialty/tsuda-eigo/)
+- [東京女子大学 英語 塾](https://kurodaschool.jp/specialty/tokyo-joshi-eigo/)
+
 ## よくある質問
 
 津田塾大学学芸学部 英語 塾は、黒田塾で対応できますか？

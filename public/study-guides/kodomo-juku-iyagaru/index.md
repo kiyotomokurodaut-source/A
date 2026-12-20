@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [子どものやる気と声かけ](https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：子どもが塾を嫌がるときと合わせて確認する
+
+- [慶應義塾大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/keio-nyushi-henkoten-kakunin/)
+- [関関同立と産近甲龍の併願パターン](https://kurodaschool.jp/study-guides/kankandoritsu-sankinkoryu-heigan/)
+- [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)
+
 ## よくある質問
 
 子どもが塾を嫌がったら辞めさせるべきですか？

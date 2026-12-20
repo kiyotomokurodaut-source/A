@@ -78,6 +78,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：共通テスト英語リスニング直前1週間の仕上げ方と合わせて確認する
+
+- [共通テスト漢文の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kanbun-chokuzen/)
+- [共通テスト地歴・公民の直前対策](https://kurodaschool.jp/study-guides/kyotsu-shakai-chokuzen/)
+
 ## よくある質問
 
 ### 直前1週間でリスニングの点は上がりますか？

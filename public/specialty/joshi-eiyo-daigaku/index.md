@@ -68,6 +68,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：女子栄養大学に強い塾と合わせて確認する
+
+- [東京家政大学栄養学部に強い塾](https://kurodaschool.jp/specialty/tokyo-kasei-daigaku-eiyo/)
+- [静岡県立大学食品栄養科学部対策](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku-shokuhin-eiyo/)
+- [聖心女子大学に強い塾](https://kurodaschool.jp/specialty/seishin-joshi-daigaku/)
+
 ## 女子栄養大学対策についてよくある質問
 
 女子栄養大学の対策はいつから始めればいいですか？

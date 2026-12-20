@@ -103,6 +103,11 @@ LINEで無料相談・登録1分
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：中学受験で塾と家庭教師を併用するときの役割分担と合わせて確認する
+
+- [中学受験は小5からで間に合うか](https://kurodaschool.jp/study-guides/chugaku-sho5-maniau/)
+- [中学受験の算数の計算ミスと単元のつまずきを減らす方法](https://kurodaschool.jp/study-guides/chugaku-sansu-miss/)
+
 ## よくある質問
 
 ### 塾と個別指導の併用は、週何回が目安ですか？

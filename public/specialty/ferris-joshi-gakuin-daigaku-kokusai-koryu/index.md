@@ -68,6 +68,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：フェリス女学院大学国際交流学部対策と合わせて確認する
+
+- [福岡女子大学国際文理学部に強い塾](https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku-kokusai-bunri/)
+- [聖心女子大学に強い塾](https://kurodaschool.jp/specialty/seishin-joshi-daigaku/)
+
 ## フェリス女学院大学国際交流学部対策についてよくある質問
 
 フェリス女学院大学国際交流学部の対策はいつから始めればいいですか？

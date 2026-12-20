@@ -68,6 +68,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：鎌倉女子大学に強い塾と合わせて確認する
+
+- [清泉女子大学に強い塾](https://kurodaschool.jp/specialty/seisen-joshi-daigaku/)
+- [相模女子大学に強い塾](https://kurodaschool.jp/specialty/sagami-joshi-daigaku/)
+- [奈良女子大学生活環境学部対策](https://kurodaschool.jp/specialty/nara-joshi-daigaku-seikatsu-kankyo/)
+- [奈良女子大学理学部対策](https://kurodaschool.jp/specialty/nara-joshi-daigaku-rigaku/)
+
 ## 鎌倉女子大学対策についてよくある質問
 
 鎌倉女子大学の対策はいつから始めればいいですか？

@@ -167,6 +167,11 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%9D%B1%E4%BA%AC%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%A6%E6%B5%B7%E6%B4%8B%E8%B3%87%E6%BA%90%E7%92%B0%E5%A2%83%E5%AD%A6%E9%83%A8%E5%AF%BE%E7%AD%96%EF%BD%9C%E6%9D%B1%E5%A4%A7%E5%8D%92%E5%A1%BE%E9%95%B7%E3%81%8C%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%B0%8E%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 関連テーマ：東京海洋大学海洋資源環境学部対策と合わせて確認する
+
+- [東京家政大学栄養学部に強い塾](https://kurodaschool.jp/specialty/tokyo-kasei-daigaku-eiyo/)
+- [徳島大学生物資源産業学部対策](https://kurodaschool.jp/specialty/tokushima-daigaku-seibutsu-shigen-sangyo/)
+
 ## よくある質問
 
 東京海洋大学海洋資源環境学部に強い塾はどこですか？

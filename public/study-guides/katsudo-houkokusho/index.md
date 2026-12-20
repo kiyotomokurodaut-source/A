@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [面接対策 塾](https://kurodaschool.jp/study-guides/mensetsu-taisaku-juku/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：活動報告書の書き方と合わせて確認する
+
+- [共通テストまであと2週間でやること](https://kurodaschool.jp/study-guides/kyotsu-2weeks-left/)
+- [国公立前期・後期と私立併願の日程設計](https://kurodaschool.jp/study-guides/kokuritsu-zenki-koki-shiritsu-heigan/)
+- [国公立大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/kokuritsu-nyushi-henkoten-kakunin/)
+
 ## よくある質問
 
 活動報告書に書く実績がありません。どうすればいいですか？

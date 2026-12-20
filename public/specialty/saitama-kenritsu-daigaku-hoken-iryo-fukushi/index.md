@@ -68,6 +68,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：埼玉県立大学保健医療福祉学部対策と合わせて確認する
+
+- [神奈川県立保健福祉大学に強い塾](https://kurodaschool.jp/specialty/kanagawa-kenritsu-hoken-fukushi-daigaku/)
+- [愛知県立大学教育福祉学部対策](https://kurodaschool.jp/specialty/aichi-kenritsu-daigaku-kyoiku-fukushi/)
+
 ## 埼玉県立大学保健医療福祉学部対策についてよくある質問
 
 埼玉県立大学保健医療福祉学部の対策はいつから始めればいいですか？

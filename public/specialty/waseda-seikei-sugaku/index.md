@@ -181,6 +181,12 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：早稲田政経 数学の方式比較と合わせて確認する
+
+- [早稲田商 数学の方式選択](https://kurodaschool.jp/specialty/waseda-shogaku-sugaku/)
+- [早稲田政治経済（科目）対策の塾](https://kurodaschool.jp/specialty/waseda-seikei-kamoku/)
+- [慶應商 数学の参考書ルート](https://kurodaschool.jp/specialty/keio-shogaku-sugaku/)
+
 ## よくある質問
 
 早稲田政経は数学が必須ですか？

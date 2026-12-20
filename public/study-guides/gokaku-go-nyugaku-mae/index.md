@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中1から塾に通う場合の設計](https://kurodaschool.jp/koko-juken/chu1/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：合格後・入学前の勉強と合わせて確認する
+
+- [補習塾とは](https://kurodaschool.jp/study-guides/hoshu-juku/)
+- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)
+- [受験コーチング塾の選び方](https://kurodaschool.jp/study-guides/coaching-juku-erabikata/)
+
 ## よくある質問
 
 合格後は勉強しなくていいですか？

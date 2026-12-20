@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [評定平均の上げ方](https://kurodaschool.jp/study-guides/hyotei-heikin/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：高1 塾はいつから必要かと合わせて確認する
+
+- [共通テスト対策に塾は必要か](https://kurodaschool.jp/study-guides/kyotsu-juku-hitsuyo/)
+- [過去問の点数の記録方法](https://kurodaschool.jp/study-guides/kakomon-tensuu-kiroku-houhou/)
+- [過去問の大問1だけ解く戦略は有効か](https://kurodaschool.jp/study-guides/kakomon-daimon1-dake/)
+
 ## よくある質問
 
 高1から塾に行くのは早いですか？

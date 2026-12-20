@@ -86,6 +86,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：岡山大学 数学 塾と合わせて確認する
+
+- [数学で部分点を狙う書き方](https://kurodaschool.jp/study-guides/sugaku-bubunten-nerai/)
+- [早稲田商 数学の方式選択](https://kurodaschool.jp/specialty/waseda-shogaku-sugaku/)
+- [早稲田政経 数学の方式比較](https://kurodaschool.jp/specialty/waseda-seikei-sugaku/)
+
 ## よくある質問
 
 岡山大学 数学 塾は、黒田塾で対応できますか？

@@ -63,6 +63,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校受験の進め方](https://kurodaschool.jp/koko-juken/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：部活と塾の両立と合わせて確認する
+
+- [模試と過去問どちらを優先すべきか](https://kurodaschool.jp/study-guides/moshi-to-kakomon-yuusen/)
+- [MARCH共通テスト利用と一般の併願設計](https://kurodaschool.jp/study-guides/march-kyotsu-riyo-to-ippan/)
+
 ## よくある質問
 
 部活と塾は両立できますか？

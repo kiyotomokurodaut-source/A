@@ -66,6 +66,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：神奈川県立保健福祉大学に強い塾と合わせて確認する
+
+- [埼玉県立大学保健医療福祉学部対策](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku-hoken-iryo-fukushi/)
+- [愛知県立大学教育福祉学部対策](https://kurodaschool.jp/specialty/aichi-kenritsu-daigaku-kyoiku-fukushi/)
+- [岡山県立大学に強い塾](https://kurodaschool.jp/specialty/okayama-kenritsu-daigaku/)
+
 ## 神奈川県立保健福祉大学対策についてよくある質問
 
 神奈川県立保健福祉大学の対策はいつから始めればいいですか？

@@ -164,6 +164,12 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 関連テーマ：会津大学に強い塾と合わせて確認する
+
+- [大学受験は12月からでも間に合う？優先順位と進め方](https://kurodaschool.jp/study-guides/daigaku-12gatsu-kara/)
+- [大学受験の塾を始める判断の目安](https://kurodaschool.jp/study-guides/juku-itsukara-daigaku/)
+- [山梨県立大学に強い塾](https://kurodaschool.jp/specialty/yamanashi-kenritsu-daigaku/)
+
 ## よくある質問
 
 会津大学に強い塾はどこですか？

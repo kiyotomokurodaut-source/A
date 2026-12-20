@@ -86,6 +86,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：中国・四国の国公立 英語 塾と合わせて確認する
+
+- [北陸・東海の国公立 英語 塾](https://kurodaschool.jp/specialty/hokuriku-tokai-kokkouritsu-eigo/)
+- [北海道・東北の国公立 英語 塾](https://kurodaschool.jp/specialty/hokkaido-tohoku-kokkouritsu-eigo/)
+
 ## よくある質問
 
 中国・四国の国公立 英語 塾は、黒田塾で対応できますか？

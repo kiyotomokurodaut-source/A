@@ -87,6 +87,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：北陸・東海の国公立 塾と合わせて確認する
+
+- [九州・沖縄の国公立 数学 塾](https://kurodaschool.jp/specialty/kyushu-okinawa-kokkouritsu-sugaku/)
+- [九州・沖縄の国公立 塾](https://kurodaschool.jp/specialty/kyushu-okinawa-kokkouritsu-juku/)
+
 ## よくある質問
 
 北陸・東海の国公立 塾は、黒田塾で対応できますか？

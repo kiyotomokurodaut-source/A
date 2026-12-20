@@ -70,6 +70,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：フェリス女学院大学に強い塾と合わせて確認する
+
+- [清泉女子大学に強い塾](https://kurodaschool.jp/specialty/seisen-joshi-daigaku/)
+- [相模女子大学に強い塾](https://kurodaschool.jp/specialty/sagami-joshi-daigaku/)
+
 ## フェリス女学院大学対策についてよくある質問
 
 フェリス女学院大学の対策はいつから始めればいいですか？

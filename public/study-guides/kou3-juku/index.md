@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高3の年間スケジュール](https://kurodaschool.jp/specialty/kou3-schedule/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：高3 塾は間に合うかと合わせて確認する
+
+- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)
+- [英語外部試験の換算方式の見方](https://kurodaschool.jp/study-guides/eigo-gaibu-kansan-mikata/)
+- [受験コーチング塾の選び方](https://kurodaschool.jp/study-guides/coaching-juku-erabikata/)
+
 ## よくある質問
 
 高3の夏から塾に入っても間に合いますか？

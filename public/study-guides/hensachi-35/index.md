@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験で成績が上がらない](https://kurodaschool.jp/daigaku-juken/seiseki-agaranai/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：偏差値35からの勉強法と合わせて確認する
+
+- [偏差値60からの伸ばし方](https://kurodaschool.jp/study-guides/hensachi-60/)
+- [通信制高校からの指定校推薦](https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/)
+- [得意科目重視方式の仕組み](https://kurodaschool.jp/study-guides/tokui-kamoku-jushi-nyushi/)
+
 ## よくある質問
 
 偏差値35から大学に合格できますか？

@@ -92,6 +92,12 @@ LINEで無料相談・登録1分
 
 復習は基礎的な問題から順に、間違えた問題を解き直します。失点を「知識不足」「読み違い」「時間不足」に分け、知識不足なら教科書に戻って確認します。1週間後にもう一度解き、解けた問題はノートから外していきます。
 
+## 関連テーマ：進研模試を受けた後はこうすると合わせて確認する
+
+- [模試と過去問どちらを優先すべきか](https://kurodaschool.jp/study-guides/moshi-to-kakomon-yuusen/)
+- [受ける模試の選び方](https://kurodaschool.jp/study-guides/moshi-erabikata/)
+- [模試で解けない理由](https://kurodaschool.jp/study-guides/moshi-de-tsukaenai/)
+
 ## 進研模試対策についてよくある質問
 
 進研模試の結果が悪かったのですが、志望校を下げるべきですか？

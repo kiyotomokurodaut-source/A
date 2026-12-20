@@ -181,6 +181,13 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：慶應法 小論文の方式と採点条件と合わせて確認する
+
+- [慶應文 小論文の参考書ルート](https://kurodaschool.jp/specialty/keio-bungaku-shoronbun/)
+- [慶應SFC 小論文対策](https://kurodaschool.jp/specialty/keio-sfc-shoronbun/)
+- [慶應看護医療学部に強い塾](https://kurodaschool.jp/specialty/keio-kango/)
+- [慶應商 A方式とB方式どちらが有利か](https://kurodaschool.jp/study-guides/keio-sho-a-vs-b/)
+
 ## よくある質問
 
 慶應法学部の小論文の時間と配点は？

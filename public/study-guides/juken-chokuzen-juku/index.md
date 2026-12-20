@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾見学の質問リスト](https://kurodaschool.jp/hikaku/juku-kengaku-shitsumon/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：受験直前に塾へ入る判断と合わせて確認する
+
+- [高校受験の直前1か月の勉強計画](https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/)
+- [MARCHで数学受験できる学部と選び方](https://kurodaschool.jp/study-guides/march-sugaku-juken-gakubu/)
+- [大学受験にかかる費用の全体像](https://kurodaschool.jp/study-guides/juken-hiyo-zentaizo/)
+
 ## よくある質問
 
 受験直前に塾へ入っても意味がありますか？

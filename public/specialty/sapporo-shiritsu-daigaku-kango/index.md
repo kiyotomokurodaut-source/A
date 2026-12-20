@@ -68,6 +68,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：札幌市立大学看護学部に強い塾と合わせて確認する
+
+- [名古屋市立大学看護学部対策](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-kango/)
+- [名古屋市立大学総合生命理学部対策](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-sogo-seimei-ri/)
+- [名古屋市立大学経済学部対策](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-keizai/)
+
 ## 札幌市立大学看護学部対策についてよくある質問
 
 札幌市立大学看護学部の対策はいつから始めればいいですか？

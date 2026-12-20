@@ -68,6 +68,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：新潟県立大学国際地域学部に強い塾と合わせて確認する
+
+- [県立広島大学地域創生学部に強い塾](https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku-chiiki-sosei/)
+- [兵庫県立大学国際商経学部対策](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-kokusai-shokei/)
+
 ## 新潟県立大学国際地域学部対策についてよくある質問
 
 新潟県立大学国際地域学部の対策はいつから始めればいいですか？

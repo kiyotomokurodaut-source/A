@@ -63,6 +63,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [E判定からの立て直し](https://kurodaschool.jp/study-guides/mock-e-hantei-recovery/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：偏差値40からの勉強法と合わせて確認する
+
+- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)
+- [成成明学獨國武の併願の組み方](https://kurodaschool.jp/study-guides/seiseimeigaku-heigan/)
+
 ## よくある質問
 
 偏差値40から志望校に合格できますか？

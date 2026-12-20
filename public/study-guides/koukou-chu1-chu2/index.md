@@ -94,6 +94,11 @@ LINEで無料相談・登録1分
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：高校受験は中1・中2から何をするかと合わせて確認する
+
+- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)
+- [高校受験の直前1か月の勉強計画](https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/)
+
 ## よくある質問
 
 ### 中1から塾に通う必要はありますか？

@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [学習管理・コーチング](https://kurodaschool.jp/study-coaching/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：独学の限界を感じたらと合わせて確認する
+
+- [塾の探し方と決め方](https://kurodaschool.jp/study-guides/juku-sagashikata/)
+- [塾で受験勉強を始めるなら何から？最初にやる5つの手順](https://kurodaschool.jp/study-guides/juku-nani-kara/)
+- [大学受験にかかる費用の全体像](https://kurodaschool.jp/study-guides/juken-hiyo-zentaizo/)
+
 ## よくある質問
 
 独学の限界を感じたら塾に行くべきですか？

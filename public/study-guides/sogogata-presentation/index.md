@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学別の推薦・総合型](https://kurodaschool.jp/suisen/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：総合型選抜 プレゼンテーション対策と合わせて確認する
+
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
+- [国公立大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/kokuritsu-nyushi-henkoten-kakunin/)
+- [慶應義塾大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/keio-nyushi-henkoten-kakunin/)
+
 ## よくある質問
 
 総合型選抜のプレゼンテーション対策は塾でできますか？

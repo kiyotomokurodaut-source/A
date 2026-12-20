@@ -77,6 +77,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：関東学院大学に強い塾と合わせて確認する
+
+- [フェリス女学院大学に強い塾](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/)
+- [フェリス女学院大学国際交流学部対策](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku-kokusai-koryu/)
+- [東京農工大学工学部対策](https://kurodaschool.jp/specialty/tokyo-noko-daigaku-ko/)
+
 ## 関東学院大学対策についてよくある質問
 
 関東学院大学の対策はいつから始めればいいですか？

@@ -181,6 +181,12 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：慶應経済 英語対策と合わせて確認する
+
+- [慶應経済 数学型と地歴型どちらを選ぶか](https://kurodaschool.jp/study-guides/keio-keizai-sugaku-vs-chireki/)
+- [成蹊経済学部英語に強い塾](https://kurodaschool.jp/specialty/seikei-keizai-eigo/)
+- [慶應法 英語の過去問対策](https://kurodaschool.jp/specialty/keio-hogaku-eigo/)
+
 ## よくある質問
 
 慶應経済学部の英語の配点と時間は？

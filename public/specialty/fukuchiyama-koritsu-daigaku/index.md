@@ -67,6 +67,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：福知山公立大学に強い塾と合わせて確認する
+
+- [宮崎公立大学に強い塾](https://kurodaschool.jp/specialty/miyazaki-koritsu-daigaku/)
+- [青森公立大学に強い塾](https://kurodaschool.jp/specialty/aomori-koritsu-daigaku/)
+- [和歌山大学観光学部対策](https://kurodaschool.jp/specialty/wakayama-daigaku-kanko/)
+- [都留文科大学に強い塾](https://kurodaschool.jp/specialty/tsuru-bunka-daigaku/)
+
 ## 福知山公立大学対策についてよくある質問
 
 福知山公立大学の対策はいつから始めればいいですか？

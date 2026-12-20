@@ -66,6 +66,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：青森公立大学に強い塾と合わせて確認する
+
+- [宮崎公立大学に強い塾](https://kurodaschool.jp/specialty/miyazaki-koritsu-daigaku/)
+- [福知山公立大学に強い塾](https://kurodaschool.jp/specialty/fukuchiyama-koritsu-daigaku/)
+- [青森大学に強い塾](https://kurodaschool.jp/specialty/aomori-daigaku/)
+- [大学受験は12月からでも間に合う？優先順位と進め方](https://kurodaschool.jp/study-guides/daigaku-12gatsu-kara/)
+
 ## 青森公立大学対策についてよくある質問
 
 青森公立大学の対策はいつから始めればいいですか？

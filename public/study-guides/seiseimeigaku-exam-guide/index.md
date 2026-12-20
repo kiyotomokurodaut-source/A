@@ -111,6 +111,12 @@ LINEで無料相談・登録1分
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：成成明学の受験対策と合わせて確認する
+
+- [成成明学獨國武の併願の組み方](https://kurodaschool.jp/study-guides/seiseimeigaku-heigan/)
+- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)
+- [共通テスト利用の科目数の選び方](https://kurodaschool.jp/study-guides/kyotsu-riyo-kamokusuu-erabikata/)
+
 ## よくある質問
 
 ### 成成明学とMARCHの難易度の差はどのくらいですか？

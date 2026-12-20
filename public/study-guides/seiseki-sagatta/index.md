@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：塾で成績が下がったときと合わせて確認する
+
+- [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)
+- [共通テスト英語リスニング直前1週間の仕上げ方](https://kurodaschool.jp/study-guides/kyotsu-listening-chokuzen/)
+
 ## よくある質問
 
 塾に通っているのに成績が下がるのはなぜですか？

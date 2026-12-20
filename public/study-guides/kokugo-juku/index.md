@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [現代文の読み方](https://kurodaschool.jp/study-guides/gendaibun-yomikata/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：国語 塾と合わせて確認する
+
+- [東大国語の対策](https://kurodaschool.jp/study-guides/todai-kokugo/)
+- [共通テスト国語の実用的な文章](https://kurodaschool.jp/study-guides/kyotsu-kokugo-jitsuyo/)
+- [早稲田文 国語の参考書ルート](https://kurodaschool.jp/specialty/waseda-bungaku-kokugo/)
+
 ## よくある質問
 
 国語は塾で伸びますか？

@@ -181,6 +181,13 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：早稲田文 国語の参考書ルートと合わせて確認する
+
+- [日本女子大学文学部 国語 塾](https://kurodaschool.jp/specialty/nihon-joshi-bungaku-kokugo/)
+- [國學院文学部国語に強い塾](https://kurodaschool.jp/specialty/kokugakuin-bungaku-kokugo/)
+- [大東文化文学部国語に強い塾](https://kurodaschool.jp/specialty/daito-bunka-bungaku-kokugo/)
+- [早稲田大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/waseda-nyushi-henkoten-kakunin/)
+
 ## よくある質問
 
 早稲田文学部の国語の配点は？

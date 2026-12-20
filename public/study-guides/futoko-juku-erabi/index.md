@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [保護者の方へ](https://kurodaschool.jp/for-parents/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：不登校 塾選びの基準と合わせて確認する
+
+- [不登校の経験を面接・志望理由書でどう伝えるか](https://kurodaschool.jp/study-guides/futoko-mensetsu-tsutaekata/)
+- [高校出願に向けた内申と面接の備え方](https://kurodaschool.jp/study-guides/futoko-koukou-juken/)
+- [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)
+
 ## よくある質問
 
 不登校の子に塾は必要ですか？

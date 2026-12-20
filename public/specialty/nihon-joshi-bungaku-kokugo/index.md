@@ -86,6 +86,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：日本女子大学文学部 国語 塾と合わせて確認する
+
+- [日本女子大学 国語 塾](https://kurodaschool.jp/specialty/nihon-joshi-kokugo/)
+- [女子大 国語 塾](https://kurodaschool.jp/specialty/joshi-kokugo/)
+
 ## よくある質問
 
 日本女子大学文学部 国語 塾は、黒田塾で対応できますか？

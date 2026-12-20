@@ -67,6 +67,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：東洋英和女学院大学に強い塾と合わせて確認する
+
+- [神戸市外国語大学外国語学部に強い塾](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku-gaikokugo/)
+- [恵泉女学園大学に強い塾](https://kurodaschool.jp/specialty/keisen-jogakuen-daigaku/)
+- [関東学院大学に強い塾](https://kurodaschool.jp/specialty/kanto-gakuin-daigaku/)
+
 ## 東洋英和女学院大学対策についてよくある質問
 
 東洋英和女学院大学の対策はいつから始めればいいですか？

@@ -70,6 +70,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：城西大学に強い塾と合わせて確認する
+
+- [都留文科大学教養学部対策](https://kurodaschool.jp/specialty/tsuru-bunka-daigaku-kyoyo/)
+- [都留文科大学文学部対策](https://kurodaschool.jp/specialty/tsuru-bunka-daigaku-bungaku/)
+- [東洋英和女学院大学に強い塾](https://kurodaschool.jp/specialty/toyo-eiwa-jogakuin-daigaku/)
+- [鳥取大学地域学部対策](https://kurodaschool.jp/specialty/tottori-daigaku-chiiki/)
+
 ## 城西大学対策についてよくある質問
 
 城西大学の対策はいつから始めればいいですか？

@@ -69,6 +69,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：長野県立大学に強い塾と合わせて確認する
+
+- [長野大学社会福祉学部対策](https://kurodaschool.jp/specialty/nagano-daigaku-shakai-fukushi/)
+- [熊本県立大学に強い塾](https://kurodaschool.jp/specialty/kumamoto-kenritsu-daigaku/)
+
 ## 長野県立大学対策についてよくある質問
 
 長野県立大学の対策はいつから始めればいいですか？

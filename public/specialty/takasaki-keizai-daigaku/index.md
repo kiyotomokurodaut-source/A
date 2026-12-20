@@ -165,6 +165,11 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 関連テーマ：高崎経済大学に強い塾と合わせて確認する
+
+- [香川大学経済学部対策](https://kurodaschool.jp/specialty/kagawa-daigaku-keizai/)
+- [富山大学経済学部対策](https://kurodaschool.jp/specialty/toyama-daigaku-keizai/)
+
 ## よくある質問
 
 高崎経済大学に強い塾はどこですか？

@@ -97,6 +97,11 @@ LINEで無料相談・登録1分
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：塾で受験勉強を始めるなら何から？最初にやる5つの手順と合わせて確認する
+
+- [大学受験は12月からでも間に合う？優先順位と進め方](https://kurodaschool.jp/study-guides/daigaku-12gatsu-kara/)
+- [三角関数が苦手な人の戻り方](https://kurodaschool.jp/study-guides/math-sankaku-kansu/)
+
 ## よくある質問
 
 ### 塾に入ったら、まず何をするのですか？

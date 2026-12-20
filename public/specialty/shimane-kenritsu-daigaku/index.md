@@ -68,6 +68,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：島根県立大学に強い塾と合わせて確認する
+
+- [島根大学総合理工学部対策](https://kurodaschool.jp/specialty/shimane-daigaku-sogo-riko/)
+- [島根大学生物資源科学部対策](https://kurodaschool.jp/specialty/shimane-daigaku-seibutsu-shigen-kagaku/)
+- [島根大学法文学部対策](https://kurodaschool.jp/specialty/shimane-daigaku-houbun/)
+
 ## 島根県立大学対策についてよくある質問
 
 島根県立大学の対策はいつから始めればいいですか？

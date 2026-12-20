@@ -66,6 +66,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：宮崎公立大学に強い塾と合わせて確認する
+
+- [宮崎大学地域資源創成学部対策](https://kurodaschool.jp/specialty/miyazaki-daigaku-chiiki-shigen/)
+- [福知山公立大学に強い塾](https://kurodaschool.jp/specialty/fukuchiyama-koritsu-daigaku/)
+- [青森公立大学に強い塾](https://kurodaschool.jp/specialty/aomori-koritsu-daigaku/)
+- [宮崎大学農学部対策](https://kurodaschool.jp/specialty/miyazaki-daigaku-nogaku/)
+
 ## 宮崎公立大学対策についてよくある質問
 
 宮崎公立大学の対策はいつから始めればいいですか？

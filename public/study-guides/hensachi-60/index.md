@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [偏差値を上げる勉強法](https://kurodaschool.jp/plan/hensachi-ageru/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：偏差値60からの伸ばし方と合わせて確認する
+
+- [偏差値40からの勉強法](https://kurodaschool.jp/study-guides/hensachi-40/)
+- [偏差値35からの勉強法](https://kurodaschool.jp/study-guides/hensachi-35/)
+- [参考書が終わらないときの優先順位](https://kurodaschool.jp/study-guides/sankosho-owaranai-yuusen/)
+
 ## よくある質問
 
 偏差値60から難関大学に合格できますか？

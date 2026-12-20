@@ -73,6 +73,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：東京家政大学に強い塾と合わせて確認する
+
+- [東京海洋大学海洋生命科学部対策](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku-kaiyo-seimei/)
+- [東京海洋大学海洋工学部対策](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku-kaiyo-ko/)
+- [東京農工大学農学部対策](https://kurodaschool.jp/specialty/tokyo-noko-daigaku-nogaku/)
+
 ## 東京家政大学対策についてよくある質問
 
 東京家政大学の対策はいつから始めればいいですか？

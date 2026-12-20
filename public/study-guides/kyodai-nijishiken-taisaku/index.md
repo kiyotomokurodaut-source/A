@@ -96,6 +96,11 @@ LINEで無料相談・登録1分
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：東大卒の塾長が教える京大二次試験の対策と合わせて確認する
+
+- [京大特色入試の対策](https://kurodaschool.jp/study-guides/kyodai-tokushoku/)
+- [旧帝大・一橋の理系数学](https://kurodaschool.jp/study-guides/nijishiken-math-data-kyuteidai/)
+
 ## よくある質問
 
 ### 京大の二次試験はすべて記述式ですか？

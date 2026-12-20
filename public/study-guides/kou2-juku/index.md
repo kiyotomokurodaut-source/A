@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高2の冬休みの勉強](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：高2 塾の始め方と合わせて確認する
+
+- [塾の探し方と決め方](https://kurodaschool.jp/study-guides/juku-sagashikata/)
+- [塾で受験勉強を始めるなら何から？最初にやる5つの手順](https://kurodaschool.jp/study-guides/juku-nani-kara/)
+- [補習塾とは](https://kurodaschool.jp/study-guides/hoshu-juku/)
+
 ## よくある質問
 
 高2から塾を始めるのは遅いですか？

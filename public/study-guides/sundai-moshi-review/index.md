@@ -92,6 +92,12 @@ LINEで無料相談・登録1分
 
 復習のときは、失点を「知識不足」「読み違い」「時間不足」「書き方」の4つに分けて記録します。書き方による失点が多い場合は、同じ問題を時間を置いてもう一度書いてみます。判定は目安として受け取り、記述の失点を次の模試につなげてください。
 
+## 関連テーマ：駿台全国模試を受けた後はこうすると合わせて確認する
+
+- [模試と過去問どちらを優先すべきか](https://kurodaschool.jp/study-guides/moshi-to-kakomon-yuusen/)
+- [受ける模試の選び方](https://kurodaschool.jp/study-guides/moshi-erabikata/)
+- [模試で解けない理由](https://kurodaschool.jp/study-guides/moshi-de-tsukaenai/)
+
 ## 駿台全国模試対策についてよくある質問
 
 駿台全国模試の結果が悪かったのですが、志望校を下げるべきですか？

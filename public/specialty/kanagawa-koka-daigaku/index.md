@@ -69,6 +69,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：神奈川工科大学に強い塾と合わせて確認する
+
+- [高知工科大学に強い塾](https://kurodaschool.jp/specialty/kochi-koka-daigaku/)
+- [高知工科大学経済・マネジメント学群対策](https://kurodaschool.jp/specialty/kochi-koka-daigaku-keizai-management/)
+- [神奈川大学に強い塾](https://kurodaschool.jp/specialty/kanagawa-daigaku/)
+- [高知工科大学理工学群対策](https://kurodaschool.jp/specialty/kochi-koka-daigaku-riko-gun/)
+
 ## 神奈川工科大学対策についてよくある質問
 
 神奈川工科大学の対策はいつから始めればいいですか？

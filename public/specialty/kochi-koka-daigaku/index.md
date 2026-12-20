@@ -165,6 +165,11 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 関連テーマ：高知工科大学に強い塾と合わせて確認する
+
+- [高知大学農林海洋科学部対策](https://kurodaschool.jp/specialty/kochi-daigaku-norin-kaiyo/)
+- [高知大学人文社会科学部対策](https://kurodaschool.jp/specialty/kochi-daigaku-jinbun-shakai-kagaku/)
+
 ## よくある質問
 
 高知工科大学に強い塾はどこですか？

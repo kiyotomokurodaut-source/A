@@ -80,6 +80,11 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 関連テーマ：医学部受験の併願と合わせて確認する
+
+- [看護学部の併願の組み方](https://kurodaschool.jp/study-guides/kango-gakubu-heigan/)
+- [成成明学獨國武の併願の組み方](https://kurodaschool.jp/study-guides/seiseimeigaku-heigan/)
+
 ## 医学部受験の併願についてよくある質問
 
 国公立と私立、どちらを軸にすべきですか？

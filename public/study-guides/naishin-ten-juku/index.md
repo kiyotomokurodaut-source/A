@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [内申点の計算方法](https://kurodaschool.jp/study-guides/naishin-keisan/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：内申点 塾で上げられるかと合わせて確認する
+
+- [内申点が足りない高校受験](https://kurodaschool.jp/study-guides/naishin-tarinai/)
+- [通信制高校からの指定校推薦](https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/)
+- [得意科目重視方式の仕組み](https://kurodaschool.jp/study-guides/tokui-kamoku-jushi-nyushi/)
+
 ## よくある質問
 
 内申点は塾で上げられますか？

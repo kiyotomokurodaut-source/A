@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [医学部 面接 塾](https://kurodaschool.jp/specialty/igakubu-mensetsu/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：面接対策 塾と合わせて確認する
+
+- [京大二次試験の対策](https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/)
+- [公立大学の中期日程とは](https://kurodaschool.jp/study-guides/chuki-nittei-taisaku/)
+- [不登校の経験を面接・志望理由書でどう伝えるか](https://kurodaschool.jp/study-guides/futoko-mensetsu-tsutaekata/)
+
 ## よくある質問
 
 面接対策は塾でできますか？

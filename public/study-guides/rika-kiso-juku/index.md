@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [化学の科目対策](https://kurodaschool.jp/subject/kagaku/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：理科基礎 塾と合わせて確認する
+
+- [オープンキャンパスの使い方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)
+- [MARCH入試変更点の確認方法](https://kurodaschool.jp/study-guides/march-nyushi-henkoten-kakunin/)
+- [共通テストの得点調整とは](https://kurodaschool.jp/study-guides/kyotsu-tokuten-chousei/)
+
 ## よくある質問
 
 理科基礎は塾で対策できますか？

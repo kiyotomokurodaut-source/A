@@ -94,6 +94,11 @@ LINEで無料相談・登録1分
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方と合わせて確認する
+
+- [過去問の復習に何倍の時間をかけるか](https://kurodaschool.jp/study-guides/kakomon-fukushu-jikan/)
+- [試験の時間配分の決め方](https://kurodaschool.jp/study-guides/shiken-jikan-haibun-senryaku/)
+
 ## よくある質問
 
 ### 浪人生は1日何時間勉強すればよいですか？

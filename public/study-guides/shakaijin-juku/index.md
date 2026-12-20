@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [社会人入試の対策](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：社会人 塾の選び方と合わせて確認する
+
+- [共通テスト公共・政治経済の攻略](https://kurodaschool.jp/study-guides/kyotsu-koukyo-seikei/)
+- [共通テスト公共・倫理の攻略](https://kurodaschool.jp/study-guides/kyotsu-koukyo-rinri/)
+- [高校受験は中1・中2から何をするか](https://kurodaschool.jp/study-guides/koukou-chu1-chu2/)
+
 ## よくある質問
 
 社会人でも塾に通えますか？

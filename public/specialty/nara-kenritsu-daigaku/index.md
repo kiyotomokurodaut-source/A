@@ -66,6 +66,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：奈良県立大学に強い塾と合わせて確認する
+
+- [山口県立大学に強い塾](https://kurodaschool.jp/specialty/yamaguchi-kenritsu-daigaku/)
+- [静岡県立大学薬学部対策](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku-yakugaku/)
+- [静岡県立大学国際関係学部対策](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku-kokusai-kankei/)
+
 ## 奈良県立大学対策についてよくある質問
 
 奈良県立大学の対策はいつから始めればいいですか？

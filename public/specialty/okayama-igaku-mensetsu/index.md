@@ -86,6 +86,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：岡山大学医学部 面接 塾と合わせて確認する
+
+- [不登校の経験を面接・志望理由書でどう伝えるか](https://kurodaschool.jp/study-guides/futoko-mensetsu-tsutaekata/)
+- [大阪公立大学医学部 数学 塾](https://kurodaschool.jp/specialty/osaka-kouritsu-igaku-sugaku/)
+
 ## よくある質問
 
 岡山大学医学部 面接 塾は、黒田塾で対応できますか？

@@ -68,6 +68,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：岡山県立大学に強い塾と合わせて確認する
+
+- [滋賀県立大学に強い塾](https://kurodaschool.jp/specialty/shiga-kenritsu-daigaku/)
+- [埼玉県立大学に強い塾](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku/)
+- [新潟県立大学に強い塾](https://kurodaschool.jp/specialty/niigata-kenritsu-daigaku/)
+
 ## 岡山県立大学対策についてよくある質問
 
 岡山県立大学の対策はいつから始めればいいですか？

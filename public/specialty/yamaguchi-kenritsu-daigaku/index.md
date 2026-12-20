@@ -68,6 +68,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：山口県立大学に強い塾と合わせて確認する
+
+- [山口大学人文学部対策](https://kurodaschool.jp/specialty/yamaguchi-daigaku-jinbun/)
+- [長崎県立大学経営学部に強い塾](https://kurodaschool.jp/specialty/nagasaki-kenritsu-daigaku-keiei/)
+- [熊本県立大学に強い塾](https://kurodaschool.jp/specialty/kumamoto-kenritsu-daigaku/)
+
 ## 山口県立大学対策についてよくある質問
 
 山口県立大学の対策はいつから始めればいいですか？

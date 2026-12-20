@@ -67,6 +67,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：秋田県立大学に強い塾と合わせて確認する
+
+- [山口県立大学に強い塾](https://kurodaschool.jp/specialty/yamaguchi-kenritsu-daigaku/)
+- [滋賀県立大学に強い塾](https://kurodaschool.jp/specialty/shiga-kenritsu-daigaku/)
+- [埼玉県立大学に強い塾](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku/)
+
 ## 秋田県立大学対策についてよくある質問
 
 秋田県立大学の対策はいつから始めればいいですか？

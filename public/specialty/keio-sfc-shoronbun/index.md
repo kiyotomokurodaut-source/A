@@ -181,6 +181,13 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：慶應SFC 小論文対策と合わせて確認する
+
+- [慶應法 小論文の方式と採点条件](https://kurodaschool.jp/specialty/keio-hogaku-shoronbun/)
+- [慶應文 小論文の参考書ルート](https://kurodaschool.jp/specialty/keio-bungaku-shoronbun/)
+- [上智大学 小論文対策](https://kurodaschool.jp/specialty/sophia-shoronbun/)
+- [ICU 小論文対策](https://kurodaschool.jp/specialty/icu-shoronbun/)
+
 ## よくある質問
 
 慶應SFCの小論文の時間と配点は？

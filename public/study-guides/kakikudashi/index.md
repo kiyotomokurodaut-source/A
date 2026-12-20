@@ -119,6 +119,11 @@ LINEで無料相談・登録1分
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：書き下し文の書き方と合わせて確認する
+
+- [MARCH入試変更点の確認方法](https://kurodaschool.jp/study-guides/march-nyushi-henkoten-kakunin/)
+- [共通テスト利用の科目数の選び方](https://kurodaschool.jp/study-guides/kyotsu-riyo-kamokusuu-erabikata/)
+
 ## よくある質問
 
 ### 書き下し文はひらがなとカタカナのどちらで書きますか？

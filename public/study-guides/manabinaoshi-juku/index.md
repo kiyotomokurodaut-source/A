@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [補習塾（オンライン）](https://kurodaschool.jp/hoshu/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：学び直し 塾の選び方と合わせて確認する
+
+- [直前期1か月の優先順位](https://kurodaschool.jp/study-guides/chokuzen-1kagetsu-yuusenjunni/)
+- [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)
+- [早稲田大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/waseda-nyushi-henkoten-kakunin/)
+
 ## よくある質問
 
 学び直しは塾と独学のどちらがいいですか？

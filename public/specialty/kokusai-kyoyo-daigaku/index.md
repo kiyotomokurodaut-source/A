@@ -68,6 +68,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：国際教養大学に強い塾と合わせて確認する
+
+- [早稲田国際教養 英語の方式](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo-eigo/)
+- [宇都宮大学国際学部対策](https://kurodaschool.jp/specialty/utsunomiya-daigaku-kokusai/)
+- [都留文科大学教養学部対策](https://kurodaschool.jp/specialty/tsuru-bunka-daigaku-kyoyo/)
+
 ## 国際教養大学対策についてよくある質問
 
 国際教養大学の対策はいつから始めればいいですか？

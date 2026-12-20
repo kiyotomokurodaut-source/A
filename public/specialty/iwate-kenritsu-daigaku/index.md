@@ -71,6 +71,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：岩手県立大学に強い塾と合わせて確認する
+
+- [島根県立大学に強い塾](https://kurodaschool.jp/specialty/shimane-kenritsu-daigaku/)
+- [埼玉県立大学保健医療福祉学部対策](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku-hoken-iryo-fukushi/)
+
 ## 岩手県立大学対策についてよくある質問
 
 岩手県立大学の対策はいつから始めればいいですか？

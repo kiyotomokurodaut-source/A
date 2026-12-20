@@ -162,6 +162,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：医学部面接対策と合わせて確認する
+
+- [医学部面接の対策](https://kurodaschool.jp/study-guides/igakubu-mensetsu/)
+- [不登校の経験を面接・志望理由書でどう伝えるか](https://kurodaschool.jp/study-guides/futoko-mensetsu-tsutaekata/)
+
 ## よくある質問
 
 医学部 面接 塾は、黒田塾で対応できますか？

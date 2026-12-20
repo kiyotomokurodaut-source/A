@@ -181,6 +181,12 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：早稲田商 英語対策と合わせて確認する
+
+- [東大文系 英語対策](https://kurodaschool.jp/specialty/todai-bunkei-eigo/)
+- [英語外部試験の換算方式の見方](https://kurodaschool.jp/study-guides/eigo-gaibu-kansan-mikata/)
+- [早稲田政経 英語の過去問対策](https://kurodaschool.jp/specialty/waseda-seikei-eigo/)
+
 ## よくある質問
 
 早稲田商学部の英語の配点は型で違いますか？

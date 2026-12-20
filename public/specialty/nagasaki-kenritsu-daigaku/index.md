@@ -72,6 +72,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：長崎県立大学に強い塾と合わせて確認する
+
+- [秋田県立大学に強い塾](https://kurodaschool.jp/specialty/akita-kenritsu-daigaku/)
+- [山梨県立大学に強い塾](https://kurodaschool.jp/specialty/yamanashi-kenritsu-daigaku/)
+
 ## 長崎県立大学対策についてよくある質問
 
 長崎県立大学の対策はいつから始めればいいですか？

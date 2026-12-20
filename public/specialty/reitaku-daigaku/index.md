@@ -69,6 +69,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：麗澤大学に強い塾と合わせて確認する
+
+- [小樽商科大学に強い塾](https://kurodaschool.jp/specialty/otaru-shoka-daigaku/)
+- [小樽商科大学商学部対策](https://kurodaschool.jp/specialty/otaru-shoka-daigaku-shogaku/)
+- [京都府立大学公共政策学部対策](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku-kokyo-seisaku/)
+- [京都府立大学文学部対策](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku-bungaku/)
+
 ## 麗澤大学対策についてよくある質問
 
 麗澤大学の対策はいつから始めればいいですか？

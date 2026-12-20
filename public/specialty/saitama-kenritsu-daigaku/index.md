@@ -68,6 +68,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：埼玉県立大学に強い塾と合わせて確認する
+
+- [岡山県立大学に強い塾](https://kurodaschool.jp/specialty/okayama-kenritsu-daigaku/)
+- [奈良県立大学に強い塾](https://kurodaschool.jp/specialty/nara-kenritsu-daigaku/)
+
 ## 埼玉県立大学対策についてよくある質問
 
 埼玉県立大学の対策はいつから始めればいいですか？

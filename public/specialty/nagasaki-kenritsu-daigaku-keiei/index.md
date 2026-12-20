@@ -68,6 +68,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：長崎県立大学経営学部に強い塾と合わせて確認する
+
+- [静岡県立大学経営情報学部対策](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku-keiei-joho/)
+- [岩手県立大学に強い塾](https://kurodaschool.jp/specialty/iwate-kenritsu-daigaku/)
+
 ## 長崎県立大学経営学部対策についてよくある質問
 
 長崎県立大学経営学部の対策はいつから始めればいいですか？

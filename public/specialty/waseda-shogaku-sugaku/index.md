@@ -181,6 +181,12 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：早稲田商 数学の方式選択と合わせて確認する
+
+- [早稲田政経 数学の方式比較](https://kurodaschool.jp/specialty/waseda-seikei-sugaku/)
+- [一橋商 数学の過去問対策](https://kurodaschool.jp/specialty/hitotsubashi-shogaku-sugaku/)
+- [早稲田商 数学型と地歴公民型どちらが有利か](https://kurodaschool.jp/study-guides/waseda-sho-sugaku-vs-chireki/)
+
 ## よくある質問
 
 早稲田商学部の数学型の配点は？

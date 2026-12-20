@@ -63,6 +63,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [補習塾（オンライン）](https://kurodaschool.jp/hoshu/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：小学生 塾の選び方と合わせて確認する
+
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)
+- [国公立前期・後期と私立併願の日程設計](https://kurodaschool.jp/study-guides/kokuritsu-zenki-koki-shiritsu-heigan/)
+
 ## よくある質問
 
 小学生は塾にいつから通わせるべきですか？

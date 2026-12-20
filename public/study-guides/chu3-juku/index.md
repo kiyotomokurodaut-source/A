@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [定期テスト 塾](https://kurodaschool.jp/study-guides/teiki-test-juku/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：中3 塾はいつから・どこがいいかと合わせて確認する
+
+- [MARCH入試変更点の確認方法](https://kurodaschool.jp/study-guides/march-nyushi-henkoten-kakunin/)
+- [国公立前期・後期と私立併願の日程設計](https://kurodaschool.jp/study-guides/kokuritsu-zenki-koki-shiritsu-heigan/)
+- [国公立大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/kokuritsu-nyushi-henkoten-kakunin/)
+
 ## よくある質問
 
 中3の夏から塾に入っても間に合いますか？

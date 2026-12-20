@@ -68,6 +68,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：岩手県立大学ソフトウェア情報学部対策と合わせて確認する
+
+- [静岡県立大学経営情報学部対策](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku-keiei-joho/)
+- [兵庫県立大学社会情報科学部対策](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-shakai-joho/)
+
 ## 岩手県立大学ソフトウェア情報学部対策についてよくある質問
 
 岩手県立大学ソフトウェア情報学部の対策はいつから始めればいいですか？

@@ -83,6 +83,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：オープンキャンパスの使い方と合わせて確認する
+
+- [受ける模試の選び方](https://kurodaschool.jp/study-guides/moshi-erabikata/)
+- [三角関数が苦手な人の戻り方](https://kurodaschool.jp/study-guides/math-sankaku-kansu/)
+
 ## よくある質問
 
 ### オープンキャンパスは高1・高2でも行ってよいですか？

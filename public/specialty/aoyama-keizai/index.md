@@ -151,6 +151,12 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：青学経済の参考書ルートと合わせて確認する
+
+- [京大経済 数学の参考書ルート](https://kurodaschool.jp/specialty/kyodai-keizai-sugaku/)
+- [慶應経済 数学の参考書ルート](https://kurodaschool.jp/specialty/keio-keizai-sugaku/)
+- [帝京経済学部英語に強い塾](https://kurodaschool.jp/specialty/teikyo-keizai-eigo/)
+
 ## 青山学院大学経済学部対策についてよくある質問
 
 数学なしで青山学院大学経済学部を受けられますか？

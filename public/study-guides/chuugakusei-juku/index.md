@@ -62,6 +62,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [内申点 塾](https://kurodaschool.jp/study-guides/naishin-ten-juku/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：中学生 塾の選び方と合わせて確認する
+
+- [中学生の勉強のやる気が出ないとき](https://kurodaschool.jp/study-guides/chuugakusei-yaruki/)
+- [慶應義塾大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/keio-nyushi-henkoten-kakunin/)
+
 ## よくある質問
 
 中学生は塾にいつから通うべきですか？

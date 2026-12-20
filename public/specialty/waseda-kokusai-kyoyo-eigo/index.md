@@ -182,6 +182,13 @@ Writingは読解演習と分けて時間を計り、構成メモを作ってか�
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：早稲田国際教養 英語の方式と合わせて確認する
+
+- [立命館国際関係 英語の方式の読み方](https://kurodaschool.jp/specialty/ritsumeikan-kokusai-kankei-eigo/)
+- [青学国際政経 英語の過去問の使い方](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei-eigo/)
+- [早稲田政経 英語の過去問対策](https://kurodaschool.jp/specialty/waseda-seikei-eigo/)
+- [早稲田教育 英語の方式比較](https://kurodaschool.jp/specialty/waseda-kyoiku-eigo/)
+
 ## よくある質問
 
 早稲田国際教養学部の英語の配点は？

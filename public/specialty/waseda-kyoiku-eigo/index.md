@@ -181,6 +181,13 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：早稲田教育 英語の方式比較と合わせて確認する
+
+- [早稲田政経 英語の過去問対策](https://kurodaschool.jp/specialty/waseda-seikei-eigo/)
+- [早稲田国際教養 英語の方式](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo-eigo/)
+- [早稲田商 英語対策](https://kurodaschool.jp/specialty/waseda-shogaku-eigo/)
+- [東京一科 英語の塾](https://kurodaschool.jp/specialty/tokyo-ichi-eigo/)
+
 ## よくある質問
 
 早稲田教育学部の英語の配点は学科で違いますか？

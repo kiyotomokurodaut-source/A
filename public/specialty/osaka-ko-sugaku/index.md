@@ -93,6 +93,11 @@ LINEで無料相談・登録1分
 
 [LINEで「阪大工学部数学志望」と相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E9%98%AA%E5%A4%A7%E5%B7%A5%E5%AD%A6%E9%83%A8%E6%95%B0%E5%AD%A6%E5%BF%97%E6%9C%9B%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 関連テーマ：阪大工学部 数学の塾と合わせて確認する
+
+- [大阪公立大学医学部 数学 塾](https://kurodaschool.jp/specialty/osaka-kouritsu-igaku-sugaku/)
+- [東海工学部数学に強い塾](https://kurodaschool.jp/specialty/tokai-daigaku-ko-sugaku/)
+
 ## よくある質問
 
 阪大工学部 数学 塾に強い塾はどこですか？

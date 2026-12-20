@@ -70,6 +70,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：県立広島大学に強い塾と合わせて確認する
+
+- [新潟県立大学に強い塾](https://kurodaschool.jp/specialty/niigata-kenritsu-daigaku/)
+- [奈良県立大学に強い塾](https://kurodaschool.jp/specialty/nara-kenritsu-daigaku/)
+
 ## 県立広島大学対策についてよくある質問
 
 県立広島大学の対策はいつから始めればいいですか？

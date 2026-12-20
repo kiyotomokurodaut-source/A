@@ -1292,3 +1292,14 @@ LINEで無料相談・登録1分
 - [共通テスト利用は何校出願すべきか](https://kurodaschool.jp/study-guides/kyotsu-riyo-nankou/)
 - [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)
 - [私立文系で数学選択は有利か｜判断基準](https://kurodaschool.jp/study-guides/shiritsu-bunkei-sugaku-sentaku/)
+
+## テーマ別に探す：見落としやすい対策ページ
+
+- [秋田県の大学受験に強い](https://kurodaschool.jp/specialty/akita/)
+- [福井県の大学受験に強い](https://kurodaschool.jp/specialty/fukui/)
+- [石川県の大学受験に強い](https://kurodaschool.jp/specialty/ishikawa/)
+- [岩手県の大学受験に強い](https://kurodaschool.jp/specialty/iwate/)
+- [奈良県の大学受験に強い](https://kurodaschool.jp/specialty/nara/)
+- [滋賀県の大学受験に強い](https://kurodaschool.jp/specialty/shiga/)
+- [鳥取県の大学受験に強い](https://kurodaschool.jp/specialty/tottori/)
+- [和歌山県の大学受験に強い](https://kurodaschool.jp/specialty/wakayama/)

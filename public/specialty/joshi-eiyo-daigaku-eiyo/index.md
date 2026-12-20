@@ -68,6 +68,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：女子栄養大学栄養学部に強い塾と合わせて確認する
+
+- [福岡女子大学に強い塾](https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku/)
+- [フェリス女学院大学に強い塾](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/)
+
 ## 女子栄養大学栄養学部対策についてよくある質問
 
 女子栄養大学栄養学部の対策はいつから始めればいいですか？

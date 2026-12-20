@@ -64,6 +64,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [勉強記録の付け方](https://kurodaschool.jp/plan/kiroku/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：ゲームと勉強の両立と合わせて確認する
+
+- [受験後の勉強](https://kurodaschool.jp/study-guides/juken-go-benkyo/)
+- [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)
+
 ## よくある質問
 
 ゲームを禁止すべきですか？

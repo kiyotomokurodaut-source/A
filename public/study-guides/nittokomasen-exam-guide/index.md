@@ -121,6 +121,12 @@ LINEで無料相談・登録1分
 
 費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
+## 関連テーマ：日東駒専の受験対策と合わせて確認する
+
+- [MARCHと日東駒専の併願の組み方](https://kurodaschool.jp/study-guides/march-nittokomasen-heigan/)
+- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)
+- [参考書が終わらないときの優先順位](https://kurodaschool.jp/study-guides/sankosho-owaranai-yuusen/)
+
 ## よくある質問
 
 ### 日東駒専の中で、大学ごとに難しさは違いますか？

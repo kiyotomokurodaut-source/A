@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾代 相場](https://kurodaschool.jp/hikaku/juku-dai-souba/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：春期講習の選び方と合わせて確認する
+
+- [冬期講習後の復習法](https://kurodaschool.jp/study-guides/touki-koshu-fukushu/)
+- [直前期1か月の優先順位](https://kurodaschool.jp/study-guides/chokuzen-1kagetsu-yuusenjunni/)
+- [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)
+
 ## よくある質問
 
 春期講習は受けるべきですか？

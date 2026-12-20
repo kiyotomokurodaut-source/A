@@ -181,6 +181,12 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：早稲田政経 英語の過去問対策と合わせて確認する
+
+- [青学国際政経 英語の過去問の使い方](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei-eigo/)
+- [早稲田教育 英語の方式比較](https://kurodaschool.jp/specialty/waseda-kyoiku-eigo/)
+- [早稲田国際教養 英語の方式](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo-eigo/)
+
 ## よくある質問
 
 早稲田政経の英語は、共通テストだけで判定されますか？

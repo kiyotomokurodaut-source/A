@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験の学習計画](https://kurodaschool.jp/daigaku-juken/keikaku/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：勉強法が分からないときの始め方と合わせて確認する
+
+- [通信制高校からの指定校推薦](https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/)
+- [成成明学獨國武の併願の組み方](https://kurodaschool.jp/study-guides/seiseimeigaku-heigan/)
+- [旧帝大・一橋の理系数学](https://kurodaschool.jp/study-guides/nijishiken-math-data-kyuteidai/)
+
 ## よくある質問
 
 勉強法が分からないときは何から始めればいいですか？

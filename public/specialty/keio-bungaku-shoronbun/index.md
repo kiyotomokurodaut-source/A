@@ -182,6 +182,13 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：慶應文 小論文の参考書ルートと合わせて確認する
+
+- [慶應SFC 小論文対策](https://kurodaschool.jp/specialty/keio-sfc-shoronbun/)
+- [早稲田文 国語の参考書ルート](https://kurodaschool.jp/specialty/waseda-bungaku-kokugo/)
+- [東京一科 小論文の塾](https://kurodaschool.jp/specialty/tokyo-ichi-shoronbun/)
+- [慶應薬学部に強い塾](https://kurodaschool.jp/specialty/keio-yakugaku/)
+
 ## よくある質問
 
 慶應文学部の小論文の時間と配点は？

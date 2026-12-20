@@ -69,6 +69,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：札幌市立大学に強い塾と合わせて確認する
+
+- [名古屋市立大学人文社会学部対策](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-jinbun-shakai/)
+- [北九州市立大学国際環境工学部対策](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-kokusai-kankyo-ko/)
+- [北九州市立大学経済学部対策](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-keizai/)
+
 ## 札幌市立大学対策についてよくある質問
 
 札幌市立大学の対策はいつから始めればいいですか？

@@ -63,6 +63,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [不登校の子のオンライン塾](https://kurodaschool.jp/futoko/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：通信制高校 塾選びと合わせて確認する
+
+- [通信制高校からの指定校推薦](https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/)
+- [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)
+- [関関同立と産近甲龍の併願パターン](https://kurodaschool.jp/study-guides/kankandoritsu-sankinkoryu-heigan/)
+
 ## よくある質問
 
 通信制高校生に塾は必要ですか？

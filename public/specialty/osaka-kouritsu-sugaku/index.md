@@ -86,6 +86,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 関連テーマ：大阪公立大学 数学 塾と合わせて確認する
+
+- [大阪公立大学医学部 数学 塾](https://kurodaschool.jp/specialty/osaka-kouritsu-igaku-sugaku/)
+- [阪大工学部 数学の塾](https://kurodaschool.jp/specialty/osaka-ko-sugaku/)
+- [大阪公立大学 小論文対策](https://kurodaschool.jp/specialty/osaka-kouritsu-shoronbun/)
+
 ## よくある質問
 
 大阪公立大学 数学 塾は、黒田塾で対応できますか？

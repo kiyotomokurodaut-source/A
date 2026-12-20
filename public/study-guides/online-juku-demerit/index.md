@@ -114,6 +114,11 @@ LINEで無料相談・登録1分
 
 デメリットへの対策を、受講前の確認項目に落とすなら、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)が使えます。
 
+## 関連テーマ：オンライン塾のデメリットと合わせて確認する
+
+- [オンライン家庭教師の選び方](https://kurodaschool.jp/study-guides/online-kateikyou-erabikata/)
+- [塾に行けないときのオンラインの使い方](https://kurodaschool.jp/study-guides/juku-ikenai-online/)
+
 ## よくある質問
 
 ### オンライン塾でも質問はできますか？

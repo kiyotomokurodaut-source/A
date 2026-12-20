@@ -181,6 +181,12 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 関連テーマ：慶應法 英語の過去問対策と合わせて確認する
+
+- [明治法 英語の過去問の使い方](https://kurodaschool.jp/specialty/meiji-hogaku-eigo/)
+- [慶應SFC 英語の方式選択](https://kurodaschool.jp/specialty/keio-sfc-eigo/)
+- [同志社法 英語の過去問の使い方](https://kurodaschool.jp/specialty/doshisha-hogaku-eigo/)
+
 ## よくある質問
 
 慶應法学部の英語の配点と時間は？
