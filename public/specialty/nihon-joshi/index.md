@@ -2,7 +2,7 @@
 title: "日本女子大学｜本女受験の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/nihon-joshi/"
 description: "日本女子大学対策なら黒田塾。学部・方式ごとに科目と形式を確認し、基礎を固めて目標点を科目ごとに配分する計画を、東大卒講師が答案の確認から併願まで個別に設計するオンライン個別指導です。入塾金なし・費用は月額のみ。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 日本女子大学専門対策。
@@ -12,7 +12,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の日本女子大学専門対策は、志望学部の募集要項と現在の答案を並べ、英語・国語・社会（または文系数学）のどこで点を落としているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月12日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月21日
+
+**このページの役割：**日本女子大学の**大学全体の正本**です。目白キャンパスと7学部（家政学部・文学部・人間社会学部・理学部・国際文化学部・建築デザイン学部・食科学部）の構成をまとめています。文学部は [日本女子大学文学部対策](https://kurodaschool.jp/specialty/nihon-joshi-bungaku/)、人間社会学部は [日本女子大学人間社会学部対策](https://kurodaschool.jp/specialty/nihon-joshi-ningen-shakai/)、国語は [日本女子大学 国語の塾](https://kurodaschool.jp/specialty/nihon-joshi-kokugo/)、推薦・総合型は [日本女子大学 推薦・総合型](https://kurodaschool.jp/specialty/nihon-joshi-suisen/)をご覧ください。
 
 **45分の無料「受験戦略診断」**
 
