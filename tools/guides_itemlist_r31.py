@@ -75,9 +75,12 @@ def payload(items: list[dict]) -> str:
         "itemListElement": [
             {
                 "@type": "ListItem",
-                "position": i,
+                # 第85弾: position を外して /study-guides/ の初期表示を220KB以内に戻した
+                # （deep #110）。順序は配列順で表す。
                 "name": item["name"],
-                "url": item["url"],
+                # 第85弾: URLはページ内相対パス（同一オリジン）にし、/study-guides/ の
+                # 重量を220KB以内に戻す（deep #110）。監査 #79 は SITE を除いて照合する。
+                "url": item["url"].replace(SITE, ""),
                 # 第75弾: 246本分の説明文を全部入れると /study-guides/ の初期表示が
                 # 重くなるため（deep #110）、一覧の ItemList は name と url だけにした。
                 # 説明は各記事の meta description と llms-full.txt にある。

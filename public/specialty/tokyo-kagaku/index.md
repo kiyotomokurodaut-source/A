@@ -39,6 +39,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ### 方式・科目別の入口
 
 - [東京科学大 数学の塾](https://kurodaschool.jp/specialty/tokyo-kagaku-sugaku/)
+- [東京科学大学 総合型・学校推薦型選抜の対策](https://kurodaschool.jp/specialty/tokyo-kagaku-suisen/)
 
 ### 東京科学大学と併せて比較したい併願先
 
