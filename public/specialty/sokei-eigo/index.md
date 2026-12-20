@@ -13,6 +13,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 早慶の学部・方式ごとの配点と塾選びは [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)で整理しています。
 
+早慶 塾の選び方と費用は [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)で整理しています。
+
 **この記事の要点**
 
 - 早慶の英語は学部ごとに別問題。志望学部の過去問と募集要項で形式を先に確認する

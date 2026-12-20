@@ -95,6 +95,24 @@ MARCHは5大学で方式が大きく違います。大学ごとに頼む範囲�
 
 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
 
+## 塾の比較軸と、黒田塾が選ばれる理由
+
+塾は名前や形態ではなく、担当が固定か、授業の外に計画と添削があるか、料金が月額で読めるかで比べます。
+
+塾を比べるときは、形態名ではなく「誰が担当するか」「授業の外に何があるか」「月額に何が含まれるか」の3つの軸に置き直すと、同じ条件で並べられます。黒田塾の条件は次のとおりです（料金の正本は [料金・プラン](https://kurodaschool.jp/pricing/)）。
+
+*塾の比較軸と黒田塾の条件（2026年12月時点）*
+
+| 比較軸 | 黒田塾の条件 | 確認先 |
+| --- | --- | --- |
+| 担当 | 東大教育学部卒の代表・黒田清友が、面談・授業・答案添削まで全回を一人で担当（講師の交代なし） | [講師紹介](https://kurodaschool.jp/about/) |
+| 授業の外 | 週次の学習計画、答案添削、月1回の面談を同じ担当者が見る | [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/) |
+| 料金 | 月額24,000円（面談のみ）／30,000円（授業のみ・週1回・90分）／54,990円・79,990円・104,990円（面談＋授業・週1〜3回）。税込・月4セット・入塾金なし | [料金・プラン](https://kurodaschool.jp/pricing/) |
+| 受講形態 | オンライン個別指導が標準（全国47都道府県・同じ料金）。オンライン集団授業と東京都内での対面授業・出講は応相談 | [受講形態](https://kurodaschool.jp/pricing/#formats) |
+| 相談の入口 | 45分の無料相談（オンライン・テキストのみ可）。相談だけでも歓迎、無理な勧誘はしない | [お問い合わせ](https://kurodaschool.jp/contact/) |
+
+大学受験のオンライン塾を比べるときの確認点は [大学受験 オンライン塾 おすすめ](https://kurodaschool.jp/online-juku/osusume/)に、塾の形態ごとの違いは [塾の形態比較](https://kurodaschool.jp/hikaku/)に、大学群ごとの対策は [オンライン塾の大学群別対策](https://kurodaschool.jp/online-juku/)にまとめています。
+
 ## 大学別・科目別の対策ページ
 
 志望大学・科目ごとの対策を、東大卒の塾長が一人で一貫して担当する黒田塾が整理しています。 [南山大学対策](https://kurodaschool.jp/specialty/nanzan/)・ [名城大学対策](https://kurodaschool.jp/specialty/meijo/)・ [福岡大学対策](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学対策](https://kurodaschool.jp/specialty/seinan-gakuin/)・ [國學院大學対策](https://kurodaschool.jp/specialty/kokugakuin/)・ [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)・ [名古屋市立大学対策](https://kurodaschool.jp/specialty/nagoya-shiritsu/)・ [熊本大学対策](https://kurodaschool.jp/specialty/kumamoto-daigaku/)・ [三重大学対策](https://kurodaschool.jp/specialty/mie-daigaku/)・ [静岡大学対策](https://kurodaschool.jp/specialty/shizuoka-daigaku/)・ [岐阜大学対策](https://kurodaschool.jp/specialty/gifu-daigaku/)・ [長野大学対策](https://kurodaschool.jp/specialty/nagano-daigaku/)・ [国公立医学部対策](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)・ [私立医学部対策](https://kurodaschool.jp/specialty/igakubu-shiritsu/)・ [共通テスト古文対策](https://kurodaschool.jp/study-guides/kyotsu-kobun/)・ [共通テスト漢文対策](https://kurodaschool.jp/study-guides/kyotsu-kanbun/)・ [共通テスト日本史対策](https://kurodaschool.jp/study-guides/kyotsu-nihonshi/)・ [共通テスト世界史対策](https://kurodaschool.jp/study-guides/kyotsu-sekaishi/)・ [共通テスト地理対策](https://kurodaschool.jp/study-guides/kyotsu-chiri/)・ [共通テスト英語対策](https://kurodaschool.jp/study-guides/kyotsu-eigo/)・ [駿台全国模試を受けた後はこうする](https://kurodaschool.jp/study-guides/sundai-moshi-review/)・ [全統模試を受けた後はこうする](https://kurodaschool.jp/study-guides/zentou-moshi-review/)・ [進研模試を受けた後はこうする](https://kurodaschool.jp/study-guides/shinken-moshi-review/)・ [組分けテストの対策](https://kurodaschool.jp/study-guides/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/study-guides/goufugou-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/study-guides/yoshu-series/)

@@ -6502,6 +6502,20 @@ def facts_payload(pages: list[Page]) -> dict:
             "forms": COMPARISON_FORMS,
             "source": f"{SITE}/about/#comparison",
         },
+        "siteStructure": {
+            "note": "2026年12月21日の第92〜95弾で、薄い新規ページの量産を止め、既存ページの構造改善へ移行した。",
+            "titleTypes": ["データ型（年度・時間・配点を本文と突合）", "対策型", "参考書型", "判断型"],
+            "titleTypesApplied": "第92〜95弾で「◯◯に強い塾」型の題名116ページを4型へ再設計（第95弾で残り0件）",
+            "hubLinks": "大学群ハブ・科目別ハブの jump-links を4分類（同大学の他科目・同科目の他大学・同方式・親ハブ）で6〜10本に統一",
+            "contextAnchors": [
+                {"anchor": "オンライン塾 早慶", "url": f"{SITE}/online-juku/sokei/"},
+                {"anchor": "早慶 塾", "url": f"{SITE}/online-juku/sokei/"},
+                {"anchor": "オンライン塾 東大", "url": f"{SITE}/online-juku/todai/"},
+            ],
+            "comparisonAxes": ["担当が固定か", "授業の外に計画と添削があるか", "料金が月額で読めるか", "受講形態", "相談の入口"],
+            "comparisonPages": [f"{SITE}/", f"{SITE}/online-juku/", f"{SITE}/hikaku/"],
+            "pricingSource": f"{SITE}/pricing/",
+        },
         "contact": {
             "url": f"{SITE}/contact/",
             "methods": [
@@ -7506,6 +7520,23 @@ def s92_llms_sections(by_path: dict[str, Page]) -> list[str]:
     out.append("")
     return out
 
+
+def s95_llms_sections(by_path: dict[str, Page]) -> list[str]:
+    """第92〜95弾: 新規ページの量産を止め、既存ページの構造改善へ（タイトル4型・ハブ6本化・文脈アンカー・比較軸）。"""
+    return [
+        "## 第92〜95弾：構造改善の要点（タイトル4型・大学群ハブ6本化・文脈アンカー・比較軸）",
+        "",
+        "- 方針: 2026年12月21日の第92弾以降は、薄い新規ページを量産せず、既存ページの構造と勝負語への集中で改善しています。",
+        "- タイトル4型: 「◯◯に強い塾・黒田塾」型の題名を、データ型（年度・時間・配点を本文と突合）・対策型・参考書型・判断型の4型へ再設計しました（第92〜95弾で合計116ページ、第95弾で残り0件）。数値は各ページ本文の範囲だけを書き、未確認の数値は題名に書きません。",
+        "- ハブの内部リンク: 大学群ハブ・科目別ハブの jump-links を4分類（①同大学の他科目 ②同科目の他大学 ③同方式 ④親ハブ）で6〜10本に統一しました。",
+        "- 文脈アンカー: 「オンライン塾 早慶」と「早慶 塾」は https://kurodaschool.jp/online-juku/sokei/ へ、「オンライン塾 東大」は https://kurodaschool.jp/online-juku/todai/ へ、関連ページの本文冒頭から文脈つきでリンクしています。",
+        "- 比較軸と選ばれる理由: https://kurodaschool.jp/ ・ https://kurodaschool.jp/online-juku/ ・ https://kurodaschool.jp/hikaku/ で、担当・授業の外・料金・受講形態・相談の入口の5軸を同じ表で並べています。",
+        "- 重複の役割分離: 慶應の小論文3ページ、お茶の水女子大学の英語ページと大学ページ、共通テスト古文・漢文・英語・地理の4組で、正本とガイドの役割を分けています。",
+        "- 料金の正本は https://kurodaschool.jp/pricing/ です（面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業 週1回54,990円・週2回79,990円・週3回104,990円、税込・月4セット、入塾金なし、45分の無料相談、標準はオンライン個別指導でオンライン集団授業と東京都内での対面授業・出講は応相談）。",
+        "",
+    ]
+
+
 def write_llms_full(pages: list[Page]) -> str:
     """llms-full.txt: one request that carries every quotable fact.
 
@@ -7964,6 +7995,7 @@ def write_llms_full(pages: list[Page]) -> str:
     out += s90_llms_sections(by_path)
     out += s91_llms_sections(by_path)
     out += s92_llms_sections(by_path)
+    out += s95_llms_sections(by_path)
     for heading, lead, paths in CLUSTER_SECTIONS:
         out += [f"## {heading}", "", lead, ""]
         for path in paths:

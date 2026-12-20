@@ -6897,6 +6897,44 @@
     },
     "source": "https://kurodaschool.jp/about/#comparison"
   },
+  "siteStructure": {
+    "note": "2026年12月21日の第92〜95弾で、薄い新規ページの量産を止め、既存ページの構造改善へ移行した。",
+    "titleTypes": [
+      "データ型（年度・時間・配点を本文と突合）",
+      "対策型",
+      "参考書型",
+      "判断型"
+    ],
+    "titleTypesApplied": "第92〜95弾で「◯◯に強い塾」型の題名116ページを4型へ再設計（第95弾で残り0件）",
+    "hubLinks": "大学群ハブ・科目別ハブの jump-links を4分類（同大学の他科目・同科目の他大学・同方式・親ハブ）で6〜10本に統一",
+    "contextAnchors": [
+      {
+        "anchor": "オンライン塾 早慶",
+        "url": "https://kurodaschool.jp/online-juku/sokei/"
+      },
+      {
+        "anchor": "早慶 塾",
+        "url": "https://kurodaschool.jp/online-juku/sokei/"
+      },
+      {
+        "anchor": "オンライン塾 東大",
+        "url": "https://kurodaschool.jp/online-juku/todai/"
+      }
+    ],
+    "comparisonAxes": [
+      "担当が固定か",
+      "授業の外に計画と添削があるか",
+      "料金が月額で読めるか",
+      "受講形態",
+      "相談の入口"
+    ],
+    "comparisonPages": [
+      "https://kurodaschool.jp/",
+      "https://kurodaschool.jp/online-juku/",
+      "https://kurodaschool.jp/hikaku/"
+    ],
+    "pricingSource": "https://kurodaschool.jp/pricing/"
+  },
   "contact": {
     "url": "https://kurodaschool.jp/contact/",
     "methods": [
