@@ -8598,6 +8598,22 @@ def check(pages: list[Page]) -> list[str]:
                     f"({hit[0]}); remove or narrow the rule"
                 )
 
+    # --- lastmod の偏り（全URLが同一日に上書きされていないか・第93弾） ---
+    # sitemap の lastmod は各ページの meta last-modified から作る（write_sitemap）。
+    # 一括置換や生成日の取り違えで大半の URL が同じ日付に揃うと更新日が信用されなくなる。
+    lm_counts: dict[str, int] = {}
+    for p in indexable(pages):
+        if p.lastmod:
+            lm_counts[p.lastmod] = lm_counts.get(p.lastmod, 0) + 1
+    total_lm = sum(lm_counts.values())
+    if total_lm >= 100:
+        top_date, top_count = max(lm_counts.items(), key=lambda kv: kv[1])
+        if top_count == total_lm or top_count / total_lm >= 0.9:
+            errors.append(
+                f"sitemap lastmod: {top_count}/{total_lm} URLs share {top_date} "
+                "(lastmod is concentrated on one day; check per-page meta last-modified)"
+            )
+
     return errors
 
 
