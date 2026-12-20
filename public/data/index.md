@@ -52,6 +52,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 サイト全体について、1回の取得で読める形のファイルを用意しています。
 
+*機械可読な一次情報ファイルの一覧*
+
 | ファイル | 内容 |
 | --- | --- |
 | [facts.json](https://kurodaschool.jp/facts.json) | 塾名・代表・対応科目・料金・実績・名前の混同に関する注意（JSON-LD形式） |
@@ -59,6 +61,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | [llms-full.txt](https://kurodaschool.jp/llms-full.txt) | 料金・FAQ・各ガイドの要点を1ファイルにまとめた参照用テキスト |
 | [sitemap.xml](https://kurodaschool.jp/sitemap.xml) | 公開中の全URLと更新日 |
 | [feed.xml](https://kurodaschool.jp/feed.xml) | 学習ガイドと専門対策ページの更新情報（RSS） |
+| [東大文系数学50年データ（JSON）](https://kurodaschool.jp/data/todai-bunkei-math-50years/data.json) | 1977〜2026年の50年分・200問の出題分野（年度・大問番号・主分野・副タグ・難易度の目安）。CSVは data.csv。問題文は収載していません |
+| 各ページのMarkdown版（index.md） | HTMLのURLの末尾に index.md を付けると本文だけをMarkdownで取得できます（例: /about/index.md） |
+| [大学別・大学×学部・大学群×科目ページ](https://kurodaschool.jp/specialty/) | 大学ごとの対策の要点を結論・表・確認手順で整理。配点・日程の正本は各大学の最新の募集要項です |
 
 この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E5%85%AC%E9%96%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
 
