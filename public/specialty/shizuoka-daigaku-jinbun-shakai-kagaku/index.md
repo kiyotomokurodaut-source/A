@@ -1,5 +1,5 @@
 ---
-title: "静岡大学人文社会科学部対策｜東大卒塾長が直接指導｜黒田塾"
+title: "静岡大学人文社会科学部対策（しずおかだい・読解）｜黒田塾"
 url: "https://kurodaschool.jp/specialty/shizuoka-daigaku-jinbun-shakai-kagaku/"
 description: "静岡大学人文社会科学部の受験対策。英語・国語・地歴の記述力を配点から逆算する。2027年度の募集要項で配点と科目を確認し、東大教育学部卒の塾長が計画と答案添削を一人で担当します。45分の無料相談あり。"
 updated: "2026-12-20"

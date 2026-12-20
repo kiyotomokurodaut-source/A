@@ -1,5 +1,5 @@
 ---
-title: "全統模試を受けた後はこうする｜黒田塾"
+title: "全統模試の復習｜判定の読み方と解き直しの手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/zentou-moshi-review/"
 description: "全統模試を受けた後の復習手順を、失点原因の分類から解き直しまで整理。判定に振り回されず次の一週間の課題に変える進め方を東大卒塾長が解説します。"
 updated: "2026-12-20"

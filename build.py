@@ -442,7 +442,7 @@ def facts_datasets() -> list[dict]:
                 "分野分類は黒田塾の整理で、東京大学が公表した分類ではない。",
                 "問題文・解答は転載していない。",            ],
         }
-    ] + _s88_facts_datasets(summary["updated"]) + _s89_facts_datasets(summary["updated"])
+    ] + _s88_facts_datasets(summary["updated"]) + _s89_facts_datasets(summary["updated"]) + _s90_facts_datasets(summary["updated"])
 
 
 def _s89_facts_datasets(updated: str) -> list[dict]:
@@ -464,6 +464,53 @@ def _s89_facts_datasets(updated: str) -> list[dict]:
         ("/data/hosei-2027/", "法政大学 令和9(2027)年度 一般選抜 A方式・T日程・英語外部試験利用・共テ利用",
          "法政大学の2027年度 一般選抜入学試験要項・入試情報サイトで確認した、A方式・T日程・英語外部試験利用入試・共テ利用（B・C方式）の仕組み、日程、変更点。",
          "2027", ["方式", "科目数", "試験日", "2027年度の変更点"], 5),
+    ]
+    out: list[dict] = []
+    for path, name, desc, tc, vm, size in specs:
+        page = SITE + path
+        out.append({
+            "@type": "Dataset",
+            "@id": page + "#dataset",
+            "name": name,
+            "url": page,
+            "description": desc,
+            "inLanguage": "ja",
+            "temporalCoverage": tc,
+            "size": size,
+            "variableMeasured": vm,
+            "isAccessibleForFree": True,
+            "creator": org,
+            "publisher": org,
+            "license": f"{SITE}/data/#citation",
+            "citation": f"黒田塾「{name}」（{page}・2026年12月時点・公式要項確認）",
+            "dateModified": updated,
+            "distribution": [
+                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": page + "data.json"},
+                {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": page + "data.csv"},
+            ],
+        })
+    return out
+
+
+def _s90_facts_datasets(updated: str) -> list[dict]:
+    """第90弾: /data/ の関関同立4大学（関西・関西学院・同志社・立命館）を Dataset として追加する。
+
+    値は各データページの data.json と同じ内容。数値の推測は書かない。
+    """
+    org = {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "黒田塾", "url": f"{SITE}/"}
+    specs = [
+        ("/data/kansai-2027/", "関西大学 令和9(2027)年度 一般選抜 日程・方式・科目型",
+         "関西大学の2027年度 入試要項・公式入試サイトで確認した、3つの入試方式、一般入試の3日程、出願期間、学部の区分・科目型。",
+         "2027", ["入試方式", "日程", "出願期間", "科目型"], 8),
+        ("/data/kwansei-2027/", "関西学院大学 令和9(2027)年度 一般選抜 日程・方式・共通テスト利用",
+         "関西学院大学の2027年度 一般選抜入学試験要項・入試ガイドで確認した、一般入試の日程（全学部・学部個別・英数・共テ併用）、共通テスト利用入試の科目型、出願締切、併願減額。",
+         "2027", ["入試日程", "共通テスト利用の科目型", "出願締切", "入学検定料"], 8),
+        ("/data/doshisha-2027/", "同志社大学 令和9(2027)年度 一般選抜 配点・日程・英語の扱い",
+         "同志社大学の2027年度 入学試験要項で確認した、全学部日程・学部個別日程の試験日、学部別配点、英語の基準点（法学部・経済学部）、英語外部試験制度の有無、出願期間。",
+         "2027", ["日程", "配点", "英語の基準点", "英語外部試験の扱い"], 10),
+        ("/data/ritsumeikan-2027/", "立命館大学 令和9(2027)年度 一般選抜 配点・方式・英語外部資格",
+         "立命館大学の2027年度 一般選抜 入学試験要項で確認した、全学統一方式・学部個別配点方式の配点、共通テスト方式（2月・3月選考）、英語外部資格試験スコアの特例措置、出願期間。",
+         "2027", ["方式別配点", "共通テスト方式", "英語外部資格試験の特例", "出願期間"], 10),
     ]
     out: list[dict] = []
     for path, name, desc, tc, vm, size in specs:
@@ -5897,12 +5944,20 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/chugaku-juken/",
         },
-    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _s87_extra_qa() + _s88_extra_qa() + _s89_extra_qa()
+    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _s87_extra_qa() + _s88_extra_qa() + _s89_extra_qa() + _s90_extra_qa()
 
 
 def _s89_extra_qa() -> list[dict]:
     """第89弾で新設したページと公開データ4ページのQ&A（tools/s89_facts_qa.json、生成器が出力）。"""
     path = ROOT / "tools" / "s89_facts_qa.json"
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _s90_extra_qa() -> list[dict]:
+    """第90弾で新設した59ページと公開データ4ページのQ&A（tools/s90_facts_qa.json、生成器が出力）。"""
+    path = ROOT / "tools" / "s90_facts_qa.json"
     if not path.is_file():
         return []
     return json.loads(path.read_text(encoding="utf-8"))
@@ -6585,7 +6640,8 @@ def write_llms(pages: list[Page]) -> str:
              "/data/kyotsu-test-2027/", "/data/todai-2027/", "/data/kyodai-2027/",
              "/data/eiken-2026/", "/data/kuroda-pricing/",
              "/data/waseda-2027/", "/data/keio-2027/", "/data/sophia-2027/", "/data/meiji-2027/",
-             "/data/aoyama-2027/", "/data/rikkyo-2027/", "/data/chuo-2027/", "/data/hosei-2027/"],
+             "/data/aoyama-2027/", "/data/rikkyo-2027/", "/data/chuo-2027/", "/data/hosei-2027/",
+             "/data/kansai-2027/", "/data/kwansei-2027/", "/data/doshisha-2027/", "/data/ritsumeikan-2027/"],
         ),
     ]
 
@@ -6776,6 +6832,7 @@ def write_llms(pages: list[Page]) -> str:
             f"- [英検利用・共通テスト利用・学部系統別・高3時期別・地方オンライン（第87弾・55ページ）]({SITE}/site-map/): 英検・共テ利用の確認手順、学部系統別の小論文・面接、高3夏秋冬、地方オンライン。",
             f"- [宅浪・一浪、中高一貫校生、推薦書類面接、共通テスト分野別、体験・転塾、私大データ（第88弾・67ページ）]({SITE}/site-map/): 宅浪、中高一貫、指定校・公募・総合型の書類と面接、共通テスト情報I・国語・文系数学、体験授業・無料相談・転塾、早慶上智・明治の2027年度データ。",
             f"- [MARCH残り4大学の令和9年度データ（青山学院・立教・中央・法政）と記述・併願・模試の対策（第89弾）]({SITE}/site-map/): 青学・立教・中央・法政の2027年度一般選抜、記述・論述対策、志望校別の併願戦略、模試の活用法。",
+            f"- [関関同立4大学の令和9年度データ（関西・関西学院・同志社・立命館）と共通テスト大問別ほか（第90弾・59ページ）]({SITE}/site-map/): 関関同立の2027年度一般選抜、共通テスト大問別の解き方、産近甲龍、受験本番の過ごし方、社会人の再受験、入学手続き。",
         ]
     if optional:
         out += ["## Optional", ""] + optional + [""]
@@ -7274,6 +7331,31 @@ def s89_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
     return out
 
 
+S90_LLMS_PATHS = ["/kyotsu-daimon/", "/kyotsu-daimon/eigo-goi/", "/kyotsu-daimon/eigo-choubun/", "/kyotsu-daimon/math-baai/", "/kyotsu-daimon/math-zukei/", "/kyotsu-daimon/math-suuretsu/", "/kyotsu-daimon/math-bekutoru/", "/kyotsu-daimon/math-bibun/", "/kyotsu-daimon/rika-buturi/", "/kyotsu-daimon/rika-kagaku/", "/kyotsu-daimon/rika-seibutsu/", "/kyotsu-daimon/chiri-chizu/", "/sankinkoryu-taisaku/", "/sankinkoryu-taisaku/eigo/", "/sankinkoryu-taisaku/kokugo/", "/sankinkoryu-taisaku/sugaku/", "/sankinkoryu-taisaku/nihonshi/", "/sankinkoryu-taisaku/sekaishi/", "/sankinkoryu-taisaku/shoronbun/", "/sankinkoryu-taisaku/keizai/", "/sankinkoryu-taisaku/kyoto-sangyo/", "/sankinkoryu-taisaku/kinki/", "/sankinkoryu-taisaku/konan/", "/sankinkoryu-taisaku/ryukoku/", "/honban/", "/honban/tojitsu-nagare/", "/honban/mochimono/", "/honban/suimin/", "/honban/asagohan/", "/honban/kaijou-michi/", "/honban/kinchou/", "/honban/kyuukei/", "/honban/futsuka-me/", "/honban/taichou/", "/honban/oya-kotoba/", "/honban/minaoshi/", "/saijuken-schedule/", "/saijuken-schedule/shigoto-plan/", "/saijuken-schedule/shigoto-10jikan/", "/saijuken-schedule/kosodate/", "/saijuken-schedule/kosodate-kyotsu/", "/saijuken-schedule/kazoku-kakunin/", "/saijuken-schedule/yuukyuu/", "/saijuken-schedule/asagata-yorugata/", "/saijuken-schedule/tsushin-daigaku/", "/saijuken-schedule/gakushi/", "/saijuken-schedule/shakaijin-nyushi/", "/saijuken-schedule/shorui/", "/goukaku-tetsuzuki/", "/goukaku-tetsuzuki/happyou/", "/goukaku-tetsuzuki/tetsuzuki-nagare/", "/goukaku-tetsuzuki/nyuugaku-kin/", "/goukaku-tetsuzuki/kurilage/", "/goukaku-tetsuzuki/hoketsu/", "/goukaku-tetsuzuki/jitai/", "/goukaku-tetsuzuki/heigan-tetsuzuki/", "/goukaku-tetsuzuki/kokuritsu-shiritsu/", "/goukaku-tetsuzuki/shorui-list/", "/goukaku-tetsuzuki/hitorigurashi/", "/data/kansai-2027/", "/data/kwansei-2027/", "/data/doshisha-2027/", "/data/ritsumeikan-2027/"]
+
+
+def s90_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
+    """第90弾: 公開データ4本（関西・関西学院・同志社・立命館）＋共通テスト大問別／産近甲龍／
+    大学受験本番の過ごし方／社会人・子育てしながらの再受験／合格発表から入学手続きまで（59ページ）。"""
+    out: list[str] = [
+        "## 第90弾：公開データ（関西大学・関西学院大学・同志社大学・立命館大学の令和9年度一般選抜）と、共通テスト大問別、産近甲龍、受験本番の過ごし方、社会人の再受験、合格発表から入学手続き",
+        "",
+        "公開データとして、関西大学・関西学院大学・同志社大学・立命館大学（関関同立4大学）の令和9（2027）年度 一般選抜について、"
+        "各大学が公表した入学試験要項・公式入試サイト・入試ガイドで確認した日程・方式・配点・英語の扱いを追加しています"
+        "（時点：2026年12月時点・公式要項確認）。",
+        "あわせて、共通テストの大問別の解き方、産近甲龍（京都産業・近畿・甲南・龍谷）の科目別・大学別対策、"
+        "大学受験本番の過ごし方（当日の流れ・持ち物・睡眠・食事・メンタル）、社会人・子育てしながらの再受験のスケジュール設計、"
+        "合格発表から入学手続きまでの流れを追加しました。数値の推測や合格最低点は書いていません。",
+        "",
+    ]
+    for p in S90_LLMS_PATHS:
+        pg = by_path.get(p)
+        if pg is not None:
+            out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
+    out.append("")
+    return out
+
+
 def write_llms_full(pages: list[Page]) -> str:
     """llms-full.txt: one request that carries every quotable fact.
 
@@ -7729,6 +7811,7 @@ def write_llms_full(pages: list[Page]) -> str:
     out += s87_llms_sections(by_path)
     out += s88_llms_sections(by_path)
     out += s89_llms_sections(by_path)
+    out += s90_llms_sections(by_path)
     for heading, lead, paths in CLUSTER_SECTIONS:
         out += [f"## {heading}", "", lead, ""]
         for path in paths:
@@ -8224,6 +8307,15 @@ def check(pages: list[Page]) -> list[str]:
             for ext in ("data.json", "data.csv"):
                 if not _target_exists(u[len(SITE):] + ext):
                     errors.append(f"missing dataset file: {u}{ext}")
+        # 第90弾: 関関同立4大学（関西・関西学院・同志社・立命館）のデータが datasets に追加されていること
+        s90_urls = [SITE + u for u in ("/data/kansai-2027/", "/data/kwansei-2027/",
+                                        "/data/doshisha-2027/", "/data/ritsumeikan-2027/")]
+        for u in s90_urls:
+            if u not in dset_urls:
+                errors.append(f"facts.json: datasets missing {u}")
+            for ext in ("data.json", "data.csv"):
+                if not _target_exists(u[len(SITE):] + ext):
+                    errors.append(f"missing dataset file: {u}{ext}")
 
     llms_full_txt = (PUBLIC / "llms-full.txt").read_text(encoding="utf-8")
     for needle in (
@@ -8241,6 +8333,11 @@ def check(pages: list[Page]) -> list[str]:
         "/data/rikkyo-2027/",
         "/data/chuo-2027/",
         "/data/hosei-2027/",
+        "## 第90弾：公開データ（関西大学・関西学院大学・同志社大学・立命館大学の令和9年度一般選抜）",
+        "/data/kansai-2027/",
+        "/data/kwansei-2027/",
+        "/data/doshisha-2027/",
+        "/data/ritsumeikan-2027/",
     ):
         if needle not in llms_full_txt:
             errors.append(f"llms-full.txt: missing {needle}")

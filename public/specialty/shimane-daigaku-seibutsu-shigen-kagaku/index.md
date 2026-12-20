@@ -1,5 +1,5 @@
 ---
-title: "島根大学生物資源科学部対策｜東大卒塾長が直接指導｜黒田塾"
+title: "島根大学生物資源科学部対策（しまねだい・生物）｜黒田塾"
 url: "https://kurodaschool.jp/specialty/shimane-daigaku-seibutsu-shigen-kagaku/"
 description: "島根大学生物資源科学部の受験対策。英語・数学・理科の配点とフィールド系の出題傾向を確認する。2027年度の募集要項で配点と科目を確認し、東大教育学部卒の塾長が計画と答案添削を一人で担当します。45分の無料相談あり。"
 updated: "2026-12-20"

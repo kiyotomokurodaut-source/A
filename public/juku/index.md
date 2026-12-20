@@ -559,7 +559,7 @@ LINEで無料相談・登録1分
 
 ## 再受験・既卒・仮面浪人・定期テスト・総合型推薦の塾ガイド（第85弾）
 
-[再受験 塾](https://kurodaschool.jp/juku/saijuken/)・ [既卒 塾](https://kurodaschool.jp/juku/kisotsu/)・ [仮面浪人 塾](https://kurodaschool.jp/juku/kamen-ronin/)・ [保護者 塾 面談](https://kurodaschool.jp/juku/oya-mensetsu/)・ [定期テスト 塾](https://kurodaschool.jp/juku/teiki-test/)・ [総合型・推薦 塾](https://kurodaschool.jp/juku/sogo-suisen/)
+[再受験の塾](https://kurodaschool.jp/juku/saijuken/)・ [既卒の塾](https://kurodaschool.jp/juku/kisotsu/)・ [仮面浪人の塾](https://kurodaschool.jp/juku/kamen-ronin/)・ [保護者の塾面談](https://kurodaschool.jp/juku/oya-mensetsu/)・ [定期テスト 塾](https://kurodaschool.jp/juku/teiki-test/)・ [総合型・推薦 塾](https://kurodaschool.jp/juku/sogo-suisen/)
 
 ## E判定・D判定からの逆転合格と塾の掛け持ち・二次直前（第86弾）
 

@@ -1,5 +1,5 @@
 ---
-title: "進研模試を受けた後はこうする｜黒田塾"
+title: "進研模試の見直し方｜教科別の解き直しと結果の読み方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shinken-moshi-review/"
 description: "進研模試を受けた後の復習手順を、失点原因の分類から解き直しまで整理。判定に振り回されず次の一週間の課題に変える進め方を東大卒塾長が解説します。"
 updated: "2026-12-20"
