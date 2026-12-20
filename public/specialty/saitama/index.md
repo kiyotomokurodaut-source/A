@@ -184,6 +184,21 @@ LINEで無料相談・登録1分
 
 共通テストの科目が私立大学の共通テスト利用方式と重なるか、私立大学の一般選抜の日程と個別試験の日程が近づきすぎないかを確認してください。科目と日程を一覧にして、演習量が分散しない組み合わせに絞ることが重要です。
 
+## 同じレベル帯の大学も見る（関東の国公立大学）
+
+併願や比較の候補として、関東の国公立大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [千葉大学対策](https://kurodaschool.jp/specialty/chiba/)
+- [筑波大学対策](https://kurodaschool.jp/specialty/tsukuba/)
+- [横浜国立大学対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)
+- [茨城大学対策](https://kurodaschool.jp/specialty/ibaraki-daigaku/)
+- [宇都宮大学対策](https://kurodaschool.jp/specialty/utsunomiya/)
+- [群馬大学対策](https://kurodaschool.jp/specialty/gunma-daigaku/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 埼玉大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「埼玉大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

@@ -186,6 +186,31 @@ LINEで無料相談・登録1分
 
 科目の重なりと日程の間隔を一覧にし、演習記録には大学名・学部名・方式名を書き添えて形式の違いを区別してください。受験機会を増やすほど管理が複雑になるため、第一志望の学部を軸に優先順位を決めることが重要です。
 
+## 同じレベル帯の大学も見る（日東駒専）
+
+併願や比較の候補として、日東駒専の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [東洋大学対策](https://kurodaschool.jp/specialty/toyo/)
+- [駒澤大学対策](https://kurodaschool.jp/specialty/komazawa/)
+- [専修大学対策](https://kurodaschool.jp/specialty/senshu/)
+
+[日東駒専の対策をまとめて見る](https://kurodaschool.jp/specialty/nitto-komasen/)
+
+近いレベル帯もあわせて比べられます。
+
+- [成成明学獨國武の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+- [大東亜帝国の対策](https://kurodaschool.jp/specialty/daitoa-teikoku/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 科目別・学部別に深掘りする対策ページ
+
+志望学部や苦手科目が決まっている方は、全体像の次に個別ページで形式と失点の型を確認してください。配点・科目・日程は年度で変わるため、最新の募集要項と合わせて読むのが前提です。
+
+- [日大法学部英語に強い塾](https://kurodaschool.jp/specialty/nihon-hogaku-eigo/)
+
 ## 日本大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「日本大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
@@ -201,3 +226,7 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [日東駒専専門対策。基礎の取りこぼしをなくし、確実に点にする。](https://kurodaschool.jp/specialty/nitto-komasen/)・ [東洋大学専門対策。方式の選び方から、科目配分を設計する。](https://kurodaschool.jp/specialty/toyo/)・ [駒澤大学専門対策。基礎の完成度を上げ、形式に合わせて仕上げる。](https://kurodaschool.jp/specialty/komazawa/)・ [専修大学専門対策。方式と科目を整理し、得点源を先に固める。](https://kurodaschool.jp/specialty/senshu/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 日本大学の科目別対策への進み方
+
+日本大学は日東駒専の区分に含まれます。区分全体の併願と科目配分は [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)、英語に絞る場合は [日大英語の塾](https://kurodaschool.jp/specialty/nihon-eigo/)、科目ごとの年間計画は [日東駒専 英語の塾](https://kurodaschool.jp/specialty/nitto-komasen-eigo/)・ [日東駒専 数学の塾](https://kurodaschool.jp/specialty/nitto-komasen-sugaku/)・ [日東駒専 国語の塾](https://kurodaschool.jp/specialty/nitto-komasen-kokugo/)・ [日東駒専 日本史の塾](https://kurodaschool.jp/specialty/nitto-komasen-nihonshi/)・ [日東駒専 世界史の塾](https://kurodaschool.jp/specialty/nitto-komasen-sekaishi/)・ [日東駒専 政治経済の塾](https://kurodaschool.jp/specialty/nitto-komasen-seikei/)・ [日東駒専 小論文の塾](https://kurodaschool.jp/specialty/nitto-komasen-shoronbun/)で確認できます。近いレベル帯は [MARCHの塾](https://kurodaschool.jp/specialty/march/)・ [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)です。

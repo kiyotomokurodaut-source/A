@@ -171,6 +171,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+## 京大数学と、旧帝大・東京一科の数学対策
+
+区分では [旧帝大 数学の塾](https://kurodaschool.jp/specialty/kyutei-sugaku/)・ [東京一科 数学の塾](https://kurodaschool.jp/specialty/tokyo-ichi-sugaku/)、学部別では [京大経済学部 数学の塾](https://kurodaschool.jp/specialty/kyodai-keizai-sugaku/)もご覧ください。
+
 ## 京大数学の時間配分についてよくある質問
 
 京大数学は、完答できないと0点ですか？

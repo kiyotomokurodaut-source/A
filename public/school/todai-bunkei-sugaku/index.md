@@ -175,6 +175,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+## 東大文系数学と、東大・区分の数学対策
+
+大学別では [東大数学の塾](https://kurodaschool.jp/specialty/todai-sugaku/)、区分では [旧帝大 数学の塾](https://kurodaschool.jp/specialty/kyutei-sugaku/)・ [東京一科 数学の塾](https://kurodaschool.jp/specialty/tokyo-ichi-sugaku/)も比べられます。
+
 ## 東大文系数学の対策についてよくある質問
 
 東大文系数学は、どの単元から対策すればよいですか？

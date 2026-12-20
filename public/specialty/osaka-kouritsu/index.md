@@ -327,6 +327,16 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 科目別の塾｜科目別・地域別の受け皿
+
+大学・学部全体の対策はこのページ、科目に絞った進め方は科目別ページで扱います。
+
+- [大阪公立大学 数学 塾](https://kurodaschool.jp/specialty/osaka-kouritsu-sugaku/)
+
+公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
+
 ## 大阪公立大学の対策についてよくある質問
 
 大阪公立大学の2027年度一般選抜は、何学部で何名を募集しますか？
@@ -400,6 +410,25 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+## 科目別・学部別に深掘りする対策ページ
+
+志望学部や苦手科目が決まっている方は、全体像の次に個別ページで形式と失点の型を確認してください。配点・科目・日程は年度で変わるため、最新の募集要項と合わせて読むのが前提です。
+
+- [大阪公立大学医学部 数学 塾](https://kurodaschool.jp/specialty/osaka-kouritsu-igaku-sugaku/)
+
 ## あわせて確認したい専門対策
 
 関西の国公立と私大の併願先もあわせてご覧ください。 [大阪大学専門対策。前期日程の配点から、文系5学部の答案を仕上げる。](https://kurodaschool.jp/specialty/osaka/)・ [神戸大学専門対策。共通テストと二次の配点を、学部ごとに確かめる。](https://kurodaschool.jp/specialty/kobe/)・ [京都大学専門対策。前期日程の記述を、学部ごとの配点から組み立てる。](https://kurodaschool.jp/specialty/kyodai/)・ [関西大学の専門対策。私大の併願を、日程から組み立てる。](https://kurodaschool.jp/specialty/kansai/)・ [国公立専門対策。共通テストと二次の配点から、逆算して仕上げる。](https://kurodaschool.jp/specialty/kokkouritsu/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 同じレベル帯の大学も見る（近畿の国公立大学）
+
+併願や比較の候補として、近畿の国公立大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [神戸大学対策](https://kurodaschool.jp/specialty/kobe/)
+- [滋賀大学対策](https://kurodaschool.jp/specialty/shiga-daigaku/)
+- [和歌山大学対策](https://kurodaschool.jp/specialty/wakayama-daigaku/)
+- [奈良大学対策](https://kurodaschool.jp/specialty/nara-daigaku/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)

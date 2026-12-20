@@ -191,6 +191,18 @@ LINEで無料相談・登録1分
 
 黒田塾では、それぞれの大学の医学部対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。**ただし、二次試験の理科は除きます。**理科は学校・予備校で進めていただき、その演習時間を週の計画に組み込み、進み具合を面談で確認する形でご相談ください。
 
+## 科目別の塾｜科目別・地域別の受け皿
+
+大学・学部全体の対策はこのページ、科目に絞った進め方は科目別ページで扱います。
+
+医学部対策は対応可能で、英語・数学・国語・小論文・面接と学習計画を担当します。ただし二次試験の理科（物理・化学・生物・地学）は指導対象外のため、学校・予備校・専門教材と分担し、理科の演習時間を週の計画に先に組み込みます。
+
+- [大阪公立大学医学部 数学 塾](https://kurodaschool.jp/specialty/osaka-kouritsu-igaku-sugaku/)
+
+公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
+
 ## よくある質問
 
 大阪公立大学医学部に強い塾はどこですか？
@@ -240,6 +252,27 @@ LINEで無料相談・登録1分
 大阪公立大学医学部と大阪大学医学部を併願できますか？
 
 国公立医学部の日程の組み合わせ次第です。前期・後期の実施と科目・配点は大学・年度で異なるため、募集要項で確認し、私立医学部の日程とも重ならない組み合わせを秋のうちに決めてください。
+
+## 同じレベル帯の大学も見る（近畿の国公立大学）
+
+併願や比較の候補として、近畿の国公立大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [神戸大学対策](https://kurodaschool.jp/specialty/kobe/)
+- [滋賀大学対策](https://kurodaschool.jp/specialty/shiga-daigaku/)
+- [和歌山大学対策](https://kurodaschool.jp/specialty/wakayama-daigaku/)
+- [奈良大学対策](https://kurodaschool.jp/specialty/nara-daigaku/)
+- [神戸大学医学部 対策](https://kurodaschool.jp/specialty/kobe-igaku/)
+- [秋田大学医学部対策](https://kurodaschool.jp/specialty/akita-daigaku-igaku/)
+- [防衛医科大学校医学科 対策](https://kurodaschool.jp/specialty/boei-ika/)
+- [千葉大学医学部 対策](https://kurodaschool.jp/specialty/chiba-igaku/)
+- [愛媛大学医学部対策](https://kurodaschool.jp/specialty/ehime-daigaku-igaku/)
+- [福井大学医学部対策](https://kurodaschool.jp/specialty/fukui-daigaku-igaku/)
+- [福岡大学医学部対策](https://kurodaschool.jp/specialty/fukuoka-daigaku-igaku/)
+- [岐阜大学医学部対策](https://kurodaschool.jp/specialty/gifu-daigaku-igaku/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 大阪公立大学医学部の対策を、現在地から組み直す。
 

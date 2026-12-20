@@ -1,11 +1,11 @@
 ---
-title: "地方国公立に強い塾・黒田塾｜地元国公立の個別指導"
+title: "地方国公立 塾・黒田塾｜地元国公立の個別指導"
 url: "https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/"
 description: "地方国公立対策なら黒田塾。地元の国公立大学を目指す受験生向けに、共通テストと二次試験の配分を大学ごとに設計するオンライン個別指導です。地元に専門塾がなくても、志望大学に合わせた計画と答案添削を受けられます。東大卒の代表が担当します。"
 updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 地方国公立対策は、地元大学の配点に絞って設計する
+# 地方国公立 塾｜地元大学の配点に絞って設計する
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日｜更新日：2026年12月1日
 
@@ -258,6 +258,25 @@ LINEで無料相談・登録1分
 - [国公立と私立の併願](https://kurodaschool.jp/study-guides/kokuritsu-shiritsu-heigan/)
 - [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)
 
+## 地方国公立 塾｜科目別・地域別の受け皿
+
+「地方国公立 塾」で探す方の主受けはこのページです。地域ごとの国公立大学の顔ぶれと併願の組み方は地域別ハブ、科目ごとの型は科目別ページで扱い、重ならないよう分けています。
+
+- [北海道・東北の国公立 塾](https://kurodaschool.jp/specialty/hokkaido-tohoku-kokkouritsu-juku/)
+- [関東・甲信越の国公立 塾](https://kurodaschool.jp/specialty/kanto-koshinetsu-kokkouritsu-juku/)
+- [北陸・東海の国公立 塾](https://kurodaschool.jp/specialty/hokuriku-tokai-kokkouritsu-juku/)
+- [近畿地方 国公立 塾](https://kurodaschool.jp/specialty/kinki-kokkouritsu-juku/)
+- [中国・四国の国公立 塾](https://kurodaschool.jp/specialty/chugoku-shikoku-kokkouritsu-juku/)
+- [九州・沖縄の国公立 塾](https://kurodaschool.jp/specialty/kyushu-okinawa-kokkouritsu-juku/)
+- [地方国公立 英語 塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-eigo/)
+- [地方国公立 数学 塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-sugaku/)
+- [地方国公立 小論文 塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-shouronbun/)
+- [国公立大学に強い塾（全体）](https://kurodaschool.jp/specialty/kokkouritsu/)
+
+公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
+
 ## 地方国公立の対策についてよくある質問
 
 地元の塾に国公立コースがありません。オンラインでも対策できますか？
@@ -313,6 +332,36 @@ LINEで無料相談・登録1分
 - 浪人は費用と一年の置き方を1枚に書いてから決める
 
 まず、志望大学の募集要項を1部印刷してください。配点・科目・日程の3つを書き写すだけで、共通テストと二次の時間の振り分けが決まります。決めた配分は、次の模試で計算し直して調整してください。
+
+## 小規模公立大学の単独対策ページ
+
+地域の公立大学は学部・方式で科目構成が大きく変わります。志望校の個別ページで共通テストと個別試験の比重を確認してください。配点は年度で変わるため、最新の募集要項が前提です。
+
+- [国際教養大学対策](https://kurodaschool.jp/specialty/kokusai-kyoyo-daigaku/)
+- [札幌市立大学対策](https://kurodaschool.jp/specialty/sapporo-shiritsu-daigaku/)
+- [青森公立大学対策](https://kurodaschool.jp/specialty/aomori-koritsu-daigaku/)
+- [岩手県立大学対策](https://kurodaschool.jp/specialty/iwate-kenritsu-daigaku/)
+- [秋田県立大学対策](https://kurodaschool.jp/specialty/akita-kenritsu-daigaku/)
+- [埼玉県立大学対策](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku/)
+- [神奈川県立保健福祉大学対策](https://kurodaschool.jp/specialty/kanagawa-kenritsu-hoken-fukushi-daigaku/)
+- [新潟県立大学対策](https://kurodaschool.jp/specialty/niigata-kenritsu-daigaku/)
+- [山梨県立大学対策](https://kurodaschool.jp/specialty/yamanashi-kenritsu-daigaku/)
+- [長野県立大学対策](https://kurodaschool.jp/specialty/nagano-kenritsu-daigaku/)
+- [静岡文化芸術大学対策](https://kurodaschool.jp/specialty/shizuoka-bunka-geijutsu-daigaku/)
+- [滋賀県立大学対策](https://kurodaschool.jp/specialty/shiga-kenritsu-daigaku/)
+- [福知山公立大学対策](https://kurodaschool.jp/specialty/fukuchiyama-koritsu-daigaku/)
+- [神戸市外国語大学対策](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku/)
+- [奈良県立大学対策](https://kurodaschool.jp/specialty/nara-kenritsu-daigaku/)
+- [島根県立大学対策](https://kurodaschool.jp/specialty/shimane-kenritsu-daigaku/)
+- [岡山県立大学対策](https://kurodaschool.jp/specialty/okayama-kenritsu-daigaku/)
+- [県立広島大学対策](https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku/)
+- [広島市立大学対策](https://kurodaschool.jp/specialty/hiroshima-shiritsu-daigaku/)
+- [山口県立大学対策](https://kurodaschool.jp/specialty/yamaguchi-kenritsu-daigaku/)
+- [福岡女子大学対策](https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku/)
+- [長崎県立大学対策](https://kurodaschool.jp/specialty/nagasaki-kenritsu-daigaku/)
+- [熊本県立大学対策](https://kurodaschool.jp/specialty/kumamoto-kenritsu-daigaku/)
+- [宮崎公立大学対策](https://kurodaschool.jp/specialty/miyazaki-koritsu-daigaku/)
+- [名桜大学対策](https://kurodaschool.jp/specialty/meio-daigaku/)
 
 ## 地方国公立の対策で、いま最優先の一手を決める。
 

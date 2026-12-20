@@ -108,6 +108,23 @@ LINEで無料相談・登録1分
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。
 
+## 同じレベル帯の大学も見る（早慶）
+
+併願や比較の候補として、早慶の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [早稲田大学対策](https://kurodaschool.jp/specialty/waseda/)
+
+[早慶の対策をまとめて見る](https://kurodaschool.jp/specialty/sokei/)
+
+近いレベル帯もあわせて比べられます。
+
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 慶應義塾大学小論文対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「慶應義塾大学小論文専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
@@ -135,8 +152,21 @@ LINEで無料相談・登録1分
 
 慶應義塾大学小論文とあわせて、関連する専門対策ページもご覧ください。 [小論文専門対策](https://kurodaschool.jp/specialty/shoronbun/)・ [慶應義塾大学専門対策](https://kurodaschool.jp/specialty/keio/)・ [総合型選抜専門対策](https://kurodaschool.jp/specialty/sogogata/)・ [国語専門対策](https://kurodaschool.jp/specialty/kokugo/)
 
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
+
+## 早慶・早稲田の小論文と慶應の他科目
+
+早慶全体の小論文と早稲田の総合問題、慶應の他科目の対策は次のページにまとめました。
+
+- [早慶小論文対策の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
+- [早稲田小論文対策の塾](https://kurodaschool.jp/specialty/waseda-shoronbun/)
+- [慶應英語対策の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [慶應数学対策の塾](https://kurodaschool.jp/specialty/keio-sugaku/)
+- [慶應国語対策の塾](https://kurodaschool.jp/specialty/keio-kokugo/)
+- [慶應日本史対策の塾](https://kurodaschool.jp/specialty/keio-nihonshi/)
+- [慶應世界史対策の塾](https://kurodaschool.jp/specialty/keio-sekaishi/)
+- [慶應政治経済対策の塾](https://kurodaschool.jp/specialty/keio-seikei/)
+
 ## 早慶の科目別対策
 
 早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
-
-早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。

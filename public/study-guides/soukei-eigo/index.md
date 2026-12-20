@@ -149,6 +149,23 @@ LINEで無料相談・登録1分
 
 学年と科目の指導内容は [大学受験の指導内容](https://kurodaschool.jp/university-exam/)、受講形態と料金は [料金・プラン](https://kurodaschool.jp/pricing/)にまとめています。
 
+## 早慶の他科目・大学別の英語対策
+
+このページは早慶英語の学習ガイドです。大学別の英語対策と、早慶の他科目の対策は次のページにまとめました。
+
+- [早稲田英語対策の塾](https://kurodaschool.jp/specialty/waseda-eigo/)
+- [慶應英語対策の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [慶應英語の時間配分（学習ガイド）](https://kurodaschool.jp/school/keio-eigo/)
+- [早慶数学対策の塾](https://kurodaschool.jp/specialty/sokei-sugaku/)
+- [早慶国語対策の塾](https://kurodaschool.jp/specialty/sokei-kokugo/)
+- [早慶現代文対策の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)
+- [早慶古文対策の塾](https://kurodaschool.jp/specialty/sokei-kobun/)
+- [早慶漢文対策の塾](https://kurodaschool.jp/specialty/sokei-kanbun/)
+- [早慶日本史対策の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)
+- [早慶世界史対策の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)
+- [早慶政治経済対策の塾](https://kurodaschool.jp/specialty/sokei-seikei/)
+- [早慶小論文対策の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
+
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

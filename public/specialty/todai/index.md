@@ -179,6 +179,10 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 東大の科目別対策ページ
+
+科目別では [東大英語の塾](https://kurodaschool.jp/specialty/todai-eigo/)・ [東大数学の塾](https://kurodaschool.jp/specialty/todai-sugaku/)・ [東大国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)・ [東大文系 英語の塾](https://kurodaschool.jp/specialty/todai-bunkei-eigo/)を用意しています。区分の比較は [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)と [東京一科の塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)をご覧ください。
+
 ## よくある質問
 
 東京大学に強い塾はどこですか？
@@ -204,6 +208,23 @@ LINEで無料相談・登録1分
 料金はいくらですか？
 
 継続受講は月額24,000円（面談のみ）・30,000円（授業のみ・週1回）・54,990円〜104,990円（面談＋授業・週1〜3回）の5プラン（いずれも税込・月4セット）の5プランで、入塾金はありません。体験授業は60分3,000円、45分の無料相談はオンラインで受け付けています。まずは45分の無料相談で、いまの成績と志望校に合わせた進め方を確認できます。
+
+## 同じレベル帯の大学も見る（旧帝大）
+
+併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
+- [東北大学対策](https://kurodaschool.jp/specialty/tohoku-dai/)
+- [京都大学対策](https://kurodaschool.jp/specialty/kyodai/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [名古屋大学対策](https://kurodaschool.jp/specialty/nagoya/)
+- [九州大学対策](https://kurodaschool.jp/specialty/kyushu-dai/)
+
+[旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 東京大学の対策を、現在地から組み直す。
 

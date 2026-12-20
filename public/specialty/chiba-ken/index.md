@@ -146,6 +146,28 @@ LINEで無料相談・登録1分
 
 地域で変わることはありません。千葉県でも月額・税込・月4セットの5プラン（面談のみ24,000円、授業のみ30,000円、面談＋授業54,990円・79,990円・104,990円）です。
 
+## 同じレベル帯の大学も見る（関東の国公立大学）
+
+併願や比較の候補として、関東の国公立大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [筑波大学対策](https://kurodaschool.jp/specialty/tsukuba/)
+- [横浜国立大学対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)
+- [埼玉大学対策](https://kurodaschool.jp/specialty/saitama/)
+- [茨城大学対策](https://kurodaschool.jp/specialty/ibaraki-daigaku/)
+- [宇都宮大学対策](https://kurodaschool.jp/specialty/utsunomiya/)
+- [群馬大学対策](https://kurodaschool.jp/specialty/gunma-daigaku/)
+- [埼玉県の大学受験に強い黒田塾](https://kurodaschool.jp/specialty/saitama-ken/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 地域の小規模公立大学・女子大学・私立大学の対策ページ
+
+この地域で単独対策ページを用意した大学です。学部・方式ごとに科目と形式を確認してください。
+
+- [麗澤大学対策](https://kurodaschool.jp/specialty/reitaku-daigaku/)
+
 ## 千葉県での受験対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「千葉県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

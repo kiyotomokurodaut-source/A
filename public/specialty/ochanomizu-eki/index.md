@@ -106,6 +106,26 @@ LINEで無料相談・登録1分
 
 はい。御茶ノ水駅周辺での受講は方式によって科目の組み合わせが変わるため、無料の受験戦略診断（45分・オンライン）で、志望方式と現在の答案から科目ごとの目標点を一緒に整理できます。相談だけでも歓迎です。
 
+## 同じレベル帯の大学も見る（女子大学）
+
+併願や比較の候補として、女子大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [津田塾大学対策](https://kurodaschool.jp/specialty/tsuda/)
+- [東京女子大学対策](https://kurodaschool.jp/specialty/tokyo-joshi/)
+- [日本女子大学対策](https://kurodaschool.jp/specialty/nihon-joshi/)
+- [昭和女子大学対策](https://kurodaschool.jp/specialty/showa-joshi/)
+- [跡見学園女子大学対策](https://kurodaschool.jp/specialty/atomi/)
+- [共立女子大学対策](https://kurodaschool.jp/specialty/kyoritsu-joshi/)
+- [大妻女子大学対策](https://kurodaschool.jp/specialty/otsuma-joshi/)
+- [実践女子大学対策](https://kurodaschool.jp/specialty/jissen-joshi/)
+- [奈良女子大学対策](https://kurodaschool.jp/specialty/nara-joshi/)
+
+[女子大学の対策をまとめて見る](https://kurodaschool.jp/specialty/joshi/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 御茶ノ水周辺の対策で、いま最優先の一手を決める。
 
 45分で現在地・科目配分・次の7日を整理します。相談だけでも歓迎です。無理な勧誘はいたしません。

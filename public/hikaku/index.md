@@ -2,7 +2,7 @@
 title: "東大卒の塾長が教える塾の形態比較｜個別・集団・オンライン"
 url: "https://kurodaschool.jp/hikaku/"
 description: "個別指導・集団・オンライン・家庭教師の4形態を、進度・質問・計画・費用の5つの軸で並べます。任せる範囲の決め方、1回あたりと年間総額の作り方、併用の組み方までを整理します。"
-updated: "2026-12-08"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾の形態比較は、4つの型と「任せる範囲」で決める
@@ -276,3 +276,42 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [通信教育・タブレット教材と塾の違い](https://kurodaschool.jp/hikaku/tsushin-vs-juku/)
 - [単発・短期の添削と通年契約の違い](https://kurodaschool.jp/hikaku/tanki-vs-tsunen/)
 - [家庭学習だけで足りるか](https://kurodaschool.jp/hikaku/katei-vs-juku/)
+
+## 塾の比較・選び方とは何か（要点の整理）
+
+塾の比較は、形態名ではなく任せる範囲と総額で比べるのが基本です。
+
+**結論：**集団・個別・オンライン・家庭教師の4形態は、進度を誰が決めるかと、授業の外に何があるかで分かれます。費用は月額・1回あたり・12か月総額に直すと同じ土俵で比べられます。
+
+*塾を比べるときの項目*
+
+| 項目 | 内容 | 確認先・根拠 |
+| --- | --- | --- |
+| 担当者 | 毎回同じ担当者か、講師が交代するか | 各塾の案内・体験授業 |
+| 授業の外 | 学習計画・答案添削・進捗確認が含まれるか | 契約内容の確認 |
+| 総額 | 入塾金・教材費・季節講習を含めた12か月総額 | [黒田塾の料金](https://kurodaschool.jp/pricing/) |
+| 黒田塾 | 授業・計画・添削を代表1人が担当。月額24,000円から、入塾金なし | [講師紹介](https://kurodaschool.jp/about/) |
+
+表の数値・条件は黒田塾の公開情報（料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本）と、各大学・学校が公開する募集要項をもとに2026年12月時点で整理したものです。最新の要項が公表された場合はそちらを優先してください。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
+
+### 判断するときの確認手順
+
+1. 授業・計画・添削のうち任せる範囲を決める
+2. 候補を2〜3に絞り、総額を同じ条件で比べる
+3. 担当者が固定されるかを確認する
+4. 無料相談・体験で説明の分かりやすさを見る
+
+大人数の競争環境を求める場合は集団塾のほうが合います。継続受講は月額・税込・月4セットで、面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円の5プランです。入塾金はありません。相談は [公式LINE](https://lin.ee/VKV65IQ)から、45分の無料面談・相談だけでも歓迎します。無理な勧誘はしません。
+
+## 塾の選び方・料金・比較の新着ガイド
+
+- [オンライン塾 おすすめの選び方](https://kurodaschool.jp/hikaku/online-juku-osusume/)
+- [個別指導塾 おすすめの選び方](https://kurodaschool.jp/hikaku/kobetsu-juku-osusume/)
+- [オンライン家庭教師 おすすめの選び方](https://kurodaschool.jp/hikaku/online-kateikyoshi-osusume/)
+- [集団塾 おすすめはどんな子か](https://kurodaschool.jp/hikaku/shudan-juku-osusume/)
+- [大手塾と個人塾の違い](https://kurodaschool.jp/hikaku/oote-vs-kojinjuku/)
+- [家庭教師 料金 相場の読み方](https://kurodaschool.jp/hikaku/kateikyoshi-ryoukin-souba/)
+- [塾代 相場と年間総額の計算](https://kurodaschool.jp/hikaku/juku-dai-souba/)
+- [入塾金 相場と入塾金なしの塾](https://kurodaschool.jp/hikaku/nyujukukin-souba/)
+- [塾 比較サイトの使い方](https://kurodaschool.jp/hikaku/juku-hikaku-site/)
+- [塾見学・体験授業の質問リスト](https://kurodaschool.jp/hikaku/juku-kengaku-shitsumon/)

@@ -1,5 +1,5 @@
 ---
-title: "オンライン塾で東大を目指す｜東大卒が答案と週次計画を見る｜黒田塾"
+title: "東大 塾｜オンライン塾で東大を目指す・東大卒が全回担当｜黒田塾"
 url: "https://kurodaschool.jp/online-juku/todai/"
 description: "オンライン塾で東大を目指すなら黒田塾。東大文科二類に入学し教育学部を卒業した代表が全回担当し、科目の時間配分・答案添削・週次計画を設計します。入塾金なし、45分の無料相談。"
 updated: "2026-12-20"
@@ -424,6 +424,10 @@ LINEで無料相談・登録1分
 科類の選び方や、共通テストと二次の配分で迷っている東大志望の方へ。大手より、親身に寄り添う個人塾として、代表が直接答案と計画を見ます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 出典： [東京大学 令和9年度入学者選抜要項（公式PDF）](https://www.u-tokyo.ac.jp/content/400243934.pdf)／ [東京大学 入学料・授業料（公式）](https://www.u-tokyo.ac.jp/ja/admissions/tuition-fees/e03.html)／ [河合塾Kei-Net 2027年度方式別ランクを整理したページ](https://juku.ameba.jp/a000013467/)。配点・日程・学費は年度で変わるため、出願年度の募集要項で必ず確認してください。
+
+## 東大の科目別ページと、区分ハブとの役割分担
+
+このページは東大受験の塾選びの主受けです。科目で困っている方は [東大英語の塾](https://kurodaschool.jp/specialty/todai-eigo/)・ [東大数学の塾](https://kurodaschool.jp/specialty/todai-sugaku/)・ [東大国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)・ [東大文系 英語の塾](https://kurodaschool.jp/specialty/todai-bunkei-eigo/)へ。旧帝大7大学の比較は [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)、東大・京大・一橋・東京科学大の比較は [東京一科の塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)で扱います。公式LINEで「東大志望」と送っていただければ、相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 ## 東大対策についてよくある質問
 

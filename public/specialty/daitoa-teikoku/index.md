@@ -2,10 +2,10 @@
 title: "大東亜帝国に強い塾・黒田塾｜大東亜帝国受験の個別指導"
 url: "https://kurodaschool.jp/specialty/daitoa-teikoku/"
 description: "大東亜帝国対策なら黒田塾。大東文化大学・東海大学・亜細亜大学・帝京大学・国士舘大学は教科書レベルの基礎を確実に得点することが中心です。東大卒講師が全回担当するオンライン個別指導で、答案から穴を特定し計画を設計します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 大東亜帝国専門対策。
+# 大東亜帝国の塾。
 教科書レベルの基礎を、確実に点に変える。
 
 大東亜帝国——大東文化大学・東海大学・亜細亜大学・帝京大学・国士舘大学の入試対策は、「基礎を確実に点に変えること」がすべてと言ってもよい入試です。出題は教科書〜標準レベルが中心で、難しい問題を解けることよりも、基本問題を落とさないこと、勉強の習慣を作ることが合否を分けます。
@@ -19,6 +19,19 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 志望大学と現在の成績、勉強の進み具合を整理し、大東亜帝国対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-daitoa-teikoku-strategy&source=site#consultation-flow)
+
+## 大東亜帝国の塾は、区分全体・科目・大学・学部で役割を分けて選ぶ
+
+大東亜帝国の塾を探す場合、このページが区分全体の主受けです。大東文化大学・東海大学・亜細亜大学・帝京大学・国士舘大学を目指す受験生について、教科書レベルの基礎を確実に点に変えることを軸に、併願の組み方と科目配分をここで整理します。科目に絞る場合は科目別ページ、志望大学が決まっている場合は大学別・学部別ページへ進んでください。東大卒の塾長が一人で直接指導し、相談だけでも歓迎で無理な勧誘はしません。LINE（[https://lin.ee/VKV65IQ](https://lin.ee/VKV65IQ)）では「大東亜帝国について相談したいです。学年・志望校・今の悩みを送ります」と送ってください。返信は原則24時間以内です。
+
+| ページの役割 | 向いている検索・悩み | 進み先 |
+| --- | --- | --- |
+| 区分ハブ（このページ） | 「大東亜帝国 塾」「大東亜帝国 英語 塾」の入口、併願と科目配分 | 科目別・大学別へ分岐 |
+| 区分×科目 | 科目ごとの出題傾向の見方と年間計画 | [大東亜帝国 英語の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-eigo/)・[大東亜帝国 数学の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-sugaku/)・[大東亜帝国 国語の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-kokugo/)・[大東亜帝国 日本史の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-nihonshi/)・[大東亜帝国 世界史の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-sekaishi/)・[大東亜帝国 政治経済の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-seikei/)・[大東亜帝国 小論文の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-shoronbun/) |
+| 大学×英語 | 志望大学の英語形式に合わせた仕上げ | [大東文化英語の塾](https://kurodaschool.jp/specialty/daito-bunka-eigo/)・[東海英語の塾](https://kurodaschool.jp/specialty/tokai-daigaku-eigo/)・[亜細亜英語の塾](https://kurodaschool.jp/specialty/asia-daigaku-eigo/)・[帝京英語の塾](https://kurodaschool.jp/specialty/teikyo-eigo/)・[国士舘英語の塾](https://kurodaschool.jp/specialty/kokushikan-eigo/) |
+| 近いレベル帯 | 併願先の比較と計画のまとめ方 | [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)・[成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)・[MARCHの塾](https://kurodaschool.jp/specialty/march/) |
+
+料金は月額24,000円〜（税込・月4セット）で入塾金はなく、正本は [料金ページ](https://kurodaschool.jp/pricing/)です。まず [簡易AI診断（大東亜帝国）](https://kurodaschool.jp/shindan/?target=daitoa-teikoku)で現在地を整理することもできます。
 
 ## 大東亜帝国を目指す受験生の課題
 
@@ -113,6 +126,22 @@ LINEで無料相談・登録1分
 オンラインだけでも対策はできますか？
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。
+
+大東亜帝国の塾は、科目別・大学別のページとどう使い分けますか？
+
+この区分ハブは大東亜帝国全体の併願と科目配分の主受けです。英語など科目に絞る場合は区分×科目ページ、志望大学・学部が決まっている場合は大学別・学部別ページで形式を確認してください。黒田塾では東大卒の塾長が一人で、答案から穴を特定して計画を設計します。
+
+## 大東亜帝国：区分内の大学・学部一覧
+
+大東亜帝国の各大学ページから、学部別の対策ページへ進めます。同じレベル帯で横に比べ、併願の組み立てに使ってください。比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+- [大東文化大学対策](https://kurodaschool.jp/specialty/daito-bunka/)（学部別3ページ）
+- [東海大学対策](https://kurodaschool.jp/specialty/tokai-daigaku/)（学部別4ページ）
+- [亜細亜大学対策](https://kurodaschool.jp/specialty/asia-daigaku/)（学部別4ページ）
+- [帝京大学対策](https://kurodaschool.jp/specialty/teikyo/)（学部別4ページ）
+- [国士舘大学対策](https://kurodaschool.jp/specialty/kokushikan/)（学部別4ページ）
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 大東亜帝国対策で、いま最優先の一手を決める。
 

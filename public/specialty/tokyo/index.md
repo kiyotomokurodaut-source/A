@@ -401,6 +401,15 @@ LINEで無料相談・登録1分
 
 東京から東大・京大・早慶を目指す場合に、都市部との差が出やすい受験情報・答案添削の機会・過去問演習のペース管理をどう埋めるかは、「 [地方から東大・京大・早慶を目指すオンライン学習戦略](https://kurodaschool.jp/study-guides/chihou-online-strategy/)」にまとめました。
 
+## 地域の小規模公立大学・女子大学・私立大学の対策ページ
+
+この地域で単独対策ページを用意した大学です。学部・方式ごとに科目と形式を確認してください。
+
+- [聖心女子大学対策](https://kurodaschool.jp/specialty/seishin-joshi-daigaku/)
+- [清泉女子大学対策](https://kurodaschool.jp/specialty/seisen-joshi-daigaku/)
+- [東京家政大学対策](https://kurodaschool.jp/specialty/tokyo-kasei-daigaku/)
+- [恵泉女学園大学対策](https://kurodaschool.jp/specialty/keisen-jogakuen-daigaku/)
+
 ## 東京都での受験対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「東京都の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

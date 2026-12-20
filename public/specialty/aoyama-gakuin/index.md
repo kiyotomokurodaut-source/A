@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の青山学院大学専門対策は、志望校の出題形式と現在の答案を並べ、現代文・古文・漢文のどこで失点しているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、読解の手順の確認から記述答案の添削までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月12日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月20日
 
 **45分の無料「受験戦略診断」**
 
@@ -255,6 +255,27 @@ MARCHの他大学との併願も相談できますか？
 
 全学部日程は募集人員が小さめの学部が多く、個別学部日程は共通テストと独自問題を組み合わせる形が中心です。第一志望は個別学部日程を軸にし、全学部日程を併願として組み合わせる設計が現実的です。学部ごとの募集人員は要項で確認してください。
 
+## 同じレベル帯の大学も見る（MARCH）
+
+併願や比較の候補として、MARCHの他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [明治大学対策](https://kurodaschool.jp/specialty/meiji/)
+- [立教大学対策](https://kurodaschool.jp/specialty/rikkyo/)
+- [中央大学対策](https://kurodaschool.jp/specialty/chuo/)
+- [法政大学対策](https://kurodaschool.jp/specialty/hosei/)
+
+[MARCHの対策をまとめて見る](https://kurodaschool.jp/specialty/march/)
+
+近いレベル帯もあわせて比べられます。
+
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+- [成成明学獨國武の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+- [早慶の対策](https://kurodaschool.jp/specialty/sokei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 青山学院大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「青山学院大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
@@ -282,3 +303,21 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 ## 学部別・併願・逆引きの関連ページ
 
 [青山学院大学国際政治経済学部対策](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei/)・ [青山学院大学経済学部対策](https://kurodaschool.jp/specialty/aoyama-keizai/)
+
+## 青山学院大学の科目別対策ページ
+
+青山学院大学を目指す人の科目ごとの出題傾向と年間計画を、科目別ページに分けました。塾で頼む範囲と料金（月額24,000円〜・入塾金なし）は各ページに明示しています。
+
+- [青山学院大学 英語の塾・対策](https://kurodaschool.jp/specialty/aoyama-gakuin-eigo/)
+- [青山学院大学国際政治経済学部 英語の塾・対策](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei-eigo/)
+- [MARCH 英語の塾・対策](https://kurodaschool.jp/specialty/march-eigo/)
+- [MARCH 数学の塾・対策](https://kurodaschool.jp/specialty/march-sugaku/)
+- [MARCH 国語の塾・対策](https://kurodaschool.jp/specialty/march-kokugo/)
+- [MARCH 日本史の塾・対策](https://kurodaschool.jp/specialty/march-nihonshi/)
+- [MARCH 世界史の塾・対策](https://kurodaschool.jp/specialty/march-sekaishi/)
+- [MARCH 政治・経済の塾・対策](https://kurodaschool.jp/specialty/march-seikei/)
+- [MARCH 小論文の塾・対策](https://kurodaschool.jp/specialty/march-shoronbun/)
+
+公式LINEで「青山学院大学志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
