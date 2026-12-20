@@ -2,7 +2,7 @@
 title: "慶應経済学部に強い塾・黒田塾｜英語と数学・地歴の対策"
 url: "https://kurodaschool.jp/specialty/keio-keizai/"
 description: "慶應義塾大学経済学部の対策なら黒田塾。A・B方式で違う英語と数学・地歴の配分を確認し、東大教育学部卒の代表が計画から答案添削まで一人で担当します。45分の無料相談あり。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應義塾大学経済学部の専門対策。
@@ -152,6 +152,15 @@ LINEで無料相談・登録1分
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6%E7%B5%8C%E6%B8%88%E5%AD%A6%E9%83%A8%E3%81%AE%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-keio-keizai&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 慶應義塾大学経済学部の科目別対策
+
+慶應義塾大学経済学部の対策は、学部全体の方式と配分に加えて、科目ごとに失点の原因を分けて固めることが重要です。科目別の進め方は次のページにまとめました。
+
+- [慶應経済 英語の対策](https://kurodaschool.jp/specialty/keio-keizai-eigo/)
+- [慶應経済 数学の対策](https://kurodaschool.jp/specialty/keio-keizai-sugaku/)
+- [大学受験英語の専門対策](https://kurodaschool.jp/specialty/eigo/)
+- [文系数学の専門対策](https://kurodaschool.jp/specialty/sugaku/)
 
 ## 慶應義塾大学経済学部についてよくある質問
 

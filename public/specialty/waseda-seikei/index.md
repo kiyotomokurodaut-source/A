@@ -2,7 +2,7 @@
 title: "早稲田政経に強い塾・黒田塾｜学部別の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/waseda-seikei/"
 description: "早稲田大学政治経済学部の対策なら黒田塾。数学必須化と総合問題の形式を確認し、東大教育学部卒の代表が計画から答案添削まで一人で担当します。45分の無料相談あり。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田大学政治経済学部専門対策。
@@ -244,6 +244,15 @@ LINEで無料相談・登録1分
 - [政治経済学部「政治経済学部の数学プログラム（2027年度～）について」](https://www.waseda.jp/fpse/pse/news/2026/05/13/26491/)
 
 本ページは、上の一次情報に書かれた募集人員・配点・日程・出題内容（一部の記載だけを転記しています）。合格最低点・得点率・倍率は掲載していません。年度や方式で変わるため、出願の前に入学試験要項で確認してください。
+
+## 早稲田大学政治経済学部の科目別対策
+
+早稲田大学政治経済学部の対策は、学部全体の方式と配分に加えて、科目ごとに失点の原因を分けて固めることが重要です。科目別の進め方は次のページにまとめました。
+
+- [早稲田政経 英語の対策](https://kurodaschool.jp/specialty/waseda-seikei-eigo/)
+- [早稲田政経 数学の対策](https://kurodaschool.jp/specialty/waseda-seikei-sugaku/)
+- [早稲田大学の英語対策（学部横断）](https://kurodaschool.jp/specialty/waseda-eigo/)
+- [文系数学の専門対策](https://kurodaschool.jp/specialty/sugaku/)
 
 ## 早稲田大学政治経済学部専門対策についてよくある質問
 

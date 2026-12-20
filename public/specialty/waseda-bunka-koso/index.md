@@ -2,7 +2,7 @@
 title: "早稲田文化構想学部に強い塾・黒田塾｜学部別の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/waseda-bunka-koso/"
 description: "早稲田大学文化構想学部の対策なら黒田塾。国語・英語・地歴の配分と学部別の出題形式を確認し、東大教育学部卒の代表が計画から答案添削まで一人で担当します。45分の無料相談あり。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田大学文化構想学部専門対策。
@@ -161,6 +161,15 @@ JCulPは2028年度入試から、出願に使える英語のテストを英検�
 文化構想学部の一般選抜は2月12日で、地域探究・貢献入試の最終発表（2月10日）より後に試験があります。JCulPは12月に合否が出るため、12月から2月までの過ごし方が変わります。どちらも専願ではないので、一般選抜と並べて出願できます。
 
 推薦・総合型の準備は、 [評定平均の計算式](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)・ [対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)・ [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)・ [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)で確認できます。早稲田の方式の一覧は [早稲田大学の総合型選抜（地域探究・貢献入試ほか）](https://kurodaschool.jp/specialty/waseda/#suisen-waseda)にまとめました。
+
+## 早稲田大学文化構想学部の科目別対策
+
+早稲田大学文化構想学部の対策は、学部全体の方式と配分に加えて、科目ごとに失点の原因を分けて固めることが重要です。科目別の進め方は次のページにまとめました。
+
+- [早稲田大学の英語対策（学部横断）](https://kurodaschool.jp/specialty/waseda-eigo/)
+- [国語の専門対策（現代文・古文・漢文）](https://kurodaschool.jp/specialty/kokugo/)
+- [早稲田文 国語の対策（併願比較）](https://kurodaschool.jp/specialty/waseda-bungaku-kokugo/)
+- [社会（地歴・公民）の専門対策](https://kurodaschool.jp/specialty/shakai/)
 
 ## 早稲田大学文化構想学部専門対策についてよくある質問
 

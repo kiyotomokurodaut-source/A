@@ -6,6 +6,7 @@ updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早慶 塾は、学部ごとの配点で選ぶ。オンライン塾で早慶を目指す個別指導。
+
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日｜更新日：2026年12月20日
 
 ## 早慶 塾は、どう選べばいいか（オンライン塾で早慶を目指す場合）
@@ -469,24 +470,26 @@ LINEで無料相談・登録1分
 
 - [早慶とMARCHの併願](https://kurodaschool.jp/study-guides/sokei-march-heigan/)
 
-## 早慶の科目別対策（英語・国語・小論文・地歴・数学・英検）
+## 早慶の学部×科目別対策
 
-早慶の科目別対策は、英語・現代文・古文漢文・小論文・地歴・数学・英検の12分野に分けてまとめています。
+「早稲田政経 英語」「慶應経済 数学」のように、学部と科目の組み合わせで配点と出題形式、科目別対策、年間計画をまとめました。志望学部と伸ばしたい科目から選んでください。
 
-早慶は同じ「早慶」でも、学部と科目ごとに出題の形式が違います。志望学部が決まっている場合は、下の科目別ページから、いまの答案で確かめる順番を決めてください。
-
-- [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)
-- [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)
-- [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)
-- [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)
-- [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)
-- [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
-- [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)
-- [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)
-- [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)
-- [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)
-- [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)
-- [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)
+- [早稲田政経 英語の対策](https://kurodaschool.jp/specialty/waseda-seikei-eigo/)
+- [早稲田政経 数学の対策](https://kurodaschool.jp/specialty/waseda-seikei-sugaku/)
+- [早稲田法 国語の対策](https://kurodaschool.jp/specialty/waseda-hogaku-kokugo/)
+- [早稲田商 数学の対策](https://kurodaschool.jp/specialty/waseda-shogaku-sugaku/)
+- [早稲田商 英語の対策](https://kurodaschool.jp/specialty/waseda-shogaku-eigo/)
+- [早稲田文 国語の対策](https://kurodaschool.jp/specialty/waseda-bungaku-kokugo/)
+- [早稲田国際教養 英語の対策](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo-eigo/)
+- [早稲田教育 英語の対策](https://kurodaschool.jp/specialty/waseda-kyoiku-eigo/)
+- [慶應経済 数学の対策](https://kurodaschool.jp/specialty/keio-keizai-sugaku/)
+- [慶應経済 英語の対策](https://kurodaschool.jp/specialty/keio-keizai-eigo/)
+- [慶應法 英語の対策](https://kurodaschool.jp/specialty/keio-hogaku-eigo/)
+- [慶應法 小論文の対策](https://kurodaschool.jp/specialty/keio-hogaku-shoronbun/)
+- [慶應商 数学の対策](https://kurodaschool.jp/specialty/keio-shogaku-sugaku/)
+- [慶應文 小論文の対策](https://kurodaschool.jp/specialty/keio-bungaku-shoronbun/)
+- [慶應SFC 小論文の対策](https://kurodaschool.jp/specialty/keio-sfc-shoronbun/)
+- [慶應SFC 英語の対策](https://kurodaschool.jp/specialty/keio-sfc-eigo/)
 
 ## 早慶の対策についてよくある質問
 
@@ -581,14 +584,6 @@ LINEで無料相談・登録1分
 早慶対策に対応したオンライン塾はありますか？
 
 黒田塾は早慶対策に対応したオンライン塾です。東大教育学部卒の代表・黒田清友が全回を担当し、早稲田・慶應の学部と方式ごとの違いに合わせて計画と答案添削を設計します。合格実績には早稲田大学・慶應義塾大学の両方があります。
-
-早慶塾と早慶専門塾は、どう違いますか？
-
-「早慶塾」は早慶を目指す塾の呼び方、「早慶専門塾」は早慶対策を看板にした塾の呼び方です。呼び方より、志望学部の配点と形式に合わせて計画と添削を組めるか、答案を毎回同じ担当者が見るかで選んでください。黒田塾は東大教育学部卒の代表が全回を担当します。
-
-早慶の英語塾は、どう選べばいいですか？
-
-早慶の英語は学部ごとに大問構成も設問形式も違うため、志望学部の過去問に合わせた長文・英作文・要約の添削が毎週返るかを確認します。慶應義塾大学は学部・方式により小論文や地歴を組み合わせるため、英語以外の科目配分も見られるかが選ぶ基準です。
 
 ## まとめ
 
