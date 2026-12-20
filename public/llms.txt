@@ -217,7 +217,7 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
 
 ## 指導内容と料金
 
-- [オンライン塾の選び方と料金](https://kurodaschool.jp/online-tutoring/): オンライン塾の選び方と料金。
+- [オンライン家庭教師・オンライン塾の料金](https://kurodaschool.jp/online-tutoring/): オンライン塾の選び方と料金。
 - [学習管理に強い黒田塾](https://kurodaschool.jp/study-coaching/): 学習管理なら黒田塾。
 - [中学受験のオンライン家庭教師](https://kurodaschool.jp/junior-high-exam/): 中学受験のオンライン家庭教師なら黒田塾。
 - [大学受験に強い個別指導塾](https://kurodaschool.jp/university-exam/): 大学受験に強い黒田塾。
@@ -333,7 +333,7 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
 - [東大卒の塾長が教えるオンライン個別指導の料金](https://kurodaschool.jp/hikaku/online-ryoukin/): オンライン個別指導の料金を、学年・回…
 - [東大卒の塾長が教える中学生の塾の選び方](https://kurodaschool.jp/hikaku/erabikata-chugakusei/): 中学生の塾は、定期テスト・内申・高校…
 - [東大卒の塾長が教える塾の体験授業で聞くこと](https://kurodaschool.jp/hikaku/taiken-jugyo/): 塾の体験授業と面談で聞くことを、7つ…
-- [東大卒の塾長が教える個別指導塾の月額相場](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/): 個別指導塾の月額は「平均」より内訳と…
+- [個別指導 料金 相場](https://kurodaschool.jp/hikaku/kobetsu-getsu-souba/): 個別指導塾の月額は「平均」より内訳と…
 - [東大卒の塾長が教える安いオンライン塾は得か](https://kurodaschool.jp/hikaku/yasui-online/): 「安い」には月額・総額・1回あたりの…
 - [東大卒の塾長が教える塾の助成金と兄弟割引](https://kurodaschool.jp/hikaku/joseikin/): 塾代に使える制度は、自治体ごとに名前…
 - [コーチング塾と個別指導の違い](https://kurodaschool.jp/hikaku/coach-vs-kobetsu/): 学習コーチング塾（学生コーチ中心）と…
@@ -383,9 +383,9 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
 ## Optional
 
 - [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全1150ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全320ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [その他のページ（144ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
+- [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全1158ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
+- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全354ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
+- [その他のページ（154ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
 
 ## 引用時の表記ルール
 

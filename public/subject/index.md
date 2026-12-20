@@ -150,6 +150,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+## 科目別に塾を探す
+
+- [国語 塾](https://kurodaschool.jp/study-guides/kokugo-juku/)
+- [情報Ⅰ 塾](https://kurodaschool.jp/study-guides/joho-1-juku/)
+- [理科基礎 塾](https://kurodaschool.jp/study-guides/rika-kiso-juku/)
+- [面接対策 塾](https://kurodaschool.jp/study-guides/mensetsu-taisaku-juku/)
+
 ## 科目別の勉強法についてよくある質問
 
 科目は、どれから始めればよいですか？

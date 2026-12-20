@@ -83,6 +83,17 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 主要都市のオンライン塾
+
+- [札幌 オンライン塾](https://kurodaschool.jp/specialty/sapporo-online-juku/)
+- [仙台 オンライン塾](https://kurodaschool.jp/specialty/sendai-online-juku/)
+- [横浜 オンライン塾](https://kurodaschool.jp/specialty/yokohama-online-juku/)
+- [名古屋 オンライン塾](https://kurodaschool.jp/specialty/nagoya-online-juku/)
+- [京都 オンライン塾](https://kurodaschool.jp/specialty/kyoto-online-juku/)
+- [神戸 オンライン塾](https://kurodaschool.jp/specialty/kobe-online-juku/)
+- [広島 オンライン塾](https://kurodaschool.jp/specialty/hiroshima-online-juku/)
+- [福岡 オンライン塾](https://kurodaschool.jp/specialty/fukuoka-online-juku/)
+
 ## 住んでいる場所から、ご相談ください。
 
 45分の無料受験戦略診断で、現在の学習状況と志望校を整理し、必要な支援を提案します。相談だけでも歓迎で、無理な勧誘はしません。

@@ -200,6 +200,19 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 大学受験をオンラインで完結させる進め方は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)にまとめています。
 
+## 学年・偏差値・判定から対策を探す
+
+- [高1 塾](https://kurodaschool.jp/study-guides/kou1-juku/)
+- [高2 塾](https://kurodaschool.jp/study-guides/kou2-juku/)
+- [高3 塾](https://kurodaschool.jp/study-guides/kou3-juku/)
+- [偏差値40からの勉強法](https://kurodaschool.jp/study-guides/hensachi-40/)
+- [偏差値60からの伸ばし方](https://kurodaschool.jp/study-guides/hensachi-60/)
+- [模試 C判定からの巻き返し](https://kurodaschool.jp/study-guides/c-hantei/)
+- [模試 D判定からの立て直し](https://kurodaschool.jp/study-guides/d-hantei/)
+- [受験直前に塾へ入る判断](https://kurodaschool.jp/study-guides/juken-chokuzen-juku/)
+- [国語 塾](https://kurodaschool.jp/study-guides/kokugo-juku/)
+- [情報Ⅰ 塾](https://kurodaschool.jp/study-guides/joho-1-juku/)
+
 ## 大学受験の塾と学習設計についてよくある質問
 
 大学受験で塾は必要ですか？

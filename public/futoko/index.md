@@ -2,7 +2,7 @@
 title: "不登校の子のオンライン塾｜自宅から学習を再開する支援｜黒田塾"
 url: "https://kurodaschool.jp/futoko/"
 description: "不登校の子のオンライン塾なら黒田塾。小・中・高校生の勉強と大学進学を、東大文科二類入学・教育学部卒の塾長が1対1で担当。通話が難しい時期はテキストだけでも進められます。指導実績50人以上、45分の無料相談。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校の子のオンライン塾は、自宅から学習を再開できるかで選ぶ。
@@ -164,6 +164,21 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=futoko&source=s48#consultation-flow)
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+
+## 不登校・通信制の塾選びガイド
+
+- [不登校 塾選びの基準](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
+- [通信制高校 塾選び](https://kurodaschool.jp/study-guides/tsushinsei-juku-erabi/)
+
+## 不登校 塾選びで確認すること：ペース・担当・進学先への接続
+
+不登校 塾選びでは、学習の再開ペースを子どもの状態に合わせられるか、担当が固定で同じ相手と話し続けられるか、通信制高校や大学進学への接続が見えるかを確認してください。黒田塾の支援は学習支援と個別指導の範囲で、医療・診断・療育の専門性や効果の保証は謳いません。
+
+黒田塾は東大教育学部卒の塾長一人が、自宅からオンラインで全回担当します。料金は月額24,000円（面談のみ）から104,990円（面談＋授業・週3回）の5プランで入塾金はありません。
+
+- [不登校 塾選びの基準](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
+- [通信制高校 塾選び](https://kurodaschool.jp/study-guides/tsushinsei-juku-erabi/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
 
 ## 不登校の子のオンライン個別指導についてよくある質問
 

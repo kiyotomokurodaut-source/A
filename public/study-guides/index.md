@@ -1323,6 +1323,22 @@ LINEで無料相談・登録1分
 
 あわせて、 [東大文系数学50年の出題記録（公開データ）](https://kurodaschool.jp/data/)と、 [全ページの一覧（サイトマップ）](https://kurodaschool.jp/site-map/)も無料で公開しています。
 
+## 学年・悩み・時期から探す新着ガイド
+
+- [高1 塾](https://kurodaschool.jp/study-guides/kou1-juku/)
+- [高2 塾](https://kurodaschool.jp/study-guides/kou2-juku/)
+- [高3 塾](https://kurodaschool.jp/study-guides/kou3-juku/)
+- [中3 塾](https://kurodaschool.jp/study-guides/chu3-juku/)
+- [偏差値40](https://kurodaschool.jp/study-guides/hensachi-40/)
+- [偏差値60](https://kurodaschool.jp/study-guides/hensachi-60/)
+- [独学の限界](https://kurodaschool.jp/study-guides/dokugaku-genkai/)
+- [勉強法が分からない](https://kurodaschool.jp/study-guides/benkyoho-wakaranai/)
+- [社会人 塾](https://kurodaschool.jp/study-guides/shakaijin-juku/)
+- [学び直し 塾](https://kurodaschool.jp/study-guides/manabinaoshi-juku/)
+- [春期講習](https://kurodaschool.jp/study-guides/haruki-koshu/)
+- [受験後の勉強](https://kurodaschool.jp/study-guides/juken-go-benkyo/)
+- [中学生 塾](https://kurodaschool.jp/study-guides/chuugakusei-juku/)
+
 ## 自分の場合はどうすべきか、相談できます
 
 記事の内容は一般的な整理です。

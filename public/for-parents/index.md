@@ -292,6 +292,15 @@ LINEで無料相談・登録1分
 
 入学手続きの書類に不備が見つかった場合は、自己判断で書き直したり期限を過ぎてから送ったりせず、まず入学手続案内に示された大学の窓口へ連絡し、どの書類のどの部分が不備なのか、再提出の方法と期限を正確に確認してください。卒業証明書など出身校に発行を依頼する書類は、再発行に時間がかかることがあるため、不備に気づいた時点で学校側へも早めに相談することが大切です。提出前には、必要書類の一覧と照らし合わせて、記入漏れ・押印や署名の漏れ・同封漏れを家族と二重に確認しておくと、不備そのものを減らせます。進め方で迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## 保護者の悩み別ガイド
+
+- [子どもが塾を嫌がる](https://kurodaschool.jp/study-guides/kodomo-juku-iyagaru/)
+- [塾で成績が下がった](https://kurodaschool.jp/study-guides/seiseki-sagatta/)
+- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)
+- [塾代 相場](https://kurodaschool.jp/hikaku/juku-dai-souba/)
+- [塾見学の質問リスト](https://kurodaschool.jp/hikaku/juku-kengaku-shitsumon/)
+- [不登校の子の塾選び](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
+
 ## 保護者の方からよくある質問
 
 今の塾をやめずに、併用できますか？

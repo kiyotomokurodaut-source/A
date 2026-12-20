@@ -104,6 +104,14 @@ LINEで無料相談・登録1分
 
 **あわせて読む関連ガイド：** [駿台全国模試の復習](https://kurodaschool.jp/study-guides/sundai-moshi-review/)・ [全統模試の復習](https://kurodaschool.jp/study-guides/zentou-moshi-review/)・ [進研模試の復習](https://kurodaschool.jp/study-guides/shinken-moshi-review/)
 
+## 判定・偏差値別の立て直しガイド
+
+- [C判定からの巻き返し](https://kurodaschool.jp/study-guides/c-hantei/)
+- [D判定からの立て直し](https://kurodaschool.jp/study-guides/d-hantei/)
+- [偏差値35からの勉強法](https://kurodaschool.jp/study-guides/hensachi-35/)
+- [偏差値40からの勉強法](https://kurodaschool.jp/study-guides/hensachi-40/)
+- [偏差値60からの伸ばし方](https://kurodaschool.jp/study-guides/hensachi-60/)
+
 ## よくある質問
 
 模試を受けた当日に何をすればいいですか？

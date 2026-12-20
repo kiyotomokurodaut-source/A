@@ -167,6 +167,19 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 オンライン塾を形態から比べる場合は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で授業の形式・料金・添削の範囲を並べて確認できます。
 
+## 塾の選び方・料金・比較の新着ガイド
+
+- [オンライン塾 おすすめの選び方](https://kurodaschool.jp/hikaku/online-juku-osusume/)
+- [個別指導塾 おすすめの選び方](https://kurodaschool.jp/hikaku/kobetsu-juku-osusume/)
+- [オンライン家庭教師 おすすめの選び方](https://kurodaschool.jp/hikaku/online-kateikyoshi-osusume/)
+- [集団塾 おすすめはどんな子か](https://kurodaschool.jp/hikaku/shudan-juku-osusume/)
+- [大手塾と個人塾の違い](https://kurodaschool.jp/hikaku/oote-vs-kojinjuku/)
+- [家庭教師 料金 相場の読み方](https://kurodaschool.jp/hikaku/kateikyoshi-ryoukin-souba/)
+- [塾代 相場と年間総額の計算](https://kurodaschool.jp/hikaku/juku-dai-souba/)
+- [入塾金 相場と入塾金なしの塾](https://kurodaschool.jp/hikaku/nyujukukin-souba/)
+- [塾 比較サイトの使い方](https://kurodaschool.jp/hikaku/juku-hikaku-site/)
+- [塾見学・体験授業の質問リスト](https://kurodaschool.jp/hikaku/juku-kengaku-shitsumon/)
+
 ## 塾の形態比較についてよくある質問
 
 個人塾と大手塾の違いは何ですか？

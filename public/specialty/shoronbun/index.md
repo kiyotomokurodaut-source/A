@@ -1,12 +1,11 @@
 ---
-title: "小論文に強い黒田塾｜構成と添削の専門対策"
+title: "小論文 塾｜構成と添削を東大卒塾長が直接指導"
 url: "https://kurodaschool.jp/specialty/shoronbun/"
 description: "小論文の専門対策なら黒田塾。文章の型と志望分野の材料の両方を積み、課題文型・資料型・テーマ型それぞれの構成と添削を繰り返して、東大卒講師が個別に仕上げます。"
 updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 小論文専門対策。
-型と材料を積み、書けるテーマを増やす。
+# 小論文 塾は、型と材料を積み、添削で書けるテーマを増やす塾を。
 
 小論文が書けない理由は、大きく二つに分かれます。文章の構成という「型」が固まっていないことと、テーマについて考える「材料」が足りないことです。どちらか一方だけを対策しても、本番の初見テーマには対応できません。型と材料を分けて積むことが、小論文対策の設計の基本です。
 
@@ -154,6 +153,16 @@ LINEで無料相談・登録1分
 - [神戸大学 小論文対策](https://kurodaschool.jp/specialty/kobe-shoronbun/)
 - [大阪公立大学 小論文対策](https://kurodaschool.jp/specialty/osaka-kouritsu-shoronbun/)
 - [九州大学 小論文対策](https://kurodaschool.jp/specialty/kyushu-shoronbun/)
+
+## 小論文 塾を探す方へ：添削と書き直しで精度を上げる
+
+小論文 塾を選ぶときに確認するのは、書いた答案を添削し、同じ型で書き直すまで含めて指導してくれるかどうかです。型と材料を積むだけでは、志望校のテーマで書ける形になりません。黒田塾は東大教育学部卒の塾長一人が、構成から添削まで全回担当します。
+
+料金は月額24,000円（面談のみ）から104,990円（面談＋授業・週3回）の5プランで入塾金はありません。単発の答案添削は1答案3,000円から試せます。
+
+- [小論文の書き方](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)
+- [活動報告書の書き方](https://kurodaschool.jp/study-guides/katsudo-houkokusho/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
 
 ## 小論文対策についてよくある質問
 

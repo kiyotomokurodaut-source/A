@@ -157,6 +157,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **あわせて読む関連ガイド：** [組分けテストの対策](https://kurodaschool.jp/study-guides/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/study-guides/goufugou-test/)・ [予習シリーズの対策](https://kurodaschool.jp/study-guides/yoshu-series/)
 
+## 小学生・講習・親の悩みの新着ガイド
+
+- [小学生 塾の選び方](https://kurodaschool.jp/study-guides/shogakusei-juku/)
+- [春期講習の選び方](https://kurodaschool.jp/study-guides/haruki-koshu/)
+- [夏期講習 塾の選び方](https://kurodaschool.jp/study-guides/natsuki-koshu-juku/)
+- [子どもが塾を嫌がるとき](https://kurodaschool.jp/study-guides/kodomo-juku-iyagaru/)
+- [塾で成績が下がったとき](https://kurodaschool.jp/study-guides/seiseki-sagatta/)
+
 ## 中学受験の塾と進め方についてよくある質問
 
 中学受験の塾は、いつから通うのが一般的ですか？
