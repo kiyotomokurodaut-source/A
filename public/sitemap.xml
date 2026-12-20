@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/terms/tsushinsei-koko/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/terms/tokutaisei-seido/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -18,6 +22,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/shorui-senko/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/shakaijin-nyushi/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -62,6 +70,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/gakuryoku-kensa/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/futoko/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -241,7 +253,27 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/tsushinsei-tennyu-hennyu/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/tsushinsei-tanni-hyotei/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/tsushinsei-sogogata-suisen/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -417,11 +449,31 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/shakaijin-toeic-benkyo/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/shakaijin-shikaku-ryoritsu/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/shakaijin-nyushi/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/shakaijin-juku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/shakaijin-eiken-benkyo/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/shakaijin-daigakuin-juken/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/shakaijin-benkyo-jikan/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -577,7 +629,27 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/manabinaoshi-shakai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/manabinaoshi-rika-kiso/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/manabinaoshi-kokugo/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/manabinaoshi-juku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-sugaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-eigo/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -1109,7 +1181,31 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/futoko-shutsugan-schedule/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/futoko-mensetsu-tsutaekata/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/futoko-kousotsu-nintei-daigaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/futoko-koukou-juken/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -1118,6 +1214,14 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/futoko-daigaku-juken/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -5413,6 +5517,10 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/futoukou-tsushin/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/fukushima/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -6429,6 +6537,10 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/koko-juken/futoko/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/koko-juken/eigo-listening/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -6882,6 +6994,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/hikaku/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/hattatsu/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -7393,18 +7509,6 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/futoko-shutsugan-schedule/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/futoko-mensetsu-tsutaekata/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/eitango-teichaku/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
@@ -7469,10 +7573,6 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/hattatsu/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/terms/toki-koshu/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -7522,10 +7622,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/shibou-riyusho/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/terms/shakaijin-nyushi/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
@@ -7637,10 +7733,6 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/terms/futoko/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/terms/enshu-ryo/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -7730,10 +7822,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/takuro/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/futoukou-tsushin/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
@@ -7989,10 +8077,6 @@
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/terms/tsushinsei-koko/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/terms/tangan/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
@@ -8126,10 +8210,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/plan/keikakuhyou/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/koko-juken/futoko/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
