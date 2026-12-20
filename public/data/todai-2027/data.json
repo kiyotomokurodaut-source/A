@@ -1,0 +1,139 @@
+{
+  "title": "東京大学 令和9(2027)年度 一般選抜 配点・時間割",
+  "asOf": "2026年12月時点・公式要項確認",
+  "sources": [
+    "https://www.u-tokyo.ac.jp/content/400243934.pdf",
+    "https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/e01_02_01.html"
+  ],
+  "totalPoints": 550,
+  "commonTestPoints": 110,
+  "secondExamPoints": 440,
+  "firstStageMultipliers": [
+    {
+      "category": "文科一類",
+      "multiplier": "約2.5倍",
+      "dates": "2月25日（木）・26日（金）"
+    },
+    {
+      "category": "文科二類",
+      "multiplier": "約2.5倍",
+      "dates": "2月25日（木）・26日（金）"
+    },
+    {
+      "category": "文科三類",
+      "multiplier": "約2.5倍",
+      "dates": "2月25日（木）・26日（金）"
+    },
+    {
+      "category": "理科一類",
+      "multiplier": "約2.3倍",
+      "dates": "2月25日（木）・26日（金）"
+    },
+    {
+      "category": "理科二類",
+      "multiplier": "約3.0倍",
+      "dates": "2月25日（木）・26日（金）"
+    },
+    {
+      "category": "理科三類",
+      "multiplier": "約2.8倍",
+      "dates": "2月25日（木）・26日（金）・27日（土）"
+    }
+  ],
+  "secondExamPointsBySubject": [
+    {
+      "subject": "国語",
+      "humanities": "120点",
+      "science": "80点"
+    },
+    {
+      "subject": "数学",
+      "humanities": "80点",
+      "science": "120点"
+    },
+    {
+      "subject": "地理歴史（文科）／理科（理科）",
+      "humanities": "120点",
+      "science": "120点"
+    },
+    {
+      "subject": "外国語",
+      "humanities": "120点",
+      "science": "120点"
+    },
+    {
+      "subject": "第2次学力試験 合計",
+      "humanities": "440点",
+      "science": "440点"
+    }
+  ],
+  "secondExamTimetable": [
+    {
+      "date": "2月25日（木）",
+      "subject": "国語",
+      "humanities": "9:30〜12:00（150分）",
+      "science": "9:30〜11:10（100分）"
+    },
+    {
+      "date": "2月25日（木）",
+      "subject": "数学",
+      "humanities": "14:00〜15:40（100分）",
+      "science": "14:00〜16:30（150分）"
+    },
+    {
+      "date": "2月26日（金）",
+      "subject": "地理歴史／理科",
+      "humanities": "9:30〜12:00（150分）",
+      "science": "9:30〜12:00（150分）"
+    },
+    {
+      "date": "2月26日（金）",
+      "subject": "外国語",
+      "humanities": "14:00〜16:00（120分）",
+      "science": "14:00〜16:00（120分）"
+    },
+    {
+      "date": "2月27日（土）",
+      "subject": "面接",
+      "humanities": "—",
+      "science": "理科三類のみ（9:00〜16:00頃）"
+    }
+  ],
+  "commonTestPointsBySubject": [
+    {
+      "subject": "国語",
+      "humanities": "『国語』200点",
+      "science": "『国語』200点"
+    },
+    {
+      "subject": "地理歴史・公民",
+      "humanities": "2科目 200点",
+      "science": "1科目 100点"
+    },
+    {
+      "subject": "数学",
+      "humanities": "『数学Ⅰ，数学Ａ』『数学Ⅱ，数学Ｂ，数学Ｃ』200点",
+      "science": "同左 200点"
+    },
+    {
+      "subject": "理科",
+      "humanities": "100点（基礎2範囲）",
+      "science": "2科目 200点"
+    },
+    {
+      "subject": "外国語",
+      "humanities": "200点（英語はリーディング140点・リスニング60点に換算）",
+      "science": "同左 200点"
+    },
+    {
+      "subject": "情報",
+      "humanities": "『情報Ⅰ』100点",
+      "science": "『情報Ⅰ』100点"
+    },
+    {
+      "subject": "合計",
+      "humanities": "1000点",
+      "science": "1000点"
+    }
+  ]
+}

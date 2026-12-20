@@ -1,0 +1,49 @@
+{
+  "title": "法政大学 令和9(2027)年度 一般選抜 A方式・T日程・英語外部試験利用・共テ利用",
+  "asOf": "2026年12月時点・公式要項確認",
+  "sources": [
+    "https://nyushi.hosei.ac.jp/nyushi/guide/",
+    "https://nyushi.hosei.ac.jp/nyushi/seido/a/",
+    "https://nyushi.hosei.ac.jp/nyushi/seido/t/",
+    "https://nyushi.hosei.ac.jp/nyushi/seido/check/",
+    "https://nyushi.hosei.ac.jp/news/article/20261116_01/"
+  ],
+  "methods": [
+    {
+      "name": "A方式入試（個別日程）",
+      "subjects": 3,
+      "date": "2027-02-07〜2027-02-16",
+      "faculties": 15
+    },
+    {
+      "name": "T日程入試（統一日程）",
+      "subjects": 2,
+      "date": "2027-02-05",
+      "faculties": 14
+    },
+    {
+      "name": "英語外部試験利用入試",
+      "subjects": 1,
+      "date": "2027-02-05",
+      "faculties": 14
+    },
+    {
+      "name": "大学入学共通テスト利用入試 B方式",
+      "subjects": "3教科型"
+    },
+    {
+      "name": "大学入学共通テスト利用入試 C方式",
+      "subjects": "6教科7科目型"
+    }
+  ],
+  "applicationStart": "2027-01-07T10:00",
+  "fee": 35000,
+  "additionalFee": 15000,
+  "changes2027": [
+    "一般入試A方式の日本史は「日本史探究」、世界史は「世界史探究」、物理は出題範囲の限定をなくす",
+    "GISのA方式の英語配点を120点に引き下げる",
+    "GISの共通テスト利用B方式の出願資格（英語外部試験）の基準を変更",
+    "GISの英語外部試験利用入試を廃止する",
+    "GISの大学入学共通テスト利用入試C方式を新設する"
+  ]
+}

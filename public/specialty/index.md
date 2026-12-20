@@ -1448,3 +1448,7 @@ LINEで無料相談・登録1分
 - [横浜市立大学の推薦・総合型対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-suisen/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 国公立大学の推薦・総合型（京都大学・東京科学大学）
+
+[京都大学 特色入試・推薦](https://kurodaschool.jp/specialty/kyodai-suisen/)と [東京科学大学 推薦・総合型](https://kurodaschool.jp/specialty/tokyo-kagaku-suisen/)の対策ページもあわせて確認してください。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。公式LINEから無料面談・相談を受け付けています（相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信）。 [公式LINE](https://lin.ee/VKV65IQ)

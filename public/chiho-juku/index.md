@@ -173,3 +173,16 @@ LINEで無料相談・登録1分
 **著者・監修： [黒田清友](https://kurodaschool.jp/about/)**（黒田塾代表）
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+
+## 地方からオンラインで難関大を目指す（第87弾）
+
+地方から東大・京大・早慶・国公立・MARCH・医学部・離島・進学校の8つの場面別に、オンラインで対策を組む手順をまとめています。
+
+- [地方から東大を目指す](https://kurodaschool.jp/chiho-juku/todai-online/)
+- [地方から京大を目指す](https://kurodaschool.jp/chiho-juku/kyodai-online/)
+- [地方から早慶を目指す](https://kurodaschool.jp/chiho-juku/sokei-online/)
+- [地方から国公立大を目指す](https://kurodaschool.jp/chiho-juku/kokkoritsu-online/)
+- [地方からMARCHを目指す](https://kurodaschool.jp/chiho-juku/march-online/)
+- [地方から医学部を目指す](https://kurodaschool.jp/chiho-juku/igakubu-online/)
+- [離島からオンライン受験](https://kurodaschool.jp/chiho-juku/ritou-online/)
+- [地方の進学校の人がオンライン塾を併用](https://kurodaschool.jp/chiho-juku/shinkoukou-online/)

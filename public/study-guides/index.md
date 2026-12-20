@@ -1,5 +1,5 @@
 ---
-title: "東大卒の塾長が教える受験勉強ガイド｜英語・数学・計画"
+title: "受験勉強ガイド｜東大卒の塾長が英語・数学・計画"
 url: "https://kurodaschool.jp/study-guides/"
 description: "受験勉強ガイドなら黒田塾。東大卒の塾長が書いた英語・数学の例題、模試復習、週間計画、塾選びの無料ガイドを一覧化。登録不要で読め、今の悩みに合う練習と記録シートを探せます。"
 updated: "2026-12-20"
@@ -1684,3 +1684,7 @@ LINEで無料相談・登録1分
 - [国語の時間配分の決め方](https://kurodaschool.jp/study-guides/kokugo-jikan-haibun/)
 - [小論文の時間配分と構成の作り方](https://kurodaschool.jp/study-guides/shoronbun-jikan-haibun/)
 - [塾選びで失敗しないための確認点](https://kurodaschool.jp/study-guides/hogosha-juku-erabi-shippai/)
+
+## 再受験・高1高2・定期テスト・保護者の学習ガイド（第85弾）
+
+[再受験 塾](https://kurodaschool.jp/study-guides/saijuken-juku/)・ [再受験 勉強法](https://kurodaschool.jp/study-guides/saijuken-benkyo/)・ [医学部 再受験](https://kurodaschool.jp/study-guides/saijuken-igaku/)・ [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)・ [再受験 費用](https://kurodaschool.jp/study-guides/saijuken-hiyou/)・ [既卒 塾](https://kurodaschool.jp/study-guides/kisotsu-juku/)・ [仮面浪人 勉強法](https://kurodaschool.jp/study-guides/kamen-ronin-study/)・ [高1 英語 塾](https://kurodaschool.jp/study-guides/kou1-eigo/)・ [高1 数学 塾](https://kurodaschool.jp/study-guides/kou1-sugaku/)・ [高2 英語 塾](https://kurodaschool.jp/study-guides/kou2-eigo/)・ [高2 数学 塾](https://kurodaschool.jp/study-guides/kou2-sugaku/)・ [高1 定期テスト](https://kurodaschool.jp/study-guides/kou1-teiki-test/)・ [高2 定期テスト](https://kurodaschool.jp/study-guides/kou2-teiki-test/)・ [保護者 塾 面談](https://kurodaschool.jp/study-guides/oya-juku-mensetsu/)・ [保護者 塾 費用](https://kurodaschool.jp/study-guides/oya-juku-hiyou/)・ [保護者 塾選び](https://kurodaschool.jp/study-guides/oya-juku-erabi/)

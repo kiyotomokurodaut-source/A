@@ -1,5 +1,5 @@
 ---
-title: "通信制高校 塾選び｜レポートと大学受験の両立設計"
+title: "通信制高校生の塾選び｜レポートと大学受験の両立｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/tsushinsei-juku-erabi/"
 description: "通信制高校 塾選びは、レポートの締切管理と大学受験対策の両立が要点です。進学先への接続と、東大卒塾長一人が計画から担当する黒田塾の料金を公開します。"
 updated: "2026-12-20"

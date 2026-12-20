@@ -259,3 +259,22 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 - [宇都宮のオンライン塾・個別指導](https://kurodaschool.jp/area/utsunomiya/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 大学受験のオンライン塾｜選び方・費用・比較・時期別ガイド（第85弾）
+
+[大学受験 オンライン塾 おすすめ](https://kurodaschool.jp/online-juku/osusume/)・ [大学受験 オンライン塾 選び方](https://kurodaschool.jp/online-juku/erabikata/)・ [大学受験 オンライン塾 費用](https://kurodaschool.jp/online-juku/hiyou/)・ [大学受験 オンライン塾 比較](https://kurodaschool.jp/online-juku/hikaku/)・ [オンライン塾 高1から](https://kurodaschool.jp/online-juku/kou1-kara/)・ [オンライン塾 高2から](https://kurodaschool.jp/online-juku/kou2-kara/)・ [オンライン塾 高3から](https://kurodaschool.jp/online-juku/kou3-kara/)・ [オンライン塾 再受験](https://kurodaschool.jp/online-juku/saijuken/)・ [オンライン塾 既卒](https://kurodaschool.jp/online-juku/kisotsu/)・ [仮面浪人 オンライン塾](https://kurodaschool.jp/online-juku/kamen-ronin/)・ [オンライン塾 直前期](https://kurodaschool.jp/online-juku/chokuzen/)・ [オンライン塾 保護者](https://kurodaschool.jp/online-juku/oya/)
+
+## 掛け持ち・併用・両立と参考書ルート×個別指導（第86弾）
+
+オンライン塾の掛け持ち・予備校併用・学校や部活との両立と、5科目の参考書ルートを10ページでまとめています。
+
+- [オンライン塾を掛け持ちする前に見る確認点](https://kurodaschool.jp/online-juku/kake-mochi/)
+- [オンライン塾と予備校の併用](https://kurodaschool.jp/online-juku/yobiko-heiyou/)
+- [学校とオンライン塾の両立](https://kurodaschool.jp/online-juku/gakkou-heiyou/)
+- [部活とオンライン塾](https://kurodaschool.jp/online-juku/bukatsu-online/)
+- [集団塾とオンライン塾の併用](https://kurodaschool.jp/online-juku/shudan-heiyou/)
+- [英語 参考書ルート](https://kurodaschool.jp/online-juku/eigo-sankosho/)
+- [数学 参考書ルート](https://kurodaschool.jp/online-juku/sugaku-sankosho/)
+- [国語の参考書](https://kurodaschool.jp/online-juku/kokugo-sankosho/)
+- [日本史 参考書ルート](https://kurodaschool.jp/online-juku/nihonshi-sankosho/)
+- [世界史 参考書ルート](https://kurodaschool.jp/online-juku/sekaishi-sankosho/)

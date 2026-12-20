@@ -1,5 +1,5 @@
 ---
-title: "東大卒の塾長が教える京大英語の対策｜和訳と英作文の手順"
+title: "京大英語｜和訳と英作文の記述手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyodai-english/"
 description: "京都大学の英語対策を、下線部和訳の組み立て方、和文英訳の答案手順、長文の記述設問への答え方、添削で確認する観点の順に整理します。"
 updated: "2026-12-01"

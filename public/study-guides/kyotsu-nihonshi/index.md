@@ -1,5 +1,5 @@
 ---
-title: "共通テスト日本史対策｜黒田塾の科目別ガイド"
+title: "共通テスト日本史の勉強法｜配点と出題範囲から逆算する｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-nihonshi/"
 description: "共通テスト日本史の対策を失点原因別に整理。時間配分と解く順序、土台と形式演習の配分を、東大卒塾長が一人で担当する黒田塾が解説します。"
 updated: "2026-12-20"

@@ -1,5 +1,5 @@
 ---
-title: "東大卒の塾長が教える赤本の使い方｜年分と復習ノート"
+title: "赤本の使い方｜東大卒の塾長が年分と復習ノート"
 url: "https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/"
 description: "赤本（大学赤本シリーズ）は大学別の過去問集で、版によって収録年度が違います。何年分そろえるか、どの年度から解くか、復習ノートの作り方、添削に回す答案の選び方を整理します。"
 updated: "2026-12-01"

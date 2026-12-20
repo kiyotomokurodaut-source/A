@@ -1,5 +1,5 @@
 ---
-title: "共通テスト世界史対策｜黒田塾の科目別ガイド"
+title: "共通テスト世界史の勉強法｜歴史総合と探究の対策手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-sekaishi/"
 description: "共通テスト世界史の対策を失点原因別に整理。時間配分と解く順序、土台と形式演習の配分を、東大卒塾長が一人で担当する黒田塾が解説します。"
 updated: "2026-12-20"

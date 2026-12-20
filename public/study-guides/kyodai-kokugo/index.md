@@ -1,5 +1,5 @@
 ---
-title: "東大卒の塾長が教える京大国語の対策｜記述答案の進め方"
+title: "京大国語｜東大卒の塾長が記述答案の進め方"
 url: "https://kurodaschool.jp/study-guides/kyodai-kokugo/"
 description: "京都大学の国語対策を、記述答案を作成する手順、現代文・古文・漢文それぞれの進め方、字数への収め方、過去問と添削の回し方の順に整理します。"
 updated: "2026-12-20"

@@ -1,0 +1,69 @@
+{
+  "title": "京都大学 令和9(2027)年度 一般選抜 配点・日程",
+  "asOf": "2026年12月時点・公式要項確認",
+  "published": "2026-12-14",
+  "source": "https://www.kyoto-u.ac.jp/ja/admissions/undergrad/bosyuu",
+  "schedule": [
+    {
+      "item": "Web出願登録・入学検定料納入期間",
+      "date": "令和9年1月25日（月）〜2月3日（水）"
+    },
+    {
+      "item": "出願書類受理期間",
+      "date": "令和9年1月25日（月）〜2月3日（水）午後5時［必着］"
+    },
+    {
+      "item": "第1段階選抜合格者発表",
+      "date": "令和9年2月10日（水）午前10時頃"
+    },
+    {
+      "item": "試験実施日",
+      "date": "令和9年2月25日（木）・26日（金）・27日（土）（27日は医学部医学科の面接のみ）"
+    },
+    {
+      "item": "合格者発表",
+      "date": "令和9年3月10日（水）正午頃"
+    },
+    {
+      "item": "入学手続",
+      "date": "令和9年3月14日（日）午後5時［必着］"
+    }
+  ],
+  "points": [
+    {
+      "faculty": "文学部",
+      "capacity": "210人",
+      "commonTest": "250点",
+      "individual": "500点",
+      "total": "750点"
+    },
+    {
+      "faculty": "教育学部（文系）",
+      "capacity": "54人（文系44・理系10）",
+      "commonTest": "265点",
+      "individual": "650点",
+      "total": "915点"
+    },
+    {
+      "faculty": "法学部",
+      "capacity": "310人",
+      "commonTest": "285点",
+      "individual": "600点",
+      "total": "885点"
+    },
+    {
+      "faculty": "経済学部（文系）",
+      "capacity": "215人（文系190・理系25）",
+      "commonTest": "300点",
+      "individual": "550点",
+      "total": "850点"
+    },
+    {
+      "faculty": "経済学部（理系）",
+      "capacity": "（上記に含む）",
+      "commonTest": "300点",
+      "individual": "650点",
+      "total": "950点"
+    }
+  ]
+}

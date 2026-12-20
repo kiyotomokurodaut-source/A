@@ -1,0 +1,64 @@
+{
+  "title": "立命館大学 令和9(2027)年度 一般選抜",
+  "asOf": "2026年12月時点・公式要項確認",
+  "sources": [
+    "https://admission.ritsumei.ac.jp/admission/general/guidelines.html",
+    "https://admission.ritsumei.ac.jp/assets/file/2027/admission/general/guidelines/04-05.pdf",
+    "https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/04-19.pdf",
+    "https://admission.ritsumei.ac.jp/assets/file/2027/admission/general/guidelines/08-09.pdf",
+    "https://admission.ritsumei.ac.jp/admission/general/schedule.html"
+  ],
+  "scores": [
+    {
+      "type": "全学統一方式（文系）",
+      "points": "外国語120点／国語100点／選択科目100点＝320点",
+      "note": "選択科目は公民・地理歴史・数学から1科目。国際関係学部、文学部（一部学域）は英語150点"
+    },
+    {
+      "type": "全学統一方式（理系）",
+      "points": "外国語100点／理科100点／数学100点＝300点",
+      "note": "理科は物理・化学・生物から1科目（理工学部は物理・化学のいずれか、物理科学科は物理必須）"
+    },
+    {
+      "type": "学部個別配点方式（文系型）",
+      "points": "外国語120点／国語100点／選択科目150点＝370点",
+      "note": "2月7日実施。全学統一方式と同一問題で、配点のみが異なる"
+    },
+    {
+      "type": "薬学方式",
+      "points": "外国語／理科1科目／数学",
+      "note": "薬学部で募集人数・合格者数が最大の入試方式。2月2日実施（出題範囲は要項で確認）"
+    },
+    {
+      "type": "理系型3教科方式",
+      "points": "外国語／理科1科目／数学",
+      "note": "総合心理学部・スポーツ健康科学部・食マネジメント学部で2月2日に実施"
+    }
+  ],
+  "englishExternal": [
+    {
+      "system": "共通テスト方式（英語の特例措置）",
+      "criteria": "英検（CBT・S-CBT含む）準1級以上／TOEFL iBT 4.0以上（1-6スケール、2026年1月21日以降）または72点以上（0-120スケール、2025年4月1日〜2026年1月20日）",
+      "note": "共通テストの「外国語『英語』」を満点に換算。共通テストでの英語の受験は必要"
+    },
+    {
+      "system": "共通テスト方式（英語の特例措置）",
+      "criteria": "IELTS（Academic）Overall 5.5以上（2025年4月1日以降）／GTEC 1260点以上（2025年4月1日以降）／TEAP（4技能）334点以上（2025年4月1日以降）",
+      "note": "特例措置を希望する場合、出願登録時に申告し証明書類を提出。共通テスト併用方式と「経営学部で学ぶ感性＋共通テスト」方式は対象外"
+    },
+    {
+      "system": "IR方式（英語資格試験利用型・国際関係学部）",
+      "criteria": "英検2級以上／TOEFL iBT 3.5以上（1-6スケール、2026年1月21日以降）または61点以上（0-120スケール、2025年4月1日〜2026年1月20日）",
+      "note": "IELTS 4.5以上／GTEC 1050点以上／TEAP 255点以上。2月9日実施。英語外部資格試験のスコアを点数に換算し、本学独自試験の得点と合計"
+    }
+  ],
+  "fee": {
+    "perApplication": 35000
+  },
+  "applicationPeriods": {
+    "kyotsuFeb": "2027-01-06〜2027-01-15",
+    "zenkakuToitsu": "2027-01-06〜2027-01-22",
+    "kobetsuHaibun": "2027-01-06〜2027-01-26",
+    "kyotsuMar": "2027-02-12〜2027-03-06"
+  }
+}
