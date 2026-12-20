@@ -129,3 +129,11 @@ LINEで無料相談・登録1分
 - [集団塾 おすすめは、競争で伸びて自分で進められる子。](https://kurodaschool.jp/hikaku/shudan-juku-osusume/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 大手塾と個人塾の比べ方
+
+状況に近いページから読むと、相談で何を聞けばよいかが決まります。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [大手塾と個人塾、どちらが合うか](https://kurodaschool.jp/hikaku/oote-vs-kojinjuku/)：担当の近さ・料金の読み方・向き不向きを比べます。
+
+迷う場合は、 [無料相談を申し込む](https://lin.ee/VKV65IQ)（相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信）。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、現在地の確認は [簡易AI診断](https://kurodaschool.jp/shindan/)からどうぞ。

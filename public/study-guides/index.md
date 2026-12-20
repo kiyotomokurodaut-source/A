@@ -1446,3 +1446,13 @@ LINEで無料相談・登録1分
 - [総合型のプレゼンは、課題の読み取りと質疑応答への備えで決まる。](https://kurodaschool.jp/study-guides/sogogata-presentation/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 時期・悩み別の関連ガイド
+
+状況に近いページから読むと、相談で何を聞けばよいかが決まります。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [部活と塾の両立](https://kurodaschool.jp/study-guides/bukatsu-to-juku/)：練習で時間が取れない時期の、科目の絞り方と週の組み方。
+- [合格後から入学前までの過ごし方](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)：入学後に差がつく科目の先取りと、やり過ぎない範囲。
+- [理科基礎の塾の使い方](https://kurodaschool.jp/study-guides/rika-kiso-juku/)：共通テスト理科基礎を、暗記と計算のどちらから固めるか。
+
+迷う場合は、 [無料相談を申し込む](https://lin.ee/VKV65IQ)（相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信）。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、現在地の確認は [簡易AI診断](https://kurodaschool.jp/shindan/)からどうぞ。
