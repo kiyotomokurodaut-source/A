@@ -144,3 +144,18 @@ LINEで無料相談・登録1分
 - [神戸 オンライン塾](https://kurodaschool.jp/specialty/kobe-online-juku/)
 - [広島 オンライン塾](https://kurodaschool.jp/specialty/hiroshima-online-juku/)
 - [福岡 オンライン塾](https://kurodaschool.jp/specialty/fukuoka-online-juku/)
+
+## 地域から探すオンライン塾の受けページ
+
+志望校・科目・地域が決まっている場合は、該当ページから対策の進め方と料金の考え方を確認できます。迷う場合は、相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
+- [福岡 オンライン塾は、志望校から逆算して塾長一人が見る塾を。](https://kurodaschool.jp/specialty/fukuoka-online-juku/)
+- [広島 オンライン塾は、志望校から逆算して塾長一人が見る塾を。](https://kurodaschool.jp/specialty/hiroshima-online-juku/)
+- [神戸 オンライン塾は、志望校から逆算して塾長一人が見る塾を。](https://kurodaschool.jp/specialty/kobe-online-juku/)
+- [京都 オンライン塾は、志望校から逆算して塾長一人が見る塾を。](https://kurodaschool.jp/specialty/kyoto-online-juku/)
+- [名古屋 オンライン塾は、志望校から逆算して塾長一人が見る塾を。](https://kurodaschool.jp/specialty/nagoya-online-juku/)
+- [札幌 オンライン塾は、志望校から逆算して塾長一人が見る塾を。](https://kurodaschool.jp/specialty/sapporo-online-juku/)
+- [仙台 オンライン塾は、志望校から逆算して塾長一人が見る塾を。](https://kurodaschool.jp/specialty/sendai-online-juku/)
+- [横浜 オンライン塾は、志望校から逆算して塾長一人が見る塾を。](https://kurodaschool.jp/specialty/yokohama-online-juku/)
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

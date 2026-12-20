@@ -119,3 +119,13 @@ LINEで無料相談・登録1分
 志望校と今の学習状況を聞いたうえで、塾に頼む範囲を1つに絞ります。相談だけでも歓迎です。無理な勧誘はしません。
 
 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 塾の比べ方・選び方の関連ページ
+
+志望校・科目・地域が決まっている場合は、該当ページから対策の進め方と料金の考え方を確認できます。迷う場合は、相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
+- [塾 比較サイトは、掲載条件と順位の根拠を確認して使う。](https://kurodaschool.jp/hikaku/juku-hikaku-site/)
+- [大手塾と個人塾の違いは、仕組みの力か、担当の一貫性か。](https://kurodaschool.jp/hikaku/oote-vs-kojinjuku/)
+- [集団塾 おすすめは、競争で伸びて自分で進められる子。](https://kurodaschool.jp/hikaku/shudan-juku-osusume/)
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)

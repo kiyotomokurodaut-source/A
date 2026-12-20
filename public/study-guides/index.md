@@ -1426,3 +1426,23 @@ LINEで無料相談・登録1分
 ガイドの執筆者は誰ですか？
 
 黒田清友（東京大学教育学部卒・黒田塾代表）です。個別の答案添削は単発1答案3,000円から、相談は公式LINEの45分無料面談から始められます。
+
+## 悩み・時期・科目から読む学習ガイド
+
+志望校・科目・地域が決まっている場合は、該当ページから対策の進め方と料金の考え方を確認できます。迷う場合は、相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
+- [勉強法が分からないときは、配点・答案・次の7日の順で決める。](https://kurodaschool.jp/study-guides/benkyoho-wakaranai/)
+- [部活と塾の両立は、引退時期から逆算して配分を変える。](https://kurodaschool.jp/study-guides/bukatsu-to-juku/)
+- [中学生 塾は、学年ごとに内申と受験演習の配分を変える。](https://kurodaschool.jp/study-guides/chuugakusei-juku/)
+- [ゲームと勉強の両立は、禁止ではなく時間と場所の設計で。](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)
+- [合格後・入学前の勉強は、進学先の授業に備えた土台確認。](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)
+- [偏差値35からは、教科書レベルの土台を科目を絞って立て直す。](https://kurodaschool.jp/study-guides/hensachi-35/)
+- [情報Ⅰ 塾は、共通テスト形式に合わせて用語と読み取りを固める。](https://kurodaschool.jp/study-guides/joho-1-juku/)
+- [受験直前の塾は、失点の型を潰す用途に絞れば意味がある。](https://kurodaschool.jp/study-guides/juken-chokuzen-juku/)
+- [国語 塾は、根拠の示し方と記述添削で得点を決める。](https://kurodaschool.jp/study-guides/kokugo-juku/)
+- [夏期講習 塾は、受験学年と非受験学年で使い方が変わる。](https://kurodaschool.jp/study-guides/natsuki-koshu-juku/)
+- [理科基礎 塾は、土台と共通テスト形式の演習で落とさない。](https://kurodaschool.jp/study-guides/rika-kiso-juku/)
+- [小学生 塾は、中学受験をするかしないかで選び方が変わる。](https://kurodaschool.jp/study-guides/shogakusei-juku/)
+- [総合型のプレゼンは、課題の読み取りと質疑応答への備えで決まる。](https://kurodaschool.jp/study-guides/sogogata-presentation/)
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
