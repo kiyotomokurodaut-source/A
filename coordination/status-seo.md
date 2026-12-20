@@ -3454,3 +3454,65 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - push約45秒後の HTTP 200（16本）：`/`・`/about/`・`/specialty/keio-hogaku-eigo/`・`/specialty/waseda-seikei-eigo/`・`/specialty/keio-kango/`・`/specialty/nitto-komasen-eigo/`・`/specialty/daitoa-teikoku-sugaku/`・`/specialty/seisei-meigaku-shoronbun/`・`/specialty/kinoka-senko/`・`/kyotsu/kobun/`・`/study-guides/kyotsu-kobun/`・`/specialty/march/`・`/sitemap.xml`・`/facts.json`・`/llms.txt`・`/llms-full.txt`。
 - ライブ内容：`sitemap.xml` **2,415 URL**（18日付・2026-12-21=55 URL／2026-12-20=1,816 URL）・`/facts.json` pageCount 2,415・updated 2026-12-21・`/llms.txt` **47,657B**（≤50,000）／`/about/` に `career-timeline` あり・shiok 0件／`/specialty/keio-hogaku-eigo/` 題名「慶應法学部 英語 2027年度 80分200点の配点｜黒田塾」・last-modified 2026-12-21／`/study-guides/kyotsu-kobun/` 題名「共通テスト古文 単語・文法の土台と年間計画｜黒田塾」・正本案内ボックスあり。
 - IndexNow：サイトマップ2,415 URLを送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。
+
+## 2026-12-21 03:00〜 JST 第94弾（タイトル4型+35ページ・大学群ハブ6本化・「オンライン塾 早慶」押し上げ・重複役割分離・Course補強・本番push）
+
+### 1. 事前同期
+- `repos/A` で `git fetch origin`：origin/main = `baaa2723`（第93弾）・追加コミットなし。ローカル `main` は記録コミット `98192a6c` で ahead 1。
+- `coordination/status-seo.md` 第93弾記録と `scheduled-actions/🚀-黒田塾サイト継続改善/notes.md` を確認。薄い新規ページの量産は行っていない（URL 2,415 のまま）。
+
+### 2. タイトル4型分散の拡大（35ページ・「に強い塾」型タイトル 46→11件）
+`tools/s94_title_types.py`（冪等・--check あり）
+- 判断型8／対策型22／参考書型5。推薦・総合型11（東洋・獨協・龍谷・専修・明治学院・学習院・甲南・駒澤・成城・ICU・成蹊）＋難関私大の英語・国語・数学の学部別24（専修英語・日大法学部英語・東洋国際学部英語・国士舘英語・獨協英語・明治学院英語・國學院文学部国語・成蹊経済学部英語・成城英語・駒澤英語・明治学院国際学部英語・東海英語・東海工学部数学・成蹊英語・駒澤経営学部英語・大東文化英語・帝京英語・帝京経済学部英語・國學院英語・亜細亜英語・専修経済学部数学・武蔵英語・日大英語・大東文化文学部国語）。
+- 例：「東洋の推薦・総合型｜指定校と総合型の確認順｜黒田塾」「専修大学の英語対策｜長文の時間配分と語彙の確認｜黒田塾」「国士舘の英語 過去問と基本問題の取り切り方｜黒田塾」。
+- 英語・学部別24ページは本文に配点・時間の数値がない（「数値は要項で確認」と明記）ため、題名に数値は書かず本文の記載範囲（長文読解・語彙文法・標準問題・形式演習など）で作成。推薦・総合型11ページも本文の記載範囲（校内選考・評定・書類・面接・リベラルアーツの問い）。
+- 制約: 12〜42字・SERP幅≤66・H1に題名3-gram・**title_sim 0.71以上 0件**（0→0）。置換256箇所。35ページを2026-12-21に更新。Muse r364 勝負ページは非変更。
+
+### 3. 大学群ハブの内部リンク6本化（`tools/s94_hub_links.py`・6ページ）
+- jump-links が4本だった `/specialty/waseda/`・`/specialty/keio/`・`/specialty/march/`・`/specialty/nitto-komasen/`・`/specialty/daitoa-teikoku/`・`/specialty/seisei-meigaku/` に、①同グループの科目別ハブ（例 `/specialty/waseda-eigo/`「早稲田大学 英語の塾」）②同方式のオンライン塾ハブ（例 `/online-juku/sokei/`「オンライン塾 早慶」）を2本ずつ追加し6本に統一。
+- `/specialty/kankandoritsu/`（7）・`/specialty/todai/`（9）・`/specialty/kyodai/`（7）は既に6本以上。linkgraph 被リンク0/1/2=0・深度4以上0・未到達0・dead link 0 を維持。6ページを2026-12-21に更新。
+
+### 4. 「オンライン塾 早慶」の1ページ目押し上げ（`tools/s94_sokei_push.py`）
+- 前回実測11位の `/online-juku/` ハブ：題名を「オンライン塾 早慶・東大・MARCHの大学群別対策｜黒田塾」、説明文も「オンライン塾 早慶・東大・MARCH…」で始まる形に改め、FAQ「オンライン塾 早慶はどこがいいですか？」を画面＋FAQPage JSON-LD に追加（5問）。
+- 受け皿 `/online-juku/sokei/`（r364 の題名・説明文は変えない）：FAQ「オンライン塾早慶を探すとき、何を確認すればいいですか？」を画面＋FAQPage JSON-LD に追加（25問）。※ s59_audit は可視FAQの空白を除去して JSON-LD と照合するため、質問文は空白なし・回答文に「オンライン塾 早慶」を含める形にした。
+- 関連8ページの本文冒頭（intro直後）に文脈アンカー「オンライン塾 早慶」→ `/online-juku/sokei/` の案内文を1本追加：`/specialty/sokei/`・`/specialty/sokei-eigo/`・`/specialty/sokei-kokugo/`・`/specialty/sokei-shoronbun/`・`/specialty/sokei-sugaku/`・`/study-guides/juku-heiyou-norikae/`・`/study-guides/sokei-juku-choosing/`・`/study-guides/sokei-march-heigan/`。
+  - 当初 `/online-juku/{osusume,erabikata,hiyou,hikaku,kou3-kara,shakaijin}` と `/study-guides/{kyotsu-after-sokei,niji-1month-sokei}` に入れたが、s84/s85/s86_generate --check の生成物一致が崩れたため撤回し、生成チェック対象外のページに差し替えた（s84〜s93 --check 全PASSを維持）。
+
+### 5. 重複候補の役割分離（`tools/s94_dup_separation.py`・5ページ・301なし）
+- 慶應の小論文3ページ：`/specialty/keio-shoronbun/` を**学部横断の比較入口**（H1「慶應義塾大学の小論文対策。法学部と文学部の形式と配点の違いを比べ、学部別のページへつなぐ。」＋冒頭の役割ボックスに法学部60分100点・文学部90分100点と地歴60分・法学部は英語200点＋地歴150点が前提、文学部は350点判定と明記）にし、`/specialty/keio-hogaku-shoronbun/`・`/specialty/keio-bungaku-shoronbun/` に「学部別の正本」ボックスと比較入口へのリンクを追加（数値は各ページ本文の2027年度要項ベース記載のみ）。
+- お茶の水女子大学：`/specialty/ochanomizu/` を大学全体の正本のまま、英語単独の `/specialty/ochanomizu-eigo/` の題名を「お茶の水女子大学 英語の塾｜二次記述と共通テストの配点｜黒田塾」に差別化し、相互に役割案内を追加（title_sim 0.70の警告ペアを解消）。
+- 5ページを2026-12-21に更新。
+
+### 6. 構造化データ・AIO仕上げ（`tools/s94_schema.py`）
+- `/online-juku/` に Course（「黒田塾のオンライン個別指導（大学群別・継続受講）」・5プランのOffer・AggregateOffer 24,000〜104,990円）を追加。
+- `/online-juku/sokei/` の Course の offers を単一価格（54990）から `/pricing/` 正本の5プラン配列に差し替え、AggregateOffer・teaches・coursePrerequisites・courseMode「オンライン」を追加。Service.serviceType の途切れた文言「早慶対策の塾なら」→「早慶対策のオンライン個別指導」に修正。
+- `/pricing/` 正本との完全一致を --check で照合：5価格（24,000／30,000／54,990／79,990／104,990円、税込・月4セット）、入塾金なし、45分の無料相談、オンライン個別＋オンライン集団＋都内対面出講相談可、90分。
+- `llms.txt` **47,657B**（≤50,000）維持。
+
+### 7. 未ログイン検索実測（2026-12-21 03:1x JST・Google日本語・未ログイン（ログインリンク表示）・文京区・1ページ目10件）
+| 検索語 | 実測 | 担当 |
+|---|---|---|
+| オンライン塾 東大 | 1ページ目になし（31位以下）。AI概要の引用なし | /online-juku/todai/ |
+| オンライン塾 早慶 | **7位**（1ページ目・/online-juku/sokei/「オンライン塾で早慶を目指す。学部ごとの配点から - 黒田塾」）。AI概要の引用なし | /online-juku/sokei/（＋/online-juku/） |
+| MARCH 塾 どこがいい | **7位**（1ページ目・/specialty/march/「MARCH塾はどこがいい？併願5大学の配点で選ぶ」）。**AI概要内に kurodaschool.jp の参照あり** | /specialty/march/ |
+| 早慶 塾 | 1ページ目になし（31位以下）。AI概要は「さきがけ塾」の誤解釈のまま | /online-juku/sokei/ |
+| 大学受験 オンライン塾 おすすめ | 1ページ目になし（31位以下）。AI概要の引用なし | /online-juku/osusume/ |
+- 第93弾実測（11位・2ページ目先頭）から「オンライン塾 早慶」が**7位（1ページ目）**へ上がって計測された（今回のpush前の計測）。「MARCH 塾 どこがいい」は7位＋AI概要参照を維持。ブラウザは使用後に browser_close 済み。
+
+### 8. 全監査（すべてPASS）
+- `build.py --check` → SEO checks passed（**2,415 URL**・feed 1,923・llms.txt 47,657B≤50,000・sitemap 2026-12-21=108 URL／2026-12-20=1,775 URL）
+- `seo_aio_meo_audit` **PASS 82 / WARN 0 / FAIL 0**／`seo_deep_audit_r32` **PASS 62 / WARN 0 / FAIL 0**
+- `s58_audit` PASS／`s59_audit` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 2,416ページ／`table_class_r34 --check` 0／`scripts/cite_lint.py` 欠落0
+- `scripts/linkgraph.py` 被リンク0/1/2=0・深度4以上0・未到達0／`scripts/title_sim.py` 0.71以上**0件**（0.56〜0.70警告 3,746件）
+- s84〜s93 の --check は既知の `s87_data_pages` 2件のみ未適用（持ち越し）でその他すべてPASS。s94各スクリプト --check PASS。
+- `public/` の4塾名0件・「第◯弾」表記0件・医学部ページの「二次試験の理科は除きます」あり・新設ページなし。
+
+### 9. 第95弾への申し送り
+1. **GSCは今回も未ログインで開けず**。本人ログイン後に11〜20位・高表示低CTRクエリを抽出。
+2. 「早慶 塾」（31位以下・AI概要が「さきがけ塾」の誤解釈）と「オンライン塾 東大」（31位以下）が最大の穴。前者は `/online-juku/sokei/` の「早慶 塾」文脈・被リンク、後者は `/online-juku/todai/` の本文/リンク補強（r364題名は触らない）が候補。
+3. 残る「に強い塾」型タイトル11件（東洋英語・小規模国公立10）を次弾で4型へ（小規模国公立10は本文に数値がないので判断型・対策型で）。
+4. 重複候補の残り：`/suisen/`15 ↔ `/specialty/*-suisen/`53（重複16組）の正本決定→301は本人判断。`/specialty/ochanomizu-eigo/` は jump-links なし（今回本文の役割案内のみ）→ 次弾で関連6本を検討。
+5. 内部リンク：大学群ハブ以外の中間ハブ（`/specialty/keio-eigo/` 等の科目別ハブ、`/specialty/toyo-*/` 等）でも jump-links 3〜5本のものが多い。
+6. 既知の未適用：`s87_data_pages` 2件・`s83_generate` 8件・`s82b_generate` 1件。GSCサイトマップ再送信（2,415 URL）は本人操作。
+
+### 10. 本番公開と確認（push後に追記）

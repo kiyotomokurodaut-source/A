@@ -65,7 +65,7 @@
 | 135 | Schema | FAQ回答が30字以上（AIが引用できる完結した文） | PASS | 30字未満 0件（40字未満は 39件） |
 | 136 | Schema | Article の必須6プロパティ | PASS | 1923記事中 不足 0件 |
 | 137 | Schema | Service に serviceType / provider / areaServed | PASS | 287件中 不足 0件 |
-| 138 | Schema | Course の offers に price / priceCurrency | PASS | 22件中 不足 0件 |
+| 138 | Schema | Course の offers に price / priceCurrency | PASS | 23件中 不足 0件 |
 | 139 | Schema | 構造化データの料金が料金ページの本文と一致 | PASS | Offer価格 8種 / 本文にない額 0件 |
 | 140 | Schema | 全JSON-LDがパースでき @context を持つ | PASS | @context欠 0件 / パース不能 0件 |
 | 141 | AIO | llms.txt の各リンク行に説明文 | PASS | 173行中 説明なし 0件 |
