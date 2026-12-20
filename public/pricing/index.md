@@ -401,3 +401,9 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 管理要素で選ぶプラン比較と、体験の流れ
+
+5プランの違いは、 [面談・授業・添削・計画の組み合わせで選ぶプラン比較](https://kurodaschool.jp/pricing/erabikata/)で要素ごとに比べられます。継続の前に試したい場合は、 [無料相談から体験までの流れ](https://kurodaschool.jp/nagare/taiken/)（単発添削1答案3,000円・スポット相談60分12,000円）をご覧ください。
+
+迷う場合は、 [無料相談を申し込む](https://lin.ee/VKV65IQ)（相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信）。
