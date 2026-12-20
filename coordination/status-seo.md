@@ -3378,5 +3378,16 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - s92各スクリプト --check PASS（labels / specialty_hub / schema_dates / cta / title_types / data_pages / data_hub / data_wire）
 - `public/` の4塾名 0件・医学部ページの「二次試験の理科は除きます」あり・医学部系の新設ページなし
 
-### 9. 本番公開と確認
-- （push後に追記）
+### 9. 本番公開と確認（2026-12-21 03:2x JST）
+- push：`f8ba3e23..dfad7606`（**1回**・push前fetch追加コミットなし・第92弾コミット1本）。Netlifyデプロイ1回。
+- push約2分後の確認：代表16URL HTTP 200（`/`・`/specialty/`・`/specialty/zenkoku-gakubu/`・`/specialty/waseda/`・`/specialty/suisen/`・`/area/`・`/data/`・`/data/nagoya-2027/`・`/data/kyushu-2027/`・`/data/hokudai-2027/`・`/data/kyotsu-test-2027/`・`/study-guides/march-heigan/`・`/site-map/`・`/sitemap.xml`・`/facts.json`・`/llms.txt`）。
+- ライブ内容：`sitemap.xml` **2,415 URL**・`/facts.json` pageCount 2,415・datasets **20件**（末尾3件が名古屋大学・九州大学・北海道大学）・`/llms.txt` **47,657B**・`/llms-full.txt`（1,551,250B）に第92弾節・`/specialty/` に「第◯弾」0件・地域カードなし・#daigakugun-hub あり・`/data/nagoya-2027/` に「2026年12月時点・公式要項確認」・同 `/data/kyushu-2027/`・`/data/hokudai-2027/`。
+- IndexNow：サイトマップ2,415 URLを送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。
+
+### 10. 第93弾への申し送り
+1. **GSCは未ログインのため開けず**（今回も本人ログインが必要）。ログイン後に11〜20位・高表示低CTRのクエリを抽出してCTR改善へ。
+2. **統合・301候補**（§5の表）: `/kyotsu/{kobun,kanbun,eigo,chiri}` ↔ `/study-guides/kyotsu-*` 4組、`/specialty/keio-shoronbun/` 系、`/specialty/ochanomizu-eigo/`↔`/specialty/ochanomizu/`、`/suisen/`15 ↔ `/specialty/*-suisen/`53（重複16組）の正本決定→301は本人判断で実行。
+3. 残る「に強い塾」タイトル90件（主に学部×科目・小規模大学）を順次4型へ。
+4. `/specialty/` 子ハブ移転リンクの効果（インデックス・順位）を実測し、必要なら子ハブ内のリンク整理を継続。
+5. GSCサイトマップ再送信（2,412→2,415）は本人操作。
+6. 既知の未適用：`s87_data_pages` 2件・`s83_generate` 8件・`s82b_generate` 1件（持ち越し）。
