@@ -2,7 +2,7 @@
 title: "東大卒の塾長が教える大学受験の塾の費用｜年間の総額計算"
 url: "https://kurodaschool.jp/daigaku-juken/juku-hiyou/"
 description: "大学受験の塾の費用は、月謝ではなく年間の総額で見ます。文部科学省の調査値、黒田塾の12・24・36か月の総額、費用を抑える順番を東大教育学部卒が整理します。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の塾の費用は、月謝ではなく年間の総額で計算する
@@ -138,6 +138,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+
+## 塾代 相場との比べ方：年間総額と内訳で見る
+
+大学受験の塾の費用を塾代 相場と比べるときは、月謝に講習費・教材費・模試代を加えた年間総額と、担当の固定・答案添削の有無で比べることが正確です。黒田塾は月額のみで入塾金がなく、季節講習の追加請求もありません。
+
+料金は月額24,000円（面談のみ）から104,990円（面談＋授業・週3回）の5プラン（税込・月4セット）です。
+
+- [塾代 相場](https://kurodaschool.jp/hikaku/juku-dai-souba/)
+- [入塾金 相場](https://kurodaschool.jp/hikaku/nyujukukin-souba/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
 
 ## 大学受験の塾の費用についてよくある質問
 

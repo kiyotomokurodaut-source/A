@@ -191,6 +191,10 @@ LINEで無料相談・登録1分
 
 黒田塾では、それぞれの大学の医学部対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。**ただし、二次試験の理科は除きます。**理科は学校・予備校で進めていただき、その演習時間を週の計画に組み込み、進み具合を面談で確認する形でご相談ください。
 
+## 名大医学部の科目別対策ページ
+
+科目別では [名大医学部 英語の塾](https://kurodaschool.jp/specialty/nagoya-igaku-eigo/)・ [名大数学の塾](https://kurodaschool.jp/specialty/nagoya-sugaku/)をご覧ください。大学二次試験レベルの理科は分担前提です。
+
 ## よくある質問
 
 名古屋大学医学部に強い塾はどこですか？
@@ -228,6 +232,29 @@ LINEで無料相談・登録1分
 名古屋大学医学部の併願校は何校くらいまで増やせますか？
 
 併願校を増やすほど面接・小論文の準備と移動の負担が増え、演習量が分散します。試験日程と科目の重なりを一覧にして、第一志望の形式演習を圧迫しない範囲に絞ることが重要です。学費や出願資格の条件も含めて家庭で話し合って決めてください。
+
+## 同じレベル帯の大学も見る（旧帝大）
+
+併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
+- [東北大学対策](https://kurodaschool.jp/specialty/tohoku-dai/)
+- [東京大学対策](https://kurodaschool.jp/specialty/todai/)
+- [京都大学対策](https://kurodaschool.jp/specialty/kyodai/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [九州大学対策](https://kurodaschool.jp/specialty/kyushu-dai/)
+- [北海道大学医学部 対策](https://kurodaschool.jp/specialty/hokudai-igaku/)
+- [東北大学医学部 対策](https://kurodaschool.jp/specialty/tohoku-igaku/)
+- [東京大学医学部 対策](https://kurodaschool.jp/specialty/todai-igaku/)
+- [京都大学医学部 対策](https://kurodaschool.jp/specialty/kyodai-igaku/)
+- [大阪大学医学部 対策](https://kurodaschool.jp/specialty/osaka-igaku/)
+- [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)
+
+[旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 名古屋大学医学部の対策を、現在地から組み直す。
 

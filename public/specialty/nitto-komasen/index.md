@@ -2,7 +2,7 @@
 title: "日東駒専に強い塾・黒田塾｜日東駒専受験の個別指導"
 url: "https://kurodaschool.jp/specialty/nitto-komasen/"
 description: "日東駒専対策なら黒田塾。日本大学・東洋大学・駒澤大学・専修大学は基礎〜標準問題を落とさない精度が合否を分けます。東大卒講師が全回担当するオンライン個別指導で、知識の穴を潰す計画と演習を設計します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 日東駒専の塾。
@@ -25,6 +25,19 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 志望大学と現在の成績、科目別の課題を整理し、日東駒専対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-nitto-komasen-strategy&source=site#consultation-flow)
+
+## 日東駒専の塾は、区分全体・科目・大学・学部で役割を分けて選ぶ
+
+日東駒専の塾を探す場合、このページが区分全体の主受けです。日本大学・東洋大学・駒澤大学・専修大学を目指す受験生について、教科書〜標準レベルの問題を落とさない精度を軸に、併願の組み方と科目配分をここで整理します。科目に絞る場合は科目別ページ、志望大学が決まっている場合は大学別・学部別ページへ進んでください。東大卒の塾長が一人で直接指導し、相談だけでも歓迎で無理な勧誘はしません。LINE（[https://lin.ee/VKV65IQ](https://lin.ee/VKV65IQ)）では「日東駒専について相談したいです。学年・志望校・今の悩みを送ります」と送ってください。返信は原則24時間以内です。
+
+| ページの役割 | 向いている検索・悩み | 進み先 |
+| --- | --- | --- |
+| 区分ハブ（このページ） | 「日東駒専 塾」「日東駒専 英語 塾」の入口、併願と科目配分 | 科目別・大学別へ分岐 |
+| 区分×科目 | 科目ごとの出題傾向の見方と年間計画 | [日東駒専 英語の塾](https://kurodaschool.jp/specialty/nitto-komasen-eigo/)・[日東駒専 数学の塾](https://kurodaschool.jp/specialty/nitto-komasen-sugaku/)・[日東駒専 国語の塾](https://kurodaschool.jp/specialty/nitto-komasen-kokugo/)・[日東駒専 日本史の塾](https://kurodaschool.jp/specialty/nitto-komasen-nihonshi/)・[日東駒専 世界史の塾](https://kurodaschool.jp/specialty/nitto-komasen-sekaishi/)・[日東駒専 政治経済の塾](https://kurodaschool.jp/specialty/nitto-komasen-seikei/)・[日東駒専 小論文の塾](https://kurodaschool.jp/specialty/nitto-komasen-shoronbun/) |
+| 大学×英語 | 志望大学の英語形式に合わせた仕上げ | [日大英語の塾](https://kurodaschool.jp/specialty/nihon-eigo/)・[東洋英語の塾](https://kurodaschool.jp/specialty/toyo-eigo/)・[駒澤英語の塾](https://kurodaschool.jp/specialty/komazawa-eigo/)・[専修英語の塾](https://kurodaschool.jp/specialty/senshu-eigo/) |
+| 近いレベル帯 | 併願先の比較と計画のまとめ方 | [MARCHの塾](https://kurodaschool.jp/specialty/march/)・[成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)・[大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/) |
+
+料金は月額24,000円〜（税込・月4セット）で入塾金はなく、正本は [料金ページ](https://kurodaschool.jp/pricing/)です。まず [簡易AI診断（日東駒専）](https://kurodaschool.jp/shindan/?target=nitto-komasen)で現在地を整理することもできます。
 
 ## 日東駒専を目指す受験生の課題
 
@@ -164,6 +177,21 @@ MARCHとの併願にも対応できますか？
 日東駒専の過去問は、いつから解き始めますか？
 
 基礎が固まった科目から段階的に入れます。最初は制限時間を意識しすぎず、形式の確認と「知っているはずの問題を落としていないか」の点検に使い、直前期に時間を計った演習へ移行します。全科目一斉に始めるのではなく、科目ごとに開始時期をずらすのが基本です。
+
+日東駒専の塾は、科目別・大学別のページとどう使い分けますか？
+
+この区分ハブは日東駒専全体の併願と科目配分の主受けです。英語など科目に絞る場合は区分×科目ページ、志望大学・学部が決まっている場合は大学別・学部別ページで形式を確認してください。黒田塾では東大卒の塾長が一人で、答案から穴を特定して計画を設計します。
+
+## 日東駒専：区分内の大学・学部一覧
+
+日東駒専の各大学ページから、学部別の対策ページへ進めます。同じレベル帯で横に比べ、併願の組み立てに使ってください。比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+- [日本大学対策](https://kurodaschool.jp/specialty/nihon/)（学部別19ページ）
+- [東洋大学対策](https://kurodaschool.jp/specialty/toyo/)（学部別12ページ）
+- [駒澤大学対策](https://kurodaschool.jp/specialty/komazawa/)（学部別7ページ）
+- [専修大学対策](https://kurodaschool.jp/specialty/senshu/)（学部別8ページ）
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 日東駒専対策で、いま最優先の一手を決める。
 

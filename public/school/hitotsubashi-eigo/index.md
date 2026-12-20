@@ -191,6 +191,10 @@ T=100分なら、英作文20分・見直し10分・読解70分です。読解が
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+## 一橋英語と、東京一科の英語対策
+
+区分では [東京一科 英語の塾](https://kurodaschool.jp/specialty/tokyo-ichi-eigo/)、大学別では [東大英語の塾](https://kurodaschool.jp/specialty/todai-eigo/)・ [京大英語対策](https://kurodaschool.jp/school/kyodai-eigo/)も比べられます。
+
 ## 一橋英語の時間配分についてよくある質問
 
 一橋英語は、英作文を最初に解くべきですか？

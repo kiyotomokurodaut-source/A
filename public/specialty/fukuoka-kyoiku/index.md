@@ -160,6 +160,22 @@ LINEで無料相談・登録1分
 
 教員を目指す理由や子どもと関わった経験を具体的に語れるよう整理する準備が効きます。黒田塾では小論文・面接対策も担当します。
 
+## 同じレベル帯の大学も見る（教育系単科大学）
+
+併願や比較の候補として、教育系単科大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道教育大学対策](https://kurodaschool.jp/specialty/hokkaido-kyoiku/)
+- [宮城教育大学対策](https://kurodaschool.jp/specialty/miyagi-kyoiku/)
+- [東京学芸大学対策](https://kurodaschool.jp/specialty/tokyo-gakugei/)
+- [愛知教育大学対策](https://kurodaschool.jp/specialty/aichi-kyoiku/)
+- [京都教育大学対策](https://kurodaschool.jp/specialty/kyoto-kyoiku/)
+- [大阪教育大学対策](https://kurodaschool.jp/specialty/osaka-kyoiku/)
+- [兵庫教育大学対策](https://kurodaschool.jp/specialty/hyogo-kyoiku/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 福岡教育大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「福岡教育大学志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

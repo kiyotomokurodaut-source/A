@@ -183,6 +183,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+## 京大国語と、旧帝大の国語対策
+
+区分では [旧帝大 国語の塾](https://kurodaschool.jp/specialty/kyutei-kokugo/)、大学別では [東大国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)も比べられます。
+
 ## 京大国語の時間配分についてよくある質問
 
 京大国語に、字数指定はありますか？

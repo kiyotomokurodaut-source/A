@@ -172,6 +172,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
+## 京大英語と、旧帝大・東京一科の英語対策
+
+区分では [旧帝大 英語の塾](https://kurodaschool.jp/specialty/kyutei-eigo/)・ [東京一科 英語の塾](https://kurodaschool.jp/specialty/tokyo-ichi-eigo/)、大学別では [東大英語の塾](https://kurodaschool.jp/specialty/todai-eigo/)・ [阪大英語の塾](https://kurodaschool.jp/specialty/osaka-eigo/)も比べられます。
+
 ## 京大英語の時間配分についてよくある質問
 
 京大英語は、どの順番で解けばよいですか？

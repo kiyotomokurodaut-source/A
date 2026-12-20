@@ -2,12 +2,12 @@
 title: "関関同立英語に強い黒田塾｜4大学の形式差と配分"
 url: "https://kurodaschool.jp/study-guides/kankandoritsu-eigo/"
 description: "関関同立（関西大学・関西学院大学・同志社大学・立命館大学）の英語対策を、大学ごとの形式の確かめ方、長文と知識問題の配分、併願校間での過去問の回し方の順に整理します。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立の英語は、4大学の形式の差から配分を決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月20日
 
 関関同立の英語は、4大学で出題の形式がそろっていません。長文の比重、文法・語彙などの知識問題の扱い、会話文や整序などの設問形式は、大学と日程・方式によって変わります。「関関同立の英語」として一括りに勉強すると、第一志望の形式に合わない演習に時間を割いてしまいます。この記事では、形式の確かめ方、長文と知識問題の配分の決め方、併願校の間で過去問をどう回すかを整理します。
 
@@ -158,3 +158,16 @@ LINEで無料相談・登録1分
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E9%96%A2%E9%96%A2%E5%90%8C%E7%AB%8B%E3%81%AE%E8%8B%B1%E8%AA%9E%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/kankandoritsu-eigo/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-kankandoritsu-eigo&source=r28anx#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+
+## 塾で頼む範囲と、大学別英語ページへの案内
+
+このページは関関同立英語の形式差と配分をまとめた学習ガイドです。「関関同立 英語 塾」として指導範囲や料金を確認したい場合は [関関同立 英語の塾](https://kurodaschool.jp/specialty/kankandoritsu-eigo/)をご覧ください。黒田塾では東大教育学部卒の塾長一人が計画と答案添削を担当し、料金は月額24,000円〜（税込・入塾金なし）です。MARCHも併願する場合は [MARCH英語に強い黒田塾](https://kurodaschool.jp/specialty/march-eigo/)も確認できます。
+
+- [同志社大学 英語の対策](https://kurodaschool.jp/school/doshisha-eigo/)
+- [立命館大学 英語の対策](https://kurodaschool.jp/school/ritsumeikan-eigo/)
+- [関西学院大学 英語の対策](https://kurodaschool.jp/school/kwansei-gakuin-eigo/)
+- [関西大学 英語の対策](https://kurodaschool.jp/school/kansai-eigo/)
+
+公式LINEで「関関同立 英語」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

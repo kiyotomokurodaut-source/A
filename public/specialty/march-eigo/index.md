@@ -12,7 +12,7 @@ MARCHの英語は、大学ごと、さらに学部・方式ごとに長文の量
 
 MARCH英語専門対策は、志望先の募集要項と現在の答案を並べ、科目ごとの課題を分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。全体の考え方は「 [MARCH専門対策](https://kurodaschool.jp/specialty/march/)」もあわせてご覧ください。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月7日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月20日
 
 **45分の無料「受験戦略診断」**
 
@@ -146,3 +146,17 @@ MARCHの中でも大学によって英語の対策は変わりますか？
 MARCH英語とあわせて、関連する専門対策ページもご覧ください。 [英語専門対策](https://kurodaschool.jp/specialty/eigo/)・ [MARCH専門対策](https://kurodaschool.jp/specialty/march/)・ [明治大学専門対策](https://kurodaschool.jp/specialty/meiji/)・ [立教大学専門対策](https://kurodaschool.jp/specialty/rikkyo/)・ [早稲田大学の英語専門対策](https://kurodaschool.jp/specialty/waseda-eigo/)
 
 MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。
+
+## 「MARCH 英語 塾」の大学別ページと、学習ガイドとの役割分担
+
+このページは「MARCH 英語 塾」の主受けです。長文の読み方と対策の順番そのものは [MARCH英語の対策（学習ガイド）](https://kurodaschool.jp/study-guides/march-eigo/)、大学ごとの形式に絞った対策は下の大学別ページに分けています。関関同立も併願する場合は [関関同立 英語の塾](https://kurodaschool.jp/specialty/kankandoritsu-eigo/)も確認できます。
+
+- [明治大学 英語の塾・対策](https://kurodaschool.jp/specialty/meiji-eigo/)
+- [青山学院大学 英語の塾・対策](https://kurodaschool.jp/specialty/aoyama-gakuin-eigo/)
+- [立教大学 英語の塾・対策](https://kurodaschool.jp/specialty/rikkyo-eigo/)
+- [中央大学 英語の塾・対策](https://kurodaschool.jp/specialty/chuo-eigo/)
+- [法政大学 英語の塾・対策](https://kurodaschool.jp/specialty/hosei-eigo/)
+
+公式LINEで「MARCH 英語」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

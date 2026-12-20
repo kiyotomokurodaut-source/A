@@ -151,6 +151,23 @@ LINEで無料相談・登録1分
 
 志望学部と方式を夏の時点で絞り、科目数を増やさない設計にすれば、残り期間で土台の補強と過去問演習を回すことは可能です。大切なのは、現在の答案から失点原因を分け、比重の高い科目から優先順位をつけることです。まずは模試や答案を持って相談し、現実的な配分を一緒に決めましょう。
 
+## 同じレベル帯の大学も見る（旧帝大）
+
+併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
+- [東京大学対策](https://kurodaschool.jp/specialty/todai/)
+- [京都大学対策](https://kurodaschool.jp/specialty/kyodai/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [名古屋大学対策](https://kurodaschool.jp/specialty/nagoya/)
+- [九州大学対策](https://kurodaschool.jp/specialty/kyushu-dai/)
+
+[旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 東北学院大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「東北学院大学志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

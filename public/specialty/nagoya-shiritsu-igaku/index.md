@@ -241,6 +241,29 @@ LINEで無料相談・登録1分
 
 国公立医学部の日程の組み合わせ次第です。前期・後期の実施と科目・配点は大学・年度で異なるため、募集要項で確認し、私立医学部の日程とも重ならない組み合わせを決めてください。
 
+## 同じレベル帯の大学も見る（旧帝大）
+
+併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
+- [東北大学対策](https://kurodaschool.jp/specialty/tohoku-dai/)
+- [東京大学対策](https://kurodaschool.jp/specialty/todai/)
+- [京都大学対策](https://kurodaschool.jp/specialty/kyodai/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [九州大学対策](https://kurodaschool.jp/specialty/kyushu-dai/)
+- [秋田大学医学部対策](https://kurodaschool.jp/specialty/akita-daigaku-igaku/)
+- [防衛医科大学校医学科 対策](https://kurodaschool.jp/specialty/boei-ika/)
+- [千葉大学医学部 対策](https://kurodaschool.jp/specialty/chiba-igaku/)
+- [愛媛大学医学部対策](https://kurodaschool.jp/specialty/ehime-daigaku-igaku/)
+- [福井大学医学部対策](https://kurodaschool.jp/specialty/fukui-daigaku-igaku/)
+- [福岡大学医学部対策](https://kurodaschool.jp/specialty/fukuoka-daigaku-igaku/)
+
+[旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 名古屋市立大学医学部の対策を、現在地から組み直す。
 
 45分の無料相談（オンライン）で、志望校の方式と配点、いまの成績、次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。

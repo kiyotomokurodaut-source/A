@@ -233,6 +233,10 @@ LINEで無料相談・登録1分
 - [共通テスト得点率の目安一覧](https://kurodaschool.jp/study-guides/kyotsu-tokuten-ichiran/)
 - [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)
 
+## 旧帝大 塾の選び方と、科目別ページへの案内
+
+「旧帝大 塾」で探している方へ。このページが旧帝大7大学の塾選びの主受けで、 [旧帝大対策の比較ページ](https://kurodaschool.jp/specialty/kyutei/)は大学ごとの配点・形式の違いを比べる役割です。東大単体の塾選びは [東大ピラーページ](https://kurodaschool.jp/online-juku/todai/)、東京一科（東大・京大・一橋・東京科学大）の比較は [東京一科の塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)で扱います。科目で困っている方は、 [旧帝大 英語の塾](https://kurodaschool.jp/specialty/kyutei-eigo/)・ [旧帝大 数学の塾](https://kurodaschool.jp/specialty/kyutei-sugaku/)・ [旧帝大 国語の塾](https://kurodaschool.jp/specialty/kyutei-kokugo/)・ [旧帝大 小論文の塾](https://kurodaschool.jp/specialty/kyutei-shoronbun/)へ進んでください。公式LINEで「旧帝大志望」と送っていただければ、相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## 旧帝大の対策についてよくある質問
 
 旧帝大対策は大手予備校と個別指導のどちらが向きますか？

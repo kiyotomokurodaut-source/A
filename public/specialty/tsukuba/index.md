@@ -462,6 +462,16 @@ LINEで無料相談・登録1分
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 科目別の塾｜科目別・地域別の受け皿
+
+大学・学部全体の対策はこのページ、科目に絞った進め方は科目別ページで扱います。
+
+- [筑波大学 数学 塾](https://kurodaschool.jp/specialty/tsukuba-sugaku/)
+
+公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
+
 ## 筑波大学対策についてよくある質問
 
 筑波大学の2027年度は、どんな募集人員ですか？
@@ -518,6 +528,21 @@ LINEで無料相談・登録1分
 - 単発添削1答案3,000円、相談は60分12,000円のスポット相談から
 
 まずは、志望する学類の配点表を開き、共通テストと個別の目標点を科目ごとに書き出してください。そのうえで、いま持っている答案を1通、設問の条件と並べてみる。どの科目の、どの段階で止まっているかが分かれば、次の1週間にやることは決まります。
+
+## 同じレベル帯の大学も見る（関東の国公立大学）
+
+併願や比較の候補として、関東の国公立大学の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [千葉大学対策](https://kurodaschool.jp/specialty/chiba/)
+- [横浜国立大学対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)
+- [埼玉大学対策](https://kurodaschool.jp/specialty/saitama/)
+- [茨城大学対策](https://kurodaschool.jp/specialty/ibaraki-daigaku/)
+- [宇都宮大学対策](https://kurodaschool.jp/specialty/utsunomiya/)
+- [群馬大学対策](https://kurodaschool.jp/specialty/gunma-daigaku/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 筑波大学の配点から、いま最優先の一手を決める。
 

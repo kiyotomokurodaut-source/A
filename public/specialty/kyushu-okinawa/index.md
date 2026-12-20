@@ -137,6 +137,17 @@ LINEで無料相談・登録1分
 - [北九州市立大学に強い塾](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/)
 - [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)
 
+## 九州・沖縄の国公立 塾｜科目別・地域別の受け皿
+
+このページは地域全体の大学受験の受け皿です。国公立大学に絞った配点設計と併願の組み方は、地域別国公立ハブで扱います。
+
+- [九州・沖縄の国公立 塾](https://kurodaschool.jp/specialty/kyushu-okinawa-kokkouritsu-juku/)
+- [地方国公立 塾（全体）](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)
+
+公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
+
 ## 九州・沖縄の対策についてよくある質問
 
 九州・沖縄から首都圏や関西の大学を目指せますか？
@@ -154,6 +165,23 @@ LINEで無料相談・登録1分
 料金は地域によって変わりますか？
 
 変わりません。継続受講は月額・税込・月4セットで、面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円（いずれも月額・税込・月4セット）の5プランです。入塾金はいただいていません。
+
+## 同じレベル帯の大学も見る（旧帝大）
+
+併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
+- [東北大学対策](https://kurodaschool.jp/specialty/tohoku-dai/)
+- [東京大学対策](https://kurodaschool.jp/specialty/todai/)
+- [京都大学対策](https://kurodaschool.jp/specialty/kyodai/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [名古屋大学対策](https://kurodaschool.jp/specialty/nagoya/)
+
+[旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 九州・沖縄の対策で、いま最優先の一手を決める。
 

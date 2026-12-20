@@ -2,7 +2,7 @@
 title: "早稲田商学部に強い塾・黒田塾｜学部別の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/waseda-shogaku/"
 description: "早稲田大学商学部の対策なら黒田塾。数学の選択可否と配分を確認し、東大教育学部卒の代表が計画から答案添削まで一人で担当します。45分の無料相談あり。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田大学商学部専門対策。
@@ -150,6 +150,15 @@ LINEで無料相談・登録1分
 
 推薦・総合型の準備は、 [評定平均の計算式](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)・ [対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)・ [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)・ [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)で確認できます。早稲田の方式の一覧は [早稲田大学の総合型選抜（地域探究・貢献入試ほか）](https://kurodaschool.jp/specialty/waseda/#suisen-waseda)にまとめました。
 
+## 早稲田大学商学部の科目別対策
+
+早稲田大学商学部の対策は、学部全体の方式と配分に加えて、科目ごとに失点の原因を分けて固めることが重要です。科目別の進め方は次のページにまとめました。
+
+- [早稲田商 英語の対策](https://kurodaschool.jp/specialty/waseda-shogaku-eigo/)
+- [早稲田商 数学の対策](https://kurodaschool.jp/specialty/waseda-shogaku-sugaku/)
+- [早稲田大学の英語対策（学部横断）](https://kurodaschool.jp/specialty/waseda-eigo/)
+- [文系数学の専門対策](https://kurodaschool.jp/specialty/sugaku/)
+
 ## 早稲田大学商学部専門対策についてよくある質問
 
 数学受験と社会受験、どちらがおすすめですか？
@@ -184,6 +193,24 @@ LINEで無料相談・登録1分
 
 2027年度は商学部に大学入学共通テスト利用入試がありません。一般選抜の地歴・公民型か数学型で受けます。共通テストの得点を使うのは、外国語で英語以外を選んだ場合だけで、その科目の200点を地歴・公民型は80点、数学型は60点に調整して利用します。
 
+## 同じレベル帯の大学も見る（早慶）
+
+併願や比較の候補として、早慶の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [慶應義塾大学対策](https://kurodaschool.jp/specialty/keio/)
+- [慶應商学部に強い塾・黒田塾](https://kurodaschool.jp/specialty/keio-shogaku/)
+
+[早慶の対策をまとめて見る](https://kurodaschool.jp/specialty/sokei/)
+
+近いレベル帯もあわせて比べられます。
+
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 早稲田大学商学部対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「早稲田大学商学部専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
@@ -206,8 +233,16 @@ LINEで無料相談・登録1分
 
 早稲田大学の他の学部のページもあわせてご覧ください。 [早稲田大学政治経済学部専門対策](https://kurodaschool.jp/specialty/waseda-seikei/)・ [早稲田大学法学部専門対策](https://kurodaschool.jp/specialty/waseda-hogaku/)・ [早稲田大学国際教養学部専門対策](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/)・ [早稲田大学文学部専門対策](https://kurodaschool.jp/specialty/waseda-bungaku/)・ [早稲田大学社会科学部専門対策](https://kurodaschool.jp/specialty/waseda-shakai-kagaku/)・ [早稲田大学専門対策。学部ごとの違いを分け、合計点から逆算する。](https://kurodaschool.jp/specialty/waseda/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
 
+早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
+
+## 科目別の対策ページ
+
+この学部・方式に関係する科目別対策ページです。科目の扱いは学部・方式で違うため、最新の募集要項とあわせて確認してください。
+
+- [早稲田数学対策の塾](https://kurodaschool.jp/specialty/waseda-sugaku/)
+- [早稲田国語対策の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)
+- [早稲田政治経済対策の塾](https://kurodaschool.jp/specialty/waseda-seikei-kamoku/)
+
 ## 早慶の科目別対策
 
 早慶の対策を科目別に確認したい場合は、次のページもご覧ください。 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
-
-早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。

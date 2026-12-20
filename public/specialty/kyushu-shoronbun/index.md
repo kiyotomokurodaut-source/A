@@ -101,6 +101,10 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%B9%9D%E5%B7%9E%E5%A4%A7%E5%AD%A6%20%E5%B0%8F%E8%AB%96%E6%96%87%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E5%9C%A8%E3%81%AE%E7%AD%94%E6%A1%88%E3%81%AE%E7%8A%B6%E6%B3%81%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [無料診断を受ける](https://kurodaschool.jp/shindan/?target=kyushu-shoronbun)
 
+## 九大小論文と、旧帝大の小論文対策
+
+区分では [旧帝大 小論文の塾](https://kurodaschool.jp/specialty/kyutei-shoronbun/)、大学別では [九大英語の塾](https://kurodaschool.jp/specialty/kyushu-eigo/)もご覧ください。
+
 ## よくある質問
 
 九州大学の小論文は、どの学部・日程で課されますか？
@@ -114,6 +118,23 @@ LINEで無料相談・登録1分
 九州大学の小論文対策では何を練習すればいいですか？
 
 長文・英文の要約の正確さと、180分の中での時間配分が中心です。文学部と経済学部では英文が素材に含まれるため、英文の主張を日本語で要約する練習も並行してください。
+
+## 同じレベル帯の大学も見る（旧帝大）
+
+併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
+- [東北大学対策](https://kurodaschool.jp/specialty/tohoku-dai/)
+- [東京大学対策](https://kurodaschool.jp/specialty/todai/)
+- [京都大学対策](https://kurodaschool.jp/specialty/kyodai/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [名古屋大学対策](https://kurodaschool.jp/specialty/nagoya/)
+
+[旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 九州大学の小論文対策を、現在地から組み直す。
 

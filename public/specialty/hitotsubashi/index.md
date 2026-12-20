@@ -251,6 +251,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
+## 一橋の科目別・学部別対策ページ
+
+科目別では [一橋大学 英語対策](https://kurodaschool.jp/school/hitotsubashi-eigo/)・ [一橋大学 数学対策](https://kurodaschool.jp/school/hitotsubashi-sugaku/)・ [一橋大学 小論文対策](https://kurodaschool.jp/specialty/hitotsubashi-shoronbun/)、学部×科目では [一橋商学部 数学の塾](https://kurodaschool.jp/specialty/hitotsubashi-shogaku-sugaku/)を用意しています。東京一科の比較は [東京一科の塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)をご覧ください。
+
 ## 一橋大学対策についてよくある質問
 
 一橋大学は、何学部ありますか？
@@ -347,6 +351,19 @@ LINEで無料相談・登録1分
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%83%BB%E7%AD%94%E6%A1%88%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%85%8D%E7%82%B9%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%A6%E6%AC%A1%E3%81%AB%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8%E3%82%92%E6%B1%BA%E3%82%81%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-hitotsubashi&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／単発添削は1答案3,000円（税込）／スポット相談は60分12,000円（税込）
+
+## 同じレベル帯の大学も見る（難関国立大学（文系））
+
+一橋大学と併願・比較されやすい大学の対策ページです。大学ごとに方式・科目・配点の重なり方が違うため、「同じ科目で回せる範囲」と「大学別に仕上げる範囲」を分けて見比べると、併願の組み立てがしやすくなります。配点や日程は年度で変わるので、最終判断は各大学の最新の募集要項で確認してください。
+
+- [東京大学対策](https://kurodaschool.jp/specialty/todai/)
+- [京都大学対策](https://kurodaschool.jp/specialty/kyoto/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [神戸大学対策](https://kurodaschool.jp/specialty/kobe/)
+
+比較で迷ったら、公式LINEで志望校名を送ってください。東大卒の塾長が配点と現在の成績から、一橋大学を軸にした併願の組み方と科目配分を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 一橋大学の配点から、いま最優先の一手を決める。
 

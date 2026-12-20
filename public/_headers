@@ -247,16 +247,7 @@
 /assets/search-guide-r15-07e09aa80f72.css
   Cache-Control: public, max-age=31536000, immutable
 
-/assets/shindan-diagnosis-r32-1117687acf29.js
-  Cache-Control: public, max-age=0, must-revalidate
-
-/assets/shindan-diagnosis-r32-c4f5406245bc.js
-  Cache-Control: public, max-age=31536000, immutable
-
-/assets/shindan-diagnosis-r32-06ddb8952462.js
-  Cache-Control: public, max-age=31536000, immutable
-
-/assets/shindan-diagnosis-r32-8c456da83d39.js
+/assets/shindan-diagnosis-r32-3c8d5ffbd74c.js
   Cache-Control: public, max-age=31536000, immutable
 
 /assets/shindan-diagnosis-r32.js

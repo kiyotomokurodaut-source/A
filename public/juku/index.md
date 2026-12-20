@@ -406,6 +406,19 @@ LINEで無料相談・登録1分
 
 オンライン専業の黒田塾が、通塾型の個別指導・学生家庭教師とどこが違うかは、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)にまとめています。
 
+## 目的・学年・悩みから塾を探す
+
+- [オンライン塾 おすすめ](https://kurodaschool.jp/hikaku/online-juku-osusume/)
+- [個別指導塾 おすすめ](https://kurodaschool.jp/hikaku/kobetsu-juku-osusume/)
+- [高1 塾はいつから必要か](https://kurodaschool.jp/study-guides/kou1-juku/)
+- [高2 塾の始め方](https://kurodaschool.jp/study-guides/kou2-juku/)
+- [高3 塾は間に合うか](https://kurodaschool.jp/study-guides/kou3-juku/)
+- [中3 塾の選び方](https://kurodaschool.jp/study-guides/chu3-juku/)
+- [小学生 塾の選び方](https://kurodaschool.jp/study-guides/shogakusei-juku/)
+- [独学の限界を感じたら](https://kurodaschool.jp/study-guides/dokugaku-genkai/)
+- [勉強法が分からないとき](https://kurodaschool.jp/study-guides/benkyoho-wakaranai/)
+- [塾代 相場](https://kurodaschool.jp/hikaku/juku-dai-souba/)
+
 ## 個別指導塾についてよくある質問
 
 個別指導塾と集団塾は、どう選べばよいですか？

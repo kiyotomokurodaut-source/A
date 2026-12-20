@@ -9,7 +9,33 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 同じ「英語の勉強」でも、志望校が違えば、やるべきことは変わります。長文の分量、記述の有無、知識問題の深さ、時間配分の厳しさは、大学ごと、学部ごとにまったく異なるからです。黒田塾の専門対策は、志望校の出題傾向を起点に学習計画を組み立てる個別指導です。東京大学教育学部を卒業した黒田清友が、計画から答案添削までを直接担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月17日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月20日
+
+## 大学別の専門対策とは何か（要点の整理）
+
+専門対策は、志望大学・学部の配点と形式から逆算する個別指導です。
+
+**結論：**同じ科目でも大学・学部ごとに配点・形式・時間配分が違うため、対策は志望校の出題傾向を起点に組み立てます。このハブから大学別・学部別・科目別のページへ進めます。
+
+*専門対策ページ群の構成*
+
+| 項目 | 内容 | 確認先・根拠 |
+| --- | --- | --- |
+| 大学別 | 東大・早慶・MARCHから地方国公立まで、大学ごとの対策ページ | このページの志望校別一覧 |
+| 大学×学部 | 学部ごとの配点・方式に合わせた対策ページ | 各大学ページ配下 |
+| 大学群×科目 | 大学群ごとに英語・数学などの科目別対策を整理 | 各大学群ハブ配下 |
+| 料金 | 志望校によって料金は変わらない。月額24,000円から、入塾金なし | [料金ページ](https://kurodaschool.jp/pricing/) |
+
+表の数値・条件は黒田塾の公開情報（料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本）と、各大学・学校が公開する募集要項をもとに2026年12月時点で整理したものです。最新の要項が公表された場合はそちらを優先してください。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
+
+### 判断するときの確認手順
+
+1. 志望大学・学部と入試方式を確定する
+2. 配点の大きい科目・大問から優先順位を付ける
+3. 過去問で答案の失点を分類する
+4. 週の計画に落とし込み、添削で直す
+
+医学部も対策可能ですが、二次試験の理科は指導対象外のため学校・予備校と分担します。継続受講は月額・税込・月4セットで、面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円の5プランです。入塾金はありません。相談は [公式LINE](https://lin.ee/VKV65IQ)から、45分の無料面談・相談だけでも歓迎します。無理な勧誘はしません。
 
 **45分の無料「受験戦略診断」**
 
@@ -95,7 +121,7 @@ JRと丸ノ内線が使える予備校の多いエリアで、自分の計画を
 
 医学部で頼める範囲と対象外の範囲、理科の分担の組み方、面接・小論文、浪人を前提にした費用、国公立・私立・地域枠の併願を整理します。
 
-### [早慶の塾](https://kurodaschool.jp/online-juku/sokei/)
+### [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)
 
 早稲田13学部・慶應11学部の形式差、英語の比重、慶應の小論文、塾で頼む範囲、MARCH・上智との併願までを整理します。学部別ページへの導線つき。
 
@@ -392,12 +418,6 @@ A方式・B方式の選択から、論文テストまで含めて設計する専
 
 英語300点と選択1科目200点の500点、第2次試験で評価する小論文、三田での面接、SFCと信濃町の4年間、AO入試A方式・B方式を整理します。
 
-## 早慶の科目別対策（12分野）
-
-早慶の英語・現代文・古文漢文・小論文・日本史・世界史・政治経済・文系数学・理系数学・英検外部試験を科目別にまとめました。志望科目から対策を確認できます。
-
-[早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)・ [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)／ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
-
 ## 科目×大学の専門対策ページ
 
 志望大学と科目を組み合わせた対策ページです。学部の形式に合わせた科目別の仕上げを確認してください。
@@ -637,6 +657,12 @@ A方式・B方式の選択から、論文テストまで含めて設計する専
 高3の春から夏にかけては、基礎と形式をつなぐ時期です。志望校の頻出形式に絞った演習を始め、過去問にも少しずつ触れて、現在の答案との差を測ります。秋以降は過去問演習が中心になり、時間配分と答案の仕上げに比重が移ります。この切り替えの時期を誤ると、基礎固めのつもりが本番直前まで続いたり、逆に基礎が固まらないまま過去問だけが消費されたりします。
 
 浪人生の場合は、昨年の答案と結果を材料にできる分、原因の特定がしやすくなります。知識の不足だったのか、形式への対応だったのか、時間配分だったのかを先に分け、今年の計画に反映させることが重要です。学年や状況がどうであれ、最初の一歩は「志望校の形式と現在の答案の差を言語化すること」で共通しています。
+
+## 早慶の科目別対策（12分野）
+
+早慶の英語・現代文・古文漢文・小論文・日本史・世界史・政治経済・文系数学・理系数学・英検外部試験を科目別にまとめました。志望科目から対策を確認できます。
+
+[早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)・ [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)／ [オンライン塾 早慶（早慶対策の全体像）](https://kurodaschool.jp/online-juku/sokei/)
 
 ## 料金について
 
@@ -985,6 +1011,119 @@ LINEで無料相談・登録1分
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。記述・論述の添削もオンラインで完結します。
 
+## 追加した大学・学部ページ
+
+- [帯広畜産大学対策](https://kurodaschool.jp/specialty/obihiro-chikusan/)
+- [帯広畜産大学畜産学部対策](https://kurodaschool.jp/specialty/obihiro-chikusan-chikusan/)
+- [北見工業大学対策](https://kurodaschool.jp/specialty/kitami-kogyo/)
+- [北見工業大学工学部対策](https://kurodaschool.jp/specialty/kitami-kogyo-ko/)
+- [京都教育大学対策](https://kurodaschool.jp/specialty/kyoto-kyoiku/)
+- [京都教育大学教育学部対策](https://kurodaschool.jp/specialty/kyoto-kyoiku-kyoiku/)
+- [長岡技術科学大学対策](https://kurodaschool.jp/specialty/nagaoka-gijutsu/)
+- [長岡技術科学大学工学部対策](https://kurodaschool.jp/specialty/nagaoka-gijutsu-ko/)
+- [京都工芸繊維大学対策](https://kurodaschool.jp/specialty/kyoto-kogei/)
+- [京都工芸繊維大学工芸科学部対策](https://kurodaschool.jp/specialty/kyoto-kogei-kogei-kagaku/)
+- [亜細亜大学対策](https://kurodaschool.jp/specialty/asia-daigaku/)
+- [亜細亜大学経営学部対策](https://kurodaschool.jp/specialty/asia-daigaku-keiei/)
+- [亜細亜大学経済学部対策](https://kurodaschool.jp/specialty/asia-daigaku-keizai/)
+- [亜細亜大学法学部対策](https://kurodaschool.jp/specialty/asia-daigaku-hogaku/)
+- [亜細亜大学国際関係学部対策](https://kurodaschool.jp/specialty/asia-daigaku-kokusai-kankei/)
+- [東海大学対策](https://kurodaschool.jp/specialty/tokai-daigaku/)
+- [東海大学文学部対策](https://kurodaschool.jp/specialty/tokai-daigaku-bungaku/)
+- [東海大学政治経済学部対策](https://kurodaschool.jp/specialty/tokai-daigaku-keizai/)
+- [東海大学法学部対策](https://kurodaschool.jp/specialty/tokai-daigaku-hogaku/)
+- [東海大学工学部対策](https://kurodaschool.jp/specialty/tokai-daigaku-ko/)
+- [国士舘大学対策](https://kurodaschool.jp/specialty/kokushikan/)
+- [国士舘大学政経学部対策](https://kurodaschool.jp/specialty/kokushikan-seikei/)
+- [国士舘大学法学部対策](https://kurodaschool.jp/specialty/kokushikan-hogaku/)
+- [国士舘大学文学部対策](https://kurodaschool.jp/specialty/kokushikan-bungaku/)
+- [国士舘大学経営学部対策](https://kurodaschool.jp/specialty/kokushikan-keiei/)
+- [大東文化大学文学部対策](https://kurodaschool.jp/specialty/daito-bunka-bungaku/)
+- [大東文化大学経済学部対策](https://kurodaschool.jp/specialty/daito-bunka-keizai/)
+- [大東文化大学法学部対策](https://kurodaschool.jp/specialty/daito-bunka-hogaku/)
+- [帝京大学経済学部対策](https://kurodaschool.jp/specialty/teikyo-keizai/)
+- [帝京大学法学部対策](https://kurodaschool.jp/specialty/teikyo-hogaku/)
+- [帝京大学文学部対策](https://kurodaschool.jp/specialty/teikyo-bungaku/)
+- [津田塾大学学芸学部対策](https://kurodaschool.jp/specialty/tsuda-gakugei/)
+- [東京女子大学現代教養学部対策](https://kurodaschool.jp/specialty/tokyo-joshi-gendai-kyoyo/)
+- [日本女子大学文学部対策](https://kurodaschool.jp/specialty/nihon-joshi-bungaku/)
+- [日本女子大学人間社会学部対策](https://kurodaschool.jp/specialty/nihon-joshi-ningen-shakai/)
+- [昭和女子大学対策](https://kurodaschool.jp/specialty/showa-joshi/)
+- [昭和女子大学人間文化学部対策](https://kurodaschool.jp/specialty/showa-joshi-ningen-bunka/)
+- [昭和女子大学グローバルビジネス学部対策](https://kurodaschool.jp/specialty/showa-joshi-global-business/)
+- [跡見学園女子大学対策](https://kurodaschool.jp/specialty/atomi/)
+- [跡見学園女子大学文学部対策](https://kurodaschool.jp/specialty/atomi-bungaku/)
+- [共立女子大学対策](https://kurodaschool.jp/specialty/kyoritsu-joshi/)
+- [共立女子大学文芸学部対策](https://kurodaschool.jp/specialty/kyoritsu-joshi-bungei/)
+- [大妻女子大学対策](https://kurodaschool.jp/specialty/otsuma-joshi/)
+- [大妻女子大学文学部対策](https://kurodaschool.jp/specialty/otsuma-joshi-bungaku/)
+- [実践女子大学対策](https://kurodaschool.jp/specialty/jissen-joshi/)
+- [実践女子大学文学部対策](https://kurodaschool.jp/specialty/jissen-joshi-bungaku/)
+- [近畿大学経済学部対策](https://kurodaschool.jp/specialty/kindai-keizai/)
+- [近畿大学法学部対策](https://kurodaschool.jp/specialty/kindai-hogaku/)
+- [近畿大学経営学部対策](https://kurodaschool.jp/specialty/kindai-keiei/)
+- [近畿大学文芸学部対策](https://kurodaschool.jp/specialty/kindai-bungei/)
+- [甲南大学経済学部対策](https://kurodaschool.jp/specialty/konan-keizai/)
+- [甲南大学法学部対策](https://kurodaschool.jp/specialty/konan-hogaku/)
+- [甲南大学経営学部対策](https://kurodaschool.jp/specialty/konan-keiei/)
+- [甲南大学文学部対策](https://kurodaschool.jp/specialty/konan-bungaku/)
+- [龍谷大学経済学部対策](https://kurodaschool.jp/specialty/ryukoku-keizai/)
+- [龍谷大学法学部対策](https://kurodaschool.jp/specialty/ryukoku-hogaku/)
+- [龍谷大学経営学部対策](https://kurodaschool.jp/specialty/ryukoku-keiei/)
+- [龍谷大学文学部対策](https://kurodaschool.jp/specialty/ryukoku-bungaku/)
+- [京都産業大学経済学部対策](https://kurodaschool.jp/specialty/kyoto-sangyo-keizai/)
+- [京都産業大学法学部対策](https://kurodaschool.jp/specialty/kyoto-sangyo-hogaku/)
+- [京都産業大学経営学部対策](https://kurodaschool.jp/specialty/kyoto-sangyo-keiei/)
+- [京都産業大学国際関係学部対策](https://kurodaschool.jp/specialty/kyoto-sangyo-kokusai-kankei/)
+- [中京大学経済学部対策](https://kurodaschool.jp/specialty/chukyo-keizai/)
+- [中京大学法学部対策](https://kurodaschool.jp/specialty/chukyo-hogaku/)
+- [中京大学経営学部対策](https://kurodaschool.jp/specialty/chukyo-keiei/)
+- [中京大学文学部対策](https://kurodaschool.jp/specialty/chukyo-bungaku/)
+- [早稲田大学・慶應義塾大学対策](https://kurodaschool.jp/specialty/sokei/)
+
+## 小規模公立大学・女子大学・私立大学の単独対策ページ
+
+地域の公立大学や女子大学など、単独で対策ページを用意した大学の一覧です。学部・方式ごとに科目と形式を確認し、併願設計まで含めて計画を立ててください。配点・日程は年度で変わるため、最新の募集要項と合わせて読むのが前提です。
+
+- [国際教養大学対策](https://kurodaschool.jp/specialty/kokusai-kyoyo-daigaku/)
+- [札幌市立大学対策](https://kurodaschool.jp/specialty/sapporo-shiritsu-daigaku/)
+- [青森公立大学対策](https://kurodaschool.jp/specialty/aomori-koritsu-daigaku/)
+- [岩手県立大学対策](https://kurodaschool.jp/specialty/iwate-kenritsu-daigaku/)
+- [秋田県立大学対策](https://kurodaschool.jp/specialty/akita-kenritsu-daigaku/)
+- [埼玉県立大学対策](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku/)
+- [神奈川県立保健福祉大学対策](https://kurodaschool.jp/specialty/kanagawa-kenritsu-hoken-fukushi-daigaku/)
+- [新潟県立大学対策](https://kurodaschool.jp/specialty/niigata-kenritsu-daigaku/)
+- [山梨県立大学対策](https://kurodaschool.jp/specialty/yamanashi-kenritsu-daigaku/)
+- [長野県立大学対策](https://kurodaschool.jp/specialty/nagano-kenritsu-daigaku/)
+- [静岡文化芸術大学対策](https://kurodaschool.jp/specialty/shizuoka-bunka-geijutsu-daigaku/)
+- [滋賀県立大学対策](https://kurodaschool.jp/specialty/shiga-kenritsu-daigaku/)
+- [福知山公立大学対策](https://kurodaschool.jp/specialty/fukuchiyama-koritsu-daigaku/)
+- [神戸市外国語大学対策](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku/)
+- [奈良県立大学対策](https://kurodaschool.jp/specialty/nara-kenritsu-daigaku/)
+- [島根県立大学対策](https://kurodaschool.jp/specialty/shimane-kenritsu-daigaku/)
+- [岡山県立大学対策](https://kurodaschool.jp/specialty/okayama-kenritsu-daigaku/)
+- [県立広島大学対策](https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku/)
+- [広島市立大学対策](https://kurodaschool.jp/specialty/hiroshima-shiritsu-daigaku/)
+- [山口県立大学対策](https://kurodaschool.jp/specialty/yamaguchi-kenritsu-daigaku/)
+- [福岡女子大学対策](https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku/)
+- [長崎県立大学対策](https://kurodaschool.jp/specialty/nagasaki-kenritsu-daigaku/)
+- [熊本県立大学対策](https://kurodaschool.jp/specialty/kumamoto-kenritsu-daigaku/)
+- [宮崎公立大学対策](https://kurodaschool.jp/specialty/miyazaki-koritsu-daigaku/)
+- [名桜大学対策](https://kurodaschool.jp/specialty/meio-daigaku/)
+- [フェリス女学院大学対策](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/)
+- [聖心女子大学対策](https://kurodaschool.jp/specialty/seishin-joshi-daigaku/)
+- [清泉女子大学対策](https://kurodaschool.jp/specialty/seisen-joshi-daigaku/)
+- [東京家政大学対策](https://kurodaschool.jp/specialty/tokyo-kasei-daigaku/)
+- [東洋英和女学院大学対策](https://kurodaschool.jp/specialty/toyo-eiwa-jogakuin-daigaku/)
+- [恵泉女学園大学対策](https://kurodaschool.jp/specialty/keisen-jogakuen-daigaku/)
+- [女子栄養大学対策](https://kurodaschool.jp/specialty/joshi-eiyo-daigaku/)
+- [相模女子大学対策](https://kurodaschool.jp/specialty/sagami-joshi-daigaku/)
+- [鎌倉女子大学対策](https://kurodaschool.jp/specialty/kamakura-joshi-daigaku/)
+- [関東学院大学対策](https://kurodaschool.jp/specialty/kanto-gakuin-daigaku/)
+- [麗澤大学対策](https://kurodaschool.jp/specialty/reitaku-daigaku/)
+- [城西大学対策](https://kurodaschool.jp/specialty/josai-daigaku/)
+- [神奈川工科大学対策](https://kurodaschool.jp/specialty/kanagawa-koka-daigaku/)
+
 ## 志望校に向けた、いま最優先の一手を決める。
 
 45分で現在地・科目配分・次の7日を整理します。
@@ -1042,3 +1181,31 @@ LINEで無料相談・登録1分
 ## 学部別対策ページ（第2弾）
 
 [明治大学法学部対策](https://kurodaschool.jp/specialty/meiji-hogaku/)・ [明治大学経営学部対策](https://kurodaschool.jp/specialty/meiji-keiei/)・ [立教大学文学部対策](https://kurodaschool.jp/specialty/rikkyo-bungaku/)・ [青山学院大学経済学部対策](https://kurodaschool.jp/specialty/aoyama-keizai/)・ [中央大学経済学部対策](https://kurodaschool.jp/specialty/chuo-keizai/)・ [法政大学法学部対策](https://kurodaschool.jp/specialty/hosei-hogaku/)・ [同志社大学経済学部対策](https://kurodaschool.jp/specialty/doshisha-keizai/)・ [立命館大学経営学部対策](https://kurodaschool.jp/specialty/ritsumeikan-keiei/)
+
+## 早慶・早稲田・慶應×科目別の専門対策ページ
+
+早慶、早稲田、慶應の科目別対策ページです。学部・方式ごとに科目の扱いが違うため、志望方式から確認してください。
+
+- [早慶英語対策の塾（学習ガイド）](https://kurodaschool.jp/study-guides/soukei-eigo/)
+- [早稲田英語対策の塾](https://kurodaschool.jp/specialty/waseda-eigo/)
+- [慶應英語対策の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [早慶数学対策の塾](https://kurodaschool.jp/specialty/sokei-sugaku/)
+- [早慶国語対策の塾](https://kurodaschool.jp/specialty/sokei-kokugo/)
+- [早慶現代文対策の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)
+- [早慶古文対策の塾](https://kurodaschool.jp/specialty/sokei-kobun/)
+- [早慶漢文対策の塾](https://kurodaschool.jp/specialty/sokei-kanbun/)
+- [早慶日本史対策の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)
+- [早慶世界史対策の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)
+- [早慶政治経済対策の塾](https://kurodaschool.jp/specialty/sokei-seikei/)
+- [早慶小論文対策の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
+- [早稲田数学対策の塾](https://kurodaschool.jp/specialty/waseda-sugaku/)
+- [早稲田国語対策の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)
+- [早稲田日本史対策の塾](https://kurodaschool.jp/specialty/waseda-nihonshi/)
+- [早稲田世界史対策の塾](https://kurodaschool.jp/specialty/waseda-sekaishi/)
+- [早稲田政治経済対策の塾](https://kurodaschool.jp/specialty/waseda-seikei-kamoku/)
+- [早稲田小論文対策の塾](https://kurodaschool.jp/specialty/waseda-shoronbun/)
+- [慶應数学対策の塾](https://kurodaschool.jp/specialty/keio-sugaku/)
+- [慶應国語対策の塾](https://kurodaschool.jp/specialty/keio-kokugo/)
+- [慶應日本史対策の塾](https://kurodaschool.jp/specialty/keio-nihonshi/)
+- [慶應世界史対策の塾](https://kurodaschool.jp/specialty/keio-sekaishi/)
+- [慶應政治経済対策の塾](https://kurodaschool.jp/specialty/keio-seikei/)

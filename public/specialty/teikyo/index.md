@@ -108,6 +108,31 @@ LINEで無料相談・登録1分
 
 料金は継続受講の5プラン（月額・税込・月4セット）で、面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円です。入塾金はいただいておらず、費用は月額のみで始められます。
 
+## 同じレベル帯の大学も見る（大東亜帝国）
+
+併願や比較の候補として、大東亜帝国の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [大東文化大学対策](https://kurodaschool.jp/specialty/daito-bunka/)
+- [東海大学対策](https://kurodaschool.jp/specialty/tokai-daigaku/)
+- [亜細亜大学対策](https://kurodaschool.jp/specialty/asia-daigaku/)
+- [国士舘大学対策](https://kurodaschool.jp/specialty/kokushikan/)
+
+[大東亜帝国の対策をまとめて見る](https://kurodaschool.jp/specialty/daitoa-teikoku/)
+
+近いレベル帯もあわせて比べられます。
+
+- [日東駒専の対策](https://kurodaschool.jp/specialty/nitto-komasen/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 科目別・学部別に深掘りする対策ページ
+
+志望学部や苦手科目が決まっている方は、全体像の次に個別ページで形式と失点の型を確認してください。配点・科目・日程は年度で変わるため、最新の募集要項と合わせて読むのが前提です。
+
+- [帝京経済学部英語に強い塾](https://kurodaschool.jp/specialty/teikyo-keizai-eigo/)
+
 ## 帝京大学対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「帝京大学志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
@@ -121,3 +146,7 @@ LINEで無料相談・登録1分
 ## あわせて確認したい対策ページ
 
 [オンライン塾の大学群別対策](https://kurodaschool.jp/online-juku/)・ [共通テスト対策](https://kurodaschool.jp/specialty/kyotsu-test/)・ [小論文対策](https://kurodaschool.jp/specialty/shoronbun/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [東京都立大学対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)・ [学校推薦型選抜に強い黒田塾](https://kurodaschool.jp/specialty/suisen/)・ [小論文に強い黒田塾](https://kurodaschool.jp/specialty/shoronbun/)
+
+## 帝京大学の科目別対策への進み方
+
+帝京大学は大東亜帝国の区分に含まれます。区分全体の併願と科目配分は [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)、英語に絞る場合は [帝京英語の塾](https://kurodaschool.jp/specialty/teikyo-eigo/)、科目ごとの年間計画は [大東亜帝国 英語の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-eigo/)・ [大東亜帝国 数学の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-sugaku/)・ [大東亜帝国 国語の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-kokugo/)・ [大東亜帝国 日本史の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-nihonshi/)・ [大東亜帝国 世界史の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-sekaishi/)・ [大東亜帝国 政治経済の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-seikei/)・ [大東亜帝国 小論文の塾](https://kurodaschool.jp/specialty/daitoa-teikoku-shoronbun/)で確認できます。近いレベル帯は [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)・ [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [MARCHの塾](https://kurodaschool.jp/specialty/march/)です。

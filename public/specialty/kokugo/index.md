@@ -131,6 +131,15 @@ LINEで無料相談・登録1分
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。
 
+## 大学別・区分別の国語対策ページ
+
+国語の勉強法は共通でも、大学・区分ごとに形式と失点の型は変わります。志望校が決まっている方は、個別ページで形式を確認してから演習の配分を決めてください。配点・科目は年度で変わるため、最新の募集要項と合わせて読むのが前提です。
+
+- [大東文化文学部国語に強い塾](https://kurodaschool.jp/specialty/daito-bunka-bungaku-kokugo/)
+- [女子大 国語 塾](https://kurodaschool.jp/specialty/joshi-kokugo/)
+- [國學院文学部国語に強い塾](https://kurodaschool.jp/specialty/kokugakuin-bungaku-kokugo/)
+- [日本女子大学文学部 国語 塾](https://kurodaschool.jp/specialty/nihon-joshi-bungaku-kokugo/)
+
 ## 国語対策で、いま最優先の一手を決める。
 
 45分で現在地・科目配分・次の7日を整理します。

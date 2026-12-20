@@ -2,7 +2,7 @@
 title: "早稲田国際教養学部に強い塾・黒田塾｜学部別の個別指導・対策"
 url: "https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/"
 description: "早稲田大学国際教養学部の対策なら黒田塾。英語の比重と学部別の出題形式を確認し、東大教育学部卒の代表が計画から答案添削まで一人で担当します。45分の無料相談あり。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田大学国際教養学部専門対策。
@@ -122,6 +122,15 @@ LINEで無料相談・登録1分
 
 推薦・総合型の準備は、 [評定平均の計算式](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)・ [対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)・ [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)・ [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)で確認できます。早稲田の方式の一覧は [早稲田大学の総合型選抜（地域探究・貢献入試ほか）](https://kurodaschool.jp/specialty/waseda/#suisen-waseda)にまとめました。
 
+## 早稲田大学国際教養学部の科目別対策
+
+早稲田大学国際教養学部の対策は、学部全体の方式と配分に加えて、科目ごとに失点の原因を分けて固めることが重要です。科目別の進め方は次のページにまとめました。
+
+- [早稲田国際教養 英語の対策](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo-eigo/)
+- [早稲田大学の英語対策（学部横断）](https://kurodaschool.jp/specialty/waseda-eigo/)
+- [大学受験英語の専門対策](https://kurodaschool.jp/specialty/eigo/)
+- [小論文・英作文の添削対策](https://kurodaschool.jp/specialty/shoronbun/)
+
 ## 早稲田大学国際教養学部専門対策についてよくある質問
 
 英語の資格やスコアは対策に活かせますか？
@@ -147,6 +156,23 @@ LINEで無料相談・登録1分
 国際教養学部は一般選抜でも入れますか？
 
 入れます。一般選抜に加えて、2027年度入試から大学入学共通テスト利用入試（共通テスト＋英語4技能テスト利用方式）が新設されました。AO入試は9月出願・11月23日発表なので、12月から一般選抜と共通テストの対策に切り替える計画が立てられます。
+
+## 同じレベル帯の大学も見る（早慶）
+
+併願や比較の候補として、早慶の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
+
+- [慶應義塾大学対策](https://kurodaschool.jp/specialty/keio/)
+
+[早慶の対策をまとめて見る](https://kurodaschool.jp/specialty/sokei/)
+
+近いレベル帯もあわせて比べられます。
+
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 早稲田大学国際教養学部対策で、いま最優先の一手を決める。
 
