@@ -559,11 +559,22 @@ LINEで無料相談・登録1分
 
 ## 再受験・既卒・仮面浪人・定期テスト・総合型推薦の塾ガイド（第85弾）
 
-第85弾で追加したガイドです。志望校や学年に合わせて選んでください。
+[再受験 塾](https://kurodaschool.jp/juku/saijuken/)・ [既卒 塾](https://kurodaschool.jp/juku/kisotsu/)・ [仮面浪人 塾](https://kurodaschool.jp/juku/kamen-ronin/)・ [保護者 塾 面談](https://kurodaschool.jp/juku/oya-mensetsu/)・ [定期テスト 塾](https://kurodaschool.jp/juku/teiki-test/)・ [総合型・推薦 塾](https://kurodaschool.jp/juku/sogo-suisen/)
 
-- [再受験 塾](https://kurodaschool.jp/juku/saijuken/)
-- [既卒 塾](https://kurodaschool.jp/juku/kisotsu/)
-- [仮面浪人 塾](https://kurodaschool.jp/juku/kamen-ronin/)
-- [保護者 塾 面談](https://kurodaschool.jp/juku/oya-mensetsu/)
-- [定期テスト 塾](https://kurodaschool.jp/juku/teiki-test/)
-- [総合型・推薦 塾](https://kurodaschool.jp/juku/sogo-suisen/)
+## E判定・D判定からの逆転合格と塾の掛け持ち・二次直前（第86弾）
+
+逆転合格を志望校帯別に10ページ、塾の掛け持ちと二次直前を3ページで整理しています。
+
+- [E判定から東大](https://kurodaschool.jp/juku/gyakuten-todai/)
+- [E判定から京大](https://kurodaschool.jp/juku/gyakuten-kyodai/)
+- [E判定から早慶](https://kurodaschool.jp/juku/gyakuten-sokei/)
+- [E判定からMARCH](https://kurodaschool.jp/juku/gyakuten-march/)
+- [E判定から関関同立](https://kurodaschool.jp/juku/gyakuten-kankandoritsu/)
+- [E判定から国公立](https://kurodaschool.jp/juku/gyakuten-kokkoritsu/)
+- [E判定から医学部](https://kurodaschool.jp/juku/gyakuten-igakubu/)
+- [D判定から逆転合格](https://kurodaschool.jp/juku/d-hantei-gyakuten/)
+- [高2のE判定から巻き返す](https://kurodaschool.jp/juku/e-hantei-kou2/)
+- [高3 秋のE判定から](https://kurodaschool.jp/juku/e-hantei-kou3-aki/)
+- [塾の掛け持ち](https://kurodaschool.jp/juku/kake-mochi/)
+- [予備校と塾の併用](https://kurodaschool.jp/juku/yobiko-heiyou/)
+- [二次試験直前の塾](https://kurodaschool.jp/juku/niji-chokuzen/)

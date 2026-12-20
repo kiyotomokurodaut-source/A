@@ -1212,15 +1212,4 @@ LINEで無料相談・登録1分
 
 ## 国公立大学の推薦・総合型選抜対策（第85弾）
 
-第85弾で追加したガイドです。志望校や学年に合わせて選んでください。
-
-- [名古屋大学 推薦・総合型](https://kurodaschool.jp/specialty/nagoya-suisen/)
-- [大阪大学 推薦・総合型](https://kurodaschool.jp/specialty/osaka-suisen/)
-- [九州大学 推薦・総合型](https://kurodaschool.jp/specialty/kyushu-suisen/)
-- [東京科学大学 推薦・総合型](https://kurodaschool.jp/specialty/tokyo-kagaku-suisen/)
-- [京都大学 特色入試・推薦](https://kurodaschool.jp/specialty/kyodai-suisen/)
-- [広島大学 推薦・総合型](https://kurodaschool.jp/specialty/hiroshima-suisen/)
-- [岡山大学 推薦・総合型](https://kurodaschool.jp/specialty/okayama-suisen/)
-- [金沢大学 推薦・総合型](https://kurodaschool.jp/specialty/kanazawa-suisen/)
-- [熊本大学 推薦・総合型](https://kurodaschool.jp/specialty/kumamoto-suisen/)
-- [新潟大学 推薦・総合型](https://kurodaschool.jp/specialty/niigata-suisen/)
+[名古屋大学 推薦・総合型](https://kurodaschool.jp/specialty/nagoya-suisen/)・ [大阪大学 推薦・総合型](https://kurodaschool.jp/specialty/osaka-suisen/)・ [九州大学 推薦・総合型](https://kurodaschool.jp/specialty/kyushu-suisen/)・ [東京科学大学 推薦・総合型](https://kurodaschool.jp/specialty/tokyo-kagaku-suisen/)・ [京都大学 特色入試・推薦](https://kurodaschool.jp/specialty/kyodai-suisen/)・ [広島大学 推薦・総合型](https://kurodaschool.jp/specialty/hiroshima-suisen/)・ [岡山大学 推薦・総合型](https://kurodaschool.jp/specialty/okayama-suisen/)・ [金沢大学 推薦・総合型](https://kurodaschool.jp/specialty/kanazawa-suisen/)・ [熊本大学 推薦・総合型](https://kurodaschool.jp/specialty/kumamoto-suisen/)・ [新潟大学 推薦・総合型](https://kurodaschool.jp/specialty/niigata-suisen/)

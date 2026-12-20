@@ -1429,21 +1429,4 @@ LINEで無料相談・登録1分
 
 ## 再受験・高1高2・定期テスト・保護者の学習ガイド（第85弾）
 
-第85弾で追加したガイドです。志望校や学年に合わせて選んでください。
-
-- [再受験 塾](https://kurodaschool.jp/study-guides/saijuken-juku/)
-- [再受験 勉強法](https://kurodaschool.jp/study-guides/saijuken-benkyo/)
-- [医学部 再受験](https://kurodaschool.jp/study-guides/saijuken-igaku/)
-- [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)
-- [再受験 費用](https://kurodaschool.jp/study-guides/saijuken-hiyou/)
-- [既卒 塾](https://kurodaschool.jp/study-guides/kisotsu-juku/)
-- [仮面浪人 勉強法](https://kurodaschool.jp/study-guides/kamen-ronin-study/)
-- [高1 英語 塾](https://kurodaschool.jp/study-guides/kou1-eigo/)
-- [高1 数学 塾](https://kurodaschool.jp/study-guides/kou1-sugaku/)
-- [高2 英語 塾](https://kurodaschool.jp/study-guides/kou2-eigo/)
-- [高2 数学 塾](https://kurodaschool.jp/study-guides/kou2-sugaku/)
-- [高1 定期テスト](https://kurodaschool.jp/study-guides/kou1-teiki-test/)
-- [高2 定期テスト](https://kurodaschool.jp/study-guides/kou2-teiki-test/)
-- [保護者 塾 面談](https://kurodaschool.jp/study-guides/oya-juku-mensetsu/)
-- [保護者 塾 費用](https://kurodaschool.jp/study-guides/oya-juku-hiyou/)
-- [保護者 塾選び](https://kurodaschool.jp/study-guides/oya-juku-erabi/)
+[再受験 塾](https://kurodaschool.jp/study-guides/saijuken-juku/)・ [再受験 勉強法](https://kurodaschool.jp/study-guides/saijuken-benkyo/)・ [医学部 再受験](https://kurodaschool.jp/study-guides/saijuken-igaku/)・ [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)・ [再受験 費用](https://kurodaschool.jp/study-guides/saijuken-hiyou/)・ [既卒 塾](https://kurodaschool.jp/study-guides/kisotsu-juku/)・ [仮面浪人 勉強法](https://kurodaschool.jp/study-guides/kamen-ronin-study/)・ [高1 英語 塾](https://kurodaschool.jp/study-guides/kou1-eigo/)・ [高1 数学 塾](https://kurodaschool.jp/study-guides/kou1-sugaku/)・ [高2 英語 塾](https://kurodaschool.jp/study-guides/kou2-eigo/)・ [高2 数学 塾](https://kurodaschool.jp/study-guides/kou2-sugaku/)・ [高1 定期テスト](https://kurodaschool.jp/study-guides/kou1-teiki-test/)・ [高2 定期テスト](https://kurodaschool.jp/study-guides/kou2-teiki-test/)・ [保護者 塾 面談](https://kurodaschool.jp/study-guides/oya-juku-mensetsu/)・ [保護者 塾 費用](https://kurodaschool.jp/study-guides/oya-juku-hiyou/)・ [保護者 塾選び](https://kurodaschool.jp/study-guides/oya-juku-erabi/)

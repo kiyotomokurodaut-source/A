@@ -541,3 +541,24 @@ LINEで無料相談・登録1分
 学年別・時期別・悩み別の塾選び、オンライン塾の大学群別、形態比較、地域別の案内をまとめています。
 
 [オンライン塾（大学群・目的・科目別）](https://kurodaschool.jp/online-juku/)・ [塾の選び方（学年別・時期別・悩み別）](https://kurodaschool.jp/juku/)・ [塾の形態比較・費用](https://kurodaschool.jp/hikaku/)・ [主要都市圏・地域別の案内](https://kurodaschool.jp/area/)
+
+## 共通テスト後・二次直前1か月・参考書ルート（第86弾の学習ガイド）
+
+共通テスト後の1か月、二次直前1か月、5科目の参考書ルートを16ページの学習ガイドにまとめています。
+
+- [共通テスト後 1か月](https://kurodaschool.jp/study-guides/kyotsu-after-1month/)
+- [東大 二次直前1か月](https://kurodaschool.jp/study-guides/niji-1month-todai/)
+- [早慶 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-sokei/)
+- [MARCH 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-march/)
+- [国公立 二次直前1か月](https://kurodaschool.jp/study-guides/niji-1month-kokkoritsu/)
+- [共通テスト後の東大](https://kurodaschool.jp/study-guides/kyotsu-after-todai/)
+- [共通テスト後の早慶](https://kurodaschool.jp/study-guides/kyotsu-after-sokei/)
+- [共通テスト後のMARCH](https://kurodaschool.jp/study-guides/kyotsu-after-march/)
+- [二次直前1か月にやること](https://kurodaschool.jp/study-guides/niji-chokuzen-naniwo/)
+- [二次直前の英語](https://kurodaschool.jp/study-guides/niji-1month-english/)
+- [二次直前の数学](https://kurodaschool.jp/study-guides/niji-1month-sugaku/)
+- [大学受験 英語 参考書ルート](https://kurodaschool.jp/study-guides/eigo-route-juken/)
+- [大学受験 数学 参考書ルート](https://kurodaschool.jp/study-guides/sugaku-route-juken/)
+- [大学受験 国語 参考書ルート](https://kurodaschool.jp/study-guides/kokugo-route-juken/)
+- [大学受験 日本史 参考書ルート](https://kurodaschool.jp/study-guides/nihonshi-route-juken/)
+- [大学受験 世界史 参考書ルート](https://kurodaschool.jp/study-guides/sekaishi-route-juken/)

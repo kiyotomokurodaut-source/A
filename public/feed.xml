@@ -37,6 +37,15 @@
       <content:encoded><![CDATA[定期テスト 塾の使い方で悩む家庭は、テスト前に詰め込んでも点が安定しない状態です。定期テストの点は、テスト2週間前の計画、提出物の管理、間違い直しの回転で決まります。内申点や評定平均に直結するため、高校受験・推薦を狙う場合は特に設計が重要です。黒田塾は東大教育学部卒の塾長一人が全回担当します。]]></content:encoded>
     </item>
     <item>
+      <title>大学受験 数学 参考書ルート｜順番と確認の仕方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/sugaku-route-juken/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/sugaku-route-juken/</guid>
+      <description>大学受験数学の参考書ルートを、基礎・標準・応用の順に整理します。独学で止まりやすい点と、個別指導で確認する範囲を東大卒の塾長がまとめました。</description>
+      <category>数学</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[大学受験数学の参考書ルートは、基礎・標準・応用の順に1冊ずつ固めるのが基本です。独学では「解説を読めば分かる」で止まりやすいため、何も見ずに解けるかで確認します。]]></content:encoded>
+    </item>
+    <item>
       <title>総合型選抜 プレゼンテーション対策｜構成と質疑応答</title>
       <link>https://kurodaschool.jp/study-guides/sogogata-presentation/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/sogogata-presentation/</guid>
@@ -71,6 +80,15 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[社会人 塾を探す方は、英語や数学の学び直し、資格試験への備え、大学・大学院入試への準備など、目的が分かれています。社会人の勉強は、仕事との両立設計が成否を分けます。黒田塾は東大教育学部卒の塾長一人が、学習計画から授業・添削まで全回担当し、オンラインで受講できます。]]></content:encoded>
+    </item>
+    <item>
+      <title>大学受験 世界史 参考書ルート｜通史と論述｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/sekaishi-route-juken/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/sekaishi-route-juken/</guid>
+      <description>大学受験世界史の参考書ルートを、通史・地域別・論述の順に整理します。独学で止まりやすい点と、個別指導で確認する範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[大学受験世界史の参考書ルートは、通史で全体の流れをつかみ、地域別の確認と一問一答を重ね、論述で書く練習をします。範囲が広いため、独学では地域ごとの抜けが出やすく、論述の答案も確認する機会が限られます。]]></content:encoded>
     </item>
     <item>
       <title>塾で成績が下がったとき｜原因の分け方と立て直し方</title>
@@ -163,6 +181,78 @@
       <content:encoded><![CDATA[保護者の立場では、塾の授業の中身は見えにくいものです。授業形式だけでなく、週の計画や答案添削、担当が固定されるかを確認して選びます。]]></content:encoded>
     </item>
     <item>
+      <title>二次直前1か月にやること｜科目別の優先順位｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/niji-chokuzen-naniwo/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/niji-chokuzen-naniwo/</guid>
+      <description>二次試験の直前1か月にやることを、新しい教材を増やさない・過去問を年度ごとに解く・答案を添削してもらうの3つに分けて整理します。東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[二次試験の直前1か月は、やることを増やすより絞る時期です。「新しい教材を増やさない」「過去問を年度ごとに解く」「答案を添削してもらう」の3つを軸に、週の予定を組みます。]]></content:encoded>
+    </item>
+    <item>
+      <title>東大 二次直前1か月｜過去問と答案の使い方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/niji-1month-todai/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/niji-1month-todai/</guid>
+      <description>東大の二次試験直前1か月に何をするかを、文科・理科の過去問と答案添削の観点から整理します。残り1か月の予定の組み方と、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>東大受験</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[東大の二次試験は、同じ「東大」でも科類・科目によって配点と出題が違います。直前1か月は、志望科類の過去問を年度ごとに解き直し、記述答案の失点の型を確認します。]]></content:encoded>
+    </item>
+    <item>
+      <title>二次直前の数学｜過去問と記述答案の仕上げ｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/niji-1month-sugaku/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/niji-1month-sugaku/</guid>
+      <description>二次試験の直前1か月に数学で何をするかを、過去問の年度ごとの演習、解けなかった問題の記録、記述答案の添削の観点から整理します。東大卒の塾長がまとめました。</description>
+      <category>数学</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[二次試験の数学は、志望校ごとに出題の形式と難度が違います。直前1か月は、志望校の過去問を年度ごとに時間を計って解き、解けなかった問題を方針・計算・公式に分けて記録します。]]></content:encoded>
+    </item>
+    <item>
+      <title>早慶 直前1か月｜学部別の過去問と英作文｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/niji-1month-sokei/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/niji-1month-sokei/</guid>
+      <description>早慶の直前1か月に何をするかを、学部別の過去問と英語・小論文の答案添削の観点から整理します。残り1か月の予定の組み方を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[早慶は同じ大学でも学部ごとに科目・配点・方式が違います。直前1か月は、志望学部の過去問を年度ごとに解き直し、英語の英作文・要約と小論文の答案を添削してもらいます。]]></content:encoded>
+    </item>
+    <item>
+      <title>MARCH 直前1か月｜過去問と解き直しの回し方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/niji-1month-march/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/niji-1month-march/</guid>
+      <description>MARCHの直前1か月に何をするかを、志望校・方式別の過去問と解き直しの観点から整理します。残り1か月の予定の組み方を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[MARCHは大学・学部・方式ごとに科目と配点が違います。直前1か月は、志望校と方式の過去問を年度ごとに解き直し、併願校の日程と出願方式を確定します。]]></content:encoded>
+    </item>
+    <item>
+      <title>国公立 二次直前1か月｜配点と過去問の使い方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/niji-1month-kokkoritsu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/niji-1month-kokkoritsu/</guid>
+      <description>国公立大学の二次試験直前1か月に何をするかを、共通テスト後の出願校確定・二次の過去問・記述答案の添削の観点から整理します。東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[国公立大学は共通テストの結果を受けて、出願する大学・学部を最終的に決めます。直前1か月は、出願校を確定し、二次試験の過去問を年度ごとに解いて記述答案を添削してもらいます。]]></content:encoded>
+    </item>
+    <item>
+      <title>二次直前の英語｜過去問と英作文の仕上げ｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/niji-1month-english/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/niji-1month-english/</guid>
+      <description>二次試験の直前1か月に英語で何をするかを、長文の読み違いの記録、英作文・要約の添削、時間配分の確認の観点から整理します。東大卒の塾長がまとめました。</description>
+      <category>英語</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[二次試験の英語は、志望校ごとに設問の型が違います。直前1か月は、志望校の過去問を年度ごとに時間を計って解き、長文の読み違いと英作文・要約の失点を記録します。]]></content:encoded>
+    </item>
+    <item>
+      <title>大学受験 日本史 参考書ルート｜通史と論述｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/nihonshi-route-juken/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/nihonshi-route-juken/</guid>
+      <description>大学受験日本史の参考書ルートを、通史・一問一答・論述の順に整理します。独学で止まりやすい点と、個別指導で確認する範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[大学受験日本史の参考書ルートは、通史で流れをつかみ、一問一答で用語を確認し、論述で書く練習を重ねる順番が基本です。独学では論述の答案を見てもらう機会が少なく、書けていない理由が分かりにくい面があります。]]></content:encoded>
+    </item>
+    <item>
       <title>夏期講習 塾の選び方｜受験学年と非受験学年の使い方</title>
       <link>https://kurodaschool.jp/study-guides/natsuki-koshu-juku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/study-guides/natsuki-koshu-juku/</guid>
@@ -197,6 +287,42 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[学び直し 塾を探す方は、英語や数学をもう一度基礎からやり直したい、仕事や資格に必要な知識を身につけたい、といった目的を持っています。学び直しは、学生時代の範囲を最初から全部やるのではなく、土台の穴を特定し、目的に必要な範囲を設計することが要点です。黒田塾は東大教育学部卒の塾長一人が全回担当します。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト後の東大｜出願と二次への切り替え｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-after-todai/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-after-todai/</guid>
+      <description>共通テスト後に東大の二次試験へ切り替えるための手順を整理します。足切り（第一段階選抜）の確認、出願科類の判断、二次の過去問の始め方を東大卒の塾長がまとめました。</description>
+      <category>東大受験</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[東大は共通テストの結果で第一段階選抜（足切り）が行われ、その後二次試験があります。共通テスト後は、募集要項で配点と第一段階選抜の仕組みを確認し、二次の過去問へ切り替えます。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト後の早慶｜方式別の出願と二次｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-after-sokei/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-after-sokei/</guid>
+      <description>共通テスト後に早慶の受験へ切り替えるための手順を整理します。共通テスト利用方式の確認、一般方式の過去問、学部別の配点の見方を東大卒の塾長がまとめました。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[早慶は共通テスト利用方式と一般方式があります。共通テスト後は、利用方式の結果と出願条件を確認しつつ、一般方式の過去問を学部別に解いて答案を添削してもらいます。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト後のMARCH｜方式別の出願と過去問｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-after-march/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-after-march/</guid>
+      <description>共通テスト後にMARCHの受験へ切り替えるための手順を整理します。共通テスト利用方式の確認、一般方式の過去問、併願校の日程を東大卒の塾長がまとめました。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[MARCHは共通テスト利用方式と一般方式があり、大学・学部ごとに科目と配点が違います。共通テスト後は、利用方式の条件を確認しつつ、一般方式の過去問を志望校別に解いて解き直しを回します。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト後 1か月｜二次・私立に向けた勉強法｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-after-1month/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-after-1month/</guid>
+      <description>共通テスト後の1か月で何をするかを、出願校の方式別に整理します。私立一般・国公立二次の過去問の始め方、時間配分、答案添削の使い方を東大卒の塾長がまとめました。</description>
+      <category>共通テスト</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[共通テストが終わると、私立一般・国公立二次・共通テスト利用の結果待ちに分かれます。出願校の方式を確認し、1か月で解く過去問の年度と答案添削の回数を先に決めます。]]></content:encoded>
     </item>
     <item>
       <title>高3 塾は間に合うか｜春・夏・秋からの立て直し方</title>
@@ -278,6 +404,15 @@
       <category>英語</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[高1の英語は、文法と単語の土台を先に固めることが大切です。土台ができていないまま長文だけを解くと、同じ場所で止まり続けます。]]></content:encoded>
+    </item>
+    <item>
+      <title>大学受験 国語 参考書ルート｜現代文・古文・漢文｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kokugo-route-juken/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kokugo-route-juken/</guid>
+      <description>大学受験国語の参考書ルートを、現代文・古文・漢文の順に整理します。独学で止まりやすい点と、個別指導で確認する範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[大学受験国語の参考書ルートは、現代文・古文・漢文を分けて進めます。独学では答え合わせだけで終わりやすく、選択肢や記述の根拠が合っているかを確認しにくい面があります。]]></content:encoded>
     </item>
     <item>
       <title>国語 塾｜現代文・古文・漢文を東大卒塾長が直接指導</title>
@@ -413,6 +548,15 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[不登校 塾選びで迷う保護者の方は、子どもに合う学びの場を探しています。大事なのは、通塾の負担なく自宅から始められるか、担当が固定で安心して話せるか、学習の再開ペースを子どもの状態に合わせられるか、そして高校・大学進学への接続が見えるかです。黒田塾は東大教育学部卒の塾長一人が全回担当するオンライン個別指導です。]]></content:encoded>
+    </item>
+    <item>
+      <title>大学受験 英語 参考書ルート｜順番と確認の仕方｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/eigo-route-juken/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/eigo-route-juken/</guid>
+      <description>大学受験英語の参考書ルートを、単語・文法・長文・英作文の順に整理します。独学で止まりやすい点と、個別指導で確認する範囲を東大卒の塾長がまとめました。</description>
+      <category>英語</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[大学受験英語の参考書ルートは、単語・文法・長文読解・英作文の順に1冊ずつ終わらせるのが基本です。独学では「終わったつもり」になりやすいので、書いた答案と長文の読み違いを確認します。]]></content:encoded>
     </item>
     <item>
       <title>独学の限界を感じたら｜塾・添削・計画の使い分け</title>
@@ -8056,6 +8200,15 @@
       <content:encoded><![CDATA[愛知県立大学は愛知県名古屋市などにキャンパスを置く公立大学で、外国語・日本文化・教育福祉・看護・情報科学の5学部です。このページでは、愛知県立大学外国語学部を目指す人が最初に確認する科目・配点・出題傾向と、東大教育学部卒の黒田清友が一人で担当する黒田塾のオンライン個別指導の進め方をまとめます。外国語の運用能力と、国際社会・地域の文化・政治経済を学ぶ学部です。英語の授業が多く、留学制度を設ける大学も少なくありません。英語の配点が高く、外部検定の利用が広がっています。]]></content:encoded>
     </item>
     <item>
+      <title>オンライン塾と予備校の併用｜任せる範囲の決め方｜黒田塾</title>
+      <link>https://kurodaschool.jp/online-juku/yobiko-heiyou/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/online-juku/yobiko-heiyou/</guid>
+      <description>予備校の講義を続けながらオンライン塾を併用する形を解説します。予備校に残すもの、オンライン塾に寄せるもの、費用の総額、続けられるかの見極めを東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[予備校の講義は分かりやすいのに、答案の添削や週の計画が回らないという声があります。その場合は予備校をやめずに、計画と答案添削だけをオンライン塾に寄せる併用が選べます。]]></content:encoded>
+    </item>
+    <item>
       <title>オンライン塾で記述添削｜答案を毎週見る東大卒塾長｜黒田塾</title>
       <link>https://kurodaschool.jp/online-juku/tensaku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/online-juku/tensaku/</guid>
@@ -8092,6 +8245,24 @@
       <content:encoded><![CDATA[数学は、解答を見れば分かるのに自分の答案では点が取れないという状態になりやすい科目です。途中式のどの一行で迷ったか、計算ミスか方針の誤りかを答案から分け、同じ失点を繰り返さないようにします。]]></content:encoded>
     </item>
     <item>
+      <title>数学 参考書ルート｜基礎・標準・応用の順番｜黒田塾</title>
+      <link>https://kurodaschool.jp/online-juku/sugaku-sankosho/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/online-juku/sugaku-sankosho/</guid>
+      <description>大学受験数学の参考書ルートを、基礎・標準・応用の順に整理し、独学で止まりやすい点と個別指導で見てもらう範囲を東大卒の塾長がまとめました。</description>
+      <category>数学</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[数学の参考書ルートは、基礎・標準・応用の順に1冊ずつ固めるのが基本です。独学では「解説を読めば分かる」で止まりやすく、初見で解ける状態になっているかを確認しにくい面があります。]]></content:encoded>
+    </item>
+    <item>
+      <title>集団塾とオンライン塾の併用｜役割の分け方｜黒田塾</title>
+      <link>https://kurodaschool.jp/online-juku/shudan-heiyou/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/online-juku/shudan-heiyou/</guid>
+      <description>集団塾の授業を続けながらオンライン塾を併用する形を解説します。集団塾に向く部分、オンライン個別に寄せる部分、費用の総額を東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[集団塾はカリキュラムが決まっていて全体像をつかみやすい一方、一人ひとりの答案は見てもらいにくい面があります。集団塾で全体像をつかみ、計画と答案添削だけをオンライン個別に寄せる併用が選べます。]]></content:encoded>
+    </item>
+    <item>
       <title>オンライン塾で小論文を書く｜添削で構成を直す｜黒田塾</title>
       <link>https://kurodaschool.jp/online-juku/shoronbun/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/online-juku/shoronbun/</guid>
@@ -8117,6 +8288,15 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[社会人の再受験や大学院・資格試験への学び直しは、使える時間が仕事の予定で変わりやすいのが特徴です。中学英語・現代文の基礎に戻る範囲を絞り、続けられる曜日と時間を先に決めます。]]></content:encoded>
+    </item>
+    <item>
+      <title>世界史 参考書ルート｜通史・地域別・論述の順番｜黒田塾</title>
+      <link>https://kurodaschool.jp/online-juku/sekaishi-sankosho/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/online-juku/sekaishi-sankosho/</guid>
+      <description>大学受験世界史の参考書ルートを、通史・地域別・論述の順に整理し、独学で止まりやすい点と個別指導で見てもらう範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[世界史の参考書ルートは、通史で全体の流れをつかみ、地域別の確認と一問一答を重ね、論述で書く練習をします。範囲が広いため、独学では地域ごとの抜けが出やすく、論述の答案も確認する機会が限られます。]]></content:encoded>
     </item>
     <item>
       <title>オンライン塾で成成明学獨國武を目指す｜成蹊・成城・明学など｜黒田塾</title>
@@ -8173,6 +8353,15 @@
       <content:encoded><![CDATA[日本大学・東洋大学・駒澤大学・専修大学は、学部数が多く、同じ大学でも学部によって入試方式と配点が変わります。まず志望学部の方式を募集要項で確定し、英語・国語・選択科目のどこで点を取るかを決めます。]]></content:encoded>
     </item>
     <item>
+      <title>日本史 参考書ルート｜通史・一問一答・論述の順番｜黒田塾</title>
+      <link>https://kurodaschool.jp/online-juku/nihonshi-sankosho/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/online-juku/nihonshi-sankosho/</guid>
+      <description>大学受験日本史の参考書ルートを、通史・一問一答・論述の順に整理し、独学で止まりやすい点と個別指導で見てもらう範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[日本史の参考書ルートは、通史で流れをつかみ、一問一答で用語を確認し、論述で書く練習を重ねる順番が基本です。独学では論述の答案を見てもらう機会が少なく、書けていない理由が分かりにくい面があります。]]></content:encoded>
+    </item>
+    <item>
       <title>オンライン塾で旧帝大を目指す｜東大卒塾長が全回担当｜黒田塾</title>
       <link>https://kurodaschool.jp/online-juku/kyutei/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/online-juku/kyutei/</guid>
@@ -8225,6 +8414,15 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[国語は「センス」と言われますが、設問の要求と本文の根拠を対応させる手順、古文・漢文の文法と単語は練習で身につきます。答案を書き、どこで読み違えたかを確認することが伸びる近道です。]]></content:encoded>
+    </item>
+    <item>
+      <title>国語の参考書｜現代文・古文漢文の進め方｜黒田塾</title>
+      <link>https://kurodaschool.jp/online-juku/kokugo-sankosho/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/online-juku/kokugo-sankosho/</guid>
+      <description>大学受験国語の参考書ルートを、現代文・古文・漢文の順に整理し、独学で止まりやすい点と個別指導で見てもらう範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[国語の参考書ルートは、現代文・古文・漢文を分けて進めます。独学では答え合わせだけで終わりやすく、選択肢や記述の根拠が合っているかを確認しにくい面があります。]]></content:encoded>
     </item>
     <item>
       <title>オンライン塾で高校受験｜中学生の塾選びと内申・当日点の対策｜黒田塾</title>
@@ -8290,6 +8488,15 @@
       <content:encoded><![CDATA[仮面浪人は、大学の授業と受験勉強を両立させる必要があります。大学の時間割を先に書き出し、空き時間で何をどれだけ進めるかを決めると続けやすくなります。]]></content:encoded>
     </item>
     <item>
+      <title>オンライン塾を掛け持ちする前に見る確認点｜黒田塾</title>
+      <link>https://kurodaschool.jp/online-juku/kake-mochi/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/online-juku/kake-mochi/</guid>
+      <description>オンライン塾を他の塾や予備校と掛け持ちするときの確認点を解説します。役割の分け方、費用の総額、時間割、向いている人を東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[オンライン塾は移動時間がかからないため、集団塾や予備校との掛け持ちに向いています。ただし、同じ役割を二重に頼むと費用と時間が重なるので、任せる範囲を先に分けておきます。]]></content:encoded>
+    </item>
+    <item>
       <title>オンライン塾で医学部を目指す｜二次試験の理科は除きます｜黒田塾</title>
       <link>https://kurodaschool.jp/online-juku/igakubu/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/online-juku/igakubu/</guid>
@@ -8324,6 +8531,15 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[オンライン塾は、同じ「オンライン」でも仕組みが違います。映像を見て自分で進める型、登録した指導者から選ぶ型、担当が固定される個別指導型の3つに分けて比べます。]]></content:encoded>
+    </item>
+    <item>
+      <title>学校とオンライン塾の両立｜部活と予定の組み方｜黒田塾</title>
+      <link>https://kurodaschool.jp/online-juku/gakkou-heiyou/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/online-juku/gakkou-heiyou/</guid>
+      <description>学校や部活とオンライン塾を両立するための予定の組み方を解説します。週の勉強時間の決め方、通話の曜日・時間帯、学校の課題との両立を東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[学校と部活があると、塾の時間を後回しにしがちです。両立するには、学校と部活の予定を先に書き出し、塾の面談と授業を固定の曜日・時間帯に入れるのが確実です。]]></content:encoded>
     </item>
     <item>
       <title>オンライン塾で不登校の子の大学受験を支える｜黒田塾</title>
@@ -8362,6 +8578,15 @@
       <content:encoded><![CDATA[英語は単語・文法・長文読解・英作文が別々の参考書になっていて、どれから手をつけるかで迷いやすくなります。志望校の配点と出題形式を確認し、読む力と書く力を同じ週の計画に入れます。]]></content:encoded>
     </item>
     <item>
+      <title>英語 参考書ルート｜単語・文法・長文の順番｜黒田塾</title>
+      <link>https://kurodaschool.jp/online-juku/eigo-sankosho/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/online-juku/eigo-sankosho/</guid>
+      <description>大学受験英語の参考書ルートを、単語・文法・長文読解の順に整理し、独学で止まりやすい点と個別指導で見てもらう範囲を東大卒の塾長がまとめました。</description>
+      <category>英語</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[英語の参考書ルートは、単語・文法・長文読解の順に積み上げるのが基本です。ただし、独学では「終わったつもり」になりやすく、長文の読み違いや英作文の型は添削がないと直りにくい面があります。]]></content:encoded>
+    </item>
+    <item>
       <title>オンライン塾で中学受験｜東大卒塾長が1対1で指導｜黒田塾</title>
       <link>https://kurodaschool.jp/online-juku/chugaku-juken/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/online-juku/chugaku-juken/</guid>
@@ -8378,6 +8603,15 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[直前期は、新しい教材を増やすより、手元の過去問と答案を仕上げる時期です。時間を計って解く場所と、答案を添削してもらう場所を分けて使います。]]></content:encoded>
+    </item>
+    <item>
+      <title>部活とオンライン塾｜両立する時間割の作り方｜黒田塾</title>
+      <link>https://kurodaschool.jp/online-juku/bukatsu-online/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/online-juku/bukatsu-online/</guid>
+      <description>部活とオンライン塾を両立するための時間割の作り方を解説します。週の勉強時間、大会前後の予定の調整、通話の曜日の決め方を東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[部活で帰りが遅くなる日は、通塾の移動時間が負担になります。オンライン塾は移動がないぶん、部活のあとの時間帯でも予定を組みやすくなります。]]></content:encoded>
     </item>
     <item>
       <title>全統模試（河合塾）の復習法｜受けた後の見直しと判定の読み方｜黒田塾</title>
@@ -8531,6 +8765,15 @@
       <category>共通テスト</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[共通テストは年度によって出題の内容や配点が変わります。このページでは、12科目のそれぞれについて、配点と時間配分の目安、演習の順番、直前期の確認事項をまとめています。まずは自分が受ける科目から、1つずつ確認してください。]]></content:encoded>
+    </item>
+    <item>
+      <title>予備校と塾の併用｜役割の分け方と費用｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/yobiko-heiyou/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/yobiko-heiyou/</guid>
+      <description>予備校と塾を併用するときの確認点を解説します。予備校の授業を続けながら、計画と答案添削だけを塾に頼む分け方、費用の総額、続けられるかの見極めを東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[予備校の授業は続けたいが、答案の添削や週の計画を一人で回すのが難しいとき、予備校と塾を併用する形があります。大事なのは、予備校と塾で役割を分け、費用と時間が二重にならないかを確かめることです。]]></content:encoded>
     </item>
     <item>
       <title>やる気が出ないときの勉強｜塾の使い方と計画｜黒田塾</title>
@@ -8731,6 +8974,15 @@
       <content:encoded><![CDATA[塾の面談では、聞きたいことを事前に整理しておくと、短い時間で確認できます。担当が固定されるか、計画と料金がどうなっているかを、順番に聞きます。]]></content:encoded>
     </item>
     <item>
+      <title>二次試験直前の塾｜残り1か月に何を頼むか｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/niji-chokuzen/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/niji-chokuzen/</guid>
+      <description>二次試験の直前1か月に塾で何を頼むかを解説します。過去問の添削、時間配分の確認、共通テスト後の切り替え、料金の考え方を東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[二次試験の直前1か月は、新しい参考書を増やしても身につきません。過去問の答案を添削してもらい、時間配分と失点の型を確認する使い方が中心になります。]]></content:encoded>
+    </item>
+    <item>
       <title>年末年始の塾｜冬休みの学習と過ごし方｜黒田塾</title>
       <link>https://kurodaschool.jp/juku/nenmatsu/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/juku/nenmatsu/</guid>
@@ -8857,6 +9109,15 @@
       <content:encoded><![CDATA[仮面浪人は、大学の授業と受験勉強を両立させる必要があります。大学の時間割を書き出し、空き時間で何をどれだけ進めるかを決めると続けやすくなります。]]></content:encoded>
     </item>
     <item>
+      <title>塾の掛け持ち｜2つの塾を併用する前に見る点｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/kake-mochi/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/kake-mochi/</guid>
+      <description>塾を2つ掛け持ちするときの確認点を解説します。役割の分け方、費用の総額、時間割の組み方、やめるタイミングを東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[集団塾と個別指導、予備校とオンライン塾など、塾を2つ掛け持ちする形があります。掛け持ちは、それぞれの塾の役割を分け、費用の総額と移動時間を先に確かめてから決めます。]]></content:encoded>
+    </item>
+    <item>
       <title>塾なしで合格できるか｜独学の条件と塾の使い方｜黒田塾</title>
       <link>https://kurodaschool.jp/juku/juku-nashi/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/juku/juku-nashi/</guid>
@@ -8938,6 +9199,69 @@
       <content:encoded><![CDATA[春期講習は、新学年の先取りより、前学年の復習を終わらせる期間として使うと効果が出ます。学校の宿題と講習の量を確認し、新学年で必要な準備を決めてから受けるかどうかを判断します。]]></content:encoded>
     </item>
     <item>
+      <title>E判定から東大｜逆転に必要な配点と失点の整理｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/gyakuten-todai/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/gyakuten-todai/</guid>
+      <description>模試でE判定のとき、東大の逆転合格に向けて最初に見るのは勉強量より配点と失点の内訳です。共通テストと二次の配点、科目ごとの優先順位、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>東大受験</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[東大の模試でE判定が出たとき、演習量を増やす前に確認するのは「どの科目の、どの大問で落としているか」です。東大は共通テストと二次試験の配点比率が科類ごとに異なるため、配点の大きい科目から順番に手をつけます。]]></content:encoded>
+    </item>
+    <item>
+      <title>E判定から早慶｜学部別の配点で立て直す｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/gyakuten-sokei/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/gyakuten-sokei/</guid>
+      <description>早慶の模試でE判定のとき、学部ごとの科目・配点と方式の違いを確認して立て直します。英語の比重が高い学部の勉強順序と、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[早慶は同じ大学でも学部ごとに科目・配点・方式が違います。E判定のときは、まず志望学部の配点を募集要項で確認し、配点の高い科目と今の失点の差を見比べます。]]></content:encoded>
+    </item>
+    <item>
+      <title>E判定からMARCH｜科目配分を絞って立て直す｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/gyakuten-march/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/gyakuten-march/</guid>
+      <description>MARCHの模試でE判定のとき、志望校・方式ごとの科目と配点を確認して立て直します。英語と選択科目の配分、過去問の解き直し、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[MARCHは大学ごとに科目・配点・方式が違います。E判定のときは、複数の大学を同じ量で対策するより、志望校と方式を1つに絞って配点の高い科目から直すほうが動きやすいです。]]></content:encoded>
+    </item>
+    <item>
+      <title>E判定から京大｜記述答案と配点から立て直す｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/gyakuten-kyodai/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/gyakuten-kyodai/</guid>
+      <description>京大の模試でE判定のとき、記述答案の失点と共通テスト・二次の配点比率を確認して立て直します。科目ごとの優先順位と答案添削の受け方を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[京都大学は学部ごとに共通テストと二次試験の配点比率が違い、国語・英語・社会では記述答案の比重が大きくなります。E判定のときは、点数を上げる前に「書けなかった答案」と「配点の高い科目」を確認します。]]></content:encoded>
+    </item>
+    <item>
+      <title>E判定から国公立｜共通テストと二次の配分で立て直す｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/gyakuten-kokkoritsu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/gyakuten-kokkoritsu/</guid>
+      <description>国公立大学の模試でE判定のとき、共通テストと二次試験の配点比率を確認して立て直します。科目ごとの優先順位と、共通テスト後の切り替え方を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[国公立大学は共通テストと二次試験の両方で合否が決まります。E判定のときは、志望校の配点比率を募集要項で確認し、共通テスト前と後で勉強の中心を切り替える日程を先に決めます。]]></content:encoded>
+    </item>
+    <item>
+      <title>E判定から関関同立｜英語と選択科目で立て直す｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/gyakuten-kankandoritsu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/gyakuten-kankandoritsu/</guid>
+      <description>関関同立の模試でE判定のとき、大学・学部ごとの科目と配点を確認して立て直します。英語と選択科目の勉強順序、過去問の解き直し、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[関西大学・関西学院大学・同志社大学・立命館大学は、大学ごとに科目・配点・方式が異なります。E判定のときは、志望校の配点を確認したうえで、英語と選択科目の両方を毎週の予定に置きます。]]></content:encoded>
+    </item>
+    <item>
+      <title>E判定から医学部｜二次と共通テストの立て直し｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/gyakuten-igakubu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/gyakuten-igakubu/</guid>
+      <description>医学部の模試でE判定のとき、共通テストと二次試験の配点比率と失点の内訳を確認して立て直します。英語・数学・国語・小論文・面接の対策と、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[医学部は共通テストと二次試験の配点比率が大学ごとに大きく異なります。E判定のときは、志望校の配点比率を募集要項で確認し、英語・数学・国語・小論文・面接の失点から直します。]]></content:encoded>
+    </item>
+    <item>
       <title>ゴールデンウィークの塾｜連休の学習計画｜黒田塾</title>
       <link>https://kurodaschool.jp/juku/gw/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/juku/gw/</guid>
@@ -8965,6 +9289,24 @@
       <content:encoded><![CDATA[英語が苦手な場合は、長文を読む前に単語と基本文法のどこでつまずいているかを確認します。戻る範囲を絞って毎日確認し、短い長文で読めるかを確かめます。]]></content:encoded>
     </item>
     <item>
+      <title>高3 秋のE判定から｜残り4か月の使い方｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/e-hantei-kou3-aki/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/e-hantei-kou3-aki/</guid>
+      <description>高3の秋に模試でE判定が出たとき、残り4か月をどう使うかを解説します。共通テストと二次の配点から絞る科目、過去問の年度の選び方、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[高3の秋にE判定が出ると、焦って全科目に手を広げたくなります。残り4か月は、志望校の配点を確認し、配点の高い科目と共通テストで点が伸びる科目に絞って積み上げます。]]></content:encoded>
+    </item>
+    <item>
+      <title>高2のE判定から巻き返す｜土台の作り直し方｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/e-hantei-kou2/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/e-hantei-kou2/</guid>
+      <description>高2の模試でE判定が出たとき、高3になる前に土台をやり直す順番を解説します。英語と数学のつまずきの見つけ方、週の計画、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[高2のE判定は、高3の秋のE判定より時間があります。英語と数学のつまずきがどこで止まっているかを見つけ、高3になる前に土台を作り直すのが先です。]]></content:encoded>
+    </item>
+    <item>
       <title>E判定・D判定からの巻き返し｜塾の選び方と計画｜黒田塾</title>
       <link>https://kurodaschool.jp/juku/e-d-hantei/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/juku/e-d-hantei/</guid>
@@ -8981,6 +9323,15 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[大学生が塾を探す理由は、仮面浪人としての再受験、英語の学び直し、資格・大学院の準備などさまざまです。大学の授業と両立するには、必要な科目と範囲を先に絞り、週に使える時間を決めることが大切です。]]></content:encoded>
+    </item>
+    <item>
+      <title>D判定から逆転合格｜残り期間別の立て直し方｜黒田塾</title>
+      <link>https://kurodaschool.jp/juku/d-hantei-gyakuten/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/juku/d-hantei-gyakuten/</guid>
+      <description>模試でD判定のとき、志望校を保つか下げるかを配点と失点で整理し、残り期間別に立て直す順番を解説します。高3の夏・秋・冬の使い分けと塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[D判定は「合格圏まであと少し」とも読めますが、伸びしろは科目によって差があります。まず志望校の配点と失点の内訳を確認し、残り期間に合わせて先に直す科目を1つに絞ります。]]></content:encoded>
     </item>
     <item>
       <title>中3の塾｜高校受験の過去問と内申点｜黒田塾</title>
@@ -9064,6 +9415,15 @@
       <content:encoded><![CDATA[秋は、部活を引退した3年生が本格的に受験勉強に入る時期です。夏までに終えた基礎を前提に、志望校の過去問と模試の復習に時間を使い、失点の多い単元を絞って直します。]]></content:encoded>
     </item>
     <item>
+      <title>予備校とオンライン塾の併用｜費用と分け方｜黒田塾</title>
+      <link>https://kurodaschool.jp/hikaku/yobiko-online-heiyou/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/hikaku/yobiko-online-heiyou/</guid>
+      <description>予備校とオンライン塾を併用するときの費用と役割の分け方を解説します。予備校の講義を残す場合の総額、重複を避けるコツを東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[予備校とオンライン塾の併用は、予備校の講義をそのままにして、計画と答案添削だけをオンライン塾に寄せる形が動かしやすいです。両方の費用を月ごとに合わせて、総額で続けられるかを確認します。]]></content:encoded>
+    </item>
+    <item>
       <title>通信教育・タブレット教材と塾の違い｜比較｜黒田塾</title>
       <link>https://kurodaschool.jp/hikaku/tsushin-vs-juku/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/hikaku/tsushin-vs-juku/</guid>
@@ -9098,6 +9458,15 @@
       <category>学習ガイド</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[塾は通年で契約する前に、単発の添削やスポット相談で内容を確かめることができます。単発で試して合えば継続し、必要ない部分は自分で進める使い方もあります。]]></content:encoded>
+    </item>
+    <item>
+      <title>集団塾と個別指導の併用｜分け方と費用｜黒田塾</title>
+      <link>https://kurodaschool.jp/hikaku/shudan-kobetsu-heiyou/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/hikaku/shudan-kobetsu-heiyou/</guid>
+      <description>集団塾と個別指導を併用するときの分け方と費用を解説します。集団塾で全体像をつかみ、個別指導で答案添削と計画を見る形、総額の確認を東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[集団塾と個別指導の併用は、集団塾で単元の全体像をつかみ、答案添削と週の計画だけを個別指導に寄せる形が動かしやすいです。役割を分けて、費用の総額を確認します。]]></content:encoded>
     </item>
     <item>
       <title>集団塾から個別指導へ｜切り替えの判断｜黒田塾</title>
@@ -9143,6 +9512,15 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[オンライン塾と対面・通塾の違いは、通学の時間と場所、質問の仕方、料金に表れます。通える範囲に塾がある場合は対面も選べるため、通学時間と費用を総額で比べます。]]></content:encoded>
+    </item>
+    <item>
+      <title>オンライン塾と予備校の費用｜総額の見方｜黒田塾</title>
+      <link>https://kurodaschool.jp/hikaku/online-plus-yobiko/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/hikaku/online-plus-yobiko/</guid>
+      <description>オンライン塾と予備校を併用するときの費用の総額の見方を解説します。月謝・入会金・講習費・教材費の比べ方と、黒田塾の料金を東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[オンライン塾と予備校の併用では、月謝だけを見ると総額を見誤ります。入会金・季節講習・教材費を足した年間の総額を同じ表に書き出し、続けられる範囲かを確認します。]]></content:encoded>
     </item>
     <item>
       <title>オンライン家庭教師 おすすめ｜会社経由と個人契約の比べ方</title>
@@ -9244,6 +9622,15 @@
       <content:encoded><![CDATA[家庭学習だけで足りるかは、自分で学習計画を立てて進められるか、分からない問題を確認できる環境があるかによって変わります。不足する部分だけを塾や添削で補う使い方もあります。]]></content:encoded>
     </item>
     <item>
+      <title>塾を2つ掛け持ちする場合の比較軸と費用｜黒田塾</title>
+      <link>https://kurodaschool.jp/hikaku/kake-mochi/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/hikaku/kake-mochi/</guid>
+      <description>塾を掛け持ちするときの比較軸を解説します。役割の分け方、費用の総額、時間割、向いている人・向かない人を東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[塾を掛け持ちする場合、2つの塾を別々に比べても判断しにくくなります。「授業・計画・答案添削」のどれを誰に任せるかを分け、費用の総額と1週間の時間割を同じ表に書き出して比べます。]]></content:encoded>
+    </item>
+    <item>
       <title>塾と予備校の違い｜目的と指導形式の比較｜黒田塾</title>
       <link>https://kurodaschool.jp/hikaku/juku-vs-yobiko/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/hikaku/juku-vs-yobiko/</guid>
@@ -9278,6 +9665,15 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[塾 比較サイトは、候補を広く集めるには便利です。しかし掲載されている塾だけが選択肢ではなく、順位の根拠が広告や掲載料に基づく場合もあります。このページでは比較サイトの正しい使い方と、サイトでは分からない担当・添削・総額の確認方法を整理します。黒田塾は東大教育学部卒の塾長一人が全回担当する個人塾です。]]></content:encoded>
+    </item>
+    <item>
+      <title>塾を2つ掛け持ち｜やめる判断と続け方｜黒田塾</title>
+      <link>https://kurodaschool.jp/hikaku/juku-futatsu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/hikaku/juku-futatsu/</guid>
+      <description>塾を2つ掛け持ちするときの続け方と、やめる判断の基準を解説します。役割の分け方、費用の総額、成績が伸びないときの見直し方を東大卒の塾長がまとめました。</description>
+      <category>塾・指導の選び方</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[塾を2つ掛け持ちしていると、どちらが効いているのか分かりにくくなります。役割を分けて始め、1か月ごとに「時間の負担」と「失点の変化」を見て、続けるかやめるかを決めます。]]></content:encoded>
     </item>
     <item>
       <title>塾代 相場の読み方｜月謝ではなく年間総額で比べる</title>
@@ -9332,6 +9728,60 @@
       <category>塾・指導の選び方</category>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[大手予備校は大人数の講義と模試で位置を測る形が中心で、個人・少人数の塾は担当者が答案と計画を直接見る形が中心です。どちらが良いかは、講義を必要とするか、答案の添削と計画を必要とするかで変わります。]]></content:encoded>
+    </item>
+    <item>
+      <title>偏差値65台 大学受験｜最難関の配点と答案｜黒田塾</title>
+      <link>https://kurodaschool.jp/daigaku-juken/hensachi-65/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/daigaku-juken/hensachi-65/</guid>
+      <description>偏差値65台から最難関大学を目指すための配点の確認と答案の詰め方を解説します。過去問の年度、記述・論述の添削、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[偏差値65台からは、最難関校の配点と記述の型を詰める段階です。志望校の過去問を年度ごとに時間を計って解き、記述・論述の答案を添削してもらって失点を1つずつ減らします。]]></content:encoded>
+    </item>
+    <item>
+      <title>偏差値60台 大学受験｜難関校の配点と記述対策｜黒田塾</title>
+      <link>https://kurodaschool.jp/daigaku-juken/hensachi-60/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/daigaku-juken/hensachi-60/</guid>
+      <description>偏差値60台から難関大学を目指すための配点の確認と記述答案の対策を解説します。過去問の年度、英作文・論述の添削、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[偏差値60台からは、難関校の配点と記述の型で差がつきます。志望校の過去問を年度ごとに解き、英作文・論述の答案を添削してもらって失点を詰めます。]]></content:encoded>
+    </item>
+    <item>
+      <title>偏差値55台 大学受験｜志望校別の仕上げ方｜黒田塾</title>
+      <link>https://kurodaschool.jp/daigaku-juken/hensachi-55/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/daigaku-juken/hensachi-55/</guid>
+      <description>偏差値55台から大学受験で志望校を仕上げるための科目配分と答案添削の使い方を解説します。過去問の年度、時間配分、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[偏差値55台は、志望校を1つに決めて対策を深める時期です。過去問の年度と時間配分を記録し、記述答案を添削してもらう回数を増やして仕上げます。]]></content:encoded>
+    </item>
+    <item>
+      <title>偏差値50台 大学受験｜志望校の上げ方と科目｜黒田塾</title>
+      <link>https://kurodaschool.jp/daigaku-juken/hensachi-50/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/daigaku-juken/hensachi-50/</guid>
+      <description>偏差値50台から大学受験で志望校を上げるための科目配分と過去問の進め方を解説します。共通テストと二次の配点、記述答案の添削を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[偏差値50台は、志望校を1つ上げられる位置にいます。配点の高い科目を1つ決めて過去問の量を増やし、記述答案を添削してもらう回数を増やします。]]></content:encoded>
+    </item>
+    <item>
+      <title>偏差値45台 大学受験｜科目配分の作り直し方｜黒田塾</title>
+      <link>https://kurodaschool.jp/daigaku-juken/hensachi-45/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/daigaku-juken/hensachi-45/</guid>
+      <description>偏差値45台から大学受験を進めるための科目配分と勉強順序を解説します。基礎の穴の確認、過去問の始め方、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[偏差値45台は、基礎が一部抜けている状態が多く見られます。まず確認テストで穴を見つけ、配点の高い科目から過去問に触れて、何が必要かを確かめます。]]></content:encoded>
+    </item>
+    <item>
+      <title>偏差値40台 大学受験｜志望校と科目の絞り方｜黒田塾</title>
+      <link>https://kurodaschool.jp/daigaku-juken/hensachi-40/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/daigaku-juken/hensachi-40/</guid>
+      <description>偏差値40台から大学受験を進めるための志望校の絞り方と科目の勉強順序を解説します。基礎の確認、英語と国語の配点、塾に任せる範囲を東大卒の塾長がまとめました。</description>
+      <category>学習ガイド</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[偏差値40台のときは、難易度だけで志望校を決めると勉強の順番がぼやけます。まず基礎の確認から始め、配点の高い科目を1つ決めて、毎週の予定で固めていきます。]]></content:encoded>
     </item>
     <item>
       <title>予習シリーズの進め方｜算数・国語・理科・社会の回し方｜黒田塾</title>

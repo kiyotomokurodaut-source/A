@@ -59,16 +59,17 @@ def title_of(path: Path) -> str:
 
 
 def build_block(hub: str) -> str:
+    # 第86弾: /study-guides/ のページ重量（deep #110 ≤220KB）を守るため、
+    # 一覧は <li> を並べずインラインのリンク列にして、導入の一文も外す。
     items = []
     for u in HUBS[hub]:
         p = PUBLIC / u.strip("/") / "index.html"
         label = title_of(p)
-        items.append(f'<li><a href="{u}">{html.escape(label)}</a></li>')
+        items.append(f'<a href="{u}">{html.escape(label)}</a>')
     return (
         MARK_START
         + f'<section id="s85-hub-links"><h2>{html.escape(HUB_TITLE[hub])}</h2>'
-        + "<p>第85弾で追加したガイドです。志望校や学年に合わせて選んでください。</p>"
-        + "<ul>" + "".join(items) + "</ul></section>"
+        + '<p class="s85-link-list">' + "・".join(items) + "</p></section>"
         + MARK_END
     )
 

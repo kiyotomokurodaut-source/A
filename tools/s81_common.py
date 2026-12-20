@@ -325,7 +325,28 @@ def build_page(spec: dict) -> str:
     footer = footer.replace("study-guides/kyotsu-6weeks-student", spec["path"].strip("/"))
     footer = footer.replace("kyotsu-6weeks-student", spec["path"].strip("/").replace("/", "-"))
     body = main_html(spec)
-    return head + body + footer
+    page = head + body + footer
+    # 第86弾: 主要勝負ページの AI検索向け要約ブロック（s86_blocks）を FAQ の直前に挿入する。
+    # 生成時と --check の両方が同じ build_page を通るため、後からブロックを足しても
+    # s84/s85 の --check は一致したままになる。
+    try:
+        import s86_blocks  # noqa: PLC0415
+        _blk = s86_blocks.block_for("/" + spec["path"].strip("/") + "/")
+        if _blk:
+            page = page.replace('<section id="faq">', _blk + '<section id="faq">', 1)
+    except ImportError:
+        pass
+    # 第86弾: 勝負語アンカーの内部リンク集中（nav.s86-xlink）を </main> 直前に挿入する。
+    try:
+        import s86_wire  # noqa: PLC0415
+        _keys = s86_wire.wanted_links("/" + spec["path"].strip("/") + "/")
+        if _keys:
+            _idx = page.rfind("</main>")
+            if _idx >= 0:
+                page = page[:_idx] + s86_wire.xlink_block(_keys) + page[_idx:]
+    except ImportError:
+        pass
+    return page
 
 
 def write_spec(spec: dict, problems: list[str]) -> None:
