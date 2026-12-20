@@ -383,7 +383,7 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
 ## Optional
 
 - [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全992ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
+- [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全1146ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全320ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [その他のページ（144ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
 
