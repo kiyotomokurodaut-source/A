@@ -3074,3 +3074,60 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 3. `/data/` の data.json を facts.json の `datasets` へ追加する（現状 datasets は東大文系数学のみ。Dataset構造化データを増やす余地）。
 4. GSCのサイトマップ再送信（2,106→2,166 URL）と主要URLの個別登録は本人の操作。Google索引・順位とAI検索の引用への反映は数日〜数週間。
 5. 本弾前からの未適用（`s83_generate` 8件・`s82b_generate` 1件・`s83_wire`）は別途の棚卸し対象。
+
+## 第88弾（2026-12-20 22:48〜翌00:0x JST・8時間SEOマラソン第4走者・本番push）
+
+### 1. 前提同期
+- `repos/A` で `git fetch origin`。push直前も再fetchし origin 追加コミットなし（behind 0 / ahead 2）。ローカル `09e5c09c`（第87弾記録）＋本弾 `52b7f56c` を1回でpush（`98bae208..52b7f56c`）。
+
+### 2. 順位・AI引用の再測（2026-12-20 22:5x JST・Google日本語・Web・未ログイン・文京区・1〜3ページ目）
+- 「大学受験 オンライン塾 おすすめ」→ 31位以下（1〜3ページ目に無し）／「早慶 塾」→ 21位以下／「東大 塾」→ 21位以下／「推薦入試 塾」→ 21位以下／「大学受験 塾」→ 21位以下／「オンライン塾 東大」→ 21位以下／「MARCH 塾 どこがいい」→ 21位以下。AI概要・引用に黒田塾の表示なし（「早慶 塾」のAI概要は別塾を誤解釈した表示）。
+- 注記：同日21:1xの第85弾記録はログイン済みセッションでの実測（東大 塾9位・オンライン塾 東大4位・MARCH 塾 どこがいい4位）。未ログインではパーソナライズ・地域・UIが異なり、21/31位以下となった。測定条件の差として記録し、勝負ページのtitle/metaの丸変更は行わず（Muse r364 title前方一致を維持）、新設ページ・内部リンク・公開データで補強した。
+
+### 3. /data/ 公開データ拡張＋datasets（4本・公式要項の一次確認）
+- `/data/waseda-2027/`（早稲田大学 令和9(2027)年度 一般選抜・共テ利用：出願1/6〜1/19、一般13学部・共テ利用6学部の方式・募集人員・配点・日程。法学部150点など。出典：早稲田大学 2027年度入学試験要項PDF）
+- `/data/keio-2027/`（慶應義塾大学 令和9年度一般選抜：学部別の配点・科目・募集人員、文学部英語外部試験利用=英検CSE総合2500以上、出願登録12/24〜1/18等。出典：慶應義塾大学 2027年度一般選抜要項PDF）
+- `/data/sophia-2027/`（上智大学 令和9年度一般選抜：TEAP利用／共テ併用／共テ利用3・4教科型、CEFR加点・みなし得点、配点例、2027変更点。出典：上智大学 2027年度一般選抜入学試験要項PDF）
+- `/data/meiji-2027/`（明治大学 令和9年度一般選抜：学部別・全学部統一・共テ利用前期後期の3制度、学部別配点、英語4技能利用、検定料等。出典：明治大学 2027年度一般選抜要項PDF）
+- すべて 2026年12月時点・公式要項確認。未確認の配点・合格最低点・偏差値は書かず「最新年度の学生募集要項で確認」。各ページに HTML＋data.json＋data.csv（計12ファイル）、`/data/` ハブに s88 カード4枚（`tools/s88_data_hub.py`）。
+- `facts.json` の `datasets` を1→**5件**に拡充（早稲田・慶應・上智・明治を schema.org Dataset として追加、distribution は json/csv）。
+
+### 4. 新規63ページ（2,166→2,233 URL・+67）
+- **A. `/takkyo/` 13**：ハブ＋一浪の1年計画、春・夏・秋・冬、英語・数学・国語・社会、仮面浪人計画、費用、よくある質問（宅浪・一浪の時期別・科目別戦略）。
+- **B. `/chuko/` 13**：ハブ＋高1〜高3の東大・早慶・MARCH、英語先取り・数学先取り、定期テスト、部活動（中高一貫校生の早期対策）。
+- **C. `/suisen-taisaku/` 13**：ハブ＋指定校（校内選考・書類・面接）、公募（出願・小論文・面接）、総合型（エントリー・志望理由書・面接・書類）、理系推薦、看護推薦。
+- **D. `/kyotsu-taisaku/` 12**：ハブ＋情報I（プログラミング・データ・ネットワーク・デザイン）、地歴公民選択、国語（現代文・古文・漢文）、文系数学（ⅠA・ⅡBC・得点戦略）。
+- **E. `/tenshu/` 12**：ハブ＋無料相談・体験授業・持ち物・相談質問・転塾タイミング・手順・引き止め・内申・契約前確認・授業料金・選び方。
+- 生成器 `tools/s88_generate.py`＋`s88_data_a.py`・`s88_data_b.py`。s81_common 規約（Answer Island・FAQPage・中盤LINEカード・s88:cite の data-cite 5種・Article）に準拠。各ページの関連リンクに勝負アンカー（大学受験 オンライン塾 おすすめ／早慶 塾／東大 塾／推薦入試 塾／共通テスト 塾／MARCH 塾／オンライン塾 東大）を追加。
+- 配線 `tools/s88_wire.py`（冪等）：`/site-map/` に第88弾一覧（s88:hub-links、63ページ＋データ4本）、既存22ページに文脈リンク（s88:rel。ただし重量超過を避けるため `/online-tutoring/` は対象外）。`/online-tutoring/` の重量超過（#110）はs88:rel追加で発生したため撤回しPASSに戻した。title_sim の新規ペアは生成→修正で0（既存の0.71以上223件のまま）。
+
+### 5. AIO／LLMO
+- `facts.json` の `qa` **706→776問**（新設63ページの先頭FAQ＋自然なAI質問8問。`tools/s88_facts_qa.json` を build.py が読む）。
+- `llms-full.txt` に「第88弾」節（公開データ4本＋63ページ）を追記。`llms.txt` の公開データ一覧に4パス追加＋第88弾Optional行を追記し **48,963B**（≤50,000B厳守）。
+- build.py check() に s88 datasets 4本と dataset ファイル存在、llms-full 第88弾節の検査を追加。
+
+### 6. 全監査（すべてPASS）
+- `build.py --check` → SEO checks passed（2,233 URL・2,234ページ・2,233 MD・feed 1,741・facts_qa 776・datasets 5・llms.txt 48,963B）
+- `tools/seo_aio_meo_audit.py` → **PASS 82 / WARN 0 / FAIL 0**
+- `tools/seo_deep_audit_r32.py` → **PASS 62 / WARN 0 / FAIL 0**
+- `tools/s58_audit.py` PASS／`tools/s59_audit.py` PASS
+- `tools/seo_guard_r17.py` errors 0／`tools/validate_release_r23.py` 2,234ページ通過
+- `scripts/linkgraph.py` 被リンク0/1/2 = 0
+- `tools/table_class_r34.py --check` 0ページ/0箇所
+- `scripts/title_sim.py` 第88弾の新規ペア0（0.71以上223件＝本弾前と同数）
+- `scripts/cite_lint.py`（新設67ページ）欠落0
+- `s88_data_pages`・`s88_data_hub`・`s88_generate`・`s88_wire` すべて `--check` PASS。`public/` の4塾名 0件。医学部系は「二次試験の理科は除きます」確認（s88レコードに医学部なし）。
+- 既知の本弾前からの未適用：`s83_generate --check` 8件・`s82b_generate --check` 1件・`s83_wire --check`。
+
+### 7. 本番公開と確認（2026-12-21 00:0x JST）
+- push：`98bae208..52b7f56c`（**1回**・第87弾記録 `09e5c09c` と第88弾 `52b7f56c` をまとめて公開）。push前fetch origin 追加コミットなし。
+- push約45秒後のHTTP 200（26本）：`/`・`/data/`・`/data/waseda-2027/`・`/data/keio-2027/`・`/data/sophia-2027/`・`/data/meiji-2027/`・`/takkyo/`・`/takkyo/ichirou-plan/`・`/takkyo/kamen-ronin-plan/`・`/chuko/`・`/chuko/kou2-todai/`・`/chuko/kou3-march/`・`/suisen-taisaku/`・`/suisen-taisaku/shiteikou-kounai/`・`/suisen-taisaku/sogogata-shibou/`・`/kyotsu-taisaku/`・`/kyotsu-taisaku/joho-data/`・`/kyotsu-taisaku/bunkei-math-1a/`・`/tenshu/`・`/tenshu/muryou-soudan/`・`/tenshu/online-erabikata/`・`/site-map/`・`/llms.txt`・`/facts.json`・`/sitemap.xml`・`/llms-full.txt`。
+- ライブ内容：`sitemap.xml` **2,233 URL**・`/facts.json` pageCount 2,233・qa **776問**・datasets **5件**・`/llms.txt` **48,963B**・`/llms-full.txt` に第88弾節・`/data/waseda-2027/` に「2026年12月時点・公式要項確認」・`/kyotsu-taisaku/joho-data/` に s88-cite と FAQPage。
+- IndexNow：サイトマップ2,233 URLを送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。
+
+### 8. 第89弾への申し送り
+1. 順位・AI引用の再測は**同一条件（ログイン状態・地域）を揃えて**行う。未ログイン実測は第85弾のログイン済み結果と大きく異なるため、比較は条件を明記して行う。GSCの実測（クエリ・表示回数・平均順位）が取れれば優先。
+2. GSCのサイトマップ再送信（2,166→2,233 URL）と主要URLの個別登録は本人の操作。
+3. 公開データの追加候補：MARCH残り（青山学院・立教・中央・法政）の令和9年度要項、共通テスト情報Iの公式配点・試作問題の確認、既存4データの出願期間・変更点の更新。未確認数値は書かない方針を継続。
+4. 第88弾の新設ページへの内部リンク受け入れ（s88:rel）と、`/takkyo/`・`/chuko/`・`/suisen-taisaku/`・`/kyotsu-taisaku/`・`/tenshu/` のハブからの導線が実測で効いているかの確認。`/online-tutoring/` は重量上限（214KB）に近いため、これ以上の追記は避ける。
+5. 本弾前からの未適用（`s83_generate` 8件・`s82b_generate` 1件・`s83_wire`）は別途の棚卸し対象。title_sim 0.71以上223件も既存分の整理余地あり。
