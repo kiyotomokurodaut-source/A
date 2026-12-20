@@ -283,8 +283,8 @@ LINEで無料相談・登録1分
 
 志望学部の配点と今の答案を並べ、科目ごとの優先順位を決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-waseda&source=r27#consultation-form)
@@ -315,7 +315,7 @@ LINEで無料相談・登録1分
 
 早稲田大学の塾を選ぶときの5つの比較基準は、 [早稲田大学の塾](https://kurodaschool.jp/online-juku/sokei/#waseda-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
-**第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)・ [慶應医学部 対策](https://kurodaschool.jp/specialty/keio-igaku/)
+**あわせて読みたい関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)・ [慶應医学部 対策](https://kurodaschool.jp/specialty/keio-igaku/)
 
 ## 早稲田対策についてよくある質問
 
@@ -464,3 +464,23 @@ LINEで無料相談・登録1分
 - [早慶小論文対策の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
 
 早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)・ [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)もご覧ください。
+
+## あわせて確認したい専門対策ページ
+
+- [早稲田大学文学部専門対策](https://kurodaschool.jp/specialty/waseda-bungaku/)
+- [早稲田大学文化構想学部専門対策](https://kurodaschool.jp/specialty/waseda-bunka-koso/)
+- [早稲田大学英語専門対策](https://kurodaschool.jp/specialty/waseda-eigo/)
+- [早稲田大学法学部専門対策](https://kurodaschool.jp/specialty/waseda-hogaku/)
+- [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)
+- [早稲田大学国際教養学部専門対策](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/)
+- [早稲田大学教育学部専門対策](https://kurodaschool.jp/specialty/waseda-kyoiku/)
+- [早稲田日本史対策の塾](https://kurodaschool.jp/specialty/waseda-nihonshi/)
+- [早稲田大学人間科学部専門対策](https://kurodaschool.jp/specialty/waseda-ningen-kagaku/)
+- [早稲田大学理工3学部専門対策](https://kurodaschool.jp/specialty/waseda-rikou/)
+- [早稲田政治経済対策の塾](https://kurodaschool.jp/specialty/waseda-seikei-kamoku/)
+- [早稲田大学政治経済学部専門対策](https://kurodaschool.jp/specialty/waseda-seikei/)
+- [早稲田世界史対策の塾](https://kurodaschool.jp/specialty/waseda-sekaishi/)
+- [早稲田大学社会科学部専門対策](https://kurodaschool.jp/specialty/waseda-shakai-kagaku/)
+- [早稲田大学商学部専門対策](https://kurodaschool.jp/specialty/waseda-shogaku/)
+- [早稲田大学スポーツ科学部専門対策](https://kurodaschool.jp/specialty/waseda-sports/)
+- [早稲田数学対策の塾](https://kurodaschool.jp/specialty/waseda-sugaku/)

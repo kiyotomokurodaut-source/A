@@ -85,7 +85,7 @@ def site_map_block() -> str:
         items.append(f'<li><a href="{u}">{html.escape(title_of(u), quote=False)}</a></li>')
     return (
         HUB_START
-        + '<section id="s87-hub-links"><h2>第87弾の追加ページ（英検利用・共通テスト利用・学部系統別・高3の時期別・地方オンライン・公開データ）</h2>'
+        + '<section id="s87-hub-links"><h2>追加ページ（英検利用・共通テスト利用・学部系統別・高3の時期別・地方オンライン・公開データ）</h2>'
         + '<p class="s58-island">英検利用と共通テスト利用、学部系統別の小論文・面接、高3の時期別戦略、'
           "地方からのオンライン受験と公開データ5本を追加しています。</p>"
         + '<ul class="s86-link-list">' + "".join(items) + "</ul></section>"
@@ -100,7 +100,7 @@ def chiho_block() -> str:
         items.append(f'<li><a href="{u}">{html.escape(title_of(u), quote=False)}</a></li>')
     return (
         CHIHO_START
-        + '<section id="s87-chiho-links"><h2>地方からオンラインで難関大を目指す（第87弾）</h2>'
+        + '<section id="s87-chiho-links"><h2>地方からオンラインで難関大を目指す</h2>'
         + '<p class="s58-island">地方から東大・京大・早慶・国公立・MARCH・医学部・離島・進学校の8つの場面別に、'
           "オンラインで対策を組む手順をまとめています。</p>"
         + '<ul class="s86-link-list">' + "".join(items) + "</ul></section>"

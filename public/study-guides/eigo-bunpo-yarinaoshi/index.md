@@ -137,8 +137,8 @@ LINEで無料相談・登録1分
 
 今の英語の状態と目的を送っていただければ、文型・時制・準動詞・関係詞のどこから積み直すかを一緒に決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、優先順位を整理
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E8%8B%B1%E8%AA%9E%E3%81%AE%E6%96%87%E6%B3%95%E3%82%92%E5%9F%BA%E7%A4%8E%E3%81%8B%E3%82%89%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Feigo-bunpo-yarinaoshi%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-eigo-bunpo-yarinaoshi&source=r27#consultation-form)

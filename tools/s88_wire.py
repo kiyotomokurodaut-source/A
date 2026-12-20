@@ -68,7 +68,7 @@ def site_map_block() -> str:
         items.append(f'<li><a href="{u}">{html.escape(label, quote=False)}</a></li>')
     return (
         HUB_START
-        + '<section id="s88-hub-links"><h2>第88弾の追加ページ（宅浪・一浪、中高一貫校生、推薦の書類・面接、共通テスト分野別、体験・転塾、私大データ）</h2>'
+        + '<section id="s88-hub-links"><h2>追加ページ（宅浪・一浪、中高一貫校生、推薦の書類・面接、共通テスト分野別、体験・転塾、私大データ）</h2>'
         + '<p class="s58-island">宅浪・一浪、中高一貫校生、推薦入試の書類と面接、共通テストの分野別対策、'
           "オンライン塾の体験・転塾、早慶上智・明治の令和9年度データを追加しています。</p>"
         + '<ul class="s86-link-list">' + "".join(items) + "</ul></section>"

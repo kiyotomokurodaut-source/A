@@ -131,8 +131,8 @@ LINEで無料相談・登録1分
 
 直近の演習の答案を送っていただければ、失点の分類と残り期間の確認範囲を一緒に決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、優先順位を整理
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%9B%BD%E8%AA%9E%E3%81%AE%E7%9B%B4%E5%89%8D%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/kyotsu-kokugo-chokuzen/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-kokugo-chokuzen&source=r27#consultation-form)

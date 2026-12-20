@@ -442,7 +442,7 @@ def facts_datasets() -> list[dict]:
                 "分野分類は黒田塾の整理で、東京大学が公表した分類ではない。",
                 "問題文・解答は転載していない。",            ],
         }
-    ] + _s88_facts_datasets(summary["updated"]) + _s89_facts_datasets(summary["updated"]) + _s90_facts_datasets(summary["updated"]) + _s91_facts_datasets(summary["updated"])
+    ] + _s88_facts_datasets(summary["updated"]) + _s89_facts_datasets(summary["updated"]) + _s90_facts_datasets(summary["updated"]) + _s91_facts_datasets(summary["updated"]) + _s92_facts_datasets(summary["updated"])
 
 
 def _s89_facts_datasets(updated: str) -> list[dict]:
@@ -585,6 +585,50 @@ def _s91_facts_datasets(updated: str) -> list[dict]:
         })
     return out
 
+
+
+def _s92_facts_datasets(updated: str) -> list[dict]:
+    """第92弾: /data/ の名古屋大学・九州大学・北海道大学（令和9年度 一般選抜）を Dataset として追加する。
+
+    値は各データページの data.json と同じ内容。数値の推測は書かない。
+    """
+    org = {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "黒田塾", "url": f"{SITE}/"}
+    specs = [
+        ("/data/nagoya-2027/", "名古屋大学 令和9(2027)年度 一般選抜 学部別の配点と募集人員",
+         "名古屋大学の2027年度 入学者選抜要項で確認した、前期日程中心の日程、学部別の募集人員、学部別の配点、2段階選抜と高得点者選抜。",
+         "2027", ["募集人員", "学部別配点", "2段階選抜", "試験日程"], 10),
+        ("/data/kyushu-2027/", "九州大学 令和9(2027)年度 一般選抜 学部別の配点と募集人員",
+         "九州大学の2027年度 一般選抜学生募集要項で確認した、前期日程・後期日程の日程、学部別の募集人員、前期日程の配点、第1段階選抜の倍率。",
+         "2027", ["募集人員", "前期日程の配点", "第1段階選抜の倍率", "試験日程"], 17),
+        ("/data/hokudai-2027/", "北海道大学 令和9(2027)年度 一般選抜 前期の配点と募集人員",
+         "北海道大学の2027年度 学生募集要項（一般選抜）で確認した、前期日程・後期日程の日程、募集人員、総合入試と学部別入試の配点、第1段階選抜の倍率。",
+         "2027", ["募集人員", "前期日程の配点", "後期日程の配点", "試験日程"], 7),
+    ]
+    out: list[dict] = []
+    for path, name, desc, tc, vm, size in specs:
+        page = SITE + path
+        out.append({
+            "@type": "Dataset",
+            "@id": page + "#dataset",
+            "name": name,
+            "url": page,
+            "description": desc,
+            "inLanguage": "ja",
+            "temporalCoverage": tc,
+            "size": size,
+            "variableMeasured": vm,
+            "isAccessibleForFree": True,
+            "creator": org,
+            "publisher": org,
+            "license": f"{SITE}/data/#citation",
+            "citation": f"黒田塾「{name}」（{page}・2026年12月時点・公式要項確認）",
+            "dateModified": updated,
+            "distribution": [
+                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": page + "data.json"},
+                {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": page + "data.csv"},
+            ],
+        })
+    return out
 
 def _s88_facts_datasets(updated: str) -> list[dict]:
     """第88弾: /data/ の私大4データ（早稲田・慶應・上智・明治）を Dataset として追加する。
@@ -6697,7 +6741,8 @@ def write_llms(pages: list[Page]) -> str:
              "/data/waseda-2027/", "/data/keio-2027/", "/data/sophia-2027/", "/data/meiji-2027/",
              "/data/aoyama-2027/", "/data/rikkyo-2027/", "/data/chuo-2027/", "/data/hosei-2027/",
              "/data/kansai-2027/", "/data/kwansei-2027/", "/data/doshisha-2027/", "/data/ritsumeikan-2027/",
-             "/data/hitotsubashi-2027/", "/data/isct-2027/", "/data/osaka-2027/", "/data/tohoku-2027/"],
+             "/data/hitotsubashi-2027/", "/data/isct-2027/", "/data/osaka-2027/", "/data/tohoku-2027/",
+             "/data/nagoya-2027/", "/data/kyushu-2027/", "/data/hokudai-2027/"],
         ),
     ]
 
@@ -7438,6 +7483,29 @@ def s91_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
     return out
 
 
+
+S92_LLMS_PATHS = [
+    "/data/nagoya-2027/", "/data/kyushu-2027/", "/data/hokudai-2027/",
+]
+
+
+def s92_llms_sections(by_path: dict[str, Page]) -> list[str]:
+    """第92弾: 公開データ3本（名古屋大学・九州大学・北海道大学の令和9年度一般選抜）。"""
+    out: list[str] = [
+        "## 第92弾：公開データ（名古屋大学・九州大学・北海道大学の令和9年度一般選抜）",
+        "",
+        "公開データとして、名古屋大学・九州大学・北海道大学の令和9（2027）年度 一般選抜について、"
+        "各大学が公表した学生募集要項・入学者選抜要項で確認した募集人員・配点・日程・第1段階選抜の倍率を追加しています"
+        "（時点：2026年12月時点・公式要項確認）。数値の推測や合格最低点は書いていません。",
+        "",
+    ]
+    for p in S92_LLMS_PATHS:
+        pg = by_path.get(p)
+        if pg is not None:
+            out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
+    out.append("")
+    return out
+
 def write_llms_full(pages: list[Page]) -> str:
     """llms-full.txt: one request that carries every quotable fact.
 
@@ -7895,6 +7963,7 @@ def write_llms_full(pages: list[Page]) -> str:
     out += s89_llms_sections(by_path)
     out += s90_llms_sections(by_path)
     out += s91_llms_sections(by_path)
+    out += s92_llms_sections(by_path)
     for heading, lead, paths in CLUSTER_SECTIONS:
         out += [f"## {heading}", "", lead, ""]
         for path in paths:
@@ -8408,6 +8477,14 @@ def check(pages: list[Page]) -> list[str]:
             for ext in ("data.json", "data.csv"):
                 if not _target_exists(u[len(SITE):] + ext):
                     errors.append(f"missing dataset file: {u}{ext}")
+        # 第92弾: 名古屋大学・九州大学・北海道大学のデータが datasets に追加されていること
+        s92_urls = [SITE + u for u in ("/data/nagoya-2027/", "/data/kyushu-2027/", "/data/hokudai-2027/")]
+        for u in s92_urls:
+            if u not in dset_urls:
+                errors.append(f"facts.json: datasets missing {u}")
+            for ext in ("data.json", "data.csv"):
+                if not _target_exists(u[len(SITE):] + ext):
+                    errors.append(f"missing dataset file: {u}{ext}")
 
     llms_full_txt = (PUBLIC / "llms-full.txt").read_text(encoding="utf-8")
     for needle in (
@@ -8435,6 +8512,10 @@ def check(pages: list[Page]) -> list[str]:
         "/data/isct-2027/",
         "/data/osaka-2027/",
         "/data/tohoku-2027/",
+        "## 第92弾：公開データ（名古屋大学・九州大学・北海道大学の令和9年度一般選抜）",
+        "/data/nagoya-2027/",
+        "/data/kyushu-2027/",
+        "/data/hokudai-2027/",
     ):
         if needle not in llms_full_txt:
             errors.append(f"llms-full.txt: missing {needle}")

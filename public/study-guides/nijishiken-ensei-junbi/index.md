@@ -134,8 +134,8 @@ LINEで無料相談・登録1分
 
 志望校と試験日程を送っていただければ、二次試験までの学習計画と段取りを一緒に整理します。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、優先順位を整理
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E3%81%BE%E3%81%A7%E3%81%AE%E8%A8%88%E7%94%BB%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E8%A9%A6%E9%A8%93%E6%97%A5%E7%A8%8B%E3%80%81%E5%9C%B0%E6%96%B9%E3%81%8B%E3%82%89%E3%81%AE%E9%81%A0%E5%BE%81%E3%81%A7%E4%B8%8D%E5%AE%89%E3%81%AA%E3%81%93%E3%81%A8%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A%2Fstudy-guides%2Fnijishiken-ensei-junbi%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-ensei-junbi&source=r27#consultation-form)

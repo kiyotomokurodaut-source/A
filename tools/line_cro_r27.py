@@ -241,8 +241,8 @@ def mid_cta(url: str, raw: str) -> str:
         f'<h2 class="r27-heading" id="r27-cta-title">{html.escape(title)}</h2>'
         f'<p class="r27-lead">{html.escape(lead)}</p>'
         '<ul class="r27-points">'
-        "<li>無理な勧誘はしません（相談だけでも歓迎）</li>"
-        "<li>東大教育学部卒の黒田が直接返信（原則24時間以内）</li>"
+        "<li>無料・勧誘なし（相談だけでも歓迎）</li>"
+        "<li>東大教育学部卒の黒田が直接返信（24時間以内返信）</li>"
         "<li>学年・志望校・模試の結果を送るだけで、学習の優先順位を整理</li>"
         "</ul>"
         '<div class="r27-actions">'

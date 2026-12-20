@@ -136,8 +136,8 @@ LINEで無料相談・登録1分
 
 解けなくなった問題と今の進み具合を送っていただければ、三角比・弧度法・グラフのどこで止まっているかから、戻る順番を一緒に決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、優先順位を整理
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E6%95%B0%E5%AD%A6%E3%81%AE%E4%B8%89%E8%A7%92%E9%96%A2%E6%95%B0%E3%81%8C%E8%8B%A6%E6%89%8B%E3%81%A7%E3%81%99%E3%80%82%E6%88%BB%E3%82%8A%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Fmath-sankaku-kansu%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-math-sankaku-kansu&source=r27#consultation-form)

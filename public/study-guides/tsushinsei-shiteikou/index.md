@@ -137,8 +137,8 @@ LINEで無料相談・登録1分
 
 在籍校の状況と志望先を送っていただければ、枠の確認・評定の現在地・一般選抜との並行の順番を一緒に決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、優先順位を整理
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E9%80%9A%E4%BF%A1%E5%88%B6%E9%AB%98%E6%A0%A1%E3%81%8B%E3%82%89%E6%8C%87%E5%AE%9A%E6%A0%A1%E6%8E%A8%E8%96%A6%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Ftsushinsei-shiteikou%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-tsushinsei-shiteikou&source=r27#consultation-form)

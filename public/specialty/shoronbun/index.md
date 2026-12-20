@@ -133,8 +133,8 @@ LINEで無料相談・登録1分
 
 一般論ではなく、今の答案と志望校の形式から、次に直す一点を決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%B0%8F%E8%AB%96%E6%96%87%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-shoronbun&source=r27#consultation-form)
@@ -211,3 +211,17 @@ LINEで無料相談・登録1分
 志望校のグループや科目が近いページもあわせてご覧ください。 [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)・ [国語専門対策。感覚ではなく、手順で読み、手順で書く。](https://kurodaschool.jp/specialty/kokugo/)・ [社会専門対策。流れで理解し、用語を点に変える。](https://kurodaschool.jp/specialty/shakai/)・ [早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。](https://kurodaschool.jp/specialty/waseda/)・ [慶應専門対策。小論文と英語を、学部別に仕上げる。](https://kurodaschool.jp/specialty/keio/)
 
 早慶の小論文の科目別対策は、 [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [慶應義塾大学小論文専門対策](https://kurodaschool.jp/specialty/keio-shoronbun/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。
+
+## あわせて確認したい専門対策ページ
+
+- [一橋大学 小論文対策](https://kurodaschool.jp/specialty/hitotsubashi-shoronbun/)
+- [ICU（国際基督教大学） 小論文対策](https://kurodaschool.jp/specialty/icu-shoronbun/)
+- [慶應義塾大学小論文専門対策](https://kurodaschool.jp/specialty/keio-shoronbun/)
+- [神戸大学 小論文対策](https://kurodaschool.jp/specialty/kobe-shoronbun/)
+- [九州大学 小論文対策](https://kurodaschool.jp/specialty/kyushu-shoronbun/)
+- [大阪公立大学 小論文対策](https://kurodaschool.jp/specialty/osaka-kouritsu-shoronbun/)
+- [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
+- [上智大学 小論文対策](https://kurodaschool.jp/specialty/sophia-shoronbun/)
+- [筑波大学 小論文対策](https://kurodaschool.jp/specialty/tsukuba-shoronbun/)
+- [早稲田小論文対策の塾](https://kurodaschool.jp/specialty/waseda-shoronbun/)
+- [横浜国立大学 小論文対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-shoronbun/)

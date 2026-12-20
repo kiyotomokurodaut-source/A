@@ -368,8 +368,8 @@ LINEで無料相談・登録1分
 
 志望学部の配点表が決まれば、4教科のどこから手をつけるかは決まります。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 答案は撮影でOK。通話が苦手ならテキストのみでも可
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%A5%9E%E6%88%B8%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%83%BB%E7%AD%94%E6%A1%88%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%85%8D%E7%82%B9%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%A6%E6%AC%A1%E3%81%AB%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8%E3%82%92%E6%B1%BA%E3%82%81%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-kobe&source=r27#consultation-form)
@@ -382,7 +382,7 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [旧帝大の専門対策ハブ](https://kurodaschool.jp/specialty/kyutei/)、 [京都大学の専門対策](https://kurodaschool.jp/specialty/kyodai/)、 [北海道大学の専門対策](https://kurodaschool.jp/specialty/hokudai/)、 [東北大学の専門対策](https://kurodaschool.jp/specialty/tohoku-dai/)、 [北海道大学の推薦対策](https://kurodaschool.jp/specialty/hokudai-suisen/)、 [東北大学の推薦対策](https://kurodaschool.jp/specialty/tohoku-suisen/)、 [神戸大学の推薦対策](https://kurodaschool.jp/specialty/kobe-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
-**第81弾で追加・強化した関連ページ：** [神戸市外国語大学に強い塾](https://kurodaschool.jp/specialty/kobe-gaidai/)・ [兵庫県立大学に強い塾](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku/)
+**あわせて読みたい関連ページ：** [神戸市外国語大学に強い塾](https://kurodaschool.jp/specialty/kobe-gaidai/)・ [兵庫県立大学に強い塾](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku/)
 
 ## 神戸大学の小論文対策
 

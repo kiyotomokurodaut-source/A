@@ -3309,3 +3309,74 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 3. 既知の未適用（s83_generate 8件・s82b_generate 1件・s83_wire）は今回も未着手。
 4. GSCサイトマップ再送信（2,352→2,412）は本人操作。
 5. 医学部系の新設ページなし（東北の理科・数学ページ内の医学部配点の記載には「二次試験の理科は除きます」を明記）。
+
+
+## 2026-12-21 02:00〜 JST 第92弾（方針転換: /specialty/ハブ再編・「第◯弾」撤去・タイトル4型・/data/3大学）
+
+### 0. 方針転換（ユーザー指示）
+- 新規ページ量産は停止し、構造改善・整理を最優先に実施。**50〜60ページの薄い新規ページ量産は行っていない**。
+- `/data/` は公式一次データの名古屋大学・九州大学・北海道大学の3本のみ追加（共テ配点は既存 `/data/kyotsu-test-2027/` が正本のため重複ページは作らず）。
+
+### 1. /specialty/ ハブ再編（H2/H3崩れ修正・1,000本リンク置き場の解消）
+- `/specialty/index.html` の出リンク **547→49**。本文＋大学群7カード（東大・京大・早慶・MARCH・関関同立・旧帝大/国公立・中堅私大）＋主要軸（地域/学部/共通テスト/推薦/科目/状況/医学部/過去問・参考書/公開データ/料金・相談）＋料金＋FAQ＋CTA＋学習ガイドにスリム化。
+- **H2/H3崩れ修正**: `#method` の3カード（傾向分析・科目別の学習計画・過去問演習）の間に混入していた地域H3カード7枚（茗荷谷駅・護国寺駅・江戸川橋駅・飯田橋駅・御茶ノ水駅・根津駅・湯島駅）を撤去し、地域導線は `/area/` へ集約（method内に案内文＋`/area/`リンク）。目次（#pages/#grade）も新見出し（#daigakugun-hub/#jiku-hub）へ差し替え。
+- **子ハブへの移転**: 旧トップのリンク集（志望校別・学部別・推薦・医学部・小論文・地域・科目別など）から**472リンク**を子ハブ19ページへ移転（主な移転先: `/specialty/zenkoku-gakubu/`・`/specialty/igakubu-juku/`・`/specialty/suisen/`・`/specialty/kyotsu-test/`・`/area/`・`/specialty/waseda/` 等）。3階層（/specialty/ → 大学群ハブ → 学部・科目・参考書/過去問）へ整理。
+- **linkgraph検証**: 被リンク0/1/2=0・深度4以上0・未到達0・dead link 0（`tools/s92_specialty_hub.py` の verify で確認）。低被リンクになったページは子ハブ側で補完。
+- スクリプト: `tools/s92_specialty_hub.py`（冪等・--check あり）。s86_wire の勝負語xlinkは `/specialty/` に復帰（`s86_wire --check PASS`）。
+
+### 2. ユーザー向けHTMLの「第◯弾」表記 完全撤去
+- public/**/*.html **169ファイル・240箇所**（「第81弾追加」「第81弾で対策ページを追加した大学です」「第78弾で追加したガイド」「第85弾」「第2弾」等）を自然な日本語へ置換し、**残存0件**（`tools/s92_labels.py`）。.md は build がHTMLから再生成。
+- 生成器の見出し文字列も同期（s86_wire/s87_data_hub/s87_wire/s88_wire/s89_wire/s90_wire/s91_wire）。同期後、s84〜s91 の generate/data_pages/data_hub/wire はすべて `--check PASS`（s91_generate は一時6件未適用→生成対象外ページへ配線変更で復旧）。
+
+### 3. パンくず・構造化データ点検
+- BreadcrumbList: 2,415ページ中 2,414ページに実装（トップのみページの性質上パンくずなし）。HTMLパンくずとJSON-LDの一致は deep #131 全件PASS。3階層まで確認。
+- `max-image-preview:large`: 全インデックス対象ページに付与済み（build checkで強制）。
+- Article: 1,920記事すべてに headline/image/author/datePublished/dateModified/mainEntityOfPage あり（deep #136 PASS）。
+- `datePublished` 欠落の主要29ページ（WebPage/ProfilePage/CollectionPage/ContactPage等）へ datePublished を追加（`tools/s92_schema_dates.py`、dateModifiedと同日）→ **欠落0**。
+
+### 4. タイトル4型分散（主要27ページ）
+- 「〜に強い塾・黒田塾」同型タイトル **116→90件**へ削減（主要27ページを4型へ再設計、`tools/s92_title_types.py`）。
+  - データ型15: 早稲田（政経・法・商・文・教育・理工）／慶應（経済・法・商・文・医・薬・SFC）／ICU／国公立医学部
+  - 参考書型3: 関関同立（過去問と教材）／東大文系（数学の教材と過去問）／私立医学部（過去問と教材）
+  - 判断型7: 日東駒専・産近甲龍・成成明学・大東亜帝国・旧帝大・医学部・公募推薦（「塾はどこがいい？」「塾は必要か」型）
+  - 対策型2: 早稲田大学の英語対策／國學院大學の対策
+- Muse r364 の前方一致勝負ページ（/online-juku/todai/・/sokei/・/march/・/specialty/kyotsu-test/・/specialty/suisen/ 等）は非変更。
+- 制約: 12〜42字・SERP幅≤66・H1に題名3-gram・**title_sim 0.71以上 0件**（適用途中21件→修正後0）。題名の数値・科目は各ページ本文の記載と突合済み。
+
+### 5. 重複・薄いページの統合候補（棚卸しのみ・削除/301は未実行）
+| # | 候補 | 根拠 | 推奨 |
+|---|---|---|---|
+| 1 | `/kyotsu/kobun/` ↔ `/study-guides/kyotsu-kobun/` | title_sim 0.70・テーマ重複 | 内容比較のうえ片方を正本化し301候補 |
+| 2 | `/kyotsu/kanbun/` ↔ `/study-guides/kyotsu-kanbun/` | title_sim 0.70 | 同上 |
+| 3 | `/kyotsu/eigo/` ↔ `/study-guides/kyotsu-eigo/` | title_sim 0.70 | 同上 |
+| 4 | `/kyotsu/chiri/` ↔ `/study-guides/kyotsu-chiri/` | title_sim 0.70 | 同上 |
+| 5 | `/specialty/keio-shoronbun/` ↔ `/specialty/keio-hogaku-shoronbun/` ↔ `/specialty/keio-bungaku-shoronbun/` | title_sim 0.70 | 学部別2ページを親へ統合候補 |
+| 6 | `/specialty/ochanomizu-eigo/` ↔ `/specialty/ochanomizu/` | title_sim 0.70 | 英語単独ページは親へ統合候補 |
+| 7 | `/suisen/` 15ページ ↔ `/specialty/*-suisen/` 53ページ（大学名重複16組） | 推薦ハブの二重化 | 正本を決めて301候補（勝手に削除しない） |
+| 8 | `/specialty/meijo-hogaku/` ↔ `/specialty/seijo-hogaku/` | title_sim 0.70（名城vs成城） | 統合不要（別大学）。様式のみ似ている |
+| 9 | 本文2,500字未満のページ（最低 `/shindan/` 1,812字、`/terms/*` 2,000〜2,400字） | 600字基準は全件PASS。薄いページなし | 統合不要（`/study-guides/march-heigan/` がCTA文言短縮で2,998字→基準割れ→段落追記で回復） |
+| 10 | 被リンクちょうど3本のページ 173 | 境界 | 統合ではなくリンク追加で余裕を作る |
+- title_sim 0.56〜0.70 は3,833ペア（そのうち0.66以上285ペア、主に `/suisen/*` のテンプレ差）。0.71以上は0件維持。
+
+### 6. CVR改善（CTAマイクロコピー）
+- r27中盤CTA・LINE CTAの2行を **「無料・勧誘なし（相談だけでも歓迎）」「東大教育学部卒の黒田が直接返信（24時間以内返信）」** へ統一（**2,250ページ**、`tools/s92_cta.py`、生成器5本も同期）。
+- 新規CTAブロックに電話番号は追記していない（既存のヘッダー「電話で相談」ボタンは残置）。
+
+### 7. /data/ 公開データ 3本追加（datasets 17→20）
+- `/data/nagoya-2027/`（名古屋大学 令和9年度一般選抜: 前期日程1,738人・文学部2,150点〜教育学部2,750点・医学科2段階650/950・後期は医学科のみ約12倍）— 出典: 名古屋大学「令和9年度 入学者選抜要項」PDF
+- `/data/kyushu-2027/`（九州大学: 定員2,549・前期2,012・後期275、共創1,525点・文学部775点・工学部1,220点、第1段階倍率）— 出典: 九州大学「令和9年度 一般選抜 学生募集要項」PDF
+- `/data/hokudai-2027/`（北海道大学: 前期1,940・後期436、総合入試/学部別 共通315＋個別450＝765（医・歯840）、第1段階倍率）— 出典: 北海道大学「令和9年度 学生募集要項（一般選抜）」PDF
+- 各HTML＋data.json＋data.csv、`/data/`ハブにカード3枚（`tools/s92_data_hub.py`）、`facts.json` datasets 17→**20**、llms-fullに第92弾節、`llms.txt` 47,389→**47,657B**（≤50,000）、関連6ページに文脈リンク（`tools/s92_data_wire.py`）。すべて「2026年12月時点・公式要項確認」明記、未確認数値は書いていない。
+- 共テ配点は既存 `/data/kyotsu-test-2027/`（令和9年度の科目・時間・配点、情報I 60分100点を含む）を正本とし、重複ページ `kyotsu-haibun-2027` は作らなかった。
+
+### 8. 全監査（すべてPASS）
+- `build.py --check` → SEO checks passed（**2,415 URL** / 2,416ページ / feed 1,923 / datasets 20 / llms.txt 47,657B）
+- `seo_aio_meo_audit.py` → **PASS 82 / WARN 0 / FAIL 0**／`seo_deep_audit_r32.py` → **PASS 62 / WARN 0 / FAIL 0**
+- `s58_audit` PASS／`s59_audit` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 2,416ページ／`table_class_r34` 0／`cite_lint` 欠落0
+- `scripts/linkgraph.py`: 被リンク0/1/2=0・深度4以上0・未到達0／`scripts/title_sim.py` 0.71以上 **0件**
+- s84〜s91 の generate/data_pages/data_hub/wire: **すべてPASS**（`s87_data_pages` のみ既知の未適用2件=第88弾の s88:rel 挿入による既存差分・今回未変更）
+- s92各スクリプト --check PASS（labels / specialty_hub / schema_dates / cta / title_types / data_pages / data_hub / data_wire）
+- `public/` の4塾名 0件・医学部ページの「二次試験の理科は除きます」あり・医学部系の新設ページなし
+
+### 9. 本番公開と確認
+- （push後に追記）

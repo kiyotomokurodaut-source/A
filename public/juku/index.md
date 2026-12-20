@@ -380,8 +380,8 @@ LINEで無料相談・登録1分
 
 志望校と現在の答案から、次に優先することを決めます。相談だけでも歓迎します。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [先に料金と受講形態を見る](https://kurodaschool.jp/pricing/#formats) [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=juku&source=r27#consultation-form)
@@ -464,7 +464,7 @@ LINEで無料相談・登録1分
 
 ## 塾・家庭教師を選ぶ前のガイド
 
-第78弾で追加した14本のうち、このページに関係するガイドです。無料で読めます。
+このページに関係するガイドです。無料で読めます。
 
 - [オンライン家庭教師の選び方｜確認する7項目](https://kurodaschool.jp/study-guides/online-kateikyou-erabikata/)
 - [中学受験国語の読解｜選択肢と記述の手順](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
@@ -557,11 +557,11 @@ LINEで無料相談・登録1分
 - [内申点が上がらないときの対策](https://kurodaschool.jp/juku/naishin/)
 - [やる気が出ないときの勉強](https://kurodaschool.jp/juku/yaruki/)
 
-## 再受験・既卒・仮面浪人・定期テスト・総合型推薦の塾ガイド（第85弾）
+## 再受験・既卒・仮面浪人・定期テスト・総合型推薦の塾ガイド
 
 [再受験の塾](https://kurodaschool.jp/juku/saijuken/)・ [既卒の塾](https://kurodaschool.jp/juku/kisotsu/)・ [仮面浪人の塾](https://kurodaschool.jp/juku/kamen-ronin/)・ [保護者の塾面談](https://kurodaschool.jp/juku/oya-mensetsu/)・ [定期テスト 塾](https://kurodaschool.jp/juku/teiki-test/)・ [総合型・推薦 塾](https://kurodaschool.jp/juku/sogo-suisen/)
 
-## E判定・D判定からの逆転合格と塾の掛け持ち・二次直前（第86弾）
+## E判定・D判定からの逆転合格と塾の掛け持ち・二次直前
 
 逆転合格を志望校帯別に10ページ、塾の掛け持ちと二次直前を3ページで整理しています。
 

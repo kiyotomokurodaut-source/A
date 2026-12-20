@@ -68,7 +68,7 @@ def site_map_block() -> str:
         items.append(f'<li><a href="{u}">{html.escape(label, quote=False)}</a></li>')
     return (
         HUB_START
-        + '<section id="s89-hub-links"><h2>第89弾の追加ページ（記述・論述対策、志望校別の併願戦略、模試の活用と復習、過去問の使い方、MARCH4大学データ）</h2>'
+        + '<section id="s89-hub-links"><h2>追加ページ（記述・論述対策、志望校別の併願戦略、模試の活用と復習、過去問の使い方、MARCH4大学データ）</h2>'
         + '<p class="s58-island">記述・論述の答案の作り方、志望校別の併願の組み方、模試の判定・失点分類・解き直し、'
           "過去問の時期・年数・復習、青山学院・立教・中央・法政の令和9年度データを追加しています。</p>"
         + '<ul class="s86-link-list">' + "".join(items) + "</ul></section>"

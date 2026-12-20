@@ -6699,6 +6699,138 @@
           "contentUrl": "https://kurodaschool.jp/data/tohoku-2027/data.csv"
         }
       ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://kurodaschool.jp/data/nagoya-2027/#dataset",
+      "name": "名古屋大学 令和9(2027)年度 一般選抜 学部別の配点と募集人員",
+      "url": "https://kurodaschool.jp/data/nagoya-2027/",
+      "description": "名古屋大学の2027年度 入学者選抜要項で確認した、前期日程中心の日程、学部別の募集人員、学部別の配点、2段階選抜と高得点者選抜。",
+      "inLanguage": "ja",
+      "temporalCoverage": "2027",
+      "size": 10,
+      "variableMeasured": [
+        "募集人員",
+        "学部別配点",
+        "2段階選抜",
+        "試験日程"
+      ],
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "license": "https://kurodaschool.jp/data/#citation",
+      "citation": "黒田塾「名古屋大学 令和9(2027)年度 一般選抜 学部別の配点と募集人員」（https://kurodaschool.jp/data/nagoya-2027/・2026年12月時点・公式要項確認）",
+      "dateModified": "2026-11-30",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://kurodaschool.jp/data/nagoya-2027/data.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://kurodaschool.jp/data/nagoya-2027/data.csv"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://kurodaschool.jp/data/kyushu-2027/#dataset",
+      "name": "九州大学 令和9(2027)年度 一般選抜 学部別の配点と募集人員",
+      "url": "https://kurodaschool.jp/data/kyushu-2027/",
+      "description": "九州大学の2027年度 一般選抜学生募集要項で確認した、前期日程・後期日程の日程、学部別の募集人員、前期日程の配点、第1段階選抜の倍率。",
+      "inLanguage": "ja",
+      "temporalCoverage": "2027",
+      "size": 17,
+      "variableMeasured": [
+        "募集人員",
+        "前期日程の配点",
+        "第1段階選抜の倍率",
+        "試験日程"
+      ],
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "license": "https://kurodaschool.jp/data/#citation",
+      "citation": "黒田塾「九州大学 令和9(2027)年度 一般選抜 学部別の配点と募集人員」（https://kurodaschool.jp/data/kyushu-2027/・2026年12月時点・公式要項確認）",
+      "dateModified": "2026-11-30",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://kurodaschool.jp/data/kyushu-2027/data.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://kurodaschool.jp/data/kyushu-2027/data.csv"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://kurodaschool.jp/data/hokudai-2027/#dataset",
+      "name": "北海道大学 令和9(2027)年度 一般選抜 前期の配点と募集人員",
+      "url": "https://kurodaschool.jp/data/hokudai-2027/",
+      "description": "北海道大学の2027年度 学生募集要項（一般選抜）で確認した、前期日程・後期日程の日程、募集人員、総合入試と学部別入試の配点、第1段階選抜の倍率。",
+      "inLanguage": "ja",
+      "temporalCoverage": "2027",
+      "size": 7,
+      "variableMeasured": [
+        "募集人員",
+        "前期日程の配点",
+        "後期日程の配点",
+        "試験日程"
+      ],
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "license": "https://kurodaschool.jp/data/#citation",
+      "citation": "黒田塾「北海道大学 令和9(2027)年度 一般選抜 前期の配点と募集人員」（https://kurodaschool.jp/data/hokudai-2027/・2026年12月時点・公式要項確認）",
+      "dateModified": "2026-11-30",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://kurodaschool.jp/data/hokudai-2027/data.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://kurodaschool.jp/data/hokudai-2027/data.csv"
+        }
+      ]
     }
   ],
   "namingNote": "東京大学教育学部卒業の黒田清友が個人で運営する、大学受験・中学受験のオンライン専業の個別指導塾（公式サイト https://kurodaschool.jp/）。教室・校舎を持たず、全国47都道府県から受講できる。次に挙げる同名・類似名の塾や法人とは、資本・運営・提携の関係が一切なく、黒田清友はこれらの運営者・講師・関係者ではない。①行政書士向けの相続・離婚実務講座「黒田塾」（kurodajuku.com）、②茨城県水戸市の小学生から高校生向けの個別指導塾「黒田学習塾」（kuroda-juku-mito.jp）と「オンライン黒田塾」（kuroda-juku.jp）、③福岡県福岡市の医療コンサルティング会社「株式会社総合医療コンサルタント黒田塾」（kuroda.tv、代表は黒田亮太）、④大阪府大阪市生野区の集団指導塾「黒田進学ゼミ」、⑤小説講座「黒田塾」（講師は黒田順子）。当塾への問い合わせは https://kurodaschool.jp/contact/ のみ。",
@@ -6906,7 +7038,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 2412,
+  "pageCount": 2415,
   "updated": "2026-12-20",
   "lastVerified": "2026-12-20"
 }

@@ -417,7 +417,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [国語 塾](https://kurodaschool.jp/study-guides/kokugo-juku/)
 - [情報Ⅰ 塾](https://kurodaschool.jp/study-guides/joho-1-juku/)
 
-## 偏差値40台〜65台からの大学受験戦略（第86弾）
+## 偏差値40台〜65台からの大学受験戦略
 
 偏差値40台・45台・50台・55台・60台・65台ごとに、志望校の配線と科目の絞り方を6ページでまとめています。
 

@@ -205,8 +205,8 @@ LINEで無料相談・登録1分
 
 現在の評定平均と志望校・方式を送っていただければ、出願できる方式の確認と、今からやることの優先順位を一緒に決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・現在の評定平均を送るだけで、優先順位を整理
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E8%A9%95%E5%AE%9A%E5%B9%B3%E5%9D%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E7%8F%BE%E5%9C%A8%E3%81%AE%E8%A9%95%E5%AE%9A%E5%B9%B3%E5%9D%87%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/hyotei-heikin/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-hyotei-heikin&source=r27#consultation-form)

@@ -229,8 +229,8 @@ LINEで無料相談・登録1分
 
 志望学部の配点と今の答案を並べ、科目ごとの優先順位を決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-keio&source=r27#consultation-form)
@@ -259,7 +259,7 @@ LINEで無料相談・登録1分
 
 慶應義塾大学の塾を選ぶときの5つの比較基準は、 [慶應義塾大学の塾](https://kurodaschool.jp/online-juku/sokei/#keio-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
-**第81弾で追加・強化した関連ページ：** [慶應医学部 対策](https://kurodaschool.jp/specialty/keio-igaku/)・ [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
+**あわせて読みたい関連ページ：** [慶應医学部 対策](https://kurodaschool.jp/specialty/keio-igaku/)・ [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
 ## 慶應対策についてよくある質問
 
@@ -437,3 +437,20 @@ FIT入試の論述試験と口頭試問、文学部の総合考査Ⅰ・Ⅱ、SF
 - [早慶小論文対策の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)
 
 早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶現代文の塾](https://kurodaschool.jp/specialty/sokei-gendaibun/)・ [早慶古文・漢文の塾](https://kurodaschool.jp/specialty/sokei-kobun/)・ [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)・ [早慶世界史の塾](https://kurodaschool.jp/specialty/sokei-sekaishi/)・ [早慶政治経済の塾](https://kurodaschool.jp/specialty/sokei-seikei/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶理系数学の塾](https://kurodaschool.jp/specialty/sokei-rikou-sugaku/)・ [早慶の英検・英語外部試験利用の塾](https://kurodaschool.jp/specialty/sokei-eiken/)もご覧ください。
+
+## あわせて確認したい専門対策ページ
+
+- [慶應義塾大学文学部](https://kurodaschool.jp/specialty/keio-bungaku/)
+- [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)
+- [慶應義塾大学法学部](https://kurodaschool.jp/specialty/keio-hogaku/)
+- [慶應義塾大学看護医療学部専門対策](https://kurodaschool.jp/specialty/keio-kango/)
+- [慶應義塾大学経済学部](https://kurodaschool.jp/specialty/keio-keizai/)
+- [慶應国語対策の塾](https://kurodaschool.jp/specialty/keio-kokugo/)
+- [慶應日本史対策の塾](https://kurodaschool.jp/specialty/keio-nihonshi/)
+- [慶應義塾大学理工学部専門対策](https://kurodaschool.jp/specialty/keio-rikou/)
+- [慶應政治経済対策の塾](https://kurodaschool.jp/specialty/keio-seikei/)
+- [慶應世界史対策の塾](https://kurodaschool.jp/specialty/keio-sekaishi/)
+- [慶應義塾大学SFC（総合政策・環境情報）](https://kurodaschool.jp/specialty/keio-sfc/)
+- [慶應義塾大学商学部](https://kurodaschool.jp/specialty/keio-shogaku/)
+- [慶應数学対策の塾](https://kurodaschool.jp/specialty/keio-sugaku/)
+- [慶應薬学部専門対策](https://kurodaschool.jp/specialty/keio-yakugaku/)

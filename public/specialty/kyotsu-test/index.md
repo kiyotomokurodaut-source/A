@@ -188,8 +188,8 @@ LINEで無料相談・登録1分
 
 一般論ではなく、今の答案と志望校の形式から、次に直す一点を決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [先に料金と受講形態を見る](https://kurodaschool.jp/pricing/#formats) [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-kyotsu-test&source=r27#consultation-form)
@@ -210,7 +210,7 @@ LINEで無料相談・登録1分
 
 関連： [共通テスト対策の年間設計](https://kurodaschool.jp/daigaku-juken/kyotsu-test/)・ [共通テストの過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)・ [2027年度の予想](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/)
 
-## 共通テスト科目別の対策（12科目・第81弾追加）
+## 共通テスト科目別の対策（12科目）
 
 共通テストの12科目について、配点・時間配分・演習の順番を科目別にまとめました。
 
@@ -325,7 +325,7 @@ LINEで無料相談・登録1分
 
 電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
-## 科目別・場面別の対策ガイド（第77弾で16本を追加）
+## 科目別・場面別の対策ガイド
 
 2027年度の共通テストは7教科21科目です。科目ごとの配点と時間配分、目標点の作り方、出願と本番の手続きまで、無料の学習ガイドで確認できます。黒田塾の指導範囲は英語・数学・国語・社会・小論文・面接と、理科の基礎科目です（[料金・プラン](https://kurodaschool.jp/pricing/)）。
 
@@ -390,3 +390,8 @@ LINEで無料相談・登録1分
 ## 直前期の進め方を具体化するガイド
 
 共通テスト本番が近づいたら、残り期間の使い方を時期ごとに切り替えることが大切です。 [共通テストまで残り6週間の対策](https://kurodaschool.jp/study-guides/kyotsu-6weeks-student/)で優先順位を決め、 [共通テスト前日・当日の過ごし方](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)で本番の動きを確認し、試験後は [共通テスト後の切り替え方](https://kurodaschool.jp/study-guides/kyotsu-after-switch/)で二次試験・私大入試へ素早く移行しましょう。
+
+## あわせて確認したい専門対策ページ
+
+- [共通テスト日本史の対策](https://kurodaschool.jp/study-guides/kyotsu-nihonshi/)
+- [共通テスト世界史の対策](https://kurodaschool.jp/study-guides/kyotsu-sekaishi/)

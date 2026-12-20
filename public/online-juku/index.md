@@ -111,8 +111,8 @@ LINEで無料相談・登録1分
 
 読んで分かったつもりになっていないかを、答案と計画で確認します。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%AE%E5%A4%A7%E5%AD%A6%E7%BE%A4%E5%88%A5%E5%AF%BE%E7%AD%96%EF%BD%9C%E6%9D%B1%E5%A4%A7%E3%83%BB%E6%97%A9%E6%85%B6%E3%83%BBMARCH%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E4%BB%8A%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
@@ -203,11 +203,11 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 
 できます。公式LINEから45分の無料面談・相談だけでも歓迎します。無理な勧誘はしません。
 
-## 大学受験のオンライン塾｜選び方・費用・比較・時期別ガイド（第85弾）
+## 大学受験のオンライン塾｜選び方・費用・比較・時期別ガイド
 
 [大学受験 オンライン塾 おすすめ](https://kurodaschool.jp/online-juku/osusume/)・ [大学受験 オンライン塾 選び方](https://kurodaschool.jp/online-juku/erabikata/)・ [大学受験 オンライン塾 費用](https://kurodaschool.jp/online-juku/hiyou/)・ [大学受験 オンライン塾 比較](https://kurodaschool.jp/online-juku/hikaku/)・ [オンライン塾 高1から](https://kurodaschool.jp/online-juku/kou1-kara/)・ [オンライン塾 高2から](https://kurodaschool.jp/online-juku/kou2-kara/)・ [オンライン塾 高3から](https://kurodaschool.jp/online-juku/kou3-kara/)・ [オンライン塾 再受験](https://kurodaschool.jp/online-juku/saijuken/)・ [オンライン塾 既卒](https://kurodaschool.jp/online-juku/kisotsu/)・ [仮面浪人 オンライン塾](https://kurodaschool.jp/online-juku/kamen-ronin/)・ [オンライン塾 直前期](https://kurodaschool.jp/online-juku/chokuzen/)・ [オンライン塾 保護者](https://kurodaschool.jp/online-juku/oya/)
 
-## 掛け持ち・併用・両立と参考書ルート×個別指導（第86弾）
+## 掛け持ち・併用・両立と参考書ルート×個別指導
 
 オンライン塾の掛け持ち・予備校併用・学校や部活との両立と、5科目の参考書ルートを10ページでまとめています。
 

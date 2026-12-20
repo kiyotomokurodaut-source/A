@@ -322,8 +322,8 @@ LINEで無料相談・登録1分
 
 一般論ではなく、今の答案と志望校の形式から、次に直す一点を決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%AD%A6%E6%A0%A1%E6%8E%A8%E8%96%A6%E5%9E%8B%E9%81%B8%E6%8A%9C%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-suisen&source=r27#consultation-form)
@@ -522,3 +522,59 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [共通テスト専門対策。科目ごとの目標点から、得点を設計する。](https://kurodaschool.jp/specialty/kyotsu-test/)・ [総合型選抜専門対策。志望理由書・小論文・面接を、一つの軸で仕上げる。](https://kurodaschool.jp/specialty/sogogata/)・ [二次試験・記述専門対策。知識を、得点になる答案に変える。](https://kurodaschool.jp/specialty/nijishiken/)・ [高1・高2専門対策。志望校の形式を知り、基礎を正しく固める。](https://kurodaschool.jp/specialty/kou1-kou2/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## あわせて確認したい専門対策ページ
+
+- [青山学院の推薦・総合型対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)
+- [千葉大の推薦・総合型対策](https://kurodaschool.jp/specialty/chiba-suisen/)
+- [中央の推薦・総合型対策](https://kurodaschool.jp/specialty/chuo-suisen/)
+- [獨協大の推薦・総合型対策](https://kurodaschool.jp/specialty/dokkyo-suisen/)
+- [同志社の推薦・総合型対策](https://kurodaschool.jp/specialty/doshisha-suisen/)
+- [学習院の推薦・総合型対策](https://kurodaschool.jp/specialty/gakushuin-suisen/)
+- [広島大学 推薦・総合型](https://kurodaschool.jp/specialty/hiroshima-suisen/)
+- [一橋大の推薦・総合型対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)
+- [北大の推薦・総合型対策](https://kurodaschool.jp/specialty/hokudai-suisen/)
+- [法政の推薦・総合型対策](https://kurodaschool.jp/specialty/hosei-suisen/)
+- [ICUの推薦・総合型対策](https://kurodaschool.jp/specialty/icu-suisen/)
+- [金沢大学 推薦・総合型](https://kurodaschool.jp/specialty/kanazawa-suisen/)
+- [関西大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kansai-suisen/)
+- [慶應の推薦・総合型対策](https://kurodaschool.jp/specialty/keio-suisen/)
+- [近畿大の推薦・総合型対策](https://kurodaschool.jp/specialty/kindai-suisen/)
+- [神戸大の推薦・総合型対策](https://kurodaschool.jp/specialty/kobe-suisen/)
+- [公募推薦対策](https://kurodaschool.jp/specialty/kobo-suisen/)
+- [駒澤大の推薦・総合型対策](https://kurodaschool.jp/specialty/komazawa-suisen/)
+- [甲南大の推薦・総合型対策](https://kurodaschool.jp/specialty/konan-suisen/)
+- [熊本大学 推薦・総合型](https://kurodaschool.jp/specialty/kumamoto-suisen/)
+- [関西学院の推薦・総合型対策](https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/)
+- [京都大学 特色入試・推薦](https://kurodaschool.jp/specialty/kyodai-suisen/)
+- [京都産業大の推薦・総合型対策](https://kurodaschool.jp/specialty/kyoto-sangyo-suisen/)
+- [九州大学 推薦・総合型](https://kurodaschool.jp/specialty/kyushu-suisen/)
+- [明治学院大の推薦・総合型対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/)
+- [明治の推薦・総合型対策](https://kurodaschool.jp/specialty/meiji-suisen/)
+- [名古屋大学 推薦・総合型](https://kurodaschool.jp/specialty/nagoya-suisen/)
+- [日本女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/)
+- [日本大の推薦・総合型対策](https://kurodaschool.jp/specialty/nihon-suisen/)
+- [新潟大学 推薦・総合型](https://kurodaschool.jp/specialty/niigata-suisen/)
+- [お茶の水女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/ochanomizu-suisen/)
+- [岡山大学 推薦・総合型](https://kurodaschool.jp/specialty/okayama-suisen/)
+- [大阪大学 推薦・総合型](https://kurodaschool.jp/specialty/osaka-suisen/)
+- [立教の推薦・総合型対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)
+- [立命館の推薦・総合型対策](https://kurodaschool.jp/specialty/ritsumeikan-suisen/)
+- [龍谷大の推薦・総合型対策](https://kurodaschool.jp/specialty/ryukoku-suisen/)
+- [埼玉大の推薦・総合型対策](https://kurodaschool.jp/specialty/saitama-suisen/)
+- [成城大の推薦・総合型対策](https://kurodaschool.jp/specialty/seijo-suisen/)
+- [成蹊大の推薦・総合型対策](https://kurodaschool.jp/specialty/seikei-suisen/)
+- [専修大の推薦・総合型対策](https://kurodaschool.jp/specialty/senshu-suisen/)
+- [上智の推薦・総合型対策](https://kurodaschool.jp/specialty/sophia-suisen/)
+- [東北大の推薦・総合型対策](https://kurodaschool.jp/specialty/tohoku-suisen/)
+- [東京外大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/)
+- [東京学芸大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/)
+- [東京女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-joshi-suisen/)
+- [東京科学大学 推薦・総合型](https://kurodaschool.jp/specialty/tokyo-kagaku-suisen/)
+- [東京理科大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-rika-suisen/)
+- [都立大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)
+- [東洋大の推薦・総合型対策](https://kurodaschool.jp/specialty/toyo-suisen/)
+- [津田塾大の推薦・総合型対策](https://kurodaschool.jp/specialty/tsuda-suisen/)
+- [筑波大の推薦・総合型対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)
+- [早稲田の推薦・総合型対策](https://kurodaschool.jp/specialty/waseda-suisen/)
+- [横国大の推薦・総合型対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)

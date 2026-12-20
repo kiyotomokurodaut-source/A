@@ -173,8 +173,8 @@ LINEで無料相談・登録1分
 
 志望学部の配点と今の答案を並べ、科目ごとの優先順位を決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-chuo&source=r27#consultation-form)
@@ -197,7 +197,7 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 
 中央大学の塾を選ぶときの5つの比較基準は、 [MARCH塾の大学別の選び方](https://kurodaschool.jp/online-juku/march/#chuo-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
-**第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
+**あわせて読みたい関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
 ## 中央大学の学部別対策ページ
 
@@ -323,3 +323,8 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 公式LINEで「中央大学志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい専門対策ページ
+
+- [中央大学法学部対策](https://kurodaschool.jp/specialty/chuo-hogaku/)
+- [中央大学経済学部対策](https://kurodaschool.jp/specialty/chuo-keizai/)

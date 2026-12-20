@@ -72,8 +72,8 @@ LINEで無料相談・登録1分
 
 読んで分かったつもりになっていないかを、答案と計画で確認します。志望校にそのまま当てはめる必要はありません。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [LINEで無料相談（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8CMARCH%E5%90%8C%E5%A3%AB%E3%81%AE%E4%BD%B5%E9%A1%98%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=guide&source=r27#consultation-form)
@@ -107,5 +107,7 @@ MARCHは全部受けるべきですか？
 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=march-heigan)｜ [お問い合わせフォームはこちら](https://kurodaschool.jp/contact/)｜電話： [090-8473-2403](tel:09084732403)
 
 ## あわせて確認したい対策ページ
+
+MARCHの併願は、第一志望の対策を軸に、出題形式の近い学部を選び、日程の間隔と科目の重なりを確認してから決めます。迷ったときは、 [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)もあわせて読んでください。
 
 [MARCH対策](https://kurodaschool.jp/online-juku/march/)・ [明治大学政治経済学部対策](https://kurodaschool.jp/specialty/meiji-seikei/)・ [立教大学経営学部対策](https://kurodaschool.jp/specialty/rikkyo-keiei/)・ [中央大学法学部対策](https://kurodaschool.jp/specialty/chuo-hogaku/)・ [法政大学経済学部対策](https://kurodaschool.jp/specialty/hosei-keizai/)・ [料金とプラン](https://kurodaschool.jp/pricing/)

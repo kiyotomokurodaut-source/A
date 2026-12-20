@@ -35,7 +35,7 @@ XL_END = "<!-- s86:xlink:end -->"
 
 HUBS = {
     "/juku/": (
-        "E判定・D判定からの逆転合格と塾の掛け持ち・二次直前（第86弾）",
+        "E判定・D判定からの逆転合格と塾の掛け持ち・二次直前",
         "逆転合格を志望校帯別に10ページ、塾の掛け持ちと二次直前を3ページで整理しています。",
         ["gyakuten-todai", "gyakuten-kyodai", "gyakuten-sokei", "gyakuten-march",
          "gyakuten-kankandoritsu", "gyakuten-kokkoritsu", "gyakuten-igakubu",
@@ -43,18 +43,18 @@ HUBS = {
          "kake-mochi", "yobiko-heiyou", "niji-chokuzen"],
     ),
     "/online-juku/": (
-        "掛け持ち・併用・両立と参考書ルート×個別指導（第86弾）",
+        "掛け持ち・併用・両立と参考書ルート×個別指導",
         "オンライン塾の掛け持ち・予備校併用・学校や部活との両立と、5科目の参考書ルートを10ページでまとめています。",
         ["kake-mochi", "yobiko-heiyou", "gakkou-heiyou", "bukatsu-online", "shudan-heiyou",
          "eigo-sankosho", "sugaku-sankosho", "kokugo-sankosho", "nihonshi-sankosho", "sekaishi-sankosho"],
     ),
     "/hikaku/": (
-        "塾の掛け持ち・予備校との併用・費用の比較（第86弾）",
+        "塾の掛け持ち・予備校との併用・費用の比較",
         "塾の掛け持ち、予備校とオンライン塾の併用、2つ掛け持ち、費用の総額、集団と個別の併用を5ページで比べます。",
         ["kake-mochi", "yobiko-online-heiyou", "juku-futatsu", "online-plus-yobiko", "shudan-kobetsu-heiyou"],
     ),
     "/site-map/": (
-        "共通テスト後・二次直前1か月・参考書ルート（第86弾の学習ガイド）",
+        "共通テスト後・二次直前1か月・参考書ルート（学習ガイド）",
         "共通テスト後の1か月、二次直前1か月、5科目の参考書ルートを16ページの学習ガイドにまとめています。",
         ["/study-guides/kyotsu-after-1month/", "/study-guides/niji-1month-todai/", "/study-guides/niji-1month-sokei/",
          "/study-guides/niji-1month-march/", "/study-guides/niji-1month-kokkoritsu/", "/study-guides/kyotsu-after-todai/",
@@ -64,7 +64,7 @@ HUBS = {
          "/study-guides/sekaishi-route-juken/"],
     ),
     "/daigaku-juken/": (
-        "偏差値40台〜65台からの大学受験戦略（第86弾）",
+        "偏差値40台〜65台からの大学受験戦略",
         "偏差値40台・45台・50台・55台・60台・65台ごとに、志望校の配線と科目の絞り方を6ページでまとめています。",
         ["hensachi-40", "hensachi-45", "hensachi-50", "hensachi-55", "hensachi-60", "hensachi-65"],
     ),

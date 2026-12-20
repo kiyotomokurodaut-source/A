@@ -220,8 +220,8 @@ def mid_cta_block(title: str, slug: str) -> str:
         '<h2 class="r27-heading" id="r27-cta-title">この内容を、自分の答案と計画で確かめる</h2>'
         '<p class="r27-lead">読んで分かったつもりになっていないかを、答案と計画で確認します。'
         "志望校にそのまま当てはめる必要はありません。</p>"
-        '<ul class="r27-points"><li>無理な勧誘はしません（相談だけでも歓迎）</li>'
-        "<li>東大教育学部卒の黒田が直接返信（原則24時間以内）</li>"
+        '<ul class="r27-points"><li>無料・勧誘なし（相談だけでも歓迎）</li>'
+        "<li>東大教育学部卒の黒田が直接返信（24時間以内返信）</li>"
         "<li>学年・志望校・模試の結果を送るだけで、学習の優先順位を整理</li></ul>"
         '<div class="r27-actions">'
         f'<a class="r27-line" href="{href}" target="_blank" rel="noopener" '

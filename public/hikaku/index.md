@@ -316,13 +316,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾 比較サイトの使い方](https://kurodaschool.jp/hikaku/juku-hikaku-site/)
 - [塾見学・体験授業の質問リスト](https://kurodaschool.jp/hikaku/juku-kengaku-shitsumon/)
 
-## 1科目だけ・乗り換え・退会・面談の比較ガイド（第85弾）
+## 1科目だけ・乗り換え・退会・面談の比較ガイド
 
 [1科目だけ塾](https://kurodaschool.jp/hikaku/ichikamoku-juku/)・ [集団塾から個別指導へ](https://kurodaschool.jp/hikaku/shudan-kara-kobetsu/)・ [塾の退会](https://kurodaschool.jp/hikaku/juku-taikai/)・ [塾が合わない](https://kurodaschool.jp/hikaku/juku-awanai/)・ [オンライン塾に乗り換え](https://kurodaschool.jp/hikaku/tenseki-online/)・ [塾の面談で聞くこと](https://kurodaschool.jp/hikaku/mensetsu-shitsumon/)
 
 [大手塾と個人塾の違い](https://kurodaschool.jp/hikaku/oote-vs-kojinjuku/)
 
-## 塾の掛け持ち・予備校との併用・費用の比較（第86弾）
+## 塾の掛け持ち・予備校との併用・費用の比較
 
 塾の掛け持ち、予備校とオンライン塾の併用、2つ掛け持ち、費用の総額、集団と個別の併用を5ページで比べます。
 

@@ -349,7 +349,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 総合型・学校推薦型と一般選抜の両立を、専願か併願かの確認、…
 
-## 第78弾で追加した学習ガイド（14本）
+## 追加した学習ガイド（14本）
 
 中学受験・高校受験・英検・大学別の英語・計画の入口を追加しました。すべて無料で読めます。
 
@@ -1339,8 +1339,8 @@ LINEで無料相談・登録1分
 
 読んで分かったつもりになっていないかを、答案と計画で確認します。記事をそのまま当てはめる必要はありません。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E7%84%A1%E6%96%99%E3%81%AE%E5%8F%97%E9%A8%93%E5%8B%89%E5%BC%B7%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides&source=r27#consultation-form)
@@ -1398,7 +1398,7 @@ LINEで無料相談・登録1分
 - [高校受験の内申｜計算の手順と推薦との関係](https://kurodaschool.jp/study-guides/koukou-naishin/)
 - [内申点が足りないとき｜方式ごとの比較と判断](https://kurodaschool.jp/study-guides/naishin-tarinai/)
 
-## 第81弾で追加した学習ガイド（定期テスト・小論文）
+## 追加した学習ガイド（定期テスト・小論文）
 
 定期テストの勉強法と、総合型・学校推薦型の小論文対策を追加しました。無料で読めます。
 
@@ -1427,6 +1427,6 @@ LINEで無料相談・登録1分
 
 黒田清友（東京大学教育学部卒・黒田塾代表）です。個別の答案添削は単発1答案3,000円から、相談は公式LINEの45分無料面談から始められます。
 
-## 再受験・高1高2・定期テスト・保護者の学習ガイド（第85弾）
+## 再受験・高1高2・定期テスト・保護者の学習ガイド
 
 [再受験 塾](https://kurodaschool.jp/study-guides/saijuken-juku/)・ [再受験 勉強法](https://kurodaschool.jp/study-guides/saijuken-benkyo/)・ [医学部 再受験](https://kurodaschool.jp/study-guides/saijuken-igaku/)・ [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)・ [再受験 費用](https://kurodaschool.jp/study-guides/saijuken-hiyou/)・ [既卒 塾](https://kurodaschool.jp/study-guides/kisotsu-juku/)・ [仮面浪人 勉強法](https://kurodaschool.jp/study-guides/kamen-ronin-study/)・ [高1 英語 塾](https://kurodaschool.jp/study-guides/kou1-eigo/)・ [高1 数学 塾](https://kurodaschool.jp/study-guides/kou1-sugaku/)・ [高2 英語 塾](https://kurodaschool.jp/study-guides/kou2-eigo/)・ [高2 数学 塾](https://kurodaschool.jp/study-guides/kou2-sugaku/)・ [高1 定期テスト](https://kurodaschool.jp/study-guides/kou1-teiki-test/)・ [高2 定期テスト](https://kurodaschool.jp/study-guides/kou2-teiki-test/)・ [保護者 塾 面談](https://kurodaschool.jp/study-guides/oya-juku-mensetsu/)・ [保護者 塾 費用](https://kurodaschool.jp/study-guides/oya-juku-hiyou/)・ [保護者 塾選び](https://kurodaschool.jp/study-guides/oya-juku-erabi/)

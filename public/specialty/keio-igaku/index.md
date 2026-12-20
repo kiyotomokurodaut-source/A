@@ -1,5 +1,5 @@
 ---
-title: "慶應医学部に強い塾・黒田塾｜500点配分と第2次小論文・面接対策"
+title: "慶應義塾大学医学部 2027年度 第1次500点の配点｜黒田塾"
 url: "https://kurodaschool.jp/specialty/keio-igaku/"
 description: "慶應義塾大学医学部の対策なら黒田塾。500点配分の取り方と第2次試験の小論文・面接の準備を、東大教育学部卒の代表が個別に設計します。45分の無料相談あり。東大卒の代表が担当します。"
 updated: "2026-12-20"
@@ -268,8 +268,8 @@ LINEで無料相談・登録1分
 
 一般論ではなく、今の答案と志望校の形式から、次に直す一点を決めます。
 
-- 無理な勧誘はしません（相談だけでも歓迎）
-- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 無料・勧誘なし（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（24時間以内返信）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6%E5%8C%BB%E5%AD%A6%E9%83%A8%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-keio-igaku&source=r27#consultation-form)
@@ -278,7 +278,7 @@ LINEで無料相談・登録1分
 
 医学部の理科を外部に任せ、英語・数学・小論文を塾で見る分担の組み方は [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)にまとめています。
 
-**第81弾で追加・強化した関連ページ：** [東京大学医学部 対策](https://kurodaschool.jp/specialty/todai-igaku/)・ [東京慈恵会医科大学医学部 対策](https://kurodaschool.jp/specialty/jikei-igaku/)・ [順天堂大学医学部 対策](https://kurodaschool.jp/specialty/juntendo-igaku/)・ [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)・ [昭和医科大学医学部 対策](https://kurodaschool.jp/specialty/showa-igaku/)
+**あわせて読みたい関連ページ：** [東京大学医学部 対策](https://kurodaschool.jp/specialty/todai-igaku/)・ [東京慈恵会医科大学医学部 対策](https://kurodaschool.jp/specialty/jikei-igaku/)・ [順天堂大学医学部 対策](https://kurodaschool.jp/specialty/juntendo-igaku/)・ [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)・ [昭和医科大学医学部 対策](https://kurodaschool.jp/specialty/showa-igaku/)
 
 ## 黒田塾の医学部対策の対応範囲
 
