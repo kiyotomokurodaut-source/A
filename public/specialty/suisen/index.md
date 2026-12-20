@@ -604,3 +604,28 @@ LINEで無料相談・登録1分
 - [大妻女子大学の推薦・総合型対策](https://kurodaschool.jp/specialty/otsuma-joshi-suisen/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 推薦・総合型の併願・書類・学部別ガイド
+
+推薦・総合型の併願設計、学部×科目の対策、書類・面接の進め方をまとめたガイドです。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は料金・プランのページが正本です。
+
+- [国公立の推薦と一般選抜は併願できるか](https://kurodaschool.jp/study-guides/kokuritsu-suisen-ippan-heigan/)
+- [総合型選抜と国公立一般選抜の併願設計](https://kurodaschool.jp/study-guides/sogogata-kokuritsu-heigan/)
+- [推薦入試の専願と併願の違いと選び方](https://kurodaschool.jp/study-guides/suisen-sengan-heigan/)
+- [公募推薦と一般選抜の併願の組み方](https://kurodaschool.jp/study-guides/kobo-suisen-ippan-heigan/)
+- [地方国公立の推薦・総合型の選び方](https://kurodaschool.jp/study-guides/chiho-kokuritsu-suisen/)
+- [女子大の推薦・総合型と併願の組み方](https://kurodaschool.jp/study-guides/joshi-dai-suisen-heigan/)
+- [法学部志望の英語対策の優先順位](https://kurodaschool.jp/study-guides/hogaku-eigo-taisaku/)
+- [経済学部に数学は必要か、受験と入学後](https://kurodaschool.jp/study-guides/keizai-gakubu-sugaku/)
+- [文学部志望の古文対策の進め方](https://kurodaschool.jp/study-guides/bungaku-kobun-taisaku/)
+- [教育学部志望の小論文・面接対策](https://kurodaschool.jp/study-guides/kyoiku-gakubu-shoronbun/)
+- [国際系学部の英語検定利用入試の使い方](https://kurodaschool.jp/study-guides/kokusai-gakubu-eigo-kentei/)
+- [社会学部志望の小論文対策の進め方](https://kurodaschool.jp/study-guides/shakai-gakubu-shoronbun/)
+- [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
+- [英検を推薦・総合型で使う方法](https://kurodaschool.jp/study-guides/eiken-suisen-nyushi/)
+- [経済学部の志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho-keizai-gakubu/)
+- [高3の秋から推薦・総合型の準備は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-suisen-junbi/)
+- [高2から始める推薦・総合型の準備](https://kurodaschool.jp/study-guides/kou2-suisen-junbi/)
+- [推薦入試の書類の書き方と注意点](https://kurodaschool.jp/study-guides/suisen-shorui-kakikata/)
+- [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
+- [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
