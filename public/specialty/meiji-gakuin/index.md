@@ -168,6 +168,8 @@ B日程は論文・論述・講義形式など学科色が強く、対策の追�
 
 ## 明治学院大学対策で、いま最優先の一手を決める。
 
+公式LINE追加後は「明治学院大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 45分で現在地・科目配分・次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-meiji-gakuin-strategy&source=site#consultation-flow)

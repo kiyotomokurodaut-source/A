@@ -277,3 +277,7 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒・黒田塾代表）。同志社大学は、同じ大学の中でも全学部日程と学部個別日程、文系型と理系型で配点が変わり、法学部・経済学部には英語80点の基準点があります。日程と配点を並べたうえで、第一志望から逆算する計画を取っています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 学部別・併願・逆引きの関連ページ
+
+[同志社大学商学部対策](https://kurodaschool.jp/specialty/doshisha-shogaku/)・ [同志社大学経済学部対策](https://kurodaschool.jp/specialty/doshisha-keizai/)

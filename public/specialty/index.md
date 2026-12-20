@@ -894,6 +894,21 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
+## 医学部の大学別対策ページ（追加分）
+
+主要医学部のうち、対策ページを追加した大学です。
+
+- [神戸大学医学部 対策](https://kurodaschool.jp/specialty/kobe-igaku/)
+- [大阪公立大学医学部 対策](https://kurodaschool.jp/specialty/osaka-kouritsu-igaku/)
+- [名古屋市立大学医学部 対策](https://kurodaschool.jp/specialty/nagoya-shiritsu-igaku/)
+- [京都府立医科大学医学部 対策](https://kurodaschool.jp/specialty/kyoto-furitsu-ika/)
+- [自治医科大学医学部 対策](https://kurodaschool.jp/specialty/jichi-ika/)
+- [防衛医科大学校医学科 対策](https://kurodaschool.jp/specialty/boei-ika/)
+- [産業医科大学医学部 対策](https://kurodaschool.jp/specialty/sangyo-ika/)
+- [東京医科大学医学部 対策](https://kurodaschool.jp/specialty/tokyo-ika/)
+- [帝京大学医学部 対策](https://kurodaschool.jp/specialty/teikyo-igaku/)
+- [北里大学医学部 対策](https://kurodaschool.jp/specialty/kitasato-igaku/)
+
 ## 第81弾で追加した大学別・医学部の対策ページ
 
 旧帝大・医学部・地方国公立のうち、第81弾で対策ページを追加した大学です。
@@ -926,6 +941,19 @@ LINEで無料相談・登録1分
 - [横浜市立大学医学部 対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-igaku/)
 
 [共通テスト科目別の対策（12科目）](https://kurodaschool.jp/kyotsu/)／ [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)／ [中学受験の学習計画の立て方](https://kurodaschool.jp/chugaku-juken/gakushu-keikaku/)
+
+## 大学別小論文対策
+
+大学ごとに、どの学部・方式で小論文が課されるかと出題形式が違います。志望校のページで形式を確認してください。
+
+- [上智大学 小論文対策](https://kurodaschool.jp/specialty/sophia-shoronbun/)
+- [ICU（国際基督教大学） 小論文対策](https://kurodaschool.jp/specialty/icu-shoronbun/)
+- [一橋大学 小論文対策](https://kurodaschool.jp/specialty/hitotsubashi-shoronbun/)
+- [筑波大学 小論文対策](https://kurodaschool.jp/specialty/tsukuba-shoronbun/)
+- [横浜国立大学 小論文対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-shoronbun/)
+- [神戸大学 小論文対策](https://kurodaschool.jp/specialty/kobe-shoronbun/)
+- [大阪公立大学 小論文対策](https://kurodaschool.jp/specialty/osaka-kouritsu-shoronbun/)
+- [九州大学 小論文対策](https://kurodaschool.jp/specialty/kyushu-shoronbun/)
 
 ## 専門対策についてよくある質問
 
@@ -994,3 +1022,11 @@ LINEで無料相談・登録1分
 ## 地方大学の大学別対策ページ
 
 [鳥取大学対策](https://kurodaschool.jp/specialty/tottori-daigaku/)・ [島根大学対策](https://kurodaschool.jp/specialty/shimane-daigaku/)・ [山口大学対策](https://kurodaschool.jp/specialty/yamaguchi-daigaku/)・ [徳島大学対策](https://kurodaschool.jp/specialty/tokushima-daigaku/)・ [香川大学対策](https://kurodaschool.jp/specialty/kagawa-daigaku/)・ [愛媛大学対策](https://kurodaschool.jp/specialty/ehime-daigaku/)・ [高知大学対策](https://kurodaschool.jp/specialty/kochi-daigaku/)・ [四国大学対策](https://kurodaschool.jp/specialty/shikoku-daigaku/)・ [徳島文理大学対策](https://kurodaschool.jp/specialty/tokushima-bunri/)・ [松山大学対策](https://kurodaschool.jp/specialty/matsuyama/)・ [広島修道大学対策](https://kurodaschool.jp/specialty/hiroshima-shudo/)・ [下関市立大学対策](https://kurodaschool.jp/specialty/shimonoseki-shiritsu/)・ [北海道教育大学対策](https://kurodaschool.jp/specialty/hokkaido-kyoiku/)・ [室蘭工業大学対策](https://kurodaschool.jp/specialty/muroran-kogyo/)・ [弘前大学対策](https://kurodaschool.jp/specialty/hirosaki/)・ [岩手大学対策](https://kurodaschool.jp/specialty/iwate-daigaku/)・ [秋田大学対策](https://kurodaschool.jp/specialty/akita-daigaku/)・ [山形大学対策](https://kurodaschool.jp/specialty/yamagata-daigaku/)・ [福島大学対策](https://kurodaschool.jp/specialty/fukushima-daigaku/)・ [宮城教育大学対策](https://kurodaschool.jp/specialty/miyagi-kyoiku/)・ [青森大学対策](https://kurodaschool.jp/specialty/aomori-daigaku/)・ [東北学院大学対策](https://kurodaschool.jp/specialty/tohoku-gakuin/)・ [東北福祉大学対策](https://kurodaschool.jp/specialty/tohoku-fukushi/)・ [新潟大学対策](https://kurodaschool.jp/specialty/niigata-daigaku/)・ [富山大学対策](https://kurodaschool.jp/specialty/toyama-daigaku/)・ [福井大学対策](https://kurodaschool.jp/specialty/fukui-daigaku/)・ [愛知教育大学対策](https://kurodaschool.jp/specialty/aichi-kyoiku/)・ [名古屋工業大学対策](https://kurodaschool.jp/specialty/nagoya-kogyo/)・ [豊橋技術科学大学対策](https://kurodaschool.jp/specialty/toyohashi-gijutsu/)・ [静岡県立大学対策](https://kurodaschool.jp/specialty/shizuoka-kenritsu/)・ [中京大学対策](https://kurodaschool.jp/specialty/chukyo/)・ [愛知大学対策](https://kurodaschool.jp/specialty/aichi-daigaku/)・ [愛知学院大学対策](https://kurodaschool.jp/specialty/aichi-gakuin/)・ [金沢工業大学対策](https://kurodaschool.jp/specialty/kanazawa-kogyo/)・ [茨城大学対策](https://kurodaschool.jp/specialty/ibaraki-daigaku/)・ [宇都宮大学対策](https://kurodaschool.jp/specialty/utsunomiya/)・ [群馬大学対策](https://kurodaschool.jp/specialty/gunma-daigaku/)・ [東京農工大学対策](https://kurodaschool.jp/specialty/tokyo-noko/)・ [電気通信大学対策](https://kurodaschool.jp/specialty/denki-tsushin/)・ [横浜市立大学対策](https://kurodaschool.jp/specialty/yokohama-shiritsu/)・ [神奈川大学対策](https://kurodaschool.jp/specialty/kanagawa-daigaku/)・ [文教大学対策](https://kurodaschool.jp/specialty/bunkyo-daigaku/)・ [大東文化大学対策](https://kurodaschool.jp/specialty/daito-bunka/)・ [帝京大学対策](https://kurodaschool.jp/specialty/teikyo/)・ [山梨大学対策](https://kurodaschool.jp/specialty/yamanashi-daigaku/)・ [信州大学対策](https://kurodaschool.jp/specialty/shinshu/)・ [滋賀大学対策](https://kurodaschool.jp/specialty/shiga-daigaku/)・ [京都府立大学対策](https://kurodaschool.jp/specialty/kyoto-furitsu/)・ [大阪教育大学対策](https://kurodaschool.jp/specialty/osaka-kyoiku/)・ [兵庫教育大学対策](https://kurodaschool.jp/specialty/hyogo-kyoiku/)・ [奈良女子大学対策](https://kurodaschool.jp/specialty/nara-joshi/)・ [和歌山大学対策](https://kurodaschool.jp/specialty/wakayama-daigaku/)・ [奈良大学対策](https://kurodaschool.jp/specialty/nara-daigaku/)・ [近畿大学対策](https://kurodaschool.jp/specialty/kindai/)・ [龍谷大学対策](https://kurodaschool.jp/specialty/ryukoku/)・ [甲南大学対策](https://kurodaschool.jp/specialty/konan/)・ [京都産業大学対策](https://kurodaschool.jp/specialty/kyoto-sangyo/)・ [北九州市立大学対策](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/)・ [九州工業大学対策](https://kurodaschool.jp/specialty/kyushu-kogyo/)・ [福岡教育大学対策](https://kurodaschool.jp/specialty/fukuoka-kyoiku/)・ [佐賀大学対策](https://kurodaschool.jp/specialty/saga-daigaku/)・ [長崎大学対策](https://kurodaschool.jp/specialty/nagasaki-daigaku/)・ [大分大学対策](https://kurodaschool.jp/specialty/oita-daigaku/)・ [宮崎大学対策](https://kurodaschool.jp/specialty/miyazaki-daigaku/)・ [鹿児島大学対策](https://kurodaschool.jp/specialty/kagoshima-daigaku/)・ [琉球大学対策](https://kurodaschool.jp/specialty/ryukyu/)・ [福岡工業大学対策](https://kurodaschool.jp/specialty/fukuoka-kogyo/)・ [久留米大学対策](https://kurodaschool.jp/specialty/kurume/)・ [九州産業大学対策](https://kurodaschool.jp/specialty/kyushu-sangyo/)
+
+## 学部別・併願・逆引きの関連ページ
+
+[上智大学外国語学部対策](https://kurodaschool.jp/specialty/sophia-gaikokugo/)・ [明治大学政治経済学部対策](https://kurodaschool.jp/specialty/meiji-seikei/)・ [中央大学法学部対策](https://kurodaschool.jp/specialty/chuo-hogaku/)・ [共通テスト得点率の逆引き表](https://kurodaschool.jp/study-guides/kyotsu-tokuten-ichiran/)
+
+## 学部別対策ページ（第2弾）
+
+[明治大学法学部対策](https://kurodaschool.jp/specialty/meiji-hogaku/)・ [明治大学経営学部対策](https://kurodaschool.jp/specialty/meiji-keiei/)・ [立教大学文学部対策](https://kurodaschool.jp/specialty/rikkyo-bungaku/)・ [青山学院大学経済学部対策](https://kurodaschool.jp/specialty/aoyama-keizai/)・ [中央大学経済学部対策](https://kurodaschool.jp/specialty/chuo-keizai/)・ [法政大学法学部対策](https://kurodaschool.jp/specialty/hosei-hogaku/)・ [同志社大学経済学部対策](https://kurodaschool.jp/specialty/doshisha-keizai/)・ [立命館大学経営学部対策](https://kurodaschool.jp/specialty/ritsumeikan-keiei/)

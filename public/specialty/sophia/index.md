@@ -500,6 +500,10 @@ LINEで無料相談・登録1分
 
 上智大学の配点・出題形式は年度で変わることがあります。この記事の内容は確認の手順を示すもので、大学の募集要項が正本です。合格を保証するものではありません。
 
+## 上智大学の小論文対策
+
+上智大学で小論文が課される学部・方式と、出題形式・対策の進め方・年間計画は [上智大学 小論文対策](https://kurodaschool.jp/specialty/sophia-shoronbun/)にまとめました。志望学部・学科の形式を確認してから演習に入ってください。
+
 ## 上智対策についてよくある質問
 
 上智大学の2027年度一般選抜は、どんな方式がありますか？
@@ -579,3 +583,7 @@ TEAPスコア利用方式で、TEAPに代えて英検CSEスコア（準1級・1�
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [東京理科大専門対策。英語・数学と学習配分を、学部別に設計する。](https://kurodaschool.jp/specialty/tokyo-rika/)・ [大東亜帝国専門対策。教科書レベルの基礎を、確実に点に変える。](https://kurodaschool.jp/specialty/daitoa-teikoku/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+## 学部別・併願・逆引きの関連ページ
+
+[上智大学外国語学部対策](https://kurodaschool.jp/specialty/sophia-gaikokugo/)・ [上智大学総合人間科学部対策](https://kurodaschool.jp/specialty/sophia-sogo-ningen/)・ [上智大学とMARCHの併願](https://kurodaschool.jp/study-guides/sophia-march-heigan/)

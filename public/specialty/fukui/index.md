@@ -128,6 +128,8 @@ LINEで無料相談・登録1分
 
 ## 福井県の志望校に向けて、45分の無料相談を。
 
+公式LINE追加後は「福井県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 現在の答案と模試の結果から、科目配分と次の7日を整理します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-fukui-strategy&source=site#consultation-flow)

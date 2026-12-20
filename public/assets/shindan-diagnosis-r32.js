@@ -22,7 +22,7 @@ var PERIOD_LABEL={p1:'1年以上ある',p2:'半年〜1年',p3:'3〜6か月',p4:'
 var WORRY_LABEL={w1:'計画の立て方',w2:'継続できない・サボってしまう',w3:'復習の方法',w4:'何から手をつければいいか分からない',w5:'模試の活かし方',w0:'特になし'};
 var LEVEL_LABEL={0:'基礎が抜けている',1:'標準問題で詰まる',2:'応用で伸びない'};
 
-var state={grade:null,target:null,subjects:[],levels:{},hours:null,period:null,worries:[]};
+var state={grade:null,target:(prefill&&prefill.level)?prefill.level:null,subjects:[],levels:{},hours:null,period:null,worries:[]};
 var idx=0;
 var root=document.getElementById('sd-root');
 var resultEl=document.getElementById('sd-result');
@@ -34,6 +34,57 @@ var optEl=document.getElementById('sd-options');
 var backBtn=document.getElementById('sd-back');
 var nextBtn=document.getElementById('sd-next');
 if(!root||!resultEl)return;
+
+/* ---------- /shindan/?target= プリフィル（志望校ページからの遷移） ----------
+   既存ページの /shindan/?target= リンクを全走査した対応表のみを受け付ける。
+   未知の値は無視して従来動作。表示は対応表の固定文字列だけを使い、
+   URLの生値はDOMへ入れない（XSS対策）。 */
+var TARGET_PREFILL={
+ 'aoyama-keizai':{label:'青山学院大学経済学部',level:'t4'},
+ 'chuo-keizai':{label:'中央大学経済学部',level:'t4'},
+ 'doshisha-keizai':{label:'同志社大学経済学部',level:'t4'},
+ 'hosei-hogaku':{label:'法政大学法学部',level:'t4'},
+ 'meiji-hogaku':{label:'明治大学法学部',level:'t4'},
+ 'meiji-keiei':{label:'明治大学経営学部',level:'t4'},
+ 'rikkyo-bungaku':{label:'立教大学文学部',level:'t4'},
+ 'ritsumeikan-keiei':{label:'立命館大学経営学部',level:'t4'},
+ 'hitotsubashi-shoronbun':{label:'一橋大学小論文',level:null},
+ 'icu-shoronbun':{label:'ICU小論文',level:null},
+ 'kobe-shoronbun':{label:'神戸大学小論文',level:null},
+ 'kyushu-shoronbun':{label:'九州大学小論文',level:null},
+ 'osaka-kouritsu-shoronbun':{label:'大阪公立大学小論文',level:null},
+ 'sophia-shoronbun':{label:'上智大学小論文',level:null},
+ 'tsukuba-shoronbun':{label:'筑波大学小論文',level:null},
+ 'yokohama-kokuritsu-shoronbun':{label:'横浜国立大学小論文',level:null},
+ 'aoyama-kokusai-seikei':{label:'青山学院大学国際政治経済学部',level:'t4'},
+ 'chuo-hogaku':{label:'中央大学法学部',level:'t4'},
+ 'doshisha-shogaku':{label:'同志社大学商学部',level:'t4'},
+ 'hosei-keizai':{label:'法政大学経済学部',level:'t4'},
+ 'meiji-seikei':{label:'明治大学政治経済学部',level:'t4'},
+ 'rikkyo-keiei':{label:'立教大学経営学部',level:'t4'},
+ 'sophia-gaikokugo':{label:'上智大学外国語学部',level:'t3'},
+ 'sophia-sogo-ningen':{label:'上智大学総合人間科学部',level:'t3'},
+ 'igakubu-heigan':{label:'医学部併願',level:null},
+ 'joshi-dai-heigan':{label:'女子大学併願',level:null},
+ 'kokuritsu-shiritsu-heigan':{label:'国公立・私立併願',level:null},
+ 'kyotsu-tokuten-ichiran':{label:'共通テスト得点率・志望校相談',level:null},
+ 'march-heigan':{label:'MARCH併願',level:'t4'},
+ 'sokei-march-heigan':{label:'早慶・MARCH併願',level:null},
+ 'sophia-march-heigan':{label:'上智・MARCH併願',level:null},
+ 'teidai-chiho-heigan':{label:'旧帝大・地方国公立併願',level:null}
+};
+var prefill=null;
+try{
+ var tp=new URLSearchParams(window.location.search).get('target');
+ if(tp&&Object.prototype.hasOwnProperty.call(TARGET_PREFILL,tp))prefill=TARGET_PREFILL[tp];
+}catch(e){}
+if(prefill){
+ if(prefill.level)state.target=prefill.level;
+ var banner=document.createElement('p');
+ banner.className='sd-prefill';
+ banner.textContent='「'+prefill.label+'」のページからお越しですね。志望先を診断に反映します。質問への回答をもとに、次の一手を案内します。';
+ root.parentNode.insertBefore(banner,root);
+}
 
 function buildSteps(){
  var steps=[
@@ -219,6 +270,7 @@ function showResult(){
  var primary=primaryNext();
  var html='';
  html+='<div class="sd-type"><p class="sd-step-label">簡易AI診断の結果</p><p class="sd-type-name">あなたは「'+esc(t.type)+'」です</p><p>'+esc(t.desc)+'</p>';
+ if(prefill)html+='<p>志望先：「'+esc(prefill.label)+'」として診断しています。結果をLINEで相談する際も、この志望先を文面に入れて送れます。</p>';
  if(state.hours==='h1')html+='<p>使える時間が1日1時間未満のため、科目と単元を絞る前提で案内しています。広げるより、1つを確実に終わらせる設計が合います。</p>';
  if(state.period==='p3')html+='<p>本番まで3〜6か月です。基礎の補強と実戦演習の配分を、月単位で決めて進める時期です。</p>';
  if(state.worries.indexOf('w3')>=0)html+='<p>復習の進め方については、どの教材でも「翌日・1週間後にもう一度解く」サイクルを先に固定してください。教材の使い方にも、この前提で復習のタイミングを入れています。</p>';
@@ -241,11 +293,12 @@ function showResult(){
  });
  html+='</div>';
  var names=state.subjects.map(function(id){return SUBJECT_NAME[id];}).join('・');
- var msg='簡易AI診断を受けました。タイプは「'+t.type+'」、困っているのは '+names+' です。相談したいです。';
+ var msg='簡易AI診断を受けました。'+(prefill?'志望先は「'+prefill.label+'」です。':'')+'タイプは「'+t.type+'」、困っているのは '+names+' です。相談したいです。';
  html+='<div class="cta-box r63-line-card"><h3>診断結果を文面に入れて、LINEで相談する</h3><p>押すと、次の文面が入力された状態でLINEが開きます。内容を確認してから送信してください。結果をコピーして貼る必要はありません。</p><p class="r63-line-msg">送信される文面：「'+esc(msg)+'」</p><p><a class="btn btn-line" href="https://line.me/R/oaMessage/%40670gzfpd/?'+encodeURIComponent(msg)+'" target="_blank" rel="noopener">無料相談を申し込む</a></p><p>通話なしでOK／無理な勧誘なし／返信は原則24時間以内／送信文面は入力済みです／相談だけでもOKです。</p></div>';
  var recap=[];
  recap.push('学年：'+(GRADE_LABEL[state.grade]||''));
  recap.push('志望校：'+(TARGET_LABEL[state.target]||''));
+ if(prefill)recap.push('志望先（遷移元ページ）：'+prefill.label);
  state.subjects.forEach(function(id){
   if(id==='general')recap.push('困っていること：進め方全般');
   else recap.push('困っている教科：'+SUBJECT_NAME[id]+'（'+(LEVEL_LABEL[state.levels[id]]||'')+'）');

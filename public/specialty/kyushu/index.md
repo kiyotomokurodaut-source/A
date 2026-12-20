@@ -292,6 +292,10 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)・ [福岡大学に強い塾](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学に強い塾](https://kurodaschool.jp/specialty/seinan-gakuin/)・ [九州工業大学に強い塾](https://kurodaschool.jp/specialty/kyushu-kogyo/)・ [北九州市立大学に強い塾](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/)・ [佐賀大学に強い塾](https://kurodaschool.jp/specialty/saga-daigaku/)・ [長崎大学に強い塾](https://kurodaschool.jp/specialty/nagasaki-daigaku/)・ [熊本大学に強い塾](https://kurodaschool.jp/specialty/kumamoto-daigaku/)・ [大分大学に強い塾](https://kurodaschool.jp/specialty/oita-daigaku/)・ [宮崎大学に強い塾](https://kurodaschool.jp/specialty/miyazaki-daigaku/)・ [鹿児島大学に強い塾](https://kurodaschool.jp/specialty/kagoshima-daigaku/)・ [琉球大学に強い塾](https://kurodaschool.jp/specialty/ryukyu/)
 
+## 九州大学の小論文対策
+
+九州大学で小論文が課される学部・方式と、出題形式・対策の進め方・年間計画は [九州大学 小論文対策](https://kurodaschool.jp/specialty/kyushu-shoronbun/)にまとめました。志望学部・学科の形式を確認してから演習に入ってください。
+
 ## 九州大学対策についてよくある質問
 
 九州大学の2027年度・前期日程は、どんな募集人員と配点ですか？
@@ -350,6 +354,8 @@ LINEで無料相談・登録1分
 まずは、志望学部の配点表を開き、前期と後期それぞれの科目別配点を書き出してください。そのうえで、いま持っている答案を1通、設問の条件と並べてみる。どの科目の、どの段階で止まっているかが分かれば、次の1週間にやることは決まります。
 
 ## 九州大学の配点から、いま最優先の一手を決める。
+
+公式LINE追加後は「九州大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 
 45分の無料相談で、志望学部の配点、記述と小論文の答案、直近1か月の順番を一緒に決めます。答案1通と模試の結果があれば足ります。
 

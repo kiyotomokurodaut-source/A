@@ -135,6 +135,8 @@ LINEで無料相談・登録1分
 
 ## 京都府で、志望校に合わせた計画を相談する。
 
+公式LINE追加後は「京都府の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
+
 45分の無料相談で、現在地・科目配分・次の7日を整理します。京都府の自宅から参加できます。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-kyoto-strategy&source=site#consultation-flow)
