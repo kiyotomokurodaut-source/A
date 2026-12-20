@@ -1081,6 +1081,49 @@ LINEで無料相談・登録1分
 - [中京大学文学部対策](https://kurodaschool.jp/specialty/chukyo-bungaku/)
 - [早稲田大学・慶應義塾大学対策](https://kurodaschool.jp/specialty/sokei/)
 
+## 小規模公立大学・女子大学・私立大学の単独対策ページ
+
+地域の公立大学や女子大学など、単独で対策ページを用意した大学の一覧です。学部・方式ごとに科目と形式を確認し、併願設計まで含めて計画を立ててください。配点・日程は年度で変わるため、最新の募集要項と合わせて読むのが前提です。
+
+- [国際教養大学対策](https://kurodaschool.jp/specialty/kokusai-kyoyo-daigaku/)
+- [札幌市立大学対策](https://kurodaschool.jp/specialty/sapporo-shiritsu-daigaku/)
+- [青森公立大学対策](https://kurodaschool.jp/specialty/aomori-koritsu-daigaku/)
+- [岩手県立大学対策](https://kurodaschool.jp/specialty/iwate-kenritsu-daigaku/)
+- [秋田県立大学対策](https://kurodaschool.jp/specialty/akita-kenritsu-daigaku/)
+- [埼玉県立大学対策](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku/)
+- [神奈川県立保健福祉大学対策](https://kurodaschool.jp/specialty/kanagawa-kenritsu-hoken-fukushi-daigaku/)
+- [新潟県立大学対策](https://kurodaschool.jp/specialty/niigata-kenritsu-daigaku/)
+- [山梨県立大学対策](https://kurodaschool.jp/specialty/yamanashi-kenritsu-daigaku/)
+- [長野県立大学対策](https://kurodaschool.jp/specialty/nagano-kenritsu-daigaku/)
+- [静岡文化芸術大学対策](https://kurodaschool.jp/specialty/shizuoka-bunka-geijutsu-daigaku/)
+- [滋賀県立大学対策](https://kurodaschool.jp/specialty/shiga-kenritsu-daigaku/)
+- [福知山公立大学対策](https://kurodaschool.jp/specialty/fukuchiyama-koritsu-daigaku/)
+- [神戸市外国語大学対策](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku/)
+- [奈良県立大学対策](https://kurodaschool.jp/specialty/nara-kenritsu-daigaku/)
+- [島根県立大学対策](https://kurodaschool.jp/specialty/shimane-kenritsu-daigaku/)
+- [岡山県立大学対策](https://kurodaschool.jp/specialty/okayama-kenritsu-daigaku/)
+- [県立広島大学対策](https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku/)
+- [広島市立大学対策](https://kurodaschool.jp/specialty/hiroshima-shiritsu-daigaku/)
+- [山口県立大学対策](https://kurodaschool.jp/specialty/yamaguchi-kenritsu-daigaku/)
+- [福岡女子大学対策](https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku/)
+- [長崎県立大学対策](https://kurodaschool.jp/specialty/nagasaki-kenritsu-daigaku/)
+- [熊本県立大学対策](https://kurodaschool.jp/specialty/kumamoto-kenritsu-daigaku/)
+- [宮崎公立大学対策](https://kurodaschool.jp/specialty/miyazaki-koritsu-daigaku/)
+- [名桜大学対策](https://kurodaschool.jp/specialty/meio-daigaku/)
+- [フェリス女学院大学対策](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/)
+- [聖心女子大学対策](https://kurodaschool.jp/specialty/seishin-joshi-daigaku/)
+- [清泉女子大学対策](https://kurodaschool.jp/specialty/seisen-joshi-daigaku/)
+- [東京家政大学対策](https://kurodaschool.jp/specialty/tokyo-kasei-daigaku/)
+- [東洋英和女学院大学対策](https://kurodaschool.jp/specialty/toyo-eiwa-jogakuin-daigaku/)
+- [恵泉女学園大学対策](https://kurodaschool.jp/specialty/keisen-jogakuen-daigaku/)
+- [女子栄養大学対策](https://kurodaschool.jp/specialty/joshi-eiyo-daigaku/)
+- [相模女子大学対策](https://kurodaschool.jp/specialty/sagami-joshi-daigaku/)
+- [鎌倉女子大学対策](https://kurodaschool.jp/specialty/kamakura-joshi-daigaku/)
+- [関東学院大学対策](https://kurodaschool.jp/specialty/kanto-gakuin-daigaku/)
+- [麗澤大学対策](https://kurodaschool.jp/specialty/reitaku-daigaku/)
+- [城西大学対策](https://kurodaschool.jp/specialty/josai-daigaku/)
+- [神奈川工科大学対策](https://kurodaschool.jp/specialty/kanagawa-koka-daigaku/)
+
 ## 志望校に向けた、いま最優先の一手を決める。
 
 45分で現在地・科目配分・次の7日を整理します。

@@ -161,6 +161,14 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
+## 地域の小規模公立大学・女子大学・私立大学の対策ページ
+
+この地域で単独対策ページを用意した大学です。学部・方式ごとに科目と形式を確認してください。
+
+- [埼玉県立大学対策](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku/)
+- [女子栄養大学対策](https://kurodaschool.jp/specialty/joshi-eiyo-daigaku/)
+- [城西大学対策](https://kurodaschool.jp/specialty/josai-daigaku/)
+
 ## 埼玉県の受験生へ：次の一手を45分で決める。
 
 公式LINE追加後は「埼玉県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

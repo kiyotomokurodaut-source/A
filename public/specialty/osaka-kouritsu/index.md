@@ -410,6 +410,12 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+## 科目別・学部別に深掘りする対策ページ
+
+志望学部や苦手科目が決まっている方は、全体像の次に個別ページで形式と失点の型を確認してください。配点・科目・日程は年度で変わるため、最新の募集要項と合わせて読むのが前提です。
+
+- [大阪公立大学医学部 数学 塾](https://kurodaschool.jp/specialty/osaka-kouritsu-igaku-sugaku/)
+
 ## あわせて確認したい専門対策
 
 関西の国公立と私大の併願先もあわせてご覧ください。 [大阪大学専門対策。前期日程の配点から、文系5学部の答案を仕上げる。](https://kurodaschool.jp/specialty/osaka/)・ [神戸大学専門対策。共通テストと二次の配点を、学部ごとに確かめる。](https://kurodaschool.jp/specialty/kobe/)・ [京都大学専門対策。前期日程の記述を、学部ごとの配点から組み立てる。](https://kurodaschool.jp/specialty/kyodai/)・ [関西大学の専門対策。私大の併願を、日程から組み立てる。](https://kurodaschool.jp/specialty/kansai/)・ [国公立専門対策。共通テストと二次の配点から、逆算して仕上げる。](https://kurodaschool.jp/specialty/kokkouritsu/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)

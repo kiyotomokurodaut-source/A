@@ -226,19 +226,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 大学受験をオンラインで完結させる進め方は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)にまとめています。
 
-## 学年・偏差値・判定から対策を探す
-
-- [高1 塾](https://kurodaschool.jp/study-guides/kou1-juku/)
-- [高2 塾](https://kurodaschool.jp/study-guides/kou2-juku/)
-- [高3 塾](https://kurodaschool.jp/study-guides/kou3-juku/)
-- [偏差値40からの勉強法](https://kurodaschool.jp/study-guides/hensachi-40/)
-- [偏差値60からの伸ばし方](https://kurodaschool.jp/study-guides/hensachi-60/)
-- [模試 C判定からの巻き返し](https://kurodaschool.jp/study-guides/c-hantei/)
-- [模試 D判定からの立て直し](https://kurodaschool.jp/study-guides/d-hantei/)
-- [受験直前に塾へ入る判断](https://kurodaschool.jp/study-guides/juken-chokuzen-juku/)
-- [国語 塾](https://kurodaschool.jp/study-guides/kokugo-juku/)
-- [情報Ⅰ 塾](https://kurodaschool.jp/study-guides/joho-1-juku/)
-
 ## 大学受験の塾と学習設計についてよくある質問
 
 大学受験で塾は必要ですか？
@@ -377,3 +364,34 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 地方大学の大学別対策ページ
 
 [鳥取大学対策](https://kurodaschool.jp/specialty/tottori-daigaku/)・ [島根大学対策](https://kurodaschool.jp/specialty/shimane-daigaku/)・ [山口大学対策](https://kurodaschool.jp/specialty/yamaguchi-daigaku/)・ [徳島大学対策](https://kurodaschool.jp/specialty/tokushima-daigaku/)・ [香川大学対策](https://kurodaschool.jp/specialty/kagawa-daigaku/)・ [愛媛大学対策](https://kurodaschool.jp/specialty/ehime-daigaku/)・ [高知大学対策](https://kurodaschool.jp/specialty/kochi-daigaku/)・ [四国大学対策](https://kurodaschool.jp/specialty/shikoku-daigaku/)・ [徳島文理大学対策](https://kurodaschool.jp/specialty/tokushima-bunri/)・ [松山大学対策](https://kurodaschool.jp/specialty/matsuyama/)・ [広島修道大学対策](https://kurodaschool.jp/specialty/hiroshima-shudo/)・ [下関市立大学対策](https://kurodaschool.jp/specialty/shimonoseki-shiritsu/)・ [北海道教育大学対策](https://kurodaschool.jp/specialty/hokkaido-kyoiku/)・ [室蘭工業大学対策](https://kurodaschool.jp/specialty/muroran-kogyo/)・ [弘前大学対策](https://kurodaschool.jp/specialty/hirosaki/)・ [岩手大学対策](https://kurodaschool.jp/specialty/iwate-daigaku/)・ [秋田大学対策](https://kurodaschool.jp/specialty/akita-daigaku/)・ [山形大学対策](https://kurodaschool.jp/specialty/yamagata-daigaku/)・ [福島大学対策](https://kurodaschool.jp/specialty/fukushima-daigaku/)・ [宮城教育大学対策](https://kurodaschool.jp/specialty/miyagi-kyoiku/)・ [青森大学対策](https://kurodaschool.jp/specialty/aomori-daigaku/)・ [東北学院大学対策](https://kurodaschool.jp/specialty/tohoku-gakuin/)・ [東北福祉大学対策](https://kurodaschool.jp/specialty/tohoku-fukushi/)・ [新潟大学対策](https://kurodaschool.jp/specialty/niigata-daigaku/)・ [富山大学対策](https://kurodaschool.jp/specialty/toyama-daigaku/)・ [福井大学対策](https://kurodaschool.jp/specialty/fukui-daigaku/)・ [愛知教育大学対策](https://kurodaschool.jp/specialty/aichi-kyoiku/)・ [名古屋工業大学対策](https://kurodaschool.jp/specialty/nagoya-kogyo/)・ [豊橋技術科学大学対策](https://kurodaschool.jp/specialty/toyohashi-gijutsu/)・ [静岡県立大学対策](https://kurodaschool.jp/specialty/shizuoka-kenritsu/)・ [中京大学対策](https://kurodaschool.jp/specialty/chukyo/)・ [愛知大学対策](https://kurodaschool.jp/specialty/aichi-daigaku/)・ [愛知学院大学対策](https://kurodaschool.jp/specialty/aichi-gakuin/)・ [金沢工業大学対策](https://kurodaschool.jp/specialty/kanazawa-kogyo/)・ [茨城大学対策](https://kurodaschool.jp/specialty/ibaraki-daigaku/)・ [宇都宮大学対策](https://kurodaschool.jp/specialty/utsunomiya/)・ [群馬大学対策](https://kurodaschool.jp/specialty/gunma-daigaku/)・ [東京農工大学対策](https://kurodaschool.jp/specialty/tokyo-noko/)・ [電気通信大学対策](https://kurodaschool.jp/specialty/denki-tsushin/)・ [横浜市立大学対策](https://kurodaschool.jp/specialty/yokohama-shiritsu/)・ [神奈川大学対策](https://kurodaschool.jp/specialty/kanagawa-daigaku/)・ [文教大学対策](https://kurodaschool.jp/specialty/bunkyo-daigaku/)・ [大東文化大学対策](https://kurodaschool.jp/specialty/daito-bunka/)・ [帝京大学対策](https://kurodaschool.jp/specialty/teikyo/)・ [山梨大学対策](https://kurodaschool.jp/specialty/yamanashi-daigaku/)・ [信州大学対策](https://kurodaschool.jp/specialty/shinshu/)・ [滋賀大学対策](https://kurodaschool.jp/specialty/shiga-daigaku/)・ [京都府立大学対策](https://kurodaschool.jp/specialty/kyoto-furitsu/)・ [大阪教育大学対策](https://kurodaschool.jp/specialty/osaka-kyoiku/)・ [兵庫教育大学対策](https://kurodaschool.jp/specialty/hyogo-kyoiku/)・ [奈良女子大学対策](https://kurodaschool.jp/specialty/nara-joshi/)・ [和歌山大学対策](https://kurodaschool.jp/specialty/wakayama-daigaku/)・ [奈良大学対策](https://kurodaschool.jp/specialty/nara-daigaku/)・ [近畿大学対策](https://kurodaschool.jp/specialty/kindai/)・ [龍谷大学対策](https://kurodaschool.jp/specialty/ryukoku/)・ [甲南大学対策](https://kurodaschool.jp/specialty/konan/)・ [京都産業大学対策](https://kurodaschool.jp/specialty/kyoto-sangyo/)・ [北九州市立大学対策](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/)・ [九州工業大学対策](https://kurodaschool.jp/specialty/kyushu-kogyo/)・ [福岡教育大学対策](https://kurodaschool.jp/specialty/fukuoka-kyoiku/)・ [佐賀大学対策](https://kurodaschool.jp/specialty/saga-daigaku/)・ [長崎大学対策](https://kurodaschool.jp/specialty/nagasaki-daigaku/)・ [大分大学対策](https://kurodaschool.jp/specialty/oita-daigaku/)・ [宮崎大学対策](https://kurodaschool.jp/specialty/miyazaki-daigaku/)・ [鹿児島大学対策](https://kurodaschool.jp/specialty/kagoshima-daigaku/)・ [琉球大学対策](https://kurodaschool.jp/specialty/ryukyu/)・ [福岡工業大学対策](https://kurodaschool.jp/specialty/fukuoka-kogyo/)・ [久留米大学対策](https://kurodaschool.jp/specialty/kurume/)・ [九州産業大学対策](https://kurodaschool.jp/specialty/kyushu-sangyo/)
+
+>
+
+## 学年・偏差値・判定から対策を探す
+
+- [高1 塾](https://kurodaschool.jp/study-guides/kou1-juku/)
+- [高2 塾](https://kurodaschool.jp/study-guides/kou2-juku/)
+- [高3 塾](https://kurodaschool.jp/study-guides/kou3-juku/)
+- [偏差値40からの勉強法](https://kurodaschool.jp/study-guides/hensachi-40/)
+- [偏差値60からの伸ばし方](https://kurodaschool.jp/study-guides/hensachi-60/)
+- [模試 C判定からの巻き返し](https://kurodaschool.jp/study-guides/c-hantei/)
+- [模試 D判定からの立て直し](https://kurodaschool.jp/study-guides/d-hantei/)
+- [受験直前に塾へ入る判断](https://kurodaschool.jp/study-guides/juken-chokuzen-juku/)
+- [国語 塾](https://kurodaschool.jp/study-guides/kokugo-juku/)
+- [情報Ⅰ 塾](https://kurodaschool.jp/study-guides/joho-1-juku/)
+
+**状況から探す**
+
+**ほかの大学の対策**
+
+黒田塾｜講師：黒田清友（東京大学教育学部卒・黒田塾代表）
+
+電話での無料相談（45分）： [090-8473-2403](tel:09084732403)（受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
+
+© 2026 Kuroda Juku — Private Tutor
+
+公開版 2026-12-01
+
+**制作・監修**：黒田塾（塾長 黒田清友・東京大学教育学部卒）｜**作成方法**：指導現場で見てきたつまずきと、大学・試験主催者が公開する入試要項・過去問の分析をもとに作成。AIは下書きの補助に使い、公開前に人間が事実確認と監修を行う｜**目的**：受験生と保護者が、志望校と現在地に合わせて学習の順序を自分で決められるようにするため｜ [編集方針と誤りの連絡先](https://kurodaschool.jp/about/#editorial-policy)
+
+[電話で無料相談090-8473-2403](tel:09084732403) [LINEで無料相談（登録1分）東大卒が直接返信・勧誘なし](https://lin.ee/VKV65IQ)

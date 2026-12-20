@@ -202,12 +202,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 出願時期の早見表は [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)、評定の確認は [評定平均の計算](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)、面接と小論文は [小論文の専門対策](https://kurodaschool.jp/specialty/shoronbun/)にまとめています。
 
-## 推薦・総合型の書類と面接ガイド
-
-- [活動報告書の書き方](https://kurodaschool.jp/study-guides/katsudo-houkokusho/)
-- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)
-- [面接対策 塾の使い方](https://kurodaschool.jp/study-guides/mensetsu-taisaku-juku/)
-
 ## 大学別の推薦・総合型対策についてよくある質問
 
 推薦と総合型は、どう違うのですか？
@@ -298,3 +292,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+!-- r362a:wire:start -->
+
+## 推薦・総合型の書類と面接ガイド
+
+- [活動報告書の書き方](https://kurodaschool.jp/study-guides/katsudo-houkokusho/)
+- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)
+- [面接対策 塾の使い方](https://kurodaschool.jp/study-guides/mensetsu-taisaku-juku/)
+
+<

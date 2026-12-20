@@ -140,6 +140,21 @@ LINEで無料相談・登録1分
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。記述の添削もオンラインで完結します。
 
+## 女子大学の単独対策ページ
+
+女子大学ごとに学部構成と方式が異なります。志望校の個別ページで形式を確認してから、併願の組み方を決めてください。
+
+- [福岡女子大学対策](https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku/)
+- [フェリス女学院大学対策](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/)
+- [聖心女子大学対策](https://kurodaschool.jp/specialty/seishin-joshi-daigaku/)
+- [清泉女子大学対策](https://kurodaschool.jp/specialty/seisen-joshi-daigaku/)
+- [東京家政大学対策](https://kurodaschool.jp/specialty/tokyo-kasei-daigaku/)
+- [東洋英和女学院大学対策](https://kurodaschool.jp/specialty/toyo-eiwa-jogakuin-daigaku/)
+- [恵泉女学園大学対策](https://kurodaschool.jp/specialty/keisen-jogakuen-daigaku/)
+- [女子栄養大学対策](https://kurodaschool.jp/specialty/joshi-eiyo-daigaku/)
+- [相模女子大学対策](https://kurodaschool.jp/specialty/sagami-joshi-daigaku/)
+- [鎌倉女子大学対策](https://kurodaschool.jp/specialty/kamakura-joshi-daigaku/)
+
 ## 女子大対策で、いま最優先の一手を決める。
 
 45分で現在地・科目配分・次の7日を整理します。

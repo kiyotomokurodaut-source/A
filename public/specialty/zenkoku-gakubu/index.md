@@ -897,6 +897,25 @@ LINEで無料相談・登録1分
 - [中京大学文学部対策](https://kurodaschool.jp/specialty/chukyo-bungaku/)
 - [早稲田大学・慶應義塾大学対策](https://kurodaschool.jp/specialty/sokei/)
 
+## 小規模公立大学・女子大学などの主要学部対策ページ
+
+主要学部の個別ページです。学部の形式確認と対策の重心をまとめています。
+
+- [国際教養大学国際教養学部対策](https://kurodaschool.jp/specialty/kokusai-kyoyo-daigaku-kokusai-kyoyo/)
+- [札幌市立大学看護学部対策](https://kurodaschool.jp/specialty/sapporo-shiritsu-daigaku-kango/)
+- [岩手県立大学ソフトウェア情報学部対策](https://kurodaschool.jp/specialty/iwate-kenritsu-daigaku-software-joho/)
+- [埼玉県立大学保健医療福祉学部対策](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku-hoken-iryo-fukushi/)
+- [新潟県立大学国際地域学部対策](https://kurodaschool.jp/specialty/niigata-kenritsu-daigaku-kokusai-chiiki/)
+- [長野県立大学グローバルマネジメント学部対策](https://kurodaschool.jp/specialty/nagano-kenritsu-daigaku-global-management/)
+- [神戸市外国語大学外国語学部対策](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku-gaikokugo/)
+- [県立広島大学地域創生学部対策](https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku-chiiki-sosei/)
+- [福岡女子大学国際文理学部対策](https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku-kokusai-bunri/)
+- [長崎県立大学経営学部対策](https://kurodaschool.jp/specialty/nagasaki-kenritsu-daigaku-keiei/)
+- [フェリス女学院大学国際交流学部対策](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku-kokusai-koryu/)
+- [東京家政大学栄養学部対策](https://kurodaschool.jp/specialty/tokyo-kasei-daigaku-eiyo/)
+- [女子栄養大学栄養学部対策](https://kurodaschool.jp/specialty/joshi-eiyo-daigaku-eiyo/)
+- [関東学院大学法学部対策](https://kurodaschool.jp/specialty/kanto-gakuin-daigaku-hogaku/)
+
 ## 全国の大学×学部から、志望学部の対策を現在地から組み直す。
 
 45分の無料相談（オンライン）で、志望学部の方式と配点、いまの成績、次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。

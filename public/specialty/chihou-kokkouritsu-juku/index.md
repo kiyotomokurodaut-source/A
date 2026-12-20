@@ -333,6 +333,36 @@ LINEで無料相談・登録1分
 
 まず、志望大学の募集要項を1部印刷してください。配点・科目・日程の3つを書き写すだけで、共通テストと二次の時間の振り分けが決まります。決めた配分は、次の模試で計算し直して調整してください。
 
+## 小規模公立大学の単独対策ページ
+
+地域の公立大学は学部・方式で科目構成が大きく変わります。志望校の個別ページで共通テストと個別試験の比重を確認してください。配点は年度で変わるため、最新の募集要項が前提です。
+
+- [国際教養大学対策](https://kurodaschool.jp/specialty/kokusai-kyoyo-daigaku/)
+- [札幌市立大学対策](https://kurodaschool.jp/specialty/sapporo-shiritsu-daigaku/)
+- [青森公立大学対策](https://kurodaschool.jp/specialty/aomori-koritsu-daigaku/)
+- [岩手県立大学対策](https://kurodaschool.jp/specialty/iwate-kenritsu-daigaku/)
+- [秋田県立大学対策](https://kurodaschool.jp/specialty/akita-kenritsu-daigaku/)
+- [埼玉県立大学対策](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku/)
+- [神奈川県立保健福祉大学対策](https://kurodaschool.jp/specialty/kanagawa-kenritsu-hoken-fukushi-daigaku/)
+- [新潟県立大学対策](https://kurodaschool.jp/specialty/niigata-kenritsu-daigaku/)
+- [山梨県立大学対策](https://kurodaschool.jp/specialty/yamanashi-kenritsu-daigaku/)
+- [長野県立大学対策](https://kurodaschool.jp/specialty/nagano-kenritsu-daigaku/)
+- [静岡文化芸術大学対策](https://kurodaschool.jp/specialty/shizuoka-bunka-geijutsu-daigaku/)
+- [滋賀県立大学対策](https://kurodaschool.jp/specialty/shiga-kenritsu-daigaku/)
+- [福知山公立大学対策](https://kurodaschool.jp/specialty/fukuchiyama-koritsu-daigaku/)
+- [神戸市外国語大学対策](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku/)
+- [奈良県立大学対策](https://kurodaschool.jp/specialty/nara-kenritsu-daigaku/)
+- [島根県立大学対策](https://kurodaschool.jp/specialty/shimane-kenritsu-daigaku/)
+- [岡山県立大学対策](https://kurodaschool.jp/specialty/okayama-kenritsu-daigaku/)
+- [県立広島大学対策](https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku/)
+- [広島市立大学対策](https://kurodaschool.jp/specialty/hiroshima-shiritsu-daigaku/)
+- [山口県立大学対策](https://kurodaschool.jp/specialty/yamaguchi-kenritsu-daigaku/)
+- [福岡女子大学対策](https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku/)
+- [長崎県立大学対策](https://kurodaschool.jp/specialty/nagasaki-kenritsu-daigaku/)
+- [熊本県立大学対策](https://kurodaschool.jp/specialty/kumamoto-kenritsu-daigaku/)
+- [宮崎公立大学対策](https://kurodaschool.jp/specialty/miyazaki-koritsu-daigaku/)
+- [名桜大学対策](https://kurodaschool.jp/specialty/meio-daigaku/)
+
 ## 地方国公立の対策で、いま最優先の一手を決める。
 
 45分で、志望校の方式・現在の成績・次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。

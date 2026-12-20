@@ -187,16 +187,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 中3の冬休みは、高校受験までの残り期間が短い時期です。新しい問題集に手を広げるより、過去問と模試で落とした問題を理由別（知識不足／解き方の選択ミス／時間配分／ケアレスミス）に分け、同じ理由の間違いを繰り返さない形に直すことが優先です。1日の組み立ては本番の試験時間帯に寄せ、睡眠を削って量を増やす進め方は避けてください。志望校の過去問は、解くこと自体より、解いた後の解き直しと理由の記録までを1セットにすると直前期の伸びにつながります。冬休みの進め方で迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
-## 中3・定期テスト・内申の新着ガイド
-
-- [中3 塾はいつから・どこがいいか](https://kurodaschool.jp/study-guides/chu3-juku/)
-- [定期テスト 塾の使い方](https://kurodaschool.jp/study-guides/teiki-test-juku/)
-- [内申点 塾で上げられるか](https://kurodaschool.jp/study-guides/naishin-ten-juku/)
-- [偏差値40からの勉強法](https://kurodaschool.jp/study-guides/hensachi-40/)
-- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)
-- [部活と塾の両立](https://kurodaschool.jp/study-guides/bukatsu-to-juku/)
-- [中学生 塾の選び方](https://kurodaschool.jp/study-guides/chuugakusei-juku/)
-
 ## 高校受験の進め方についてよくある質問
 
 高校受験は、いつから対策を始めればよいですか？
@@ -284,3 +274,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+!-- r362a:wire:start -->
+
+## 中3・定期テスト・内申の新着ガイド
+
+- [中3 塾はいつから・どこがいいか](https://kurodaschool.jp/study-guides/chu3-juku/)
+- [定期テスト 塾の使い方](https://kurodaschool.jp/study-guides/teiki-test-juku/)
+- [内申点 塾で上げられるか](https://kurodaschool.jp/study-guides/naishin-ten-juku/)
+- [偏差値40からの勉強法](https://kurodaschool.jp/study-guides/hensachi-40/)
+- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)
+- [部活と塾の両立](https://kurodaschool.jp/study-guides/bukatsu-to-juku/)
+- [中学生 塾の選び方](https://kurodaschool.jp/study-guides/chuugakusei-juku/)
+
+<

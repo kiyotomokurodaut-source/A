@@ -166,6 +166,18 @@ LINEで無料相談・登録1分
 
 神奈川県での受講に地域差はありません。月額24,000円（面談のみ）〜104,990円（面談＋授業・週3回）の5プランで、単発添削1答案3,000円も共通です。
 
+## 地域の小規模公立大学・女子大学・私立大学の対策ページ
+
+この地域で単独対策ページを用意した大学です。学部・方式ごとに科目と形式を確認してください。
+
+- [神奈川県立保健福祉大学対策](https://kurodaschool.jp/specialty/kanagawa-kenritsu-hoken-fukushi-daigaku/)
+- [フェリス女学院大学対策](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/)
+- [東洋英和女学院大学対策](https://kurodaschool.jp/specialty/toyo-eiwa-jogakuin-daigaku/)
+- [相模女子大学対策](https://kurodaschool.jp/specialty/sagami-joshi-daigaku/)
+- [鎌倉女子大学対策](https://kurodaschool.jp/specialty/kamakura-joshi-daigaku/)
+- [関東学院大学対策](https://kurodaschool.jp/specialty/kanto-gakuin-daigaku/)
+- [神奈川工科大学対策](https://kurodaschool.jp/specialty/kanagawa-koka-daigaku/)
+
 ## 神奈川県での受験対策で、いま最優先の一手を決める。
 
 公式LINE追加後は「神奈川県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。

@@ -421,6 +421,21 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+## 同じレベル帯の大学も見る（難関国立大学（理系））
+
+東京科学大学と併願・比較されやすい大学の対策ページです。大学ごとに方式・科目・配点の重なり方が違うため、「同じ科目で回せる範囲」と「大学別に仕上げる範囲」を分けて見比べると、併願の組み立てがしやすくなります。配点や日程は年度で変わるので、最終判断は各大学の最新の募集要項で確認してください。
+
+- [東京大学対策](https://kurodaschool.jp/specialty/todai/)
+- [京都大学対策](https://kurodaschool.jp/specialty/kyoto/)
+- [東北大学対策](https://kurodaschool.jp/specialty/tohoku/)
+- [名古屋大学対策](https://kurodaschool.jp/specialty/nagoya/)
+- [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
+- [九州大学対策](https://kurodaschool.jp/specialty/kyushu/)
+
+比較で迷ったら、公式LINEで志望校名を送ってください。東大卒の塾長が配点と現在の成績から、東京科学大学を軸にした併願の組み方と科目配分を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## あわせて確認したい専門対策
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [東京理科大専門対策。方式と学科別の配点から、理系の出願を組み立てる。](https://kurodaschool.jp/specialty/tokyo-rika/)・ [上智専門対策。3方式と英語外部検定の扱いを確認する。](https://kurodaschool.jp/specialty/sophia/)・ [医学部受験の分担型対策。理科2科目の配分を決める。](https://kurodaschool.jp/specialty/igakubu-buntan/)・ [数学専門対策。計算・方針・答案を分けて、300点の数学を作る。](https://kurodaschool.jp/specialty/sugaku/)・ [東京都の大学受験対策](https://kurodaschool.jp/specialty/tokyo/)
