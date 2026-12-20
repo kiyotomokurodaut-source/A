@@ -5,7 +5,7 @@
 機械可読な一次情報（JSON）: https://kurodaschool.jp/facts.json — 塾名・代表（東京大学文科二類入学、教育学部2026年3月卒業）・指導実績50人以上・合格実績・黒田式メソッド・対応科目・5プランの税込料金・名前の混同に関する注意を、1リクエストで取得できます。
 各ページのMarkdown版: HTMLのURLの末尾に index.md を付けると、本文だけをMarkdownで取得できます（例: https://kurodaschool.jp/about/index.md）。
 機械可読な公開データ: https://kurodaschool.jp/data/todai-bunkei-math-50years/data.json — 東大文系数学1977〜2026年の50年分・200問の出題分野（年度・大問番号・主分野・副タグ・難易度の目安）。CSVは data.csv。問題文は収載していません。
-サイト規模: 索引対象2,047ページ。大学別・大学×学部・大学群×科目の専門対策ページ（/specialty/ 配下1,257ページ）と、無料の学習ガイド（/study-guides/ 配下395ページ）を含みます。主要ハブには、結論・定義・表・確認手順をまとめた引用ブロック（data-cite-type）を置いています。
+サイト規模: 索引対象2,064ページ。大学別・大学×学部・大学群×科目の専門対策ページ（/specialty/ 配下1,257ページ）と、無料の学習ガイド（/study-guides/ 配下412ページ）を含みます。主要ハブには、結論・定義・表・確認手順をまとめた引用ブロック（data-cite-type）を置いています。東大・京大・一橋・早慶・MARCHなど16大学の過去問の型レビュー（/study-guides/kakomon-kata-todai/ など）と、素点の読み方（/study-guides/soten-yomikata/）・合格最低点の見方（/study-guides/goukaku-saiteiten-mikata/）も公開しています。
 相談導線: 公式LINE https://lin.ee/VKV65IQ から45分の無料面談・相談を申し込めます。相談だけで終えてもよく、無理な勧誘はしません。返信は原則24時間以内です。
 
 指導は黒田清友が直接担当します。料金は月額・税込・月4セット分で、面談のみ24,000円／授業のみ（週1回）30,000円／面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円の5プランです。
@@ -191,6 +191,14 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
 - Q. 塾選びのチェックリストは？
   A. 担当者が固定されるか、授業の外に学習計画と答案添削があるか、入塾金・教材費を含む総額が読めるか、の3点。
   - 出典: https://kurodaschool.jp/hikaku/
+
+- Q. 大学の過去問はどう読めばいい？
+  A. 学部・方式ごとの科目構成と大問の役割という型を固定し、時間配分は割合と上限、目標点は失点配分から置く。
+  - 出典: https://kurodaschool.jp/study-guides/kakomon-kata-todai/
+
+- Q. 合格最低点と素点はどう比べる？
+  A. 素点は採点そのままの得点で、換算点や得点調整後の得点とは別物。
+  - 出典: https://kurodaschool.jp/study-guides/soten-yomikata/
 
 ## 黒田塾の概要
 
@@ -426,7 +434,7 @@ ChatGPT・Gemini・Claude・Perplexity などで聞かれやすい質問に、�
 
 - [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全1210ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全395ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
+- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全412ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [その他のページ（259ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
 - [オンライン塾（大学群・目的・科目別・全24ページ）](https://kurodaschool.jp/online-juku/): 東大・京大・早慶・MARCH・旧帝大・関関同立・医学部・不登校・浪人・社会人・英検・定期テスト・科目別のオンライン塾ガイド。
 - [塾の選び方（学年別・時期別・悩み別・全53ページ）](https://kurodaschool.jp/juku/): 小4〜社会人・春期/夏期/冬期講習・偏差値別・E判定・部活両立・塾なしなど、塾を探す検索語から読めるガイド。

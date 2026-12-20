@@ -224,3 +224,26 @@ LINEで無料相談・登録1分
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、大学受験の個別指導と答案添削を続けてきました。推薦・総合型では、書類に書いた内容を本人が説明できる状態まで仕上げることを重視しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
+
+## 大学別・過去問の型レビュー
+
+主要大学の過去問を、大問構成の型・時間配分の考え方・目標点の置き方・落としやすい箇所で整理したレビューです。年度別の数値は公式資料での確認手順に限定しています。
+
+- [東京大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-todai/)
+- [京都大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-kyodai/)
+- [一橋大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-hitotsubashi/)
+- [東京科学大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-tokyo-kagaku/)
+- [大阪大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-osaka/)
+- [東北大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-tohoku/)
+- [名古屋大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-nagoya/)
+- [九州大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-kyushu/)
+- [北海道大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-hokkaido/)
+- [早稲田大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-waseda/)
+- [慶應義塾大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-keio/)
+- [明治大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-meiji/)
+- [青山学院大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-aoyama-gakuin/)
+- [立教大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-rikkyo/)
+- [中央大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-chuo/)
+- [法政大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-hosei/)
+- [素点の読み方](https://kurodaschool.jp/study-guides/soten-yomikata/)
+- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)

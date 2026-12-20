@@ -1617,6 +1617,18 @@ AI_ANSWERS = [
         "担当者が固定されるか、授業の外に学習計画と答案添削があるか、入塾金・教材費を含む総額が読めるか、の3点。"
         "黒田塾は代表が全回担当し、月額24,000円から・入塾金なし。",
         "/hikaku/",    ),
+    (
+        "大学の過去問はどう読めばいい？",
+        "学部・方式ごとの科目構成と大問の役割という型を固定し、時間配分は割合と上限、目標点は失点配分から置く。"
+        "黒田塾は東大・京大・一橋・早慶・MARCHなど16大学の過去問の型レビューを公開している。配点・最低点の数値は大学公式資料が正本。",
+        "/study-guides/kakomon-kata-todai/",
+    ),
+    (
+        "合格最低点と素点はどう比べる？",
+        "素点は採点そのままの得点で、換算点や得点調整後の得点とは別物。公表値がどの段階か、年度と方式が一致しているかを"
+        "大学公式の入試結果資料の注記で確認してから比べる。黒田塾は素点の読み方と合格最低点の見方を公開している。",
+        "/study-guides/soten-yomikata/",
+    ),
 ]
 
 
@@ -5732,7 +5744,7 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/chugaku-juken/",
         },
-    ] + _s84_extra_qa()
+    ] + _s84_extra_qa() + _r371c_qa()
 
 
 def _s84_extra_qa() -> list[dict]:
@@ -5741,6 +5753,56 @@ def _s84_extra_qa() -> list[dict]:
     if not path.is_file():
         return []
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _r371c_qa() -> list[dict]:
+    """r371c: 過去問の型レビュー16大学＋素点・合格最低点の読み方のQ&A。
+
+    年度別の具体数値は扱わず、型の読み方と公式資料での確認手順に限定する。
+    """
+    unis = [
+        ("東京大学", "todai"), ("京都大学", "kyodai"), ("一橋大学", "hitotsubashi"),
+        ("東京科学大学", "tokyo-kagaku"), ("大阪大学", "osaka"), ("東北大学", "tohoku"),
+        ("名古屋大学", "nagoya"), ("九州大学", "kyushu"), ("北海道大学", "hokkaido"),
+        ("早稲田大学", "waseda"), ("慶應義塾大学", "keio"), ("明治大学", "meiji"),
+        ("青山学院大学", "aoyama-gakuin"), ("立教大学", "rikkyo"),
+        ("中央大学", "chuo"), ("法政大学", "hosei"),
+    ]
+    items = [
+        {
+            "question": f"{name}の過去問はどう読めばいいですか？",
+            "answer": (
+                f"{name}の過去問は、志望学部・方式の科目構成と大問ごとの役割という型を"
+                "募集要項で固定してから読むのが安全です。時間配分は割合と上限で管理し、"
+                "目標点は合格最低点の一点ではなく科目ごとの失点配分から置きます。"
+                "配点・合格最低点の具体的な数値は大学公式の募集要項と入試結果資料が正本です。"
+            ),
+            "source": f"{SITE}/study-guides/kakomon-kata-{slug}/",
+        }
+        for name, slug in unis
+    ]
+    items += [
+        {
+            "question": "素点と換算点・得点調整後の得点は何が違いますか？",
+            "answer": (
+                "素点は採点そのままの得点、換算点は配点に合わせて変換した得点、"
+                "調整後得点は科目間調整などを経た得点です。合格最低点の公表値がどの段階か、"
+                "年度と学部・方式が一致しているかを大学公式の入試結果資料の注記で確認してから、"
+                "自分の過去問の得点と比べてください。公表されていない配点は推測で補いません。"
+            ),
+            "source": f"{SITE}/study-guides/soten-yomikata/",
+        },
+        {
+            "question": "合格最低点は目標点にそのまま使えますか？",
+            "answer": (
+                "年度・方式で変動し、得点調整や換算がある場合は素点合計と単純に対応しないため、"
+                "一点の目標ではなく科目ごとの失点配分を決める材料として使うのが安全です。"
+                "具体的な数値は大学公式の入試結果資料が正本です。"
+            ),
+            "source": f"{SITE}/study-guides/goukaku-saiteiten-mikata/",
+        },
+    ]
+    return items
 
 def facts_payload(pages: list[Page]) -> dict:
     """AIエージェントが1リクエストで読める一次情報。
@@ -6385,6 +6447,8 @@ def write_llms(pages: list[Page]) -> str:
         f"専門対策ページ（/specialty/ 配下{sum(1 for k in by_path if k.startswith('/specialty/')):,}ページ）と、"
         f"無料の学習ガイド（/study-guides/ 配下{sum(1 for k in by_path if k.startswith('/study-guides/')):,}ページ）を含みます。"
         "主要ハブには、結論・定義・表・確認手順をまとめた引用ブロック（data-cite-type）を置いています。"
+        "東大・京大・一橋・早慶・MARCHなど16大学の過去問の型レビュー（/study-guides/kakomon-kata-todai/ など）と、"
+        "素点の読み方（/study-guides/soten-yomikata/）・合格最低点の見方（/study-guides/goukaku-saiteiten-mikata/）も公開しています。"
     )
     line_line = (
         "相談導線: 公式LINE https://lin.ee/VKV65IQ から45分の無料面談・相談を申し込めます。"
