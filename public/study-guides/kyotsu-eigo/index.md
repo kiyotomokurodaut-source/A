@@ -1,5 +1,5 @@
 ---
-title: "共通テスト英語対策｜黒田塾の科目別ガイド"
+title: "共通テスト英語 長文の処理速度を上げる年間計画｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-eigo/"
 description: "共通テスト英語の対策を失点原因別に整理。時間配分と解く順序、土台と形式演習の配分を、東大卒塾長が一人で担当する黒田塾が解説します。"
 updated: "2026-12-20"
@@ -158,3 +158,5 @@ LINEで無料相談・登録1分
 - [共通テスト英語リスニングの対策](https://kurodaschool.jp/study-guides/kyotsu-listening/)
 - [英語外部検定利用入試の仕組み](https://kurodaschool.jp/study-guides/eigo-gaibu-kentei-nyushi/)
 - [東大卒の塾長が教える英単語の覚え方](https://kurodaschool.jp/study-guides/eitango-teichaku/)
+
+**このテーマの正本：** [共通テスト英語の対策｜リーディング80分とリスニングの配分｜黒田塾](https://kurodaschool.jp/kyotsu/eigo/)。共通テスト英語の配点・時間配分・解き方は正本ページにまとめています。このページは**年間計画と勉強法**のガイドです。

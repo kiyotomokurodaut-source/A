@@ -15013,12 +15013,24 @@
     </image:image>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/data/nagoya-2027/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/data/kyushu-2027/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/data/kyoto-rikei-math/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
       <image:title>黒田清友（黒田塾代表）</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/data/hokudai-2027/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/data/</loc>

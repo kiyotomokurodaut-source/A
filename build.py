@@ -463,7 +463,7 @@ def facts_datasets() -> list[dict]:
                 "分野分類は黒田塾の整理で、東京大学が公表した分類ではない。",
                 "問題文・解答は転載していない。",            ],
         }
-    ] + _s88_facts_datasets(summary["updated"]) + _s89_facts_datasets(summary["updated"]) + _s90_facts_datasets(summary["updated"]) + _s91_facts_datasets(summary["updated"])
+    ] + _s88_facts_datasets(summary["updated"]) + _s89_facts_datasets(summary["updated"]) + _s90_facts_datasets(summary["updated"]) + _s91_facts_datasets(summary["updated"]) + _s92_facts_datasets(summary["updated"])
 
 
 def _s89_facts_datasets(updated: str) -> list[dict]:
@@ -606,6 +606,50 @@ def _s91_facts_datasets(updated: str) -> list[dict]:
         })
     return out
 
+
+
+def _s92_facts_datasets(updated: str) -> list[dict]:
+    """第92弾: /data/ の名古屋大学・九州大学・北海道大学（令和9年度 一般選抜）を Dataset として追加する。
+
+    値は各データページの data.json と同じ内容。数値の推測は書かない。
+    """
+    org = {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "黒田塾", "url": f"{SITE}/"}
+    specs = [
+        ("/data/nagoya-2027/", "名古屋大学 令和9(2027)年度 一般選抜 学部別の配点と募集人員",
+         "名古屋大学の2027年度 入学者選抜要項で確認した、前期日程中心の日程、学部別の募集人員、学部別の配点、2段階選抜と高得点者選抜。",
+         "2027", ["募集人員", "学部別配点", "2段階選抜", "試験日程"], 10),
+        ("/data/kyushu-2027/", "九州大学 令和9(2027)年度 一般選抜 学部別の配点と募集人員",
+         "九州大学の2027年度 一般選抜学生募集要項で確認した、前期日程・後期日程の日程、学部別の募集人員、前期日程の配点、第1段階選抜の倍率。",
+         "2027", ["募集人員", "前期日程の配点", "第1段階選抜の倍率", "試験日程"], 17),
+        ("/data/hokudai-2027/", "北海道大学 令和9(2027)年度 一般選抜 前期の配点と募集人員",
+         "北海道大学の2027年度 学生募集要項（一般選抜）で確認した、前期日程・後期日程の日程、募集人員、総合入試と学部別入試の配点、第1段階選抜の倍率。",
+         "2027", ["募集人員", "前期日程の配点", "後期日程の配点", "試験日程"], 7),
+    ]
+    out: list[dict] = []
+    for path, name, desc, tc, vm, size in specs:
+        page = SITE + path
+        out.append({
+            "@type": "Dataset",
+            "@id": page + "#dataset",
+            "name": name,
+            "url": page,
+            "description": desc,
+            "inLanguage": "ja",
+            "temporalCoverage": tc,
+            "size": size,
+            "variableMeasured": vm,
+            "isAccessibleForFree": True,
+            "creator": org,
+            "publisher": org,
+            "license": f"{SITE}/data/#citation",
+            "citation": f"黒田塾「{name}」（{page}・2026年12月時点・公式要項確認）",
+            "dateModified": updated,
+            "distribution": [
+                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": page + "data.json"},
+                {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": page + "data.csv"},
+            ],
+        })
+    return out
 
 def _s88_facts_datasets(updated: str) -> list[dict]:
     """第88弾: /data/ の私大4データ（早稲田・慶應・上智・明治）を Dataset として追加する。
@@ -7200,6 +7244,20 @@ def facts_payload(pages: list[Page]) -> dict:
             "forms": COMPARISON_FORMS,
             "source": f"{SITE}/about/#comparison",
         },
+        "siteStructure": {
+            "note": "2026年12月21日に、薄い新規ページの量産を止め、既存ページの構造改善へ移行した。",
+            "titleTypes": ["データ型（年度・時間・配点を本文と突合）", "対策型", "参考書型", "判断型"],
+            "titleTypesApplied": "「◯◯に強い塾」型の題名を4型へ再設計し、残り0件",
+            "hubLinks": "大学群ハブ・科目別ハブの jump-links を4分類（同大学の他科目・同科目の他大学・同方式・親ハブ）で6〜10本に統一",
+            "contextAnchors": [
+                {"anchor": "オンライン塾 早慶", "url": f"{SITE}/online-juku/sokei/"},
+                {"anchor": "早慶 塾", "url": f"{SITE}/online-juku/sokei/"},
+                {"anchor": "オンライン塾 東大", "url": f"{SITE}/online-juku/todai/"},
+            ],
+            "comparisonAxes": ["担当が固定か", "授業の外に計画と添削があるか", "料金が月額で読めるか", "受講形態", "相談の入口"],
+            "comparisonPages": [f"{SITE}/", f"{SITE}/online-juku/", f"{SITE}/hikaku/"],
+            "pricingSource": f"{SITE}/pricing/",
+        },
         "contact": {
             "url": f"{SITE}/contact/",
             "methods": [
@@ -7440,7 +7498,8 @@ def write_llms(pages: list[Page]) -> str:
              "/data/waseda-2027/", "/data/keio-2027/", "/data/sophia-2027/", "/data/meiji-2027/",
              "/data/aoyama-2027/", "/data/rikkyo-2027/", "/data/chuo-2027/", "/data/hosei-2027/",
              "/data/kansai-2027/", "/data/kwansei-2027/", "/data/doshisha-2027/", "/data/ritsumeikan-2027/",
-             "/data/hitotsubashi-2027/", "/data/isct-2027/", "/data/osaka-2027/", "/data/tohoku-2027/"],
+             "/data/hitotsubashi-2027/", "/data/isct-2027/", "/data/osaka-2027/", "/data/tohoku-2027/",
+             "/data/nagoya-2027/", "/data/kyushu-2027/", "/data/hokudai-2027/"],
         ),
     ]
 
@@ -8182,6 +8241,46 @@ def s91_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
     return out
 
 
+
+S92_LLMS_PATHS = [
+    "/data/nagoya-2027/", "/data/kyushu-2027/", "/data/hokudai-2027/",
+]
+
+
+def s92_llms_sections(by_path: dict[str, Page]) -> list[str]:
+    """第92弾: 公開データ3本（名古屋大学・九州大学・北海道大学の令和9年度一般選抜）。"""
+    out: list[str] = [
+        "## 公開データ（名古屋大学・九州大学・北海道大学の令和9年度一般選抜）",
+        "",
+        "公開データとして、名古屋大学・九州大学・北海道大学の令和9（2027）年度 一般選抜について、"
+        "各大学が公表した学生募集要項・入学者選抜要項で確認した募集人員・配点・日程・第1段階選抜の倍率を追加しています"
+        "（時点：2026年12月時点・公式要項確認）。数値の推測や合格最低点は書いていません。",
+        "",
+    ]
+    for p in S92_LLMS_PATHS:
+        pg = by_path.get(p)
+        if pg is not None:
+            out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
+    out.append("")
+    return out
+
+
+def s95_llms_sections(by_path: dict[str, Page]) -> list[str]:
+    """第92〜95弾: 新規ページの量産を止め、既存ページの構造改善へ（タイトル4型・ハブ6本化・文脈アンカー・比較軸）。"""
+    return [
+        "## 構造改善の要点（タイトル4型・大学群ハブ6本化・文脈アンカー・比較軸）",
+        "",
+        "- 方針: 2026年12月21日以降は、薄い新規ページを量産せず、既存ページの構造と勝負語への集中で改善しています。",
+        "- タイトル4型: 「◯◯に強い塾・黒田塾」型の題名を、データ型（年度・時間・配点を本文と突合）・対策型・参考書型・判断型の4型へ再設計しました（残り0件）。数値は各ページ本文の範囲だけを書き、未確認の数値は題名に書きません。",
+        "- ハブの内部リンク: 大学群ハブ・科目別ハブの jump-links を4分類（①同大学の他科目 ②同科目の他大学 ③同方式 ④親ハブ）で6〜10本に統一しました。",
+        "- 文脈アンカー: 「オンライン塾 早慶」と「早慶 塾」は https://kurodaschool.jp/online-juku/sokei/ へ、「オンライン塾 東大」は https://kurodaschool.jp/online-juku/todai/ へ、関連ページの本文冒頭から文脈つきでリンクしています。",
+        "- 比較軸と選ばれる理由: https://kurodaschool.jp/ ・ https://kurodaschool.jp/online-juku/ ・ https://kurodaschool.jp/hikaku/ で、担当・授業の外・料金・受講形態・相談の入口の5軸を同じ表で並べています。",
+        "- 重複の役割分離: 慶應の小論文3ページ、お茶の水女子大学の英語ページと大学ページ、共通テスト古文・漢文・英語・地理の4組で、正本とガイドの役割を分けています。",
+        "- 料金の正本は https://kurodaschool.jp/pricing/ です（面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業 週1回54,990円・週2回79,990円・週3回104,990円、税込・月4セット、入塾金なし、45分の無料相談、標準はオンライン個別指導でオンライン集団授業と東京都内での対面授業・出講は応相談）。",
+        "",
+    ]
+
+
 def write_llms_full(pages: list[Page]) -> str:
     """llms-full.txt: one request that carries every quotable fact.
 
@@ -8642,6 +8741,8 @@ def write_llms_full(pages: list[Page]) -> str:
     out += s89_llms_sections(by_path)
     out += s90_llms_sections(by_path)
     out += s91_llms_sections(by_path)
+    out += s92_llms_sections(by_path)
+    out += s95_llms_sections(by_path)
     for heading, lead, paths in CLUSTER_SECTIONS:
         out += [f"## {heading}", "", lead, ""]
         for path in paths:
@@ -9202,6 +9303,14 @@ def check(pages: list[Page]) -> list[str]:
             for ext in ("data.json", "data.csv"):
                 if not _target_exists(u[len(SITE):] + ext):
                     errors.append(f"missing dataset file: {u}{ext}")
+        # 第92弾: 名古屋大学・九州大学・北海道大学のデータが datasets に追加されていること
+        s92_urls = [SITE + u for u in ("/data/nagoya-2027/", "/data/kyushu-2027/", "/data/hokudai-2027/")]
+        for u in s92_urls:
+            if u not in dset_urls:
+                errors.append(f"facts.json: datasets missing {u}")
+            for ext in ("data.json", "data.csv"):
+                if not _target_exists(u[len(SITE):] + ext):
+                    errors.append(f"missing dataset file: {u}{ext}")
 
     llms_full_txt = (PUBLIC / "llms-full.txt").read_text(encoding="utf-8")
     for needle in (
@@ -9229,6 +9338,10 @@ def check(pages: list[Page]) -> list[str]:
         "/data/isct-2027/",
         "/data/osaka-2027/",
         "/data/tohoku-2027/",
+        "## 公開データ（名古屋大学・九州大学・北海道大学の令和9年度一般選抜）",
+        "/data/nagoya-2027/",
+        "/data/kyushu-2027/",
+        "/data/hokudai-2027/",
     ):
         if needle not in llms_full_txt:
             errors.append(f"llms-full.txt: missing {needle}")
@@ -9310,6 +9423,22 @@ def check(pages: list[Page]) -> list[str]:
                     f"_redirects:{lineno}: {src} shadows {len(hit)} live page(s) "
                     f"({hit[0]}); remove or narrow the rule"
                 )
+
+    # --- lastmod の偏り（全URLが同一日に上書きされていないか・第93弾） ---
+    # sitemap の lastmod は各ページの meta last-modified から作る（write_sitemap）。
+    # 一括置換や生成日の取り違えで大半の URL が同じ日付に揃うと更新日が信用されなくなる。
+    lm_counts: dict[str, int] = {}
+    for p in indexable(pages):
+        if p.lastmod:
+            lm_counts[p.lastmod] = lm_counts.get(p.lastmod, 0) + 1
+    total_lm = sum(lm_counts.values())
+    if total_lm >= 100:
+        top_date, top_count = max(lm_counts.items(), key=lambda kv: kv[1])
+        if top_count == total_lm or top_count / total_lm >= 0.9:
+            errors.append(
+                f"sitemap lastmod: {top_count}/{total_lm} URLs share {top_date} "
+                "(lastmod is concentrated on one day; check per-page meta last-modified)"
+            )
 
     return errors
 

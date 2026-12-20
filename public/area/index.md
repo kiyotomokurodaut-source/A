@@ -218,3 +218,20 @@ LINEで無料相談・登録1分
 - [宇都宮のオンライン塾・個別指導](https://kurodaschool.jp/area/utsunomiya/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい専門対策ページ
+
+- [文京区の大学受験対策](https://kurodaschool.jp/specialty/bunkyo/)
+- [千代田区の大学受験対策](https://kurodaschool.jp/specialty/chiyoda/)
+- [江戸川橋駅周辺](https://kurodaschool.jp/specialty/edogawabashi/)
+- [護国寺駅周辺](https://kurodaschool.jp/specialty/gokokuji/)
+- [本郷三丁目駅周辺の大学受験対策](https://kurodaschool.jp/specialty/hongo-sanchome/)
+- [飯田橋駅周辺](https://kurodaschool.jp/specialty/iidabashi/)
+- [春日駅周辺の大学受験対策](https://kurodaschool.jp/specialty/kasuga/)
+- [後楽園駅周辺の大学受験対策](https://kurodaschool.jp/specialty/korakuen/)
+- [茗荷谷駅周辺](https://kurodaschool.jp/specialty/myogadani/)
+- [根津駅周辺](https://kurodaschool.jp/specialty/nezu/)
+- [御茶ノ水駅周辺](https://kurodaschool.jp/specialty/ochanomizu-eki/)
+- [新宿区の大学受験対策](https://kurodaschool.jp/specialty/shinjuku/)
+- [東大前駅周辺の大学受験対策](https://kurodaschool.jp/specialty/todaimae/)
+- [湯島駅周辺](https://kurodaschool.jp/specialty/yushima/)

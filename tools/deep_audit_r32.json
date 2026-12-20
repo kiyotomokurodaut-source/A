@@ -1,8 +1,8 @@
 {
   "label": "",
   "generated_at": "2026-12-21",
-  "total_pages": 2413,
-  "indexable_pages": 2412,
+  "total_pages": 2416,
+  "indexable_pages": 2415,
   "total_checks": 62,
   "summary": {
     "PASS": 62
@@ -72,7 +72,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/2413（）",
+      "detail": "未使用CSSのあるページ 0/2416（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -363,7 +363,7 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "PASS",
-      "detail": "2本未満 0/2412",
+      "detail": "2本未満 0/2415",
       "samples": [],
       "note": ""
     },
@@ -522,7 +522,7 @@
       "id": 136,
       "name": "Article の必須6プロパティ",
       "status": "PASS",
-      "detail": "1920記事中 不足 0件",
+      "detail": "1923記事中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -540,7 +540,7 @@
       "id": 138,
       "name": "Course の offers に price / priceCurrency",
       "status": "PASS",
-      "detail": "22件中 不足 0件",
+      "detail": "23件中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -567,7 +567,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "170行中 説明なし 0件",
+      "detail": "173行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -576,7 +576,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/2412",
+      "detail": "未収録 0/2415",
       "samples": [],
       "note": ""
     },
@@ -630,7 +630,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "2412/2412ページ",
+      "detail": "2415/2415ページ",
       "samples": [],
       "note": ""
     },

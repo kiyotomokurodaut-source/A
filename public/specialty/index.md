@@ -135,3 +135,48 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 **著者・監修： [黒田清友](https://kurodaschool.jp/about/)**（黒田塾代表）
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+
+## 大学群から専門対策を探す（7つ）
+
+志望校の大学群を選ぶと、その大学群の対策ハブに進めます。配点・方式・出題形式の違いから、塾に頼む範囲と学習計画を決めるページです。学部別・科目別のページは、各ハブからたどれます。
+
+### [東大（東京大学）](https://kurodaschool.jp/online-juku/todai/)
+
+全科目記述式の東大二次試験。科類別の配点と過去問の使い方は [東京大学の専門対策](https://kurodaschool.jp/specialty/todai/)で確認できます。
+
+### [京大（京都大学）](https://kurodaschool.jp/specialty/kyodai-juku/)
+
+前期日程・記述中心の二次試験。 [京大受験のオンライン塾](https://kurodaschool.jp/online-juku/kyodai/)もあわせて確認できます。
+
+### [早慶（早稲田・慶應）](https://kurodaschool.jp/online-juku/sokei/)
+
+学部・方式ごとに配点が大きく違う2大学。 [早慶の科目別対策](https://kurodaschool.jp/specialty/sokei/)から学部別のページへ進めます。
+
+### [MARCH（明治・青山学院・立教・中央・法政）](https://kurodaschool.jp/online-juku/march/)
+
+5大学の配点・方式の違いから、塾に頼む範囲を1つに絞る考え方。 [MARCHの専門対策](https://kurodaschool.jp/specialty/march/)も参照してください。
+
+### [関関同立（同志社・立命館・関西学院・関西）](https://kurodaschool.jp/specialty/kankandoritsu-juku/)
+
+関西の私立4大学。 [関関同立のオンライン塾](https://kurodaschool.jp/online-juku/kankandoritsu/)で日程と配点を整理できます。
+
+### [旧帝大・国公立](https://kurodaschool.jp/specialty/kyutei-juku/)
+
+旧帝大の二次試験の性格と共通テストの足切り。 [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)も確認できます。
+
+### [中堅私大（日東駒専・成成明学・産近甲龍）](https://kurodaschool.jp/specialty/nitto-komasen/)
+
+基礎・標準の精度で決まる大学群。 [産近甲龍の専門対策](https://kurodaschool.jp/specialty/sankinkoryu/)・ [成成明学の専門対策](https://kurodaschool.jp/specialty/seisei-meigaku/)も確認できます。
+
+## 地域・試験種別・科目・状況から探す
+
+- **地域別：** [全国47都道府県の大学受験対策ページ](https://kurodaschool.jp/area/)（文京区・茗荷谷・護国寺などの地域ページもここから）
+- **学部別（大学×学部）：** [全国大学の学部別対策](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+- **共通テスト：** [共通テスト科目別の専門対策](https://kurodaschool.jp/specialty/kyotsu-test/)・ [共通テストの科目別対策](https://kurodaschool.jp/kyotsu/)
+- **推薦・総合型：** [大学別の推薦・総合型対策](https://kurodaschool.jp/specialty/suisen/)・ [推薦・総合型の大学別一覧](https://kurodaschool.jp/suisen/)
+- **科目別：** [科目別の勉強法](https://kurodaschool.jp/subject/)・ [英語の専門対策](https://kurodaschool.jp/specialty/eigo/)
+- **状況別：** [二次試験・記述の専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [浪人・宅浪](https://kurodaschool.jp/online-juku/ronin/)・ [不登校](https://kurodaschool.jp/online-juku/futoko/)・ [社会人・再受験](https://kurodaschool.jp/online-juku/shakaijin/)
+- **医学部：** [医学部の塾（二次試験の理科は除きます）](https://kurodaschool.jp/specialty/igakubu-juku/)
+- **過去問・参考書：** [過去問の使い方](https://kurodaschool.jp/kakomon-taisaku/)・ [参考書・復習の進め方](https://kurodaschool.jp/sankosho-fukushuu/)
+- **公開データ：** [大学入試・共通テストの一次データ](https://kurodaschool.jp/data/)
+- **料金・相談：** [料金](https://kurodaschool.jp/pricing/)・ [無料の受験戦略診断](https://kurodaschool.jp/contact/)・ [サイトマップ](https://kurodaschool.jp/site-map/)

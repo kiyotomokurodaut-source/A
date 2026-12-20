@@ -498,3 +498,7 @@ LINEで無料相談・登録1分
 名古屋大学は学校推薦型選抜と総合型選抜の学生募集要項をそれぞれ公表しており、共通テストを課すかどうかや選考方法は学部・学科で異なります。方式の確認手順と書類・小論文・面接の準備は、 [名古屋大学の推薦・総合型対策](https://kurodaschool.jp/specialty/nagoya-suisen/)で整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
+
+## あわせて確認したい専門対策ページ
+
+- [名古屋工業大学対策](https://kurodaschool.jp/specialty/nagoya-kogyo/)

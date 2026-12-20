@@ -365,3 +365,7 @@ LINEで無料相談・登録1分
 読んでも自分の場合に当てはまるか迷うときは、 [簡易AI診断](https://kurodaschool.jp/shindan/)か無料相談で整理できます。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい専門対策ページ
+
+- [早稲田小論文対策の塾](https://kurodaschool.jp/specialty/waseda-shoronbun/)
