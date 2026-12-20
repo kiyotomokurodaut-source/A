@@ -119,3 +119,5 @@ LINEで無料相談・登録1分
 志望校と今の学習状況を聞いたうえで、塾に頼む範囲を1つに絞ります。相談だけでも歓迎です。無理な勧誘はしません。
 
 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+[大手塾と個人塾の違い](https://kurodaschool.jp/hikaku/oote-vs-kojinjuku/)

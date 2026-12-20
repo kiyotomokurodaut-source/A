@@ -2930,3 +2930,40 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 本番の内容: `https://kurodaschool.jp/sitemap.xml` = **1,668 URL**（ローカルと一致）／`/facts.json` の `qa` **514問**・`pageCount` 1,668／`/llms.txt` **49,462B**（50,000B以内）／`/online-juku/igakubu/` の題名「オンライン塾で医学部を目指す｜二次試験の理科は除きます｜黒田塾」・「二次試験の理科は除きます」17箇所／`/online-juku/` ハブに `s84-online-juku-guides` 節と `s84-ai-summary` 表／`/juku/` ハブに `s84-juku-guides` 節／トップに `s84-ai-summary` 表が反映。
 - IndexNow: 新規・更新116 URLを差分送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。続けてサイトマップ1,668 URLも送信し、両方 **200 OK**。
 - 残: GSCのサイトマップ再送信（1,563→1,668 URL）と主要URLの個別登録は本人の操作。Google・AI検索の索引・順位への反映は数日〜数週間。
+
+### 第85弾（2026-12-20 21:1x〜22:0x）— 検索実測＋origin r361〜r364の監査残修復＋新規50ページ（2,006→2,056 URL）
+
+- **指示**: 「SEOをさらに強化して　8時間の間強化し続けること」（本番push承認済み）。8時間マラソンの第1走者。
+- **実測（2026-12-20 21:1x〜21:2x JST・Google日本語・ログイン済み（文京区）・1〜2ページ目）**:
+
+| 検索語 | 実測 | 前回（12/20 03:00） | 主な表示ページ |
+| --- | --- | --- | --- |
+| オンライン塾 東大 | **4位**（`/` の題名）／AI概要の引用なし | 13位 | `/online-juku/todai/` |
+| オンライン塾 早慶 | **3位**（`/online-juku/sokei/`）／AI概要の引用なし | 2位 | `/online-juku/sokei/` |
+| オンライン塾 MARCH | **2位**（`/online-juku/march/`）＋9位に `/online-juku/`／AI概要の引用なし | 2位 | `/online-juku/march/` |
+| MARCH 塾 どこがいい | **4位**（`/specialty/march/`）／AI概要の引用なし（表示部分） | 3位＋AI概要引用 | `/specialty/march/` |
+| 大学受験 オンライン塾 おすすめ | **21位以下**（1〜2ページ目に無し）／AI概要の引用なし | 31位以下 | `/daigaku-juken/`・`/hikaku/online-juku-osusume/` |
+| 東大 塾 | **9位**（`/`）／AI概要の引用なし | — | `/online-juku/todai/` |
+| 早慶 塾 | **21位以下**（1〜2ページ目に無し） | — | `/online-juku/sokei/` |
+| 推薦入試 塾 | 1ページ目に無し（1〜9位：早稲田塾・Loohcs志塾・塾選・洋々・AOI・yours・湘南ゼミナール・グン塾・Axis） | — | `/specialty/suisen/` |
+| 大学受験 塾 | 1ページ目に無し | — | `/daigaku-juken/` |
+
+- **前処理（origin r350〜r364 で残った監査残の修復）** `tools/s85_baseline_fix.py`・`tools/s85_island_fix.py`（冪等・`--check` あり）:
+  - HTML: `<body>` 欠落21ページ（r362a生成の科目別ページ等）を補い、重複ブロック4ページ（`/specialty/eigo/`・`/specialty/sugaku/`・`/specialty/shoronbun/`・`/futoko/`）を1つに戻した。
+  - 中盤LINE相談カード（`r27:cro-mid`）未設置196ページに追加、`oaMessage` プリフィル未設定46ページに追加（#70 FAIL・#72・#74 解消）。
+  - 短い学習ガイド34本に、質問形式のH2（「◯◯で塾を選ぶとき、最初に確認する点は？」）・本文追加（3,000字以上）・`r31:related-guides` 3本以上を追加（#26・#77・#125 解消）。
+  - 被リンク不足ページへ `nav.s85-xlink` の文脈リンクを追加（#35・#75・#120 解消）。題名の表示幅66超17本を短縮（#121）、H1に題名の主題語がない9ページ（`/online-juku/todai/`・`/specialty/suisen/`・GMARCH科目など）を修正（#123）、`/online-juku/sokei/` のパンくずJSON-LD名称とFAQの並びを画面と一致（#131）、重複H2 4件（#124）解消。
+  - 重量（#110）: `/specialty/` の ItemList（163件・13.2KB）を外し 228,503→215,910B、`/study-guides/` の ItemList から position を除き URL を相対化して 222,720→215,979B、`/online-tutoring/` の重複 CTA 段落（r34:compare-cta）を削除して 220,615→219,502B。
+  - s58/s59: Island 追加・短縮13本（`/suisen/`・`/specialty/suisen/`・`/specialty/sogogata/`・`/online-juku/todai/`・`/online-juku/sokei/`・`/online-juku/march/`・`/specialty/kyodai/`・`/specialty/kankandoritsu/`）、`/online-juku/sokei/` の FAQ JSON-LD と本文の並びを一致。
+- **第85弾の新規50ページ（2,006→2,056 URL・2,057ページ）** `tools/s85_generate.py`＋`tools/s85_data_*.py`（s81_common規約・冪等・`--check`）:
+  - A. `/online-juku/` **12**: `osusume`（大学受験 オンライン塾 おすすめ）・`erabikata`・`hiyou`・`hikaku`・`kou1-kara`・`kou2-kara`・`kou3-kara`・`saijuken`・`kisotsu`・`kamen-ronin`・`chokuzen`・`oya`。
+  - B. `/study-guides/` **16**: `saijuken-juku`・`saijuken-benkyo`・`saijuken-igaku`（「ただし、二次試験の理科は除きます」明記）・`saijuken-kyotsu`・`saijuken-hiyou`・`kisotsu-juku`・`kamen-ronin-study`・`kou1-eigo`・`kou1-sugaku`・`kou2-eigo`・`kou2-sugaku`・`kou1-teiki-test`・`kou2-teiki-test`・`oya-juku-mensetsu`・`oya-juku-hiyou`・`oya-juku-erabi`。
+  - C. `/hikaku/` **6**: `ichikamoku-juku`・`shudan-kara-kobetsu`・`juku-taikai`・`juku-awanai`・`tenseki-online`・`mensetsu-shitsumon`。
+  - D. `/juku/` **6**: `saijuken`・`kisotsu`・`kamen-ronin`・`oya-mensetsu`・`teiki-test`・`sogo-suisen`。
+  - E. `/specialty/` **10**（国公立大の推薦・総合型）: `nagoya-suisen`・`osaka-suisen`・`kyushu-suisen`・`tokyo-kagaku-suisen`・`kyodai-suisen`・`hiroshima-suisen`・`okayama-suisen`・`kanazawa-suisen`・`kumamoto-suisen`・`niigata-suisen`。
+  - 各ページ: 要点・目次・Answer Island 40〜60字・確認表・FAQ6問（FAQPage同期）・中盤LINEカード・関連リンク・著者プロフィール。配点・偏差値・合格最低点・口コミは書かず「2026年度・2027年度の募集要項で確認」と明記。
+  - ハブ配線 `tools/s85_wire.py`: `/online-juku/`・`/study-guides/`・`/hikaku/`・`/juku/`・`/specialty/` の5ハブに `s85:hub-links` 節（計50本）。
+- **AIO/LLMO**: `facts_qa` 524→**574問**（+50、新規50ページの先頭FAQ。`tools/s85_facts_qa.json`、`build.py` の `_s85_extra_qa()`）。`llms-full.txt` に「## 第85弾」節（50ページの題名・URL・説明）を追加（1,275,xxx→1,276,744B）。`llms.txt` の定番質問に3問追加して **45,602B**（50,000B以内）。`AI_ANSWERS` に3問追加。
+- **監査（すべてPASS）**: `build.py --check` SEO checks passed（**2,056 URL・2,057ページ・2,056 MD・feed 1,564・Q&A 574問**）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**／`s58_audit` PASS／`s59_audit` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 2,057ページ PASS／`scripts/linkgraph.py` 被リンク2以下 0／`scripts/cite_lint.py` 40ページ 欠落0／`s85_generate --check` 未適用0／`s85_baseline_fix --check` 全0／`s84_generate --check` PASS／`public/` の4塾名0件。
+- **触っていないもの**: 料金の金額・合格実績の表記・`/legal/`・`/privacy/`・住所と電話の扱い・Museの見出しと本文。
+- **状態**: ローカル `main` にコミット（pushは次項）。

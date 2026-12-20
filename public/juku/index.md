@@ -556,3 +556,14 @@ LINEで無料相談・登録1分
 - [基礎学力が足りないと感じたら](https://kurodaschool.jp/juku/kiso-gakuryoku/)
 - [内申点が上がらないときの対策](https://kurodaschool.jp/juku/naishin/)
 - [やる気が出ないときの勉強](https://kurodaschool.jp/juku/yaruki/)
+
+## 再受験・既卒・仮面浪人・定期テスト・総合型推薦の塾ガイド（第85弾）
+
+第85弾で追加したガイドです。志望校や学年に合わせて選んでください。
+
+- [再受験 塾](https://kurodaschool.jp/juku/saijuken/)
+- [既卒 塾](https://kurodaschool.jp/juku/kisotsu/)
+- [仮面浪人 塾](https://kurodaschool.jp/juku/kamen-ronin/)
+- [保護者 塾 面談](https://kurodaschool.jp/juku/oya-mensetsu/)
+- [定期テスト 塾](https://kurodaschool.jp/juku/teiki-test/)
+- [総合型・推薦 塾](https://kurodaschool.jp/juku/sogo-suisen/)

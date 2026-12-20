@@ -1617,6 +1617,25 @@ AI_ANSWERS = [
         "担当者が固定されるか、授業の外に学習計画と答案添削があるか、入塾金・教材費を含む総額が読めるか、の3点。"
         "黒田塾は代表が全回担当し、月額24,000円から・入塾金なし。",
         "/hikaku/",    ),
+    # --- 第85弾: 検索実測にもとづく入口（オンライン塾・再受験・高1高2） ---
+    (
+        "大学受験のオンライン塾はどう選ぶ？",
+        "授業の量より、週の学習計画と答案添削が毎週同じ担当者から戻るかで選ぶ。"
+        "黒田塾は東大教育学部卒の黒田清友が全回担当し、月額24,000円から・入塾金なし。全国47都道府県から受講できる。",
+        "/online-juku/osusume/",
+    ),
+    (
+        "再受験・既卒でもオンライン塾は使える？",
+        "使える。仕事や家事と両立する時間帯に合わせて、学習計画・授業・答案添削をオンラインで行う。"
+        "45分の無料相談を受け付けていて、入塾金はなく月額24,000円から。",
+        "/online-juku/saijuken/",
+    ),
+    (
+        "高1・高2から塾に通う意味は？",
+        "高1は英語と数学の土台を毎週の計画で固める時期、高2は志望校から逆算して土台を仕上げる時期。"
+        "黒田塾では45分の無料相談で、学年に合わせた計画を整理する。",
+        "/online-juku/kou1-kara/",
+    ),
 ]
 
 
@@ -5732,7 +5751,15 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/chugaku-juken/",
         },
-    ] + _s84_extra_qa()
+    ] + _s84_extra_qa() + _s85_extra_qa()
+
+
+def _s85_extra_qa() -> list[dict]:
+    """第85弾で新設した50ページのQ&A（tools/s85_facts_qa.json、生成器が出力）。"""
+    path = ROOT / "tools" / "s85_facts_qa.json"
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def _s84_extra_qa() -> list[dict]:
@@ -6854,6 +6881,44 @@ def s84_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
     return out
 
 
+S85_LLMS_PATHS = [
+    "/online-juku/osusume/", "/online-juku/erabikata/", "/online-juku/hiyou/", "/online-juku/hikaku/",
+    "/online-juku/kou1-kara/", "/online-juku/kou2-kara/", "/online-juku/kou3-kara/", "/online-juku/saijuken/",
+    "/online-juku/kisotsu/", "/online-juku/kamen-ronin/", "/online-juku/chokuzen/", "/online-juku/oya/",
+    "/study-guides/saijuken-juku/", "/study-guides/saijuken-benkyo/", "/study-guides/saijuken-igaku/",
+    "/study-guides/saijuken-kyotsu/", "/study-guides/saijuken-hiyou/", "/study-guides/kisotsu-juku/",
+    "/study-guides/kamen-ronin-study/", "/study-guides/kou1-eigo/", "/study-guides/kou1-sugaku/",
+    "/study-guides/kou2-eigo/", "/study-guides/kou2-sugaku/", "/study-guides/kou1-teiki-test/",
+    "/study-guides/kou2-teiki-test/", "/study-guides/oya-juku-mensetsu/", "/study-guides/oya-juku-hiyou/",
+    "/study-guides/oya-juku-erabi/",
+    "/hikaku/ichikamoku-juku/", "/hikaku/shudan-kara-kobetsu/", "/hikaku/juku-taikai/",
+    "/hikaku/juku-awanai/", "/hikaku/tenseki-online/", "/hikaku/mensetsu-shitsumon/",
+    "/juku/saijuken/", "/juku/kisotsu/", "/juku/kamen-ronin/", "/juku/oya-mensetsu/",
+    "/juku/teiki-test/", "/juku/sogo-suisen/",
+    "/specialty/nagoya-suisen/", "/specialty/osaka-suisen/", "/specialty/kyushu-suisen/",
+    "/specialty/tokyo-kagaku-suisen/", "/specialty/kyodai-suisen/", "/specialty/hiroshima-suisen/",
+    "/specialty/okayama-suisen/", "/specialty/kanazawa-suisen/", "/specialty/kumamoto-suisen/",
+    "/specialty/niigata-suisen/",
+]
+
+
+def s85_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
+    """第85弾: 検索実測にもとづく追加50ページ（オンライン塾の選び方・再受験・高1高2・保護者・推薦）。"""
+    out: list[str] = [
+        "## 第85弾：検索実測にもとづく追加ガイド（オンライン塾・再受験・高1高2・保護者・推薦）",
+        "",
+        "大学受験のオンライン塾の選び方・費用・比較・高1〜高3から・再受験・既卒・仮面浪人・直前期・保護者、"
+        "再受験と高1高2の科目・定期テスト、1科目だけの塾・乗り換え・退会・面談、国公立大の推薦・総合型を追加しています。",
+        "",
+    ]
+    for p in S85_LLMS_PATHS:
+        pg = by_path.get(p)
+        if pg is not None:
+            out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
+    out.append("")
+    return out
+
+
 def write_llms_full(pages: list[Page]) -> str:
     """llms-full.txt: one request that carries every quotable fact.
 
@@ -7304,6 +7369,7 @@ def write_llms_full(pages: list[Page]) -> str:
     out += moshi_review_llms_lines()
     out += daigaku_gun_llms_lines()
     out += s84_llms_sections(by_path)
+    out += s85_llms_sections(by_path)
     for heading, lead, paths in CLUSTER_SECTIONS:
         out += [f"## {heading}", "", lead, ""]
         for path in paths:

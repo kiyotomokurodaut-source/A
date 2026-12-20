@@ -202,3 +202,20 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 相談だけでもできますか？
 
 できます。公式LINEから45分の無料面談・相談だけでも歓迎します。無理な勧誘はしません。
+
+## 大学受験のオンライン塾｜選び方・費用・比較・時期別ガイド（第85弾）
+
+第85弾で追加したガイドです。志望校や学年に合わせて選んでください。
+
+- [大学受験 オンライン塾 おすすめ](https://kurodaschool.jp/online-juku/osusume/)
+- [大学受験 オンライン塾 選び方](https://kurodaschool.jp/online-juku/erabikata/)
+- [大学受験 オンライン塾 費用](https://kurodaschool.jp/online-juku/hiyou/)
+- [大学受験 オンライン塾 比較](https://kurodaschool.jp/online-juku/hikaku/)
+- [オンライン塾 高1から](https://kurodaschool.jp/online-juku/kou1-kara/)
+- [オンライン塾 高2から](https://kurodaschool.jp/online-juku/kou2-kara/)
+- [オンライン塾 高3から](https://kurodaschool.jp/online-juku/kou3-kara/)
+- [オンライン塾 再受験](https://kurodaschool.jp/online-juku/saijuken/)
+- [オンライン塾 既卒](https://kurodaschool.jp/online-juku/kisotsu/)
+- [オンライン塾 仮面浪人](https://kurodaschool.jp/online-juku/kamen-ronin/)
+- [オンライン塾 直前期](https://kurodaschool.jp/online-juku/chokuzen/)
+- [オンライン塾 保護者](https://kurodaschool.jp/online-juku/oya/)
