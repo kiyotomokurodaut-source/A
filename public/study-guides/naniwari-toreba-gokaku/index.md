@@ -2,7 +2,7 @@
 title: "何割取れば合格かの考え方｜得点設計｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/"
 description: "何割取れば合格かは大学・学部・年度で変わり、未確認の合格最低点を目安にするのは危険です。自分の得点見込みの作り方、科目ごとの目標の置き方、安全余裕の考え方を整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 何割取れば合格かは、自分の得点設計で考える
@@ -134,3 +134,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 **著者・監修： [黒田清友](https://kurodaschool.jp/about/)**（黒田塾代表）
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+
+## 何割・間に合わない等の詳細ガイドはこちら
+
+何割の考え方に加え、私立の配点換算、過去問の時間見積もり、志望校変更の期限などをまとめました。
+
+- [過去問1年分にかかる時間の見積もり方](https://kurodaschool.jp/study-guides/kakomon-1nenbun-jikan/)
+- [受験勉強は1日何時間やればよいか](https://kurodaschool.jp/study-guides/juken-benkyo-1nichi-nanjikan/)
+- [私立大学は何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)
+- [出願前に過去問が終わらないときの判断](https://kurodaschool.jp/study-guides/shutsugan-mae-kakomon-maniawanai/)
+- [志望校変更はいつまで可能か｜判断の期限](https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/)
+- [模試の判定が上がらないときの志望校判断](https://kurodaschool.jp/study-guides/moshi-hantei-agaranai-shiboukou/)

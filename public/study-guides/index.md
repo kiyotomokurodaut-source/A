@@ -2,7 +2,7 @@
 title: "受験勉強ガイド｜東大卒の塾長が英語・数学・計画"
 url: "https://kurodaschool.jp/study-guides/"
 description: "受験勉強ガイドなら黒田塾。東大卒の塾長が書いた英語・数学の例題、模試復習、週間計画、塾選びの無料ガイドを一覧化。登録不要で読め、今の悩みに合う練習と記録シートを探せます。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 無料の受験勉強ガイドを、困りごとから探す
@@ -1688,3 +1688,28 @@ LINEで無料相談・登録1分
 ## 再受験・高1高2・定期テスト・保護者の学習ガイド（第85弾）
 
 [再受験 塾](https://kurodaschool.jp/study-guides/saijuken-juku/)・ [再受験 勉強法](https://kurodaschool.jp/study-guides/saijuken-benkyo/)・ [医学部 再受験](https://kurodaschool.jp/study-guides/saijuken-igaku/)・ [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)・ [再受験 費用](https://kurodaschool.jp/study-guides/saijuken-hiyou/)・ [既卒 塾](https://kurodaschool.jp/study-guides/kisotsu-juku/)・ [仮面浪人 勉強法](https://kurodaschool.jp/study-guides/kamen-ronin-study/)・ [高1 英語 塾](https://kurodaschool.jp/study-guides/kou1-eigo/)・ [高1 数学 塾](https://kurodaschool.jp/study-guides/kou1-sugaku/)・ [高2 英語 塾](https://kurodaschool.jp/study-guides/kou2-eigo/)・ [高2 数学 塾](https://kurodaschool.jp/study-guides/kou2-sugaku/)・ [高1 定期テスト](https://kurodaschool.jp/study-guides/kou1-teiki-test/)・ [高2 定期テスト](https://kurodaschool.jp/study-guides/kou2-teiki-test/)・ [保護者 塾 面談](https://kurodaschool.jp/study-guides/oya-juku-mensetsu/)・ [保護者 塾 費用](https://kurodaschool.jp/study-guides/oya-juku-hiyou/)・ [保護者 塾選び](https://kurodaschool.jp/study-guides/oya-juku-erabi/)
+
+## 併願・方式・入試変更点の判断ガイド（r387b）
+
+併願設計・入試方式と穴場学部の探し方、間に合わない・何割・過去問の時間などのロングテール、入試変更点の読み方をまとめたガイドです。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は料金・プランのページが正本です。
+
+- [併願で試験日が重なるときの選び方](https://kurodaschool.jp/study-guides/heigan-nittei-kasanari/)
+- [滑り止めの水準の決め方｜併願設計](https://kurodaschool.jp/study-guides/heigan-suberidome-suijun/)
+- [併願の入学手続き期限と延納の確認](https://kurodaschool.jp/study-guides/heigan-nyugaku-tetsuzuki-kigen/)
+- [併願の検定料と出願校数の予算設計](https://kurodaschool.jp/study-guides/heigan-kenteiryo-yosan/)
+- [併願は科目を共通させて対策を分散させない](https://kurodaschool.jp/study-guides/heigan-kamoku-kyotsu-sekkei/)
+- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)
+- [新設学部の入試の読み方と注意点](https://kurodaschool.jp/study-guides/shingakubu-nyushi-yomikata/)
+- [夜間学部・夜間主コースの入試の選び方](https://kurodaschool.jp/study-guides/yakan-gakubu-nyushi-erabikata/)
+- [短期大学と大学の併願設計](https://kurodaschool.jp/study-guides/tanki-daigaku-heigan-sekkei/)
+- [科目数が少ない入試方式の選び方](https://kurodaschool.jp/study-guides/hoshiki-kamokusuu-sukunai-erabikata/)
+- [過去問1年分にかかる時間の見積もり方](https://kurodaschool.jp/study-guides/kakomon-1nenbun-jikan/)
+- [受験勉強は1日何時間やればよいか](https://kurodaschool.jp/study-guides/juken-benkyo-1nichi-nanjikan/)
+- [私立大学は何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)
+- [出願前に過去問が終わらないときの判断](https://kurodaschool.jp/study-guides/shutsugan-mae-kakomon-maniawanai/)
+- [志望校変更はいつまで可能か｜判断の期限](https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/)
+- [模試の判定が上がらないときの志望校判断](https://kurodaschool.jp/study-guides/moshi-hantei-agaranai-shiboukou/)
+- [入試の科目変更への対策の切り替え方](https://kurodaschool.jp/study-guides/nyushi-henkou-kamoku-henko-taisaku/)
+- [入試の配点変更の読み方と対策配分](https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/)
+- [入試の定員変更の見方と出願判断](https://kurodaschool.jp/study-guides/nyushi-henkou-teiin-henko-mikata/)
+- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)

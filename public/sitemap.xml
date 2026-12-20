@@ -1,6 +1,126 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/study-guides/yakan-gakubu-nyushi-erabikata/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/tanki-daigaku-heigan-sekkei/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/shutsugan-mae-kakomon-maniawanai/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/shingakubu-nyushi-yomikata/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/nyushi-hoshiki-erabikata/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/nyushi-henkou-teiin-henko-mikata/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/nyushi-henkou-kamoku-henko-taisaku/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/moshi-hantei-agaranai-shiboukou/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kakomon-1nenbun-jikan/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/juken-benkyo-1nichi-nanjikan/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/hoshiki-kamokusuu-sukunai-erabikata/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/heiganko-kimekata/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/heigan-suberidome-suijun/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/heigan-nyugaku-tetsuzuki-kigen/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/heigan-nittei-kasanari/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/heigan-kenteiryo-yosan/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/heigan-kamoku-kyotsu-sekkei/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/heigan-senryaku/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/terms/tsushinsei-koko/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -1065,22 +1185,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/nyushi-hoshiki-erabikata/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/note-no-torikata/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -1130,14 +1234,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/natsuki-koshu-juku/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
@@ -2177,14 +2273,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/heiganko-kimekata/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/haruki-koshu/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
@@ -2494,10 +2582,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/anki-no-kihon/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
@@ -14146,10 +14230,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/heigan-senryaku/igakubu/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/heigan-senryaku/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
