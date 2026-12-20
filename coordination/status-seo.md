@@ -2895,3 +2895,11 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - **監査（すべてPASS）**: `build.py --check` SEO checks passed（**1,563 URL・1,564ページ・1,563 MD・feed 1,169・Q&A 405問・llms.txt 49,873B**）／`seo_aio_meo_audit` **82 PASS・WARN 0・FAIL 0**／`seo_deep_audit_r32` **62 PASS・WARN 0・FAIL 0**（#110 最大213KB／/online-tutoring/・#111 到達不能0・#120 2本未満0・#121/122/123 0件）／`s58_audit` PASS／`s59_audit` PASS／`seo_guard_r17` errors 0／`validate_release_r23` 1,564ページ PASS／`scripts/linkgraph.py` 被リンク2以下0（0/1/2 = 0）／`scripts/cite_lint.py` 欠落0／`scripts/title_sim.py` 0.71以上198件（第82弾と同数・新規ペア0）／`public/` の4塾名0件。
 - **触っていないもの**: 料金の金額・合格実績の表記・`/legal/`・`/privacy/`・住所と電話の扱い・他ページの見出し・本文（Muse分）。
 - **状態**: ローカル `main` にコミット。**push は次項（本番確認）**。
+
+### 第83弾の本番確認（2026-12-20）
+
+- push: `60fdedc7..bafd9c19`（**1回**）。前回の記録コミット `bf9a9ae3` と第83弾 `bafd9c19` をまとめて公開。push 前の `git fetch` で origin 追加コミットなし（ahead 2 / behind 0）を確認。
+- HTTP 200（push約45秒後・サイズはローカルと一致）: 早慶ピラー `/online-juku/sokei/`（111,571B）、新規12本すべて — `/specialty/sokei-eigo/`・`/specialty/keio-eigo/`・`/specialty/sokei-gendaibun/`・`/specialty/sokei-kobun/`・`/specialty/waseda-kokugo/`・`/specialty/sokei-shoronbun/`・`/specialty/sokei-nihonshi/`・`/specialty/sokei-sekaishi/`・`/specialty/sokei-seikei/`・`/specialty/sokei-bunkei-sugaku/`・`/specialty/sokei-rikou-sugaku/`・`/specialty/sokei-eiken/`、学部別の代表 `/specialty/waseda-seikei/`・`/specialty/keio-keizai/`・`/specialty/waseda-eigo/`・`/specialty/keio-shoronbun/`、ハブ `/specialty/`・`/specialty/zenkoku-gakubu/`・`/online-juku/`・`/online-tutoring/`・`/pricing/`、`/sitemap.xml`・`/llms.txt`・`/facts.json` — 全25本。
+- 本番の内容: `sitemap.xml` = **1,563 URL**（ローカルと一致）／早慶ピラーの題名「オンライン塾で早慶を目指す｜早慶塾・早慶専門の個別指導｜黒田塾」・`s83-sokei-subjects` 節・FAQ「早慶塾と早慶専門塾は、どう違いますか？」が反映／`/specialty/sokei-eigo/` の H1「早慶英語の塾。学部ごとに違う長文・英作文・要約の形式を、答案で分けて直す。」／学部別ページに `s83-subject` 節、`/specialty/` ハブに `sokei-subjects` 節、`/online-tutoring/` に科目別12分野の一文、`/pricing/` に `s83-pricing-sokei` 節が反映。
+- IndexNow: 新規・更新71 URLを差分送信 → `api.indexnow.org` **200 OK**・`www.bing.com/indexnow` **200 OK**。続けてサイトマップ1,563 URLも送信し、両方 **200 OK**。
+- 残: GSCのサイトマップ再送信（1,551→1,563 URL）と主要URLの個別登録は本人の操作。Googleの索引・順位への反映は数日〜数週間。「早慶 塾」「早慶 専門 塾」「早慶 英語 塾」等の順位再測は次回。
