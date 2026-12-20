@@ -442,7 +442,7 @@ def facts_datasets() -> list[dict]:
                 "分野分類は黒田塾の整理で、東京大学が公表した分類ではない。",
                 "問題文・解答は転載していない。",            ],
         }
-    ] + _s88_facts_datasets(summary["updated"]) + _s89_facts_datasets(summary["updated"]) + _s90_facts_datasets(summary["updated"])
+    ] + _s88_facts_datasets(summary["updated"]) + _s89_facts_datasets(summary["updated"]) + _s90_facts_datasets(summary["updated"]) + _s91_facts_datasets(summary["updated"])
 
 
 def _s89_facts_datasets(updated: str) -> list[dict]:
@@ -511,6 +511,53 @@ def _s90_facts_datasets(updated: str) -> list[dict]:
         ("/data/ritsumeikan-2027/", "立命館大学 令和9(2027)年度 一般選抜 配点・方式・英語外部資格",
          "立命館大学の2027年度 一般選抜 入学試験要項で確認した、全学統一方式・学部個別配点方式の配点、共通テスト方式（2月・3月選考）、英語外部資格試験スコアの特例措置、出願期間。",
          "2027", ["方式別配点", "共通テスト方式", "英語外部資格試験の特例", "出願期間"], 10),
+    ]
+    out: list[dict] = []
+    for path, name, desc, tc, vm, size in specs:
+        page = SITE + path
+        out.append({
+            "@type": "Dataset",
+            "@id": page + "#dataset",
+            "name": name,
+            "url": page,
+            "description": desc,
+            "inLanguage": "ja",
+            "temporalCoverage": tc,
+            "size": size,
+            "variableMeasured": vm,
+            "isAccessibleForFree": True,
+            "creator": org,
+            "publisher": org,
+            "license": f"{SITE}/data/#citation",
+            "citation": f"黒田塾「{name}」（{page}・2026年12月時点・公式要項確認）",
+            "dateModified": updated,
+            "distribution": [
+                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": page + "data.json"},
+                {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": page + "data.csv"},
+            ],
+        })
+    return out
+
+
+def _s91_facts_datasets(updated: str) -> list[dict]:
+    """第91弾: /data/ の難関国公立4大学（一橋・東京科学・大阪・東北）を Dataset として追加する。
+
+    値は各データページの data.json と同じ内容。数値の推測は書かない。
+    """
+    org = {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "黒田塾", "url": f"{SITE}/"}
+    specs = [
+        ("/data/hitotsubashi-2027/", "一橋大学 令和9(2027)年度 一般選抜 前期・後期の配点と日程",
+         "一橋大学の2027年度 一般選抜募集要項で確認した、前期日程・後期日程の日程、学部別の募集人員、共通テストと第2次試験の配点、出題範囲。",
+         "2027", ["募集人員", "前期日程の配点", "後期日程の配点", "試験日程"], 6),
+        ("/data/isct-2027/", "東京科学大学（理工学系）令和9(2027)年度 一般選抜（前期日程）4科目の配点と日程",
+         "東京科学大学の2027年度 理工学系 一般選抜（前期日程）学生募集要項で確認した、募集人員、共通テストの配点、個別テスト4科目（数学・英語・物理・化学）の配点と試験時間、日程。",
+         "2027", ["学院別募集人員", "共通テスト配点", "個別テスト配点", "試験日程"], 8),
+        ("/data/osaka-2027/", "大阪大学 令和9(2027)年度 一般選抜（前期日程）学部別の配点と日程",
+         "大阪大学の2027年度 一般選抜（前期日程）学生募集要項で確認した、日程、学部別の募集人員、文学部・理学部・工学部などの配点、個別テスト等の科目。",
+         "2027", ["学部別募集人員", "共通テスト配点", "個別テスト等の配点", "実施日程"], 8),
+        ("/data/tohoku-2027/", "東北大学 令和9(2027)年度 一般選抜 前期の学部別配点と募集人員",
+         "東北大学の2027年度 一般選抜入学試験学生募集要項で確認した、前期日程・後期日程の日程、募集人員、学部別の配点、個別学力試験の科目。",
+         "2027", ["募集人員", "前期日程の学部別配点", "後期日程の配点", "試験日程"], 12),
     ]
     out: list[dict] = []
     for path, name, desc, tc, vm, size in specs:
@@ -5944,7 +5991,7 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/chugaku-juken/",
         },
-    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _s87_extra_qa() + _s88_extra_qa() + _s89_extra_qa() + _s90_extra_qa()
+    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _s87_extra_qa() + _s88_extra_qa() + _s89_extra_qa() + _s90_extra_qa() + _s91_extra_qa()
 
 
 def _s89_extra_qa() -> list[dict]:
@@ -5958,6 +6005,14 @@ def _s89_extra_qa() -> list[dict]:
 def _s90_extra_qa() -> list[dict]:
     """第90弾で新設した59ページと公開データ4ページのQ&A（tools/s90_facts_qa.json、生成器が出力）。"""
     path = ROOT / "tools" / "s90_facts_qa.json"
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _s91_extra_qa() -> list[dict]:
+    """第91弾で新設した56ページのQ&AとAI検索の自然な質問（tools/s91_facts_qa.json、生成器が出力）。"""
+    path = ROOT / "tools" / "s91_facts_qa.json"
     if not path.is_file():
         return []
     return json.loads(path.read_text(encoding="utf-8"))
@@ -6641,7 +6696,8 @@ def write_llms(pages: list[Page]) -> str:
              "/data/eiken-2026/", "/data/kuroda-pricing/",
              "/data/waseda-2027/", "/data/keio-2027/", "/data/sophia-2027/", "/data/meiji-2027/",
              "/data/aoyama-2027/", "/data/rikkyo-2027/", "/data/chuo-2027/", "/data/hosei-2027/",
-             "/data/kansai-2027/", "/data/kwansei-2027/", "/data/doshisha-2027/", "/data/ritsumeikan-2027/"],
+             "/data/kansai-2027/", "/data/kwansei-2027/", "/data/doshisha-2027/", "/data/ritsumeikan-2027/",
+             "/data/hitotsubashi-2027/", "/data/isct-2027/", "/data/osaka-2027/", "/data/tohoku-2027/"],
         ),
     ]
 
@@ -6833,6 +6889,7 @@ def write_llms(pages: list[Page]) -> str:
             f"- [宅浪・一浪、中高一貫校生、推薦書類面接、共通テスト分野別、体験・転塾、私大データ（第88弾・67ページ）]({SITE}/site-map/): 宅浪、中高一貫、指定校・公募・総合型の書類と面接、共通テスト情報I・国語・文系数学、体験授業・無料相談・転塾、早慶上智・明治の2027年度データ。",
             f"- [MARCH残り4大学の令和9年度データ（青山学院・立教・中央・法政）と記述・併願・模試の対策（第89弾）]({SITE}/site-map/): 青学・立教・中央・法政の2027年度一般選抜、記述・論述対策、志望校別の併願戦略、模試の活用法。",
             f"- [関関同立4大学の令和9年度データ（関西・関西学院・同志社・立命館）と共通テスト大問別ほか（第90弾・59ページ）]({SITE}/site-map/): 関関同立の2027年度一般選抜、共通テスト大問別の解き方、産近甲龍、受験本番の過ごし方、社会人の再受験、入学手続き。",
+            f"- [難関国公立4大学の令和9年度データ（一橋・東京科学・阪大・東北）と科目別攻略ほか（第91弾・56ページ）]({SITE}/site-map/): 難関国公立の科目別攻略、参考書・問題集の進め方と復習、高卒認定・通信制高校・ブランクからの大学受験。",
         ]
     if optional:
         out += ["## Optional", ""] + optional + [""]
@@ -7356,6 +7413,31 @@ def s90_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
     return out
 
 
+S91_LLMS_PATHS = ["/kokuritsu-koryaku/", "/kokuritsu-koryaku/hitotsubashi-eigo/", "/kokuritsu-koryaku/hitotsubashi-sugaku/", "/kokuritsu-koryaku/hitotsubashi-kokugo/", "/kokuritsu-koryaku/hitotsubashi-shakai/", "/kokuritsu-koryaku/isct-sugaku/", "/kokuritsu-koryaku/isct-rika/", "/kokuritsu-koryaku/isct-eigo/", "/kokuritsu-koryaku/osaka-eigo/", "/kokuritsu-koryaku/osaka-sugaku/", "/kokuritsu-koryaku/osaka-rika/", "/kokuritsu-koryaku/tohoku-eigo/", "/kokuritsu-koryaku/tohoku-sugaku/", "/kokuritsu-koryaku/tohoku-rika/", "/kokuritsu-koryaku/nagoya-eigo/", "/kokuritsu-koryaku/nagoya-sugaku/", "/kokuritsu-koryaku/kyushu-eigo/", "/kokuritsu-koryaku/kyushu-sugaku/", "/kokuritsu-koryaku/hokkaido-eigo/", "/kokuritsu-koryaku/hokkaido-sugaku/", "/sankosho-fukushuu/", "/sankosho-fukushuu/eigo-choubun/", "/sankosho-fukushuu/eigo-kaishaku/", "/sankosho-fukushuu/eigo-tango/", "/sankosho-fukushuu/eigo-bunpou/", "/sankosho-fukushuu/gendai-bun/", "/sankosho-fukushuu/kobun/", "/sankosho-fukushuu/bunkei-sugaku/", "/sankosho-fukushuu/rikei-sugaku/", "/sankosho-fukushuu/nihonshi/", "/sankosho-fukushuu/sekaishi/", "/sankosho-fukushuu/joho-1/", "/sankosho-fukushuu/level-betsu/", "/sankosho-fukushuu/fukushuu-hou/", "/sankosho-fukushuu/ichisatsu/", "/sankosho-fukushuu/toku-note/", "/sankosho-fukushuu/shippai/", "/sankosho-fukushuu/mondaishu-erabi/", "/kousotsu-nintei/", "/kousotsu-nintei/kamoku-menjo/", "/kousotsu-nintei/nannido/", "/kousotsu-nintei/benkyouhou/", "/kousotsu-nintei/shutsugan/", "/kousotsu-nintei/daigaku-juken/", "/kousotsu-nintei/eigo/", "/kousotsu-nintei/sugaku/", "/kousotsu-nintei/kokugo/", "/kousotsu-nintei/rika-shakai/", "/kousotsu-nintei/tsushin-ippan/", "/kousotsu-nintei/tsushin-report/", "/kousotsu-nintei/tsushin-nankan/", "/kousotsu-nintei/futoko-kousotsu/", "/kousotsu-nintei/blank/", "/kousotsu-nintei/chugaku-eigo/", "/kousotsu-nintei/chugaku-sugaku/", "/kousotsu-nintei/shakaijin-kousotsu/", "/data/hitotsubashi-2027/", "/data/isct-2027/", "/data/osaka-2027/", "/data/tohoku-2027/"]
+
+
+def s91_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
+    """第91弾: 公開データ4本（一橋・東京科学・大阪・東北）＋難関国公立大の科目別攻略／
+    参考書・問題集の進め方と復習／高卒認定・通信制高校・ブランクありからの大学受験（56ページ）。"""
+    out: list[str] = [
+        "## 第91弾：公開データ（一橋大学・東京科学大学・大阪大学・東北大学の令和9年度一般選抜）と、難関国公立大の科目別攻略、参考書・問題集の進め方と復習、高卒認定・通信制高校・ブランクありからの大学受験",
+        "",
+        "公開データとして、一橋大学・東京科学大学（理工学系）・大阪大学・東北大学の令和9（2027）年度 一般選抜について、"
+        "各大学が公表した学生募集要項で確認した募集人員・配点・日程・出題範囲を追加しています"
+        "（時点：2026年12月時点・公式要項確認）。",
+        "あわせて、難関国公立大7大学の英語・数学・理科・国語・地理歴史の科目別攻略、"
+        "科目別の参考書・問題集の進め方と復習の手順、高卒認定試験の科目・免除・日程と"
+        "通信制高校・ブランクありからの大学受験の進め方を追加しました。数値の推測や合格最低点は書いていません。",
+        "",
+    ]
+    for p in S91_LLMS_PATHS:
+        pg = by_path.get(p)
+        if pg is not None:
+            out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
+    out.append("")
+    return out
+
+
 def write_llms_full(pages: list[Page]) -> str:
     """llms-full.txt: one request that carries every quotable fact.
 
@@ -7812,6 +7894,7 @@ def write_llms_full(pages: list[Page]) -> str:
     out += s88_llms_sections(by_path)
     out += s89_llms_sections(by_path)
     out += s90_llms_sections(by_path)
+    out += s91_llms_sections(by_path)
     for heading, lead, paths in CLUSTER_SECTIONS:
         out += [f"## {heading}", "", lead, ""]
         for path in paths:
@@ -8316,6 +8399,15 @@ def check(pages: list[Page]) -> list[str]:
             for ext in ("data.json", "data.csv"):
                 if not _target_exists(u[len(SITE):] + ext):
                     errors.append(f"missing dataset file: {u}{ext}")
+        # 第91弾: 難関国公立4大学（一橋・東京科学・大阪・東北）のデータが datasets に追加されていること
+        s91_urls = [SITE + u for u in ("/data/hitotsubashi-2027/", "/data/isct-2027/",
+                                        "/data/osaka-2027/", "/data/tohoku-2027/")]
+        for u in s91_urls:
+            if u not in dset_urls:
+                errors.append(f"facts.json: datasets missing {u}")
+            for ext in ("data.json", "data.csv"):
+                if not _target_exists(u[len(SITE):] + ext):
+                    errors.append(f"missing dataset file: {u}{ext}")
 
     llms_full_txt = (PUBLIC / "llms-full.txt").read_text(encoding="utf-8")
     for needle in (
@@ -8338,6 +8430,11 @@ def check(pages: list[Page]) -> list[str]:
         "/data/kwansei-2027/",
         "/data/doshisha-2027/",
         "/data/ritsumeikan-2027/",
+        "## 第91弾：公開データ（一橋大学・東京科学大学・大阪大学・東北大学の令和9年度一般選抜）",
+        "/data/hitotsubashi-2027/",
+        "/data/isct-2027/",
+        "/data/osaka-2027/",
+        "/data/tohoku-2027/",
     ):
         if needle not in llms_full_txt:
             errors.append(f"llms-full.txt: missing {needle}")

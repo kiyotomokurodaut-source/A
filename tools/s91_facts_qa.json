@@ -1,0 +1,312 @@
+[
+ {
+  "question": "難関国公立大の二次試験は何科目受けるのですか？",
+  "answer": "大学・学部で異なります。一橋大学の前期日程は国語・数学・外国語・地理歴史の4教科、東京科学大学（理工学系）は数学・英語・物理・化学の4科目です。志望学部の科目と配点は最新年度の学生募集要項で確認してください。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/"
+ },
+ {
+  "question": "一橋大学の英語はリスニングがありますか？",
+  "answer": "ありません。令和9年度の前期日程・後期日程の第2次試験では、外国語（英語）の聞き取り・書き取り試験は行わないと要項に明記されています。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/"
+ },
+ {
+  "question": "一橋大学の数学の出題範囲はどこまでですか？",
+  "answer": "令和9年度の前期日程では、数学Ⅰ、数学Ⅱ、数学A（全範囲）、数学B（数列）、数学C（ベクトル）です。後期日程は数学Ⅲを含みます。最新年度の要項で確認してください。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/"
+ },
+ {
+  "question": "一橋大学の国語は古文・漢文も出ますか？",
+  "answer": "出ます。令和9年度要項の出題範囲は「現代の国語」「言語文化」（古文・漢文を含む）です。現代文だけでなく、古文・漢文の読解も準備します。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/"
+ },
+ {
+  "question": "一橋大学の地理歴史は何科目受けるのですか？",
+  "answer": "前期日程では、地理探究・日本史探究・世界史探究のうちから1科目を選んで受けます。商学部・経済学部・法学部・社会学部が対象です。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/"
+ },
+ {
+  "question": "東京科学大学の数学は何分ですか？",
+  "answer": "令和9年度の一般選抜（前期日程）では、2027年2月25日9:30〜12:30の180分で、配点は300点です。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/"
+ },
+ {
+  "question": "東京科学大学の理科は何が出ますか？",
+  "answer": "理工学系の前期日程では物理と化学の2科目が必須です。物理は物理基礎・物理、化学は化学基礎・化学を合わせた範囲から、総合問題・応用問題を含む記述式で出題されます。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/isct-rika/"
+ },
+ {
+  "question": "東京科学大学の英語は何分ですか？",
+  "answer": "令和9年度の前期日程では、2027年2月25日14:00〜15:30の90分で、配点は150点です。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/"
+ },
+ {
+  "question": "大阪大学の英語はどんな問題が出ますか？",
+  "answer": "学部によって異なりますが、長文読解・和訳・自由英作文・文法問題が中心です。志望学部の出題形式は、最新年度の学生募集要項と過去問で確認してください。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/osaka-eigo/"
+ },
+ {
+  "question": "大阪大学の数学は何分ですか？",
+  "answer": "学部によって試験時間は異なります。理学部の令和9年度前期日程では、数学は9:00〜11:30の150分です。志望学部の要項で確認してください。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/osaka-sugaku/"
+ },
+ {
+  "question": "大阪大学の理科は何の科目を選べますか？",
+  "answer": "学部・学科ごとに指定があります。理学部では物理・化学・生物から指定の科目を選びます。工学部では物理・化学を中心とした指定が多いため、志望学部の要項で確認してください。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/osaka-rika/"
+ },
+ {
+  "question": "東北大学の英語は記述式ですか？",
+  "answer": "個別学力試験の英語は記述式で出題されます。長文の内容を説明する問題や英作文を含みます。出題形式は最新年度の過去問で確認してください。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/tohoku-eigo/"
+ },
+ {
+  "question": "東北大学の数学の配点は？",
+  "answer": "令和9年度の前期日程では、文学部300点、教育学部450点、法学部650点、経済学部（文系）600点、理学部600点、工学部750点、薬学部850点です。学部ごとに異なります。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/tohoku-sugaku/"
+ },
+ {
+  "question": "東北大学の理科の配点は？",
+  "answer": "令和9年度の前期日程では、工学部750点、薬学部850点、農学部700点、理学部600点、医学部医学科600点、歯学部500点、保健学科450点です。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/tohoku-rika/"
+ },
+ {
+  "question": "名古屋大学の英語はリスニングがありますか？",
+  "answer": "個別学力検査のリスニングの有無は学部・年度によって異なります。最新年度の学生募集要項と過去問で確認してください。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/nagoya-eigo/"
+ },
+ {
+  "question": "名古屋大学の数学の出題範囲はどこまでですか？",
+  "answer": "学部によって異なります。理学部・工学部などの理系学部は数学Ⅲまで含みます。志望学部の学生募集要項で範囲を確認してください。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/nagoya-sugaku/"
+ },
+ {
+  "question": "九州大学の英語はリスニングがありますか？",
+  "answer": "個別学力検査のリスニングの有無は学部・年度によって異なります。最新年度の学生募集要項と過去問で確認してください。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/kyushu-eigo/"
+ },
+ {
+  "question": "九州大学の数学の出題範囲はどこまでですか？",
+  "answer": "学部によって異なります。理系学部は数学Ⅲまで含みます。志望学部の最新年度学生募集要項で範囲を確認してください。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/kyushu-sugaku/"
+ },
+ {
+  "question": "北海道大学の英語はどんな問題が出ますか？",
+  "answer": "長文読解と英作文を中心に出題されます。記述式の答案が求められるため、内容説明と英作文の型を練習します。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/hokkaido-eigo/"
+ },
+ {
+  "question": "北海道大学の数学の出題範囲はどこまでですか？",
+  "answer": "学部によって異なります。理系学部は数学Ⅲまで含みます。志望学部の最新年度学生募集要項で範囲を確認してください。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/hokkaido-sugaku/"
+ },
+ {
+  "question": "参考書は何冊使えばいいですか？",
+  "answer": "科目ごとに、いまのレベルに合う1冊を選び、最後まで解き直すことを優先します。1冊が仕上がってから次の教材に進むと、定着しやすくなります。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/"
+ },
+ {
+  "question": "英語長文の参考書は何から始めますか？",
+  "answer": "単語と基本文法が固まったら、短めの易しい長文から始めます。1題を解いたら、設問の根拠を本文から線で示して確認します。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/eigo-choubun/"
+ },
+ {
+  "question": "英文解釈の参考書は何のために使いますか？",
+  "answer": "長文の中で出会う1文を正確に読むためです。英文法の知識を使い、主語・述語・修飾関係を確認してから和訳する練習をします。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/eigo-kaishaku/"
+ },
+ {
+  "question": "英単語帳は何冊使うのがいいですか？",
+  "answer": "まずは1冊を最後まで回します。志望校の過去問で足りない単語が出てきたら、2冊目を追加します。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/eigo-tango/"
+ },
+ {
+  "question": "英文法の参考書と問題集はどちらを先にやりますか？",
+  "answer": "参考書で項目の仕組みを確認し、同じ範囲の問題集を解きます。分からない問題は参考書に戻って確認します。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/eigo-bunpou/"
+ },
+ {
+  "question": "現代文の問題集は何を選べばいいですか？",
+  "answer": "解説に本文の根拠が示されている問題集を選びます。難易度より、解答の理由を読んで納得できるかを基準にします。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/gendai-bun/"
+ },
+ {
+  "question": "古文の参考書は何から始めますか？",
+  "answer": "古文単語と助動詞・敬語の文法から始めます。単語と文法がある程度入ったら、読解の問題集に進みます。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/kobun/"
+ },
+ {
+  "question": "文系数学の参考書は何から始めますか？",
+  "answer": "数学Ⅰ・Aの基本問題から始めます。公式を確認し、解説を見ずに解ける問題を増やしてから標準問題に進みます。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/bunkei-sugaku/"
+ },
+ {
+  "question": "理系数学の参考書は何から始めますか？",
+  "answer": "数学Ⅰ・A・Ⅱ・Bの基本問題から始め、数学Ⅲは標準問題と並行して進めます。解説を見ずに解けるかを確認しながら進めます。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/rikei-sugaku/"
+ },
+ {
+  "question": "日本史の参考書は何から始めますか？",
+  "answer": "通史の参考書で、時代の流れを因果関係とともに確認します。その範囲の一問一答を解いて用語を確認します。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/nihonshi/"
+ },
+ {
+  "question": "世界史の参考書は何から始めますか？",
+  "answer": "通史の参考書で、地域ごとの流れを確認します。同時代に他の地域で何が起きたかも並べて整理します。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/sekaishi/"
+ },
+ {
+  "question": "情報Iの参考書は何から始めますか？",
+  "answer": "参考書で4分野の全体像を確認し、過去問の大問を1つずつ解きます。プログラミングは疑似言語を手で追う練習をします。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/joho-1/"
+ },
+ {
+  "question": "自分のレベルに合う参考書はどう選びますか？",
+  "answer": "目次と例題を確認し、解説を読んで理解できるかで選びます。分からない問題が半分以上ある教材は、1つ下のレベルに戻ります。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/level-betsu/"
+ },
+ {
+  "question": "復習はどれくらいの間隔でやればいいですか？",
+  "answer": "翌日・1週間後・1か月後を目安に、間隔を空けて解き直します。何も見ずに解けるかを確認し、できなかった問題だけを残します。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/fukushuu-hou/"
+ },
+ {
+  "question": "参考書を1冊完璧にするとはどういう状態ですか？",
+  "answer": "何も見ずに、その教材の基本問題を自力で解き、解く理由を説明できる状態です。答えを暗記している状態ではありません。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/ichisatsu/"
+ },
+ {
+  "question": "解き直しノートは必要ですか？",
+  "answer": "必要です。間違えた理由と正しい手順を残すと、同じ間違いを減らせます。問題文を全部写す必要はありません。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/toku-note/"
+ },
+ {
+  "question": "参考書が進まないときはどうすればいいですか？",
+  "answer": "1日に解く量を減らし、分からない問題は印をつけて先へ進みます。週に1日、解き直しの日を先に予定に入れます。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/shippai/"
+ },
+ {
+  "question": "問題集はどう選べばいいですか？",
+  "answer": "目的（基礎固め・演習・過去問）を決め、レベル・量・解説の3点で確認します。例題が自力で解けるかを目安にします。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/mondaishu-erabi/"
+ },
+ {
+  "question": "高卒認定とはどんな試験ですか？",
+  "answer": "高等学校卒業程度認定試験は、文部科学省が年2回実施する試験です。合格すると大学入学資格を得られ、高校卒業と同等の扱いになります。各教科の必修の科目に合格することが合格の要件です。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/"
+ },
+ {
+  "question": "高卒認定の必修科目は何ですか？",
+  "answer": "国語、地理、歴史、公共、数学、理科（2〜3科目）、英語、情報です。各教科の必修の科目に合格することが合格の要件です。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/kamoku-menjo/"
+ },
+ {
+  "question": "高卒認定の難易度はどのくらいですか？",
+  "answer": "出題範囲は高等学校の教科書（学習指導要領）の範囲です。難しい応用問題ではなく、教科書の基本を科目ごとに確認する試験です。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/nannido/"
+ },
+ {
+  "question": "高卒認定の勉強は何から始めますか？",
+  "answer": "文部科学省のホームページに掲載されている過去の試験問題を1回分解いて、出題形式を確認します。そのうえで、受ける科目と順番を決めます。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/benkyouhou/"
+ },
+ {
+  "question": "高卒認定の出願期間はいつですか？",
+  "answer": "令和8年度は、第1回が4月6日〜5月13日（消印有効）、第2回が7月21日〜9月11日（消印有効）でした。令和9年度以降は文部科学省の受験案内で確認してください。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/shutsugan/"
+ },
+ {
+  "question": "高卒認定でも大学受験できますか？",
+  "answer": "できます。高卒認定に合格すると大学入学資格が得られ、国公立大・私立大の一般選抜に出願できます。大学ごとの出願資格と提出書類は学生募集要項で確認してください。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/daigaku-juken/"
+ },
+ {
+  "question": "高卒認定の英語の出題範囲はどこまでですか？",
+  "answer": "英語コミュニケーションⅠの範囲です。基本的な文法と読解が出題の中心になります。最新年度の受験案内の出題範囲で確認してください。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/eigo/"
+ },
+ {
+  "question": "高卒認定の数学の出題範囲はどこまでですか？",
+  "answer": "数学Ⅰの範囲です。数と式、方程式・不等式、二次関数、図形と計量、データの分析などが出題の中心になります。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/sugaku/"
+ },
+ {
+  "question": "高卒認定の国語には古文・漢文も出ますか？",
+  "answer": "出ます。出題範囲は「現代の国語」「言語文化」で、古文・漢文を含みます。基本語句と読解を確認します。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/kokugo/"
+ },
+ {
+  "question": "高卒認定の理科は何科目受けますか？",
+  "answer": "「科学と人間生活」と基礎1科目の合計2科目、または基礎4科目のうち3科目の、いずれかを選びます。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/rika-shakai/"
+ },
+ {
+  "question": "通信制高校でも大学の一般受験はできますか？",
+  "answer": "できます。通信制高校に在籍して単位を修得し卒業見込みになると、大学の一般選抜に出願できます。出願に必要な調査書などは、志望大学の学生募集要項で確認してください。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/tsushin-ippan/"
+ },
+ {
+  "question": "通信制高校のレポートはいつ出せばいいですか？",
+  "answer": "学校が定める提出期限があります。期限の前に終わるよう、科目ごとの回数を確認して計画的に進めます。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/tsushin-report/"
+ },
+ {
+  "question": "通信制高校から難関大は目指せますか？",
+  "answer": "目指せます。大学入学資格を得て、共通テストと個別試験で合格を目指します。学校の単位修得と受験勉強の両立が計画の中心になります。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/tsushin-nankan/"
+ },
+ {
+  "question": "不登校でも高卒認定は受けられますか？",
+  "answer": "高卒認定試験は、年齢や学校への在籍歴にかかわらず、出願資格を満たす方が受験できます。出願資格の詳細は文部科学省の受験案内で確認してください。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/futoko-kousotsu/"
+ },
+ {
+  "question": "ブランクがあっても大学受験できますか？",
+  "answer": "できます。高卒認定合格や高校卒業見込みなど、大学入学資格を得たうえで出願します。出願資格は志望大学の学生募集要項で確認してください。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/blank/"
+ },
+ {
+  "question": "中学英語のやり直しは何から始めますか？",
+  "answer": "中学の基本単語と、be動詞・一般動詞の文から始めます。例文を音読し、意味を確認します。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/chugaku-eigo/"
+ },
+ {
+  "question": "中学数学のやり直しは何から始めますか？",
+  "answer": "正負の数と文字の式の計算から始めます。計算の符号と順番を確認し、解いた問題を解き直します。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/chugaku-sugaku/"
+ },
+ {
+  "question": "社会人でも高卒認定を受けられますか？",
+  "answer": "受けられます。高卒認定試験は年齢や在職の有無にかかわらず、出願資格を満たす方が受験できます。出願資格は文部科学省の受験案内で確認してください。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/shakaijin-kousotsu/"
+ },
+ {
+  "question": "高卒認定で大学受験はできますか？",
+  "answer": "できます。高卒認定に合格すると大学入学資格が得られ、国公立大・私立大の一般選抜に出願できます。共通テストと個別試験の学力が必要で、大学ごとの出願資格と提出書類は学生募集要項で確認します。",
+  "source": "https://kurodaschool.jp/kousotsu-nintei/daigaku-juken/"
+ },
+ {
+  "question": "一橋大学の英語の配点は？",
+  "answer": "令和9年度の前期日程では、商235点・経済260点・法280点・社会280点・ソーシャル・データサイエンス学部230点です（第2次試験の総点の内数）。試験は120分で、リスニングはありません。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/"
+ },
+ {
+  "question": "東京科学大学の数学は何分・何点ですか？",
+  "answer": "令和9年度の一般選抜（前期日程）の理工学系では、数学は180分・300点です。個別テストは数学・英語・物理・化学の4科目、合計750点です。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/"
+ },
+ {
+  "question": "大阪大学の前期日程の個別テストはいつですか？",
+  "answer": "令和9年度は2027年2月25日（木）・26日（金）です。学部ごとに実施日と科目が異なり、医学部医学科・歯学部の面接、薬学部の面接及び小論文は26日に行われます。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/osaka-eigo/"
+ },
+ {
+  "question": "東北大学の英語の配点は？",
+  "answer": "令和9年度の前期日程では、文学部500点・教育学部650点・法学部650点・経済学部（文系・理系とも）600点・理学部400点です。共通テストの英語はリーディング150点・リスニング50点に換算します。",
+  "source": "https://kurodaschool.jp/kokuritsu-koryaku/tohoku-eigo/"
+ },
+ {
+  "question": "参考書の復習は何回すればいいですか？",
+  "answer": "翌日・1週間後・1か月後を目安に、間隔を空けて解き直します。何も見ずに解けるかを確認し、できなかった問題だけを残して回します。",
+  "source": "https://kurodaschool.jp/sankosho-fukushuu/fukushuu-hou/"
+ }
+]

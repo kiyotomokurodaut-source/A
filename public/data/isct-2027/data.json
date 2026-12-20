@@ -1,0 +1,152 @@
+{
+  "title": "東京科学大学（理工学系）令和9(2027)年度 一般選抜（前期日程）",
+  "asOf": "2026年12月時点・公式要項確認",
+  "sources": [
+    "https://admissions.isct.ac.jp/ja/013/undergraduate/guideline",
+    "https://admissions.isct.ac.jp/ja/013/undergraduate/date",
+    "https://admissions.isct.ac.jp/ja/013/undergraduate/guideline"
+  ],
+  "schedule": [
+    {
+      "name": "大学入学共通テスト",
+      "detail": "2027年1月16日（土）・17日（日）"
+    },
+    {
+      "name": "Web出願登録",
+      "detail": "2027年1月22日（金）午前10時から登録可能"
+    },
+    {
+      "name": "出願期間",
+      "detail": "2027年1月25日（月）〜2月3日（水）17時【必着】"
+    },
+    {
+      "name": "第1段階選抜 合格者発表",
+      "detail": "2027年2月9日（火）12時頃（Web出願サイト マイページ）"
+    },
+    {
+      "name": "個別テスト",
+      "detail": "2027年2月25日（木）・26日（金）"
+    },
+    {
+      "name": "合格者発表",
+      "detail": "2027年3月9日（火）12時頃"
+    },
+    {
+      "name": "入学手続",
+      "detail": "2027年3月15日（月）15時（必着）"
+    },
+    {
+      "name": "追加合格の有無の公表",
+      "detail": "2027年3月29日（月）12時頃"
+    }
+  ],
+  "capacity": [
+    {
+      "school": "理学院",
+      "quota": "128人"
+    },
+    {
+      "school": "工学院",
+      "quota": "261人"
+    },
+    {
+      "school": "物質理工学院",
+      "quota": "133人"
+    },
+    {
+      "school": "情報理工学院",
+      "quota": "106人"
+    },
+    {
+      "school": "生命理工学院",
+      "quota": "105人"
+    },
+    {
+      "school": "環境・社会理工学院",
+      "quota": "80人"
+    },
+    {
+      "school": "全学合計",
+      "quota": "813人"
+    }
+  ],
+  "kyotsuPoints": [
+    {
+      "subject": "国語",
+      "details": "「国語」",
+      "points": "200"
+    },
+    {
+      "subject": "地理歴史・公民",
+      "details": "地理探究・日本史探究・世界史探究・公共（倫理／政治・経済）から1科目",
+      "points": "100"
+    },
+    {
+      "subject": "数学",
+      "details": "「数学Ⅰ、数学A」「数学Ⅱ、数学B、数学C」の2科目",
+      "points": "200"
+    },
+    {
+      "subject": "理科",
+      "details": "「物理」「化学」「生物」「地学」から2科目",
+      "points": "200"
+    },
+    {
+      "subject": "外国語",
+      "details": "「英語（リスニングを含む）」などから1科目",
+      "points": "200"
+    },
+    {
+      "subject": "情報",
+      "details": "「情報Ⅰ」",
+      "points": "100"
+    },
+    {
+      "subject": "合計",
+      "details": "",
+      "points": "1,000"
+    }
+  ],
+  "kobetsu": [
+    {
+      "date": "2月25日（木）",
+      "subject": "数学",
+      "time": "9:30〜12:30（180分）",
+      "required": "必須",
+      "points": "300"
+    },
+    {
+      "date": "2月25日（木）",
+      "subject": "英語",
+      "time": "14:00〜15:30（90分）",
+      "required": "必須",
+      "points": "150"
+    },
+    {
+      "date": "2月26日（金）",
+      "subject": "物理",
+      "time": "9:30〜11:30（120分）",
+      "required": "必須",
+      "points": "150"
+    },
+    {
+      "date": "2月26日（金）",
+      "subject": "化学",
+      "time": "13:00〜15:00（120分）",
+      "required": "必須",
+      "points": "150"
+    },
+    {
+      "date": "合計",
+      "subject": "",
+      "time": "",
+      "required": "",
+      "points": "750"
+    }
+  ],
+  "fee": {
+    "application": 17000,
+    "serviceFee": 990,
+    "refundFirstStageFail": 13000
+  }
+}

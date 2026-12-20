@@ -1,0 +1,114 @@
+{
+  "title": "大阪大学 令和9(2027)年度 一般選抜（前期日程）",
+  "asOf": "2026年12月時点・公式要項確認",
+  "sources": [
+    "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/R9_bosyuyoukou.pdf/@@download/file",
+    "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/2027",
+    "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20261102_R9_senbatsuyoukou.pdf/@@download/file",
+    "https://www.osaka-u.ac.jp/ja/admissions/faculty/general"
+  ],
+  "schedule": [
+    {
+      "name": "大学入学共通テスト",
+      "detail": "2027年1月16日（土）・17日（日）【追試験】1月23日（土）・24日（日）"
+    },
+    {
+      "name": "Web出願システム 登録期間",
+      "detail": "2027年1月22日（金）正午〜2月2日（火）17時"
+    },
+    {
+      "name": "出願書類受理期間",
+      "detail": "2027年1月25日（月）〜2月3日（水）17時"
+    },
+    {
+      "name": "第1段階選抜 実施状況発表",
+      "detail": "2027年2月10日（水）"
+    },
+    {
+      "name": "個別テスト等",
+      "detail": "2027年2月25日（木）・26日（金）"
+    },
+    {
+      "name": "第2段階選抜 合格者発表",
+      "detail": "2027年3月9日（火）"
+    },
+    {
+      "name": "入学手続",
+      "detail": "登録 3月13日（土）17時まで／書類郵送 3月14日（日）17時まで"
+    }
+  ],
+  "capacity": [
+    {
+      "faculty": "文学部",
+      "quota": "135人"
+    },
+    {
+      "faculty": "人間科学部",
+      "quota": "115人"
+    },
+    {
+      "faculty": "外国語学部",
+      "quota": "507人"
+    },
+    {
+      "faculty": "法学部",
+      "quota": "225人"
+    },
+    {
+      "faculty": "経済学部",
+      "quota": "198人"
+    },
+    {
+      "faculty": "理学部",
+      "quota": "225人"
+    },
+    {
+      "faculty": "医学部 医学科",
+      "quota": "93人"
+    },
+    {
+      "faculty": "医学部 保健学科",
+      "quota": "233人"
+    },
+    {
+      "faculty": "歯学部",
+      "quota": "45人"
+    },
+    {
+      "faculty": "薬学部",
+      "quota": "65人"
+    },
+    {
+      "faculty": "工学部",
+      "quota": "769人"
+    },
+    {
+      "faculty": "基礎工学部",
+      "quota": "397人"
+    },
+    {
+      "faculty": "要項の合計欄",
+      "quota": "3,298人（うち一般選抜前期日程 2,914人）"
+    }
+  ],
+  "points": [
+    {
+      "faculty": "文学部",
+      "kyotsu": "260点（国50・地歴60・公民40・理科50・数学50・外国語50・情報10）",
+      "kobetsu": "400点（国語150・地歴または数学100・外国語150）",
+      "total": "660点"
+    },
+    {
+      "faculty": "理学部",
+      "kyotsu": "310点（国100・地歴50・公民50・理科50・数学50・外国語50・情報10）",
+      "kobetsu": "700点（数学250・理科250・外国語200）",
+      "total": "1,010点"
+    },
+    {
+      "faculty": "工学部",
+      "kyotsu": "325点（国75・地歴50・公民50・理科75・数学50・外国語50・情報25）",
+      "kobetsu": "700点（数学250・理科250・外国語200）",
+      "total": "1,025点"
+    }
+  ]
+}
