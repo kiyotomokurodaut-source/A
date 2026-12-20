@@ -261,6 +261,25 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [東北大学医学部 対策](https://kurodaschool.jp/specialty/tohoku-igaku/)・ [弘前大学に強い塾](https://kurodaschool.jp/specialty/hirosaki/)・ [岩手大学に強い塾](https://kurodaschool.jp/specialty/iwate-daigaku/)・ [秋田大学に強い塾](https://kurodaschool.jp/specialty/akita-daigaku/)・ [山形大学に強い塾](https://kurodaschool.jp/specialty/yamagata-daigaku/)・ [福島大学に強い塾](https://kurodaschool.jp/specialty/fukushima-daigaku/)・ [会津大学に強い塾](https://kurodaschool.jp/specialty/aizu-daigaku/)
 
+## 東北大学の学部別対策ページ
+
+東北大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+東北大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [東北大学文学部](https://kurodaschool.jp/specialty/tohoku-bungaku/)
+- [東北大学教育学部](https://kurodaschool.jp/specialty/tohoku-kyoiku/)
+- [東北大学法学部](https://kurodaschool.jp/specialty/tohoku-hogaku/)
+- [東北大学経済学部](https://kurodaschool.jp/specialty/tohoku-keizai/)
+- [東北大学理学部](https://kurodaschool.jp/specialty/tohoku-rigaku/)
+- [東北大学医学部](https://kurodaschool.jp/specialty/tohoku-igaku/)
+- [東北大学歯学部](https://kurodaschool.jp/specialty/tohoku-shika/)
+- [東北大学薬学部](https://kurodaschool.jp/specialty/tohoku-yakugaku/)
+- [東北大学工学部](https://kurodaschool.jp/specialty/tohoku-ko/)
+- [東北大学農学部](https://kurodaschool.jp/specialty/tohoku-nogaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 東北大学対策についてよくある質問
 
 東北大学の2027年度・前期日程は、どんな募集人員と配点ですか？

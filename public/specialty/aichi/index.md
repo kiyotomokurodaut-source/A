@@ -116,6 +116,78 @@ LINEで無料相談・登録1分
 - [愛知県立大学に強い塾](https://kurodaschool.jp/specialty/aichi-kenritsu-daigaku/)
 - [名古屋大学医学部 対策](https://kurodaschool.jp/specialty/nagoya-igaku/)
 
+## 愛知県の大学×学部別対策
+
+愛知県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+愛知県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 名古屋大学
+
+- [名古屋大学文学部](https://kurodaschool.jp/specialty/nagoya-bungaku/)
+- [名古屋大学教育学部](https://kurodaschool.jp/specialty/nagoya-kyoiku/)
+- [名古屋大学法学部](https://kurodaschool.jp/specialty/nagoya-hogaku/)
+- [名古屋大学経済学部](https://kurodaschool.jp/specialty/nagoya-keizai/)
+- [名古屋大学理学部](https://kurodaschool.jp/specialty/nagoya-rigaku/)
+- [名古屋大学医学部](https://kurodaschool.jp/specialty/nagoya-igaku/)
+- [名古屋大学工学部](https://kurodaschool.jp/specialty/nagoya-ko/)
+- [名古屋大学農学部](https://kurodaschool.jp/specialty/nagoya-nogaku/)
+- [名古屋大学情報学部](https://kurodaschool.jp/specialty/nagoya-joho/)
+
+### 名古屋工業大学
+
+- [名古屋工業大学工学部](https://kurodaschool.jp/specialty/nagoya-kogyo-ko/)
+
+### 豊橋技術科学大学
+
+- [豊橋技術科学大学工学部](https://kurodaschool.jp/specialty/toyohashi-gijutsu-ko/)
+
+### 愛知教育大学
+
+- [愛知教育大学教育学部](https://kurodaschool.jp/specialty/aichi-kyoiku-kyoiku/)
+
+### 南山大学
+
+- [南山大学文学部](https://kurodaschool.jp/specialty/nanzan-bungaku/)
+- [南山大学外国語学部](https://kurodaschool.jp/specialty/nanzan-gaikokugo/)
+- [南山大学国際教養学部](https://kurodaschool.jp/specialty/nanzan-kokusai-kyoyo/)
+- [南山大学法学部](https://kurodaschool.jp/specialty/nanzan-hogaku/)
+- [南山大学経済学部](https://kurodaschool.jp/specialty/nanzan-keizai/)
+- [南山大学経営学部](https://kurodaschool.jp/specialty/nanzan-keiei/)
+- [南山大学理工学部](https://kurodaschool.jp/specialty/nanzan-riko/)
+- [南山大学情報理工学部](https://kurodaschool.jp/specialty/nanzan-joho-riko/)
+- [南山大学心理学部](https://kurodaschool.jp/specialty/nanzan-shinri/)
+- [南山大学社会科学部](https://kurodaschool.jp/specialty/nanzan-shakai-kagaku/)
+
+### 名城大学
+
+- [名城大学理工学部](https://kurodaschool.jp/specialty/meijo-riko/)
+- [名城大学農学部](https://kurodaschool.jp/specialty/meijo-nogaku/)
+- [名城大学薬学部](https://kurodaschool.jp/specialty/meijo-yakugaku/)
+- [名城大学法学部](https://kurodaschool.jp/specialty/meijo-hogaku/)
+- [名城大学経済学部](https://kurodaschool.jp/specialty/meijo-keizai/)
+- [名城大学経営学部](https://kurodaschool.jp/specialty/meijo-keiei/)
+- [名城大学都市情報学部](https://kurodaschool.jp/specialty/meijo-toshi-joho/)
+- [名城大学人間学部](https://kurodaschool.jp/specialty/meijo-ningen/)
+- [名城大学外国語学部](https://kurodaschool.jp/specialty/meijo-gaikokugo/)
+
+### 名古屋市立大学
+
+- [名古屋市立大学経済学部](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-keizai/)
+- [名古屋市立大学人文社会学部](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-jinbun-shakai/)
+- [名古屋市立大学総合生命理学部](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-sogo-seimei-ri/)
+- [名古屋市立大学看護学部](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-kango/)
+
+### 愛知県立大学
+
+- [愛知県立大学教育福祉学部](https://kurodaschool.jp/specialty/aichi-kenritsu-daigaku-kyoiku-fukushi/)
+- [愛知県立大学日本文化学部](https://kurodaschool.jp/specialty/aichi-kenritsu-daigaku-nihon-bunka/)
+- [愛知県立大学看護学部](https://kurodaschool.jp/specialty/aichi-kenritsu-daigaku-kango/)
+- [愛知県立大学情報科学部](https://kurodaschool.jp/specialty/aichi-kenritsu-daigaku-joho-kagaku/)
+- [愛知県立大学外国語学部](https://kurodaschool.jp/specialty/aichi-kenritsu-daigaku-gaikokugo/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 愛知県の大学受験対策についてよくある質問
 
 私立専願で、学部も絞れていません

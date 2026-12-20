@@ -113,6 +113,59 @@ LINEで無料相談・登録1分
 - [神戸市外国語大学に強い塾](https://kurodaschool.jp/specialty/kobe-gaidai/)
 - [兵庫県立大学に強い塾](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku/)
 
+## 兵庫県の大学×学部別対策
+
+兵庫県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+兵庫県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 関西学院大学
+
+- [関西学院大学神学部](https://kurodaschool.jp/specialty/kwansei-gakuin-shingaku/)
+- [関西学院大学文学部](https://kurodaschool.jp/specialty/kwansei-gakuin-bungaku/)
+- [関西学院大学人間福祉学部](https://kurodaschool.jp/specialty/kwansei-gakuin-ningen-fukushi/)
+- [関西学院大学国際学部](https://kurodaschool.jp/specialty/kwansei-gakuin-kokusai/)
+- [関西学院大学教育学部](https://kurodaschool.jp/specialty/kwansei-gakuin-kyoiku/)
+- [関西学院大学法学部](https://kurodaschool.jp/specialty/kwansei-gakuin-hogaku/)
+- [関西学院大学経済学部](https://kurodaschool.jp/specialty/kwansei-gakuin-keizai/)
+- [関西学院大学商学部](https://kurodaschool.jp/specialty/kwansei-gakuin-shogaku/)
+- [関西学院大学社会学部](https://kurodaschool.jp/specialty/kwansei-gakuin-shakai/)
+- [関西学院大学理学部](https://kurodaschool.jp/specialty/kwansei-gakuin-rigaku/)
+- [関西学院大学工学部](https://kurodaschool.jp/specialty/kwansei-gakuin-ko/)
+- [関西学院大学生命環境学部](https://kurodaschool.jp/specialty/kwansei-gakuin-seimei-kankyo/)
+- [関西学院大学建築学部](https://kurodaschool.jp/specialty/kwansei-gakuin-kenchiku/)
+- [関西学院大学総合政策学部](https://kurodaschool.jp/specialty/kwansei-gakuin-sogo-seisaku/)
+
+### 神戸大学
+
+- [神戸大学文学部](https://kurodaschool.jp/specialty/kobe-bungaku/)
+- [神戸大学国際人間科学部](https://kurodaschool.jp/specialty/kobe-kokusai-ningen-kagaku/)
+- [神戸大学法学部](https://kurodaschool.jp/specialty/kobe-hogaku/)
+- [神戸大学経済学部](https://kurodaschool.jp/specialty/kobe-keizai/)
+- [神戸大学経営学部](https://kurodaschool.jp/specialty/kobe-keiei/)
+- [神戸大学理学部](https://kurodaschool.jp/specialty/kobe-rigaku/)
+- [神戸大学工学部](https://kurodaschool.jp/specialty/kobe-ko/)
+- [神戸大学農学部](https://kurodaschool.jp/specialty/kobe-nogaku/)
+- [神戸大学海洋政策科学部](https://kurodaschool.jp/specialty/kobe-kaiyo-seisaku/)
+
+### 兵庫教育大学
+
+- [兵庫教育大学学校教育学部](https://kurodaschool.jp/specialty/hyogo-kyoiku-gakko-kyoiku/)
+
+### 神戸市外国語大学
+
+- [神戸市外国語大学外国語学部](https://kurodaschool.jp/specialty/kobe-gaidai-gaikokugo/)
+
+### 兵庫県立大学
+
+- [兵庫県立大学工学部](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-ko/)
+- [兵庫県立大学国際商経学部](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-kokusai-shokei/)
+- [兵庫県立大学理学部](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-rigaku/)
+- [兵庫県立大学看護学部](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-kango/)
+- [兵庫県立大学社会情報科学部](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-shakai-joho/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 兵庫県の大学受験対策についてよくある質問
 
 関西学院大学の学部別対策はできますか？

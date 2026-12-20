@@ -2,7 +2,7 @@
 title: "地方国公立に強い塾・黒田塾｜地元国公立の個別指導"
 url: "https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/"
 description: "地方国公立対策なら黒田塾。地元の国公立大学を目指す受験生向けに、共通テストと二次試験の配分を大学ごとに設計するオンライン個別指導です。地元に専門塾がなくても、志望大学に合わせた計画と答案添削を受けられます。東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 地方国公立対策は、地元大学の配点に絞って設計する
@@ -248,6 +248,15 @@ LINEで無料相談・登録1分
 - 推薦（学校推薦型・総合型）の可能性も、高2のうちに確認する
 
 独学で残りやすいのは、答案の判定と、出願先の取捨です。塾なしで進める前提の整理は [塾なしで足りなくなるもの](https://kurodaschool.jp/daigaku-juken/juku-nashi/#sec-2)に、地元大学の確認手順は [近くに塾がない方のオンライン塾](https://kurodaschool.jp/chiho-juku/)にまとめています。
+
+## あわせて読みたい学習ガイド（併願・配点）
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。併願の設計に役立ててください。
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。
+
+- [国公立と私立の併願](https://kurodaschool.jp/study-guides/kokuritsu-shiritsu-heigan/)
+- [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)
 
 ## 地方国公立の対策についてよくある質問
 

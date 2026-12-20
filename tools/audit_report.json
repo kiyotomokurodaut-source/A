@@ -1,14 +1,12 @@
 {
-  "total_pages": 970,
-  "indexable_pages": 969,
+  "total_pages": 1552,
+  "indexable_pages": 1551,
   "total_checks": 82,
   "summary": {
-    "PASS": 55,
-    "WARN": 1
+    "PASS": 56
   },
   "summary_all": {
-    "PASS": 80,
-    "WARN": 2
+    "PASS": 82
   },
   "checks": [
     {
@@ -24,7 +22,7 @@
       "id": 2,
       "name": "sitemap.xml 妥当性",
       "status": "PASS",
-      "detail": "969 URLs",
+      "detail": "1551 URLs",
       "samples": []
     },
     {
@@ -293,15 +291,9 @@
       "cat": "Linking",
       "id": 35,
       "name": "被リンク3本以上（孤立ページ防止）",
-      "status": "WARN",
-      "detail": "被リンク3未満 10件",
-      "samples": [
-        "/specialty/aoyama-keizai/ (2)",
-        "/specialty/aoyama-kokusai-seikei/ (2)",
-        "/specialty/doshisha-keizai/ (2)",
-        "/specialty/rikkyo-bungaku/ (2)",
-        "/specialty/sophia-sogo-ningen/ (2)"
-      ]
+      "status": "PASS",
+      "detail": "被リンク3未満 0件",
+      "samples": []
     },
     {
       "cat": "Linking",
@@ -356,7 +348,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "332569 chars",
+      "detail": "437164 chars",
       "samples": []
     },
     {
@@ -364,7 +356,7 @@
       "id": 43,
       "name": "llms.txt＋llms-full.txt の全ページ網羅率",
       "status": "PASS",
-      "detail": "未掲載 0/969ページ",
+      "detail": "未掲載 0/1551ページ",
       "samples": []
     },
     {
@@ -372,7 +364,7 @@
       "id": 44,
       "name": "FAQPage JSON-LD 展開率",
       "status": "PASS",
-      "detail": "実装 956/969ページ",
+      "detail": "実装 1538/1551ページ",
       "samples": []
     },
     {
@@ -492,7 +484,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "332569 chars に主要情報あり",
+      "detail": "437164 chars に主要情報あり",
       "samples": []
     },
     {
@@ -548,7 +540,7 @@
       "id": 64,
       "name": "全ページの SpeakableSpecification（h1・要点ボックス）",
       "status": "PASS",
-      "detail": "未実装 0/969件",
+      "detail": "未実装 0/1551件",
       "samples": []
     },
     {
@@ -572,7 +564,7 @@
       "id": 67,
       "name": "各ページのMarkdown版（.md）と head の alternate リンク",
       "status": "PASS",
-      "detail": "未整備 0/969件",
+      "detail": "未整備 0/1551件",
       "samples": []
     },
     {
@@ -580,7 +572,7 @@
       "id": 68,
       "name": "全ページにLINE相談リンク（1本以上・法務ページを除く）",
       "status": "PASS",
-      "detail": "LINEリンクなし 0/969件",
+      "detail": "LINEリンクなし 0/1551件",
       "samples": []
     },
     {
@@ -588,7 +580,7 @@
       "id": 69,
       "name": "1ページ内のLINE接点3本以上（ヘッダー・本文中・固定バー）",
       "status": "PASS",
-      "detail": "3本未満 0/969件",
+      "detail": "3本未満 0/1551件",
       "samples": []
     },
     {
@@ -596,7 +588,7 @@
       "id": 70,
       "name": "記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策）",
       "status": "PASS",
-      "detail": "未設置 0/964件",
+      "detail": "未設置 0/1546件",
       "samples": []
     },
     {
@@ -604,7 +596,7 @@
       "id": 71,
       "name": "スマホ追従バーがHTMLに静的設置（JS無効でも表示・初回表示から押せる）",
       "status": "PASS",
-      "detail": "未設置 0/966件",
+      "detail": "未設置 0/1548件",
       "samples": []
     },
     {
@@ -612,7 +604,7 @@
       "id": 72,
       "name": "カテゴリ別の相談テンプレ（oaMessageで文言プリフィル）",
       "status": "PASS",
-      "detail": "プリフィルなし 0/969件",
+      "detail": "プリフィルなし 0/1551件",
       "samples": []
     },
     {
@@ -628,22 +620,16 @@
       "id": 74,
       "name": "心理的ハードルを下げる事実ベースのマイクロコピー（勧誘なし・直接返信・返信目安）",
       "status": "PASS",
-      "detail": "明示なし 0/969件",
+      "detail": "明示なし 0/1551件",
       "samples": []
     },
     {
       "cat": "Linking",
       "id": 75,
       "name": "学習ガイドの被リンク5本以上（発見性・評価の分散）",
-      "status": "WARN",
-      "detail": "5本未満 8/319本",
-      "samples": [
-        "/study-guides/igakubu-heigan/ (1)",
-        "/study-guides/joshi-dai-heigan/ (1)",
-        "/study-guides/kokuritsu-shiritsu-heigan/ (3)",
-        "/study-guides/kyotsu-tokuten-ichiran/ (4)",
-        "/study-guides/march-heigan/ (1)"
-      ]
+      "status": "PASS",
+      "detail": "5本未満 0/319本",
+      "samples": []
     },
     {
       "cat": "Linking",

@@ -310,6 +310,23 @@ LINEで無料相談・登録1分
 
 大阪公立大学で小論文が課される学部・方式と、出題形式・対策の進め方・年間計画は [大阪公立大学 小論文対策](https://kurodaschool.jp/specialty/osaka-kouritsu-shoronbun/)にまとめました。志望学部・学科の形式を確認してから演習に入ってください。
 
+## 大阪公立大学の学部別対策ページ
+
+大阪公立大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+大阪公立大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [大阪公立大学文学部](https://kurodaschool.jp/specialty/osaka-kouritsu-bungaku/)
+- [大阪公立大学法学部](https://kurodaschool.jp/specialty/osaka-kouritsu-hogaku/)
+- [大阪公立大学経済学部](https://kurodaschool.jp/specialty/osaka-kouritsu-keizai/)
+- [大阪公立大学商学部](https://kurodaschool.jp/specialty/osaka-kouritsu-shogaku/)
+- [大阪公立大学理学部](https://kurodaschool.jp/specialty/osaka-kouritsu-rigaku/)
+- [大阪公立大学工学部](https://kurodaschool.jp/specialty/osaka-kouritsu-ko/)
+- [大阪公立大学農学部](https://kurodaschool.jp/specialty/osaka-kouritsu-nogaku/)
+- [大阪公立大学看護学部](https://kurodaschool.jp/specialty/osaka-kouritsu-kango/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 大阪公立大学の対策についてよくある質問
 
 大阪公立大学の2027年度一般選抜は、何学部で何名を募集しますか？

@@ -201,6 +201,28 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 
 **第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
+## 立教大学の学部別対策ページ
+
+立教大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+立教大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [立教大学文学部](https://kurodaschool.jp/specialty/rikkyo-bungaku/)
+- [立教大学法学部](https://kurodaschool.jp/specialty/rikkyo-hogaku/)
+- [立教大学経済学部](https://kurodaschool.jp/specialty/rikkyo-keizai/)
+- [立教大学経営学部](https://kurodaschool.jp/specialty/rikkyo-keiei/)
+- [立教大学社会学部](https://kurodaschool.jp/specialty/rikkyo-shakai/)
+- [立教大学理学部](https://kurodaschool.jp/specialty/rikkyo-rigaku/)
+- [立教大学観光学部](https://kurodaschool.jp/specialty/rikkyo-kanko/)
+- [立教大学コミュニティ福祉学部](https://kurodaschool.jp/specialty/rikkyo-community-fukushi/)
+- [立教大学異文化コミュニケーション学部](https://kurodaschool.jp/specialty/rikkyo-ibunka-comm/)
+- [立教大学現代心理学部](https://kurodaschool.jp/specialty/rikkyo-genzai-shinri/)
+- [立教大学スポーツウエルネス学部](https://kurodaschool.jp/specialty/rikkyo-sports-wellness/)
+- [立教大学文学部](https://kurodaschool.jp/specialty/rikkyo-bungaku/)
+- [立教大学経営学部](https://kurodaschool.jp/specialty/rikkyo-keiei/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 立教大学対策についてよくある質問
 
 立教大学は学部で対策が変わりますか？

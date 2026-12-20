@@ -110,6 +110,21 @@ LINEで無料相談・登録1分
 
 - [奈良女子大学に強い塾](https://kurodaschool.jp/specialty/nara-joshi/)
 
+## 奈良県の大学×学部別対策
+
+奈良県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+奈良県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 奈良女子大学
+
+- [奈良女子大学工学部](https://kurodaschool.jp/specialty/nara-joshi-daigaku-ko/)
+- [奈良女子大学文学部](https://kurodaschool.jp/specialty/nara-joshi-daigaku-bungaku/)
+- [奈良女子大学理学部](https://kurodaschool.jp/specialty/nara-joshi-daigaku-rigaku/)
+- [奈良女子大学生活環境学部](https://kurodaschool.jp/specialty/nara-joshi-daigaku-seikatsu-kankyo/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 奈良県の大学受験対策についてよくある質問
 
 大阪の私立が中心でも対応できますか？

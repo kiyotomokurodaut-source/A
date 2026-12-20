@@ -109,6 +109,27 @@ LINEで無料相談・登録1分
 - [高知大学に強い塾](https://kurodaschool.jp/specialty/kochi-daigaku/)
 - [高知工科大学に強い塾](https://kurodaschool.jp/specialty/kochi-koka-daigaku/)
 
+## 高知県の大学×学部別対策
+
+高知県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+高知県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 高知大学
+
+- [高知大学医学部](https://kurodaschool.jp/specialty/kochi-daigaku-igaku/)
+- [高知大学理工学部](https://kurodaschool.jp/specialty/kochi-daigaku-riko/)
+- [高知大学教育学部](https://kurodaschool.jp/specialty/kochi-daigaku-kyoiku/)
+- [高知大学人文社会科学部](https://kurodaschool.jp/specialty/kochi-daigaku-jinbun-shakai-kagaku/)
+- [高知大学農林海洋科学部](https://kurodaschool.jp/specialty/kochi-daigaku-norin-kaiyo/)
+
+### 高知工科大学
+
+- [高知工科大学理工学群](https://kurodaschool.jp/specialty/kochi-koka-daigaku-riko-gun/)
+- [高知工科大学経済・マネジメント学群](https://kurodaschool.jp/specialty/kochi-koka-daigaku-keizai-management/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 高知県の大学受験対策についてよくある質問
 
 四万十からでも受講できますか？

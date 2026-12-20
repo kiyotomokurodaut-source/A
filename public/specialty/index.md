@@ -955,6 +955,12 @@ LINEで無料相談・登録1分
 - [大阪公立大学 小論文対策](https://kurodaschool.jp/specialty/osaka-kouritsu-shoronbun/)
 - [九州大学 小論文対策](https://kurodaschool.jp/specialty/kyushu-shoronbun/)
 
+## 全国大学の学部別対策（大学×学部）
+
+旧帝大・早慶・GMARCH・関関同立から地方国公立、医学部まで、全国の大学を大学×学部の単位で探せる一覧を用意しました。
+
+[全国大学の学部別対策一覧を見る](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 専門対策についてよくある質問
 
 志望校が複数ある場合も、専門対策はできますか？

@@ -2,7 +2,7 @@
 title: "国公立大学に強い塾・黒田塾｜国公立受験の個別指導"
 url: "https://kurodaschool.jp/specialty/kokkouritsu/"
 description: "国公立大学対策なら黒田塾。共通テストの配点と二次試験の記述の比重を大学ごとに読み分け、志望校の配点から逆算した計画と記述添削を、東大卒講師が全回担当するオンライン個別指導で行います。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 国公立専門対策。
@@ -140,6 +140,14 @@ LINEで無料相談・登録1分
 国公立大学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
 
 関連する対策ページは [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## あわせて読みたい学習ガイド（併願・配点）
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。併願の設計に役立ててください。
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。
+
+- [国公立と私立の併願](https://kurodaschool.jp/study-guides/kokuritsu-shiritsu-heigan/)
 
 ## 国公立対策についてよくある質問
 

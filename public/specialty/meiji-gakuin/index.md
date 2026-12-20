@@ -136,6 +136,21 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
+## 明治学院大学の学部別対策ページ
+
+明治学院大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+明治学院大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [明治学院大学文学部](https://kurodaschool.jp/specialty/meiji-gakuin-bungaku/)
+- [明治学院大学経済学部](https://kurodaschool.jp/specialty/meiji-gakuin-keizai/)
+- [明治学院大学社会学部](https://kurodaschool.jp/specialty/meiji-gakuin-shakai/)
+- [明治学院大学法学部](https://kurodaschool.jp/specialty/meiji-gakuin-hogaku/)
+- [明治学院大学国際学部](https://kurodaschool.jp/specialty/meiji-gakuin-kokusai/)
+- [明治学院大学心理学部](https://kurodaschool.jp/specialty/meiji-gakuin-shinri/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 明治学院大学専門対策についてよくある質問
 
 英語が苦手でも明治学院大学を目指せますか？

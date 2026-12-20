@@ -132,6 +132,27 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [日東駒専の専門対策ハブ](https://kurodaschool.jp/specialty/nitto-komasen/)、 [日本大学の専門対策](https://kurodaschool.jp/specialty/nihon/)、 [駒澤大学の専門対策](https://kurodaschool.jp/specialty/komazawa/)、 [専修大学の専門対策](https://kurodaschool.jp/specialty/senshu/)、 [日本大学の推薦対策](https://kurodaschool.jp/specialty/nihon-suisen/)、 [東洋大学の推薦対策](https://kurodaschool.jp/specialty/toyo-suisen/)、 [駒澤大学の推薦対策](https://kurodaschool.jp/specialty/komazawa-suisen/)、 [専修大学の推薦対策](https://kurodaschool.jp/specialty/senshu-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## 東洋大学の学部別対策ページ
+
+東洋大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+東洋大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [東洋大学文学部](https://kurodaschool.jp/specialty/toyo-bungaku/)
+- [東洋大学経済学部](https://kurodaschool.jp/specialty/toyo-keizai/)
+- [東洋大学経営学部](https://kurodaschool.jp/specialty/toyo-keiei/)
+- [東洋大学法学部](https://kurodaschool.jp/specialty/toyo-hogaku/)
+- [東洋大学社会学部](https://kurodaschool.jp/specialty/toyo-shakai/)
+- [東洋大学理工学部](https://kurodaschool.jp/specialty/toyo-riko/)
+- [東洋大学国際学部](https://kurodaschool.jp/specialty/toyo-kokusai/)
+- [東洋大学情報連携学部](https://kurodaschool.jp/specialty/toyo-joho-renkei/)
+- [東洋大学健康スポーツ科学部](https://kurodaschool.jp/specialty/toyo-kenko-sports/)
+- [東洋大学食環境科学部](https://kurodaschool.jp/specialty/toyo-shoku-kankyo/)
+- [東洋大学総合情報学部](https://kurodaschool.jp/specialty/toyo-sogo-joho/)
+- [東洋大学生命科学部](https://kurodaschool.jp/specialty/toyo-seimei-kagaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 東洋大学専門対策についてよくある質問
 
 どの入試方式を選べばよいか分かりません。

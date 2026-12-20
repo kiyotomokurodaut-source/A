@@ -2,7 +2,7 @@
 title: "女子大受験に強い塾・黒田塾｜津田塾・東京女子・日本女子"
 url: "https://kurodaschool.jp/specialty/joshi/"
 description: "女子大受験の対策なら黒田塾。津田塾大学・東京女子大学・日本女子大学など、英語の記述や国語の比重など大学ごとの個性に合わせ、志望大学の形式に絞った計画と添削を東大卒講師が個別に担当します。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 女子大専門対策。
@@ -97,6 +97,14 @@ LINEで無料相談・登録1分
 女子大の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
 
 関連する対策ページは [津田塾大学の専門対策](https://kurodaschool.jp/specialty/tsuda/)、 [東京女子大学の専門対策](https://kurodaschool.jp/specialty/tokyo-joshi/)、 [日本女子大学の専門対策](https://kurodaschool.jp/specialty/nihon-joshi/)、 [津田塾大学の推薦対策](https://kurodaschool.jp/specialty/tsuda-suisen/)、 [東京女子大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-joshi-suisen/)、 [日本女子大学の推薦対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## あわせて読みたい学習ガイド（併願・配点）
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。併願の設計に役立ててください。
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。
+
+- [女子大学の併願](https://kurodaschool.jp/study-guides/joshi-dai-heigan/)
 
 ## 女子大対策についてよくある質問
 

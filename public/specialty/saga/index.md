@@ -104,6 +104,22 @@ LINEで無料相談・登録1分
 
 - [佐賀大学に強い塾](https://kurodaschool.jp/specialty/saga-daigaku/)
 
+## 佐賀県の大学×学部別対策
+
+佐賀県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+佐賀県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 佐賀大学
+
+- [佐賀大学医学部](https://kurodaschool.jp/specialty/saga-daigaku-igaku/)
+- [佐賀大学理工学部](https://kurodaschool.jp/specialty/saga-daigaku-riko/)
+- [佐賀大学経済学部](https://kurodaschool.jp/specialty/saga-daigaku-keizai/)
+- [佐賀大学教育学部](https://kurodaschool.jp/specialty/saga-daigaku-kyoiku/)
+- [佐賀大学農学部](https://kurodaschool.jp/specialty/saga-daigaku-nogaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 佐賀県の大学受験対策についてよくある質問
 
 福岡の私立が中心でも対応できますか？

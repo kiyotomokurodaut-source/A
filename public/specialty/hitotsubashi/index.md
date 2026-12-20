@@ -238,6 +238,19 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 一橋大学で小論文が課される学部・方式と、出題形式・対策の進め方・年間計画は [一橋大学 小論文対策](https://kurodaschool.jp/specialty/hitotsubashi-shoronbun/)にまとめました。志望学部・学科の形式を確認してから演習に入ってください。
 
+## 一橋大学の学部別対策ページ
+
+一橋大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+一橋大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [一橋大学商学部](https://kurodaschool.jp/specialty/hitotsubashi-shogaku/)
+- [一橋大学経済学部](https://kurodaschool.jp/specialty/hitotsubashi-keizai/)
+- [一橋大学法学部](https://kurodaschool.jp/specialty/hitotsubashi-hogaku/)
+- [一橋大学社会学部](https://kurodaschool.jp/specialty/hitotsubashi-shakai/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 一橋大学対策についてよくある質問
 
 一橋大学は、何学部ありますか？

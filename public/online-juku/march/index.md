@@ -309,6 +309,15 @@ MARCHを塾なしで進める場合、足りなくなるのは知識より「併
 
 独学のまま判断が止まりやすいのは、答案の直し方と、併願の取り方の2か所です。塾なしで足りる範囲と、単発の添削で補う範囲は [MARCH・関関同立を塾なしで進める場合](https://kurodaschool.jp/daigaku-juken/juku-nashi/#sec-4)に整理しています。
 
+## あわせて読みたい学習ガイド（併願・配点）
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。併願の設計に役立ててください。
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。
+
+- [MARCH同士の併願](https://kurodaschool.jp/study-guides/march-heigan/)
+- [上智大学とMARCHの併願](https://kurodaschool.jp/study-guides/sophia-march-heigan/)
+
 ## MARCH受験の塾についてよくある質問
 
 MARCH志望で、塾はいつから必要ですか？

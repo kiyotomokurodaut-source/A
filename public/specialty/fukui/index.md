@@ -108,6 +108,21 @@ LINEで無料相談・登録1分
 
 - [福井大学に強い塾](https://kurodaschool.jp/specialty/fukui-daigaku/)
 
+## 福井県の大学×学部別対策
+
+福井県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+福井県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 福井大学
+
+- [福井大学医学部](https://kurodaschool.jp/specialty/fukui-daigaku-igaku/)
+- [福井大学工学部](https://kurodaschool.jp/specialty/fukui-daigaku-ko/)
+- [福井大学教育学部](https://kurodaschool.jp/specialty/fukui-daigaku-kyoiku/)
+- [福井大学国際地域学部](https://kurodaschool.jp/specialty/fukui-daigaku-kokusai-chiiki/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 福井県の大学受験対策についてよくある質問
 
 嶺南からでも受講できますか？

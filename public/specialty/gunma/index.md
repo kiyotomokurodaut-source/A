@@ -111,6 +111,26 @@ LINEで無料相談・登録1分
 - [群馬大学に強い塾](https://kurodaschool.jp/specialty/gunma-daigaku/)
 - [高崎経済大学に強い塾](https://kurodaschool.jp/specialty/takasaki-keizai-daigaku/)
 
+## 群馬県の大学×学部別対策
+
+群馬県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+群馬県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 群馬大学
+
+- [群馬大学医学部](https://kurodaschool.jp/specialty/gunma-daigaku-igaku/)
+- [群馬大学理工学部](https://kurodaschool.jp/specialty/gunma-daigaku-riko/)
+- [群馬大学共同教育学部](https://kurodaschool.jp/specialty/gunma-daigaku-kyodo-kyoiku/)
+- [群馬大学情報学部](https://kurodaschool.jp/specialty/gunma-daigaku-joho/)
+
+### 高崎経済大学
+
+- [高崎経済大学経済学部](https://kurodaschool.jp/specialty/takasaki-keizai-daigaku-keizai/)
+- [高崎経済大学地域政策学部](https://kurodaschool.jp/specialty/takasaki-keizai-daigaku-chiiki-seisaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 群馬県の大学受験対策についてよくある質問
 
 前橋・高崎のどちらからでも受講できますか？

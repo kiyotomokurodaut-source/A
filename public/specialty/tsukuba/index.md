@@ -446,6 +446,22 @@ LINEで無料相談・登録1分
 
 筑波大学で小論文が課される学部・方式と、出題形式・対策の進め方・年間計画は [筑波大学 小論文対策](https://kurodaschool.jp/specialty/tsukuba-shoronbun/)にまとめました。志望学部・学科の形式を確認してから演習に入ってください。
 
+## 筑波大学の学部別対策ページ
+
+筑波大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+筑波大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [筑波大学人文・文化学群](https://kurodaschool.jp/specialty/tsukuba-jinbun-bunka-gun/)
+- [筑波大学社会・国際学群](https://kurodaschool.jp/specialty/tsukuba-shakai-kokusai-gun/)
+- [筑波大学人間学群](https://kurodaschool.jp/specialty/tsukuba-ningen-gakugun/)
+- [筑波大学生命環境学群](https://kurodaschool.jp/specialty/tsukuba-seimei-kankyo-gakugun/)
+- [筑波大学理工学群](https://kurodaschool.jp/specialty/tsukuba-riko-gun/)
+- [筑波大学情報学群](https://kurodaschool.jp/specialty/tsukuba-joho-gakugun/)
+- [筑波大学芸術専門学群](https://kurodaschool.jp/specialty/tsukuba-geijutsu-senmon/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 筑波大学対策についてよくある質問
 
 筑波大学の2027年度は、どんな募集人員ですか？

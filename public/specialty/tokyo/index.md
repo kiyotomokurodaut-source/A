@@ -142,6 +142,245 @@ LINEで無料相談・登録1分
 - [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)
 - [昭和医科大学医学部 対策](https://kurodaschool.jp/specialty/showa-igaku/)
 
+## 東京都の大学×学部別対策
+
+東京都にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+東京都にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 東京大学
+
+- [東京大学法学部](https://kurodaschool.jp/specialty/todai-hogaku/)
+- [東京大学経済学部](https://kurodaschool.jp/specialty/todai-keizai/)
+- [東京大学文学部](https://kurodaschool.jp/specialty/todai-bungaku/)
+- [東京大学教育学部](https://kurodaschool.jp/specialty/todai-kyoiku/)
+- [東京大学教養学部](https://kurodaschool.jp/specialty/todai-kyoyo/)
+- [東京大学理学部](https://kurodaschool.jp/specialty/todai-rigaku/)
+- [東京大学工学部](https://kurodaschool.jp/specialty/todai-ko/)
+- [東京大学農学部](https://kurodaschool.jp/specialty/todai-nogaku/)
+- [東京大学医学部](https://kurodaschool.jp/specialty/todai-igaku/)
+- [東京大学薬学部](https://kurodaschool.jp/specialty/todai-yakugaku/)
+
+### 明治大学
+
+- [明治大学法学部](https://kurodaschool.jp/specialty/meiji-hogaku/)
+- [明治大学商学部](https://kurodaschool.jp/specialty/meiji-shogaku/)
+- [明治大学政治経済学部](https://kurodaschool.jp/specialty/meiji-seikei/)
+- [明治大学文学部](https://kurodaschool.jp/specialty/meiji-bungaku/)
+- [明治大学理工学部](https://kurodaschool.jp/specialty/meiji-riko/)
+- [明治大学農学部](https://kurodaschool.jp/specialty/meiji-nogaku/)
+- [明治大学経営学部](https://kurodaschool.jp/specialty/meiji-keiei/)
+- [明治大学国際日本学部](https://kurodaschool.jp/specialty/meiji-kokusai-nihon/)
+- [明治大学総合数理学部](https://kurodaschool.jp/specialty/meiji-sogo-surigaku/)
+- [明治大学情報コミュニケーション学部](https://kurodaschool.jp/specialty/meiji-joho-comm/)
+
+### 青山学院大学
+
+- [青山学院大学文学部](https://kurodaschool.jp/specialty/aoyama-gakuin-bungaku/)
+- [青山学院大学教育人間科学部](https://kurodaschool.jp/specialty/aoyama-gakuin-kyoiku-ningen/)
+- [青山学院大学法学部](https://kurodaschool.jp/specialty/aoyama-gakuin-hogaku/)
+- [青山学院大学経営学部](https://kurodaschool.jp/specialty/aoyama-gakuin-keiei/)
+- [青山学院大学総合文化政策学部](https://kurodaschool.jp/specialty/aoyama-gakuin-sogo-bunka-seisaku/)
+- [青山学院大学社会情報学部](https://kurodaschool.jp/specialty/aoyama-gakuin-shakai-joho/)
+- [青山学院大学地球社会共生学部](https://kurodaschool.jp/specialty/aoyama-gakuin-chikyu-shakai/)
+- [青山学院大学コミュニティ人間科学部](https://kurodaschool.jp/specialty/aoyama-gakuin-community-ningen/)
+- [青山学院大学理工学部](https://kurodaschool.jp/specialty/aoyama-gakuin-riko/)
+
+### 立教大学
+
+- [立教大学文学部](https://kurodaschool.jp/specialty/rikkyo-bungaku/)
+- [立教大学法学部](https://kurodaschool.jp/specialty/rikkyo-hogaku/)
+- [立教大学経済学部](https://kurodaschool.jp/specialty/rikkyo-keizai/)
+- [立教大学経営学部](https://kurodaschool.jp/specialty/rikkyo-keiei/)
+- [立教大学社会学部](https://kurodaschool.jp/specialty/rikkyo-shakai/)
+- [立教大学理学部](https://kurodaschool.jp/specialty/rikkyo-rigaku/)
+- [立教大学観光学部](https://kurodaschool.jp/specialty/rikkyo-kanko/)
+- [立教大学コミュニティ福祉学部](https://kurodaschool.jp/specialty/rikkyo-community-fukushi/)
+- [立教大学異文化コミュニケーション学部](https://kurodaschool.jp/specialty/rikkyo-ibunka-comm/)
+- [立教大学現代心理学部](https://kurodaschool.jp/specialty/rikkyo-genzai-shinri/)
+- [立教大学スポーツウエルネス学部](https://kurodaschool.jp/specialty/rikkyo-sports-wellness/)
+
+### 中央大学
+
+- [中央大学法学部](https://kurodaschool.jp/specialty/chuo-hogaku/)
+- [中央大学経済学部](https://kurodaschool.jp/specialty/chuo-keizai/)
+- [中央大学商学部](https://kurodaschool.jp/specialty/chuo-shogaku/)
+- [中央大学文学部](https://kurodaschool.jp/specialty/chuo-bungaku/)
+- [中央大学総合政策学部](https://kurodaschool.jp/specialty/chuo-sogo-seisaku/)
+- [中央大学国際経営学部](https://kurodaschool.jp/specialty/chuo-kokusai-keiei/)
+- [中央大学国際情報学部](https://kurodaschool.jp/specialty/chuo-kokusai-joho/)
+- [中央大学理工学部](https://kurodaschool.jp/specialty/chuo-riko/)
+
+### 法政大学
+
+- [法政大学法学部](https://kurodaschool.jp/specialty/hosei-hogaku/)
+- [法政大学経営学部](https://kurodaschool.jp/specialty/hosei-keiei/)
+- [法政大学経済学部](https://kurodaschool.jp/specialty/hosei-keizai/)
+- [法政大学文学部](https://kurodaschool.jp/specialty/hosei-bungaku/)
+- [法政大学社会学部](https://kurodaschool.jp/specialty/hosei-shakai/)
+- [法政大学国際文化学部](https://kurodaschool.jp/specialty/hosei-kokusai-bunka/)
+- [法政大学人間環境学部](https://kurodaschool.jp/specialty/hosei-ningen-kankyo/)
+- [法政大学キャリアデザイン学部](https://kurodaschool.jp/specialty/hosei-career-design/)
+- [法政大学情報科学部](https://kurodaschool.jp/specialty/hosei-joho-kagaku/)
+- [法政大学デザイン工学部](https://kurodaschool.jp/specialty/hosei-design-ko/)
+- [法政大学理工学部](https://kurodaschool.jp/specialty/hosei-riko/)
+- [法政大学生命科学部](https://kurodaschool.jp/specialty/hosei-seimei-kagaku/)
+- [法政大学現代福祉学部](https://kurodaschool.jp/specialty/hosei-gendai-fukushi/)
+- [法政大学スポーツ健康学部](https://kurodaschool.jp/specialty/hosei-sports-kenko/)
+
+### 学習院大学
+
+- [学習院大学文学部](https://kurodaschool.jp/specialty/gakushuin-bungaku/)
+- [学習院大学教育学部](https://kurodaschool.jp/specialty/gakushuin-kyoiku/)
+- [学習院大学法学部](https://kurodaschool.jp/specialty/gakushuin-hogaku/)
+- [学習院大学経済学部](https://kurodaschool.jp/specialty/gakushuin-keizai/)
+- [学習院大学理学部](https://kurodaschool.jp/specialty/gakushuin-rigaku/)
+- [学習院大学国際社会科学部](https://kurodaschool.jp/specialty/gakushuin-kokusai-shakai-kagaku/)
+
+### 成蹊大学
+
+- [成蹊大学法学部](https://kurodaschool.jp/specialty/seikei-hogaku/)
+- [成蹊大学経済学部](https://kurodaschool.jp/specialty/seikei-keizai/)
+- [成蹊大学経営学部](https://kurodaschool.jp/specialty/seikei-keiei/)
+- [成蹊大学文学部](https://kurodaschool.jp/specialty/seikei-bungaku/)
+- [成蹊大学理工学部](https://kurodaschool.jp/specialty/seikei-riko/)
+
+### 成城大学
+
+- [成城大学経済学部](https://kurodaschool.jp/specialty/seijo-keizai/)
+- [成城大学文芸学部](https://kurodaschool.jp/specialty/seijo-bungei/)
+- [成城大学法学部](https://kurodaschool.jp/specialty/seijo-hogaku/)
+- [成城大学社会イノベーション学部](https://kurodaschool.jp/specialty/seijo-social-innovation/)
+- [成城大学国際文理学部](https://kurodaschool.jp/specialty/seijo-kokusai-bunri/)
+
+### 明治学院大学
+
+- [明治学院大学文学部](https://kurodaschool.jp/specialty/meiji-gakuin-bungaku/)
+- [明治学院大学経済学部](https://kurodaschool.jp/specialty/meiji-gakuin-keizai/)
+- [明治学院大学社会学部](https://kurodaschool.jp/specialty/meiji-gakuin-shakai/)
+- [明治学院大学法学部](https://kurodaschool.jp/specialty/meiji-gakuin-hogaku/)
+- [明治学院大学国際学部](https://kurodaschool.jp/specialty/meiji-gakuin-kokusai/)
+- [明治学院大学心理学部](https://kurodaschool.jp/specialty/meiji-gakuin-shinri/)
+
+### 武蔵大学
+
+- [武蔵大学経済学部](https://kurodaschool.jp/specialty/musashi-keizai/)
+- [武蔵大学人文学部](https://kurodaschool.jp/specialty/musashi-jinbun/)
+- [武蔵大学社会学部](https://kurodaschool.jp/specialty/musashi-shakai/)
+- [武蔵大学国際教養学部](https://kurodaschool.jp/specialty/musashi-kokusai-kyoyo/)
+
+### 日本大学
+
+- [日本大学法学部](https://kurodaschool.jp/specialty/nihon-hogaku/)
+- [日本大学文理学部](https://kurodaschool.jp/specialty/nihon-bunri/)
+- [日本大学経済学部](https://kurodaschool.jp/specialty/nihon-keizai/)
+- [日本大学商学部](https://kurodaschool.jp/specialty/nihon-shogaku/)
+- [日本大学芸術学部](https://kurodaschool.jp/specialty/nihon-geijutsu/)
+- [日本大学国際関係学部](https://kurodaschool.jp/specialty/nihon-kokusai-kankei/)
+- [日本大学理工学部](https://kurodaschool.jp/specialty/nihon-riko/)
+- [日本大学生産工学部](https://kurodaschool.jp/specialty/nihon-seisan-ko/)
+- [日本大学工学部](https://kurodaschool.jp/specialty/nihon-ko/)
+- [日本大学生物資源科学部](https://kurodaschool.jp/specialty/nihon-seibutsu-shigen-kagaku/)
+- [日本大学薬学部](https://kurodaschool.jp/specialty/nihon-yakugaku/)
+- [日本大学スポーツ科学部](https://kurodaschool.jp/specialty/nihon-sports/)
+- [日本大学危機管理学部](https://kurodaschool.jp/specialty/nihon-kiki-kanri/)
+- [日本大学保健医療学部](https://kurodaschool.jp/specialty/nihon-hoken-iryo/)
+- [日本大学医学部](https://kurodaschool.jp/specialty/nihon-igaku/)
+
+### 東洋大学
+
+- [東洋大学文学部](https://kurodaschool.jp/specialty/toyo-bungaku/)
+- [東洋大学経済学部](https://kurodaschool.jp/specialty/toyo-keizai/)
+- [東洋大学経営学部](https://kurodaschool.jp/specialty/toyo-keiei/)
+- [東洋大学法学部](https://kurodaschool.jp/specialty/toyo-hogaku/)
+- [東洋大学社会学部](https://kurodaschool.jp/specialty/toyo-shakai/)
+- [東洋大学理工学部](https://kurodaschool.jp/specialty/toyo-riko/)
+- [東洋大学国際学部](https://kurodaschool.jp/specialty/toyo-kokusai/)
+- [東洋大学情報連携学部](https://kurodaschool.jp/specialty/toyo-joho-renkei/)
+- [東洋大学健康スポーツ科学部](https://kurodaschool.jp/specialty/toyo-kenko-sports/)
+- [東洋大学食環境科学部](https://kurodaschool.jp/specialty/toyo-shoku-kankyo/)
+- [東洋大学総合情報学部](https://kurodaschool.jp/specialty/toyo-sogo-joho/)
+- [東洋大学生命科学部](https://kurodaschool.jp/specialty/toyo-seimei-kagaku/)
+
+### 駒澤大学
+
+- [駒澤大学仏教学部](https://kurodaschool.jp/specialty/komazawa-bukkyo/)
+- [駒澤大学文学部](https://kurodaschool.jp/specialty/komazawa-bungaku/)
+- [駒澤大学経済学部](https://kurodaschool.jp/specialty/komazawa-keizai/)
+- [駒澤大学法学部](https://kurodaschool.jp/specialty/komazawa-hogaku/)
+- [駒澤大学経営学部](https://kurodaschool.jp/specialty/komazawa-keiei/)
+- [駒澤大学医療健康科学部](https://kurodaschool.jp/specialty/komazawa-iryo-kenko/)
+- [駒澤大学グローバル・メディア・スタディーズ学部](https://kurodaschool.jp/specialty/komazawa-global-media/)
+
+### 東京都立大学
+
+- [東京都立大学人文社会学部](https://kurodaschool.jp/specialty/tokyo-toritsu-jinbun-shakai/)
+- [東京都立大学法学部](https://kurodaschool.jp/specialty/tokyo-toritsu-hogaku/)
+- [東京都立大学経済経営学部](https://kurodaschool.jp/specialty/tokyo-toritsu-keizai-keiei/)
+- [東京都立大学理学部](https://kurodaschool.jp/specialty/tokyo-toritsu-rigaku/)
+- [東京都立大学都市環境学部](https://kurodaschool.jp/specialty/tokyo-toritsu-toshi-kankyo/)
+- [東京都立大学システムデザイン学部](https://kurodaschool.jp/specialty/tokyo-toritsu-system-design/)
+- [東京都立大学健康福祉学部](https://kurodaschool.jp/specialty/tokyo-toritsu-kenko-fukushi/)
+
+### 一橋大学
+
+- [一橋大学商学部](https://kurodaschool.jp/specialty/hitotsubashi-shogaku/)
+- [一橋大学経済学部](https://kurodaschool.jp/specialty/hitotsubashi-keizai/)
+- [一橋大学法学部](https://kurodaschool.jp/specialty/hitotsubashi-hogaku/)
+- [一橋大学社会学部](https://kurodaschool.jp/specialty/hitotsubashi-shakai/)
+
+### 東京外国語大学
+
+- [東京外国語大学外国語学部](https://kurodaschool.jp/specialty/tokyo-gaigo-gaikokugo/)
+- [東京外国語大学国際社会学部](https://kurodaschool.jp/specialty/tokyo-gaigo-kokusai-shakai-gakubu/)
+- [東京外国語大学国際日本学部](https://kurodaschool.jp/specialty/tokyo-gaigo-kokusai-nihon/)
+
+### 東京学芸大学
+
+- [東京学芸大学教育学部](https://kurodaschool.jp/specialty/tokyo-gakugei-kyoiku/)
+
+### お茶の水女子大学
+
+- [お茶の水女子大学文教育学部](https://kurodaschool.jp/specialty/ochanomizu-bunkyoiku/)
+- [お茶の水女子大学理学部](https://kurodaschool.jp/specialty/ochanomizu-rigaku/)
+- [お茶の水女子大学生活科学部](https://kurodaschool.jp/specialty/ochanomizu-seikatsu-kagaku/)
+- [お茶の水女子大学共創工学部](https://kurodaschool.jp/specialty/ochanomizu-kyoso-ko/)
+
+### 東京科学大学
+
+- [東京科学大学理学院](https://kurodaschool.jp/specialty/tokyo-kagaku-rigakuin/)
+- [東京科学大学工学院](https://kurodaschool.jp/specialty/tokyo-kagaku-kogakuin/)
+- [東京科学大学物質理工学院](https://kurodaschool.jp/specialty/tokyo-kagaku-busshitsu-riko/)
+- [東京科学大学情報理工学院](https://kurodaschool.jp/specialty/tokyo-kagaku-joho-riko-gakuin/)
+- [東京科学大学生命理工学院](https://kurodaschool.jp/specialty/tokyo-kagaku-seimei-riko/)
+- [東京科学大学環境・社会理工学院](https://kurodaschool.jp/specialty/tokyo-kagaku-kankyo-shakai-riko/)
+
+### 國學院大學
+
+- [國學院大學文学部](https://kurodaschool.jp/specialty/kokugakuin-bungaku/)
+- [國學院大學神道文化学部](https://kurodaschool.jp/specialty/kokugakuin-shinto-bunka/)
+- [國學院大學法学部](https://kurodaschool.jp/specialty/kokugakuin-hogaku/)
+- [國學院大學経済学部](https://kurodaschool.jp/specialty/kokugakuin-keizai/)
+- [國學院大學人間開発学部](https://kurodaschool.jp/specialty/kokugakuin-ningen-kaihatsu/)
+- [國學院大學観光まちづくり学部](https://kurodaschool.jp/specialty/kokugakuin-kanko-machizukuri/)
+
+### 東京海洋大学
+
+- [東京海洋大学海洋工学部](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku-kaiyo-ko/)
+- [東京海洋大学海洋生命科学部](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku-kaiyo-seimei/)
+- [東京海洋大学海洋資源環境学部](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku-kaiyo-shigen/)
+
+### 電気通信大学
+
+- [電気通信大学情報理工学域](https://kurodaschool.jp/specialty/denki-tsushin-daigaku-joho-riko/)
+
+### 東京農工大学
+
+- [東京農工大学工学部](https://kurodaschool.jp/specialty/tokyo-noko-daigaku-ko/)
+- [東京農工大学農学部](https://kurodaschool.jp/specialty/tokyo-noko-daigaku-nogaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 東京都の大学受験対策についてよくある質問
 
 東京都以外からでも受講できますか？

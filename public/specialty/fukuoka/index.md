@@ -118,6 +118,71 @@ LINEで無料相談・登録1分
 - [北九州市立大学に強い塾](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/)
 - [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)
 
+## 福岡県の大学×学部別対策
+
+福岡県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+福岡県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 九州大学
+
+- [九州大学文学部](https://kurodaschool.jp/specialty/kyushu-bungaku/)
+- [九州大学教育学部](https://kurodaschool.jp/specialty/kyushu-kyoiku/)
+- [九州大学法学部](https://kurodaschool.jp/specialty/kyushu-hogaku/)
+- [九州大学経済学部](https://kurodaschool.jp/specialty/kyushu-keizai/)
+- [九州大学共創学部](https://kurodaschool.jp/specialty/kyushu-kyoso/)
+- [九州大学理学部](https://kurodaschool.jp/specialty/kyushu-rigaku/)
+- [九州大学医学部](https://kurodaschool.jp/specialty/kyushu-igaku/)
+- [九州大学歯学部](https://kurodaschool.jp/specialty/kyushu-shika/)
+- [九州大学薬学部](https://kurodaschool.jp/specialty/kyushu-yakugaku/)
+- [九州大学工学部](https://kurodaschool.jp/specialty/kyushu-ko/)
+- [九州大学農学部](https://kurodaschool.jp/specialty/kyushu-nogaku/)
+- [九州大学芸術工学部](https://kurodaschool.jp/specialty/kyushu-geijutsu-ko/)
+
+### 福岡教育大学
+
+- [福岡教育大学教育学部](https://kurodaschool.jp/specialty/fukuoka-kyoiku-kyoiku/)
+
+### 福岡大学
+
+- [福岡大学人文学部](https://kurodaschool.jp/specialty/fukuoka-daigaku-jinbun/)
+- [福岡大学法学部](https://kurodaschool.jp/specialty/fukuoka-daigaku-hogaku/)
+- [福岡大学経済学部](https://kurodaschool.jp/specialty/fukuoka-daigaku-keizai/)
+- [福岡大学商学部](https://kurodaschool.jp/specialty/fukuoka-daigaku-shogaku/)
+- [福岡大学理学部](https://kurodaschool.jp/specialty/fukuoka-daigaku-rigaku/)
+- [福岡大学工学部](https://kurodaschool.jp/specialty/fukuoka-daigaku-ko/)
+- [福岡大学医学部](https://kurodaschool.jp/specialty/fukuoka-daigaku-igaku/)
+- [福岡大学薬学部](https://kurodaschool.jp/specialty/fukuoka-daigaku-yakugaku/)
+- [福岡大学スポーツ科学部](https://kurodaschool.jp/specialty/fukuoka-daigaku-sports/)
+- [福岡大学国際文化学部](https://kurodaschool.jp/specialty/fukuoka-daigaku-kokusai-bunka/)
+- [福岡大学人間開発学部](https://kurodaschool.jp/specialty/fukuoka-daigaku-ningen-kaihatsu/)
+
+### 西南学院大学
+
+- [西南学院大学神学部](https://kurodaschool.jp/specialty/seinan-gakuin-shingaku/)
+- [西南学院大学文学部](https://kurodaschool.jp/specialty/seinan-gakuin-bungaku/)
+- [西南学院大学法学部](https://kurodaschool.jp/specialty/seinan-gakuin-hogaku/)
+- [西南学院大学経済学部](https://kurodaschool.jp/specialty/seinan-gakuin-keizai/)
+- [西南学院大学商学部](https://kurodaschool.jp/specialty/seinan-gakuin-shogaku/)
+- [西南学院大学人間科学部](https://kurodaschool.jp/specialty/seinan-gakuin-ningen-kagaku/)
+- [西南学院大学国際文化学部](https://kurodaschool.jp/specialty/seinan-gakuin-kokusai-bunka/)
+- [西南学院大学外国語学部](https://kurodaschool.jp/specialty/seinan-gakuin-gaikokugo/)
+
+### 九州工業大学
+
+- [九州工業大学工学部](https://kurodaschool.jp/specialty/kyushu-kogyo-daigaku-ko/)
+- [九州工業大学情報工学部](https://kurodaschool.jp/specialty/kyushu-kogyo-daigaku-joho-ko/)
+
+### 北九州市立大学
+
+- [北九州市立大学国際環境工学部](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-kokusai-kankyo-ko/)
+- [北九州市立大学経済学部](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-keizai/)
+- [北九州市立大学文学部](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-bungaku/)
+- [北九州市立大学地域創生学群](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-chiiki-sosei/)
+- [北九州市立大学外国語学部](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-gaikokugo/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 福岡県の大学受験対策についてよくある質問
 
 私立専願で、学部も絞れていません

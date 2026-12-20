@@ -329,6 +329,21 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [東京科学大学医学部 対策](https://kurodaschool.jp/specialty/tokyo-kagaku-igaku/)・ [電気通信大学に強い塾](https://kurodaschool.jp/specialty/denki-tsushin/)・ [東京農工大学に強い塾](https://kurodaschool.jp/specialty/tokyo-noko/)・ [東京海洋大学に強い塾](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku/)
 
+## 東京科学大学の学部別対策ページ
+
+東京科学大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+東京科学大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [東京科学大学理学院](https://kurodaschool.jp/specialty/tokyo-kagaku-rigakuin/)
+- [東京科学大学工学院](https://kurodaschool.jp/specialty/tokyo-kagaku-kogakuin/)
+- [東京科学大学物質理工学院](https://kurodaschool.jp/specialty/tokyo-kagaku-busshitsu-riko/)
+- [東京科学大学情報理工学院](https://kurodaschool.jp/specialty/tokyo-kagaku-joho-riko-gakuin/)
+- [東京科学大学生命理工学院](https://kurodaschool.jp/specialty/tokyo-kagaku-seimei-riko/)
+- [東京科学大学環境・社会理工学院](https://kurodaschool.jp/specialty/tokyo-kagaku-kankyo-shakai-riko/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 東京科学大学の対策についてよくある質問
 
 東京科学大学は、理工学系と医歯学系で入試が違いますか？

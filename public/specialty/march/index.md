@@ -2,7 +2,7 @@
 title: "MARCH塾はどこがいい？併願5大学の配点で選ぶ｜黒田塾"
 url: "https://kurodaschool.jp/specialty/march/"
 description: "MARCH塾はどこがいいかを、併願する5大学の配点と方式から決めます。明治・青山学院・立教・中央・法政の出題傾向と、塾に頼む範囲・費用を東大教育学部卒の代表が整理。入塾金なし、45分の無料相談。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCH塾はどこがいいか。併願する5大学の配点から選ぶ。
@@ -292,6 +292,16 @@ MARCHの対策は大学ごとの傾向差が大きいため、早慶を併願す
 MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
 
 関連する対策ページは [明治大学の専門対策](https://kurodaschool.jp/specialty/meiji/)、 [立教大学の専門対策](https://kurodaschool.jp/specialty/rikkyo/)、 [青山学院大学の専門対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)、 [中央大学の専門対策](https://kurodaschool.jp/specialty/chuo/)、 [法政大学の専門対策](https://kurodaschool.jp/specialty/hosei/)、 [学習院大学の専門対策](https://kurodaschool.jp/specialty/gakushuin/)、 [明治大学の推薦対策](https://kurodaschool.jp/specialty/meiji-suisen/)、 [立教大学の推薦対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)、 [青山学院大学の推薦対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)、 [中央大学の推薦対策](https://kurodaschool.jp/specialty/chuo-suisen/)、 [法政大学の推薦対策](https://kurodaschool.jp/specialty/hosei-suisen/)、 [学習院大学の推薦対策](https://kurodaschool.jp/specialty/gakushuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+
+## あわせて読みたい学習ガイド（併願・配点）
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。併願の設計に役立ててください。
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。
+
+- [MARCH同士の併願](https://kurodaschool.jp/study-guides/march-heigan/)
+- [早慶とMARCHの併願](https://kurodaschool.jp/study-guides/sokei-march-heigan/)
+- [上智大学とMARCHの併願](https://kurodaschool.jp/study-guides/sophia-march-heigan/)
 
 ## MARCH対策についてよくある質問
 

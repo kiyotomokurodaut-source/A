@@ -132,6 +132,30 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [日東駒専の専門対策ハブ](https://kurodaschool.jp/specialty/nitto-komasen/)、 [東洋大学の専門対策](https://kurodaschool.jp/specialty/toyo/)、 [駒澤大学の専門対策](https://kurodaschool.jp/specialty/komazawa/)、 [専修大学の専門対策](https://kurodaschool.jp/specialty/senshu/)、 [日本大学の推薦対策](https://kurodaschool.jp/specialty/nihon-suisen/)、 [東洋大学の推薦対策](https://kurodaschool.jp/specialty/toyo-suisen/)、 [駒澤大学の推薦対策](https://kurodaschool.jp/specialty/komazawa-suisen/)、 [専修大学の推薦対策](https://kurodaschool.jp/specialty/senshu-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## 日本大学の学部別対策ページ
+
+日本大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+日本大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [日本大学法学部](https://kurodaschool.jp/specialty/nihon-hogaku/)
+- [日本大学文理学部](https://kurodaschool.jp/specialty/nihon-bunri/)
+- [日本大学経済学部](https://kurodaschool.jp/specialty/nihon-keizai/)
+- [日本大学商学部](https://kurodaschool.jp/specialty/nihon-shogaku/)
+- [日本大学芸術学部](https://kurodaschool.jp/specialty/nihon-geijutsu/)
+- [日本大学国際関係学部](https://kurodaschool.jp/specialty/nihon-kokusai-kankei/)
+- [日本大学理工学部](https://kurodaschool.jp/specialty/nihon-riko/)
+- [日本大学生産工学部](https://kurodaschool.jp/specialty/nihon-seisan-ko/)
+- [日本大学工学部](https://kurodaschool.jp/specialty/nihon-ko/)
+- [日本大学生物資源科学部](https://kurodaschool.jp/specialty/nihon-seibutsu-shigen-kagaku/)
+- [日本大学薬学部](https://kurodaschool.jp/specialty/nihon-yakugaku/)
+- [日本大学スポーツ科学部](https://kurodaschool.jp/specialty/nihon-sports/)
+- [日本大学危機管理学部](https://kurodaschool.jp/specialty/nihon-kiki-kanri/)
+- [日本大学保健医療学部](https://kurodaschool.jp/specialty/nihon-hoken-iryo/)
+- [日本大学医学部](https://kurodaschool.jp/specialty/nihon-igaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 日本大学専門対策についてよくある質問
 
 学部がまだ決まっていません。大丈夫ですか？

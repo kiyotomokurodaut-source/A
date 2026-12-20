@@ -328,6 +328,24 @@ LINEで無料相談・登録1分
 
 東大卒の塾長・黒田清友が一人で計画から答案添削まで担当します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信しますので、 [公式LINEから無料相談](https://lin.ee/VKV65IQ)してください。公式LINE追加後は「広島大学志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 
+## 広島大学の学部別対策ページ
+
+広島大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+広島大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [広島大学総合科学部](https://kurodaschool.jp/specialty/hiroshima-daigaku-sogo-kagaku/)
+- [広島大学文学部](https://kurodaschool.jp/specialty/hiroshima-daigaku-bungaku/)
+- [広島大学教育学部](https://kurodaschool.jp/specialty/hiroshima-daigaku-kyoiku/)
+- [広島大学法学部](https://kurodaschool.jp/specialty/hiroshima-daigaku-hogaku/)
+- [広島大学経済学部](https://kurodaschool.jp/specialty/hiroshima-daigaku-keizai/)
+- [広島大学工学部](https://kurodaschool.jp/specialty/hiroshima-daigaku-ko/)
+- [広島大学情報科学部](https://kurodaschool.jp/specialty/hiroshima-daigaku-joho-kagaku/)
+- [広島大学生物生産学部](https://kurodaschool.jp/specialty/hiroshima-daigaku-seibutsu-seisan/)
+- [広島大学医学部](https://kurodaschool.jp/specialty/hiroshima-daigaku-igaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 広島大学の対策についてよくある質問
 
 広島大学の2027年度一般選抜は、何学部で何名を募集しますか？

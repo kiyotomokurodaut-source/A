@@ -109,6 +109,24 @@ LINEで無料相談・登録1分
 - [福島大学に強い塾](https://kurodaschool.jp/specialty/fukushima-daigaku/)
 - [会津大学に強い塾](https://kurodaschool.jp/specialty/aizu-daigaku/)
 
+## 福島県の大学×学部別対策
+
+福島県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+福島県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 福島大学
+
+- [福島大学理工学群](https://kurodaschool.jp/specialty/fukushima-daigaku-riko-gun/)
+- [福島大学人文社会学群](https://kurodaschool.jp/specialty/fukushima-daigaku-jinbun-shakai-gun/)
+- [福島大学農学群](https://kurodaschool.jp/specialty/fukushima-daigaku-noga-gun/)
+
+### 会津大学
+
+- [会津大学コンピュータ理工学部](https://kurodaschool.jp/specialty/aizu-daigaku-computer-riko/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 福島県の大学受験対策についてよくある質問
 
 浜通りからでも受講できますか？

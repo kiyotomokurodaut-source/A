@@ -108,6 +108,22 @@ LINEで無料相談・登録1分
 
 - [岐阜大学に強い塾](https://kurodaschool.jp/specialty/gifu-daigaku/)
 
+## 岐阜県の大学×学部別対策
+
+岐阜県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+岐阜県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 岐阜大学
+
+- [岐阜大学医学部](https://kurodaschool.jp/specialty/gifu-daigaku-igaku/)
+- [岐阜大学工学部](https://kurodaschool.jp/specialty/gifu-daigaku-ko/)
+- [岐阜大学教育学部](https://kurodaschool.jp/specialty/gifu-daigaku-kyoiku/)
+- [岐阜大学応用生物科学部](https://kurodaschool.jp/specialty/gifu-daigaku-oyo-seibutsu/)
+- [岐阜大学地域科学部](https://kurodaschool.jp/specialty/gifu-daigaku-chiiki-kagaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 岐阜県の大学受験対策についてよくある質問
 
 名古屋の私立が中心でも対応できますか？

@@ -108,6 +108,27 @@ LINEで無料相談・登録1分
 
 - [山口大学に強い塾](https://kurodaschool.jp/specialty/yamaguchi-daigaku/)
 
+## 山口県の大学×学部別対策
+
+山口県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+山口県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 下関市立大学
+
+- [下関市立大学経済学部](https://kurodaschool.jp/specialty/shimonoseki-shiritsu-keizai/)
+- [下関市立大学国際商学部](https://kurodaschool.jp/specialty/shimonoseki-shiritsu-kokusai-sho/)
+
+### 山口大学
+
+- [山口大学医学部](https://kurodaschool.jp/specialty/yamaguchi-daigaku-igaku/)
+- [山口大学工学部](https://kurodaschool.jp/specialty/yamaguchi-daigaku-ko/)
+- [山口大学経済学部](https://kurodaschool.jp/specialty/yamaguchi-daigaku-keizai/)
+- [山口大学教育学部](https://kurodaschool.jp/specialty/yamaguchi-daigaku-kyoiku/)
+- [山口大学人文学部](https://kurodaschool.jp/specialty/yamaguchi-daigaku-jinbun/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 山口県の大学受験対策についてよくある質問
 
 下関からでも受講できますか？

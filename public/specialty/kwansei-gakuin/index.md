@@ -193,6 +193,29 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
+## 関西学院大学の学部別対策ページ
+
+関西学院大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+関西学院大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [関西学院大学神学部](https://kurodaschool.jp/specialty/kwansei-gakuin-shingaku/)
+- [関西学院大学文学部](https://kurodaschool.jp/specialty/kwansei-gakuin-bungaku/)
+- [関西学院大学人間福祉学部](https://kurodaschool.jp/specialty/kwansei-gakuin-ningen-fukushi/)
+- [関西学院大学国際学部](https://kurodaschool.jp/specialty/kwansei-gakuin-kokusai/)
+- [関西学院大学教育学部](https://kurodaschool.jp/specialty/kwansei-gakuin-kyoiku/)
+- [関西学院大学法学部](https://kurodaschool.jp/specialty/kwansei-gakuin-hogaku/)
+- [関西学院大学経済学部](https://kurodaschool.jp/specialty/kwansei-gakuin-keizai/)
+- [関西学院大学商学部](https://kurodaschool.jp/specialty/kwansei-gakuin-shogaku/)
+- [関西学院大学社会学部](https://kurodaschool.jp/specialty/kwansei-gakuin-shakai/)
+- [関西学院大学理学部](https://kurodaschool.jp/specialty/kwansei-gakuin-rigaku/)
+- [関西学院大学工学部](https://kurodaschool.jp/specialty/kwansei-gakuin-ko/)
+- [関西学院大学生命環境学部](https://kurodaschool.jp/specialty/kwansei-gakuin-seimei-kankyo/)
+- [関西学院大学建築学部](https://kurodaschool.jp/specialty/kwansei-gakuin-kenchiku/)
+- [関西学院大学総合政策学部](https://kurodaschool.jp/specialty/kwansei-gakuin-sogo-seisaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 関西学院大学の対策についてよくある質問
 
 関西学院大学の学部個別日程は、何点満点ですか？

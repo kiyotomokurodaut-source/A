@@ -108,6 +108,22 @@ LINEで無料相談・登録1分
 
 - [熊本大学に強い塾](https://kurodaschool.jp/specialty/kumamoto-daigaku/)
 
+## 熊本県の大学×学部別対策
+
+熊本県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+熊本県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 熊本大学
+
+- [熊本大学医学部](https://kurodaschool.jp/specialty/kumamoto-daigaku-igaku/)
+- [熊本大学工学部](https://kurodaschool.jp/specialty/kumamoto-daigaku-ko/)
+- [熊本大学経済学部](https://kurodaschool.jp/specialty/kumamoto-daigaku-keizai/)
+- [熊本大学教育学部](https://kurodaschool.jp/specialty/kumamoto-daigaku-kyoiku/)
+- [熊本大学文学部](https://kurodaschool.jp/specialty/kumamoto-daigaku-bungaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 熊本県の大学受験対策についてよくある質問
 
 人吉からでも受講できますか？

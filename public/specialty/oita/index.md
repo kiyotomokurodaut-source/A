@@ -108,6 +108,22 @@ LINEで無料相談・登録1分
 
 - [大分大学に強い塾](https://kurodaschool.jp/specialty/oita-daigaku/)
 
+## 大分県の大学×学部別対策
+
+大分県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+大分県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 大分大学
+
+- [大分大学医学部](https://kurodaschool.jp/specialty/oita-daigaku-igaku/)
+- [大分大学理工学部](https://kurodaschool.jp/specialty/oita-daigaku-riko/)
+- [大分大学経済学部](https://kurodaschool.jp/specialty/oita-daigaku-keizai/)
+- [大分大学教育学部](https://kurodaschool.jp/specialty/oita-daigaku-kyoiku/)
+- [大分大学福祉健康科学部](https://kurodaschool.jp/specialty/oita-daigaku-fukushi-kenko/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 大分県の大学受験対策についてよくある質問
 
 英語の面接や小論文の対策もできますか？

@@ -197,6 +197,26 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 
 **第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
+## 青山学院大学の学部別対策ページ
+
+青山学院大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+青山学院大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [青山学院大学文学部](https://kurodaschool.jp/specialty/aoyama-gakuin-bungaku/)
+- [青山学院大学教育人間科学部](https://kurodaschool.jp/specialty/aoyama-gakuin-kyoiku-ningen/)
+- [青山学院大学法学部](https://kurodaschool.jp/specialty/aoyama-gakuin-hogaku/)
+- [青山学院大学経営学部](https://kurodaschool.jp/specialty/aoyama-gakuin-keiei/)
+- [青山学院大学総合文化政策学部](https://kurodaschool.jp/specialty/aoyama-gakuin-sogo-bunka-seisaku/)
+- [青山学院大学社会情報学部](https://kurodaschool.jp/specialty/aoyama-gakuin-shakai-joho/)
+- [青山学院大学地球社会共生学部](https://kurodaschool.jp/specialty/aoyama-gakuin-chikyu-shakai/)
+- [青山学院大学コミュニティ人間科学部](https://kurodaschool.jp/specialty/aoyama-gakuin-community-ningen/)
+- [青山学院大学理工学部](https://kurodaschool.jp/specialty/aoyama-gakuin-riko/)
+- [青山学院大学経済学部](https://kurodaschool.jp/specialty/aoyama-keizai/)
+- [青山学院大学国際政治経済学部](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 青山学院大学対策についてよくある質問
 
 青山学院大学は学部で対策が変わりますか？

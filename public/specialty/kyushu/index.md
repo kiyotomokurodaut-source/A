@@ -296,6 +296,27 @@ LINEで無料相談・登録1分
 
 九州大学で小論文が課される学部・方式と、出題形式・対策の進め方・年間計画は [九州大学 小論文対策](https://kurodaschool.jp/specialty/kyushu-shoronbun/)にまとめました。志望学部・学科の形式を確認してから演習に入ってください。
 
+## 九州大学の学部別対策ページ
+
+九州大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+九州大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [九州大学文学部](https://kurodaschool.jp/specialty/kyushu-bungaku/)
+- [九州大学教育学部](https://kurodaschool.jp/specialty/kyushu-kyoiku/)
+- [九州大学法学部](https://kurodaschool.jp/specialty/kyushu-hogaku/)
+- [九州大学経済学部](https://kurodaschool.jp/specialty/kyushu-keizai/)
+- [九州大学共創学部](https://kurodaschool.jp/specialty/kyushu-kyoso/)
+- [九州大学理学部](https://kurodaschool.jp/specialty/kyushu-rigaku/)
+- [九州大学医学部](https://kurodaschool.jp/specialty/kyushu-igaku/)
+- [九州大学歯学部](https://kurodaschool.jp/specialty/kyushu-shika/)
+- [九州大学薬学部](https://kurodaschool.jp/specialty/kyushu-yakugaku/)
+- [九州大学工学部](https://kurodaschool.jp/specialty/kyushu-ko/)
+- [九州大学農学部](https://kurodaschool.jp/specialty/kyushu-nogaku/)
+- [九州大学芸術工学部](https://kurodaschool.jp/specialty/kyushu-geijutsu-ko/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 九州大学対策についてよくある質問
 
 九州大学の2027年度・前期日程は、どんな募集人員と配点ですか？

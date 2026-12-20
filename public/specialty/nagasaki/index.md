@@ -108,6 +108,22 @@ LINEで無料相談・登録1分
 
 - [長崎大学に強い塾](https://kurodaschool.jp/specialty/nagasaki-daigaku/)
 
+## 長崎県の大学×学部別対策
+
+長崎県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+長崎県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 長崎大学
+
+- [長崎大学医学部](https://kurodaschool.jp/specialty/nagasaki-daigaku-igaku/)
+- [長崎大学工学部](https://kurodaschool.jp/specialty/nagasaki-daigaku-ko/)
+- [長崎大学経済学部](https://kurodaschool.jp/specialty/nagasaki-daigaku-keizai/)
+- [長崎大学教育学部](https://kurodaschool.jp/specialty/nagasaki-daigaku-kyoiku/)
+- [長崎大学環境科学部](https://kurodaschool.jp/specialty/nagasaki-daigaku-kankyo-kagaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 長崎県の大学受験対策についてよくある質問
 
 離島からでも受講できますか？

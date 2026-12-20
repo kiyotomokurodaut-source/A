@@ -108,6 +108,22 @@ LINEで無料相談・登録1分
 
 - [徳島大学に強い塾](https://kurodaschool.jp/specialty/tokushima-daigaku/)
 
+## 徳島県の大学×学部別対策
+
+徳島県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+徳島県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 徳島大学
+
+- [徳島大学医学部](https://kurodaschool.jp/specialty/tokushima-daigaku-igaku/)
+- [徳島大学理工学部](https://kurodaschool.jp/specialty/tokushima-daigaku-riko/)
+- [徳島大学教育学部](https://kurodaschool.jp/specialty/tokushima-daigaku-kyoiku/)
+- [徳島大学生物資源産業学部](https://kurodaschool.jp/specialty/tokushima-daigaku-seibutsu-shigen-sangyo/)
+- [徳島大学歯学部](https://kurodaschool.jp/specialty/tokushima-daigaku-shika/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 徳島県の大学受験対策についてよくある質問
 
 関西の私立を併願する場合も相談できますか？

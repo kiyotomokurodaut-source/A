@@ -108,6 +108,22 @@ LINEで無料相談・登録1分
 
 - [山形大学に強い塾](https://kurodaschool.jp/specialty/yamagata-daigaku/)
 
+## 山形県の大学×学部別対策
+
+山形県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+山形県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 山形大学
+
+- [山形大学医学部](https://kurodaschool.jp/specialty/yamagata-daigaku-igaku/)
+- [山形大学工学部](https://kurodaschool.jp/specialty/yamagata-daigaku-ko/)
+- [山形大学地域教育文化学部](https://kurodaschool.jp/specialty/yamagata-daigaku-chiiki-kyoiku-bunka/)
+- [山形大学人文社会科学部](https://kurodaschool.jp/specialty/yamagata-daigaku-jinbun-shakai-kagaku/)
+- [山形大学農学部](https://kurodaschool.jp/specialty/yamagata-daigaku-nogaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 山形県の大学受験対策についてよくある質問
 
 庄内地方からでも受講できますか？

@@ -2,7 +2,7 @@
 title: "旧帝大の塾・黒田塾｜7大学対策のオンライン個別指導"
 url: "https://kurodaschool.jp/specialty/kyutei-juku/"
 description: "旧帝大対策なら黒田塾。7大学の共通テストと2次の配分を並べ、答案添削・過去問の直し・計画管理のどれを頼むかを決めます。東大教育学部卒の代表が全回担当、東大卒の代表が全回担当。入塾金なし・費用は月額のみです。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 旧帝大の塾。7大学の配点と記述の性格から選ぶ。
@@ -222,6 +222,16 @@ LINEで無料相談・登録1分
 - 二次の過去問は、解いた後に失点を「知識・方針・書き方」に分ける
 
 塾なしで残りやすいのは、書き方の失点の判定です。塾なしで届く範囲と、添削で補う範囲は [東大・京大を塾なしで進める場合](https://kurodaschool.jp/daigaku-juken/juku-nashi/#sec-3)に整理しています。足切りの仕組みは [旧帝大の共通テスト足切り](https://kurodaschool.jp/specialty/ashikiri/)で確認できます。
+
+## あわせて読みたい学習ガイド（併願・配点）
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。併願の設計に役立ててください。
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。
+
+- [国公立と私立の併願](https://kurodaschool.jp/study-guides/kokuritsu-shiritsu-heigan/)
+- [共通テスト得点率の目安一覧](https://kurodaschool.jp/study-guides/kyotsu-tokuten-ichiran/)
+- [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)
 
 ## 旧帝大の対策についてよくある質問
 

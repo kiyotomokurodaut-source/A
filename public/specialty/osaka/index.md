@@ -241,6 +241,26 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **第81弾で追加・強化した関連ページ：** [大阪大学医学部 対策](https://kurodaschool.jp/specialty/osaka-igaku/)・ [滋賀大学に強い塾](https://kurodaschool.jp/specialty/shiga-daigaku/)・ [京都府立大学に強い塾](https://kurodaschool.jp/specialty/kyoto-furitsu/)・ [和歌山大学に強い塾](https://kurodaschool.jp/specialty/wakayama-daigaku/)
 
+## 大阪大学の学部別対策ページ
+
+大阪大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+大阪大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [大阪大学文学部](https://kurodaschool.jp/specialty/osaka-bungaku/)
+- [大阪大学人間科学部](https://kurodaschool.jp/specialty/osaka-ningen-kagaku/)
+- [大阪大学外国語学部](https://kurodaschool.jp/specialty/osaka-gaikokugo/)
+- [大阪大学法学部](https://kurodaschool.jp/specialty/osaka-hogaku/)
+- [大阪大学経済学部](https://kurodaschool.jp/specialty/osaka-keizai/)
+- [大阪大学理学部](https://kurodaschool.jp/specialty/osaka-rigaku/)
+- [大阪大学医学部](https://kurodaschool.jp/specialty/osaka-igaku/)
+- [大阪大学歯学部](https://kurodaschool.jp/specialty/osaka-shika/)
+- [大阪大学薬学部](https://kurodaschool.jp/specialty/osaka-yakugaku/)
+- [大阪大学工学部](https://kurodaschool.jp/specialty/osaka-ko/)
+- [大阪大学基礎工学部](https://kurodaschool.jp/specialty/osaka-kiso-ko/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 大阪大学対策についてよくある質問
 
 大阪大学に後期日程はありますか？

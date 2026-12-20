@@ -108,6 +108,22 @@ LINEで無料相談・登録1分
 
 - [宮崎大学に強い塾](https://kurodaschool.jp/specialty/miyazaki-daigaku/)
 
+## 宮崎県の大学×学部別対策
+
+宮崎県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+宮崎県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 宮崎大学
+
+- [宮崎大学医学部](https://kurodaschool.jp/specialty/miyazaki-daigaku-igaku/)
+- [宮崎大学工学部](https://kurodaschool.jp/specialty/miyazaki-daigaku-ko/)
+- [宮崎大学教育学部](https://kurodaschool.jp/specialty/miyazaki-daigaku-kyoiku/)
+- [宮崎大学地域資源創成学部](https://kurodaschool.jp/specialty/miyazaki-daigaku-chiiki-shigen/)
+- [宮崎大学農学部](https://kurodaschool.jp/specialty/miyazaki-daigaku-nogaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 宮崎県の大学受験対策についてよくある質問
 
 延岡からでも受講できますか？

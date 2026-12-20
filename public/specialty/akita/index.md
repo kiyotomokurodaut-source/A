@@ -108,6 +108,20 @@ LINEで無料相談・登録1分
 
 - [秋田大学に強い塾](https://kurodaschool.jp/specialty/akita-daigaku/)
 
+## 秋田県の大学×学部別対策
+
+秋田県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+秋田県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 秋田大学
+
+- [秋田大学医学部](https://kurodaschool.jp/specialty/akita-daigaku-igaku/)
+- [秋田大学理工学部](https://kurodaschool.jp/specialty/akita-daigaku-riko/)
+- [秋田大学教育文化学部](https://kurodaschool.jp/specialty/akita-daigaku-kyoiku-bunka/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 秋田県の大学受験対策についてよくある質問
 
 冬期に交通が乱れても受講できますか？

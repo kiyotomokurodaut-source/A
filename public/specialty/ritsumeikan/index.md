@@ -207,6 +207,31 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
+## 立命館大学の学部別対策ページ
+
+立命館大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+立命館大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [立命館大学法学部](https://kurodaschool.jp/specialty/ritsumeikan-hogaku/)
+- [立命館大学文学部](https://kurodaschool.jp/specialty/ritsumeikan-bungaku/)
+- [立命館大学経済学部](https://kurodaschool.jp/specialty/ritsumeikan-keizai/)
+- [立命館大学経営学部](https://kurodaschool.jp/specialty/ritsumeikan-keiei/)
+- [立命館大学産業社会学部](https://kurodaschool.jp/specialty/ritsumeikan-sangyo-shakai/)
+- [立命館大学国際関係学部](https://kurodaschool.jp/specialty/ritsumeikan-kokusai-kankei/)
+- [立命館大学政策科学部](https://kurodaschool.jp/specialty/ritsumeikan-seisaku-kagaku/)
+- [立命館大学総合心理学部](https://kurodaschool.jp/specialty/ritsumeikan-sogo-shinri/)
+- [立命館大学映像学部](https://kurodaschool.jp/specialty/ritsumeikan-eizo/)
+- [立命館大学理工学部](https://kurodaschool.jp/specialty/ritsumeikan-riko/)
+- [立命館大学情報理工学部](https://kurodaschool.jp/specialty/ritsumeikan-joho-riko/)
+- [立命館大学薬学部](https://kurodaschool.jp/specialty/ritsumeikan-yakugaku/)
+- [立命館大学生命科学部](https://kurodaschool.jp/specialty/ritsumeikan-seimei-kagaku/)
+- [立命館大学食マネジメント学部](https://kurodaschool.jp/specialty/ritsumeikan-shoku-management/)
+- [立命館大学グローバル教養学部](https://kurodaschool.jp/specialty/ritsumeikan-global-kyoyo/)
+- [立命館大学経営学部](https://kurodaschool.jp/specialty/ritsumeikan-keiei/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 立命館大学の対策についてよくある質問
 
 立命館大学は、基準点を設けていないのですか？

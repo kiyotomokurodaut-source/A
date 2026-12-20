@@ -393,6 +393,22 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [千葉大学医学部 対策](https://kurodaschool.jp/specialty/chiba-igaku/)・ [東京科学大学に強い塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)
 
+## 千葉大学の学部別対策ページ
+
+千葉大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+千葉大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [千葉大学文学部](https://kurodaschool.jp/specialty/chiba-bungaku/)
+- [千葉大学法政経学部](https://kurodaschool.jp/specialty/chiba-housei-kei/)
+- [千葉大学教育学部](https://kurodaschool.jp/specialty/chiba-kyoiku/)
+- [千葉大学理学部](https://kurodaschool.jp/specialty/chiba-rigaku/)
+- [千葉大学工学部](https://kurodaschool.jp/specialty/chiba-ko/)
+- [千葉大学園芸学部](https://kurodaschool.jp/specialty/chiba-engei/)
+- [千葉大学看護学部](https://kurodaschool.jp/specialty/chiba-kango/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 千葉大学対策についてよくある質問
 
 千葉大学の2027年度・一般選抜の募集人員を教えてください。

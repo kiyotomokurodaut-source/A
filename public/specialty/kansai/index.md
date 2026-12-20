@@ -202,6 +202,28 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
+## 関西大学の学部別対策ページ
+
+関西大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+関西大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [関西大学法学部](https://kurodaschool.jp/specialty/kansai-hogaku/)
+- [関西大学文学部](https://kurodaschool.jp/specialty/kansai-bungaku/)
+- [関西大学経済学部](https://kurodaschool.jp/specialty/kansai-keizai/)
+- [関西大学商学部](https://kurodaschool.jp/specialty/kansai-shogaku/)
+- [関西大学社会学部](https://kurodaschool.jp/specialty/kansai-shakai/)
+- [関西大学政策創造学部](https://kurodaschool.jp/specialty/kansai-seisaku-sozo/)
+- [関西大学外国語学部](https://kurodaschool.jp/specialty/kansai-gaikokugo/)
+- [関西大学人間健康学部](https://kurodaschool.jp/specialty/kansai-ningen-kenko/)
+- [関西大学システム理工学部](https://kurodaschool.jp/specialty/kansai-system-riko/)
+- [関西大学環境都市工学部](https://kurodaschool.jp/specialty/kansai-kankyo-toshi-ko/)
+- [関西大学化学生命工学部](https://kurodaschool.jp/specialty/kansai-kagaku-seimei-ko/)
+- [関西大学総合情報学部](https://kurodaschool.jp/specialty/kansai-sogo-joho/)
+- [関西大学社会安全学部](https://kurodaschool.jp/specialty/kansai-shakai-anzen/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 関西大学の対策についてよくある質問
 
 関西大学の全学日程1と全学日程2は、何が違いますか？

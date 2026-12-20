@@ -108,6 +108,22 @@ LINEで無料相談・登録1分
 
 - [宇都宮大学に強い塾](https://kurodaschool.jp/specialty/utsunomiya/)
 
+## 栃木県の大学×学部別対策
+
+栃木県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+栃木県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 宇都宮大学
+
+- [宇都宮大学工学部](https://kurodaschool.jp/specialty/utsunomiya-daigaku-ko/)
+- [宇都宮大学教育学部](https://kurodaschool.jp/specialty/utsunomiya-daigaku-kyoiku/)
+- [宇都宮大学農学部](https://kurodaschool.jp/specialty/utsunomiya-daigaku-nogaku/)
+- [宇都宮大学地域デザイン科学部](https://kurodaschool.jp/specialty/utsunomiya-daigaku-chiiki-design/)
+- [宇都宮大学国際学部](https://kurodaschool.jp/specialty/utsunomiya-daigaku-kokusai/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 栃木県の大学受験対策についてよくある質問
 
 医学部志望ですが、数学と英語だけを頼めますか？

@@ -115,6 +115,68 @@ LINEで無料相談・登録1分
 - [京都府立大学に強い塾](https://kurodaschool.jp/specialty/kyoto-furitsu/)
 - [京都大学医学部 対策](https://kurodaschool.jp/specialty/kyodai-igaku/)
 
+## 京都府の大学×学部別対策
+
+京都府にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+京都府にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 京都大学
+
+- [京都大学法学部](https://kurodaschool.jp/specialty/kyodai-hogaku/)
+- [京都大学経済学部](https://kurodaschool.jp/specialty/kyodai-keizai/)
+- [京都大学文学部](https://kurodaschool.jp/specialty/kyodai-bungaku/)
+- [京都大学教育学部](https://kurodaschool.jp/specialty/kyodai-kyoiku/)
+- [京都大学総合人間学部](https://kurodaschool.jp/specialty/kyodai-sogo-ningen/)
+- [京都大学理学部](https://kurodaschool.jp/specialty/kyodai-rigaku/)
+- [京都大学工学部](https://kurodaschool.jp/specialty/kyodai-ko/)
+- [京都大学農学部](https://kurodaschool.jp/specialty/kyodai-nogaku/)
+- [京都大学薬学部](https://kurodaschool.jp/specialty/kyodai-yakugaku/)
+- [京都大学医学部](https://kurodaschool.jp/specialty/kyodai-igaku/)
+
+### 同志社大学
+
+- [同志社大学神学部](https://kurodaschool.jp/specialty/doshisha-shingaku/)
+- [同志社大学文学部](https://kurodaschool.jp/specialty/doshisha-bungaku/)
+- [同志社大学社会学部](https://kurodaschool.jp/specialty/doshisha-shakai/)
+- [同志社大学法学部](https://kurodaschool.jp/specialty/doshisha-hogaku/)
+- [同志社大学経済学部](https://kurodaschool.jp/specialty/doshisha-keizai/)
+- [同志社大学商学部](https://kurodaschool.jp/specialty/doshisha-shogaku/)
+- [同志社大学政策学部](https://kurodaschool.jp/specialty/doshisha-seisaku/)
+- [同志社大学文化情報学部](https://kurodaschool.jp/specialty/doshisha-bunka-joho/)
+- [同志社大学理工学部](https://kurodaschool.jp/specialty/doshisha-riko/)
+- [同志社大学生命医科学部](https://kurodaschool.jp/specialty/doshisha-seimei-i/)
+- [同志社大学スポーツ健康科学部](https://kurodaschool.jp/specialty/doshisha-sports-kenko-kagaku/)
+- [同志社大学心理学部](https://kurodaschool.jp/specialty/doshisha-shinri/)
+- [同志社大学グローバル・コミュニケーション学部](https://kurodaschool.jp/specialty/doshisha-global-comm/)
+- [同志社大学グローバル地域文化学部](https://kurodaschool.jp/specialty/doshisha-global-chiiki-bunka/)
+
+### 立命館大学
+
+- [立命館大学法学部](https://kurodaschool.jp/specialty/ritsumeikan-hogaku/)
+- [立命館大学文学部](https://kurodaschool.jp/specialty/ritsumeikan-bungaku/)
+- [立命館大学経済学部](https://kurodaschool.jp/specialty/ritsumeikan-keizai/)
+- [立命館大学経営学部](https://kurodaschool.jp/specialty/ritsumeikan-keiei/)
+- [立命館大学産業社会学部](https://kurodaschool.jp/specialty/ritsumeikan-sangyo-shakai/)
+- [立命館大学国際関係学部](https://kurodaschool.jp/specialty/ritsumeikan-kokusai-kankei/)
+- [立命館大学政策科学部](https://kurodaschool.jp/specialty/ritsumeikan-seisaku-kagaku/)
+- [立命館大学総合心理学部](https://kurodaschool.jp/specialty/ritsumeikan-sogo-shinri/)
+- [立命館大学映像学部](https://kurodaschool.jp/specialty/ritsumeikan-eizo/)
+- [立命館大学理工学部](https://kurodaschool.jp/specialty/ritsumeikan-riko/)
+- [立命館大学情報理工学部](https://kurodaschool.jp/specialty/ritsumeikan-joho-riko/)
+- [立命館大学薬学部](https://kurodaschool.jp/specialty/ritsumeikan-yakugaku/)
+- [立命館大学生命科学部](https://kurodaschool.jp/specialty/ritsumeikan-seimei-kagaku/)
+- [立命館大学食マネジメント学部](https://kurodaschool.jp/specialty/ritsumeikan-shoku-management/)
+- [立命館大学グローバル教養学部](https://kurodaschool.jp/specialty/ritsumeikan-global-kyoyo/)
+
+### 京都府立大学
+
+- [京都府立大学文学部](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku-bungaku/)
+- [京都府立大学生命環境学部](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku-seimei-kankyo/)
+- [京都府立大学公共政策学部](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku-kokyo-seisaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 京都府の大学受験対策についてよくある質問
 
 京都大学の二次対策だけを頼めますか？

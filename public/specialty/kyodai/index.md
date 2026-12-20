@@ -274,6 +274,25 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [京都大学医学部 対策](https://kurodaschool.jp/specialty/kyodai-igaku/)
 
+## 京都大学の学部別対策ページ
+
+京都大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+京都大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [京都大学法学部](https://kurodaschool.jp/specialty/kyodai-hogaku/)
+- [京都大学経済学部](https://kurodaschool.jp/specialty/kyodai-keizai/)
+- [京都大学文学部](https://kurodaschool.jp/specialty/kyodai-bungaku/)
+- [京都大学教育学部](https://kurodaschool.jp/specialty/kyodai-kyoiku/)
+- [京都大学総合人間学部](https://kurodaschool.jp/specialty/kyodai-sogo-ningen/)
+- [京都大学理学部](https://kurodaschool.jp/specialty/kyodai-rigaku/)
+- [京都大学工学部](https://kurodaschool.jp/specialty/kyodai-ko/)
+- [京都大学農学部](https://kurodaschool.jp/specialty/kyodai-nogaku/)
+- [京都大学薬学部](https://kurodaschool.jp/specialty/kyodai-yakugaku/)
+- [京都大学医学部](https://kurodaschool.jp/specialty/kyodai-igaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 京都大学専門対策についてよくある質問
 
 京都大学は、後期日程を受験できますか？

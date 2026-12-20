@@ -140,6 +140,20 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [都留文科大学に強い塾](https://kurodaschool.jp/specialty/tsuru-bunka-daigaku/)
 
+## 埼玉大学の学部別対策ページ
+
+埼玉大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+埼玉大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [埼玉大学教養学部](https://kurodaschool.jp/specialty/saitama-kyoyo/)
+- [埼玉大学経済学部](https://kurodaschool.jp/specialty/saitama-keizai/)
+- [埼玉大学教育学部](https://kurodaschool.jp/specialty/saitama-kyoiku/)
+- [埼玉大学理学部](https://kurodaschool.jp/specialty/saitama-rigaku/)
+- [埼玉大学工学部](https://kurodaschool.jp/specialty/saitama-ko/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 埼玉大学対策についてよくある質問
 
 埼玉大学は共通テストと二次試験のどちらが大切ですか？

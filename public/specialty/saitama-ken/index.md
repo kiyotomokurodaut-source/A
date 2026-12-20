@@ -2,7 +2,7 @@
 title: "埼玉県の大学受験に強い黒田塾｜埼玉大と都内併願の設計"
 url: "https://kurodaschool.jp/specialty/saitama-ken/"
 description: "埼玉県で大学受験を目指す受験生向けに、埼玉大学など県内国公立の対策と、都内私立との併願を一本の計画にまとめる方法を整理しました。東大卒講師がオンラインで答案確認まで担当します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 埼玉県の大学受験対策。
@@ -103,6 +103,29 @@ LINEで無料相談・登録1分
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%8B%E3%82%89%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%8F%97%E8%AC%9B%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E6%93%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-saitama-ken&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 埼玉県の大学×学部別対策
+
+埼玉県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+埼玉県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 獨協大学
+
+- [獨協大学外国語学部](https://kurodaschool.jp/specialty/dokkyo-gaikokugo/)
+- [獨協大学国際教養学部](https://kurodaschool.jp/specialty/dokkyo-kokusai-kyoyo/)
+- [獨協大学経済学部](https://kurodaschool.jp/specialty/dokkyo-keizai/)
+- [獨協大学法学部](https://kurodaschool.jp/specialty/dokkyo-hogaku/)
+
+### 埼玉大学
+
+- [埼玉大学教養学部](https://kurodaschool.jp/specialty/saitama-kyoyo/)
+- [埼玉大学経済学部](https://kurodaschool.jp/specialty/saitama-keizai/)
+- [埼玉大学教育学部](https://kurodaschool.jp/specialty/saitama-kyoiku/)
+- [埼玉大学理学部](https://kurodaschool.jp/specialty/saitama-rigaku/)
+- [埼玉大学工学部](https://kurodaschool.jp/specialty/saitama-ko/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
 ## 埼玉県の大学受験対策についてよくある質問
 

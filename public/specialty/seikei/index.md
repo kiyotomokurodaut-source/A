@@ -137,6 +137,20 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
+## 成蹊大学の学部別対策ページ
+
+成蹊大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+成蹊大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [成蹊大学法学部](https://kurodaschool.jp/specialty/seikei-hogaku/)
+- [成蹊大学経済学部](https://kurodaschool.jp/specialty/seikei-keizai/)
+- [成蹊大学経営学部](https://kurodaschool.jp/specialty/seikei-keiei/)
+- [成蹊大学文学部](https://kurodaschool.jp/specialty/seikei-bungaku/)
+- [成蹊大学理工学部](https://kurodaschool.jp/specialty/seikei-riko/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 成蹊大学専門対策についてよくある質問
 
 学部がまだ決まっていません。大丈夫ですか？

@@ -132,6 +132,22 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [日東駒専の専門対策ハブ](https://kurodaschool.jp/specialty/nitto-komasen/)、 [日本大学の専門対策](https://kurodaschool.jp/specialty/nihon/)、 [東洋大学の専門対策](https://kurodaschool.jp/specialty/toyo/)、 [専修大学の専門対策](https://kurodaschool.jp/specialty/senshu/)、 [日本大学の推薦対策](https://kurodaschool.jp/specialty/nihon-suisen/)、 [東洋大学の推薦対策](https://kurodaschool.jp/specialty/toyo-suisen/)、 [駒澤大学の推薦対策](https://kurodaschool.jp/specialty/komazawa-suisen/)、 [専修大学の推薦対策](https://kurodaschool.jp/specialty/senshu-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## 駒澤大学の学部別対策ページ
+
+駒澤大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+駒澤大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [駒澤大学仏教学部](https://kurodaschool.jp/specialty/komazawa-bukkyo/)
+- [駒澤大学文学部](https://kurodaschool.jp/specialty/komazawa-bungaku/)
+- [駒澤大学経済学部](https://kurodaschool.jp/specialty/komazawa-keizai/)
+- [駒澤大学法学部](https://kurodaschool.jp/specialty/komazawa-hogaku/)
+- [駒澤大学経営学部](https://kurodaschool.jp/specialty/komazawa-keiei/)
+- [駒澤大学医療健康科学部](https://kurodaschool.jp/specialty/komazawa-iryo-kenko/)
+- [駒澤大学グローバル・メディア・スタディーズ学部](https://kurodaschool.jp/specialty/komazawa-global-media/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 駒澤大学専門対策についてよくある質問
 
 基礎が固まっていない状態からでも間に合いますか？

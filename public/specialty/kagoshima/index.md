@@ -106,6 +106,22 @@ LINEで無料相談・登録1分
 
 - [鹿児島大学に強い塾](https://kurodaschool.jp/specialty/kagoshima-daigaku/)
 
+## 鹿児島県の大学×学部別対策
+
+鹿児島県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+鹿児島県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 鹿児島大学
+
+- [鹿児島大学医学部](https://kurodaschool.jp/specialty/kagoshima-daigaku-igaku/)
+- [鹿児島大学工学部](https://kurodaschool.jp/specialty/kagoshima-daigaku-ko/)
+- [鹿児島大学教育学部](https://kurodaschool.jp/specialty/kagoshima-daigaku-kyoiku/)
+- [鹿児島大学法文学部](https://kurodaschool.jp/specialty/kagoshima-daigaku-houbun/)
+- [鹿児島大学農学部](https://kurodaschool.jp/specialty/kagoshima-daigaku-nogaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 鹿児島県の大学受験対策についてよくある質問
 
 奄美からでも受講できますか？

@@ -2,7 +2,7 @@
 title: "MARCH英語に強い黒田塾｜大学別の形式と長文対策"
 url: "https://kurodaschool.jp/specialty/march-eigo/"
 description: "MARCHの英語対策なら黒田塾。明治・青山学院・立教・中央・法政それぞれの長文の形式と時間の厳しさを確認し、語彙・文法の土台から逆算して、東大卒講師が志望大学の形式に合わせた演習を設計します。"
-updated: "2026-12-07"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCHの英語専門対策。
@@ -95,6 +95,15 @@ LINEで無料相談・登録1分
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8CMARCH%E3%81%AE%E8%8B%B1%E8%AA%9E%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-march-eigo&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## あわせて読みたい学習ガイド（併願・配点）
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。併願の設計に役立ててください。
+
+志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。
+
+- [MARCH同士の併願](https://kurodaschool.jp/study-guides/march-heigan/)
+- [早慶とMARCHの併願](https://kurodaschool.jp/study-guides/sokei-march-heigan/)
 
 ## MARCH英語専門対策についてよくある質問
 

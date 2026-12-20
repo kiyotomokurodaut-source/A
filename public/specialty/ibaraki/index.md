@@ -112,6 +112,32 @@ LINEで無料相談・登録1分
 
 - [茨城大学に強い塾](https://kurodaschool.jp/specialty/ibaraki-daigaku/)
 
+## 茨城県の大学×学部別対策
+
+茨城県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+茨城県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 筑波大学
+
+- [筑波大学人文・文化学群](https://kurodaschool.jp/specialty/tsukuba-jinbun-bunka-gun/)
+- [筑波大学社会・国際学群](https://kurodaschool.jp/specialty/tsukuba-shakai-kokusai-gun/)
+- [筑波大学人間学群](https://kurodaschool.jp/specialty/tsukuba-ningen-gakugun/)
+- [筑波大学生命環境学群](https://kurodaschool.jp/specialty/tsukuba-seimei-kankyo-gakugun/)
+- [筑波大学理工学群](https://kurodaschool.jp/specialty/tsukuba-riko-gun/)
+- [筑波大学情報学群](https://kurodaschool.jp/specialty/tsukuba-joho-gakugun/)
+- [筑波大学芸術専門学群](https://kurodaschool.jp/specialty/tsukuba-geijutsu-senmon/)
+
+### 茨城大学
+
+- [茨城大学工学部](https://kurodaschool.jp/specialty/ibaraki-daigaku-ko/)
+- [茨城大学教育学部](https://kurodaschool.jp/specialty/ibaraki-daigaku-kyoiku/)
+- [茨城大学人文社会科学部](https://kurodaschool.jp/specialty/ibaraki-daigaku-jinbun-shakai-kagaku/)
+- [茨城大学農学部](https://kurodaschool.jp/specialty/ibaraki-daigaku-nogaku/)
+- [茨城大学理学部](https://kurodaschool.jp/specialty/ibaraki-daigaku-rigaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 茨城県の大学受験対策についてよくある質問
 
 都内の塾と併用できますか？

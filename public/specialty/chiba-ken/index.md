@@ -110,6 +110,24 @@ LINEで無料相談・登録1分
 
 - [千葉大学医学部 対策](https://kurodaschool.jp/specialty/chiba-igaku/)
 
+## 千葉県の大学×学部別対策
+
+千葉県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+千葉県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 千葉大学
+
+- [千葉大学文学部](https://kurodaschool.jp/specialty/chiba-bungaku/)
+- [千葉大学法政経学部](https://kurodaschool.jp/specialty/chiba-housei-kei/)
+- [千葉大学教育学部](https://kurodaschool.jp/specialty/chiba-kyoiku/)
+- [千葉大学理学部](https://kurodaschool.jp/specialty/chiba-rigaku/)
+- [千葉大学工学部](https://kurodaschool.jp/specialty/chiba-ko/)
+- [千葉大学園芸学部](https://kurodaschool.jp/specialty/chiba-engei/)
+- [千葉大学看護学部](https://kurodaschool.jp/specialty/chiba-kango/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 千葉県の大学受験対策についてよくある質問
 
 東葛から都内の塾に通っていますが併用できますか？

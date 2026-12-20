@@ -160,6 +160,25 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E3%81%AB%E5%BC%B7%E3%81%84%E5%A1%BE%E3%83%BB%E9%BB%92%E7%94%B0%E5%A1%BE%EF%BD%9C%E6%9D%B1%E5%A4%A7%E5%8D%92%E5%A1%BE%E9%95%B7%E3%81%8C%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%B0%8E%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 東京大学の学部別対策ページ
+
+東京大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+東京大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [東京大学法学部](https://kurodaschool.jp/specialty/todai-hogaku/)
+- [東京大学経済学部](https://kurodaschool.jp/specialty/todai-keizai/)
+- [東京大学文学部](https://kurodaschool.jp/specialty/todai-bungaku/)
+- [東京大学教育学部](https://kurodaschool.jp/specialty/todai-kyoiku/)
+- [東京大学教養学部](https://kurodaschool.jp/specialty/todai-kyoyo/)
+- [東京大学理学部](https://kurodaschool.jp/specialty/todai-rigaku/)
+- [東京大学工学部](https://kurodaschool.jp/specialty/todai-ko/)
+- [東京大学農学部](https://kurodaschool.jp/specialty/todai-nogaku/)
+- [東京大学医学部](https://kurodaschool.jp/specialty/todai-igaku/)
+- [東京大学薬学部](https://kurodaschool.jp/specialty/todai-yakugaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## よくある質問
 
 東京大学に強い塾はどこですか？

@@ -280,6 +280,12 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [東京大学医学部 対策](https://kurodaschool.jp/specialty/todai-igaku/)・ [東京慈恵会医科大学医学部 対策](https://kurodaschool.jp/specialty/jikei-igaku/)・ [順天堂大学医学部 対策](https://kurodaschool.jp/specialty/juntendo-igaku/)・ [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)・ [昭和医科大学医学部 対策](https://kurodaschool.jp/specialty/showa-igaku/)
 
+## 黒田塾の医学部対策の対応範囲
+
+黒田塾では各大学の医学部対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+黒田塾では、それぞれの大学の医学部対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。**ただし、二次試験の理科は除きます。**理科は学校・予備校で進めていただき、その演習時間を週の計画に組み込み、進み具合を面談で確認する形でご相談ください。
+
 ## 慶應義塾大学医学部の対策についてよくある質問
 
 慶應義塾大学医学部の一般選抜は、何点満点ですか？

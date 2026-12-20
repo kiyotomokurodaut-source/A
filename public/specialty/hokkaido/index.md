@@ -116,6 +116,41 @@ LINEで無料相談・登録1分
 - [室蘭工業大学に強い塾](https://kurodaschool.jp/specialty/muroran-kogyo/)
 - [北海道大学医学部 対策](https://kurodaschool.jp/specialty/hokudai-igaku/)
 
+## 北海道の大学×学部別対策
+
+北海道にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+北海道にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 北海道大学
+
+- [北海道大学文学部](https://kurodaschool.jp/specialty/hokudai-bungaku/)
+- [北海道大学教育学部](https://kurodaschool.jp/specialty/hokudai-kyoiku/)
+- [北海道大学法学部](https://kurodaschool.jp/specialty/hokudai-hogaku/)
+- [北海道大学経済学部](https://kurodaschool.jp/specialty/hokudai-keizai/)
+- [北海道大学理学部](https://kurodaschool.jp/specialty/hokudai-rigaku/)
+- [北海道大学医学部](https://kurodaschool.jp/specialty/hokudai-igaku/)
+- [北海道大学歯学部](https://kurodaschool.jp/specialty/hokudai-shika/)
+- [北海道大学薬学部](https://kurodaschool.jp/specialty/hokudai-yakugaku/)
+- [北海道大学工学部](https://kurodaschool.jp/specialty/hokudai-ko/)
+- [北海道大学農学部](https://kurodaschool.jp/specialty/hokudai-nogaku/)
+- [北海道大学獣医学部](https://kurodaschool.jp/specialty/hokudai-jui/)
+- [北海道大学水産学部](https://kurodaschool.jp/specialty/hokudai-suisan/)
+
+### 北海道教育大学
+
+- [北海道教育大学教育学部](https://kurodaschool.jp/specialty/hokkaido-kyoiku-kyoiku/)
+
+### 小樽商科大学
+
+- [小樽商科大学商学部](https://kurodaschool.jp/specialty/otaru-shoka-daigaku-shogaku/)
+
+### 室蘭工業大学
+
+- [室蘭工業大学工学部](https://kurodaschool.jp/specialty/muroran-kogyo-daigaku-ko/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 北海道の大学受験対策についてよくある質問
 
 札幌市外や離島からでも受講できますか？

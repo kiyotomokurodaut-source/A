@@ -218,6 +218,31 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
+## 同志社大学の学部別対策ページ
+
+同志社大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+同志社大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [同志社大学神学部](https://kurodaschool.jp/specialty/doshisha-shingaku/)
+- [同志社大学文学部](https://kurodaschool.jp/specialty/doshisha-bungaku/)
+- [同志社大学社会学部](https://kurodaschool.jp/specialty/doshisha-shakai/)
+- [同志社大学法学部](https://kurodaschool.jp/specialty/doshisha-hogaku/)
+- [同志社大学経済学部](https://kurodaschool.jp/specialty/doshisha-keizai/)
+- [同志社大学商学部](https://kurodaschool.jp/specialty/doshisha-shogaku/)
+- [同志社大学政策学部](https://kurodaschool.jp/specialty/doshisha-seisaku/)
+- [同志社大学文化情報学部](https://kurodaschool.jp/specialty/doshisha-bunka-joho/)
+- [同志社大学理工学部](https://kurodaschool.jp/specialty/doshisha-riko/)
+- [同志社大学生命医科学部](https://kurodaschool.jp/specialty/doshisha-seimei-i/)
+- [同志社大学スポーツ健康科学部](https://kurodaschool.jp/specialty/doshisha-sports-kenko-kagaku/)
+- [同志社大学心理学部](https://kurodaschool.jp/specialty/doshisha-shinri/)
+- [同志社大学グローバル・コミュニケーション学部](https://kurodaschool.jp/specialty/doshisha-global-comm/)
+- [同志社大学グローバル地域文化学部](https://kurodaschool.jp/specialty/doshisha-global-chiiki-bunka/)
+- [同志社大学経済学部](https://kurodaschool.jp/specialty/doshisha-keizai/)
+- [同志社大学商学部](https://kurodaschool.jp/specialty/doshisha-shogaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 同志社大学の対策についてよくある質問
 
 同志社大学の英語80点基準とは、何ですか？

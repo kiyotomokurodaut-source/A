@@ -133,6 +133,19 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [奈良女子大学に強い塾](https://kurodaschool.jp/specialty/nara-joshi/)
 
+## お茶の水女子大学の学部別対策ページ
+
+お茶の水女子大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+お茶の水女子大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [お茶の水女子大学文教育学部](https://kurodaschool.jp/specialty/ochanomizu-bunkyoiku/)
+- [お茶の水女子大学理学部](https://kurodaschool.jp/specialty/ochanomizu-rigaku/)
+- [お茶の水女子大学生活科学部](https://kurodaschool.jp/specialty/ochanomizu-seikatsu-kagaku/)
+- [お茶の水女子大学共創工学部](https://kurodaschool.jp/specialty/ochanomizu-kyoso-ko/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## よくある質問
 
 お茶の水女子大学の配点や選抜内容を教えてください。

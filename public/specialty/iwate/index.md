@@ -108,6 +108,21 @@ LINEで無料相談・登録1分
 
 - [岩手大学に強い塾](https://kurodaschool.jp/specialty/iwate-daigaku/)
 
+## 岩手県の大学×学部別対策
+
+岩手県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+岩手県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 岩手大学
+
+- [岩手大学理工学部](https://kurodaschool.jp/specialty/iwate-daigaku-riko/)
+- [岩手大学教育学部](https://kurodaschool.jp/specialty/iwate-daigaku-kyoiku/)
+- [岩手大学人文社会科学部](https://kurodaschool.jp/specialty/iwate-daigaku-jinbun-shakai-kagaku/)
+- [岩手大学農学部](https://kurodaschool.jp/specialty/iwate-daigaku-nogaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 岩手県の大学受験対策についてよくある質問
 
 沿岸部からでも受講できますか？

@@ -118,6 +118,20 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%BC%98%E5%89%8D%E5%A4%A7%E5%AD%A6%E3%81%AB%E5%BC%B7%E3%81%84%E5%A1%BE%E3%83%BB%E9%BB%92%E7%94%B0%E5%A1%BE%EF%BD%9C%E5%BC%98%E5%A4%A7%E5%8F%97%E9%A8%93%E3%81%AE%E5%80%8B%E5%88%A5%E6%8C%87%E5%B0%8E%E3%83%BB%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E4%BB%8A%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 弘前大学の学部別対策ページ
+
+弘前大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+弘前大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [弘前大学医学部](https://kurodaschool.jp/specialty/hirosaki-daigaku-igaku/)
+- [弘前大学理工学部](https://kurodaschool.jp/specialty/hirosaki-daigaku-riko/)
+- [弘前大学教育学部](https://kurodaschool.jp/specialty/hirosaki-daigaku-kyoiku/)
+- [弘前大学人文社会科学部](https://kurodaschool.jp/specialty/hirosaki-daigaku-jinbun-shakai-kagaku/)
+- [弘前大学農学生命科学部](https://kurodaschool.jp/specialty/hirosaki-daigaku-nogaku-seimei/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 弘前大学対策についてよくある質問
 
 弘前大学の対策はいつから始めればいいですか？

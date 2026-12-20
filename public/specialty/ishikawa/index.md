@@ -2,7 +2,7 @@
 title: "石川県の大学受験に強い黒田塾｜金沢大と北陸の併願設計"
 url: "https://kurodaschool.jp/specialty/ishikawa/"
 description: "石川県で大学受験を目指す受験生向けに、金沢大学・金沢工業大学など県内大学の対策と、北陸新幹線で広がる併願先を整理する学習計画をまとめました。東大卒講師がオンラインで直接指導します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 石川県の大学受験対策。
@@ -103,6 +103,20 @@ LINEで無料相談・登録1分
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%9F%B3%E5%B7%9D%E7%9C%8C%E3%81%8B%E3%82%89%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%8F%97%E8%AC%9B%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E6%93%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-ishikawa&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 石川県の大学×学部別対策
+
+石川県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+石川県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 金沢大学
+
+- [金沢大学人間社会学域](https://kurodaschool.jp/specialty/kanazawa-daigaku-ningen-shakai/)
+- [金沢大学理工学域](https://kurodaschool.jp/specialty/kanazawa-daigaku-riko-gakuiki/)
+- [金沢大学融合学域](https://kurodaschool.jp/specialty/kanazawa-daigaku-yugo/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
 ## 石川県の大学受験対策についてよくある質問
 

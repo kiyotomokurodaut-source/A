@@ -113,6 +113,41 @@ LINEで無料相談・登録1分
 - [横浜市立大学に強い塾](https://kurodaschool.jp/specialty/yokohama-shiritsu/)
 - [横浜市立大学医学部 対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-igaku/)
 
+## 神奈川県の大学×学部別対策
+
+神奈川県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+神奈川県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 専修大学
+
+- [専修大学経済学部](https://kurodaschool.jp/specialty/senshu-keizai/)
+- [専修大学法学部](https://kurodaschool.jp/specialty/senshu-hogaku/)
+- [専修大学経営学部](https://kurodaschool.jp/specialty/senshu-keiei/)
+- [専修大学商学部](https://kurodaschool.jp/specialty/senshu-shogaku/)
+- [専修大学文学部](https://kurodaschool.jp/specialty/senshu-bungaku/)
+- [専修大学人間科学部](https://kurodaschool.jp/specialty/senshu-ningen-kagaku/)
+- [専修大学国際コミュニケーション学部](https://kurodaschool.jp/specialty/senshu-kokusai-comm/)
+- [専修大学ネットワーク情報学部](https://kurodaschool.jp/specialty/senshu-network-joho/)
+
+### 横浜国立大学
+
+- [横浜国立大学教育学部](https://kurodaschool.jp/specialty/yokohama-kokuritsu-kyoiku/)
+- [横浜国立大学経済学部](https://kurodaschool.jp/specialty/yokohama-kokuritsu-keizai/)
+- [横浜国立大学経営学部](https://kurodaschool.jp/specialty/yokohama-kokuritsu-keiei/)
+- [横浜国立大学理工学部](https://kurodaschool.jp/specialty/yokohama-kokuritsu-riko/)
+- [横浜国立大学都市科学部](https://kurodaschool.jp/specialty/yokohama-kokuritsu-toshi-kagaku/)
+
+### 横浜市立大学
+
+- [横浜市立大学医学部](https://kurodaschool.jp/specialty/yokohama-shiritsu-igaku/)
+- [横浜市立大学国際商学部](https://kurodaschool.jp/specialty/yokohama-shiritsu-kokusai-sho/)
+- [横浜市立大学理学部](https://kurodaschool.jp/specialty/yokohama-shiritsu-rigaku/)
+- [横浜市立大学データサイエンス学部](https://kurodaschool.jp/specialty/yokohama-shiritsu-data-science/)
+- [横浜市立大学国際教養学部](https://kurodaschool.jp/specialty/yokohama-shiritsu-kokusai-kyoyo/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 神奈川県の大学受験対策についてよくある質問
 
 都内の私立だけを志望していますが対応できますか？

@@ -213,6 +213,28 @@ MARCHの対策は、一般選抜だけでなく推薦選抜の受け皿も含め
 
 **第81弾で追加・強化した関連ページ：** [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
+## 明治大学の学部別対策ページ
+
+明治大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+明治大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [明治大学法学部](https://kurodaschool.jp/specialty/meiji-hogaku/)
+- [明治大学商学部](https://kurodaschool.jp/specialty/meiji-shogaku/)
+- [明治大学政治経済学部](https://kurodaschool.jp/specialty/meiji-seikei/)
+- [明治大学文学部](https://kurodaschool.jp/specialty/meiji-bungaku/)
+- [明治大学理工学部](https://kurodaschool.jp/specialty/meiji-riko/)
+- [明治大学農学部](https://kurodaschool.jp/specialty/meiji-nogaku/)
+- [明治大学経営学部](https://kurodaschool.jp/specialty/meiji-keiei/)
+- [明治大学国際日本学部](https://kurodaschool.jp/specialty/meiji-kokusai-nihon/)
+- [明治大学総合数理学部](https://kurodaschool.jp/specialty/meiji-sogo-surigaku/)
+- [明治大学情報コミュニケーション学部](https://kurodaschool.jp/specialty/meiji-joho-comm/)
+- [明治大学法学部](https://kurodaschool.jp/specialty/meiji-hogaku/)
+- [明治大学経営学部](https://kurodaschool.jp/specialty/meiji-keiei/)
+- [明治大学政治経済学部](https://kurodaschool.jp/specialty/meiji-seikei/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 明治大学専門対策についてよくある質問
 
 学部がまだ決まっていません。大丈夫ですか？

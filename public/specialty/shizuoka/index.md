@@ -109,6 +109,30 @@ LINEで無料相談・登録1分
 - [静岡大学に強い塾](https://kurodaschool.jp/specialty/shizuoka-daigaku/)
 - [静岡県立大学に強い塾](https://kurodaschool.jp/specialty/shizuoka-kenritsu/)
 
+## 静岡県の大学×学部別対策
+
+静岡県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+静岡県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 静岡大学
+
+- [静岡大学工学部](https://kurodaschool.jp/specialty/shizuoka-daigaku-ko/)
+- [静岡大学教育学部](https://kurodaschool.jp/specialty/shizuoka-daigaku-kyoiku/)
+- [静岡大学人文社会科学部](https://kurodaschool.jp/specialty/shizuoka-daigaku-jinbun-shakai-kagaku/)
+- [静岡大学農学部](https://kurodaschool.jp/specialty/shizuoka-daigaku-nogaku/)
+- [静岡大学理学部](https://kurodaschool.jp/specialty/shizuoka-daigaku-rigaku/)
+
+### 静岡県立大学
+
+- [静岡県立大学経営情報学部](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku-keiei-joho/)
+- [静岡県立大学食品栄養科学部](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku-shokuhin-eiyo/)
+- [静岡県立大学看護学部](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku-kango/)
+- [静岡県立大学国際関係学部](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku-kokusai-kankei/)
+- [静岡県立大学薬学部](https://kurodaschool.jp/specialty/shizuoka-kenritsu-daigaku-yakugaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 静岡県の大学受験対策についてよくある質問
 
 東部からでも西部の大学の対策ができますか？

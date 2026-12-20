@@ -246,6 +246,25 @@ LINEで無料相談・登録1分
 
 東大卒の塾長・黒田清友が一人で計画から答案添削まで担当します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信しますので、 [公式LINEから無料相談](https://lin.ee/VKV65IQ)してください。公式LINE追加後は「岡山大学志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 
+## 岡山大学の学部別対策ページ
+
+岡山大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+岡山大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [岡山大学文学部](https://kurodaschool.jp/specialty/okayama-daigaku-bungaku/)
+- [岡山大学教育学部](https://kurodaschool.jp/specialty/okayama-daigaku-kyoiku/)
+- [岡山大学法学部](https://kurodaschool.jp/specialty/okayama-daigaku-hogaku/)
+- [岡山大学経済学部](https://kurodaschool.jp/specialty/okayama-daigaku-keizai/)
+- [岡山大学理学部](https://kurodaschool.jp/specialty/okayama-daigaku-rigaku/)
+- [岡山大学医学部](https://kurodaschool.jp/specialty/okayama-daigaku-igaku/)
+- [岡山大学歯学部](https://kurodaschool.jp/specialty/okayama-daigaku-shika/)
+- [岡山大学薬学部](https://kurodaschool.jp/specialty/okayama-daigaku-yakugaku/)
+- [岡山大学工学部](https://kurodaschool.jp/specialty/okayama-daigaku-ko/)
+- [岡山大学農学部](https://kurodaschool.jp/specialty/okayama-daigaku-nogaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 岡山大学の対策についてよくある質問
 
 岡山大学の2027年度一般選抜は、何学部で何名を募集しますか？

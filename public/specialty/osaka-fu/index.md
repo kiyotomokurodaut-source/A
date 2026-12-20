@@ -112,6 +112,59 @@ LINEで無料相談・登録1分
 
 - [大阪大学医学部 対策](https://kurodaschool.jp/specialty/osaka-igaku/)
 
+## 大阪府の大学×学部別対策
+
+大阪府にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+大阪府にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 大阪大学
+
+- [大阪大学文学部](https://kurodaschool.jp/specialty/osaka-bungaku/)
+- [大阪大学人間科学部](https://kurodaschool.jp/specialty/osaka-ningen-kagaku/)
+- [大阪大学外国語学部](https://kurodaschool.jp/specialty/osaka-gaikokugo/)
+- [大阪大学法学部](https://kurodaschool.jp/specialty/osaka-hogaku/)
+- [大阪大学経済学部](https://kurodaschool.jp/specialty/osaka-keizai/)
+- [大阪大学理学部](https://kurodaschool.jp/specialty/osaka-rigaku/)
+- [大阪大学医学部](https://kurodaschool.jp/specialty/osaka-igaku/)
+- [大阪大学歯学部](https://kurodaschool.jp/specialty/osaka-shika/)
+- [大阪大学薬学部](https://kurodaschool.jp/specialty/osaka-yakugaku/)
+- [大阪大学工学部](https://kurodaschool.jp/specialty/osaka-ko/)
+- [大阪大学基礎工学部](https://kurodaschool.jp/specialty/osaka-kiso-ko/)
+
+### 関西大学
+
+- [関西大学法学部](https://kurodaschool.jp/specialty/kansai-hogaku/)
+- [関西大学文学部](https://kurodaschool.jp/specialty/kansai-bungaku/)
+- [関西大学経済学部](https://kurodaschool.jp/specialty/kansai-keizai/)
+- [関西大学商学部](https://kurodaschool.jp/specialty/kansai-shogaku/)
+- [関西大学社会学部](https://kurodaschool.jp/specialty/kansai-shakai/)
+- [関西大学政策創造学部](https://kurodaschool.jp/specialty/kansai-seisaku-sozo/)
+- [関西大学外国語学部](https://kurodaschool.jp/specialty/kansai-gaikokugo/)
+- [関西大学人間健康学部](https://kurodaschool.jp/specialty/kansai-ningen-kenko/)
+- [関西大学システム理工学部](https://kurodaschool.jp/specialty/kansai-system-riko/)
+- [関西大学環境都市工学部](https://kurodaschool.jp/specialty/kansai-kankyo-toshi-ko/)
+- [関西大学化学生命工学部](https://kurodaschool.jp/specialty/kansai-kagaku-seimei-ko/)
+- [関西大学総合情報学部](https://kurodaschool.jp/specialty/kansai-sogo-joho/)
+- [関西大学社会安全学部](https://kurodaschool.jp/specialty/kansai-shakai-anzen/)
+
+### 大阪公立大学
+
+- [大阪公立大学文学部](https://kurodaschool.jp/specialty/osaka-kouritsu-bungaku/)
+- [大阪公立大学法学部](https://kurodaschool.jp/specialty/osaka-kouritsu-hogaku/)
+- [大阪公立大学経済学部](https://kurodaschool.jp/specialty/osaka-kouritsu-keizai/)
+- [大阪公立大学商学部](https://kurodaschool.jp/specialty/osaka-kouritsu-shogaku/)
+- [大阪公立大学理学部](https://kurodaschool.jp/specialty/osaka-kouritsu-rigaku/)
+- [大阪公立大学工学部](https://kurodaschool.jp/specialty/osaka-kouritsu-ko/)
+- [大阪公立大学農学部](https://kurodaschool.jp/specialty/osaka-kouritsu-nogaku/)
+- [大阪公立大学看護学部](https://kurodaschool.jp/specialty/osaka-kouritsu-kango/)
+
+### 大阪教育大学
+
+- [大阪教育大学教育学部](https://kurodaschool.jp/specialty/osaka-kyoiku-kyoiku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 大阪府の大学受験対策についてよくある質問
 
 関関同立の併願はどう絞りますか？

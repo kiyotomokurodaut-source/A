@@ -108,6 +108,22 @@ LINEで無料相談・登録1分
 
 - [琉球大学に強い塾](https://kurodaschool.jp/specialty/ryukyu/)
 
+## 沖縄県の大学×学部別対策
+
+沖縄県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+沖縄県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 琉球大学
+
+- [琉球大学医学部](https://kurodaschool.jp/specialty/ryukyu-daigaku-igaku/)
+- [琉球大学工学部](https://kurodaschool.jp/specialty/ryukyu-daigaku-ko/)
+- [琉球大学教育学部](https://kurodaschool.jp/specialty/ryukyu-daigaku-kyoiku/)
+- [琉球大学人文社会学部](https://kurodaschool.jp/specialty/ryukyu-daigaku-jinbun-shakai/)
+- [琉球大学農学部](https://kurodaschool.jp/specialty/ryukyu-daigaku-nogaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 沖縄県の大学受験対策についてよくある質問
 
 本土の大学が第一志望でも対応できますか？

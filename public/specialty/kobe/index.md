@@ -388,6 +388,24 @@ LINEで無料相談・登録1分
 
 神戸大学で小論文が課される学部・方式と、出題形式・対策の進め方・年間計画は [神戸大学 小論文対策](https://kurodaschool.jp/specialty/kobe-shoronbun/)にまとめました。志望学部・学科の形式を確認してから演習に入ってください。
 
+## 神戸大学の学部別対策ページ
+
+神戸大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+神戸大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [神戸大学文学部](https://kurodaschool.jp/specialty/kobe-bungaku/)
+- [神戸大学国際人間科学部](https://kurodaschool.jp/specialty/kobe-kokusai-ningen-kagaku/)
+- [神戸大学法学部](https://kurodaschool.jp/specialty/kobe-hogaku/)
+- [神戸大学経済学部](https://kurodaschool.jp/specialty/kobe-keizai/)
+- [神戸大学経営学部](https://kurodaschool.jp/specialty/kobe-keiei/)
+- [神戸大学理学部](https://kurodaschool.jp/specialty/kobe-rigaku/)
+- [神戸大学工学部](https://kurodaschool.jp/specialty/kobe-ko/)
+- [神戸大学農学部](https://kurodaschool.jp/specialty/kobe-nogaku/)
+- [神戸大学海洋政策科学部](https://kurodaschool.jp/specialty/kobe-kaiyo-seisaku/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 神戸大学対策についてよくある質問
 
 神戸大学の2027年度・前期日程は、どんな募集人員と配点ですか？

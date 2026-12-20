@@ -109,6 +109,28 @@ LINEで無料相談・登録1分
 - [信州大学に強い塾](https://kurodaschool.jp/specialty/shinshu/)
 - [長野大学に強い塾](https://kurodaschool.jp/specialty/nagano-daigaku/)
 
+## 長野県の大学×学部別対策
+
+長野県にある大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+長野県にある大学の学部別対策ページです。志望学部を選んで、入試方式と配点の確認手順を見てください。
+
+### 信州大学
+
+- [信州大学医学部](https://kurodaschool.jp/specialty/shinshu-daigaku-igaku/)
+- [信州大学工学部](https://kurodaschool.jp/specialty/shinshu-daigaku-ko/)
+- [信州大学経済学部](https://kurodaschool.jp/specialty/shinshu-daigaku-keizai/)
+- [信州大学教育学部](https://kurodaschool.jp/specialty/shinshu-daigaku-kyoiku/)
+- [信州大学人文学部](https://kurodaschool.jp/specialty/shinshu-daigaku-jinbun/)
+
+### 長野大学
+
+- [長野大学企業情報学部](https://kurodaschool.jp/specialty/nagano-daigaku-kigyo-joho/)
+- [長野大学社会福祉学部](https://kurodaschool.jp/specialty/nagano-daigaku-shakai-fukushi/)
+- [長野大学環境ツーリズム学部](https://kurodaschool.jp/specialty/nagano-daigaku-kankyo-tourism/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 長野県の大学受験対策についてよくある質問
 
 南信からでも受講できますか？

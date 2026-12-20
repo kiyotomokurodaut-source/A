@@ -301,6 +301,27 @@ LINEで無料相談・登録1分
 
 **第81弾で追加・強化した関連ページ：** [北海道大学医学部 対策](https://kurodaschool.jp/specialty/hokudai-igaku/)・ [小樽商科大学に強い塾](https://kurodaschool.jp/specialty/otaru-shoka-daigaku/)・ [室蘭工業大学に強い塾](https://kurodaschool.jp/specialty/muroran-kogyo/)
 
+## 北海道大学の学部別対策ページ
+
+北海道大学の学部別対策ページです。志望学部の入試方式と配点の確認手順をまとめています。
+
+北海道大学の学部ごとに、入試方式・科目・配点の確認手順と黒田塾の対策をまとめました。志望学部のページを開いてください。医学部は対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
+
+- [北海道大学文学部](https://kurodaschool.jp/specialty/hokudai-bungaku/)
+- [北海道大学教育学部](https://kurodaschool.jp/specialty/hokudai-kyoiku/)
+- [北海道大学法学部](https://kurodaschool.jp/specialty/hokudai-hogaku/)
+- [北海道大学経済学部](https://kurodaschool.jp/specialty/hokudai-keizai/)
+- [北海道大学理学部](https://kurodaschool.jp/specialty/hokudai-rigaku/)
+- [北海道大学医学部](https://kurodaschool.jp/specialty/hokudai-igaku/)
+- [北海道大学歯学部](https://kurodaschool.jp/specialty/hokudai-shika/)
+- [北海道大学薬学部](https://kurodaschool.jp/specialty/hokudai-yakugaku/)
+- [北海道大学工学部](https://kurodaschool.jp/specialty/hokudai-ko/)
+- [北海道大学農学部](https://kurodaschool.jp/specialty/hokudai-nogaku/)
+- [北海道大学獣医学部](https://kurodaschool.jp/specialty/hokudai-jui/)
+- [北海道大学水産学部](https://kurodaschool.jp/specialty/hokudai-suisan/)
+
+[全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
+
 ## 北海道大学対策についてよくある質問
 
 北海道大学の2027年度は、どんな募集人員と配点ですか？
