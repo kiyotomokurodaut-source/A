@@ -2,7 +2,7 @@
 title: "大学入試変更点の確認方法｜募集要項と変更予告｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/"
 description: "大学の入試変更点は、大学公式の変更予告と最新の募集要項で確認するのが正本です。確認する順番、科目・配点・方式の見方、変更があった場合の対策の切り替え方を整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学の入試変更点は、公式発表の順番で確認する
@@ -126,3 +126,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 **著者・監修： [黒田清友](https://kurodaschool.jp/about/)**（黒田塾代表）
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+
+## 入試変更点の読み方の詳細ガイドはこちら
+
+確認方法に加え、科目変更・配点変更・定員変更・学部再編の読み方をまとめました。
+
+- [入試の科目変更への対策の切り替え方](https://kurodaschool.jp/study-guides/nyushi-henkou-kamoku-henko-taisaku/)
+- [入試の配点変更の読み方と対策配分](https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/)
+- [入試の定員変更の見方と出願判断](https://kurodaschool.jp/study-guides/nyushi-henkou-teiin-henko-mikata/)
+- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)

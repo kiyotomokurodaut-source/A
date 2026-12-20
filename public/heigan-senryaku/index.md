@@ -2,7 +2,7 @@
 title: "併願戦略の塾｜志望校別の日程と配分の設計｜黒田塾"
 url: "https://kurodaschool.jp/heigan-senryaku/"
 description: "第一志望と併願校の組み合わせ（東大×早慶、京大×関関同立、早慶×MARCH、MARCH×日東駒専、国公立×私大など）を、日程・配点・出願校数の観点から整理しました。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 併願戦略の塾。志望校と併願校の日程・配点を、同じ表で設計する
@@ -195,3 +195,28 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 併願・方式・入試変更点の判断ガイド（r387b）
+
+併願設計・入試方式と穴場学部の探し方、間に合わない・何割・過去問の時間などのロングテール、入試変更点の読み方をまとめたガイドです。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は料金・プランのページが正本です。
+
+- [併願で試験日が重なるときの選び方](https://kurodaschool.jp/study-guides/heigan-nittei-kasanari/)
+- [滑り止めの水準の決め方｜併願設計](https://kurodaschool.jp/study-guides/heigan-suberidome-suijun/)
+- [併願の入学手続き期限と延納の確認](https://kurodaschool.jp/study-guides/heigan-nyugaku-tetsuzuki-kigen/)
+- [併願の検定料と出願校数の予算設計](https://kurodaschool.jp/study-guides/heigan-kenteiryo-yosan/)
+- [併願は科目を共通させて対策を分散させない](https://kurodaschool.jp/study-guides/heigan-kamoku-kyotsu-sekkei/)
+- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)
+- [新設学部の入試の読み方と注意点](https://kurodaschool.jp/study-guides/shingakubu-nyushi-yomikata/)
+- [夜間学部・夜間主コースの入試の選び方](https://kurodaschool.jp/study-guides/yakan-gakubu-nyushi-erabikata/)
+- [短期大学と大学の併願設計](https://kurodaschool.jp/study-guides/tanki-daigaku-heigan-sekkei/)
+- [科目数が少ない入試方式の選び方](https://kurodaschool.jp/study-guides/hoshiki-kamokusuu-sukunai-erabikata/)
+- [過去問1年分にかかる時間の見積もり方](https://kurodaschool.jp/study-guides/kakomon-1nenbun-jikan/)
+- [受験勉強は1日何時間やればよいか](https://kurodaschool.jp/study-guides/juken-benkyo-1nichi-nanjikan/)
+- [私立大学は何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)
+- [出願前に過去問が終わらないときの判断](https://kurodaschool.jp/study-guides/shutsugan-mae-kakomon-maniawanai/)
+- [志望校変更はいつまで可能か｜判断の期限](https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/)
+- [模試の判定が上がらないときの志望校判断](https://kurodaschool.jp/study-guides/moshi-hantei-agaranai-shiboukou/)
+- [入試の科目変更への対策の切り替え方](https://kurodaschool.jp/study-guides/nyushi-henkou-kamoku-henko-taisaku/)
+- [入試の配点変更の読み方と対策配分](https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/)
+- [入試の定員変更の見方と出願判断](https://kurodaschool.jp/study-guides/nyushi-henkou-teiin-henko-mikata/)
+- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)

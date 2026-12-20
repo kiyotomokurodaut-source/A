@@ -2,7 +2,7 @@
 title: "入試方式の選び方｜一般・共通テスト利用・外部試験利用｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/nyushi-hoshiki-erabikata/"
 description: "入試方式の選び方は、科目数・日程・得点の安定性で比べます。一般選抜、共通テスト利用、英語外部試験利用、得意科目重視方式の向き不向きと、決める順番を整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 入試方式は、得点が安定する科目構成で選ぶ
@@ -126,3 +126,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 **著者・監修： [黒田清友](https://kurodaschool.jp/about/)**（黒田塾代表）
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+
+## 方式・穴場学部の詳細ガイドはこちら
+
+方式選びの総論に加え、穴場学部・新設学部・夜間学部・短大併願・科目数が少ない方式の読み方をまとめました。
+
+- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)
+- [新設学部の入試の読み方と注意点](https://kurodaschool.jp/study-guides/shingakubu-nyushi-yomikata/)
+- [夜間学部・夜間主コースの入試の選び方](https://kurodaschool.jp/study-guides/yakan-gakubu-nyushi-erabikata/)
+- [短期大学と大学の併願設計](https://kurodaschool.jp/study-guides/tanki-daigaku-heigan-sekkei/)
+- [科目数が少ない入試方式の選び方](https://kurodaschool.jp/study-guides/hoshiki-kamokusuu-sukunai-erabikata/)
