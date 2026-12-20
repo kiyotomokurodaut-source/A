@@ -531,7 +531,7 @@ FIND BY GOAL
 
 志望校の出題に合わせて、計画と答案添削を組み立てます。
 
-[東大対策塾 →](https://kurodaschool.jp/online-juku/todai/) [早慶対策塾 →](https://kurodaschool.jp/online-juku/sokei/) [MARCH対策塾 →](https://kurodaschool.jp/specialty/march/) [京大対策塾 →](https://kurodaschool.jp/specialty/kyodai/) [関関同立対策塾 →](https://kurodaschool.jp/specialty/kankandoritsu/) [オンライン塾の受講案内 →](https://kurodaschool.jp/online-tutoring/)
+[東大対策塾 →](https://kurodaschool.jp/online-juku/todai/) [早慶 塾 →](https://kurodaschool.jp/online-juku/sokei/) [MARCH対策塾 →](https://kurodaschool.jp/specialty/march/) [京大対策塾 →](https://kurodaschool.jp/specialty/kyodai/) [関関同立対策塾 →](https://kurodaschool.jp/specialty/kankandoritsu/) [オンライン塾の受講案内 →](https://kurodaschool.jp/online-tutoring/)
 
 ### 中学受験・補習・塾探し
 

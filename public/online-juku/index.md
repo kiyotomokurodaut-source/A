@@ -23,7 +23,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)
 
-早慶は学部ごとに試験が別物です。学部と方式ごとの配点から、頼む範囲を1つに絞る考え方を整理しています。合格実績には早稲田大学・慶應義塾大学の両方があります。
+早慶は学部ごとに試験が別物です。学部と方式ごとの配点から、頼む範囲を1つに絞る考え方を整理しています。合格実績には早稲田大学・慶應義塾大学の両方があります。 [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)の選び方と費用も、同じページで整理しています。
 
 ### [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)
 
