@@ -3323,6 +3323,106 @@
       "question": "高校受験模試の判定が悪かったら志望校を下げるべきですか？",
       "answer": "1回の判定だけで下げる判断は早すぎます。失点の内訳、内申の扱い、過去問の推移を合わせて判断します。判定の基準は模試主催者の案内で確認します。",
       "source": "https://kurodaschool.jp/koko-juken/moshi/"
+    },
+    {
+      "question": "共通テスト英語の対策は何から決めますか？",
+      "answer": "リーディング80分100点・リスニング100点の配分を前提に、大問ごとの目標時刻とリスニングの先読み手順を決めることから始めます。教材は『システム英単語』『英文法ポラリス』の土台の後に『共通テスト過去問研究 英語』で本番形式の失点を分類します。",
+      "source": "https://kurodaschool.jp/kyotsu/eigo/"
+    },
+    {
+      "question": "共通テスト数学の時間配分はどう決めますか？",
+      "answer": "数学Ⅰ・Aと数学Ⅱ・B・Cは各70分100点です。大問ごとに上限時間を決め、超えたら次へ進む撤退ラインを事前に固定します。『基礎問題精講』で典型問題の解法選択を固めてから過去問で時間を実測します。",
+      "source": "https://kurodaschool.jp/kyotsu/suugaku/"
+    },
+    {
+      "question": "共通テスト現代文はどう対策しますか？",
+      "answer": "国語90分200点のうち評論・小説が各45点です。設問で場所を決めて読み、選択肢は本文の根拠で切る手順を固定します。『現代文読解力の開発講座』で読み方を身につけてから過去問で失点理由を記録します。",
+      "source": "https://kurodaschool.jp/kyotsu/gendaibun/"
+    },
+    {
+      "question": "共通テスト古文の直前確認は何ですか？",
+      "answer": "古文45点・目安18分です。助動詞の意味・敬語の方向・主語の補い・和歌の修辞の4点に絞って確認します。『読んで見て覚える重要古文単語315』の間違えた語だけを回します。",
+      "source": "https://kurodaschool.jp/kyotsu/kobun/"
+    },
+    {
+      "question": "共通テスト漢文の直前確認は何ですか？",
+      "answer": "漢文45点・目安17分です。反語・抑揚・限定・使役・受身の句形5つと返り点・書き下しの手順を固定します。『漢文早覚え速答法』で判別を確認してから過去問を時間を測って解きます。",
+      "source": "https://kurodaschool.jp/kyotsu/kanbun/"
+    },
+    {
+      "question": "共通テスト日本史の対策の中心は何ですか？",
+      "answer": "歴史総合・日本史探究は60分100点6大問です。通史の流れと一問一答の確認に加え、資料問題の読み方（出典・年代・主体の確認）を手順化することが中心です。",
+      "source": "https://kurodaschool.jp/kyotsu/nihonshi/"
+    },
+    {
+      "question": "共通テスト世界史の対策の中心は何ですか？",
+      "answer": "歴史総合・世界史探究は60分100点です。地域史と時代の流れを同時代の横のつながりで確認し、資料・地図問題の読み取り手順を固定します。",
+      "source": "https://kurodaschool.jp/kyotsu/sekaishi/"
+    },
+    {
+      "question": "共通テスト地理の対策の中心は何ですか？",
+      "answer": "地理総合・地理探究は60分100点6大問30問です。用語の暗記だけでは点にならず、統計・地図の読み取り手順と組合せ問題の判定手順を固定することが中心です。",
+      "source": "https://kurodaschool.jp/kyotsu/chiri/"
+    },
+    {
+      "question": "共通テスト公共・倫理の配分はどうなっていますか？",
+      "answer": "公共・倫理は60分100点で、公共の範囲25点・倫理の範囲75点です。思想家の名前の暗記ではなく、主張と対立軸で整理し、分野別の失点を記録して比重を決めます。",
+      "source": "https://kurodaschool.jp/kyotsu/rinri/"
+    },
+    {
+      "question": "共通テスト公共・政治経済の対策は何ですか？",
+      "answer": "公共・政治経済は60分100点で、公共25点・政治経済75点です。制度の仕組みの理解に加え、計算問題とグラフ読み取りの手順を固定します。",
+      "source": "https://kurodaschool.jp/kyotsu/seikei/"
+    },
+    {
+      "question": "共通テスト情報Iの得点はどこで決まりますか？",
+      "answer": "情報Iは60分100点で、プログラミング問題とデータの分析がそれぞれ25点です。疑似言語を手で追う練習とデータ分析の読み取り手順が得点を左右します。",
+      "source": "https://kurodaschool.jp/kyotsu/joho/"
+    },
+    {
+      "question": "共通テスト理科の科目選択と黒田塾の分担はどうなりますか？",
+      "answer": "専門4科目から2科目か理科基礎4科目から2科目かは志望校の募集要項で決めます。黒田塾は科目選択と学習計画の相談に対応し、大学二次試験レベルの理科は指導対象外のため演習は学校・予備校と分担します。",
+      "source": "https://kurodaschool.jp/kyotsu/rika/"
+    },
+    {
+      "question": "共通テストまで1ヶ月で何を優先しますか？",
+      "answer": "科目ごとの選別を先に終え、週単位の組み立てとやめることの決定に絞ります。全科目を中途半端に触ることが最大の危険です。本番は2027年1月16日・17日です。",
+      "source": "https://kurodaschool.jp/study-guides/kyotsu-1month-left/"
+    },
+    {
+      "question": "共通テスト直前1週間は何をしますか？",
+      "answer": "実力を上げる週ではなく、今ある実力を出し切る調整の週です。最終確認、本番の動きの固定、体調と生活の調整の3つに絞り、新しい知識の詰め込みはしません。",
+      "source": "https://kurodaschool.jp/study-guides/kyotsu-test-last-week/"
+    },
+    {
+      "question": "共通テスト直前に参考書を買うべきですか？",
+      "answer": "原則不要です。直前期に不足しているのは教材ではなく、解いた問題を解き直し手順を固定する時間です。例外は失点の型を埋める場合に限ります。",
+      "source": "https://kurodaschool.jp/study-guides/kyotsu-chokuzen-kyozai/"
+    },
+    {
+      "question": "共通テスト自己採点後の出願判断は何で決めますか？",
+      "answer": "志望校のボーダーとの距離と、二次試験までに残された時間の2つで決めます。自己採点の確定、出願の組み立て、二次対策への切替の順に進めます。",
+      "source": "https://kurodaschool.jp/study-guides/kyotsu-self-scoring/"
+    },
+    {
+      "question": "共通テストリサーチの判定はどう読みますか？",
+      "answer": "判定の文字ではなく、順位とボーダーとの距離で読みます。足切り（二段階選抜）はリサーチの判定とは別に、志望校の募集要項で確認が必要です。",
+      "source": "https://kurodaschool.jp/study-guides/kyotsu-research-shussan/"
+    },
+    {
+      "question": "共通テスト後に二次対策へどう切り替えますか？",
+      "answer": "出願を確定し、二次科目の記述演習と時間配分の再設計へ移ります。志望校の赤本（教学社『大学入試シリーズ』）で大問構成と答案の型を確認し、答案を書いて添削まで終えます。",
+      "source": "https://kurodaschool.jp/study-guides/kyotsu-after-switch/"
+    },
+    {
+      "question": "共通テスト2日目への切り替えはどうしますか？",
+      "answer": "1日目の夜にやることを先に決めておきます。1日目の答え合わせで一喜一憂せず、2日目科目の手順確認と就寝時刻の固定に時間を使います。",
+      "source": "https://kurodaschool.jp/study-guides/kyotsu-day2-kirikae/"
+    },
+    {
+      "question": "共通テスト前日・当日は何をしますか？",
+      "answer": "前日は確認と準備の日、当日はいつもの手順で解く日と決めます。持ち物と会場の確認、解く順番の固定、就寝時刻の固定に絞り、新しい問題集は開きません。",
+      "source": "https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/"
     }
   ],
   "suisenFacts": {
