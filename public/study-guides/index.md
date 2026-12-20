@@ -1507,3 +1507,29 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 併願・方式選択と直前期の判断ガイド
+
+方式選択・併願設計と、過去問・直前期の判断に関するガイドです。得点期待値と記録に基づいて選ぶための手順をまとめています。
+
+- [早稲田商 数学型と地歴公民型どちらが有利か](https://kurodaschool.jp/study-guides/waseda-sho-sugaku-vs-chireki/)
+- [慶應経済 数学型と地歴型どちらを選ぶか](https://kurodaschool.jp/study-guides/keio-keizai-sugaku-vs-chireki/)
+- [慶應商 A方式とB方式どちらが有利か](https://kurodaschool.jp/study-guides/keio-sho-a-vs-b/)
+- [MARCHで数学受験できる学部と選び方](https://kurodaschool.jp/study-guides/march-sugaku-juken-gakubu/)
+- [MARCH共通テスト利用と一般の併願設計](https://kurodaschool.jp/study-guides/march-kyotsu-riyo-to-ippan/)
+- [関関同立と産近甲龍の併願パターン](https://kurodaschool.jp/study-guides/kankandoritsu-sankinkoryu-heigan/)
+- [早慶併願の組み方｜早稲田と慶應の両立設計](https://kurodaschool.jp/study-guides/sokei-heigan-kumikata/)
+- [共通テスト利用と一般どちらが受かりやすいか](https://kurodaschool.jp/study-guides/kyotsu-riyo-vs-ippan/)
+- [共通テスト利用は何校出願すべきか](https://kurodaschool.jp/study-guides/kyotsu-riyo-nankou/)
+- [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)
+- [私立文系で数学選択は有利か｜判断基準](https://kurodaschool.jp/study-guides/shiritsu-bunkei-sugaku-sentaku/)
+- [過去問の大問1だけ解く戦略は有効か](https://kurodaschool.jp/study-guides/kakomon-daimon1-dake/)
+- [大学受験が間に合わないときの優先順位](https://kurodaschool.jp/study-guides/juken-maniawanai-yuusenjun/)
+- [何割取れば合格かの考え方｜得点設計](https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/)
+- [直前期に捨てる問題の決め方](https://kurodaschool.jp/study-guides/chokuzen-suteru-mondai/)
+- [過去問の復習に何倍の時間をかけるか](https://kurodaschool.jp/study-guides/kakomon-fukushu-jikan/)
+- [過去問の解き直しは何日後がよいか](https://kurodaschool.jp/study-guides/kakomon-tokinaoshi-kankaku/)
+- [模試と過去問どちらを優先すべきか](https://kurodaschool.jp/study-guides/moshi-to-kakomon-yuusen/)
+- [試験の時間配分の決め方｜大問ごとの設計](https://kurodaschool.jp/study-guides/shiken-jikan-haibun-senryaku/)
+- [数学で部分点を狙う書き方｜記述の型](https://kurodaschool.jp/study-guides/sugaku-bubunten-nerai/)
+- [参考書が終わらないときの優先順位](https://kurodaschool.jp/study-guides/sankosho-owaranai-yuusen/)

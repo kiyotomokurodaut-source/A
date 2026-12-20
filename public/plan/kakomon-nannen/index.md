@@ -2,7 +2,7 @@
 title: "東大卒の塾長が教える過去問は何年分やるか｜目的別の決め方"
 url: "https://kurodaschool.jp/plan/kakomon-nannen/"
 description: "過去問は何年分やるかは、目的で変わります。第一志望は10年分を3周、併願は3年分、共通テストは3年分が目安です。年数より大事な回し方、所要時間の見積もり、古い年度の使い方をまとめました。"
-updated: "2026-12-08"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 過去問は何年分やるかは、目的と回し方で決める
@@ -192,3 +192,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 過去問の使い方の判断ガイドはこちら
+
+年数の決め方に加え、大問1だけ解く戦略、復習時間、解き直しの間隔の判断をまとめました。
+
+- [過去問の大問1だけ解く戦略](https://kurodaschool.jp/study-guides/kakomon-daimon1-dake/)
+- [過去問の復習に何倍の時間をかけるか](https://kurodaschool.jp/study-guides/kakomon-fukushu-jikan/)
+- [過去問の解き直しは何日後がよいか](https://kurodaschool.jp/study-guides/kakomon-tokinaoshi-kankaku/)

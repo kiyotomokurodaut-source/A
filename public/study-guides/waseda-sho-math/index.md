@@ -2,7 +2,7 @@
 title: "早稲田商学部の数学｜選ぶかどうかの判断基準と勉強の順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/waseda-sho-math/"
 description: "早稲田大学商学部で数学を選択する場合の対策を整理します。地歴との選択判断の基準、出題の性格、時間配分、演習の進め方まで。方式の確認は募集要項が正本です。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田商学部の数学は、選択の判断と標準問題の精度で決める
@@ -164,3 +164,10 @@ LINEで無料相談・登録1分
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
 
 早慶の文系数学の対策は、 [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)・ [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。
+
+## 数学型と地歴公民型の比較はこちら
+
+数学単体の対策に加え、地歴公民型との得点期待値の比べ方と切り替え期限の決め方をまとめました。
+
+- [早稲田商 数学型と地歴公民型どちらが有利か](https://kurodaschool.jp/study-guides/waseda-sho-sugaku-vs-chireki/)
+- [私立文系で数学選択は有利か](https://kurodaschool.jp/study-guides/shiritsu-bunkei-sugaku-sentaku/)

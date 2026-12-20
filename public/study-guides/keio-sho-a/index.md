@@ -2,7 +2,7 @@
 title: "慶應商学部A方式の対策｜数学と地歴の配分の決め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/keio-sho-a/"
 description: "慶應義塾大学商学部のA方式（英語・数学・地理歴史）の対策を整理します。B方式の論文テストとの違い、数学の出題の性格、地歴の選択、配分の決め方です。"
-updated: "2026-12-09"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應商学部A方式は、数学と地歴の完成度で組み立てる
@@ -153,3 +153,9 @@ A方式は英語・数学・地理歴史、B方式は英語・地理歴史・論
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
 
 慶應商学A方式の科目別対策は、 [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。
+
+## A方式とB方式の比較はこちら
+
+A方式の対策に加え、論文テストのB方式との安定性の比べ方をまとめました。
+
+- [慶應商 A方式とB方式どちらが有利か](https://kurodaschool.jp/study-guides/keio-sho-a-vs-b/)
