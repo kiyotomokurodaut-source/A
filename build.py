@@ -442,7 +442,54 @@ def facts_datasets() -> list[dict]:
                 "分野分類は黒田塾の整理で、東京大学が公表した分類ではない。",
                 "問題文・解答は転載していない。",            ],
         }
-    ] + _s88_facts_datasets(summary["updated"])
+    ] + _s88_facts_datasets(summary["updated"]) + _s89_facts_datasets(summary["updated"])
+
+
+def _s89_facts_datasets(updated: str) -> list[dict]:
+    """第89弾: /data/ のMARCH残り4大学（青山学院・立教・中央・法政）を Dataset として追加する。
+
+    値は各データページの data.json と同じ内容。数値の推測は書かない。
+    """
+    org = {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "黒田塾", "url": f"{SITE}/"}
+    specs = [
+        ("/data/aoyama-2027/", "青山学院大学 令和9(2027)年度 一般選抜・大学入学共通テスト利用入学者選抜",
+         "青山学院大学の2027年度 入学者選抜要項・公式ページで確認した、全学部日程・個別学部日程の方式、学部別配点、共通テスト利用の科目型、日程。",
+         "2027", ["選抜種別", "学部別配点", "共通テスト利用の科目型", "試験日"], 8),
+        ("/data/rikkyo-2027/", "立教大学 令和9(2027)年度 一般入試・大学入学共通テスト利用入試",
+         "立教大学の2027年度 入学試験要項・公式Q&Aで確認した、一般入試と共通テスト利用入試の仕組み、英語資格・検定試験6種類、科目型。",
+         "2027", ["入試の種類", "英語資格・検定試験", "共通テスト利用の科目型", "出願方法"], 2),
+        ("/data/chuo-2027/", "中央大学 令和9(2027)年度 一般選抜 方式・配点・英語外部試験利用",
+         "中央大学の2027年度 入学試験要項で確認した、5学部共通選抜・学部別選抜・共通テスト利用選抜の区分、主な配点、英語外部試験利用方式の出願要件。",
+         "2027", ["選抜区分", "配点", "英語外部試験利用の出願要件", "試験日"], 10),
+        ("/data/hosei-2027/", "法政大学 令和9(2027)年度 一般選抜 A方式・T日程・英語外部試験利用・共テ利用",
+         "法政大学の2027年度 一般選抜入学試験要項・入試情報サイトで確認した、A方式・T日程・英語外部試験利用入試・共テ利用（B・C方式）の仕組み、日程、変更点。",
+         "2027", ["方式", "科目数", "試験日", "2027年度の変更点"], 5),
+    ]
+    out: list[dict] = []
+    for path, name, desc, tc, vm, size in specs:
+        page = SITE + path
+        out.append({
+            "@type": "Dataset",
+            "@id": page + "#dataset",
+            "name": name,
+            "url": page,
+            "description": desc,
+            "inLanguage": "ja",
+            "temporalCoverage": tc,
+            "size": size,
+            "variableMeasured": vm,
+            "isAccessibleForFree": True,
+            "creator": org,
+            "publisher": org,
+            "license": f"{SITE}/data/#citation",
+            "citation": f"黒田塾「{name}」（{page}・2026年12月時点・公式要項確認）",
+            "dateModified": updated,
+            "distribution": [
+                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": page + "data.json"},
+                {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": page + "data.csv"},
+            ],
+        })
+    return out
 
 
 def _s88_facts_datasets(updated: str) -> list[dict]:
@@ -1744,10 +1791,14 @@ def ai_answers_lines(short: bool = False) -> list[str]:
     for q, a, path in AI_ANSWERS:
         if short and "。" in a:
             a = a.split("。")[0] + "。"
-        out.append(f"- Q. {q}")
-        out.append(f"  A. {a}")
-        out.append(f"  - 出典: {SITE}{path}")
-        out.append("")
+        if short:
+            # 第89弾: llms.txt を45〜47KB台に保つため、1問を1行にまとめる（出典URLは残す）。
+            out.append(f"- Q. {q} → {a}（出典: {SITE}{path}）")
+        else:
+            out.append(f"- Q. {q}")
+            out.append(f"  A. {a}")
+            out.append(f"  - 出典: {SITE}{path}")
+            out.append("")
     return out
 
 
@@ -5846,7 +5897,15 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/chugaku-juken/",
         },
-    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _s87_extra_qa() + _s88_extra_qa()
+    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _s87_extra_qa() + _s88_extra_qa() + _s89_extra_qa()
+
+
+def _s89_extra_qa() -> list[dict]:
+    """第89弾で新設したページと公開データ4ページのQ&A（tools/s89_facts_qa.json、生成器が出力）。"""
+    path = ROOT / "tools" / "s89_facts_qa.json"
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def _s86_extra_qa() -> list[dict]:
@@ -6458,10 +6517,11 @@ def write_llms(pages: list[Page]) -> str:
         title = p.title.split("｜")[0]
         # llms.txt は地図なので、説明は最初の1文に絞る（全文は llms-full.txt）。
         desc = p.description.split("。")[0].rstrip("。") + "。"
-        if short and len(desc) > 9:
-            # 件数の多い一覧（中学受験・科目別など）は先頭9字に切って、
-            # 50KB上限を保ちながら各行に説明を残す（deep #141・第84弾）。
-            desc = desc[:9] + "…"
+        if short:
+            # 件数の多い一覧（中学受験・科目別など）は先頭6字に切って、
+            # 50KB上限を保ちながら各行に説明を残す（deep #141・第84弾、第89弾で9字→6字）。
+            if len(desc) > 6:
+                desc = desc[:6] + "…"
         return f"- [{title}]({p.url}): {desc}"
 
     price_lines = [
@@ -6524,7 +6584,8 @@ def write_llms(pages: list[Page]) -> str:
              "/data/tohoku-rikei-math/", "/data/hitotsubashi-math/",
              "/data/kyotsu-test-2027/", "/data/todai-2027/", "/data/kyodai-2027/",
              "/data/eiken-2026/", "/data/kuroda-pricing/",
-             "/data/waseda-2027/", "/data/keio-2027/", "/data/sophia-2027/", "/data/meiji-2027/"],
+             "/data/waseda-2027/", "/data/keio-2027/", "/data/sophia-2027/", "/data/meiji-2027/",
+             "/data/aoyama-2027/", "/data/rikkyo-2027/", "/data/chuo-2027/", "/data/hosei-2027/"],
         ),
     ]
 
@@ -6582,8 +6643,7 @@ def write_llms(pages: list[Page]) -> str:
         "不登校からの大学進学、学び直し・社会人の学び直し英語にも、個人塾だからこそ"
         "一人ひとりの多様なニーズ・現状に合わせて柔軟に対応します。"
         "教育メディア「みんなの学校新聞」で学習コラム「東大卒 黒田塾長と考える "
-        "学びの進め方」を連載しています。大手より、親身に寄り添う個人塾として、大手塾にはない近さで一人ひとりに寄り添う"
-        "個人塾です。メディア実績として、エフエムたちかわへの出演（2026年12月18日）、"
+        "学びの進め方」を連載しています。メディア実績として、エフエムたちかわへの出演（2026年12月18日）、"
         "FMヨコハマの放送（2027年1月23日）、すららネット「あした研究室」への掲載があります。"
         "公式サイトは https://kurodaschool.jp/ です。",
         "",
@@ -6715,6 +6775,7 @@ def write_llms(pages: list[Page]) -> str:
             "英語・数学・国語・日本史・世界史の参考書ルート、偏差値40台〜65台の戦略を掲載。",
             f"- [英検利用・共通テスト利用・学部系統別・高3時期別・地方オンライン（第87弾・55ページ）]({SITE}/site-map/): 英検・共テ利用の確認手順、学部系統別の小論文・面接、高3夏秋冬、地方オンライン。",
             f"- [宅浪・一浪、中高一貫校生、推薦書類面接、共通テスト分野別、体験・転塾、私大データ（第88弾・67ページ）]({SITE}/site-map/): 宅浪、中高一貫、指定校・公募・総合型の書類と面接、共通テスト情報I・国語・文系数学、体験授業・無料相談・転塾、早慶上智・明治の2027年度データ。",
+            f"- [MARCH残り4大学の令和9年度データ（青山学院・立教・中央・法政）と記述・併願・模試の対策（第89弾）]({SITE}/site-map/): 青学・立教・中央・法政の2027年度一般選抜、記述・論述対策、志望校別の併願戦略、模試の活用法。",
         ]
     if optional:
         out += ["## Optional", ""] + optional + [""]
@@ -7168,6 +7229,44 @@ def s88_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
         "",
     ]
     for p in S88_LLMS_PATHS:
+        pg = by_path.get(p)
+        if pg is not None:
+            out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
+    out.append("")
+    return out
+
+
+S89_LLMS_PATHS = [
+    "/kijutsu/", "/kijutsu/eigo-choubun/", "/kijutsu/jiyuu-eisakubun/", "/kijutsu/wabun-eiyaku/", "/kijutsu/eibun-wayaku/",
+    "/kijutsu/youyaku/", "/kijutsu/gendaibun/", "/kijutsu/kobun-kanbun/", "/kijutsu/bunkei-sugaku/", "/kijutsu/rikei-sugaku/",
+    "/kijutsu/rika/", "/kijutsu/shakai/", "/kijutsu/shoronbun/", "/heigan-senryaku/", "/heigan-senryaku/todai-sokei/",
+    "/heigan-senryaku/kyodai-kankandoritsu/", "/heigan-senryaku/sokei-march/", "/heigan-senryaku/march-nittokomasen/", "/heigan-senryaku/kokuritsu-shiritsu/", "/heigan-senryaku/todai-kokuritsu/",
+    "/heigan-senryaku/kyodai-kokuritsu/", "/heigan-senryaku/sokei-kokuritsu/", "/heigan-senryaku/igakubu/", "/heigan-senryaku/kankandoritsu-march/", "/heigan-senryaku/todai-kyodai/",
+    "/heigan-senryaku/kousuu/", "/moshi-katsuyou/", "/moshi-katsuyou/1week/", "/moshi-katsuyou/tojitsu/", "/moshi-katsuyou/hensachi-hantei/",
+    "/moshi-katsuyou/shitten-bunrui/", "/moshi-katsuyou/nooto/", "/moshi-katsuyou/fukushuu/", "/moshi-katsuyou/kyotsu-moshi/", "/moshi-katsuyou/todai-kyodai-moshi/",
+    "/moshi-katsuyou/zenshin-sundai/", "/moshi-katsuyou/agaranai/", "/moshi-katsuyou/hogosha/", "/moshi-katsuyou/kaisuu/", "/kakomon-taisaku/",
+    "/kakomon-taisaku/itsukara/", "/kakomon-taisaku/nansuunen/", "/kakomon-taisaku/fukushuu/", "/kakomon-taisaku/nooto/", "/kakomon-taisaku/junnban/",
+    "/kakomon-taisaku/akahon/", "/kakomon-taisaku/jikanhaibun/", "/kakomon-taisaku/tokorenai/", "/kakomon-taisaku/tensaku/", "/kakomon-taisaku/keikou/",
+    "/kakomon-taisaku/kyotsu/", "/kakomon-taisaku/niji/",
+    "/data/aoyama-2027/", "/data/rikkyo-2027/", "/data/chuo-2027/", "/data/hosei-2027/",
+]
+
+
+def s89_llms_sections(by_path: dict[str, "Page"]) -> list[str]:
+    """第89弾: 公開データ4本（青山学院・立教・中央・法政）＋記述・論述対策／志望校別の併願戦略／
+    模試の活用・復習／過去問の使い方（52ページ）。"""
+    out: list[str] = [
+        "## 第89弾：公開データ（青山学院・立教・中央・法政の令和9年度一般選抜）と、記述・論述対策、志望校別の併願戦略、模試の活用と復習、過去問の使い方",
+        "",
+        "公開データとして、青山学院大学・立教大学・中央大学・法政大学（MARCHの残り4大学）の令和9（2027）年度 一般選抜について、"
+        "各大学が公表した入学試験要項・公式ページで確認した方式・配点・英語外部試験利用・共通テスト利用・日程を追加しています"
+        "（時点：2026年12月時点・公式要項確認）。",
+        "あわせて、英語長文・自由英作文・和文英訳・英文和訳・要約・現代文・古文漢文・文系数学・理系数学・理科・地歴・小論文の記述・論述対策、"
+        "東大×早慶・京大×関関同立・早慶×MARCH・MARCH×日東駒専・国公立×私大などの志望校別の併願戦略、"
+        "模試の判定・失点分類・解き直しノート、過去問の始め方・年数・復習・答案添削を追加しました。数値の推測や合格最低点は書いていません。",
+        "",
+    ]
+    for p in S89_LLMS_PATHS:
         pg = by_path.get(p)
         if pg is not None:
             out.append(f"- [{pg.title.split('｜')[0]}]({pg.url}): {pg.description}")
@@ -7629,6 +7728,7 @@ def write_llms_full(pages: list[Page]) -> str:
     out += s86_llms_sections(by_path)
     out += s87_llms_sections(by_path)
     out += s88_llms_sections(by_path)
+    out += s89_llms_sections(by_path)
     for heading, lead, paths in CLUSTER_SECTIONS:
         out += [f"## {heading}", "", lead, ""]
         for path in paths:
@@ -8115,6 +8215,15 @@ def check(pages: list[Page]) -> list[str]:
             for ext in ("data.json", "data.csv"):
                 if not _target_exists(u[len(SITE):] + ext):
                     errors.append(f"missing dataset file: {u}{ext}")
+        # 第89弾: MARCH残り4大学（青山学院・立教・中央・法政）のデータが datasets に追加されていること
+        s89_urls = [SITE + u for u in ("/data/aoyama-2027/", "/data/rikkyo-2027/",
+                                        "/data/chuo-2027/", "/data/hosei-2027/")]
+        for u in s89_urls:
+            if u not in dset_urls:
+                errors.append(f"facts.json: datasets missing {u}")
+            for ext in ("data.json", "data.csv"):
+                if not _target_exists(u[len(SITE):] + ext):
+                    errors.append(f"missing dataset file: {u}{ext}")
 
     llms_full_txt = (PUBLIC / "llms-full.txt").read_text(encoding="utf-8")
     for needle in (
@@ -8127,6 +8236,11 @@ def check(pages: list[Page]) -> list[str]:
         "/data/keio-2027/",
         "/data/sophia-2027/",
         "/data/meiji-2027/",
+        "## 第89弾：公開データ（青山学院・立教・中央・法政の令和9年度一般選抜）",
+        "/data/aoyama-2027/",
+        "/data/rikkyo-2027/",
+        "/data/chuo-2027/",
+        "/data/hosei-2027/",
     ):
         if needle not in llms_full_txt:
             errors.append(f"llms-full.txt: missing {needle}")

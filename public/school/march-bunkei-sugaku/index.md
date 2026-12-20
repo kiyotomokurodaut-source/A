@@ -1,5 +1,5 @@
 ---
-title: "東大卒の塾長が教えるMARCH文系数学の対策｜5大学の方式差"
+title: "MARCH文系数学の対策｜東大卒の塾長が5大学の方式差"
 url: "https://kurodaschool.jp/school/march-bunkei-sugaku/"
 description: "MARCHの文系数学は、5大学で方式も配点も違うため、併願の設計が対策の中心になります。5大学の表の作り方、過去問15回分の回し方、共通テスト利用の位置づけを東大教育学部卒が整理します。"
 updated: "2026-12-20"

@@ -1,0 +1,29 @@
+{
+  "title": "立教大学 令和9(2027)年度 一般入試・大学入学共通テスト利用入試",
+  "asOf": "2026年12月時点・公式要項確認",
+  "sources": [
+    "https://www.rikkyo.ac.jp/admissions/undergraduate/generalguideline/",
+    "https://www.rikkyo.ac.jp/admissions/faq/admissions01.html",
+    "https://exam-entry-sp.52school.com/rikkyo-html/guideline/pdf/2027Rikkyo_p1-67.pdf"
+  ],
+  "selectionTypes": [
+    "一般入試",
+    "大学入学共通テスト利用入試"
+  ],
+  "englishCertificates": [
+    "ケンブリッジ英語検定",
+    "実用英語技能検定（英検・従来型/S-CBT/S-interview）",
+    "GTEC（オフィシャルスコアに限る）",
+    "IELTS（Academic Module）",
+    "TEAP",
+    "TOEFL iBT"
+  ],
+  "englishValidity": "2025年1月以降に受験した4技能のスコア（英検の従来型・S-Interviewは二次試験を2025年1月以降に受験したもの）",
+  "commonTestTypes": [
+    "3科目型",
+    "4科目型",
+    "6科目型"
+  ],
+  "commonTestEnglish": "リーディング100点・リスニング100点（配点比率1:1）の合計200点満点を各学部の配点に換算",
+  "applicationStart": "2027-01-06T10:00"
+}

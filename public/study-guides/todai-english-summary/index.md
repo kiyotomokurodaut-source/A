@@ -1,5 +1,5 @@
 ---
-title: "東大卒の塾長が教える東大英語の要約対策｜情報を削る順番"
+title: "東大英語の要約対策｜東大卒の塾長が情報を削る順番"
 url: "https://kurodaschool.jp/study-guides/todai-english-summary/"
 description: "東大英語の日本語要約を、主張・理由・対比の整理から指定字数の答案へつなげる方法を解説。自作英文、全文和訳、75字の答案例と誤答の直し方で練習できます。"
 updated: "2026-12-01"

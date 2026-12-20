@@ -1,5 +1,5 @@
 ---
-title: "東大卒の塾長が教える京大二次試験の対策｜記述答案の直し方"
+title: "京大二次試験の対策｜東大卒の塾長が記述答案の直し方"
 url: "https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/"
 description: "京都大学の二次試験（個別学力検査）の対策を、学部別の配点の確認、国語・数学・英語の記述答案の直し方、共通テストとの時間配分、過去問の使い方の順に整理します。"
 updated: "2026-12-01"

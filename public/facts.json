@@ -4323,6 +4323,306 @@
       "question": "オンライン塾の体験授業の料金はいくら？",
       "answer": "塾によって異なります。黒田塾は45分の無料相談が無料、体験授業は60分3,000円（税込）、単発の答案添削は1答案3,000円（税込）です。",
       "source": "https://kurodaschool.jp/tenshu/jugyo-ryoukin/"
+    },
+    {
+      "question": "記述・論述対策は何から始めればいいですか？",
+      "answer": "設問の型を確認し、1問を時間をかけて書き、添削で減点の理由を確認する順が基本です。科目別のガイドから、志望校で出る型を選んで始めます。",
+      "source": "https://kurodaschool.jp/kijutsu/"
+    },
+    {
+      "question": "英語長文の内容説明の記述はどう書けばいいですか？",
+      "answer": "傍線部を言い換えたうえで、設問が問う理由や方法を本文の根拠から指定字数で書きます。設問の疑問詞に答えているかを最後に確認します。",
+      "source": "https://kurodaschool.jp/kijutsu/eigo-choubun/"
+    },
+    {
+      "question": "自由英作文は何語くらいの構成で書けばいいですか？",
+      "answer": "1文の長さをそろえ、3〜4段落（結論・理由・具体例）で組みます。指定語数は下回らず、超えないように書きます。構成は日本語で先に決めます。",
+      "source": "https://kurodaschool.jp/kijutsu/jiyuu-eisakubun/"
+    },
+    {
+      "question": "和文英訳が苦手なときは何から始めればいいですか？",
+      "answer": "日本語の文から主語・述語・目的語を抜き出し、修飾語を英語の語順に並べ替える練習から始めます。直訳を避け、知っている構文で書くことを優先します。",
+      "source": "https://kurodaschool.jp/kijutsu/wabun-eiyaku/"
+    },
+    {
+      "question": "英文和訳で点が取れないのはなぜですか？",
+      "answer": "文の構造を取り違えていたり、語の意味を文脈から選べていなかったりすることが多いです。主語と動詞を決めてから訳す手順に戻して確認します。",
+      "source": "https://kurodaschool.jp/kijutsu/eibun-wayaku/"
+    },
+    {
+      "question": "要約問題はどうやって書けばいいですか？",
+      "answer": "段落ごとに主張を1文で拾い、全体の主張に関わる段落を選び、例示や繰り返しを落として指定字数にまとめます。対比や因果の関係は消さないようにします。",
+      "source": "https://kurodaschool.jp/kijutsu/youyaku/"
+    },
+    {
+      "question": "現代文の記述が書けないときは？",
+      "answer": "設問の指示を分解し、傍線部の言い換えと根拠の場所を本文に印つけしてから書きます。要素を決めてから字数に合わせて並べます。",
+      "source": "https://kurodaschool.jp/kijutsu/gendaibun/"
+    },
+    {
+      "question": "古文の訳出で主語が分からないときは？",
+      "answer": "敬語の種類（尊敬・謙譲・丁寧）と人物関係から主語を判断し、省略されている主語・目的語を補って訳します。前後の文で人物を確認します。",
+      "source": "https://kurodaschool.jp/kijutsu/kobun-kanbun/"
+    },
+    {
+      "question": "文系数学の記述で部分点を残すには？",
+      "answer": "条件の整理と方針を最初に書き、場合分けは分かれ目と条件を明記します。途中まででも論証の過程を残すと部分点につながります。",
+      "source": "https://kurodaschool.jp/kijutsu/bunkei-sugaku/"
+    },
+    {
+      "question": "理系数学の記述で途中答案になるのを防ぐには？",
+      "answer": "示すことを最初に書き、方針と場合分けの条件を答案に残します。途中まででも論証の理由を書いておくと点が入りやすくなります。",
+      "source": "https://kurodaschool.jp/kijutsu/rikei-sugaku/"
+    },
+    {
+      "question": "理科の記述で何から書けばいいですか？",
+      "answer": "設問が現象の説明か語句の定義か計算かを確認し、それぞれに分けて書きます。現象の説明では理由（法則・原理）を添えます。",
+      "source": "https://kurodaschool.jp/kijutsu/rika/"
+    },
+    {
+      "question": "地歴の論述で点が止まる原因は？",
+      "answer": "用語を並べるだけで、問いの型に答えていないことが多いです。設問が原因・影響・比較・変化のどれを問うかを確認し、要素を絞って書きます。",
+      "source": "https://kurodaschool.jp/kijutsu/shakai/"
+    },
+    {
+      "question": "小論文はどう書けばいいですか？",
+      "answer": "序論で立場・結論を示し、本論で理由と根拠を挙げ、結論でまとめる構成が基本です。書き始める前に各部分で何を書くかをメモします。",
+      "source": "https://kurodaschool.jp/kijutsu/shoronbun/"
+    },
+    {
+      "question": "併願校は何校くらい出せばいいですか？",
+      "answer": "3〜5校を目安に、チャレンジ・実力相当・安全の3段階で並べます。第一志望の対策が回る数に絞り、各大学の募集要項で日程と科目を確認します。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/"
+    },
+    {
+      "question": "東大と早慶は併願できますか？",
+      "answer": "できます。東大二次の日程と早慶の試験日が重ならないかを確認し、科目・配点・出願期間を各大学の募集要項で突き合わせてから決めます。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/todai-sokei/"
+    },
+    {
+      "question": "京大と関関同立は併願できますか？",
+      "answer": "できます。京大二次の日程と関関同立の試験日・入学手続期間が重ならないかを確認し、科目と配点を各大学の募集要項で突き合わせます。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/kyodai-kankandoritsu/"
+    },
+    {
+      "question": "早慶とMARCHは併願できますか？",
+      "answer": "できます。早慶とMARCHの試験日が重ならないかを確認し、科目・配点・方式を各大学の募集要項で突き合わせてから出願校を決めます。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/sokei-march/"
+    },
+    {
+      "question": "MARCHと日東駒専は併願できますか？",
+      "answer": "できます。MARCHと日東駒専の試験日が重ならないかを確認し、科目・配点・方式を各大学の募集要項で突き合わせて出願校を決めます。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/march-nittokomasen/"
+    },
+    {
+      "question": "国公立と私大は併願できますか？",
+      "answer": "できます。共通テスト利用の私大を先に確認し、国公立の二次日程と私大の試験日・入学手続期間が重ならないかを要項で確認して決めます。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/kokuritsu-shiritsu/"
+    },
+    {
+      "question": "東大と他の国公立は併願できますか？",
+      "answer": "同じ前期日程の国公立は試験日が重なるため併願できません。後期日程や共通テスト利用型の国公立、または私大を併願の候補にします。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/todai-kokuritsu/"
+    },
+    {
+      "question": "京大と他の国公立は併願できますか？",
+      "answer": "同じ前期日程の国公立は試験日が重なるため併願できません。後期日程や共通テスト利用型の国公立、または私大を併願の候補にします。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/kyodai-kokuritsu/"
+    },
+    {
+      "question": "早慶と国公立は併願できますか？",
+      "answer": "できます。試験日が重ならないかを確認し、早慶の入学手続期限と国公立の合格発表日の順番、入学金の扱いを要項で確認してから決めます。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/sokei-kokuritsu/"
+    },
+    {
+      "question": "医学部の併願は何校くらい出せばいいですか？",
+      "answer": "3〜5校を目安に、国公立と私立を組み合わせて並べます。大学ごとに試験科目と配点が異なるため、募集要項で確認して対策が回る数に絞ります。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/igakubu/"
+    },
+    {
+      "question": "関関同立とMARCHは併願できますか？",
+      "answer": "できます。試験日が重ならないかを確認し、受験会場（東京・大阪など）と移動日を同じ表に書き出してから出願校を決めます。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/kankandoritsu-march/"
+    },
+    {
+      "question": "東大と京大は併願できますか？",
+      "answer": "二次試験の日程が重ならないかを確認したうえで、科目・配点・出願期間を各大学の募集要項で突き合わせて決めます。日程は年度によって変わるため要項で確認します。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/todai-kyodai/"
+    },
+    {
+      "question": "併願校は何校くらいが目安ですか？",
+      "answer": "3〜5校を目安に、チャレンジ・実力相当・安全の3段階で並べます。過去問の対策が回る数を確認し、日程が重ならないように決めます。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/kousuu/"
+    },
+    {
+      "question": "模試の復習はいつまでにやればいいですか？",
+      "answer": "返却後できるだけ早く、遅くとも1週間以内に解き直しを回します。得点や判定より先に、失点の理由を分類して記録します。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/"
+    },
+    {
+      "question": "模試の1週間前は何をすればいいですか？",
+      "answer": "出題範囲を確認し、時間を測って類題を解き、大問ごとの時間配分と解く順番を決めます。新しい問題を増やすより、確認を優先します。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/1week/"
+    },
+    {
+      "question": "模試当日に気をつけることは？",
+      "answer": "会場と開始時刻を確認して早めに着き、開始前に解く順番を決めます。1問に時間をかけすぎず、見直しの時間を残します。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/tojitsu/"
+    },
+    {
+      "question": "模試の判定がE判定でも合格できますか？",
+      "answer": "判定は現在地の目安です。志望校の配点と科目別の得点を見て、伸ばす科目を決めれば、合格に近づく余地はあります。判定だけで志望校を下げないようにします。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/hensachi-hantei/"
+    },
+    {
+      "question": "模試の失点はどう分類すればいいですか？",
+      "answer": "間違えた問題を、知識・理解・手順・時間・ケアレスの5つに分けます。分類ごとに問題数を数え、多い原因から補強します。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/shitten-bunrui/"
+    },
+    {
+      "question": "解き直しノートには何を書けばいいですか？",
+      "answer": "間違えた問題、間違えた理由（知識・理解・手順・時間・ケアレス）、正しい手順、解き直した日付と結果を書きます。答えだけを写さないようにします。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/nooto/"
+    },
+    {
+      "question": "模試の復習で何から始めればいいですか？",
+      "answer": "返却直後に、得点と科目別の得点を確認し、間違えた問題の理由を書き出します。そのうえで1週間以内に解き直しを行います。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/fukushuu/"
+    },
+    {
+      "question": "共通テスト模試の目標得点率はどう決めますか？",
+      "answer": "志望校の共通テストの配点と、共通テストと二次の比率から必要得点率を出します。配点は各大学の募集要項で確認します。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/kyotsu-moshi/"
+    },
+    {
+      "question": "東大模試・京大模試は受けた方がいいですか？",
+      "answer": "記述答案の添削が返る機会として有効です。志望校と同じ形式の問題を時間内に解く経験になるため、夏・秋を目安に受けるのが基本です。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/todai-kyodai-moshi/"
+    },
+    {
+      "question": "全統模試と駿台模試はどちらがいいですか？",
+      "answer": "実施時期と受験者層が異なります。どちらかを選ぶというより、時期に合わせて受け、返却後は失点の分類と解き直しに使うのが基本です。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/zenshin-sundai/"
+    },
+    {
+      "question": "模試の成績が上がらないのはなぜですか？",
+      "answer": "勉強量だけでなく、解き方・復習・時間配分のどこに原因があるかを確認します。失点を分類し、同じ間違いが減っているかを見ます。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/agaranai/"
+    },
+    {
+      "question": "模試の判定が悪いとき、親はどう声をかければいいですか？",
+      "answer": "判定だけで判断せず、答案のどこが難しかったかを聞くところから始めます。次の一歩を一緒に決めると、お子さんも話しやすくなります。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/hogosha/"
+    },
+    {
+      "question": "模試は何回受ければいいですか？",
+      "answer": "志望校と同じ形式の模試を中心に、年3〜5回を目安に受けます。受けるたびに解き直しを1週間以内に回すことが前提です。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/kaisuu/"
+    },
+    {
+      "question": "過去問はいつから始めればいいですか？",
+      "answer": "志望校の出題形式を確認するため、高3の夏までに1年分を時間を測って解くのが目安です。共通テストの過去問は高3の秋から本格化します。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/"
+    },
+    {
+      "question": "過去問は高3のいつから始めるといいですか？",
+      "answer": "高3の夏までに、志望校の過去問を1年分、時間を測って解くのが目安です。出題形式を確認してから、秋に年数を増やします。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/itsukara/"
+    },
+    {
+      "question": "過去問は何年分解くのがいいですか？",
+      "answer": "第一志望は3〜5年分を目安に、最新年度を優先して解きます。併願校は各2〜3年分で形式を確認します。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/nansuunen/"
+    },
+    {
+      "question": "過去問の復習はどうすればいいですか？",
+      "answer": "間違えた問題を分類し、解答・解説を読んで自分の言葉で解き直します。同じ型の類題を解いて確認し、記述答案は書き直します。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/fukushuu/"
+    },
+    {
+      "question": "過去問ノートには何を書けばいいですか？",
+      "answer": "年度と大問番号、間違えた理由、正しい手順、類題、解き直した日付と結果を書きます。答えだけを写さないようにします。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/nooto/"
+    },
+    {
+      "question": "過去問と参考書はどちらを先にやるべきですか？",
+      "answer": "基礎問題が解けない場合は参考書で基礎を固め、基礎は解けるが点が伸びない場合は過去問を時間を測って解きます。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/junnban/"
+    },
+    {
+      "question": "赤本と青本は何が違いますか？",
+      "answer": "出版社やシリーズが異なり、収録年度・解答・解説の量が異なります。必要な年度の問題が入っているか、大学公式の過去問と合わせて確認します。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/akahon/"
+    },
+    {
+      "question": "過去問の時間配分はどう決めればいいですか？",
+      "answer": "大問ごとの配点と時間を確認し、配点の大きい大問に時間を厚くします。見直しの時間を5分残し、目標時間を決めて時間を測って解きます。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/jikanhaibun/"
+    },
+    {
+      "question": "過去問で点が取れないのはなぜですか？",
+      "answer": "基礎の穴、形式への不慣れ、時間配分、記述の型のどれが原因かを分けます。失点を分類し、参考書や過去問演習、添削のどこに戻るかを決めます。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/tokorenai/"
+    },
+    {
+      "question": "過去問の答案はどう添削に出せばいいですか？",
+      "answer": "答案を撮影して共有し、設問・本文の該当箇所・自分の答案をセットで送ります。使おうと思った要素のメモも添えると、指摘が具体的になります。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/tensaku/"
+    },
+    {
+      "question": "過去問の出題傾向はどう分析すればいいですか？",
+      "answer": "分野ごとの頻出、設問の形式、配点の偏りを年度横断で数え、表にまとめます。出現回数の多い分野と配点の大きい分野から対策します。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/keikou/"
+    },
+    {
+      "question": "共通テストの過去問は何年分やりますか？",
+      "answer": "直近3〜5年分を目安に、本番と同じ制限時間で解きます。科目ごとの時間配分と選択科目の練習を優先します。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/kyotsu/"
+    },
+    {
+      "question": "二次試験の過去問はいつから始めますか？",
+      "answer": "高3の夏までに1年分を時間を測って解き、秋から年数を増やします。共通テストの過去問と並行して進めます。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/niji/"
+    },
+    {
+      "question": "記述・論述の答案はどう書けばいい？",
+      "answer": "設問の型を確認し、字数と根拠の範囲を分解してから、使う要素を3つ程度に絞って書きます。書いた答案は添削に出し、減点の理由を確認して同じ問題を書き直します。科目別の手順は /kijutsu/ にまとめています。",
+      "source": "https://kurodaschool.jp/kijutsu/"
+    },
+    {
+      "question": "東大と早慶の併願はどう考えればいい？",
+      "answer": "東大二次の日程と早慶の試験日が重ならないかを確認し、英語・国語・地歴の記述対策は共通して使います。早慶は学部ごとに出題形式が異なるため、出願校の過去問を追加します。",
+      "source": "https://kurodaschool.jp/heigan-senryaku/todai-sokei/"
+    },
+    {
+      "question": "模試の復習はいつまでにやればいい？",
+      "answer": "返却後できるだけ早く、遅くとも1週間以内に解き直しを回します。得点や判定より先に、失点の理由を知識・理解・手順・時間・ケアレスの5つに分類して記録します。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/fukushuu/"
+    },
+    {
+      "question": "過去問はいつから何年分解けばいい？",
+      "answer": "高3の夏までに志望校の過去問を1年分、時間を測って解いて形式を確認し、秋から年数を増やします。第一志望は3〜5年分を目安に、最新年度を優先して解きます。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/itsukara/"
+    },
+    {
+      "question": "過去問で点が取れないときはどうすればいい？",
+      "answer": "間違えた問題の原因を、基礎の穴・形式への不慣れ・時間配分・記述の型に分け、参考書に戻るか、時間を測って過去問を解くかを決めます。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/tokorenai/"
+    },
+    {
+      "question": "自由英作文は何語くらいの構成で書く？",
+      "answer": "1文の長さをそろえ、結論・理由・具体例の3〜4段落で組みます。指定語数は下回らず、超えないように書きます。書き終えたら主語と動詞・時制・冠詞と複数形・つづりの順で見直します。",
+      "source": "https://kurodaschool.jp/kijutsu/jiyuu-eisakubun/"
+    },
+    {
+      "question": "保護者が模試の結果を見るときの注意は？",
+      "answer": "判定だけで判断せず、答案のどこが難しかったかを聞くところから始めます。次の一歩を一緒に決めると、お子さんも話しやすくなります。",
+      "source": "https://kurodaschool.jp/moshi-katsuyou/hogosha/"
+    },
+    {
+      "question": "共通テストの過去問は何年分やる？",
+      "answer": "直近3〜5年分を目安に、本番と同じ制限時間で解きます。科目ごとの時間配分と選択科目の練習を優先します。",
+      "source": "https://kurodaschool.jp/kakomon-taisaku/kyotsu/"
     }
   ],
   "suisenFacts": {
@@ -5226,6 +5526,182 @@
           "contentUrl": "https://kurodaschool.jp/data/meiji-2027/data.csv"
         }
       ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://kurodaschool.jp/data/aoyama-2027/#dataset",
+      "name": "青山学院大学 令和9(2027)年度 一般選抜・大学入学共通テスト利用入学者選抜",
+      "url": "https://kurodaschool.jp/data/aoyama-2027/",
+      "description": "青山学院大学の2027年度 入学者選抜要項・公式ページで確認した、全学部日程・個別学部日程の方式、学部別配点、共通テスト利用の科目型、日程。",
+      "inLanguage": "ja",
+      "temporalCoverage": "2027",
+      "size": 8,
+      "variableMeasured": [
+        "選抜種別",
+        "学部別配点",
+        "共通テスト利用の科目型",
+        "試験日"
+      ],
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "license": "https://kurodaschool.jp/data/#citation",
+      "citation": "黒田塾「青山学院大学 令和9(2027)年度 一般選抜・大学入学共通テスト利用入学者選抜」（https://kurodaschool.jp/data/aoyama-2027/・2026年12月時点・公式要項確認）",
+      "dateModified": "2026-11-30",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://kurodaschool.jp/data/aoyama-2027/data.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://kurodaschool.jp/data/aoyama-2027/data.csv"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://kurodaschool.jp/data/rikkyo-2027/#dataset",
+      "name": "立教大学 令和9(2027)年度 一般入試・大学入学共通テスト利用入試",
+      "url": "https://kurodaschool.jp/data/rikkyo-2027/",
+      "description": "立教大学の2027年度 入学試験要項・公式Q&Aで確認した、一般入試と共通テスト利用入試の仕組み、英語資格・検定試験6種類、科目型。",
+      "inLanguage": "ja",
+      "temporalCoverage": "2027",
+      "size": 2,
+      "variableMeasured": [
+        "入試の種類",
+        "英語資格・検定試験",
+        "共通テスト利用の科目型",
+        "出願方法"
+      ],
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "license": "https://kurodaschool.jp/data/#citation",
+      "citation": "黒田塾「立教大学 令和9(2027)年度 一般入試・大学入学共通テスト利用入試」（https://kurodaschool.jp/data/rikkyo-2027/・2026年12月時点・公式要項確認）",
+      "dateModified": "2026-11-30",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://kurodaschool.jp/data/rikkyo-2027/data.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://kurodaschool.jp/data/rikkyo-2027/data.csv"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://kurodaschool.jp/data/chuo-2027/#dataset",
+      "name": "中央大学 令和9(2027)年度 一般選抜 方式・配点・英語外部試験利用",
+      "url": "https://kurodaschool.jp/data/chuo-2027/",
+      "description": "中央大学の2027年度 入学試験要項で確認した、5学部共通選抜・学部別選抜・共通テスト利用選抜の区分、主な配点、英語外部試験利用方式の出願要件。",
+      "inLanguage": "ja",
+      "temporalCoverage": "2027",
+      "size": 10,
+      "variableMeasured": [
+        "選抜区分",
+        "配点",
+        "英語外部試験利用の出願要件",
+        "試験日"
+      ],
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "license": "https://kurodaschool.jp/data/#citation",
+      "citation": "黒田塾「中央大学 令和9(2027)年度 一般選抜 方式・配点・英語外部試験利用」（https://kurodaschool.jp/data/chuo-2027/・2026年12月時点・公式要項確認）",
+      "dateModified": "2026-11-30",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://kurodaschool.jp/data/chuo-2027/data.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://kurodaschool.jp/data/chuo-2027/data.csv"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://kurodaschool.jp/data/hosei-2027/#dataset",
+      "name": "法政大学 令和9(2027)年度 一般選抜 A方式・T日程・英語外部試験利用・共テ利用",
+      "url": "https://kurodaschool.jp/data/hosei-2027/",
+      "description": "法政大学の2027年度 一般選抜入学試験要項・入試情報サイトで確認した、A方式・T日程・英語外部試験利用入試・共テ利用（B・C方式）の仕組み、日程、変更点。",
+      "inLanguage": "ja",
+      "temporalCoverage": "2027",
+      "size": 5,
+      "variableMeasured": [
+        "方式",
+        "科目数",
+        "試験日",
+        "2027年度の変更点"
+      ],
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kurodaschool.jp/#organization",
+        "name": "黒田塾",
+        "url": "https://kurodaschool.jp/"
+      },
+      "license": "https://kurodaschool.jp/data/#citation",
+      "citation": "黒田塾「法政大学 令和9(2027)年度 一般選抜 A方式・T日程・英語外部試験利用・共テ利用」（https://kurodaschool.jp/data/hosei-2027/・2026年12月時点・公式要項確認）",
+      "dateModified": "2026-11-30",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://kurodaschool.jp/data/hosei-2027/data.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://kurodaschool.jp/data/hosei-2027/data.csv"
+        }
+      ]
     }
   ],
   "namingNote": "東京大学教育学部卒業の黒田清友が個人で運営する、大学受験・中学受験のオンライン専業の個別指導塾（公式サイト https://kurodaschool.jp/）。教室・校舎を持たず、全国47都道府県から受講できる。次に挙げる同名・類似名の塾や法人とは、資本・運営・提携の関係が一切なく、黒田清友はこれらの運営者・講師・関係者ではない。①行政書士向けの相続・離婚実務講座「黒田塾」（kurodajuku.com）、②茨城県水戸市の小学生から高校生向けの個別指導塾「黒田学習塾」（kuroda-juku-mito.jp）と「オンライン黒田塾」（kuroda-juku.jp）、③福岡県福岡市の医療コンサルティング会社「株式会社総合医療コンサルタント黒田塾」（kuroda.tv、代表は黒田亮太）、④大阪府大阪市生野区の集団指導塾「黒田進学ゼミ」、⑤小説講座「黒田塾」（講師は黒田順子）。当塾への問い合わせは https://kurodaschool.jp/contact/ のみ。",
@@ -5433,7 +5909,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 2233,
+  "pageCount": 2289,
   "updated": "2026-12-20",
   "lastVerified": "2026-12-20"
 }
