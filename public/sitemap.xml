@@ -627,6 +627,10 @@
   <url>
     <loc>https://kurodaschool.jp/specialty/waseda-seikei/</loc>
     <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/waseda-rikou/</loc>
@@ -10671,6 +10675,10 @@
   <url>
     <loc>https://kurodaschool.jp/specialty/kokushikan-seikei/</loc>
     <lastmod>2026-12-20</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile.jpg</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kokushikan-keiei/</loc>
