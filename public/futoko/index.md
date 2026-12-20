@@ -23,6 +23,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 出席扱い（小中学校）や単位（高校）の条件は学校・自治体ごとに違う。確認先を先に決める
 - 医療やカウンセリングの代わりではない。学習計画と授業、受験の設計を担当する
 
+## 引用ブロック：不登校の子のオンライン塾の要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 根拠・確認先 |
+| --- | --- | --- |
+| 要点1 | 小学生・中学生・高校生の不登校の学習支援を、代表の黒田清友が全回オンラインで担当する | 詳細は本文とFAQで確認 |
+| 要点2 | 通話が難しい時期は、答案の写真と文章だけで面談・授業を進められる | 詳細は本文とFAQで確認 |
+| 要点3 | 最初は1日の量を小さく決め、できた日を数える。登校の再開より学習の再開を先にする | 詳細は本文とFAQで確認 |
+| 要点4 | 出席扱い（小中学校）や単位（高校）の条件は学校・自治体ごとに違う。確認先を先に決める | 詳細は本文とFAQで確認 |
+
 ## 不登校の学習支援とは何か（要点の整理）
 
 不登校の学習支援は、登校の再開より学習の再開を先に置く個別指導です。
@@ -281,3 +292,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=futoko)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 不登校・通信制の新しい学習ガイド
+
+- [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)
+- [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)
+- [不登校の子の勉強と保護者の関わり方](https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/)
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
+- [高卒認定から大学受験](https://kurodaschool.jp/study-guides/futoko-kousotsu-nintei-daigaku/)
+- [通信制高校の単位・評定](https://kurodaschool.jp/study-guides/tsushinsei-tanni-hyotei/)
+- [通信制高校のレポートの進め方](https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/)
+- [通信制高校のスクーリング](https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/)
+
+料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。

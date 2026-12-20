@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
 
-社会人が塾を探す理由は、大学の再受験、英語の学び直し、資格試験の準備などさまざまです。仕事の予定が変わりやすいため、週に固定できる時間を先に決め、必要な範囲を絞って続けることが大切です。
+結論として、社会人の塾は、仕事と両立できる曜日と時間を先に決め、必要な範囲だけを絞って学び直す設計で選びます。社会人が塾を探す理由は、大学の再受験、英語の学び直し、資格試験の準備などさまざまです。仕事の予定が変わりやすいため、週に固定できる時間を先に決め、必要な範囲を絞って続けることが大切です。
 
 **この記事の要点**
 
@@ -17,6 +17,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 確認点: 目的と期限を先に決める
 - 黒田塾は東大教育学部卒の塾長一人が、計画・授業・答案添削を全回担当する
 - 料金は月額24,000円〜・入塾金なし。45分の無料相談で進め方を確認できる
+
+## 引用ブロック：社会人の塾の要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 根拠・確認先 |
+| --- | --- | --- |
+| 要点1 | 社会人の塾選びは、「週の固定枠と範囲の絞り込み」の観点で比べると決めやすい | 詳細は本文とFAQで確認 |
+| 要点2 | 確認点: 目的と期限を先に決める | 詳細は本文とFAQで確認 |
+| 要点3 | 黒田塾は東大教育学部卒の塾長一人が、計画・授業・答案添削を全回担当する | 詳細は本文とFAQで確認 |
+| 要点4 | 料金は月額24,000円〜・入塾金なし。45分の無料相談で進め方を確認できる | 詳細は本文とFAQで確認 |
 
 ## 社会人の塾、いつから・どこで始めるか
 
@@ -176,3 +187,20 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=juku-shakaijin)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 社会人・学び直しの新しい学習ガイド
+
+- [社会人の勉強時間の作り方](https://kurodaschool.jp/study-guides/shakaijin-benkyo-jikan/)
+- [社会人の資格勉強との両立](https://kurodaschool.jp/study-guides/shakaijin-shikaku-ryoritsu/)
+- [社会人のTOEIC勉強](https://kurodaschool.jp/study-guides/shakaijin-toeic-benkyo/)
+- [社会人の英検勉強](https://kurodaschool.jp/study-guides/shakaijin-eiken-benkyo/)
+- [社会人の大学院受験](https://kurodaschool.jp/study-guides/shakaijin-daigakuin-juken/)
+- [国語の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-kokugo/)
+- [社会の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-shakai/)
+- [理科基礎の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-rika-kiso/)
+- [中学英語の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-eigo/)
+- [中学数学の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-sugaku/)
+
+料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。

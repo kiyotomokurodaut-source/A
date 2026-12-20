@@ -1,18 +1,18 @@
 ---
-title: "不登校・通信制に強い黒田塾｜大学受験の個別指導"
+title: "不登校・通信制の大学受験｜個別指導の進め方｜黒田塾"
 url: "https://kurodaschool.jp/specialty/futoukou-tsushin/"
 description: "不登校・通信制からの大学受験なら黒田塾。東大文科二類入学・教育学部卒の塾長が、出席状況に合わせた学習設計と出願条件の確認から、オンライン個別指導で大学進学まで伴走。指導実績50人以上、黒田式メソッド。無料相談。"
-updated: "2026-12-16"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校・通信制専門対策。
 いまの生活に合わせ、受験までの道筋を作る。
 
-不登校や通信制高校から大学受験を目指す場合、最初に必要なのは「学校と同じペースに戻ること」ではありません。出願に必要な条件を確認し、いまの生活リズムの中で続けられる学習量から設計することです。無理に量を増やして崩れるより、小さくても続く計画の方が、受験までの距離は確実に縮まります。
+結論として、不登校・通信制からの大学受験は、いまの生活に合わせ、出願条件の確認と続けられる学習量の設計から道筋を作ります。黒田塾の支援は学習支援の範囲です。不登校や通信制高校から大学受験を目指す場合、最初に必要なのは「学校と同じペースに戻ること」ではありません。出願に必要な条件を確認し、いまの生活リズムの中で続けられる学習量から設計することです。無理に量を増やして崩れるより、小さくても続く計画の方が、受験までの距離は確実に縮まります。
 
 黒田塾の不登校・通信制専門対策は、現在の学習状況と生活リズム、志望校の出願条件を並べることから始まります。東京大学教育学部を卒業した黒田清友が、学習計画の設計から個別指導までを直接担当します。オンライン中心で、自宅から受講できます。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年12月16日 ｜ 更新日：2026年12月20日
 
 **45分の無料「受験戦略診断」**
 
@@ -25,6 +25,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 **この記事の要点**
 
 - 不登校・通信制からでも、現在地の把握と段階的な学習計画で大学受験は目指せます。学習支援の範囲で伴走します。
+
+## 引用ブロック：不登校・通信制の大学受験の要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 根拠・確認先 |
+| --- | --- | --- |
+| 要点1 | 不登校・通信制からでも、現在地の把握と段階的な学習計画で大学受験は目指せます。学習支援の範囲で伴走します。 | 詳細は本文とFAQで確認 |
 
 ### 1. 何から始めればよいかが見えない
 
@@ -281,3 +289,20 @@ LINEで無料相談・登録1分
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
+
+[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=specialty-futoukou-tsushin)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 不登校・通信制の新しい学習ガイド
+
+- [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)
+- [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)
+- [不登校の子の勉強と保護者の関わり方](https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/)
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
+- [高卒認定から大学受験](https://kurodaschool.jp/study-guides/futoko-kousotsu-nintei-daigaku/)
+- [通信制高校の単位・評定](https://kurodaschool.jp/study-guides/tsushinsei-tanni-hyotei/)
+- [通信制高校のレポートの進め方](https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/)
+- [通信制高校のスクーリング](https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/)
+- [通信制高校から総合型・学校推薦型選抜](https://kurodaschool.jp/study-guides/tsushinsei-sogogata-suisen/)
+- [通信制高校への転入・編入](https://kurodaschool.jp/study-guides/tsushinsei-tennyu-hennyu/)
+
+料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。

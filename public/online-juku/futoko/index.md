@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
 
-不登校や通信制高校から大学受験を目指す場合、学校の進度と受験の準備を一人で両立するのが難しいことがあります。黒田塾では、通話が難しい時期はテキストや短いメッセージで進められるオンライン個別指導を行っています。
+結論として、オンライン塾で不登校から大学受験を支えるには、出席状況に合わせて通話なしでも進められる計画を作ることが先です。不登校や通信制高校から大学受験を目指す場合、学校の進度と受験の準備を一人で両立するのが難しいことがあります。黒田塾では、通話が難しい時期はテキストや短いメッセージで進められるオンライン個別指導を行っています。
 
 **この記事の要点**
 
@@ -17,6 +17,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 確認点: 出願資格と調査書の条件を先に確認する
 - 黒田塾は東大教育学部卒の塾長一人が、計画・授業・答案添削を全回担当する
 - 料金は月額24,000円〜・入塾金なし。45分の無料相談で進め方を確認できる
+
+## 引用ブロック：オンライン塾で不登校の子の大学受験を支えるの要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 根拠・確認先 |
+| --- | --- | --- |
+| 要点1 | 不登校の塾選びは、「出席状況に合わせた週の計画」の観点で比べると決めやすい | 詳細は本文とFAQで確認 |
+| 要点2 | 確認点: 出願資格と調査書の条件を先に確認する | 詳細は本文とFAQで確認 |
+| 要点3 | 黒田塾は東大教育学部卒の塾長一人が、計画・授業・答案添削を全回担当する | 詳細は本文とFAQで確認 |
+| 要点4 | 料金は月額24,000円〜・入塾金なし。45分の無料相談で進め方を確認できる | 詳細は本文とFAQで確認 |
 
 ## 不登校の塾を探す前に、最初に決めること
 
@@ -186,3 +197,18 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=online-juku-futoko)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 不登校・通信制の新しい学習ガイド
+
+- [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)
+- [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)
+- [不登校の子の勉強と保護者の関わり方](https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/)
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
+- [高卒認定から大学受験](https://kurodaschool.jp/study-guides/futoko-kousotsu-nintei-daigaku/)
+- [通信制高校の単位・評定](https://kurodaschool.jp/study-guides/tsushinsei-tanni-hyotei/)
+- [通信制高校のレポートの進め方](https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/)
+- [通信制高校のスクーリング](https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/)
+
+料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。

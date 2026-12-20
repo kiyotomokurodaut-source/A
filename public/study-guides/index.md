@@ -1615,3 +1615,28 @@ LINEで無料相談・登録1分
 - [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)
 - [勉強しない子への対応](https://kurodaschool.jp/study-guides/hogosha-benkyo-shinai-ko/)
 - [子どもの勉強時間の目安](https://kurodaschool.jp/study-guides/hogosha-benkyo-jikan-meyasu/)
+
+## 不登校・通信制・学び直し・社会人の新しい学習ガイド（20本）
+
+- [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)
+- [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)
+- [不登校の子の勉強と保護者の関わり方](https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/)
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
+- [高卒認定から大学受験](https://kurodaschool.jp/study-guides/futoko-kousotsu-nintei-daigaku/)
+- [通信制高校の単位・評定](https://kurodaschool.jp/study-guides/tsushinsei-tanni-hyotei/)
+- [通信制高校のレポートの進め方](https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/)
+- [通信制高校のスクーリング](https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/)
+- [通信制高校から総合型・学校推薦型選抜](https://kurodaschool.jp/study-guides/tsushinsei-sogogata-suisen/)
+- [通信制高校への転入・編入](https://kurodaschool.jp/study-guides/tsushinsei-tennyu-hennyu/)
+- [国語の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-kokugo/)
+- [社会の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-shakai/)
+- [理科基礎の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-rika-kiso/)
+- [中学英語の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-eigo/)
+- [中学数学の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-sugaku/)
+- [社会人の勉強時間の作り方](https://kurodaschool.jp/study-guides/shakaijin-benkyo-jikan/)
+- [社会人の資格勉強との両立](https://kurodaschool.jp/study-guides/shakaijin-shikaku-ryoritsu/)
+- [社会人のTOEIC勉強](https://kurodaschool.jp/study-guides/shakaijin-toeic-benkyo/)
+- [社会人の英検勉強](https://kurodaschool.jp/study-guides/shakaijin-eiken-benkyo/)
+- [社会人の大学院受験](https://kurodaschool.jp/study-guides/shakaijin-daigakuin-juken/)
+
+料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
