@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の立教大学専門対策は、志望校の出題形式と現在の答案を並べ、現代文・古文・漢文のどこで失点しているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、読解の手順の確認から記述答案の添削までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月12日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月20日
 
 **45分の無料「受験戦略診断」**
 
@@ -309,3 +309,21 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 ## 学部別・併願・逆引きの関連ページ
 
 [立教大学経営学部対策](https://kurodaschool.jp/specialty/rikkyo-keiei/)・ [立教大学文学部対策](https://kurodaschool.jp/specialty/rikkyo-bungaku/)
+
+## 立教大学の科目別対策ページ
+
+立教大学を目指す人の科目ごとの出題傾向と年間計画を、科目別ページに分けました。塾で頼む範囲と料金（月額24,000円〜・入塾金なし）は各ページに明示しています。
+
+- [立教大学 英語の塾・対策](https://kurodaschool.jp/specialty/rikkyo-eigo/)
+- [立教大学経営学部 英語の塾・対策](https://kurodaschool.jp/specialty/rikkyo-keiei-eigo/)
+- [MARCH 英語の塾・対策](https://kurodaschool.jp/specialty/march-eigo/)
+- [MARCH 数学の塾・対策](https://kurodaschool.jp/specialty/march-sugaku/)
+- [MARCH 国語の塾・対策](https://kurodaschool.jp/specialty/march-kokugo/)
+- [MARCH 日本史の塾・対策](https://kurodaschool.jp/specialty/march-nihonshi/)
+- [MARCH 世界史の塾・対策](https://kurodaschool.jp/specialty/march-sekaishi/)
+- [MARCH 政治・経済の塾・対策](https://kurodaschool.jp/specialty/march-seikei/)
+- [MARCH 小論文の塾・対策](https://kurodaschool.jp/specialty/march-shoronbun/)
+
+公式LINEで「立教大学志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

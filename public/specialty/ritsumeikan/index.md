@@ -8,7 +8,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 # 立命館大学の専門対策。
 方式ごとの配点と、基準点なしの総合点判定から組み立てる。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月12日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月20日
 
 立命館大学の2027年度一般選抜は、本学独自試験の3教科入試を中心に、全学統一方式・学部個別配点方式・薬学方式・理系型3教科方式・IR方式（英語資格試験利用型）・共通テスト併用方式・後期分割方式に分かれます。全学統一方式の文系は英語120点・国語100点・選択科目100点の320点、学部個別配点方式の文系型は選択科目が150点になる370点です。
 
@@ -314,3 +314,21 @@ LINEで無料相談・登録1分
 比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 立命館大学の科目別対策ページ
+
+立命館大学を目指す人の科目ごとの出題傾向と年間計画を、科目別ページに分けました。塾で頼む範囲と料金（月額24,000円〜・入塾金なし）は各ページに明示しています。
+
+- [立命館大学国際関係学部 英語の塾・対策](https://kurodaschool.jp/specialty/ritsumeikan-kokusai-kankei-eigo/)
+- [関関同立 英語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-eigo/)
+- [関関同立 英語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-eigo/)
+- [関関同立 数学の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-sugaku/)
+- [関関同立 国語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-kokugo/)
+- [関関同立 日本史の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-nihonshi/)
+- [関関同立 世界史の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-sekaishi/)
+- [関関同立 政治・経済の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-seikei/)
+- [関関同立 小論文の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-shoronbun/)
+
+公式LINEで「立命館大学志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

@@ -121,3 +121,16 @@ LINEで無料相談・登録1分
 ## あわせて確認したい対策ページ
 
 [中央大学対策](https://kurodaschool.jp/specialty/chuo/)・ [明治大学政治経済学部対策](https://kurodaschool.jp/specialty/meiji-seikei/)・ [法政大学対策](https://kurodaschool.jp/specialty/hosei/)・ [立教大学対策](https://kurodaschool.jp/specialty/rikkyo/)・ [慶應義塾大学法学部対策](https://kurodaschool.jp/specialty/keio-hogaku/)・ [料金とプラン](https://kurodaschool.jp/pricing/)
+
+## 科目別の対策ページ（MARCH）
+
+この学部を目指す人の科目ごとの出題傾向と年間計画は、MARCHの科目別ページにまとめています。塾で頼む範囲と料金（月額24,000円〜・入塾金なし）は各ページに明示しています。
+
+- [MARCH 英語の塾・対策](https://kurodaschool.jp/specialty/march-eigo/)
+- [MARCH 数学の塾・対策](https://kurodaschool.jp/specialty/march-sugaku/)
+- [MARCH 国語の塾・対策](https://kurodaschool.jp/specialty/march-kokugo/)
+- [MARCH 小論文の塾・対策](https://kurodaschool.jp/specialty/march-shoronbun/)
+
+公式LINEで「中央大学志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

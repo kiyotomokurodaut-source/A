@@ -242,3 +242,16 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 科目別の対策ページ（MARCH）
+
+この学部を目指す人の科目ごとの出題傾向と年間計画は、MARCHの科目別ページにまとめています。塾で頼む範囲と料金（月額24,000円〜・入塾金なし）は各ページに明示しています。
+
+- [MARCH 英語の塾・対策](https://kurodaschool.jp/specialty/march-eigo/)
+- [MARCH 数学の塾・対策](https://kurodaschool.jp/specialty/march-sugaku/)
+- [MARCH 国語の塾・対策](https://kurodaschool.jp/specialty/march-kokugo/)
+- [MARCH 小論文の塾・対策](https://kurodaschool.jp/specialty/march-shoronbun/)
+
+公式LINEで「明治大学志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

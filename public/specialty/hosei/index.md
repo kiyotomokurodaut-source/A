@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の法政大学専門対策は、志望学部の募集要項と現在の答案を並べ、英語・国語・社会（または文系数学）のどこで失点しているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月12日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月20日
 
 **45分の無料「受験戦略診断」**
 
@@ -319,3 +319,21 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 ## 学部別・併願・逆引きの関連ページ
 
 [法政大学経済学部対策](https://kurodaschool.jp/specialty/hosei-keizai/)・ [法政大学法学部対策](https://kurodaschool.jp/specialty/hosei-hogaku/)
+
+## 法政大学の科目別対策ページ
+
+法政大学を目指す人の科目ごとの出題傾向と年間計画を、科目別ページに分けました。塾で頼む範囲と料金（月額24,000円〜・入塾金なし）は各ページに明示しています。
+
+- [法政大学 英語の塾・対策](https://kurodaschool.jp/specialty/hosei-eigo/)
+- [法政大学 数学の塾・対策](https://kurodaschool.jp/specialty/hosei-sugaku/)
+- [MARCH 英語の塾・対策](https://kurodaschool.jp/specialty/march-eigo/)
+- [MARCH 数学の塾・対策](https://kurodaschool.jp/specialty/march-sugaku/)
+- [MARCH 国語の塾・対策](https://kurodaschool.jp/specialty/march-kokugo/)
+- [MARCH 日本史の塾・対策](https://kurodaschool.jp/specialty/march-nihonshi/)
+- [MARCH 世界史の塾・対策](https://kurodaschool.jp/specialty/march-sekaishi/)
+- [MARCH 政治・経済の塾・対策](https://kurodaschool.jp/specialty/march-seikei/)
+- [MARCH 小論文の塾・対策](https://kurodaschool.jp/specialty/march-shoronbun/)
+
+公式LINEで「法政大学志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

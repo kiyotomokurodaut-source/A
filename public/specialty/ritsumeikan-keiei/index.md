@@ -123,3 +123,16 @@ LINEで無料相談・登録1分
 ## あわせて確認したい対策ページ
 
 [立命館大学対策](https://kurodaschool.jp/specialty/ritsumeikan/)・ [同志社大学商学部対策](https://kurodaschool.jp/specialty/doshisha-shogaku/)・ [立教大学経営学部対策](https://kurodaschool.jp/specialty/rikkyo-keiei/)・ [明治大学経営学部対策](https://kurodaschool.jp/specialty/meiji-keiei/)・ [料金とプラン](https://kurodaschool.jp/pricing/)
+
+## 科目別の対策ページ（関関同立）
+
+この学部を目指す人の科目ごとの出題傾向と年間計画は、関関同立の科目別ページにまとめています。塾で頼む範囲と料金（月額24,000円〜・入塾金なし）は各ページに明示しています。
+
+- [関関同立 英語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-eigo/)
+- [関関同立 数学の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-sugaku/)
+- [関関同立 国語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-kokugo/)
+- [関関同立 小論文の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-shoronbun/)
+
+公式LINEで「立命館大学志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

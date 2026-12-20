@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # オンライン塾でMARCHを目指す。5大学の形式差から、頼む範囲を決める。
 
-指導： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月17日
+指導： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月20日
 
 MARCH（明治・青山学院・立教・中央・法政）は、同じ偏差値帯でも入試の形が違います。学部ごとに科目と配点が変わり、英語の比重、選択科目の扱い、共通テスト利用の有無も異なります。塾を選ぶときも、この違いを踏まえて「どこを任せるか」を決める必要があります。
 
@@ -392,4 +392,32 @@ MARCH対策の塾選びでは、併願5大学の配分を一つの計画で扱�
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
-早慶の科目別対策は、 [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)・ [早慶小論文の塾](https://kurodaschool.jp/specialty/sokei-shoronbun/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。
+## 「MARCH 塾」との役割分担と、科目別ページへの案内
+
+このページは、オンライン塾という形態でMARCH（明治・青山学院・立教・中央・法政）を目指す場合の受け皿です。併願5大学の配点から塾選び全体を考えたい場合は [MARCH塾はどこがいいか（併願5大学の配点で選ぶ）](https://kurodaschool.jp/specialty/march/)が主受けです。
+
+科目ごとの出題傾向と年間計画は、科目別ページに分けました。関西圏も併願する場合は [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)も確認できます。
+
+- [MARCH 数学の塾・対策](https://kurodaschool.jp/specialty/march-sugaku/)
+- [MARCH 国語の塾・対策](https://kurodaschool.jp/specialty/march-kokugo/)
+- [MARCH 日本史の塾・対策](https://kurodaschool.jp/specialty/march-nihonshi/)
+- [MARCH 世界史の塾・対策](https://kurodaschool.jp/specialty/march-sekaishi/)
+- [MARCH 政治・経済の塾・対策](https://kurodaschool.jp/specialty/march-seikei/)
+- [MARCH 小論文の塾・対策](https://kurodaschool.jp/specialty/march-shoronbun/)
+- [明治大学 英語の塾・対策](https://kurodaschool.jp/specialty/meiji-eigo/)
+- [立教大学 英語の塾・対策](https://kurodaschool.jp/specialty/rikkyo-eigo/)
+- [中央大学 英語の塾・対策](https://kurodaschool.jp/specialty/chuo-eigo/)
+- [法政大学 英語の塾・対策](https://kurodaschool.jp/specialty/hosei-eigo/)
+- [青山学院大学 英語の塾・対策](https://kurodaschool.jp/specialty/aoyama-gakuin-eigo/)
+- [明治大学 数学の塾・対策](https://kurodaschool.jp/specialty/meiji-sugaku/)
+- [中央大学 数学の塾・対策](https://kurodaschool.jp/specialty/chuo-sugaku/)
+- [法政大学 数学の塾・対策](https://kurodaschool.jp/specialty/hosei-sugaku/)
+- [明治大学法学部 英語の塾・対策](https://kurodaschool.jp/specialty/meiji-hogaku-eigo/)
+- [中央大学法学部 英語の塾・対策](https://kurodaschool.jp/specialty/chuo-hogaku-eigo/)
+- [立教大学経営学部 英語の塾・対策](https://kurodaschool.jp/specialty/rikkyo-keiei-eigo/)
+- [青山学院大学国際政治経済学部 英語の塾・対策](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei-eigo/)
+- [MARCH 英語の塾・対策](https://kurodaschool.jp/specialty/march-eigo/)
+
+公式LINEで「MARCH志望（オンライン）」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

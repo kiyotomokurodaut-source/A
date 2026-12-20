@@ -8,7 +8,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 # 関関同立の専門対策。
 4大学の配点と日程を並べ、第一志望から逆算する。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月12日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月20日
 
 関関同立（同志社大学・立命館大学・関西学院大学・関西大学）は、「関西の難関私大」と一括りに語られますが、2027年度の一般選抜は配点も日程も方式も大学ごとに違います。文系3教科の総点は、立命館大学の全学統一方式が320点、同志社大学と関西大学の3教科型が450〜500点、関西学院大学の学部個別日程が600点です。英語1科目の配点も、100点から300点まで開きます。
 
@@ -446,3 +446,24 @@ LINEで無料相談・登録1分
 - [立命館大学対策](https://kurodaschool.jp/specialty/ritsumeikan/)（学部別15ページ）
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 「関関同立 塾」との役割分担と、科目別ページへの案内
+
+このページは関関同立（関西・関西学院・同志社・立命館）4大学の専門対策のハブです。塾選びとして比べたい場合は [関関同立の塾（4大学対策のオンライン個別指導）](https://kurodaschool.jp/specialty/kankandoritsu-juku/)が主受けです。
+
+科目ごとの出題傾向と年間計画は科目別ページに分けました。首都圏も併願する場合は [MARCH塾の選び方](https://kurodaschool.jp/specialty/march/)も確認できます。
+
+- [関関同立 数学の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-sugaku/)
+- [関関同立 国語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-kokugo/)
+- [関関同立 日本史の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-nihonshi/)
+- [関関同立 世界史の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-sekaishi/)
+- [関関同立 政治・経済の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-seikei/)
+- [関関同立 小論文の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-shoronbun/)
+- [関関同立 英語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-eigo/)
+- [同志社大学 数学の塾・対策](https://kurodaschool.jp/specialty/doshisha-sugaku/)
+- [同志社大学法学部 英語の塾・対策](https://kurodaschool.jp/specialty/doshisha-hogaku-eigo/)
+- [立命館大学国際関係学部 英語の塾・対策](https://kurodaschool.jp/specialty/ritsumeikan-kokusai-kankei-eigo/)
+
+公式LINEで「関関同立志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

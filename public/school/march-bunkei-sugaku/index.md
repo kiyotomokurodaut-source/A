@@ -2,12 +2,12 @@
 title: "東大卒の塾長が教えるMARCH文系数学の対策｜5大学の方式差"
 url: "https://kurodaschool.jp/school/march-bunkei-sugaku/"
 description: "MARCHの文系数学は、5大学で方式も配点も違うため、併願の設計が対策の中心になります。5大学の表の作り方、過去問15回分の回し方、共通テスト利用の位置づけを東大教育学部卒が整理します。"
-updated: "2026-12-08"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCHの文系数学は、5大学の方式差を並べてから併願で対策する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月8日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月20日
 
 **この記事の結論**：MARCHの文系数学は、1校ぶんの対策を厚くするより、5大学の方式を並べて「どこで数学を使うか」を決めるほうが効きます。①5大学×志望学部の方式・配点・形式を1枚の表にする②数学を使う3校に絞る③過去問は1校3年分・合計9〜15回を、型の記録→時間内→書き直しの順で回す、の3つで組みます。配点の低い科目に時間を割かないことが、MARCH併願の最大のポイントです。
 
@@ -196,3 +196,16 @@ MARCHの文系数学は、1校ぶんを厚くするより、5大学の方式を�
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)にまとめています。
+
+## 科目別・大学群別の対策ページ
+
+MARCH 数学とあわせて、大学群・科目別の出題傾向と年間計画も確認できます。塾で頼む範囲と料金は各ページに明示しています。
+
+- [MARCH 数学の塾・対策](https://kurodaschool.jp/specialty/march-sugaku/)
+- [明治大学 数学の塾・対策](https://kurodaschool.jp/specialty/meiji-sugaku/)
+- [中央大学 数学の塾・対策](https://kurodaschool.jp/specialty/chuo-sugaku/)
+- [法政大学 数学の塾・対策](https://kurodaschool.jp/specialty/hosei-sugaku/)
+
+公式LINEで「MARCH 数学」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)

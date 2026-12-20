@@ -2,12 +2,12 @@
 title: "関関同立の塾・黒田塾｜4大学対策のオンライン個別指導"
 url: "https://kurodaschool.jp/specialty/kankandoritsu-juku/"
 description: "関関同立対策なら黒田塾。4大学の総点と英語の配点、費用、始める時期を並べ、塾に頼む範囲を1つに絞ります。東大教育学部卒の代表が全回担当、東大卒の代表が全回担当。入塾金なし・費用は月額のみです。"
-updated: "2026-12-12"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関関同立塾。4大学の配点と日程を並べてから決める。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月12日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月20日
 
 **この記事の結論**：関関同立の塾選びは、大学名から入るより、①受ける日程②3教科の総点③英語の配点の3つを先に決めるほうが外れません。文系3教科の総点は立命館320点から関西学院600点まで開き、英語1科目の重みも120点から300点まで違います。塾に頼む範囲は「英語の答案の添削」「過去問の直し」「週の計画管理」のどれか1つに絞り、4大学ぶんの過去問を同じ量だけ解こうとしないことが要点です。
 
@@ -265,3 +265,26 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 塾を選ぶ前に、志望校の英語の形式と今の失点を突き合わせておくと判断が早くなります。4大学の形式の差は [関関同立の英語の対策](https://kurodaschool.jp/study-guides/kankandoritsu-eigo/)にまとめています。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 「関関同立 塾」を探している方へ：このページと関連ページの役割
+
+関関同立（関西・関西学院・同志社・立命館）の塾を探している方へ。黒田塾は、東京大学教育学部卒の塾長・黒田清友が計画・授業・答案添削まで全回を一人で担当するオンライン個別指導塾で、料金は月額24,000円〜の5プラン（税込・月4セット）、入塾金はありません。このページは「関関同立 塾」の主受けとして、4大学の配点と日程から塾で頼む範囲を決めるためのページです。
+
+4大学の専門対策の全体像は [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)、科目ごとの傾向と計画は下の科目別ページ、首都圏の併願先としては [MARCH塾の選び方](https://kurodaschool.jp/specialty/march/)もあわせて確認できます。
+
+### 関関同立の科目別・大学別対策
+
+- [関関同立 数学の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-sugaku/)
+- [関関同立 国語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-kokugo/)
+- [関関同立 日本史の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-nihonshi/)
+- [関関同立 世界史の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-sekaishi/)
+- [関関同立 政治・経済の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-seikei/)
+- [関関同立 小論文の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-shoronbun/)
+- [関関同立 英語の塾・対策](https://kurodaschool.jp/specialty/kankandoritsu-eigo/)
+- [同志社大学 数学の塾・対策](https://kurodaschool.jp/specialty/doshisha-sugaku/)
+- [同志社大学法学部 英語の塾・対策](https://kurodaschool.jp/specialty/doshisha-hogaku-eigo/)
+- [立命館大学国際関係学部 英語の塾・対策](https://kurodaschool.jp/specialty/ritsumeikan-kokusai-kankei-eigo/)
+
+公式LINEで「関関同立志望」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
