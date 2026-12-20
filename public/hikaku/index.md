@@ -1,5 +1,5 @@
 ---
-title: "東大卒の塾長が教える塾の形態比較｜個別・集団・オンライン"
+title: "塾の形態比較｜個別・集団・オンライン・家庭教師の選び方"
 url: "https://kurodaschool.jp/hikaku/"
 description: "個別指導・集団・オンライン・家庭教師の4形態を、進度・質問・計画・費用の5つの軸で並べます。任せる範囲の決め方、1回あたりと年間総額の作り方、併用の組み方までを整理します。"
 updated: "2026-12-20"
@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 塾の形態比較は、4つの型と「任せる範囲」で決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月8日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月20日
 
 **この記事の結論**：塾は個別指導・集団・オンライン個別・家庭教師の4形態に分かれ、どれが上ということはありません。決め手になるのは①進度を誰が決めるか②質問と添削が授業の外にあるか③費用を回数で積むか学年で決まるか、の3点です。先に「授業・計画・添削のどれを外に任せるか」を決めると、形態は1つか2つに絞れます。費用は月額ではなく、1回あたりと12か月の総額に直して比べてください。
 
@@ -22,6 +22,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 費用は月額・1回あたり・12か月総額の3つに直すと、同じ土俵で比べられる
 - 併用は「集団で進度、オンラインで添削」のように役割を分けると破綻しにくい
 - 黒田塾は授業・計画・添削を代表1人が担当。大人数の競争環境は向かない
+
+## 引用ブロック：塾の形態比較の要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 根拠・確認先 |
+| --- | --- | --- |
+| 要点1 | 4形態は「進度を誰が決めるか」と「授業の外に何があるか」で分かれる | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本 |
+| 要点2 | 先に決めるのは形態ではなく、授業・計画・添削のうち外に任せる範囲 | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本 |
+| 要点3 | 費用は月額・1回あたり・12か月総額の3つに直すと、同じ土俵で比べられる | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本 |
+| 要点4 | 併用は「集団で進度、オンラインで添削」のように役割を分けると破綻しにくい | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本 |
+| 要点5 | 黒田塾は授業・計画・添削を代表1人が担当。大人数の競争環境は向かない | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本 |
 
 ## 4形態を5つの軸で並べる
 
@@ -166,6 +178,28 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 オンライン塾を形態から比べる場合は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で授業の形式・料金・添削の範囲を並べて確認できます。
+
+## 料金・比較・塾選びの確認ページ
+
+形態別費用の考え方、体験授業の判断基準、追加費用・解約条件・振替・担当固定など、契約前に確認する項目を個別ページで整理しています。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。
+
+- [塾の形態別費用の考え方](https://kurodaschool.jp/hikaku/keitai-betsu-hiyo-kangaekata/)
+- [個別・集団・映像授業の3形態比較](https://kurodaschool.jp/hikaku/kobetsu-shudan-eizo-3keitai/)
+- [塾長直接指導と講師派遣型の違い](https://kurodaschool.jp/hikaku/jukucho-chokusei-vs-haken/)
+- [無料相談と体験授業の使い分け](https://kurodaschool.jp/hikaku/muryo-sodan-vs-taiken/)
+- [体験授業の後の判断基準](https://kurodaschool.jp/hikaku/taiken-go-handan/)
+- [兄弟姉妹の塾費用](https://kurodaschool.jp/hikaku/kyodai-juku-hiyo/)
+- [季節講習の費用確認](https://kurodaschool.jp/hikaku/kisetsu-koshu-hiyo-kakunin/)
+- [塾の追加費用一覧](https://kurodaschool.jp/hikaku/tsuika-hiyo-ichiran/)
+- [塾の解約・退塾条件の確認](https://kurodaschool.jp/hikaku/kaiyaku-joken-kakunin/)
+- [塾の振替・欠席時の扱い](https://kurodaschool.jp/hikaku/furikae-kesseki/)
+- [担当講師の固定と交代条件](https://kurodaschool.jp/hikaku/tanto-kotei-kotai/)
+- [塾の授業回数の決め方](https://kurodaschool.jp/hikaku/jugyo-kaisu-kimekata/)
+- [塾で受ける科目数の決め方](https://kurodaschool.jp/hikaku/kamokusuu-erabikata-hiyo/)
+- [塾の口コミ・評判の読み方](https://kurodaschool.jp/hikaku/kuchikomi-yomikata/)
+- [塾の合格実績の読み方](https://kurodaschool.jp/hikaku/goukaku-jisseki-yomikata/)
+- [保護者への報告体制の比較](https://kurodaschool.jp/hikaku/hogosha-hokoku-taisei/)
+- [塾の併用の費用設計](https://kurodaschool.jp/hikaku/heiyou-hiyo-sekkei/)
 
 ## 塾の形態比較についてよくある質問
 
