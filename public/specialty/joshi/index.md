@@ -1,12 +1,11 @@
 ---
-title: "女子大受験に強い塾・黒田塾｜津田塾・東京女子・日本女子"
+title: "女子大 塾・黒田塾｜津田塾・東京女子・日本女子"
 url: "https://kurodaschool.jp/specialty/joshi/"
 description: "女子大受験の対策なら黒田塾。津田塾大学・東京女子大学・日本女子大学など、英語の記述や国語の比重など大学ごとの個性に合わせ、志望大学の形式に絞った計画と添削を東大卒講師が個別に担当します。"
 updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 女子大専門対策。
-大学ごとの個性に合わせ、形式から逆算する。
+# 女子大 塾｜大学ごとの個性に合わせ、形式から逆算する。
 
 女子大学の入試は、大学ごとの個性が際立っているのが特徴です。津田塾大学の英語の記述、東京女子大学の科目構成、日本女子大学の学部ごとの出題など、同じ「女子大」でも対策はまったく変わります。募集規模が大きくない分、大学別の形式情報も手に入りにくく、一般的な受験勉強の進め方だけでは形式への対応が遅れがちです。
 
@@ -105,6 +104,23 @@ LINEで無料相談・登録1分
 志望校の組み合わせと共通テスト得点率の目安をまとめた学習ガイドです。
 
 - [女子大学の併願](https://kurodaschool.jp/study-guides/joshi-dai-heigan/)
+
+## 女子大 塾｜科目別・地域別の受け皿
+
+「女子大 塾」で探す方の主受けはこのページです。科目ごとの型は科目別ページ、大学ごとの詳細は大学別ページで扱います。
+
+- [女子大 英語 塾](https://kurodaschool.jp/specialty/joshi-eigo/)
+- [女子大 国語 塾](https://kurodaschool.jp/specialty/joshi-kokugo/)
+- [女子大 小論文 塾](https://kurodaschool.jp/specialty/joshi-shouronbun/)
+- [津田塾大学 英語 塾](https://kurodaschool.jp/specialty/tsuda-eigo/)
+- [東京女子大学 英語 塾](https://kurodaschool.jp/specialty/tokyo-joshi-eigo/)
+- [日本女子大学 国語 塾](https://kurodaschool.jp/specialty/nihon-joshi-kokugo/)
+- [奈良女子大学 英語 塾](https://kurodaschool.jp/specialty/nara-joshi-eigo/)
+- [お茶の水女子大学 英語 塾](https://kurodaschool.jp/specialty/ochanomizu-eigo/)
+
+公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
 
 ## 女子大対策についてよくある質問
 

@@ -137,6 +137,17 @@ LINEで無料相談・登録1分
 - [北九州市立大学に強い塾](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/)
 - [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)
 
+## 九州・沖縄の国公立 塾｜科目別・地域別の受け皿
+
+このページは地域全体の大学受験の受け皿です。国公立大学に絞った配点設計と併願の組み方は、地域別国公立ハブで扱います。
+
+- [九州・沖縄の国公立 塾](https://kurodaschool.jp/specialty/kyushu-okinawa-kokkouritsu-juku/)
+- [地方国公立 塾（全体）](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)
+
+公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
+
 ## 九州・沖縄の対策についてよくある質問
 
 九州・沖縄から首都圏や関西の大学を目指せますか？

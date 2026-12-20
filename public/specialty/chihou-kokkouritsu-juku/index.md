@@ -1,11 +1,11 @@
 ---
-title: "地方国公立に強い塾・黒田塾｜地元国公立の個別指導"
+title: "地方国公立 塾・黒田塾｜地元国公立の個別指導"
 url: "https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/"
 description: "地方国公立対策なら黒田塾。地元の国公立大学を目指す受験生向けに、共通テストと二次試験の配分を大学ごとに設計するオンライン個別指導です。地元に専門塾がなくても、志望大学に合わせた計画と答案添削を受けられます。東大卒の代表が担当します。"
 updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 地方国公立対策は、地元大学の配点に絞って設計する
+# 地方国公立 塾｜地元大学の配点に絞って設計する
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日｜更新日：2026年12月1日
 
@@ -257,6 +257,25 @@ LINEで無料相談・登録1分
 
 - [国公立と私立の併願](https://kurodaschool.jp/study-guides/kokuritsu-shiritsu-heigan/)
 - [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)
+
+## 地方国公立 塾｜科目別・地域別の受け皿
+
+「地方国公立 塾」で探す方の主受けはこのページです。地域ごとの国公立大学の顔ぶれと併願の組み方は地域別ハブ、科目ごとの型は科目別ページで扱い、重ならないよう分けています。
+
+- [北海道・東北の国公立 塾](https://kurodaschool.jp/specialty/hokkaido-tohoku-kokkouritsu-juku/)
+- [関東・甲信越の国公立 塾](https://kurodaschool.jp/specialty/kanto-koshinetsu-kokkouritsu-juku/)
+- [北陸・東海の国公立 塾](https://kurodaschool.jp/specialty/hokuriku-tokai-kokkouritsu-juku/)
+- [近畿地方 国公立 塾](https://kurodaschool.jp/specialty/kinki-kokkouritsu-juku/)
+- [中国・四国の国公立 塾](https://kurodaschool.jp/specialty/chugoku-shikoku-kokkouritsu-juku/)
+- [九州・沖縄の国公立 塾](https://kurodaschool.jp/specialty/kyushu-okinawa-kokkouritsu-juku/)
+- [地方国公立 英語 塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-eigo/)
+- [地方国公立 数学 塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-sugaku/)
+- [地方国公立 小論文 塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-shouronbun/)
+- [国公立大学に強い塾（全体）](https://kurodaschool.jp/specialty/kokkouritsu/)
+
+公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[LINEで無料相談する](https://lin.ee/VKV65IQ)
 
 ## 地方国公立の対策についてよくある質問
 
