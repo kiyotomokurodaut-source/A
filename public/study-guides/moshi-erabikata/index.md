@@ -164,3 +164,9 @@ LINEで無料相談・登録1分
 結果票の読み方は [模試の結果の見方](https://kurodaschool.jp/study-guides/moshi-kekka-mikata/)、復習の手順は [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)にまとめています。選ぶ段階で復習日まで決めておくことが、この流れを回す鍵です。
 
 判定が悪かったときの立て直しは、 [模試の結果が悪いときにやること](https://kurodaschool.jp/study-guides/moshi-kekka-warui/)の手順で、3日以内に見直しを始めます。
+
+## 模試と過去問の優先順位はこちら
+
+模試の選び方に加え、時期別の模試と過去問の配分と記録のつなげ方をまとめました。
+
+- [模試と過去問どちらを優先すべきか](https://kurodaschool.jp/study-guides/moshi-to-kakomon-yuusen/)

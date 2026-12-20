@@ -2,7 +2,7 @@
 title: "共通テスト利用入試の仕組みと併願戦略｜出願の決め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/"
 description: "共通テスト利用入試の仕組みと併願戦略を解説します。方式の種類、ボーダーの読み方、安全校・実力相応校・挑戦校の組み立て方、自己採点後の動きまで、私立大学の出願を失敗しないための判断手順を整理します。"
-updated: "2026-12-17"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト利用入試は「仕組みの理解」と「併願の設計」で差がつく
@@ -179,3 +179,10 @@ LINEで無料相談・登録1分
 共通テスト利用の方式を読むときは、得点の使い方が方式ごとに違う点に注意します。用語の意味は [共通テスト利用入試](https://kurodaschool.jp/terms/kyotsu-riyo/)・ [二段階選抜](https://kurodaschool.jp/terms/nijidankai-senbatsu/)・ [傾斜配点](https://kurodaschool.jp/terms/keisha-haiten/)で確認できます。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 一般との比較と出願校数はこちら
+
+仕組みと併願戦略に加え、一般選抜との受かりやすさの比べ方と出願校数の決め方をまとめました。
+
+- [共通テスト利用と一般どちらが受かりやすいか](https://kurodaschool.jp/study-guides/kyotsu-riyo-vs-ippan/)
+- [共通テスト利用は何校出願すべきか](https://kurodaschool.jp/study-guides/kyotsu-riyo-nankou/)

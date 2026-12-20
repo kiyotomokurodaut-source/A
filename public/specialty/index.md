@@ -1276,3 +1276,19 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 併願・方式選択の判断ガイド
+
+早稲田・慶應・MARCH・関関同立の方式選択と併願設計を、得点期待値と科目一致で判断するためのガイドです。
+
+- [早稲田商 数学型と地歴公民型どちらが有利か](https://kurodaschool.jp/study-guides/waseda-sho-sugaku-vs-chireki/)
+- [慶應経済 数学型と地歴型どちらを選ぶか](https://kurodaschool.jp/study-guides/keio-keizai-sugaku-vs-chireki/)
+- [慶應商 A方式とB方式どちらが有利か](https://kurodaschool.jp/study-guides/keio-sho-a-vs-b/)
+- [MARCHで数学受験できる学部と選び方](https://kurodaschool.jp/study-guides/march-sugaku-juken-gakubu/)
+- [MARCH共通テスト利用と一般の併願設計](https://kurodaschool.jp/study-guides/march-kyotsu-riyo-to-ippan/)
+- [関関同立と産近甲龍の併願パターン](https://kurodaschool.jp/study-guides/kankandoritsu-sankinkoryu-heigan/)
+- [早慶併願の組み方｜早稲田と慶應の両立設計](https://kurodaschool.jp/study-guides/sokei-heigan-kumikata/)
+- [共通テスト利用と一般どちらが受かりやすいか](https://kurodaschool.jp/study-guides/kyotsu-riyo-vs-ippan/)
+- [共通テスト利用は何校出願すべきか](https://kurodaschool.jp/study-guides/kyotsu-riyo-nankou/)
+- [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)
+- [私立文系で数学選択は有利か｜判断基準](https://kurodaschool.jp/study-guides/shiritsu-bunkei-sugaku-sentaku/)

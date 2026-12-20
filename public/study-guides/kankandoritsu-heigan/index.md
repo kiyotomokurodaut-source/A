@@ -173,3 +173,9 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 産近甲龍との併願パターンはこちら
+
+関関同立同士の組み方に加え、産近甲龍を滑り止めに組み込む日程と水準の設計をまとめました。
+
+- [関関同立と産近甲龍の併願パターン](https://kurodaschool.jp/study-guides/kankandoritsu-sankinkoryu-heigan/)

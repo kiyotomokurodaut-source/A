@@ -2,7 +2,7 @@
 title: "慶應経済A方式とは｜B方式との違いと3科目の配分の決め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/keio-keizai-a/"
 description: "慶應義塾大学経済学部のA方式（英語・数学・小論文）の対策を整理します。B方式との違いと選び方、数学の出題の性格、小論文の備え、3科目の配分をどう決めるかまでをまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應経済A方式は、英語・数学・小論文の配分を先に決める
@@ -161,3 +161,9 @@ A方式とB方式のどちらで出すかを決めたあと、小論文と英語
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
 
 慶應経済A方式の科目別対策は、 [慶應英語の塾](https://kurodaschool.jp/specialty/keio-eigo/)・ [早慶文系数学の塾](https://kurodaschool.jp/specialty/sokei-bunkei-sugaku/)、早慶全体は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)もご覧ください。
+
+## 数学型と地歴型の選び方はこちら
+
+A方式の内容に加え、地歴で受ける方式との合計の振れ幅の比べ方をまとめました。
+
+- [慶應経済 数学型と地歴型どちらを選ぶか](https://kurodaschool.jp/study-guides/keio-keizai-sugaku-vs-chireki/)
