@@ -629,3 +629,21 @@ LINEで無料相談・登録1分
 - [推薦入試の書類の書き方と注意点](https://kurodaschool.jp/study-guides/suisen-shorui-kakikata/)
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
+
+## 大学別 推薦・総合型対策（公立・私立）
+
+私立大学の推薦・総合型は、公募制推薦か総合型か、専願か併願か、評定などの出願条件が募集単位ごとに異なります。各ページで公式学生募集要項の確認手順、志望理由書・小論文・面接の準備を整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
+
+- [國學院大學の推薦・総合型対策](https://kurodaschool.jp/specialty/kokugakuin-suisen/)
+- [武蔵大学の推薦・総合型対策](https://kurodaschool.jp/specialty/musashi-suisen/)
+- [愛知県立大学の推薦・総合型対策](https://kurodaschool.jp/specialty/aichi-kenritsu-suisen/)
+- [兵庫県立大学の推薦・総合型対策](https://kurodaschool.jp/specialty/hyogo-kenritsu-suisen/)
+- [県立広島大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kenritsu-hiroshima-suisen/)
+- [名古屋市立大学の推薦・総合型対策](https://kurodaschool.jp/specialty/nagoya-shiritsu-suisen/)
+- [神戸市外国語大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-suisen/)
+- [高崎経済大学の推薦・総合型対策](https://kurodaschool.jp/specialty/takasaki-keizai-suisen/)
+- [長野大学の推薦・総合型対策](https://kurodaschool.jp/specialty/nagano-suisen/)
+- [静岡県立大学の推薦・総合型対策](https://kurodaschool.jp/specialty/shizuoka-kenritsu-suisen/)
+- [横浜市立大学の推薦・総合型対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-suisen/)
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
