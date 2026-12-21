@@ -6089,8 +6089,17 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/chugaku-juken/",
         },
-    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _s87_extra_qa() + _s88_extra_qa() + _s89_extra_qa() + _s90_extra_qa() + _s91_extra_qa() + _r371c_qa() + _r372b_qa() + _r373a_qa() + _r373c_qa() + _r374a_qa() + _r374b_qa() + _r374c_qa() + _r375a_qa() + _r376b_qa() + _r387c_qa() + _r392d_qa() + _r397d_qa() + _r399e_qa()
+    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _s87_extra_qa() + _s88_extra_qa() + _s89_extra_qa() + _s90_extra_qa() + _s91_extra_qa() + _r371c_qa() + _r372b_qa() + _r373a_qa() + _r373c_qa() + _r374a_qa() + _r374b_qa() + _r374c_qa() + _r375a_qa() + _r376b_qa() + _r387c_qa() + _r392d_qa() + _r397d_qa() + _r399e_qa() + _r405d_qa()
 
+
+
+def _r405d_qa() -> list[dict]:
+    """r405d ウェーブD: 無料教材・オーダーメイド・保護者同席必須・指名検索受けのQ&A
+    （tools/r405d_facts_qa.json、tools/r405d_wave.py が生成）。"""
+    path = ROOT / "tools" / "r405d_facts_qa.json"
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
 
 def _s89_extra_qa() -> list[dict]:
     """第89弾で新設したページと公開データ4ページのQ&A（tools/s89_facts_qa.json、生成器が出力）。"""
