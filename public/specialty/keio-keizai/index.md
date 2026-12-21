@@ -325,9 +325,3 @@ A方式とB方式のどちらで出るかで、英語・数学・小論文の配
 早慶 塾の選び方と費用は [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)で整理しています。
 
 慶應経済学部の数学を参考書の順番で進める場合は、 [慶應義塾大学 経済学部 数学の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/keio-keizai-sugaku/)をご覧ください。
-## 出題データ・逆引きで確かめる
-
-形式・分野傾向・配点の見方は、検証方法と出典を明記した公開データで確認できます。
-
-- [逆引き：数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
-- [逆引き：数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)

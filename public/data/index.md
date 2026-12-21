@@ -70,38 +70,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 複数出典で照合できた2019〜2026年の40問を、年度・大問番号・出題分野で整理しています。
 
-### [早稲田商学部数学の出題データ](https://kurodaschool.jp/data/waseda-shogaku-math/)
-
-数学型（90分・60点・大問3題）の形式、分野傾向、平均点推移を検証できる範囲で整理しています。
-
-### [MARCH英語の出題形式データ](https://kurodaschool.jp/data/march-eigo-data/)
-
-明治・青山学院・立教・中央・法政の英語形式の違いを比較しています。
-
-### [東大英語の出題データ](https://kurodaschool.jp/data/todai-eigo-data/)
-
-二次試験英語（120分・120点・大問5題）の大問構成を整理しています。
-
-### [逆引き：数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
-
-数学の配点比率が高い学部・方式を比率で比べられます。
-
-### [逆引き：確率が頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
-
-公開データ6本の実測で、確率・場合の数の割合を並べています。
-
-### [逆引き：記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
-
-記述中心の大学・科目を形式で逆引きできます。
-
-### [逆引き：小論文配点がある学部](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/)
-
-小論文・論文テストの配点がある学部を並べています。
-
-### [逆引き：数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
-
-文系学部で数学を使える方式を方式名まで書き出しています。
-
 今後、他の科目・他の大学の出題記録も、同じ形式（JSON＋CSV＋本文）で追加する予定です。追加した場合はこのページとサイトマップ、llms.txtに反映されます。
 
 旧帝大・一橋の理系数学については、1998〜2026年の全640問を集計した分析記事 [旧帝大・一橋の理系数学｜29年・640問の出題分野データ](https://kurodaschool.jp/study-guides/nijishiken-math-data-kyuteidai/)も公開しています。
@@ -126,8 +94,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E5%85%AC%E9%96%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
 
 ## 引用のしかた
-
-各データセットは [クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)で公開しています。出典としてデータ名とURLを明記すれば、引用・再利用できます。
 
 数値を引用するときは、どのデータの、いつの版かを添えてください。たとえば「黒田塾『東大文系数学 過去問データベース（1977〜2026年）』（https://kurodaschool.jp/data/todai-bunkei-math-50years/、2026年11月28日更新）」のように書きます。
 
