@@ -485,6 +485,9 @@ LINEで無料相談・登録1分
 目的別の選び方は [大学受験 オンライン塾 おすすめ](https://kurodaschool.jp/online-juku/osusume/)、型の比較は [オンライン塾 比較](https://kurodaschool.jp/online-juku/hikaku/)にまとめています。
 
 迷ったら、公式LINEの無料相談で現在地を送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プラン（/pricing/）](https://kurodaschool.jp/pricing/)が正本です。
+## 東大過去問の型別データベース
+
+東大の大問の型を1問1URLで、必要時間の目安・失点箇所・対策まで整理した [過去問データベース](https://kurodaschool.jp/kakomon-db/)を用意しました。
 
 ## 東大対策についてよくある質問
 
