@@ -470,3 +470,11 @@ LINEで無料相談・登録1分
 - [東京女子大学](https://kurodaschool.jp/specialty/tokyo-joshi/)
 - [東京理科大学](https://kurodaschool.jp/specialty/tokyo-rika/)
 - [東京都立大学](https://kurodaschool.jp/specialty/tokyo-toritsu/)
+
+## まず簡易AI診断で現在地を確認する（東京都の大学受験対策。志望校の形式から、計画を逆算する。）
+
+志望校と今のつまずきが分かれば、次にやることは絞れます。黒田塾の簡易AI診断は、学年・志望校レベル・困っている教科・1日の学習時間から、今の進め方の弱点と優先順位をその場で整理する無料の診断です。結果を見てから、必要なら公式LINEの無料相談で代表・黒田清友（東京大学教育学部卒）が答案と計画を直接確認します。
+
+相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
+
+[簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
