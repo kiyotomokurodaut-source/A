@@ -10,6 +10,168 @@
     <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kurodaschool.jp/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>内申点計算ツール｜9教科の合計と評定平均｜黒田塾</title>
+      <link>https://kurodaschool.jp/tools/naishin-keisan/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/tools/naishin-keisan/</guid>
+      <description>中学校9教科の評定から内申点の合計・評定平均・倍率をかけた換算値を計算する無料ツールです。都道府県や高校ごとに方式が違うため、倍率と換算満点は自分の地域の方式に合わせて入力してください。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト得点調整の考え方と計算モデル｜黒田塾</title>
+      <link>https://kurodaschool.jp/tools/kyotsu-tokuten-chosei/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/tools/kyotsu-tokuten-chosei/</guid>
+      <description>共通テストの得点調整がなぜ行われるのかを一般論として説明し、平均と標準偏差を使った線形換算モデルで調整後の点数の動きを試算できる無料ツールです。公式の調整方法そのものではありません。</description>
+      <category>共通テスト</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>過去問目標点計算｜安全マージン込みの科目目標｜黒田塾</title>
+      <link>https://kurodaschool.jp/tools/kakomon-mokuhyo/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/tools/kakomon-mokuhyo/</guid>
+      <description>自分で設定した目標合計点に安全マージンを上乗せし、過去問演習での科目ごとの目標点と現在の得点との差を計算する無料ツールです。合格最低点は大学・年度で違うため、要項や公表資料で確認した数字を入力してください。</description>
+      <category>学習計画・復習</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>偏差値→得点換算ツール｜平均・標準偏差から計算｜黒田塾</title>
+      <link>https://kurodaschool.jp/tools/hensachi-kansan/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/tools/hensachi-kansan/</guid>
+      <description>模試の平均点と標準偏差から、得点→偏差値と目標偏差値→必要得点の両方向を換算する無料ツールです。偏差値は集団の中での位置を示す数字で、母集団が違えば同じ得点でも値が変わります。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>合格点までの科目配分シミュレータ｜黒田塾</title>
+      <link>https://kurodaschool.jp/tools/goukaku-haibun/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/tools/goukaku-haibun/</guid>
+      <description>目標合計点と科目ごとの満点・現在点・伸ばしやすさから、合格点までに必要な上積みを科目へ配分する無料シミュレータです。配点は志望校の要項で確認した数字を入力してください。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>計算ツール一覧｜配分・内申・偏差値・過去問｜黒田塾</title>
+      <link>https://kurodaschool.jp/tools/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/tools/</guid>
+      <description>合格点までの科目配分、共通テスト得点調整のモデル、内申点、偏差値換算、過去問目標点をブラウザ内で計算できる無料ツール集です。入力は送信されず、配点や目標点は要項で確認した数字を使います。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>得点調整とは｜共通テストで科目差をならす仕組み｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/tokuten-chosei/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/tokuten-chosei/</guid>
+      <description>得点調整は、選択科目間の難易差による有利・不利を是正するために得点を統計的に換算する仕組みです。実施の有無や方法は年度ごとに公式発表されるため、一般論として整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>滑り止めとは｜併願校の組み立て方と注意点｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/suberidome/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/suberidome/</guid>
+      <description>滑り止めは第一志望に届かなかった場合に進学できるよう併願する大学のことです。実力相応校との違い、併願の組み立ての考え方を整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>素点とは｜換算前の点数と傾斜配点との違い｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/soten/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/soten/</guid>
+      <description>素点は換算や調整を受ける前の、そのままの得点のことです。大学の選考で使われる換算後の点数との違い、自己採点の素点をどう扱うかを整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テストとは｜国公立・私立での使われ方｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/kyotsu-test/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/kyotsu-test/</guid>
+      <description>共通テスト（大学入学共通テスト）の位置づけを、国公立大学の一次試験としての役割、私立大学での利用、二次試験との関係から整理します。科目・配点・日程は年度の公式発表で確認してください。</description>
+      <category>共通テスト</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>換算点とは｜配点比率で直した後の点数の読み方｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/kansanten/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/kansanten/</guid>
+      <description>換算点は素点を大学の配点比率などで直した後の点数です。素点との違い、科目配分の計算で換算後の点数を使う理由を整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>過去問とは｜使い方と目標点の立て方｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/kakomon/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/kakomon/</guid>
+      <description>過去問は志望校で実際に出題された問題のことで、出題傾向の把握と目標点設定に使います。解く時期、採点の基準、複数年分で見る理由を整理します。</description>
+      <category>学習計画・復習</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>一般選抜とは｜推薦・総合型との違いと位置づけ｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/ippan-senbatsu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/ippan-senbatsu/</guid>
+      <description>一般選抜は学力検査を中心に合否を決める入試方式で、学校推薦型選抜・総合型選抜と並ぶ柱です。共通テストや二次試験との関係を整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>標準偏差とは｜得点の散らばりと偏差値の関係｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/hyojun-hensa/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/hyojun-hensa/</guid>
+      <description>標準偏差は得点の散らばりの大きさを表す数値で、偏差値や得点調整の換算に使われます。平均点だけでは偏差値は求まらず、標準偏差が必要になる理由を整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>偏差値とは｜平均50の物差しと模試での読み方｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/hensachi/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/hensachi/</guid>
+      <description>偏差値は平均点を50として、集団の中で自分の得点が平均からどれだけ離れているかを標準偏差を単位に表した数値です。模試の母集団が違えば同じ得点でも値が変わる点が重要です。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>合格最低点とは｜目標設定での使い方と注意点｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/goukaku-saiteiten/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/goukaku-saiteiten/</guid>
+      <description>合格最低点は合格者の中で最も低かった点数のことで、目標設定の参考になります。年度で変動するため、そのまま目標にせず安全マージンを足す考え方を整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>ボーダーラインとは｜模試判定との関係と注意点｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/border-line/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/border-line/</guid>
+      <description>ボーダーラインは合格と不合格の可能性が分かれる目安のラインで、模試会社などが示す予測値です。合格最低点という結果の実数との違いを整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
+      <title>足切りとは｜二段階選抜との関係と注意点｜黒田塾</title>
+      <link>https://kurodaschool.jp/terms/ashikiri/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/terms/ashikiri/</guid>
+      <description>足切りは、一定の基準に届かない受験者を次の段階の選考に進ませない仕組みの俗称です。二段階選抜との関係、基準の確認方法を整理します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[執筆・監修：黒田清友（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日]]></content:encoded>
+    </item>
+    <item>
       <title>総合型選抜の3要素と一般入試の並行設計｜自己理解・大学研究・表現力｜黒田塾</title>
       <link>https://kurodaschool.jp/suisen/sogogata-sekkei/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/suisen/sogogata-sekkei/</guid>
