@@ -2,12 +2,12 @@
 title: "早稲田商 英語対策｜90分・型で変わる80点と60点｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda-shogaku-eigo/"
 description: "早稲田商学部の英語は90分で、地歴・公民型では80点、数学型では60点（素点80点を60点に調整）です。参考書ルート・時間配分・失点の直し方を学部固有の事実とあわせて整理。東大卒塾長が直接指導、相談だけでも歓迎。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田商 英語対策｜90分・型で変わる80点と60点
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 **結論**
 
@@ -209,6 +209,10 @@ LINEで無料相談・登録1分
 - [東大文系 英語対策](https://kurodaschool.jp/specialty/todai-bunkei-eigo/)
 - [英語外部試験の換算方式の見方](https://kurodaschool.jp/study-guides/eigo-gaibu-kansan-mikata/)
 - [早稲田政経 英語の過去問対策](https://kurodaschool.jp/specialty/waseda-seikei-eigo/)
+
+## 早稲田商学部英語と大学全体の英語対策の使い分け
+
+このページは早稲田商学部の形式に絞った英語ページです。大学全体に共通する英語の土台と参考書の順番は [早稲田英語の参考書ルート（大学全体の主受けページ）](https://kurodaschool.jp/specialty/waseda-eigo/)に集約しています。学部が未確定の段階では主受けページで土台を作り、学部が決まってからこのページで形式に寄せる順番が無駄がありません。
 
 ## よくある質問
 

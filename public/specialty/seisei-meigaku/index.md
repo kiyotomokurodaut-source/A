@@ -182,6 +182,10 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [成蹊大学の専門対策](https://kurodaschool.jp/specialty/seikei/)、 [成城大学の専門対策](https://kurodaschool.jp/specialty/seijo/)、 [明治学院大学の専門対策](https://kurodaschool.jp/specialty/meiji-gakuin/)、 [成蹊大学の推薦対策](https://kurodaschool.jp/specialty/seikei-suisen/)、 [成城大学の推薦対策](https://kurodaschool.jp/specialty/seijo-suisen/)、 [明治学院大学の推薦対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## このページの役割：併願の判断はここ、塾探しは主受けページへ
+
+このページは成成明学獨國武の方式と配点から第一志望を決めるための判断ページです。指導先を探している場合は [オンライン塾で成成明学獨國武を目指す（塾探しの主受けページ）](https://kurodaschool.jp/online-juku/seiseimeigaku/)が入口です。大学群の中でどこを軸にするかが決まると、科目ごとの到達目標も決まります。
+
 ## 成成明学対策についてよくある質問
 
 成蹊・成城・明治学院で対策はどう違いますか？

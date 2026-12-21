@@ -2,7 +2,7 @@
 title: "青山学院大学の推薦入試｜自己推薦5学科の出願要件と書類｜黒田塾"
 url: "https://kurodaschool.jp/suisen/aoyama-gakuin/"
 description: "青山学院大学の学校推薦型・総合型は、学科を限定した自己推薦と、キリスト者推薦・指定校などで構成されます。自己推薦5学科の要件、出願の流れ、選考の準備順を、東大教育学部卒が整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 青山学院大学の推薦・総合型対策は、学科を限定した自己推薦から読む
@@ -207,6 +207,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+
+## 青山学院大学の推薦・総合型：方式確認と対策の入口
+
+このページは青山学院大学の推薦・総合型の方式確認用です。対策の本体は [青山学院大学の推薦・総合型対策（科目・方式ページ）](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)に集約しています。小論文・面接を含めた指導先を探す場合は [推薦入試の塾（小論文・面接対策の主受けページ）](https://kurodaschool.jp/specialty/suisen/)、ほかの大学との比較は [推薦・総合型の大学別一覧](https://kurodaschool.jp/suisen/)で確認してください。方式名・出願条件は年度で変わるため、最終確認は大学公式の募集要項で行ってください。
 
 ## 青山学院大学の推薦・総合型対策についてよくある質問
 

@@ -189,6 +189,10 @@ LINEで無料相談・登録1分
 - [京都大学の推薦・総合型対策](https://kurodaschool.jp/suisen/kyodai/)
 - [共通テスト専門対策](https://kurodaschool.jp/specialty/kyotsu-test/)
 
+## 7大学の配分はデータページで並べて確認する
+
+このページは旧帝大を目指すオンライン塾の主受けページです。7大学の共通テストと二次配分は [旧帝大 配点データ](https://kurodaschool.jp/specialty/kyutei/)で並べて確認してください。大学ごとの対策は各大学のページへ進みます。
+
 ## よくある質問
 
 旧帝大の塾はどこがいいですか？

@@ -188,6 +188,10 @@ LINEで無料相談・登録1分
 - [推薦・総合型選抜の対策ハブ](https://kurodaschool.jp/suisen/)
 - [共通テスト専門対策](https://kurodaschool.jp/specialty/kyotsu-test/)
 
+## 第一志望の決め方は判断ページ、科目は科目ページへ
+
+このページは成成明学獨國武を目指すオンライン塾の主受けページです。方式と配点で第一志望を決める判断は [成成明学獨國武 併願の判断](https://kurodaschool.jp/specialty/seisei-meigaku/)、科目ごとの進め方は各科目ページで確認してください。
+
 ## よくある質問
 
 成成明学獨國武の塾はどこがいいですか？

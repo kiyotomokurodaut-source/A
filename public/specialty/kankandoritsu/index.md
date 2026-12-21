@@ -409,6 +409,10 @@ LINEで無料相談・登録1分
 
 あわせて「 [同志社大学の推薦対策](https://kurodaschool.jp/specialty/doshisha-suisen/)」「 [立命館大学の推薦対策](https://kurodaschool.jp/specialty/ritsumeikan-suisen/)」「 [関西大学の推薦対策](https://kurodaschool.jp/specialty/kansai-suisen/)」「 [関西学院大学の推薦対策](https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/)」も確認してください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## このページの役割：配点確認はここ、塾探しは主受けページへ
+
+このページは関西大学・関西学院大学・同志社大学・立命館大学の配点と日程を並べて比べるためのデータページです。どの大学を第一志望にし、どの方式で受けるかを決める材料はここで確認してください。一方、「関関同立 塾」で指導先そのものを探している場合は、受講形態・担当範囲・進め方をまとめた [オンライン塾で関関同立を目指す（塾探しの主受けページ）](https://kurodaschool.jp/online-juku/kankandoritsu/)が入口です。英語だけを詰めたい場合は [関関同立英語の過去問対策（科目ページ）](https://kurodaschool.jp/specialty/kankandoritsu-eigo/)で4大学の形式差を確認してください。ページを使い分けることで、配点の確認と塾の比較が混ざらなくなります。
+
 ## 関関同立の対策についてよくある質問
 
 関関同立は、4大学を同じ勉強で回せますか？

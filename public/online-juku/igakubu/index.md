@@ -245,6 +245,10 @@ LINEで無料相談・登録1分
 - [山梨大学医学部対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/yamanashi-daigaku-igaku/)
 - [横浜市立大学医学部 対策｜東大卒塾長が直接指導](https://kurodaschool.jp/specialty/yokohama-shiritsu-igaku/)
 
+## 配点・併願・分担は判断ページへ分けて確認する
+
+このページはオンライン塾で医学部を目指す主受けページです。国公立の配点は [国公立医学部 配点データ](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)、私立の併願は [私立医学部 併願の判断](https://kurodaschool.jp/specialty/igakubu-shiritsu/)、塾が必要かの判断は [医学部の塾は必要か](https://kurodaschool.jp/specialty/igakubu-juku/)で確認してください。黒田塾の医学部対策は、対策可能ですが、二次試験の理科は除きます。
+
 ## よくある質問
 
 医学部の二次試験の理科も指導してもらえますか？

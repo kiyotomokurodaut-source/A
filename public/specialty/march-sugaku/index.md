@@ -2,12 +2,12 @@
 title: "MARCH数学の過去問対策｜方式差と標準問題の精度｜黒田塾"
 url: "https://kurodaschool.jp/specialty/march-sugaku/"
 description: "MARCHの数学は5大学・学部・方式で出題範囲と形式が分かれます。参考書ルート・時間配分・失点分類を固有の事実とあわせて整理。相談だけでも歓迎。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # MARCH数学の過去問対策｜方式差と標準問題の精度
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 **結論**
 
@@ -169,6 +169,10 @@ MARCHは明治・青山学院・立教・中央・法政の5大学で、同じ�
 まずは公式LINEで、志望学部と現在の答案・模試の結果を送ってください。相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで相談する](https://lin.ee/VKV65IQ)
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
+
+## MARCH数学の次に確認すること
+
+このページはMARCH数学の科目ページです。併願5大学の配点と比較判断は [MARCH塾はどこがいい？併願5大学の配点で選ぶ（比較判断の主受けページ）](https://kurodaschool.jp/specialty/march/)、オンライン受講の形態は [オンライン塾でMARCHを目指す（受講形態の主受けページ）](https://kurodaschool.jp/online-juku/march/)で確認してください。
 
 ## よくある質問
 

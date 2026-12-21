@@ -185,6 +185,10 @@ LINEで無料相談・登録1分
 
 科目別では [東大文系 英語の塾](https://kurodaschool.jp/specialty/todai-bunkei-eigo/)・ [東大文系数学対策](https://kurodaschool.jp/school/todai-bunkei-sugaku/)・ [東大国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)をご覧ください。
 
+## 科目配分を決めたら、塾探しは主受けページへ
+
+このページは東大文系4科目の配分の判断ページです。指導先を探す場合は [オンライン塾で東大を目指す（塾探しの主受けページ）](https://kurodaschool.jp/online-juku/todai/)、英語の時間の使い方は [東大英語の時間配分と解く順番](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)、参考書の順番は [東大英語の参考書ルート](https://kurodaschool.jp/specialty/todai-eigo/)で確認してください。
+
 ## 東大文系対策についてよくある質問
 
 文系数学が苦手です。今からでも間に合いますか？

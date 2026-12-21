@@ -440,6 +440,10 @@ LINEで無料相談・登録1分
 - [大学別の推薦・総合型](https://kurodaschool.jp/suisen/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 大学別の一覧と公募推薦の判断への入口
+
+このページは推薦入試対策の主受けページです。大学別の方式と出願時期は [推薦・総合型の大学別一覧](https://kurodaschool.jp/suisen/)、公募推薦の出願判断は [公募推薦 出願の判断](https://kurodaschool.jp/specialty/kobo-suisen/)、オンライン受講の形態は [オンライン塾で総合型・学校推薦型選抜](https://kurodaschool.jp/online-juku/suisen/)へ分けて確認してください。
+
 ## 学校推薦型対策についてよくある質問
 
 指定校と公募制の違い、評定の計算、併願の可否について、質問ごとに短く答えています。

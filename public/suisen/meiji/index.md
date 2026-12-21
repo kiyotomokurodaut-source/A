@@ -2,7 +2,7 @@
 title: "明治大学の推薦・総合型選抜｜自己推薦の学部別の違い｜黒田塾"
 url: "https://kurodaschool.jp/suisen/meiji/"
 description: "明治大学の総合型は自己推薦特別入学試験で、文学部・理工学部・農学部・国際日本学部・総合数理学部が実施します。学部ごとの出願時期、提出書類、口頭試問・実技の対策順を整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 明治大学の推薦・総合型対策は、学部ごとの提出書類から組み立てる
@@ -212,6 +212,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+
+## 明治大学の推薦・総合型：方式確認と対策の入口
+
+このページは明治大学の推薦・総合型の方式確認用です。対策の本体は [明治大学の推薦・総合型対策（科目・方式ページ）](https://kurodaschool.jp/specialty/meiji-suisen/)に集約しています。小論文・面接を含めた指導先を探す場合は [推薦入試の塾（小論文・面接対策の主受けページ）](https://kurodaschool.jp/specialty/suisen/)、ほかの大学との比較は [推薦・総合型の大学別一覧](https://kurodaschool.jp/suisen/)で確認してください。方式名・出願条件は年度で変わるため、最終確認は大学公式の募集要項で行ってください。
 
 ## 明治大学の推薦・総合型対策についてよくある質問
 

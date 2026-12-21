@@ -202,6 +202,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 出願時期の早見表は [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)、評定の確認は [評定平均の計算](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)、面接と小論文は [小論文の専門対策](https://kurodaschool.jp/specialty/shoronbun/)にまとめています。
 
+## このページの役割：一覧はここ、対策の相談は主受けページへ
+
+このページは推薦・総合型の大学別一覧と出願時期の早見表です。小論文・面接対策の指導先を探している場合は [推薦入試の塾（小論文・面接対策の主受けページ）](https://kurodaschool.jp/specialty/suisen/)が主受けページです。大学が決まったら一覧から各大学の方式ページへ進み、出願条件を確認してください。
+
 ## 大学別の推薦・総合型対策についてよくある質問
 
 推薦と総合型は、どう違うのですか？
