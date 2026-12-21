@@ -216,6 +216,25 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 
 45分の無料相談で、答案と現在地をもとに頼む範囲を一緒に決められます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です（継続受講は月額24,000円〜、税込・月4セット、入塾金なし）。
 
+## オンライン塾 おすすめ・比較は、目的別の受けページから
+
+オンライン塾のおすすめ・比較は、志望校群と困りごとで受けページが変わります。下の表から近い行を選んでください。
+
+*目的別：オンライン塾の受けページ判断表（黒田塾の整理）*
+
+| 目的 | 受けページ | 比べる軸 |
+| --- | --- | --- |
+| 大学受験全般のおすすめ | [大学受験 オンライン塾 おすすめ](https://kurodaschool.jp/online-juku/osusume/) | 困りごとに合う型か |
+| 型の比較 | [オンライン塾 比較](https://kurodaschool.jp/online-juku/hikaku/) | 費用に含まれる役割 |
+| 選び方の確認点 | [オンライン塾 選び方](https://kurodaschool.jp/online-juku/erabikata/) | 担当・添削・料金総額 |
+| 共通テスト対策 | [共通テスト対策の塾](https://kurodaschool.jp/kyotsu-taisaku/) | 科目配分の設計 |
+| 推薦・総合型 | [総合型・学校推薦型](https://kurodaschool.jp/online-juku/suisen/) | 出願時期からの逆算 |
+| 不登校・学び直し | [不登校から大学受験](https://kurodaschool.jp/online-juku/futoko/)・[学び直し 塾](https://kurodaschool.jp/study-guides/manabinaoshi-juku/) | 状況に合わせた始め方 |
+
+志望校群が決まっている場合は、 [東大](https://kurodaschool.jp/online-juku/todai/)・ [早慶](https://kurodaschool.jp/online-juku/sokei/)・ [MARCH](https://kurodaschool.jp/online-juku/march/)・ [関関同立](https://kurodaschool.jp/online-juku/kankandoritsu/)・ [医学部](https://kurodaschool.jp/online-juku/igakubu/)の各ページで任せる範囲を確認してください。
+
+迷ったら、公式LINEの無料相談で現在地を送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プラン（/pricing/）](https://kurodaschool.jp/pricing/)が正本です。
+
 ## よくある質問
 
 オンライン塾で東大・早慶・MARCHを目指せますか？
@@ -245,6 +264,10 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 医学部志望も相談できますか？
 
 できます。医学部は対策可能ですが、二次試験の理科は除きます。英語・数学・国語・小論文・面接と学習計画の範囲で設計します。
+
+オンライン塾のおすすめは、どこから比べればいいですか？
+
+志望校群と困りごとを決めてから、目的別の受けページで比べるのが近道です。大学受験全般はおすすめページ、型の違いは比較ページ、確認点は選び方ページにまとめています。迷ったら無料相談で現在地を送ってください。
 
 ## 都市別オンライン塾の受けページ
 
