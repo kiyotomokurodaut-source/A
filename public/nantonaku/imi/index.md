@@ -118,7 +118,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 必要な役割が決まると、塾の形も決まります。環境だけなら自習室や通信、進度管理なら面談中心、第三者なら答案を見てくれる指導者です。3つ全部を求めるなら、授業と面談がセットになった形になります。
 
-黒田塾は、授業・学習計画・答案添削を代表の黒田清友が一人で担当するオンライン専業の個別指導です。教室は持たないため、環境づくりより進度管理と第三者性が中心になります。面談のみ月額24,000円から、授業と面談の組み合わせまで5プランを公開しています。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、向き不向きは [個別指導塾の案内](https://kurodaschool.jp/juku/)をご覧ください。
+黒田塾は、授業・学習計画・答案添削を代表の黒田清友が一人で担当するオンライン専業の個別指導です。教室は持たないため、環境づくりより進度管理と第三者性が中心になります。面談のみ月額20,000円から、授業と面談の組み合わせまで5プランを公開しています。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、向き不向きは [個別指導塾の案内](https://kurodaschool.jp/juku/)をご覧ください。
 
 このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-imi&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
@@ -134,7 +134,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=nantonaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 ## 塾に通わせる意味についての質問
 
@@ -184,7 +184,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=nantonaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

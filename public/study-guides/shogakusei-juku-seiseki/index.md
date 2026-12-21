@@ -177,7 +177,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=nantonaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 中学生の場合の見分け方（定期テスト・実力テスト・内申）は [中学生で塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)にまとめています。
 
@@ -191,7 +191,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 2. 体験授業（60分3,000円）で、間違えた問題を一緒に解き直し、説明が本人に合うかを確かめます。
 3. 続ける場合は、いまの塾と併用しながら、宿題の優先順位と復習の範囲を週ごとに決め、塾の進度に合わせて計画を組み直します。
 
-費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+費用は入塾金なしの月額制で、面談のみ月額20,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
 ## 小学生の塾の成績についてよくある質問
 
@@ -256,7 +256,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=nantonaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

@@ -21,7 +21,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 数学・英語は積み上げ型で連鎖しやすく、国語・社会は後からでも取り戻しやすい
 - 再開は1日2時間から。時刻を固定し、2週間続いたら30分ずつ増やす
 - 学校の進度に追いつく勉強と、受験に向けた勉強は分けて配分する
-- 計画と添削だけを頼む場合は、面談のみ月額24,000円から
+- 計画と添削だけを頼む場合は、面談のみ月額20,000円から
 
 ## 引用ブロック：不登校の勉強の遅れを取り戻す進め方の要点
 
@@ -109,7 +109,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=futoko&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 ## 見取り図ができたら、次に決めること
 
@@ -187,7 +187,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=futoko&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 不登校から大学受験を目指す場合、高卒認定という選択肢もあります。制度の意味は [高卒認定](https://kurodaschool.jp/terms/kosotsu-nintei/)と [不登校](https://kurodaschool.jp/terms/futoko/)で確認できます。
 

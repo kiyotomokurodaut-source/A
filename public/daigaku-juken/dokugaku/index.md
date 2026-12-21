@@ -157,7 +157,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 模試を年1回も受けていない
 - 生活の時刻が、平日と休日で3時間以上ずれている
 
-1つでも当てはまるなら、独学の前に「週1回の確認」を入れてください。黒田塾の面談のみは月24,000円で、計画と進捗の確認を4回受けられます。
+1つでも当てはまるなら、独学の前に「週1回の確認」を入れてください。黒田塾の面談のみは月20,000円で、計画と進捗の確認を4回受けられます。
 
 個別指導を検討する場合は [大学受験の個別指導の選び方](https://kurodaschool.jp/daigaku-juken/kobetsu/)、塾の要否は [大学受験の塾が意味ないと言われるとき](https://kurodaschool.jp/daigaku-juken/iminasi/)を参照してください。
 
@@ -175,7 +175,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 ## 大学受験の独学についてよくある質問
 
@@ -237,7 +237,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

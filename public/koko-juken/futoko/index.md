@@ -139,7 +139,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 使い方 | 内容 | 向く場面 |
 | --- | --- | --- |
 | 学習管理（面談のみ） | 30分の面談×4回。週の計画と確認 | 生活の型を作る |
-| 授業（週1回） | 90分の授業×4回。1科目から | 苦手科目を戻す |
+| 授業（週1回） | 60分の授業×4回。1科目から | 苦手科目を戻す |
 | 単発の添削 | 1答案3,000円。継続契約なし | 作文・小論文だけ見たい |
 
 面談も授業も、ビデオ通話が難しければテキスト中心で進められます。通話が苦手な場合は、相談もフォームから始めてください。
@@ -158,7 +158,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=koko&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 大学受験の段階で、出願資格・調査書・推薦の校内選考を確かめる手順は [不登校から大学受験するとき](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)にまとめています。
 
@@ -220,7 +220,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=koko&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

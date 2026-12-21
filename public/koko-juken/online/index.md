@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 | できること | 残ること |
 | --- | --- |
-| 授業（90分の個別指導） | 学校の提出物の期限管理 |
+| 授業（60分の個別指導） | 学校の提出物の期限管理 |
 | 宿題の指示と添削 | 定期テスト前の学校ワーク |
 | 学習計画と進捗の確認 | 会場模試の申し込みと受験 |
 | 過去問の採点と直し | 授業態度・提出物の評価 |
@@ -145,7 +145,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=koko&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 学校に通いにくい状態での受験の進め方は [不登校から高校受験するとき](https://kurodaschool.jp/koko-juken/futoko/)にまとめています。
 
@@ -207,7 +207,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=koko&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

@@ -123,7 +123,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 割合の意味が分からない | 線分図の書き方から戻してもらう | 図を書いて1文で説明する練習 |
 | 応用が効かない | 1問を説明させ、式の理由を確認してもらう | 解き直しノートの理由分け |
 
-黒田塾では、算数（数学）を中学受験の範囲まで担当し、1回90分の授業で説明20分・演習50分・直し20分の形を使っています。単発の添削（1答案3,000円）で、答案の途中式だけを見ることもできます。
+黒田塾では、算数（数学）を中学受験の範囲まで担当し、1回60分の授業で説明15分・演習30分・直し15分の形を使っています。単発の添削（1答案3,000円）で、答案の途中式だけを見ることもできます。
 
 塾を替えるか迷う場合は [中学受験の塾が意味ないと言われるとき](https://kurodaschool.jp/chugaku-juken/iminasi/)を先に読んでください。
 
@@ -141,7 +141,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=chugaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 点数が伸びない原因を数字で見る場合は [中学受験の偏差値が上がらないとき](https://kurodaschool.jp/chugaku-juken/hensachi/)（失点の4分類）をあわせて読んでください。
 
@@ -201,7 +201,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=chugaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

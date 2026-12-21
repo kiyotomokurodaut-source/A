@@ -61,7 +61,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 宿題の出し方 | 量と期限と、解き直しの指示がある | 「やっておいて」だけで終わる |
 | 子どもの発言 | 説明を自分の言葉で言い直す場面がある | うなずくだけ |
 
-「子どもが話したか」は、続くかどうかの目安になります。90分しゃべらない授業は、家で再現できません。
+「子どもが話したか」は、続くかどうかの目安になります。60分しゃべらない授業は、家で再現できません。
 
 ## 聞くことリスト（12の質問）
 
@@ -162,7 +162,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=hikaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 ## 塾の体験授業と面談についてよくある質問
 
@@ -218,7 +218,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=hikaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

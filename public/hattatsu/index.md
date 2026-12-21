@@ -112,8 +112,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | プラン | 料金 | 向いている状況 |
 | --- | --- | --- |
 | 体験授業 | 1時間3,000円 | 画面越しの1対1の授業が合うかを確かめたい |
-| 授業のみ（週1回） | 月額30,000円 | 苦手な1科目を、週1回の授業で積み直したい |
-| 面談のみ | 月額24,000円 | 家での勉強の計画と確認を、先に整えたい |
+| 授業のみ（週1回） | 月額40,000円 | 苦手な1科目を、週1回の授業で積み直したい |
+| 面談のみ | 月額20,000円 | 家での勉強の計画と確認を、先に整えたい |
 
 すべてのプランは [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。不登校の状況もある場合は [不登校の子のオンライン個別指導](https://kurodaschool.jp/futoko/)もあわせてご覧ください。
 
@@ -129,7 +129,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=hattatsu&source=s48#consultation-flow)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 ## 発達障害・グレーゾーンの子の学習支援についてよくある質問
 
@@ -185,7 +185,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=hattatsu&source=s48#consultation-flow)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | --- | --- |
 | 配分の軸 | 英語・国語・選択科目の基礎の取りこぼし。模試の偏差値より、解けるはずの問題の失点数 |
 | 黒田塾の担当範囲 | 英語・数学・国語・社会・小論文・面接。週次計画と答案確認を代表が直接担当 |
-| 料金 | 継続受講は月額24,000円（面談のみ・税込）から、入塾金なし。単発相談は60分12,000円 |
+| 料金 | 継続受講は月額20,000円（面談のみ・税込）から、入塾金なし。単発相談は60分12,000円 |
 
 迷う場合は、 [無料相談を申し込む](https://lin.ee/VKV65IQ)（相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信）。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、現在地の確認は [簡易AI診断](https://kurodaschool.jp/shindan/)からどうぞ。
 
@@ -69,7 +69,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 大学×英語 | 志望大学の英語形式に合わせた仕上げ | [大東文化英語の塾](https://kurodaschool.jp/specialty/daito-bunka-eigo/)・[東海英語の塾](https://kurodaschool.jp/specialty/tokai-daigaku-eigo/)・[亜細亜英語の塾](https://kurodaschool.jp/specialty/asia-daigaku-eigo/)・[帝京英語の塾](https://kurodaschool.jp/specialty/teikyo-eigo/)・[国士舘英語の塾](https://kurodaschool.jp/specialty/kokushikan-eigo/) |
 | 近いレベル帯 | 併願先の比較と計画のまとめ方 | [日東駒専の塾](https://kurodaschool.jp/specialty/nitto-komasen/)・[成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)・[MARCHの塾](https://kurodaschool.jp/specialty/march/) |
 
-料金は月額24,000円〜（税込・月4セット）で入塾金はなく、正本は [料金ページ](https://kurodaschool.jp/pricing/)です。まず [簡易AI診断（大東亜帝国）](https://kurodaschool.jp/shindan/?target=daitoa-teikoku)で現在地を整理することもできます。
+料金は月額20,000円〜（税込・月4セット）で入塾金はなく、正本は [料金ページ](https://kurodaschool.jp/pricing/)です。まず [簡易AI診断（大東亜帝国）](https://kurodaschool.jp/shindan/?target=daitoa-teikoku)で現在地を整理することもできます。
 
 ## 大東亜帝国を目指す受験生の課題
 
@@ -105,7 +105,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 なお、大東亜帝国の学部には、総合型選抜や学校推薦型選抜など、一般選抜以外の方式を用意しているところも多くあります。一般選抜を軸にしつつ、評定や活動実績を活かせる方式がある場合は、早めに計画へ組み込むことで、出願の選択肢を広げることができます。
 
-大東亜帝国の対策をオンラインで受講する場合の授業の形（1回90分）と週1回の面談、月額に含まれる範囲は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
+大東亜帝国の対策をオンラインで受講する場合の授業の形（1回60分）と週1回の面談、月額に含まれる範囲は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
 ## 対策の進め方
 
@@ -129,7 +129,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 料金について
 
-専門対策の料金は、通常の継続受講と共通の5プラン（月額・税込・月4セット）です。面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円で、志望校によって料金が変わることはありません。
+専門対策の料金は、通常の継続受講と共通の5プラン（月額・税込・月4セット）です。面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円で、志望校によって料金が変わることはありません。
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
@@ -145,7 +145,7 @@ LINEで無料相談・登録1分
 
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A4%A7%E6%9D%B1%E4%BA%9C%E5%B8%9D%E5%9B%BD%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/daitoa-teikoku/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-daitoa-teikoku&source=r27#consultation-form)
 
-無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額20,000円〜（税込・月4セット）
 
 ## 大東亜帝国の入口はこの判断ページです
 

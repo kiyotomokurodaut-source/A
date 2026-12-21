@@ -155,8 +155,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | --- | --- | --- |
 | 単発添削（1答案） | 3,000円 | 添削だけを4〜6本出す |
 | スポット相談（60分） | 12,000円 | 構成と時間配分を1回で固める |
-| 面談＋授業（週1回） | 54,990円/月 | 週1本の添削と、翌週の書き直しまで見る |
-| 年間一括（12か月） | 549,900円 | 2か月分無料。1年を通して添削する場合 |
+| 面談＋授業（週1回） | 55,000円/月 | 週1本の添削と、翌週の書き直しまで見る |
+| 年間一括（12か月） | 550,000円 | 2か月分無料。1年を通して添削する場合 |
 
 入塾金はいただいていません。料金の正本は [料金とプラン](https://kurodaschool.jp/pricing/)に載せています。
 
@@ -176,7 +176,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 課題文の条件分解と構成メモの作り方、添削に出す答案の選び方は [小論文の勉強法](https://kurodaschool.jp/subject/shouronbun/)にまとめています。
 
@@ -234,7 +234,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

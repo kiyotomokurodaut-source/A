@@ -12,25 +12,25 @@
     {
       "plan": "授業のみ（週1回）",
       "monthly": 30000,
-      "description": "90分の個別授業を週1回（定期面談なし）",
+      "description": "60分の個別授業を週1回（定期面談なし）",
       "annualPrepay": 300000
     },
     {
       "plan": "面談＋授業（週1回）",
-      "monthly": 54990,
-      "description": "週1回の30分面談＋90分授業を週1回",
-      "annualPrepay": 549900
+      "monthly": 55000,
+      "description": "週1回の30分面談＋60分授業を週1回",
+      "annualPrepay": 550000
     },
     {
       "plan": "面談＋授業（週2回）",
-      "monthly": 79990,
-      "description": "週1回の30分面談＋90分授業を週2回",
+      "monthly": 90000,
+      "description": "週1回の30分面談＋60分授業を週2回",
       "annualPrepay": 799900
     },
     {
       "plan": "面談＋授業（週3回）",
-      "monthly": 104990,
-      "description": "週1回の30分面談＋90分授業を週3回",
+      "monthly": 120000,
+      "description": "週1回の30分面談＋60分授業を週3回",
       "annualPrepay": 1049900
     }
   ],

@@ -143,8 +143,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 「中学受験で小6の秋に伸びない」を読んで、当てはまる進め方か迷う場合の3点です。記事の内容は一般的な整理で、当てはめるかどうかは現在地で変わります。
 
 - **今の塾や教材を変えて、かえって遅れないか**面談では、いま使っている教材・進度・宿題量を先に確認します。乗り換えを前提にした提案はしません。併用のまま進め方を整える相談もできます。
-- **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
-- **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
+- **オンラインで集中して受けられるか**授業は60分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
+- **費用がどこまでかかるか読めるか**継続受講は月額20,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%A7%E5%B0%8F6%E3%81%AE%E7%A7%8B%E3%81%AB%E4%BC%B8%E3%81%B3%E3%81%AA%E3%81%84%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/chugaku-shou6-aki-nobinai/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-shou6-aki-nobinai&source=r28anx#consultation-form)
 
@@ -162,7 +162,7 @@ LINEで無料相談・登録1分
 
 [自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%A7%E5%B0%8F6%E3%81%AE%E7%A7%8B%E3%81%AB%E4%BC%B8%E3%81%B3%E3%81%AA%E3%81%84%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/chugaku-shou6-aki-nobinai/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-shou6-aki-nobinai&source=r27#consultation-form)
 
-無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額20,000円〜（税込・月4セット）
 
 秋からの立て直しは、 [過去問の使い方](https://kurodaschool.jp/chugaku-juken/kakomon/)と [小6からの設計](https://kurodaschool.jp/chugaku-juken/sho6-maniau/)もあわせて読んでください。
 
@@ -174,7 +174,7 @@ LINEで無料相談・登録1分
 2. 体験授業（60分3,000円）で、間違えた問題を一緒に解き直し、説明が本人に合うかを確かめます。
 3. 続ける場合は、いまの塾と併用しながら、宿題の優先順位と復習の範囲を週ごとに決め、塾の進度に合わせて計画を組み直します。
 
-費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+費用は入塾金なしの月額制で、面談のみ月額20,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
 **ガイド：**学年と科目から、次に読む1本を選べます。
 

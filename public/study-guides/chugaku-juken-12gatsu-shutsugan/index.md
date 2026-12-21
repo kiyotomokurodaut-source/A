@@ -123,7 +123,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 出願の実務は、できるだけ保護者が引き受け、お子さまは勉強に集中できる状態を保つことが、この時期の大切な役割分担です。併願校の組み方そのものに迷いがある場合は、 [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)の記事もあわせてご覧ください。
 
-なお、黒田塾の継続受講は面談のみ月額24,000円からで、代表の黒田清友が最初から最後まで一人で担当します。担当が途中で変わることはありません。出願スケジュールの組み立てや併願の優先順位は、無料相談でも一緒に確認できます。
+なお、黒田塾の継続受講は面談のみ月額20,000円からで、代表の黒田清友が最初から最後まで一人で担当します。担当が途中で変わることはありません。出願スケジュールの組み立てや併願の優先順位は、無料相談でも一緒に確認できます。
 
 ## 12月の出願に間に合わせるには、いつ何を準備すればよいですか？
 
@@ -142,8 +142,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 「中学受験2027」を読んで、当てはまる進め方か迷う場合の3点です。記事の内容は一般的な整理で、当てはめるかどうかは現在地で変わります。
 
 - **今の塾や教材を変えて、かえって遅れないか**面談では、いま使っている教材・進度・宿題量を先に確認します。乗り換えを前提にした提案はしません。併用のまま進め方を整える相談もできます。
-- **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
-- **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
+- **オンラインで集中して受けられるか**授業は60分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
+- **費用がどこまでかかるか読めるか**継続受講は月額20,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%932027%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/chugaku-juken-12gatsu-shutsugan/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-juken-12gatsu-shutsugan&source=r28anx#consultation-form)
 
@@ -164,7 +164,7 @@ LINEで無料相談・登録1分
 
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%932027%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/chugaku-juken-12gatsu-shutsugan/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-juken-12gatsu-shutsugan&source=r27#consultation-form)
 
-無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額20,000円〜（税込・月4セット）
 
 公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
@@ -176,7 +176,7 @@ LINEで無料相談・登録1分
 2. 体験授業（60分3,000円）で、間違えた問題を一緒に解き直し、説明が本人に合うかを確かめます。
 3. 続ける場合は、いまの塾と併用しながら、宿題の優先順位と復習の範囲を週ごとに決め、塾の進度に合わせて計画を組み直します。
 
-費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+費用は入塾金なしの月額制で、面談のみ月額20,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
 **中学受験のテスト・教材・計画のページ：** [組分けテストの対策](https://kurodaschool.jp/chugaku-juken/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/chugaku-juken/gouhei-handan-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/chugaku-juken/yoshushiriizu/)・ [中学受験の学習計画の立て方](https://kurodaschool.jp/chugaku-juken/gakushu-keikaku/)
 

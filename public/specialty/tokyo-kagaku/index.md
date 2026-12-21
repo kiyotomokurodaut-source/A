@@ -378,7 +378,7 @@ Web出願は1月22日10時から登録でき、書類は2月3日17時必着で�
 
 ## 料金について
 
-専門対策の料金は、通常の継続受講と共通の5プラン（月額・税込・月4セット）です。面談のみ24,000円、授業のみ（週1回）30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円で、志望校や地域によって料金が変わることはありません。単発の答案添削は1回3,000円、スポット相談は60分12,000円です。
+専門対策の料金は、通常の継続受講と共通の5プラン（月額・税込・月4セット）です。面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円で、志望校や地域によって料金が変わることはありません。単発の答案添削は1回3,000円、スポット相談は60分12,000円です。
 
 [料金の詳細](https://kurodaschool.jp/pricing/)と [教材プラン](https://kurodaschool.jp/materials/)もあわせてご覧ください。
 
@@ -394,7 +394,7 @@ LINEで無料相談・登録1分
 
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/tokyo-kagaku/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-tokyo-kagaku&source=r27#consultation-form)
 
-無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額20,000円〜（税込・月4セット）
 
 **追加・強化した関連ページ：** [東京科学大学医学部 対策](https://kurodaschool.jp/specialty/tokyo-kagaku-igaku/)・ [電気通信大学に強い塾](https://kurodaschool.jp/specialty/denki-tsushin/)・ [東京農工大学に強い塾](https://kurodaschool.jp/specialty/tokyo-noko/)・ [東京海洋大学に強い塾](https://kurodaschool.jp/specialty/tokyo-kaiyo-daigaku/)
 

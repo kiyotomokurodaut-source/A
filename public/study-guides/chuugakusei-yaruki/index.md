@@ -178,7 +178,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=nantonaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 家での声かけの型と、学年別の違いは [子どものやる気を引き出す声かけ](https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/)で扱っています。
 
@@ -194,7 +194,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 2. 体験授業（60分3,000円）で、苦手な単元を解き直し、説明の仕方が合うかを確かめます。
 3. 続ける場合は、定期テストの範囲と入試の準備を一つの週間計画にまとめ、授業と面談で毎週確かめます。苦手な1教科だけの受講もできます。
 
-費用は入塾金なしの月額制で、面談のみ月額24,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
+費用は入塾金なしの月額制で、面談のみ月額20,000円からです（税込）。流れの全体と各段階でしていることは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
 ## 中学生のやる気についてよくある質問
 
@@ -220,7 +220,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾では、やる気の相談もできますか？
 
-相談できます。面談のみは月24,000円で、週の計画と進捗の確認を月4回受けられます。通話が苦手な場合はテキストのみでも構いません。
+相談できます。面談のみは月20,000円で、週の計画と進捗の確認を月4回受けられます。通話が苦手な場合はテキストのみでも構いません。
 
 ## まとめ
 
@@ -259,7 +259,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=nantonaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

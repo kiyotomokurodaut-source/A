@@ -141,7 +141,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 同じレベルの教材を2冊買うと、どちらも中途半端になります。1冊を3周する方が、結果が出ます。
 
-教材費は、1冊2,000〜3,000円が目安です。年間8冊で16,000〜24,000円。黒田塾の授業料とは別にかかります。
+教材費は、1冊2,000〜3,000円が目安です。年間8冊で16,000〜20,000円。黒田塾の授業料とは別にかかります。
 
 独学で回す場合の管理は [大学受験を独学で進める自習管理](https://kurodaschool.jp/daigaku-juken/dokugaku/)で扱っています。
 
@@ -175,7 +175,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 ## 参考書データベースと過去問データベース
 
@@ -235,7 +235,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku&source=s48#consultation-form)
 
-無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 ルートを決めたあとに抜けやすいのが、1冊を仕上げきる前の買い足しです。1冊を繰り返して修了を判定する進め方は [参考書と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)で扱っています。
 
