@@ -242,6 +242,14 @@ LINEで無料相談・登録1分
 - [成成明学獨國武の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)
 - [大東亜帝国の塾](https://kurodaschool.jp/specialty/daitoa-teikoku/)
 
+## 関連ページ
+
+同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。
+
+- [東京大学 文科 日本史 史料・論述の大問の対策](https://kurodaschool.jp/kakomon-db/todai-nihonshi-ronjutsu/)
+
+入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 （画像: 黒田清友（黒田塾代表））

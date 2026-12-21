@@ -282,6 +282,14 @@ A方式は外国語と数学、B方式は外国語と地理歴史の2科目で�
 
 A方式とB方式のどちらで出るかで、英語・数学・小論文の配分が変わります。3科目の配分の決め方は [慶應経済A方式の対策](https://kurodaschool.jp/study-guides/keio-keizai-a/)で扱っています。
 
+## 関連ページ
+
+同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。
+
+- [慶應義塾大学 経済学部 英語 自由英作文の対策](https://kurodaschool.jp/kakomon-db/keio-keizai-jiyu-eisakubun/)
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## あわせて確認したい専門対策

@@ -239,6 +239,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ルートを決めたあとに抜けやすいのが、1冊を仕上げきる前の買い足しです。1冊を繰り返して修了を判定する進め方は [参考書と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)で扱っています。
 
+## 関連ページ
+
+参考書は単体ではなく、順番と組み合わせで効果が変わります。関連する参考書・ルートもあわせて確認してください。
+
+- [良問の風 物理の使い方](https://kurodaschool.jp/sankosho-db/ryomon-kaze/)
+
+料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 （画像: 黒田清友（黒田塾代表））

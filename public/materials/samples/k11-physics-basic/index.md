@@ -98,4 +98,14 @@ PDF本文は [こちら（k11-physics-basic.pdf）](https://kurodaschool.jp/samp
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。代表が一人で学習計画から答案添削まで担当する個人塾「黒田塾」を運営し、累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学（推薦）・医学部・南山中学・難関中学・国際校・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
+## 関連ページ
+
+教材サンプルは、科目ごとの進め方とあわせて確認すると全体像がつかめます。関連ページもご覧ください。
+
+- [黒田塾 生物基礎 教材サンプル（K13）](https://kurodaschool.jp/materials/samples/k13-biology-basic/)
+- [黒田塾 地学基礎 教材サンプル（K14）](https://kurodaschool.jp/materials/samples/k14-earth-basic/)
+- [黒田塾 物理 教材サンプル（K15）](https://kurodaschool.jp/materials/samples/k15-physics/)
+
+料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

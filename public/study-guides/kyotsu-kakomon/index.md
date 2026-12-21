@@ -270,4 +270,12 @@ LINEで無料相談・登録1分
 
 共通テストの過去問に入る前に、科目ごとの1冊を仕上げておくと演習の意味が出ます。教材の仕上げ方は [参考書と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)で確認できます。
 
+## 関連ページ
+
+参考書は単体ではなく、順番と組み合わせで効果が変わります。関連する参考書・ルートもあわせて確認してください。
+
+- [共通テスト過去問レビュー（黒本）の使い方](https://kurodaschool.jp/sankosho-db/kyotsu-kakomon-kurohon/)
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

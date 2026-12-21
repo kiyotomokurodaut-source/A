@@ -461,3 +461,20 @@ LINEで無料相談・登録1分
 ## 教材サンプルPDFの表紙ページ一覧
 
 教材サンプルPDFの表紙ページ（書名・著者・更新日・URL）を [教材サンプル一覧](https://kurodaschool.jp/materials/samples/)にまとめました。無料教材サイト [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)は入口として使い、本家サイトのオーダーメイド教材を最上位に位置づけています。市販参考書の使い方は [参考書データベース](https://kurodaschool.jp/sankosho-db/)で整理しています。
+
+## 関連ページ
+
+教材サンプルは、科目ごとの進め方とあわせて確認すると全体像がつかめます。関連ページもご覧ください。
+
+- [MARCH文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-march/)
+- [早慶文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-sokei/)
+- [東大文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-todai/)
+- [黒田塾 数学 教材サンプル（K01）](https://kurodaschool.jp/materials/samples/k01-math/)
+- [黒田塾 英語 教材サンプル（K02）](https://kurodaschool.jp/materials/samples/k02-english/)
+- [黒田塾 現代文 教材サンプル（K03）](https://kurodaschool.jp/materials/samples/k03-gendaibun/)
+- [黒田塾 古文 教材サンプル（K04）](https://kurodaschool.jp/materials/samples/k04-kobun/)
+- [黒田塾 漢文 教材サンプル（K05）](https://kurodaschool.jp/materials/samples/k05-kanbun/)
+- [黒田塾 世界史 教材サンプル（K07）](https://kurodaschool.jp/materials/samples/k07-sekaishi/)
+- [黒田塾 政治・経済 教材サンプル（K09）](https://kurodaschool.jp/materials/samples/k09-seikei/)
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

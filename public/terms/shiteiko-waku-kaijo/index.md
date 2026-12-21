@@ -128,6 +128,14 @@ LINEで無料相談・登録1分
 
 通話なしでOK／無理な勧誘なし／返信は原則24時間以内／送信文面は入力済みです／相談だけでもOKです。
 
+## 関連ページ
+
+入試用語は、制度同士の関係で理解すると判断を誤りにくくなります。関連する用語もあわせて確認してください。
+
+- [ボーダーラインとは](https://kurodaschool.jp/terms/border-line/)
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 （画像: 黒田清友（黒田塾代表））

@@ -233,6 +233,15 @@ A方式とB方式はどちらが受かりやすいですか？
 - [慶應義塾大学文学部の大学受験対策](https://kurodaschool.jp/specialty/keio-bungaku/)
 - [慶應義塾大学経済学部の大学受験対策](https://kurodaschool.jp/specialty/keio-keizai/)
 
+## 関連ページ
+
+同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。
+
+- [慶應義塾大学 商学部 地歴（世界史・日本史・地理から選択）の対策](https://kurodaschool.jp/kakomon-db/keio-shogaku-chireki/)
+- [慶應義塾大学 商学部 B方式 論文テスト 資料・図表の正確な読解の対策](https://kurodaschool.jp/kakomon-db/keio-shogaku-ronbun/)
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 ## あわせて確認したい専門対策

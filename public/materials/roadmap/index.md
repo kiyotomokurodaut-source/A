@@ -130,3 +130,17 @@ LINEで無料相談・登録1分
 **著者・監修： [黒田清友](https://kurodaschool.jp/about/)**（黒田塾代表）
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+
+## 関連ページ
+
+教材サンプルは、科目ごとの進め方とあわせて確認すると全体像がつかめます。関連ページもご覧ください。
+
+- [黒田塾 数学 教材サンプル（K01）](https://kurodaschool.jp/materials/samples/k01-math/)
+- [黒田塾 英語 教材サンプル（K02）](https://kurodaschool.jp/materials/samples/k02-english/)
+- [黒田塾 現代文 教材サンプル（K03）](https://kurodaschool.jp/materials/samples/k03-gendaibun/)
+- [黒田塾 古文 教材サンプル（K04）](https://kurodaschool.jp/materials/samples/k04-kobun/)
+- [黒田塾 漢文 教材サンプル（K05）](https://kurodaschool.jp/materials/samples/k05-kanbun/)
+- [黒田塾 世界史 教材サンプル（K07）](https://kurodaschool.jp/materials/samples/k07-sekaishi/)
+- [黒田塾 日本史 教材サンプル（K06）](https://kurodaschool.jp/materials/samples/k06-nihonshi/)
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

@@ -273,3 +273,11 @@ LINEで無料相談・登録1分
 - [法政大学過去問の型レビュー](https://kurodaschool.jp/study-guides/kakomon-kata-hosei/)
 - [素点の読み方](https://kurodaschool.jp/study-guides/soten-yomikata/)
 - [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)
+
+## 関連ページ
+
+参考書は単体ではなく、順番と組み合わせで効果が変わります。関連する参考書・ルートもあわせて確認してください。
+
+- [大学入試シリーズ（赤本）の使い方](https://kurodaschool.jp/sankosho-db/akahon/)
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

@@ -287,6 +287,14 @@ LINEで無料相談・登録1分
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、大学受験の個別指導と答案添削を続けています。慶應の薬学部は、理科が化学1科目150点に絞られ、化学の完成度が合否に直結する入試です。配点と出題範囲を並べたうえで、3科目の時間配分から逆算する計画を取っています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
+## 関連ページ
+
+同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。
+
+- [慶應義塾大学 薬学部 化学 計算・知識の処理の対策](https://kurodaschool.jp/kakomon-db/keio-yakugaku-kagaku/)
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 早慶を目指す場合の塾の選び方は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)にまとめています。
