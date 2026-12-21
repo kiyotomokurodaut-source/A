@@ -183,6 +183,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [理科基礎 塾](https://kurodaschool.jp/study-guides/rika-kiso-juku/)
 - [面接対策 塾](https://kurodaschool.jp/study-guides/mensetsu-taisaku-juku/)
 
+## 前提の基礎を確かめる無料教材
+
+「科目別の勉強法」を進める前に、前提となる基礎の抜けがないか確かめてください。入口として [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)を使い、止まる単元を特定してから本格的な演習に入る形が効率的です。
+
+無料教材＝入口、本家＝一人ひとりに合わせたオーダーメイド教材、という使い分けです。本家・黒田塾では学年・志望校・答案の癖に合わせ、無料教材よりさらに高いクオリティの教材を作ります。無料教材で気づいたつまずきは [公式LINE](https://lin.ee/VKV65IQ)で共有してください。無料面談・相談だけでも歓迎です。
+
 ## 科目別の勉強法についてよくある質問
 
 科目は、どれから始めればよいですか？

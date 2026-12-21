@@ -111,6 +111,12 @@ LINEで無料相談・登録1分
 
 **あわせて読む関連ガイド：** [組分けテストの対策](https://kurodaschool.jp/study-guides/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/study-guides/goufugou-test/)・ [予習シリーズの対策](https://kurodaschool.jp/study-guides/yoshu-series/)
 
+## 基礎を確認する無料教材の使い方
+
+中学受験の家庭学習は、教材を増やすより現在地の判定が先です。 [学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)を入口に、「中学受験の学習計画の立て方」で戻るべき基礎を絞りましょう。
+
+無料教材はあくまで入口です。本家・黒田塾では、無料教材を入口としつつ、生徒一人ひとりの学年・志望校・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料教材で見つけた課題や、どこから戻るか迷う点は [公式LINE](https://lin.ee/VKV65IQ)から送ってください。無料面談・相談だけでも歓迎で、無理な勧誘はしません。
+
 ## よくある質問
 
 中学受験の学習計画は、どう立てればいいですか？

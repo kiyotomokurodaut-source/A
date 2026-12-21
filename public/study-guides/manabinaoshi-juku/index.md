@@ -80,6 +80,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)
 - [早稲田大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/waseda-nyushi-henkoten-kakunin/)
 
+## まず無料教材で、戻る単元を絞る
+
+学び直しは、最初から全部を解き直すより、つまずきの場所を特定する方が先です。 [学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)を入口に現在地を測り、「学び直し 塾の選び方」で戻るべき範囲を絞ってください。
+
+位置づけは明確で、無料教材＝入口、本家ではオーダーメイド教材をさらに高いクオリティで作ります。志望校や現在の答案に合わせた教材と指導が必要になったら、 [公式LINE](https://lin.ee/VKV65IQ)で状況を送ってください。相談だけでも歓迎で、無理な勧誘はしません。
+
 ## 学び直しの塾 おすすめ・比較は、目的別の組み直し方で見る
 
 学び直しの塾を比べるときは、目的ごとに「戻る範囲」が違うことを先に決めます。全部をやり直すのではなく、目的に必要な土台だけを特定して組み直すのが近道です。

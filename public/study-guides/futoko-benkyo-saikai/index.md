@@ -122,6 +122,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [不登校からの高校受験](https://kurodaschool.jp/study-guides/futoko-koukou-juken/)
 - [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
 
+## 無料教材から、小さく再開する
+
+学習を再開する入口は、量を増やすことより、無理なく解ける範囲を確かめることです。 [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)を入口に、「不登校の勉強の遅れを取り戻す進め方」に必要な基礎の現在地を小さく確認できます。
+
+無料教材で現在地が見えたら、その先は本家の出番です。黒田塾では無料教材を入口としつつ、一人ひとりのつまずきと志望校に合わせたオーダーメイド教材をさらに高いクオリティで作ります。次に何を進めるか迷ったら [公式LINE](https://lin.ee/VKV65IQ)から無料相談へつなげてください。
+
 ## 不登校の勉強の遅れについてよくある質問
 
 何年生の内容から戻ればよいですか？
