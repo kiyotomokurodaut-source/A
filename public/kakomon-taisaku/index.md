@@ -215,3 +215,18 @@ LINEで無料相談・登録1分
 | 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
 | 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
 | 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
+
+## このカテゴリのページ一覧（テーマ別）
+
+このカテゴリには、上の本文で紹介したページのほかに、状況や目的に合わせたページがあります。いまの悩みに近いものから読むと、次にやることが決めやすくなります。どのページから始めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [赤本・青本・黒本の違い。年度版を選ぶときの注意点と公式過去問の確認](https://kurodaschool.jp/kakomon-taisaku/akahon/)
+- [過去問の時間配分。大問ごとの時間を決め、解く順番を固定する](https://kurodaschool.jp/kakomon-taisaku/jikanhaibun/)
+- [過去問と参考書の順番。基礎の穴を確認してから、過去問で形式に慣れる](https://kurodaschool.jp/kakomon-taisaku/junnban/)
+- [過去問の出題傾向の分析。分野の頻出と設問の形式を表にまとめる](https://kurodaschool.jp/kakomon-taisaku/keikou/)
+- [共通テストの過去問。時間配分と選択科目を本番と同じ条件で練習する](https://kurodaschool.jp/kakomon-taisaku/kyotsu/)
+- [二次試験の過去問。記述答案を時間内に書き、添削と書き直しまで行う](https://kurodaschool.jp/kakomon-taisaku/niji/)
+- [過去問ノートの作り方。間違えた理由と解き直しの記録を1ページにまとめる](https://kurodaschool.jp/kakomon-taisaku/nooto/)
+- [過去問で点が取れないとき。原因を分け、戻る場所を決める](https://kurodaschool.jp/kakomon-taisaku/tokorenai/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
