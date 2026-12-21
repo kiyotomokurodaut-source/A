@@ -531,3 +531,5 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策
 
 国公立の併願先や、科目が近いページもあわせてご覧ください。 [国公立専門対策。共通テストと二次の配点から、逆算して仕上げる。](https://kurodaschool.jp/specialty/kokkouritsu/)・ [千葉大学専門対策。学部ごとの配分から、科目の優先順位を決める。](https://kurodaschool.jp/specialty/chiba/)・ [横浜国立大学専門対策。共通テストと二次を、配分どおりに両立させる。](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)・ [筑波大学専門対策。学群・学類ごとに違う配分を、先に読み解く。](https://kurodaschool.jp/specialty/tsukuba/)・ [小論文専門対策。後期の小論文200点を、型から作る。](https://kurodaschool.jp/specialty/shoronbun/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+
+地域・関連の入口ページとして、 [東京都](https://kurodaschool.jp/specialty/tokyo/)もあわせて確認できます。

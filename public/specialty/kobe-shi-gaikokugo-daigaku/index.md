@@ -156,3 +156,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 神戸市外国語大学は総合型選抜と学校推薦型選抜を実施し、実施学部・出願要件・選考方法は学生募集要項で学部ごとに示されます。方式の確認手順と書類・小論文・面接の準備は、 [神戸市外国語大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-suisen/)で整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
+
+地域・関連の入口ページとして、 [神戸大学](https://kurodaschool.jp/specialty/kobe/)もあわせて確認できます。

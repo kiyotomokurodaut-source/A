@@ -226,3 +226,17 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+慶應法学部の英語を参考書の順番で進める場合は、 [慶應義塾大学 法学部 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/keio-hogaku-eigo/)をご覧ください。
+
+慶應商学部の英語を参考書の順番で進める場合は、 [慶應義塾大学 商学部 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/keio-shogaku-eigo/)をご覧ください。
+
+明治政治経済学部の英語を参考書の順番で進める場合は、 [明治大学 政治経済学部 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/meiji-seikei-eigo/)をご覧ください。
+
+東大文科の英語を参考書の順番で進める場合は、 [東京大学 文科 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/todai-bunkei-eigo/)をご覧ください。
+
+早稲田法学部の英語を参考書の順番で進める場合は、 [早稲田大学 法学部 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/waseda-hogaku-eigo/)をご覧ください。
+
+早稲田国際教養学部の英語を参考書の順番で進める場合は、 [早稲田大学 国際教養学部 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/waseda-kokusai-kyoyo-eigo/)をご覧ください。
+
+早稲田政治経済学部の英語を参考書の順番で進める場合は、 [早稲田大学 政治経済学部 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/waseda-seikei-eigo/)をご覧ください。

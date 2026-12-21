@@ -490,3 +490,5 @@ LINEで無料相談・登録1分
 - [横浜市立大学の推薦・総合型対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-suisen/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+総合型選抜と一般入試を並行させる設計を確認する場合は、 [総合型選抜の3要素と一般入試の並行設計](https://kurodaschool.jp/suisen/sogogata-sekkei/)をご覧ください。

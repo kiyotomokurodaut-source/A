@@ -502,3 +502,7 @@ LINEで無料相談・登録1分
 ## あわせて確認したい専門対策ページ
 
 - [名古屋工業大学対策](https://kurodaschool.jp/specialty/nagoya-kogyo/)
+
+## 関連する対策ページ
+
+- [名古屋 オンライン塾なら黒田塾](https://kurodaschool.jp/specialty/nagoya-online-juku/)

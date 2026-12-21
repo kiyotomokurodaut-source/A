@@ -151,3 +151,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+地域・関連の入口ページとして、 [大分県](https://kurodaschool.jp/specialty/oita/)もあわせて確認できます。

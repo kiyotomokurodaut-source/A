@@ -203,3 +203,5 @@ LINEで無料相談・登録1分
 愛知大学は公募制推薦の一般推薦に専願制と併願制を設け、対象学部と出願条件は出願案内・要項で示されます。方式の確認手順と書類・小論文・面接の準備は、 [愛知大学の推薦・総合型対策](https://kurodaschool.jp/specialty/aichi-suisen/)で整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
+
+地域・関連の入口ページとして、 [愛知県](https://kurodaschool.jp/specialty/aichi/)もあわせて確認できます。

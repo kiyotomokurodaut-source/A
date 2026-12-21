@@ -1713,3 +1713,22 @@ LINEで無料相談・登録1分
 - [入試の配点変更の読み方と対策配分](https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/)
 - [入試の定員変更の見方と出願判断](https://kurodaschool.jp/study-guides/nyushi-henkou-teiin-henko-mikata/)
 - [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)
+
+## 時期・科目別の学習ガイド
+
+- [大学受験 英語 参考書ルート](https://kurodaschool.jp/study-guides/eigo-route-juken/)
+- [大学受験 国語 参考書ルート](https://kurodaschool.jp/study-guides/kokugo-route-juken/)
+- [共通テスト後 1か月](https://kurodaschool.jp/study-guides/kyotsu-after-1month/)
+- [共通テスト後のMARCH](https://kurodaschool.jp/study-guides/kyotsu-after-march/)
+- [共通テスト後の早慶](https://kurodaschool.jp/study-guides/kyotsu-after-sokei/)
+- [共通テスト後の東大](https://kurodaschool.jp/study-guides/kyotsu-after-todai/)
+- [大学受験 日本史 参考書ルート](https://kurodaschool.jp/study-guides/nihonshi-route-juken/)
+- [二次直前の英語](https://kurodaschool.jp/study-guides/niji-1month-english/)
+- [国公立 二次直前1か月](https://kurodaschool.jp/study-guides/niji-1month-kokkoritsu/)
+- [MARCH 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-march/)
+- [早慶 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-sokei/)
+- [二次直前の数学](https://kurodaschool.jp/study-guides/niji-1month-sugaku/)
+- [東大 二次直前1か月](https://kurodaschool.jp/study-guides/niji-1month-todai/)
+- [二次直前1か月にやること](https://kurodaschool.jp/study-guides/niji-chokuzen-naniwo/)
+- [大学受験 世界史 参考書ルート](https://kurodaschool.jp/study-guides/sekaishi-route-juken/)
+- [大学受験 数学 参考書ルート](https://kurodaschool.jp/study-guides/sugaku-route-juken/)

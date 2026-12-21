@@ -503,3 +503,5 @@ LINEで無料相談・登録1分
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
 
 早慶 塾の選び方と費用は [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)で整理しています。
+
+早稲田政治経済学部の英語を参考書の順番で進める場合は、 [早稲田大学 政治経済学部 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/waseda-seikei-eigo/)をご覧ください。

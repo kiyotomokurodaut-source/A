@@ -278,3 +278,7 @@ LINEで無料相談・登録1分
 京都大学の特色入試は、学部によって総合型選抜と学校推薦型選抜に分かれ、「学びの設計書」などの提出書類と共通テストが選考に含まれます。方式の確認手順と書類・小論文・面接の準備は、 [京都大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kyoto-suisen/)で整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
+
+## 関連する対策ページ
+
+- [京都教育大学対策](https://kurodaschool.jp/specialty/kyoto-kyoiku/)

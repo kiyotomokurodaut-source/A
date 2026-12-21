@@ -303,3 +303,5 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+総合型選抜と一般入試を並行させる設計を確認する場合は、 [総合型選抜の3要素と一般入試の並行設計](https://kurodaschool.jp/suisen/sogogata-sekkei/)をご覧ください。

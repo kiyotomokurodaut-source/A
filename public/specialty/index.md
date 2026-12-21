@@ -180,3 +180,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **過去問・参考書：** [過去問の使い方](https://kurodaschool.jp/kakomon-taisaku/)・ [参考書・復習の進め方](https://kurodaschool.jp/sankosho-fukushuu/)
 - **公開データ：** [大学入試・共通テストの一次データ](https://kurodaschool.jp/data/)
 - **料金・相談：** [料金](https://kurodaschool.jp/pricing/)・ [無料の受験戦略診断](https://kurodaschool.jp/contact/)・ [サイトマップ](https://kurodaschool.jp/site-map/)
+
+## 相談の前に、現在地を2分で整理できます
+
+志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
