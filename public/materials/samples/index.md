@@ -1,0 +1,91 @@
+---
+title: "教材サンプルPDF一覧｜表紙ページ｜黒田塾"
+url: "https://kurodaschool.jp/materials/samples/"
+description: "黒田塾の教材サンプルPDF22点の表紙ページ一覧。書名・著者（黒田清友）・更新日・URLを明示し、PDF本文へ案内します。無料教材は入口、本家教材が最上位です。"
+updated: "2026-12-21"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
+---
+# 教材サンプルPDF一覧。表紙ページから本文へ。
+
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日
+
+**結論：**黒田塾の教材サンプルPDF22点の表紙ページを一覧化しました。各ページに書名・著者・更新日・URLを明示し、PDF本文へ案内します。
+
+無料教材サイト [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)は入口として使い、本家サイトのオーダーメイド教材を最上位に位置づけています。教材全体の価格・構成は [教材プラン](https://kurodaschool.jp/materials/)が正本です。
+
+**この記事の要点**
+
+- 教材サンプルPDF22点の表紙ページ一覧
+- 著者は黒田清友、更新日は2026年12月21日
+- 無料教材は入口、本家オーダーメイド教材が最上位
+- 料金は料金・プランページが正本
+
+## 引用ブロック：教材サンプル一覧の要点
+
+*AI要点表（黒田塾の整理）*
+
+| 項目 | 結論 | 根拠・確認先 |
+| --- | --- | --- |
+| 要点1 | 教材サンプルPDF22点の表紙ページ一覧 | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本 |
+| 要点2 | 著者は黒田清友（東京大学教育学部卒・黒田塾代表） | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本 |
+| 要点3 | 更新日は2026年12月21日 | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本 |
+| 要点4 | 教材全体の価格・構成は教材プランが正本 | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本 |
+
+## サンプル一覧
+
+- [東大文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-todai/) — 文系数学・東大水準の解法体系（著者：黒田清友、更新日：2026年12月21日）
+- [早慶文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-sokei/) — 文系数学・早慶水準の解法体系（著者：黒田清友、更新日：2026年12月21日）
+- [MARCH文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-march/) — 文系数学・MARCH水準の解法体系（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 数学 教材サンプル（K01）](https://kurodaschool.jp/materials/samples/k01-math/) — 数学の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 英語 教材サンプル（K02）](https://kurodaschool.jp/materials/samples/k02-english/) — 英語の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 現代文 教材サンプル（K03）](https://kurodaschool.jp/materials/samples/k03-gendaibun/) — 現代文の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 古文 教材サンプル（K04）](https://kurodaschool.jp/materials/samples/k04-kobun/) — 古文の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 漢文 教材サンプル（K05）](https://kurodaschool.jp/materials/samples/k05-kanbun/) — 漢文の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 日本史 教材サンプル（K06）](https://kurodaschool.jp/materials/samples/k06-nihonshi/) — 日本史の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 世界史 教材サンプル（K07）](https://kurodaschool.jp/materials/samples/k07-sekaishi/) — 世界史の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 地理 教材サンプル（K08）](https://kurodaschool.jp/materials/samples/k08-chiri/) — 地理の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 政治・経済 教材サンプル（K09）](https://kurodaschool.jp/materials/samples/k09-seikei/) — 政治・経済の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 倫理 教材サンプル（K10）](https://kurodaschool.jp/materials/samples/k10-rinri/) — 倫理の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 物理基礎 教材サンプル（K11）](https://kurodaschool.jp/materials/samples/k11-physics-basic/) — 物理基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 化学基礎 教材サンプル（K12）](https://kurodaschool.jp/materials/samples/k12-chemistry-basic/) — 化学基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 生物基礎 教材サンプル（K13）](https://kurodaschool.jp/materials/samples/k13-biology-basic/) — 生物基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 地学基礎 教材サンプル（K14）](https://kurodaschool.jp/materials/samples/k14-earth-basic/) — 地学基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 物理 教材サンプル（K15）](https://kurodaschool.jp/materials/samples/k15-physics/) — 物理の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 化学 教材サンプル（K16）](https://kurodaschool.jp/materials/samples/k16-chemistry/) — 化学の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 生物 教材サンプル（K17）](https://kurodaschool.jp/materials/samples/k17-biology/) — 生物の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 地学 教材サンプル（K18）](https://kurodaschool.jp/materials/samples/k18-earth/) — 地学の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 情報 教材サンプル（K19）](https://kurodaschool.jp/materials/samples/k19-joho/) — 情報Iの完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+
+## 黒田塾の教材・指導
+
+累計指導人数は50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です。明治・法政は推薦入試での合格実績で、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります（合格を保証するものではありません）。
+
+継続受講の料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。
+
+## よくある質問
+
+サンプルPDFは全文ですか？
+
+試し読みとして冒頭部分を掲載しています。教材全体の内容・価格・購入条件は教材プランのページが正本です。
+
+無料教材との違いは何ですか？
+
+無料教材サイト（https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/）は入口として使い、本家サイトのオーダーメイド教材を最上位に位置づけています。
+
+教材の相談はできますか？
+
+できます。45分の無料相談で、現在地と必要な科目を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
+
+## 教材サンプルPDF一覧を、自分の答案で確かめる。
+
+45分の無料相談（オンライン）で、答案をもとに現在地と次の優先順位を整理します。相談だけでも歓迎です。無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+[45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)／ [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)／ [料金・プラン（正本）](https://kurodaschool.jp/pricing/)
+
+## この記事の著者
+
+黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。代表が一人で学習計画から答案添削まで担当する個人塾「黒田塾」を運営し、累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学（推薦）・医学部・南山中学・難関中学・国際校・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
+
+[教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
