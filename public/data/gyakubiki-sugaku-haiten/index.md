@@ -92,6 +92,23 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 取材・寄稿のご依頼や、掲載用のプロフィールは [取材・寄稿・引用のご案内](https://kurodaschool.jp/press/)にまとめています。
 
+## 数学配点が高い学部の次に確認する学部・教材・ツール
+
+数学の配点が高い学部では、数学1科目の出来が合否を大きく左右します。逆引きで比重を確認したら、学部ページと数学型の逆引きを合わせて、演習量の配分と目標点を決めてください。
+
+- [慶應SFC 方式の判断](https://kurodaschool.jp/specialty/keio-sfc/)
+- [早稲田商学部対策](https://kurodaschool.jp/specialty/waseda-shogaku/)
+- [一橋大学](https://kurodaschool.jp/specialty/hitotsubashi/)
+- [東京大学](https://kurodaschool.jp/specialty/todai/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [確率頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+- [チャート式 基礎からの数学（青チャート）の使い方｜レベル・順番・失敗](https://kurodaschool.jp/sankosho-db/ao-chart/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 数学の配点が高い学部はどこですか？

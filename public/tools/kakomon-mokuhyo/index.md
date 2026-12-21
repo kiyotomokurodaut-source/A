@@ -68,6 +68,25 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 科目目標が出たら、 [科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)で模試ベースの配分とも突き合わせ、差が大きい科目から復習計画を立ててください。
 
+## 過去問目標点計算の結果を、志望校データで確かめる
+
+過去問の目標点は、志望校の配点と大問の型を知ってから置くものです。配点データで科目の重みを確認し、過去問データベースで大問ごとの型を押さえ、逆引きデータで似た配点の学部も見ておくと、目標点の置き方が安定します。
+
+- [東京大学 令和9年度 一般選抜 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/)
+- [慶應義塾大学 令和9年度 一般選抜 配点・科目データ](https://kurodaschool.jp/data/keio-2027/)
+- [早稲田大学の一般選抜2027｜13学部の配点・日程](https://kurodaschool.jp/data/waseda-2027/)
+- [一橋大学2027｜前期後期の配点と日程・募集人員](https://kurodaschool.jp/data/hitotsubashi-2027/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [東京大学対策の全体像](https://kurodaschool.jp/specialty/todai/)
+- [早稲田大学対策の全体像](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学対策の全体像](https://kurodaschool.jp/specialty/keio/)
+- [MARCH対策のオンライン塾](https://kurodaschool.jp/online-juku/march/)
+- [計算ツール一覧](https://kurodaschool.jp/tools/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 ### 安全マージンは何％が目安ですか？

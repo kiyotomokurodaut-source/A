@@ -282,6 +282,21 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 法政国際文化学部の方式の読み方の配点確認は、法政大学データと得点配分ツールで
+
+法政国際文化学部の方式の読み方の学習計画は、法政大学の配点データを確認してから科目の優先順位を決めるとぶれません。逆引きデータで似た配点の学部も見ておくと、併願校の検討材料になります。
+
+- [法政大学 入試2027｜A方式・T日程・英語外部・共テ利用](https://kurodaschool.jp/data/hosei-2027/)
+- [MARCH英語データ｜5大学の形式比較と検証方法](https://kurodaschool.jp/data/march-eigo-data/)
+- [法政大学対策の全体像](https://kurodaschool.jp/specialty/hosei/)
+- [確率頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 法政大学国際文化学部に強い塾はどこですか？

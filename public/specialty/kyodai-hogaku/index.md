@@ -280,6 +280,21 @@ LINEで無料相談・登録1分
 
 科目に絞った順序・周回・完了条件と失点分類は、 [京大法 英語の参考書ルート（和訳・要約・英作文の順序・周回・完了条件）](https://kurodaschool.jp/daigaku-juken/sankosho-route/kyodai-hogaku-eigo/)にまとめています。学部対策の全体像と合わせて、現在地からの合流地点を決めてください。
 
+## 京大法学部の配点確認は、京都大学データと得点配分ツールで
+
+京大法学部は、京都大学の入試方式の中でどの科目が効くかを押さえることが出発点です。配点データと逆引きで確認し、過去問演習の目標点に換算してください。
+
+- [京都大学 令和9年度 一般選抜 配点・日程データ](https://kurodaschool.jp/data/kyodai-2027/)
+- [京大理系数学の出題分野｜1998〜2026年174問データ](https://kurodaschool.jp/data/kyoto-rikei-math/)
+- [京都大学対策の全体像](https://kurodaschool.jp/specialty/kyodai/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 京都大学法学部に強い塾はどこですか？

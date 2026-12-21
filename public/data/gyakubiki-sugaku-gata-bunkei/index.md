@@ -93,6 +93,23 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 取材・寄稿のご依頼や、掲載用のプロフィールは [取材・寄稿・引用のご案内](https://kurodaschool.jp/press/)にまとめています。
 
+## 数学型で受験できる文系学部の次に確認する学部・教材・ツール
+
+数学型で受験できる文系学部は、社会や国語との選択で得点の伸びしろが変わります。逆引きで候補を出したら、学部ページで科目型の条件を確認し、数学の配点逆引きと合わせて、どちらで受けるかを決めてください。
+
+- [慶應経済学部 配点データ](https://kurodaschool.jp/specialty/keio-keizai/)
+- [慶應商学部 方式の判断](https://kurodaschool.jp/specialty/keio-shogaku/)
+- [早稲田商学部対策](https://kurodaschool.jp/specialty/waseda-shogaku/)
+- [一橋大学](https://kurodaschool.jp/specialty/hitotsubashi/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [早稲田商学部数学データ｜形式・分野傾向と検証方法](https://kurodaschool.jp/data/waseda-shogaku-math/)
+- [チャート式 基礎からの数学（青チャート）の使い方｜レベル・順番・失敗](https://kurodaschool.jp/sankosho-db/ao-chart/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 文系学部で数学受験できるのはどこですか？

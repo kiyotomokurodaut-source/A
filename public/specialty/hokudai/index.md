@@ -507,3 +507,23 @@ LINEで無料相談・登録1分
 ## 相談の前に、現在地を2分で整理できます
 
 志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
+
+## 北海道大学の配点・出題データを、学部選びと得点計画につなげる
+
+北海道大学対策は、学部ごとの配点と出題の型を先に押さえると、科目ごとの優先順位が決めやすくなります。下のデータページで北海道大学の配点・日程・出題傾向を確認し、逆引きデータで他大学との違いを見比べ、計算ツールで自分の得点配分に落とし込んでください。数字の読み方に迷ったら、答案と志望学部を添えて相談できます。
+
+- [北海道大学2027｜前期の配点と募集人員](https://kurodaschool.jp/data/hokudai-2027/)
+- [北大文学部対策](https://kurodaschool.jp/specialty/hokudai-bungaku/)
+- [北大法学部の参考書ルート](https://kurodaschool.jp/specialty/hokudai-hogaku/)
+- [北海道大学医学部対策（ほっかいどうだい・面接）](https://kurodaschool.jp/specialty/hokudai-igaku/)
+- [北海道大学獣医学部対策（ほっかいどうだい・動物）](https://kurodaschool.jp/specialty/hokudai-jui/)
+- [北大経済学部の過去問対策](https://kurodaschool.jp/specialty/hokudai-keizai/)
+- [北大工学部の方式](https://kurodaschool.jp/specialty/hokudai-ko/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。

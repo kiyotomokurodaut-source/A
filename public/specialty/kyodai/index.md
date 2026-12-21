@@ -454,7 +454,7 @@ LINEで無料相談・登録1分
 
 推薦・総合型も考える場合は、評定の確認と書類の締切が一般選抜の対策より先に来ます。
 
-京都大学を第一志望にしたまま、推薦・総合型でも出願する場合は、評定の確認と書類の締切が先に来ます。 [学校推薦型選抜の専門対策](https://kurodaschool.jp/specialty/suisen/)・ [総合型選抜の専門対策](https://kurodaschool.jp/specialty/sogogata/)で選考の形式を確認し、 [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)で月ごとの配分を決めてください。特色入試など総合型の方式は、募集要項で選考の形式を確認してください。特色入試の対策は [京都大学の特色入試対策](https://kurodaschool.jp/suisen/kyodai/)にまとめています。
+京都大学を第一志望にしたまま、推薦・総合型でも出願する場合は、評定の確認と書類の締切が先に来ます。 [学校推薦型選抜の専門対策](https://kurodaschool.jp/specialty/suisen/)・ [総合型選抜の専門対策](https://kurodaschool.jp/specialty/sogogata/)で選考の形式を確認し、 [総合型・推薦と一般選抜の両立](https://kurodaschool.jp/study-guides/sogogata-ippan-ryoritsu/)で月ごとの配分を決めてください。特色入試など総合型は、募集要項で選考の形式を確認してください。特色入試の対策は [京都大学の特色入試対策](https://kurodaschool.jp/suisen/kyodai/)にまとめています。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
@@ -485,3 +485,24 @@ LINEで無料相談・登録1分
 ## 相談の前に、現在地を2分で整理できます
 
 志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
+
+## 京都大学の配点・出題データを、学部選びと得点計画につなげる
+
+京都大学対策は、学部ごとの配点と出題の型を先に押さえると、科目ごとの優先順位が決めやすくなります。下のデータページで京都大学の配点・日程・出題傾向を確認し、逆引きデータで他大学との違いを見比べ、計算ツールで自分の得点配分に落とし込んでください。数字の読み方に迷ったら、答案と志望学部を添えて相談できます。
+
+- [京都大学 令和9年度 一般選抜 配点・日程データ](https://kurodaschool.jp/data/kyodai-2027/)
+- [京大理系数学の出題分野｜1998〜2026年174問データ](https://kurodaschool.jp/data/kyoto-rikei-math/)
+- [京大文学部の過去問対策](https://kurodaschool.jp/specialty/kyodai-bungaku/)
+- [京大法学部対策](https://kurodaschool.jp/specialty/kyodai-hogaku/)
+- [京大医学部対策](https://kurodaschool.jp/specialty/kyodai-igaku/)
+- [京大経済学部の方式](https://kurodaschool.jp/specialty/kyodai-keizai/)
+- [京大経済 数学の参考書ルート](https://kurodaschool.jp/specialty/kyodai-keizai-sugaku/)
+- [京大工学部対策](https://kurodaschool.jp/specialty/kyodai-ko/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。

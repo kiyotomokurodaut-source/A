@@ -245,6 +245,20 @@ LINEで無料相談・登録1分
 
 科目に絞った順序・周回・完了条件と失点分類は、 [立命館法 国語の参考書ルート（現代文・古文の順序と漢文の扱い）](https://kurodaschool.jp/daigaku-juken/sankosho-route/ritsumeikan-hogaku-kokugo/)にまとめています。学部対策の全体像と合わせて、現在地からの合流地点を決めてください。
 
+## 立命館大学法学部の配点確認は、立命館大学データと得点配分ツールで
+
+立命館大学法学部は、立命館大学の入試方式の中でどの科目が効くかを押さえることが出発点です。配点データと逆引きで確認し、過去問演習の目標点に換算してください。
+
+- [立命館大学 一般選抜2027｜全学統一・共テ・併用](https://kurodaschool.jp/data/ritsumeikan-2027/)
+- [立命館大学対策の全体像](https://kurodaschool.jp/specialty/ritsumeikan/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 立命館大学法学部に強い塾はどこですか？

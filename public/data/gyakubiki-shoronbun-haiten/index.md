@@ -91,6 +91,22 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 取材・寄稿のご依頼や、掲載用のプロフィールは [取材・寄稿・引用のご案内](https://kurodaschool.jp/press/)にまとめています。
 
+## 小論文配点がある学部の次に確認する学部・教材・ツール
+
+小論文の配点がある学部は、学科試験との配分のバランスで対策の比重が変わります。逆引きで学部を絞ったら、学部ページで方式を確認し、小論文の参考書と過去問の型を合わせて準備してください。医学部については、対策可能ですが、二次試験の理科は除きます。
+
+- [慶應SFC 方式の判断](https://kurodaschool.jp/specialty/keio-sfc/)
+- [上智大学](https://kurodaschool.jp/specialty/sophia/)
+- [早稲田大学](https://kurodaschool.jp/specialty/waseda/)
+- [九州大学](https://kurodaschool.jp/specialty/kyushu/)
+- [MARCH小論文の参考書ルート](https://kurodaschool.jp/specialty/march-shoronbun/)
+- [何を書けばいいかわからない人のための小論文のオキテ55の使い方と順番](https://kurodaschool.jp/sankosho-db/shoronbun-okite/)
+- [慶應義塾大学 総合政策学部・環境情報学部 小論文 資料・データ型の論述の対策](https://kurodaschool.jp/kakomon-db/keio-sfc-shoronbun/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 小論文の配点が最も高い学部はどこですか？

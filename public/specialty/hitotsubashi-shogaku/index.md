@@ -274,6 +274,21 @@ LINEで無料相談・登録1分
 
 科目に絞った順序・周回・完了条件と失点分類は、 [一橋商 英語の参考書ルート（長文・要約・自由英作文の順序）](https://kurodaschool.jp/daigaku-juken/sankosho-route/hitotsubashi-shogaku-eigo/)にまとめています。学部対策の全体像と合わせて、現在地からの合流地点を決めてください。
 
+## 一橋商学部の配点確認は、一橋大学データと得点配分ツールで
+
+一橋商学部は、一橋大学の入試方式の中でどの科目が効くかを押さえることが出発点です。配点データと逆引きで確認し、過去問演習の目標点に換算してください。
+
+- [一橋大学2027｜前期後期の配点と日程・募集人員](https://kurodaschool.jp/data/hitotsubashi-2027/)
+- [一橋大学数学データ｜2019〜2026年40問の分野別一覧](https://kurodaschool.jp/data/hitotsubashi-math/)
+- [一橋大学対策の全体像](https://kurodaschool.jp/specialty/hitotsubashi/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 一橋大学商学部に強い塾はどこですか？

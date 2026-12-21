@@ -232,6 +232,22 @@ LINEで無料相談・登録1分
 
 料金については [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。東京大学農学部の方式・科目・配点は、年度ごとの募集要項が正本です。
 
+## 東京大学農学部の配点確認は、東京大学データと得点配分ツールで
+
+東京大学農学部を目指す場合、まず東京大学全体の配点の中でこの学部の科目の重みを確認し、次に逆引きデータで同系統の学部と比べると、併願の組み方まで見通せます。
+
+- [東京大学 令和9年度 一般選抜 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/)
+- [東大英語データ｜大問構成・形式と検証方法](https://kurodaschool.jp/data/todai-eigo-data/)
+- [東大文系数学50年分の出題データ｜200問を分野別に無料公開](https://kurodaschool.jp/data/todai-bunkei-math-50years/)
+- [東京大学対策の全体像](https://kurodaschool.jp/specialty/todai/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 東京大学農学部に強い塾はどこですか？

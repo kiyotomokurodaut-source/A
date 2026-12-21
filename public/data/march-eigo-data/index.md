@@ -105,6 +105,64 @@ MARCHの英語で年次推移として効くのは、出題分野の頻度より
 
 取材・寄稿のご依頼や、掲載用のプロフィールは [取材・寄稿・引用のご案内](https://kurodaschool.jp/press/)にまとめています。
 
+## MARCH英語データを、学部対策と得点計画につなげる
+
+MARCH英語の形式比較は、各大学の学部ページと合わせて読むと、志望学部ごとの対策の違いが見えます。形式の違いを確認したら、過去問演習の目標点に落とし込んでください。
+
+- [明治大学対策の全体像](https://kurodaschool.jp/specialty/meiji/)
+- [明治英語対策](https://kurodaschool.jp/specialty/meiji-eigo/)
+- [明治法 英語の過去問の使い方](https://kurodaschool.jp/specialty/meiji-hogaku-eigo/)
+- [明治大学文学部対策](https://kurodaschool.jp/specialty/meiji-bungaku/)
+- [明治法学部の過去問の回し方](https://kurodaschool.jp/specialty/meiji-hogaku/)
+- [明治大学情報コミュニケーション学部対策](https://kurodaschool.jp/specialty/meiji-joho-comm/)
+- [明治経営学部の方式比較](https://kurodaschool.jp/specialty/meiji-keiei/)
+- [明治大学国際日本学部対策](https://kurodaschool.jp/specialty/meiji-kokusai-nihon/)
+- [明治大学農学部対策](https://kurodaschool.jp/specialty/meiji-nogaku/)
+- [青山学院大学対策の全体像](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+- [青山学院英語対策](https://kurodaschool.jp/specialty/aoyama-gakuin-eigo/)
+- [青学国際政経 英語の過去問の使い方](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei-eigo/)
+- [青山学院大学文学部対策](https://kurodaschool.jp/specialty/aoyama-gakuin-bungaku/)
+- [青山学院大学地球社会共生学部対策](https://kurodaschool.jp/specialty/aoyama-gakuin-chikyu-shakai/)
+- [青山学院大学コミュニティ人間科学部対策](https://kurodaschool.jp/specialty/aoyama-gakuin-community-ningen/)
+- [青山学院大学法学部対策](https://kurodaschool.jp/specialty/aoyama-gakuin-hogaku/)
+- [青山学院大学経営学部対策](https://kurodaschool.jp/specialty/aoyama-gakuin-keiei/)
+- [青山学院大学教育人間科学部対策](https://kurodaschool.jp/specialty/aoyama-gakuin-kyoiku-ningen/)
+- [立教大学対策の全体像](https://kurodaschool.jp/specialty/rikkyo/)
+- [立教英語の参考書ルート](https://kurodaschool.jp/specialty/rikkyo-eigo/)
+- [立教経営 英語の過去問の使い方](https://kurodaschool.jp/specialty/rikkyo-keiei-eigo/)
+- [立教文学部対策](https://kurodaschool.jp/specialty/rikkyo-bungaku/)
+- [立教大学現代心理学部対策](https://kurodaschool.jp/specialty/rikkyo-genzai-shinri/)
+- [立教大学法学部対策](https://kurodaschool.jp/specialty/rikkyo-hogaku/)
+- [立教大学異文化コミュニケーション学部対策](https://kurodaschool.jp/specialty/rikkyo-ibunka-comm/)
+- [立教大学観光学部対策](https://kurodaschool.jp/specialty/rikkyo-kanko/)
+- [立教大学経営学部対策](https://kurodaschool.jp/specialty/rikkyo-keiei/)
+- [中央大学対策の全体像](https://kurodaschool.jp/specialty/chuo/)
+- [中央英語対策](https://kurodaschool.jp/specialty/chuo-eigo/)
+- [中央法 英語の過去問の使い方](https://kurodaschool.jp/specialty/chuo-hogaku-eigo/)
+- [中央大学文学部対策](https://kurodaschool.jp/specialty/chuo-bungaku/)
+- [中央法学部の方式比較](https://kurodaschool.jp/specialty/chuo-hogaku/)
+- [中央経済の参考書ルート](https://kurodaschool.jp/specialty/chuo-keizai/)
+- [中央大学国際情報学部対策](https://kurodaschool.jp/specialty/chuo-kokusai-joho/)
+- [中央大学国際経営学部対策](https://kurodaschool.jp/specialty/chuo-kokusai-keiei/)
+- [中央大学理工学部対策](https://kurodaschool.jp/specialty/chuo-riko/)
+- [法政大学対策の全体像](https://kurodaschool.jp/specialty/hosei/)
+- [法政英語の参考書ルート](https://kurodaschool.jp/specialty/hosei-eigo/)
+- [法政大学文学部対策](https://kurodaschool.jp/specialty/hosei-bungaku/)
+- [法政大学キャリアデザイン学部対策](https://kurodaschool.jp/specialty/hosei-career-design/)
+- [法政大学デザイン工学部対策](https://kurodaschool.jp/specialty/hosei-design-ko/)
+- [法政法学部の過去問の回し方](https://kurodaschool.jp/specialty/hosei-hogaku/)
+- [法政大学情報科学部対策](https://kurodaschool.jp/specialty/hosei-joho-kagaku/)
+- [法政大学経営学部対策](https://kurodaschool.jp/specialty/hosei-keiei/)
+- [法政大学経済学部対策](https://kurodaschool.jp/specialty/hosei-keizai/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [偏差値→得点換算ツール](https://kurodaschool.jp/tools/hensachi-kansan/)
+- [参考書データベース](https://kurodaschool.jp/sankosho-db/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 MARCHの英語は5大学とも同じ対策でよいですか？

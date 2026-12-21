@@ -89,6 +89,23 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 取材・寄稿のご依頼や、掲載用のプロフィールは [取材・寄稿・引用のご案内](https://kurodaschool.jp/press/)にまとめています。
 
+## 確率頻出の大学の次に確認する学部・教材・ツール
+
+確率・場合の数が効く大学を逆引きしたら、次はその大学の学部ページで数学全体の配点を確認し、過去問データベースで確率の大問の型を押さえる順番が有効です。型の整理は問題文の転載ではなく、数え上げの方針と答案の残し方に絞っています。
+
+- [東京大学](https://kurodaschool.jp/specialty/todai/)
+- [京都大学](https://kurodaschool.jp/specialty/kyodai/)
+- [一橋大学](https://kurodaschool.jp/specialty/hitotsubashi/)
+- [大阪大学](https://kurodaschool.jp/specialty/osaka/)
+- [東北大学](https://kurodaschool.jp/specialty/tohoku/)
+- [東京大学 文科 文系数学 確率の大問の対策](https://kurodaschool.jp/kakomon-db/todai-bunkei-sugaku-kakuritsu/)
+- [ハッとめざめる確率の使い方｜レベル・順番・失敗](https://kurodaschool.jp/sankosho-db/hatto-kakuritsu/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 確率が最も頻出の大学はどこですか？

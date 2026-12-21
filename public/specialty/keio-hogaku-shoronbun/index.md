@@ -211,6 +211,20 @@ LINEで無料相談・登録1分
 - [慶應看護医療学部に強い塾](https://kurodaschool.jp/specialty/keio-kango/)
 - [慶應商 A方式とB方式どちらが有利か](https://kurodaschool.jp/study-guides/keio-sho-a-vs-b/)
 
+## 慶應法 小論文の方式と採点条件の配点確認は、慶應義塾大学データと得点配分ツールで
+
+慶應法 小論文の方式と採点条件は、慶應義塾大学の入試方式の中でどの科目が効くかを押さえることが出発点です。配点データと逆引きで確認し、過去問演習の目標点に換算してください。
+
+- [慶應義塾大学 令和9年度 一般選抜 配点・科目データ](https://kurodaschool.jp/data/keio-2027/)
+- [慶應義塾大学対策の全体像](https://kurodaschool.jp/specialty/keio/)
+- [小論文配点がある学部](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 慶應法学部の小論文の時間と配点は？

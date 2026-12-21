@@ -137,6 +137,24 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A62027%EF%BD%9C%E7%90%86%E5%B7%A5%E5%AD%A6%E7%B3%BB4%E7%A7%91%E7%9B%AE%E3%81%AE%E9%85%8D%E7%82%B9%E3%83%BB%E6%97%A5%E7%A8%8B%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 東京科学大学2027を、学部対策と得点計画につなげる
+
+このデータは、東京科学大学の学部・科目ページと合わせて読むと、配点の重みと対策の優先順位がつながります。逆引きデータで他大学・他学部と比べ、計算ツールで自分の得点配分に換算してから、演習の順番を決めてください。
+
+- [東京科学大学対策の全体像](https://kurodaschool.jp/specialty/tokyo-kagaku/)
+- [東京科学大学物質理工学院対策](https://kurodaschool.jp/specialty/tokyo-kagaku-busshitsu-riko/)
+- [東京科学大医学部の方式](https://kurodaschool.jp/specialty/tokyo-kagaku-igaku/)
+- [東京科学大学環境・社会理工学院対策](https://kurodaschool.jp/specialty/tokyo-kagaku-kankyo-shakai-riko/)
+- [東京科学大学生命理工学院対策](https://kurodaschool.jp/specialty/tokyo-kagaku-seimei-riko/)
+- [東京科学大数学対策](https://kurodaschool.jp/specialty/tokyo-kagaku-sugaku/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 東京科学大学（理工学系）の令和9年度 一般選抜の日程は？

@@ -80,6 +80,20 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 卒業の目安は、過去問の標準問題で使うべき解法が思い浮かび、詰まったときに該当例題をすぐ引けることです。その後は一対一対応の演習や標準問題精講、志望校の過去問へ進み、本書は参照用に回します。青チャートへ乗り換える必要はなく、網羅系は一冊を深く使い切ったほうが、解法の検索速度が上がります。コラムで得た視点は、例題の解法と結びつけてメモすると記憶に残ります。読み物として消費するのではなく、解法の背景を理解する材料として使うのが、この本ならではの活かし方です。
 
+## Focus Gold 数学の次は、志望校の出題データと過去問の型で確かめる
+
+Focus Gold 数学で固めた力は、志望校の配点と大問の型に当てはめて初めて得点になります。下のデータ・逆引き・過去問ページで、Focus Gold 数学の内容がどの科目・どの型に効くかを確認し、過去問演習の目標点に落とし込んでください。教材の順番や乗り換えの判断に迷ったら相談できます。
+
+- [確率頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [MARCH数学の過去問対策](https://kurodaschool.jp/specialty/march-sugaku/)
+- [東京大学 文科 文系数学 確率の大問の対策](https://kurodaschool.jp/kakomon-db/todai-bunkei-sugaku-kakuritsu/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [参考書データベース一覧](https://kurodaschool.jp/sankosho-db/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 Focus Gold 数学は誰に向いていますか？

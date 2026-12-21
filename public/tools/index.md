@@ -67,6 +67,26 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 各ツールは [科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)、 [内申点計算](https://kurodaschool.jp/tools/naishin-keisan/)、 [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)へ進めます。数値の解釈に迷う場合は、入力条件を添えて無料相談で一緒に読み解けます。
 
+## 計算ツールを、志望校の配点データと組み合わせて使う
+
+計算ツールは単体で使うより、志望校の配点データ・逆引きデータと組み合わせると判断材料になります。配分を計算したら志望校のデータページで配点を確認し、逆引きで他学部と比べ、必要なら公式LINEで答案と志望校を添えて相談してください。料金の正本は料金・プランのページです。
+
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [偏差値→得点換算ツール｜平均・標準偏差から計算](https://kurodaschool.jp/tools/hensachi-kansan/)
+- [過去問目標点計算｜安全マージン込みの科目目標](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [共通テスト得点調整の考え方と計算モデル](https://kurodaschool.jp/tools/kyotsu-tokuten-chosei/)
+- [内申点計算ツール｜9教科の合計と評定平均](https://kurodaschool.jp/tools/naishin-keisan/)
+- [公開データ｜共通テスト・大学入試・英検の一次データ](https://kurodaschool.jp/data/)
+- [確率頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+- [小論文配点がある学部](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [東京大学対策の全体像](https://kurodaschool.jp/specialty/todai/)
+- [早稲田大学対策の全体像](https://kurodaschool.jp/specialty/waseda/)
+- [料金・プラン（正本）](https://kurodaschool.jp/pricing/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 ### ツールは無料ですか？

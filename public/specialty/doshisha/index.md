@@ -435,3 +435,23 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 同志社大学の配点・出題データを、学部選びと得点計画につなげる
+
+同志社大学対策は、学部ごとの配点と出題の型を先に押さえると、科目ごとの優先順位が決めやすくなります。下のデータページで同志社大学の配点・日程・出題傾向を確認し、逆引きデータで他大学との違いを見比べ、計算ツールで自分の得点配分に落とし込んでください。数字の読み方に迷ったら、答案と志望学部を添えて相談できます。
+
+- [同志社大学 一般選抜2027｜全学部・学部個別の配点](https://kurodaschool.jp/data/doshisha-2027/)
+- [同志社大学文学部対策](https://kurodaschool.jp/specialty/doshisha-bungaku/)
+- [同志社大学文化情報学部対策](https://kurodaschool.jp/specialty/doshisha-bunka-joho/)
+- [同志社大学グローバル地域文化学部対策](https://kurodaschool.jp/specialty/doshisha-global-chiiki-bunka/)
+- [同志社大学グローバル・コミュニケーション学部対策](https://kurodaschool.jp/specialty/doshisha-global-comm/)
+- [同志社大学法学部対策](https://kurodaschool.jp/specialty/doshisha-hogaku/)
+- [同志社法 英語の過去問の使い方](https://kurodaschool.jp/specialty/doshisha-hogaku-eigo/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。

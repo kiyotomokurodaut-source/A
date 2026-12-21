@@ -314,3 +314,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [逆引き：記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
 - [逆引き：確率が頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+
+## 京都大学の配点・出題データを、学部選びと得点計画につなげる
+
+京都大学対策は、学部ごとの配点と出題の型を先に押さえると、科目ごとの優先順位が決めやすくなります。下のデータページで京都大学の配点・日程・出題傾向を確認し、逆引きデータで他大学との違いを見比べ、計算ツールで自分の得点配分に落とし込んでください。数字の読み方に迷ったら、答案と志望学部を添えて相談できます。
+
+- [京都大学 令和9年度 一般選抜 配点・日程データ](https://kurodaschool.jp/data/kyodai-2027/)
+- [京大理系数学の出題分野｜1998〜2026年174問データ](https://kurodaschool.jp/data/kyoto-rikei-math/)
+- [京大文学部の過去問対策](https://kurodaschool.jp/specialty/kyodai-bungaku/)
+- [京大法学部対策](https://kurodaschool.jp/specialty/kyodai-hogaku/)
+- [京大医学部対策](https://kurodaschool.jp/specialty/kyodai-igaku/)
+- [京大経済学部の方式](https://kurodaschool.jp/specialty/kyodai-keizai/)
+- [京大経済 数学の参考書ルート](https://kurodaschool.jp/specialty/kyodai-keizai-sugaku/)
+- [京大工学部対策](https://kurodaschool.jp/specialty/kyodai-ko/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。

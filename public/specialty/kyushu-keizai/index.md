@@ -279,6 +279,20 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 九大経済学部の配点確認は、九州大学データと得点配分ツールで
+
+九大経済学部の対策では、科目ごとの配点を先に確かめてから演習量を配分するのが近道です。九州大学のデータページと計算ツールを合わせて使うと、目標点の置き方が具体的になります。
+
+- [九州大学2027｜学部別の配点と募集人員](https://kurodaschool.jp/data/kyushu-2027/)
+- [九州大学対策の全体像](https://kurodaschool.jp/specialty/kyushu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 九州大学経済学部に強い塾はどこですか？
