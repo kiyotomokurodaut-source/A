@@ -253,6 +253,78 @@
       <content:encoded><![CDATA[英検を利用する入試では、級・スコアの扱いが大学と方式ごとに異なります。出願資格として使う場合、得点換算に使う場合、加点に使う場合があり、対象級や有効期限の条件も一様ではありません。このページでは、準2級・2級・準1級・1級の級ごとに、大学受験での位置づけと学習の組み方を整理します。具体的な換算点や資格条件は年度で変わるため、必ず最新の募集要項で確認してください。]]></content:encoded>
     </item>
     <item>
+      <title>早稲田商学部数学データ｜形式・分野傾向と検証方法｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/waseda-shogaku-math/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/waseda-shogaku-math/</guid>
+      <description>早稲田大学商学部〈数学型〉の数学（90分・60点・大問3題）の形式と分野傾向を、確認できた出典の範囲で整理したデータです。単一出典の集計は注記し、未確認の数値は出しません。</description>
+      <category>数学</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[早稲田大学商学部〈数学型〉の数学は90分・60点で、大問1が小問4つの空所補充、大問2・3が記述式という3題構成です。このページは、入試要項で確認できる形式と、公開分析で照合できた分野傾向・平均点の推移だけを集計し、照合できていない大問ごとの配点などは数値として出しません。]]></content:encoded>
+    </item>
+    <item>
+      <title>東大英語データ｜大問構成・形式と検証方法｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/todai-eigo-data/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/todai-eigo-data/</guid>
+      <description>東京大学二次試験の英語（120分・120点・大問5題）の大問構成と形式を、確認できた出典の範囲で整理したデータです。大問別配点は非公表のため推定値は分けます。</description>
+      <category>東大受験</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[東京大学の二次試験の外国語（英語）は120分・120点で、二次440点のうち単一科目で最大の配点です。大問は1〜5の5題で、要約・文補充・英作文・リスニング・文法・和訳・長文読解と、大問ごとに異なる技能を問います。大問ごとの配点は大学が公表していないため、このページでは形式と分量の記録だけをデータとし、配点の推定は載せません。]]></content:encoded>
+    </item>
+    <item>
+      <title>MARCH英語データ｜5大学の形式比較と検証方法｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/march-eigo-data/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/march-eigo-data/</guid>
+      <description>明治・青山学院・立教・中央・法政の英語入試形式（独自試験の有無・解答形式・目立つ設問）を、確認できた出典の範囲で比較したデータです。学部・日程で変わる点は注記します。</description>
+      <category>英語</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[MARCH（明治・青山学院・立教・中央・法政）の英語は、大学ごとに「独自の英語試験があるか」「マークだけか記述も入るか」「正誤問題と会話文があるか」で大きく分かれます。このページは2026年度入試の公開分析で確認できた形式の違いだけを表にし、学部・日程で変わる配点の数値は要項確認として分けます。]]></content:encoded>
+    </item>
+    <item>
+      <title>数学配点が高い学部｜逆引きデータと確認方法｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/</guid>
+      <description>数学の配点比率が高い学部・方式を、確認できた出典の範囲で逆引きできるデータです。未検証の配点数値は書かず、要項での確認方法と出典を示します。</description>
+      <category>数学</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[数学が得意なら、数学の配点比率が高い学部・方式を選ぶほど得点が合否に効きます。ただし配点は学部・方式・年度で変わるため、このページは確認できた方式だけを比率つきで並べ、未確認の学部は数値を書かずに確認手順を示します。]]></content:encoded>
+    </item>
+    <item>
+      <title>数学型で受験できる文系学部｜逆引きデータ｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/</guid>
+      <description>文系学部で数学を使って受験できる学部・方式を、確認できた出典の範囲で逆引きできるデータです。方式名と併せて準備する科目を示します。</description>
+      <category>数学</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[文系学部でも、数学型・数学必須の方式を持つ学部があります。同じ大学内でも数学の使い方と追加で準備する科目が違うため、このページは方式名まで書き出して並べます。方式は年度で改定されるため、出願年度の要項確認が前提です。]]></content:encoded>
+    </item>
+    <item>
+      <title>小論文配点がある学部｜逆引きデータ｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/</guid>
+      <description>小論文・論文テストの配点がある学部を、確認できた出典の範囲で逆引きできるデータです。慶應の学部別配点を中心に、要項での確認方法を示します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[小論文は、学部によって「全体の半分」から「2割程度」まで重みが大きく違います。このページは確認できた慶應義塾大学の学部別配点を中心に並べ、他の大学は要項での確認手順を示します。年度で休止・新設があるため、出願年度の要項確認が必須です。]]></content:encoded>
+    </item>
+    <item>
+      <title>記述配点比率が高い大学｜逆引きデータ｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/</guid>
+      <description>記述式の比重が高い大学を、確認できた出典の範囲で逆引きできるデータです。配点比率の数値は検証できた範囲だけに限り、確認方法を示します。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[記述が得意な受験生には、マーク式中心の大学より、全問記述や記述中心の大学のほうが答案作成力がそのまま点になります。このページは形式として確認できた大学だけを並べ、配点比率の数値は検証できた範囲に限ります。]]></content:encoded>
+    </item>
+    <item>
+      <title>確率頻出の大学｜逆引きデータ（実測集計）｜黒田塾</title>
+      <link>https://kurodaschool.jp/data/gyakubiki-kakuritsu/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/data/gyakubiki-kakuritsu/</guid>
+      <description>黒田塾の公開データ6本から、確率・場合の数が主分野の割合を実測集計した逆引きデータです。母数と期間を明記し、単一出典の集計とは分けています。</description>
+      <category>学習ガイド</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[このページの数値は、黒田塾が公開している数学データ6本のCSVをそのまま数えた実測値です。確率・場合の数が主分野だった問題の割合を、母数と期間つきで並べます。期間が大学ごとに違うため、順位は目安として読んでください。]]></content:encoded>
+    </item>
+    <item>
       <title>必要な素点から逆算する科目配分｜配点の読み方と目標の置き方｜黒田塾</title>
       <link>https://kurodaschool.jp/daigaku-juken/soten-gyakusan/</link>
       <guid isPermaLink="true">https://kurodaschool.jp/daigaku-juken/soten-gyakusan/</guid>

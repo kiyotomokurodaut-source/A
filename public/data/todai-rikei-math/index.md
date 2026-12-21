@@ -2,7 +2,7 @@
 title: "東大理系数学50年｜1998〜2026年174問の分野別データ｜黒田塾"
 url: "https://kurodaschool.jp/data/todai-rikei-math/"
 description: "1998〜2026年の東大理系数学174問を、年度・大問番号・出題分野で整理したデータです。分野別の出題頻度、大問番号ごとの傾向、同じ期間の文系数学との比較、確認した出典を掲載します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大理系数学の出題データ。
@@ -179,7 +179,7 @@ LINEで無料相談・登録1分
 
 同じデータを [JSON](https://kurodaschool.jp/data/todai-rikei-math/data.json)と [CSV](https://kurodaschool.jp/data/todai-rikei-math/data.csv)で公開しています。各行に、資料の分野表記・主分野・副タグ・確認した資料・食い違いの有無が入っています。
 
-引用するときは「黒田塾『東大理系数学 出題データ（1998〜2026年）』」とURLを添えてください。数値は更新されることがあります。リンクは連絡なしで自由に張れます。ウェブページで紹介する場合は、次のHTMLをコピーして使えます。
+このデータは [クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)で公開しています。引用するときは「黒田塾『東大理系数学 出題データ（1998〜2026年）』」とURLを添えてください。数値は更新されることがあります。リンクは連絡なしで自由に張れます。ウェブページで紹介する場合は、次のHTMLをコピーして使えます。
 
 `<a href="https://kurodaschool.jp/data/todai-rikei-math/">黒田塾『東大理系数学 出題データ（1998〜2026年）』</a>`
 

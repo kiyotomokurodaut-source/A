@@ -2,7 +2,7 @@
  "name": "黒田塾『東大理系数学 出題データ（1998〜2026年）』",
  "url": "https://kurodaschool.jp/data/todai-rikei-math/",
  "updated": "2026-12-09",
- "license": "引用・再利用可（出典としてデータ名とURLを明記）",
+ "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）出典としてデータ名とURLを明記",
  "coverage": "東京大学 前期日程 理科（理系）数学 1998〜2026年 各年6問",
  "domains": [
   "微積分",

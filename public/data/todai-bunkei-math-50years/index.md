@@ -2,7 +2,7 @@
 title: "東大文系数学50年分の出題データ｜200問を分野別に無料公開"
 url: "https://kurodaschool.jp/data/todai-bunkei-math-50years/"
 description: "1977〜2026年の東大文系数学200問を、年度・大問番号・出題分野・難易度の目安で整理したデータベースを無料公開しています。分野別の出題頻度ランキングと年次推移、JSON・CSVの機械可読ファイルも配布します。"
-updated: "2026-12-10"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大文系数学 50年分の出題データ。
@@ -235,7 +235,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | CSV | [data.csv](https://kurodaschool.jp/data/todai-bunkei-math-50years/data.csv) | 表計算ソフトで開ける1行1問の形式（UTF-8） |
 | Markdown | [index.md](https://kurodaschool.jp/data/todai-bunkei-math-50years/index.md) | このページの本文だけをMarkdownにしたもの |
 
-出典は、出題内容が東京大学の入試問題、分野分類と難易度の目安が黒田塾の整理です。引用するときは「黒田塾『東大文系数学 過去問データベース（1977〜2026年）』」とURLを添えてください。数値は更新されることがあります。
+出典は、出題内容が東京大学の入試問題、分野分類と難易度の目安が黒田塾の整理です。このデータは [クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)で公開しています。引用するときは「黒田塾『東大文系数学 過去問データベース（1977〜2026年）』」とURLを添えてください。数値は更新されることがあります。
 
 ウェブページで紹介する場合は、次のHTMLをコピーして使えます。リンクは連絡なしで自由に張れます。
 

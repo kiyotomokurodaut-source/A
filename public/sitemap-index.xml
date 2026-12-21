@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://kurodaschool.jp/sitemap-data.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://kurodaschool.jp/sitemap-specialty.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://kurodaschool.jp/sitemap-guides.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://kurodaschool.jp/sitemap-main.xml</loc>
+    <lastmod>2026-12-21</lastmod>
+  </sitemap>
+</sitemapindex>
