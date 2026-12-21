@@ -496,3 +496,8 @@ LINEで無料相談・登録1分
 九州大学は共通テストを課さない総合型選抜Ⅰ、課す総合型選抜Ⅱ、学校推薦型選抜を実施し、実施する学部・学科は方式ごとに異なります。方式の確認手順と書類・小論文・面接の準備は、 [九州大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kyushu-suisen/)で整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
+
+## 関連する対策ページ
+
+- [九州・沖縄の大学受験データ](https://kurodaschool.jp/specialty/kyushu-okinawa/)
+- [九州産業大学](https://kurodaschool.jp/specialty/kyushu-sangyo/)

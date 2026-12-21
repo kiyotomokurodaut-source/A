@@ -202,3 +202,8 @@ LINEで無料相談・登録1分
 岡山大学は共通テストを課す総合型選抜と、課さない学校推薦型選抜Ⅰ・課す学校推薦型選抜Ⅱを実施し、実施学部と出願要件は方式ごとに異なります。方式の確認手順と書類・小論文・面接の準備は、 [岡山大学の推薦・総合型対策](https://kurodaschool.jp/specialty/okayama-suisen/)で整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
+
+## 関連する対策ページ
+
+- [岡山大学医学部 面接 塾](https://kurodaschool.jp/specialty/okayama-igaku-mensetsu/)
+- [岡山大学数学の参考書ルート](https://kurodaschool.jp/specialty/okayama-sugaku/)

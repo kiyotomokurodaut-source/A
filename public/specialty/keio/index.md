@@ -537,3 +537,7 @@ FIT入試の論述試験と口頭試問、文学部の総合考査Ⅰ・Ⅱ、SF
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
 
 早慶 塾の選び方と費用は [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)で整理しています。
+
+## 相談の前に、現在地を2分で整理できます
+
+志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。

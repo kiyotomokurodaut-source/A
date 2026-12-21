@@ -402,3 +402,5 @@ LINEで無料相談・登録1分
 読んでも自分の場合に当てはまるか迷うときは、 [簡易AI診断](https://kurodaschool.jp/shindan/)か無料相談で整理できます。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+受験への不安を家庭で支える進め方を確認する場合は、 [受験期の不安への学習支援](https://kurodaschool.jp/study-guides/juken-fuan-support/)をご覧ください。

@@ -216,3 +216,8 @@ LINEで無料相談・登録1分
 広島大学は「広島大学光り輝き入試」として、共通テストを課さないⅠ型と課すⅡ型の総合型選抜・学校推薦型選抜を実施し、自己推薦書などの書類が求められます。方式の確認手順と書類・小論文・面接の準備は、 [広島大学の推薦・総合型対策](https://kurodaschool.jp/specialty/hiroshima-suisen/)で整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
+
+## 関連する対策ページ
+
+- [広島大学英語の過去問対策](https://kurodaschool.jp/specialty/hiroshima-eigo/)
+- [広島大学医学部英語の参考書ルート](https://kurodaschool.jp/specialty/hiroshima-igaku-eigo/)

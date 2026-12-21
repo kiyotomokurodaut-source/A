@@ -195,3 +195,17 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 相談の前に、現在地を2分で整理できます
+
+志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
+
+## 科目別の記述対策ページ
+
+- [文系数学の記述対策](https://kurodaschool.jp/kijutsu/bunkei-sugaku/)
+- [現代文の記述対策](https://kurodaschool.jp/kijutsu/gendaibun/)
+- [古文・漢文の記述対策](https://kurodaschool.jp/kijutsu/kobun-kanbun/)
+- [理系数学の答案の書き方](https://kurodaschool.jp/kijutsu/rikei-sugaku/)
+- [地歴の論述対策](https://kurodaschool.jp/kijutsu/shakai/)
+- [小論文の記述対策](https://kurodaschool.jp/kijutsu/shoronbun/)
+- [要約の対策](https://kurodaschool.jp/kijutsu/youyaku/)

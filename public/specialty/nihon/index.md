@@ -294,3 +294,8 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 関連する対策ページ
+
+- [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)
+- [日本女子大学](https://kurodaschool.jp/specialty/nihon-joshi/)

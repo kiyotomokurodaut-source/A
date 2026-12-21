@@ -457,3 +457,16 @@ LINEで無料相談・登録1分
 同じ地方の都道府県からも探せるよう、一覧を並べています。どのページからでも、指導内容と料金は共通です。
 
 [大学受験の専門対策トップ](https://kurodaschool.jp/specialty/)から全国47都道府県のページを一覧できます。
+
+## 関連する対策ページ
+
+- [東京外国語大学](https://kurodaschool.jp/specialty/tokyo-gaigo/)
+- [東京学芸大学](https://kurodaschool.jp/specialty/tokyo-gakugei/)
+- [東京一科英語対策](https://kurodaschool.jp/specialty/tokyo-ichi-eigo/)
+- [東京一科の塾・黒田塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)
+- [東京一科小論文の方式](https://kurodaschool.jp/specialty/tokyo-ichi-shoronbun/)
+- [東京一科数学の参考書ルート](https://kurodaschool.jp/specialty/tokyo-ichi-sugaku/)
+- [東京医科大学医学部 対策](https://kurodaschool.jp/specialty/tokyo-ika/)
+- [東京女子大学](https://kurodaschool.jp/specialty/tokyo-joshi/)
+- [東京理科大学](https://kurodaschool.jp/specialty/tokyo-rika/)
+- [東京都立大学](https://kurodaschool.jp/specialty/tokyo-toritsu/)
