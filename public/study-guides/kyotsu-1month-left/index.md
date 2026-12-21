@@ -213,3 +213,7 @@ LINEで無料相談・登録1分
 共通テストまであと1ヶ月の結論は、新しい教材や解法を増やすのではなく、残り期間を週単位に割り、演習で出た失点を科目ごとに回収することに絞ることです。直前期は「あと1ヶ月の計画」「直前1週間の過ごし方」「前日と当日の確認」を別の問題として順に整えると、当日の動きまで含めて準備できます。
 
 直前1週間の過ごし方は [共通テスト直前1週間のガイド](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)、総仕上げの進め方は [共通テスト直前期のガイド](https://kurodaschool.jp/study-guides/kyotsu-test-final-stage/)、前日と当日の確認は [共通テスト前日・当日のガイド](https://kurodaschool.jp/study-guides/kyotsu-zenjitsu-tojitsu/)で確認できます。時間配分は [共通テスト英語の時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)と [共通テスト数学の時間配分](https://kurodaschool.jp/study-guides/kyotsu-math-time/)をあわせて点検してください。試験の形式と日程は大学入試センターの公式案内が正本です。
+
+## 直前期の優先順位を、2分で整理する
+
+共通テストまで1ヶ月でやることの仕上げでは、全科目を均等に回すより、伸びしろの大きい科目から決める方が進みます。 [2分の簡易AI診断で現在地を確認する（無料・登録不要）](https://kurodaschool.jp/shindan/)で、困っている教科と次に優先することを整理してから相談できます。公式LINEでの無料相談は相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。

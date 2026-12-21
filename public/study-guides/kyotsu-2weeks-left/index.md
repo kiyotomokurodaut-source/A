@@ -191,3 +191,7 @@ LINEで無料相談・登録1分
 共通テストまであと2週間の結論は、新しい範囲を増やすのではなく、演習と解き直しの比率を上げて得点化に絞ることです。期間ごとの役割は、あと1ヶ月の計画、直前1週間の過ごし方、前日と当日の確認で順に整います。
 
 科目別の直前の仕上げは、 [国語の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kokugo-chokuzen/)、 [リスニング直前1週間](https://kurodaschool.jp/study-guides/kyotsu-listening-chokuzen/)、 [地歴・公民の直前対策](https://kurodaschool.jp/study-guides/kyotsu-shakai-chokuzen/)で確認できます。試験の形式と日程は大学入試センターの公式案内が正本です。
+
+## 科目ごとの現在地から、配分を決める
+
+共通テストまであと2週間でやることは、科目ごとの得点状況と残り時間で優先順位が変わります。 [無料・登録不要のAI診断を試す（無料・登録不要）](https://kurodaschool.jp/shindan/)で、困っている教科と次に優先することを整理してから相談できます。公式LINEでの無料相談は相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。

@@ -433,3 +433,7 @@ LINEで無料相談・登録1分
 
 - [共通テスト日本史の対策](https://kurodaschool.jp/study-guides/kyotsu-nihonshi/)
 - [共通テスト世界史の対策](https://kurodaschool.jp/study-guides/kyotsu-sekaishi/)
+
+## 失点の多い科目から、順番を組み直す
+
+共通テスト 塾で点が伸びない場合は、時間配分と失点の種類を分けて確認すると対策が絞れます。 [2分診断で困っている教科を整理する（無料・登録不要）](https://kurodaschool.jp/shindan/)で、困っている教科と次に優先することを整理してから相談できます。公式LINEでの無料相談は相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
