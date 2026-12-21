@@ -348,3 +348,7 @@ LINEで無料相談・登録1分
 - [横浜市立大学の推薦・総合型対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-suisen/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 出願方式と準備の優先順位を整理する
+
+公募推薦 出願の判断では、評定・書類・面接・学力試験のどれを先に固めるかで準備の順番が変わります。 [簡易AI診断で次の一手を見る（無料・登録不要）](https://kurodaschool.jp/shindan/)で、困っている教科と次に優先することを整理してから相談できます。公式LINEでの無料相談は相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。

@@ -328,3 +328,26 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [通信制高校のスクーリング](https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/)
 
 料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 不登校の相談先を、状況ごとに分けて読む
+
+このページは、不登校の子の学習支援全体の入口です。状況が絞れている場合は、専用のページから読むと確認事項が早く定まります。黒田塾の対応は学習支援と個別指導の範囲で、医療・診断・療育の専門性や効果の保証は謳いません。体調や心のケアは、主治医やスクールカウンセラーなど専門家の判断を優先してください。
+
+- 高校受験の手続き（出席扱い・調査書）を確認したい： [不登校の高校受験で先に確認する手続き](https://kurodaschool.jp/koko-juken/futoko/)
+- 大学受験までの計画を立てたい： [オンライン塾で不登校から大学受験](https://kurodaschool.jp/online-juku/futoko/)／ [不登校からの大学受験（制度と出願）](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)
+- 勉強の遅れをどこから戻すか知りたい： [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)
+- 塾選びの基準を比べたい： [不登校 塾選びの基準](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
+- 中学生・高校生で進め方が違う点を確認したい： [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)／ [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)
+- 高卒認定の道も検討したい： [不登校から高卒認定と大学受験](https://kurodaschool.jp/kousotsu-nintei/futoko-kousotsu/)
+
+どこから読むか迷う場合は、公式LINEで学年と現在の状況を送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 自宅で再開する入口に、無料の学び直しプリント
+
+学校に通いづらい時期は、まず自宅で短時間だけ手を動かせる教材があると再開しやすくなります。黒田塾の無料教材サイトでは、小中学生の学び直しを中心に高校受験・大学受験まで無料プリントを配布しています。無理のない量から始め、続けられそうなら本家の個別指導でペースと範囲を一緒に決めていきましょう。
+
+本家・黒田塾では、無料教材を入口としつつ、生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つけた課題を、そのまま個別最適化した教材と指導につなげられるのが本家の強みです。
+
+[黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）を見る ↗](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
+
+どのプリントから始めるか、次に何を固めるか迷う場合は、公式LINEから無料相談・相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)

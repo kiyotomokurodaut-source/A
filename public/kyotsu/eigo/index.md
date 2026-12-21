@@ -172,3 +172,7 @@ LINEで無料相談・登録1分
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 年間の学習計画と勉強法は [共通テスト英語の勉強法と年間計画](https://kurodaschool.jp/study-guides/kyotsu-eigo/)にまとめています（このページは共通テスト英語の配点・時間配分・解き方の正本です）。
+
+## 科目ごとの現在地から、配分を決める
+
+共通テスト英語の対策は、科目ごとの得点状況と残り時間で優先順位が変わります。 [2分の簡易AI診断で現在地を確認する（無料・登録不要）](https://kurodaschool.jp/shindan/)で、困っている教科と次に優先することを整理してから相談できます。公式LINEでの無料相談は相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
