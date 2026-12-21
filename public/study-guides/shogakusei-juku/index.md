@@ -94,6 +94,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)
 - [国公立前期・後期と私立併願の日程設計](https://kurodaschool.jp/study-guides/kokuritsu-zenki-koki-shiritsu-heigan/)
 
+## 基礎を確認する無料教材の使い方
+
+「小学生の塾」では、応用問題の前に基礎単元の抜けを埋める順番が大切です。入口として [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)を使い、つまずく場所を確認してから学習計画に組み込んでください。
+
+無料教材＝入口、本家＝一人ひとりに合わせたオーダーメイド教材、という使い分けです。本家・黒田塾では学年・志望校・答案の癖に合わせ、無料教材よりさらに高いクオリティの教材を作ります。無料教材で気づいたつまずきは [公式LINE](https://lin.ee/VKV65IQ)で共有してください。無料面談・相談だけでも歓迎です。
+
 ## よくある質問
 
 小学生は塾にいつから通わせるべきですか？

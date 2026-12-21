@@ -93,6 +93,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学生の勉強のやる気が出ないとき](https://kurodaschool.jp/study-guides/chuugakusei-yaruki/)
 - [慶應義塾大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/keio-nyushi-henkoten-kakunin/)
 
+## 現在地を測る無料教材の使い方
+
+内申と当日点のどちらにも効くのは、基礎の取りこぼしを減らすことです。「中学生の塾」の入口として [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で現在地を確かめ、弱い単元から固めてください。
+
+無料教材＝入口、本家＝一人ひとりに合わせたオーダーメイド教材、という使い分けです。本家・黒田塾では学年・志望校・答案の癖に合わせ、無料教材よりさらに高いクオリティの教材を作ります。無料教材で気づいたつまずきは [公式LINE](https://lin.ee/VKV65IQ)で共有してください。無料面談・相談だけでも歓迎です。
+
 ## よくある質問
 
 中学生は塾にいつから通うべきですか？

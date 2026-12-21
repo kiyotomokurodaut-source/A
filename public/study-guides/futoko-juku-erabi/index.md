@@ -80,6 +80,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校出願に向けた内申と面接の備え方](https://kurodaschool.jp/study-guides/futoko-koukou-juken/)
 - [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)
 
+## 現在地を確認する無料教材の使い方
+
+「不登校 塾選びの基準」では、遅れを一気に取り戻そうとせず、戻る単元を1つずつ決めることが大切です。まず [学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で基礎の抜けを見つけ、続けられる量から始めてください。
+
+無料教材＝入口、本家＝一人ひとりに合わせたオーダーメイド教材、という使い分けです。本家・黒田塾では学年・志望校・答案の癖に合わせ、無料教材よりさらに高いクオリティの教材を作ります。無料教材で気づいたつまずきは [公式LINE](https://lin.ee/VKV65IQ)で共有してください。無料面談・相談だけでも歓迎です。
+
 ## よくある質問
 
 不登校の子に塾は必要ですか？

@@ -80,6 +80,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)
 - [関関同立と産近甲龍の併願パターン](https://kurodaschool.jp/study-guides/kankandoritsu-sankinkoryu-heigan/)
 
+## 現在地を確認する無料教材の使い方
+
+「通信制高校生の塾選び」の準備で教材に迷ったら、 [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)から始めてください。解ける・止まるの境目が分かるだけでも、次の一歩は決めやすくなります。
+
+位置づけは明確で、無料教材＝入口、本家ではオーダーメイド教材をさらに高いクオリティで作ります。志望校や現在の答案に合わせた教材と指導が必要になったら、 [公式LINE](https://lin.ee/VKV65IQ)で状況を送ってください。相談だけでも歓迎で、無理な勧誘はしません。
+
 ## よくある質問
 
 通信制高校生に塾は必要ですか？
