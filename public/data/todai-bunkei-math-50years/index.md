@@ -308,3 +308,26 @@ LINEで無料相談・登録1分
 **著者・監修： [黒田清友](https://kurodaschool.jp/about/)**（黒田塾代表）
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+
+## 東大文系数学50年分の出題データを、学部対策と得点計画につなげる
+
+このデータは、東京大学の学部・科目ページと合わせて読むと、配点の重みと対策の優先順位がつながります。逆引きデータで他大学・他学部と比べ、計算ツールで自分の得点配分に換算してから、演習の順番を決めてください。
+
+- [東京大学対策の全体像](https://kurodaschool.jp/specialty/todai/)
+- [東大数学対策](https://kurodaschool.jp/specialty/todai-sugaku/)
+- [東京大学文学部対策（とうだい・読解）](https://kurodaschool.jp/specialty/todai-bungaku/)
+- [東大文系 科目配分の判断](https://kurodaschool.jp/specialty/todai-bunkei/)
+- [東大文系 英語対策](https://kurodaschool.jp/specialty/todai-bunkei-eigo/)
+- [東大英語の参考書ルート](https://kurodaschool.jp/specialty/todai-eigo/)
+- [東京大学法学部対策（とうだい・法律）](https://kurodaschool.jp/specialty/todai-hogaku/)
+- [東大医学部の方式](https://kurodaschool.jp/specialty/todai-igaku/)
+- [東京大学経済学部対策（とうだい・計量）](https://kurodaschool.jp/specialty/todai-keizai/)
+- [確率頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [過去問データベース（大問の型を1問1URLで整理）](https://kurodaschool.jp/kakomon-db/)
+- [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。

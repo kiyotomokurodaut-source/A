@@ -214,6 +214,20 @@ LINEで無料相談・登録1分
 - [専門対策ページ一覧](https://kurodaschool.jp/specialty/)
 - [料金ページ（正本）](https://kurodaschool.jp/pricing/)
 
+## 九州大学 小論文の配点確認は、九州大学データと得点配分ツールで
+
+九州大学 小論文の学習計画は、九州大学の配点データを確認してから科目の優先順位を決めるとぶれません。逆引きデータで似た配点の学部も見ておくと、併願校の検討材料になります。
+
+- [九州大学2027｜学部別の配点と募集人員](https://kurodaschool.jp/data/kyushu-2027/)
+- [九州大学対策の全体像](https://kurodaschool.jp/specialty/kyushu/)
+- [小論文配点がある学部](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 九州大学の小論文は、どの学部・日程で課されますか？

@@ -278,3 +278,19 @@ LINEで無料相談・登録1分
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
 東大受験の塾選びと費用は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)で整理しています。
+
+## 東大国語の過去問の配点確認は、東京大学データと得点配分ツールで
+
+東大国語の過去問の対策では、科目ごとの配点を先に確かめてから演習量を配分するのが近道です。東京大学のデータページと計算ツールを合わせて使うと、目標点の置き方が具体的になります。
+
+- [東京大学 令和9年度 一般選抜 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/)
+- [東大英語データ｜大問構成・形式と検証方法](https://kurodaschool.jp/data/todai-eigo-data/)
+- [東大文系数学50年分の出題データ｜200問を分野別に無料公開](https://kurodaschool.jp/data/todai-bunkei-math-50years/)
+- [東京大学対策の全体像](https://kurodaschool.jp/specialty/todai/)
+- [確率頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。

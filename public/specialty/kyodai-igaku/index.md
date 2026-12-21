@@ -291,6 +291,21 @@ LINEで無料相談・登録1分
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
 
+## 京大医学部の配点確認は、京都大学データと得点配分ツールで
+
+京大医学部の対策では、科目ごとの配点を先に確かめてから演習量を配分するのが近道です。京都大学のデータページと計算ツールを合わせて使うと、目標点の置き方が具体的になります。
+
+- [京都大学 令和9年度 一般選抜 配点・日程データ](https://kurodaschool.jp/data/kyodai-2027/)
+- [京大理系数学の出題分野｜1998〜2026年174問データ](https://kurodaschool.jp/data/kyoto-rikei-math/)
+- [京都大学対策の全体像](https://kurodaschool.jp/specialty/kyodai/)
+- [小論文配点がある学部](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+医学部については、対策可能ですが、二次試験の理科は除きます。理科の扱いを含め、科目の範囲は相談時に確認してください。集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 京都大学医学部に強い塾はどこですか？

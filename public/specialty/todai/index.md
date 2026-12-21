@@ -264,6 +264,30 @@ LINEで無料相談・登録1分
 
 このページは東京大学対策の入口です。指導先そのものを探している場合は [オンライン塾で東大を目指す（塾探しの主受けページ）](https://kurodaschool.jp/online-juku/todai/)が主受けページです。文系の科目配分の判断は [東大文系 科目配分の判断](https://kurodaschool.jp/specialty/todai-bunkei/)、英語の参考書の順番は [東大英語の参考書ルート](https://kurodaschool.jp/specialty/todai-eigo/)へ分けて確認してください。
 
+## 東京大学の配点・出題データを、学部選びと得点計画につなげる
+
+東京大学対策は、学部ごとの配点と出題の型を先に押さえると、科目ごとの優先順位が決めやすくなります。下のデータページで東京大学の配点・日程・出題傾向を確認し、逆引きデータで他大学との違いを見比べ、計算ツールで自分の得点配分に落とし込んでください。数字の読み方に迷ったら、答案と志望学部を添えて相談できます。
+
+- [東京大学 令和9年度 一般選抜 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/)
+- [東大英語データ｜大問構成・形式と検証方法](https://kurodaschool.jp/data/todai-eigo-data/)
+- [東大文系数学50年分の出題データ｜200問を分野別に無料公開](https://kurodaschool.jp/data/todai-bunkei-math-50years/)
+- [東大理系数学50年｜1998〜2026年174問の分野別データ](https://kurodaschool.jp/data/todai-rikei-math/)
+- [東京大学文学部対策（とうだい・読解）](https://kurodaschool.jp/specialty/todai-bungaku/)
+- [東大文系 科目配分の判断](https://kurodaschool.jp/specialty/todai-bunkei/)
+- [東大文系 英語対策](https://kurodaschool.jp/specialty/todai-bunkei-eigo/)
+- [東大英語の参考書ルート](https://kurodaschool.jp/specialty/todai-eigo/)
+- [東京大学法学部対策（とうだい・法律）](https://kurodaschool.jp/specialty/todai-hogaku/)
+- [東大医学部の方式](https://kurodaschool.jp/specialty/todai-igaku/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [過去問データベース（大問の型を1問1URLで整理）](https://kurodaschool.jp/kakomon-db/)
+- [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 東京大学に強い塾はどこですか？

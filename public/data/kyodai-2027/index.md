@@ -110,6 +110,27 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%A6%20%E4%BB%A4%E5%92%8C9%E5%B9%B4%E5%BA%A6%20%E4%B8%80%E8%88%AC%E9%81%B8%E6%8A%9C%20%E9%85%8D%E7%82%B9%E3%83%BB%E6%97%A5%E7%A8%8B%E3%83%87%E3%83%BC%E3%82%BF%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 京都大学 令和9年度 一般選抜 配点・日程データを、学部対策と得点計画につなげる
+
+このデータは、京都大学の学部・科目ページと合わせて読むと、配点の重みと対策の優先順位がつながります。逆引きデータで他大学・他学部と比べ、計算ツールで自分の得点配分に換算してから、演習の順番を決めてください。
+
+- [京都大学対策の全体像](https://kurodaschool.jp/specialty/kyodai/)
+- [京大文学部の過去問対策](https://kurodaschool.jp/specialty/kyodai-bungaku/)
+- [京大法学部対策](https://kurodaschool.jp/specialty/kyodai-hogaku/)
+- [京大医学部対策](https://kurodaschool.jp/specialty/kyodai-igaku/)
+- [京大経済学部の方式](https://kurodaschool.jp/specialty/kyodai-keizai/)
+- [京大経済 数学の参考書ルート](https://kurodaschool.jp/specialty/kyodai-keizai-sugaku/)
+- [京大工学部対策](https://kurodaschool.jp/specialty/kyodai-ko/)
+- [京都大学教育学部対策（きょうとだい・小論）](https://kurodaschool.jp/specialty/kyodai-kyoiku/)
+- [京都大学農学部対策](https://kurodaschool.jp/specialty/kyodai-nogaku/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 京都大学の令和9年度一般選抜の試験日はいつですか？

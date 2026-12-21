@@ -151,6 +151,21 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%97%A9%E7%A8%B2%E7%94%B0%E6%94%BF%E6%B2%BB%E7%B5%8C%E6%B8%88%EF%BC%88%E7%A7%91%E7%9B%AE%EF%BC%89%E5%AF%BE%E7%AD%96%E3%81%AE%E5%A1%BE%EF%BD%9C%E9%81%B8%E3%81%B9%E3%82%8B%E5%AD%A6%E9%83%A8%E3%83%BB%E5%9E%8B%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 早稲田政治経済（科目）の配点確認は、早稲田大学データと得点配分ツールで
+
+早稲田政治経済（科目）の学習計画は、早稲田大学の配点データを確認してから科目の優先順位を決めるとぶれません。逆引きデータで似た配点の学部も見ておくと、併願校の検討材料になります。
+
+- [早稲田大学の一般選抜2027｜13学部の配点・日程](https://kurodaschool.jp/data/waseda-2027/)
+- [早稲田商学部数学データ｜形式・分野傾向と検証方法](https://kurodaschool.jp/data/waseda-shogaku-math/)
+- [早稲田大学対策の全体像](https://kurodaschool.jp/specialty/waseda/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 早稲田政治経済対策は、いつから始めればよいですか？

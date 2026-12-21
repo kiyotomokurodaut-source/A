@@ -91,6 +91,23 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 取材・寄稿のご依頼や、掲載用のプロフィールは [取材・寄稿・引用のご案内](https://kurodaschool.jp/press/)にまとめています。
 
+## 記述配点比率が高い大学の次に確認する学部・教材・ツール
+
+記述の配点比率が高い大学では、答案の書き方そのものが得点に直結します。逆引きで候補を絞ったら、学部ページで科目構成を確認し、参考書データベースで記述演習に使う教材の順番を決めてください。
+
+- [東京大学](https://kurodaschool.jp/specialty/todai/)
+- [京都大学](https://kurodaschool.jp/specialty/kyodai/)
+- [一橋大学](https://kurodaschool.jp/specialty/hitotsubashi/)
+- [大阪大学](https://kurodaschool.jp/specialty/osaka/)
+- [名古屋大学](https://kurodaschool.jp/specialty/nagoya/)
+- [過去問データベース（大問の型を1問1URLで整理）](https://kurodaschool.jp/kakomon-db/)
+- [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 記述式の比重が高い大学はどこですか？

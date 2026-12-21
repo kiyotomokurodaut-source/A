@@ -222,6 +222,21 @@ LINEで無料相談・登録1分
 
 料金については [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。早稲田大学人間科学部の方式・科目・配点は、年度ごとの募集要項が正本です。
 
+## 早稲田人間科学部 配点データの配点確認は、早稲田大学データと得点配分ツールで
+
+早稲田人間科学部 配点データの対策では、科目ごとの配点を先に確かめてから演習量を配分するのが近道です。早稲田大学のデータページと計算ツールを合わせて使うと、目標点の置き方が具体的になります。
+
+- [早稲田大学の一般選抜2027｜13学部の配点・日程](https://kurodaschool.jp/data/waseda-2027/)
+- [早稲田商学部数学データ｜形式・分野傾向と検証方法](https://kurodaschool.jp/data/waseda-shogaku-math/)
+- [早稲田大学対策の全体像](https://kurodaschool.jp/specialty/waseda/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 早稲田大学人間科学部の2027年度一般選抜には、どんな方式がありますか？

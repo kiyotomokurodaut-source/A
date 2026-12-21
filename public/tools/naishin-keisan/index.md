@@ -82,6 +82,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 評定の管理 | 提出物と定期テストを管理する | 学校対応が崩れていないか |
 
 このツールは試算の入口です。換算方法は公式案内が正本であり、結果は志望校選びと学習配分の判断材料として使ってください。入力した評定の扱いについては、ページ内の説明を確認してください。
+## 内申点計算ツールの結果を、志望校データで確かめる
+
+内申点の計算結果は、志望校の方式の中でどう扱われるかを確認して使います。推薦・総合型を考える場合は志望校の学部ページと小論文配点の逆引きも合わせて確認し、学科試験の準備との配分を決めてください。
+
+- [小論文配点がある学部｜逆引きデータ](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/)
+- [上智大学 令和9年度 一般選抜 方式・配点データ](https://kurodaschool.jp/data/sophia-2027/)
+- [明治大学の一般選抜2027｜3制度と配点・日程](https://kurodaschool.jp/data/meiji-2027/)
+- [法政大学 入試2027｜A方式・T日程・英語外部・共テ利用](https://kurodaschool.jp/data/hosei-2027/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [東京大学対策の全体像](https://kurodaschool.jp/specialty/todai/)
+- [早稲田大学対策の全体像](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学対策の全体像](https://kurodaschool.jp/specialty/keio/)
+- [MARCH対策のオンライン塾](https://kurodaschool.jp/online-juku/march/)
+- [計算ツール一覧](https://kurodaschool.jp/tools/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
 
 ## よくある質問
 

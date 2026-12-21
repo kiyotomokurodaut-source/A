@@ -146,6 +146,21 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 医学部は対策可能ですが、二次試験の理科は除きます。継続受講の料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。
 
+## 過去問データベースを、配点データ・逆引き・参考書とつなげる
+
+大問の型の整理は、志望校の配点データと学部対策ページ、参考書の順番と合わせて使うと演習計画になります。問題文は転載せず、型と傾向だけを扱っています。目標点は計算ツールで置き、答案の進め方に迷ったら相談してください。
+
+- [東京大学 令和9年度 一般選抜 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/)
+- [慶應義塾大学 令和9年度 一般選抜 配点・科目データ](https://kurodaschool.jp/data/keio-2027/)
+- [早稲田大学の一般選抜2027｜13学部の配点・日程](https://kurodaschool.jp/data/waseda-2027/)
+- [確率頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+問題文は転載せず、大問の型・傾向のみを整理しています。集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 過去問は何年分を解くべきですか？

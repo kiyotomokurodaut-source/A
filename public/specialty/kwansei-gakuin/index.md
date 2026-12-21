@@ -400,3 +400,23 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 関西学院大学の配点・出題データを、学部選びと得点計画につなげる
+
+関西学院大学対策は、学部ごとの配点と出題の型を先に押さえると、科目ごとの優先順位が決めやすくなります。下のデータページで関西学院大学の配点・日程・出題傾向を確認し、逆引きデータで他大学との違いを見比べ、計算ツールで自分の得点配分に落とし込んでください。数字の読み方に迷ったら、答案と志望学部を添えて相談できます。
+
+- [関西学院大学 一般選抜2027｜全学部・個別・共テ利用](https://kurodaschool.jp/data/kwansei-2027/)
+- [関西学院大学文学部対策](https://kurodaschool.jp/specialty/kwansei-gakuin-bungaku/)
+- [関西学院大学法学部対策](https://kurodaschool.jp/specialty/kwansei-gakuin-hogaku/)
+- [関西学院経済の参考書ルート](https://kurodaschool.jp/specialty/kwansei-gakuin-keizai/)
+- [関西学院大学建築学部対策](https://kurodaschool.jp/specialty/kwansei-gakuin-kenchiku/)
+- [関西学院大学工学部対策](https://kurodaschool.jp/specialty/kwansei-gakuin-ko/)
+- [関西学院大学国際学部対策](https://kurodaschool.jp/specialty/kwansei-gakuin-kokusai/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。

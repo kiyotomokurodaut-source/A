@@ -197,6 +197,29 @@ LINEで無料相談・登録1分
 
 取材・寄稿のご依頼や、掲載用のプロフィールは [取材・寄稿・引用のご案内](https://kurodaschool.jp/press/)にまとめています。
 
+## 東北大理系数学データを、学部対策と得点計画につなげる
+
+このデータは、東北大学の学部・科目ページと合わせて読むと、配点の重みと対策の優先順位がつながります。逆引きデータで他大学・他学部と比べ、計算ツールで自分の得点配分に換算してから、演習の順番を決めてください。
+
+- [東北大学対策の全体像](https://kurodaschool.jp/specialty/tohoku/)
+- [東北大文学部の参考書ルート](https://kurodaschool.jp/specialty/tohoku-bungaku/)
+- [東北大英語の過去問対策](https://kurodaschool.jp/specialty/tohoku-eigo/)
+- [東北大学法学部対策](https://kurodaschool.jp/specialty/tohoku-hogaku/)
+- [東北大学医学部 対策](https://kurodaschool.jp/specialty/tohoku-igaku/)
+- [東北大経済学部の方式](https://kurodaschool.jp/specialty/tohoku-keizai/)
+- [東北大工学部対策](https://kurodaschool.jp/specialty/tohoku-ko/)
+- [東北大学教育学部対策](https://kurodaschool.jp/specialty/tohoku-kyoiku/)
+- [東北大学農学部対策](https://kurodaschool.jp/specialty/tohoku-nogaku/)
+- [確率頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [過去問データベース（大問の型を1問1URLで整理）](https://kurodaschool.jp/kakomon-db/)
+- [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 東北大学の理系数学で最も出題が多い分野は何ですか？

@@ -210,6 +210,20 @@ A方式の数学は70分・100点です（慶應義塾大学「2027年度 一般
 - [一橋商 数学の過去問対策](https://kurodaschool.jp/specialty/hitotsubashi-shogaku-sugaku/)
 - [数学で部分点を狙う書き方](https://kurodaschool.jp/study-guides/sugaku-bubunten-nerai/)
 
+## 慶應商 数学の配点確認は、慶應義塾大学データと得点配分ツールで
+
+慶應商 数学の学習計画は、慶應義塾大学の配点データを確認してから科目の優先順位を決めるとぶれません。逆引きデータで似た配点の学部も見ておくと、併願校の検討材料になります。
+
+- [慶應義塾大学 令和9年度 一般選抜 配点・科目データ](https://kurodaschool.jp/data/keio-2027/)
+- [慶應義塾大学対策の全体像](https://kurodaschool.jp/specialty/keio/)
+- [確率頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 慶應商学部の数学の配点と時間は？

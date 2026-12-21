@@ -64,6 +64,25 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 素点と調整後の動きがつかめたら、 [共通テスト対策](https://kurodaschool.jp/kyotsu-taisaku/)と [科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)で、科目ごとの目標点に落とし込んでください。
 
+## 共通テスト得点調整の考え方と計算モデルの結果を、志望校データで確かめる
+
+共通テストの得点の扱いは、志望校ごとの換算方法で変わります。共通テストのデータページで科目と配点を確認し、志望校側の配点データと合わせて、二次試験との配分まで見通してから科目の優先順位を決めてください。
+
+- [共通テスト 令和9年度 試験科目・時間・配点データ](https://kurodaschool.jp/data/kyotsu-test-2027/)
+- [東京大学 令和9年度 一般選抜 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/)
+- [京都大学 令和9年度 一般選抜 配点・日程データ](https://kurodaschool.jp/data/kyodai-2027/)
+- [北海道大学2027｜前期の配点と募集人員](https://kurodaschool.jp/data/hokudai-2027/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [東京大学対策の全体像](https://kurodaschool.jp/specialty/todai/)
+- [早稲田大学対策の全体像](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学対策の全体像](https://kurodaschool.jp/specialty/keio/)
+- [MARCH対策のオンライン塾](https://kurodaschool.jp/online-juku/march/)
+- [計算ツール一覧](https://kurodaschool.jp/tools/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 ### 得点調整は毎年行われますか？

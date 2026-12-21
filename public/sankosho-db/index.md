@@ -112,6 +112,21 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 継続受講の料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本、教材の一式は [教材プラン](https://kurodaschool.jp/materials/)で案内しています。過去問の型別整理は [過去問データベース](https://kurodaschool.jp/kakomon-db/)にまとめています。
 
+## 参考書データベースを、配点データ・逆引き・計算ツールとつなげる
+
+参考書選びは、志望校の配点と出題の型から逆算すると失敗が減ります。配点データと逆引きで科目の重みを確認し、過去問データベースで大問の型を押さえてから、1冊ごとの使い方ページで順番を決めてください。
+
+- [公開データ｜共通テスト・大学入試・英検の一次データ](https://kurodaschool.jp/data/)
+- [確率頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+- [小論文配点がある学部](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [過去問データベース（大問の型を1問1URLで整理）](https://kurodaschool.jp/kakomon-db/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+
 ## よくある質問
 
 参考書は何冊買えばよいですか？
