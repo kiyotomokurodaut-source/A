@@ -181,6 +181,21 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+## 福島県の進学事情と、併願の組み立て方（黒田塾の整理）
+
+福島市の福島大学、会津若松市の会津大学、福島市の福島県立医科大学など、県内でも地域ごとに特色の異なる大学があるのが福島県の特徴です。情報系に強い会津大学や医療系の大学は入試科目の置き方が一般的な国公立と異なる場合があるため、募集要項で科目構成を確認し、仙台・首都圏の併願とあわせて設計してください。
+
+- [福島大学対策](https://kurodaschool.jp/specialty/fukushima-daigaku/)
+- [仙台のオンライン塾](https://kurodaschool.jp/area/sendai/)
+- [国公立大学を目指すオンライン塾](https://kurodaschool.jp/online-juku/kokkoritsu/)
+- [推薦・総合型選抜のオンライン塾](https://kurodaschool.jp/online-juku/suisen/)
+- [対応エリア・全国47都道府県](https://kurodaschool.jp/area/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
+
+黒田塾は教室・校舎を持たないオンライン専業で、全国47都道府県から受講できます（東京都内での対面授業・出講は応相談）。料金は月額24,000〜104,990円（税込・月4セット）で入塾金はなく、 [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。志望校の組み立てや現在地の整理は、公式LINEからどうぞ。相談だけでも歓迎で、無理な勧誘はしない方針です。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 北海道・東北の都道府県ページ
 
 北海道・東北の大学受験事情は、各都道府県のページから確認できます。

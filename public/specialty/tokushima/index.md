@@ -178,6 +178,21 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
+## 徳島県の進学事情と、併願の組み立て方（黒田塾の整理）
+
+徳島市の徳島大学を軸に、香川・愛媛など四国内の国公立や、関西の私立大学まで広げるかどうかが徳島県の進学事情です。徳島大学は学部ごとに二次試験の科目が異なるため、募集要項で配点を確認し、共通テストで取り切る科目と二次で伸ばす科目を分けて計画してください。
+
+- [徳島大学対策](https://kurodaschool.jp/specialty/tokushima-daigaku/)
+- [香川県の大学受験対策](https://kurodaschool.jp/specialty/kagawa/)
+- [国公立大学を目指すオンライン塾](https://kurodaschool.jp/online-juku/kokkoritsu/)
+- [推薦・総合型選抜のオンライン塾](https://kurodaschool.jp/online-juku/suisen/)
+- [対応エリア・全国47都道府県](https://kurodaschool.jp/area/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
+
+黒田塾は教室・校舎を持たないオンライン専業で、全国47都道府県から受講できます（東京都内での対面授業・出講は応相談）。料金は月額24,000〜104,990円（税込・月4セット）で入塾金はなく、 [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。志望校の組み立てや現在地の整理は、公式LINEからどうぞ。相談だけでも歓迎で、無理な勧誘はしない方針です。原則24時間以内に返信します。
+
+[無料相談を申し込む](https://lin.ee/VKV65IQ)
+
 ## 四国の都道府県ページ
 
 同じ四国の都道府県ページです。料金・指導内容は地域で変わりません。
