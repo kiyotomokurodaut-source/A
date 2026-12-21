@@ -86,6 +86,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [黒田塾の進め方](https://kurodaschool.jp/nagare/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 次に確かめること
+
+見学・相談で聞く質問を準備するときは、 [大学受験 塾 おすすめの選び方](https://kurodaschool.jp/hikaku/erabikata-daigaku/)と [黒田塾の評判・良い点と悪い点](https://kurodaschool.jp/review/)もあわせて確認すると判断がぶれにくくなります。
+
 ## よくある質問
 
 塾見学では何を聞けばいいですか？

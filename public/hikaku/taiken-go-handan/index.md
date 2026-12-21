@@ -135,6 +135,10 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%BD%93%E9%A8%93%E6%8E%88%E6%A5%AD%E3%81%AE%E5%BE%8C%E3%81%AE%E5%88%A4%E6%96%AD%E5%9F%BA%E6%BA%96%EF%BD%9C%E5%85%A5%E5%A1%BE%E3%82%92%E6%B1%BA%E3%82%81%E3%82%8B%E5%89%8D%E3%81%AB%E8%A6%8B%E3%82%8B5%E7%82%B9%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%A1%BE%E3%81%AE%E6%AF%94%E3%81%B9%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 次に確かめること
+
+体験授業の後に判断するときは、 [黒田塾の向き不向きの確認](https://kurodaschool.jp/review/)と [大学受験 塾 おすすめの選び方](https://kurodaschool.jp/hikaku/erabikata-daigaku/)の判断軸と突き合わせると、任せる範囲が決めやすくなります。
+
 ## よくある質問
 
 体験授業の後はどう判断すればいいですか？

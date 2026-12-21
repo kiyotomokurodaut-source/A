@@ -150,6 +150,10 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%80%8B%E5%88%A5%E6%8C%87%E5%B0%8E%E3%81%A8%E9%9B%86%E5%9B%A3%E5%A1%BE%E3%81%AF%E3%81%A9%E3%81%A3%E3%81%A1%E3%81%8C%E3%81%84%E3%81%84%EF%BC%9F%EF%BD%9C%E6%AF%94%E8%BC%83%E3%81%A8%E9%81%B8%E3%81%B3%E6%96%B9%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 次に確かめること
+
+個別と集団の向き不向きを整理した後は、 [大学受験 塾 おすすめの選び方](https://kurodaschool.jp/hikaku/erabikata-daigaku/)と [大学受験 オンライン塾 おすすめの比べ方](https://kurodaschool.jp/online-juku/osusume/)の判断軸と突き合わせると、任せる範囲が決めやすくなります。
+
 ## よくある質問
 
 個別指導と集団塾、どちらがいいですか？

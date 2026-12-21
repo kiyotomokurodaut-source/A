@@ -134,6 +134,10 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A1%BE%E3%81%AE%E8%A7%A3%E7%B4%84%E3%83%BB%E9%80%80%E5%A1%BE%E6%9D%A1%E4%BB%B6%E3%81%AE%E7%A2%BA%E8%AA%8D%EF%BD%9C%E5%A5%91%E7%B4%84%E5%89%8D%E3%81%AB%E8%81%9E%E3%81%8F%E9%A0%85%E7%9B%AE%E4%B8%80%E8%A6%A7%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%A1%BE%E3%81%AE%E6%AF%94%E3%81%B9%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 次に確かめること
+
+解約条件まで含めて料金を比べる場合の整理が済んだら、 [担当と仕組みで比べるオンライン塾](https://kurodaschool.jp/hikaku/online-juku-osusume/)と [黒田塾の評判・良い点と悪い点](https://kurodaschool.jp/review/)へ進むのが近道です。
+
 ## よくある質問
 
 塾の解約条件は契約前にどう確認しますか？

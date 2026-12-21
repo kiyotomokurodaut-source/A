@@ -75,6 +75,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [個別指導塾・オンライン塾の選び方](https://kurodaschool.jp/juku/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 次に確かめること
+
+個別指導塾のおすすめを型で比べ直す場合の次の一手として、 [オンライン塾 おすすめ 大学受験の判断表](https://kurodaschool.jp/online-juku/osusume/)と [担当と仕組みで比べるオンライン塾](https://kurodaschool.jp/hikaku/online-juku-osusume/)で条件を並べ直してみてください。
+
 ## よくある質問
 
 個別指導塾 おすすめの中で、黒田塾はどんな人に向いていますか？

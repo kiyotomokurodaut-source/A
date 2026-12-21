@@ -155,6 +155,10 @@ LINEで無料相談・登録1分
 
 迷ったら、公式LINEの無料相談で現在地を送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プラン（/pricing/）](https://kurodaschool.jp/pricing/)が正本です。
 
+## 次に確かめること
+
+オンライン塾の選び方を確認した後の次の一手として、 [黒田塾の向き不向きの確認](https://kurodaschool.jp/review/)と [塾探しで最初に決める3つ](https://kurodaschool.jp/study-guides/juku-toriaezu/)で条件を並べ直してみてください。
+
 ## よくある質問
 
 オンライン塾の選び方で一番大事な点は何ですか？

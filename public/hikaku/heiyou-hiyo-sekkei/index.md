@@ -134,6 +134,10 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A1%BE%E3%81%AE%E4%BD%B5%E7%94%A8%E3%81%AE%E8%B2%BB%E7%94%A8%E8%A8%AD%E8%A8%88%EF%BD%9C%E9%9B%86%E5%9B%A3%EF%BC%8B%E5%80%8B%E5%88%A5%E3%83%BB%E6%98%A0%E5%83%8F%EF%BC%8B%E6%B7%BB%E5%89%8A%E3%81%AE%E7%B5%84%E3%81%BF%E6%96%B9%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%A1%BE%E3%81%AE%E6%AF%94%E3%81%B9%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 次に確かめること
+
+併用時の費用設計を考えるときは、 [オンライン塾 おすすめ 大学受験の判断表](https://kurodaschool.jp/online-juku/osusume/)と [担当と仕組みで比べるオンライン塾](https://kurodaschool.jp/hikaku/online-juku-osusume/)もあわせて確認すると判断がぶれにくくなります。
+
 ## よくある質問
 
 塾の併用は費用がかかりすぎませんか？

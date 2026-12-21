@@ -77,6 +77,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [今の塾との併用・乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 次に確かめること
+
+大手塾と個人塾の違いを整理した後の次の一手として、 [黒田塾の評判・良い点と悪い点](https://kurodaschool.jp/review/)で条件を並べ直してみてください。
+
 ## よくある質問
 
 大手塾と個人塾はどちらがおすすめですか？

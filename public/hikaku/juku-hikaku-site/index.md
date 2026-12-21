@@ -76,6 +76,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [オンライン塾 おすすめ](https://kurodaschool.jp/hikaku/online-juku-osusume/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 次に確かめること
+
+塾比較サイトの情報を読み解いた後の整理が済んだら、 [オンライン塾 おすすめ 大学受験の判断表](https://kurodaschool.jp/online-juku/osusume/)と [黒田塾の口コミの確認先](https://kurodaschool.jp/review/)へ進むのが近道です。
+
 ## よくある質問
 
 塾の比較サイトのランキングは信用できますか？
