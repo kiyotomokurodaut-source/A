@@ -116,10 +116,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共通テスト社会（地歴公民）の対策｜7科目の配点と選択ルール](https://kurodaschool.jp/study-guides/kyotsu-shakai/)（共通テスト）
-- [共通テストまであと2週間でやること｜演習と絞り込みの配分](https://kurodaschool.jp/study-guides/kyotsu-2weeks-left/)（共通テスト）
-- [日本史の流れのつかみ方](https://kurodaschool.jp/study-guides/nihonshi-nagare/)（共通テスト）
-- [世界史の横のつながりの作り方](https://kurodaschool.jp/study-guides/sekaishi-yoko/)（共通テスト）
+- [東北大 共通テストボーダー 川内・青葉山](https://kurodaschool.jp/study-guides/tohoku-border/)（共通テスト）
+- [東大 共通テストボーダー 科類別](https://kurodaschool.jp/study-guides/todai-border/)（共通テスト）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
+- [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)（共通テスト）
 
 ## 関連する学習ガイド
 

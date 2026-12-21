@@ -2,12 +2,12 @@
 title: "赤本の使い方｜東大卒の塾長が年分と復習ノート"
 url: "https://kurodaschool.jp/study-guides/akabon-kakomon-tsukaikata/"
 description: "赤本（大学赤本シリーズ）は大学別の過去問集で、版によって収録年度が違います。何年分そろえるか、どの年度から解くか、復習ノートの作り方、添削に回す答案の選び方を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 赤本の使い方：何年分・どの年度から・どう復習するか
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月17日
 
 赤本は買って解くだけでは力になりません。版によって収録年度が違い、配点や推薦・総合型の過去問は載っていないため、買う前と解いた後の手順を決めておく必要があります。この記事では、赤本の選び方、何年分をどの順で解くか、復習ノートの作り方、添削に回す答案の選び方までを順に整理します。
 
@@ -66,7 +66,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 難関校過去問シリーズ | 科目別・分野別に10〜25年分 | 同じ科目を長く並べて、出題の型の変化を見たいとき |
 | 共通テスト赤本シリーズ | 共通テストの過去問 | 共通テスト対策。大学別の赤本とは別のシリーズ |
 
-この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E8%B5%A4%E6%9C%AC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%8D%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E8%B5%A4%E6%9C%AC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%8D%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/akabon-kakomon-tsukaikata/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
 
 ### 赤本に入っていないもの
 
@@ -159,7 +159,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E8%B5%A4%E6%9C%AC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-akabon-kakomon-tsukaikata&source=r28anx#consultation-form)
+[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E8%B5%A4%E6%9C%AC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/akabon-kakomon-tsukaikata/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-akabon-kakomon-tsukaikata&source=r28anx#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
@@ -173,7 +173,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E8%B5%A4%E6%9C%AC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-akabon-kakomon-tsukaikata&source=r27#consultation-form)
+[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E8%B5%A4%E6%9C%AC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/akabon-kakomon-tsukaikata/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-akabon-kakomon-tsukaikata&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -236,10 +236,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大卒の塾長が教える東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（東大・復習）
-- [東大卒の塾長が教える東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（東大・復習）
-- [東大卒の塾長が教える東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（東大・復習）
-- [東大卒の塾長が教える模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（東大・復習）
+- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（東大・復習）
+- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（東大・復習）
+- [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（東大・復習）
+- [東大 二次直前1か月](https://kurodaschool.jp/study-guides/niji-1month-todai/)（東大・過去問）
 
 ## 関連する学習ガイド
 

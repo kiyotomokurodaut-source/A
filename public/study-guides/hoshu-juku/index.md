@@ -2,12 +2,12 @@
 title: "補習塾とは｜進学塾との違い・向いている子・選び方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/hoshu-juku/"
 description: "補習塾は、学校の授業に付いていける状態に戻すための塾です。進学塾・予備校・学校の補習との違い、補習が向いている子の特徴、定期テスト対策とのつなげ方、費用の考え方を整理します。"
-updated: "2026-12-02"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 補習塾とは：学校の授業に「戻れる」状態を作る塾
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月17日
 
 「塾に通っているのに学校の授業が分からない」「受験対策の前に、学校の内容が止まっている」——この状態で探されるのが補習塾です。補習塾の目的は、受験の先取りではなく、学校の授業に付いていける状態に戻すことにあります。この記事では、進学塾・予備校・学校の補習授業との違い、補習が向いている子の特徴、定期テスト対策とのつなげ方を整理します。
 
@@ -113,7 +113,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・いまの課題を送るだけで、学習の優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=hoshu-juku&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/hoshu-juku/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=hoshu-juku&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -160,10 +160,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [予習シリーズの対策と受けた後の進め方](https://kurodaschool.jp/study-guides/yoshu-series/)（塾選び）
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
-- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
-- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び）
+- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
+- [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
 
 ## 関連する学習ガイド
 

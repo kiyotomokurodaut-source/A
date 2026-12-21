@@ -75,6 +75,28 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 卒業要件の単位数が満たせていても、推薦の出願条件（評定の基準や履修科目）を満たすとは限りません。志望校の募集要項と在籍校の規定を並べて確認するのが安全です。接続の進め方は [通信制高校から総合型・学校推薦型選抜](https://kurodaschool.jp/study-guides/tsushinsei-sogogata-suisen/)を確認してください。
 
+LINEで無料相談・登録1分
+
+## この記事の内容を、自分の答案で確かめる
+
+読んで分かったつもりになっていないかを、答案と計画で確認します。記事をそのまま当てはめる必要はありません。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
+
+[この内容でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E9%80%9A%E4%BF%A1%E5%88%B6%E9%AB%98%E6%A0%A1%E3%81%AE%E5%8D%98%E4%BD%8D%E3%83%BB%E8%A9%95%E5%AE%9A%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/tsushinsei-tanni-hyotei/%EF%BC%BD) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-tsushinsei-tanni-hyotei&source=r27#consultation-flow)
+
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 通信制高校の単位・評定は、何から確認すればいいですか？
+
+通信制高校の単位・評定で迷ったときは、結論を先に決めず、公式の募集要項と自分の記録（模試・過去問・成績）を並べて確認します。通信制高校の単位と評定は、レポート・スクーリング・単位認定試験で決まります。確認した日付と参照先を1枚のメモに残しておくと、あとで同じ点で迷いません。
+
+進め方は3段階です。①通信制高校の単位・評定に関係する要項の項目（科目・配点・日程・出願条件）を書き出す。②模試や過去問の記録と突き合わせ、足りない部分を特定する。③次の7日で変える行動を1つに決める。この順番なら、情報を集めただけで終わらず、次の学習に移れます。
+
+確認の結果、読み方や優先順位に迷いが残るときは、志望校名と現在の成績・答案を添えて相談してください。黒田塾では45分の無料相談で、今の状況から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。
+
 ## よくある質問
 
 通信制高校の卒業には何単位必要ですか？
@@ -100,6 +122,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=study-guides-tsushinsei-tanni-hyotei)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-tsushinsei-tanni-hyotei&source=site#consultation-flow)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [通信制高校からの指定校推薦](https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/)（内申）
+- [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)（内申）
+- [定期テスト 塾の使い方](https://kurodaschool.jp/study-guides/teiki-test-juku/)（内申）
+- [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)（内申）
 
 ## この記事の著者
 

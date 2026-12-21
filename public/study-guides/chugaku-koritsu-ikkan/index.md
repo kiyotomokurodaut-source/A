@@ -2,12 +2,12 @@
 title: "適性検査と私立入試の違い｜併願の組み立てと始める時期"
 url: "https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/"
 description: "公立中高一貫校の適性検査は、私立入試の4教科とは問われ方が違います。適性検査の特徴、私立との併願の組み立て方、作文・記述の練習の進め方、始める時期の目安を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 公立中高一貫校の適性検査対策は、私立入試の勉強の延長では届かない
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月17日
 
 公立中高一貫校の入試は「適性検査」と呼ばれ、私立中学の4教科入試とは問われ方が大きく違います。知識の量より、資料を読み取り、考えを文章で説明する力が中心です。私立向けの勉強だけでは届かない一方、型を理解して練習すれば、対策の方向ははっきりします。この記事では、適性検査の特徴、私立との併願の組み立て方、作文・記述の練習の進め方を整理します。
 
@@ -111,7 +111,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・いまの課題を送るだけで、学習の優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=chugaku-koritsu-ikkan&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/chugaku-koritsu-ikkan/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=chugaku-koritsu-ikkan&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -151,10 +151,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)（）
-- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
-- [今から受験勉強を始めても間に合うか](https://kurodaschool.jp/study-guides/ima-kara-maniau/)（）
-- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東北大 共通テストボーダー 川内・青葉山](https://kurodaschool.jp/study-guides/tohoku-border/)（出願）
+- [東大 共通テストボーダー 科類別](https://kurodaschool.jp/study-guides/todai-border/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
 
 ## 関連する学習ガイド
 

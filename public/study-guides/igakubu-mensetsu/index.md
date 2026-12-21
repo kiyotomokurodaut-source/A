@@ -2,12 +2,12 @@
 title: "医学部面接の対策｜質問の型と準備の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/igakubu-mensetsu/"
 description: "医学部面接について、重視される理由、個人・集団・MMIなどの形式の種類、よくある質問の型、回答の作り方と練習の進め方を整理します。配点の有無は要項で確認してください。"
-updated: "2026-12-16"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 医学部面接は、質問の型を知り、回答を文章で作ってから練習する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月16日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月17日
 
 医学部の面接は、多くの大学で実施され、合否に直結する場合もある選考です。志望理由だけでなく、医療への理解、倫理的な判断、コミュニケーションの取り方まで見られます。付け焼き刃の受け答えでは対応できないため、準備の型が必要です。この記事では、形式の種類、質問の型、準備の進め方を整理します。
 
@@ -20,7 +20,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 医学部面接の対策とは何か（要点の整理）
 
-医学部受験の対策は、科目ごとの担当範囲と分担を先に決め、英語・数学・小論文・面接を計画に組み込む準備です。黒田塾は医学部対策に対応しますが、二次試験の理科は指導対象外です。
+医学部受験の対策は、科目ごとの担当範囲と分担を先に決め、英語・数学・小論文・面接を計画に組み込む準備です。黒田塾は医学部対策に対応しますが、大学二次試験レベルの理科は指導対象外です。
 
 **結論：**医学部面接は多くの大学で実施され、配点が置かれる場合もある。形式は個人面接・集団面接・MMIなど大学で違う。質問は「志望理由」「医療への理解」「倫理的判断」「自己理解」の型に分かれる、という順で判断するのが基本です。
 
@@ -112,7 +112,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・いまの課題を送るだけで、学習の優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=igakubu-mensetsu&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/igakubu-mensetsu/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=igakubu-mensetsu&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -152,11 +152,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [医学部受験対策の総整理｜国公立と私立の違いから](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)（総論）
+- [医学部 再受験](https://kurodaschool.jp/study-guides/saijuken-igaku/)（面接）
+- [面接対策 塾](https://kurodaschool.jp/study-guides/mensetsu-taisaku-juku/)（面接）
+- [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)（面接）
 - [大学受験の面接でよく聞かれる質問20](https://kurodaschool.jp/study-guides/mensetsu-shitsumon/)（面接）
-- [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（面接）
-- [公募推薦に強い黒田塾](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)（面接）
-- [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（小論文）
 
 ## 関連する学習ガイド
 

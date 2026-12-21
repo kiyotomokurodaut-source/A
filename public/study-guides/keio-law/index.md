@@ -2,12 +2,12 @@
 title: "慶應法学部の入試対策｜英語・地歴・論述力の勉強法｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/keio-law/"
 description: "慶應義塾大学法学部の一般選抜（英語・地理歴史・論述力）の対策を整理します。論述力とは何か、地歴の完成度の作り方、英語の比重、FIT入試との違いまでまとめました。"
-updated: "2026-12-09"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應法学部の対策は、英語・地歴・論述力の3本柱で組む
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月9日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月17日
 
 慶應義塾大学法学部の一般選抜は、外国語（英語）、地理歴史、論述力で構成されるのが特徴です。数学を使わない代わりに、地歴の完成度と「論述力」という独自の試験が合否を分けます。この記事では、3科目それぞれの性格と進め方、FIT入試との違いを整理します。科目の確定は募集要項で確認してください。
 
@@ -96,7 +96,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・いまの課題を送るだけで、学習の優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=keio-law&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/keio-law/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=keio-law&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -134,11 +134,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [早慶受験対策の全体像｜早稲田と慶應の方式の違いから](https://kurodaschool.jp/study-guides/sokei-exam-guide/)（総論）
+- [社会人の大学院受験](https://kurodaschool.jp/study-guides/shakaijin-daigakuin-juken/)（英語・小論文）
+- [早慶 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-sokei/)（英語・小論文）
 - [慶應経済A方式とは](https://kurodaschool.jp/study-guides/keio-keizai-a/)（英語・小論文）
-- [東大卒の塾長が教える東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
-- [東大卒の塾長が教える東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
-- [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
+- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
 
 ## 関連する学習ガイド
 

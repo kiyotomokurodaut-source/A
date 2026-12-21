@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 習ったのに模試で解けないのは、「再現」と「適用」が不足しているからです
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月16日 ｜ 更新日：2026年12月17日
 
 **この記事の結論**：模試で解けないのは、知識の量が足りないからとは限りません。多くの場合は、授業で「理解」した段階で止まり、①何も見ずに再現する、②初見の問題に適用する、という2つの段階が不足しています。黒田塾の黒田式メソッドは「知識を定着させ、模試で応用できるまでに力を広げる」ことを到達点として、この3段階を分けて確認します。模試の復習は、解けなかった問題を「どの段階で止まったか」に仕分けるところから始めてください。
 
@@ -191,10 +191,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（模試）
-- [過去問で点数が伸びないとき](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)（過去問）
-- [復習が続かないとき](https://kurodaschool.jp/study-guides/fukushuu-dekinai/)（復習）
-- [英単語が定着しないとき](https://kurodaschool.jp/study-guides/eitango-teichaku/)（英語）
+- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（東大・復習）
+- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（東大・復習）
+- [東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/)（東大・復習）
+- [東大英語の復習法](https://kurodaschool.jp/study-guides/todai-english-review/)（東大・復習）
 
 模試で解けない原因が東大の二次試験形式への対応にある場合は、知識の追加より答案の作り方を直す順番になります。東大志望向けの直し方は [オンライン塾で東大を目指す](https://kurodaschool.jp/online-juku/todai/)に整理しています。
 

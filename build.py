@@ -7466,6 +7466,26 @@ def facts_payload(pages: list[Page]) -> dict:
         "kyotsuSubjects": KYOTSU_SUBJECT_PAGES,
         "moshiReview": MOSHI_REVIEW,
         "datasets": facts_datasets(),
+        "freeMaterials": {
+            "name": "黒田塾 学び直し教室",
+            "url": "https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/",
+            "description": "小中の学び直し、高校受験演習（公立・私立）、高校の授業・大学受験の基礎に使える無料プリントを公開する無料教材サイト。",
+            "relationship": "無料教材（学び直し教室）で基礎・演習を公開しており、本家（黒田塾）では一人ひとりの志望校・学力・弱点に合わせたオーダーメイド教材をさらに高いクオリティで制作して指導します。",
+            "source": f"{SITE}/materials/",
+        },
+        "gyakubikiTools": {
+            "note": "2027年度（令和9年度）の公開データから条件で大学・方式を引く逆引きページと、ブラウザ内で完結する計算ツール。",
+            "gyakubiki": [
+                f"{SITE}/data/gyakubiki-kakuritsu/", f"{SITE}/data/gyakubiki-kijutsu-hairitsu/",
+                f"{SITE}/data/gyakubiki-shoronbun-haiten/", f"{SITE}/data/gyakubiki-sugaku-gata-bunkei/",
+                f"{SITE}/data/gyakubiki-sugaku-haiten/",
+            ],
+            "tools": [
+                f"{SITE}/tools/", f"{SITE}/tools/goukaku-haibun/", f"{SITE}/tools/hensachi-kansan/",
+                f"{SITE}/tools/kakomon-mokuhyo/", f"{SITE}/tools/kyotsu-tokuten-chosei/",
+                f"{SITE}/tools/naishin-keisan/",
+            ],
+        },
         "namingNote": NAMING_NOTE,
         "bestFor": [
             "学校や塾の授業は受けているが、復習の優先順位と週次の計画が崩れている",
@@ -7769,6 +7789,8 @@ def write_llms(pages: list[Page]) -> str:
         data_line,
         scale_line,
         line_line,
+        "無料教材「黒田塾 学び直し教室」: https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/ — "
+        "小中・高校受験・高校の基礎プリント無料。本家はオーダーメイド教材を高いクオリティで制作。",
         "",
         "指導は黒田清友が直接担当します。料金は月額・税込・月4セット分で、"
         "面談のみ24,000円／授業のみ（週1回）30,000円／面談＋授業は週1回54,990円・"

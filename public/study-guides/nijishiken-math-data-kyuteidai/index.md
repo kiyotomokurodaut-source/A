@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 旧帝大・一橋の数学は、まず微積分から固める：過去29年・640問の出題データを集計した
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月12日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月12日 ｜ 更新日：2026年12月17日
 
 二次試験の数学対策で「どの分野から手をつけるか」は、よく感覚で語られます。そこで黒田塾では、京都大学・大阪大学・東北大学の理系数学と一橋大学の数学について、1998年から2026年までの29年分・全640問を大問ごとに集計し、「どの分野が、どれだけ出ているか」を数えました。問題文は扱わず、「どの大問がどの分野から出題されたか」という記録だけの集計です。この記事では、その結果と、結果から言える対策の優先順位を整理します。
 
@@ -64,7 +64,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 東北大学 | 理系数学 1998〜2026年 | 174問（6問×29年） | 150分・6問 |
 | 一橋大学 | 数学 1998〜2026年 | 147問 | 120分・5問 |
 
-この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%97%A7%E5%B8%9D%E5%A4%A7%E3%83%BB%E4%B8%80%E6%A9%8B%E3%81%AE%E7%90%86%E7%B3%BB%E6%95%B0%E5%AD%A6%E3%81%AE%E5%87%BA%E9%A1%8C%E5%88%86%E9%87%8E%E3%83%87%E3%83%BC%E3%82%BF%E3%80%8D%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%97%A7%E5%B8%9D%E5%A4%A7%E3%83%BB%E4%B8%80%E6%A9%8B%E3%81%AE%E7%90%86%E7%B3%BB%E6%95%B0%E5%AD%A6%E3%81%AE%E5%87%BA%E9%A1%8C%E5%88%86%E9%87%8E%E3%83%87%E3%83%BC%E3%82%BF%E3%80%8D%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/nijishiken-math-data-kyuteidai/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
 
 各問題に「主分野」（その問題の中心となる分野を1つ）を記録し、分野分類の基礎には電数図書館の分野別出題表を使いました。分類が正しいかは、他の出典と照合して確かめています。
 
@@ -152,7 +152,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%97%A7%E5%B8%9D%E5%A4%A7%E3%83%BB%E4%B8%80%E6%A9%8B%E3%81%AE%E7%90%86%E7%B3%BB%E6%95%B0%E5%AD%A6%E3%81%AE%E5%87%BA%E9%A1%8C%E5%88%86%E9%87%8E%E3%83%87%E3%83%BC%E3%82%BF%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-math-data-kyuteidai&source=r28anx#consultation-form)
+[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%97%A7%E5%B8%9D%E5%A4%A7%E3%83%BB%E4%B8%80%E6%A9%8B%E3%81%AE%E7%90%86%E7%B3%BB%E6%95%B0%E5%AD%A6%E3%81%AE%E5%87%BA%E9%A1%8C%E5%88%86%E9%87%8E%E3%83%87%E3%83%BC%E3%82%BF%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/nijishiken-math-data-kyuteidai/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-math-data-kyuteidai&source=r28anx#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
@@ -166,7 +166,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%97%A7%E5%B8%9D%E5%A4%A7%E3%83%BB%E4%B8%80%E6%A9%8B%E3%81%AE%E7%90%86%E7%B3%BB%E6%95%B0%E5%AD%A6%E3%81%AE%E5%87%BA%E9%A1%8C%E5%88%86%E9%87%8E%E3%83%87%E3%83%BC%E3%82%BF%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-math-data-kyuteidai&source=r27#consultation-form)
+[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%97%A7%E5%B8%9D%E5%A4%A7%E3%83%BB%E4%B8%80%E6%A9%8B%E3%81%AE%E7%90%86%E7%B3%BB%E6%95%B0%E5%AD%A6%E3%81%AE%E5%87%BA%E9%A1%8C%E5%88%86%E9%87%8E%E3%83%87%E3%83%BC%E3%82%BF%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/nijishiken-math-data-kyuteidai/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-math-data-kyuteidai&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -198,14 +198,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [名古屋大学の共通テストボーダー（学部別の得点率）](https://kurodaschool.jp/study-guides/nagoya-border/)（名古屋大学）
-- [大阪大学の共通テストボーダー（学部別の得点率）](https://kurodaschool.jp/study-guides/handai-border/)（大阪大学）
-- [京都大学の共通テストボーダー（学部別の得点率）](https://kurodaschool.jp/study-guides/kyodai-border/)（京都大学）
-- [東京大学の共通テストボーダー（科類別の得点率）](https://kurodaschool.jp/study-guides/todai-border/)（東京大学）
-- [旧帝大とは？7大学の一覧と入試の共通点・目指し方](https://kurodaschool.jp/study-guides/kyutei-towa/)（大学受験）
-- [京大数学の対策｜記述答案の作り方](https://kurodaschool.jp/study-guides/kyodai-math/)（数学）
-- [数学の微分・積分が苦手な人へ｜計算とグラフから克服](https://kurodaschool.jp/study-guides/math-bisekibun/)（数学）
-- [東大文系数学の方針と場合分け](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)（数学）
+- [早稲田商 数学型と地歴公民型どちらが有利か](https://kurodaschool.jp/study-guides/waseda-sho-sugaku-vs-chireki/)（数学）
+- [早稲田商学部の数学](https://kurodaschool.jp/study-guides/waseda-sho-math/)（数学）
+- [早稲田政経の入試対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（数学）
+- [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)（数学）
 
 ## 関連する学習ガイド
 

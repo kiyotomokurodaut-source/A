@@ -169,7 +169,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%BE%8C%E3%81%AE%E6%97%A9%E6%85%B6%EF%BD%9C%E6%96%B9%E5%BC%8F%E5%88%A5%E3%81%AE%E5%87%BA%E9%A1%98%E3%81%A8%E4%BA%8C%E6%AC%A1%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%BE%8C%E3%81%AE%E6%97%A9%E6%85%B6%EF%BD%9C%E6%96%B9%E5%BC%8F%E5%88%A5%E3%81%AE%E5%87%BA%E9%A1%98%E3%81%A8%E4%BA%8C%E6%AC%A1%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/kyotsu-after-sokei/%EF%BC%BD) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
 ## よくある質問
 
@@ -209,17 +209,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)
-- [早稲田・慶應の学部別対策](https://kurodaschool.jp/specialty/sokei/)
-- [早慶の英検・外部試験利用](https://kurodaschool.jp/specialty/sokei-eiken/)
-- [早慶英語の塾](https://kurodaschool.jp/specialty/sokei-eigo/)
-- [共通テスト後のMARCH](https://kurodaschool.jp/study-guides/kyotsu-after-march/)
-- [二次直前1か月にやること](https://kurodaschool.jp/study-guides/niji-chokuzen-naniwo/)
-- [二次直前の英語](https://kurodaschool.jp/study-guides/niji-1month-english/)
-- [二次直前の数学](https://kurodaschool.jp/study-guides/niji-1month-sugaku/)
-- [学習ガイド一覧](https://kurodaschool.jp/study-guides/)
-- [オンライン塾（大学群・目的別トップ）](https://kurodaschool.jp/online-juku/)
-- [料金・プラン](https://kurodaschool.jp/pricing/)
+- [MARCH 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-march/)（共通テスト・過去問）
+- [共通テスト後の東大](https://kurodaschool.jp/study-guides/kyotsu-after-todai/)（共通テスト・過去問）
+- [共通テスト後 1か月](https://kurodaschool.jp/study-guides/kyotsu-after-1month/)（共通テスト・過去問）
+- [東北大 共通テストボーダー 川内・青葉山](https://kurodaschool.jp/study-guides/tohoku-border/)（共通テスト・出願）
 
 ## この記事の著者
 

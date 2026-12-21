@@ -169,7 +169,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%86%8D%E5%8F%97%E9%A8%93%20%E8%B2%BB%E7%94%A8%EF%BD%9C%E5%A1%BE%E3%83%BB%E4%BA%88%E5%82%99%E6%A0%A1%E3%81%AE%E7%B7%8F%E9%A1%8D%E3%81%AE%E8%A6%8B%E6%96%B9%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%86%8D%E5%8F%97%E9%A8%93%20%E8%B2%BB%E7%94%A8%EF%BD%9C%E5%A1%BE%E3%83%BB%E4%BA%88%E5%82%99%E6%A0%A1%E3%81%AE%E7%B7%8F%E9%A1%8D%E3%81%AE%E8%A6%8B%E6%96%B9%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/saijuken-hiyou/%EF%BC%BD) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
 ## よくある質問
 
@@ -209,17 +209,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [料金・プラン](https://kurodaschool.jp/pricing/)
-- [塾の年間費用](https://kurodaschool.jp/hikaku/nenkan-hiyo/)
-- [オンライン塾 再受験](https://kurodaschool.jp/online-juku/saijuken/)
-- [再受験 塾](https://kurodaschool.jp/study-guides/saijuken-juku/)
-- [既卒 塾](https://kurodaschool.jp/study-guides/kisotsu-juku/)
-- [仮面浪人 勉強法](https://kurodaschool.jp/study-guides/kamen-ronin-study/)
-- [高1 英語 塾](https://kurodaschool.jp/study-guides/kou1-eigo/)
-- [高1 数学 塾](https://kurodaschool.jp/study-guides/kou1-sugaku/)
-- [学習ガイド一覧](https://kurodaschool.jp/study-guides/)
-- [オンライン塾（大学群・目的別トップ）](https://kurodaschool.jp/online-juku/)
-- [料金・プラン](https://kurodaschool.jp/pricing/)
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（塾選び・出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（模試・出願）
+- [模試で解けない理由](https://kurodaschool.jp/study-guides/moshi-de-tsukaenai/)（模試・塾選び）
+- [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)（模試・塾選び）
 
 ## この記事の著者
 

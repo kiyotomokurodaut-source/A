@@ -102,6 +102,20 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 継続受講は5プランで、面談のみ月額24,000円、授業のみ週1回30,000円、面談＋授業は週1回54,990円・週2回79,990円・週3回104,990円です（いずれも税込・月4セット、入塾金なし）。志望校や地域によって料金は変わりません。単発の答案添削やスポット相談だけの利用もできます。詳しくは [料金ページ](https://kurodaschool.jp/pricing/)をご覧ください。
 
+LINEで無料相談・登録1分
+
+## 「大学別専門対策データ」の対策を、現在地から組み直す
+
+一般論ではなく、今の答案と志望校の形式から、次に直す一点を決めます。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
+
+[この内容でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%88%A5%E5%B0%82%E9%96%80%E5%AF%BE%E7%AD%96%E3%83%87%E3%83%BC%E3%82%BF%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/%EF%BC%BD) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=specialty&source=r27#consultation-flow)
+
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
 ## 専門対策についてよくある質問
 
 志望校が複数ある場合も、専門対策はできますか？
@@ -119,6 +133,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 オンラインだけでも専門対策はできますか？
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。記述・論述の添削もオンラインで完結します。
+
+## あわせて読む学習ガイド（無料）
+
+このページの内容と関係の深い記事です。登録なしで読めます。
+
+- [過去問の点数が伸びない原因と対策](https://kurodaschool.jp/study-guides/kakomon-score-stuck/)
+- [模試の復習のやり方](https://kurodaschool.jp/study-guides/mock-exam-review/)
+- [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)
+- [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)
+- [合格発表後の手続きガイド](https://kurodaschool.jp/study-guides/gokaku-happyo-tetsuzuki/)
 
 ## 志望校に向けた、いま最優先の一手を決める。
 
@@ -184,3 +208,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 相談の前に、現在地を2分で整理できます
 
 志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
+
+受験の制度や用語の意味は、 [受験用語辞典（72語）](https://kurodaschool.jp/terms/)で確認できます。 [併願](https://kurodaschool.jp/terms/heigan/)・ [学校推薦型選抜](https://kurodaschool.jp/terms/gakko-suisen-gata/)・ [総合型選抜](https://kurodaschool.jp/terms/sogogata-senbatsu/)など。

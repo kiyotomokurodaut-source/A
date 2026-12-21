@@ -170,7 +170,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%BF%9D%E8%AD%B7%E8%80%85%20%E5%A1%BE%E9%81%B8%E3%81%B3%EF%BD%9C%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B5%E3%81%A4%E3%81%AE%E7%82%B9%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%BF%9D%E8%AD%B7%E8%80%85%20%E5%A1%BE%E9%81%B8%E3%81%B3%EF%BD%9C%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B5%E3%81%A4%E3%81%AE%E7%82%B9%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/oya-juku-erabi/%EF%BC%BD) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
 ## よくある質問
 
@@ -210,17 +210,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [保護者の方へ](https://kurodaschool.jp/for-parents/)
-- [オンライン塾 保護者](https://kurodaschool.jp/online-juku/oya/)
-- [保護者 塾 面談](https://kurodaschool.jp/study-guides/oya-juku-mensetsu/)
-- [保護者 塾 費用](https://kurodaschool.jp/study-guides/oya-juku-hiyou/)
-- [再受験 塾](https://kurodaschool.jp/study-guides/saijuken-juku/)
-- [再受験 勉強法](https://kurodaschool.jp/study-guides/saijuken-benkyo/)
-- [医学部 再受験](https://kurodaschool.jp/study-guides/saijuken-igaku/)
-- [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)
-- [学習ガイド一覧](https://kurodaschool.jp/study-guides/)
-- [オンライン塾（大学群・目的別トップ）](https://kurodaschool.jp/online-juku/)
-- [料金・プラン](https://kurodaschool.jp/pricing/)
+- [予習シリーズの対策と受けた後の進め方](https://kurodaschool.jp/study-guides/yoshu-series/)（計画・塾選び）
+- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（計画・塾選び）
+- [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（計画・塾選び）
+- [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（計画・塾選び）
 
 ## この記事の著者
 

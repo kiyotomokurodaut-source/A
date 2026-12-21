@@ -2,12 +2,12 @@
 title: "私立大学一般入試の直前1か月｜2月入試に向けた対策計画｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/"
 description: "私立大学の一般入試が集中する1月下旬〜2月に向けた、直前1か月の対策計画を整理します。併願の日程管理、過去問の回し方、科目別の直前作業と、共通テスト後の切り替え方です。"
-updated: "2026-12-13"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 私立大学一般入試の直前1か月：2月入試に向けた日程管理と過去問の回し方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月13日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月13日 ｜ 更新日：2026年12月17日
 
 私立大学の一般入試は、多くの大学で1月下旬から2月にかけて実施されます。共通テスト（2027年1月16日・17日）が終わると、間を置かずに私立の入試期間に入ります。この1か月は、勉強の内容そのものより、「どの大学の・どの方式の・どの年度の過去問を、いつ解くか」という計画の組み方で出来が変わります。この記事では、直前1か月の計画を、日程管理、過去問の回し方、科目別の作業、体調管理の順に整理します。大学群ごとの方式の違いは、 [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)や [MARCH受験対策](https://kurodaschool.jp/study-guides/march-exam-guide/)にまとめています。
 
@@ -110,7 +110,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E7%A7%81%E7%AB%8B%E5%A4%A7%E5%AD%A6%E4%B8%80%E8%88%AC%E5%85%A5%E8%A9%A6%E3%83%BB%E7%9B%B4%E5%89%8D1%E3%81%8B%E6%9C%88%E3%81%AE%E5%AF%BE%E7%AD%96%E8%A8%88%E7%94%BB%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-shiritsu-ippan-chokuzen&source=r28anx#consultation-form)
+[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E7%A7%81%E7%AB%8B%E5%A4%A7%E5%AD%A6%E4%B8%80%E8%88%AC%E5%85%A5%E8%A9%A6%E3%83%BB%E7%9B%B4%E5%89%8D1%E3%81%8B%E6%9C%88%E3%81%AE%E5%AF%BE%E7%AD%96%E8%A8%88%E7%94%BB%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/shiritsu-ippan-chokuzen/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-shiritsu-ippan-chokuzen&source=r28anx#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
@@ -124,7 +124,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E7%A7%81%E7%AB%8B%E5%A4%A7%E5%AD%A6%E4%B8%80%E8%88%AC%E5%85%A5%E8%A9%A6%E3%83%BB%E7%9B%B4%E5%89%8D1%E3%81%8B%E6%9C%88%E3%81%AE%E5%AF%BE%E7%AD%96%E8%A8%88%E7%94%BB%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-shiritsu-ippan-chokuzen&source=r27#consultation-form)
+[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E7%A7%81%E7%AB%8B%E5%A4%A7%E5%AD%A6%E4%B8%80%E8%88%AC%E5%85%A5%E8%A9%A6%E3%83%BB%E7%9B%B4%E5%89%8D1%E3%81%8B%E6%9C%88%E3%81%AE%E5%AF%BE%E7%AD%96%E8%A8%88%E7%94%BB%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/shiritsu-ippan-chokuzen/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-shiritsu-ippan-chokuzen&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -156,11 +156,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)（大学群対策）
-- [MARCH受験対策](https://kurodaschool.jp/study-guides/march-exam-guide/)（大学群対策）
-- [共通テスト後の切り替え方](https://kurodaschool.jp/study-guides/kyotsu-after-switch/)（共通テスト）
-- [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)（受験計画）
-- [地方から二次試験を受けに行く準備](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)（二次試験）
+- [東大国語の対策](https://kurodaschool.jp/study-guides/todai-kokugo/)（計画・過去問）
+- [関関同立英語の過去問対策](https://kurodaschool.jp/study-guides/kankandoritsu-eigo/)（計画・過去問）
+- [全統模試の復習](https://kurodaschool.jp/study-guides/zentou-moshi-review/)（計画）
+- [予習シリーズの対策と受けた後の進め方](https://kurodaschool.jp/study-guides/yoshu-series/)（計画）
 
 ## 関連する学習ガイド
 

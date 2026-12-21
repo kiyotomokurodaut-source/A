@@ -2,12 +2,12 @@
 title: "子どものやる気を引き出す声かけ｜場面別の型｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/"
 description: "子どものやる気は、始める・続ける・立て直すの3つに分かれます。場面ごとの声かけの型、言い換えの例、学年別の違い、逆効果になる言葉をまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 子どものやる気を引き出す声かけは、3つの段階に分ける
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月17日
 
 **この記事の結論**：やる気の声かけは、①始める（最初の一歩）②続ける（毎日の維持）③立て直す（失敗した後）の3つに分かれます。段階によって、効く言葉が違います。始めるときは「何分だけやる？」と量を小さく決め、続けるときは「昨日のどこが進んだ？」と事実を聞き、立て直すときは「次はどうする？」と判断を渡します。評価の言葉より、事実を返す言葉のほうが長く効きます。
 
@@ -223,7 +223,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [受験生への声かけ](https://kurodaschool.jp/study-guides/parents-koekake/)（保護者）
 - [中学生の勉強のやる気が出ないとき](https://kurodaschool.jp/study-guides/chuugakusei-yaruki/)（メンタル）
 - [やる気が出ないときの立て直し方](https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/)（メンタル）
-- [受験で親ができること](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)（保護者）
+- [受験生の親ができること4つ](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)（保護者）
 
 ## このページの作成者
 

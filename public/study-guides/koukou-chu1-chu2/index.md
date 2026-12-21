@@ -2,12 +2,12 @@
 title: "高校受験は中1・中2から何をするか｜塾の始め時と準備｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-chu1-chu2/"
 description: "高校受験に向けて、中1・中2のうちに何をしておくか。内申の土台になる定期テスト、英語・数学の積み上げ、中2から始めても間に合う進め方、塾を始める判断の目安を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中1・中2の準備は、内申の土台と英数の積み上げ
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月30日 ｜ 更新日：2026年12月17日
 
 「高校受験の準備は中3からでよい」と思われがちですが、中1・中2の定期テストは内申の土台になり、英語と数学は積み上げ型のため、遅れは中3で一気に表面化します。逆に、この時期にやることは多くありません。土台を固めることに絞れば、部活と両立しながら進められます。この記事では、中1・中2でやること、塾を始める判断の目安、中2から始める場合の進め方を整理します。
 
@@ -104,7 +104,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・いまの課題を送るだけで、学習の優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=koukou-chu1-chu2&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/koukou-chu1-chu2/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=koukou-chu1-chu2&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -147,10 +147,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [塾の成績が上がらない中学生](https://kurodaschool.jp/study-guides/chuugakusei-juku-seiseki/)（塾選び・内申）
-- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
-- [東大卒の塾長が教える学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
-- [東大卒の塾長が教える大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
+- [定期テスト 塾の使い方](https://kurodaschool.jp/study-guides/teiki-test-juku/)（塾選び・内申）
+- [内申点 塾で上げられるか](https://kurodaschool.jp/study-guides/naishin-ten-juku/)（塾選び・内申）
+- [高1 定期テスト](https://kurodaschool.jp/study-guides/kou1-teiki-test/)（塾選び・内申）
+- [中学生の塾](https://kurodaschool.jp/study-guides/chuugakusei-juku/)（塾選び・内申）
 
 ## 関連する学習ガイド
 

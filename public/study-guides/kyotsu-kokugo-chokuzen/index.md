@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト国語の直前対策は、大問ごとの「最終確認」を終えること
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月17日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月17日 ｜ 更新日：2026年12月17日
 
 国語は「直前に何をすればいいか分かりにくい」科目です。現代文は運で決まるように感じ、古文・漢文は範囲が広く見える。けれど直前期の国語にも、確認すれば失点が減る項目ははっきりあります。この記事では、時間配分（解く順番と90分の使い方）ではなく、評論・小説・古文・漢文の内容面の最終確認に絞って整理します。時間配分そのものは国語の時間配分の記事で扱っています。
 
@@ -111,10 +111,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共通テスト国語の時間配分90分の解く順](https://kurodaschool.jp/study-guides/kyotsu-kokugo/)（共通テスト）
-- [共通テストまであと2週間でやること｜演習と絞り込みの配分](https://kurodaschool.jp/study-guides/kyotsu-2weeks-left/)（共通テスト）
-- [古文単語と文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（共通テスト）
-- [漢文句法の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho/)（共通テスト）
+- [大学受験 国語 参考書ルート](https://kurodaschool.jp/study-guides/kokugo-route-juken/)（古文・漢文）
+- [国語の記述添削なら黒田塾](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)（古文・漢文）
+- [国語の塾の選び方](https://kurodaschool.jp/study-guides/kokugo-juku/)（古文・漢文）
+- [共通テスト古文 単語・文法の土台と年間計画](https://kurodaschool.jp/study-guides/kyotsu-kobun/)（古文・共通テスト）
 
 ## 関連する学習ガイド
 

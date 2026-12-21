@@ -131,10 +131,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [出願手続きの進め方](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
-- [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)（出願）
-- [オープンキャンパスの使い方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)（大学選び）
-- [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)（推薦・総合型）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東北大 共通テストボーダー 川内・青葉山](https://kurodaschool.jp/study-guides/tohoku-border/)（出願）
+- [東大 共通テストボーダー 科類別](https://kurodaschool.jp/study-guides/todai-border/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
 
 ## 関連する学習ガイド
 
@@ -166,7 +166,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%AE%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Fboshu-yoko-yomikata%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-boshu-yoko-yomikata&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%AE%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Fboshu-yoko-yomikata%2F%EF%BC%BD%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/boshu-yoko-yomikata/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-boshu-yoko-yomikata&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／東大卒の黒田が直接返信（原則24時間以内）
 
@@ -180,7 +180,7 @@ LINEで無料相談・登録1分
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%E3%81%AE%E8%AA%AD%E3%81%BF%E6%96%B9%EF%BD%9C%E5%87%BA%E9%A1%98%E5%89%8D%E3%81%AB%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B7%E3%81%A4%E3%81%AE%E9%A0%85%E7%9B%AE%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%AE%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Fboshu-yoko-yomikata%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-boshu-yoko-yomikata&source=r28anx#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%E3%81%AE%E8%AA%AD%E3%81%BF%E6%96%B9%EF%BD%9C%E5%87%BA%E9%A1%98%E5%89%8D%E3%81%AB%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B7%E3%81%A4%E3%81%AE%E9%A0%85%E7%9B%AE%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%AE%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Fboshu-yoko-yomikata%2F%EF%BC%BD%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/boshu-yoko-yomikata/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-boshu-yoko-yomikata&source=r28anx#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 

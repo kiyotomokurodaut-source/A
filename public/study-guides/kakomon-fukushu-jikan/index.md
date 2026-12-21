@@ -98,6 +98,28 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [復習ができないとき](https://kurodaschool.jp/study-guides/fukushuu-dekinai/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+LINEで無料相談・登録1分
+
+## この記事の内容を、自分の答案で確かめる
+
+読んで分かったつもりになっていないかを、答案と計画で確認します。記事をそのまま当てはめる必要はありません。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
+
+[この内容でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E5%BE%A9%E7%BF%92%E3%81%AB%E4%BD%95%E5%80%8D%E3%81%AE%E6%99%82%E9%96%93%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B%E3%81%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/kakomon-fukushu-jikan/%EF%BC%BD) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-kakomon-fukushu-jikan&source=r27#consultation-flow)
+
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 過去問の復習に何倍の時間をかけるかは、何から確認すればいいですか？
+
+過去問の復習に何倍の時間をかけるかで迷ったときは、結論を先に決めず、公式の募集要項と自分の記録（模試・過去問・成績）を並べて確認します。過去問の復習時間は解く時間の何倍という固定値ではなく、止まった理由の内訳で決まります。確認した日付と参照先を1枚のメモに残しておくと、あとで同じ点で迷いません。
+
+進め方は3段階です。①過去問の復習に何倍の時間をかけるかに関係する要項の項目（科目・配点・日程・出願条件）を書き出す。②模試や過去問の記録と突き合わせ、足りない部分を特定する。③次の7日で変える行動を1つに決める。この順番なら、情報を集めただけで終わらず、次の学習に移れます。
+
+確認の結果、読み方や優先順位に迷いが残るときは、志望校名と現在の成績・答案を添えて相談してください。黒田塾では45分の無料相談で、今の状況から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。
+
 ## よくある質問
 
 過去問の復習は解く時間の何倍が目安ですか？
@@ -123,6 +145,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kakomon-fukushu-jikan&source=site#consultation-flow)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/)（過去問・復習）
+- [二次直前1か月にやること](https://kurodaschool.jp/study-guides/niji-chokuzen-naniwo/)（過去問・復習）
+- [東大 二次直前1か月](https://kurodaschool.jp/study-guides/niji-1month-todai/)（過去問・復習）
+- [MARCH 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-march/)（過去問・復習）
 
 ## この記事の著者
 

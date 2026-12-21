@@ -112,7 +112,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E9%96%A2%E8%A5%BF%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6%20%E4%B8%80%E8%88%AC%E9%81%B8%E6%8A%9C2027%EF%BD%9C%E5%85%A8%E5%AD%A6%E9%83%A8%E3%83%BB%E5%80%8B%E5%88%A5%E3%83%BB%E5%85%B1%E3%83%86%E5%88%A9%E7%94%A8%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E9%96%A2%E8%A5%BF%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6%20%E4%B8%80%E8%88%AC%E9%81%B8%E6%8A%9C2027%EF%BD%9C%E5%85%A8%E5%AD%A6%E9%83%A8%E3%83%BB%E5%80%8B%E5%88%A5%E3%83%BB%E5%85%B1%E3%83%86%E5%88%A9%E7%94%A8%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/data/kwansei-2027/%EF%BC%BD) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
 ## よくある質問
 
@@ -163,3 +163,13 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学などです。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## データのライセンスと引用
+
+**関西学院大学 令和9(2027)年度 一般選抜**は、黒田塾が公開する無料の一次データです。ライセンスは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)で、出典（黒田塾とこのページのURL）を示せば、授業・レポート・記事などに引用できます。機械可読ファイルは [data.json](https://kurodaschool.jp/data/kwansei-2027/data.json)と [data.csv](https://kurodaschool.jp/data/kwansei-2027/data.csv)です。
+
+引用例（そのまま使えます）:
+
+> 「関西学院大学 一般選抜2027」（黒田塾、https://kurodaschool.jp/data/kwansei-2027/）／CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）
+
+数値は各ページの公式要項・入試問題に基づき、黒田塾が整理したものです。年度や方式は必ず最新の公式発表と照らして確認してください。詳しい使い方は [公開データ一覧](https://kurodaschool.jp/data/)からたどれます。

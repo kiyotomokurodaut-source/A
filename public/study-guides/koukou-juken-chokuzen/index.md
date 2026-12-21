@@ -137,10 +137,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（高校受験）
-- [高校受験の内申点の仕組み](https://kurodaschool.jp/study-guides/koukou-naishin/)（高校受験）
-- [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（高校受験）
-- [高校受験と定期テストの両立](https://kurodaschool.jp/study-guides/koukou-teiki-test/)（高校受験）
+- [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)（計画・内申）
+- [定期テスト 塾の使い方](https://kurodaschool.jp/study-guides/teiki-test-juku/)（計画・内申）
+- [高2 定期テスト](https://kurodaschool.jp/study-guides/kou2-teiki-test/)（計画・内申）
+- [高1 定期テスト](https://kurodaschool.jp/study-guides/kou1-teiki-test/)（計画・内申）
 
 ## 関連する学習ガイド
 
@@ -192,7 +192,7 @@ LINEで無料相談・登録1分
 - 東大文科二類入学・教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・いま困っていることを送るだけで、次の一手を整理
 
-[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E9%AB%98%E6%A0%A1%E5%8F%97%E9%A8%93%E3%81%AE%E7%9B%B4%E5%89%8D1%E3%81%8B%E6%9C%88%E3%81%AE%E5%8B%89%E5%BC%B7%E8%A8%88%E7%94%BB%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-koukou-juken-chokuzen&source=r27#consultation-form)
+[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E9%AB%98%E6%A0%A1%E5%8F%97%E9%A8%93%E3%81%AE%E7%9B%B4%E5%89%8D1%E3%81%8B%E6%9C%88%E3%81%AE%E5%8B%89%E5%BC%B7%E8%A8%88%E7%94%BB%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/koukou-juken-chokuzen/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-koukou-juken-chokuzen&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 

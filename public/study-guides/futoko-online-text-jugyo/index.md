@@ -76,6 +76,28 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 一方、つまずきの原因をその場で掘り下げる対話や、口頭での説明練習が必要な場面では、通話や対面のほうが速いこともあります。形式は固定せず、状態に合わせて段階的に広げる前提で選んでください。不登校からの進学全体の進め方は [不登校の子の学習支援](https://kurodaschool.jp/futoko/)で確認できます。医療・診断・療育の専門性は扱わず、学習支援の範囲で対応します。
 
+LINEで無料相談・登録1分
+
+## この記事の内容を、自分の答案で確かめる
+
+読んで分かったつもりになっていないかを、答案と計画で確認します。記事をそのまま当てはめる必要はありません。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
+
+[この内容でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%B8%8D%E7%99%BB%E6%A0%A1%E3%81%AE%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E6%8E%88%E6%A5%AD%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/futoko-online-text-jugyo/%EF%BC%BD) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-futoko-online-text-jugyo&source=r27#consultation-flow)
+
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 不登校のオンライン授業は、何から確認すればいいですか？
+
+不登校のオンライン授業で迷ったときは、結論を先に決めず、公式の募集要項と自分の記録（模試・過去問・成績）を並べて確認します。不登校のオンライン授業は、通話が難しい時期でも答案の写真と文章のやり取りで進められます。確認した日付と参照先を1枚のメモに残しておくと、あとで同じ点で迷いません。
+
+進め方は3段階です。①不登校のオンライン授業に関係する要項の項目（科目・配点・日程・出願条件）を書き出す。②模試や過去問の記録と突き合わせ、足りない部分を特定する。③次の7日で変える行動を1つに決める。この順番なら、情報を集めただけで終わらず、次の学習に移れます。
+
+確認の結果、読み方や優先順位に迷いが残るときは、志望校名と現在の成績・答案を添えて相談してください。黒田塾では45分の無料相談で、今の状況から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。
+
 ## よくある質問
 
 通話が全くできなくても授業は受けられますか？
@@ -101,6 +123,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=study-guides-futoko-online-text-jugyo)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-online-text-jugyo&source=site#consultation-flow)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)（）
+- [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)（）
+- [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)（）
+- [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)（）
 
 ## この記事の著者
 

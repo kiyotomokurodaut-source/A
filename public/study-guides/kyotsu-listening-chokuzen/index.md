@@ -116,10 +116,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共通テスト英語リスニングの対策｜聞き取り方](https://kurodaschool.jp/study-guides/kyotsu-listening/)（共通テスト）
-- [共通テスト英語リーディングの時間配分と解く順番](https://kurodaschool.jp/study-guides/kyotsu-english-reading-order/)（共通テスト）
-- [共通テストまであと2週間でやること｜演習と絞り込みの配分](https://kurodaschool.jp/study-guides/kyotsu-2weeks-left/)（共通テスト）
-- [共通テスト直前1週間の過ごし方｜最終確認リスト](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)（共通テスト）
+- [共通テスト英語 長文の処理速度を上げる年間計画](https://kurodaschool.jp/study-guides/kyotsu-eigo/)（英語・共通テスト）
+- [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語・計画）
+- [社会人の大学院受験](https://kurodaschool.jp/study-guides/shakaijin-daigakuin-juken/)（英語・計画）
+- [高1の夏休みの勉強法](https://kurodaschool.jp/study-guides/kou1-natsu-benkyo/)（英語・計画）
 
 ## 関連する学習ガイド
 

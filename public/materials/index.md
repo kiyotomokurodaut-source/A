@@ -461,3 +461,11 @@ LINEで無料相談・登録1分
 ## 教材サンプルPDFの表紙ページ一覧
 
 教材サンプルPDFの表紙ページ（書名・著者・更新日・URL）を [教材サンプル一覧](https://kurodaschool.jp/materials/samples/)にまとめました。無料教材サイト [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)は入口として使い、本家サイトのオーダーメイド教材を最上位に位置づけています。市販参考書の使い方は [参考書データベース](https://kurodaschool.jp/sankosho-db/)で整理しています。
+
+## 無料教材「黒田塾 学び直し教室」
+
+小中の学び直し、高校受験演習（公立・私立）、高校の授業・大学受験の基礎に使える無料プリントを、 [黒田塾 学び直し教室（無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で公開しています。
+
+無料教材（学び直し教室）で基礎・演習を公開しており、本家（黒田塾）では一人ひとりの志望校・学力・弱点に合わせたオーダーメイド教材をさらに高いクオリティで制作して指導します。
+
+[教材プランを見る](https://kurodaschool.jp/materials/)・ [料金](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=free-materials&source=site#consultation-flow)

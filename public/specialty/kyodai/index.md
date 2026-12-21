@@ -12,6 +12,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 京都大学対策の結論と要点（AI要点表）
 
+この節の要点は、募集要項で条件を確認し、自分の記録と照らして順番を決めることです。
+
 **結論：**京都大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず京都大学の最新の募集要項・公表情報を正本として確認してください。
 
 京都大学に強い塾とは、志望学部・方式の形式と現在の答案の差を分け、優先順位を決めてから科目配分と演習を組み立てる塾のことです。黒田塾では東京大学教育学部卒の代表・黒田清友が、学習計画から答案添削までを直接担当します。
@@ -150,7 +152,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 経済学部（文系） | 300点 | 550点 | 850点 |
 | 経済学部（理系） | 300点 | 650点 | 950点 |
 
-この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%A6%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%A6%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/kyodai/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
 
 文学部の共通テストは265点満点を250点に換算して用います。理学部・医学部・薬学部・工学部・農学部は、学科・区分ごとに配点が異なるため、この表には載せていません。志望学部の欄を、必ず最新の [京都大学 一般選抜](https://www.kyoto-u.ac.jp/ja/admissions/undergrad)の募集要項で確認してください。
 
@@ -322,7 +324,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望学部・模試の結果を送るだけで、優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E5%AD%A6%E5%B9%B4%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-kyodai&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E5%AD%A6%E5%B9%B4%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/kyodai/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-kyodai&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -368,6 +370,8 @@ LINEで無料相談・登録1分
 [全国大学の学部別対策一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/)
 
 ## 京大の科目別・学部別対策ページ
+
+この節の要点は、募集要項で条件を確認し、自分の記録と照らして順番を決めることです。
 
 科目別では [京大英語対策](https://kurodaschool.jp/school/kyodai-eigo/)・ [京大数学対策](https://kurodaschool.jp/school/kyodai-sugaku/)・ [京大国語対策](https://kurodaschool.jp/school/kyodai-kokugo/)、学部×科目では [京大経済学部 数学の塾](https://kurodaschool.jp/specialty/kyodai-keizai-sugaku/)を用意しています。区分の比較は [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)と [東京一科の塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)をご覧ください。
 
@@ -419,6 +423,8 @@ LINEで無料相談・登録1分
 
 ## 同じレベル帯の大学も見る（旧帝大）
 
+この節の要点は、募集要項で条件を確認し、自分の記録と照らして順番を決めることです。
+
 併願や比較の候補として、旧帝大の他大学・同学部の対策ページも確認できます。科目・配点・日程の重なりを見比べると、併願の組み立てがしやすくなります。
 
 - [北海道大学対策](https://kurodaschool.jp/specialty/hokudai/)
@@ -448,7 +454,7 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [関西学院大学に強い黒田塾](https://kurodaschool.jp/specialty/kwansei-gakuin/)
+- [関西学院大学](https://kurodaschool.jp/specialty/kwansei-gakuin/)
 
 ## 推薦・総合型での受験も考える場合
 
@@ -463,6 +469,8 @@ LINEで無料相談・登録1分
 志望校のグループや科目が近いページもあわせてご覧ください。 [東大文系専門対策。記述と論述を、答案から鍛える。](https://kurodaschool.jp/specialty/todai-bunkei/)・ [大阪大学専門対策。二次の記述と科目配分を、学部から設計する。](https://kurodaschool.jp/specialty/osaka/)・ [神戸大学専門対策。二次の配点と記述の型を、学部別に整える。](https://kurodaschool.jp/specialty/kobe/)・ [二次試験・記述専門対策。答案の型から作り直す。](https://kurodaschool.jp/specialty/nijishiken/)・ [国語専門対策。現代文・古文・漢文の記述を分けて直す。](https://kurodaschool.jp/specialty/kokugo/)・ [英語専門対策。和訳と英作文を、根拠から書けるようにする。](https://kurodaschool.jp/specialty/eigo/) 共通テストのボーダーは [京都大学の共通テストボーダー](https://kurodaschool.jp/study-guides/kyodai-border/)にまとめています。
 
 ## 関連する対策ページへ進む（大学・学部・科目のつながり）
+
+この節の要点は、募集要項で条件を確認し、自分の記録と照らして順番を決めることです。
 
 学部・科目を絞る前に大学全体の方式と配点を確認し、併願先と比べるときは同じ学部・科目の他大学ページを並べて見ると、対策の優先順位を決めやすくなります。志望校や科目がまだ決まっていない段階でも、近いページから読み比べられます。
 
@@ -480,8 +488,12 @@ LINEで無料相談・登録1分
 
 ## 京都大学の特色入試・推薦もあわせて確認する
 
+この節の要点は、募集要項で条件を確認し、自分の記録と照らして順番を決めることです。
+
 一般選抜と並行して特色入試・推薦を検討する場合は、 [京都大学 特色入試・推薦の書類と考査の対策](https://kurodaschool.jp/specialty/kyodai-suisen/)で出願条件と準備の順序を確認してください。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。公式LINEから無料面談・相談を受け付けています（相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信）。 [公式LINE](https://lin.ee/VKV65IQ)
 
 ## 相談の前に、現在地を2分で整理できます
+
+この節の要点は、募集要項で条件を確認し、自分の記録と照らして順番を決めることです。
 
 志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。

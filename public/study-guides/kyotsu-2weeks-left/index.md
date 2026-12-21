@@ -118,10 +118,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共通テスト あと1ヶ月 やること｜優先順位と「やめること」の決め方](https://kurodaschool.jp/study-guides/kyotsu-1month-left/)（共通テスト）
-- [共通テスト直前1週間の過ごし方｜最終確認リスト](https://kurodaschool.jp/study-guides/kyotsu-test-last-week/)（共通テスト）
-- [共通テスト英語リスニング直前1週間の仕上げ方](https://kurodaschool.jp/study-guides/kyotsu-listening-chokuzen/)（共通テスト）
-- [共通テスト地歴・公民の直前対策｜暗記の最終回転の作り方](https://kurodaschool.jp/study-guides/kyotsu-shakai-chokuzen/)（共通テスト）
+- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト・計画）
+- [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（共通テスト・計画）
+- [共通テスト理科の時間配分と平均点](https://kurodaschool.jp/study-guides/kyotsu-rika/)（共通テスト・計画）
+- [共通テスト数学の時間配分【早見表】ⅠA・ⅡBC各70分](https://kurodaschool.jp/study-guides/kyotsu-math-time/)（共通テスト・計画）
 
 ## 関連する学習ガイド
 

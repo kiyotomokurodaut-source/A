@@ -115,10 +115,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（通信制）
-- [指定校推薦の評定が足りない](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)（推薦）
-- [推薦入試と評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（推薦）
-- [不登校・通信制からの出願スケジュール](https://kurodaschool.jp/study-guides/futoko-shutsugan-schedule/)（出願）
+- [通信制高校の単位・評定](https://kurodaschool.jp/study-guides/tsushinsei-tanni-hyotei/)（内申）
+- [通信制高校から総合型・学校推薦型選抜](https://kurodaschool.jp/study-guides/tsushinsei-sogogata-suisen/)（内申）
+- [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)（内申）
+- [定期テスト 塾の使い方](https://kurodaschool.jp/study-guides/teiki-test-juku/)（内申）
 
 ## 関連する学習ガイド
 
@@ -152,7 +152,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E9%80%9A%E4%BF%A1%E5%88%B6%E9%AB%98%E6%A0%A1%E3%81%8B%E3%82%89%E6%8C%87%E5%AE%9A%E6%A0%A1%E6%8E%A8%E8%96%A6%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Ftsushinsei-shiteikou%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-tsushinsei-shiteikou&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E9%80%9A%E4%BF%A1%E5%88%B6%E9%AB%98%E6%A0%A1%E3%81%8B%E3%82%89%E6%8C%87%E5%AE%9A%E6%A0%A1%E6%8E%A8%E8%96%A6%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Ftsushinsei-shiteikou%2F%EF%BC%BD%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/tsushinsei-shiteikou/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-tsushinsei-shiteikou&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／東大卒の黒田が直接返信（原則24時間以内）
 
@@ -166,7 +166,7 @@ LINEで無料相談・登録1分
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E9%80%9A%E4%BF%A1%E5%88%B6%E9%AB%98%E6%A0%A1%E3%81%8B%E3%82%89%E3%81%AE%E6%8C%87%E5%AE%9A%E6%A0%A1%E6%8E%A8%E8%96%A6%EF%BD%9C%E6%9E%A0%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%81%A8%E8%A9%95%E5%AE%9A%E3%81%AE%E8%80%83%E3%81%88%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%80%9A%E4%BF%A1%E5%88%B6%E9%AB%98%E6%A0%A1%E3%81%8B%E3%82%89%E6%8C%87%E5%AE%9A%E6%A0%A1%E6%8E%A8%E8%96%A6%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Ftsushinsei-shiteikou%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-tsushinsei-shiteikou&source=r28anx#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E9%80%9A%E4%BF%A1%E5%88%B6%E9%AB%98%E6%A0%A1%E3%81%8B%E3%82%89%E3%81%AE%E6%8C%87%E5%AE%9A%E6%A0%A1%E6%8E%A8%E8%96%A6%EF%BD%9C%E6%9E%A0%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%81%A8%E8%A9%95%E5%AE%9A%E3%81%AE%E8%80%83%E3%81%88%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%80%9A%E4%BF%A1%E5%88%B6%E9%AB%98%E6%A0%A1%E3%81%8B%E3%82%89%E6%8C%87%E5%AE%9A%E6%A0%A1%E6%8E%A8%E8%96%A6%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Ftsushinsei-shiteikou%2F%EF%BC%BD%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/tsushinsei-shiteikou/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-tsushinsei-shiteikou&source=r28anx#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 

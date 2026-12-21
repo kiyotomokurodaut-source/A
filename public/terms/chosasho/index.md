@@ -80,7 +80,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・いまの課題を送るだけで、学習の優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=chosasho&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/terms/chosasho/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=chosasho&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -109,6 +109,16 @@ LINEで無料相談・登録1分
 - 欠席日数の記載基準は学校・年度で異なる
 
 調査書の数字を前提に、評定が足りない科目をいつから上げるかを計画へ落とす形は、 [オンライン個別指導の受講案内](https://kurodaschool.jp/online-tutoring/)で確かめられます。
+
+## 「調査書」は誰が使う語？混同しやすい語と関連制度
+
+**誰が使うか：**高校の先生が調査書や評定を説明するとき、大学の出願条件、塾の進路相談で使われます。
+
+**混同しやすい語：** [評定平均](https://kurodaschool.jp/terms/hyotei-heikin/)、 [内申点](https://kurodaschool.jp/terms/naishin-ten/)、 [観点別評価](https://kurodaschool.jp/terms/kanten-betsu-hyoka/)、 [ルーブリック](https://kurodaschool.jp/terms/rubric/)、 [多面的・総合的評価](https://kurodaschool.jp/terms/tamenteki-hyoka/) は近い場面で使われる語です。違いは [受験用語辞典](https://kurodaschool.jp/terms/)の各ページで確認してください。
+
+**関連する入試制度：** [評定平均の上げ方](https://kurodaschool.jp/study-guides/hyotei-heikin/)・ [推薦・総合型選抜の対策](https://kurodaschool.jp/specialty/suisen/)。
+
+**該当する大学の例：** [早稲田大学](https://kurodaschool.jp/data/waseda-2027/)。いずれも公式要項をもとにした [公開データ](https://kurodaschool.jp/data/)で「調査書」の記載を確認できます。
 
 ## 関連用語（評定・調査書）
 
