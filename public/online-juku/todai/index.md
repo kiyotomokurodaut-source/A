@@ -771,3 +771,17 @@ LINEで無料相談・登録1分
 - [オンライン塾の費用は、月額だけでなく回数と付帯費を含む総額で比べる。](https://kurodaschool.jp/online-juku/hiyou/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [学校とオンライン塾の両立は、学校・部活の予定を先に書き出し、塾の面談と授業を固定の曜日に入れる。](https://kurodaschool.jp/online-juku/gakkou-heiyou/)
+- [オンライン家庭教師とオンライン塾の違い。任せる範囲と料金の総額で、自分に合う形を選ぶ。](https://kurodaschool.jp/online-juku/kateikyoushi/)
+- [オンライン塾で高校受験。内申点と当日点の配点を確認し、中学1年生から週の学習を整える。](https://kurodaschool.jp/online-juku/koko-juken/)
+- [国語の参考書ルートは、現代文・古文・漢文を分け、解いた答案の根拠を添削で確認する。](https://kurodaschool.jp/online-juku/kokugo-sankosho/)
+- [高3からのオンライン塾は、残り時間から科目の優先順位を決めて、答案で確認する。](https://kurodaschool.jp/online-juku/kou3-kara/)
+- [オンライン塾で私立大学を目指す。方式ごとに違う科目と配点から、受ける入試を絞る。](https://kurodaschool.jp/online-juku/shiritsu/)
+- [集団塾とオンライン塾の併用は、集団塾で全体像をつかみ、計画と答案添削をオンライン個別に寄せる。](https://kurodaschool.jp/online-juku/shudan-heiyou/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

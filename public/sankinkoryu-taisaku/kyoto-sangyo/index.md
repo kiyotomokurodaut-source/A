@@ -222,3 +222,14 @@ LINEで無料相談・登録1分
 - [産近甲龍の小論文対策。テーマ型と課題文型の書き方を分ける](https://kurodaschool.jp/sankinkoryu-taisaku/shoronbun/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [産近甲龍の経済学部対策。入試科目と数学選択を確認する](https://kurodaschool.jp/sankinkoryu-taisaku/keizai/)
+- [産近甲龍の国語対策。現代文・古文・漢文の配分を決める](https://kurodaschool.jp/sankinkoryu-taisaku/kokugo/)
+- [産近甲龍の日本史対策。出題範囲と近現代の頻出を確認する](https://kurodaschool.jp/sankinkoryu-taisaku/nihonshi/)
+- [産近甲龍の数学対策。文系・理系の頻出分野を配点から確認する](https://kurodaschool.jp/sankinkoryu-taisaku/sugaku/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

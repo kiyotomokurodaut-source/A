@@ -229,3 +229,35 @@ LINEで無料相談・登録1分
 - [定期テストは、範囲と出題形式を確認し、2週間前から解き直しまでの計画を組む。](https://kurodaschool.jp/juku/teiki-test/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [秋からの追い込み。過去問と模試の復習を中心に、直す単元を1つに絞る。](https://kurodaschool.jp/juku/aki/)
+- [地方に住んでいて近くに塾がない。オンライン塾で、志望校の対策と答案添削を受ける。](https://kurodaschool.jp/juku/chiho-juku-nai/)
+- [中2の塾。英数の難易度が上がる学年だから、定期テストと受験の準備をつなげる。](https://kurodaschool.jp/juku/chu2/)
+- [中3の塾。内申点を最後まで取りながら、志望校の過去問で当日点に備える。](https://kurodaschool.jp/juku/chu3/)
+- [D判定から逆転合格は、志望校の配点と失点を確認し、残り期間に合わせて直す科目を1つに絞る。](https://kurodaschool.jp/juku/d-hantei-gyakuten/)
+- [英語が苦手な人の塾。単語と基本文法に戻り、短い長文から読む練習を重ねる。](https://kurodaschool.jp/juku/eigo-nigate/)
+- [ゴールデンウィークの塾。連休は新学年の復習と苦手単元の解き直しに使う。](https://kurodaschool.jp/juku/gw/)
+- [E判定から医学部は、共通テストと二次の配点比率を確認し、理科を除く科目の失点から直す。](https://kurodaschool.jp/juku/gyakuten-igakubu/)
+- [E判定から京大は、記述答案の失点と配点比率を確認して、二次の過去問から逆算する。](https://kurodaschool.jp/juku/gyakuten-kyodai/)
+- [春期講習の塾。前学年の復習を終わらせ、新学年の授業に備える期間にする。](https://kurodaschool.jp/juku/haru-koshu/)
+- [偏差値65以上の塾。難関大の記述答案と科目の時間配分を、過去問から設計する。](https://kurodaschool.jp/juku/hensachi-65/)
+- [受験勉強の始め方がわからないとき。志望校の科目と現在地を確認し、最初の1週間のやることを決める。](https://kurodaschool.jp/juku/juken-hajimekata/)
+- [塾なしで合格できるか。独学が向く条件を確認し、必要な部分だけ塾を使う形も考える。](https://kurodaschool.jp/juku/juku-nashi/)
+- [仮面浪人の塾は、大学の時間割から使える時間を数え、科目を1〜2つに絞って任せる。](https://kurodaschool.jp/juku/kamen-ronin/)
+- [基礎学力が足りないと感じたら。学年を戻って基礎問題を解き直し、毎日続ける。](https://kurodaschool.jp/juku/kiso-gakuryoku/)
+- [面接が不安なとき。想定質問を作り、模擬面接で答えの順番を確かめる。](https://kurodaschool.jp/juku/mensetsu-fuan/)
+- [数学・算数が苦手な人の塾。計算と基礎問題に戻り、分からない所を一つずつ確認する。](https://kurodaschool.jp/juku/sansu-nigate/)
+- [志望校が決められないとき。入試科目と配点、興味のある学部から候補を2〜3校に絞る。](https://kurodaschool.jp/juku/shibouko-kimenai/)
+- [小学校低学年の塾。詰め込みより、毎日の学習習慣と読解・計算の土台を作る。](https://kurodaschool.jp/juku/sho-gakunen/)
+- [小5の塾。中学受験の範囲が広がる学年だから、宿題と解き直しの順番を先に決める。](https://kurodaschool.jp/juku/sho5/)
+- [小6の塾。中学受験の直前期は、過去問と解き直しの順番を志望校に合わせて決める。](https://kurodaschool.jp/juku/sho6/)
+- [小論文が書けないとき。設問の型を確認し、構成をメモしてから書く練習をする。](https://kurodaschool.jp/juku/shoronbun-nigate/)
+- [塾の宿題が終わらないとき。宿題の量と締切を確認し、解き直しの時間を先に確保する。](https://kurodaschool.jp/juku/shukudai-owaranai/)
+- [集中力が続かないとき。学習環境を整え、短い時間の区切りから始める。](https://kurodaschool.jp/juku/shuuchuu/)
+- [やる気が出ないとき。やる気を待たずに短い時間から机に向かい、できた日を記録する。](https://kurodaschool.jp/juku/yaruki/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

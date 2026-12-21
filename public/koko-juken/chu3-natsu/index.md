@@ -218,3 +218,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中2の秋は、定期テストと受験の基礎を分けて管理する](https://kurodaschool.jp/koko-juken/chu2-aki/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [高校受験の塾が「意味ない」と感じたら、内申に効いているかを見る](https://kurodaschool.jp/koko-juken/iminasi/)
+- [高校受験国語は、本文の根拠を指して答える手順を固定する](https://kurodaschool.jp/koko-juken/kokugo/)
+- [高校受験の小論文は、字数と型を先に決めれば書ける](https://kurodaschool.jp/koko-juken/shouronbun/)
+- [中学生の「塾を辞めたい」は、辞める前に理由を4つに分ける](https://kurodaschool.jp/koko-juken/yametai/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

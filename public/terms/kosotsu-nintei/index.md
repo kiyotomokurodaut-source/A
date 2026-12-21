@@ -166,3 +166,36 @@ LINEで無料相談・登録1分
 - [得点調整とは](https://kurodaschool.jp/terms/tokuten-chosei/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [AO入試とは：総合型選抜の旧称](https://kurodaschool.jp/terms/ao-nyushi/)
+- [足切りとは](https://kurodaschool.jp/terms/ashikiri/)
+- [演習量とは：解いた問題の量と質](https://kurodaschool.jp/terms/enshu-ryo/)
+- [フリースクールとは：学校以外の学びの場](https://kurodaschool.jp/terms/free-school/)
+- [学力検査とは：学力を測る選抜の検査](https://kurodaschool.jp/terms/gakuryoku-kensa/)
+- [学習コーチングとは：学び方そのものを整える指導](https://kurodaschool.jp/terms/gakushu-coaching/)
+- [現役と既卒の区別とは：卒業前か卒業後か](https://kurodaschool.jp/terms/geneki-kisotsu/)
+- [合格最低点とは](https://kurodaschool.jp/terms/goukaku-saiteiten/)
+- [逆質問とは：受験者から大学へ聞く最後の質問](https://kurodaschool.jp/terms/gyakushitsumon/)
+- [併設・系列校進学とは：附属から大学へ進む道](https://kurodaschool.jp/terms/heisetsu-shingaku/)
+- [偏差値とは](https://kurodaschool.jp/terms/hensachi/)
+- [標準偏差とは](https://kurodaschool.jp/terms/hyojun-hensa/)
+- [JAPAN e-Portfolioとは：活動や学びを記録する仕組み](https://kurodaschool.jp/terms/japan-e-portfolio/)
+- [過去問とは](https://kurodaschool.jp/terms/kakomon/)
+- [仮面浪人とは：大学に通いながら再受験を目指す通称](https://kurodaschool.jp/terms/kamen-ronin-term/)
+- [換算点とは](https://kurodaschool.jp/terms/kansanten/)
+- [共通テストとは](https://kurodaschool.jp/terms/kyotsu-test/)
+- [模擬面接とは：本番を想定した練習の面接](https://kurodaschool.jp/terms/mogi-mensetsu/)
+- [専願とは：合格＝入学を約束する出願の形](https://kurodaschool.jp/terms/sengan/)
+- [志望理由書とは：学びの筋を示す中心書類](https://kurodaschool.jp/terms/shibou-riyusho/)
+- [書類選考とは：提出書類で判断する選考方法](https://kurodaschool.jp/terms/shorui-senko/)
+- [主体性評価とは：学びに向かう態度の評価](https://kurodaschool.jp/terms/shutaisei-hyoka/)
+- [滑り止めとは](https://kurodaschool.jp/terms/suberidome/)
+- [単願とは：第一志望だけを受験する形](https://kurodaschool.jp/terms/tangan/)
+- [冬期講習とは：冬休みの短期集中講習](https://kurodaschool.jp/terms/toki-koshu/)
+- [特待生制度とは：条件を満たした学生への学費支援](https://kurodaschool.jp/terms/tokutaisei-seido/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

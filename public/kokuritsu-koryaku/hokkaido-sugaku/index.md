@@ -224,3 +224,11 @@ LINEで無料相談・登録1分
 - [東北大学の理科攻略。物理・化学の記述を、学部別配点から組み立てる](https://kurodaschool.jp/kokuritsu-koryaku/tohoku-rika/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [一橋大学の国語攻略。現代文・古文・漢文の記述を、配点から組み立てる](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

@@ -266,3 +266,28 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [必要な素点から逆算する科目配分。配点を読んで、科目ごとの目標に落とす。](https://kurodaschool.jp/daigaku-juken/soten-gyakusan/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [偏差値40台からの大学受験は、志望校を難易度で決めず、配点の高い科目の基礎から固める。](https://kurodaschool.jp/daigaku-juken/hensachi-40/)
+- [偏差値45台からの大学受験は、基礎の穴を確認してから、配点の高い科目の過去問を早めに触る。](https://kurodaschool.jp/daigaku-juken/hensachi-45/)
+- [偏差値50台からの大学受験は、志望校の配点を確認し、配点の高い科目の過去問と記述答案の添削を増やす。](https://kurodaschool.jp/daigaku-juken/hensachi-50/)
+- [偏差値55台からの大学受験は、志望校を1つに決めて、配点の高い科目の過去問と答案添削で仕上げる。](https://kurodaschool.jp/daigaku-juken/hensachi-55/)
+- [偏差値60台からの大学受験は、難関校の配点と記述の型を確認し、答案添削で失点を詰める。](https://kurodaschool.jp/daigaku-juken/hensachi-60/)
+- [偏差値65台からの大学受験は、最難関校の配点と記述の型を詰め、答案添削で失点を最小にする。](https://kurodaschool.jp/daigaku-juken/hensachi-65/)
+- [大学受験の塾が意味ないと言われるのは、機能が働いていないとき](https://kurodaschool.jp/daigaku-juken/iminasi/)
+- [高3の秋から二次試験対策を始める。記述は週1本の答案から始める](https://kurodaschool.jp/daigaku-juken/kou3-aki-niji/)
+- [高3の冬に志望校を決める。出願前は募集要項と併願校の確認順で迷わない](https://kurodaschool.jp/daigaku-juken/kou3-fuyu-ketsui/)
+- [高3の冬の共通テスト対策は、7割から伸ばす科目の順番で直前1か月を組み立てる](https://kurodaschool.jp/daigaku-juken/kou3-fuyu-kyotsu/)
+- [高3の夏からの数学は、基礎の確認から典型問題、過去問の順番で積む](https://kurodaschool.jp/daigaku-juken/kou3-natsu-sugaku/)
+- [青山学院大学 経済学部 数学の参考書ルート。方式によって、仕上げ方が変わる。](https://kurodaschool.jp/daigaku-juken/sankosho-route/aoyama-keizai-sugaku/)
+- [同志社大学 商学部 英語の参考書ルート。全学部日程と学部個別日程の両方に効く順番。](https://kurodaschool.jp/daigaku-juken/sankosho-route/doshisha-shogaku-eigo/)
+- [一橋大学 経済学部 数学の参考書ルート。典型解法の再現から、記述の根拠へ。](https://kurodaschool.jp/daigaku-juken/sankosho-route/hitotsubashi-keizai-sugaku/)
+- [一橋大学 商学部 英語の参考書ルート。長文の根拠特定から、書く力へつなぐ。](https://kurodaschool.jp/daigaku-juken/sankosho-route/hitotsubashi-shogaku-eigo/)
+- [慶應義塾大学 法学部 英語の参考書ルート。基礎から学部の型へ、順番を間違えない。](https://kurodaschool.jp/daigaku-juken/sankosho-route/keio-hogaku-eigo/)
+- [早稲田大学 国際教養学部 英語の参考書ルート。基礎から学部の型へ、順番を間違えない。](https://kurodaschool.jp/daigaku-juken/sankosho-route/waseda-kokusai-kyoyo-eigo/)
+- [総合型選抜は、出願資格と書類から逆算して準備する](https://kurodaschool.jp/daigaku-juken/sogogata/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

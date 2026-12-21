@@ -101,3 +101,20 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。代表が一人で学習計画から答案添削まで担当する個人塾「黒田塾」を運営し、累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学（推薦）・医学部・南山中学・難関中学・国際校・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [青山学院大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/aoyama-gakuin/)
+- [同志社大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/doshisha/)
+- [関西大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/kansai/)
+- [慶應義塾大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/keio/)
+- [関西学院大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/kwansei-gakuin/)
+- [明治大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/meiji/)
+- [日東駒専の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/nittokomasen/)
+- [立命館大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/ritsumeikan/)
+- [東京理科大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/tokyo-rika/)
+- [早稲田大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/waseda/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

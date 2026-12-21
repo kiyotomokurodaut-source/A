@@ -221,3 +221,20 @@ LINEで無料相談・登録1分
 - [英単語帳の進め方。1冊を決め、回数と復習の間隔から覚える](https://kurodaschool.jp/sankosho-fukushuu/eigo-tango/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [文系数学の問題集の進め方。典型問題を解き直して型を固める](https://kurodaschool.jp/sankosho-fukushuu/bunkei-sugaku/)
+- [英文法・語法の参考書の進め方。理解してから問題集を回す](https://kurodaschool.jp/sankosho-fukushuu/eigo-bunpou/)
+- [英語長文の参考書の進め方。レベル別に選び、根拠を確認して復習する](https://kurodaschool.jp/sankosho-fukushuu/eigo-choubun/)
+- [現代文の問題集の進め方。本文の根拠を確認して復習する](https://kurodaschool.jp/sankosho-fukushuu/gendai-bun/)
+- [情報Iの参考書の進め方。4分野を順番に確認して過去問で慣れる](https://kurodaschool.jp/sankosho-fukushuu/joho-1/)
+- [古文の参考書の進め方。単語と文法を固めてから読解に入る](https://kurodaschool.jp/sankosho-fukushuu/kobun/)
+- [問題集の選び方。レベルと量と解説を確認してから買う](https://kurodaschool.jp/sankosho-fukushuu/mondaishu-erabi/)
+- [日本史の参考書の進め方。通史で流れをつかんでから一問一答を回す](https://kurodaschool.jp/sankosho-fukushuu/nihonshi/)
+- [理系数学の参考書の進め方。数学Ⅲまでを順番に固めて復習する](https://kurodaschool.jp/sankosho-fukushuu/rikei-sugaku/)
+- [世界史の参考書の進め方。通史で地域を横断してから論述につなげる](https://kurodaschool.jp/sankosho-fukushuu/sekaishi/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

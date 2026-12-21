@@ -219,3 +219,15 @@ LINEで無料相談・登録1分
 - [静岡のオンライン塾は、通塾時間と指導の中身で比べる](https://kurodaschool.jp/area/shizuoka/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [千葉の塾。通塾時間を減らし、オンライン個別で志望校の対策と答案添削を受ける。](https://kurodaschool.jp/area/chiba/)
+- [神戸の塾。通塾時間を減らし、オンライン個別で関関同立・国公立の対策と答案添削を受ける。](https://kurodaschool.jp/area/kobe/)
+- [岡山のオンライン塾は、通塾時間と指導の中身で比べる](https://kurodaschool.jp/area/okayama/)
+- [札幌の塾。通塾時間を減らし、オンライン個別で北大・道内国公立の対策と答案添削を受ける。](https://kurodaschool.jp/area/sapporo/)
+- [宇都宮のオンライン塾は、通塾時間と指導の中身で比べる](https://kurodaschool.jp/area/utsunomiya/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

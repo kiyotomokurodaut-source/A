@@ -242,3 +242,20 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [小6の冬は、新しい範囲ではなく失点の再発防止を仕上げる時期](https://kurodaschool.jp/chugaku-juken/sho6-fuyu/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [中学受験国語の漢字・語彙は、意味とセットで短く回す](https://kurodaschool.jp/chugaku-juken/kokugo-kanji-goi/)
+- [中学受験の面接は、暗記ではなく「志望理由の一貫性」で決まる](https://kurodaschool.jp/chugaku-juken/mensetsu/)
+- [中学受験算数の計算は、正確さを固定してから速度を上げる](https://kurodaschool.jp/chugaku-juken/sansu-keisan/)
+- [小5の夏は、弱点単元を特定して小6の演習に備える時期](https://kurodaschool.jp/chugaku-juken/sho5-natsu/)
+- [小6の夏は、過去問の復習まで含めた完了量で管理する](https://kurodaschool.jp/chugaku-juken/sho6-natsu/)
+- [中学受験のストレスは、減らす順番を決めると軽くなる](https://kurodaschool.jp/chugaku-juken/stress/)
+- [公立中高一貫の適性検査は、知識より「資料を読んで書く」で決まる](https://kurodaschool.jp/chugaku-juken/tekisei-kensa/)
+- [中学受験の転塾は、理由を1つに絞れたときだけ動く](https://kurodaschool.jp/chugaku-juken/tenshuku/)
+- [中学受験で塾についていけないときは、まず「どの層」で止まっているかを見る](https://kurodaschool.jp/chugaku-juken/tsuiteikenai/)
+- [「塾を辞めたい」と言われたとき、決める前に分けること](https://kurodaschool.jp/chugaku-juken/yametai/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

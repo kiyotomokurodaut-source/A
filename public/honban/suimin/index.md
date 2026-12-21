@@ -219,3 +219,14 @@ LINEで無料相談・登録1分
 - [大学受験当日の持ち物リスト。必ず持つ物と大学ごとの指定を確認する](https://kurodaschool.jp/honban/mochimono/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [大学受験の答案見直し。残り時間の使い方と確認順を整理する](https://kurodaschool.jp/honban/minaoshi/)
+- [受験生への親の声かけ。本番前に言うこと・控えることを整理する](https://kurodaschool.jp/honban/oya-kotoba/)
+- [大学受験直前に体調を崩したとき。当日の判断と対処を整理する](https://kurodaschool.jp/honban/taichou/)
+- [大学受験当日の動き方。起床から会場到着までを逆算して決める](https://kurodaschool.jp/honban/tojitsu-nagare/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

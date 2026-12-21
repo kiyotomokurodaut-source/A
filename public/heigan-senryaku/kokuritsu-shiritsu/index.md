@@ -218,3 +218,14 @@ LINEで無料相談・登録1分
 - [東大と早慶の併願戦略。日程・科目・配点の重なりを確認して決める](https://kurodaschool.jp/heigan-senryaku/todai-sokei/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [関関同立とMARCHの併願戦略。日程・科目・配点の重なりを確認する](https://kurodaschool.jp/heigan-senryaku/kankandoritsu-march/)
+- [併願校の数と絞り方。難易度の3段階と日程から、何校出すかを決める](https://kurodaschool.jp/heigan-senryaku/kousuu/)
+- [京大と関関同立の併願戦略。日程・科目の重なりを確認して決める](https://kurodaschool.jp/heigan-senryaku/kyodai-kankandoritsu/)
+- [MARCHと日東駒専の併願戦略。日程・科目・配点の重なりを確認する](https://kurodaschool.jp/heigan-senryaku/march-nittokomasen/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

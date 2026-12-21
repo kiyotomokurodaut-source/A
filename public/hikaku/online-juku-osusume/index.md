@@ -255,3 +255,19 @@ LINEで無料相談・登録1分
 - [オンライン塾への乗り換えは、通信環境と教材を確認し、移る時期を定期テストの後に決める。](https://kurodaschool.jp/hikaku/tenseki-online/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [塾の振替は、欠席時の申出期限と振替の可否を契約前に確認する。](https://kurodaschool.jp/hikaku/furikae-kesseki/)
+- [塾の合格実績は、人数の定義・年度・対象範囲を確認して読む。](https://kurodaschool.jp/hikaku/goukaku-jisseki-yomikata/)
+- [塾の併用は、役割を分けて重なりをなくすと費用を設計しやすい。](https://kurodaschool.jp/hikaku/heiyou-hiyo-sekkei/)
+- [塾の退会は、解約条件を確認し、次の進め方を決めてから伝える。](https://kurodaschool.jp/hikaku/juku-taikai/)
+- [家庭学習だけで足りるか。自分で計画を立てられるか、質問と答案の確認ができるかで考える。](https://kurodaschool.jp/hikaku/katei-vs-juku/)
+- [個別・集団・映像授業は、進度を誰が決めるかで向き不向きが分かれる。](https://kurodaschool.jp/hikaku/kobetsu-shudan-eizo-3keitai/)
+- [無料相談は条件の確認、体験授業は進め方の確認。順番に使うと比べやすい。](https://kurodaschool.jp/hikaku/muryo-sodan-vs-taiken/)
+- [少人数塾と個別指導の違い。人数・質問のしやすさ・学習計画の立て方で比べる。](https://kurodaschool.jp/hikaku/shoninsu-vs-kobetsu/)
+- [担当講師は、固定するかどうかと交代条件を契約前に確認して選ぶ。](https://kurodaschool.jp/hikaku/tanto-kotei-kotai/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

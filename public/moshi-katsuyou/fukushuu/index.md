@@ -217,3 +217,13 @@ LINEで無料相談・登録1分
 - [模試当日の受け方。解く順番と時間の切り方を決めておく](https://kurodaschool.jp/moshi-katsuyou/tojitsu/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [模試の成績が上がらないとき。勉強量より先に、失点と解き方を見直す](https://kurodaschool.jp/moshi-katsuyou/agaranai/)
+- [保護者の模試の見方。判定より答案と勉強の様子を見て声をかける](https://kurodaschool.jp/moshi-katsuyou/hogosha/)
+- [模試の種類と回数。志望校に合った模試を年3〜5回を目安に選ぶ](https://kurodaschool.jp/moshi-katsuyou/kaisuu/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

@@ -218,3 +218,13 @@ LINEで無料相談・登録1分
 - [国公立と私立の入学手続きの違い。時期とお金と期限を整理する](https://kurodaschool.jp/goukaku-tetsuzuki/kokuritsu-shiritsu/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [併願校の入学手続き。複数合格したときの順番を整理する](https://kurodaschool.jp/goukaku-tetsuzuki/heigan-tetsuzuki/)
+- [合格後の一人暮らし準備。部屋探しと契約の段取りを整理する](https://kurodaschool.jp/goukaku-tetsuzuki/hitorigurashi/)
+- [合格した大学を辞退するとき。連絡の手順と期限を整理する](https://kurodaschool.jp/goukaku-tetsuzuki/jitai/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

@@ -209,3 +209,13 @@ LINEで無料相談・登録1分
 - [指定校推薦の面接は、聞かれることを整理して答えを作る](https://kurodaschool.jp/suisen-taisaku/shiteikou-mensetsu/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [公募推薦の出願条件は、評定・資格・専願の確認から始める](https://kurodaschool.jp/suisen-taisaku/kobo-shutugan/)
+- [指定校推薦の校内選考は、評定と志望理由の準備から始める](https://kurodaschool.jp/suisen-taisaku/shiteikou-kounai/)
+- [総合型選抜のエントリーは、時期と準備するものを先に確認する](https://kurodaschool.jp/suisen-taisaku/sogogata-entry/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

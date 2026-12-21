@@ -226,3 +226,16 @@ LINEで無料相談・登録1分
 - [英検級別の大学受験利用。級ごとに、使われ方と到達目安を分けて考える。](https://kurodaschool.jp/eiken-riyou/kyu-betsu/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [青山学院大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/aoyama-gakuin/)
+- [慶應義塾大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/keio/)
+- [明治大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/meiji/)
+- [日東駒専の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/nittokomasen/)
+- [東京理科大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/tokyo-rika/)
+- [早稲田大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/waseda/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

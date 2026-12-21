@@ -213,3 +213,14 @@ LINEで無料相談・登録1分
 - [宅浪の社会は、通史・一問一答・論述の順番で進める](https://kurodaschool.jp/takkyo/takkyo-shakai/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [宅浪の秋は、共通テストと二次・私大の時間配分を決める](https://kurodaschool.jp/takkyo/takkyo-aki/)
+- [宅浪の英語は、単語・文法から長文、英作文の順番で積む](https://kurodaschool.jp/takkyo/takkyo-eigo/)
+- [宅浪の夏は、1日の時間割と科目の配分を先に決める](https://kurodaschool.jp/takkyo/takkyo-natsu/)
+- [宅浪の数学は、基礎から典型問題、過去問の順番で積む](https://kurodaschool.jp/takkyo/takkyo-sugaku/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

@@ -201,3 +201,16 @@ LINEで無料相談・登録1分
 | 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
 | 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
 | 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [指定校推薦の書類は、願書と推薦書の準備を期限から逆算する](https://kurodaschool.jp/suisen-taisaku/shiteikou-shorui/)
+- [総合型選抜のエントリーは、時期と準備するものを先に確認する](https://kurodaschool.jp/suisen-taisaku/sogogata-entry/)
+- [総合型選抜の面接は、プレゼンと質疑の対策を順番に進める](https://kurodaschool.jp/suisen-taisaku/sogogata-mensetsu/)
+- [総合型選抜の書類は、活動報告書と調査書の準備を期限から逆算する](https://kurodaschool.jp/suisen-taisaku/sogogata-shorui/)
+- [看護・医療系の推薦入試は、小論文と面接の対策を順番に進める](https://kurodaschool.jp/suisen-taisaku/suisen-kango/)
+- [推薦入試の理系は、小論文と面接の準備を出願条件の確認から始める](https://kurodaschool.jp/suisen-taisaku/suisen-riko/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

@@ -127,3 +127,47 @@ LINEで無料相談・登録1分
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。代表が一人で学習計画から答案添削まで担当する個人塾「黒田塾」を運営し、累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学（推薦）・医学部・南山中学・難関中学・国際校・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [大学入試シリーズ（赤本）の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/akahon/)
+- [チャート式 基礎からの数学（青チャート）の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/ao-chart/)
+- [駿台大学入試完全対策シリーズ（青本）の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/aobon/)
+- [物理のエッセンスの使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/butsuri-essence/)
+- [ドラゴン・イングリッシュ基本英文100の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/dragon-english/)
+- [Focus Gold 数学の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/focus-gold/)
+- [現代文読解力の開発講座の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/gendai-bun-kaihatsu/)
+- [合格る計算 数学の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/goukakuru-keisan/)
+- [畠山のスパッとわかる政治・経済の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/hatakeyama-seikei/)
+- [ハッとめざめる確率の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/hatto-kakuritsu/)
+- [肘井学の読解のための英文法の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/hijii-dokkai-bunpo/)
+- [英語長文ハイパートレーニングの使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/hyper-chobun/)
+- [1対1対応の演習 数学の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/ichitaiichi/)
+- [漢字マスター1800+の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/kanji-master/)
+- [チャート式 解法と演習 数学（黄チャート）の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/ki-chart/)
+- [数学 基礎問題精講の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/kiso-seiko/)
+- [読んで見て覚える 重要古文単語315の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/kobun-tango-315/)
+- [河合塾シリーズ 入試攻略問題集（黒本）の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/kurohon/)
+- [共通テスト過去問レビュー（黒本）の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/kyotsu-kakomon-kurohon/)
+- [Next Stage 英文法・語法問題の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/next-stage/)
+- [日本史一問一答の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/nihonshi-ichimon/)
+- [大岩のいちばんはじめの英文法の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/ooiwa-bunpo/)
+- [理系数学の良問プラチカの使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/platika-rikei/)
+- [英文法ポラリスの使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/polaris-bunpo/)
+- [英語長文ポラリスの使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/polaris-chobun/)
+- [ポレポレ英文読解プロセス50の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/porepore-50/)
+- [Rules 英語長文問題集の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/rules-chobun/)
+- [世界史一問一答の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/sekaishi-ichimon/)
+- [小論文の完全ネタ本の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/shoronbun-neta/)
+- [何を書けばいいかわからない人のための小論文のオキテ55の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/shoronbun-okite/)
+- [数学重要問題集の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/shoyo-mondaishu/)
+- [速読英単語 必修編の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/sokutan-hisshu/)
+- [システム英単語の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/system-eitango/)
+- [英単語ターゲット1900の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/target-1900/)
+- [鉄緑会東大英単語熟語 鉄壁の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/teppeki/)
+- [英文法・語法Vintageの使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/vintage/)
+- [やっておきたい英語長文700の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/yatteokitai-700/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

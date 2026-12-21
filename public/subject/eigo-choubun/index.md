@@ -284,3 +284,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 早稲田法学部の英語を参考書の順番で進める場合は、 [早稲田大学 法学部 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/waseda-hogaku-eigo/)をご覧ください。
 
 早稲田国際教養学部の英語を参考書の順番で進める場合は、 [早稲田大学 国際教養学部 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/waseda-kokusai-kyoyo-eigo/)をご覧ください。
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [地理の勉強法は、系統地理から地誌へ、統計と地形図で固める](https://kurodaschool.jp/subject/chiri/)
+- [化学の勉強法は、理論の計算から無機・有機へ積む](https://kurodaschool.jp/subject/kagaku/)
+- [倫理の勉強法は、思想の対比表を作ってから読解に入る](https://kurodaschool.jp/subject/rinri/)
+- [中学受験の算数は、単元の優先順と1問の時間から組み直す](https://kurodaschool.jp/subject/sansu/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

@@ -217,3 +217,16 @@ LINEで無料相談・登録1分
 - [早慶とMARCHの併願戦略。日程・科目・配点の重なりを確認する](https://kurodaschool.jp/heigan-senryaku/sokei-march/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [関関同立とMARCHの併願戦略。日程・科目・配点の重なりを確認する](https://kurodaschool.jp/heigan-senryaku/kankandoritsu-march/)
+- [京大と関関同立の併願戦略。日程・科目の重なりを確認して決める](https://kurodaschool.jp/heigan-senryaku/kyodai-kankandoritsu/)
+- [京大と国公立の併願戦略。前期日程と後期日程の使い方を確認する](https://kurodaschool.jp/heigan-senryaku/kyodai-kokuritsu/)
+- [MARCHと日東駒専の併願戦略。日程・科目・配点の重なりを確認する](https://kurodaschool.jp/heigan-senryaku/march-nittokomasen/)
+- [早慶と国公立の併願戦略。日程と入学手続の時期を確認する](https://kurodaschool.jp/heigan-senryaku/sokei-kokuritsu/)
+- [東大と国公立の併願戦略。前期日程と後期日程の使い方を確認する](https://kurodaschool.jp/heigan-senryaku/todai-kokuritsu/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

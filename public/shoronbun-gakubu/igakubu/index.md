@@ -206,3 +206,14 @@ LINEで無料相談・登録1分
 - [法学部の小論文・志望理由書・面接は、法と公平の論点から考える](https://kurodaschool.jp/shoronbun-gakubu/hogaku/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [国際・外国語学部の小論文・志望理由書・面接は、国際関係と異文化の論点から書く](https://kurodaschool.jp/shoronbun-gakubu/kokusai/)
+- [教育学部の小論文・志望理由書・面接は、教育と学びの論点から書く](https://kurodaschool.jp/shoronbun-gakubu/kyoiku/)
+- [理工学部の小論文・志望理由書・面接は、科学技術と社会の論点から書く](https://kurodaschool.jp/shoronbun-gakubu/riko/)
+- [社会学部の小論文・志望理由書・面接は、社会問題とデータの論点から書く](https://kurodaschool.jp/shoronbun-gakubu/shakai/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

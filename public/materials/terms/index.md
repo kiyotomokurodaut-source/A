@@ -124,3 +124,32 @@ LINEで無料相談・登録1分
 | 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
 | 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
 | 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
+
+## あわせて確認したい関連ページ
+
+地域や進路の条件によって、確認すべき手続きや計画の立て方は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [MARCH文系数学 最短突破（試し読みPDF）。](https://kurodaschool.jp/materials/samples/bunkei-march/)
+- [早慶文系数学 最短突破（試し読みPDF）。](https://kurodaschool.jp/materials/samples/bunkei-sokei/)
+- [東大文系数学 最短突破（試し読みPDF）。](https://kurodaschool.jp/materials/samples/bunkei-todai/)
+- [黒田塾 数学 教材サンプル（K01）。](https://kurodaschool.jp/materials/samples/k01-math/)
+- [黒田塾 英語 教材サンプル（K02）。](https://kurodaschool.jp/materials/samples/k02-english/)
+- [黒田塾 現代文 教材サンプル（K03）。](https://kurodaschool.jp/materials/samples/k03-gendaibun/)
+- [黒田塾 古文 教材サンプル（K04）。](https://kurodaschool.jp/materials/samples/k04-kobun/)
+- [黒田塾 漢文 教材サンプル（K05）。](https://kurodaschool.jp/materials/samples/k05-kanbun/)
+- [黒田塾 日本史 教材サンプル（K06）。](https://kurodaschool.jp/materials/samples/k06-nihonshi/)
+- [黒田塾 世界史 教材サンプル（K07）。](https://kurodaschool.jp/materials/samples/k07-sekaishi/)
+- [黒田塾 地理 教材サンプル（K08）。](https://kurodaschool.jp/materials/samples/k08-chiri/)
+- [黒田塾 政治・経済 教材サンプル（K09）。](https://kurodaschool.jp/materials/samples/k09-seikei/)
+- [黒田塾 倫理 教材サンプル（K10）。](https://kurodaschool.jp/materials/samples/k10-rinri/)
+- [黒田塾 物理基礎 教材サンプル（K11）。](https://kurodaschool.jp/materials/samples/k11-physics-basic/)
+- [黒田塾 化学基礎 教材サンプル（K12）。](https://kurodaschool.jp/materials/samples/k12-chemistry-basic/)
+- [黒田塾 生物基礎 教材サンプル（K13）。](https://kurodaschool.jp/materials/samples/k13-biology-basic/)
+- [黒田塾 地学基礎 教材サンプル（K14）。](https://kurodaschool.jp/materials/samples/k14-earth-basic/)
+- [黒田塾 物理 教材サンプル（K15）。](https://kurodaschool.jp/materials/samples/k15-physics/)
+- [黒田塾 化学 教材サンプル（K16）。](https://kurodaschool.jp/materials/samples/k16-chemistry/)
+- [黒田塾 生物 教材サンプル（K17）。](https://kurodaschool.jp/materials/samples/k17-biology/)
+- [黒田塾 地学 教材サンプル（K18）。](https://kurodaschool.jp/materials/samples/k18-earth/)
+- [黒田塾 情報 教材サンプル（K19）。](https://kurodaschool.jp/materials/samples/k19-joho/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
