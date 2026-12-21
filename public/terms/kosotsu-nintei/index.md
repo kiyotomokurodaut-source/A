@@ -155,3 +155,14 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 同じテーマでよく一緒に読まれるページ
+
+対策の進み具合や志望先によって、次に確認すべきことは変わります。近いテーマのページもあわせて読むと、計画の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [ボーダーラインとは](https://kurodaschool.jp/terms/border-line/)
+- [一般選抜とは](https://kurodaschool.jp/terms/ippan-senbatsu/)
+- [素点とは](https://kurodaschool.jp/terms/soten/)
+- [得点調整とは](https://kurodaschool.jp/terms/tokuten-chosei/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

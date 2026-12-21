@@ -253,3 +253,21 @@ LINEで無料相談・登録1分
 塾名の人気だけで決めると、授業の形や担当の仕組みが自分の課題と合わないことがあります。料金・担当が変わらないか・添削や面談があるかを同じ基準で比べる方法は、 [オンライン塾のおすすめと選び方（大学受験）](https://kurodaschool.jp/online-juku/osusume/)にまとめています。黒田塾（大学受験・オンライン）は代表の黒田清友が一人で担当し、料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 同じテーマでよく一緒に読まれるページ
+
+対策の進み具合や志望先によって、次に確認すべきことは変わります。近いテーマのページもあわせて読むと、計画の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [1科目だけ塾に通うなら、苦手科目を1つに絞り、単発添削と比較して費用を決める。](https://kurodaschool.jp/hikaku/ichikamoku-juku/)
+- [塾の授業回数は、使える自習時間と目的から逆算して決める。](https://kurodaschool.jp/hikaku/jugyo-kaisu-kimekata/)
+- [塾が合わないと感じたら、進度・担当・計画のどこにずれがあるかを分けて確認する。](https://kurodaschool.jp/hikaku/juku-awanai/)
+- [塾を2つ掛け持ちするときは、役割を分け、1か月ごとに効果と負担を見直してやめる判断をする。](https://kurodaschool.jp/hikaku/juku-futatsu/)
+- [塾長直接指導と講師派遣型は、担当が固定するかと交代条件で比べる。](https://kurodaschool.jp/hikaku/jukucho-chokusei-vs-haken/)
+- [季節講習は、受講範囲と年間総額への影響を契約前に確認して決める。](https://kurodaschool.jp/hikaku/kisetsu-koshu-hiyo-kakunin/)
+- [塾の面談では、担当・学習計画・答案添削・料金・相談方法を質問例にして事前に用意する。](https://kurodaschool.jp/hikaku/mensetsu-shitsumon/)
+- [オンライン塾と予備校の費用は、月謝だけでなく入会金・講習費・教材費を足した年間の総額で見る。](https://kurodaschool.jp/hikaku/online-plus-yobiko/)
+- [集団塾と個別指導の併用は、集団塾で全体像をつかみ、答案添削と週の計画を個別指導に寄せる。](https://kurodaschool.jp/hikaku/shudan-kobetsu-heiyou/)
+- [体験授業の後は、担当・計画・添削・総額・解約条件の5点で判断する。](https://kurodaschool.jp/hikaku/taiken-go-handan/)
+- [オンライン塾への乗り換えは、通信環境と教材を確認し、移る時期を定期テストの後に決める。](https://kurodaschool.jp/hikaku/tenseki-online/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

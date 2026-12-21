@@ -209,3 +209,13 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 同じテーマでよく一緒に読まれるページ
+
+対策の進み具合や志望先によって、次に確認すべきことは変わります。近いテーマのページもあわせて読むと、計画の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [北九州のオンライン塾は、通塾時間と指導の中身で比べる](https://kurodaschool.jp/area/kitakyushu/)
+- [新潟のオンライン塾は、通塾時間と指導の中身で比べる](https://kurodaschool.jp/area/niigata/)
+- [静岡のオンライン塾は、通塾時間と指導の中身で比べる](https://kurodaschool.jp/area/shizuoka/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

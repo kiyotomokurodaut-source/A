@@ -230,3 +230,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 志望校対策の前に、計算・漢字・基礎知識の抜けを小学生向け無料プリントで確かめると、塾の宿題や過去問で止まる理由が見えやすくなります。 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で、まず現在地とつまずきを見つけてください。
 
 位置づけは明確で、無料教材＝入口、本家・黒田塾では生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つけた課題を、そのまま個別最適化した教材と指導につなげられるのが本家の強みです。
+
+## 同じテーマでよく一緒に読まれるページ
+
+対策の進み具合や志望先によって、次に確認すべきことは変わります。近いテーマのページもあわせて読むと、計画の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [中学受験理科は、知識と計算・実験の読み取りを分けて進める](https://kurodaschool.jp/chugaku-juken/rika/)
+- [中学受験算数の文章題は、条件を図と表に書き換えてから式を立てる](https://kurodaschool.jp/chugaku-juken/sansu-bunshodai/)
+- [中学受験社会は、分野ごとの整理と資料読み取りを結び付ける](https://kurodaschool.jp/chugaku-juken/shakai/)
+- [小4の夏は、算数と国語の基礎と毎日の習慣を作る時期](https://kurodaschool.jp/chugaku-juken/sho4-natsu/)
+- [小6の冬は、新しい範囲ではなく失点の再発防止を仕上げる時期](https://kurodaschool.jp/chugaku-juken/sho6-fuyu/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

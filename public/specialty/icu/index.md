@@ -335,3 +335,33 @@ ICU（国際基督教大学）と併願・比較されやすい大学の対策�
 | 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
 | 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
 | 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
+
+## 同じテーマでよく一緒に読まれるページ
+
+対策の進み具合や志望先によって、次に確認すべきことは変わります。近いテーマのページもあわせて読むと、計画の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [共通テストの足切り。仕組みを知り、目標点から逆算する。](https://kurodaschool.jp/specialty/ashikiri/)
+- [跡見学園女子大文学部の方式｜全学統一方式の日程と科目選択](https://kurodaschool.jp/specialty/atomi-bungaku/)
+- [地方国公立小論文の参考書ルート｜要約と構成](https://kurodaschool.jp/specialty/chihou-kokkouritsu-shouronbun/)
+- [福井大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/fukui-suisen/)
+- [福島大学人文社会学群の対策は、英語・国語・地歴の記述力を配点から逆算する。](https://kurodaschool.jp/specialty/fukushima-daigaku-jinbun-shakai-gun/)
+- [岐阜大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/gifu-suisen/)
+- [実践女子大文学部の参考書ルート｜国語と英語の精読を軸に方式を固定](https://kurodaschool.jp/specialty/jissen-joshi-bungaku/)
+- [香川大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/kagawa-suisen/)
+- [神奈川大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/kanagawa-suisen/)
+- [高知大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/kochi-suisen/)
+- [熊本大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/kumamoto-suisen/)
+- [宮崎大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/miyazaki-suisen/)
+- [長野大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/nagano-suisen/)
+- [大分大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/oita-suisen/)
+- [大妻女子大学文学部の対策は、英語・国語・地歴の記述力を配点から逆算する。](https://kurodaschool.jp/specialty/otsuma-joshi-bungaku/)
+- [佐賀大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/saga-suisen/)
+- [滋賀大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/shiga-suisen/)
+- [島根大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/shimane-suisen/)
+- [徳島大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/tokushima-suisen/)
+- [東京科学大学の推薦・総合型は、学院ごとの方式を募集要項で確認し、書類と面接を準備する。](https://kurodaschool.jp/specialty/tokyo-kagaku-suisen/)
+- [鳥取大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/tottori-suisen/)
+- [和歌山大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/wakayama-suisen/)
+- [山梨大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/yamanashi-suisen/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

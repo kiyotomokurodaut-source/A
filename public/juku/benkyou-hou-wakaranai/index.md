@@ -231,3 +231,22 @@ LINEで無料相談・登録1分
 塾選びや立て直しの前に、無料プリントで「どこで止まっているか」を確かめると、頼むべき指導の範囲が具体的になります。 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で、まず現在地とつまずきを見つけてください。
 
 位置づけは明確で、無料教材＝入口、本家・黒田塾では生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つけた課題を、そのまま個別最適化した教材と指導につなげられるのが本家の強みです。
+
+## 同じテーマでよく一緒に読まれるページ
+
+対策の進み具合や志望先によって、次に確認すべきことは変わります。近いテーマのページもあわせて読むと、計画の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [高2のE判定は、高3になる前に英語と数学の土台をやり直す時間がある。](https://kurodaschool.jp/juku/e-hantei-kou2/)
+- [高3秋のE判定は、残り4か月で配点の高い科目と共通テストの得点を積み上げる。](https://kurodaschool.jp/juku/e-hantei-kou3-aki/)
+- [E判定から関関同立は、志望校の科目と配点を確定し、英語と選択科目を同じ量で回す。](https://kurodaschool.jp/juku/gyakuten-kankandoritsu/)
+- [E判定から国公立は、共通テストと二次の配点比率を確認し、共通テスト後に二次へ切り替える日程を先に決める。](https://kurodaschool.jp/juku/gyakuten-kokkoritsu/)
+- [E判定からMARCHは、志望校と方式を1つに絞り、配点の高い科目から過去問で直す。](https://kurodaschool.jp/juku/gyakuten-march/)
+- [E判定から早慶は、志望学部の配点と方式を確定して、英語と選択科目から立て直す。](https://kurodaschool.jp/juku/gyakuten-sokei/)
+- [E判定から東大は、配点の高い科目と失点の型を先に決めて、残り時間を配り直す。](https://kurodaschool.jp/juku/gyakuten-todai/)
+- [既卒の塾は、学習のリズムと出願手続きを整え、毎日の計画で進める。](https://kurodaschool.jp/juku/kisotsu/)
+- [保護者の塾面談は、担当・学習計画・料金・相談方法の4点を先に整理して聞く。](https://kurodaschool.jp/juku/oya-mensetsu/)
+- [再受験の塾は、使える時間を先に書き出し、出願書類と面接の準備まで見られるかで選ぶ。](https://kurodaschool.jp/juku/saijuken/)
+- [総合型・推薦の塾は、評定を確認し、志望理由書・小論文・面接を同じ担当者に一貫して見てもらう。](https://kurodaschool.jp/juku/sogo-suisen/)
+- [定期テストは、範囲と出題形式を確認し、2週間前から解き直しまでの計画を組む。](https://kurodaschool.jp/juku/teiki-test/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
