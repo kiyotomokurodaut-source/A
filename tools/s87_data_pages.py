@@ -944,9 +944,30 @@ def json_csv(path: str) -> tuple[dict, str]:
     raise KeyError(path)
 
 
+def _s88_rel(path: str, html_text: str) -> str:
+    """第88弾の配線（s88_wire.REL）が入れた関連ページのナビを、生成物にも同じ位置（</main> の直前）へ入れる。
+
+    s88_wire は生成チェック対象外のページへ rel ブロックを足したが、/data/kyotsu-test-2027/ と
+    /data/todai-2027/ は s87 の生成ページのため、再生成すると差分が出ていた（第95弾申し送り）。
+    s88_wire 側の定義をそのまま参照し、同じ文字列を同じ位置に置く（冪等）。
+    """
+    try:
+        import s88_wire  # noqa: PLC0415
+    except Exception:
+        return html_text
+    links = getattr(s88_wire, "REL", {}).get(path)
+    if not links:
+        return html_text
+    block = s88_wire.rel_block(links)
+    i = html_text.rfind("</main>")
+    if i < 0 or block in html_text:
+        return html_text
+    return html_text[:i] + block + html_text[i:]
+
+
 def target_files(spec: dict) -> dict[Path, str]:
     base = ROOT / "public" / spec["path"].strip("/")
-    files = {base / "index.html": C.build_page(spec)}
+    files = {base / "index.html": _s88_rel(spec["path"], C.build_page(spec))}
     data, csv_text = json_csv(spec["path"])
     files[base / "data.json"] = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
     files[base / "data.csv"] = csv_text

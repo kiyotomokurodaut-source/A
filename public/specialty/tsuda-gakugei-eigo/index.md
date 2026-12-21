@@ -2,12 +2,14 @@
 title: "津田塾大学学芸学部英語の過去問対策｜学科別の形式｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tsuda-gakugei-eigo/"
 description: "津田塾大学学芸学部は学科ごとに英語の比重と形式が異なります。参考書ルート・時間配分・失点分類を固有の事実とあわせて整理。相談だけでも歓迎。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 津田塾大学学芸学部英語の過去問対策｜学科別の形式
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
+
+**このページの役割：**津田塾大学**学芸学部の英語**に絞った科目別対策です。学部の方式・科目・配点は [津田塾大学学芸学部対策](https://kurodaschool.jp/specialty/tsuda-gakugei/)、学部横断の英語は [津田塾大学 英語の塾](https://kurodaschool.jp/specialty/tsuda-eigo/)をご覧ください。
 
 **結論**
 

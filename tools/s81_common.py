@@ -346,6 +346,16 @@ def build_page(spec: dict) -> str:
                 page = page[:_idx] + s86_wire.xlink_block(_keys) + page[_idx:]
     except ImportError:
         pass
+    # 第96弾: 勝負6ページの結論ファースト・/data/ 参照・比較表（s96_ai_citation）を、
+    # 生成時と --check の両方で同じ build_page を通して再適用する（s85 の /online-juku/osusume/ 用）。
+    try:
+        import s96_ai_citation as _s96  # noqa: PLC0415
+        _p = "/" + spec["path"].strip("/") + "/"
+        if _p in _s96.TARGETS:
+            _mode, _anchor, _block = _s96.TARGETS[_p]
+            page = _s96.apply_block(page, _p, _mode, _anchor, _block)
+    except ImportError:
+        pass
     return page
 
 

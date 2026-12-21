@@ -103,7 +103,7 @@
     },
     {
       "subject": "合計",
-      "details": "",
+      "details": "—",
       "points": "1,000"
     }
   ],
@@ -138,9 +138,9 @@
     },
     {
       "date": "合計",
-      "subject": "",
-      "time": "",
-      "required": "",
+      "subject": "—",
+      "time": "—",
+      "required": "—",
       "points": "750"
     }
   ],

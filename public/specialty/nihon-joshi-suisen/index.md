@@ -2,12 +2,14 @@
 title: "日本女子大学 推薦・総合型｜方式確認と対策｜黒田塾"
 url: "https://kurodaschool.jp/specialty/nihon-joshi-suisen/"
 description: "日本女子大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 日本女子の推薦・総合型対策は、学部の方式確認から始める
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日｜更新日：2026年12月20日
+
+**このページの役割：**日本女子大学の**推薦・総合型選抜**の対策です。一般選抜の大学全体の正本は [日本女子大学専門対策](https://kurodaschool.jp/specialty/nihon-joshi/)、学部別は [日本女子大学文学部対策](https://kurodaschool.jp/specialty/nihon-joshi-bungaku/)・ [日本女子大学人間社会学部対策](https://kurodaschool.jp/specialty/nihon-joshi-ningen-shakai/)をご覧ください。
 
 日本女子大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。
 

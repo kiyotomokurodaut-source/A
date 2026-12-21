@@ -31,6 +31,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from pathlib import Path
 
@@ -44,6 +45,42 @@ from s81_common import (  # noqa: E402
 )
 
 SOKEI_URL = "/online-juku/sokei/"
+
+# 第96弾: 第83弾の12ページのうち8ページは、r361b_sokei_subjects.py（r364）が同じURLのまま
+# 自前の様式（学習診断のプリフィル付き）で再生成し、第86〜95弾の改善もそのページへ入っている。
+# s83 の古い生成物で上書きしないよう、この8ページは r361b 側を正本として --check・生成の対象から外す。
+R361B_SUPERSEDED = {
+    "keio-eigo", "sokei-gendaibun", "sokei-kobun", "waseda-kokugo",
+    "sokei-shoronbun", "sokei-nihonshi", "sokei-sekaishi", "sokei-seikei",
+}
+
+
+def finalize_page(slug: str, html_text: str) -> str:
+    """生成物に、その後に他の弾が同じページへ足した要素を再適用する（冪等）。
+
+    sokei-eigo だけは第83弾の本文のまま残っており、第94弾・第95弾が p.intro の直後へ
+    文脈アンカー（s94/s95 ノート）を足し、更新日を 2026-12-21 に上げた。
+    生成し直しても同じ状態になるよう、同じ定義をそのまま使って差し込む。
+    """
+    if slug != "sokei-eigo":
+        return html_text
+    try:
+        import s94_sokei_push as s94  # noqa: PLC0415
+        import s95_push as s95  # noqa: PLC0415
+    except Exception:
+        return html_text
+    out = html_text
+    m = re.search(r'<p class="intro">.*?</p>', out, re.S)
+    if not m:
+        return out
+    add = ""
+    if s94.NOTE_START not in out:
+        add += s94.NOTE_HTML
+    if s95.SOKEI_NOTE_START not in out:
+        add += s95.SOKEI_NOTE_HTML
+    if add:
+        out = out[:m.end()] + add + out[m.end():]
+    return s94.bump(out)
 
 # 学部別ページのラベル（早稲田11・慶應9）
 FAC = {
@@ -1971,22 +2008,32 @@ def main() -> int:
 
     if args.check:
         notapplied = []
-        for _d, spec in specs:
+        checked = 0
+        for d, spec in specs:
+            if d["slug"] in R361B_SUPERSEDED:
+                continue  # r361b が再生成したページ（正本は r361b 側）
             p = PUBLIC / spec["path"] / "index.html"
+            checked += 1
             if not p.is_file():
                 notapplied.append(f"{spec['path']}: ページがない")
                 continue
-            if p.read_text(encoding="utf-8") != C.build_page(spec):
+            if p.read_text(encoding="utf-8") != finalize_page(d["slug"], C.build_page(spec)):
                 notapplied.append(f"{spec['path']}: 未適用（生成物と不一致）")
         if notapplied:
             print("\n".join(notapplied))
             print(f"未適用 {len(notapplied)}件")
             return 1
-        print(f"第83弾の早慶科目別ページ: PASS（{len(specs)}ページ・未適用 0）")
+        print(f"第83弾の早慶科目別ページ: PASS（{checked}ページ・未適用 0）"
+              f"／r361b再生成の{len(R361B_SUPERSEDED)}ページは対象外")
         return 0
 
-    for _d, spec in specs:
-        C.write_spec(spec, problems)
+    for d, spec in specs:
+        if d["slug"] in R361B_SUPERSEDED:
+            print(f"skip（r361b が再生成済み）: {spec['path']}")
+            continue
+        p = PUBLIC / spec["path"] / "index.html"
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(finalize_page(d["slug"], C.build_page(spec)), encoding="utf-8")
     if problems:
         print("\n".join(problems[:60]))
         print(f"問題 {len(problems)}件")

@@ -2,12 +2,14 @@
 title: "日本女子大学文学部国語対策｜現代文と古文の配分｜黒田塾"
 url: "https://kurodaschool.jp/specialty/nihon-joshi-bungaku-kokugo/"
 description: "日本女子大学文学部の国語は、現代文の読み取りと古文読解の両方が柱になります。参考書ルート・時間配分・失点分類を固有の事実とあわせて整理。相談だけでも歓迎。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 日本女子大学文学部国語対策｜現代文と古文の配分
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
+
+**このページの役割：**日本女子大学**文学部の国語**に絞った科目別対策です。文学部の方式・科目・配点は [日本女子大学文学部対策](https://kurodaschool.jp/specialty/nihon-joshi-bungaku/)、学部横断の国語は [日本女子大学 国語の塾](https://kurodaschool.jp/specialty/nihon-joshi-kokugo/)をご覧ください。
 
 **結論**
 

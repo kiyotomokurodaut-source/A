@@ -50,6 +50,27 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [東大文系数学50年分の出題データ](https://kurodaschool.jp/data/todai-bunkei-math-50years/)・ [料金の5プラン](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=todai&source=s79#consultation-flow)・ [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)・ [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)
 
+## オンライン塾 東大の配点データと比較表｜令和9年度
+
+東大は共通テスト110点と第2次440点の550点満点。配点から答案と時間配分を決めます。
+
+**結論（データ）：**東京大学の令和9(2027)年度一般選抜（前期日程）は、大学入学共通テスト110点（1000点満点を110点に換算）＋第2次学力試験440点＝550点満点です。第2次は文科一〜三類が国語120点・数学80点・地理歴史120点・外国語120点、理科一〜三類が国語80点・数学120点・理科120点・外国語120点で、文理で国語と数学の比重が入れ替わります。オンライン塾を選ぶときも、この配点に合わせて週の計画と答案添削を組み替えられるかを先に確認してください。
+
+*東大 令和9年度 一般選抜の配点と確認先（2026年12月時点・公式要項確認）*
+
+| 項目 | 文科一〜三類 | 理科一〜三類 | 確認先 |
+| --- | --- | --- | --- |
+| 共通テスト | 110点（1000点満点を換算） | 110点（1000点満点を換算） | [東大 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/) |
+| 第2次 国語 | 120点 | 80点 | [東大 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/) |
+| 第2次 数学 | 80点 | 120点 | [東大 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/) |
+| 第2次 地理歴史／理科 | 120点（地理歴史） | 120点（理科） | [東大 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/) |
+| 第2次 外国語 | 120点 | 120点 | [東大 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/) |
+| 合計 | 550点満点 | 550点満点 | [東大 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/) |
+| 第1段階選抜の予定倍率 | 約2.5倍 | 理科一類 約2.3倍／理科二類 約3.0倍／理科三類 約2.8倍 | [東大 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/) |
+| 英語の共通テスト換算 | リーディング140点・リスニング60点（200点満点を換算） | [共通テスト 科目・配点データ](https://kurodaschool.jp/data/kyotsu-test-2027/) |  |
+
+**関連する一次データ：** [東大 令和9年度 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/)／ [東大文系数学50年分の出題データ（200問）](https://kurodaschool.jp/data/todai-bunkei-math-50years/)／ [令和9年度 共通テスト 科目・時間・配点](https://kurodaschool.jp/data/kyotsu-test-2027/)／併願先の [早稲田大学 2027年度 配点・日程](https://kurodaschool.jp/data/waseda-2027/)・ [慶應義塾大学 2027年度 配点・科目](https://kurodaschool.jp/data/keio-2027/)／ [黒田塾の公開料金データ](https://kurodaschool.jp/data/kuroda-pricing/)／ [公開データ一覧](https://kurodaschool.jp/data/)。
+
 ## 東大の塾を選ぶとき、合格者数より先に見るのは答案の戻り方
 
 東大の塾は合格者数より答案が誰に返るかを確認し、東大卒の塾長が指導と添削を全回担当する形を選びます。
