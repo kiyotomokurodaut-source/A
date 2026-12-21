@@ -1499,6 +1499,50 @@ def write_sitemap(pages: list[Page]) -> str:
     lines.append("</urlset>")
     out = "\n".join(lines) + "\n"
     (PUBLIC / "sitemap.xml").write_text(out, encoding="utf-8")
+    # r397g: 分割サイトマップ（data / specialty / guides / main）と索引。
+    # sitemap.xml（全URL）は互換のため残し、分割版はクロール診断用に併記する。
+    # lastmod は各ページの meta last-modified（実更新日）をそのまま使う。
+    def _bucket(path: str) -> str:
+        if path.startswith("/data/"):
+            return "data"
+        if path.startswith("/specialty/"):
+            return "specialty"
+        if path.startswith("/study-guides/"):
+            return "guides"
+        return "main"
+
+    buckets: dict[str, list] = {"data": [], "specialty": [], "guides": [], "main": []}
+    for entry in entries:
+        buckets[_bucket(entry.url_path)].append(entry)
+    index_lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for name in ("data", "specialty", "guides", "main"):
+        part = [
+            '<?xml version="1.0" encoding="UTF-8"?>',
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        ]
+        for entry in buckets[name]:
+            part.append("  <url>")
+            part.append(f"    <loc>{xml_escape(entry.url)}</loc>")
+            if entry.lastmod:
+                part.append(f"    <lastmod>{entry.lastmod}</lastmod>")
+            part.append("  </url>")
+        part.append("</urlset>")
+        (PUBLIC / f"sitemap-{name}.xml").write_text(
+            "\n".join(part) + "\n", encoding="utf-8"
+        )
+        latest = max((e.lastmod for e in buckets[name] if e.lastmod), default="")
+        index_lines.append("  <sitemap>")
+        index_lines.append(f"    <loc>{SITE}/sitemap-{name}.xml</loc>")
+        if latest:
+            index_lines.append(f"    <lastmod>{latest}</lastmod>")
+        index_lines.append("  </sitemap>")
+    index_lines.append("</sitemapindex>")
+    (PUBLIC / "sitemap-index.xml").write_text(
+        "\n".join(index_lines) + "\n", encoding="utf-8"
+    )
     return out
 
 
@@ -1532,7 +1576,7 @@ def write_robots() -> str:
         if agent in CRAWL_DELAY:
             lines.append(f"Crawl-delay: {CRAWL_DELAY[agent]}")
         lines.append("")
-    lines += [f"Sitemap: {SITE}/sitemap.xml", ""]
+    lines += [f"Sitemap: {SITE}/sitemap.xml", f"Sitemap: {SITE}/sitemap-index.xml", ""]
     out = "\n".join(lines)
     (PUBLIC / "robots.txt").write_text(out, encoding="utf-8")
     return out

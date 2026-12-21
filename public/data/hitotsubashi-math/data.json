@@ -2,7 +2,7 @@
  "name": "黒田塾『一橋大学 数学 出題データ（2019〜2026年）』",
  "url": "https://kurodaschool.jp/data/hitotsubashi-math/",
  "updated": "2026-12-14",
- "license": "引用・再利用可（出典としてデータ名とURLを明記）",
+ "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）出典としてデータ名とURLを明記",
  "coverage": "一橋大学 前期日程 数学 2019〜2026年 各年5問（複数出典で照合できた範囲）",
  "domains": [
   "微積分",
