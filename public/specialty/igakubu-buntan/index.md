@@ -158,6 +158,10 @@ LINEで無料相談・登録1分
 
 [LINEで無料相談する](https://lin.ee/VKV65IQ)
 
+## 分担を決めたら、塾探しは主受けページへ
+
+このページは文系科目・面接と二次理科の分担を決める判断ページです。指導先を探す場合は [オンライン塾で医学部を目指す（塾探しの主受けページ）](https://kurodaschool.jp/online-juku/igakubu/)、配点の確認は [国公立医学部 配点データ](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)と [私立医学部 併願の判断](https://kurodaschool.jp/specialty/igakubu-shiritsu/)でどうぞ。黒田塾の医学部対策は、対策可能ですが、二次試験の理科は除きます。
+
 ## 医学部受験の分担型対策についてよくある質問
 
 理科（物理・化学・生物）の指導は受けられますか？

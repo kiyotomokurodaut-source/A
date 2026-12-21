@@ -572,6 +572,9 @@ LINEで無料相談・登録1分
 目的別の選び方は [大学受験 オンライン塾 おすすめ](https://kurodaschool.jp/online-juku/osusume/)、型の比較は [オンライン塾 比較](https://kurodaschool.jp/online-juku/hikaku/)にまとめています。
 
 迷ったら、公式LINEの無料相談で現在地を送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プラン（/pricing/）](https://kurodaschool.jp/pricing/)が正本です。
+## 大学が決まったら学部ページへ：早稲田・慶應の入口
+
+このページは早慶を目指すオンライン塾の主受けページです。志望が早稲田に寄っている場合は [早稲田大学の学部別対策](https://kurodaschool.jp/specialty/waseda/)、慶應に寄っている場合は [慶應義塾大学の学部別対策](https://kurodaschool.jp/specialty/keio/)へ進み、学部ごとの配点と形式を確認してください。
 
 ## 早慶の対策についてよくある質問
 

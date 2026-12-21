@@ -2,12 +2,12 @@
 title: "慶應法 英語の過去問対策｜80分200点の解く順番｜黒田塾"
 url: "https://kurodaschool.jp/specialty/keio-hogaku-eigo/"
 description: "慶應法学部の英語は80分・200点で、全体450点の4割を超える最大配点です。参考書ルート・時間配分・失点の直し方を学部固有の事実とあわせて整理。東大卒塾長が直接指導、相談だけでも歓迎。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應法 英語の過去問対策｜80分200点の解く順番
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 **結論**
 
@@ -209,6 +209,10 @@ LINEで無料相談・登録1分
 - [明治法 英語の過去問の使い方](https://kurodaschool.jp/specialty/meiji-hogaku-eigo/)
 - [慶應SFC 英語の方式選択](https://kurodaschool.jp/specialty/keio-sfc-eigo/)
 - [同志社法 英語の過去問の使い方](https://kurodaschool.jp/specialty/doshisha-hogaku-eigo/)
+
+## 慶應法学部英語と大学全体の英語対策の使い分け
+
+このページは慶應法学部の形式に絞った英語ページです。大学全体に共通する英語の土台と参考書の順番は [慶應英語の参考書ルート（大学全体の主受けページ）](https://kurodaschool.jp/specialty/keio-eigo/)に集約しています。学部が未確定の段階では主受けページで土台を作り、学部が決まってからこのページで形式に寄せる順番が無駄がありません。
 
 ## よくある質問
 

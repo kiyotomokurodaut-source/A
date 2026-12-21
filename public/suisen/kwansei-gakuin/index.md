@@ -2,7 +2,7 @@
 title: "関西学院大学の総合型選抜｜探究評価型の書類と面接｜黒田塾"
 url: "https://kurodaschool.jp/suisen/kwansei-gakuin/"
 description: "関西学院大学の推薦・総合型は、探究評価型入学試験を全学部で実施し、グローバル選抜・スポーツ選抜・学校推薦型を加えた構成です。9〜12月の予定の埋め方と書類・面接の準備を東大教育学部卒が整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 関西学院大学の推薦・総合型は、探究評価型を軸に読む
@@ -175,6 +175,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+
+## 関西学院大学の推薦・総合型：方式確認と対策の入口
+
+このページは関西学院大学の推薦・総合型の方式確認用です。対策の本体は [関西学院大学の推薦・総合型対策（科目・方式ページ）](https://kurodaschool.jp/specialty/kwansei-gakuin-suisen/)に集約しています。小論文・面接を含めた指導先を探す場合は [推薦入試の塾（小論文・面接対策の主受けページ）](https://kurodaschool.jp/specialty/suisen/)、ほかの大学との比較は [推薦・総合型の大学別一覧](https://kurodaschool.jp/suisen/)で確認してください。方式名・出願条件は年度で変わるため、最終確認は大学公式の募集要項で行ってください。
 
 ## 関西学院大学の推薦・総合型対策についてよくある質問
 

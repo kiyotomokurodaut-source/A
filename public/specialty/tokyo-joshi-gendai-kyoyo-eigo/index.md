@@ -2,12 +2,12 @@
 title: "東京女子大学現代教養学部英語対策｜学科と方式の確認｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tokyo-joshi-gendai-kyoyo-eigo/"
 description: "東京女子大学現代教養学部は学科・方式で英語の形式と比重が異なります。参考書ルート・時間配分・失点分類を固有の事実とあわせて整理。相談だけでも歓迎。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東京女子大学現代教養学部英語対策｜学科と方式の確認
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 **結論**
 
@@ -194,6 +194,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [奈良女子大英語の参考書ルート｜前期・後期で変わる科目構成の確認](https://kurodaschool.jp/specialty/nara-joshi-eigo/)
 - [専門対策ページ一覧](https://kurodaschool.jp/specialty/)
 - [料金ページ（正本）](https://kurodaschool.jp/pricing/)
+
+## 東京女子現代教養学部英語と大学全体の英語対策の使い分け
+
+このページは東京女子現代教養学部の形式に絞った英語ページです。大学全体に共通する英語の土台と参考書の順番は [東京女子英語の参考書ルート（大学全体の主受けページ）](https://kurodaschool.jp/specialty/tokyo-joshi-eigo/)に集約しています。学部が未確定の段階では主受けページで土台を作り、学部が決まってからこのページで形式に寄せる順番が無駄がありません。
 
 ## よくある質問
 

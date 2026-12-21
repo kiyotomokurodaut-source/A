@@ -2,12 +2,12 @@
 title: "早稲田国際教養 英語の方式｜ReadingとWriting配点｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo-eigo/"
 description: "早稲田国際教養学部の一般選抜は共通テスト100点、学部独自の英語80点（Reading 90分＋Writing 60分）、英語4技能テストの加点20点の合計200点です。参考書ルート・時間配分・失点分類を整理。相談だけでも歓迎。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田国際教養 英語の方式｜ReadingとWriting配点
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 **結論**
 
@@ -211,6 +211,10 @@ Writingは読解演習と分けて時間を計り、構成メモを作ってか�
 - [青学国際政経 英語の過去問の使い方](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei-eigo/)
 - [早稲田政経 英語の過去問対策](https://kurodaschool.jp/specialty/waseda-seikei-eigo/)
 - [早稲田教育 英語の方式比較](https://kurodaschool.jp/specialty/waseda-kyoiku-eigo/)
+
+## 早稲田国際教養学部英語と大学全体の英語対策の使い分け
+
+このページは早稲田国際教養学部の形式に絞った英語ページです。大学全体に共通する英語の土台と参考書の順番は [早稲田英語の参考書ルート（大学全体の主受けページ）](https://kurodaschool.jp/specialty/waseda-eigo/)に集約しています。学部が未確定の段階では主受けページで土台を作り、学部が決まってからこのページで形式に寄せる順番が無駄がありません。
 
 ## よくある質問
 

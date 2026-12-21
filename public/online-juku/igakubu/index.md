@@ -261,6 +261,9 @@ LINEで無料相談・登録1分
 志望校が国公立か私立かで方式が変わるため、最新情報は各大学の学生募集要項で確認してください。合格実績には医学部も含まれますが、合格を保証するものではありません。
 
 迷ったら、公式LINEの無料相談で現在地を送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プラン（/pricing/）](https://kurodaschool.jp/pricing/)が正本です。
+## 配点・併願・分担は判断ページへ分けて確認する
+
+このページはオンライン塾で医学部を目指す主受けページです。国公立の配点は [国公立医学部 配点データ](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)、私立の併願は [私立医学部 併願の判断](https://kurodaschool.jp/specialty/igakubu-shiritsu/)、塾が必要かの判断は [医学部の塾は必要か](https://kurodaschool.jp/specialty/igakubu-juku/)で確認してください。黒田塾の医学部対策は、対策可能ですが、二次試験の理科は除きます。
 
 ## よくある質問
 

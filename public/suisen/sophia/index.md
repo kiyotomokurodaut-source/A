@@ -2,7 +2,7 @@
 title: "上智大学の推薦・総合型選抜｜公募制の学科試問と面接｜黒田塾"
 url: "https://kurodaschool.jp/suisen/sophia/"
 description: "上智大学の推薦は、全学部・全学科の公募制推薦が中心で、選考は書類と学科試問・面接です。共通テストは不要。出願時期、学科ごとの課題、学科試問の対策順を、東大教育学部卒が整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 上智大学の推薦・総合型対策は、学科試問の対策から逆算する
@@ -199,6 +199,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+
+## 上智大学の推薦・総合型：方式確認と対策の入口
+
+このページは上智大学の推薦・総合型の方式確認用です。対策の本体は [上智大学の推薦・総合型対策（科目・方式ページ）](https://kurodaschool.jp/specialty/sophia-suisen/)に集約しています。小論文・面接を含めた指導先を探す場合は [推薦入試の塾（小論文・面接対策の主受けページ）](https://kurodaschool.jp/specialty/suisen/)、ほかの大学との比較は [推薦・総合型の大学別一覧](https://kurodaschool.jp/suisen/)で確認してください。方式名・出願条件は年度で変わるため、最終確認は大学公式の募集要項で行ってください。
 
 ## 上智大学の推薦・総合型対策についてよくある質問
 

@@ -2,7 +2,7 @@
 title: "中央大学の推薦・総合型選抜｜自己推薦と高大接続型｜黒田塾"
 url: "https://kurodaschool.jp/suisen/chuo/"
 description: "中央大学の総合型は、文学部・国際経営学部の自己推薦と、理工3学部の高大接続型自己推薦が中心です。出願期間、2次選考の内容、探究課題レポートの対策順を、東大教育学部卒が整理します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中央大学の推薦・総合型対策は、学部ごとの選考の型から決める
@@ -212,6 +212,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=suisen&source=s48#consultation-form)
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
+
+## 中央大学の推薦・総合型：方式確認と対策の入口
+
+このページは中央大学の推薦・総合型の方式確認用です。対策の本体は [中央大学の推薦・総合型対策（科目・方式ページ）](https://kurodaschool.jp/specialty/chuo-suisen/)に集約しています。小論文・面接を含めた指導先を探す場合は [推薦入試の塾（小論文・面接対策の主受けページ）](https://kurodaschool.jp/specialty/suisen/)、ほかの大学との比較は [推薦・総合型の大学別一覧](https://kurodaschool.jp/suisen/)で確認してください。方式名・出願条件は年度で変わるため、最終確認は大学公式の募集要項で行ってください。
 
 ## 中央大学の推薦・総合型対策についてよくある質問
 

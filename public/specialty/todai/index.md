@@ -2,12 +2,12 @@
 title: "東京大学｜東大卒塾長が直接指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/todai/"
 description: "東京大学（東京都）を目指す受験生向けに、法学部など志望学部の試験対策を東大教育学部卒の塾長が直接担当。共通テストと二次の配点から逆算した学習計画と答案添削で、合格までの道筋を作ります。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東京大学に強いオンライン塾。東大教育学部卒の塾長が、東京大学の配点から計画と答案を見る。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
 東京大学は東京都文京区の本郷キャンパスを中心に10学部を持ち、前期課程（教養学部）で2年間学んでから専門へ進む国立大学です。二次試験は国語・数学・英語・地歴・理科の記述式を組み合わせ、学部ごとに配点が定められています。このページでは、東京大学を目指す人が最初に確認する配点・科目・併願の考え方と、東大教育学部卒の黒田清友が一人で担当する黒田塾のオンライン個別指導の進め方をまとめます。オンライン塾 東大を探すときは、共通テストと二次の配点比率から計画を組めるかを確認してください。
 
@@ -259,6 +259,10 @@ LINEで無料相談・登録1分
 ## 東大の科目別対策ページ
 
 科目別では [東大英語の塾](https://kurodaschool.jp/specialty/todai-eigo/)・ [東大数学の塾](https://kurodaschool.jp/specialty/todai-sugaku/)・ [東大国語対策](https://kurodaschool.jp/specialty/todai-kokugo/)・ [東大文系 英語の塾](https://kurodaschool.jp/specialty/todai-bunkei-eigo/)を用意しています。区分の比較は [旧帝大の塾](https://kurodaschool.jp/specialty/kyutei-juku/)と [東京一科の塾](https://kurodaschool.jp/specialty/tokyo-ichi-juku/)をご覧ください。
+
+## 東大対策の全体像はここ、塾探しは主受けページへ
+
+このページは東京大学対策の入口です。指導先そのものを探している場合は [オンライン塾で東大を目指す（塾探しの主受けページ）](https://kurodaschool.jp/online-juku/todai/)が主受けページです。文系の科目配分の判断は [東大文系 科目配分の判断](https://kurodaschool.jp/specialty/todai-bunkei/)、英語の参考書の順番は [東大英語の参考書ルート](https://kurodaschool.jp/specialty/todai-eigo/)へ分けて確認してください。
 
 ## よくある質問
 
