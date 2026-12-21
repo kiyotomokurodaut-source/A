@@ -47,6 +47,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 慶應義塾大学 商学部 英語 | 処理速度と語彙の正確さ | [慶應商 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/keio-shogaku-eigo/) |
 | 明治大学 政治経済学部 英語 | 標準問題の取りこぼし防止 | [明治政経 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/meiji-seikei-eigo/) |
 | 東京大学 文科 英語 | 要約・英作文・リスニングの統合 | [東大文科 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/todai-bunkei-eigo/) |
+| 京都大学 法学部 英語 | 一文の構造を確定させる和訳の精度が土台 | [京大法 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/kyodai-hogaku-eigo/) |
+| 一橋大学 経済学部 数学 | 典型解法を白紙で再現できる状態が第1段階の完了条件 | [一橋経済 数学ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/hitotsubashi-keizai-sugaku/) |
+| 一橋大学 商学部 英語 | 設問の根拠を段落単位で特定する読み方が中心 | [一橋商 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/hitotsubashi-shogaku-eigo/) |
+| 同志社大学 商学部 英語 | 全学部日程・学部個別日程の併願を見据えて英語を軸に置く | [同志社商 英語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/doshisha-shogaku-eigo/) |
+| 立命館大学 法学部 国語 | 全学統一・学部個別配点のいずれでも国語は必須 | [立命館法 国語ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/ritsumeikan-hogaku-kokugo/) |
+| 青山学院大学 経済学部 数学 | A方式はマークシート型の正確さと速度、B方式は比重の大きい数学への深さ | [青学経済 数学ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/aoyama-keizai-sugaku/) |
 
 科目別の総論は [参考書ルートの組み方](https://kurodaschool.jp/daigaku-juken/sankosho-route/)、学部対策の全体像は [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)と各学部の対策ページで確認できます。配点・出題形式は年度で変わるため、最新の募集要項で確認してください。
 
