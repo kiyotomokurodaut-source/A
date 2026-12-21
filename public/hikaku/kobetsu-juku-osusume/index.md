@@ -89,6 +89,10 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額20,000円〜（税込・月4セット）
 
+## 塾の比較・おすすめの判断表もあわせて確認する
+
+個別指導塾のおすすめを検証する場合は、 [オンライン塾はどこがいいかの基準](https://kurodaschool.jp/hikaku/online-juku-osusume/)と [塾の形態比較](https://kurodaschool.jp/hikaku/)もあわせてご覧ください。
+
 ## 次に確かめること
 
 個別指導塾のおすすめを型で比べ直す場合の次の一手として、 [オンライン塾 おすすめ 大学受験の判断表](https://kurodaschool.jp/online-juku/osusume/)と [担当と仕組みで比べるオンライン塾](https://kurodaschool.jp/hikaku/online-juku-osusume/)で条件を並べ直してみてください。

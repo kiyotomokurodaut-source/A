@@ -171,6 +171,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 総額の内訳を出したうえで、月額に含まれる範囲は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)にまとめています。
 
+## 塾の比較・おすすめの判断表もあわせて確認する
+
+オンライン塾の料金を総額で読む方法は、 [塾代 相場の判断表](https://kurodaschool.jp/hikaku/juku-dai-souba/)と [オンライン塾 おすすめの選び方](https://kurodaschool.jp/online-juku/osusume/)で確認できます。
+
 ## オンライン個別指導の料金についてよくある質問
 
 オンライン個別指導の料金の相場は、いくらですか？

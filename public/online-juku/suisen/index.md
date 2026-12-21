@@ -200,6 +200,10 @@ LINEで無料相談・登録1分
 
 [推薦入試 塾](https://kurodaschool.jp/specialty/suisen/) [総合型選抜の対策](https://kurodaschool.jp/specialty/sogogata/) [大学別の推薦・総合型選抜](https://kurodaschool.jp/suisen/) [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 塾の比較・おすすめの判断表もあわせて確認する
+
+推薦入試と一般入試の配分を含めた塾選びは、 [大学受験 塾 おすすめの判断軸](https://kurodaschool.jp/hikaku/erabikata-daigaku/)で確認できます。
+
 ## 総合型・学校推薦型の塾 おすすめ・比較は、方式別の準備物で見る
 
 推薦・総合型の塾を比べるときは、方式ごとに準備物と時期が違うことを先に押さえます。同じ「推薦対策」でも、書類・小論文・面接・評定の比重は方式で変わります。

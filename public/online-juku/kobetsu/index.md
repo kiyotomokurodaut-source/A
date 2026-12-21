@@ -163,6 +163,10 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%80%8B%E5%88%A5%E6%8C%87%E5%B0%8E%E3%81%AE%E5%A1%BE%EF%BD%9C1%E5%AF%BE1%E3%82%92%E6%9D%B1%E5%A4%A7%E5%8D%92%E5%A1%BE%E9%95%B7%E3%81%8C%E5%85%A8%E5%9B%9E%E6%8B%85%E5%BD%93%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/online-juku/kobetsu/%EF%BC%BD) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 塾の比較・おすすめの判断表もあわせて確認する
+
+個別指導型が自分に合うかは、 [オンライン塾 おすすめの判断表](https://kurodaschool.jp/online-juku/osusume/)の「合う人・合わない人」で正直に切り分けています。
+
 ## 次に確かめること
 
 オンライン個別指導の形を確認した後は、 [オンライン塾 おすすめ 大学受験の判断表](https://kurodaschool.jp/online-juku/osusume/)と [黒田塾の口コミの確認先](https://kurodaschool.jp/review/)もあわせて確認すると判断がぶれにくくなります。

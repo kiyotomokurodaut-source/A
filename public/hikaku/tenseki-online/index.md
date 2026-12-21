@@ -161,6 +161,10 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%AB%E4%B9%97%E3%82%8A%E6%8F%9B%E3%81%88%EF%BD%9C%E6%BA%96%E5%82%99%E3%81%A8%E7%A2%BA%E8%AA%8D%E7%82%B9%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/hikaku/tenseki-online/%EF%BC%BD) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
+## 塾の比較・おすすめの判断表もあわせて確認する
+
+転塾先を比べる際は、 [大学受験 塾 比較の判断軸](https://kurodaschool.jp/hikaku/erabikata-daigaku/)で、料金総額と担当の固定を同じ質問で確認してください。
+
 ## よくある質問
 
 オンライン塾に乗り換えるメリットは何ですか？

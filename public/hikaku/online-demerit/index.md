@@ -165,6 +165,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 デメリットを踏まえて、それでも合うかを判断する材料は、 [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/)（週の型・料金・必要な機材）にまとめています。
 
+## 塾の比較・おすすめの判断表もあわせて確認する
+
+デメリットを踏まえたうえで型を選ぶ場合は、 [塾の形態比較](https://kurodaschool.jp/hikaku/)と [オンライン塾はどこがいいか](https://kurodaschool.jp/online-juku/osusume/)の判断表が参考になります。
+
 ## オンライン塾のデメリットについてよくある質問
 
 オンライン塾は、子どもがサボりませんか？
