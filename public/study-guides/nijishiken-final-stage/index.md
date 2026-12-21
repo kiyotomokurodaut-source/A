@@ -3424,7 +3424,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 時間配分で崩れる | 大問の途中で予定を超え、最後まで届かない | 大問ごとの撤退時刻を決め、時間を測って通す |
 | 同じ年度を仕上げていない | 解き直しが1回きりで、根拠を説明できない | 2週間後に何も見ずに解き、根拠を説明できるか確認 |
 
-この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E7%9B%B4%E5%89%8D%E6%9C%9F%E3%81%AE%E9%81%8E%E3%81%94%E3%81%97%E6%96%B9%E3%80%8D%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E7%9B%B4%E5%89%8D%E6%9C%9F%E3%81%AE%E9%81%8E%E3%81%94%E3%81%97%E6%96%B9%E3%80%8D%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/nijishiken-final-stage/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
 
 過去問の復習手順は [東大過去問の復習5段階](https://kurodaschool.jp/study-guides/todai-kakomon-review/)、記述の組み立ては [記述が書けない原因](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)で扱っています。
 
@@ -3438,7 +3438,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E7%9B%B4%E5%89%8D%E6%9C%9F%E3%81%AE%E9%81%8E%E3%81%94%E3%81%97%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-final-stage&source=r28anx#consultation-form)
+[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E7%9B%B4%E5%89%8D%E6%9C%9F%E3%81%AE%E9%81%8E%E3%81%94%E3%81%97%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/nijishiken-final-stage/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-final-stage&source=r28anx#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
@@ -3456,7 +3456,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E7%9B%B4%E5%89%8D%E6%9C%9F%E3%81%AE%E9%81%8E%E3%81%94%E3%81%97%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-final-stage&source=r27#consultation-form)
+[LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E7%9B%B4%E5%89%8D%E6%9C%9F%E3%81%AE%E9%81%8E%E3%81%94%E3%81%97%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/nijishiken-final-stage/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-nijishiken-final-stage&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -3498,13 +3498,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [国公立大学の後期日程対策（出願判断と前期との両立）](https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/)（後期日程）
-- [数学の記述添削なら黒田塾](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)（記述）
-- [東大卒の塾長が教える京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)（記述）
-- [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)（記述）
-- [国語の記述添削なら黒田塾](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)（記述）
-- [中学受験の本番直前対策](https://kurodaschool.jp/study-guides/chugaku-juken-chokuzen/)（中学受験）
-- [私立大学一般入試の直前1か月](https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/)（私立）
+- [東大 二次直前1か月](https://kurodaschool.jp/study-guides/niji-1month-todai/)（記述・過去問）
+- [二次直前の数学](https://kurodaschool.jp/study-guides/niji-1month-sugaku/)（記述・過去問）
+- [国公立 二次直前1か月](https://kurodaschool.jp/study-guides/niji-1month-kokkoritsu/)（記述・過去問）
+- [数学で部分点を狙う書き方](https://kurodaschool.jp/study-guides/sugaku-bubunten-nerai/)（記述）
 
 ## 関連する専門対策ページ
 

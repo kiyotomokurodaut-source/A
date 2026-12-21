@@ -2,12 +2,12 @@
 title: "京大二次試験の対策｜東大卒の塾長が記述答案の直し方"
 url: "https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/"
 description: "京都大学の二次試験（個別学力検査）の対策を、学部別の配点の確認、国語・数学・英語の記述答案の直し方、共通テストとの時間配分、過去問の使い方の順に整理します。"
-updated: "2026-12-02"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 京大二次試験の対策は、学部の配点を確かめてから記述答案を科目別に直す
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月2日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月17日
 
 京都大学の一般選抜は前期日程のみで、合否は共通テストと個別学力検査（二次試験）の合計で決まります。二次試験は国語・数学・英語のいずれも記述式で、答案の書き方がそのまま得点になります。この記事では、配点の確認から、科目ごとの答案の直し方、共通テストとの時間配分までを順に整理します。
 
@@ -106,7 +106,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・いまの課題を送るだけで、学習の優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=kyodai-nijishiken-taisaku&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/kyodai-nijishiken-taisaku/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=kyodai-nijishiken-taisaku&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -149,10 +149,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大卒の塾長が教える京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（記述・東大）
-- [東大卒の塾長が教える京大国語の対策](https://kurodaschool.jp/study-guides/kyodai-kokugo/)（記述・東大）
+- [京大数学の対策](https://kurodaschool.jp/study-guides/kyodai-math/)（記述・東大）
+- [京大国語](https://kurodaschool.jp/study-guides/kyodai-kokugo/)（記述・東大）
 - [京大対策の塾の選び方](https://kurodaschool.jp/study-guides/kyodai-juku-choosing/)（記述・東大）
-- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [東大 二次直前1か月](https://kurodaschool.jp/study-guides/niji-1month-todai/)（記述・東大）
 
 ## 関連する学習ガイド
 

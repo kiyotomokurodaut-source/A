@@ -158,11 +158,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [不登校からの大学受験](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)（不登校）
-- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（通信制）
-- [高卒認定からの大学受験](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/)（高認）
-- [ブランクがある場合の学習計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)（学習計画）
-- [不登校・通信制からの出願スケジュール](https://kurodaschool.jp/study-guides/futoko-shutsugan-schedule/)（出願）
+- [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（東大・塾選び）
+- [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（東大・塾選び）
+- [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（東大・塾選び）
+- [東大受験の勉強計画](https://kurodaschool.jp/study-guides/todai-study-plan/)（東大・塾選び）
 
 勉強を再開する量が決まったら、受験までの計画にどうつなげるかも見ておいてください。 [不登校から大学受験を目指す塾の選び方](https://kurodaschool.jp/specialty/futoukou-tsushin/)では、代表が一人で担当する個別指導で、現在地から逆算する進め方をまとめています。相談だけでも歓迎で、無理な勧誘はしません。
 

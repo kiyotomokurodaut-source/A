@@ -2,12 +2,12 @@
 title: "受験生の親ができること4つ｜環境・情報・お金・生活"
 url: "https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/"
 description: "受験で親ができることは、環境・情報・お金・生活の4つです。やりすぎると逆効果になる5つ、親のストレスの分け方、夫婦の分担、模試の結果との付き合い方をまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 受験で親ができることは、環境・情報・お金・生活の4つに絞る
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月17日
 
 **この記事の結論**：受験で親ができることは、①環境（机・時間・静けさ）②情報（募集要項・日程）③お金（年間の総額と制度）④生活（食事・睡眠・通院）の4つです。勉強の中身に口を出すと、親子の関係が摩擦になります。親のストレスは、「事実」「推測」「願望」に分けて書き出すと軽くなります。できることと、しないことを先に決めておくのが、長期戦のコツです。
 
@@ -225,7 +225,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大学受験で親ができること](https://kurodaschool.jp/study-guides/parents-university-exam/)（保護者）
+- [大学受験の保護者支援](https://kurodaschool.jp/study-guides/parents-university-exam/)（保護者）
 - [受験生への声かけ](https://kurodaschool.jp/study-guides/parents-koekake/)（保護者）
 - [模試の結果が悪いときの親の関わり方](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)（保護者）
 - [子どものやる気を引き出す声かけ](https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/)（保護者）

@@ -239,14 +239,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ルートを決めたあとに抜けやすいのが、1冊を仕上げきる前の買い足しです。1冊を繰り返して修了を判定する進め方は [参考書と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)で扱っています。
 
-## 関連ページ
-
-参考書は単体ではなく、順番と組み合わせで効果が変わります。関連する参考書・ルートもあわせて確認してください。
-
-- [良問の風 物理の使い方](https://kurodaschool.jp/sankosho-db/ryomon-kaze/)
-
-料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
-
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 （画像: 黒田清友（黒田塾代表））
@@ -254,3 +246,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 **著者・監修： [黒田清友](https://kurodaschool.jp/about/)**（黒田塾代表）
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+
+## 関連ページ（続き）
+
+- [京都大学 法学部 英語の参考書ルートの確認](https://kurodaschool.jp/daigaku-juken/sankosho-route/kyodai-hogaku-eigo/)
+- [立命館大学 法学部 国語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/ritsumeikan-hogaku-kokugo/)

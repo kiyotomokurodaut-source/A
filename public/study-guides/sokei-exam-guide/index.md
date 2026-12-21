@@ -102,7 +102,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%97%A9%E6%85%B6%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AE%E5%85%A8%E4%BD%93%E5%83%8F%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-sokei-exam-guide&source=r28anx#consultation-form)
+[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%97%A9%E6%85%B6%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AE%E5%85%A8%E4%BD%93%E5%83%8F%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/sokei-exam-guide/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-sokei-exam-guide&source=r28anx#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 
@@ -116,7 +116,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%97%A9%E6%85%B6%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AE%E5%85%A8%E4%BD%93%E5%83%8F%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-sokei-exam-guide&source=r27#consultation-form)
+[まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%97%A9%E6%85%B6%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AE%E5%85%A8%E4%BD%93%E5%83%8F%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/sokei-exam-guide/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-sokei-exam-guide&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -153,12 +153,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [私立大学一般入試の直前1か月（2月入試に向けた対策計画）](https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/)（私立入試）
-- [早稲田政治経済学部の対策](https://kurodaschool.jp/study-guides/waseda-seikei/)（学部別の対策）
-- [慶應法学部の対策](https://kurodaschool.jp/study-guides/keio-law/)（学部別の対策）
-- [MARCHの受験科目と対策](https://kurodaschool.jp/study-guides/march-exam-subjects/)（併願先の確認）
-- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)（大学群）
-- [成成明学の受験対策](https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/)（大学群）
+- [早慶の目標得点の置き方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
+- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)（）
+- [素点の読み方](https://kurodaschool.jp/study-guides/soten-yomikata/)（）
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
 
 ## 関連する学習ガイド
 

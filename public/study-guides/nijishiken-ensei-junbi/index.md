@@ -134,10 +134,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共通テスト後の切り替え方｜二次対策への移行手順](https://kurodaschool.jp/study-guides/kyotsu-after-switch/)（共通テスト）
-- [私大一般入試の直前対策](https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen/)（私大）
-- [出願手続きの進め方｜書類と締切](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
-- [地方から大学受験に臨む進め方](https://kurodaschool.jp/study-guides/chihou-online-strategy/)（地方）
+- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)（）
+- [何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/)（）
+- [大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/)（）
+- [三角関数が苦手な人の戻り方](https://kurodaschool.jp/study-guides/math-sankaku-kansu/)（）
 
 ## 関連する学習ガイド
 

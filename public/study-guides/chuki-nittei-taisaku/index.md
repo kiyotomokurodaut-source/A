@@ -130,10 +130,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [国公立大学の後期日程対策](https://kurodaschool.jp/study-guides/kokuritsu-koki-taisaku/)（国公立）
-- [共通テスト自己採点後の出願判断](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（共通テスト）
-- [共通テスト利用入試の仕組みと併願戦略](https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/)（共通テスト）
-- [出願手続きの進め方｜書類と締切](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東北大 共通テストボーダー 川内・青葉山](https://kurodaschool.jp/study-guides/tohoku-border/)（出願）
+- [東大 共通テストボーダー 科類別](https://kurodaschool.jp/study-guides/todai-border/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
 
 ## 関連する学習ガイド
 

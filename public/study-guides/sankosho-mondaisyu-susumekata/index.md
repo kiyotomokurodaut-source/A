@@ -89,7 +89,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%8F%82%E8%80%83%E6%9B%B8%E3%81%AE%E9%81%B8%E3%81%B3%E6%96%B9%E3%81%A8%E5%95%8F%E9%A1%8C%E9%9B%86%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides/sankosho-mondaisyu-susumekata&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E5%8F%82%E8%80%83%E6%9B%B8%E3%81%AE%E9%81%B8%E3%81%B3%E6%96%B9%E3%81%A8%E5%95%8F%E9%A1%8C%E9%9B%86%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/sankosho-mondaisyu-susumekata/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides/sankosho-mondaisyu-susumekata&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -123,11 +123,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共通テスト直前に新しい参考書を買わない理由（手持ち教材の回し方）](https://kurodaschool.jp/study-guides/kyotsu-chokuzen-kyozai/)（共通テスト）
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
+- [参考書が終わらないときの優先順位](https://kurodaschool.jp/study-guides/sankosho-owaranai-yuusen/)（）
 - [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)（）
-- [早慶の合格最低点の見方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
+- [成成明学の受験対策](https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/)（）
+- [オープンキャンパスの使い方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)（）
 
 ## 関連する専門対策ページ
 

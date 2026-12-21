@@ -2,12 +2,12 @@
 title: "早慶の目標得点の置き方｜得点調整と公表の形"
 url: "https://kurodaschool.jp/study-guides/sokei-passing-score/"
 description: "早稲田・慶應の合格最低点は大学・学部で公表の形が違い、得点調整後の数字です。素点との違い、学部同士を単純比較できない理由、過去問演習での目標の置き方を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早慶の合格最低点は、公表の形と得点調整を分けて読む
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月17日
 
 早慶の合格最低点は、大学と学部で公表の形がばらばらです。得点調整後の数字を公表する学部、合格者平均を併記する学部、そもそも公表しない学部もあります。数字だけを拾って「何割必要か」と一律に読むと、目標を誤ります。この記事では、早慶の公表値の読み方と、演習での目標の置き方を整理します。
 
@@ -101,7 +101,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・いまの課題を送るだけで、学習の優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=sokei-passing-score&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/sokei-passing-score/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=sokei-passing-score&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -139,10 +139,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
+- [素点の読み方](https://kurodaschool.jp/study-guides/soten-yomikata/)（）
+- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)（）
 - [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
-- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
-- [大学受験の参考書の選び方と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)（）
+- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)（）
 
 ## 関連する学習ガイド
 

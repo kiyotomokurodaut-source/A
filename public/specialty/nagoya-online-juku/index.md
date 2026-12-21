@@ -97,6 +97,20 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [オンライン塾 おすすめの選び方](https://kurodaschool.jp/hikaku/online-juku-osusume/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+LINEで無料相談・登録1分
+
+## 「名古屋 オンライン塾なら黒田塾」の対策を、現在地から組み直す
+
+一般論ではなく、今の答案と志望校の形式から、次に直す一点を決めます。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
+
+[この内容でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%AA%E3%82%89%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/nagoya-online-juku/%EF%BC%BD) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-nagoya-online-juku&source=r27#consultation-flow)
+
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
 ## よくある質問
 
 名古屋から黒田塾を受講できますか？

@@ -244,10 +244,76 @@
 /assets/reading-check-cf-9f9057201e2a.js
   Cache-Control: public, max-age=0, must-revalidate
 
+/assets/s98-js-search-df47087dedc2.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/s98-js-tools-goukaku-haibun-cea8dc30e883.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/s98-js-tools-kakomon-mokuhyo-d7a094c85443.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/s98-js-tools-kyotsu-tokuten-chosei-7f217b2d2dee.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/s98-js-tools-naishin-keisan-690e04dc7b27.js
+  Cache-Control: public, max-age=31536000, immutable
+
 /assets/search-guide-r15-07e09aa80f72.css
   Cache-Control: public, max-age=31536000, immutable
 
+/assets/shindan-diagnosis-r32-06ddb8952462.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/shindan-diagnosis-r32-0ba8207e8004.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-1117687acf29.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/shindan-diagnosis-r32-1339b65f9f21.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-1dac3333a0ff.js
+  Cache-Control: public, max-age=0, must-revalidate
+
 /assets/shindan-diagnosis-r32-3c8d5ffbd74c.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-4df5ae744d92.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-7a58f63b8c08.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-8c456da83d39.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-9f647526fe2f.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-a0d708992c13.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-a7a3a4f10c75.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-bcde988416ed.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-c4f5406245bc.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-cdaff7e79d3f.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-d59ed082b7e0.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-e203cab810cb.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/shindan-diagnosis-r32-f47404416092.js
   Cache-Control: public, max-age=31536000, immutable
 
 /assets/shindan-diagnosis-r32.js

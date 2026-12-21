@@ -72,7 +72,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 習慣の定着 | 小さな量から始める週間計画の反復 | 調子の波の中でも、勉強を続ける形が作れる |
 | 受験への接続 | 志望校の形式に合わせた演習へ移行 | 出願と試験に向けた準備が計画通りに進む |
 
-この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E4%B8%8D%E7%99%BB%E6%A0%A1%E3%83%BB%E9%80%9A%E4%BF%A1%E5%88%B6%E3%81%8B%E3%82%89%E3%81%AE%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) （無料・勧誘なし・返信は原則24時間以内）
+この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E4%B8%8D%E7%99%BB%E6%A0%A1%E3%83%BB%E9%80%9A%E4%BF%A1%E5%88%B6%E3%81%8B%E3%82%89%E3%81%AE%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/futoukou-tsushin/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
 
 過去問を始める時期の考え方は「 [過去問はいつから解き始めるか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)」、大学受験全体の計画の立て方は「 [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)」にまとめました。
 
@@ -178,7 +178,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[先に料金と受講形態を見る](https://kurodaschool.jp/pricing/#formats) [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%B8%8D%E7%99%BB%E6%A0%A1%E3%83%BB%E9%80%9A%E4%BF%A1%E5%88%B6%E3%81%8B%E3%82%89%E3%81%AE%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-futoukou-tsushin&source=r27#consultation-form)
+[先に料金と受講形態を見る](https://kurodaschool.jp/pricing/#formats) [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%B8%8D%E7%99%BB%E6%A0%A1%E3%83%BB%E9%80%9A%E4%BF%A1%E5%88%B6%E3%81%8B%E3%82%89%E3%81%AE%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/futoukou-tsushin/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-futoukou-tsushin&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -230,12 +230,6 @@ LINEで無料相談・登録1分
 
 不登校や、発達障害・グレーゾーンの子の学習支援も行っています。 [不登校の子のオンライン個別指導](https://kurodaschool.jp/futoko/)・ [発達障害・グレーゾーンの子の学習支援](https://kurodaschool.jp/hattatsu/)をご覧ください。
 
-## 無理のない入口としての無料教材
-
-「不登校・通信制の大学受験」では、遅れを一気に取り戻そうとせず、戻る単元を1つずつ決めることが大切です。まず [学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で基礎の抜けを見つけ、続けられる量から始めてください。
-
-無料教材＝入口、本家＝一人ひとりに合わせたオーダーメイド教材、という使い分けです。本家・黒田塾では学年・志望校・答案の癖に合わせ、無料教材よりさらに高いクオリティの教材を作ります。無料教材で気づいたつまずきは [公式LINE](https://lin.ee/VKV65IQ)で共有してください。無料面談・相談だけでも歓迎です。
-
 ## 不登校・通信制対策についてよくある質問
 
 勉強から長く離れていても大丈夫ですか？
@@ -282,9 +276,9 @@ LINEで無料相談・登録1分
 
 同じ系列のページです。志望校・環境が近いものを選んでください。
 
-- [宅浪に強い黒田塾](https://kurodaschool.jp/specialty/takuro/)
-- [中高一貫校生に強い黒田塾](https://kurodaschool.jp/specialty/chukou-ikkan/)
-- [高3の1年間スケジュール](https://kurodaschool.jp/specialty/kou3-schedule/)
+- [宅浪の判断](https://kurodaschool.jp/specialty/takuro/)
+- [中高一貫校生の大学受験対策](https://kurodaschool.jp/specialty/chukou-ikkan/)
+- [高3の学習計画を逆算で設計](https://kurodaschool.jp/specialty/kou3-schedule/)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

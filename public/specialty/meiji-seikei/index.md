@@ -1,7 +1,7 @@
 ---
 title: "明治政経対策｜英語150点・3方式の使い分け｜黒田塾"
 url: "https://kurodaschool.jp/specialty/meiji-seikei/"
-description: "明治大学政治経済学部は政治学科・経済学科・政策学科の3学科体制で、学部別入試は外国語150点・国語100点・選択100点の350点です。参考書ルート・時間配分・失点の直し方を学部固有の事実とあわせて整理。東大卒塾長が直接指導、相談だけでも歓迎。"
+description: "明治大学政治経済学部は政治学科・経済学科・政策学科の3学科体制で、学部別入試は外国語150点・国語100点・選択100点の350点です。参考書ルート・時間配分・失点の直し方を学部固有の事実とあわせて整理。"
 updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -91,7 +91,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[LINEで無料相談（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6%E6%94%BF%E6%B2%BB%E7%B5%8C%E6%B8%88%E5%AD%A6%E9%83%A8%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=guide&source=r27#consultation-form)
+[LINEで無料相談（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6%E6%94%BF%E6%B2%BB%E7%B5%8C%E6%B8%88%E5%AD%A6%E9%83%A8%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/meiji-seikei/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=guide&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -242,18 +242,3 @@ LINEで無料相談・登録1分
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
 明治政治経済学部の英語を参考書の順番で進める場合は、 [明治大学 政治経済学部 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/meiji-seikei-eigo/)をご覧ください。
-
-## 明治政経の配点確認は、明治大学データと得点配分ツールで
-
-明治政経を目指す場合、まず明治大学全体の配点の中でこの学部の科目の重みを確認し、次に逆引きデータで同系統の学部と比べると、併願の組み方まで見通せます。
-
-- [明治大学の一般選抜2027｜3制度と配点・日程](https://kurodaschool.jp/data/meiji-2027/)
-- [MARCH英語データ｜5大学の形式比較と検証方法](https://kurodaschool.jp/data/march-eigo-data/)
-- [明治大学対策の全体像](https://kurodaschool.jp/specialty/meiji/)
-- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
-- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
-- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
-- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
-- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
-
-集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。

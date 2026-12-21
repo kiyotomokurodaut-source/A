@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 英語の文法は、文型→時制→準動詞→関係詞の順に積み直すと、長文の中で使える形になります
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月17日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月17日 ｜ 更新日：2026年12月17日
 
 文法を「一通りやったはずなのに、長文で使えない」という人は、項目を順に眺めただけで、文の骨格から積み直せていないことが多くあります。文法の項目は独立しているのではなく、文型という骨格の上に乗っています。この記事では、やり直しの順番と、各段階で確かめること、高校生と社会人での進め方の違いを整理します。
 
@@ -138,10 +138,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [英語長文が読めない原因](https://kurodaschool.jp/study-guides/english-reading-diagnosis/)（英語）
-- [英単語の定着のさせ方](https://kurodaschool.jp/study-guides/eitango-teichaku/)（英語）
-- [社会人の英語学び直し](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)（社会人）
-- [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)（英語）
+- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
+- [東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
+- [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
+- [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）
 
 ## 関連する学習ガイド
 
@@ -173,7 +173,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E8%8B%B1%E8%AA%9E%E3%81%AE%E6%96%87%E6%B3%95%E3%82%92%E5%9F%BA%E7%A4%8E%E3%81%8B%E3%82%89%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Feigo-bunpo-yarinaoshi%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-eigo-bunpo-yarinaoshi&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E8%8B%B1%E8%AA%9E%E3%81%AE%E6%96%87%E6%B3%95%E3%82%92%E5%9F%BA%E7%A4%8E%E3%81%8B%E3%82%89%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Feigo-bunpo-yarinaoshi%2F%EF%BC%BD%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/eigo-bunpo-yarinaoshi/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-eigo-bunpo-yarinaoshi&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／東大卒の黒田が直接返信（原則24時間以内）
 
@@ -187,7 +187,7 @@ LINEで無料相談・登録1分
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E8%8B%B1%E8%AA%9E%E3%81%AE%E6%96%87%E6%B3%95%E3%82%92%E5%9F%BA%E7%A4%8E%E3%81%8B%E3%82%89%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%99%E9%A0%86%E7%95%AA%EF%BD%9C%E9%AB%98%E6%A0%A1%E7%94%9F%E3%81%A8%E7%A4%BE%E4%BC%9A%E4%BA%BA%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E8%8B%B1%E8%AA%9E%E3%81%AE%E6%96%87%E6%B3%95%E3%82%92%E5%9F%BA%E7%A4%8E%E3%81%8B%E3%82%89%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Feigo-bunpo-yarinaoshi%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-eigo-bunpo-yarinaoshi&source=r28anx#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E8%8B%B1%E8%AA%9E%E3%81%AE%E6%96%87%E6%B3%95%E3%82%92%E5%9F%BA%E7%A4%8E%E3%81%8B%E3%82%89%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%99%E9%A0%86%E7%95%AA%EF%BD%9C%E9%AB%98%E6%A0%A1%E7%94%9F%E3%81%A8%E7%A4%BE%E4%BC%9A%E4%BA%BA%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E8%8B%B1%E8%AA%9E%E3%81%AE%E6%96%87%E6%B3%95%E3%82%92%E5%9F%BA%E7%A4%8E%E3%81%8B%E3%82%89%E3%82%84%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Feigo-bunpo-yarinaoshi%2F%EF%BC%BD%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/eigo-bunpo-yarinaoshi/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-eigo-bunpo-yarinaoshi&source=r28anx#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 

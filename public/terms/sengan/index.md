@@ -80,7 +80,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・いまの課題を送るだけで、学習の優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=sengan&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/terms/sengan/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=sengan&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -110,6 +110,16 @@ LINEで無料相談・登録1分
 
 志望順位を家庭で決めたうえで、専願にした場合の準備を1本の計画にする形は、 [オンライン塾（個別指導）の受講案内](https://kurodaschool.jp/online-tutoring/)で確かめられます。
 
+## 「専願」は誰が使う語？混同しやすい語と関連制度
+
+**誰が使うか：**高校の進路指導担当・大学の入試担当・塾の進路指導者が、出願書類や校内選考の説明で使います。生徒・保護者が募集要項を読むときにも出てきます。
+
+**混同しやすい語：** [指定校推薦](https://kurodaschool.jp/terms/shiteiko-suisen/)、 [公募制推薦](https://kurodaschool.jp/terms/kobosei-suisen/)、 [学校推薦型選抜](https://kurodaschool.jp/terms/gakko-suisen-gata/)、 [総合型選抜](https://kurodaschool.jp/terms/sogogata-senbatsu/)、 [自己推薦書](https://kurodaschool.jp/terms/jiko-suisen-sho/) は近い場面で使われる語です。違いは [受験用語辞典](https://kurodaschool.jp/terms/)の各ページで確認してください。
+
+**関連する入試制度：** [推薦・総合型選抜の対策](https://kurodaschool.jp/specialty/suisen/)・ [総合型選抜の対策](https://kurodaschool.jp/specialty/sogogata/)・ [校内選考の進め方](https://kurodaschool.jp/study-guides/kounai-senko/)。
+
+**該当する大学の例：**特定の大学に限らず使われる用語です。大学別の方式は [公開データ](https://kurodaschool.jp/data/)と [大学・学部別の対策ページ](https://kurodaschool.jp/specialty/)で確認できます。
+
 ## 関連用語（推薦・選抜の仕組み）
 
 同じテーマの用語もあわせて確認できます。
@@ -133,14 +143,6 @@ LINEで無料相談・登録1分
 電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 通話なしでOK／無理な勧誘なし／返信は原則24時間以内／送信文面は入力済みです／相談だけでもOKです。
-
-## 関連ページ
-
-入試用語は、制度同士の関係で理解すると判断を誤りにくくなります。関連する用語もあわせて確認してください。
-
-- [過去問とは](https://kurodaschool.jp/terms/kakomon/)
-
-[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 

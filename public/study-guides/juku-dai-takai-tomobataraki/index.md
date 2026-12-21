@@ -2,12 +2,12 @@
 title: "塾代が高いと感じるとき｜共働きの費用と時間｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/juku-dai-takai-tomobataraki/"
 description: "塾代が高いと感じたら、月額・年間・在籍年数の3つに分けて確かめます。共働きの時間と送迎の制約、費用を抑える順番、夫婦の分担と家計の線の引き方をまとめました。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 塾代が高いと感じたら、月額・年間・年数に分けて確かめる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月17日
 
 **この記事の結論**：塾代が高いと感じたときは、①月額②年間の総額③在籍する年数、の3つに分けて確かめます。月額が高くても年数が短ければ総額は小さく、月額が安くても6年間続けば総額は大きくなります。共働きの場合、費用に加えて送迎の時間もコストです。週2回・往復60分なら月8時間、年96時間になります。この時間を減らす形（オンライン）に変えると、費用と時間の両方が下がります。
 
@@ -232,9 +232,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [塾の費用相場](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)（費用）
-- [高校受験の塾の費用](https://kurodaschool.jp/study-guides/koukou-juku-hiyo/)（費用）
-- [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)（費用）
+- [塾の費用相場はいくら？文科省調査から東大卒の塾長が解説](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)（費用）
+- [高校受験の塾代はいくら？平均と内訳を東大卒の塾長が解説](https://kurodaschool.jp/study-guides/koukou-juku-hiyo/)（費用）
+- [中学受験の塾の費用はいくら？内訳と総額を東大卒が計算](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)（費用）
 - [大手予備校と個人塾の違い](https://kurodaschool.jp/study-guides/yobiko-vs-kojinjuku/)（塾選び）
 
 ## このページの作成者

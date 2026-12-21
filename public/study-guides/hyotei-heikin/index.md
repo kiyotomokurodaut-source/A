@@ -2,12 +2,12 @@
 title: "評定平均の計算方法（式と手順）｜足りない時の3つの選択肢｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/hyotei-heikin/"
 description: "評定平均の計算方法を式で示し、志望校の条件に足りないと感じた時に確認すべきこと、評定を上げる・比重の小さい方式を探す・一般選抜と併走する3つの選択肢を整理します。"
-updated: "2026-12-01"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 評定平均の計算方法と足りないときの対策は、「計算→条件確認→3つの選択肢」で考える
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月1日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月17日
 
 志望校の条件を見て「自分の評定平均では足りないかもしれない」と止まってしまう――推薦入試で一番多い相談です。ただ、足りないかどうかは、計算の対象期間と方式ごとの条件を確認しないと決まりません。この記事では、評定平均の計算方法を式で示し、足りないと感じた時に確認すべきことと、次に取れる3つの選択肢を整理します。
 
@@ -200,10 +200,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [推薦・総合型の対策はいつから](https://kurodaschool.jp/study-guides/suisen-itsukara/)（内申）
-- [推薦の評定平均](https://kurodaschool.jp/study-guides/suisen-hyotei-heikin/)（内申）
-- [指定校推薦の評定が足りない](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)（内申）
-- [内申点が足りない高校受験](https://kurodaschool.jp/study-guides/naishin-tarinai/)（内申）
+- [通信制高校の単位・評定](https://kurodaschool.jp/study-guides/tsushinsei-tanni-hyotei/)（内申）
+- [通信制高校から総合型・学校推薦型選抜](https://kurodaschool.jp/study-guides/tsushinsei-sogogata-suisen/)（内申）
+- [通信制高校からの指定校推薦](https://kurodaschool.jp/study-guides/tsushinsei-shiteikou/)（内申）
+- [定期テストの成績を上げる勉強法](https://kurodaschool.jp/study-guides/teiki-test-seiseki/)（内申）
 
 ## 関連する学習ガイド
 

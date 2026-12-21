@@ -190,22 +190,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 通話なしでも、文章だけで相談できます
 
-このページの内容を、自分の学年・志望校に置き換えて相談できます。
+このページは、不登校の子の学習支援全体の入口です。状況が絞れている場合は、専用のページから読むと確認事項が早く定まります。黒田塾の対応は学習支援と個別指導の範囲で、医療・診断・療育の専門性や効果の保証は謳いません。体調や心のケアは、主治医やスクールカウンセラーなど専門家の判断を優先してください。
 
-この文面が入力済みで開きます（送る前に編集できます）
-
-黒田塾の「不登校の子のオンライン個別指導」を読みました。不登校の子どもの勉強について相談したいです。学年と状況を送ります。
-#seo:futoko
-#page:futoko
-
-[LINEで無料相談（登録1分）](https://lin.ee/VKV65IQ) [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/) [フォームで相談（通話なし）](https://kurodaschool.jp/contact/?topic=futoko&source=s48#consultation-flow)
+- 高校受験の手続き（出席扱い・調査書）を確認したい： [不登校の高校受験で先に確認する手続き](https://kurodaschool.jp/koko-juken/futoko/)
+- 大学受験までの計画を立てたい： [オンライン塾で不登校から大学受験](https://kurodaschool.jp/online-juku/futoko/)／ [不登校からの大学受験（制度と出願）](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)
 
 無料・45分／オンライン／テキストのみでも可／継続受講は月額24,000円〜（税込・月4セット）
 
 ## 不登校・通信制の塾選びガイド
 
-- [不登校 塾選びの基準](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
-- [通信制高校 塾選び](https://kurodaschool.jp/study-guides/tsushinsei-juku-erabi/)
+  - [不登校 塾選びの基準](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
+  - [通信制高校 塾選び](https://kurodaschool.jp/study-guides/tsushinsei-juku-erabi/)
 
 ## 不登校 塾選びで確認すること：ペース・担当・進学先への接続
 
@@ -213,9 +208,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾は東大教育学部卒の塾長一人が、自宅からオンラインで全回担当します。料金は月額24,000円（面談のみ）から104,990円（面談＋授業・週3回）の5プランで入塾金はありません。
 
-- [不登校 塾選びの基準](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
-- [通信制高校 塾選び](https://kurodaschool.jp/study-guides/tsushinsei-juku-erabi/)
-- [料金・プラン](https://kurodaschool.jp/pricing/)
+  - [不登校 塾選びの基準](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
+  - [通信制高校 塾選び](https://kurodaschool.jp/study-guides/tsushinsei-juku-erabi/)
+  - [料金・プラン](https://kurodaschool.jp/pricing/)
 
 ## 不登校の塾はどこがいいか｜おすすめを比べる判断表
 
@@ -296,11 +291,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 学年・志望校・いまの答案のどれか1つを送るだけで、次に優先することを整理します。返信は黒田清友（東京大学教育学部卒）が直接、原則24時間以内に行います。
 
-- **通話なし**：フォームはテキストだけ。通話が苦手でも相談できます
-- **無理な勧誘はしない**：相談だけでも歓迎です。乗り換えを前提にした提案はしません
-- **24時間以内に返信**：LINEは原則24時間以内に黒田が直接返信します
-- **文面は入力済み**：下の文面が入った状態でLINEが開きます。送る前に直せます
-- **相談だけでもOK**：塾を変える・やめる前提でなくても構いません
+  - **通話なし**：フォームはテキストだけ。通話が苦手でも相談できます
+  - 塾選びの基準を比べたい： [不登校 塾選びの基準](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
+  - 中学生・高校生で進め方が違う点を確認したい： [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)／ [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)
+  - 高卒認定の道も検討したい： [不登校から高卒認定と大学受験](https://kurodaschool.jp/kousotsu-nintei/futoko-kousotsu/)
 
 この文面が入力済みで開きます（送る前に編集できます）
 
@@ -318,36 +312,21 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 不登校・通信制の新しい学習ガイド
 
-- [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)
-- [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)
-- [不登校の子の勉強と保護者の関わり方](https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/)
-- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
-- [高卒認定から大学受験](https://kurodaschool.jp/study-guides/futoko-kousotsu-nintei-daigaku/)
-- [通信制高校の単位・評定](https://kurodaschool.jp/study-guides/tsushinsei-tanni-hyotei/)
-- [通信制高校のレポートの進め方](https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/)
-- [通信制高校のスクーリング](https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/)
+  - [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)
+  - [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)
+  - [不登校の子の勉強と保護者の関わり方](https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/)
+  - [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
+  - [高卒認定から大学受験](https://kurodaschool.jp/study-guides/futoko-kousotsu-nintei-daigaku/)
+  - [通信制高校の単位・評定](https://kurodaschool.jp/study-guides/tsushinsei-tanni-hyotei/)
+  - [通信制高校のレポートの進め方](https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/)
+  - [通信制高校のスクーリング](https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/)
 
 料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
-## 不登校の相談先を、状況ごとに分けて読む
+## 無料教材「黒田塾 学び直し教室」
 
-このページは、不登校の子の学習支援全体の入口です。状況が絞れている場合は、専用のページから読むと確認事項が早く定まります。黒田塾の対応は学習支援と個別指導の範囲で、医療・診断・療育の専門性や効果の保証は謳いません。体調や心のケアは、主治医やスクールカウンセラーなど専門家の判断を優先してください。
+小中の学び直し、高校受験演習（公立・私立）、高校の授業・大学受験の基礎に使える無料プリントを、 [黒田塾 学び直し教室（無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で公開しています。
 
-- 高校受験の手続き（出席扱い・調査書）を確認したい： [不登校の高校受験で先に確認する手続き](https://kurodaschool.jp/koko-juken/futoko/)
-- 大学受験までの計画を立てたい： [オンライン塾で不登校から大学受験](https://kurodaschool.jp/online-juku/futoko/)／ [不登校からの大学受験（制度と出願）](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)
-- 勉強の遅れをどこから戻すか知りたい： [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)
-- 塾選びの基準を比べたい： [不登校 塾選びの基準](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
-- 中学生・高校生で進め方が違う点を確認したい： [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)／ [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)
-- 高卒認定の道も検討したい： [不登校から高卒認定と大学受験](https://kurodaschool.jp/kousotsu-nintei/futoko-kousotsu/)
+無料教材（学び直し教室）で基礎・演習を公開しており、本家（黒田塾）では一人ひとりの志望校・学力・弱点に合わせたオーダーメイド教材をさらに高いクオリティで制作して指導します。
 
-どこから読むか迷う場合は、公式LINEで学年と現在の状況を送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
-
-## 自宅で再開する入口に、無料の学び直しプリント
-
-学校に通いづらい時期は、まず自宅で短時間だけ手を動かせる教材があると再開しやすくなります。黒田塾の無料教材サイトでは、小中学生の学び直しを中心に高校受験・大学受験まで無料プリントを配布しています。無理のない量から始め、続けられそうなら本家の個別指導でペースと範囲を一緒に決めていきましょう。
-
-本家・黒田塾では、無料教材を入口としつつ、生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つけた課題を、そのまま個別最適化した教材と指導につなげられるのが本家の強みです。
-
-[黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）を見る ↗](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
-
-どのプリントから始めるか、次に何を固めるか迷う場合は、公式LINEから無料相談・相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+[教材プランを見る](https://kurodaschool.jp/materials/)・ [料金](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=free-materials&source=site#consultation-flow)

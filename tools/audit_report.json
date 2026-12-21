@@ -1,6 +1,6 @@
 {
-  "total_pages": 2416,
-  "indexable_pages": 2415,
+  "total_pages": 2905,
+  "indexable_pages": 2903,
   "total_checks": 82,
   "summary": {
     "PASS": 56
@@ -22,7 +22,7 @@
       "id": 2,
       "name": "sitemap.xml 妥当性",
       "status": "PASS",
-      "detail": "2415 URLs",
+      "detail": "2903 URLs",
       "samples": []
     },
     {
@@ -214,7 +214,7 @@
       "id": 26,
       "name": "記事見出しへの質問形式（？付きH2/H3）導入",
       "status": "PASS",
-      "detail": "質問見出しなし 0/385本",
+      "detail": "質問見出しなし 0/538本",
       "samples": []
     },
     {
@@ -222,14 +222,8 @@
       "id": 27,
       "name": "学習ガイドへの比較表（table）設置",
       "status": "PASS",
-      "detail": "tableなし 47/385本",
-      "samples": [
-        "/study-guides/chihou-kokuritsu-exam-guide/",
-        "/study-guides/chugaku-juken-chokuzen/",
-        "/study-guides/chugaku-kobetsu-hitsuyo/",
-        "/study-guides/chugaku-sho5-maniau/",
-        "/study-guides/coaching-juku-erabikata/"
-      ]
+      "detail": "tableなし 0/538本",
+      "samples": []
     },
     {
       "cat": "On-Page",
@@ -316,7 +310,7 @@
       "id": 38,
       "name": "学習ガイドの datePublished/dateModified 明示",
       "status": "PASS",
-      "detail": "日付なし 0/385本",
+      "detail": "日付なし 0/538本",
       "samples": []
     },
     {
@@ -340,7 +334,7 @@
       "id": 41,
       "name": "llms.txt 設置",
       "status": "PASS",
-      "detail": "25762 chars",
+      "detail": "27864 chars",
       "samples": []
     },
     {
@@ -348,7 +342,7 @@
       "id": 42,
       "name": "llms-full.txt（LLM向け全ページ要約集）設置",
       "status": "PASS",
-      "detail": "690613 chars",
+      "detail": "875652 chars",
       "samples": []
     },
     {
@@ -356,7 +350,7 @@
       "id": 43,
       "name": "llms.txt＋llms-full.txt の全ページ網羅率",
       "status": "PASS",
-      "detail": "未掲載 0/2415ページ",
+      "detail": "未掲載 0/2903ページ",
       "samples": []
     },
     {
@@ -364,7 +358,7 @@
       "id": 44,
       "name": "FAQPage JSON-LD 展開率",
       "status": "PASS",
-      "detail": "実装 2409/2415ページ",
+      "detail": "実装 2897/2903ページ",
       "samples": []
     },
     {
@@ -402,7 +396,7 @@
       "id": 47,
       "name": "Course/Offer スキーマ（料金・提供形態）",
       "status": "PASS",
-      "detail": "実装 11ページ",
+      "detail": "実装 1604ページ",
       "samples": []
     },
     {
@@ -410,9 +404,13 @@
       "id": 48,
       "name": "記事冒頭の結論・要点ブロック（AI引用向け）",
       "status": "PASS",
-      "detail": "冒頭要点なし 1/385本",
+      "detail": "冒頭要点なし 27/538本",
       "samples": [
-        "/study-guides/otona-eigo-manabinaoshi/"
+        "/study-guides/chihou-online-strategy/",
+        "/study-guides/chireki-ronjutsu-tensaku/",
+        "/study-guides/dokugaku-susumekata/",
+        "/study-guides/eigo-gaibu-kentei-nyushi/",
+        "/study-guides/eigo-kijutsu-tensaku/"
       ]
     },
     {
@@ -484,7 +482,7 @@
       "id": 57,
       "name": "llms-full.txt の必須セクション（料金・47都道府県・FAQ）",
       "status": "PASS",
-      "detail": "690613 chars に主要情報あり",
+      "detail": "875652 chars に主要情報あり",
       "samples": []
     },
     {
@@ -532,7 +530,7 @@
       "id": 63,
       "name": "facts.json（AI向け一次情報のJSON）",
       "status": "PASS",
-      "detail": "項目 43・料金5プラン",
+      "detail": "項目 45・料金5プラン",
       "samples": []
     },
     {
@@ -540,7 +538,7 @@
       "id": 64,
       "name": "全ページの SpeakableSpecification（h1・要点ボックス）",
       "status": "PASS",
-      "detail": "未実装 0/2415件",
+      "detail": "未実装 0/2903件",
       "samples": []
     },
     {
@@ -564,7 +562,7 @@
       "id": 67,
       "name": "各ページのMarkdown版（.md）と head の alternate リンク",
       "status": "PASS",
-      "detail": "未整備 0/2415件",
+      "detail": "未整備 0/2903件",
       "samples": []
     },
     {
@@ -572,7 +570,7 @@
       "id": 68,
       "name": "全ページにLINE相談リンク（1本以上・法務ページを除く）",
       "status": "PASS",
-      "detail": "LINEリンクなし 0/2415件",
+      "detail": "LINEリンクなし 0/2903件",
       "samples": []
     },
     {
@@ -580,7 +578,7 @@
       "id": 69,
       "name": "1ページ内のLINE接点3本以上（ヘッダー・本文中・固定バー）",
       "status": "PASS",
-      "detail": "3本未満 0/2415件",
+      "detail": "3本未満 0/2903件",
       "samples": []
     },
     {
@@ -588,7 +586,7 @@
       "id": 70,
       "name": "記事中盤〜FAQ前のLINE相談カード（読み終わる前の離脱対策）",
       "status": "PASS",
-      "detail": "未設置 0/2410件",
+      "detail": "未設置 0/2898件",
       "samples": []
     },
     {
@@ -596,7 +594,7 @@
       "id": 71,
       "name": "スマホ追従バーがHTMLに静的設置（JS無効でも表示・初回表示から押せる）",
       "status": "PASS",
-      "detail": "未設置 0/2412件",
+      "detail": "未設置 0/2900件",
       "samples": []
     },
     {
@@ -604,7 +602,7 @@
       "id": 72,
       "name": "カテゴリ別の相談テンプレ（oaMessageで文言プリフィル）",
       "status": "PASS",
-      "detail": "プリフィルなし 0/2415件",
+      "detail": "プリフィルなし 0/2903件",
       "samples": []
     },
     {
@@ -620,7 +618,7 @@
       "id": 74,
       "name": "心理的ハードルを下げる事実ベースのマイクロコピー（勧誘なし・直接返信・返信目安）",
       "status": "PASS",
-      "detail": "明示なし 0/2415件",
+      "detail": "明示なし 0/2903件",
       "samples": []
     },
     {
@@ -628,7 +626,7 @@
       "id": 75,
       "name": "学習ガイドの被リンク5本以上（発見性・評価の分散）",
       "status": "PASS",
-      "detail": "5本未満 0/385本",
+      "detail": "5本未満 0/538本",
       "samples": []
     },
     {
@@ -644,7 +642,7 @@
       "id": 77,
       "name": "学習ガイド同士の関連リンク（記事末3本以上・テーマで接続）",
       "status": "PASS",
-      "detail": "3本未満 0/385本",
+      "detail": "3本未満 0/538本",
       "samples": []
     },
     {
@@ -652,7 +650,7 @@
       "id": 78,
       "name": "facts.json の引用用Q&A（8問以上・出典つき）",
       "status": "PASS",
-      "detail": "965問",
+      "detail": "1348問",
       "samples": []
     },
     {
@@ -660,7 +658,7 @@
       "id": 79,
       "name": "学習ガイド一覧の ItemList 構造化（全記事・件数一致）",
       "status": "PASS",
-      "detail": "ItemList 385件 / 記事 385本",
+      "detail": "ItemList 538件 / 記事 538本",
       "samples": []
     },
     {
@@ -684,7 +682,7 @@
       "id": 82,
       "name": "llms-full.txt の引用用Q&A節（facts.json と同件数）",
       "status": "PASS",
-      "detail": "Q&A 965問 / facts.json 965問",
+      "detail": "Q&A 1348問 / facts.json 1348問",
       "samples": []
     }
   ],

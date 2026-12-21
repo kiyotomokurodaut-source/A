@@ -120,10 +120,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
-- [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)（共通テスト）
-- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)（共通テスト）
-- [旧帝大とは](https://kurodaschool.jp/study-guides/kyutei-towa/)（共通テスト）
+- [東大 共通テストボーダー 科類別](https://kurodaschool.jp/study-guides/todai-border/)（共通テスト・東大）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト・東大）
+- [共通テスト対策に塾は必要か](https://kurodaschool.jp/study-guides/kyotsu-juku-hitsuyo/)（共通テスト・東大）
+- [共通テスト後の東大](https://kurodaschool.jp/study-guides/kyotsu-after-todai/)（共通テスト・東大）
 
 ## 関連する学習ガイド
 

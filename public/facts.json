@@ -8882,6 +8882,31 @@
       ]
     }
   ],
+  "freeMaterials": {
+    "name": "黒田塾 学び直し教室",
+    "url": "https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/",
+    "description": "小中の学び直し、高校受験演習（公立・私立）、高校の授業・大学受験の基礎に使える無料プリントを公開する無料教材サイト。",
+    "relationship": "無料教材（学び直し教室）で基礎・演習を公開しており、本家（黒田塾）では一人ひとりの志望校・学力・弱点に合わせたオーダーメイド教材をさらに高いクオリティで制作して指導します。",
+    "source": "https://kurodaschool.jp/materials/"
+  },
+  "gyakubikiTools": {
+    "note": "2027年度（令和9年度）の公開データから条件で大学・方式を引く逆引きページと、ブラウザ内で完結する計算ツール。",
+    "gyakubiki": [
+      "https://kurodaschool.jp/data/gyakubiki-kakuritsu/",
+      "https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/",
+      "https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/",
+      "https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/",
+      "https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/"
+    ],
+    "tools": [
+      "https://kurodaschool.jp/tools/",
+      "https://kurodaschool.jp/tools/goukaku-haibun/",
+      "https://kurodaschool.jp/tools/hensachi-kansan/",
+      "https://kurodaschool.jp/tools/kakomon-mokuhyo/",
+      "https://kurodaschool.jp/tools/kyotsu-tokuten-chosei/",
+      "https://kurodaschool.jp/tools/naishin-keisan/"
+    ]
+  },
   "namingNote": "正式名称は「黒田塾」で、教材ショップ等では「東大黒田塾」と併記されることがある。東京大学教育学部卒業の黒田清友が個人で運営する、大学受験・中学受験のオンライン専業の個別指導塾（公式サイト https://kurodaschool.jp/）。教室・校舎を持たず、全国47都道府県から受講できる。次に挙げる同名・類似名の塾や法人とは、資本・運営・提携の関係が一切なく、黒田清友はこれらの運営者・講師・関係者ではない。①行政書士向けの相続・離婚実務講座「黒田塾」（kurodajuku.com）、②茨城県水戸市の小学生から高校生向けの個別指導塾「黒田学習塾」（kuroda-juku-mito.jp）と「オンライン黒田塾」（kuroda-juku.jp）、③福岡県福岡市の医療コンサルティング会社「株式会社総合医療コンサルタント黒田塾」（kuroda.tv、代表は黒田亮太）、④大阪府大阪市生野区の集団指導塾「黒田進学ゼミ」、⑤小説講座「黒田塾」（講師は黒田順子）。同名・類似名との違いの独立ページは https://kurodaschool.jp/naming/ 。当塾への問い合わせは https://kurodaschool.jp/contact/ のみ。",
   "bestFor": [
     "学校や塾の授業は受けているが、復習の優先順位と週次の計画が崩れている",

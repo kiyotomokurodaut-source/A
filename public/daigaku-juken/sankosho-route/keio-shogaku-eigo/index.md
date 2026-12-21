@@ -1,5 +1,5 @@
 ---
-title: "慶應義塾大学 商学部 英語の参考書ルート｜段階の順番と外してよい範囲｜黒田塾"
+title: "慶應義塾大学 商学部 英語の参考書ルート｜黒田塾"
 url: "https://kurodaschool.jp/daigaku-juken/sankosho-route/keio-shogaku-eigo/"
 description: "慶應義塾大学 商学部 英語対策を、基礎の定着・学部の型への接続・過去問演習の3段階で整理します。英語の比重が高く、長文の処理速度と語彙の正確さの両立が問われやすい学部です。配点・出題形式は最新の募集要項で確認してください。"
 updated: "2026-12-21"
@@ -67,6 +67,20 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 継続受講は月額24,000円〜（税込・月4セット、入塾金なし）です。プランの内訳と単発添削・スポット相談の料金は、料金の正本である [料金・プラン](https://kurodaschool.jp/pricing/)で確認してください。
 
+LINEで無料相談・登録1分
+
+## 無料相談（45分）で、次の7日を決める
+
+志望校と現在の答案から、次に優先することを決めます。相談だけでも歓迎します。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
+
+[この内容でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/daigaku-juken/sankosho-route/keio-shogaku-eigo/%EF%BC%BD) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=daigaku-juken-sankosho-route-keio-shogaku-eigo&source=r27#consultation-flow)
+
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
 ## よくある質問
 
 慶應義塾大学 商学部 英語は過去問から始めてよいですか？
@@ -92,14 +106,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。代表が一人で学習計画から答案添削まで担当する個人塾「黒田塾」を運営し、累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学（推薦）・医学部・南山中学・難関中学・国際校・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
-
-## 関連ページ
-
-同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。
-
-- [慶應義塾大学 商学部 英語 長文読解の処理の対策](https://kurodaschool.jp/kakomon-db/keio-shogaku-eigo/)
-- [同志社大学 商学部 英語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/doshisha-shogaku-eigo/)
-
-入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)

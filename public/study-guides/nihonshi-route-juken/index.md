@@ -169,7 +169,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%20%E6%97%A5%E6%9C%AC%E5%8F%B2%20%E5%8F%82%E8%80%83%E6%9B%B8%E3%83%AB%E3%83%BC%E3%83%88%EF%BD%9C%E9%80%9A%E5%8F%B2%E3%81%A8%E8%AB%96%E8%BF%B0%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%20%E6%97%A5%E6%9C%AC%E5%8F%B2%20%E5%8F%82%E8%80%83%E6%9B%B8%E3%83%AB%E3%83%BC%E3%83%88%EF%BD%9C%E9%80%9A%E5%8F%B2%E3%81%A8%E8%AB%96%E8%BF%B0%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/nihonshi-route-juken/%EF%BC%BD) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
 ## よくある質問
 
@@ -209,17 +209,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [日本史の参考書ルートと個別指導](https://kurodaschool.jp/online-juku/nihonshi-sankosho/)
-- [早慶日本史の塾](https://kurodaschool.jp/specialty/sokei-nihonshi/)
-- [共通テスト日本史の対策](https://kurodaschool.jp/kyotsu/nihonshi/)
-- [日本史の参考書ルートと個別指導](https://kurodaschool.jp/online-juku/nihonshi-sankosho/)
-- [大学受験 世界史 参考書ルート](https://kurodaschool.jp/study-guides/sekaishi-route-juken/)
-- [共通テスト後 1か月](https://kurodaschool.jp/study-guides/kyotsu-after-1month/)
-- [東大 二次直前1か月](https://kurodaschool.jp/study-guides/niji-1month-todai/)
-- [早慶 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-sokei/)
-- [学習ガイド一覧](https://kurodaschool.jp/study-guides/)
-- [オンライン塾（大学群・目的別トップ）](https://kurodaschool.jp/online-juku/)
-- [料金・プラン](https://kurodaschool.jp/pricing/)
+- [日本史論述の書き方と対策](https://kurodaschool.jp/study-guides/nihonshi-ronjutsu-taisaku/)（日本史・小論文）
+- [地歴論述の添削なら黒田塾](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)（日本史・小論文）
+- [小論文対策](https://kurodaschool.jp/study-guides/shoronbun-sogogata/)（小論文）
+- [小論文の書き方](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)（小論文）
 
 ## この記事の著者
 

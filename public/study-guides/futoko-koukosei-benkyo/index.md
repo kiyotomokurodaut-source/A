@@ -65,11 +65,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [不登校の子の勉強と保護者の関わり方](https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/)
 - [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
 
-## 高校生は、単位の見通しと受験科目を分けて相談する
+## 黒田塾の進め方と料金
 
 不登校の高校生の場合、相談で先に分けるのは「在籍校の単位・卒業の見通し」と「大学受験の科目準備」です。単位の条件は在籍校が決めるため塾では判断できませんが、確認した条件をもとに、受験科目に使える時間を逆算して学習計画と答案添削を組み立てます。担当は東大教育学部卒の塾長一人です。
 
-中学生の進め方は [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)、学習支援全体の入口は [不登校の子のオンライン塾](https://kurodaschool.jp/futoko/)にまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。対応は学習支援・個別指導の範囲で、医療・診断・効果の保証は謳いません。相談だけでも歓迎で、無理な勧誘はしません。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+中学生の進め方は [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)、学習支援全体の入口は [不登校の子のオンライン塾](https://kurodaschool.jp/futoko/)にまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
 
 ## 単位の確保と大学受験を分けて計画する
 
@@ -82,6 +82,28 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 「不登校の高校生の勉強」の準備で教材に迷ったら、 [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)から始めてください。解ける・止まるの境目が分かるだけでも、次の一歩は決めやすくなります。
 
 位置づけは明確で、無料教材＝入口、本家ではオーダーメイド教材をさらに高いクオリティで作ります。志望校や現在の答案に合わせた教材と指導が必要になったら、 [公式LINE](https://lin.ee/VKV65IQ)で状況を送ってください。相談だけでも歓迎で、無理な勧誘はしません。
+
+LINEで無料相談・登録1分
+
+## この記事の内容を、自分の答案で確かめる
+
+読んで分かったつもりになっていないかを、答案と計画で確認します。記事をそのまま当てはめる必要はありません。
+
+- 無理な勧誘はしません（相談だけでも歓迎）
+- 東大教育学部卒の黒田が直接返信（原則24時間以内）
+- 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
+
+[この内容でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%B8%8D%E7%99%BB%E6%A0%A1%E3%81%AE%E9%AB%98%E6%A0%A1%E7%94%9F%E3%81%AE%E5%8B%89%E5%BC%B7%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/futoko-koukosei-benkyo/%EF%BC%BD) [フォームで相談する（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-futoko-koukosei-benkyo&source=r27#consultation-flow)
+
+無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
+
+## 不登校の高校生の勉強は、何から確認すればいいですか？
+
+不登校の高校生の勉強で迷ったときは、結論を先に決めず、公式の募集要項と自分の記録（模試・過去問・成績）を並べて確認します。不登校の高校生の勉強は、卒業に必要な単位の見通しと、大学受験の準備を分けて設計します。確認した日付と参照先を1枚のメモに残しておくと、あとで同じ点で迷いません。
+
+進め方は3段階です。①不登校の高校生の勉強に関係する要項の項目（科目・配点・日程・出願条件）を書き出す。②模試や過去問の記録と突き合わせ、足りない部分を特定する。③次の7日で変える行動を1つに決める。この順番なら、情報を集めただけで終わらず、次の学習に移れます。
+
+確認の結果、読み方や優先順位に迷いが残るときは、志望校名と現在の成績・答案を添えて相談してください。黒田塾では45分の無料相談で、今の状況から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。
 
 ## よくある質問
 
@@ -108,6 +130,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=study-guides-futoko-koukosei-benkyo)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-koukosei-benkyo&source=site#consultation-flow)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)（）
+- [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)（）
+- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)（）
+- [直前期に捨てる問題の決め方](https://kurodaschool.jp/study-guides/chokuzen-suteru-mondai/)（）
 
 ## この記事の著者
 

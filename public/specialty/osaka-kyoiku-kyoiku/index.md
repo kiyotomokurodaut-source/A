@@ -1,5 +1,5 @@
 ---
-title: "大阪教育大教育学部の参考書ルート｜課程・専攻で変わる二次科目の確認｜黒田塾"
+title: "二次科目の確認｜大阪教育大教育学部の参考書ルート｜黒田塾"
 url: "https://kurodaschool.jp/specialty/osaka-kyoiku-kyoiku/"
 description: "大阪教育大学教育学部の受験対策。小論文・面接と教科の基礎を、共通テストと二次の両面から仕上げる。2027年度の募集要項で配点と科目を確認し、東大教育学部卒の塾長が計画と答案添削を一人で担当します。45分の無料相談あり。"
 updated: "2026-12-20"
@@ -216,7 +216,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A4%A7%E9%98%AA%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%A6%E6%95%99%E8%82%B2%E5%AD%A6%E9%83%A8%E5%AF%BE%E7%AD%96%EF%BD%9C%E6%9D%B1%E5%A4%A7%E5%8D%92%E5%A1%BE%E9%95%B7%E3%81%8C%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%B0%8E%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A4%A7%E9%98%AA%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%A6%E6%95%99%E8%82%B2%E5%AD%A6%E9%83%A8%E5%AF%BE%E7%AD%96%EF%BD%9C%E6%9D%B1%E5%A4%A7%E5%8D%92%E5%A1%BE%E9%95%B7%E3%81%8C%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%B0%8E%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/osaka-kyoiku-kyoiku/%EF%BC%BD) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
 ## 大阪教育大学教育学部にしか書けない事実（所在地・構成・方式の構造）
 
@@ -289,21 +289,6 @@ LINEで無料相談・登録1分
 まずは公式LINEで、志望学部と現在の答案・模試の結果を送ってください。相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで相談する](https://lin.ee/VKV65IQ)
 
 料金は [料金ページ](https://kurodaschool.jp/pricing/)で確認してください。
-
-## 大阪教育大教育学部の配点確認は、大阪大学データと得点配分ツールで
-
-大阪教育大教育学部の対策では、科目ごとの配点を先に確かめてから演習量を配分するのが近道です。大阪大学のデータページと計算ツールを合わせて使うと、目標点の置き方が具体的になります。
-
-- [大阪大学2027｜学部別個別テストの配点と日程](https://kurodaschool.jp/data/osaka-2027/)
-- [阪大理系数学｜2019〜2026年40問の分野別データ](https://kurodaschool.jp/data/osaka-rikei-math/)
-- [大阪大学対策の全体像](https://kurodaschool.jp/specialty/osaka/)
-- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
-- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
-- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
-- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
-- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
-
-集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
 
 ## よくある質問
 
@@ -381,3 +366,18 @@ LINEで無料相談・登録1分
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 大阪教育大教育学部の配点確認は、大阪大学データと得点配分ツールで
+
+大阪教育大教育学部の対策では、科目ごとの配点を先に確かめてから演習量を配分するのが近道です。大阪大学のデータページと計算ツールを合わせて使うと、目標点の置き方が具体的になります。
+
+- [大阪大学2027｜学部別個別テストの配点と日程](https://kurodaschool.jp/data/osaka-2027/)
+- [阪大理系数学｜2019〜2026年40問の分野別データ](https://kurodaschool.jp/data/osaka-rikei-math/)
+- [大阪大学対策の全体像](https://kurodaschool.jp/specialty/osaka/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。

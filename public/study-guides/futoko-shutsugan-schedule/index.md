@@ -120,10 +120,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [不登校からの大学受験｜制度と出願資格](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)（不登校）
-- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（通信制）
-- [出願手続きの進め方｜書類と締切](https://kurodaschool.jp/study-guides/shutsugan-tetsuzuki/)（出願）
-- [不登校の勉強の遅れを取り戻す進め方](https://kurodaschool.jp/study-guides/futoko-benkyo-saikai/)（不登校）
+- [MARCH対策の塾の選び方](https://kurodaschool.jp/study-guides/march-juku-choosing/)（計画・出願）
+- [全統模試の復習](https://kurodaschool.jp/study-guides/zentou-moshi-review/)（計画）
+- [予習シリーズの対策と受けた後の進め方](https://kurodaschool.jp/study-guides/yoshu-series/)（計画）
+- [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
 
 ## 関連する学習ガイド
 

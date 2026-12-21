@@ -131,10 +131,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [共通テスト自己採点後の出願判断｜国公立・私大の決め方](https://kurodaschool.jp/study-guides/kyotsu-self-scoring/)（共通テスト）
-- [共通テスト利用入試の仕組みと併願戦略｜出願の決め方](https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/)（共通テスト）
-- [共通テスト後の切り替え方｜二次対策への移行手順](https://kurodaschool.jp/study-guides/kyotsu-after-switch/)（共通テスト）
-- [共通テストのマークミスを防ぐ](https://kurodaschool.jp/study-guides/kyotsu-mark-sheet/)（共通テスト）
+- [東北大 共通テストボーダー 川内・青葉山](https://kurodaschool.jp/study-guides/tohoku-border/)（共通テスト）
+- [東大 共通テストボーダー 科類別](https://kurodaschool.jp/study-guides/todai-border/)（共通テスト）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
+- [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)（共通テスト）
 
 ## 関連する学習ガイド
 

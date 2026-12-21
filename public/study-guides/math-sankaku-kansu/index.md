@@ -130,10 +130,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [場合の数と確率が苦手な人の戻り方](https://kurodaschool.jp/study-guides/math-kakuritsu/)（数学）
-- [数列が苦手な人の戻り方](https://kurodaschool.jp/study-guides/math-suretsu/)（数学）
-- [共通テスト数学II・B・Cの対策](https://kurodaschool.jp/study-guides/kyotsu-math-2bc/)（共通テスト）
-- [数学の自力で解く力の付け方](https://kurodaschool.jp/study-guides/math-self-solve/)（数学）
+- [何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/)（）
+- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
+- [地方から二次試験を受けに行く準備](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)（）
+- [MARCHの目標得点の置き方](https://kurodaschool.jp/study-guides/march-passing-score/)（）
 
 ## 関連する学習ガイド
 
@@ -165,7 +165,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E6%95%B0%E5%AD%A6%E3%81%AE%E4%B8%89%E8%A7%92%E9%96%A2%E6%95%B0%E3%81%8C%E8%8B%A6%E6%89%8B%E3%81%A7%E3%81%99%E3%80%82%E6%88%BB%E3%82%8A%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Fmath-sankaku-kansu%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-math-sankaku-kansu&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E6%95%B0%E5%AD%A6%E3%81%AE%E4%B8%89%E8%A7%92%E9%96%A2%E6%95%B0%E3%81%8C%E8%8B%A6%E6%89%8B%E3%81%A7%E3%81%99%E3%80%82%E6%88%BB%E3%82%8A%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Fmath-sankaku-kansu%2F%EF%BC%BD%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/math-sankaku-kansu/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-math-sankaku-kansu&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／東大卒の黒田が直接返信（原則24時間以内）
 
@@ -179,7 +179,7 @@ LINEで無料相談・登録1分
 - **オンラインで集中して受けられるか**授業は90分です。画面共有で手元の答案を見ながら進めます。相談そのものは、テキストのみでも構いません。
 - **費用がどこまでかかるか読めるか**継続受講は月額24,000円〜（税込・月4セット）。必要な量が少なければ、その分のプランを案内します。契約前の確認事項は先に共有します。入る前に確かめたい場合は、 [無料で全文を読める英単語帳](https://kurodaschool.jp/materials/)や [学習見本PDF](https://kurodaschool.jp/downloads/learning-check-4.pdf)を登録なしで使えます。
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%B8%89%E8%A7%92%E9%96%A2%E6%95%B0%E3%81%8C%E8%8B%A6%E6%89%8B%E3%81%AA%E4%BA%BA%E3%81%AE%E6%88%BB%E3%82%8A%E6%96%B9%EF%BD%9C%E4%B8%89%E8%A7%92%E6%AF%94%E3%81%8B%E3%82%89%E3%81%AE%E7%9B%B4%E3%81%97%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E6%95%B0%E5%AD%A6%E3%81%AE%E4%B8%89%E8%A7%92%E9%96%A2%E6%95%B0%E3%81%8C%E8%8B%A6%E6%89%8B%E3%81%A7%E3%81%99%E3%80%82%E6%88%BB%E3%82%8A%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Fmath-sankaku-kansu%2F%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-math-sankaku-kansu&source=r28anx#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E4%B8%89%E8%A7%92%E9%96%A2%E6%95%B0%E3%81%8C%E8%8B%A6%E6%89%8B%E3%81%AA%E4%BA%BA%E3%81%AE%E6%88%BB%E3%82%8A%E6%96%B9%EF%BD%9C%E4%B8%89%E8%A7%92%E6%AF%94%E3%81%8B%E3%82%89%E3%81%AE%E7%9B%B4%E3%81%97%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E6%95%B0%E5%AD%A6%E3%81%AE%E4%B8%89%E8%A7%92%E9%96%A2%E6%95%B0%E3%81%8C%E8%8B%A6%E6%89%8B%E3%81%A7%E3%81%99%E3%80%82%E6%88%BB%E3%82%8A%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%9A%2Fstudy-guides%2Fmath-sankaku-kansu%2F%EF%BC%BD%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/math-sankaku-kansu/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-math-sankaku-kansu&source=r28anx#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
 

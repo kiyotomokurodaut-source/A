@@ -3669,3 +3669,16 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 4. 残る重複の正本決定→301は本人判断（/suisen 15↔/specialty/*-suisen 53 等）。津田塾・日本女子の重複分離は誤記修正後。
 5. 第96弾で /data/ 参照を6ページに追加したが、/data/ 一覧30本のうち未リンクのデータがまだ多い。
 6. 既知のベースラインFAIL：s80_pillars・s80_tech_audit（/todai-juku/ 不在）・s83_wire（pillar:2・specialty_hub:1）。
+
+---
+
+## 第98弾（2026-12-21）: Muse r397統合（sitemap 2,903）の上で全監査PASS＋無料教材導線・Dataset CC BY・逆引き・ツール・用語ハブを反映
+
+- 起点: origin/main d0a92185（r397統合: 9ウェーブ・重複id解消・sitemap 2903）を取得。r397は統合時点で aio 68 PASS/4 FAIL・deep 44 PASS/4 FAIL・重量超過1,654ページ等の退行があったため、既存ツール再実行＋第98弾の修復スクリプトで全監査PASSへ戻した。
+- 実行順: enrich_entity_r24 → line_cro_r27 → guides_itemlist_r31 → related_links_r31 → r101_line_markers → table_class_r34 → netlify_prepare_r17 → s98_nestedfix（文書二重化4ページ）→ s98_repair_core → s98_dates → s98_quality → s98_slim（/study-guides/・/online-juku/sokei/ の重量）→ s98_guides（187ガイドの質問見出し・3,000字）→ s98_islands（s58/s59）→ s98_titles → s98_free → s98_datasets（38データ）→ s98_terms（72語）→ ga4_r28 → s98_struct_fix → s98_wide（32title）→ s98_inlinejs（5ページのJS外部化）→ s98_links2（被リンク補強）→ 手動: dup H2・FAQPage重複・for-parents日付・/daigaku-juken/・/futoko/ の重複末尾除去 → build。
+- 第98弾の反映:
+  - 無料教材「黒田塾 学び直し教室」(https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/) の宣伝節を /・/materials/・/pricing/・/study-guides/・/futoko/・/chugaku-juken/・/moshi/ に追加（無料教材で基礎・演習、本家は志望校・学力・弱点に合わせたオーダーメイド教材をさらに高いクオリティで制作）、全ページの共通フッターにリンク1本、llms.txt（1行）・llms-full.txt・facts.json（freeMaterials）に反映。
+  - /data/*（38本）に schema.org/Dataset（name, description, creator, license CC BY 4.0, distribution=実在の data.json/data.csv, temporalCoverage, variableMeasured）と、本文に「データのライセンスと引用」（CC BY 4.0＋引用HTMLスニペット）を追加。
+  - 逆引き（r397g）/tools（r397h）はMuse実装を活かし、Dataset・引用・リンク・監査を整備。/terms/ 72語に「誰が使うか／混同しやすい語／関連する入試制度／該当する大学の例」節を追加。
+- 監査結果（2026-12-21時点・ローカル）: build --check PASS（sitemap 2,903 URL）／seo_aio_meo_audit 82 PASS・0 WARN・0 FAIL／seo_deep_audit_r32 62 PASS・0 WARN・0 FAIL／s58 PASS／s59 PASS／seo_guard_r17 errors 0／validate_release_r23 OK（2,905ページ）／table_class_r34 --check 0／cite_lint 0／title_sim 0.71以上 0件／linkgraph 被リンク0/1/2=0／llms.txt 49,920B（≤50,000B）／4塾名 0／「第◯弾」HTML 0／「二次試験の理科は除きます」維持。
+- 備考: 重量対策として /study-guides/ のr17-guide-card preview（article→a）短縮・重複節除去、/online-juku/sokei/・/juku/ の一部CSSリンク除去、5ページのインラインJSを /assets/s98-js-*.js へ外部化（_headers 再生成）。

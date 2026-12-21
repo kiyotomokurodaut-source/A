@@ -2,12 +2,12 @@
 title: "大学受験の面接でよく聞かれる質問20｜答え方の型と準備｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/mensetsu-shitsumon/"
 description: "大学受験の面接でよく聞かれる質問20個を、志望理由・高校生活・自分自身・学問と時事・入学後の5系統に分けて整理します。答えの型、深掘りへの備え、詰まったときの立て直し方、練習の進め方までまとめました。"
-updated: "2026-12-03"
+updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大学受験の面接で聞かれる質問は、5つの系統に分けて準備する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月3日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月17日
 
 面接で聞かれる質問は、大学や学部が違っても、聞きたいことの系統はほぼ共通しています。質問を一つずつ丸暗記するより、系統ごとに話す材料を用意しておくと、聞かれ方が変わっても答えを組み替えられます。この記事では、よく聞かれる質問20個を5系統に分けて並べ、答えの型と練習の進め方を整理します。
 
@@ -135,7 +135,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・いまの課題を送るだけで、学習の優先順位を整理
 
-[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=mensetsu-shitsumon&source=r27#consultation-form)
+[自分の条件でLINE相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%81%A8%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/mensetsu-shitsumon/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=mensetsu-shitsumon&source=r27#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額24,000円〜（税込・月4セット）
 
@@ -173,10 +173,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [高校受験の面接対策](https://kurodaschool.jp/study-guides/koukou-mensetsu/)（面接）
-- [公募推薦に強い黒田塾](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)（面接）
-- [小論文の書き方](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)（小論文）
-- [志望理由書の添削なら黒田塾](https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/)（小論文）
+- [医学部 再受験](https://kurodaschool.jp/study-guides/saijuken-igaku/)（面接）
+- [面接対策 塾](https://kurodaschool.jp/study-guides/mensetsu-taisaku-juku/)（面接）
+- [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)（面接）
+- [教育学部志望の小論文・面接対策](https://kurodaschool.jp/study-guides/kyoiku-gakubu-shoronbun/)（面接）
 
 ## 関連する学習ガイド
 

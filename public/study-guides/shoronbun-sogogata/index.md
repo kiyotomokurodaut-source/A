@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 小論文は、総合型・学校推薦型でも「構成」と「根拠」で差がつく。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
 
 総合型選抜や学校推薦型選抜の小論文は、一般選抜の小論文とは違う準備が必要です。志望理由や自分の経験を、根拠とともに筋道立てて書く力が問われます。この記事では、小論文の書き方を構成から順番に整理します。
 
@@ -131,7 +131,7 @@ LINEで無料相談・登録1分
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
 - 学年・志望校・模試の結果を送るだけで、学習の優先順位を整理
 
-[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%B0%8F%E8%AB%96%E6%96%87%E5%AF%BE%E7%AD%96%EF%BD%9C%E7%B7%8F%E5%90%88%E5%9E%8B%E3%83%BB%E5%AD%A6%E6%A0%A1%E6%8E%A8%E8%96%A6%E5%9E%8B%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9%E3%81%A8%E6%A7%8B%E6%88%90%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
+[LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%B0%8F%E8%AB%96%E6%96%87%E5%AF%BE%E7%AD%96%EF%BD%9C%E7%B7%8F%E5%90%88%E5%9E%8B%E3%83%BB%E5%AD%A6%E6%A0%A1%E6%8E%A8%E8%96%A6%E5%9E%8B%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9%E3%81%A8%E6%A7%8B%E6%88%90%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/shoronbun-sogogata/%EF%BC%BD) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
 ## 関連テーマ：小論文対策と合わせて確認する
 
@@ -172,13 +172,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [小論文の書き方（基本）](https://kurodaschool.jp/study-guides/shoronbun-kakikata/)
-- [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)
-- [面接対策](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)
-- [推薦入試と塾](https://kurodaschool.jp/study-guides/suisen-juku-hikaku/)
-- [公募推薦の対策](https://kurodaschool.jp/study-guides/koubo-suisen-taisaku/)
-- [学習ガイド一覧](https://kurodaschool.jp/study-guides/)
-- [料金・プラン](https://kurodaschool.jp/pricing/)
+- [社会人の大学院受験](https://kurodaschool.jp/study-guides/shakaijin-daigakuin-juken/)（小論文）
+- [大学受験 世界史 参考書ルート](https://kurodaschool.jp/study-guides/sekaishi-route-juken/)（小論文）
+- [世界史論述の書き方と対策](https://kurodaschool.jp/study-guides/sekaishi-ronjutsu-taisaku/)（小論文）
+- [早慶 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-sokei/)（小論文）
 
 ## この記事の著者
 
