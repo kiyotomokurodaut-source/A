@@ -155,3 +155,5 @@ LINEで無料相談・登録1分
 > 「数学型で受験できる文系学部」（黒田塾、https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/）／CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）
 
 数値は各ページの公式要項・入試問題に基づき、黒田塾が整理したものです。年度や方式は必ず最新の公式発表と照らして確認してください。詳しい使い方は [公開データ一覧](https://kurodaschool.jp/data/)からたどれます。
+
+自分の現在地から順番を決めたい場合は、 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=data-gyakubiki-sugaku-gata-bunkei)ところから始めてください。結果をもとに、公式LINEで無料相談・相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。

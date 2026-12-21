@@ -175,3 +175,5 @@ LINEで無料相談・登録1分
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 年間の学習計画と勉強法は [共通テスト地理の勉強法と年間計画](https://kurodaschool.jp/study-guides/kyotsu-chiri/)にまとめています（このページは共通テスト地理の配点・時間配分・解き方の正本です）。
+
+自分の現在地から順番を決めたい場合は、 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-chiri)ところから始めてください。結果をもとに、公式LINEで無料相談・相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。

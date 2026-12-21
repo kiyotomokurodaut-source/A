@@ -197,3 +197,5 @@ LINEで無料相談・登録1分
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 答案の書き方そのものを点検する場合は、 [受かる答案と落ちる答案の違い](https://kurodaschool.jp/kijutsu/ukaru-toan/)をご覧ください。
+
+自分の現在地から順番を決めたい場合は、 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kijutsu-youyaku)ところから始めてください。結果をもとに、公式LINEで無料相談・相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。

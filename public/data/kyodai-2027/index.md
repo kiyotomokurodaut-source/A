@@ -190,3 +190,5 @@ Web出願登録・入学検定料納入期間と出願書類受理期間は令�
 > 「京都大学 令和9年度 一般選抜 配点・日程データ」（黒田塾、https://kurodaschool.jp/data/kyodai-2027/）／CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）
 
 数値は各ページの公式要項・入試問題に基づき、黒田塾が整理したものです。年度や方式は必ず最新の公式発表と照らして確認してください。詳しい使い方は [公開データ一覧](https://kurodaschool.jp/data/)からたどれます。
+
+自分の現在地から順番を決めたい場合は、 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=data-kyodai-2027)ところから始めてください。結果をもとに、公式LINEで無料相談・相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。

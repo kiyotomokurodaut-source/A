@@ -191,3 +191,5 @@ LINEで無料相談・登録1分
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 級ごとの位置づけを大学受験の利用条件とあわせて確認する場合は、 [英検級別の大学受験利用](https://kurodaschool.jp/eiken-riyou/kyu-betsu/)をご覧ください。
+
+自分の現在地から順番を決めたい場合は、 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=eiken-riyou-jun1kyu-2kyu)ところから始めてください。結果をもとに、公式LINEで無料相談・相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。

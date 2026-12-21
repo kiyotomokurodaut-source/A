@@ -150,3 +150,9 @@ LINEで無料相談・登録1分
 暗記の維持は [暗記の基本](https://kurodaschool.jp/study-guides/anki-no-kihon/)、英語を学び直す場合は [社会人のTOEIC勉強](https://kurodaschool.jp/study-guides/shakaijin-toeic-benkyo/)も参照してください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 学び直しの現在地を無料教材で測る
+
+学び直しは最初から全部を解き直すより、つまずきの場所を特定する方が先です。無料教材を入口に現在地を測り、戻るべき範囲を絞ってください。 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で、まず現在地とつまずきを見つけてください。
+
+位置づけは明確で、無料教材＝入口、本家・黒田塾では生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つけた課題を、そのまま個別最適化した教材と指導につなげられるのが本家の強みです。

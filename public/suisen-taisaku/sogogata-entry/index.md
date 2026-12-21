@@ -189,3 +189,5 @@ LINEで無料相談・登録1分
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 総合型選抜と一般入試を並行させる設計を確認する場合は、 [総合型選抜の3要素と一般入試の並行設計](https://kurodaschool.jp/suisen/sogogata-sekkei/)をご覧ください。
+
+自分の現在地から順番を決めたい場合は、 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=suisen-taisaku-sogogata-entry)ところから始めてください。結果をもとに、公式LINEで無料相談・相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。

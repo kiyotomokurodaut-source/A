@@ -802,3 +802,9 @@ LINEで無料相談・登録1分
 - [地方国立大学の受験対策](https://kurodaschool.jp/study-guides/chihou-kokuritsu-exam-guide/)
 - [足切りとは](https://kurodaschool.jp/terms/ashikiri/)
 - [滑り止めとは](https://kurodaschool.jp/terms/suberidome/)
+
+## 塾を決める前に、無料プリントで現在地を見る
+
+塾選びや立て直しの前に、無料プリントで「どこで止まっているか」を確かめると、頼むべき指導の範囲が具体的になります。 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で、まず現在地とつまずきを見つけてください。
+
+位置づけは明確で、無料教材＝入口、本家・黒田塾では生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つけた課題を、そのまま個別最適化した教材と指導につなげられるのが本家の強みです。

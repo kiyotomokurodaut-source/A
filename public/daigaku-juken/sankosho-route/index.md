@@ -251,3 +251,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [京都大学 法学部 英語の参考書ルートの確認](https://kurodaschool.jp/daigaku-juken/sankosho-route/kyodai-hogaku-eigo/)
 - [立命館大学 法学部 国語の参考書ルート](https://kurodaschool.jp/daigaku-juken/sankosho-route/ritsumeikan-hogaku-kokugo/)
+
+## 基礎の抜けを無料プリントで確かめてから計画を組む
+
+大学受験の計画は、前提の基礎がどこまで固まっているかで変わります。無料プリントで抜けを確認し、戻る範囲を決めてから科目配分を組んでください。 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で、まず現在地とつまずきを見つけてください。
+
+位置づけは明確で、無料教材＝入口、本家・黒田塾では生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つけた課題を、そのまま個別最適化した教材と指導につなげられるのが本家の強みです。

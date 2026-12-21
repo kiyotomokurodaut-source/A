@@ -180,3 +180,9 @@ LINEで無料相談・登録1分
 制度と出願資格の全体像は [不登校からの大学受験](https://kurodaschool.jp/study-guides/futoko-daigaku-juken/)で確認してください。
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=study-guides-futoko-mensetsu-tsutaekata)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 学び直しの現在地を無料教材で測る
+
+学び直しは最初から全部を解き直すより、つまずきの場所を特定する方が先です。無料教材を入口に現在地を測り、戻るべき範囲を絞ってください。 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で、まず現在地とつまずきを見つけてください。
+
+位置づけは明確で、無料教材＝入口、本家・黒田塾では生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つけた課題を、そのまま個別最適化した教材と指導につなげられるのが本家の強みです。
