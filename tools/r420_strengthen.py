@@ -35,7 +35,7 @@ log = []
 p = ROOT / "specialty/meiji/index.html"
 t = p.read_text(encoding="utf-8")
 OLD_T = "明治大学｜明治受験の個別指導・対策｜黒田塾"
-NEW_T = "明治大学の塾｜明治受験の個別指導・専門対策｜黒田塾"
+NEW_T = "明治大学対策の塾｜明治受験の個別指導｜黒田塾"
 if OLD_T in t:
     n = t.count(OLD_T)
     p.write_text(t.replace(OLD_T, NEW_T), encoding="utf-8")

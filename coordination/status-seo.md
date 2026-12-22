@@ -3682,3 +3682,9 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
   - 逆引き（r397g）/tools（r397h）はMuse実装を活かし、Dataset・引用・リンク・監査を整備。/terms/ 72語に「誰が使うか／混同しやすい語／関連する入試制度／該当する大学の例」節を追加。
 - 監査結果（2026-12-21時点・ローカル）: build --check PASS（sitemap 2,903 URL）／seo_aio_meo_audit 82 PASS・0 WARN・0 FAIL／seo_deep_audit_r32 62 PASS・0 WARN・0 FAIL／s58 PASS／s59 PASS／seo_guard_r17 errors 0／validate_release_r23 OK（2,905ページ）／table_class_r34 --check 0／cite_lint 0／title_sim 0.71以上 0件／linkgraph 被リンク0/1/2=0／llms.txt 49,920B（≤50,000B）／4塾名 0／「第◯弾」HTML 0／「二次試験の理科は除きます」維持。
 - 備考: 重量対策として /study-guides/ のr17-guide-card preview（article→a）短縮・重複節除去、/online-juku/sokei/・/juku/ の一部CSSリンク除去、5ページのインラインJSを /assets/s98-js-*.js へ外部化（_headers 再生成）。
+
+## d126（2026-12-22 JST）「〇〇大学 対策」と保護者向けの訴求
+- 点検: /specialty/ の大学別ページ168本（国公立ハブ・ICUを除く）の題名は先頭が大学名だけ（例「明治大学｜明治受験の個別指導・対策｜黒田塾」）。/for-parents/ の料金は本番の正本（20,000〜120,000円・授業60分）と一致。旧料金（24,000・54,990・90分）の残りは0ページ。
+- 変更（tools/d126_univ_taisaku.py、--check あり）: 168本の題名を「〇〇大学対策の塾｜（既存の2つ目の区切り）｜黒田塾」に（r420 の meiji 題名も同期）。同168本の「よくある質問」直前に保護者向けの節（d126:parents、費用・共有・方式と併願、学部別ページ数と推薦ページへのリンクをページごとに差し込み、新しい数値なし）。/for-parents/ の確認表に既存公開情報の7行（授業と面談・教材費・送迎・振替/解約/休会・連絡手段・個人情報・紹介）。
+- 未追加（本人確認待ち）: 兄弟割・返金条件・三者面談の有無・緊急時の連絡。
+- 監査: build --check 通過、validate_release 通過、s58 FAIL 13・s59 FAIL 21（origin と同数）、削除0。
