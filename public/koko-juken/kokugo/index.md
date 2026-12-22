@@ -149,3 +149,15 @@ LINEで無料相談・登録1分
 無料教材はあくまで入口です。本家・黒田塾では、無料教材を入口としつつ、生徒一人ひとりの学年・志望校・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料教材で見つけた課題や、どこから戻るか迷う点は [公式LINE](https://lin.ee/VKV65IQ)から送ってください。無料面談・相談だけでも歓迎で、無理な勧誘はしません。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [中2の秋は、定期テストと受験の基礎を分けて管理する](https://kurodaschool.jp/koko-juken/chu2-aki/)
+- [中3の冬は、新しい範囲ではなく失点の再発防止を仕上げる時期](https://kurodaschool.jp/koko-juken/chu3-fuyu/)
+- [高校受験模試は、判定より失点の内訳で復習する](https://kurodaschool.jp/koko-juken/moshi/)
+- [高校受験の小論文は、字数と型を先に決めれば書ける](https://kurodaschool.jp/koko-juken/shouronbun/)
+- [高校受験前日・当日は、手順の確認と生活リズムを優先する](https://kurodaschool.jp/koko-juken/zenjitsu/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

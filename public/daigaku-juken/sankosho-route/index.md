@@ -291,3 +291,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [総合型選抜は、出願資格と書類から逆算して準備する](https://kurodaschool.jp/daigaku-juken/sogogata/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [高3の秋からの受験勉強は、志望校を決めて科目を絞るところから立て直す](https://kurodaschool.jp/daigaku-juken/kou3-aki-ketsui/)
+- [高3の秋からの共通テストは、配点と時間配分から決めて過去問を回す](https://kurodaschool.jp/daigaku-juken/kou3-aki-kyotsu/)
+- [高3の夏からの英語は、単語と文法を固めてから長文と英作文に進む](https://kurodaschool.jp/daigaku-juken/kou3-natsu-eigo/)
+- [高3の夏から受験勉強を立て直す。1週間の計画は科目の順番から決める](https://kurodaschool.jp/daigaku-juken/kou3-natsu-plan/)
+- [早稲田大学 法学部 英語の参考書ルート。基礎から学部の型へ、順番を間違えない。](https://kurodaschool.jp/daigaku-juken/sankosho-route/waseda-hogaku-eigo/)
+- [大学受験の小論文は、型を決めて時間内に書き、添削で直す回数で決まる](https://kurodaschool.jp/daigaku-juken/shouronbun/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

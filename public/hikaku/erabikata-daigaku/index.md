@@ -286,3 +286,24 @@ LINEで無料相談・登録1分
 - [担当講師は、固定するかどうかと交代条件を契約前に確認して選ぶ。](https://kurodaschool.jp/hikaku/tanto-kotei-kotai/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したいページ
+
+選び方の中で個別指導を候補にする場合は、基準を先に決めてから比べます。 [大学受験の個別指導は、5つの基準で選ぶ](https://kurodaschool.jp/daigaku-juken/kobetsu/)
+
+どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [塾の掛け持ちは、役割を分け、費用の総額と時間割を1週間分の予定表で比べて決める。](https://kurodaschool.jp/hikaku/kake-mochi/)
+- [家庭教師 料金 相場は、時給ではなく年間総額と内訳で読む。](https://kurodaschool.jp/hikaku/kateikyoshi-ryoukin-souba/)
+- [塾の口コミは、候補を広げる材料として使い、判断は公式情報と体験で行う。](https://kurodaschool.jp/hikaku/kuchikomi-yomikata/)
+- [集団塾から個別指導へ移るのは、授業の進度より、答案の直し方に合わなくなったとき。](https://kurodaschool.jp/hikaku/shudan-kara-kobetsu/)
+- [塾の追加費用は、項目の一覧を契約書面で1つずつ確認して総額に入れる。](https://kurodaschool.jp/hikaku/tsuika-hiyo-ichiran/)
+- [予備校とオンライン塾の併用は、予備校の講義を残し、計画と答案添削をオンライン塾に寄せて総額を確認する。](https://kurodaschool.jp/hikaku/yobiko-online-heiyou/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

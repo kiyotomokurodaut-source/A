@@ -274,3 +274,25 @@ E判定・D判定の塾の費用はいくらですか？
 - [やる気が出ないとき。やる気を待たずに短い時間から机に向かい、できた日を記録する。](https://kurodaschool.jp/juku/yaruki/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [ケアレスミスが直らないとき。答案の記録から原因を分け、見直しの手順を決める。](https://kurodaschool.jp/juku/carelessness/)
+- [中1の塾。定期テストと提出物の習慣を最初の学年で整え、英数のつまずきを早めに直す。](https://kurodaschool.jp/juku/chu1/)
+- [大学生の塾。大学の授業と両立しながら、再受験・学び直しに必要な科目を絞る。](https://kurodaschool.jp/juku/daigaku/)
+- [冬期講習の塾。直前期は新しいことを増やさず、取れる問題を取り切る。](https://kurodaschool.jp/juku/fuyu-koshu/)
+- [偏差値40台からの塾。模試と定期テストの失点から、伸ばせる科目を順番に直す。](https://kurodaschool.jp/juku/hensachi-40/)
+- [授業はわかるのに模試で点が取れない。理解と得点の間にある「自力で解く」練習を足す。](https://kurodaschool.jp/juku/jugyou-wakaru-moshi-dame/)
+- [記述・添削だけ見てもらいたい。単発の答案添削や面談のみのプランで、答案だけを外に出す。](https://kurodaschool.jp/juku/kijutsu-tensaku-dake/)
+- [高3の塾。志望校の配点から科目の時間配分を決め、過去問と模試の復習を回す。](https://kurodaschool.jp/juku/ko3/)
+- [内申点が上がらないとき。定期テストと提出物、実技教科の評価を確認して学期ごとに整える。](https://kurodaschool.jp/juku/naishin/)
+- [夏期講習の塾。夏休みは、前半で基礎を解き直し、後半で過去問と演習に入る。](https://kurodaschool.jp/juku/natsu-koshu/)
+- [二次試験直前の塾は、新しい教材を増やさず、過去問の答案添削と時間配分の確認を頼む。](https://kurodaschool.jp/juku/niji-chokuzen/)
+- [塾に行っても成績が上がらない。授業の後で問題を解いているか、解き直しをしているかを確認する。](https://kurodaschool.jp/juku/seiseki-agaranai/)
+- [新学年の塾。前学年の復習を終わらせ、新学年の最初の1か月の勉強を決める。](https://kurodaschool.jp/juku/shingakki/)
+- [転塾はいつ？塾を変える前に、合わない原因と変えたい点を確認する。](https://kurodaschool.jp/juku/tenseki-timing/)
+- [予備校と塾の併用は、予備校の授業はそのままに、計画と答案添削だけを切り出せるかで選ぶ。](https://kurodaschool.jp/juku/yobiko-heiyou/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

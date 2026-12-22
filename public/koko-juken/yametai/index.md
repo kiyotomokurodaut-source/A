@@ -232,3 +232,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## あわせて確認したいページ
+
+高校受験に限らず、「塾をやめたい」と感じたときの判断の進め方は共通しています。 [「塾をやめたい」は、続けるか辞めるかを決める前に、何が足りないかの合図](https://kurodaschool.jp/study-guides/juku-yametai/)
+
+どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

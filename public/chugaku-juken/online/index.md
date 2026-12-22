@@ -249,3 +249,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [「塾を辞めたい」と言われたとき、決める前に分けること](https://kurodaschool.jp/chugaku-juken/yametai/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [中学受験の願書は、書く前の「材料集め」で決まる](https://kurodaschool.jp/chugaku-juken/ganzho/)
+- [中学受験の国語の記述は、書く前の2つの作業で決まる](https://kurodaschool.jp/chugaku-juken/kokugo-kijutsu/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

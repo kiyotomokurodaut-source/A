@@ -214,3 +214,28 @@ LINEで無料相談・登録1分
 - [特待生制度とは：条件を満たした学生への学費支援](https://kurodaschool.jp/terms/tokutaisei-seido/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [第一志望とは：最も入学したい学校](https://kurodaschool.jp/terms/daiichi-shibo/)
+- [学校長推薦書とは：学校長が作成する推薦の書類](https://kurodaschool.jp/terms/gakkocho-suisen-sho/)
+- [併願優遇とは：私立高校入試の優遇制度](https://kurodaschool.jp/terms/heigan-yugu/)
+- [自習室併設とは：授業外に学べる席があること](https://kurodaschool.jp/terms/jishu-shitsu/)
+- [課題小論文とは：提出期限つきで書く小論文](https://kurodaschool.jp/terms/kadai-shoronbun/)
+- [活動実績とは：高校時代の取り組みを示す材料](https://kurodaschool.jp/terms/katsudo-jisseki/)
+- [帰国生入試とは：海外経験を対象にした入試枠](https://kurodaschool.jp/terms/kikokusei-nyushi/)
+- [面接指導とは：面接に向けた練習と整え方](https://kurodaschool.jp/terms/mensetsu-shido/)
+- [ポートフォリオとは：学びの記録をためて使う仕組み](https://kurodaschool.jp/terms/portfolio/)
+- [スカラシップ入試とは：奨学金と結びついた入試方式](https://kurodaschool.jp/terms/scholarship-nyushi/)
+- [正規合格とは：補欠ではない正式な合格](https://kurodaschool.jp/terms/seiki-gokaku/)
+- [成績証明書とは：学校が発行する成績の証明書類](https://kurodaschool.jp/terms/seiseki-shomeisho/)
+- [指導要録とは：学校が作成する学習の公式記録](https://kurodaschool.jp/terms/shido-yoroku/)
+- [指定校枠の解除とは：高校への枠が取りやめられること](https://kurodaschool.jp/terms/shiteiko-waku-kaijo/)
+- [多面的・総合的評価とは：学力以外も含めて見る評価](https://kurodaschool.jp/terms/tamenteki-hyoka/)
+- [探究学習とは：課題設定から発表までを自分で回す学習](https://kurodaschool.jp/terms/tankyu-gakushu/)
+- [定時制高校とは：決まった時間帯に通う課程](https://kurodaschool.jp/terms/teijisei-koko/)
+- [適性検査とは：学びへの適性をみる検査](https://kurodaschool.jp/terms/tekisei-kensa/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

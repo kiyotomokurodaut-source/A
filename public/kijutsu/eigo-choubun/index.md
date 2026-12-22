@@ -217,3 +217,13 @@ LINEで無料相談・登録1分
 - [理系数学の記述対策。論証の理由を書き、場合分けとグラフを答案に残す](https://kurodaschool.jp/kijutsu/rikei-sugaku/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [文系数学の記述対策。条件整理から結論まで、5段階で答案を書く](https://kurodaschool.jp/kijutsu/bunkei-sugaku/)
+- [古文・漢文の記述対策。主語を補い、敬語と句法から訳出と説明を書く](https://kurodaschool.jp/kijutsu/kobun-kanbun/)
+- [地歴の論述対策。字数帯ごとに要素を選び、問いの型に合わせて書く](https://kurodaschool.jp/kijutsu/shakai/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

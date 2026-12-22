@@ -210,3 +210,11 @@ LINEで無料相談・登録1分
 - [地方の進学校からオンライン塾を併用する。学校の課題と塾の計画を分けて両立する](https://kurodaschool.jp/chiho-juku/shinkoukou-online/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [地方から東大を目指す。配点と過去問を先に揃え、答案添削をオンラインで受ける](https://kurodaschool.jp/chiho-juku/todai-online/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

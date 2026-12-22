@@ -145,3 +145,12 @@ LINEで無料相談・登録1分
 記録の取り方は [ノートの取り方](https://kurodaschool.jp/study-guides/note-no-torikata/)、暗記作業の進め方は [暗記の基本](https://kurodaschool.jp/study-guides/anki-no-kihon/)と組み合わせると判断しやすくなります。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [朝勉強は、最小単位を登校前の固定枠に入れることから始める](https://kurodaschool.jp/study-guides/asa-benkyo-shukan/)
+- [計算ミスは、書き方と見直しの型で減らす](https://kurodaschool.jp/study-guides/sugaku-keisan-miss-herasu/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

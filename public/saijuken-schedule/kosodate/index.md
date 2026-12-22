@@ -219,3 +219,12 @@ LINEで無料相談・登録1分
 - [通信制大学から再受験。単位と受験勉強の両立を整理する](https://kurodaschool.jp/saijuken-schedule/tsushin-daigaku/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [学士入試とは。社会人の再受験で使うときの確認点を整理する](https://kurodaschool.jp/saijuken-schedule/gakushi/)
+- [働きながら再受験。年間スケジュールの組み方を整理する](https://kurodaschool.jp/saijuken-schedule/shigoto-plan/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

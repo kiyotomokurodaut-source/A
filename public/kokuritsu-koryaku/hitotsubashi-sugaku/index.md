@@ -213,3 +213,18 @@ LINEで無料相談・登録1分
 | 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
 | 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
 | 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [一橋大学の英語攻略。長文読解と自由英作文を、時間配分から組み立てる](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/)
+- [北海道大学の英語攻略。長文と英作文を、配点から組み立てる](https://kurodaschool.jp/kokuritsu-koryaku/hokkaido-eigo/)
+- [東京科学大の英語攻略。90分・150点の英語を、出題の特徴から組み立てる](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/)
+- [東京科学大の理科攻略。物理150点・化学150点の記述を、範囲から組み立てる](https://kurodaschool.jp/kokuritsu-koryaku/isct-rika/)
+- [九州大学の数学攻略。理系の記述を、時間配分から組み立てる](https://kurodaschool.jp/kokuritsu-koryaku/kyushu-sugaku/)
+- [名古屋大学の英語攻略。長文・英作文・リスニングを、配点から組み立てる](https://kurodaschool.jp/kokuritsu-koryaku/nagoya-eigo/)
+- [阪大数学の攻略。文系・理系の記述を、配点と試験時間から組み立てる](https://kurodaschool.jp/kokuritsu-koryaku/osaka-sugaku/)
+- [東北大学の数学攻略。理系と文系の記述を、配点と時間から組み立てる](https://kurodaschool.jp/kokuritsu-koryaku/tohoku-sugaku/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

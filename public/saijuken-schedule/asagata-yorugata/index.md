@@ -218,3 +218,13 @@ LINEで無料相談・登録1分
 - [社会人の再受験の出願書類。証明書の取り方を整理する](https://kurodaschool.jp/saijuken-schedule/shorui/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [再受験を家族に伝える。話し合う3つのことを整理する](https://kurodaschool.jp/saijuken-schedule/kazoku-kakunin/)
+- [働きながら再受験。年間スケジュールの組み方を整理する](https://kurodaschool.jp/saijuken-schedule/shigoto-plan/)
+- [再受験の有給の使い方。試験当日と直前の調整を決める](https://kurodaschool.jp/saijuken-schedule/yuukyuu/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

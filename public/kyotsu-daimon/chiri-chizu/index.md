@@ -221,3 +221,11 @@ LINEで無料相談・登録1分
 - [共通テスト化学の大問攻略。理論・無機・有機の順番で整理する](https://kurodaschool.jp/kyotsu-daimon/rika-kagaku/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [共通テスト数学の微分積分。接線と面積の計算手順を整理する](https://kurodaschool.jp/kyotsu-daimon/math-bibun/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

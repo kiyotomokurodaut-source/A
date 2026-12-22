@@ -316,3 +316,14 @@ B方式では全国を7つのブロックに分け、各ブロックから法律
 - [筑波大学の推薦・総合型対策は、校内の推薦枠から組み立てる](https://kurodaschool.jp/suisen/tsukuba/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [同志社大学の推薦・総合型は、3つの方式を分けて読む](https://kurodaschool.jp/suisen/doshisha/)
+- [関西大学の推薦・総合型は、AOの日程から逆算する](https://kurodaschool.jp/suisen/kansai/)
+- [関西学院大学の推薦・総合型は、探究評価型を軸に読む](https://kurodaschool.jp/suisen/kwansei-gakuin/)
+- [立命館大学の推薦・総合型は、学部ごとの方式から読む](https://kurodaschool.jp/suisen/ritsumeikan/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

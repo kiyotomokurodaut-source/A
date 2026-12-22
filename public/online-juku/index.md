@@ -405,3 +405,11 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 黒田塾（大学受験・オンライン）のことが合いそうなご家庭が身近にあれば、 [紹介プログラムのご案内。紹介した方へ、単発添削かスポット相談の特典をお渡しします。](https://kurodaschool.jp/referral/)をご案内ください。紹介された方にも、まずは [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)ところから始めていただけます。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて確認したいページ
+
+オンラインの個別指導を選ぶときも、講師が固定か、演習と添削が含まれるかが判断の軸になります。 [大学受験の個別指導は、5つの基準で選ぶ](https://kurodaschool.jp/daigaku-juken/kobetsu/)
+
+どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

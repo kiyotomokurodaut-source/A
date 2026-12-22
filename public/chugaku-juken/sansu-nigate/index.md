@@ -216,3 +216,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [中学受験模試は、判定より失点の内訳で復習する](https://kurodaschool.jp/chugaku-juken/moshi-fukushu/)
+- [中学受験理科は、知識と計算・実験の読み取りを分けて進める](https://kurodaschool.jp/chugaku-juken/rika/)
+- [中学受験社会は、分野ごとの整理と資料読み取りを結び付ける](https://kurodaschool.jp/chugaku-juken/shakai/)
+- [小4の夏は、算数と国語の基礎と毎日の習慣を作る時期](https://kurodaschool.jp/chugaku-juken/sho4-natsu/)
+- [小6の冬は、新しい範囲ではなく失点の再発防止を仕上げる時期](https://kurodaschool.jp/chugaku-juken/sho6-fuyu/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

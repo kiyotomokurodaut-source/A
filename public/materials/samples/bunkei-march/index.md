@@ -113,3 +113,17 @@ LINEで無料相談・登録1分
 - [無料教材ロードマップ](https://kurodaschool.jp/materials/roadmap/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [黒田塾 数学 教材サンプル（K01）。](https://kurodaschool.jp/materials/samples/k01-math/)
+- [黒田塾 英語 教材サンプル（K02）。](https://kurodaschool.jp/materials/samples/k02-english/)
+- [黒田塾 現代文 教材サンプル（K03）。](https://kurodaschool.jp/materials/samples/k03-gendaibun/)
+- [黒田塾 古文 教材サンプル（K04）。](https://kurodaschool.jp/materials/samples/k04-kobun/)
+- [黒田塾 漢文 教材サンプル（K05）。](https://kurodaschool.jp/materials/samples/k05-kanbun/)
+- [黒田塾 日本史 教材サンプル（K06）。](https://kurodaschool.jp/materials/samples/k06-nihonshi/)
+- [黒田塾 世界史 教材サンプル（K07）。](https://kurodaschool.jp/materials/samples/k07-sekaishi/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

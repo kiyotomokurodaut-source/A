@@ -556,3 +556,14 @@ MARCH対策の塾選びでは、併願5大学の配分を一つの計画で扱�
 - [集団塾とオンライン塾の併用は、集団塾で全体像をつかみ、計画と答案添削をオンライン個別に寄せる。](https://kurodaschool.jp/online-juku/shudan-heiyou/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [部活とオンライン塾は、移動時間がかからない利点を活かし、曜日を固定して短時間で回す。](https://kurodaschool.jp/online-juku/bukatsu-online/)
+- [日本史の参考書ルートは、通史を1周してから一問一答と論述を重ね、論述答案を添削で確認する。](https://kurodaschool.jp/online-juku/nihonshi-sankosho/)
+- [世界史の参考書ルートは、通史で流れをつかみ、地域別と一問一答で確認し、論述答案を添削で見る。](https://kurodaschool.jp/online-juku/sekaishi-sankosho/)
+- [予備校とオンライン塾の併用は、予備校の講義を残し、計画と答案添削だけをオンライン塾に寄せる。](https://kurodaschool.jp/online-juku/yobiko-heiyou/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

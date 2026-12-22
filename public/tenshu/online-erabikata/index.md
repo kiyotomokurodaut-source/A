@@ -209,3 +209,14 @@ LINEで無料相談・登録1分
 - [オンライン塾の体験授業の持ち物は、機材と教材・答案を先に準備する](https://kurodaschool.jp/tenshu/taiken-mochimono/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [オンライン塾の無料相談で聞く質問は、契約前に確認する10項目に分ける](https://kurodaschool.jp/tenshu/soudan-shitsumon/)
+- [転塾時の引き止めは、断り方と確認事項を先に決めておく](https://kurodaschool.jp/tenshu/tenshu-hikitome/)
+- [転塾と内申のかかわりは、定期テストと推薦の条件を確認する](https://kurodaschool.jp/tenshu/tenshu-naishin/)
+- [塾の転塾の手順は、退塾の連絡と引き継ぎを順番に行う](https://kurodaschool.jp/tenshu/tenshu-tejun/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

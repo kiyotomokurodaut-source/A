@@ -307,3 +307,43 @@ LINEで無料相談・登録1分
 - [睡眠は削るものではなく、勉強の枠を決める前提です](https://kurodaschool.jp/study-guides/suimin-jikan-benkyo/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [地方国公立の「何割必要か」は、配点比率で決まる](https://kurodaschool.jp/study-guides/chihou-kokkouritsu-border/)
+- [中期日程は「前期と別の公立大学にも出願できる」制度。価値は形式の確認で決まります](https://kurodaschool.jp/study-guides/chuki-nittei-taisaku/)
+- [不登校の子の勉強は、保護者が量と記録を見る役に回ると続く](https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/)
+- [合不合判定テスト対策。志望校判定の材料になるテストを、家庭の学習計画に落とし込む。](https://kurodaschool.jp/study-guides/goufugou-test/)
+- [偏差値35からは、教科書レベルの土台を科目を絞って立て直す。](https://kurodaschool.jp/study-guides/hensachi-35/)
+- [偏差値40からは、伸ばす科目と捨てる単元を決めることから。](https://kurodaschool.jp/study-guides/hensachi-40/)
+- [偏差値60からは、志望校形式の演習と答案の精度で詰める。](https://kurodaschool.jp/study-guides/hensachi-60/)
+- [受験直前の塾は、失点の型を潰す用途に絞れば意味がある。](https://kurodaschool.jp/study-guides/juken-chokuzen-juku/)
+- [受験で親ができることは、環境・情報・お金・生活の4つに絞る](https://kurodaschool.jp/study-guides/juken-oya-dekirukoto/)
+- [慶應経済は数学型と地歴型、合計の振れ幅で選ぶ](https://kurodaschool.jp/study-guides/keio-keizai-sugaku-vs-chireki/)
+- [高1 英語 塾は、文法と単語の土台を固め、長文は毎日の音読から始める。](https://kurodaschool.jp/study-guides/kou1-eigo/)
+- [高2 英語 塾は、長文の読み方と英作文の型を固め、志望校の形式を確認する。](https://kurodaschool.jp/study-guides/kou2-eigo/)
+- [高2の春は、英語と数学の土台を先に固定する](https://kurodaschool.jp/study-guides/kou2-haru-benkyo/)
+- [高2の定期テストは、評定を確認し、受験勉強と両立できる計画に組み込む。](https://kurodaschool.jp/study-guides/kou2-teiki-test/)
+- [高3 塾は、配点の大きい科目へ絞れば開始時期ごとに間に合う。](https://kurodaschool.jp/study-guides/kou3-juku/)
+- [京都大学の共通テストボーダー：学部別77〜90%の読み方と出願判断](https://kurodaschool.jp/study-guides/kyodai-border/)
+- [共通テスト直前に新しい参考書を買わない理由：手持ち教材の回し方](https://kurodaschool.jp/study-guides/kyotsu-chokuzen-kyozai/)
+- [共通テスト2日目への切り替え方：1日目の夜にやることと、2日目の頭の作り方](https://kurodaschool.jp/study-guides/kyotsu-day2-kirikae/)
+- [共通テスト日本史探究は、資料の種類ごとに読む順番を決めておく](https://kurodaschool.jp/study-guides/kyotsu-nihonshi-shiryo/)
+- [共通テスト日本史対策。時代の流れと資料問題の読み取りを、答案の記録から潰していく。](https://kurodaschool.jp/study-guides/kyotsu-nihonshi/)
+- [共通テスト利用の出願校数は、水準の幅で決める](https://kurodaschool.jp/study-guides/kyotsu-riyo-nankou/)
+- [共通テスト世界史対策。地域と時代の横のつながりを、答案の記録から潰していく。](https://kurodaschool.jp/study-guides/kyotsu-sekaishi/)
+- [名古屋大学の共通テストボーダー：学部別65〜86%の読み方と出願判断](https://kurodaschool.jp/study-guides/nagoya-border/)
+- [年末年始の勉強は「毎日少しでも続ける仕組み」を先に作る](https://kurodaschool.jp/study-guides/nenmatsu-nenshi-study/)
+- [配点変更は、得意科目の比重の変化で読む](https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/)
+- [保護者の塾費用は、月額だけでなく回数・入塾金・教材費を含めた年間の総額で見る。](https://kurodaschool.jp/study-guides/oya-juku-hiyou/)
+- [成成明学獨國武の併願も、科目と日程の一致で組む](https://kurodaschool.jp/study-guides/seiseimeigaku-heigan/)
+- [塾で成績が下がった原因は、進度・宿題・直し・生活に分ける。](https://kurodaschool.jp/study-guides/seiseki-sagatta/)
+- [社会人のTOEIC勉強は、形式確認と英語の土台を分ける](https://kurodaschool.jp/study-guides/shakaijin-toeic-benkyo/)
+- [時間配分は、大問ごとの目標と見切りで決める](https://kurodaschool.jp/study-guides/shiken-jikan-haibun-senryaku/)
+- [指定校推薦の評定が足りない。計算を確かめ、上げる順番を決める。](https://kurodaschool.jp/study-guides/shiteikou-hyotei-tarinai/)
+- [小論文は、構成に時間を配分してから書く](https://kurodaschool.jp/study-guides/shoronbun-jikan-haibun/)
+- [通信制高校への転入・編入は、単位の引き継ぎ確認から始める](https://kurodaschool.jp/study-guides/tsushinsei-tennyu-hennyu/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

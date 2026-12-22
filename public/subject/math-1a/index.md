@@ -282,3 +282,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学受験の算数は、単元の優先順と1問の時間から組み直す](https://kurodaschool.jp/subject/sansu/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [物理の勉強法は、力学と電磁気の立式を同じ手順でそろえる](https://kurodaschool.jp/subject/butsuri/)
+- [政治・経済の勉強法は、制度の比較表と計算問題で決まる](https://kurodaschool.jp/subject/seikei/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

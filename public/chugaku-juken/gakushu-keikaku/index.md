@@ -186,3 +186,13 @@ LINEで無料相談・登録1分
 - [「塾を辞めたい」と言われたとき、決める前に分けること](https://kurodaschool.jp/chugaku-juken/yametai/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 近いテーマの関連ページ
+
+同じ分野でも、学年や志望校、現在のつまずきによって確認する順番は変わります。近いテーマのページもあわせて読むと、準備の抜けに気づきやすくなります。どの順で進めるか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+- [中学受験算数の文章題は、条件を図と表に書き換えてから式を立てる](https://kurodaschool.jp/chugaku-juken/sansu-bunshodai/)
+- [小4の夏は、算数と国語の基礎と毎日の習慣を作る時期](https://kurodaschool.jp/chugaku-juken/sho4-natsu/)
+- [小6の冬は、新しい範囲ではなく失点の再発防止を仕上げる時期](https://kurodaschool.jp/chugaku-juken/sho6-fuyu/)
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
