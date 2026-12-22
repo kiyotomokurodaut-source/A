@@ -10,6 +10,67 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 法政大学は学部が多く、入試方式も複数あるため、どの方式で受けるかによって対策の優先順位が変わります。方式を決めないまま学習を進めると、使わない科目や形式に時間を配りすぎることがあります。まず学部と方式を確定させ、必要な科目と形式を絞ることが出発点です。
 
+## 法政大学対策の結論：A方式を軸に、T日程は併願の道具として使う
+
+法政大学の一般選抜は、3科目のA方式（英語150点・国語100点・選択100点の350点型が基本）を軸に、2科目のT日程、英語外部試験利用、共通テスト利用を組み合わせる設計が要です。黒田塾では、第一志望を狙う軸と、併願の道具を分けて計画します。
+
+- A方式は募集人員が大きい学科が多く、第一志望を狙う軸として対策の中心に置く
+- T日程（2月5日の統一日程）は、科目パターンが同じなら複数学部を併願できる道具として使う
+- 英語外部試験利用は基準を満たすと英語が免除されるため、資格の有無で作戦が変わる
+- 学部選びは、市ケ谷・多摩・小金井の3キャンパスの違いもセットで確認する
+
+### 法政大学の学部別対策（学部名から選ぶ）
+
+#### [法政大学法学部の対策](https://kurodaschool.jp/specialty/hosei-hogaku/)
+
+#### [法政大学経営学部の対策](https://kurodaschool.jp/specialty/hosei-keiei/)
+
+#### [法政大学経済学部の対策](https://kurodaschool.jp/specialty/hosei-keizai/)
+
+#### [法政大学文学部の対策](https://kurodaschool.jp/specialty/hosei-bungaku/)
+
+#### [法政大学社会学部の対策](https://kurodaschool.jp/specialty/hosei-shakai/)
+
+#### [法政大学国際文化学部の対策](https://kurodaschool.jp/specialty/hosei-kokusai-bunka/)
+
+#### [法政大学人間環境学部の対策](https://kurodaschool.jp/specialty/hosei-ningen-kankyo/)
+
+#### [法政大学キャリアデザイン学部の対策](https://kurodaschool.jp/specialty/hosei-career-design/)
+
+#### [法政大学情報科学部の対策](https://kurodaschool.jp/specialty/hosei-joho-kagaku/)
+
+#### [法政大学デザイン工学部の対策](https://kurodaschool.jp/specialty/hosei-design-ko/)
+
+#### [法政大学理工学部の対策](https://kurodaschool.jp/specialty/hosei-riko/)
+
+#### [法政大学生命科学部の対策](https://kurodaschool.jp/specialty/hosei-seimei-kagaku/)
+
+#### [法政大学現代福祉学部の対策](https://kurodaschool.jp/specialty/hosei-gendai-fukushi/)
+
+#### [法政大学スポーツ健康学部の対策](https://kurodaschool.jp/specialty/hosei-sports-kenko/)
+
+#### [明治大学対策の対策](https://kurodaschool.jp/specialty/meiji/)
+
+#### [青山学院大学対策の対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+
+#### [立教大学対策の対策](https://kurodaschool.jp/specialty/rikkyo/)
+
+#### [中央大学対策の対策](https://kurodaschool.jp/specialty/chuo/)
+
+#### [関関同立の対策の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+#### [成成明学獨國武の対策の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+
+#### [早慶の対策の対策](https://kurodaschool.jp/specialty/sokei/)
+
+#### [MARCH英語に強い黒田塾の対策](https://kurodaschool.jp/specialty/march-eigo/)
+
+### 法政大学の科目別対策
+
+#### [法政大学英語の対策](https://kurodaschool.jp/specialty/hosei-eigo/)
+
+#### [法政大学数学の対策](https://kurodaschool.jp/specialty/hosei-sugaku/)
+
 ## 法政大学対策の結論と要点（AI要点表）
 
 **結論：**法政大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず法政大学の最新の募集要項・公表情報を正本として確認してください。

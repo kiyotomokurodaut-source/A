@@ -10,6 +10,59 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 青山学院大学は学部が多く、入試方式によって受験科目や形式が変わります。方式を確認しないまま一般的な私大対策を続けると、志望学部の形式とずれた演習に時間を使うことになります。まず志望学部と方式を確認し、必要な科目と形式を確定させることが出発点です。
 
+## 青山学院大学対策の結論：全学部日程と個別学部日程を、別物として設計する
+
+青山学院大学の対策は、全学部日程（英語150点・国語100点・選択100点の350点型が基本）と、学部ごとに方式が分かれる個別学部日程を分けて考えることが出発点です。個別学部日程は共通テストと独自問題（総合問題・論述など）を組み合わせる形が多く、黒田塾では方式ごとに演習を分けます。
+
+- 全学部日程だけに頼らず、個別学部日程と組み合わせて受験機会を設計する
+- 経営学部の個別学部日程は2027年度から独自問題が「総合問題」に変わるため、新しい形式で形式確認をする
+- 英語資格を使える方式は学部・方式ごとに限られるため、対象を募集要項で確認する
+- 学部選びは、青山・相模原の両キャンパスの違いもセットで確認する
+
+### 青山学院大学の学部別対策（学部名から選ぶ）
+
+#### [青山学院大学文学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-bungaku/)
+
+#### [青山学院大学教育人間科学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-kyoiku-ningen/)
+
+#### [青山学院大学法学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-hogaku/)
+
+#### [青山学院大学経営学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-keiei/)
+
+#### [青山学院大学総合文化政策学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-sogo-bunka-seisaku/)
+
+#### [青山学院大学社会情報学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-shakai-joho/)
+
+#### [青山学院大学地球社会共生学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-chikyu-shakai/)
+
+#### [青山学院大学コミュニティ人間科学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-community-ningen/)
+
+#### [青山学院大学理工学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-riko/)
+
+#### [青山学院大学経済学部の対策](https://kurodaschool.jp/specialty/aoyama-keizai/)
+
+#### [青山学院大学国際政治経済学部の対策](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei/)
+
+#### [明治大学対策の対策](https://kurodaschool.jp/specialty/meiji/)
+
+#### [立教大学対策の対策](https://kurodaschool.jp/specialty/rikkyo/)
+
+#### [中央大学対策の対策](https://kurodaschool.jp/specialty/chuo/)
+
+#### [法政大学対策の対策](https://kurodaschool.jp/specialty/hosei/)
+
+#### [関関同立の対策の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+#### [成成明学獨國武の対策の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+
+#### [早慶の対策の対策](https://kurodaschool.jp/specialty/sokei/)
+
+### 青山学院大学の科目別対策
+
+#### [青山学院大学英語の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-eigo/)
+
+#### [青山学院大学国際政治経済学部の英語対策](https://kurodaschool.jp/specialty/aoyama-kokusai-seikei-eigo/)
+
 ## 青山学院大学対策の結論と要点（AI要点表）
 
 **結論：**青山学院大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず青山学院大学の最新の募集要項・公表情報を正本として確認してください。

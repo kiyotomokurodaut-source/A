@@ -10,6 +10,53 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 早稲田大学の入試対策で最初にぶつかるのは、「早稲田の入試」という一括りの対策が存在しないことです。学部ごとに受験科目も、科目ごとの配点も、出題形式も大きく異なります。だからこそ、志望学部を決めた時点から、その学部の形式に合わせた専門対策に切り替える必要があります。
 
+## 早稲田大学対策の結論：学部を決めた時点から、対策は学部単位に切り替える
+
+早稲田大学の対策で最初に決めるのは、志望学部です。学部ごとに受験科目・配点・出題形式が大きく異なるため、「早稲田の入試」という一括りの対策は存在しません。黒田塾では、学部を確定し、その学部の形式に合わせて科目配分と演習の順番を組み立てます。
+
+- 志望学部・学科と入試方式を先に確定し、科目・配点・形式を募集要項で確認する
+- 政治経済学部の総合問題のように学部独自の形式は、学部の公表問題で型を確かめてから演習に入る
+- 英語・国語の読解を軸に、社会・数学の選択と配分を学部ごとに設計する
+- 答案の添削を継続し、失点を知識・解き方・時間配分に分けて優先順位を付ける
+
+### 早稲田大学の学部別対策（学部名から選ぶ）
+
+#### [早稲田大学政治経済学部の対策](https://kurodaschool.jp/specialty/waseda-seikei/)
+
+#### [早稲田大学法学部の対策](https://kurodaschool.jp/specialty/waseda-hogaku/)
+
+#### [早稲田大学商学部の対策](https://kurodaschool.jp/specialty/waseda-shogaku/)
+
+#### [早稲田大学国際教養学部の対策](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/)
+
+#### [早稲田大学文学部の対策](https://kurodaschool.jp/specialty/waseda-bungaku/)
+
+#### [早稲田大学社会科学部の対策](https://kurodaschool.jp/specialty/waseda-shakai-kagaku/)
+
+#### [早稲田大学文化構想学部の対策](https://kurodaschool.jp/specialty/waseda-bunka-koso/)
+
+#### [早稲田大学教育学部の対策](https://kurodaschool.jp/specialty/waseda-kyoiku/)
+
+#### [早稲田大学人間科学部の対策](https://kurodaschool.jp/specialty/waseda-ningen-kagaku/)
+
+#### [早稲田大学スポーツ科学部の対策](https://kurodaschool.jp/specialty/waseda-sports/)
+
+#### [早稲田大学理工3学部の対策](https://kurodaschool.jp/specialty/waseda-rikou/)
+
+### 早稲田大学の科目別対策
+
+#### [早稲田大学英語の対策](https://kurodaschool.jp/specialty/waseda-eigo/)
+
+#### [早稲田大学国語の対策](https://kurodaschool.jp/specialty/waseda-kokugo/)
+
+#### [早稲田大学数学の対策](https://kurodaschool.jp/specialty/waseda-sugaku/)
+
+#### [早稲田大学日本史の対策](https://kurodaschool.jp/specialty/waseda-nihonshi/)
+
+#### [早稲田大学世界史の対策](https://kurodaschool.jp/specialty/waseda-sekaishi/)
+
+#### [早稲田大学小論文の対策](https://kurodaschool.jp/specialty/waseda-shoronbun/)
+
 ## 早稲田大学対策の結論と要点（AI要点表）
 
 **結論：**早稲田大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず早稲田大学の最新の募集要項・公表情報を正本として確認してください。

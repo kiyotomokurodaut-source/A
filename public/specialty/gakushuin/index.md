@@ -10,6 +10,43 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 学習院大学の2027年度一般選抜は、コア試験・プラス試験・大学入学共通テスト利用入学者選抜の3方式です。同じ学部でも方式によって科目と配点が変わり、コア試験とプラス試験を組み合わせると、ひとつの学部で複数回受験できます。
 
+## 学習院大学対策の結論：コア・プラス・共通テスト利用の3方式を組み合わせる
+
+学習院大学の一般選抜は、コア試験・プラス試験・共通テスト利用の3方式があり、6学部で科目の組み合わせと重みが変わります。黒田塾では、第一志望学部のコア試験を軸に、プラス試験と共通テスト利用をどう重ねるかから計画を組み立てます。
+
+- コア試験は学部ごとに3科目の重みが違うため、志望学部の配点から科目配分を決める
+- プラス試験は他学部のコア試験と共通の問題で受けられるため、併願の幅を広げる道具になる
+- 共通テスト利用は学科ごとに3〜6科目の型が決まっているため、使う科目数を先に確認する
+- 過去2年分の入試問題と出題意図が公式に公開されているため、志望学部の形式確認に活用する
+
+### 学習院大学の学部別対策（学部名から選ぶ）
+
+#### [学習院大学文学部の対策](https://kurodaschool.jp/specialty/gakushuin-bungaku/)
+
+#### [学習院大学教育学部の対策](https://kurodaschool.jp/specialty/gakushuin-kyoiku/)
+
+#### [学習院大学法学部の対策](https://kurodaschool.jp/specialty/gakushuin-hogaku/)
+
+#### [学習院大学経済学部の対策](https://kurodaschool.jp/specialty/gakushuin-keizai/)
+
+#### [学習院大学理学部の対策](https://kurodaschool.jp/specialty/gakushuin-rigaku/)
+
+#### [学習院大学国際社会科学部の対策](https://kurodaschool.jp/specialty/gakushuin-kokusai-shakai-kagaku/)
+
+#### [明治大学対策の対策](https://kurodaschool.jp/specialty/meiji/)
+
+#### [青山学院大学対策の対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+
+#### [立教大学対策の対策](https://kurodaschool.jp/specialty/rikkyo/)
+
+#### [中央大学対策の対策](https://kurodaschool.jp/specialty/chuo/)
+
+#### [法政大学対策の対策](https://kurodaschool.jp/specialty/hosei/)
+
+#### [上智大学対策の対策](https://kurodaschool.jp/specialty/sophia/)
+
+#### [ICU（国際基督教大学）対策の対策](https://kurodaschool.jp/specialty/icu/)
+
 ## 学習院大学対策の結論と要点（AI要点表）
 
 **結論：**学習院大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず学習院大学の最新の募集要項・公表情報を正本として確認してください。

@@ -10,6 +10,61 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 明治大学は学部が多く、同じ大学の中でも学部によって出題傾向も必要な科目の比重も変わります。「明治を目指す」とひとくくりにした対策では、志望学部の形式に合わない演習に時間を取られがちです。まず学部と入試方式を確定させ、そこで求められる力を科目ごとに分けることが出発点です。
 
+## 明治大学対策の結論：方式と学部を確定し、合計点から逆算する
+
+明治大学の対策は、学部と入試方式の確定が出発点です。同じ大学でも学部によって英語の配点が150点型と100点型に分かれるなど作戦が変わるため、黒田塾では志望学部の配点表から合計点の取り方を逆算し、科目配分を決めます。
+
+- 学部ごとに問題の「型」が違うため、志望学部の配点表と公表問題で形式を先に確認する
+- 英語150点型の学部は英語の比重を上げ、100点型では他科目とのバランスで設計する
+- 併願は、共通する土台の学習を先に固め、大学別の形式への仕上げを時期ごとに分ける
+- 推薦・総合型も含め、方式ごとの入口の条件は募集要項で確認する
+
+### 明治大学の学部別対策（学部名から選ぶ）
+
+#### [明治大学法学部の対策](https://kurodaschool.jp/specialty/meiji-hogaku/)
+
+#### [明治大学商学部の対策](https://kurodaschool.jp/specialty/meiji-shogaku/)
+
+#### [明治大学政治経済学部の対策](https://kurodaschool.jp/specialty/meiji-seikei/)
+
+#### [明治大学文学部の対策](https://kurodaschool.jp/specialty/meiji-bungaku/)
+
+#### [明治大学理工学部の対策](https://kurodaschool.jp/specialty/meiji-riko/)
+
+#### [明治大学農学部の対策](https://kurodaschool.jp/specialty/meiji-nogaku/)
+
+#### [明治大学経営学部の対策](https://kurodaschool.jp/specialty/meiji-keiei/)
+
+#### [明治大学国際日本学部の対策](https://kurodaschool.jp/specialty/meiji-kokusai-nihon/)
+
+#### [明治大学総合数理学部の対策](https://kurodaschool.jp/specialty/meiji-sogo-surigaku/)
+
+#### [明治大学情報コミュニケーション学部の対策](https://kurodaschool.jp/specialty/meiji-joho-comm/)
+
+#### [青山学院大学対策の対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+
+#### [立教大学対策の対策](https://kurodaschool.jp/specialty/rikkyo/)
+
+#### [中央大学対策の対策](https://kurodaschool.jp/specialty/chuo/)
+
+#### [法政大学対策の対策](https://kurodaschool.jp/specialty/hosei/)
+
+#### [関関同立の対策の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+#### [成成明学獨國武の対策の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+
+#### [早慶の対策の対策](https://kurodaschool.jp/specialty/sokei/)
+
+#### [MARCH英語に強い黒田塾の対策](https://kurodaschool.jp/specialty/march-eigo/)
+
+### 明治大学の科目別対策
+
+#### [明治大学英語の対策](https://kurodaschool.jp/specialty/meiji-eigo/)
+
+#### [明治大学数学の対策](https://kurodaschool.jp/specialty/meiji-sugaku/)
+
+#### [明治大学法学部の英語対策](https://kurodaschool.jp/specialty/meiji-hogaku-eigo/)
+
 ## 明治大学対策の結論と要点（AI要点表）
 
 **結論：**明治大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず明治大学の最新の募集要項・公表情報を正本として確認してください。

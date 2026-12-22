@@ -10,6 +10,61 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 立教大学は学部が多く、入試方式によって受験科目や形式の扱いが変わります。方式を確定させないまま対策を始めると、必要のない科目に時間を使ったり、形式への慣れが不足したりします。まず志望学部と方式を確定させ、そこから科目ごとの配分を決めることが出発点です。
 
+## 立教大学対策の結論：英語スコアを先に確保し、当日は国語と選択科目に集中する
+
+立教大学の一般入試は、文学部の一部日程を除き大学独自の英語試験がなく、英語は外部検定のスコアか共通テスト英語のうち高い方で判定されます。当日は国語と選択科目の2科目が勝負になるため、黒田塾では英語スコアの早期確保と、当日2科目の仕上げを分けて設計します。
+
+- 英語スコアは複数回提出できる仕組みを使い、早い時期から検定を受けて良いスコアを確保する
+- 換算の計算式は公表されていないため、「何点で何点になるか」は断定せず、スコア自体を上げることに集中する
+- 選択科目は偏差値法で処理されるため、素点の合計だけで合否を推測しない
+- 学部選びは、池袋・新座の両キャンパスの違いも確認する
+
+### 立教大学の学部別対策（学部名から選ぶ）
+
+#### [立教大学文学部の対策](https://kurodaschool.jp/specialty/rikkyo-bungaku/)
+
+#### [立教大学法学部の対策](https://kurodaschool.jp/specialty/rikkyo-hogaku/)
+
+#### [立教大学経済学部の対策](https://kurodaschool.jp/specialty/rikkyo-keizai/)
+
+#### [立教大学経営学部の対策](https://kurodaschool.jp/specialty/rikkyo-keiei/)
+
+#### [立教大学社会学部の対策](https://kurodaschool.jp/specialty/rikkyo-shakai/)
+
+#### [立教大学理学部の対策](https://kurodaschool.jp/specialty/rikkyo-rigaku/)
+
+#### [立教大学観光学部の対策](https://kurodaschool.jp/specialty/rikkyo-kanko/)
+
+#### [立教大学コミュニティ福祉学部の対策](https://kurodaschool.jp/specialty/rikkyo-community-fukushi/)
+
+#### [立教大学異文化コミュニケーション学部の対策](https://kurodaschool.jp/specialty/rikkyo-ibunka-comm/)
+
+#### [立教大学現代心理学部の対策](https://kurodaschool.jp/specialty/rikkyo-genzai-shinri/)
+
+#### [立教大学スポーツウエルネス学部の対策](https://kurodaschool.jp/specialty/rikkyo-sports-wellness/)
+
+#### [明治大学対策の対策](https://kurodaschool.jp/specialty/meiji/)
+
+#### [青山学院大学対策の対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+
+#### [中央大学対策の対策](https://kurodaschool.jp/specialty/chuo/)
+
+#### [法政大学対策の対策](https://kurodaschool.jp/specialty/hosei/)
+
+#### [関関同立の対策の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+#### [成成明学獨國武の対策の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+
+#### [早慶の対策の対策](https://kurodaschool.jp/specialty/sokei/)
+
+#### [MARCH英語に強い黒田塾の対策](https://kurodaschool.jp/specialty/march-eigo/)
+
+### 立教大学の科目別対策
+
+#### [立教大学英語の対策](https://kurodaschool.jp/specialty/rikkyo-eigo/)
+
+#### [立教大学経営学部の英語対策](https://kurodaschool.jp/specialty/rikkyo-keiei-eigo/)
+
 ## 立教大学対策の結論と要点（AI要点表）
 
 **結論：**立教大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず立教大学の最新の募集要項・公表情報を正本として確認してください。
