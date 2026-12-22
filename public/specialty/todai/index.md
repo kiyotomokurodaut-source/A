@@ -408,3 +408,9 @@ LINEで無料相談・登録1分
 塾名の人気だけで決めると、授業の形や担当の仕組みが自分の課題と合わないことがあります。料金・担当が変わらないか・添削や面談があるかを同じ基準で比べる方法は、 [オンライン塾のおすすめと選び方（大学受験）](https://kurodaschool.jp/online-juku/osusume/)にまとめています。黒田塾（大学受験・オンライン）は代表の黒田清友が一人で担当し、料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 保護者の方へ：東京大学受験の費用と関わり方
+
+- [東京大学の受験にかかる費用｜親が確認する総額と内訳](https://kurodaschool.jp/specialty/todai-hiyo/)
+- [東京大学受験で親ができること｜学年別に関わり方を分ける](https://kurodaschool.jp/specialty/todai-oya-dekirukoto/)
+- [東京大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/todai-hantai/)

@@ -450,3 +450,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 電話での相談もできます： [090-8473-2403](tel:09084732403)（無料相談45分・受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）
 
 通話なしでOK／無理な勧誘なし／返信は原則24時間以内／送信文面は入力済みです／相談だけでもOKです。
+
+## 大学別の保護者向けページ（東大・早稲田・慶應）
+
+- [東京大学の受験にかかる費用｜親が確認する総額と内訳](https://kurodaschool.jp/specialty/todai-hiyo/)
+- [早稲田大学の受験にかかる費用｜親が確認する総額と内訳](https://kurodaschool.jp/specialty/waseda-hiyo/)
+- [慶應義塾大学の受験にかかる費用｜親が確認する総額と内訳](https://kurodaschool.jp/specialty/keio-hiyo/)
+- [東京大学受験で親ができること｜学年別に関わり方を分ける](https://kurodaschool.jp/specialty/todai-oya-dekirukoto/)
+- [早稲田大学受験で親ができること｜学年別に関わり方を分ける](https://kurodaschool.jp/specialty/waseda-oya-dekirukoto/)
+- [慶應義塾大学受験で親ができること｜学年別に関わり方を分ける](https://kurodaschool.jp/specialty/keio-oya-dekirukoto/)
+- [東京大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/todai-hantai/)
+- [早稲田大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/waseda-hantai/)
+- [慶應義塾大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/keio-hantai/)
