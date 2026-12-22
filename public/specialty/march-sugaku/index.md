@@ -303,3 +303,9 @@ MARCHの数学について、数学は解法暗記で乗り切れますか？
 
 - [逆引き：数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
 - [逆引き：確率が頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+
+## 数学で「解説は分かるのに解けない」と感じたら
+
+このページの対策を進めても、演習になると方針が立たない場合は、解き方そのものより「方針を立てる練習」の不足が原因のことがあります。症状に合わせた進め方は [数学対策。解説は分かるのに、自分では方針が出ない人のための数学指導](https://kurodaschool.jp/math-support/)で整理しています。どこから直すべきか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)

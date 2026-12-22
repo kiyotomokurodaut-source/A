@@ -486,3 +486,9 @@ LINEで無料相談・登録1分
 - [黒田塾 政治・経済 教材サンプル（K09）](https://kurodaschool.jp/materials/samples/k09-seikei/)
 
 [無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
+## 受験で悩む知り合いがいる方へ
+
+黒田塾（大学受験・オンライン）のことが合いそうなご家庭が身近にあれば、 [紹介プログラムのご案内。紹介した方へ、単発添削かスポット相談の特典をお渡しします。](https://kurodaschool.jp/referral/)をご案内ください。紹介された方にも、まずは [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)ところから始めていただけます。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+
+[料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
