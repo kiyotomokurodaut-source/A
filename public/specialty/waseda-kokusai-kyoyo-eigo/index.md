@@ -2,12 +2,12 @@
 title: "早稲田国際教養 英語の方式｜ReadingとWriting配点｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo-eigo/"
 description: "早稲田国際教養学部の一般選抜は共通テスト100点、学部独自の英語80点（Reading 90分＋Writing 60分）、英語4技能テストの加点20点の合計200点です。参考書ルート・時間配分・失点分類を整理。相談だけでも歓迎。"
-updated: "2026-12-21"
+updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田国際教養 英語の方式｜ReadingとWriting配点
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月23日
 
 **結論**
 
@@ -272,3 +272,5 @@ AO入試の英語対策も見てもらえますか？
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [早稲田大学 受験 費用（総額と内訳）](https://kurodaschool.jp/specialty/waseda-hiyou/)

@@ -234,3 +234,9 @@ LINEで無料相談・登録1分
 - [共通テスト国語の古文は、単語と文法の順番で固める](https://kurodaschool.jp/kyotsu-taisaku/kokugo-kobun/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+[教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 計算ツールと用語辞典で数字を確認する
+
+目標点の配分、偏差値の換算、内申点の計算などをブラウザ内で試算できます。用語の意味は受験用語辞典で確認してください。

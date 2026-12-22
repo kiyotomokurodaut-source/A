@@ -2,12 +2,12 @@
 title: "早稲田商 数学の方式選択｜数学型60点で受ける判断｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda-shogaku-sugaku/"
 description: "早稲田商学部は地歴・公民型（200点）と数学型（180点）の2方式で、方式の併願はできません。参考書ルート・時間配分・失点の直し方を学部固有の事実とあわせて整理。東大卒塾長が直接指導、相談だけでも歓迎。"
-updated: "2026-12-21"
+updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田商 数学の方式選択｜数学型60点で受ける判断
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月23日
 
 **結論**
 
@@ -278,3 +278,5 @@ LINEで無料相談・登録1分
 形式・分野傾向・配点の見方は、検証方法と出典を明記した公開データで確認できます。
 
 - [早稲田商学部数学データ（形式・分野傾向・平均点）](https://kurodaschool.jp/data/waseda-shogaku-math/)
+
+保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [早稲田大学 受験 費用（総額と内訳）](https://kurodaschool.jp/specialty/waseda-hiyou/)

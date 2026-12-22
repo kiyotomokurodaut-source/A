@@ -386,6 +386,21 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [国語 塾](https://kurodaschool.jp/study-guides/kokugo-juku/)
 - [情報Ⅰ 塾](https://kurodaschool.jp/study-guides/joho-1-juku/)
 
+## 近いテーマのページとあわせて読む
+
+塾選びや勉強の進め方は、時期・学年・科目で判断材料が変わります。近いテーマのページとあわせて読むと、自分の状況に合う順番を決めやすくなります。
+
+### あわせて読み比べたい関連ページ（同じ学部・科目／他大学／近いテーマ）
+
+- [帯広畜産大学畜産学部対策](https://kurodaschool.jp/specialty/obihiro-chikusan-chikusan/)
+- [岡山大学医学部 面接 塾](https://kurodaschool.jp/specialty/okayama-igaku-mensetsu/)
+
+医学部対策は可能ですが、二次試験の理科は除きます。対応できる科目と範囲は、相談のときに確認してください。
+
+どのページから始めるか迷う場合は、相談だけでも歓迎です。無理な勧誘はしないので、まずは公式LINEから現在の状況をお聞かせください。原則24時間以内に返信します。
+
+[無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
+
 ## 時期別の進め方ページ
 
 - [高3の秋から受験勉強](https://kurodaschool.jp/daigaku-juken/kou3-aki-ketsui/)

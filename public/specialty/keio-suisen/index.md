@@ -2,7 +2,7 @@
 title: "慶應の推薦・総合型対策塾｜FIT・AOの書類・面接対策｜黒田塾"
 url: "https://kurodaschool.jp/specialty/keio-suisen/"
 description: "慶應義塾大学の総合型選抜は、法学部のFIT入試、総合政策・環境情報学部（SFC）のAO入試、文学部の自主応募制による推薦入試など、学部ごとに名称と選考が異なります。黒田塾は、方式に合わせた書類・論述・面接対策を東大卒の代表が担当します。"
-updated: "2026-12-12"
+updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應の推薦・総合型対策塾は、学部ごとの方式の個性から入る
@@ -212,3 +212,5 @@ FIT入試とSFCのAO入試は、対策が違いますか？
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [慶應義塾大学 受験で親ができること（学年別）](https://kurodaschool.jp/specialty/keio-oya-dekirukoto/)

@@ -2,7 +2,7 @@
 title: "早稲田商学部対策｜英語・国語と選択科目の配分｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda-shogaku/"
 description: "早稲田大学商学部の対策なら黒田塾。数学の選択可否と配分を確認し、東大教育学部卒の代表が計画から答案添削まで一人で担当します。45分の無料相談あり。東大卒の代表が担当します。"
-updated: "2026-12-21"
+updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早稲田大学商学部専門対策。
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の早稲田大学商学部専門対策は、志望学部の募集要項と現在の答案を並べ、科目バランスと合計点を中心に科目ごとの課題を分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。早稲田大学全体の考え方は「 [早稲田大学専門対策](https://kurodaschool.jp/specialty/waseda/)」もあわせてご覧ください。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月12日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月23日
 
 **45分の無料「受験戦略診断」**
 
@@ -317,3 +317,5 @@ LINEで無料相談・登録1分
 
 - [早稲田商学部数学データ（形式・分野傾向・平均点）](https://kurodaschool.jp/data/waseda-shogaku-math/)
 - [逆引き：数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+
+保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [早稲田大学 受験 費用（総額と内訳）](https://kurodaschool.jp/specialty/waseda-hiyou/)

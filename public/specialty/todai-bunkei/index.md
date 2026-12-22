@@ -2,7 +2,7 @@
 title: "東大文系 科目配分の判断｜4科目の専門対策と個別指導｜黒田塾"
 url: "https://kurodaschool.jp/specialty/todai-bunkei/"
 description: "東大文系の対策なら黒田塾。二次試験は国語・数学・英語・地歴2科目のすべてが記述式です。東大文科二類に現役合格した講師が、科目配分から答案添削まで専門対策を行います。東大卒の代表が担当します。"
-updated: "2026-12-21"
+updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大文系専門対策。
@@ -38,7 +38,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の東大文系専門対策は、東京大学文科二類に現役合格し、同大学教育学部を卒業した黒田清友が直接担当する個別指導です。東大受験全般の考え方は「 [東大受験の個別指導](https://kurodaschool.jp/online-juku/todai/)」のページにまとめ、このページでは文系に絞った対策を説明します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月17日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月23日
 
 **45分の無料「受験戦略診断」**
 
@@ -316,3 +316,5 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [東京大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/todai-oya-hantai/)

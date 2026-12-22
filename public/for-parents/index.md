@@ -369,6 +369,10 @@ LINEで無料相談・登録1分
 
 黒田塾では、大学群・大学別・科目別・試験種別ごとに進め方を整理した専門対策ページを用意しています。東大・早慶・MARCHを目指す場合は [大学群別のオンライン塾](https://kurodaschool.jp/online-juku/)が入口です。 [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/)から、 [早稲田大学](https://kurodaschool.jp/specialty/waseda/)・ [慶應義塾大学](https://kurodaschool.jp/specialty/keio/)・ [MARCH](https://kurodaschool.jp/specialty/march/)・ [共通テスト対策](https://kurodaschool.jp/specialty/kyotsu-test/)・ [総合型選抜](https://kurodaschool.jp/specialty/sogogata/)・ [英語の科目別対策](https://kurodaschool.jp/specialty/eigo/)など、状況に近いページをご覧ください。
 
+## 大学別の保護者向けガイド（早稲田・慶應・東大）
+
+志望大学が決まっているご家庭向けに、受験費用と親の関わり方を大学別にまとめています。 [早稲田大学 受験の費用（総額と内訳）](https://kurodaschool.jp/specialty/waseda-hiyou/)・ [慶應義塾大学 受験で親ができること（学年別）](https://kurodaschool.jp/specialty/keio-oya-dekirukoto/)・ [東京大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/todai-oya-hantai/)をご覧ください。
+
 ## 時期に合わせた塾選びで保護者の方が確認したいこと
 
 冬期講習や新年度からの通塾を検討する際は、料金だけでなく「誰が担当し、家庭とどう連携するか」まで確認しておくと安心です。短期講習から始める場合は [冬期講習の選び方](https://kurodaschool.jp/study-guides/touki-koshu-erabikata/)を、学年の切り替わりで探す場合は [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)をあわせてご覧ください。

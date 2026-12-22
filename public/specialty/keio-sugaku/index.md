@@ -2,12 +2,12 @@
 title: "慶應数学の方式比較｜経済A・商A・SFCの重みの差｜黒田塾"
 url: "https://kurodaschool.jp/specialty/keio-sugaku/"
 description: "慶應の数学は方式によって重みが大きく変わります。参考書ルート・時間配分・失点の直し方を学部固有の事実とあわせて整理。東大卒塾長が直接指導、相談だけでも歓迎。"
-updated: "2026-12-20"
+updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應数学の方式比較｜経済A・商A・SFCの重みの差
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月23日
 
 **結論**
 
@@ -311,3 +311,5 @@ LINEで無料相談・登録1分
 このページの対策を進めても、演習になると方針が立たない場合は、解き方そのものより「方針を立てる練習」の不足が原因のことがあります。症状に合わせた進め方は [数学対策。解説は分かるのに、自分では方針が出ない人のための数学指導](https://kurodaschool.jp/math-support/)で整理しています。どこから直すべきか迷う場合は、 [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)方法もあります。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [慶應義塾大学 受験で親ができること（学年別）](https://kurodaschool.jp/specialty/keio-oya-dekirukoto/)

@@ -2,7 +2,7 @@
 title: "慶應法学部対策｜英語・地歴と論述力の仕上げ｜黒田塾"
 url: "https://kurodaschool.jp/specialty/keio-hogaku/"
 description: "慶應義塾大学法学部の対策なら黒田塾。英語・地歴と論述力の配分を確認し、東大教育学部卒の代表が計画から答案添削まで一人で担当します。45分の無料相談あり。東大卒の代表が担当します。"
-updated: "2026-12-21"
+updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 慶應義塾大学法学部の専門対策。
@@ -38,7 +38,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の慶應法対策は、募集要項で科目を確認したうえで、英語・地歴・論述のどこで何点取るかを合計点から逆算することから始まります。学部・学科によって科目や配点は異なるため、未検証の配点は扱わず、確認の進め方と対策の組み立て方を中心にまとめます。代表の黒田清友が最初から最後まで一人で担当します。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月12日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月23日
 
 **45分の無料「受験戦略診断」**
 
@@ -503,3 +503,5 @@ A方式には評定の数値基準がありません。B方式は、調査書の
 - [横浜市立大学理学部の対策は、英語・数学・理科2科目の記述力を、配点に合わせて仕上げる。](https://kurodaschool.jp/specialty/yokohama-shiritsu-rigaku/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [慶應義塾大学 受験で親ができること（学年別）](https://kurodaschool.jp/specialty/keio-oya-dekirukoto/)

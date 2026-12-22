@@ -3689,3 +3689,12 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 未追加（本人確認待ち）: 兄弟割・返金条件・三者面談の有無・緊急時の連絡。
 - 監査: build --check 通過、validate_release 通過、s58 FAIL 13・s59 FAIL 21（origin と同数）、削除0。
 - d126 追記（2026-12-23 JST）: /for-parents/ の確認表に「途中解約の返金」行（本人回答: 月額を週で割り、受講していない週の分を返金）。残りは兄弟割・三者面談・緊急時の連絡（本人確認待ち）。
+
+## 第100弾（2026-12-23 JST）: 第99弾保護者3ページ移植＋大学別「対策」ページ群・柱ページの補強（pushなし）
+- 起点: origin/main f67aa5c1e（r398〜r420＋d126）へ main を合わせ（作業中に da9ff7bb8 d126追記が origin に追加されたため rebase 済み）、第99弾 590a0bb7 は退避ブランチ `backup-s99-590a0bb7` に保持。
+- 移植（tools/s100_port_parent_pages.py）: 保護者向け新規3ページ `/specialty/waseda-hiyou/`・`/specialty/keio-oya-dekirukoto/`・`/specialty/todai-oya-hantai/` を現行テンプレートへ整合（og:image を /og/university-exam.png、header/footer の CTA id・topic を specialty-<slug>、footer 文言・公開版 2026-11-29、sticky id）。growth-r20 CSS は r20 クラス未使用のため読み込まない（deep #1051 回避）。sitemap 2,903→2,906 URL。
+- 相互リンク: /for-parents/ に「大学別の保護者向けガイド（早稲田・慶應・東大）」節、大学ハブ3本の d126:parents 節に固有ガイド、早慶・MARCH・関関同立・旧帝・一橋・東京科学・国公立医学部の学部・科目ページ381本に「保護者の方へ」リンク（/for-parents/＋固有ガイド）、llms.txt に3URLの案内行（50,000B内・49,976B）、llms-full.txt/sitemap は build で自動反映。3ページの被リンクは 31/29/20本。
+- 第100弾SEO（tools/s100_univ_taisaku_enhance.py）: 主要20大学ハブ（早慶・MARCH・関関同立・旧帝・一橋・東京科学）の meta description をCTR向けに書き直し（重複表現を落とし「45分の無料相談はオンライン。」を追加・全件120字以内）。大学群の柱5本の title に「対策」を追加（kankandoritsu・kyutei・kokkouritsu・igakubu-kokkouritsu・igakubu-shiritsu。title_sim 0.71以上を増やさない head を採用）。tokai-daigaku-keizai の FAQPage JSON-LD 質問名を画面と一致（政治経済学部…）。旧価格スキャン: 24,000/54,990/79,990/104,990 は public 全体で0件（30,000円は検定料・例示・AI研修等の正当文脈のみ）。
+- 監査是正: seo_aio_meo_audit #57 の必須トークンを料金正本（20,000円・55,000円・120,000円）へ更新し FAIL→PASS。s59 の5大学群看板ページ（/online-juku/todai/・sokei/・march/・/specialty/kyodai/・kankandoritsu/）に Island 19本追加・FAQ JSON-LD を画面と一致（tools/s100_s59_flagship_fix.py）。s58 の /suisen/ 系・専用2ページに Island 13本追加（tools/s100_s58_suisen_fix.py）。deep #124 重複H2（/online-juku/oya/・/tools/naishin-keisan/ の重複FAQ節）除去、#145 md見出し（daigaku-juken の壊れたコメント修復＋md再生成、kyotsu-taisaku・review の footer 内コンテンツを main へ移動）、#160 /futoko/ の </div>→</li> と未閉じ section 切除。
+- 監査結果（ローカル）: build --check PASS（sitemap 2,906 URL・2908 pages・2907 md）／seo_aio_meo_audit 82 PASS・0 WARN・0 FAIL／seo_deep_audit_r32 61 PASS・1 WARN・0 FAIL（残WARNは #110 重量6ページのみ）／s58 PASS／s59 PASS／seo_guard_r17 errors 0／validate_release_r23 2908 pages OK／table_class_r34 OK／cite_lint 0／linkgraph 被リンク0/1/2=0／title_sim 0.71以上25件（d126由来の既存と同数・本弾で増加なし）／4塾名0・旧価格0・Review/AggregateRating 0・構造化データの住所電話0・第◯弾0。
+- push は未実施（Netlifyクレジット残25%・本人承認制のため）。

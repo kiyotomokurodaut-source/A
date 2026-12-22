@@ -2,7 +2,7 @@
 title: "東北大学 推薦・総合型｜方式確認と対策｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tohoku-suisen/"
 description: "東北大学の学校推薦型選抜と総合型選抜は、学部ごとに実施の有無と選考方法が異なります。出願条件の確認手順、書類・小論文・面接の準備、評定の見方を、要項の確認手順に沿って整理した個別指導の案内です。東大卒の代表が担当します。"
-updated: "2026-12-20"
+updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東北の推薦・総合型対策は、学部の方式確認から始める
@@ -218,3 +218,5 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)

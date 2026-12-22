@@ -2,7 +2,7 @@
 title: "東北地方の大学受験データ｜6県の志望校とオンライン｜黒田塾"
 url: "https://kurodaschool.jp/specialty/tohoku-chiho/"
 description: "東北地方（6県）で大学受験の塾を探す方へ。東北大学や各県の国立大学を目指す受験生を、東大教育学部卒の代表がオンラインで全回担当します。通塾不要、体験授業は1時間3,000円。"
-updated: "2026-12-21"
+updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東北地方で大学受験の塾を探している方へ
@@ -231,3 +231,5 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)

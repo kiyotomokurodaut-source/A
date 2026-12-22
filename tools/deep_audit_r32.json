@@ -1,15 +1,17 @@
 {
   "label": "",
-  "generated_at": "2026-12-21",
-  "total_pages": 2905,
-  "indexable_pages": 2903,
+  "generated_at": "2026-12-23",
+  "total_pages": 2908,
+  "indexable_pages": 2906,
   "total_checks": 62,
   "summary": {
-    "PASS": 62
+    "PASS": 61,
+    "WARN": 1
   },
   "by_category": {
     "Delivery": {
-      "PASS": 11
+      "PASS": 10,
+      "WARN": 1
     },
     "Crawl": {
       "PASS": 10
@@ -72,7 +74,7 @@
       "id": 1051,
       "name": "未使用スタイルシートを読み込まない（安全に外せるもの）",
       "status": "PASS",
-      "detail": "未使用CSSのあるページ 0/2905（）",
+      "detail": "未使用CSSのあるページ 0/2908（）",
       "samples": [],
       "note": "クラス限定のCSSだけを対象にした。要素セレクタを含むCSSは、未使用クラスでも外すと崩れうるため対象外（conversion-r14・line-cro-r27 など）"
     },
@@ -125,9 +127,15 @@
       "cat": "Delivery",
       "id": 110,
       "name": "モバイルでの初期表示の総重量 ≤ 220KB（srcsetの最小版で見積り）",
-      "status": "PASS",
-      "detail": "超過 0件（最大 214KB / /juku/、中央値 145KB）",
-      "samples": [],
+      "status": "WARN",
+      "detail": "超過 6件（最大 230KB / /online-juku/sokei/、中央値 146KB）",
+      "samples": [
+        "/faq/ (216KB)",
+        "/juku/ (216KB)",
+        "/online-juku/sokei/ (230KB)",
+        "/online-juku/todai/ (228KB)",
+        "/specialty/sophia/ (218KB)"
+      ],
       "note": ""
     },
     {
@@ -387,7 +395,7 @@
       "id": 120,
       "name": "本文（main）内からの被リンク2本以上（ナビ・フッター依存の解消）",
       "status": "PASS",
-      "detail": "2本未満 0/2903",
+      "detail": "2本未満 0/2906",
       "samples": [],
       "note": ""
     },
@@ -546,7 +554,7 @@
       "id": 136,
       "name": "Article の必須6プロパティ",
       "status": "PASS",
-      "detail": "2871記事中 不足 0件",
+      "detail": "2874記事中 不足 0件",
       "samples": [],
       "note": ""
     },
@@ -600,7 +608,7 @@
       "id": 142,
       "name": "llms-full.txt が全ページのURLを網羅",
       "status": "PASS",
-      "detail": "未収録 0/2903",
+      "detail": "未収録 0/2906",
       "samples": [],
       "note": ""
     },
@@ -609,7 +617,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "1348問中 不達 0件",
+      "detail": "1389問中 不達 0件",
       "samples": [],
       "note": ""
     },
@@ -654,7 +662,7 @@
       "id": 148,
       "name": "Markdown版のカバレッジ（全インデックス対象ページ）",
       "status": "PASS",
-      "detail": "2903/2903ページ",
+      "detail": "2906/2906ページ",
       "samples": [],
       "note": ""
     },

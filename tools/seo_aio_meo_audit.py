@@ -443,7 +443,8 @@ def main() -> int:
         f"地図リンクなし・sameAs {citation_count}件" if not has_gbp_link else "Googleマップ/GBPリンクあり（オンライン専業では不要）")
 
     # --- F. r24 追加観点 (57-62) ---
-    need_full = ["## 料金", "24,000円", "54,990円", "104,990円", "## 全国47都道府県", "## よくある質問"]
+    # s100: 料金正本（2026-12-22本人訂正）へ。旧価格 24,000円/54,990円/104,990円 は検査から撤去。
+    need_full = ["## 料金", "20,000円", "55,000円", "120,000円", "## 全国47都道府県", "## よくある質問"]
     missing_full = [s for s in need_full if s not in llms_full_text]
     add("AIO", 57, "llms-full.txt の必須セクション（料金・47都道府県・FAQ）", "PASS" if llms_full and not missing_full else "FAIL",
         f"不足 {len(missing_full)}件" if missing_full else f"{len(llms_full_text)} chars に主要情報あり", missing_full)

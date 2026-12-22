@@ -2,12 +2,12 @@
 title: "形式別に積む順番と周回｜東大英語の参考書ルート｜黒田塾"
 url: "https://kurodaschool.jp/specialty/todai-eigo/"
 description: "東大 英語 塾を探す方へ。東大英語の参考書ルート｜形式別に積む順番と周回出題傾向と科目別対策、年間計画をまとめ、東大教育学部卒の塾長が一人で計画と答案添削を担当します。45分の無料相談あり。"
-updated: "2026-12-21"
+updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大英語の参考書ルート｜形式別に積む順番と周回
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月23日
 
 **結論**
 
@@ -286,3 +286,5 @@ LINEで無料相談・登録1分
 形式・分野傾向・配点の見方は、検証方法と出典を明記した公開データで確認できます。
 
 - [東大英語データ（大問構成）](https://kurodaschool.jp/data/todai-eigo-data/)
+
+保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [東京大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/todai-oya-hantai/)

@@ -2,12 +2,12 @@
 title: "医学部の塾は必要か｜理科は分担、対応範囲｜黒田塾"
 url: "https://kurodaschool.jp/specialty/igakubu-juku/"
 description: "医学部対策なら黒田塾。東大教育学部卒の代表が担当するオンライン個別指導で、指導できる範囲と対象外の範囲、理科の分担、面接・小論文、浪人を前提にした費用と併願設計を整理します。東大卒の代表が全回担当。入塾金なし・費用は月額のみ。"
-updated: "2026-12-21"
+updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 医学部 塾｜理科は分担し、英語・数学・小論文・面接を持つ。
 
-指導： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月21日
+指導： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月23日
 
 ## 医学部受験の塾選びの結論：教えられる範囲を先に分け、理科の分担を決める
 
@@ -514,3 +514,5 @@ LINEで無料相談・登録1分
 - [帯広畜産大学対策](https://kurodaschool.jp/specialty/obihiro-chikusan/)
 - [長岡技術科学大学対策](https://kurodaschool.jp/specialty/nagaoka-gijutsu/)
 - [日本女子大学人間社会学部対策](https://kurodaschool.jp/specialty/nihon-joshi-ningen-shakai/)
+
+保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)
