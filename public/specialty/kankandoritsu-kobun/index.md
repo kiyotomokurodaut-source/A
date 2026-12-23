@@ -1,7 +1,7 @@
 ---
 title: "関関同立で古文がいらない方式｜現代文のみで受ける｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kankandoritsu-kobun/"
-description: "関関同立の一般方式は4大学とも古文が出る。古文なしで受けられるのは立命館の共通テスト併用方式（国語は現代文のみ）と関西学院の共通テスト利用入試（近代以降の文章のみ、一部型を除く）。学部・方式単位で比較し、判断と対策を整理する。"
+description: "関関同立の一般方式は4大学とも古文が出る。古文なしで受けられるのは立命館の共通テスト併用と関西学院の共通テスト利用の2方式。4大学の国語の範囲を方式単位で並べると、古文に使う時間の配分が変わる。"
 updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -117,3 +117,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 また、全学統一方式の国語は「漢文の独立問題は出題しません」（2026年度要項）。古文は出ますが、漢文の独立問題はありません。
 
 どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で現在地から一緒に確認できます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 関連する穴場・方式のページ
+
+- [MARCHで古文がいらない方式](https://kurodaschool.jp/specialty/march-kobun/)
+- [日東駒専で古文がいらない方式](https://kurodaschool.jp/specialty/nitto-komasen-kobun/)
+- [産近甲龍で古文がいらない方式](https://kurodaschool.jp/specialty/sankinkoryu-kobun/)
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)

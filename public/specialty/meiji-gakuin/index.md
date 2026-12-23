@@ -375,3 +375,9 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 | 明治学院大学 法学部 法律学科 B日程（2026年度） | MARCH・成成明学・関関同立レベル | **40点** | 25位／41方式 | 倍率 4／科目負担 80／受験者層 18／最低点 4／認知度 96 | ★★☆☆☆ 穴場度2 | 実質倍率 約15.70倍（算出）／合格最低点率 83.1%／科目数 2／志願者 157人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## レベル帯と穴場度で見る
+
+- [大学入試総合マップ（レベル帯と方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [成成明学獨國武の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)

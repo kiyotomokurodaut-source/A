@@ -1,7 +1,7 @@
 ---
 title: "総合型・推薦の穴場の仕組み｜倍率が下がる5つの条件｜黒田塾"
 url: "https://kurodaschool.jp/specialty/sogogata-anaba/"
-description: "総合型選抜・学校推薦型で倍率が下がるのは、出願資格で志願者が絞られる、専願で併願できない、合格者数が募集人員を上回るなどの仕組みがあるとき。各大学が公表した入試結果の数値で、GMARCHと関関同立の実例を倍率順に並べる。"
+description: "総合型・推薦で倍率が下がる仕組みは、出願資格の絞り込み・専願・合格者数の出方など5つの条件に分けられる。公表数値のある実例を倍率順に並べると、1.1倍台の方式と3倍超の方式の違いが見える。GMARCHと関関同立の実例で整理。"
 updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -143,3 +143,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 穴場度について（総合型・推薦の扱い）
 
 このサイトの [穴場度](https://kurodaschool.jp/specialty/anaba-shihyo/)は、公表データが3軸以上そろう方式にだけ付けます。総合型・推薦は公表数値が倍率と志願者数に限られる方式が多く、このページの実例も軸が2つ以下のため、五角形と穴場度は付けていません。付けない理由の詳細は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)にまとめています。倍率の数値そのものは上の表のとおりです。
+
+## 関連する穴場・方式のページ
+
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [法政大学のT日程](https://kurodaschool.jp/specialty/hosei-t-nittei/)
+- [早慶で受けなくてよい教科](https://kurodaschool.jp/specialty/sokei-kamoku/)
+- [旧帝大の文系で数学・社会を外せる学部](https://kurodaschool.jp/specialty/kyutei-bunkei-anaba/)
+- [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)

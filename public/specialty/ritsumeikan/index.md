@@ -526,3 +526,9 @@ LINEで無料相談・登録1分
 | 立命館大学 一般選抜 後期分割方式（文系）（2027年度） | — | 4 | — | — | — | —（軸が3つ未満） | 科目数 2 |
 
 採点方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。穴場度は合格のしやすさの保証ではありません。
+
+## レベル帯と穴場度で見る
+
+- [大学入試総合マップ（レベル帯と方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)

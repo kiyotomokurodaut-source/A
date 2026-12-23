@@ -1,7 +1,7 @@
 ---
 title: "少科目（1〜2科目）で受けられる入試方式一覧｜黒田塾"
 url: "https://kurodaschool.jp/specialty/shokyouka-anaba/"
-description: "受験科目が1〜2科目に絞られた大学入試の方式を、大学が公表した入試結果（実質倍率・合格最低点・志願者数）と穴場度（五角形）で横断比較します。科目数が少ない方式の探し方と注意点もまとめました。"
+description: "1〜2科目で受けられる方式は、公表データのある69方式を横断比較できる。実質倍率・合格最低点・志願者数と5軸の穴場度（五角形）を並べると、科目を絞る判断の根拠が変わる。科目数が少ない方式の探し方と注意点も整理。"
 updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -194,3 +194,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。累計50人以上を指導してきました。合格実績は東大・早稲田・慶應・明治・法政・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。教育メディア「みんなの学校新聞」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 関連する穴場・方式のページ
+
+- [法政大学のT日程](https://kurodaschool.jp/specialty/hosei-t-nittei/)
+- [早慶で受けなくてよい教科](https://kurodaschool.jp/specialty/sokei-kamoku/)
+- [旧帝大の文系で数学・社会を外せる学部](https://kurodaschool.jp/specialty/kyutei-bunkei-anaba/)
+- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)

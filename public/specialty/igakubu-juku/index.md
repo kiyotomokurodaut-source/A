@@ -574,3 +574,9 @@ LINEで無料相談・登録1分
 | 5位 | 東北医科薬科大学 医学部 医学科 一般選抜（2026年度） | **70点** | 91 | 52 | — | — | 67 | ★☆☆☆☆ 穴場度1 | 実質倍率 約7.80倍（算出）／科目数 4／志願者 1762人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 方式から探す（穴場・少科目・総合型）
+
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)

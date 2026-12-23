@@ -622,3 +622,8 @@ A方式（2教科＋英語資格検定）とA方式（理学部第二部）は�
 | 東京理科大学 創域理工学部 電気電子情報工学科 S方式（2026年度） | 1 | 3 | 1 | 1 | 2 | ★★☆☆☆ 穴場度2 | 実質倍率 約4.72倍（算出）／合格最低点率 70.0%／科目数 3／志願者 373人 |
 
 採点方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。穴場度は合格のしやすさの保証ではありません。
+
+## レベル帯と穴場度で見る
+
+- [大学入試総合マップ（レベル帯と方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)

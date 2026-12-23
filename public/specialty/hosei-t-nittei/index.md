@@ -1,7 +1,7 @@
 ---
 title: "法政大学のT日程｜2科目250点と英語外部試験利用｜黒田塾"
 url: "https://kurodaschool.jp/specialty/hosei-t-nittei/"
-description: "法政大学のT日程は2027年2月5日、GISを除く14学部で英語150点と国語または数学100点の250点型。英語外部試験の基準を満たせば英語が免除され1科目で判定される。向き不向きの判断と対策、無料相談への案内まで整理する。"
+description: "法政大学のT日程は2027年2月5日、GISを除く14学部で英語150点と国語か数学100点の250点型。英語外部試験の基準を満たせば英語が免除され1科目で判定される。受ける日程を先に決めると、対策する科目が絞れる。"
 updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -102,3 +102,11 @@ T日程は全国10都市で実施されます。会場の内訳は年度で変�
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。累計50人以上を指導してきました。合格実績は東大・早稲田・慶應・明治・法政・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。教育メディア「みんなの学校新聞」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 関連する穴場・方式のページ
+
+- [MARCHで古文がいらない方式](https://kurodaschool.jp/specialty/march-kobun/)
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [早慶で受けなくてよい教科](https://kurodaschool.jp/specialty/sokei-kamoku/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)

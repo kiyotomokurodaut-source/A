@@ -321,3 +321,9 @@ A日程は2月上旬の全学部統一で型の選択肢が多く地方会場も
 | 國學院大学 経済学部 経営学科 A日程 3教科型（2026年度） | MARCH・成成明学・関関同立レベル | **30点** | 36位／41方式 | 倍率 45／科目負担 30／受験者層 —／最低点 —／認知度 13 | ★★☆☆☆ 穴場度2 | 実質倍率 約5.21倍（算出）／科目数 3／志願者 1235人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## レベル帯と穴場度で見る
+
+- [大学入試総合マップ（レベル帯と方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [成成明学獨國武の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)

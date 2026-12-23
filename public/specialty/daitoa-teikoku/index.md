@@ -208,3 +208,10 @@ LINEで無料相談・登録1分
 ## 大学入試総合マップで、他の帯と方式も見る
 
 - [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+
+## 方式から探す（穴場・少科目・総合型）
+
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)

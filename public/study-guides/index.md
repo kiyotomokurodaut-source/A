@@ -1,5 +1,5 @@
 ---
-title: "受験勉強ガイド｜東大卒の塾長が英語・数学・計画"
+title: "受験勉強ガイド｜判断・計画・科目別の無料ガイド500本超｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/"
 description: "受験勉強ガイドなら黒田塾。東大卒の塾長が書いた英語・数学の例題、模試復習、週間計画、塾選びの無料ガイドを一覧化。登録不要で読め、今の悩みに合う練習と記録シートを探せます。"
 updated: "2026-12-21"
@@ -835,3 +835,24 @@ LINEで無料相談・登録1分
 | 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
 | 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
 | 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
+
+## 判断に迷ったときのガイド（判断系）
+
+- [倍率の読み方](https://kurodaschool.jp/study-guides/bairitsu-yomikata/)
+- [併願の全落ちを防ぐ組み方](https://kurodaschool.jp/study-guides/heigan-zenochi/)
+- [総合型選抜はやめとけ？](https://kurodaschool.jp/study-guides/sogogata-yametoke/)
+- [学校推薦がもらえないとき](https://kurodaschool.jp/study-guides/suisen-moraenai/)
+- [併願で後悔する3つの型](https://kurodaschool.jp/study-guides/heigan-koukai/)
+- [浪人の判断](https://kurodaschool.jp/study-guides/ronin-handan/)
+- [志望校をやめとけと言われたら](https://kurodaschool.jp/study-guides/shiboko-yametoke/)
+- [共通テストで失敗したとき](https://kurodaschool.jp/study-guides/kyotsu-shippai/)
+- [滑り止めなしの受験は危険か](https://kurodaschool.jp/study-guides/suberidome-nashi/)
+- [後期日程を受けるか](https://kurodaschool.jp/study-guides/kouki-ukerubeki/)
+- [共通テストがボーダーに届かないとき](https://kurodaschool.jp/study-guides/kyotsu-border-todokanai/)
+- [滑り止めは何校受けるか](https://kurodaschool.jp/study-guides/suberidome-nankou/)
+- [滑り止めに合格して浪人するか](https://kurodaschool.jp/study-guides/gokaku-ari-ronin/)
+- [浪人は予備校か宅浪か](https://kurodaschool.jp/study-guides/ronin-yobiko-takuro/)
+- [共通テスト利用で落ちたとき](https://kurodaschool.jp/study-guides/kyotsu-riyo-ochita/)
+- [志望学部を変えるか](https://kurodaschool.jp/study-guides/shibou-gakubu-kaeru/)
+- [模試A判定でも落ちるか](https://kurodaschool.jp/study-guides/moshi-a-hantei/)
+- [推薦で合格した後に一般の勉強を続けるか](https://kurodaschool.jp/study-guides/suisen-gokaku-go/)

@@ -362,3 +362,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [総合型選抜はやめとけ？](https://kurodaschool.jp/study-guides/sogogata-yametoke/)
 - [学校推薦がもらえないとき](https://kurodaschool.jp/study-guides/suisen-moraenai/)
+
+## あわせて読む（判断系ガイド）
+
+- [推薦で合格した後に一般の勉強を続けるか](https://kurodaschool.jp/study-guides/suisen-gokaku-go/)

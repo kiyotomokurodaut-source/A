@@ -1,7 +1,7 @@
 ---
 title: "併願校の決め方｜日程・費用・レベルの3点を先に決める手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/heiganko-kimekata/"
-description: "併願校は「何校受けるか」の前に、日程（入学金の納入期限）、受験料の総額、レベルの配分を整理して決めます。第一志望の対策時間を削らないための、具体的な決め方の手順を解説します。"
+description: "併願校は、何校受けるかの前に、日程・受験料の総額・レベルの配分の3点を決める。入学金の納入期限と日程の重なりを並べると、第一志望の対策時間を削らない組み方が変わる。45分の無料相談で組み立てを相談できる。"
 updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -264,3 +264,7 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## あわせて読む（判断系ガイド）
+
+- [滑り止めは何校受けるか](https://kurodaschool.jp/study-guides/suberidome-nankou/)

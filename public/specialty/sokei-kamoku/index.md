@@ -1,7 +1,7 @@
 ---
 title: "早慶で受けなくてよい教科｜数学・国語・共通テストの要否｜黒田塾"
 url: "https://kurodaschool.jp/specialty/sokei-kamoku/"
-description: "早慶は学部と方式で受ける教科が大きく変わる。早稲田の政経は共通テストと数学が必須、文・文化構想は数学なし。慶應は共通テストを使わず経済B・商Bは数学なし。公式要項で確認した要否を学部・方式単位で比べる。"
+description: "早慶の2大学は、学部と方式で受ける教科が変わる。早稲田16方式と慶應11方式の要否を並べると、数学なし・国語なし・共通テスト必須の学部が見える。受ける教科を先に決めると、残す科目と外す科目の判断が変わる。公式要項で確認した比較表。"
 updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -244,3 +244,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 慶應の総合政策・環境情報は、満点が確認できないため倍率・科目数・志願者数の3軸で採点しています
 
 採点方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で公開しています。穴場度は合格のしやすさの保証ではありません。
+
+## 関連する穴場・方式のページ
+
+- [法政大学のT日程](https://kurodaschool.jp/specialty/hosei-t-nittei/)
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)
+- [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)

@@ -1,7 +1,7 @@
 ---
 title: "成成明学獨國武の入試方式比較｜2教科・漢文なし｜黒田塾"
 url: "https://kurodaschool.jp/specialty/seisei-hoshiki/"
-description: "成蹊・成城・明治学院・獨協・國學院・武蔵の2027年度一般選抜を、科目数・国語の古文と漢文・数学の要否・英語外部試験・共通テスト利用と併用で比較する。2教科で受けられる方式と、古文・漢文が出ない大学が一目で分かる。45分の無料相談で併願の組み立てを相談できる。"
+description: "成蹊・成城・明治学院・獨協・國學院・武蔵の6大学の2027年度一般選抜を、科目数・古文と漢文の有無・数学の要否・英語外部試験で比較。2教科で受けられる方式と古文なしの方式が並ぶと、併願の組み方が変わる。45分の無料相談あり。"
 updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -166,3 +166,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
 - [成成明学獨國武の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
+
+## 関連する穴場・方式のページ
+
+- [MARCHで古文がいらない方式](https://kurodaschool.jp/specialty/march-kobun/)
+- [関関同立で古文がいらない方式](https://kurodaschool.jp/specialty/kankandoritsu-kobun/)
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)

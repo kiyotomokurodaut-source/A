@@ -428,3 +428,9 @@ LINEで無料相談・登録1分
 | 中央大学 文学部 フランス語文学文化専攻 学部別選抜（一般方式）（2026年度） | MARCH・成成明学・関関同立レベル | **64点** | 10位／41方式 | 倍率 67／科目負担 30／受験者層 87／最低点 78／認知度 60 | ★★★☆☆ 穴場度3 | 実質倍率 約4.15倍（算出）／合格最低点率 59.0%／科目数 3／志願者 378人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## レベル帯と穴場度で見る
+
+- [大学入試総合マップ（レベル帯と方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [MARCHの対策](https://kurodaschool.jp/specialty/march/)

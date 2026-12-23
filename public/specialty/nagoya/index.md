@@ -641,3 +641,9 @@ LINEで無料相談・登録1分
 | 名古屋大学 文学部 一般選抜 前期日程（2026年度） | 旧帝レベル | **40点** | 3位／3方式 | 倍率 83／科目負担 17／受験者層 25／最低点 25／認知度 50 | ★★☆☆☆ 穴場度2 | 実質倍率 約2.0倍（算出）／合格最低点率 67.5%／科目数 4／志願者 230人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## レベル帯と穴場度で見る
+
+- [大学入試総合マップ（レベル帯と方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [旧帝大の対策](https://kurodaschool.jp/specialty/kyutei/)

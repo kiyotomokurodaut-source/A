@@ -1,7 +1,7 @@
 ---
 title: "併願戦略の塾｜志望校別の日程と配分の設計｜黒田塾"
 url: "https://kurodaschool.jp/heigan-senryaku/"
-description: "第一志望と併願校の組み合わせ（東大×早慶、京大×関関同立、早慶×MARCH、MARCH×日東駒専、国公立×私大など）を、日程・配点・出願校数の観点から整理しました。"
+description: "併願戦略は、第一志望と併願校の組み合わせを日程・配点・出願校数の3点で決める設計。東大と早慶、京大と関関同立、早慶とMARCHなど5型の組み合わせを並べると、過去問の配分と出願の順番が変わる。45分の無料相談で相談できる。"
 updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -256,3 +256,10 @@ LINEで無料相談・登録1分
 - [併願で後悔する3つの型](https://kurodaschool.jp/study-guides/heigan-koukai/)
 - [滑り止めなしの受験](https://kurodaschool.jp/study-guides/suberidome-nashi/)
 - [後期日程を受けるか](https://kurodaschool.jp/study-guides/kouki-ukerubeki/)
+
+## あわせて読む（判断系ガイド）
+
+- [滑り止めは何校受けるか](https://kurodaschool.jp/study-guides/suberidome-nankou/)
+- [共通テストがボーダーに届かないとき](https://kurodaschool.jp/study-guides/kyotsu-border-todokanai/)
+- [共通テスト利用で落ちたとき](https://kurodaschool.jp/study-guides/kyotsu-riyo-ochita/)
+- [滑り止めに合格して浪人するか](https://kurodaschool.jp/study-guides/gokaku-ari-ronin/)

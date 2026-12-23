@@ -95,3 +95,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。累計50人以上を指導してきました。合格実績は東大・早稲田・慶應・明治・法政・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。教育メディア「みんなの学校新聞」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## あわせて読む（判断系ガイド）
+
+- [滑り止めに合格して浪人するか](https://kurodaschool.jp/study-guides/gokaku-ari-ronin/)
+- [浪人は予備校か宅浪か](https://kurodaschool.jp/study-guides/ronin-yobiko-takuro/)

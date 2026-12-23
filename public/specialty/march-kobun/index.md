@@ -1,7 +1,7 @@
 ---
 title: "MARCHで古文がいらない方式｜学部と日程で比べる｜黒田塾"
 url: "https://kurodaschool.jp/specialty/march-kobun/"
-description: "MARCHで古文・漢文を避けられるのは大学ではなく方式と日程。中央の国際経営など3学部は国語が現代文のみ、法政は日程で範囲が変わり、青学の全学部日程は古文が文学部3学科のみ。明治・立教の漢文の扱いまで、公式資料で確認できた範囲を比べる。"
+description: "MARCHで古文・漢文を避けられるかは、大学ではなく方式と日程で決まる。中央の3学部は現代文のみ、法政は日程で範囲が変わり、青学の全学部日程は古文が文学部3学科のみ。5大学の範囲を並べると、受ける方式の決め方が変わる。"
 updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -128,3 +128,11 @@ MARCHは古文なしで受けられますか？
 つまり明治で漢文の独立問題が出るのは、文学部の学部別入試が中心です。古文は各学部とも範囲に含まれます。
 
 どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で現在地から一緒に確認できます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 関連する穴場・方式のページ
+
+- [日東駒専で古文がいらない方式](https://kurodaschool.jp/specialty/nitto-komasen-kobun/)
+- [産近甲龍で古文がいらない方式](https://kurodaschool.jp/specialty/sankinkoryu-kobun/)
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)
+- [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)

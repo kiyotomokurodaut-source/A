@@ -1,7 +1,7 @@
 ---
 title: "旧帝大の文系で数学・社会を外せる学部｜公式要項で比較｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kyutei-bunkei-anaba/"
-description: "旧帝大の文系でも、二次試験で数学を外せる学部と社会を外せる学部がある。北大・阪大・名古屋大の地歴での代替、東北大の二次は国語・数学・英語のみ、名古屋法の二次は小論文中心など、2027年度の公式要項と配点で確認した一覧。"
+description: "旧帝大の文系でも、二次で数学や社会を外せる学部がある。東北大の文系4学部は二次が国語・数学・英語のみ、名古屋法は小論文中心。7大学の2027年度要項と配点で確認し、外せる科目を学部単位で並べた。"
 updated: "2026-12-23"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -160,3 +160,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 大阪大学 外国語学部 25専攻計 一般選抜（2026年度） | 3 | 3 | 5 | 5 | 1 | ★★★☆☆ 穴場度3 | 実質倍率 約2.32倍（算出）／合格最低点率 49.6%／科目数 3／志願者 1310人 |
 
 北海道大学・東北大学・名古屋大学法学部は科目数だけが確認できているため、総合は付けていません。採点方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で公開しています。
+
+## 関連する穴場・方式のページ
+
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [早慶で受けなくてよい教科](https://kurodaschool.jp/specialty/sokei-kamoku/)
+- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)
+- [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)

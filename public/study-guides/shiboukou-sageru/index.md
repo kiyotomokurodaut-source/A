@@ -228,3 +228,7 @@ E判定だけで下げる必要はありません。志望校の配点、失点�
 ## あわせて読む（判断系ガイド）
 
 - [志望校をやめとけと言われたら](https://kurodaschool.jp/study-guides/shiboko-yametoke/)
+
+## あわせて読む（判断系ガイド）
+
+- [志望学部を変えるか](https://kurodaschool.jp/study-guides/shibou-gakubu-kaeru/)

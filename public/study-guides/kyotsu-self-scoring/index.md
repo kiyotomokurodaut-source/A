@@ -1,7 +1,7 @@
 ---
 title: "共通テスト自己採点後の出願判断｜国公立・私大の決め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-self-scoring/"
-description: "共通テストの自己採点後は、結果に一喜一憂する時間ではなく、出願先を冷静に決める時間です。自己採点のずれの扱い、ボーダーとの距離の見方、国公立の前期・中期・後期と私大利用の組み立て方、二次試験への切り替え方を整理します。"
+description: "共通テストの自己採点後は、出願先を決める時間。自己採点のずれ、ボーダーとの距離、前期・中期・後期の3日程と私大利用の組み立てを並べると、二次への切り替えの判断が変わる。2027年度の本試験は1月16・17日。"
 updated: "2026-12-17"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -3746,3 +3746,8 @@ LINEで無料相談・登録1分
 ## あわせて読む（判断系ガイド）
 
 - [共通テストで失敗したと感じたら](https://kurodaschool.jp/study-guides/kyotsu-shippai/)
+
+## あわせて読む（判断系ガイド）
+
+- [共通テストがボーダーに届かないとき](https://kurodaschool.jp/study-guides/kyotsu-border-todokanai/)
+- [共通テスト利用で落ちたとき](https://kurodaschool.jp/study-guides/kyotsu-riyo-ochita/)
