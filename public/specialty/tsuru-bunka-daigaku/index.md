@@ -1,5 +1,5 @@
 ---
-title: "都留文科大学完全対策なら黒田塾"
+title: "都留文科大学対策なら黒田塾"
 url: "https://kurodaschool.jp/specialty/tsuru-bunka-daigaku/"
 description: "都留文科大学（山梨県）を目指す受験生向けに、文学部など志望学部の試験対策を東大教育学部卒の塾長が直接担当。共通テストと二次の配点から逆算した学習計画と答案添削で、合格までの道筋を作ります。"
 updated: "2026-12-20"

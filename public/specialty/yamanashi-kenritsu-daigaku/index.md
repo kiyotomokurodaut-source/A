@@ -1,5 +1,5 @@
 ---
-title: "山梨県立大学完全対策なら黒田塾"
+title: "山梨県立大学対策なら黒田塾"
 url: "https://kurodaschool.jp/specialty/yamanashi-kenritsu-daigaku/"
 description: "山梨県立大学対策なら黒田塾。山梨県甲府市の公立大学として、学部・方式ごとに科目と形式を確認し、答案から課題を分けて週単位の計画に落とす、東大卒塾長が一人で担当するオンライン個別指導です。併願設計まで見ます。"
 updated: "2026-12-20"

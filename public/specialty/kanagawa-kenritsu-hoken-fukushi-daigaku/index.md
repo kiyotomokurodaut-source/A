@@ -1,5 +1,5 @@
 ---
-title: "神奈川県立保健福祉大学完全対策なら黒田塾"
+title: "神奈川県立保健福祉大学対策なら黒田塾"
 url: "https://kurodaschool.jp/specialty/kanagawa-kenritsu-hoken-fukushi-daigaku/"
 description: "神奈川県立保健福祉大学対策なら黒田塾。神奈川県横須賀市の公立大学として、学部・方式ごとに科目と形式を確認し、答案から課題を分けて週単位の計画に落とす、東大卒塾長が一人で担当するオンライン個別指導です。併願設計まで見ます。"
 updated: "2026-12-21"
