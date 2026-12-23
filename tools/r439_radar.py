@@ -89,6 +89,9 @@ UNI_PAGES = [
     ("specialty/kokugakuin/index.html", "國學院大学", None),
     ("specialty/musashi/index.html", "武蔵大学", None),
     ("specialty/nagoya/index.html", "名古屋大学", None),
+    ("specialty/konan/index.html", "甲南大学", None),
+    ("specialty/sophia/index.html", "上智大学", None),
+    ("specialty/tokyo-rika/index.html", "東京理科大学", None),
 ]
 
 
@@ -114,7 +117,8 @@ def rebuild_shihyo():
     bs = [float(i["b"]) for i in ITEMS if i["b"]]
     aps = [int(i["appl"]) for i in ITEMS if i["appl"]]
     html = html.replace("実質倍率は約1.0〜13倍", f"実質倍率は約{min(bs):.1f}〜{max(bs):.0f}倍")
-    html = html.replace("合格最低点率は約49〜77%", "合格最低点率は約49〜88%")
+    rts = [float(i["rate"]) for i in ITEMS if i["rate"] and not i["partial"]]
+    html = html.replace("合格最低点率は約49〜77%", f"合格最低点率は約{min(rts):.0f}〜{max(rts):.0f}%")
     html = html.replace("志願者数は1〜4,423人", f"志願者数は{min(aps)}〜{max(aps):,}人")
     out.write_text(html, encoding="utf-8")
     print("rebuilt: anaba-shihyo")

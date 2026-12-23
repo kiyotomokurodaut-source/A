@@ -180,7 +180,7 @@ def assign_bands():
     pending = []
     for i in ITEMS:
         if i["band"] is None:
-            if i["uni"] in REGIONAL_PUBLIC or "大学" in i["uni"]:
+            if i["uni"] in REGIONAL_PUBLIC:
                 rate = i["raws"][3]
                 if rate is not None:
                     cand = [(abs(rate - m), name) for name, m in medians.items() if m is not None]
