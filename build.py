@@ -9277,7 +9277,7 @@ def _feed_category(title: str, url_path: str) -> str:
         return "数学"
     if "計画" in t or "復習" in t or "模試" in t or "過去問" in t or "併願" in t:
         return "学習計画・復習"
-    if "塾" in t or "家庭教師" in t or "コーチング" in t or "個別指導" in t or "予備校" in t:
+    if "塾" in t or "家庭教師" in t or "コーチング" in t or "個別指導" in t or "予備校" in t or "合格コース" in t:
         return "塾・指導の選び方"
     if "勉強" in t or "やる気" in t or "集中" in t or "覚え" in t:
         return "勉強法"
