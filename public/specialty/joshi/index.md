@@ -1,5 +1,5 @@
 ---
-title: "女子大 塾・黒田塾｜津田塾・東京女子・日本女子"
+title: "女子大完全対策なら黒田塾"
 url: "https://kurodaschool.jp/specialty/joshi/"
 description: "女子大受験の対策なら黒田塾。津田塾大学・東京女子大学・日本女子大学など、英語の記述や国語の比重など大学ごとの個性に合わせ、志望大学の形式に絞った計画と添削を東大卒講師が個別に担当します。"
 updated: "2026-12-20"
@@ -229,3 +229,7 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 大学入試総合マップで、他の帯と方式も見る
+
+- [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)

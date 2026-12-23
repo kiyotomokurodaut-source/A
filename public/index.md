@@ -122,6 +122,8 @@ LINE・テキストのみOK。相談だけで終えてもかまいません。�
 
 [公式LINEで「セミナー」と送る ↗](https://lin.ee/VKV65IQ)
 
+[保護者の方へ：費用・進み具合の共有・併願の確認事項をまとめた案内 →](https://kurodaschool.jp/for-parents/)
+
 REPRESENTATIVE PROFILE
 
 ## 担当するのは、

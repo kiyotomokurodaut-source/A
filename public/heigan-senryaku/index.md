@@ -248,3 +248,11 @@ LINEで無料相談・登録1分
 - [東大と京大の併願戦略。二次日程と科目・配点を確認する](https://kurodaschool.jp/heigan-senryaku/todai-kyodai/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 併願の判断に迷ったときの読み物（判断系ガイド）
+
+- [倍率の読み方](https://kurodaschool.jp/study-guides/bairitsu-yomikata/)
+- [併願の全落ちを防ぐ](https://kurodaschool.jp/study-guides/heigan-zenochi/)
+- [併願で後悔する3つの型](https://kurodaschool.jp/study-guides/heigan-koukai/)
+- [滑り止めなしの受験](https://kurodaschool.jp/study-guides/suberidome-nashi/)
+- [後期日程を受けるか](https://kurodaschool.jp/study-guides/kouki-ukerubeki/)
