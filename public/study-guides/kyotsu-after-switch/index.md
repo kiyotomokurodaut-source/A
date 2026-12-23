@@ -208,3 +208,10 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-after-switch&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 出願と判断であわせて確認したいこと
+
+- 切り替えの前に、ボーダーとの差をどう見るか、出願変更の判断軸を確認しておきましょう。 [共通テストがボーダーに届かないとき｜出願を変える判断](https://kurodaschool.jp/study-guides/kyotsu-border-todokanai/)
+- 共通テスト利用で結果が出なかった場合は、一般選抜への切り替え判断が次の論点になります。 [共通テスト利用で落ちたとき｜一般への切り替え判断](https://kurodaschool.jp/study-guides/kyotsu-riyo-ochita/)
+
+出願の判断に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)

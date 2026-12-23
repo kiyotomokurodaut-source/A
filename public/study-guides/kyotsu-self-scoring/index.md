@@ -3751,3 +3751,9 @@ LINEで無料相談・登録1分
 
 - [共通テストがボーダーに届かないとき](https://kurodaschool.jp/study-guides/kyotsu-border-todokanai/)
 - [共通テスト利用で落ちたとき](https://kurodaschool.jp/study-guides/kyotsu-riyo-ochita/)
+
+## 出願と判断であわせて確認したいこと
+
+- 自己採点の結果によっては、滑り止めの校数と日程を見直す必要が出てきます。 [滑り止めは何校受けるか｜数と日程と費用で決める](https://kurodaschool.jp/study-guides/suberidome-nankou/)
+
+出願の判断に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
