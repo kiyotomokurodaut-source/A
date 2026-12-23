@@ -223,3 +223,12 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-taicho-suimin-mental&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 本番直前にあわせて確認したいこと
+
+2027年度の大学入学共通テスト本試験は1月16日（土）・17日（日）です。
+
+- 睡眠と体調の整え方は、残り2週間の演習配分とセットで計画すると無理が出ません。 [共通テストまであと2週間でやること｜演習と絞り込みの配分](https://kurodaschool.jp/study-guides/kyotsu-2weeks-left/)
+- それでも体調を崩してしまった場合の判断基準は、こちらのページで確認できます。 [共通テスト直前に体調を崩したら｜追試験と当日の判断](https://kurodaschool.jp/study-guides/kyotsu-taicho-furyo/)
+
+直前期の進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
