@@ -177,6 +177,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [日東駒専の古文・漢文](https://kurodaschool.jp/specialty/nitto-komasen-kobun/)：東洋大学の共通テスト利用は学科で合格最低得点率が違い、企業法学科67.6%（2026年度・前期5科目型）が最も低い
 - [早慶で受けなくてよい教科](https://kurodaschool.jp/specialty/sokei-kamoku/)：早稲田の政経・社学・国際教養・スポーツ科学には大学独自の国語の試験がなく、国語は共通テスト側だけ
 
+## 科目数で探す：少科目（1〜2科目）の方式
+
+受験科目が1〜2科目に絞られた方式を、大学公表の入試結果と穴場度（五角形）で横断比較した [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)を作りました。
+
 ## 穴場度のピックアップ
 
 ### 京都大学 医学部 人間健康科学科 一般選抜（2026年度）
@@ -215,19 +219,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 | レベル帯 | 帯内スコア付き方式数 | 帯内トップのスコア | 帯内トップの方式 | 穴場度（絶対評価） | 帯の入口 |
 | --- | --- | --- | --- | --- | --- |
-| 医学部レベル | 29件 | 81点 | 川崎医科大学 医学部 医学科 一般選抜（2026年度） | ★★★☆☆ 穴場度3 | [医学部レベルの入口](https://kurodaschool.jp/specialty/igakubu-juku/) |
+| 医学部レベル | 29件 | 82点 | 川崎医科大学 医学部 医学科 一般選抜（2026年度） | ★★★☆☆ 穴場度3 | [医学部レベルの入口](https://kurodaschool.jp/specialty/igakubu-juku/) |
 | 東京一科レベル | 0件 | — | データセットに方式がまだないためスコアなし | — | [東京一科レベルの入口](https://kurodaschool.jp/specialty/tokyo-ichi-juku/) |
-| 旧帝レベル | 3件 | 58点 | 名古屋大学 文学部 学校推薦型選抜（2026年度） | ★★★☆☆ 穴場度3 | [旧帝レベルの入口](https://kurodaschool.jp/specialty/kyutei/) |
-| 早慶レベル | 25件 | 68点 | 早稲田大学 文化構想学部 一般選抜（共通テスト利用方式）（2026年度） | ★★☆☆☆ 穴場度2 | [早慶レベルの入口](https://kurodaschool.jp/specialty/sokei/) |
-| MARCH・成成明学・関関同立レベル | 41件 | 79点 | 中央大学 文学部 英語文学文化専攻 5学部共通選抜（2026年度） | ★★★☆☆ 穴場度3 | [MARCH・成成明学・関関同立レベルの入口](https://kurodaschool.jp/specialty/march/) |
+| 旧帝レベル | 3件 | 61点 | 名古屋大学 文学部 学校推薦型選抜（2026年度） | ★★★☆☆ 穴場度3 | [旧帝レベルの入口](https://kurodaschool.jp/specialty/kyutei/) |
+| 早慶レベル | 25件 | 69点 | 慶應義塾大学 経済学部 一般選抜 A方式（2026年度） | ★★★☆☆ 穴場度3 | [早慶レベルの入口](https://kurodaschool.jp/specialty/sokei/) |
+| MARCH・成成明学・関関同立レベル | 41件 | 78点 | 中央大学 文学部 英語文学文化専攻 5学部共通選抜（2026年度） | ★★★☆☆ 穴場度3 | [MARCH・成成明学・関関同立レベルの入口](https://kurodaschool.jp/specialty/march/) |
 | 産近甲龍・日東駒専レベル | 186件 | 84点 | 甲南大学 フロンティアサイエンス学部 生命化学科 共通テスト利用型 前期日程・外部英語試験活用方式（2026年度） | ★★★★☆ 穴場度4 | [産近甲龍・日東駒専レベルの入口](https://kurodaschool.jp/specialty/sankinkoryu/) |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
-
-## 科目の絞り方で探す：日東駒専・産近甲龍
-
-数学なしで受けられる方式、社会1科目で済む方式、2教科型の方式を、2027年度の公式要項で確認できた範囲で [日東駒専・産近甲龍の方式比較](https://kurodaschool.jp/specialty/nitto-sankin-hoshiki/)にまとめました。
-
-## 科目数で探す：少科目（1〜2科目）の方式
-
-受験科目が1〜2科目に絞られた方式を、大学公表の入試結果と穴場度（五角形）で横断比較した [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)を作りました。
