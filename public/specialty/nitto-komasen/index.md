@@ -273,3 +273,7 @@ MARCHとの併願にも対応できますか？
 
 - [日東駒専で漢文がいらない方式（4大学の国語の範囲）](https://kurodaschool.jp/specialty/nitto-komasen-kobun/)
 - [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+
+## 科目の絞り方で探す：日東駒専・産近甲龍
+
+数学なしで受けられる方式、社会1科目で済む方式、2教科型の方式を、2027年度の公式要項で確認できた範囲で [日東駒専・産近甲龍の方式比較](https://kurodaschool.jp/specialty/nitto-sankin-hoshiki/)にまとめました。
