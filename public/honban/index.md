@@ -223,3 +223,9 @@ LINEで無料相談・登録1分
 - [大学受験直前に体調を崩したとき。当日の判断と対処を整理する](https://kurodaschool.jp/honban/taichou/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 二次試験直前期にあわせて確認したいこと
+
+- 遠征になる場合は、会場までの経路を前日にたどっておくことが当日の最大の対策になります。 [地方から二次試験を受けに行く準備｜宿泊・移動・前日の過ごし方](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)
+
+直前期の進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)

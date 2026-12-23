@@ -203,3 +203,11 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 二次試験直前期にあわせて確認したいこと
+
+- 直前1か月の進め方は、新しい教材を増やさず過去問の解き直しと答案添削に絞るのが基本です。 [二次直前1か月にやること｜科目別の優先順位](https://kurodaschool.jp/study-guides/niji-chokuzen-naniwo/)
+- 新規と復習の配分は、直前期に入る前に決めておくと迷わず回せます。 [直前期1か月の優先順位｜新規と復習の配分](https://kurodaschool.jp/study-guides/chokuzen-1kagetsu-yuusenjunni/)
+- 直前に塾へ頼むなら、過去問の答案添削と時間配分の確認に絞るのが効果的です。 [二次試験直前の塾｜残り1か月に何を頼むか](https://kurodaschool.jp/juku/niji-chokuzen/)
+
+直前期の進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
