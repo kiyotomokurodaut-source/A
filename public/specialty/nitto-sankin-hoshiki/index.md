@@ -81,9 +81,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 甲南大学は2026年度に前期日程で「2教科判定方式」がありましたが、2027年度も続くかは要項で確認できていないため、表には入れていません。
 
-## 数値で見る：この2群の五角形指標
+## 数値で見る：この2群の穴場度
 
-このサイトでは、大学が公表した入試結果（実質倍率・合格最低点・志願者数）と要項の科目数から、方式ごとに5軸で採点する [穴場の五角形指標](https://kurodaschool.jp/specialty/anaba-shihyo/)を作っています。2026年度の入試結果を取り込み、日本大学・専修大学・京都産業大学・龍谷大学・近畿大学・東洋大学の方式に五角形が付きました。各大学のページの「五角形指標で見る方式の数値」の節で、倍率と最低点率の実数とあわせて確認できます。駒澤大学・甲南大学は公式結果PDFの精読が済んでいないため、数値はまだ取り込んでいません。
+このサイトでは、大学が公表した入試結果（実質倍率・合格最低点・志願者数）と要項の科目数から、方式ごとに5軸で採点する [穴場度](https://kurodaschool.jp/specialty/anaba-shihyo/)を作っています。2026年度の入試結果を取り込み、日本大学・専修大学・京都産業大学・龍谷大学・近畿大学・東洋大学の方式に五角形が付きました。各大学のページの「穴場度で見る方式の数値」の節で、倍率と最低点率の実数とあわせて確認できます。駒澤大学・甲南大学は公式結果PDFの精読が済んでいないため、数値はまだ取り込んでいません。
 
 ## 科目を絞る受け方を、第一志望と併願で組み立てる
 
@@ -95,7 +95,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [日東駒専で古文・漢文がいらない方式](https://kurodaschool.jp/specialty/nitto-komasen-kobun/)
 - [産近甲龍で古文・漢文がいらない方式](https://kurodaschool.jp/specialty/sankinkoryu-kobun/)
-- [穴場の五角形指標の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
 - [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)
 - [早慶で受けなくてよい教科](https://kurodaschool.jp/specialty/sokei-kamoku/)
 - [成成明学獨國武の方式比較](https://kurodaschool.jp/specialty/seisei-hoshiki/)

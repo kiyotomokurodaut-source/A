@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""r439: 五角形指標の再採点と適用拡大。冪等（既存の r438/r439 節は除去して再生成）。
+"""r439: 穴場度（五角形）の再採点と適用拡大。冪等（既存の r438/r439 節は除去して再生成）。
 
-r438 で導入した五角形指標（定義の正本は /specialty/anaba-shihyo/）を、
+r438 で導入した穴場度（定義の正本は /specialty/anaba-shihyo/）を、
 r439 で拡充したデータセット（72行→155行）で再採点する。
 - 阪大外国語・京大医学科に志願者/合格者、京大人健・阪大外国語に科目数を追加
 - 早慶の方式別データを取り込み、sokei-kamoku の「付けていない」注記を実節に差し替え
@@ -53,9 +53,9 @@ def uni_section(items, caption):
     charted = [i for i in items if i["anaba"] is not None]
     body = score_table(items, caption)
     charts = "".join(chart_block(i) for i in sorted(charted, key=lambda x: -x["anaba"])[:2])
-    note = ('<p>採点方法は<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>で全て公開しています。'
+    note = ('<p>採点方法は<a href="/specialty/anaba-shihyo/">穴場度の決め方</a>で全て公開しています。'
             '穴場度は合格のしやすさの保証ではありません。</p>')
-    return f"<h2>五角形指標で見る方式の数値</h2>{charts}{reading_guide()}{body}{note}"
+    return f"<h2>穴場度で見る方式の数値（五角形）</h2>{charts}{reading_guide()}{body}{note}"
 
 
 UNI_PAGES = [
@@ -104,7 +104,7 @@ def wire_uni_pages():
             continue
         strip_sections(rel)
         marker = "r439-" + rel.split("/")[-2] + "-radar"
-        sec = uni_section(items, f"{uni}の五角形指標（大学公表データから算出）")
+        sec = uni_section(items, f"{uni}の穴場度（五角形・大学公表データから算出）")
         insert_before_main_end(rel, marker, f'<!-- {marker} --><section id="{marker}">{sec}</section>')
 
 
@@ -127,14 +127,14 @@ def wire_kyutei():
     rel = "specialty/kyutei-bunkei-anaba/index.html"
     strip_sections(rel)
     items = [i for i in ITEMS if i["uni"] in ("京都大学", "大阪大学")]
-    sec = ('<h2>五角形指標で見る：京大人間健康科学科・京大医学科・阪大外国語学部</h2>'
+    sec = ('<h2>穴場度で見る：京大人間健康科学科・京大医学科・阪大外国語学部（五角形）</h2>'
            + "".join(chart_block(i) for i in items if i["anaba"] is not None)
            + reading_guide()
            + "<p>人間健康科学科は、最低点と受験者層の軸が高い一方、科目負担（二次は4教科5科目）と倍率の軸が低く、"
            "「水準は低いが負担は重い」という形が五角形に出ています。</p>"
-           + score_table(items, "国立の穴場の五角形指標（大学公表データから算出）")
+           + score_table(items, "国立の穴場度（五角形・大学公表データから算出）")
            + '<p>北海道大学・東北大学・名古屋大学法学部は科目数だけが確認できているため、総合は付けていません。'
-           '採点方法は<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>で公開しています。</p>')
+           '採点方法は<a href="/specialty/anaba-shihyo/">穴場度の決め方</a>で公開しています。</p>')
     insert_before_main_end(rel, "r439-kyutei-radar",
                            f'<!-- r439-kyutei-radar --><section id="r439-kyutei-radar">{sec}</section>')
 
@@ -149,10 +149,10 @@ def wire_map():
             if i["name"].startswith(key):
                 picks.append(i)
                 break
-    sec = ('<h2>五角形指標のピックアップ</h2>'
+    sec = ('<h2>穴場度のピックアップ</h2>'
            + "".join(chart_block(i) for i in picks)
            + reading_guide()
-           + '<p>指標の付け方と全対象の一覧は<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>にまとめています。</p>')
+           + '<p>穴場度の付け方と全対象の一覧は<a href="/specialty/anaba-shihyo/">穴場度の決め方</a>にまとめています。</p>')
     insert_before_main_end(rel, "r439-map-radar",
                            f'<!-- r439-map-radar --><section id="r439-map-radar">{sec}</section>')
 
@@ -160,10 +160,10 @@ def wire_map():
 def wire_sogogata():
     rel = "specialty/sogogata-anaba/index.html"
     strip_sections(rel)
-    sec = ('<h2>五角形指標について（総合型・推薦の扱い）</h2>'
-           "<p>このサイトの<a href=\"/specialty/anaba-shihyo/\">穴場の五角形指標</a>は、公表データが3軸以上そろう方式にだけ付けます。"
+    sec = ('<h2>穴場度について（総合型・推薦の扱い）</h2>'
+           "<p>このサイトの<a href=\"/specialty/anaba-shihyo/\">穴場度</a>は、公表データが3軸以上そろう方式にだけ付けます。"
            "総合型・推薦は公表数値が倍率と志願者数に限られる方式が多く、このページの実例も軸が2つ以下のため、五角形と穴場度は付けていません。"
-           "付けない理由の詳細は<a href=\"/specialty/anaba-shihyo/\">指標の決め方</a>にまとめています。倍率の数値そのものは上の表のとおりです。</p>")
+           "付けない理由の詳細は<a href=\"/specialty/anaba-shihyo/\">穴場度の決め方</a>にまとめています。倍率の数値そのものは上の表のとおりです。</p>")
     insert_before_main_end(rel, "r439-sogogata-radar",
                            f'<!-- r439-sogogata-radar --><section id="r439-sogogata-radar">{sec}</section>')
 
@@ -174,16 +174,16 @@ def wire_sokei():
     items = [i for i in ITEMS if i["uni"] in ("早稲田大学", "慶應義塾大学")
              and any(a is not None for a in i["axes"])]
     top = sorted([i for i in items if i["anaba"] is not None], key=lambda x: -x["anaba"])[:2]
-    sec = ('<h2>五角形指標で見る早慶の方式</h2>'
+    sec = ('<h2>穴場度で見る早慶の方式（五角形）</h2>'
            + "".join(chart_block(i) for i in top)
            + reading_guide()
-           + score_table(items, "早慶の五角形指標（大学公表データから算出、2026年度）")
+           + score_table(items, "早慶の穴場度（五角形・大学公表データから算出、2026年度）")
            + "<ul>"
            "<li>慶應の合格最低点は正規合格者の最低総合点、早稲田は補欠合格者を含む定義で、両大学で定義が異なります</li>"
            "<li>早稲田の共通テスト利用入試（単独型）の合格最低点は非公開のため、率は出していません</li>"
            "<li>慶應の総合政策・環境情報は、満点が確認できないため倍率・科目数・志願者数の3軸で採点しています</li>"
            "</ul>"
-           + '<p>採点方法は<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>で公開しています。'
+           + '<p>採点方法は<a href="/specialty/anaba-shihyo/">穴場度の決め方</a>で公開しています。'
            "穴場度は合格のしやすさの保証ではありません。</p>")
     insert_before_main_end(rel, "r439-sokei-radar",
                            f'<!-- r439-sokei-radar --><section id="r439-sokei-radar">{sec}</section>')

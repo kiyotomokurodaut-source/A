@@ -140,6 +140,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
-## 五角形指標について（総合型・推薦の扱い）
+## 穴場度について（総合型・推薦の扱い）
 
-このサイトの [穴場の五角形指標](https://kurodaschool.jp/specialty/anaba-shihyo/)は、公表データが3軸以上そろう方式にだけ付けます。総合型・推薦は公表数値が倍率と志願者数に限られる方式が多く、このページの実例も軸が2つ以下のため、五角形と穴場度は付けていません。付けない理由の詳細は [指標の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)にまとめています。倍率の数値そのものは上の表のとおりです。
+このサイトの [穴場度](https://kurodaschool.jp/specialty/anaba-shihyo/)は、公表データが3軸以上そろう方式にだけ付けます。総合型・推薦は公表数値が倍率と志願者数に限られる方式が多く、このページの実例も軸が2つ以下のため、五角形と穴場度は付けていません。付けない理由の詳細は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)にまとめています。倍率の数値そのものは上の表のとおりです。

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""r440: レベル帯別の穴場指標（6帯・帯内相対採点）。冪等。
+"""r440: レベル帯別の穴場度（6帯・帯内相対採点）。冪等。
 
 本人の設計確定（2026-12-23 15:18〜15:23）に基づく。
 
@@ -250,10 +250,16 @@ READING_LINES_REL = [
 ]
 
 
+LEGEND_REL = ('<p class="anaba-legend"><strong>帯内穴場スコア</strong>は<strong>100点満点</strong>で、'
+              '同じレベル帯の中での位置を表します。絶対評価の<strong>穴場度</strong>は ★★★★★ の'
+              '<strong>5段階</strong>で、<strong>5に近いほど穴場</strong>です。</p>')
+
+
 def reading_guide_rel():
-    """帯内五角形の直下に置く「この図の読み方」（帯内相対スコア版）。"""
+    """帯内五角形の直下に置く「この図の読み方」（凡例＋帯内相対スコア版）。"""
     lis = "".join(f"<li>{t}</li>" for t in READING_LINES_REL)
-    return ('<div class="anaba-howto"><p><strong>この図の読み方</strong>'
+    return (LEGEND_REL
+            + '<div class="anaba-howto"><p><strong>この図の読み方</strong>'
             '（帯の中での位置を0〜100で採点したもの。外に広がるほど、その帯の中では「穴場側」です）</p>'
             f"<ul>{lis}</ul></div>")
 
@@ -275,9 +281,9 @@ def radar_svg_rel(item, size=340):
         return (cx + r * math.cos(angles[k]), cy + r * math.sin(angles[k]))
 
     out = [f'<svg viewBox="0 0 {size} {size}" width="{size}" height="{size}" '
-           f'role="img" aria-label="{item["name"]}の帯内五角形指標" '
+           f'role="img" aria-label="{item["name"]}の帯内五角形" '
            'style="max-width:100%;height:auto">']
-    out.append(f"<title>{item['name']}の帯内五角形指標（{item['band']}・帯内穴場スコア{item['band_score']}点）</title>")
+    out.append(f"<title>{item['name']}の帯内五角形（{item['band']}・帯内穴場スコア{item['band_score']}点）</title>")
     for lv in range(5, 0, -1):
         pts = " ".join(f"{pt(k, lv)[0]:.1f},{pt(k, lv)[1]:.1f}" for k in range(5))
         out.append(f'<polygon points="{pts}" fill="none" stroke="#d8d2c4" stroke-width="1"/>')
@@ -332,7 +338,7 @@ def band_table(items, caption, limit=None):
 
 DISCLAIMER = ('<p>帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。'
               '合格のしやすさの保証ではありません。算出方法は'
-              '<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>で全て公開しています。</p>')
+              '<a href="/specialty/anaba-shihyo/">穴場度の決め方</a>で全て公開しています。</p>')
 
 
 # --------------------------------------------------------------------------- #
@@ -343,7 +349,7 @@ def wire_shihyo():
     rel = "specialty/anaba-shihyo/index.html"
     med_txt = "・".join(f"{name} {m:.1f}%" for name, m in MEDIANS.items() if m is not None)
     parts = [
-        "<h2>レベル帯別の穴場指標（6帯・帯内相対採点）</h2>",
+        "<h2>レベル帯別の穴場度（6帯・帯内相対採点）</h2>",
         "<p>絶対評価とは別に、方式を6つのレベル帯に分け、帯の中だけで5軸を採点し直す「帯内相対採点」も使います。"
         "総合は「帯内穴場スコア」（0〜100点）の1つの数値に還元し、ランキングではこのスコアを主表示にします（絶対評価の穴場度は副次表示）。</p>",
         "<h3>6つのレベル帯（本サイトの帯分け）</h3>",
@@ -427,11 +433,11 @@ def hub_section(name, b):
         return (f"<h2>{name}の帯内穴場スコア</h2>"
                 f"<p>この帯の方式は、大学が公表する数値が2軸以下にとどまるものが多く、現時点では帯内スコアを付けていません。"
                 "数値自体は各大学のページに記載しています。定義と、スコアを付ける条件は"
-                '<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>にまとめています。公表データが増えれば対象に加えます。</p>')
+                '<a href="/specialty/anaba-shihyo/">穴場度の決め方</a>にまとめています。公表データが増えれば対象に加えます。</p>')
     return (f"<h2>{name}の帯内穴場スコア</h2>"
             f"<p>この帯の大学は、まだデータセットに方式がありません（大学公表の入試結果を取り込めていないため）。"
             "帯内スコアは付けていません。定義は"
-            '<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>にまとめています。データを取り込み次第、対象に加えます。</p>')
+            '<a href="/specialty/anaba-shihyo/">穴場度の決め方</a>にまとめています。データを取り込み次第、対象に加えます。</p>')
 
 
 def wire_hubs():
