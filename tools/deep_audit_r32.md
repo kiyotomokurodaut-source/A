@@ -69,9 +69,9 @@
 | 138 | Schema | Course の offers に price / priceCurrency | PASS | 1616件中 不足 0件 |
 | 139 | Schema | 構造化データの料金が料金ページの本文と一致 | PASS | Offer価格 8種 / 本文にない額 0件 |
 | 140 | Schema | 全JSON-LDがパースでき @context を持つ | PASS | @context欠 0件 / パース不能 0件 |
-| 141 | AIO | llms.txt の各リンク行に説明文 | PASS | 210行中 説明なし 0件 |
+| 141 | AIO | llms.txt の各リンク行に説明文 | PASS | 211行中 説明なし 0件 |
 | 142 | AIO | llms-full.txt が全ページのURLを網羅 | PASS | 未収録 0/2906 |
-| 143 | AIO | facts.json のQ&A 出典URLが実在ページ | PASS | 1389問中 不達 0件 |
+| 143 | AIO | facts.json のQ&A 出典URLが実在ページ | PASS | 1417問中 不達 0件 |
 | 144 | AIO | facts.json の料金が料金ページと一致 | PASS | facts 5件 / 料金ページにない額 0件 |
 | 145 | AIO | 全ページの .md があり見出し数が一致（±2） | PASS | 不備 0件 |
 | 146 | AIO | .md に title / description / updated のフロントマター | PASS | 不足 0件 |

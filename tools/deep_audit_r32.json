@@ -134,7 +134,7 @@
         "/juku/ (216KB)",
         "/online-juku/sokei/ (230KB)",
         "/online-juku/todai/ (228KB)",
-        "/specialty/sophia/ (218KB)"
+        "/specialty/sophia/ (220KB)"
       ],
       "note": ""
     },
@@ -599,7 +599,7 @@
       "id": 141,
       "name": "llms.txt の各リンク行に説明文",
       "status": "PASS",
-      "detail": "210行中 説明なし 0件",
+      "detail": "211行中 説明なし 0件",
       "samples": [],
       "note": ""
     },
@@ -617,7 +617,7 @@
       "id": 143,
       "name": "facts.json のQ&A 出典URLが実在ページ",
       "status": "PASS",
-      "detail": "1389問中 不達 0件",
+      "detail": "1417問中 不達 0件",
       "samples": [],
       "note": ""
     },
