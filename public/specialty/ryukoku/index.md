@@ -197,6 +197,8 @@ LINEで無料相談・登録1分
 - [甲南大学対策](https://kurodaschool.jp/specialty/konan/)
 - [京都産業大学対策](https://kurodaschool.jp/specialty/kyoto-sangyo/)
 
+[産近甲龍の対策をまとめて見る](https://kurodaschool.jp/specialty/sankinkoryu/)
+
 近いレベル帯もあわせて比べられます。
 
 - [関関同立の対策](https://kurodaschool.jp/specialty/kankandoritsu/)

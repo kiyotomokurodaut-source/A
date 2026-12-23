@@ -336,3 +336,7 @@ LINEで無料相談・登録1分
 早慶の学部・方式ごとの配点と塾選びは [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)で整理しています。
 
 早慶 塾の選び方と費用は [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)で整理しています。
+
+## 大学入試総合マップで、他の帯と方式も見る
+
+- [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
