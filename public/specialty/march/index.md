@@ -528,3 +528,10 @@ MARCHは5大学で学部・方式ごとに科目・配点が異なり、英語�
 ## 大学入試総合マップで、他の帯と方式も見る
 
 - [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+
+## 科目要件で比べる：MARCHで古文がいらない方式
+
+古文・漢文の要否は大学ではなく学部・方式・日程で決まります。中央大学の現代文のみの学部、法政大学の日程による範囲の違い、青山学院大学の全学部日程の扱いを、公式資料で確認できた範囲で比べています。
+
+- [MARCHで古文がいらない方式（学部と日程で比べる）](https://kurodaschool.jp/specialty/march-kobun/)
+- [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)

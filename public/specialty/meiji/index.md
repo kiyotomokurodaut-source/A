@@ -610,3 +610,13 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 - [横浜市立大学の推薦・総合型対策は、募集単位の方式確認から始める](https://kurodaschool.jp/specialty/yokohama-shiritsu-suisen/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 穴場の方式：全学部統一の国語は漢文を除く、国際日本は2科目方式
+
+明治大学の全学部統一入学試験の国語は「漢文を除く」と要項に明記されています（古文は範囲に含まれます）。MARCH各大学の国語の範囲の比べ方は [MARCHで古文がいらない方式](https://kurodaschool.jp/specialty/march-kobun/)にまとめています。
+
+科目数を絞れる方式としては、国際日本学部の学部別・2科目方式（国語150点＋外国語200点の350点）があります。また、英語4技能試験利用方式など一部の方式は入学検定料が20,000円で、通常の35,000円より低く設定されています（明治大学2027年度要項・ [明治大学の2027年度データ](https://kurodaschool.jp/data/meiji-2027/)で確認）。
+
+他の大学の方式は [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)から探せます。
+
+どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で現在地から一緒に確認できます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
