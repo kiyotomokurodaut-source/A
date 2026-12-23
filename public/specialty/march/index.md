@@ -1,5 +1,5 @@
 ---
-title: "MARCH塾はどこがいい？併願5大学の配点で選ぶ｜黒田塾"
+title: "MARCH完全対策なら黒田塾"
 url: "https://kurodaschool.jp/specialty/march/"
 description: "MARCH塾はどこがいいかを、併願する5大学の配点と方式から決めます。明治・青山学院・立教・中央・法政の出題傾向と、塾に頼む範囲・費用を東大教育学部卒の代表が整理。入塾金なし、45分の無料相談。"
 updated: "2026-12-21"
