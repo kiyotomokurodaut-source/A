@@ -318,3 +318,10 @@ LINEで無料相談・登録1分
 - [通信制高校への転入・編入](https://kurodaschool.jp/study-guides/tsushinsei-tennyu-hennyu/)
 
 料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 保護者の方にあわせて確認したいこと
+
+- 不登校・通信制からの受験では不安への向き合い方も計画の一部です。支援の範囲を先に知っておくと相談しやすくなります。 [受験期の不安への学習支援｜塾にできること・できないこと](https://kurodaschool.jp/study-guides/juken-fuan-support/)
+- 塾を嫌がる背景に体調や負担の問題がある場合は、無理に通わせる前に原因を分けて考えることが大切です。 [子どもが塾を嫌がるとき｜原因の分け方と親の対応](https://kurodaschool.jp/study-guides/kodomo-juku-iyagaru/)
+
+お子さまの状況の整理に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
