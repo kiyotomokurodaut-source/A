@@ -41,6 +41,7 @@ LINE_LINE = r433.LINE_LINE
 ITEMS = r438.ITEMS
 score_table = r438.score_table
 chart_block = r438.chart_block
+reading_guide = r438.reading_guide
 
 
 def _nsub(i):
@@ -60,9 +61,8 @@ UNIS = sorted({i["uni"] for i in SMALL})
 def main():
     slug = "shokyouka-anaba"
     out = PUBLIC / "specialty" / slug / "index.html"
-    if out.exists():
-        print("already built:", slug)
-    else:
+    out.unlink(missing_ok=True)  # r442: 表示構成の作り替えに合わせ、常時再生成する
+    if True:
         charts = "".join(chart_block(i) for i in CHARTED[:3])
         page = dict(
             slug=slug,
@@ -88,10 +88,11 @@ def main():
             ],
             secs=[
                 ("少科目の方式の一覧（五角形つき）",
-                 "<p>根拠データが3軸以上そろった少科目の方式です。穴場度は合格のしやすさの保証ではありません。"
-                 "採点方法は<a href=\"/specialty/anaba-shihyo/\">穴場の五角形指標の決め方</a>で全て公開しています。</p>"
+                 charts
+                 + reading_guide()
                  + score_table(CHARTED, "少科目（1〜2科目）の方式の五角形指標（大学公表データから算出）")
-                 + charts),
+                 + "<p>採点方法は<a href=\"/specialty/anaba-shihyo/\">穴場の五角形指標の決め方</a>で全て公開しています。"
+                 "穴場度は合格のしやすさの保証ではありません。</p>"),
                 ("五角形が付かない少科目の方式",
                  "<p>次の方式は科目数が1〜2であることは確認できていますが、公表数値が2軸以下にとどまるため、総合の穴場度は付けていません。数値そのものは各大学のページにあります。</p>"
                  + score_table(UNRATED, "少科目だが軸がそろわない方式（数値のみ）")),

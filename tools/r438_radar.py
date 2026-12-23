@@ -157,7 +157,7 @@ def evidence(i):
     return "／".join(parts) if parts else "公表数値なし"
 
 
-def radar_svg(item, size=250):
+def radar_svg(item, size=340):
     """利用可能な軸だけを結んだレーダーチャート（SVG）。欠損軸は注記する。"""
     cx = cy = size / 2
     R = size * 0.34
@@ -198,13 +198,85 @@ def radar_svg(item, size=250):
     return "".join(out)
 
 
-def chart_block(item):
+def chart_block(item, size=340):
     miss = [AXES[k] for k, a in enumerate(item["axes"]) if a is None]
     note = ""
     if miss:
         note = f'<p>欠損している軸：{"・".join(miss)}（根拠になる公表データがないため、残りの軸で描いています）</p>'
     return (f'<div class="anaba-chart"><h3>{item["name"]}（{item["year"]}年度）</h3>'
-            f'{radar_svg(item)}<p>{stars(item["anaba"])}｜{evidence(item)}</p>{note}</div>')
+            f'{radar_svg(item, size)}<p>{stars(item["anaba"])}｜{evidence(item)}</p>{note}</div>')
+
+
+# --------------------------------------------------------------------------- #
+# r442: 図を先に出すための共通部品（読み方ガイド・横棒グラフ・軸の対応説明）
+# --------------------------------------------------------------------------- #
+
+READING_LINES = [
+    "倍率＝志願者÷合格者の実質倍率。小さいほど外に広がる",
+    "科目負担＝試験の科目数。少ないほど外に広がる",
+    "受験者層＝合格最低点率から推定した層。層が低いほど外に広がる",
+    "最低点＝合格最低点率。低いほど外に広がる",
+    "認知度＝志願者数。少ないほど外に広がる",
+]
+
+
+def reading_guide():
+    """五角形の直下に置く「この図の読み方」（各軸1行）。"""
+    lis = "".join(f"<li>{t}</li>" for t in READING_LINES)
+    return ('<div class="anaba-howto"><p><strong>この図の読み方</strong>'
+            '（5つの軸とも、外に広がるほど「穴場側」です）</p>'
+            f"<ul>{lis}</ul></div>")
+
+
+def bar_svg(pairs, unit="点", color="#b1922f", max_v=100):
+    """(ラベル, 値0〜100) の横棒グラフ（SVG）。帯内スコア等の図解用。"""
+    pairs = [(label, v) for label, v in pairs if v is not None]
+    if not pairs:
+        return ""
+    label_w, bar_w, val_w, row_h = 300, 260, 52, 30
+    W = label_w + bar_w + val_w
+    H = row_h * len(pairs) + 6
+
+    def esc(s):
+        return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+    out = [f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
+           f'aria-label="スコアの横棒グラフ" style="max-width:100%;height:auto">']
+    for idx, (label, v) in enumerate(pairs):
+        y = 6 + idx * row_h
+        short = label if len(label) <= 34 else label[:33] + "…"
+        out.append(f'<text x="0" y="{y + 17}" font-size="12" fill="#444">'
+                   f"<title>{esc(label)}</title>{esc(short)}</text>")
+        out.append(f'<rect x="{label_w}" y="{y + 4}" width="{bar_w}" height="16" fill="#eee7d6"/>')
+        out.append(f'<rect x="{label_w}" y="{y + 4}" width="{bar_w * v / max_v:.0f}" height="16" fill="{color}"/>')
+        out.append(f'<text x="{label_w + bar_w + 8}" y="{y + 17}" font-size="13" '
+                   f'fill="#222"><tspan font-weight="bold">{v:g}</tspan>{unit}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def explain_axes(item):
+    """代表例の五角形と対応させて、軸ごとに「これは何を表すか＋この方式の実数」を1行ずつ示す。"""
+    b, nsub, rate, appl = item["b"], item["nsub"], item["rate"], item["appl"]
+    ax = item["axes"]
+    lvl = level_of(None if item["partial"] else _f(rate), item["kyotsu"])
+
+    def sc(k):
+        return f"スコア{ax[k]}" if ax[k] is not None else "公表データがないため欠損"
+
+    lines = [
+        f"<li><strong>倍率（図の上）</strong>＝志願者÷合格者の実質倍率を表します。"
+        + (f"この方式は約{b}倍で、{sc(0)}です" if b else f"この方式は{sc(0)}です") + "</li>",
+        f"<li><strong>科目負担（図の右上）</strong>＝試験の科目数を表します。"
+        + (f"この方式は{nsub}科目で、{sc(1)}です" if nsub else f"この方式は{sc(1)}です") + "</li>",
+        f"<li><strong>受験者層（図の右下）</strong>＝合格最低点率から推定した「集まる層の水準」を表します。"
+        + (f"この方式は層{lvl}と推定され、{sc(2)}です" if lvl is not None else f"この方式は{sc(2)}です") + "</li>",
+        f"<li><strong>最低点（図の左下）</strong>＝合格最低点率を表します。"
+        + (f"この方式は{rate}%で、{sc(3)}です" if rate and not item["partial"] else f"この方式は{sc(3)}です") + "</li>",
+        f"<li><strong>認知度（図の左上）</strong>＝志願者数を表します（少ないほど知られていないとみなす代理指標）。"
+        + (f"この方式は{appl}人で、{sc(4)}です" if appl else f"この方式は{sc(4)}です") + "</li>",
+    ]
+    return "<ul>" + "".join(lines) + "</ul>"
 
 
 def score_table(items, caption):
@@ -229,7 +301,9 @@ def shihyo_page():
             if i["name"].startswith(key):
                 rep.append(i)
                 break
-    charts = "".join(chart_block(i) for i in rep)
+    charts = "".join(chart_block(i) for i in rep[1:])
+    hero = rep[0]
+    hero_block = chart_block(hero, size=400) + explain_axes(hero) + reading_guide()
     unrated_rows = "".join(
         f'<li>{i["name"]}（{i["year"]}年度）：そろっている軸は'
         f'{"・".join(AXES[k] + " " + str(a) for k, a in enumerate(i["axes"]) if a is not None)}'
@@ -243,7 +317,7 @@ def shihyo_page():
         phrase="穴場 五角形指標",
         kw="穴場 指標, 大学受験 穴場学部 数値, 実質倍率 最低点率 比較, レーダーチャート 入試",
         definition="穴場指標とは、大学公表の倍率・最低点・科目数・志願者数から5軸で方式を採点し、五角形で示す黒田塾の目安です。",
-        intro="このサイトの「穴場」は、印象ではなく数値で決めています。各大学が公表した入試結果（志願者数・合格者数・合格最低点）と公式要項の科目数だけを使い、5つの軸で方式・学部ごとに採点して五角形（レーダーチャート）で示します。採点のバンド、重み付け、欠損の扱いまで、このページで全て公開します。根拠データのない方式には五角形を付けません。",
+        intro="このサイトの「穴場」は、印象ではなく数値で決めています。大学が公表した入試結果と公式要項の科目数だけを使い、5つの軸で採点して五角形（レーダーチャート）で示します。まず代表例の図を見てから、定義と算出方法を読んでください。根拠データのない方式には五角形を付けません。",
         summary=[
             "5軸はすべて大学公表データから機械的に採点する。偏差値（予備校の公表値）は星の根拠に使わない",
             "穴場度は5軸の単純平均（等重み）。軸が3つ未満しかそろわない方式には総合を付けない",
@@ -257,6 +331,9 @@ def shihyo_page():
             ["認知度の低さ", "志願者数15人以下で5、500人超で1（代理指標）", "各大学が公表する志願者数"],
         ],
         secs=[
+            ("まず図を見る：代表例の五角形",
+             "<p>代表例として、京都大学・人間健康科学科の五角形を大きく示します。軸ごとに「これは何を表すか」と、この方式の実数を対応させて説明します。</p>"
+             + hero_block),
             ("5つの軸の定義と採点バンド",
              "<p>各軸は1〜5の5段階で、5が「穴場側」です。バンドは、現在データがそろっている方式の分布（実質倍率は約1.0〜13倍、合格最低点率は約49〜77%、志願者数は1〜4,423人）の中で、方式同士の差が読めるように切っています。恣意性を残さないため、バンドはこのページで固定して公開し、変えるときは変更履歴に残します。</p>"
              + tbl(["軸", "5", "4", "3", "2", "1"],
@@ -278,15 +355,16 @@ def shihyo_page():
              "<li>立教大学の「英語以外2科目」の合格者最低点のように、全体の最低点ではない部分的な数値は、軸3・軸4の根拠に使いません</li>"
              "<li>倍率と最低点率は年度で動きます。星は表示している年度の公表結果にもとづきます</li>"
              "</ul>"),
-            ("五角形の見本（代表例）",
-             "<p>代表的な方式の五角形です。各図の下に、根拠の数値（実質倍率・合格最低点率・科目数・志願者数）を併記しています。</p>" + charts),
+            ("五角形の見本（ほかの代表例）",
+             "<p>ほかの代表的な方式の五角形です。各図の下に、根拠の数値（実質倍率・合格最低点率・科目数・志願者数）を併記しています。</p>" + charts),
             ("五角形と穴場度が付いている方式の一覧",
              "<p>根拠データが3軸以上そろった方式の一覧です。軸スコアの「—」は、その軸の根拠データがないことを示します。</p>"
              + score_table(CHARTED, "五角形指標の一覧（大学公表データから算出、2026年度結果が中心）")),
             ("五角形が付かない方式と、その理由",
              "<p>次の方式は、公表されている数値が倍率と志願者数など2軸以下にとどまるため、五角形と総合の穴場度を付けていません。数値自体は各大学のページに記載しています。</p>"
              f"<ul>{unrated_rows}</ul>"
-             "<p>このほか、科目数だけが確認できている方式（立命館大学の後期分割方式、京都産業大学の2科目型、東京都立大学法学部の後期日程、北海道大学・東北大学・名古屋大学法学部の二次試験、明治大学農学部・食料環境政策学科）は、「科目負担の軽さ」の軸だけを示し、総合は付けません。早稲田大学政治経済学部の一般選抜は、共通テスト必須という「穴場でない条件」の記録であり、指標の対象にしていません。</p>"),
+             "<p>このほか、科目数だけが確認できている方式（立命館大学の後期分割方式、京都産業大学の2科目型、東京都立大学法学部の後期日程、北海道大学・東北大学・名古屋大学法学部の二次試験、明治大学農学部・食料環境政策学科）は、「科目負担の軽さ」の軸だけを示し、総合は付けません。早稲田大学政治経済学部の一般選抜は、共通テスト必須という「穴場でない条件」の記録であり、指標の対象にしていません。</p>"
+             "<p>総合型・推薦に軸を足さない理由は2つです。1つ目は、科目負担の軸は一般選抜の「試験科目数」を数えるもので、総合型の選考（書類・小論文・面接の組み合わせ）を同じ物差しで数えると意味が変わってしまうこと。2つ目は、合格最低点は総合型・推薦では公表しない大学が大半で、最低点と受験者層の軸が作れないことです。公表データが増えれば再検討しますが、推測で軸を作ることはしません。</p>"),
             ("指標の限界（正直な注記）",
              "<ul>"
              "<li>合格最低点率は、大学ごとに得点調整（偏差点化など）の方法が違い、大学をまたいだ単純比較には限界があります。星は「公表数値の水準」の目安として読んでください</li>"
@@ -333,11 +411,9 @@ def uni_section(uni, heading_note=""):
     charts = ""
     for i in sorted(charted, key=lambda x: -x["anaba"])[:2]:
         charts += chart_block(i)
-    note = ('<p>五角形と穴場度は、根拠データが3軸以上そろう方式にだけ付けています。'
-            '軸が2つ以下の方式は数値と軸スコアのみです。採点方法は'
-            '<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>で全て公開しています。'
+    note = ('<p>採点方法は<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>で全て公開しています。'
             '穴場度は合格のしやすさの保証ではありません。</p>')
-    return (f"<h2>五角形指標で見る{uni}の方式</h2>{heading_note}{body}{charts}{note}")
+    return (f"<h2>五角形指標で見る{uni}の方式</h2>{heading_note}{charts}{reading_guide()}{body}{note}")
 
 
 UNI_PAGES = [
@@ -379,11 +455,9 @@ def filtered_uni_section(rel, uni):
     charts = ""
     for i in sorted(charted, key=lambda x: -x["anaba"])[:2]:
         charts += chart_block(i)
-    note = ('<p>五角形と穴場度は、根拠データが3軸以上そろう方式にだけ付けています。'
-            '軸が2つ以下の方式は数値と軸スコアのみです。採点方法は'
-            '<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>で全て公開しています。'
+    note = ('<p>採点方法は<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>で全て公開しています。'
             '穴場度は合格のしやすさの保証ではありません。</p>')
-    return f"<h2>五角形指標で見る方式の数値</h2>{body}{charts}{note}"
+    return f"<h2>五角形指標で見る方式の数値</h2>{charts}{reading_guide()}{body}{note}"
 
 
 def wire_all():

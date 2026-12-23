@@ -86,7 +86,7 @@ PAGE = dict(
          + "<p>甲南大学は2026年度に前期日程で「2教科判定方式」がありましたが、2027年度も続くかは要項で確認できていないため、表には入れていません。</p>"),
         ("数値で見る：この2群の五角形指標",
          "<p>このサイトでは、大学が公表した入試結果（実質倍率・合格最低点・志願者数）と要項の科目数から、方式ごとに5軸で採点する"
-         '<a href="/specialty/anaba-shihyo/">穴場の五角形指標</a>を作っています。r439で日東駒専・産近甲龍の2026年度入試結果を取り込み、'
+         '<a href="/specialty/anaba-shihyo/">穴場の五角形指標</a>を作っています。2026年度の入試結果を取り込み、'
          "日本大学・専修大学・京都産業大学・龍谷大学・近畿大学・東洋大学の方式に五角形が付きました。各大学のページの「五角形指標で見る方式の数値」の節で、"
          "倍率と最低点率の実数とあわせて確認できます。駒澤大学・甲南大学は公式結果PDFの精読が済んでいないため、数値はまだ取り込んでいません。</p>"),
         ("科目を絞る受け方を、第一志望と併願で組み立てる",
@@ -116,12 +116,10 @@ PAGE = dict(
 
 def main():
     out = PUBLIC / "specialty" / PAGE["slug"] / "index.html"
-    if out.exists():
-        print("already built:", PAGE["slug"])
-    else:
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(build_page(PAGE, TEMPLATE.read_text(encoding="utf-8")), encoding="utf-8")
-        print("built:", PAGE["slug"])
+    out.unlink(missing_ok=True)  # r442: 本文の表記修正を反映するため常時再生成する
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(build_page(PAGE, TEMPLATE.read_text(encoding="utf-8")), encoding="utf-8")
+    print("built:", PAGE["slug"])
 
     link = ('<h2>科目の絞り方で探す：日東駒専・産近甲龍</h2>'
             "<p>数学なしで受けられる方式、社会1科目で済む方式、2教科型の方式を、2027年度の公式要項で確認できた範囲で"

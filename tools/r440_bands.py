@@ -241,7 +241,30 @@ UNASSIGNED = [i for i in ITEMS if i.get("band") is None and i not in PENDING]
 # 表示部品
 # --------------------------------------------------------------------------- #
 
-def radar_svg_rel(item, size=250):
+READING_LINES_REL = [
+    "倍率＝その帯の中での実質倍率の位置。帯内で低いほど外に広がる",
+    "科目負担＝その帯の中での科目数の位置。少ないほど外に広がる",
+    "受験者層＝その帯の中での層の位置。低いほど外に広がる",
+    "最低点＝その帯の中での合格最低点率の位置。低いほど外に広がる",
+    "認知度＝その帯の中での志願者数の位置。少ないほど外に広がる",
+]
+
+
+def reading_guide_rel():
+    """帯内五角形の直下に置く「この図の読み方」（帯内相対スコア版）。"""
+    lis = "".join(f"<li>{t}</li>" for t in READING_LINES_REL)
+    return ('<div class="anaba-howto"><p><strong>この図の読み方</strong>'
+            '（帯の中での位置を0〜100で採点したもの。外に広がるほど、その帯の中では「穴場側」です）</p>'
+            f"<ul>{lis}</ul></div>")
+
+
+def band_bar(scored, limit=5):
+    """帯内スコア上位の横棒グラフ。"""
+    pairs = [(f'{i["band_rank"]}位 {i["name"]}', i["band_score"]) for i in scored[:limit]]
+    return r438.bar_svg(pairs, unit="点", color="#2f6ab1")
+
+
+def radar_svg_rel(item, size=340):
     """帯内相対スコア（0〜100）を5段階に換算して描くレーダーチャート。"""
     cx = cy = size / 2
     R = size * 0.34
@@ -282,7 +305,7 @@ def radar_svg_rel(item, size=250):
     return "".join(out)
 
 
-def chart_block_rel(item):
+def chart_block_rel(item, size=340):
     miss = [AXES[k] for k, r in enumerate(item["rel"]) if r is None]
     note = ""
     if miss:
@@ -290,7 +313,7 @@ def chart_block_rel(item):
     rel_txt = "／".join(f"{AXIS_SHORT[k]} {r:.0f}" if r is not None else f"{AXIS_SHORT[k]} —"
                         for k, r in enumerate(item["rel"]))
     return (f'<div class="anaba-chart"><h3>{item["name"]}（{item["year"]}年度）</h3>'
-            f'{radar_svg_rel(item)}'
+            f'{radar_svg_rel(item, size)}'
             f'<p>帯内穴場スコア <strong>{item["band_score"]}点</strong>（{item["band"]}・帯内{item["band_rank"]}位／{item["band_n"]}方式）'
             f'｜軸別の帯内スコア：{rel_txt}｜絶対評価では{stars(item["anaba"])}｜{evidence(item)}</p>{note}</div>')
 
@@ -321,10 +344,8 @@ def wire_shihyo():
     med_txt = "・".join(f"{name} {m:.1f}%" for name, m in MEDIANS.items() if m is not None)
     parts = [
         "<h2>レベル帯別の穴場指標（6帯・帯内相対採点）</h2>",
-        "<p>これまでの穴場度は、全方式を同じ物差しで採点する「絶対評価」です。ただし、受験生が実際に比べるのは、同じくらいのレベルの大学同士です。"
-        "そこで、方式を6つのレベル帯に分け、帯の中だけで5軸を採点し直す「帯内相対採点」を導入しました。"
-        "五角形の形はチャートで見せつつ、総合は「帯内穴場スコア」（0〜100点）の1つの数値に還元し、一覧とランキングではこのスコアを主表示にします。"
-        "絶対評価の穴場度は副次表示として併記します。</p>",
+        "<p>絶対評価とは別に、方式を6つのレベル帯に分け、帯の中だけで5軸を採点し直す「帯内相対採点」も使います。"
+        "総合は「帯内穴場スコア」（0〜100点）の1つの数値に還元し、ランキングではこのスコアを主表示にします（絶対評価の穴場度は副次表示）。</p>",
         "<h3>6つのレベル帯（本サイトの帯分け）</h3>",
         "<p>帯分けは次の6帯です。<strong>この帯分けは大学の公式なレベル付けではなく、本サイトの編集上の分類です。</strong>"
         "併願設計の目安として使うための整理であり、大学の序列を示すものではありません。</p>",
@@ -359,7 +380,8 @@ def wire_shihyo():
         if b["scored"]:
             parts.append(
                 f'<p>この帯で帯内スコアが付いた方式は{len(b["scored"])}件です'
-                f'（データセット全体では{len(b["items"])}件）。上位の方式は次のとおりです。全件は各帯のハブページと各大学のページにあります。</p>')
+                f'（データセット全体では{len(b["items"])}件）。上位5件を図と表で示します。全件は各帯のハブページと各大学のページにあります。</p>')
+            parts.append(band_bar(b["scored"], limit=5))
             parts.append(band_table(b["scored"], f"{name}の帯内ランキング（大学公表データから算出）", limit=10))
         elif b["items"]:
             parts.append(
@@ -389,19 +411,17 @@ def hub_section(name, b):
     if len(b["scored"]) >= 2:
         top = sorted(b["scored"], key=lambda i: i["band_rank"])[:3]
         return (f"<h2>{name}の帯内穴場ランキング</h2>"
-                f"<p>この帯の中で、帯内相対採点（帯の中だけで5軸を採点し直す方法）のスコアが高い方式です。"
-                "主表示は帯内穴場スコア（0〜100点）で、絶対評価の穴場度は副次表示として併記しています。"
-                "定義と算出方法は<a href=\"/specialty/anaba-shihyo/\">穴場の五角形指標の決め方</a>にまとめています。</p>"
-                + band_table(b["scored"], f"{name}の帯内ランキング上位（大学公表データから算出）", limit=5)
+                + band_bar(b["scored"], limit=5)
                 + "".join(chart_block_rel(i) for i in top)
+                + reading_guide_rel()
+                + band_table(b["scored"], f"{name}の帯内ランキング上位（大学公表データから算出）", limit=5)
                 + DISCLAIMER)
     if len(b["scored"]) == 1:
         i = b["scored"][0]
         return (f"<h2>{name}の帯内穴場スコア</h2>"
-                f"<p>この帯で、現在帯内スコアが付いている方式は1件だけです。方式数が少ないため、順位ではなくスコアと数値で示します。"
-                "定義は<a href=\"/specialty/anaba-shihyo/\">穴場の五角形指標の決め方</a>にまとめています。</p>"
-                + band_table(b["scored"], f"{name}で帯内スコアが付いた方式（大学公表データから算出）")
                 + chart_block_rel(i)
+                + reading_guide_rel()
+                + band_table(b["scored"], f"{name}で帯内スコアが付いた方式（大学公表データから算出）")
                 + DISCLAIMER)
     if b["items"]:
         return (f"<h2>{name}の帯内穴場スコア</h2>"
@@ -443,11 +463,12 @@ def wire_map():
                          f'データセットに{len(b["items"])}方式あるが、軸が3つそろう方式がないためスコアなし', "—", link])
         else:
             rows.append([name, "0件", "—", "データセットに方式がまだないためスコアなし", "—", link])
+    top_pairs = [(name.replace("レベル", ""), BAND_RESULT[name]["scored"][0]["band_score"])
+                 for name, _h, _d in BAND_DEFS if BAND_RESULT[name]["scored"]]
     sec = ('<h2>レベル帯別の穴場ランキング（帯内穴場スコア）</h2>'
-           "<p>五角形指標を6つのレベル帯に分け、帯の中だけで採点し直した「帯内穴場スコア」（0〜100点）を主表示にする帯別評価を始めました。"
-           "帯は本サイトの編集上の分類で、大学の公式なレベル付けではありません。医学部レベル帯は国公立・私立を区別せず、"
-           "地方国公立は大学名ではなく合格最低点率の実測値で帯に割り当てます。定義と全帯のランキングは"
-           '<a href="/specialty/anaba-shihyo/">穴場の五角形指標の決め方</a>にまとめています。</p>'
+           "<p>下の図は、各帯のトップ方式の帯内穴場スコア（0〜100点）です。帯は本サイトの編集上の分類で、大学の公式なレベル付けではありません。"
+           "帯内スコアは帯が違えば比べられないため、図は帯ごとの目安として見てください。</p>"
+           + r438.bar_svg(top_pairs, unit="点", color="#2f6ab1")
            + tbl(["レベル帯", "帯内スコア付き方式数", "帯内トップのスコア", "帯内トップの方式", "穴場度（絶対評価）", "帯の入口"],
                  rows, "レベル帯別の穴場サマリー（大学公表データから算出）")
            + DISCLAIMER)
@@ -480,13 +501,11 @@ def wire_uni_pages():
         marker = "r440-" + rel.split("/")[-2] + "-bandpos"
         charts = "".join(chart_block_rel(i) for i in items[:2])
         sec = ("<h2>帯内穴場スコア（レベル帯の中で比べた場合）</h2>"
-               f"<p>この大学の方式が入る帯は「{band_name}」です。帯の中だけで5軸を採点し直した帯内穴場スコア（0〜100点）を主表示にし、"
-               "絶対評価の穴場度は副次表示として併記しています。帯は本サイトの編集上の分類で、大学の公式なレベル付けではありません。"
-               "定義と算出方法は<a href=\"/specialty/anaba-shihyo/\">穴場の五角形指標の決め方</a>にまとめています。</p>"
+               + charts
+               + reading_guide_rel()
                + tbl(["大学・学部・方式", "レベル帯", "帯内穴場スコア", "帯内順位", "軸別の帯内スコア",
                       "穴場度（絶対評価）", "根拠の数値"],
                      rows, f"{uni}の方式の帯内スコア（大学公表データから算出）")
-               + charts
                + DISCLAIMER)
         insert_before_main_end(rel, marker, f'<!-- {marker} --><section id="{marker}">{sec}</section>')
 
