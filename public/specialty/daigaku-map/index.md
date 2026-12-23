@@ -172,7 +172,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 穴場ピックアップ（2026年12月23日追加分・その4）
 
-- [成成明学獨國武の入試方式の比較](https://kurodaschool.jp/specialty/seisei-hoshiki/)：獨協C日程は英語のみ、武蔵は古文を選ばずに解答できるなど、6大学の科目数の違いを比較
+- [成成明学獨國武の入試方式の比較](https://kurodaschool.jp/specialty/seisei-hoshiki/)：獨協は全方式で古文・漢文なし、武蔵は古文を選ばずに解答できるなど、6大学の科目数の違いを比較
 - [名古屋大学](https://kurodaschool.jp/specialty/nagoya/)：文学部の学校推薦型は共通テストなし（評定A段階・学校長推薦・専願が条件、令和8年度は志願41人・合格15人）
 - [日東駒専の古文・漢文](https://kurodaschool.jp/specialty/nitto-komasen-kobun/)：東洋大学の共通テスト利用は学科で合格最低得点率が違い、企業法学科67.6%（2026年度・前期5科目型）が最も低い
 - [早慶で受けなくてよい教科](https://kurodaschool.jp/specialty/sokei-kamoku/)：早稲田の政経・社学・国際教養・スポーツ科学には大学独自の国語の試験がなく、国語は共通テスト側だけ
