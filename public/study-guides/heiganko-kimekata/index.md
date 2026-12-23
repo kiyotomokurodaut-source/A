@@ -268,3 +268,9 @@ LINEで無料相談・登録1分
 ## あわせて読む（判断系ガイド）
 
 - [滑り止めは何校受けるか](https://kurodaschool.jp/study-guides/suberidome-nankou/)
+
+## 判断に迷ったときの関連ガイド
+
+- 併願校を決める前に、志望学部自体を変えるべきかを配点から確認できます。 [志望学部を変えるか｜配点と得意科目で判断する](https://kurodaschool.jp/study-guides/shibou-gakubu-kaeru/)
+
+どの判断にも迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)

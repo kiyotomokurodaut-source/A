@@ -221,3 +221,10 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 判断に迷ったときの関連ガイド
+
+- 浪人の進め方は、予備校に通うか宅浪かで費用も管理の形も変わります。 [浪人は予備校か宅浪か｜向く条件と費用の違い](https://kurodaschool.jp/study-guides/ronin-yobiko-takuro/)
+- 滑り止めに合格したうえで浪人を選ぶかどうかは、条件を分けて判断します。 [滑り止めに合格して浪人するか｜進学との判断](https://kurodaschool.jp/study-guides/gokaku-ari-ronin/)
+
+どの判断にも迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
