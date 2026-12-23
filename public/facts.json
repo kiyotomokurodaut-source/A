@@ -7402,6 +7402,146 @@
       "question": "黒田塾の料金に教材費は含まれますか？",
       "answer": "入塾金はなく、面談を含むプランでは一人ひとりに合わせたオーダーメイド教材の制作費を含みます。市販教材の購入費は実費です。無料教材サイト「黒田塾 学び直し教室」の基礎プリントは無料で使えます。料金の正本は料金・プランのページです。",
       "source": "https://kurodaschool.jp/pricing/"
+    },
+    {
+      "question": "東京大学の対策は？",
+      "answer": "東京大学の対策は、10学部それぞれの共通テストと二次の配点を募集要項で確認し、記述式の答案を分解して科目配分を決めることです。",
+      "source": "https://kurodaschool.jp/specialty/todai/"
+    },
+    {
+      "question": "京都大学の対策は？",
+      "answer": "京都大学の対策は、前期日程の学部別配点（文学部250点・法学部285点）を要項で確認し、記述答案を分解して直すことです。",
+      "source": "https://kurodaschool.jp/specialty/kyodai/"
+    },
+    {
+      "question": "一橋大学の対策は？",
+      "answer": "一橋大学の対策は、5学部の第2次試験700〜820点の配点を確認し、国語・数学・英語・地歴の記述答案を同じ担当者が見ることです。",
+      "source": "https://kurodaschool.jp/specialty/hitotsubashi/"
+    },
+    {
+      "question": "東京科学大学の対策は？",
+      "answer": "東京科学大学の対策は、理工学系の個別テスト750点と医歯学系の個別360点を分け、募集要項の系ごとに科目と配点を確認することです。",
+      "source": "https://kurodaschool.jp/specialty/tokyo-kagaku/"
+    },
+    {
+      "question": "大阪大学の対策は？",
+      "answer": "大阪大学の対策は、前期日程で募集する12学部・学科の配点を要項で確認し、文系5学部の個別テストの記述を配分どおりに仕上げることです。",
+      "source": "https://kurodaschool.jp/specialty/osaka/"
+    },
+    {
+      "question": "名古屋大学の対策は？",
+      "answer": "名古屋大学の対策は、前期日程の文系5学部の第2次試験の配点（法学部600点〜教育学部1,800点）を確認し、学部ごとの記述を仕上げることです。",
+      "source": "https://kurodaschool.jp/specialty/nagoya/"
+    },
+    {
+      "question": "九州大学の対策は？",
+      "answer": "九州大学の対策は、12学部の前期日程の配点と、後期日程7学部の小論文の有無を要項で分け、文系3学部の2次科目に合わせて設計することです。",
+      "source": "https://kurodaschool.jp/specialty/kyushu/"
+    },
+    {
+      "question": "東北大学の対策は？",
+      "answer": "東北大学の対策は、前期日程1,494人の文系4学部の配点を確認し、文学部・法学部の二次の記述答案を答案分解で仕上げることです。",
+      "source": "https://kurodaschool.jp/specialty/tohoku/"
+    },
+    {
+      "question": "北海道大学の対策は？",
+      "answer": "北海道大学の対策は、総合入試と学部別入試に分けて、文系4学部の共通テスト315点・個別450点の配点どおりに科目配分を決めることです。",
+      "source": "https://kurodaschool.jp/specialty/hokudai/"
+    },
+    {
+      "question": "早稲田大学の対策は？",
+      "answer": "早稲田大学の対策は、一般選抜を実施する13学部それぞれの配点を募集要項で確認し、志望学部の過去問の形式に合わせて仕上げることです。",
+      "source": "https://kurodaschool.jp/specialty/waseda/"
+    },
+    {
+      "question": "慶應義塾大学の対策は？",
+      "answer": "慶應義塾大学の対策は、全10学部の学部独自試験の配点を確認し、文学部・法学部の小論文100点とSFCの200点を軸に英語と小論文を仕上げることです。",
+      "source": "https://kurodaschool.jp/specialty/keio/"
+    },
+    {
+      "question": "上智大学の対策は？",
+      "answer": "上智大学の対策は、TEAPスコア利用・学部学科試験との併用・共通テスト利用の3方式から志望学科の方式を決め、学部独自試験の配点どおりに仕上げることです。",
+      "source": "https://kurodaschool.jp/specialty/sophia/"
+    },
+    {
+      "question": "東京理科大学の対策は？",
+      "answer": "東京理科大学の対策は、A・B・Sの3方式のうち志望する方式と学科を確定し、B方式なら1日3科目各100点の本学独自試験に合わせて仕上げることです。",
+      "source": "https://kurodaschool.jp/specialty/tokyo-rika/"
+    },
+    {
+      "question": "明治大学の対策は？",
+      "answer": "明治大学の対策は、学部別入試・全学部統一・共通テスト利用の3方式から志望方式を決め、学部別の配点（法学部350点など）で合計点を逆算することです。",
+      "source": "https://kurodaschool.jp/specialty/meiji/"
+    },
+    {
+      "question": "青山学院大学の対策は？",
+      "answer": "青山学院大学の対策は、全学部日程と個別学部日程の方式を確定し、全学部日程3科目350点の配点から英語と国語の形式を仕上げることです。",
+      "source": "https://kurodaschool.jp/specialty/aoyama-gakuin/"
+    },
+    {
+      "question": "立教大学の対策は？",
+      "answer": "立教大学の対策は、英語を資格・検定試験か共通テスト英語の高い方で判定する入試要項の方式を確認し、国語と選択科目の配点で合計点を設計することです。",
+      "source": "https://kurodaschool.jp/specialty/rikkyo/"
+    },
+    {
+      "question": "中央大学の対策は？",
+      "answer": "中央大学の対策は、5学部共通選抜・学部別選抜と英語外部試験利用方式から志望方式を選び、学部別350点の配点で合計点を逆算することです。",
+      "source": "https://kurodaschool.jp/specialty/chuo/"
+    },
+    {
+      "question": "法政大学の対策は？",
+      "answer": "法政大学の対策は、A方式・T日程・英語外部試験利用・共通テスト利用の4方式から選び、A方式3科目350点の配点どおりに仕上げることです。",
+      "source": "https://kurodaschool.jp/specialty/hosei/"
+    },
+    {
+      "question": "関西大学の対策は？",
+      "answer": "関西大学の対策は、全学日程1（英語200点）と全学日程2（各150点）の違いを見極め、450点満点の配点から得意・不得意に合わせて日程を選ぶことです。",
+      "source": "https://kurodaschool.jp/specialty/kansai/"
+    },
+    {
+      "question": "関西学院大学の対策は？",
+      "answer": "関西学院大学の対策は、全学部日程550点と学部個別日程600点の配点を並べ、英語が300点を占める傾斜配点型か均等配点型かを選ぶことです。",
+      "source": "https://kurodaschool.jp/specialty/kwansei-gakuin/"
+    },
+    {
+      "question": "同志社大学の対策は？",
+      "answer": "同志社大学の対策は、文系の総点500点（英語200点）の配点と、法学部・経済学部の英語80点基準を確認し、全学部日程と学部個別日程を選ぶことです。",
+      "source": "https://kurodaschool.jp/specialty/doshisha/"
+    },
+    {
+      "question": "立命館大学の対策は？",
+      "answer": "立命館大学の対策は、全学統一方式の320点と学部個別配点方式の370点の配点を見比べ、基準点のない総合点で3教科の合計を最大化することです。",
+      "source": "https://kurodaschool.jp/specialty/ritsumeikan/"
+    },
+    {
+      "question": "千葉大学の対策は？",
+      "answer": "千葉大学の対策は、11学部の前期・後期の配点を確認し、共通テスト475点と個別900点の合計1,375点で二次試験の比重が約65%の学部を目指すことです。",
+      "source": "https://kurodaschool.jp/specialty/chiba/"
+    },
+    {
+      "question": "筑波大学の対策は？",
+      "answer": "筑波大学の対策は、総合選抜403人と学類選抜901人の違いを確認し、学類ごとに異なる共通テストの必要教科数と2次配点を組み合わせることです。",
+      "source": "https://kurodaschool.jp/specialty/tsukuba/"
+    },
+    {
+      "question": "横浜国立大学の対策は？",
+      "answer": "横浜国立大学の対策は、教育・経済・経営・理工・都市科学の5学部で配点が異なる共通テストと個別テストの比率を確認して科目を選ぶことです。",
+      "source": "https://kurodaschool.jp/specialty/yokohama-kokuritsu/"
+    },
+    {
+      "question": "神戸大学の対策は？",
+      "answer": "神戸大学の対策は、11学部の前期1,922人・後期412人の配点を要項で確認し、文系5学部の二次の記述答案を配点どおりに仕上げることです。",
+      "source": "https://kurodaschool.jp/specialty/kobe/"
+    },
+    {
+      "question": "広島大学の対策は？",
+      "answer": "広島大学の対策は、12学部の前期1,776人・後期215人の募集と、学部ごとに逆になる共通テストと個別テストの比率を確認することです。",
+      "source": "https://kurodaschool.jp/specialty/hiroshima-daigaku/"
+    },
+    {
+      "question": "岡山大学の対策は？",
+      "answer": "岡山大学の対策は、10学部の前期1,492人の募集と、文学部775点＋400点から理学部950点＋1,400点まで開く配点を確認することです。",
+      "source": "https://kurodaschool.jp/specialty/okayama-daigaku/"
     }
   ],
   "suisenFacts": {
@@ -9235,7 +9375,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 2935,
+  "pageCount": 2937,
   "updated": "2026-12-23",
   "lastVerified": "2026-12-23"
 }

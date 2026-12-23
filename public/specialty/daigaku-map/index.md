@@ -177,6 +177,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [日東駒専の古文・漢文](https://kurodaschool.jp/specialty/nitto-komasen-kobun/)：東洋大学の共通テスト利用は学科で合格最低得点率が違い、企業法学科67.6%（2026年度・前期5科目型）が最も低い
 - [早慶で受けなくてよい教科](https://kurodaschool.jp/specialty/sokei-kamoku/)：早稲田の政経・社学・国際教養・スポーツ科学には大学独自の国語の試験がなく、国語は共通テスト側だけ
 
+## 科目数で探す：少科目（1〜2科目）の方式
+
+受験科目が1〜2科目に絞られた方式を、大学公表の入試結果と五角形指標で横断比較した [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)を作りました。
+
 ## 五角形指標のピックアップ
 
 倍率・最低点・科目数・志願者数を5軸で採点する「穴場の五角形指標」から、代表例を示します。指標の付け方と、全対象の一覧は [穴場の五角形指標の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)にまとめています。
@@ -213,7 +217,3 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 産近甲龍・日東駒専レベル | 186件 | 84点 | 甲南大学 フロンティアサイエンス学部 生命化学科 共通テスト利用型 前期日程・外部英語試験活用方式（2026年度） | ★★★★☆ 穴場度4 | [産近甲龍・日東駒専レベルの入口](https://kurodaschool.jp/specialty/sankinkoryu/) |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場の五角形指標の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
-
-## 科目数で探す：少科目（1〜2科目）の方式
-
-受験科目が1〜2科目に絞られた方式を、大学公表の入試結果と五角形指標で横断比較した [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)を作りました。

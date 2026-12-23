@@ -7925,7 +7925,8 @@ def write_llms(pages: list[Page]) -> str:
         f"サイト規模: 索引対象{len(by_path):,}ページ。大学別・大学×学部・大学群×科目の"
         f"専門対策ページ（/specialty/ 配下{sum(1 for k in by_path if k.startswith('/specialty/')):,}ページ）と、"
         f"無料の学習ガイド（/study-guides/ 配下{sum(1 for k in by_path if k.startswith('/study-guides/')):,}ページ）を含みます。"
-        "主要ハブには結論・定義・表・確認手順の引用ブロック（data-cite-type）を置いています。"
+        # 公開統合（r421-r441＋第101弾）で llms.txt が50KB上限を超過したため短縮（意味は不変）。
+        "主要ハブには引用ブロック（data-cite-type）を置いています。"
         f"facts.json の qa には大学別・科目別・料金・形態・不登校・学び直し・推薦/総合型・比較の想定質問{len(facts_qa()):,}問を、結論先行・出典URL付きで収録しています。"
         # r387c: 鮮度同期（facts.json の updated/lastVerified と同じ lastmod 最大値）
         f"最終確認: {max((pg.lastmod for pg in by_path.values() if pg.lastmod), default='')}。"

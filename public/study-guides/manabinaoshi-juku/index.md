@@ -2,7 +2,7 @@
 title: "学び直し 塾の選び方｜英語・数学を土台から組み直す"
 url: "https://kurodaschool.jp/study-guides/manabinaoshi-juku/"
 description: "学び直し 塾は、土台の穴の特定と目的に合わせた範囲設計が要点です。英語・数学・国語・社会の学び直しと、東大卒塾長一人が担当する黒田塾の料金を公開します。"
-updated: "2026-12-20"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 学び直し 塾は、土台の穴を特定して目的に合わせて組み直す。
