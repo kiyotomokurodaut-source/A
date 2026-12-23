@@ -266,3 +266,10 @@ MARCHとの併願にも対応できますか？
 ## 大学入試総合マップで、他の帯と方式も見る
 
 - [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+
+## 国語の範囲で比べる：日東駒専は4大学とも漢文なし
+
+日東駒専の一般選抜の国語は、4大学とも漢文を除く範囲です。専修大学の共通テスト利用や駒澤大学の一部の方式では、古文まで外せます。
+
+- [日東駒専で漢文がいらない方式（4大学の国語の範囲）](https://kurodaschool.jp/specialty/nitto-komasen-kobun/)
+- [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)

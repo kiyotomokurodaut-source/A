@@ -224,3 +224,10 @@ LINEで無料相談・登録1分
 - [甲南大学](https://kurodaschool.jp/specialty/konan/)
 - [龍谷大学](https://kurodaschool.jp/specialty/ryukoku/)
 - [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+
+## 国語の範囲で比べる：産近甲龍は4大学とも漢文なし
+
+産近甲龍の一般選抜の国語は、4大学とも漢文を除く範囲です。京都産業大学の2科目型と甲南大学の中期日程は、現代文のみで受けられます。
+
+- [産近甲龍で漢文がいらない方式（4大学の国語の範囲）](https://kurodaschool.jp/specialty/sankinkoryu-kobun/)
+- [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)

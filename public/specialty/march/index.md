@@ -535,3 +535,10 @@ MARCHは5大学で学部・方式ごとに科目・配点が異なり、英語�
 
 - [MARCHで古文がいらない方式（学部と日程で比べる）](https://kurodaschool.jp/specialty/march-kobun/)
 - [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+
+## 総合型・推薦の穴場：倍率が下がる仕組みと実例
+
+総合型選抜・学校推薦型は、出願資格や専願の条件で志願者が絞られ、倍率が下がる方式があります。各大学が公表した入試結果の数値で、MARCHと関関同立の実例を倍率順に並べています。
+
+- [総合型・推薦の穴場の仕組み（倍率が下がる5つの条件）](https://kurodaschool.jp/specialty/sogogata-anaba/)
+- [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
