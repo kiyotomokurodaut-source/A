@@ -100,3 +100,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [滑り止めに合格して浪人するか](https://kurodaschool.jp/study-guides/gokaku-ari-ronin/)
 - [浪人は予備校か宅浪か](https://kurodaschool.jp/study-guides/ronin-yobiko-takuro/)
+
+## 浪人・再受験の進め方をあわせて確認する
+
+- 浪人するかどうかを判断する段階で、家族への伝え方と費用・期間の共有もあわせて整理しておきましょう。 [再受験を家族に伝える｜話し合う3つのこと](https://kurodaschool.jp/saijuken-schedule/kazoku-kakunin/)
+- 在職中の再受験では、有給を試験日と直前にどう残すかも判断材料の一つになります。 [再受験の有給の使い方｜休む日と試験日の決め方](https://kurodaschool.jp/saijuken-schedule/yuukyuu/)
+
+浪人・再受験の進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
