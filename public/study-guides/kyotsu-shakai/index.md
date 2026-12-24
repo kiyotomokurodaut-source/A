@@ -177,6 +177,17 @@ LINEで無料相談・登録1分
 - [共通テスト公共・政治経済の攻略](https://kurodaschool.jp/study-guides/kyotsu-koukyo-seikei/)
 - [共通テスト公共・倫理の攻略](https://kurodaschool.jp/study-guides/kyotsu-koukyo-rinri/)
 
+## 社会の科目別に絞って対策したいときの専用ガイド
+
+共通テストの社会は、科目ごとに資料の読み方と頻出の問われ方が異なります。選択科目に絞った進め方は、各専用ガイドで確認してください。
+
+- [共通テスト日本史の対策](https://kurodaschool.jp/study-guides/kyotsu-nihonshi/)｜資料問題への取り組み方と時代の流れの押さえ方
+- [共通テスト世界史の対策](https://kurodaschool.jp/study-guides/kyotsu-sekaishi/)｜地域と時代を結び付ける整理の仕方
+- [共通テスト公共・倫理の対策](https://kurodaschool.jp/study-guides/kyotsu-koukyo-rinri/)｜思想と現代社会の論点の押さえ方
+- [共通テスト公共・政治経済の対策](https://kurodaschool.jp/study-guides/kyotsu-koukyo-seikei/)｜制度と経済の仕組みの押さえ方
+
+社会のどの科目・分野から手を付けるか迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接計画を見ます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### 共通テスト社会は何科目受ければいいですか？
