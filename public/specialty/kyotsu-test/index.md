@@ -301,6 +301,28 @@ LINEで無料相談・登録1分
 
 [共通テスト科目別対策（12科目）](https://kurodaschool.jp/kyotsu/) [共通テスト2027の難易度予想](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/) [共通テスト後の塾](https://kurodaschool.jp/juku/kyotsu-after/) [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 旧帝大志望の方へ：共通テストの先にある二次試験対策
+
+旧帝大では共通テストの得点だけでなく、二次試験の記述力が合否を分けます。共通テスト対策と並行して、二次試験の科目別対策と各校の合格最低点の見方も早めに確認してください。
+
+- [旧帝大対策の全体像](https://kurodaschool.jp/specialty/kyutei/)｜7校の特徴と対策の進め方
+- [旧帝大7校の合格最低点の見方（公式公表値）](https://kurodaschool.jp/specialty/kyutei/#r469-kyutei-analysis-links)｜自己採点とあわせて読む各校の分析
+- [旧帝大の英語対策](https://kurodaschool.jp/specialty/kyutei-eigo/)｜共通テストの読解から二次試験の記述・英作文へ
+- [旧帝大の国語対策](https://kurodaschool.jp/specialty/kyutei-kokugo/)｜二次国語の記述の書き方
+- [旧帝大の数学対策](https://kurodaschool.jp/specialty/kyutei-sugaku/)｜方針の立て方と部分点の取り方
+- [旧帝大の小論文対策](https://kurodaschool.jp/specialty/kyutei-shoronbun/)｜後期日程などで課される資料論述への備え
+
+旧帝大志望で、共通テストと二次の配分に迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接計画を見ます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 情報Iの対策：データ活用とプログラミングの読み方
+
+共通テストの情報Iは、分野ごとの出題の特徴を知っておくと対策の配分を決めやすくなります。データの活用とプログラミングの2分野は、専用のガイドで進め方を確認してください。
+
+- [共通テスト情報I：データの活用の対策](https://kurodaschool.jp/study-guides/kyotsu-joho-data/)｜統計の読み取りと計算の進め方
+- [共通テスト情報I：プログラミングの対策](https://kurodaschool.jp/study-guides/kyotsu-joho-programming/)｜疑似言語の読み方と処理の追い方
+
+情報Iにどれくらい時間を割くべきか迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接計画を見ます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## 共通テスト対策についてよくある質問
 
 共通テスト対策はいつから本格化させるべきですか？
