@@ -140,10 +140,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
-## 穴場度について（総合型・推薦の扱い）
-
-このサイトの [穴場度](https://kurodaschool.jp/specialty/anaba-shihyo/)は、公表データが3軸以上そろう方式にだけ付けます。総合型・推薦は公表数値が倍率と志願者数に限られる方式が多く、このページの実例も軸が2つ以下のため、五角形と穴場度は付けていません。付けない理由の詳細は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)にまとめています。倍率の数値そのものは上の表のとおりです。
-
 ## 関連する穴場・方式のページ
 
 - [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
@@ -151,3 +147,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [早慶で受けなくてよい教科](https://kurodaschool.jp/specialty/sokei-kamoku/)
 - [旧帝大の文系で数学・社会を外せる学部](https://kurodaschool.jp/specialty/kyutei-bunkei-anaba/)
 - [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)
+
+## 穴場度について（総合型・推薦の扱い）
+
+このサイトの [穴場度](https://kurodaschool.jp/specialty/anaba-shihyo/)は、公表データが3軸以上そろう方式にだけ付けます。総合型・推薦は公表数値が倍率と志願者数に限られる方式が多く、このページの実例も軸が2つ以下のため、五角形と穴場度は付けていません。付けない理由の詳細は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)にまとめています。倍率の数値そのものは上の表のとおりです。

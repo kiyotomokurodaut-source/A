@@ -703,6 +703,12 @@ LINEで無料相談・登録1分
 
 どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で現在地から一緒に確認できます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
+## レベル帯と穴場度で見る
+
+- [大学入試総合マップ（レベル帯と方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [早慶の対策](https://kurodaschool.jp/specialty/sokei/)
+
 ## 穴場度で見る方式の数値（五角形）
 
 ### 早稲田大学 法学部 一般選抜（2026年度）
@@ -788,9 +794,3 @@ LINEで無料相談・登録1分
 | 早稲田大学 文学部 一般選抜（2026年度） | 早慶レベル | **34点** | 24位／25方式 | 倍率 6／科目負担 48／受験者層 50／最低点 62／認知度 6 | ★★☆☆☆ 穴場度2 | 実質倍率 約11.65倍（算出）／合格最低点率 68.0%／科目数 3／志願者 8748人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
-
-## レベル帯と穴場度で見る
-
-- [大学入試総合マップ（レベル帯と方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
-- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
-- [早慶の対策](https://kurodaschool.jp/specialty/sokei/)

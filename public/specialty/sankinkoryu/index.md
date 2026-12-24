@@ -236,6 +236,12 @@ LINEで無料相談・登録1分
 
 数学なしで受けられる方式、社会1科目で済む方式、2教科型の方式を、2027年度の公式要項で確認できた範囲で [日東駒専・産近甲龍の方式比較](https://kurodaschool.jp/specialty/nitto-sankin-hoshiki/)にまとめました。
 
+## 方式から探す（穴場・少科目・総合型）
+
+- [産近甲龍で古文がいらない方式](https://kurodaschool.jp/specialty/sankinkoryu-kobun/)
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)
+
 ## 産近甲龍・日東駒専レベルの帯内穴場ランキング
 
 ### 甲南大学 フロンティアサイエンス学部 生命化学科 共通テスト利用型 前期日程・外部英語試験活用方式（2026年度）
@@ -273,9 +279,3 @@ LINEで無料相談・登録1分
 | 5位 | 甲南大学 理工学部 宇宙理学・量子物理工学科 一般選抜 前期日程・一般方式（2教科判定）（2026年度） | **78点** | 72 | 88 | 91 | 96 | 44 | ★★★★☆ 穴場度4 | 実質倍率 約3.13倍（算出）／合格最低点率 53.0%／科目数 2／志願者 147人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
-
-## 方式から探す（穴場・少科目・総合型）
-
-- [産近甲龍で古文がいらない方式](https://kurodaschool.jp/specialty/sankinkoryu-kobun/)
-- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
-- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)

@@ -357,6 +357,12 @@ LINEで無料相談・登録1分
 
 どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で現在地から一緒に確認できます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
+## レベル帯と穴場度で見る
+
+- [大学入試総合マップ（レベル帯と方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
+- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
+- [旧帝大の対策](https://kurodaschool.jp/specialty/kyutei/)
+
 ## 穴場度で見る方式の数値（五角形）
 
 ### 大阪大学 外国語学部 25専攻計 一般選抜（2026年度）
@@ -404,9 +410,3 @@ LINEで無料相談・登録1分
 | 大阪大学 外国語学部 25専攻計 一般選抜（2026年度） | 旧帝レベル | **53点** | 2位／3方式 | 倍率 50／科目負担 50／受験者層 75／最低点 75／認知度 17 | ★★★☆☆ 穴場度3 | 実質倍率 約2.32倍（算出）／合格最低点率 49.6%／科目数 3／志願者 1310人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
-
-## レベル帯と穴場度で見る
-
-- [大学入試総合マップ（レベル帯と方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
-- [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)
-- [旧帝大の対策](https://kurodaschool.jp/specialty/kyutei/)

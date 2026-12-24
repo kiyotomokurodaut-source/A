@@ -188,6 +188,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で現在地から一緒に確認できます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
+## 関連する穴場・方式のページ
+
+- [法政大学のT日程](https://kurodaschool.jp/specialty/hosei-t-nittei/)
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)
+- [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)
+
 ## 穴場度で見る早慶の方式（五角形）
 
 ### 慶應義塾大学 経済学部 一般選抜 A方式（2026年度）
@@ -244,10 +251,3 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 慶應の総合政策・環境情報は、満点が確認できないため倍率・科目数・志願者数の3軸で採点しています
 
 採点方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で公開しています。穴場度は合格のしやすさの保証ではありません。
-
-## 関連する穴場・方式のページ
-
-- [法政大学のT日程](https://kurodaschool.jp/specialty/hosei-t-nittei/)
-- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
-- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)
-- [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)

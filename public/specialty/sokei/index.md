@@ -352,6 +352,12 @@ LINEで無料相談・登録1分
 - [早慶で受けなくてよい教科（数学・国語・共通テストの要否）](https://kurodaschool.jp/specialty/sokei-kamoku/)
 - [大学入試総合マップ（レベル帯と入試方式から探す）](https://kurodaschool.jp/specialty/daigaku-map/)
 
+## 方式から探す（穴場・少科目・総合型）
+
+- [早慶で受けなくてよい教科](https://kurodaschool.jp/specialty/sokei-kamoku/)
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)
+
 ## 早慶レベルの帯内穴場ランキング
 
 ### 慶應義塾大学 経済学部 一般選抜 A方式（2026年度）
@@ -387,9 +393,3 @@ LINEで無料相談・登録1分
 | 5位 | 早稲田大学 文化構想学部 一般選抜（共通テスト利用方式）（2026年度） | **63点** | 62 | 48 | 94 | 30 | 82 | ★★☆☆☆ 穴場度2 | 実質倍率 約5.22倍（算出）／合格最低点率 71.8%／科目数 3／志願者 1363人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
-
-## 方式から探す（穴場・少科目・総合型）
-
-- [早慶で受けなくてよい教科](https://kurodaschool.jp/specialty/sokei-kamoku/)
-- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
-- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)

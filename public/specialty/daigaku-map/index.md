@@ -219,11 +219,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 | レベル帯 | 帯内スコア付き方式数 | 帯内トップのスコア | 帯内トップの方式 | 穴場度（絶対評価） | 帯の入口 |
 | --- | --- | --- | --- | --- | --- |
-| 医学部レベル | 29件 | 82点 | 川崎医科大学 医学部 医学科 一般選抜（2026年度） | ★★★☆☆ 穴場度3 | [医学部レベルの入口](https://kurodaschool.jp/specialty/igakubu-juku/) |
-| 東京一科レベル | 0件 | — | データセットに方式がまだないためスコアなし | — | [東京一科レベルの入口](https://kurodaschool.jp/specialty/tokyo-ichi-juku/) |
+| 医学部レベル | 38件 | 81点 | 川崎医科大学 医学部 医学科 一般選抜（2026年度） | ★★★☆☆ 穴場度3 | [医学部レベルの入口](https://kurodaschool.jp/specialty/igakubu-juku/) |
+| 東京一科レベル | 19件 | 88点 | 東京科学大学 生命理工学院 一般選抜 前期日程（2026年度） | ★★★☆☆ 穴場度3 | [東京一科レベルの入口](https://kurodaschool.jp/specialty/tokyo-ichi-juku/) |
 | 旧帝レベル | 3件 | 61点 | 名古屋大学 文学部 学校推薦型選抜（2026年度） | ★★★☆☆ 穴場度3 | [旧帝レベルの入口](https://kurodaschool.jp/specialty/kyutei/) |
 | 早慶レベル | 25件 | 69点 | 慶應義塾大学 経済学部 一般選抜 A方式（2026年度） | ★★★☆☆ 穴場度3 | [早慶レベルの入口](https://kurodaschool.jp/specialty/sokei/) |
-| MARCH・成成明学・関関同立レベル | 41件 | 78点 | 中央大学 文学部 英語文学文化専攻 5学部共通選抜（2026年度） | ★★★☆☆ 穴場度3 | [MARCH・成成明学・関関同立レベルの入口](https://kurodaschool.jp/specialty/march/) |
+| MARCH・成成明学・関関同立レベル | 56件 | 82点 | 中央大学 文学部 英語文学文化専攻 5学部共通選抜（2026年度） | ★★★☆☆ 穴場度3 | [MARCH・成成明学・関関同立レベルの入口](https://kurodaschool.jp/specialty/march/) |
 | 産近甲龍・日東駒専レベル | 186件 | 84点 | 甲南大学 フロンティアサイエンス学部 生命化学科 共通テスト利用型 前期日程・外部英語試験活用方式（2026年度） | ★★★★☆ 穴場度4 | [産近甲龍・日東駒専レベルの入口](https://kurodaschool.jp/specialty/sankinkoryu/) |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。

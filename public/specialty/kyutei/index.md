@@ -269,6 +269,12 @@ LINEで無料相談・登録1分
 
 どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で現在地から一緒に確認できます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
+## 方式から探す（穴場・少科目・総合型）
+
+- [旧帝大の文系で数学・社会を外せる学部](https://kurodaschool.jp/specialty/kyutei-bunkei-anaba/)
+- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
+- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)
+
 ## 旧帝レベルの帯内穴場ランキング
 
 ### 名古屋大学 文学部 学校推薦型選抜（2026年度）
@@ -304,9 +310,3 @@ LINEで無料相談・登録1分
 | 3位 | 名古屋大学 文学部 一般選抜 前期日程（2026年度） | **40点** | 83 | 17 | 25 | 25 | 50 | ★★☆☆☆ 穴場度2 | 実質倍率 約2.0倍（算出）／合格最低点率 67.5%／科目数 4／志願者 230人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
-
-## 方式から探す（穴場・少科目・総合型）
-
-- [旧帝大の文系で数学・社会を外せる学部](https://kurodaschool.jp/specialty/kyutei-bunkei-anaba/)
-- [少科目で受けられる方式の一覧](https://kurodaschool.jp/specialty/shokyouka-anaba/)
-- [総合型・推薦の穴場の仕組み](https://kurodaschool.jp/specialty/sogogata-anaba/)

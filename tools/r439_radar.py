@@ -59,6 +59,9 @@ def uni_section(items, caption):
 
 
 UNI_PAGES = [
+    ("specialty/todai/index.html", "東京大学", None),
+    ("specialty/hitotsubashi/index.html", "一橋大学", None),
+    ("specialty/tokyo-kagaku/index.html", "東京科学大学", None),
     ("specialty/kyodai/index.html", "京都大学", None),
     ("specialty/osaka-gaikokugo/index.html", "大阪大学", lambda i: i["fac"] == "外国語学部"),
     ("specialty/gakushuin/index.html", "学習院大学", None),
