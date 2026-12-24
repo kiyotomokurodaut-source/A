@@ -173,6 +173,14 @@ LINEで無料相談・登録1分
 
 **模試を受けた後の復習ページ：** [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)・ [駿台全国模試の復習法](https://kurodaschool.jp/moshi/sundai-zenkoku/)・ [全統模試の復習法](https://kurodaschool.jp/moshi/zento/)・ [進研模試の復習法](https://kurodaschool.jp/moshi/shinken/)
 
+## 保護者の方が判定を見るときに、合わせて読みたいページ
+
+判定への声かけは、本人の受け止め方とセットで考える必要があります。A判定のときの注意点も合わせて確認してください。
+
+- [模試A判定でも落ちるか](https://kurodaschool.jp/study-guides/moshi-a-hantei/)｜判定が示すものと示さないもの
+
+お子さんの判定への関わり方で迷っている保護者の方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### E判定が出たら、志望校を変えるべきですか？
