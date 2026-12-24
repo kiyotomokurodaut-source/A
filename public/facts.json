@@ -484,6 +484,11 @@
       "source": "https://kurodaschool.jp/about/"
     },
     {
+      "question": "黒田清友の著書はありますか？",
+      "answer": "『ChatGPT・Claudeに思考の主導権を奪われないために ―自分で考える力を育てるメソッド』（ロギカ書房）があります。2027年1月16日発売で、定価は本体2,200円＋税、ISBNは978-4-911064-50-4、A5判・176頁です。Amazonで予約を受け付けています。",
+      "source": "https://kurodaschool.jp/book/"
+    },
+    {
       "question": "無料の相談はありますか？",
       "answer": "45分の無料相談（オンライン。通話が苦手な場合はテキストのみでも可）があります。お子さまの無料面談では、保護者様の同席を必須とさせていただいております（学習計画と費用のご説明を保護者様にも直接お聞きいただくためです。保護者様のみのご相談も可能です。社会人の学び直しなど成人の方はご本人お一人で大丈夫です）。公式LINE（@670gzfpd）または問い合わせフォームから申し込めます。返信は原則24時間以内で、無理な勧誘はしません。",
       "source": "https://kurodaschool.jp/contact/"
@@ -9375,7 +9380,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 2945,
-  "updated": "2026-12-23",
-  "lastVerified": "2026-12-23"
+  "pageCount": 2946,
+  "updated": "2026-12-24",
+  "lastVerified": "2026-12-24"
 }

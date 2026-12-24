@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/book/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/book/cover.jpg</image:loc>
+      <image:title>著書『ChatGPT・Claudeに思考の主導権を奪われないために ―自分で考える力を育てるメソッド』（ロギカ書房）の表紙</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/suisen/waseda/</loc>
     <lastmod>2026-12-23</lastmod>
     <image:image>

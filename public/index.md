@@ -712,6 +712,12 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 
 大学受験のオンライン塾を比べるときの確認点は [大学受験 オンライン塾 おすすめ](https://kurodaschool.jp/online-juku/osusume/)に、塾の形態ごとの違いは [塾の形態比較](https://kurodaschool.jp/hikaku/)に、大学群ごとの対策は [オンライン塾の大学群別対策](https://kurodaschool.jp/online-juku/)にまとめています。
 
+## 著書が完成しました
+
+代表・黒田清友の著書『ChatGPT・Claudeに思考の主導権を奪われないために ―自分で考える力を育てるメソッド』（ロギカ書房）が完成しました。2027年1月16日発売、Amazonで予約を受け付けています。
+
+[著書の紹介を見る](https://kurodaschool.jp/book/)
+
 ## 無料教材「黒田塾 学び直し教室」
 
 小中の学び直し、高校受験演習（公立・私立）、高校の授業・大学受験の基礎に使える無料プリントを、 [黒田塾 学び直し教室（無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で公開しています。
