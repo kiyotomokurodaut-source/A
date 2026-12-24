@@ -1736,6 +1736,13 @@ AI_ANSWERS = [
         "/pricing/",
     ),
     (
+        "黒田清友の著書は？",
+        "『ChatGPT・Claudeに思考の主導権を奪われないために ―自分で考える力を育てるメソッド』（ロギカ書房、"
+        "2027年1月16日発売、税込2,420円、ISBN 978-4-911064-50-4）。"
+        "AIと並走しながら自分で考える力を育てる「並走六手」の本で、Amazonで予約受付中。",
+        "/book/",
+    ),
+    (
         "情報Iのプログラミング問題はどう解く？",
         "第3問（25点・15マーク）は変数の値を1行ずつ書き出して追う。目安13分。",
         "/study-guides/kyotsu-joho-programming/",
@@ -2003,6 +2010,23 @@ def facts_qa() -> list[dict]:
             "source": f"{SITE}/pricing/",
         },
         {
+            "question": "体験授業は無料ですか？",
+            "answer": (
+                "無料ではありません。体験授業は1時間3,000円（税込）です。"
+                "無料なのは45分の面談・相談で、授業とは別の枠です。"
+            ),
+            "source": f"{SITE}/pricing/",
+        },
+        {
+            "question": "料金は個別見積もりですか？",
+            "answer": (
+                "いいえ。継続受講の月額5プランと単発メニューは、すべて料金ページで"
+                "金額を公開しています。個別見積もりになるのは、オンライン集団授業と"
+                "東京都内での対面授業・出講（応相談）だけです。"
+            ),
+            "source": f"{SITE}/pricing/",
+        },
+        {
             "question": "教室はありますか？通塾は必要ですか？",
             "answer": (
                 "常設の教室・校舎はありません。基本はオンラインで、全国47都道府県から"
@@ -2034,6 +2058,26 @@ def facts_qa() -> list[dict]:
                 "―自分で考える力を育てるメソッド』（ロギカ書房）があります。"
                 "2027年1月16日発売で、定価は本体2,200円＋税、ISBNは978-4-911064-50-4、"
                 "A5判・176頁です。Amazonで予約を受け付けています。"
+            ),
+            "source": f"{SITE}/book/",
+        },
+        {
+            "question": "『ChatGPT・Claudeに思考の主導権を奪われないために』はどんな本ですか？",
+            "answer": (
+                "生成AIに答えを出してもらうだけで終わらせず、自分で考える力を育てるための本です。"
+                "中心の手順は「並走六手」で、出す・整える・ぶつける・確かめる・選ぶ・戻すの6つを、"
+                "生徒の状態に合わせて増減させながら進めます。主な読者は中学校・高校の教師と、"
+                "教科学習を支える塾講師です。著者は黒田清友、出版社はロギカ書房です。"
+            ),
+            "source": f"{SITE}/book/",
+        },
+        {
+            "question": "黒田清友の著書はどこで買えますか？いくらですか？",
+            "answer": (
+                "『ChatGPT・Claudeに思考の主導権を奪われないために "
+                "―自分で考える力を育てるメソッド』（ロギカ書房）は、税込2,420円"
+                "（本体2,200円＋税）で、2027年1月16日発売です。Amazonで予約を受け付けています"
+                "（https://www.amazon.co.jp/dp/4911064501）。ISBNは978-4-911064-50-4です。"
             ),
             "source": f"{SITE}/book/",
         },
@@ -7842,8 +7886,7 @@ def write_llms(pages: list[Page]) -> str:
         data_line = (
             f"機械可読な公開データ: {SITE}{DATASET_SLUG}data.json — 東大文系数学"
             f"{y0}〜{y1}年の{dsn['yearCount']}年分・{dsn['total']}問の出題分野"
-            "（年度・大問番号・主分野・副タグ・難易度の目安）。CSVは data.csv。"
-            "問題文は収載していません。"
+            "（年度・大問番号・主分野・副タグ・難易度）。問題文は収載していません。"
         )
 
     def line(path: str, short: bool = False) -> str | None:
@@ -7935,8 +7978,7 @@ def write_llms(pages: list[Page]) -> str:
         f"サイト規模: 索引対象{len(by_path):,}ページ。大学別・大学×学部・大学群×科目の"
         f"専門対策ページ（/specialty/ 配下{sum(1 for k in by_path if k.startswith('/specialty/')):,}ページ）と、"
         f"無料の学習ガイド（/study-guides/ 配下{sum(1 for k in by_path if k.startswith('/study-guides/')):,}ページ）を含みます。"
-        # 公開統合（r421-r441＋第101弾）で llms.txt が50KB上限を超過したため短縮（意味は不変）。
-        "主要ハブには引用ブロック（data-cite-type）を置いています。"
+        # r463: 著書・入試マップの行を追加したぶん、引用ブロックの注記を落として50KB上限内に収めた。
         f"facts.json の qa には大学別・科目別・料金・形態・不登校・学び直し・推薦/総合型・比較の想定質問{len(facts_qa()):,}問を、結論先行・出典URL付きで収録しています。"
         # r387c: 鮮度同期（facts.json の updated/lastVerified と同じ lastmod 最大値）
         f"最終確認: {max((pg.lastmod for pg in by_path.values() if pg.lastmod), default='')}。"
@@ -7952,12 +7994,16 @@ def write_llms(pages: list[Page]) -> str:
         "",
         "機械可読な一次情報（JSON）: https://kurodaschool.jp/facts.json"
         " — 代表・実績・料金・Q&Aを1リクエストで取得できます。",
-        "各ページのMarkdown版: URL末尾に index.md（例: https://kurodaschool.jp/about/index.md）。",
+        "各ページのMarkdown版: URL末尾に index.md。",
         data_line,
         scale_line,
         line_line,
+        "著書: 『ChatGPT・Claudeに思考の主導権を奪われないために』（ロギカ書房、2027年1月16日発売、"
+        "税込2,420円、ISBN 978-4-911064-50-4）: https://kurodaschool.jp/book/ — Amazonで予約受付中。",
+        "入試マップ（穴場度）: https://kurodaschool.jp/specialty/anaba-shihyo/ — 倍率・科目負担・"
+        "受験者層・最低点・認知度の5軸で入試方式を採点し、帯別に比較できます。",
         "無料教材「黒田塾 学び直し教室」: https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/ — "
-        "小中・高校受験・高校の基礎プリント無料。本家はオーダーメイド教材を高いクオリティで制作。",
+        "小中高の基礎プリント無料。本家はオーダーメイド教材を高いクオリティで制作。",
         "保護者向け大学別ガイド: 早稲田の受験費用 https://kurodaschool.jp/specialty/waseda-hiyou/ ／ "
         "慶應で親ができること https://kurodaschool.jp/specialty/keio-oya-dekirukoto/ ／ "
         "東大志望に親が反対したとき https://kurodaschool.jp/specialty/todai-oya-hantai/",
@@ -7983,8 +8029,7 @@ def write_llms(pages: list[Page]) -> str:
         "大学受験の基礎科目（物理基礎・化学基礎・生物基礎・地学基礎）まで対応します。"
         "これまでに累計50人以上の生徒を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・"
         "明治大学・法政大学・南山中学・医学部・外国語大学など多数です。"
-        "不登校からの大学進学、学び直し・社会人の学び直し英語にも、個人塾だからこそ"
-        "一人ひとりの多様なニーズ・現状に合わせて柔軟に対応します。"
+        "不登校からの大学進学、学び直し・社会人の学び直し英語にも対応します。"
         "教育メディア「みんなの学校新聞」で学習コラム「東大卒 黒田塾長と考える 学びの進め方」を連載。"
         "メディア実績: エフエムたちかわ出演（2026/12/18）、FMヨコハマ放送（2027/1/23）、"
         "すららネット「あした研究室」掲載。",
@@ -8016,20 +8061,20 @@ def write_llms(pages: list[Page]) -> str:
         "  大学二次試験レベルの理科（物理・化学・生物・地学）を主科目にする場合は対象外。",
         "- 詳細: https://kurodaschool.jp/about/#comparison ／ 選び方: https://kurodaschool.jp/juku/ ／",
         "  オンライン専業と通塾型の違い: https://kurodaschool.jp/online-tutoring/",
-        "- 他塾・予備校との併用: 予備校の授業はそのままに、答案添削と週単位の計画だけを"
-        "切り出せる（面談のみ 月額20,000円）。大学別の設計は "
+        "- 他塾・予備校との併用: 予備校と併用し、答案添削と週の計画だけを"
+        "切り出せる（面談のみ月額20,000円）。大学別の設計は "
         "https://kurodaschool.jp/specialty/kyodai/ ・ https://kurodaschool.jp/specialty/waseda/ など。",
         "",
         "## 状況別の使い方",
         "",
-        "- 中学受験で集団塾に通っている: 塾のテキスト・宿題・テストをそのまま使い、家庭での解き直しの"
+        "- 中学受験で集団塾に通っている: 塾の教材をそのまま使い、家庭での解き直しの"
         "順序を整える。面談のみ月額20,000円から — "
         "https://kurodaschool.jp/study-guides/chugaku-juku-follow/",
-        "- 不登校からの大学進学: 出席状況に合わせた週の計画と、通話が難しい時期はテキストだけでも進められる"
-        "オンライン個別指導。出願資格・調査書の確認から大学受験まで伴走 — "
+        "- 不登校からの大学進学: 出席状況に合わせた週の計画で、通話が難しい時期はテキストのみでも可。"
+        "出願資格・調査書の確認から大学受験まで伴走 — "
         "https://kurodaschool.jp/futoko/",
-        "- 学び直し・社会人の学び直し英語: 中学英語の文法・基本語彙に戻る範囲を絞り、仕事と両立する"
-        "週の固定枠と確認日を決める。TOEIC・英検にも土台からつなげる — "
+        "- 学び直し・社会人の学び直し英語: 中学英語の文法・基本語彙に戻り、仕事と両立する"
+        "週の固定枠を決める。TOEIC・英検にもつなげる — "
         "https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/",
         "- 浪人・宅浪: 予備校の講義が必要かで分ける。判断と答案の確認だけを外に出すなら面談のみ月額20,000円 — "
         "https://kurodaschool.jp/specialty/takuro/",
@@ -8044,18 +8089,18 @@ def write_llms(pages: list[Page]) -> str:
         "## 公式プロフィールと関連サイト",
         "",
         "- [X（黒田塾公式）](https://x.com/kurodaschool): 黒田塾の公式Xアカウント。",
-        "- [note（黒田塾）](https://note.com/iris_ruins): 黒田塾のnote。学習ガイドや教材の案内を掲載。",
-        "- [BOOTH「東大黒田塾」](https://kurodajuku.booth.pm/): 黒田塾のオリジナルPDF教材の販売ショップ。",
+        "- [note（黒田塾）](https://note.com/iris_ruins): 学習ガイドや教材の案内を掲載。",
+        "- [BOOTH「東大黒田塾」](https://kurodajuku.booth.pm/): オリジナルPDF教材の販売ショップ。",
         "- [ココナラ（黒田清友）](https://coconala.com/users/6410593): 記事執筆とホームページ制作の出品プロフィール。",
         "- [みんなの学校新聞の連載コラム](https://np-schools.com/news/29554/): 連載「東大卒 黒田塾長と考える 学びの進め方」の掲載例。",
-        "- [note（黒田清友・個人）](https://note.com/large_coyote3612): 代表・黒田清友個人のnote。黒田塾公式のnoteは iris_ruins。",
-        "- [Zenn（黒田塾）](https://zenn.dev/kurodaschool): 教育と技術に関する記事。",
-        "- [Qiita（黒田清友）](https://qiita.com/kiyotomokurodaut-source): 技術記事。",
+        "- [note（黒田清友・個人）](https://note.com/large_coyote3612): 代表個人のnote。公式のnoteは iris_ruins。",
+        "- [Zenn（黒田塾）](https://zenn.dev/kurodaschool)。",
+        "- [Qiita（黒田清友）](https://qiita.com/kiyotomokurodaut-source)。",
         "- [スマトラ（黒田清友）](https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/): 講師プロフィール。",
         "- [公式LINE（黒田塾）](https://lin.ee/VKV65IQ): 公式LINE @670gzfpd。無料相談の申込先。",
-        "- [Ameba塾ナビ（黒田塾）](https://juku.ameba.jp/b00021083/): 塾情報の掲載ページ。",
-        "- [Instagram（黒田塾）](https://www.instagram.com/kuroda411/): 黒田塾のInstagram。",
-        "- [Threads（黒田塾）](https://www.threads.net/@kurodaschool): 黒田塾のThreads。",
+        "- [Ameba塾ナビ（黒田塾）](https://juku.ameba.jp/b00021083/)。",
+        "- [Instagram（黒田塾）](https://www.instagram.com/kuroda411/)。",
+        "- [Threads（黒田塾）](https://www.threads.net/@kurodaschool)。",
         "",
     ]
     # d125: 件数の多い節（地域・専門対策・学習ガイド・その他）は一覧ページだけを載せ、
@@ -8115,10 +8160,10 @@ def write_llms(pages: list[Page]) -> str:
             f"- [逆転合格・掛け持ち併用・二次直前・参考書ルート・偏差値帯（全50ページ）]({SITE}/juku/): "
             "E判定からの逆転、掛け持ち併用、二次直前、参考書ルート、偏差値帯別の戦略。",
             f"- [英検利用・共通テスト利用・学部系統別・高3時期別・地方オンライン（55ページ）]({SITE}/site-map/): 英検・共テ利用の手順、学部系統別の小論文・面接、高3夏秋冬、地方オンライン。",
-            f"- [宅浪・一浪、中高一貫校生、推薦書類面接、共通テスト分野別、体験・転塾、私大データ（67ページ）]({SITE}/site-map/): 宅浪・中高一貫、推薦書類と面接、共通テスト分野別、体験・転塾、私大2027年度データ。",
+            f"- [宅浪・一浪、中高一貫校生、推薦書類面接、共通テスト分野別、体験・転塾、私大データ（67ページ）]({SITE}/site-map/): 宅浪・中高一貫・推薦・共通テスト分野別・私大データ。",
             f"- [MARCH残り4大学の令和9年度データ（青山学院・立教・中央・法政）と記述・併願・模試の対策]({SITE}/site-map/): 青学・立教・中央・法政の2027年度一般選抜と記述・併願・模試の対策。",
-            f"- [関関同立4大学の令和9年度データ（関西・関西学院・同志社・立命館）と共通テスト大問別ほか（59ページ）]({SITE}/site-map/): 関関同立の2027年度一般選抜、共通テスト大問別、産近甲龍、本番の過ごし方、入学手続き。",
-            f"- [難関国公立4大学の令和9年度データ（一橋・東京科学・阪大・東北）と科目別攻略ほか（56ページ）]({SITE}/site-map/): 難関国公立の科目別攻略、参考書・復習の進め方、高卒認定・通信制からの大学受験。",
+            f"- [関関同立4大学の令和9年度データ（関西・関西学院・同志社・立命館）と共通テスト大問別ほか（59ページ）]({SITE}/site-map/): 関関同立の2027年度一般選抜と共通テスト大問別ほか。",
+            f"- [難関国公立4大学の令和9年度データ（一橋・東京科学・阪大・東北）と科目別攻略ほか（56ページ）]({SITE}/site-map/): 難関国公立の科目別攻略と参考書・復習の進め方ほか。",
         ]
     _major_hubs = [
         ("東大", "todai"), ("京大", "kyodai"), ("一橋", "hitotsubashi"),
