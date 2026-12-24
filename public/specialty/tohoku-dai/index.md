@@ -191,6 +191,14 @@ LINEで無料相談・登録1分
 
 **追加・強化した関連ページ：** [東北大学医学部 対策](https://kurodaschool.jp/specialty/tohoku-igaku/)・ [弘前大学に強い塾](https://kurodaschool.jp/specialty/hirosaki/)・ [岩手大学に強い塾](https://kurodaschool.jp/specialty/iwate-daigaku/)・ [秋田大学に強い塾](https://kurodaschool.jp/specialty/akita-daigaku/)・ [山形大学に強い塾](https://kurodaschool.jp/specialty/yamagata-daigaku/)・ [福島大学に強い塾](https://kurodaschool.jp/specialty/fukushima-daigaku/)
 
+## 文系で数学を外せる学部があるか、確認しましたか
+
+旧帝大の文系には、二次試験で数学を外し地歴などで代替できる学部と、数学が必須の学部が混在します。志望校を決める前に、科目負担の違いを公式要項ベースで比較したページを確認してください。
+
+- [旧帝大の文系で数学・社会を外せる学部（公式要項で比較）](https://kurodaschool.jp/specialty/kyutei-bunkei-anaba/)｜数学なし・社会なしの学部と、水準の違う学科の見分け方
+
+科目の組み合わせで志望校を迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接計画を見ます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## 東北大学の対策についてよくある質問
 
 東北大学の総合型選抜（AO入試）の対策もできますか？
