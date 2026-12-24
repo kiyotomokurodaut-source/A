@@ -3678,6 +3678,20 @@ LINEで無料相談・登録1分
 
 - [共通テストリサーチと足切り](https://kurodaschool.jp/study-guides/kyotsu-research-shussan/)
 
+## 旧帝大志望の自己採点後：各校の合格最低点の見方へ
+
+旧帝大を目指す場合は、自己採点の合計点を、各校が公式に公表している合格最低点と配点に照らして読むのが出願判断の中心になります。大学ごとに最低点の水準も、共通テストと二次の比率も違うため、下の各校の分析で志望校の数字を先に確認してください。東北大学だけは合格最低点を公式に公表していないため、推計ではなく配点と過去問得点で目標を置く手順をまとめています。
+
+- [東京大学の入試分析：合格最低点の見方（2026年度）](https://kurodaschool.jp/specialty/todai/#r465-analysis-todai)｜6科類とも550点満点で、文系57.5〜60.1%・理系55.2〜62.9%
+- [京都大学の入試分析：合格最低点の見方（2026年度）](https://kurodaschool.jp/specialty/kyodai/#r466-analysis-kyodai)｜医学科68.8%と人間健康科学科50.6%で、同じ学部でも学科で違う
+- [大阪大学の入試分析：合格最低点の見方（2026年度）](https://kurodaschool.jp/specialty/osaka/#r461-analysis-osaka)｜外国語学部と医学部医学科の公式値から読む
+- [北海道大学の入試分析：合格最低点の見方（2026年度）](https://kurodaschool.jp/specialty/hokudai/#r461-analysis-hokudai)｜文学部74.0%・医学科81.5%など公式公表値
+- [名古屋大学の入試分析：合格最低点の見方（2026年度）](https://kurodaschool.jp/specialty/nagoya/#r465-analysis-nagoya)｜文学部67.5%・医学科74.8%
+- [九州大学の入試分析：合格最低点（2026年度）](https://kurodaschool.jp/specialty/kyushu-dai/#r461-analysis-kyushu)｜前期28区分＋後期5区分の公式公表値
+- [東北大学の入試分析：合格最低点は公式に公表されていません](https://kurodaschool.jp/specialty/tohoku/#r465-analysis-tohoku)｜推計を使わず、配点と過去問で目標を置く手順
+
+自己採点の結果と志望校の最低点・配点を並べたうえで、前期・後期の組み立てに迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接答案と計画を見ます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### 自己採点の結果は、そのまま出願判断に使ってよいですか？
