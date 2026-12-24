@@ -327,3 +327,11 @@ LINEで無料相談・登録1分
 - 総合型と一般の両立を考える前に、「やめとけ」と言われる理由と自分が向いているかを確認しておくと判断しやすくなります。 [総合型選抜｜やめとけと言われる理由と向く人](https://kurodaschool.jp/study-guides/sogogata-yametoke/)
 
 出願の判断に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
+
+## 推薦・総合型の準備をあわせて確認する
+
+- 国公立志望の場合は、総合型と一般選抜の併願設計が専用の考え方になります。配分と日程の置き方を確認しておきましょう。 [総合型選抜と国公立一般選抜の併願設計](https://kurodaschool.jp/study-guides/sogogata-kokuritsu-heigan/)
+- 地方国公立には推薦・総合型の受け皿が多くあります。両立の計画とあわせて選び方を確認できます。 [地方国公立の推薦・総合型の選び方](https://kurodaschool.jp/study-guides/chiho-kokuritsu-suisen/)
+- 女子大の推薦・総合型も、一般選抜との両立を前提に併願を組むのが基本です。 [女子大の推薦・総合型と併願の組み方](https://kurodaschool.jp/study-guides/joshi-dai-suisen-heigan/)
+
+推薦・総合型の書類や評定の進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)

@@ -309,3 +309,10 @@ LINEで無料相談・登録1分
 - [ノートは、きれいに写すものではなく復習で使うものです](https://kurodaschool.jp/study-guides/note-no-torikata/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 推薦・総合型の準備をあわせて確認する
+
+- 志望理由書を書きながら、一般選抜との併願の組み方も早めに決めておくと、秋以降の計画がぶれません。 [総合型選抜と国公立一般選抜の併願設計](https://kurodaschool.jp/study-guides/sogogata-kokuritsu-heigan/)
+- 女子大の推薦・総合型を考える場合は、併願の組み方が大学ごとに異なります。組み方の考え方を確認できます。 [女子大の推薦・総合型と併願の組み方](https://kurodaschool.jp/study-guides/joshi-dai-suisen-heigan/)
+
+推薦・総合型の書類や評定の進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
