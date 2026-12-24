@@ -167,6 +167,15 @@ LINEで無料相談・登録1分
 
 浪人生の塾選びでは、計画管理と添削が料金に含まれるかが重要です。 [オンライン塾 おすすめの判断表](https://kurodaschool.jp/online-juku/osusume/)で確認してください。
 
+## オンラインで浪人する前に、予備校・宅浪との違いを整理しましたか
+
+オンライン指導は通学の負担がない一方で、自己管理の仕組みが成果を左右します。他の進め方との比較と、合格校がある場合の判断を合わせて確認してください。
+
+- [浪人は予備校か宅浪か](https://kurodaschool.jp/study-guides/ronin-yobiko-takuro/)｜向く条件と費用の違い
+- [滑り止めに合格して浪人するか](https://kurodaschool.jp/study-guides/gokaku-ari-ronin/)｜進学との判断
+
+浪人の環境選びで迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## 次に確かめること
 
 浪人生のオンライン塾の使い方を考える場合の整理が済んだら、 [オンライン塾 おすすめ 大学受験の判断表](https://kurodaschool.jp/online-juku/osusume/)と [大学受験 塾 おすすめの選び方](https://kurodaschool.jp/hikaku/erabikata-daigaku/)へ進むのが近道です。
