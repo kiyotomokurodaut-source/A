@@ -293,3 +293,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=study-guides-futoko-daigaku-juken)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 不登校・通信制からの進め方をあわせて確認する
+
+- 在籍校の単位で進められない場合は、高卒認定からの進め方も選択肢になります。 [不登校から高卒認定と大学受験｜進め方の順番](https://kurodaschool.jp/kousotsu-nintei/futoko-kousotsu/)
+- 対面や通話が負担な時期は、テキストで進める授業から再開する方法があります。 [不登校のオンライン授業｜通話なし・テキストで進める方法](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
+
+不登校・通信制からの進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)

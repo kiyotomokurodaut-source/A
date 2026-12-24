@@ -286,3 +286,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=study-guides-tsushinsei-daigaku-juken)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 不登校・通信制からの進め方をあわせて確認する
+
+- 一般選抜で受ける場合は、レポート提出と受験勉強の両立の組み立てが合否を分けます。 [通信制高校と一般受験の両立｜レポートと受験勉強](https://kurodaschool.jp/kousotsu-nintei/tsushin-ippan/)
+- レポートとスクーリングの負荷を把握しておくと、受験勉強の時間を確保しやすくなります。 [通信制高校のレポートと試験｜単位修得と受験の両立](https://kurodaschool.jp/kousotsu-nintei/tsushin-report/)
+- 教材だけで進めるか塾を併用するかで、学習管理の担い手が変わります。違いを比較しておきましょう。 [通信教育・タブレット教材と塾の違い｜比較](https://kurodaschool.jp/hikaku/tsushin-vs-juku/)
+
+不登校・通信制からの進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)

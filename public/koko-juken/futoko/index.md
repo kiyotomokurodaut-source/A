@@ -261,3 +261,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学生の「塾を辞めたい」は、辞める前に理由を4つに分ける](https://kurodaschool.jp/koko-juken/yametai/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 不登校・通信制からの進め方をあわせて確認する
+
+- 進学後の再受験を視野に入れる場合は、通信制大学との両立の考え方も早めに知っておけます。 [通信制大学から再受験｜単位と受験勉強の両立](https://kurodaschool.jp/saijuken-schedule/tsushin-daigaku/)
+
+不登校・通信制からの進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)

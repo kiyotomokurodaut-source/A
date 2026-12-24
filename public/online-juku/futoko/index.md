@@ -280,3 +280,10 @@ LINEで無料相談・登録1分
 - [通信制高校のスクーリング](https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/)
 
 料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 不登校・通信制からの進め方をあわせて確認する
+
+- オンライン塾と通信教育の違いを知っておくと、家庭に合う形を選びやすくなります。 [通信教育・タブレット教材と塾の違い｜比較](https://kurodaschool.jp/hikaku/tsushin-vs-juku/)
+- 通信制から難関大を狙う場合の計画の作り方は、通常の進め方と少し異なります。 [通信制高校から難関大を目指す｜計画と勉強量の作り方](https://kurodaschool.jp/kousotsu-nintei/tsushin-nankan/)
+
+不登校・通信制からの進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)

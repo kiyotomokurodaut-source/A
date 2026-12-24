@@ -194,3 +194,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=study-guides-futoko-benkyo-saikai)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 不登校・通信制からの進め方をあわせて確認する
+
+- 通信制に在籍しながら一般受験を目指す場合は、レポートとの両立が再開後の課題になります。 [通信制高校と一般受験の両立｜レポートと受験勉強](https://kurodaschool.jp/kousotsu-nintei/tsushin-ippan/)
+
+不登校・通信制からの進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
