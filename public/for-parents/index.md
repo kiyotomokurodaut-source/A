@@ -468,3 +468,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東京大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/todai-hantai/)
 - [早稲田大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/waseda-hantai/)
 - [慶應義塾大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/keio-hantai/)
+
+## 塾の比べ方をあわせて確認する
+
+- 保護者の方が面談で何を聞くべきかを先に整理しておくと、塾の説明をその場で判断しやすくなります。 [塾の面談で聞くこと｜事前の準備と質問例](https://kurodaschool.jp/hikaku/mensetsu-shitsumon/)
+- 月謝だけでなく入塾金などの初期費用まで含めて比べることが、家計に合う塾選びの前提です。 [入塾金 相場と入塾金なしの塾｜初期費用の比べ方](https://kurodaschool.jp/hikaku/nyujukukin-souba/)
+
+塾選びで迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
