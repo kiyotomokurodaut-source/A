@@ -149,6 +149,17 @@ LINEで無料相談・登録1分
 
 **模試を受けた後の復習ページ：** [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)・ [駿台全国模試の復習法](https://kurodaschool.jp/moshi/sundai-zenkoku/)・ [全統模試の復習法](https://kurodaschool.jp/moshi/zento/)・ [進研模試の復習法](https://kurodaschool.jp/moshi/shinken/)
 
+## 旧帝大の二次直前：科目別の最終調整へ
+
+共通テストが終わったら、自己採点の結果をもとに二次試験の科目へ気持ちと時間配分を切り替えます。旧帝大を目指す場合は、科目別に下の進め方で、残り期間の配分を決めてください。
+
+- [旧帝大英語の参考書ルート｜二次記述への接続](https://kurodaschool.jp/specialty/kyutei-eigo/)｜長文・英作文を二次形式の答案に仕上げる進め方
+- [旧帝大国語の方式｜学部で違う二次国語の比重](https://kurodaschool.jp/specialty/kyutei-kokugo/)｜記述国語の配点が高い学部ほど、直前の優先順位が変わる
+- [旧帝大数学の過去問対策｜方針と部分点の取り方](https://kurodaschool.jp/specialty/kyutei-sugaku/)｜完答に届かない大問で部分点を積む設計
+- [旧帝大小論文の過去問対策｜後期・推薦の資料論述](https://kurodaschool.jp/specialty/kyutei-shoronbun/)｜後期日程や推薦で小論文が残る場合の最終調整
+
+志望校の配点に合わせた直前の優先順位で迷っている旧帝大志望の方へ。大手より、親身に寄り添う個人塾として、代表が直接答案と計画を見ます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 自己採点が悪かったら、出願校を変えるべきですか？
