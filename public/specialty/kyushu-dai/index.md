@@ -211,6 +211,17 @@ LINEで無料相談・登録1分
 
 **追加・強化した関連ページ：** [九州大学医学部 対策](https://kurodaschool.jp/specialty/kyushu-igaku/)・ [福岡大学に強い塾](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学に強い塾](https://kurodaschool.jp/specialty/seinan-gakuin/)
 
+## 九州大学志望のための旧帝大 科目別対策
+
+九州大学の二次試験対策は、大学全体の計画と科目ごとの書き方・解き方を分けて考えると整理しやすくなります。旧帝大の科目別ページで、各科目の対策の進め方を確認してください。
+
+- [旧帝大の英語対策](https://kurodaschool.jp/specialty/kyutei-eigo/)｜共通テストの読解から二次試験の記述・英作文への接続
+- [旧帝大の国語対策](https://kurodaschool.jp/specialty/kyutei-kokugo/)｜大学・学部で違う二次国語の比重と記述の書き方
+- [旧帝大の数学対策](https://kurodaschool.jp/specialty/kyutei-sugaku/)｜方針の立て方と部分点の取り方、過去問の使い方
+- [旧帝大の小論文対策](https://kurodaschool.jp/specialty/kyutei-shoronbun/)｜後期日程・推薦などで課される資料論述への備え
+
+九州大学志望で、科目ごとの進め方に迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接答案と計画を見ます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## 九州大学の対策についてよくある質問
 
 九州大学の合格最低点はどれくらいですか？
