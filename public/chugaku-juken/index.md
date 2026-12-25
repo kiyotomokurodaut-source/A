@@ -204,6 +204,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [子どもが塾を嫌がるとき](https://kurodaschool.jp/study-guides/kodomo-juku-iyagaru/)
 - [塾で成績が下がったとき](https://kurodaschool.jp/study-guides/seiseki-sagatta/)
 
+## 中学受験の偏差値の読み方で迷う方へ：上げ方の理由と順番から整える
+
+偏差値は結果の数字だけでなく、どの単元・どの失点で下がっているかを読むことが先です。上げ方の理由と取り組む順番を確認してください。
+
+- [中学受験の偏差値の上げ方](https://kurodaschool.jp/chugaku-juken/hensachi/)｜下がる理由と上げる順番
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## 中学受験の塾と進め方についてよくある質問
 
 中学受験の塾は、いつから通うのが一般的ですか？
