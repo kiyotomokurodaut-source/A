@@ -3790,6 +3790,14 @@ LINEで無料相談・登録1分
 - [高2の冬休みの勉強法](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
 - [高校受験英語の勉強法](https://kurodaschool.jp/study-guides/koukou-juken-eigo/)
 
+## 新高3の春休みを迎える方へ：同日体験の結果を春の計画に変える
+
+同日体験受験を受けた方は、その結果を春休みの学習計画に落とし込むところまでが一続きです。結果の使い方を押さえてから計画を立ててください。
+
+- [共通テスト同日体験受験（高2）](https://kurodaschool.jp/study-guides/kyotsu-dojitsu-taiken/)｜受け方と結果の活かし方
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### 新高3の春休みは、勉強量を増やす時期ですか？

@@ -98,6 +98,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校出願に向けた内申と面接の備え方](https://kurodaschool.jp/study-guides/futoko-koukou-juken/)
 - [不登校 塾選びの基準](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
 
+## 不登校の経緯の伝え方とあわせて：模試の受け方も早めに整える
+
+面接で経緯をどう伝えるかと同じくらい、模試を受けられる形を早めに整えておくことが受験準備の土台になります。受け方と結果の見方も確認してください。
+
+- [不登校・通信制の模試の受け方](https://kurodaschool.jp/study-guides/futoko-moshi-ukekata/)｜受けられる形の探し方と判定の割り引き方
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### 不登校だったことは伏せたほうがよいですか？
