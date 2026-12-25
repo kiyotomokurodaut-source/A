@@ -199,6 +199,14 @@ LINEで無料相談・登録1分
 - [共通テストの得点調整とは](https://kurodaschool.jp/study-guides/kyotsu-tokuten-chousei/)
 - [共通テスト国語の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kokugo-chokuzen/)
 
+## 8割を目指す戦略は、傾斜配点で換算した後の点数で立てましたか
+
+目標の得点率は、志望校の傾斜配点で換算して初めて意味を持ちます。換算の仕組みを確認してから、科目ごとの目標を置き直してください。
+
+- [共通テストの傾斜配点と得点換算](https://kurodaschool.jp/study-guides/kyotsu-keisha-haiten/)｜仕組みと調べ方
+
+得点戦略で迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### 共通テストの8割は何点ですか？

@@ -98,6 +98,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [出願ミスを防ぐ確認リスト](https://kurodaschool.jp/study-guides/shutsugan-miss-boshi-checklist/)
 - [不登校の経験を面接・志望理由書でどう伝えるか](https://kurodaschool.jp/study-guides/futoko-mensetsu-tsutaekata/)
 
+## 出願スケジュールと並行して、模試の予定も入れましたか
+
+出願の締切だけでなく、模試を受ける時期も早めに決めておくと、判定を見て出願校を調整する余裕が生まれます。不登校・通信制の方が模試を受ける方法を確認してください。
+
+- [不登校・通信制の模試の受け方](https://kurodaschool.jp/study-guides/futoko-moshi-ukekata/)｜在宅・会場の選び方と判定の見方
+
+出願までの段取りで迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### 調査書の発行にはどれくらいかかりますか？
