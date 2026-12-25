@@ -870,3 +870,6 @@ LINEで無料相談・登録1分
 - [推薦で合格した後に一般の勉強を続けるか](https://kurodaschool.jp/study-guides/suisen-gokaku-go/)
 - [共通テストの傾斜配点と換算の仕組み](https://kurodaschool.jp/study-guides/kyotsu-keisha-haiten/)
 - [繰り上げ合格・補欠合格の仕組み](https://kurodaschool.jp/study-guides/kuriage-gokaku/)
+- [共通テストの時計ルール](https://kurodaschool.jp/study-guides/kyotsu-tokei/)
+- [共通テスト自己採点のやり方](https://kurodaschool.jp/study-guides/kyotsu-jiko-saiten-yarikata/)
+- [共通テストの点数はいつ分かるか](https://kurodaschool.jp/study-guides/kyotsu-seiseki-tsuchi/)

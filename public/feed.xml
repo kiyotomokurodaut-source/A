@@ -7,8 +7,35 @@
     <language>ja</language>
     <copyright>© 2026 黒田塾（黒田清友）</copyright>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kurodaschool.jp/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>共通テストの時計ルール｜試験室に時計はない前提の時間管理｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-tokei/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-tokei/</guid>
+      <description>共通テストの試験室には、頼れる時計がない前提で当日を設計する。大学入試センターの受験案内に基づく腕時計のルール（使えない時計の種類）、科目ごとの目標時刻の決め方、時計を忘れた場合の対処を整理。45分の無料相談で直前期の進め方を相談できる。</description>
+      <category>共通テスト</category>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[共通テストの直前対策というと問題演習に目が向きますが、当日の出来を左右する実務の一つが「時間の見方」です。試験室に正確な時計がある前提で時間配分を組んでいると、当日に計画の土台が崩れます。大学入試センターの受験案内では、試験室の時計は正確でない場合があるため自分の時計を持参するよう案内されており、使える時計にも条件があります。このページでは、時計のルールと、科目ごとの目標時刻の決め方、トラブル時の対処を整理します。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テストの点数はいつ分かる？｜成績通知の仕組みと自己採点で出願する理由｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-seiseki-tsuchi/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-seiseki-tsuchi/</guid>
+      <description>共通テストの正式な点数は、本人へ自動では届かない。成績通知サービスは出願時の申込制で、通知が届くのは出願判断に間に合わない時期。大学へはセンターから成績が提供される仕組みと、だから自己採点の精度が要になる理由を整理。45分の無料相談で出願判断を相談できる。</description>
+      <category>共通テスト</category>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[共通テストが終わると、「自分の正式な点数はいつ分かるのか」と気になる人が多くいます。結論から言うと、正式な成績は本人へ自動的には届かず、出願や合否の判断はすべて自己採点を前提に進みます。この仕組みを知らないと、「正式な点数を待ってから出願を決めよう」という、間に合わない判断をしてしまいます。このページでは、成績通知の仕組みと、自己採点で進める理由、注意点を整理します。]]></content:encoded>
+    </item>
+    <item>
+      <title>共通テスト自己採点のやり方｜解答速報の使い方と採点ミスを防ぐ手順｜黒田塾</title>
+      <link>https://kurodaschool.jp/study-guides/kyotsu-jiko-saiten-yarikata/</link>
+      <guid isPermaLink="true">https://kurodaschool.jp/study-guides/kyotsu-jiko-saiten-yarikata/</guid>
+      <description>共通テストの自己採点は、問題冊子に残した解答の控えと正解の照合が前提になる。大学入試センターが公表する正解・配点を正本とする理由、科目ごとの採点手順、自己採点がずれる典型的な原因と防ぎ方を整理。45分の無料相談で出願判断を相談できる。</description>
+      <category>共通テスト</category>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[共通テストが終わると、合否判断の出発点になるのが自己採点です。ところが、自己採点は「速報を見て丸を数える」だけの作業ではなく、問題冊子に残した自分の解答の控えと、公表された正解・配点を、科目ごとに正確に照合する作業です。ここでずれた点数は、その後の出願判断全体を狂わせます。このページでは、自己採点そのものの手順と、ずれる原因の防ぎ方に絞って整理します。採点が終わった後の出願の決め方は、自己採点後の出願判断のページで扱います。]]></content:encoded>
+    </item>
     <item>
       <title>不合格発表のあと、保護者ができること｜声かけと次の一手の整理｜黒田塾</title>
       <link>https://kurodaschool.jp/study-guides/parents-fugokaku-taio/</link>
