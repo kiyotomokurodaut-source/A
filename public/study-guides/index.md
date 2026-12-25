@@ -514,6 +514,14 @@ LINEで無料相談・登録1分
 
 [上智大学とMARCHの併願](https://kurodaschool.jp/study-guides/sophia-march-heigan/)・ [早慶とMARCHの併願](https://kurodaschool.jp/study-guides/sokei-march-heigan/)・ [国公立と私立の併願](https://kurodaschool.jp/study-guides/kokuritsu-shiritsu-heigan/)・ [医学部受験の併願](https://kurodaschool.jp/study-guides/igakubu-heigan/)・ [MARCH同士の併願](https://kurodaschool.jp/study-guides/march-heigan/)・ [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)・ [女子大学の併願](https://kurodaschool.jp/study-guides/joshi-dai-heigan/)・ [共通テスト得点率の逆引き表](https://kurodaschool.jp/study-guides/kyotsu-tokuten-ichiran/)
 
+## ガイドとあわせて、AI時代の考え方を本で深めませんか
+
+勉強法のガイドを読むときも、答えだけを集めるのではなく「なぜそう解くのか」を考える習慣が残るかどうかが大切です。代表の著書では、生成AIと付き合いながら自分で考える力を育てる方法を扱っています。
+
+- [著書紹介｜ChatGPT・Claudeに思考の主導権を奪われないために](https://kurodaschool.jp/book/)｜黒田清友の著書と内容紹介
+
+勉強の進め方で迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 学習ガイドは無料で読めますか？
