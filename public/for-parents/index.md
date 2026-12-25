@@ -304,6 +304,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾見学の質問リスト](https://kurodaschool.jp/hikaku/juku-kengaku-shitsumon/)
 - [不登校の子の塾選び](https://kurodaschool.jp/study-guides/futoko-juku-erabi/)
 
+## 不合格発表のあとの対応は、期限順に整理できていますか
+
+発表直後は声かけを整え、後期・3月入試・繰り上げの確認を期限順に進めることが、家庭の判断を落ち着かせます。
+
+- [不合格発表のあと、保護者ができること](https://kurodaschool.jp/study-guides/parents-fugokaku-taio/)｜声かけと次の一手の整理
+
+今後の進め方で迷っている保護者の方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## 保護者の方からよくある質問
 
 今の塾をやめずに、併用できますか？

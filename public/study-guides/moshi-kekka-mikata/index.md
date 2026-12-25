@@ -182,6 +182,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **模試を受けた後の復習ページ：** [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)・ [駿台全国模試の復習法](https://kurodaschool.jp/moshi/sundai-zenkoku/)・ [全統模試の復習法](https://kurodaschool.jp/moshi/zento/)・ [進研模試の復習法](https://kurodaschool.jp/moshi/shinken/)
 
+## 不登校・通信制の場合は、受け方そのものも確認しましたか
+
+学習の空白がある場合の判定の割り引き方と、会場受験が難しいときの選択肢は、一般の受け方と少し異なります。
+
+- [不登校・通信制の模試の受け方](https://kurodaschool.jp/study-guides/futoko-moshi-ukekata/)｜選択肢の確認方法と結果の見方
+
+模試の使い方で迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## 模試の結果の見方についてよくある質問
 
 模試の結果票は、どこから見ればよいですか？

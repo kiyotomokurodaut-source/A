@@ -50,6 +50,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学受験国語の読解｜選択肢と記述の手順](https://kurodaschool.jp/study-guides/chugaku-kokugo-dokkai/)
 - [中学受験算数の図形｜相似と面積比の使い方](https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/)
 - [中学の定期テスト｜5教科の順番と内申](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
+- [グループディスカッション対策（総合型選抜）](https://kurodaschool.jp/study-guides/group-discussion-taisaku/)
 
 ### 高校受験（英語・数学）と不登校からの受験
 
@@ -703,6 +704,8 @@ LINEで無料相談・登録1分
 - [勉強しない子への対応](https://kurodaschool.jp/study-guides/hogosha-benkyo-shinai-ko/)
 - [子どもの勉強時間の目安](https://kurodaschool.jp/study-guides/hogosha-benkyo-jikan-meyasu/)
 - [共通テスト同日体験受験の活かし方](https://kurodaschool.jp/study-guides/kyotsu-dojitsu-taiken/)
+- [不登校・通信制の模試の受け方](https://kurodaschool.jp/study-guides/futoko-moshi-ukekata/)
+- [不合格発表のあと、保護者ができること](https://kurodaschool.jp/study-guides/parents-fugokaku-taio/)
 
 ## 不登校・通信制・学び直し・社会人の新しい学習ガイド（20本）
 
