@@ -157,6 +157,15 @@ LINEで無料相談・登録1分
 - [浪人生の塾の選び方](https://kurodaschool.jp/daigaku-juken/ronin/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 浪人を考える前に、全落ちを防ぐ組み方と、判断の軸を確認しましたか
+
+浪人の判断は、結果が出てから慌てて決めるものではありません。併願の安全設計と、浪人を選ぶ場合の判断軸を先に押さえてください。
+
+- [併願の全落ちを防ぐ組み方](https://kurodaschool.jp/study-guides/heigan-zenochi/)｜安全圏の置き方と日程の設計
+- [浪人の判断](https://kurodaschool.jp/study-guides/ronin-handan/)｜決める時期と判断材料
+
+進路の判断で迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## 浪人対策についてよくある質問
 
 宅浪でも受講できますか？

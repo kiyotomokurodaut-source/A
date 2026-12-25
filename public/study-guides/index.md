@@ -702,6 +702,7 @@ LINEで無料相談・登録1分
 - [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)
 - [勉強しない子への対応](https://kurodaschool.jp/study-guides/hogosha-benkyo-shinai-ko/)
 - [子どもの勉強時間の目安](https://kurodaschool.jp/study-guides/hogosha-benkyo-jikan-meyasu/)
+- [共通テスト同日体験受験の活かし方](https://kurodaschool.jp/study-guides/kyotsu-dojitsu-taiken/)
 
 ## 不登校・通信制・学び直し・社会人の新しい学習ガイド（20本）
 
@@ -856,3 +857,5 @@ LINEで無料相談・登録1分
 - [志望学部を変えるか](https://kurodaschool.jp/study-guides/shibou-gakubu-kaeru/)
 - [模試A判定でも落ちるか](https://kurodaschool.jp/study-guides/moshi-a-hantei/)
 - [推薦で合格した後に一般の勉強を続けるか](https://kurodaschool.jp/study-guides/suisen-gokaku-go/)
+- [共通テストの傾斜配点と換算の仕組み](https://kurodaschool.jp/study-guides/kyotsu-keisha-haiten/)
+- [繰り上げ合格・補欠合格の仕組み](https://kurodaschool.jp/study-guides/kuriage-gokaku/)

@@ -6145,7 +6145,7 @@ def facts_qa() -> list[dict]:
             ),
             "source": f"{SITE}/chugaku-juken/",
         },
-    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _s87_extra_qa() + _s88_extra_qa() + _s89_extra_qa() + _s90_extra_qa() + _s91_extra_qa() + _r371c_qa() + _r372b_qa() + _r373a_qa() + _r373c_qa() + _r374a_qa() + _r374b_qa() + _r374c_qa() + _r375a_qa() + _r376b_qa() + _r387c_qa() + _r392d_qa() + _r397d_qa() + _r399e_qa() + _r405d_qa() + _r469_qa() + _s101_qa()
+    ] + _s84_extra_qa() + _s85_extra_qa() + _s86_extra_qa() + _s87_extra_qa() + _s88_extra_qa() + _s89_extra_qa() + _s90_extra_qa() + _s91_extra_qa() + _r371c_qa() + _r372b_qa() + _r373a_qa() + _r373c_qa() + _r374a_qa() + _r374b_qa() + _r374c_qa() + _r375a_qa() + _r376b_qa() + _r387c_qa() + _r392d_qa() + _r397d_qa() + _r399e_qa() + _r405d_qa() + _r469_qa() + _r478_qa() + _s101_qa()
 
 
 
@@ -6232,6 +6232,16 @@ def _r469_qa() -> list[dict]:
     東北大学は公式未公表の回答）。数値は各校ページの入試分析節と同一。
     （tools/r469_facts_qa.json、tools/r469_overnight.py と対で管理）。"""
     path = ROOT / "tools" / "r469_facts_qa.json"
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _r478_qa() -> list[dict]:
+    """r478: 新規ガイド3ページ（傾斜配点・繰り上げ合格・同日体験受験）のQ&A。
+    未検証の数値は含まない（仕組みと確認手順のみ）。
+    （tools/r478_facts_qa.json、tools/r478_wave.py と対で管理）。"""
+    path = ROOT / "tools" / "r478_facts_qa.json"
     if not path.is_file():
         return []
     return json.loads(path.read_text(encoding="utf-8"))
