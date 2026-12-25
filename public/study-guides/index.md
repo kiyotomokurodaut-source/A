@@ -873,3 +873,6 @@ LINEで無料相談・登録1分
 - [共通テストの時計ルール](https://kurodaschool.jp/study-guides/kyotsu-tokei/)
 - [共通テスト自己採点のやり方](https://kurodaschool.jp/study-guides/kyotsu-jiko-saiten-yarikata/)
 - [共通テストの点数はいつ分かるか](https://kurodaschool.jp/study-guides/kyotsu-seiseki-tsuchi/)
+- [高2の3学期の過ごし方](https://kurodaschool.jp/study-guides/kou2-3gakki/)
+- [高2の冬に親ができること](https://kurodaschool.jp/study-guides/parents-kou2-fuyu/)
+- [私立大学一般入試の前日の過ごし方](https://kurodaschool.jp/study-guides/shiritsu-zenjitsu/)

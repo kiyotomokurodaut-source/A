@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/study-guides/shiritsu-zenjitsu/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/parents-kou2-fuyu/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/kyotsu-tokei/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -10,6 +18,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/kyotsu-jiko-saiten-yarikata/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kou2-3gakki/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
