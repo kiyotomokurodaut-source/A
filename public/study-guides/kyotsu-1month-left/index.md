@@ -98,6 +98,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト8割の科目配分](https://kurodaschool.jp/study-guides/kyotsu-8wari-senryaku/)
 - [共通テスト85%・9割の設計](https://kurodaschool.jp/study-guides/kyotsu-9wari-senryaku/)
 
+## 直前期の準備には、本番で崩れたときの想定も含まれていますか
+
+残り1か月の対策とあわせて、本番で思うように解けなかった場合にどう立て直すかを知っておくと、当日の動揺を抑えられます。失敗時の判断手順も先に確認しておきましょう。
+
+- [共通テストで失敗したときの立て直し方](https://kurodaschool.jp/study-guides/kyotsu-shippai/)｜出願判断と切り替え手順
+
+共通テスト直前期の進め方で迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### あと1ヶ月で新しい参考書を始めてもいいですか？
