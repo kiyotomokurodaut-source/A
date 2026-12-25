@@ -121,6 +121,14 @@ LINEで無料相談・登録1分
 - [受ける模試の選び方](https://kurodaschool.jp/study-guides/moshi-erabikata/)
 - [模試で解けない理由](https://kurodaschool.jp/study-guides/moshi-de-tsukaenai/)
 
+## 模試の活かし方は、同日体験受験でも同じです
+
+模試は受けた後の復習と分析で価値が決まります。高2が受ける共通テスト同日体験受験も同様で、結果を高3の学習計画にどうつなげるかが要点です。
+
+- [共通テスト同日体験受験（高2）](https://kurodaschool.jp/study-guides/kyotsu-dojitsu-taiken/)｜受け方と結果の活かし方
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## 駿台全国模試対策についてよくある質問
 
 駿台全国模試の結果が悪かったのですが、志望校を下げるべきですか？
