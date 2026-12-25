@@ -174,6 +174,14 @@ LINEで無料相談・登録1分
 - [共通テスト国語の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kokugo-chokuzen/)
 - [共通テスト地歴・公民の直前対策](https://kurodaschool.jp/study-guides/kyotsu-shakai-chokuzen/)
 
+## 直前期の時間配分の最終確認：時計ルールに合わせた区切り方
+
+科目ごとの時間配分は、試験室に時計がない前提で区切り方を決めて初めて本番で使えます。ルール面もあわせて確認してください。
+
+- [共通テストの時計ルール](https://kurodaschool.jp/study-guides/kyotsu-tokei/)｜試験室に時計はない前提の時間管理
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### 残り2ヶ月で、新しい参考書を始めてもよいですか？

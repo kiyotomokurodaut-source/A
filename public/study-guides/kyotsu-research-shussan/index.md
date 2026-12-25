@@ -183,6 +183,14 @@ LINEで無料相談・登録1分
 
 **模試を受けた後の復習ページ：** [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)・ [駿台全国模試の復習法](https://kurodaschool.jp/moshi/sundai-zenkoku/)・ [全統模試の復習法](https://kurodaschool.jp/moshi/zento/)・ [進研模試の復習法](https://kurodaschool.jp/moshi/shinken/)
 
+## 判定資料を見る前に：自己採点の精度を手順で担保する
+
+ボーダーや判定の資料は、自己採点の点数が正確でなければ意味を持ちません。採点の手順とミス防止を先に押さえてください。
+
+- [共通テスト自己採点のやり方](https://kurodaschool.jp/study-guides/kyotsu-jiko-saiten-yarikata/)｜解答速報の使い方と採点ミスを防ぐ手順
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### リサーチの判定はどう読めばいいですか？
