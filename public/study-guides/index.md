@@ -943,3 +943,11 @@ LINEで無料相談・登録1分
 - [中学受験の新学年、最初の1か月で確認すること](https://kurodaschool.jp/study-guides/chugaku-shingakunen-saisho-1kagetsu/)
 
 新学年の開始直後は、春休みの復習、算数の総点検、最初の1か月の確認という3つの調整で、その後の負担が変わります。各ページでは、学年別の対象と進める順番をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 高校受験の新学年・春の準備に役立つ新しい学習ガイド（3本）
+
+- [新中3の春休みの過ごし方](https://kurodaschool.jp/study-guides/koukou-shin-chu3-haruyasumi/)
+- [中3の1年の流れ](https://kurodaschool.jp/study-guides/koukou-chu3-nenkan-nagare/)
+- [中3の春に保護者が確認すること](https://kurodaschool.jp/study-guides/parents-chu3-haru/)
+
+新中3の春休みの総復習、中3の1年の流れ、保護者の確認事項という、受験学年の開始に向けた3テーマをまとめています。公立高校入試の制度や日程は都道府県ごとに異なるため、各ページでは確認の順番と進め方を中心に扱っています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。

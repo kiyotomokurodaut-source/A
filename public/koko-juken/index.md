@@ -330,3 +330,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校受験の出願手続きの流れ](https://kurodaschool.jp/study-guides/koukou-shutsugan-tetsuzuki/)
 - [高校受験の過去問の使い方](https://kurodaschool.jp/study-guides/koukou-kakomon-tsukaikata/)
 - [私立高校の学費と就学支援金](https://kurodaschool.jp/study-guides/koukou-gakuhi-shienkin/)
+
+## 新学年・春の準備ガイド（学習ガイド）
+
+新中3の春休みの過ごし方、中3の1年の流れ、中3の春に保護者が確認することという、受験学年の始まりに向けた3テーマを学習ガイドにまとめました。
+
+- [新中3の春休みの過ごし方](https://kurodaschool.jp/study-guides/koukou-shin-chu3-haruyasumi/)
+- [中3の1年の流れ](https://kurodaschool.jp/study-guides/koukou-chu3-nenkan-nagare/)
+- [中3の春に保護者が確認すること](https://kurodaschool.jp/study-guides/parents-chu3-haru/)

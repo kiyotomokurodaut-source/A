@@ -125,6 +125,14 @@ LINEで無料相談・登録1分
 - [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)
 - [高校受験の直前1か月の勉強計画](https://kurodaschool.jp/study-guides/koukou-juken-chokuzen/)
 
+## 中3になる春休み：総復習の範囲の切り方
+
+中1・中2の土台づくりの仕上げが、新中3の春休みの総復習です。つまずきが残る単元と土台になる単元への絞り方を整理しました。
+
+- [新中3の春休みの過ごし方](https://kurodaschool.jp/study-guides/koukou-shin-chu3-haruyasumi/)｜中1・中2の総復習の範囲と計画
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### 中1から塾に通う必要はありますか？

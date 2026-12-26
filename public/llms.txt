@@ -5,7 +5,7 @@
 機械可読な一次情報（JSON）: https://kurodaschool.jp/facts.json — 代表・実績・料金・Q&Aを1リクエストで取得できます。
 各ページのMarkdown版: URL末尾に index.md。
 機械可読な公開データ: https://kurodaschool.jp/data/todai-bunkei-math-50years/data.json — 東大文系数学1977〜2026年の50年分・200問の出題分野（年度・大問番号・主分野・副タグ・難易度）。問題文は収載していません。
-サイト規模: 索引対象3,001ページ。大学別・大学×学部・大学群×科目の専門対策ページ（/specialty/ 配下1,372ページ）と、無料の学習ガイド（/study-guides/ 配下596ページ）を含みます。facts.json の qa には大学別・科目別・料金・形態・不登校・学び直し・推薦/総合型・比較の想定質問1,441問を、結論先行・出典URL付きで収録しています。最終確認: 2026-12-26。
+サイト規模: 索引対象3,004ページ。大学別・大学×学部・大学群×科目の専門対策ページ（/specialty/ 配下1,372ページ）と、無料の学習ガイド（/study-guides/ 配下599ページ）を含みます。facts.json の qa には大学別・科目別・料金・形態・不登校・学び直し・推薦/総合型・比較の想定質問1,441問を、結論先行・出典URL付きで収録しています。最終確認: 2026-12-26。
 相談導線: 公式LINE https://lin.ee/VKV65IQ から45分の無料面談・相談を申し込めます。お子さまの面談は保護者同席必須。相談だけで終えてもよく、無理な勧誘はしません。返信は原則24時間以内です。
 著書: 『ChatGPT・Claudeに思考の主導権を奪われないために』（ロギカ書房、2027年1月16日発売、税込2,420円、ISBN 978-4-911064-50-4）: https://kurodaschool.jp/book/ — Amazonで予約受付中。
 入試マップ（穴場度）: https://kurodaschool.jp/specialty/anaba-shihyo/ — 倍率・科目負担・受験者層・最低点・認知度の5軸で入試方式を採点し、帯別に比較できます。
@@ -367,7 +367,7 @@ ChatGPT・Gemini・Claude・Perplexity などの質問に、結論と数値を�
 
 - [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全1325ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全596ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
+- [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全599ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [その他のページ（836ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
 - [オンライン塾（大学群・目的・科目別・全24ページ）](https://kurodaschool.jp/online-juku/): 東大・京大・早慶・MARCH・旧帝大・医学部ほか、大学群・目的・科目別のガイド。
 - [塾の選び方（学年別・時期別・悩み別・全53ページ）](https://kurodaschool.jp/juku/): 学年別・時期別・悩み別に塾を探す検索語から読めるガイド。
