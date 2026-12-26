@@ -187,6 +187,14 @@ LINEで無料相談・登録1分
 
 関連する論点は [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
+## 転塾を考える前に、今の塾を辞めるタイミング自体も整理しておく
+
+塾を変えるかどうかと並んで、辞める時期をいつにするかで、その後の学習の空白期間や切り替えの負担が変わります。塾を辞めるタイミングの考え方をまとめました。
+
+- [塾を辞めるタイミングの考え方](https://kurodaschool.jp/nantonaku/yameru-timing/)｜目的から逆算する判断の進め方
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## 転塾についてよくある質問
 
 転塾すべきか迷っています。相談できますか？
