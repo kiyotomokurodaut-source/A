@@ -357,6 +357,12 @@ LINEで無料相談・登録1分
 - [川崎医科大学医学部対策](https://kurodaschool.jp/specialty/kawasaki-ika/)
 - [愛知医科大学医学部対策](https://kurodaschool.jp/specialty/aichi-ika/)
 - [藤田医科大学医学部対策](https://kurodaschool.jp/specialty/fujita-ika/)
+- [国際医療福祉大学医学部対策](https://kurodaschool.jp/specialty/kokusai-iryo-fukushi-igaku/)
+- [杏林大学医学部対策](https://kurodaschool.jp/specialty/kyorin-igaku/)
+- [東京女子医科大学医学部対策](https://kurodaschool.jp/specialty/tokyo-joshi-ika/)
+- [東北医科薬科大学医学部対策](https://kurodaschool.jp/specialty/tohoku-ika-yakka/)
+- [獨協医科大学医学部対策](https://kurodaschool.jp/specialty/dokkyo-ika/)
+- [聖マリアンナ医科大学医学部対策](https://kurodaschool.jp/specialty/sei-marianna-ika/)
 
 [私立医学部の対策をまとめて見る](https://kurodaschool.jp/specialty/igakubu-shiritsu/)
 
