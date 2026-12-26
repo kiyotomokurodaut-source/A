@@ -165,6 +165,10 @@ LINEで無料相談・登録1分
 - [関西医科大学医学部 対策](https://kurodaschool.jp/specialty/kansai-ika/)
 - [岩手医科大学医学部 対策](https://kurodaschool.jp/specialty/iwate-ika/)
 - [埼玉医科大学医学部 対策](https://kurodaschool.jp/specialty/saitama-ika/)
+- [金沢医科大学医学部 対策](https://kurodaschool.jp/specialty/kanazawa-ika/)
+- [川崎医科大学医学部 対策](https://kurodaschool.jp/specialty/kawasaki-ika/)
+- [愛知医科大学医学部 対策](https://kurodaschool.jp/specialty/aichi-ika/)
+- [藤田医科大学医学部 対策](https://kurodaschool.jp/specialty/fujita-ika/)
 
 ## あわせて読みたい学習ガイド（併願・配点）
 

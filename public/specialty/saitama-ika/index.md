@@ -353,6 +353,10 @@ LINEで無料相談・登録1分
 - [昭和医科大学医学部対策](https://kurodaschool.jp/specialty/showa-igaku/)
 - [日本医科大学医学部対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)
 - [福岡大学医学部対策](https://kurodaschool.jp/specialty/fukuoka-daigaku-igaku/)
+- [金沢医科大学医学部対策](https://kurodaschool.jp/specialty/kanazawa-ika/)
+- [川崎医科大学医学部対策](https://kurodaschool.jp/specialty/kawasaki-ika/)
+- [愛知医科大学医学部対策](https://kurodaschool.jp/specialty/aichi-ika/)
+- [藤田医科大学医学部対策](https://kurodaschool.jp/specialty/fujita-ika/)
 
 [私立医学部の対策をまとめて見る](https://kurodaschool.jp/specialty/igakubu-shiritsu/)
 
