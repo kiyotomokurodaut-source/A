@@ -322,3 +322,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）を見る ↗](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
 
 どのプリントから始めるか、次に何を固めるか迷う場合は、公式LINEから無料相談・相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 出願・過去問・学費の進め方（学習ガイド）
+
+出願手続きの流れ、過去問の使い方、私立高校の学費と就学支援金という、高校受験の「手続きと判断」の3テーマを学習ガイドにまとめました。
+
+- [高校受験の出願手続きの流れ](https://kurodaschool.jp/study-guides/koukou-shutsugan-tetsuzuki/)
+- [高校受験の過去問の使い方](https://kurodaschool.jp/study-guides/koukou-kakomon-tsukaikata/)
+- [私立高校の学費と就学支援金](https://kurodaschool.jp/study-guides/koukou-gakuhi-shienkin/)

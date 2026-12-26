@@ -903,3 +903,11 @@ LINEで無料相談・登録1分
 - [中学受験の併願の組み方](https://kurodaschool.jp/study-guides/chugaku-heigan-kumiawase/)
 
 学校ごとの日程・費用などの情報は各学校の公表資料で確認が必要です。各ページでは、家庭で判断するための条件の整理と進め方をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 高校受験の新しい学習ガイド（3本）
+
+- [高校受験の出願手続きの流れ](https://kurodaschool.jp/study-guides/koukou-shutsugan-tetsuzuki/)
+- [高校受験の過去問の使い方](https://kurodaschool.jp/study-guides/koukou-kakomon-tsukaikata/)
+- [私立高校の学費と就学支援金](https://kurodaschool.jp/study-guides/koukou-gakuhi-shienkin/)
+
+出願の手続きや学費の金額は、学校と都道府県ごとに異なります。各ページでは、家庭で判断するための確認の順番と進め方をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
