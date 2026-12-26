@@ -919,3 +919,11 @@ LINEで無料相談・登録1分
 - [文系科目の学び直しの始め方](https://kurodaschool.jp/study-guides/manabinaoshi-bunkei-hajimekata/)
 
 社会人の学び直しは、独学の立て直し、目標の置き方、始める科目の決め方で進み方が変わります。各ページでは、社会人本人が判断するための確認の順番と進め方をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 科目選択の判断に役立つ新しい学習ガイド（3本）
+
+- [理系の理科選択](https://kurodaschool.jp/study-guides/rika-kamoku-sentaku/)
+- [理科基礎の選び方](https://kurodaschool.jp/study-guides/rika-kiso-erabikata/)
+- [地歴・公民の選び方](https://kurodaschool.jp/study-guides/chireki-komin-erabikata/)
+
+科目選択は、志望校で使える科目の確認から始めることで、受験学年での手戻りを減らせます。各ページでは、判断の順番と比較の軸をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
