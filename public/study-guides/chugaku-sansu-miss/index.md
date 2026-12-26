@@ -137,6 +137,14 @@ LINEで無料相談・登録1分
 - [中学受験算数の図形](https://kurodaschool.jp/study-guides/chugaku-sansu-zukei/)
 - [中学の定期テスト対策](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
 
+## 直す前に、まず棚卸し：新学年前の算数の総点検
+
+ミスとつまずきを直す前段として、前の学年の範囲を単元ごとに点検する手順があります。新小5・新小6が確認する単元と、点検結果の使い方をまとめました。
+
+- [中学受験の算数、新学年前の総点検](https://kurodaschool.jp/study-guides/chugaku-sansu-shingakunen-tenken/)｜点検の手順と学年別の確認単元
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。お子さま対象の面談は保護者の方の同席が必須です。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### 計算ミスは、学年が上がると自然に減りますか？

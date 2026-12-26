@@ -358,3 +358,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学受験の学校選びの進め方](https://kurodaschool.jp/study-guides/chugaku-gakko-erabi/)
 - [中学受験の新学年準備](https://kurodaschool.jp/study-guides/chugaku-shingakunen-junbi/)
 - [中学受験の併願の組み方](https://kurodaschool.jp/study-guides/chugaku-heigan-kumiawase/)
+
+## 新学年・春の準備ガイド（学習ガイド）
+
+2月の新学年開始と春休みに向けた、春休みの過ごし方、算数の総点検、最初の1か月の確認という3テーマを学習ガイドにまとめました。
+
+- [中学受験の春休みの過ごし方](https://kurodaschool.jp/study-guides/chugaku-haru-yasumi/)
+- [中学受験の算数、新学年前の総点検](https://kurodaschool.jp/study-guides/chugaku-sansu-shingakunen-tenken/)
+- [中学受験の新学年、最初の1か月で確認すること](https://kurodaschool.jp/study-guides/chugaku-shingakunen-saisho-1kagetsu/)

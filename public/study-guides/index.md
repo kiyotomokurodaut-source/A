@@ -935,3 +935,11 @@ LINEで無料相談・登録1分
 - [新高3の年間計画の立て方](https://kurodaschool.jp/study-guides/shin-kou3-nenkan-keikaku/)
 
 受験学年の準備は、志望校の候補・年間の計画・家庭での支援を春のうちに整えることで、後半の手戻りを減らせます。各ページでは、進める順番と判断の軸をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 中学受験の新学年・春の準備に役立つ新しい学習ガイド（3本）
+
+- [中学受験の春休みの過ごし方](https://kurodaschool.jp/study-guides/chugaku-haru-yasumi/)
+- [中学受験の算数、新学年前の総点検](https://kurodaschool.jp/study-guides/chugaku-sansu-shingakunen-tenken/)
+- [中学受験の新学年、最初の1か月で確認すること](https://kurodaschool.jp/study-guides/chugaku-shingakunen-saisho-1kagetsu/)
+
+新学年の開始直後は、春休みの復習、算数の総点検、最初の1か月の確認という3つの調整で、その後の負担が変わります。各ページでは、学年別の対象と進める順番をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
