@@ -234,3 +234,11 @@ LINEで無料相談・登録1分
 - [総合型選抜の面接は、プレゼンと質疑の対策を順番に進める](https://kurodaschool.jp/suisen-taisaku/sogogata-mensetsu/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 高1・高2の準備期ガイド
+
+総合型選抜・学校推薦型選抜は、高3の出願直前ではなく、高1・高2の積み上げで差がつきます。探究活動のテーマ設定、記録の残し方、調査書の記載項目という「準備期」の3テーマを整理しました。
+
+- [探究活動のテーマの決め方](https://kurodaschool.jp/study-guides/sogogata-tankyu-thema/)
+- [推薦準備の記録の残し方](https://kurodaschool.jp/study-guides/suisen-kiroku-nokoshikata/)
+- [調査書では何が見られるか](https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/)

@@ -887,3 +887,11 @@ LINEで無料相談・登録1分
 - [高校を中退したら大学受験はどうなる](https://kurodaschool.jp/study-guides/futoko-koukou-chutai/)
 
 制度の扱いは学校・大学により異なるため、各ページでは確認先まで含めて整理しています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 総合型・推薦の「準備期」の新しい学習ガイド（3本）
+
+- [探究活動のテーマの決め方](https://kurodaschool.jp/study-guides/sogogata-tankyu-thema/)
+- [推薦準備の記録の残し方](https://kurodaschool.jp/study-guides/suisen-kiroku-nokoshikata/)
+- [調査書では何が見られるか](https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/)
+
+制度や条件の扱いは大学により異なるため、各ページでは確認先まで含めて整理しています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
