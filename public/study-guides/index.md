@@ -911,3 +911,11 @@ LINEで無料相談・登録1分
 - [私立高校の学費と就学支援金](https://kurodaschool.jp/study-guides/koukou-gakuhi-shienkin/)
 
 出願の手続きや学費の金額は、学校と都道府県ごとに異なります。各ページでは、家庭で判断するための確認の順番と進め方をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 社会人の学び直しの新しい学習ガイド（3本）
+
+- [社会人の独学が続かない理由](https://kurodaschool.jp/study-guides/shakaijin-dokugaku-tsuzukanai/)
+- [学び直しの目標設定](https://kurodaschool.jp/study-guides/manabinaoshi-mokuhyo-settei/)
+- [文系科目の学び直しの始め方](https://kurodaschool.jp/study-guides/manabinaoshi-bunkei-hajimekata/)
+
+社会人の学び直しは、独学の立て直し、目標の置き方、始める科目の決め方で進み方が変わります。各ページでは、社会人本人が判断するための確認の順番と進め方をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。

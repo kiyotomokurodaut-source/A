@@ -234,3 +234,11 @@ LINEで無料相談・登録1分
 - [やる気が出ないとき。やる気を待たずに短い時間から机に向かい、できた日を記録する。](https://kurodaschool.jp/juku/yaruki/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 学び直しの進め方（学習ガイド）
+
+独学が続かない理由、目標設定、文系科目の始め方という、社会人の学び直しの「進め方」の3テーマを学習ガイドにまとめました。
+
+- [社会人の独学が続かない理由](https://kurodaschool.jp/study-guides/shakaijin-dokugaku-tsuzukanai/)
+- [学び直しの目標設定](https://kurodaschool.jp/study-guides/manabinaoshi-mokuhyo-settei/)
+- [文系科目の学び直しの始め方](https://kurodaschool.jp/study-guides/manabinaoshi-bunkei-hajimekata/)
