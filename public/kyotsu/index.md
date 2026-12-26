@@ -222,6 +222,14 @@ LINEで無料相談・登録1分
 
 [共通テスト 塾](https://kurodaschool.jp/specialty/kyotsu-test/) [共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/) [模試の復習](https://kurodaschool.jp/moshi/) [料金・プラン](https://kurodaschool.jp/pricing/)
 
+## 共通テストが終わったあと：追加出願という選択肢
+
+自己採点の結果を見てから、出願先を増やす判断をする受験生も少なくありません。テスト後にまだ間に合う追加出願の探し方と、増やすかどうかの判断基準をまとめました。
+
+- [共通テスト後の追加出願](https://kurodaschool.jp/study-guides/kyotsu-ato-tsuika-shutsugan/)｜まだ間に合う出願の増やし方と判断基準
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 共通テストの科目別対策は、何から始めればいいですか？
