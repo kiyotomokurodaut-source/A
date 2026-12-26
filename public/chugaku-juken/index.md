@@ -350,3 +350,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料教材（学び直し教室）で基礎・演習を公開しており、本家（黒田塾）では一人ひとりの志望校・学力・弱点に合わせたオーダーメイド教材をさらに高いクオリティで制作して指導します。
 
 [教材プランを見る](https://kurodaschool.jp/materials/)・ [料金](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=free-materials&source=site#consultation-flow)
+
+## 学校選び・新学年準備・併願の進め方（学習ガイド）
+
+志望校の決め方、2月の新学年開始に向けた冬の準備、第一志望を軸にした併願の日程設計という、中学受験の「判断と設計」の3テーマを学習ガイドにまとめました。
+
+- [中学受験の学校選びの進め方](https://kurodaschool.jp/study-guides/chugaku-gakko-erabi/)
+- [中学受験の新学年準備](https://kurodaschool.jp/study-guides/chugaku-shingakunen-junbi/)
+- [中学受験の併願の組み方](https://kurodaschool.jp/study-guides/chugaku-heigan-kumiawase/)

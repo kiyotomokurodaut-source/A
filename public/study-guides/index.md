@@ -895,3 +895,11 @@ LINEで無料相談・登録1分
 - [調査書では何が見られるか](https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/)
 
 制度や条件の扱いは大学により異なるため、各ページでは確認先まで含めて整理しています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 中学受験の新しい学習ガイド（3本）
+
+- [中学受験の学校選びの進め方](https://kurodaschool.jp/study-guides/chugaku-gakko-erabi/)
+- [中学受験の新学年準備](https://kurodaschool.jp/study-guides/chugaku-shingakunen-junbi/)
+- [中学受験の併願の組み方](https://kurodaschool.jp/study-guides/chugaku-heigan-kumiawase/)
+
+学校ごとの日程・費用などの情報は各学校の公表資料で確認が必要です。各ページでは、家庭で判断するための条件の整理と進め方をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。

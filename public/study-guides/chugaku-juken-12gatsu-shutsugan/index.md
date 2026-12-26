@@ -180,6 +180,14 @@ LINEで無料相談・登録1分
 
 **中学受験のテスト・教材・計画のページ：** [組分けテストの対策](https://kurodaschool.jp/chugaku-juken/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/chugaku-juken/gouhei-handan-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/chugaku-juken/yoshushiriizu/)・ [中学受験の学習計画の立て方](https://kurodaschool.jp/chugaku-juken/gakushu-keikaku/)
 
+## 出願先を決める前に：併願の組み方を確認する
+
+出願の手続きに入る前に、受ける学校の組み合わせと日程の設計が必要です。第一志望を軸にした併願の組み方を整理しました。
+
+- [中学受験の併願の組み方](https://kurodaschool.jp/study-guides/chugaku-heigan-kumiawase/)｜第一志望を軸にした日程の作り方
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 出願は早いほうが有利ですか？
