@@ -879,3 +879,11 @@ LINEで無料相談・登録1分
 - [共通テスト後の追加出願](https://kurodaschool.jp/study-guides/kyotsu-ato-tsuika-shutsugan/)
 - [合格後の入学辞退の手続き](https://kurodaschool.jp/study-guides/nyugaku-jitai/)
 - [体調不良で受験できないときの扱い](https://kurodaschool.jp/study-guides/kesseki-tsuishiken/)
+
+## 不登校・通信制からの大学受験の新しい学習ガイド（3本）
+
+- [不登校の出席扱い制度](https://kurodaschool.jp/study-guides/futoko-shusseki-atsukai/)
+- [不登校の期間は志望理由書に書くべきか](https://kurodaschool.jp/study-guides/futoko-shibou-riyusho/)
+- [高校を中退したら大学受験はどうなる](https://kurodaschool.jp/study-guides/futoko-koukou-chutai/)
+
+制度の扱いは学校・大学により異なるため、各ページでは確認先まで含めて整理しています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
