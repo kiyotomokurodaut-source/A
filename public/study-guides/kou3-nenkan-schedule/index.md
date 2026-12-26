@@ -185,6 +185,14 @@ LINEで無料相談・登録1分
 - [高2の冬休みの勉強法](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
 - [偏差値50からの逆転](https://kurodaschool.jp/study-guides/hensachi-50-gyakuten/)
 
+## 日程が分かったら、次は自分の年間計画を作る
+
+年間の制度日程を押さえたら、本番から逆算して科目ごとの到達目標を置く「計画の作り方」に進みます。見直しの仕組みまで含めて手順をまとめました。
+
+- [新高3の年間計画の立て方](https://kurodaschool.jp/study-guides/shin-kou3-nenkan-keikaku/)｜逆算で作る受験勉強の進め方
+
+進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。お子さま対象の面談は保護者の方の同席が必須です。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 共通テストの出願はいつですか？

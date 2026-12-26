@@ -927,3 +927,11 @@ LINEで無料相談・登録1分
 - [地歴・公民の選び方](https://kurodaschool.jp/study-guides/chireki-komin-erabikata/)
 
 科目選択は、志望校で使える科目の確認から始めることで、受験学年での手戻りを減らせます。各ページでは、判断の順番と比較の軸をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 高2の春・新高3の準備に役立つ新しい学習ガイド（3本）
+
+- [高2の春からの志望校の決め方](https://kurodaschool.jp/study-guides/kou2-shibouko-kimekata/)
+- [高2の春に保護者ができること](https://kurodaschool.jp/study-guides/parents-kou2-haru/)
+- [新高3の年間計画の立て方](https://kurodaschool.jp/study-guides/shin-kou3-nenkan-keikaku/)
+
+受験学年の準備は、志望校の候補・年間の計画・家庭での支援を春のうちに整えることで、後半の手戻りを減らせます。各ページでは、進める順番と判断の軸をまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
