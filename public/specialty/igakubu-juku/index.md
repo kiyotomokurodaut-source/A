@@ -250,6 +250,9 @@ LINEで無料相談・登録1分
 - [東京医科大学医学部 対策](https://kurodaschool.jp/specialty/tokyo-ika/)
 - [帝京大学医学部 対策](https://kurodaschool.jp/specialty/teikyo-igaku/)
 - [北里大学医学部 対策](https://kurodaschool.jp/specialty/kitasato-igaku/)
+- [東邦大学医学部 対策](https://kurodaschool.jp/specialty/toho-igaku/)
+- [兵庫医科大学医学部 対策](https://kurodaschool.jp/specialty/hyogo-ika/)
+- [大阪医科薬科大学医学部 対策](https://kurodaschool.jp/specialty/osaka-ika-yakka/)
 
 ## あわせて読みたい学習ガイド（併願・配点）
 

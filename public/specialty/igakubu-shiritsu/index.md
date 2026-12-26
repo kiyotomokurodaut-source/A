@@ -159,6 +159,9 @@ LINEで無料相談・登録1分
 - [順天堂大学医学部 対策](https://kurodaschool.jp/specialty/juntendo-igaku/)
 - [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)
 - [昭和医科大学医学部 対策](https://kurodaschool.jp/specialty/showa-igaku/)
+- [東邦大学医学部 対策](https://kurodaschool.jp/specialty/toho-igaku/)
+- [兵庫医科大学医学部 対策](https://kurodaschool.jp/specialty/hyogo-ika/)
+- [大阪医科薬科大学医学部 対策](https://kurodaschool.jp/specialty/osaka-ika-yakka/)
 
 ## あわせて読みたい学習ガイド（併願・配点）
 
