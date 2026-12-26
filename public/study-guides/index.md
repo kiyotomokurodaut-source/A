@@ -876,3 +876,6 @@ LINEで無料相談・登録1分
 - [高2の3学期の過ごし方](https://kurodaschool.jp/study-guides/kou2-3gakki/)
 - [高2の冬に親ができること](https://kurodaschool.jp/study-guides/parents-kou2-fuyu/)
 - [私立大学一般入試の前日の過ごし方](https://kurodaschool.jp/study-guides/shiritsu-zenjitsu/)
+- [共通テスト後の追加出願](https://kurodaschool.jp/study-guides/kyotsu-ato-tsuika-shutsugan/)
+- [合格後の入学辞退の手続き](https://kurodaschool.jp/study-guides/nyugaku-jitai/)
+- [体調不良で受験できないときの扱い](https://kurodaschool.jp/study-guides/kesseki-tsuishiken/)
