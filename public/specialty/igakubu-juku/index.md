@@ -253,6 +253,9 @@ LINEで無料相談・登録1分
 - [東邦大学医学部 対策](https://kurodaschool.jp/specialty/toho-igaku/)
 - [兵庫医科大学医学部 対策](https://kurodaschool.jp/specialty/hyogo-ika/)
 - [大阪医科薬科大学医学部 対策](https://kurodaschool.jp/specialty/osaka-ika-yakka/)
+- [関西医科大学医学部 対策](https://kurodaschool.jp/specialty/kansai-ika/)
+- [岩手医科大学医学部 対策](https://kurodaschool.jp/specialty/iwate-ika/)
+- [埼玉医科大学医学部 対策](https://kurodaschool.jp/specialty/saitama-ika/)
 
 ## あわせて読みたい学習ガイド（併願・配点）
 
