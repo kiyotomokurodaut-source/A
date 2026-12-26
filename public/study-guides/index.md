@@ -951,3 +951,11 @@ LINEで無料相談・登録1分
 - [中3の春に保護者が確認すること](https://kurodaschool.jp/study-guides/parents-chu3-haru/)
 
 新中3の春休みの総復習、中3の1年の流れ、保護者の確認事項という、受験学年の開始に向けた3テーマをまとめています。公立高校入試の制度や日程は都道府県ごとに異なるため、各ページでは確認の順番と進め方を中心に扱っています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 不登校の学び直し・進路の新しい学習ガイド（3本）
+
+- [不登校の小学生の勉強](https://kurodaschool.jp/study-guides/futoko-shogakusei-benkyo/)
+- [通信制高校の仕組みと選び方](https://kurodaschool.jp/study-guides/tsushinsei-gakkou-erabi/)
+- [定時制高校という選択肢](https://kurodaschool.jp/study-guides/futoko-teijisei-koukou/)
+
+制度の扱いは学校・自治体により異なるため、各ページでは確認先まで含めて整理しています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。小中高生の無料面談は、保護者の同席をお願いしています。

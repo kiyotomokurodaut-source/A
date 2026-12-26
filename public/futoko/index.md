@@ -352,3 +352,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
   - [不登校の出席扱い制度](https://kurodaschool.jp/study-guides/futoko-shusseki-atsukai/)
   - [不登校の期間は志望理由書に書くべきか](https://kurodaschool.jp/study-guides/futoko-shibou-riyusho/)
   - [高校を中退したら大学受験はどうなる](https://kurodaschool.jp/study-guides/futoko-koukou-chutai/)
+
+## 学年と進学先から考えるガイド
+
+不登校の学び直しは、学年（小学生・中学生・高校生）と、進学先の形（全日制・定時制・通信制）で確認することが変わります。黒田塾の支援は学習支援と個別指導の範囲で、制度の判断は在籍校・教育委員会・各校での確認が前提です。
+
+  - [不登校の小学生の勉強](https://kurodaschool.jp/study-guides/futoko-shogakusei-benkyo/)
+  - [通信制高校の仕組みと選び方](https://kurodaschool.jp/study-guides/tsushinsei-gakkou-erabi/)
+  - [定時制高校という選択肢](https://kurodaschool.jp/study-guides/futoko-teijisei-koukou/)
