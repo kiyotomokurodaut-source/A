@@ -112,6 +112,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [旧帝大・一橋の理系数学](https://kurodaschool.jp/study-guides/nijishiken-math-data-kyuteidai/)
 - [京大二次試験の対策](https://kurodaschool.jp/study-guides/kyodai-nijishiken-taisaku/)
 
+## 遠征の準備ができたら、前日当日の過ごし方も私立入試向けに確認する
+
+地方から受験に行く準備とあわせて、私立大学一般入試の前日に何を確認し、どこで勉強を切り上げるかも決めておくと当日が落ち着きます。前日の過ごし方を整理しました。
+
+- [私立大学一般入試の前日の過ごし方](https://kurodaschool.jp/study-guides/shiritsu-zenjitsu/)｜確認リストと勉強の切り上げ方
+
+一人で抱え込まず、まずは状況を聞かせてください。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
 ## よくある質問
 
 ### 宿泊先の予約はいつ頃がよいですか？
