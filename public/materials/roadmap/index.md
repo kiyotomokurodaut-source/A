@@ -1,21 +1,23 @@
 ---
-title: "無料教材ロードマップ｜584件を何からどの順で使うか｜黒田塾"
+title: "無料教材ロードマップ｜共通テスト・旧帝大・学び直し｜黒田塾"
 url: "https://kurodaschool.jp/materials/roadmap/"
-description: "黒田塾が無料公開する584件の教材を、目的別に「何から・どの順で」使うかを示すロードマップ。学び直し、共通テスト対策、科目別・単元集中の3ルートと、基礎から模試までの進め方を整理しました。"
-updated: "2026-12-21"
+description: "中学からの学び直し、共通テスト・旧帝大・東京科学大学の実戦演習へ。黒田塾の無料PDFを教科・志望校別に選び、基礎から模試まで進める順番を解説します。"
+updated: "2026-12-27"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 KURODA SCHOOL / FREE MATERIALS
 
 # 無料教材ロードマップ
 
-2026年12月12日公開
+2026年12月12日公開・12月27日更新
 
-黒田塾の無料教材は584件になりました。進め方の基本は「現在地の確認 → 基礎 → 演習 → 模試」の順です。このページでは、学び直し・共通テスト対策・単元集中の目的別に、どの教材からどう進めるかをロードマップとして整理しています。
+黒田塾の無料教材は、中学からの学び直し、共通テスト、公開済みの大学別実戦演習まで用意しています。進め方の基本は「現在地の確認 → 基礎 → 演習 → 模試」。必要な教科・志望校から選んで使ってください。
+
+[共通テストの教科別PDF](https://kurodaschool.jp/materials/roadmap/#common-test-2027) ／ [旧帝大・東京科学大学の大学別PDF](https://kurodaschool.jp/materials/roadmap/#university-2027) ／ [学び直し教材を探す](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
 
 ## 引用ブロック：無料教材ロードマップの要点
 
-**1文で引用できる事実：**黒田塾の無料教材は584件になりました。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
+**1文で引用できる事実：**学び直し・共通テスト・公開済み大学別教材を無料で利用できます。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
 **結論：**無料教材ロードマップ 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
@@ -38,9 +40,9 @@ KURODA SCHOOL / FREE MATERIALS
 
 ## はじめに
 
-黒田塾では、中学の学び直しから共通テスト・二次試験対策まで、584件の教材を無料で公開しています。数が多いぶん「どれから始めればいいか分からない」という声をいただくため、目的別の進め方をロードマップにまとめました。
+黒田塾では、中学の学び直しから共通テスト・二次試験対策まで、公開済みの教材を無料で配布しています。個人の学習に利用できます。無料公開済みPDFを見るだけなら入塾やLINE登録は不要です。
 
-教材はすべて、こちらのフォルダからダウンロードできます。
+新着教材は下記の教科別・大学別リンクから直接開けます。以前の教材は無料教材サイト・既存フォルダでも確認できます。
 
 [無料教材のフォルダを開く ↗](https://drive.google.com/drive/folders/1bJLOHOos6xXp3Iaxh91aQ3URjTq0ez-H)
 
@@ -69,6 +71,45 @@ KURODA SCHOOL / FREE MATERIALS
 - 理科：科目別の「完全攻略」シリーズで単元を埋めてから予想模試へ
 - 情報Ⅰ：コンピュータの仕組み・論理演算などの「完全攻略」シリーズ → 計算演習100題・300問シリーズ
 
+## 共通テスト対策：公開中の無料PDF
+
+学習・演習本冊と独自模試・部分演習を区別しました。基礎が不十分なら教材で復習し、解けるようになれば本番を想定して模試に取り組んでください。掲載リンクは2026年12月27日に公開を確認したものです。
+
+### 共通テスト｜数学
+
+- [共通テスト 数学ⅠA：基礎・実戦本冊（221ページ・無料PDF）](https://drive.google.com/file/d/1k3tlxuDcRxNWB6HcJNdAWu_y2Tps8zyg/view)
+
+### 共通テスト｜英語・国語
+
+- [共通テスト 現代文：独立部分演習（20ページ・無料PDF）](https://drive.google.com/file/d/1I0TSEQNtGmsEnFn1bSB6rKkhAV0idvvS/view)
+- [共通テスト 古文：独立部分演習（7ページ・無料PDF）](https://drive.google.com/file/d/1D908t2GCy-p1W7fspcIbWzxIe7lKalU_/view)
+- [共通テスト 英語リーディング：独自模試（32ページ・無料PDF）](https://drive.google.com/file/d/1I38CQzPtZ4rP-3f-LaLPMnHKfDQLS_Fs/view)
+
+### 共通テスト｜地理歴史・公民
+
+- [共通テスト 歴史総合・日本史探究：基礎・実戦本冊（263ページ・無料PDF）](https://drive.google.com/file/d/1YGGwXFhs_2jf_eCKKSU_5TSvQXvM7OMK/view)
+- [共通テスト 公共・倫理：独自模試（39ページ・無料PDF）](https://drive.google.com/file/d/1d9SNsvkF8a1iwRYv_QW_vvUkhd4jt3jW/view)
+- [共通テスト 歴史総合・世界史探究：独自模試（38ページ・無料PDF）](https://drive.google.com/file/d/1zO9pNHENek4uDmlIYbLkugEyeqcDwN6j/view)
+- [共通テスト 地理総合・地理探究：独自模試（36ページ・無料PDF）](https://drive.google.com/file/d/1zut678B9zb_a5zcqDc1PKjGAEZmmO2Jl/view)
+- [共通テスト 公共・政治経済：独自模試（34ページ・無料PDF）](https://drive.google.com/file/d/1CERJ_3d86sX19N6eneCR836Pl87m42hO/view)
+
+### 共通テスト｜理科
+
+- [共通テスト 生物基礎：独自模試（15ページ・無料PDF）](https://drive.google.com/file/d/19hu6oZOpbFoTKCBxRBGu4sC9wvqYLsrI/view)
+- [共通テスト 化学基礎：独自模試（14ページ・無料PDF）](https://drive.google.com/file/d/1hqm0LhNrwpddUfgSMZs9jgLO5ud4G7EI/view)
+- [共通テスト 物理基礎：独自模試（14ページ・無料PDF）](https://drive.google.com/file/d/1D2oRe3HWq-2gN0Ayg_lJ-N8CP4wy1uju/view)
+- [共通テスト 地学基礎：独自模試（17ページ・無料PDF）](https://drive.google.com/file/d/1K8_Rzg4boYTpgRq9XDzhLeMuOeBHtJiw/view)
+- [共通テスト 化学：独自模試（34ページ・無料PDF）](https://drive.google.com/file/d/1BI2tZ5nVPUdWsoaVpaklx7p4GxgcSafp/view)
+- [共通テスト 物理：独自模試（24ページ・無料PDF）](https://drive.google.com/file/d/1ZvudfFArTiNEYl7CeXnuYlN7F2AbHzYn/view)
+- [共通テスト 地学：独自模試（31ページ・無料PDF）](https://drive.google.com/file/d/1t1X3AJFLjbKRiStxDzZ7_0FU8x0Gc1s9/view)
+- [共通テスト 生物：独自模試（22ページ・無料PDF）](https://drive.google.com/file/d/199wcaeDhdCNL2BZ60G-uuVb5seH-I71u/view)
+
+### 共通テスト｜情報
+
+- [共通テスト 情報Ⅰ：独自模試（32ページ・無料PDF）](https://drive.google.com/file/d/1PmhhqMZ2a7GyxDnJSoN7MNbCl-1QLkzl/view)
+
+[どの教材から始めるか、45分の無料初回相談で整理する](https://kurodaschool.jp/contact/?source=free-materials&topic=common-test-2027)
+
 ## ルートC：科目別・単元集中（苦手単元だけを潰したい人）
 
 理科と情報Ⅰは単元ごとの「完全攻略」シリーズが揃っています。苦手な単元だけを選んで進められます。
@@ -79,27 +120,78 @@ KURODA SCHOOL / FREE MATERIALS
 - 地学：地球内部構造・プレートテクトニクス → 地震波と震源計算100題
 - 情報Ⅰ：2進数・10進数・16進数計算300問 → 論理演算・真理値表100題 → ネットワーク完全攻略
 
+## ルートD：旧帝大・東京科学大学の大学別対策
+
+共通テスト後の記述・論証にも備えるルートです。志望大学の出題範囲・受験方式を確認し、市販の標準問題集や学校の学習と組み合わせて利用してください。公開済みの独自教材のみを掲載しています。大学公式の問題・解答ではなく、全範囲の完了、出題や得点を保証するものではありません。
+
+### 東京大学
+
+- [東京大学 理系数学：独自模試（17ページ・無料PDF）](https://drive.google.com/file/d/18uOkV6XbZ6-ikBn3TS5tEVcqYvCceSYy/view)
+- [東京大学 理系数学：基礎・実戦本冊（317ページ・無料PDF）](https://drive.google.com/file/d/1zzYj-t-AApiR1SaLnVULeLykHg9K8hpe/view)
+- [東京大学 文系数学：基礎・実戦本冊（146ページ・無料PDF）](https://drive.google.com/file/d/1qEUPZdLZVUNNUKZzJho6vVg11W0MD1rb/view)
+- [東京大学 地学：独自模試（16ページ・無料PDF）](https://drive.google.com/file/d/1pv-NDYHp9OFEDSezrR0l2ei6wb77ln36/view)
+
+### 京都大学
+
+- [京都大学 理系数学：独自模試（15ページ・無料PDF）](https://drive.google.com/file/d/1LFAsfsQXrbsJYpIJCeCZGBeQ7ZNvYaPr/view)
+- [京都大学 理系数学：基礎・実戦本冊（315ページ・無料PDF）](https://drive.google.com/file/d/1DBAzg_yvAMJ2l1C1QH8vnBwb-Mo7WaPu/view)
+- [京都大学 文系数学：基礎・実戦本冊（145ページ・無料PDF）](https://drive.google.com/file/d/1fOyS8y7O-TJrhwzRSXuuNCPedU2RrCGS/view)
+- [京都大学 世界史：独自模試（19ページ・無料PDF）](https://drive.google.com/file/d/1EiCd-jHTmXNdr-1mgJEY7t7C2fp4bV4Q/view)
+
+### 北海道大学
+
+- [北海道大学 世界史：接続・実戦演習（29ページ・無料PDF）](https://drive.google.com/file/d/1kyJjxd5PtvCNyuev-BeFgBrvZvA-AnRS/view)
+- [北海道大学 数学α：基礎・実戦本冊（146ページ・無料PDF）](https://drive.google.com/file/d/1TNL9A1IvuXwmUu3lx76ILXyRVlUT775a/view)
+- [北海道大学 物理：独自模試（12ページ・無料PDF）](https://drive.google.com/file/d/16CDQ1c2tQuY5fp81U3AFDPwoixVobYsN/view)
+
+### 東北大学
+
+- [東北大学 化学：接続・実戦演習（23ページ・無料PDF）](https://drive.google.com/file/d/1hn86IneTqdt-FgNa8m9zbvJ13PoejNkk/view)
+- [東北大学 文系数学：基礎・実戦本冊（148ページ・無料PDF）](https://drive.google.com/file/d/1Urp54aR-07YjdOiQFCiS7yBR-VSa8_al/view)
+
+### 名古屋大学
+
+- [名古屋大学 化学：接続・実戦演習（26ページ・無料PDF）](https://drive.google.com/file/d/1KCvZ_IbykZ6Ctkdvp9BoWWhlF_gS4q9A/view)
+- [名古屋大学 物理：独自模試（12ページ・無料PDF）](https://drive.google.com/file/d/1T6bCKJHnmZdpOen_-j5hc8p4-fnaWWaw/view)
+
+### 大阪大学
+
+- [大阪大学 地理：接続・実戦演習（24ページ・無料PDF）](https://drive.google.com/file/d/1cBUekGJiJCsWK5Rrn5L2Fsh3LUt_a8ho/view)
+- [大阪大学 文系数学：基礎・実戦本冊（137ページ・無料PDF）](https://drive.google.com/file/d/1QHmnN5U-MXKn0qJ0BhknBtH917eNaWsS/view)
+- [大阪大学 物理：独自模試（12ページ・無料PDF）](https://drive.google.com/file/d/16QliT7vh1N2vOyrfsNgOig9Az7OUepUF/view)
+
+### 九州大学
+
+- [九州大学 物理：接続・実戦演習（28ページ・無料PDF）](https://drive.google.com/file/d/1P2ghDzl1YgsapSdKwvqBLSHGWgp4M6Tk/view)
+- [九州大学 文系数学：基礎・実戦本冊（138ページ・無料PDF）](https://drive.google.com/file/d/1N8gpigLqYZk5E1fRcCTgcDe6POPBMBvF/view)
+
+### 東京科学大学
+
+- [東京科学大学 理工学系物理：接続・実戦演習（28ページ・無料PDF）](https://drive.google.com/file/d/1AZg9TSxq0JtSrRptwWqXb5LR7PhJTvtN/view)
+
+[どの教材から始めるか、45分の無料初回相談で整理する](https://kurodaschool.jp/contact/?source=free-materials&topic=university-2027)
+
 ## 迷ったら
 
 「自分の場合はどれから始めるべきか」は、学年・志望校・今の成績によって変わります。公式LINEで無料相談（45分・オンライン）をしていますので、ロードマップの使い方ごと相談してください。相談だけでも歓迎です。無理な勧誘はしません。
 
 公式LINE： [友だち追加はこちら](https://lin.ee/ZMVkeM9)（アカウント @670gzfpd）
 
-教材を教科・レベルから直接探したい場合は、 [無料教材ツリー](https://kuroda-free-tree.kghf5vw5p5.chatgpt.site/)で584件の無料教材を一覧できます。使う順番に迷う場合は、このロードマップのルートA〜Cに戻って確認してください。
+教材を教科・レベルから直接探したい場合は、 [無料教材ツリー](https://kuroda-free-tree.kghf5vw5p5.chatgpt.site/)から教材を探せます。使う順番に迷う場合は、このロードマップのルートA〜Dに戻って確認してください。
 
 ## よくある質問
 
 無料教材はすべて無料ですか？
 
-はい。このページで案内している教材は、すべて無料でダウンロードできます。有料の教材プラン（科目別のPDF一式）とは別に公開している無料分です。
+はい。このページの公開中PDFは無料です。個人の学力・志望校に合わせた継続指導、添削、個別相談や別途作成するオーダーメイド教材は、無料公開PDFとは別の有料サービスです。初回45分の無料相談では受講前の方向性を整理できます。
 
 何から始めればいいか分かりません。
 
-まず学び直し診断や基礎の教材で現在地を確認し、基礎、演習、模試の順に進めるのが基本です。学年や志望校によって順番は変わるので、迷う場合はロードマップのルートA〜Cから今の状況に近いものを選んでください。
+まず学び直し診断や基礎の教材で現在地を確認し、基礎、演習、模試の順に進めるのが基本です。学年や志望校によって順番は変わるので、迷う場合はロードマップのルートA〜Dから今の状況に近いものを選んでください。
 
 教材の使い方を個別に相談できますか？
 
-公式LINEで無料相談（45分・オンライン）をしています。学年・志望校・今の状況を送っていただければ、どの教材からどう進めるかを一緒に整理します。相談だけでも歓迎です。無理な勧誘はしません。
+公式LINEから初回45分の無料相談（オンライン）を受け付けています。学年・志望校・現在の課題を送っていただければ、進め方の入口を整理します。継続的な個別相談・指導は有料です。相談だけでも歓迎します。無理な勧誘はしません。
 
 LINEで無料相談・登録1分
 
@@ -117,9 +209,9 @@ LINEで無料相談・登録1分
 
 ## 無料プリントで始める場合の入口
 
-ロードマップで順番を確認したら、まずは無料教材サイトのプリントで手を動かしてみてください。小中学生の学び直しから高校受験・大学受験まで、入口用の無料プリントを配布しています。解いてみて「どこで止まるか」が見えたら、その記録を持って相談すると次の一手が決めやすくなります。
+ロードマップで順番を確認したら、無料教材で手を動かしてください。学び直し・高校受験・共通テスト対策・公開済み大学別演習から選べます。自力で解き切れない箇所を記録しておくと、次に復習する単元を判断しやすくなります。
 
-本家・黒田塾では、無料教材を入口としつつ、生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つけた課題を、そのまま個別最適化した教材と指導につなげられるのが本家の強みです。
+授業や添削、個別の学習管理、オーダーメイド教材の作成を希望する場合は別途有料でご案内します。無料PDFだけでも利用できます。指導の対象科目・費用は各案内でご確認ください。
 
 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）を見る ↗](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
 

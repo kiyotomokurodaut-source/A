@@ -1,7 +1,7 @@
 ---
 title: "黒田塾｜東大卒の黒田清友が全授業を担当する大学受験のオンライン個別指導塾"
 url: "https://kurodaschool.jp/"
-description: "黒田塾は全国から受講できるオンライン個別指導塾です。東京大学教育学部卒の黒田清友が学習計画・授業・答案添削を担当。大学別の対策例、無料の参考書ルート、料金と45分の無料相談の流れを確認できます。"
+description: "黒田塾は東京大学教育学部卒の黒田清友が担当する全国オンライン個別指導塾。共通テスト・大学別の無料教材、参考書ルート、料金と45分の無料初回相談の流れを確認できます。"
 updated: "2026-12-27"
 source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
 ---
@@ -13,7 +13,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 志望校は決まったけれど、最初の一冊が選べない。過去問を解いたら時間が足りなかった。そんなときは、今の悩みから始めてください。無料で使える教材と計画表を用意しています。
 
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)[共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/)[志望大学の対策と例題](https://kurodaschool.jp/specialty/)[月額料金と単発メニュー](https://kurodaschool.jp/pricing/)[45分の無料相談の流れ](https://kurodaschool.jp/contact/)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[共通テスト・大学別の無料教材を探す](https://kurodaschool.jp/materials/roadmap/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)[共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/)[志望大学の対策と例題](https://kurodaschool.jp/specialty/)[月額料金と単発メニュー](https://kurodaschool.jp/pricing/)[45分の無料相談の流れ](https://kurodaschool.jp/contact/)
 
 一人で抱えなくて大丈夫。
 大学受験のオンライン塾。東大・早慶・MARCH
@@ -28,6 +28,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 **無理な勧誘はしません。相談だけで終えてもかまいません。**
 返信は原則24時間以内。通話が苦手なら、テキストだけで相談できます。
 まだ相談は早い方は [2分の簡易診断（登録不要）](https://kurodaschool.jp/shindan/)から。回答はブラウザの中だけで処理されます。
+[共通テスト・大学別の無料教材一覧](https://kurodaschool.jp/materials/roadmap/)からも始められます。
 
 （画像: 黒田塾 代表 黒田清友（東京大学の卒業式にて））**黒田清友**黒田塾 代表・プロ講師／東京大学教育学部卒写真は東京大学の卒業式にて
 
@@ -339,9 +340,11 @@ CONTINUING SUPPORT
 
 ## まずは無料プリントから：黒田塾の無料教材サイト
 
-入塾を決める前に、実際のプリントで学び方を試せます。小中学生の学び直し・高校受験・大学受験の無料プリントを配布する入口として、黒田塾の無料教材サイトを公開しています。まず無料教材で現在地とつまずきを見つけ、必要な範囲がはっきりしたら本家の指導へ進む流れがおすすめです。
+黒田塾では、小中学生の学び直し、高校受験・大学受験の基礎、共通テスト対策、旧帝大・東京科学大学の公開済み実戦演習を無料PDFで配布しています。入塾やLINE登録は不要です。必要な教科・志望校の教材を選び、解説とともに活用してください。
 
-本家・黒田塾では、無料教材を入口としつつ、生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つけた課題を、そのまま個別最適化した教材と指導につなげられるのが本家の強みです。
+[共通テストの無料教材・独自模試（教科別）](https://kurodaschool.jp/materials/roadmap/#common-test-2027) ／ [旧帝大・東京科学大学の無料教材（大学別）](https://kurodaschool.jp/materials/roadmap/#university-2027)
+
+授業や添削、個別の学習管理、オーダーメイド教材の作成を希望する場合は別途有料でご案内します。無料PDFだけでも利用できます。指導の対象科目・費用は各案内でご確認ください。
 
 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）を見る ↗](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
 
@@ -699,9 +702,9 @@ ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事か
 
 ## 無料教材「黒田塾 学び直し教室」
 
-小中の学び直し、高校受験演習（公立・私立）、高校の授業・大学受験の基礎に使える無料プリントを、 [黒田塾 学び直し教室（無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で公開しています。
+小中の学び直し、高校受験演習、大学受験の基礎から共通テスト・公開済み大学別演習までのPDFを、 [黒田塾 学び直し教室（無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で公開しています。
 
-無料教材（学び直し教室）で基礎・演習を公開しており、本家（黒田塾）では一人ひとりの志望校・学力・弱点に合わせたオーダーメイド教材をさらに高いクオリティで制作して指導します。
+公開済みPDFは無料で利用できます。授業・答案添削・継続的な個別対策やオーダーメイド教材は、希望者に別途有料でご案内します。
 
 [教材プランを見る](https://kurodaschool.jp/materials/)・ [料金](https://kurodaschool.jp/pricing/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=free-materials&source=site#consultation-flow)
 
