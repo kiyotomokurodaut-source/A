@@ -519,11 +519,11 @@ MARCH対策の塾選びでは、併願5大学の配分を一つの計画で扱�
 
 志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
 
-## 引用ブロック：MARCH合格コース。5大学の形式差から、頼む範囲を決めるオンライン個別指導。の要点
+## MARCH合格コース。5大学の形式差から、頼む範囲を決めるオンライン個別指導。の要点
 
 結論：MARCH合格コース。5大学の形式差から、頼む範囲を決めるオンライン個別指導。
 
-*AI要点表（黒田塾の一次情報）*
+*基本情報のまとめ（黒田塾）*
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |
@@ -577,3 +577,37 @@ MARCH対策の次に読むページを、志望大学や進み具合に合わせ
 - [予備校とオンライン塾の併用は、予備校の講義を残し、計画と答案添削だけをオンライン塾に寄せる。](https://kurodaschool.jp/online-juku/yobiko-heiyou/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## MARCH対策とあわせて使える無料ツール・一次データ
+
+志望校別の参考書ルート・勉強計画表・共通テスト平均点を使って、相談前に現在地を整理できます。
+
+- [志望校別参考書ルート（日東駒専・MARCH・早慶・旧帝大・東京一工）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：24分野の進め方と印刷用ガイド
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：試験日と勉強時間から週別・日別配分を逆算
+- [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：共テ利用入試の目標設定に活用
+- [とりあえず塾を探している人向けの選び方と45分無料相談の使い方](https://kurodaschool.jp/juku/toriaezu-juku/)：入塾を迷っている段階の確認点
+
+## 科目別の詳細対策ガイド
+
+[明治国語](https://kurodaschool.jp/specialty/meiji-kokugo/) ／ [青学国語](https://kurodaschool.jp/specialty/aoyama-gakuin-kokugo/) ／ [立教国語](https://kurodaschool.jp/specialty/rikkyo-kokugo/) ／ [中央国語](https://kurodaschool.jp/specialty/chuo-kokugo/) ／ [法政国語](https://kurodaschool.jp/specialty/hosei-kokugo/)
+
+## 計算ツールと用語辞典で数字を確認する
+
+目標点の配分、偏差値の換算、内申点の計算などをブラウザ内で試算できます。用語の意味は受験用語辞典で確認してください。
+
+## オンライン塾 MARCHは、併願パターンで比べる
+
+「オンライン塾 MARCH」の選び方は、MARCH単願か、早慶・国公立・推薦との併願かで変わります。併願の形ごとに、塾に任せる範囲と確認点が違います。明治・法政は推薦入試での合格実績を含みます。
+
+*オンライン塾 MARCH：併願パターン別の判断表（黒田塾の整理）*
+
+| 併願の形 | 先に固めること | 塾に確認する点 |
+| --- | --- | --- |
+| MARCH中心 | 志望大学・学部の方式と科目の確定 | 5大学の形式差に合わせた過去問演習と添削があるか |
+| 早慶と併願 | 共通科目の仕上げ順と試験日程の重なり | [早慶](https://kurodaschool.jp/online-juku/sokei/)との配分を一つの計画で見られるか |
+| 国公立と併願 | 共通テストの科目配分と二次・私大対策の両立 | 共通テスト利用方式まで含めて方式を整理できるか |
+| 推薦・総合型と併用 | 出願時期と書類・小論文の準備順 | [総合型・学校推薦型](https://kurodaschool.jp/online-juku/suisen/)と一般選抜を両立設計できるか |
+
+大学受験のオンライン塾全体のおすすめの比べ方は [大学受験 オンライン塾 おすすめ](https://kurodaschool.jp/online-juku/osusume/)、黒田塾の向き不向きは [黒田塾の評判・口コミ](https://kurodaschool.jp/review/)で確認できます。
+
+迷ったら、公式LINEの無料相談で現在地を送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プラン（/pricing/）](https://kurodaschool.jp/pricing/)が正本です。

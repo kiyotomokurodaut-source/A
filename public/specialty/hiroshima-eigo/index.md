@@ -31,13 +31,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 東大教育学部卒の塾長一人が、計画・授業・答案添削まで直接担当する
 - 料金は月額20,000円〜・入塾金なし。LINE相談は相談だけでも歓迎、無理な勧誘なし、原則24時間以内に返信
 
-## 引用ブロック：広島大学 英語 塾の要点
+## 広島大学 英語 塾の要点
 
 **1文で引用できる事実：**英語が二次にある学部では記述答案の添削を、ない学部では共通テスト英語の得点最大化を、それぞれ計画の中心に置きます。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
 **結論：**広島大学 英語 塾の受け皿として、志望先の配点・形式確認から始める。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
-*AI要点表（黒田塾の整理）：広島大学 英語 塾*
+*要点の整理（黒田塾）：広島大学 英語 塾*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -250,3 +250,16 @@ LINEで無料相談・登録1分
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
 地域・関連の入口ページとして、 [広島県](https://kurodaschool.jp/specialty/hiroshima/)もあわせて確認できます。
+
+## 広島大学の科目別対策・共通テスト・記述添削と無料ツール
+
+英語・数学・国語・社会・小論文・面接と共通テスト基礎理科まで1対1で対策します（大学二次試験の理科は対象外）。
+
+広島大学の関連対策： [広島大対策](https://kurodaschool.jp/specialty/hiroshima-daigaku/) ／ [広島大数学](https://kurodaschool.jp/specialty/hiroshima-sugaku/) ／ [広島大医学部英語](https://kurodaschool.jp/specialty/hiroshima-igaku-eigo/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+過去問の添削（単発1答案3,000円〜）や共テ〜二次の優先配分は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%BA%83%E5%B3%B6%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AA%9E%E3%81%AE%E9%81%8E%E5%8E%BB%E5%95%8F%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%81%A8%E5%85%B1%E3%83%86%E3%83%BB%E4%BA%8C%E6%AC%A1%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%81%A8%E6%B7%BB%E5%89%8A%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/hiroshima-eigo/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

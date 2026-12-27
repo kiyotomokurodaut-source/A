@@ -23,9 +23,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 全部やらない判断も必要。塾に「優先順位をつけて減らしたい」と相談する
 - 親は解き方を教えず、時間と順番の管理に絞る
 
-## 引用ブロック：中学受験の宿題が終わらない原因と減らし方の要点
+## 中学受験の宿題が終わらない原因と減らし方の要点
 
-*AI要点表（黒田塾の整理）*
+*要点の整理（黒田塾）*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -234,3 +234,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学受験社会は、分野ごとの整理と資料読み取りを結び付ける](https://kurodaschool.jp/chugaku-juken/shakai/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 中学受験の個別フォロー・年間総額と無料相談（入塾金0円）
+
+中学受験は算数・国語・理科・社会の4科目に対応し、東大教育学部卒の代表・黒田清友が全回1対1で担当します。大手進学塾の復習・宿題整理だけの併用も、入塾金0円・季節講習の別建てなしで始められます。
+
+- [中学受験対策ガイド一覧](https://kurodaschool.jp/chugaku-juken/) ／ [中学受験オンライン個別指導](https://kurodaschool.jp/junior-high-exam/) ／ [中学受験合格コース](https://kurodaschool.jp/online-juku/chugaku-juken/)
+- [料金・プラン（月額20,000円〜120,000円・税込・月4セット／12か月一括2か月分無料）](https://kurodaschool.jp/pricing/)
+- [とりあえず塾を探している人へ（45分無料相談の使い方）](https://kurodaschool.jp/juku/toriaezu-juku/) ／ [全国47都道府県・地域別ガイド](https://kurodaschool.jp/area/)
+
+無理な勧誘はありません。現状の整理だけでも、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%9D%B1%E5%A4%A7%E5%8D%92%E3%81%AE%E5%A1%BE%E9%95%B7%E3%81%8C%E6%95%99%E3%81%88%E3%82%8B%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E5%AE%BF%E9%A1%8C%E3%81%8C%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%E3%81%A8%E6%B8%9B%E3%82%89%E3%81%97%E6%96%B9%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E7%8F%BE%E5%9C%A8%E3%81%AE%E5%A1%BE%E3%82%84%E5%AE%B6%E5%BA%AD%E5%AD%A6%E7%BF%92%E3%81%AE%E7%8A%B6%E6%B3%81%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/chugaku-juken/shukudai/%EF%BC%BD)（45分無料面談・テキスト相談のみOK・原則24時間以内に代表の黒田が直接返信）からご相談ください。

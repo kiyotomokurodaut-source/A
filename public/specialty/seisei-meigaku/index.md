@@ -257,11 +257,11 @@ MARCHと併願する場合の進め方は？
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
 
-## 引用ブロック：成成明学獨國武の塾。標準問題の精度と、大学別の形式で差をつける。の要点
+## 成成明学獨國武の塾。標準問題の精度と、大学別の形式で差をつける。の要点
 
 結論：成成明学獨國武の塾。標準問題の精度と、大学別の形式で差をつける。
 
-*AI要点表（黒田塾の一次情報）*
+*基本情報のまとめ（黒田塾）*
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |
@@ -322,3 +322,31 @@ MARCHと併願する場合の進め方は？
 | 5位 | 中央大学 社会理工学部 都市環境学科 学部別選抜（英語外部試験利用方式）（2026年度） | **88点** | 76 | — | 85 | 95 | 97 | ★★★☆☆ 穴場度3 | 実質倍率 約3.31倍（算出）／合格最低点率 56.0%／志願者 43人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 成成明学対策とあわせて使える無料ツール・一次データ
+
+志望校別の参考書ルート・勉強計画表・共通テスト平均点を使って、相談前に現在地を整理できます。
+
+- [志望校別参考書ルート（日東駒専・MARCH・早慶・旧帝大・東京一工）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：24分野の進め方と印刷用ガイド
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：試験日と勉強時間から週別・日別配分を逆算
+- [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：共テ利用入試の目標設定に活用
+- [とりあえず塾を探している人向けの選び方と45分無料相談の使い方](https://kurodaschool.jp/juku/toriaezu-juku/)：入塾を迷っている段階の確認点
+
+## 入塾金・講習費を含めた年間総額の目安
+
+黒田塾は入塾金0円・季節講習の別建てなしで、月額プラン×受講月数だけで年間総額が読めます。
+
+継続受講は月額・税込・月4セット（面談のみ20,000円／授業のみ週1回40,000円／面談＋授業 週1回55,000円・週2回90,000円・週3回120,000円）、12か月一括前払いは2か月分無料です。市販教材費のみ実費。詳細は [料金・プラン](https://kurodaschool.jp/pricing/)をご確認ください。
+
+## 医学部・地方国立大医学部の科目別対策・共通テスト・記述添削と無料ツール
+
+英語・数学・国語・社会・小論文・面接と共通テスト基礎理科まで1対1で対策します（大学二次試験の理科は対象外）。
+
+医学部・地方国立大医学部の関連対策： [医学部合格コース（二次理科除く）](https://kurodaschool.jp/online-juku/igakubu/) ／ [医学部完全対策](https://kurodaschool.jp/specialty/igakubu-juku/) ／ [国公立医学部配点データ](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/) ／ [私立医学部併願判断](https://kurodaschool.jp/specialty/igakubu-shiritsu/) ／ [医学部英語](https://kurodaschool.jp/specialty/igakubu-eigo/) ／ [医学部数学](https://kurodaschool.jp/specialty/igakubu-sugaku/) ／ [医学部小論文](https://kurodaschool.jp/specialty/igakubu-shouronbun/) ／ [医学部面接](https://kurodaschool.jp/specialty/igakubu-mensetsu/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%88%90%E6%88%90%E6%98%8E%E5%AD%A6%E7%8D%A8%E5%9C%8B%E6%AD%A6%E5%AE%8C%E5%85%A8%E5%AF%BE%E7%AD%96%E3%81%AA%E3%82%89%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/seisei-meigaku/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

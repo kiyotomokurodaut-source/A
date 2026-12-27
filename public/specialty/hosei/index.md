@@ -3,11 +3,9 @@ title: "法政大学の入試対策｜T日程の併願と2科目の勉強時間�
 url: "https://kurodaschool.jp/specialty/hosei/"
 description: "法政大のT日程で併願する学部の組み合わせを調べ、英語と国語の復習時間を配分する方法を解説。週9時間を使った具体的な計画例を紹介します。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 法政大学の入試対策　T日程の併願と2科目の勉強時間
-
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/hosei/)
+# 法政大学の入試対策 T日程の併願と2科目の勉強時間
 
 ## 法政大のT日程で2科目をどう回すか
 
@@ -17,7 +15,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 平日と土曜の計6日、毎日90分使えます。英語は時間切れで長文を残し、国語は時間内に解き終わるものの、選択肢を二つまで絞って間違えます。次の1週間をどう使いますか。
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 週540分のうち、1日目と6日目は各90分を使い、両科目の短い演習と採点を行います。残り4日は、毎日英語60分と国語30分に分けます。
 
@@ -25,7 +23,17 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 [法政大学T日程の対策](https://kurodaschool.jp/specialty/hosei-t-nittei/) ／ [法政大学のT日程と併願の条件（大学公式）](https://nyushi.hosei.ac.jp/nyushi/seido/t/)
 
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+黒田塾の法政大学専門対策は、志望学部の募集要項と現在の答案を並べ、英語・国語・社会（または文系数学）のどこで失点しているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。
+
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
+
+**45分の無料「受験戦略診断」**
+
+志望校の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
+
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-hosei-strategy&source=site#consultation-flow)
 
 ## 法政大学を目指す受験生の課題
 
@@ -886,3 +894,24 @@ MARCH全体の比べ方は [MARCHで古文がいらない方式](https://kurodas
 | 法政大学 デザイン工学部 システムデザイン学科 一般選抜 A方式I日程（2026年度） | MARCH・成成明学・関関同立レベル | **10点** | 594位／595方式 | 倍率 8／科目負担 —／受験者層 15／最低点 2／認知度 16 | ★☆☆☆☆ 穴場度1 | 実質倍率 約11.65倍（算出）／合格最低点率 84.7%／志願者 944人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 法政大学の科目別対策・共通テスト・記述添削と無料ツール
+
+学部・方式ごとの配点と出題傾向に合わせて、英語・数学・国語・地歴・小論文を1対1で対策します（大学二次試験の理科は対象外）。
+
+法政大学の関連対策： [法政英語](https://kurodaschool.jp/specialty/hosei-eigo/) ／ [法政数学](https://kurodaschool.jp/specialty/hosei-sugaku/) ／ [MARCH合格コース](https://kurodaschool.jp/online-juku/march/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%A5%E8%A9%A6%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/hosei/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+## 科目別の詳細対策ガイド
+
+[法政大学の国語対策](https://kurodaschool.jp/specialty/hosei-kokugo/)
+
+## 日本史・世界史の詳細対策ガイド
+
+[法政大学の日本史対策](https://kurodaschool.jp/specialty/hosei-nihonshi/)

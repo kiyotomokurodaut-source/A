@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://kurodaschool.jp/tools/goukaku-haibun/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/tools/benkyo-keikaku/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/tools/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/terms/teijisei-koko/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
@@ -18,6 +30,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/naishin-ten/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/terms/moshi-hantei/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
@@ -45,6 +61,10 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/subject/nihonshi/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/sankosho-db/ooiwa-bunpo/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
@@ -53,11 +73,139 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/sankosho-db/hyojun-seiko/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/sankosho-db/focus-gold/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/pricing/erabikata/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/pricing/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/online-tutoring/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/online-juku/ronin/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/online-juku/osusume/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/online-juku/kobetsu/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/online-juku/hiyou/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/online-juku/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/materials/roadmap/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/gendaibun/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kakomon-taisaku/akahon/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/juku/toriaezu-juku/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/juku/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/hikaku/taiken-jugyo/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/hikaku/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/daigaku-juken/sankosho-route/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/daigaku-juken/online/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/daigaku-juken/juku-hiyou/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/daigaku-juken/itsukara/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/daigaku-juken/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/yokohama-kawasaki/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/area/tokyo-23ku/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/sendai/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/sapporo/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/osaka/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/nagoya/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/kyoto/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/fukuoka/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
@@ -115,14 +263,6 @@
   <url>
     <loc>https://kurodaschool.jp/tools/hensachi-kansan/</loc>
     <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/tools/goukaku-haibun/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/tools/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/tokuten-chosei/</loc>
@@ -661,10 +801,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/sankosho-db/hyojun-seiko/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/sankosho-db/hijii-dokkai-bunpo/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -687,10 +823,6 @@
   <url>
     <loc>https://kurodaschool.jp/sankosho-db/gendai-bun-kaihatsu/</loc>
     <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/sankosho-db/focus-gold/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/sankosho-db/dragon-english/</loc>
@@ -821,14 +953,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/pricing/erabikata/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/pricing/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/online-juku/yobiko-heiyou/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -863,10 +987,6 @@
   <url>
     <loc>https://kurodaschool.jp/online-juku/oya/</loc>
     <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/online-juku/osusume/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/online-juku/nittokomasen/</loc>
@@ -923,10 +1043,6 @@
   <url>
     <loc>https://kurodaschool.jp/online-juku/igakubu/</loc>
     <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/online-juku/hiyou/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/online-juku/hikaku/</loc>
@@ -1118,10 +1234,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/materials/samples/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/materials/roadmap/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
@@ -1553,10 +1665,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/kakomon-taisaku/akahon/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/kakomon-taisaku/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -1965,10 +2073,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/juku/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/honban/tojitsu-nagare/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -2017,10 +2121,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/hikaku/taiken-jugyo/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/hikaku/online-juku-osusume/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -2051,10 +2151,6 @@
   <url>
     <loc>https://kurodaschool.jp/hikaku/coach-vs-kobetsu/</loc>
     <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/hikaku/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/heigan-senryaku/todai-sokei/</loc>
@@ -2305,10 +2401,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/daigaku-juken/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/contact/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -2429,10 +2521,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/area/yokohama-kawasaki/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/area/tokyo-tama/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -2441,28 +2529,8 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/area/sendai/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/sapporo/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/area/saitama-omiya/</loc>
     <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/osaka/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/nagoya/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/kyoto/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/area/kobe/</loc>
@@ -2471,10 +2539,6 @@
   <url>
     <loc>https://kurodaschool.jp/area/hiroshima/</loc>
     <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/fukuoka/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/area/chiba/</loc>
@@ -2491,10 +2555,6 @@
   <url>
     <loc>https://kurodaschool.jp/about/</loc>
     <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/tsushinsei-koko/</loc>
@@ -2587,10 +2647,6 @@
   <url>
     <loc>https://kurodaschool.jp/subject/rinri/</loc>
     <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/subject/nihonshi/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/subject/mensetsu/</loc>
@@ -2697,10 +2753,6 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/online-tutoring/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/online-juku/tensaku/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -2721,20 +2773,12 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/online-juku/ronin/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/online-juku/kokugo/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/online-juku/kokkoritsu/</loc>
     <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/online-juku/kobetsu/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/online-juku/kateikyoushi/</loc>
@@ -2849,20 +2893,12 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/kyotsu/gendaibun/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/kyotsu/eigo/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/kyotsu/chiri/</loc>
     <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/koko-juken/zenjitsu/</loc>
@@ -3465,10 +3501,6 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/daigaku-juken/juku-hiyou/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/daigaku-juken/hensachi-65/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -3631,10 +3663,6 @@
   <url>
     <loc>https://kurodaschool.jp/area/kanazawa/</loc>
     <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/toki-koshu/</loc>
@@ -3837,10 +3865,6 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/daigaku-juken/sankosho-route/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/daigaku-juken/kyotsu-test/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -3855,10 +3879,6 @@
   <url>
     <loc>https://kurodaschool.jp/daigaku-juken/keikaku/</loc>
     <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/daigaku-juken/itsukara/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/daigaku-juken/iminasi/</loc>
@@ -3883,10 +3903,6 @@
   <url>
     <loc>https://kurodaschool.jp/terms/seiseki-shomeisho/</loc>
     <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/terms/moshi-hantei/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/terms/hyotei-heikin/</loc>
@@ -3945,10 +3961,6 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/daigaku-juken/online/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/plan/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -3975,13 +3987,5 @@
   <url>
     <loc>https://kurodaschool.jp/nantonaku/chuugakusei/</loc>
     <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/tools/benkyo-keikaku/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>

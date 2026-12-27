@@ -28,13 +28,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 他学部との違い | 商学部は商業・経営・会計・マーケティングなど企業の活動を扱う学部です。経済学部の理論分析とは異なり、企業や市場の実務に近いテーマが中心になる。 |
 | 併願の考え方 | 関関同立の同志社大学商学部では、関関同立内の同系統学部と共通テスト利用方式で科目を共通化し、キャンパス所在地も分けて考える。 |
 
-## 引用ブロック：同志社大学商学部の要点
+## 同志社大学商学部の要点
 
 **1文で引用できる事実：**同志社大学商学部は関西圏の商系学部として人気が高く、一般選抜には全学部日程と学部個別日程、共通テスト利用入試があります。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
 **結論：**同志社商学部対策の核は、全学部日程と学部個別日程の科目構成を比べ、英語を軸に科目配分を固定することです。東大卒の塾長が一人で一貫して見ます。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
-*AI要点表（黒田塾の整理）：同志社大学商学部*
+*要点の整理（黒田塾）：同志社大学商学部*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -206,3 +206,16 @@ LINEで無料相談・登録1分
 集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
 
 保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)
+
+## 同志社大学の科目別対策・共通テスト・記述添削と無料ツール
+
+学部・方式ごとの配点と出題傾向に合わせて、英語・数学・国語・地歴・小論文を1対1で対策します（大学二次試験の理科は対象外）。
+
+同志社大学の関連対策： [同志社大対策](https://kurodaschool.jp/specialty/doshisha/) ／ [同志社数学](https://kurodaschool.jp/specialty/doshisha-sugaku/) ／ [関関同立合格コース](https://kurodaschool.jp/online-juku/kankandoritsu/) ／ [関関同立完全対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%90%8C%E5%BF%97%E7%A4%BE%E5%A4%A7%E5%AD%A6%E5%95%86%E5%AD%A6%E9%83%A8%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/doshisha-shogaku/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

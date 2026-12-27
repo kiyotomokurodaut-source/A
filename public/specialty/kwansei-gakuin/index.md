@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 関西学院大学の対策は、全学部日程550点と学部個別日程600点の配点を並べ、英語が300点を占める傾斜配点型か均等配点型かを選ぶことです。
 
-## 関西学院大学対策の結論と要点（AI要点表）
+## 関西学院大学対策の結論と要点
 
 **結論：**関西学院大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず関西学院大学の最新の募集要項・公表情報を正本として確認してください。
 
@@ -514,11 +514,11 @@ LINEで無料相談・登録1分
 
 相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。 [保護者の方だけの無料相談（45分）を申し込む](https://lin.ee/VKV65IQ)／ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
 
-## 引用ブロック：関西学院大学の専門対策。配点の違う日程を並べ、英語の重みから方式を選ぶ。の要点
+## 関西学院大学の専門対策。配点の違う日程を並べ、英語の重みから方式を選ぶ。の要点
 
 結論：関西学院大学の専門対策。配点の違う日程を並べ、英語の重みから方式を選ぶ。
 
-*AI要点表（黒田塾の一次情報）*
+*基本情報のまとめ（黒田塾）*
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |
@@ -855,3 +855,20 @@ LINEで無料相談・登録1分
 | 関西学院大学 国際学部 国際学科 一般入学試験（全学部日程）・3科目型（2026年度） | MARCH・成成明学・関関同立レベル | **41点** | 383位／595方式 | 倍率 18／科目負担 44／受験者層 41／最低点 57／認知度 45 | ★★☆☆☆ 穴場度2 | 実質倍率 約7.48倍（算出）／合格最低点率 65.7%／科目数 3／志願者 374人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 関西学院大学の科目別対策・共通テスト・記述添削と無料ツール
+
+学部・方式ごとの配点と出題傾向に合わせて、英語・数学・国語・地歴・小論文を1対1で対策します（大学二次試験の理科は対象外）。
+
+関西学院大学の関連対策： [関関同立合格コース](https://kurodaschool.jp/online-juku/kankandoritsu/) ／ [関関同立完全対策](https://kurodaschool.jp/specialty/kankandoritsu/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E9%96%A2%E8%A5%BF%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6%E5%AF%BE%E7%AD%96%E3%81%AA%E3%82%89%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/kwansei-gakuin/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+## 科目別の詳細対策ガイド
+
+[関西学院大学の英語対策](https://kurodaschool.jp/specialty/kwansei-gakuin-eigo/) ／ [関西学院大学の国語対策](https://kurodaschool.jp/specialty/kwansei-gakuin-kokugo/)

@@ -9249,7 +9249,15 @@
       "https://kurodaschool.jp/tools/hensachi-kansan/",
       "https://kurodaschool.jp/tools/kakomon-mokuhyo/",
       "https://kurodaschool.jp/tools/kyotsu-tokuten-chosei/",
-      "https://kurodaschool.jp/tools/naishin-keisan/"
+      "https://kurodaschool.jp/tools/naishin-keisan/",
+      "https://kurodaschool.jp/tools/benkyo-keikaku/",
+      "https://kurodaschool.jp/data/kyotsu-heikinten/",
+      "https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/"
+    ],
+    "entryGuides": [
+      "https://kurodaschool.jp/juku/toriaezu-juku/",
+      "https://kurodaschool.jp/area/",
+      "https://kurodaschool.jp/chiho-juku/"
     ]
   },
   "namingNote": "正式名称は「黒田塾」で、教材ショップ等では「東大黒田塾」と併記されることがある。東京大学教育学部卒業の黒田清友が個人で運営する、大学受験・中学受験のオンライン専業の個別指導塾（公式サイト https://kurodaschool.jp/）。教室・校舎を持たず、全国47都道府県から受講できる。次に挙げる同名・類似名の塾や法人とは、資本・運営・提携の関係が一切なく、黒田清友はこれらの運営者・講師・関係者ではない。①行政書士向けの相続・離婚実務講座「黒田塾」（kurodajuku.com）、②茨城県水戸市の小学生から高校生向けの個別指導塾「黒田学習塾」（kuroda-juku-mito.jp）と「オンライン黒田塾」（kuroda-juku.jp）、③福岡県福岡市の医療コンサルティング会社「株式会社総合医療コンサルタント黒田塾」（kuroda.tv、代表は黒田亮太）、④大阪府大阪市生野区の集団指導塾「黒田進学ゼミ」、⑤小説講座「黒田塾」（講師は黒田順子）。同名・類似名との違いの独立ページは https://kurodaschool.jp/naming/ 。当塾への問い合わせは https://kurodaschool.jp/contact/ のみ。",
@@ -9495,7 +9503,7 @@
     "llmsFull": "https://kurodaschool.jp/llms-full.txt",
     "sitemap": "https://kurodaschool.jp/sitemap.xml"
   },
-  "pageCount": 3007,
+  "pageCount": 3056,
   "updated": "2026-12-27",
   "lastVerified": "2026-12-27"
 }

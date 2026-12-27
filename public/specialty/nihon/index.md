@@ -3,11 +3,9 @@ title: "日本大学の入試対策｜日大のA方式・N方式と英語の勉�
 url: "https://kurodaschool.jp/specialty/nihon/"
 description: "日大の学部や受験方式を選び、英語の過去問を解き直す手順を紹介。部分否定を読み違えたときの直し方と、方式別に残したい失点の記録を例題で確認できます。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 日本大学の入試対策　日大のA方式・N方式と英語の勉強法
-
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/nihon/)
+# 日本大学の入試対策 日大のA方式・N方式と英語の勉強法
 
 ## 日大の英語で「全員ではない」を正しく読めますか
 
@@ -17,7 +15,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 40人のクラスについて、Not all 40 students chose plan A. とあります。A案を選んだ人数は最大で何人ですか。
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 最大39人です。全員が選んだ可能性は消えますが、実際に何人が選んだかまでは決まりません。0人もこの文と矛盾しません。
 
@@ -25,7 +23,17 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 [日本大学の英語対策](https://kurodaschool.jp/specialty/nihon-eigo/) ／ [日本大学の一般選抜（大学公式）](https://www.nihon-u.ac.jp/admission_info/application/general_information/general/)
 
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+黒田塾の日本大学専門対策は、志望学部の募集要項と現在の答案を並べ、英語・国語・社会（または文系数学）のどこに基礎の穴があるかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。
+
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
+
+**45分の無料「受験戦略診断」**
+
+志望校の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
+
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-nihon-strategy&source=site#consultation-flow)
 
 ## 日本大学を目指す受験生の課題
 

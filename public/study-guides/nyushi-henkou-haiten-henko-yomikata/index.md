@@ -70,9 +70,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [MARCHの入試変更点確認](https://kurodaschool.jp/study-guides/march-nyushi-henkoten-kakunin/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
-## 引用ブロック：要点
+## このページの要点
 
-*AI要点表（黒田塾の整理）*
+*要点の整理（黒田塾）*
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |

@@ -31,13 +31,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 東大教育学部卒の塾長一人が、計画・授業・答案添削まで全回を直接担当
 - 継続受講は月額20,000円〜（税込・月4セット・入塾金なし）、45分の無料相談あり
 
-## 引用ブロック：早稲田数学の過去問の要点
+## 早稲田数学の過去問の要点
 
 **1文で引用できる事実：**早稲田大学の数学対策は、志望学部と方式を確定することから始まります。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
 **結論：**早稲田の数学対策は、どの学部のどの型で受けるかから始まります。商学部や社会科学部には数学型があり、政治経済学部では共通テストの数学が必須科目に入ります。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
-*AI要点表（黒田塾の整理）：早稲田数学の過去問*
+*要点の整理（黒田塾）：早稲田数学の過去問*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -313,3 +313,16 @@ LINEで無料相談・登録1分
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [早稲田大学 受験 費用（総額と内訳）](https://kurodaschool.jp/specialty/waseda-hiyou/)
+
+## 早稲田大学の科目別対策・共通テスト・記述添削と無料ツール
+
+学部・方式ごとの配点と出題傾向に合わせて、英語・数学・国語・地歴・小論文を1対1で対策します（大学二次試験の理科は対象外）。
+
+早稲田大学の関連対策： [早稲田対策](https://kurodaschool.jp/specialty/waseda/) ／ [早稲田英語](https://kurodaschool.jp/specialty/waseda-eigo/) ／ [早稲田国語](https://kurodaschool.jp/specialty/waseda-kokugo/) ／ [早稲田日本史](https://kurodaschool.jp/specialty/waseda-nihonshi/) ／ [早稲田世界史](https://kurodaschool.jp/specialty/waseda-sekaishi/) ／ [早慶合格コース](https://kurodaschool.jp/online-juku/sokei/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%97%A9%E7%A8%B2%E7%94%B0%E6%95%B0%E5%AD%A6%E3%81%AE%E9%81%8E%E5%8E%BB%E5%95%8F%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/waseda-sugaku/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

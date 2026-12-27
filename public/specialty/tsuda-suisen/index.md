@@ -120,9 +120,9 @@ LINEで無料相談・登録1分
 
 関連する対策ページは [女子大の専門対策ハブ](https://kurodaschool.jp/specialty/joshi/)、 [津田塾大学の専門対策](https://kurodaschool.jp/specialty/tsuda/)、 [東京女子大学の専門対策](https://kurodaschool.jp/specialty/tokyo-joshi/)、 [日本女子大学の専門対策](https://kurodaschool.jp/specialty/nihon-joshi/)、 [東京女子大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-joshi-suisen/)、 [日本女子大学の推薦対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
-## 引用ブロック：推薦・総合型の確認要点
+## 推薦・総合型の確認要点
 
-*AI要点表（黒田塾の整理）*
+*要点の整理（黒田塾）*
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |

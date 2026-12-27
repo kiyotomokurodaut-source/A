@@ -3,11 +3,9 @@ title: "京都大学の入試対策｜京大英語の英文和訳と答案の見
 url: "https://kurodaschool.jp/specialty/kyodai/"
 description: "京大英語の和訳で否定の範囲を見抜く練習問題を掲載。英文の構造を取ってから自然な日本語に直す手順と、過去問の復習で使える確認方法を紹介します。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 京都大学の入試対策　京大英語の英文和訳と答案の見直し方
-
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/kyodai/)
+# 京都大学の入試対策 京大英語の英文和訳と答案の見直し方
 
 ## 京大英語の和訳で、否定がどこにかかるかを見抜く
 
@@ -17,7 +15,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 That a question is difficult to answer does not mean that it is unimportant. を和訳し、筆者がその問いを重要だと断定したかも考えてください。
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 「ある問いに答えるのが難しいからといって、その問いが重要でないとは限らない。」最初の That から answer までが主語で、否定されているのは後半の結論が導けるという関係です。
 
@@ -25,7 +23,19 @@ That a question is difficult to answer does not mean that it is unimportant. を
 
 [京都大学文学部の対策](https://kurodaschool.jp/specialty/kyodai-bungaku/) ／ [京都大学の令和8年度試験問題・出題意図（大学公式）](https://www.kyoto-u.ac.jp/ja/admissions/undergrad/past-eq/r8-eq)
 
-[京大のボーダーと換算例](https://kurodaschool.jp/study-guides/kyodai-border/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[京大のボーダーと換算例](https://kurodaschool.jp/study-guides/kyodai-border/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+黒田塾の京都大学専門対策は、志望学部の募集要項と現在の答案を並べ、国語・数学・英語の記述で何が足りないかを分けるところから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当するオンライン個別指導です。
+
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月27日
+
+塾を探している場合は、 [京大塾](https://kurodaschool.jp/specialty/kyodai-juku/)に、塾の選び方・費用・いつから通うか・塾なしで進める場合をまとめています。このページは前期日程の配点と記述の対策です。
+
+**45分の無料「受験戦略診断」**
+
+志望学部の配点と現在の答案、科目ごとの課題を整理し、前期日程までに優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
+
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-kyodai-strategy&source=site#consultation-flow)
 
 ## 京都大学を目指す受験生の課題
 
@@ -613,3 +623,25 @@ LINEで無料相談・登録1分
 | 京都大学 医学部 医学科 一般選抜（2026年度） | 医学部レベル | **48点** | 23位／52方式 | 倍率 85／科目負担 7／受験者層 44／最低点 38／認知度 68 | ★★☆☆☆ 穴場度2 | 実質倍率 約2.54倍（算出）／合格最低点率 68.8%／科目数 5／志願者 267人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 京大対策とあわせて使える無料ツール・一次データ
+
+京大入試の記述対策とあわせて、参考書ルート・勉強計画表・共通テスト平均点で現在地を確認できます。
+
+- [志望校別参考書ルート（日東駒専・MARCH・早慶・旧帝大・東京一工）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：24分野の進め方と印刷用ガイド
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：試験日と勉強時間から週別・日別配分を逆算
+- [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：共テボーダー・配点戦略の確認に活用
+- [とりあえず塾を探している人向けの選び方と45分無料相談の使い方](https://kurodaschool.jp/juku/toriaezu-juku/)：入塾を迷っている段階の確認点
+
+## 京都大学の科目別対策・共通テスト・記述添削と無料ツール
+
+英語・数学・国語・社会・小論文・面接と共通テスト基礎理科まで1対1で対策します（大学二次試験の理科は対象外）。
+
+京都大学の関連対策： [京大英語](https://kurodaschool.jp/specialty/kyodai-eigo/) ／ [京大数学](https://kurodaschool.jp/specialty/kyodai-sugaku/) ／ [京大国語](https://kurodaschool.jp/specialty/kyodai-kokugo/) ／ [京大社会](https://kurodaschool.jp/specialty/kyodai-shakai/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%A5%E8%A9%A6%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/kyodai/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

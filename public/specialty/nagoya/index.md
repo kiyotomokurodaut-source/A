@@ -3,11 +3,11 @@ title: "名古屋大学の入試対策｜名大文系数学の記述と解答の
 url: "https://kurodaschool.jp/specialty/nagoya/"
 description: "名古屋大の文系数学で、必要な条件を書き切る練習をしたい人へ。二次方程式の例題で判別式・解の和・積を使い、境界の値まで検算します。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 名古屋大学の入試対策　名大文系数学の記述と解答の見直し方
+# 名古屋大学の入試対策 名大文系数学の記述と解答の見直し方
 
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/nagoya/)
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
 
 ## 名大文系数学の記述対策で、判別式の後に何を書くか
 
@@ -17,7 +17,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 x²−2ax＋a＋2＝0 が異なる二つの正の実数解をもつような実数aの範囲を求めてください。
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 異なる二つの実数解をもつ条件は a²−a−2＞0、つまり a＜−1 または a＞2 です。両方の解が正となるには、解の和2aと積a＋2がともに正であることが必要十分です。共通範囲は a＞2 です。
 
@@ -25,7 +25,13 @@ a＜−1を残した人は、a＝−3を代入して解の積が負になるこ�
 
 [名古屋大学の数学対策](https://kurodaschool.jp/specialty/nagoya-sugaku/) ／ [名古屋大学の数学の解答例（大学公式）](https://www.nagoya-u.ac.jp/admissions/exam/data/answer/sub/index.html)
 
-[名大のボーダーと換算例](https://kurodaschool.jp/study-guides/nagoya-border/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[名大のボーダーと換算例](https://kurodaschool.jp/study-guides/nagoya-border/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+**45分の無料「名大・配点診断」**
+
+志望学部の配点表と、いま持っている答案を並べ、4教科のどこから手をつけるかを決めます。答案1通と模試の結果があれば足ります。通話が苦手な場合はテキストだけでも実施できます。
+
+[名大・配点診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-nagoya-strategy&source=site#consultation-flow)
 
 ## 名古屋大学を目指すときに、先に分ける3つ
 
@@ -627,3 +633,16 @@ LINEで無料相談・登録1分
 - 名古屋大学を目指す場合は、過去問の大問構成と目標点の置き方を先に押さえると、残り期間の優先順位が決めやすくなります。 [名古屋大学過去問の型レビュー｜大問構成と目標点の置き方](https://kurodaschool.jp/study-guides/kakomon-kata-nagoya/)
 
 過去問の進め方で迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
+
+## 名古屋大学の科目別対策・共通テスト・記述添削と無料ツール
+
+英語・数学・国語・社会・小論文・面接と共通テスト基礎理科まで1対1で対策します（大学二次試験の理科は対象外）。
+
+名古屋大学の関連対策： [名大英語](https://kurodaschool.jp/kokuritsu-koryaku/nagoya-eigo/) ／ [名大数学](https://kurodaschool.jp/kokuritsu-koryaku/nagoya-sugaku/) ／ [旧帝大合格コース](https://kurodaschool.jp/online-juku/kyutei/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%A5%E8%A9%A6%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/nagoya/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

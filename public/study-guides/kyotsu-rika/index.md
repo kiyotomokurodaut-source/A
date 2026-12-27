@@ -11,9 +11,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 共通テスト理科は、物理・化学・生物・地学の4科目と、物理基礎・化学基礎・生物基礎・地学基礎の4科目から最大2科目を選びます。発展4科目は各100点・60分、基礎4科目は2範囲を選んで100点・60分です。2026年度は物理が45.55点と大きく難化し、化学は56.86点と易化しました。年度による振れが大きい教科なので、平均点を目標にせず、志望校の配点から逆算します。この記事では、科目選択、60分の配分、2027年度の狙い目、実験考察での失点防止を整理します。
 
-## AI要点表：共通テスト理科の時間配分と平均点
+## 要点：共通テスト理科の時間配分と平均点
 
-*AI要点表（黒田塾の整理）：共通テスト理科の時間配分と平均点*
+*要点の整理（黒田塾）：共通テスト理科の時間配分と平均点*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -349,14 +349,28 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
 
-## 引用ブロック：共通テスト理科は、2科目の選び方と60分の解く順で得点が変わるの要点
+## 共通テスト理科は、2科目の選び方と60分の解く順で得点が変わるの要点
 
 結論：共通テスト理科は、2科目の選び方と60分の解く順で得点が変わる
 
-*AI要点表（黒田塾の一次情報）*
+*基本情報のまとめ（黒田塾）*
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |
 | 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
 | 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
 | 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
+
+## 共通テスト全教科の対策・平均点データ・無料ツール
+
+※黒田塾では共通テスト・大学受験基礎の理科まで対応しています（大学二次試験の理科は対象外）。
+
+他教科の共通テスト対策： [共通テスト12科目一覧](https://kurodaschool.jp/kyotsu/) ／ [英語](https://kurodaschool.jp/kyotsu/eigo/) ／ [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) ／ [現代文](https://kurodaschool.jp/kyotsu/gendaibun/) ／ [古文](https://kurodaschool.jp/kyotsu/kobun/) ／ [漢文](https://kurodaschool.jp/kyotsu/kanbun/) ／ [日本史](https://kurodaschool.jp/kyotsu/nihonshi/) ／ [世界史](https://kurodaschool.jp/kyotsu/sekaishi/) ／ [地理](https://kurodaschool.jp/kyotsu/chiri/) ／ [公共・倫理](https://kurodaschool.jp/kyotsu/rinri/) ／ [公共・政治経済](https://kurodaschool.jp/kyotsu/seikei/) ／ [理科](https://kurodaschool.jp/kyotsu/rika/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [情報Ⅰ](https://kurodaschool.jp/kyotsu/joho/)
+
+- [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：目標点と配点バランスを確認
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：本番日から週別・日別配分を逆算
+- [志望校別参考書ルート（24分野・印刷用ガイド）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：共テ〜二次までの順番を整理
+- [共通テスト対策（文系数学・国語・情報Ⅰ・地歴選択）](https://kurodaschool.jp/kyotsu-taisaku/) ／ [大問別の解き方](https://kurodaschool.jp/kyotsu-daimon/) ／ [国公立二次試験の大学・科目別攻略](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+共通テストの配点設計や科目別の伸び悩みは、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E7%90%86%E7%A7%91%E3%81%AE%E6%99%82%E9%96%93%E9%85%8D%E5%88%86%E3%81%A8%E5%B9%B3%E5%9D%87%E7%82%B9%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E7%9B%AE%E6%A8%99%E7%82%B9%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%81%AE%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/kyotsu-rika/%EF%BC%BD)（45分無料面談・テキスト相談のみOK・原則24時間以内に代表の黒田が返信）からそのままご相談ください。

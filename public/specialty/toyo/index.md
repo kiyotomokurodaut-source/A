@@ -3,11 +3,9 @@ title: "東洋大学の入試対策｜英語外部試験と英語重視型の配
 url: "https://kurodaschool.jp/specialty/toyo/"
 description: "東洋大で英語外部試験を使うとき、みなし得点はどう計算されるのか。英語重視型の配点を仮の数値で確かめ、出願前に確認する項目を整理します。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 東洋大学の入試対策　英語外部試験と英語重視型の配点
-
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/toyo/)
+# 東洋大学の入試対策 英語外部試験と英語重視型の配点
 
 ## 東洋大の英語重視型で、みなし得点90点は何点になるか
 
@@ -17,7 +15,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 みなし得点が90点で英語の配点が200点のとき、英語の判定用得点を180点と見込んでよいでしょうか。仮に換算後の偏差値が65なら何点ですか。
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 90点だけからは決まりません。仮定した偏差値65を使うと、200点配点では65×2＝130点です。90点が必ず偏差値65になるわけではありません。
 
@@ -25,7 +23,17 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 [東洋大学の英語対策](https://kurodaschool.jp/specialty/toyo-eigo/) ／ [東洋大学の英語重視型に関するFAQ（大学公式）](https://support.nyushi.toyo.ac.jp/hc/ja/articles/360002329356-%E8%8B%B1%E8%AA%9E%E5%A4%96%E9%83%A8%E8%A9%A6%E9%A8%93%E5%88%A9%E7%94%A8%E3%81%AB%E3%81%A6%E4%B8%80%E8%88%AC%E5%85%A5%E8%A9%A6%E3%82%92%E5%8F%97%E9%A8%93%E3%81%97%E3%81%BE%E3%81%99-%E8%8B%B1%E8%AA%9E%E9%87%8D%E8%A6%96%E5%9E%8B%E3%81%AE%E6%96%B9%E5%BC%8F%E3%81%A7%E3%81%AF%E9%85%8D%E7%82%B9%E3%81%8C200%E7%82%B9-%E3%81%BE%E3%81%9F%E3%81%AF150%E7%82%B9-%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8C-%E3%82%B9%E3%82%B3%E3%82%A2%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B-%E3%81%BF%E3%81%AA%E3%81%97%E5%BE%97%E7%82%B9-%E7%B4%A0%E7%82%B9-%E3%81%8C2%E5%80%8D-%E3%81%BE%E3%81%9F%E3%81%AF1-5%E5%80%8D-%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%AE%E3%81%A7%E3%81%99%E3%81%8B)
 
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+黒田塾の東洋大学専門対策は、志望学部の募集要項と現在の答案を並べ、英語・国語・社会（または文系数学）のどこで点を落としているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。
+
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
+
+**45分の無料「受験戦略診断」**
+
+志望校の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
+
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-toyo-strategy&source=site#consultation-flow)
 
 ## 東洋大学を目指す受験生の課題
 

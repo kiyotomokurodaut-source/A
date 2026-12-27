@@ -346,11 +346,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 迷う場合は、 [無料相談を申し込む](https://lin.ee/VKV65IQ)（相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信）。
 
-## 引用ブロック：大学別の推薦・総合型対策は、方式名と出願時期から読み分けるの要点
+## 大学別の推薦・総合型対策は、方式名と出願時期から読み分けるの要点
 
 結論：大学別の推薦・総合型対策は、方式名と出願時期から読み分ける
 
-*AI要点表（黒田塾の一次情報）*
+*基本情報のまとめ（黒田塾）*
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |
@@ -366,3 +366,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## あわせて読む（判断系ガイド）
 
 - [推薦で合格した後に一般の勉強を続けるか](https://kurodaschool.jp/study-guides/suisen-gokaku-go/)
+
+## 推薦・総合型選抜・小論文の1対1添削と無料ツール（入塾金0円）
+
+志望理由書・小論文・面接対策を、東大教育学部卒の代表・黒田清友が1対1で直接添削します。単発添削（1答案3,000円）から試せて、入塾金0円・季節講習の別建てなし。一般入試との併願計画も一貫して設計します。
+
+- [推薦・総合型選抜ガイド](https://kurodaschool.jp/suisen/) ／ [推薦対策一覧](https://kurodaschool.jp/suisen-taisaku/) ／ [学部別小論文対策](https://kurodaschool.jp/shoronbun-gakubu/) ／ [推薦合格コース](https://kurodaschool.jp/online-juku/suisen/)
+- [小論文の記述対策](https://kurodaschool.jp/kijutsu/shoronbun/) ／ [志望校別参考書ルート（24分野）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [料金・プラン（単発添削3,000円〜／月額20,000円〜120,000円）](https://kurodaschool.jp/pricing/) ／ [45分無料相談の使い方](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+無理な勧誘はありません。現状の整理だけでも、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%8E%A8%E8%96%A6%E3%83%BB%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%A4%A7%E5%AD%A6%E3%83%BB%E5%AD%A6%E9%83%A8%E3%81%A8%E6%8E%A8%E8%96%A6/%E7%B7%8F%E5%90%88%E5%9E%8B%E3%83%BB%E5%B0%8F%E8%AB%96%E6%96%87%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%B7%BB%E5%89%8A%E3%82%84%E4%BD%B5%E9%A1%98%E8%A8%88%E7%94%BB%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/suisen/%EF%BC%BD)（45分無料面談・テキスト相談のみOK・原則24時間以内に代表の黒田が直接返信）からご相談ください。

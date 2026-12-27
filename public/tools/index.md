@@ -3,37 +3,30 @@ title: "大学受験の勉強計画表・目標点・偏差値の無料計算ツ
 url: "https://kurodaschool.jp/tools/"
 description: "受験勉強の計画を立て、科目別の必要点を計算する無料ツール集。試験日からの逆算、配点、得点調整のモデル、内申点、偏差値、過去問目標点をブラウザで試せます。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 受験の計算ツール一覧
 
-[黒田塾の掲載ページ](https://kurodaschool.jp/tools/)
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月27日
 
 ## 参考書と過去問を、試験前日までに終えられる？
 
 英語の過去問を90分通して解ける日は、週に何日ありますか。曜日ごとの空き時間を入れると、復習まで収まる計画が作れます。作成した表は印刷したり、CSVで保存したりできます。
 
-[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)[傾斜配点を計算する](https://kurodaschool.jp/terms/keisha-haiten/)[平日2時間の週間計画例](https://kurodaschool.jp/study-guides/heijitsu-2jikan-keikaku/)
-
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月27日
-
-**このページの要点**
-
-- 6つのツールはすべて無料で、入力はブラウザ内で完結します
-- 配点・合格最低点など大学固有の数字は埋め込まず、要項で確認した値を入力します
-- 既存の簡易AI診断・学習チェックとは役割が違い、数字の試算に特化しています
+[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/) [傾斜配点を計算する](https://kurodaschool.jp/terms/keisha-haiten/) [平日2時間の週間計画例](https://kurodaschool.jp/study-guides/heijitsu-2jikan-keikaku/)
 
 ## ツール一覧：目的から選ぶ
 
 | ツール | 分かること | 使う場面 |
 | --- | --- | --- |
+| [勉強計画表の自動作成](https://kurodaschool.jp/tools/benkyo-keikaku/) | 参考書と過去問の日別・週別の予定 | 試験日までの復習時間を確保するとき |
 | [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/) | 不足点の科目別配分と科目目標点 | 模試の後に勉強配分を決めるとき |
 | [共通テスト得点調整の考え方と計算モデル](https://kurodaschool.jp/tools/kyotsu-tokuten-chosei/) | 平均・標準偏差による換算の動き | 得点調整の仕組みを理解したいとき |
 | [内申点計算ツール](https://kurodaschool.jp/tools/naishin-keisan/) | 9教科の合計・評定平均・倍率換算 | 高校受験で内申を確認するとき |
 | [偏差値→得点換算ツール](https://kurodaschool.jp/tools/hensachi-kansan/) | 得点→偏差値、目標偏差値→必要得点 | 模試の成績表を読むとき |
 | [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/) | 安全マージン込みの科目別演習目標 | 過去問演習の目標を立てるとき |
 
-## 既存の診断・チェックとの違い
+## 診断・チェックとの使い分け
 
 サイトにはすでに [簡易AI診断](https://kurodaschool.jp/shindan/)（課題の整理）と [学習チェック](https://kurodaschool.jp/learning-check/)があります。今回の計算ツールはそれらと重複しないよう、数値の試算だけに役割を絞りました。診断で課題を整理し、計算ツールで目標点に落とす、という順序で使う想定です。
 

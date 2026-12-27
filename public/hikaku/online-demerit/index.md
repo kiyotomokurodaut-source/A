@@ -23,9 +23,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 質問と添削は、答案の撮影・返却期限・質問の置き場所を先に決める
 - 入る前に確かめる7項目を、体験のときに質問する
 
-## 引用ブロック：オンライン塾のデメリットと対策の要点
+## オンライン塾のデメリットと対策の要点
 
-*AI要点表（黒田塾の整理）*
+*要点の整理（黒田塾）*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -230,3 +230,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 無料・45分／オンライン／テキストのみでも可／継続受講は月額20,000円〜（税込・月4セット）
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 塾の比較・年間総額とあわせて使える無料ツール
+
+黒田塾は入塾金0円・季節講習別建てなし・12か月一括前払いで2か月分無料。他塾や予備校との併用（単発添削1答案3,000円〜）も可能です。
+
+- [志望校別参考書ルート（24分野・印刷用ガイド）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [共通テスト平均点 2026・2025年度の科目別比較](https://kurodaschool.jp/data/kyotsu-heikinten/) ／ [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [とりあえず塾を探している人へ（45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+現状の整理や学習計画の相談は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%AE%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%A8%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/hikaku/online-demerit/%EF%BC%BD)（相談だけでも歓迎・テキストのみ可・原則24時間以内に代表の黒田が直接返信）からどうぞ。

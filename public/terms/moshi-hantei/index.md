@@ -3,25 +3,17 @@ title: "模試の判定とは｜A〜E判定の読み方と使い方｜黒田塾"
 url: "https://kurodaschool.jp/terms/moshi-hantei/"
 description: "模試の判定とは、模擬試験の成績から志望校の合格可能性を段階で示した指標です。判定の仕組み、偏差値との関係、判定に振り回されず計画に活かす読み方を整理します。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試の判定とは：合格可能性の段階表示
 
-[黒田塾の掲載ページ](https://kurodaschool.jp/terms/moshi-hantei/)
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月27日
 
 ## 同じC判定でも、次にやることは違います
 
 未習範囲で15点を落とした人は、習った後にもう一度解きます。時間切れで15点を落とした人は、大問ごとの終了時刻を決めて解き直します。判定の区分や合格可能性は模試の主催者ごとに確認し、同じ模試の中で科目別の変化を追いましょう。
 
-[志望校の配点に換算する](https://kurodaschool.jp/terms/keisha-haiten/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
-
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日 ｜ 更新日：2026年12月27日
-
-**この用語の要点**
-
-- 判定は、その時点の成績と志望者の中での位置から算出される目安
-- 模試ごとに母集団と基準が違うため、判定同士を単純に比較できない
-- 使い道は合否の予言ではなく、弱点の特定と計画の修正
+[志望校の配点に換算する](https://kurodaschool.jp/terms/keisha-haiten/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
 ## 模試の判定とは（定義）
 

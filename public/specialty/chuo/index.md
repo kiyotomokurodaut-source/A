@@ -3,11 +3,9 @@ title: "中央大学の入試対策｜法学部の英語で条件文を読み解
 url: "https://kurodaschool.jp/specialty/chuo/"
 description: "中央大法学部の英語を対策する人向けに、unlessを含む英文の読み方を解説。本文から判断できる内容と、選択肢が付け足した条件を区別します。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 中央大学の入試対策　法学部の英語で条件文を読み解くコツ
-
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/chuo/)
+# 中央大学の入試対策 法学部の英語で条件文を読み解くコツ
 
 ## 中央大法学部の英語で鍛えたい条件文の読み方
 
@@ -17,7 +15,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 Unless the applicant files an appeal, the decision will stand. この一文から、申立てをすれば必ず決定が覆ると言えますか。
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 言えません。英文が示すのは「申立てをしなければ決定は維持される」です。申立てをした後の結果は書かれていません。
 
@@ -25,7 +23,17 @@ Unless the applicant files an appeal, the decision will stand. この一文か�
 
 [中央大学法学部の英語対策](https://kurodaschool.jp/specialty/chuo-hogaku-eigo/) ／ [中央大学の入試要項（大学公式）](https://www.chuo-u.ac.jp/connect/admission/exam/guide/)
 
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+黒田塾の中央大学専門対策は、志望学部の募集要項と現在の答案を並べ、英語・国語・社会（または文系数学）のどこで失点しているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。
+
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
+
+**45分の無料「受験戦略診断」**
+
+志望校の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
+
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-chuo-strategy&source=site#consultation-flow)
 
 ## 中央大学を目指す受験生の課題
 
@@ -548,3 +556,24 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 | 中央大学 法学部 法律学科 5学部共通選抜 3教科型（2026年度） | MARCH・成成明学・関関同立レベル | **31点** | 494位／595方式 | 倍率 12／科目負担 44／受験者層 41／最低点 53／認知度 7 | ★★☆☆☆ 穴場度2 | 実質倍率 約9.35倍（算出）／合格最低点率 66.4%／科目数 3／志願者 1515人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 中央大学の科目別対策・共通テスト・記述添削と無料ツール
+
+学部・方式ごとの配点と出題傾向に合わせて、英語・数学・国語・地歴・小論文を1対1で対策します（大学二次試験の理科は対象外）。
+
+中央大学の関連対策： [中央英語](https://kurodaschool.jp/specialty/chuo-eigo/) ／ [中央数学](https://kurodaschool.jp/specialty/chuo-sugaku/) ／ [MARCH合格コース](https://kurodaschool.jp/online-juku/march/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%A5%E8%A9%A6%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/chuo/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+## 科目別の詳細対策ガイド
+
+[中央大学の国語対策](https://kurodaschool.jp/specialty/chuo-kokugo/)
+
+## 日本史・世界史の詳細対策ガイド
+
+[中央大学の日本史対策](https://kurodaschool.jp/specialty/chuo-nihonshi/)

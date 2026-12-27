@@ -3,11 +3,9 @@ title: "駒澤大学の入試対策｜T方式・S方式の違いと配点の見�
 url: "https://kurodaschool.jp/specialty/komazawa/"
 description: "駒澤大の一般選抜でT方式とS方式を比較。得意科目が指定科目の場合に得点率がどう変わるか、同じ3科目の点数で試算できます。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 駒澤大学の入試対策　T方式・S方式の違いと配点の見方
-
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/komazawa/)
+# 駒澤大学の入試対策 T方式・S方式の違いと配点の見方
 
 ## 駒澤大のT方式とS方式を同じ答案で比べる
 
@@ -17,7 +15,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 指定科目が80点、残る2科目が65点と50点だったとします。配点の違いだけを比べるため、各科目の素点をそのまま使うと、両方式の得点率はどうなりますか。
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 T方式は（80＋65＋50）÷300＝65％。S方式は（160＋65＋50）÷400＝68.75％。指定科目の比重が上がると、この例では3.75ポイント上がります。
 
@@ -25,7 +23,17 @@ T方式は（80＋65＋50）÷300＝65％。S方式は（160＋65＋50）÷400�
 
 [駒澤大学経営学部の対策](https://kurodaschool.jp/specialty/komazawa-keiei/) ／ [駒澤大学の一般選抜（大学公式）](https://www.komazawa-u.ac.jp/exam/information/general.html)
 
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+黒田塾の駒澤大学専門対策は、志望学部の募集要項と現在の答案を並べ、英語・国語・社会（または文系数学）のどこに基礎の穴があるかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。
+
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
+
+**45分の無料「受験戦略診断」**
+
+志望校の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
+
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-komazawa-strategy&source=site#consultation-flow)
 
 ## 駒澤大学を目指す受験生の課題
 

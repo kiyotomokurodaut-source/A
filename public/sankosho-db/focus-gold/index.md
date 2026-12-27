@@ -3,17 +3,9 @@ title: "Focus Gold 数学の使い方｜レベル・順番・失敗｜黒田塾"
 url: "https://kurodaschool.jp/sankosho-db/focus-gold/"
 description: "Focus Gold 数学（新興出版社啓林館）のレベル・対象・用途・併用・代替・順番・よくある失敗を整理。数学・網羅系で共通テスト〜難関大水準を狙う人の判断材料と、黒田塾のオーダーメイド教材との位置づけを解説します。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # Focus Gold 数学の使い方。レベルと順番を間違えない。
-
-[黒田塾の掲載ページ](https://kurodaschool.jp/sankosho-db/focus-gold/)
-
-## フォーカスゴールドを最初から全部解くべき？
-
-まず苦手な単元の例題を3問選び、最初の式を書けるか確認。3問とも止まったら教科書の定義に戻ります。方針が立つなら、間違えた問題にだけ印を付け、翌日もう一度解きます。2次関数なら平方完成の後に定義域まで確認できるかが一つの目安です。
-
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月27日
 
@@ -27,6 +19,12 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 - 対象：学校採用で手元にある人・難関大志望
 - 順番：授業進度に合わせて例題を回す
 - 失敗：青チャートと両方買ってどちらも中途半端になる
+
+## フォーカスゴールドを最初から全部解くべき？
+
+まず苦手な単元の例題を3問選び、最初の式を書けるか確認。3問とも止まったら教科書の定義に戻ります。方針が立つなら、間違えた問題にだけ印を付け、翌日もう一度解きます。2次関数なら平方完成の後に定義域まで確認できるかが一つの目安です。
+
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
 ## Focus Gold 数学の基本情報と位置づけ
 
@@ -124,3 +122,14 @@ Focus Gold 数学の代わりになる本はありますか？
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。代表が一人で学習計画から答案添削まで担当する個人塾「黒田塾」を運営し、累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学（推薦）・医学部・南山中学・難関中学・国際校・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 参考書選びの次に使える無料ツール・志望校別ルート
+
+参考書は「志望校別の順番と終了条件」を決めると迷わず進みます。24分野の印刷用ルートと勉強計画表ツールを無料で使えます。
+
+- [志望校別参考書ルート（24分野・印刷用ガイド）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [共通テスト平均点 2026・2025年度の科目別比較](https://kurodaschool.jp/data/kyotsu-heikinten/) ／ [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [とりあえず塾を探している人へ（45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+現状の整理や学習計画の相談は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8CFocus%20Gold%20%E6%95%B0%E5%AD%A6%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/sankosho-db/focus-gold/%EF%BC%BD)（相談だけでも歓迎・テキストのみ可・原則24時間以内に代表の黒田が直接返信）からどうぞ。

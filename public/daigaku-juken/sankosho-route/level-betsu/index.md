@@ -1,0 +1,14 @@
+---
+title: "志望校別参考書ルート｜日東駒専・MARCH・早慶・旧帝大・東京一工｜黒田塾"
+url: "https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/"
+description: "大学受験の参考書ルートを志望校5区分・24分野と共通テスト向けに掲載。英語、数学、現代文、古文、漢文、地歴公民、理科、情報Ⅰの進め方と、黒田塾のプリントで代用できる範囲を確認できます。"
+updated: "2026-12-27"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
+---
+志望校
+
+科目
+
+## 志望大学群別の対策コース・専門ガイド
+
+[東大合格コース](https://kurodaschool.jp/online-juku/todai/) [東大入試対策](https://kurodaschool.jp/specialty/todai/) [京大合格コース](https://kurodaschool.jp/online-juku/kyodai/) [京大入試対策](https://kurodaschool.jp/specialty/kyodai/) [一橋・東京科学大合格コース](https://kurodaschool.jp/online-juku/ichibashi-titech/) [一橋大入試対策](https://kurodaschool.jp/specialty/hitotsubashi/) [東京科学大入試対策](https://kurodaschool.jp/specialty/tokyo-kagaku/) [医学部合格コース（二次理科除く）](https://kurodaschool.jp/online-juku/igakubu/) [医学部完全対策](https://kurodaschool.jp/specialty/igakubu-juku/) [とりあえず塾を探している人へ](https://kurodaschool.jp/juku/toriaezu-juku/) [早慶合格コース](https://kurodaschool.jp/online-juku/sokei/) [早慶完全対策](https://kurodaschool.jp/specialty/sokei/) [MARCH合格コース](https://kurodaschool.jp/online-juku/march/) [MARCH完全対策](https://kurodaschool.jp/specialty/march/) [関関同立合格コース](https://kurodaschool.jp/online-juku/kankandoritsu/) [成成明学合格コース](https://kurodaschool.jp/online-juku/seiseimeigaku/) [全国47都道府県・地域別ガイド](https://kurodaschool.jp/area/)

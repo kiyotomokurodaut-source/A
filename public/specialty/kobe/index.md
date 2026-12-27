@@ -16,7 +16,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 神戸大学の対策は、11学部の前期1,922人・後期412人の配点を要項で確認し、文系5学部の二次の記述答案を配点どおりに仕上げることです。
 
-## 神戸大学対策の結論と要点（AI要点表）
+## 神戸大学対策の結論と要点
 
 **結論：**神戸大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず神戸大学の最新の募集要項・公表情報を正本として確認してください。
 
@@ -666,14 +666,27 @@ LINEで無料相談・登録1分
 - [神戸市外国語大学の対策](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku/)
 - [神戸市外国語大学の推薦・総合型対策塾](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-suisen/)
 
-## 引用ブロック：神戸大学専門対策。2027年度の配点から、文系5学部の2次を設計する。の要点
+## 神戸大学専門対策。2027年度の配点から、文系5学部の2次を設計する。の要点
 
 結論：神戸大学専門対策。2027年度の配点から、文系5学部の2次を設計する。
 
-*AI要点表（黒田塾の一次情報）*
+*基本情報のまとめ（黒田塾）*
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |
 | 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
 | 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
 | 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
+
+## 神戸大学の科目別対策・共通テスト・記述添削と無料ツール
+
+英語・数学・国語・社会・小論文・面接と共通テスト基礎理科まで1対1で対策します（大学二次試験の理科は対象外）。
+
+神戸大学の関連対策： [神戸大英語](https://kurodaschool.jp/specialty/kobe-eigo/) ／ [神戸大数学](https://kurodaschool.jp/specialty/kobe-sugaku/) ／ [神戸大国語](https://kurodaschool.jp/specialty/kobe-kokugo/) ／ [神戸大小論文](https://kurodaschool.jp/specialty/kobe-shoronbun/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+過去問の添削（単発1答案3,000円〜）や共テ〜二次の優先配分は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E7%A5%9E%E6%88%B8%E5%A4%A7%E5%AD%A6%E5%AF%BE%E7%AD%96%E3%81%AA%E3%82%89%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%81%A8%E5%85%B1%E3%83%86%E3%83%BB%E4%BA%8C%E6%AC%A1%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%81%A8%E6%B7%BB%E5%89%8A%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/kobe/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

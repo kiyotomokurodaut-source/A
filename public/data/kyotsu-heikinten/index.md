@@ -3,13 +3,11 @@ title: "共通テスト平均点 2026・2025年度の科目別比較と前年差
 url: "https://kurodaschool.jp/data/kyotsu-heikinten/"
 description: "大学入試センターの本試験の確定値から、2026年度と2025年度の共通テスト平均点、満点、前年差を比較。英語・数学・国語・理科・地歴公民・情報Ⅰなどの表をCSVとJSONで保存できます。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 共通テストの平均点　2026年度と2025年度を科目別に比較
+# 共通テストの平均点 2026年度と2025年度を科目別に比較
 
-[黒田塾の掲載ページ](https://kurodaschool.jp/data/kyotsu-heikinten/)
-
-黒田塾　2026年12月27日
+黒田塾 2026年12月27日
 
 2026年度の大学入学共通テスト本試験では、**情報Ⅰが56.59点、数学Ⅰ・Aが47.20点、英語リーディングが62.81点**でした。いずれも100点満点です。前年と比べると情報Ⅰは12.67点、数学Ⅰ・Aは6.31点下がり、英語リーディングは5.12点上がりました。
 
@@ -17,7 +15,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 ## 国語・英語・情報Ⅰの平均点
 
-本試験の平均点（点）
+*本試験の平均点（点）*
 
 | 科目満点 | 2025年度 | 2026年度 | 前年差点 |
 | --- | --- | --- | --- |
@@ -30,7 +28,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 ## 数学Ⅰ・A、数学Ⅰ、数学Ⅱ・B・Cの平均点
 
-数学①・数学②の科目別平均点（点）
+*数学①・数学②の科目別平均点（点）*
 
 | 科目満点 | 2025年度 | 2026年度 | 前年差点 |
 | --- | --- | --- | --- |
@@ -42,7 +40,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 ## 物理・化学・生物・地学と理科基礎の平均点
 
-理科の科目別平均点（点）
+*理科の科目別平均点（点）*
 
 | 科目満点 | 2025年度 | 2026年度 | 前年差点 |
 | --- | --- | --- | --- |
@@ -54,7 +52,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 100点満点の物理は13.41点下がり、化学は11.52点上がりました。物理基礎の平均点は9.90点上がっています。物理と物理基礎で配点も選択者も違うため、解いた問題に対応する行を使ってください。
 
-理科基礎の内訳（4範囲から2つを選択、各50点）
+*理科基礎の内訳（4範囲から2つを選択、各50点）*
 
 | 出題範囲満点 | 2025年度 | 2026年度 | 前年差点 |
 | --- | --- | --- | --- |
@@ -67,7 +65,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 ## 地理・日本史・世界史・公共・倫理・政治経済の平均点
 
-地理歴史・公民の科目別平均点（点）
+*地理歴史・公民の科目別平均点（点）*
 
 | 科目満点 | 2025年度 | 2026年度 | 前年差点 |
 | --- | --- | --- | --- |
@@ -78,7 +76,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 | 公共、政治・経済100点満点 | 62.66 | 63.59 | +0.93 |
 | 地理総合／歴史総合／公共100点満点 | 47.15 | 51.73 | +4.58 |
 
-「地理総合／歴史総合／公共」の内訳（3範囲から2つを選択、各50点）
+*「地理総合／歴史総合／公共」の内訳（3範囲から2つを選択、各50点）*
 
 | 出題範囲満点 | 2025年度 | 2026年度 | 前年差点 |
 | --- | --- | --- | --- |
@@ -90,7 +88,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 ## ドイツ語・フランス語・中国語・韓国語の平均点
 
-英語以外の外国語の平均点（点）
+*英語以外の外国語の平均点（点）*
 
 | 科目満点 | 2025年度 | 2026年度 | 前年差点 |
 | --- | --- | --- | --- |
@@ -111,26 +109,43 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 ### 平均点から合格ラインや全国順位は分かる？
 
-平均点だけでは、得点の分布も志望校の受験者の順位も分かりません。たとえば大学が情報Ⅰを100点から25点に換算する方式なら、素点で8点伸びても合否判定に使う点数は2点増えます。志望校の募集要項で科目ごとの換算方法を確認し、[志望校の得点配分を計算](https://kurodaschool.jp/tools/goukaku-haibun/)して、どの科目に時間をかけるかを考えましょう。
+平均点だけでは、得点の分布も志望校の受験者の順位も分かりません。たとえば大学が情報Ⅰを100点から25点に換算する方式なら、素点で8点伸びても合否判定に使う点数は2点増えます。志望校の募集要項で科目ごとの換算方法を確認し、 [志望校の得点配分を計算](https://kurodaschool.jp/tools/goukaku-haibun/)して、どの科目に時間をかけるかを考えましょう。
 
 ### 次の1週間は何を復習する？
 
-時間切れの設問を落ち着いて解けば正解できるなら、次は大問ごとの終了時刻を決めてもう1年分を解きます。時間をかけても解けない場合は、解答の最初の1行を自力で書けるところまで該当単元に戻ります。[共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)を確認してから、[勉強計画表を作成する](https://kurodaschool.jp/tools/benkyo-keikaku/)と、演習と復習を別々に予定に入れられます。
+時間切れの設問を落ち着いて解けば正解できるなら、次は大問ごとの終了時刻を決めてもう1年分を解きます。時間をかけても解けない場合は、解答の最初の1行を自力で書けるところまで該当単元に戻ります。 [共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)を確認してから、 [勉強計画表を作成する](https://kurodaschool.jp/tools/benkyo-keikaku/)と、演習と復習を別々に予定に入れられます。
 
 ## 比較表のダウンロードと出典の書き方
 
 全29行の配点、各年度の平均点、前年差を収録しています。表計算ソフトではCSV、プログラムからの読み込みにはJSONが使えます。
 
-[平均点をCSVで保存](https://kurodaschool.jp/data/kyotsu-heikinten/averages.csv)　[JSONで保存](https://kurodaschool.jp/data/kyotsu-heikinten/averages.json)
+[平均点をCSVで保存](averages.csv) [JSONで保存](averages.json)
 
-出典の記載例　大学入試センター「大学入学共通テスト 実施結果の概要」令和7・8年度より黒田塾が集計。[2025・2026年度の共通テスト平均点比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+出典の記載例 大学入試センター「大学入学共通テスト 実施結果の概要」令和7・8年度より黒田塾が集計。 [2025・2026年度の共通テスト平均点比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
 
 ## 出典・集計方法
 
 大学入試センターの「実施結果の概要」各2ページ目にある本試験の平均点等一覧から、両年度に共通する科目を黒田塾が抽出し、前年差を計算しました。表の数値は100点換算前の公表値で、単位は点です。追試験・再試験の成績、2025年度の旧教育課程の科目、資料内の再掲行は含めていません。
 
-- [2025年度（令和7年度）](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r7/index.html)は2025年1月18日・19日実施。本試験受験者461,505人。[実施結果の概要（2025年2月6日公表、PDF）](https://www.dnc.ac.jp/albums/abm.php?d=733&f=abm00005261.pdf&n=%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6%E5%A4%A7%E5%AD%A6%E5%85%A5%E5%AD%A6%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88_%E5%AE%9F%E6%96%BD%E7%B5%90%E6%9E%9C%E3%81%AE%E6%A6%82%E8%A6%81.pdf#page=2)
+- [2025年度（令和7年度）](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r7/index.html)は2025年1月18日・19日実施。本試験受験者461,505人。 [実施結果の概要（2025年2月6日公表、PDF）](https://www.dnc.ac.jp/albums/abm.php?d=733&f=abm00005261.pdf&n=%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6%E5%A4%A7%E5%AD%A6%E5%85%A5%E5%AD%A6%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88_%E5%AE%9F%E6%96%BD%E7%B5%90%E6%9E%9C%E3%81%AE%E6%A6%82%E8%A6%81.pdf#page=2)
+- [2026年度（令和8年度）](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/index.html)は2026年1月17日・18日実施。本試験受験者463,535人。 [実施結果の概要（2026年2月5日公表、PDF）](https://www.dnc.ac.jp/albums/abm.php?d=2126&f=abm00006108.pdf&n=%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E5%A4%A7%E5%AD%A6%E5%85%A5%E5%AD%A6%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88_%E5%AE%9F%E6%96%BD%E7%B5%90%E6%9E%9C%E3%81%AE%E6%A6%82%E8%A6%81.pdf#page=2)
 
-- [2026年度（令和8年度）](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/index.html)は2026年1月17日・18日実施。本試験受験者463,535人。[実施結果の概要（2026年2月5日公表、PDF）](https://www.dnc.ac.jp/albums/abm.php?d=2126&f=abm00006108.pdf&n=%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E5%A4%A7%E5%AD%A6%E5%85%A5%E5%AD%A6%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88_%E5%AE%9F%E6%96%BD%E7%B5%90%E6%9E%9C%E3%81%AE%E6%A6%82%E8%A6%81.pdf#page=2)
+この表は過去2回の結果を比べるためのものです。次回の受験準備には [2027年度共通テストの日程と出願情報](https://kurodaschool.jp/data/kyotsu-test-2027/)をご覧ください。
 
-この表は過去2回の結果を比べるためのものです。次回の受験準備には[2027年度共通テストの日程と出願情報](https://kurodaschool.jp/data/kyotsu-test-2027/)をご覧ください。
+## 次に試すこと
+
+自分の答案と平均点を見比べたら、間違えた問題を解き直す時間を確保しましょう。
+
+[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/) [2027年度の日程と難易度予想](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/) [45分の無料相談の流れ](https://kurodaschool.jp/contact/)
+
+## 志望大学群別の対策コース・専門ガイド
+
+計画や数値が見えたら、志望大学群ごとの配点と個別指導の進め方も確認できます。
+
+[東大合格コース](https://kurodaschool.jp/online-juku/todai/) [東大入試対策](https://kurodaschool.jp/specialty/todai/) [京大合格コース](https://kurodaschool.jp/online-juku/kyodai/) [京大入試対策](https://kurodaschool.jp/specialty/kyodai/) [一橋・東京科学大合格コース](https://kurodaschool.jp/online-juku/ichibashi-titech/) [一橋大入試対策](https://kurodaschool.jp/specialty/hitotsubashi/) [東京科学大入試対策](https://kurodaschool.jp/specialty/tokyo-kagaku/) [医学部合格コース（二次理科除く）](https://kurodaschool.jp/online-juku/igakubu/) [医学部完全対策](https://kurodaschool.jp/specialty/igakubu-juku/) [とりあえず塾を探している人へ](https://kurodaschool.jp/juku/toriaezu-juku/) [早慶合格コース](https://kurodaschool.jp/online-juku/sokei/) [早慶完全対策](https://kurodaschool.jp/specialty/sokei/) [MARCH合格コース](https://kurodaschool.jp/online-juku/march/) [MARCH完全対策](https://kurodaschool.jp/specialty/march/) [関関同立合格コース](https://kurodaschool.jp/online-juku/kankandoritsu/) [成成明学合格コース](https://kurodaschool.jp/online-juku/seiseimeigaku/) [全国47都道府県・地域別ガイド](https://kurodaschool.jp/area/)
+
+## 共通テスト全教科の対策ページ（英語・数学・国語・社会・理科基礎・情報Ⅰ）
+
+平均点の推移を確認したら、各教科の時間配分と大問別の解き方をあわせて確認できます。
+
+[共通テスト12科目一覧](https://kurodaschool.jp/kyotsu/) [英語](https://kurodaschool.jp/kyotsu/eigo/) [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) [現代文](https://kurodaschool.jp/kyotsu/gendaibun/) [古文](https://kurodaschool.jp/kyotsu/kobun/) [漢文](https://kurodaschool.jp/kyotsu/kanbun/) [日本史](https://kurodaschool.jp/kyotsu/nihonshi/) [世界史](https://kurodaschool.jp/kyotsu/sekaishi/) [地理](https://kurodaschool.jp/kyotsu/chiri/) [公共・倫理](https://kurodaschool.jp/kyotsu/rinri/) [公共・政治経済](https://kurodaschool.jp/kyotsu/seikei/) [理科](https://kurodaschool.jp/kyotsu/rika/) [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) [情報Ⅰ](https://kurodaschool.jp/kyotsu/joho/) [共テ科目別対策](https://kurodaschool.jp/kyotsu-taisaku/) [共テ大問別攻略](https://kurodaschool.jp/kyotsu-daimon/) [国公立二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/)

@@ -20,9 +20,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 順番：単語・文法・長文の基礎が固まった後の仕上げ
 - 失敗：基礎不足のまま取り組み、解説の日本語だけ追う。技術の名前を覚えて満足する
 
-## 引用ブロック：英文解釈の技術100の使い方の要点
+## 英文解釈の技術100の使い方の要点
 
-*AI要点表（黒田塾の整理）*
+*要点の整理（黒田塾）*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -171,3 +171,14 @@ LINEで無料相談・登録1分
 - [やっておきたい英語長文700の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/yatteokitai-700/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 参考書選びの次に使える無料ツール・志望校別ルート
+
+参考書は「志望校別の順番と終了条件」を決めると迷わず進みます。24分野の印刷用ルートと勉強計画表ツールを無料で使えます。
+
+- [志望校別参考書ルート（24分野・印刷用ガイド）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [共通テスト平均点 2026・2025年度の科目別比較](https://kurodaschool.jp/data/kyotsu-heikinten/) ／ [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [とりあえず塾を探している人へ（45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+現状の整理や学習計画の相談は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E8%8B%B1%E6%96%87%E8%A7%A3%E9%87%88%E3%81%AE%E6%8A%80%E8%A1%93100%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/sankosho-db/gijutsu-100/%EF%BC%BD)（相談だけでも歓迎・テキストのみ可・原則24時間以内に代表の黒田が直接返信）からどうぞ。

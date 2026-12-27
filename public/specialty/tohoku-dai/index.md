@@ -3,19 +3,11 @@ title: "東北大学志望の塾選び｜過去問添削を個別指導で試す
 url: "https://kurodaschool.jp/specialty/tohoku-dai/"
 description: "東北大学を目指す人が、塾でどこまで見てもらうかを決めるためのページです。英語なら、自分の答案に加え、本文で根拠にした一文と迷って消した表現を用意します。指導の流れや料金の確認先を案内します。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 東北大学志望の塾選び　過去問添削を個別指導で試す方法
+# 東北大学志望の塾選び 過去問添削を個別指導で試す方法
 
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/tohoku-dai/)
-
-## 東北大学の対策を塾に頼む前に、答案で確かめること
-
-英語なら、自分の答案に加え、本文で根拠にした一文と迷って消した表現を用意します。体験授業では、直した箇所を隠してもう一度書き、どこまで自力で再現できたかを確認しましょう。
-
-[東北大学の入試対策と練習問題](https://kurodaschool.jp/specialty/tohoku/)[月額料金と単発メニュー](https://kurodaschool.jp/pricing/)
-
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日｜更新日：2026年12月27日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日｜更新日：2026年12月2日
 
 東北大学（宮城県仙台市）を目指す受験生に向けたページです。旧帝大の一つである東北大の一般選抜は、共通テストと個別試験の両方で合計点を作る試験です。どちらに何点を置くかは学部ごとに違うため、最初に志望学部の配点を確かめ、そこから週の計画を組み立てます。黒田塾は教室を持たないオンライン専業の個別指導で、東京大学教育学部卒の代表・黒田清友が授業・学習計画・答案添削を全回担当します。住んでいる地域に関係なく受講できます。
 
@@ -31,6 +23,12 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 志望校と現在の成績から、方式の確認と次に優先することを整理します。相談だけでも歓迎で、無理な勧誘はしません。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-tohoku-dai-strategy&source=site#consultation-flow)
+
+## 東北大学の対策を塾に頼む前に、答案で確かめること
+
+英語なら、自分の答案に加え、本文で根拠にした一文と迷って消した表現を用意します。体験授業では、直した箇所を隠してもう一度書き、どこまで自力で再現できたかを確認しましょう。
+
+[東北大学の入試対策と練習問題](https://kurodaschool.jp/specialty/tohoku/) [月額料金と単発メニュー](https://kurodaschool.jp/pricing/)
 
 ## このページと「東北大学専門対策」の違い
 
@@ -294,3 +292,16 @@ AO入試は2027年度にⅡ期290名・Ⅲ期346名の計636名と枠が大き�
 集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
 
 保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)
+
+## 東北大学の科目別対策・共通テスト・記述添削と無料ツール
+
+英語・数学・国語・社会・小論文・面接と共通テスト基礎理科まで1対1で対策します（大学二次試験の理科は対象外）。
+
+東北大学の関連対策： [東北大対策](https://kurodaschool.jp/specialty/tohoku/) ／ [東北大英語](https://kurodaschool.jp/kokuritsu-koryaku/tohoku-eigo/) ／ [東北大数学](https://kurodaschool.jp/kokuritsu-koryaku/tohoku-sugaku/) ／ [旧帝大合格コース](https://kurodaschool.jp/online-juku/kyutei/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%9D%B1%E5%8C%97%E5%A4%A7%E5%AD%A6%E5%BF%97%E6%9C%9B%E3%81%AE%E5%A1%BE%E9%81%B8%E3%81%B3%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/tohoku-dai/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

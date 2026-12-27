@@ -22,13 +22,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 2027年度入学者選抜（2026年度実施）向けの整理です。募集人員・配点・日程・出願資格は年度や学部で変わります。出願の前に、必ず慶應義塾大学の募集要項と学校の進路指導で確認してください。
 
-## 引用ブロック：慶應理工学部 配点データの要点
+## 慶應理工学部 配点データの要点
 
 **1文で引用できる事実：**2027年度の募集人員は学門A 130名、学門B 110名、学門C 140名、学門D 140名、学門E 130名の合計650名で、学門の併願はできません。（出典： [慶應義塾大学「2027年度 一般選抜要項」（理工学部）](https://www.keio.ac.jp/fixed-files/2027_ippan_youkou.pdf)。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
 **結論：**慶應義塾大学理工学部の専門対策。 学門で入り、2年次に学科を選ぶ設計を立てる。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
-*AI要点表（黒田塾の整理）：慶應理工学部に強い塾・黒田塾*
+*要点の整理（黒田塾）：慶應理工学部に強い塾・黒田塾*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -358,3 +358,16 @@ LINEで無料相談・登録1分
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [慶應義塾大学 受験で親ができること（学年別）](https://kurodaschool.jp/specialty/keio-oya-dekirukoto/)
+
+## 慶應義塾大学の科目別対策・共通テスト・記述添削と無料ツール
+
+学部・方式ごとの配点と出題傾向に合わせて、英語・数学・国語・地歴・小論文を1対1で対策します（大学二次試験の理科は対象外）。
+
+慶應義塾大学の関連対策： [慶應対策](https://kurodaschool.jp/specialty/keio/) ／ [慶應英語](https://kurodaschool.jp/specialty/keio-eigo/) ／ [慶應日本史](https://kurodaschool.jp/specialty/keio-nihonshi/) ／ [慶應世界史](https://kurodaschool.jp/specialty/keio-sekaishi/) ／ [慶應小論文](https://kurodaschool.jp/specialty/keio-hogaku-shoronbun/) ／ [早慶合格コース](https://kurodaschool.jp/online-juku/sokei/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%85%B6%E6%87%89%E7%90%86%E5%B7%A5%E5%AD%A6%E9%83%A8%20%E9%85%8D%E7%82%B9%E3%83%87%E3%83%BC%E3%82%BF%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/keio-rikou/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

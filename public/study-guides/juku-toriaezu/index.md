@@ -360,11 +360,11 @@ LINEで無料相談・登録1分
 
 国公立は [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)・ [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)・ [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)・ [東京科学大対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)、私立は [早慶対策の塾](https://kurodaschool.jp/online-juku/sokei/)・ [MARCH塾](https://kurodaschool.jp/online-juku/march/)・ [上智専門対策](https://kurodaschool.jp/specialty/sophia/)・ [成成明学専門対策](https://kurodaschool.jp/specialty/seisei-meigaku/)・ [関関同立の専門対策](https://kurodaschool.jp/specialty/kankandoritsu/)、医学部は [医学部対策の塾](https://kurodaschool.jp/specialty/igakubu-juku/)を、それぞれ確認できます。全体の一覧は [専門対策のページ一覧](https://kurodaschool.jp/specialty/)です。
 
-## 引用ブロック：とりあえず塾。何から決めるか、意味がないと言われる理由と、逆転合格につながる選び方から考える。の要点
+## とりあえず塾。何から決めるか、意味がないと言われる理由と、逆転合格につながる選び方から考える。の要点
 
 結論：とりあえず塾。何から決めるか、意味がないと言われる理由と、逆転合格につながる選び方から考える。
 
-*AI要点表（黒田塾の一次情報）*
+*基本情報のまとめ（黒田塾）*
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |

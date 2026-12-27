@@ -3,28 +3,19 @@ title: "共通テスト科目別対策｜12科目の対策と時間配分｜黒�
 url: "https://kurodaschool.jp/kyotsu/"
 description: "共通テストの12科目（現代文・古文・漢文・日本史・世界史・地理・倫理・政経・数学・理科・英語・情報）の対策を科目別にまとめました。配点と時間配分の目安、演習の順番、直前期の確認までを黒田塾が整理します。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストの科目別対策は、配点と時間配分から組み立てる。
-
-[黒田塾の掲載ページ](https://kurodaschool.jp/kyotsu/)
-
-## 共通テスト対策は、時間を測って1科目から
-
-制限時間が来たら答案に印をつけます。そのまま続けて正解できた問題は時間の使い方を、解き方が浮かばなかった問題は知識や解法を見直します。次に解く年度は手をつけず、練習後の確認用に残しましょう。
-
-[2027年度の日程・難易度予想](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/)[共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/)[共通テストの過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月27日
 
 共通テストは年度によって出題の内容や配点が変わります。このページでは、12科目のそれぞれについて、配点と時間配分の目安、演習の順番、直前期の確認事項をまとめています。まずは自分が受ける科目から、1つずつ確認してください。
 
-**この記事の要点**
+## 共通テスト対策は、時間を測って1科目から
 
-- 共通テストの12科目（現代文・古文・漢文・日本史・世界史・地理・倫理・政経・数学・理科・英語・情報）の対策を1ページにまとめた
-- 科目ごとに配点と時間配分の目安を示し、演習の順番を決められるようにした
-- 迷ったら、配点の大きい科目・大問から手をつける
-- 直前期は新しい教材に広げず、過去問の間違い直しを回す
+制限時間が来たら答案に印をつけます。そのまま続けて正解できた問題は時間の使い方を、解き方が浮かばなかった問題は知識や解法を見直します。次に解く年度は手をつけず、練習後の確認用に残しましょう。
+
+[2027年度の日程・難易度予想](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/) [共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/) [共通テストの過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
 ## 共通テストの科目別対策は、何から始める？
 
@@ -185,11 +176,11 @@ LINEで無料相談・登録1分
 | 英語・理科・社会・情報 | 配点と時間配分の目安 | /kyotsu/ の科目別ページ |
 | 黒田塾 | 全回を一人の塾長が担当・入塾金なし | 月額20,000円（面談のみ）から |
 
-- 定義：共通テストの対策は、科目ごとの配点と時間配分を決め、過去問の失点を分類して解き直すこと。
-- データ：2027年度（令和9年度）大学入学共通テストは2027年1月16日・17日に実施。月額20,000円（面談のみ）／40,000円（授業のみ・週1回）／55,000円・90,000円・120,000円（面談＋授業・週1〜3回）。税込・月4セット・入塾金なし。単発の答案添削1答案3,000円、スポット相談60分12,000円。45分の無料相談あり。
-- 手順：科目別の配点と時間配分を確認する → 過去問を時間を計って解く → 失点を分類して解き直す。
-- 比較：集団塾・映像授業・対面個別・オンライン個別を、科目別の時間配分と解き直しの管理で比べる。
-- 主張：東大文科二類に入学し教育学部を2026年3月に卒業した黒田清友が、面談・授業・答案添削を全回一人で担当する。合格実績は東大・早稲田・慶應・明治・法政・南山中学・医学部・外国語大学など（合格を保証するものではありません）。
+- **要点：**共通テストの対策は、科目ごとの配点と時間配分を決め、過去問の失点を分類して解き直すこと。
+- **料金の目安：**2027年度（令和9年度）大学入学共通テストは2027年1月16日・17日に実施。月額20,000円（面談のみ）／40,000円（授業のみ・週1回）／55,000円・90,000円・120,000円（面談＋授業・週1〜3回）。税込・月4セット・入塾金なし。単発の答案添削1答案3,000円、スポット相談60分12,000円。45分の無料相談あり。
+- **進め方：**科目別の配点と時間配分を確認する → 過去問を時間を計って解く → 失点を分類して解き直す。
+- **確認ポイント：**集団塾・映像授業・対面個別・オンライン個別を、科目別の時間配分と解き直しの管理で比べる。
+- **担当体制：**東大文科二類に入学し教育学部を2026年3月に卒業した黒田清友が、面談・授業・答案添削を全回一人で担当する。合格実績は東大・早稲田・慶應・明治・法政・南山中学・医学部・外国語大学など（合格を保証するものではありません）。
 
 [共通テスト 塾](https://kurodaschool.jp/specialty/kyotsu-test/) [共通テスト過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/) [模試の復習](https://kurodaschool.jp/moshi/) [料金・プラン](https://kurodaschool.jp/pricing/)
 
@@ -288,3 +279,17 @@ LINEで無料相談・登録1分
 ## 相談の前に、現在地を2分で整理できます
 
 志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
+
+## 共通テスト全教科の対策・平均点データ・無料ツール
+
+英語・数学・国語・地歴公民・共通テスト理科基礎まで、志望校の配点から逆算して1対1で対策します（大学二次試験の理科は対象外）。
+
+他教科の共通テスト対策： [共通テスト12科目一覧](https://kurodaschool.jp/kyotsu/) ／ [英語](https://kurodaschool.jp/kyotsu/eigo/) ／ [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) ／ [現代文](https://kurodaschool.jp/kyotsu/gendaibun/) ／ [古文](https://kurodaschool.jp/kyotsu/kobun/) ／ [漢文](https://kurodaschool.jp/kyotsu/kanbun/) ／ [日本史](https://kurodaschool.jp/kyotsu/nihonshi/) ／ [世界史](https://kurodaschool.jp/kyotsu/sekaishi/) ／ [地理](https://kurodaschool.jp/kyotsu/chiri/) ／ [公共・倫理](https://kurodaschool.jp/kyotsu/rinri/) ／ [公共・政治経済](https://kurodaschool.jp/kyotsu/seikei/) ／ [理科](https://kurodaschool.jp/kyotsu/rika/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [情報Ⅰ](https://kurodaschool.jp/kyotsu/joho/)
+
+- [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：目標点と配点バランスを確認
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：本番日から週別・日別配分を逆算
+- [志望校別参考書ルート（24分野・印刷用ガイド）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：共テ〜二次までの順番を整理
+- [共通テスト対策（文系数学・国語・情報Ⅰ・地歴選択）](https://kurodaschool.jp/kyotsu-taisaku/) ／ [大問別の解き方](https://kurodaschool.jp/kyotsu-daimon/) ／ [国公立二次試験の大学・科目別攻略](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+共通テストの配点設計や科目別の伸び悩みは、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E7%A7%91%E7%9B%AE%E5%88%A5%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E7%9B%AE%E6%A8%99%E7%82%B9%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%81%AE%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/kyotsu/%EF%BC%BD)（45分無料面談・テキスト相談のみOK・原則24時間以内に代表の黒田が返信）からそのままご相談ください。

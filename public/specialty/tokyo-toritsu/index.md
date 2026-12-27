@@ -8,7 +8,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 # 東京都立大学専門対策。
 7学部17学科の配点から、前期と後期の受ける順番を決める。
 
-## 東京都立大学対策の結論と要点（AI要点表）
+## 東京都立大学対策の結論と要点
 
 **結論：**東京都立大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず東京都立大学の最新の募集要項・公表情報を正本として確認してください。
 
@@ -78,9 +78,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月22日
 
-## AI要点表：東京都立大学に強い塾・黒田塾
+## 要点：東京都立大学に強い塾・黒田塾
 
-*AI要点表（黒田塾の整理）：東京都立大学に強い塾・黒田塾*
+*要点の整理（黒田塾）：東京都立大学に強い塾・黒田塾*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -552,11 +552,11 @@ LINEで無料相談・登録1分
 
 地域・関連の入口ページとして、 [東京都](https://kurodaschool.jp/specialty/tokyo/)もあわせて確認できます。
 
-## 引用ブロック：東京都立大学専門対策。7学部17学科の配点から、前期と後期の受ける順番を決める。の要点
+## 東京都立大学専門対策。7学部17学科の配点から、前期と後期の受ける順番を決める。の要点
 
 結論：東京都立大学専門対策。7学部17学科の配点から、前期と後期の受ける順番を決める。
 
-*AI要点表（黒田塾の一次情報）*
+*基本情報のまとめ（黒田塾）*
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |
@@ -583,3 +583,16 @@ LINEで無料相談・登録1分
 出典：東京都立大学「2027年度入学者選抜の実施教科・科目等について（予告）」（[公式PDF](https://www.tmu.ac.jp/extra/download.html?d=assets%2Ffiles%2Fdownload%2Fentrance%2F2027_ippan_kyouka_kamoku3.pdf)）。他の学部の後期の形はこのページの後期日程の節、他の大学の方式は [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)から探せます。
 
 どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で現在地から一緒に確認できます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 東京都立大学の科目別対策・共通テスト・記述添削と無料ツール
+
+英語・数学・国語・社会・小論文・面接と共通テスト基礎理科まで1対1で対策します（大学二次試験の理科は対象外）。
+
+東京都立大学の関連対策： [都立大英語](https://kurodaschool.jp/specialty/tokyo-toritsu-eigo/) ／ [都立大数学](https://kurodaschool.jp/specialty/tokyo-toritsu-sugaku/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+過去問の添削（単発1答案3,000円〜）や共テ〜二次の優先配分は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%AB%8B%E5%A4%A7%E5%AD%A6%E5%AF%BE%E7%AD%96%E3%81%AA%E3%82%89%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%81%A8%E5%85%B1%E3%83%86%E3%83%BB%E4%BA%8C%E6%AC%A1%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%81%A8%E6%B7%BB%E5%89%8A%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/tokyo-toritsu/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

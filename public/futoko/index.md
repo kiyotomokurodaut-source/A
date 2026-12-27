@@ -23,9 +23,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 出席扱い（小中学校）や単位（高校）の条件は学校・自治体ごとに違う。確認先を先に決める
 - 医療やカウンセリングの代わりではない。学習計画と授業、受験の設計を担当する
 
-## 引用ブロック：不登校の子のオンライン塾の要点
+## 不登校の子のオンライン塾の要点
 
-*AI要点表（黒田塾の整理）*
+*要点の整理（黒田塾）*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -360,3 +360,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
   - [不登校の小学生の勉強](https://kurodaschool.jp/study-guides/futoko-shogakusei-benkyo/)
   - [通信制高校の仕組みと選び方](https://kurodaschool.jp/study-guides/tsushinsei-gakkou-erabi/)
   - [定時制高校という選択肢](https://kurodaschool.jp/study-guides/futoko-teijisei-koukou/)
+
+## 学習支援の範囲・料金の透明性と安心して相談できる入口
+
+黒田塾は学習支援・個別指導の範囲でお子さまのペースに合わせた勉強計画と1対1指導を行います（医療・診断・療育などの専門対応や結果の保証は行っていません）。入塾金0円・季節講習の別建てなしで、通話が負担な場合はLINEのテキスト相談のみでも歓迎しています。
+
+  - [不登校の生徒の学習支援](https://kurodaschool.jp/futoko/) ／ [発達特性のある生徒の学習支援](https://kurodaschool.jp/hattatsu/) ／ [不登校オンライン個別指導](https://kurodaschool.jp/online-juku/futoko/)
+  - [料金・プラン（月額20,000円〜120,000円・税込・月4セット／体験授業60分3,000円）](https://kurodaschool.jp/pricing/)
+  - [入塾を迷っている段階での45分無料相談の使い方](https://kurodaschool.jp/juku/toriaezu-juku/) ／ [保護者の方へ](https://kurodaschool.jp/for-parents/)
+
+無理な勧誘はありません。現状の整理だけでも、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%B8%8D%E7%99%BB%E6%A0%A1%E3%81%AE%E5%AD%90%E3%81%AE%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E3%81%8A%E5%AD%90%E3%81%95%E3%81%BE%E3%81%AE%E5%AD%A6%E5%B9%B4%E3%81%A8%E4%BB%8A%E3%81%AE%E5%AD%A6%E7%BF%92%E7%8A%B6%E6%B3%81%E3%83%BB%E8%B2%A0%E6%8B%85%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E7%9B%B8%E8%AB%87%E3%81%AE%E3%81%BF%E5%B8%8C%E6%9C%9B%E3%82%82%E5%8F%AF%EF%BC%89%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/futoko/%EF%BC%BD)（45分無料面談・テキスト相談のみOK・原則24時間以内に代表の黒田が直接返信）からご相談ください。

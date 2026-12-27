@@ -3,11 +3,9 @@ title: "立教大学の入試対策｜英語の扱いと文学部の現代文の
 url: "https://kurodaschool.jp/specialty/rikkyo/"
 description: "立教大で英語資格・検定試験などの利用方法を確認した後、国語はどう復習するか。文学部志望者に向け、本文と選択肢の条件を照合する評論の例題を掲載。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 立教大学の入試対策　英語の扱いと文学部の現代文の勉強法
-
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/rikkyo/)
+# 立教大学の入試対策 英語の扱いと文学部の現代文の勉強法
 
 ## 立教大の国語対策で、選択肢から消えた条件を見つける
 
@@ -17,7 +15,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 本文は「記録は、作成された背景を知って初めて、当時の社会を理解する手がかりとなる」。選択肢は「記録が多ければ、それだけで当時の社会を理解できる」。どこを直すと本文に合いますか。
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 「記録が作られた背景を知ることで、当時の社会を理解する手がかりが得られる」と直せます。記録の量についての主張は本文にありません。
 
@@ -25,7 +23,17 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 [立教大学文学部の対策](https://kurodaschool.jp/specialty/rikkyo-bungaku/) ／ [立教大学の入試要項（大学公式）](https://www.rikkyo.ac.jp/admissions/undergraduate/generalguideline/)
 
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+黒田塾の立教大学専門対策は、志望校の出題形式と現在の答案を並べ、現代文・古文・漢文のどこで失点しているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、読解の手順の確認から記述答案の添削までを直接担当する個別指導です。
+
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
+
+**45分の無料「受験戦略診断」**
+
+志望校の形式と現在の状況を整理し、立教大学対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
+
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-rikkyo-strategy&source=site#consultation-flow)
 
 ## 立教大学を目指す受験生の課題
 
@@ -481,3 +489,24 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 | 立教大学 コミュニティ福祉学部 一般選抜（学部合計）（2026年度） | MARCH・成成明学・関関同立レベル | **32点** | 489位／595方式 | 倍率 51／科目負担 44／受験者層 —／最低点 —／認知度 1 | ★★☆☆☆ 穴場度2 | 実質倍率 約4.5倍（算出）／科目数 3／志願者 4423人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 立教大学の科目別対策・共通テスト・記述添削と無料ツール
+
+学部・方式ごとの配点と出題傾向に合わせて、英語・数学・国語・地歴・小論文を1対1で対策します（大学二次試験の理科は対象外）。
+
+立教大学の関連対策： [立教英語](https://kurodaschool.jp/specialty/rikkyo-eigo/) ／ [MARCH合格コース](https://kurodaschool.jp/online-juku/march/) ／ [MARCH完全対策](https://kurodaschool.jp/specialty/march/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%A5%E8%A9%A6%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/rikkyo/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+## 科目別の詳細対策ガイド
+
+[立教大学の国語対策](https://kurodaschool.jp/specialty/rikkyo-kokugo/)
+
+## 日本史・世界史の詳細対策ガイド
+
+[立教大学の日本史対策](https://kurodaschool.jp/specialty/rikkyo-nihonshi/)

@@ -3709,3 +3709,9 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 残WARN #110（重量6ページ: /online-juku/sokei/ 230KB・/online-juku/todai/ 228KB・/study-guides/ 225KB・/specialty/sophia/ 220KB・/faq/ 216KB・/juku/ 216KB）: 原因は本文量＋JSON-LD（/faq/ は FAQPage JSON-LD が約58KB）、共通CSS site-r13 42.9KBは既にほぼ最小。コメント除去・CSS/JSの追加圧縮で得られるのは数KBで、表示内容を損なわずに220KB以下にするのは困難のため未着手。調査中に r397統合の副作用で17ページの `<footer>` が二重・未閉じ（/online-juku/sokei/ は重複フッター断片あり）を確認（未修正・次弾候補）。
 - 禁止事項チェック: 勤務先4塾名0・旧価格0・Review/AggregateRating 0・住所電話の構造化0・在学中誤記0・「第◯弾」0。
 - 変更: 32ページのtitle＋28ハブ＋7柱＋14ページの文修正、build.py（_s101_qa・llms.txt）、生成物（sitemap・llms.txt・facts.json・feed・md）、tools/s101_*.py 3本。push は未実施（承認制・Netlifyクレジット残25%）。
+
+## 2026-12-27 Gemini Step1-19 一括改善の統合（Muse）
+- Gemini 作成の SEO・MEO・AIO 改善パッケージ（Step 1〜19）を origin/main 1a6b70b5d を土台に適用し、検証のうえ本人の指示で1回 push に含める。
+- 検証: ga4_r28.py 不足0・重複0、build.py --check 全パス、llms.txt 49,940 bytes（50KB未満）、禁止事項スキャン追加分は否定文のみ、料金は /pricing/ 正本どおり、支払い方法は未記載を維持。
+- sitemap 3,056 URL（新規45ページ: 科目別専門ページ44＋/juku/toriaezu-juku/）。
+- 未公開キュー r552〜r557 は Gemini 側の配線と競合するため今回は統合せず別途扱い。

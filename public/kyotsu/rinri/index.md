@@ -18,9 +18,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 思想家は「誰が・何を主張したか」をセットで覚え、似た思想の違いを対比する
 - 過去問は60分で解き、分野別の失点を記録して暗記の回転数を決める
 
-## 引用ブロック：共通テスト公共・倫理対策の要点
+## 共通テスト公共・倫理対策の要点
 
-*AI要点表（黒田塾の整理）*
+*要点の整理（黒田塾）*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -180,3 +180,17 @@ LINEで無料相談・登録1分
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
 
 自分の現在地から順番を決めたい場合は、 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-rinri)ところから始めてください。結果をもとに、公式LINEで無料相談・相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。
+
+## 共通テスト全教科の対策・平均点データ・無料ツール
+
+英語・数学・国語・地歴公民・共通テスト理科基礎まで、志望校の配点から逆算して1対1で対策します（大学二次試験の理科は対象外）。
+
+他教科の共通テスト対策： [共通テスト12科目一覧](https://kurodaschool.jp/kyotsu/) ／ [英語](https://kurodaschool.jp/kyotsu/eigo/) ／ [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) ／ [現代文](https://kurodaschool.jp/kyotsu/gendaibun/) ／ [古文](https://kurodaschool.jp/kyotsu/kobun/) ／ [漢文](https://kurodaschool.jp/kyotsu/kanbun/) ／ [日本史](https://kurodaschool.jp/kyotsu/nihonshi/) ／ [世界史](https://kurodaschool.jp/kyotsu/sekaishi/) ／ [地理](https://kurodaschool.jp/kyotsu/chiri/) ／ [公共・倫理](https://kurodaschool.jp/kyotsu/rinri/) ／ [公共・政治経済](https://kurodaschool.jp/kyotsu/seikei/) ／ [理科](https://kurodaschool.jp/kyotsu/rika/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [情報Ⅰ](https://kurodaschool.jp/kyotsu/joho/)
+
+- [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：目標点と配点バランスを確認
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：本番日から週別・日別配分を逆算
+- [志望校別参考書ルート（24分野・印刷用ガイド）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：共テ〜二次までの順番を整理
+- [共通テスト対策（文系数学・国語・情報Ⅰ・地歴選択）](https://kurodaschool.jp/kyotsu-taisaku/) ／ [大問別の解き方](https://kurodaschool.jp/kyotsu-daimon/) ／ [国公立二次試験の大学・科目別攻略](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+共通テストの配点設計や科目別の伸び悩みは、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%85%AC%E5%85%B1%E3%83%BB%E5%80%AB%E7%90%86%E3%81%AE%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E7%9B%AE%E6%A8%99%E7%82%B9%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%81%AE%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/kyotsu/rinri/%EF%BC%BD)（45分無料面談・テキスト相談のみOK・原則24時間以内に代表の黒田が返信）からそのままご相談ください。

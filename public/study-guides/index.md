@@ -3,19 +3,20 @@ title: "受験勉強ガイド｜判断・計画・科目別の無料ガイド500
 url: "https://kurodaschool.jp/study-guides/"
 description: "受験勉強ガイドなら黒田塾。東大卒の塾長が書いた英語・数学の例題、模試復習、週間計画、塾選びの無料ガイドを一覧化。登録不要で読め、今の悩みに合う練習と記録シートを探せます。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 無料の受験勉強ガイドを、困りごとから探す
 
-[黒田塾の掲載ページ](https://kurodaschool.jp/study-guides/)
+英語・数学の例題、答案の直し方、週間計画、塾選びをまとめています。まず今の困りごとに合う一つを読み、例題や記入シートで自分の状況を確かめてください。本文は会員登録・LINE登録なしで読めます。
+
+[志望校別の参考書ルートを見る →](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+日東駒専・MARCH・早慶・旧帝大・東京一工の5区分で、市販書の順番と黒田塾のプリントで省ける範囲を確認できます。
 
 ## 毎日の勉強量と、過去問を解く順番を決める
 
 「学校のある日は2時間しか取れない」「週末に過去問を解くと復習まで終わらない」。そんなときは、まず一週間だけ試せる時間割を作ってみましょう。
 
-[平日2時間の週間計画例](https://kurodaschool.jp/study-guides/heijitsu-2jikan-keikaku/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)[共通テストの過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/)[共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
-
-英語・数学の例題、答案の直し方、週間計画、塾選びをまとめています。まず今の困りごとに合う一つを読み、例題や記入シートで自分の状況を確かめてください。本文は会員登録・LINE登録なしで読めます。
+[平日2時間の週間計画例](https://kurodaschool.jp/study-guides/heijitsu-2jikan-keikaku/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/) [共通テストの過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/) [共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
 
 キーワード分類
 

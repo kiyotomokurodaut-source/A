@@ -3,11 +3,11 @@ title: "一橋大学の入試対策｜一橋数学の整数問題と記述のコ
 url: "https://kurodaschool.jp/specialty/hitotsubashi/"
 description: "一橋大の数学で整数解を漏れなく調べる手順を、経済学部志望者向けの例題で解説。因数分解の後に負の約数を調べる理由と検算方法が分かります。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 一橋大学の入試対策　一橋数学の整数問題と記述のコツ
+# 一橋大学の入試対策 一橋数学の整数問題と記述のコツ
 
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/hitotsubashi/)
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
 
 ## 一橋数学の整数問題で、正の整数解を漏らさず求める
 
@@ -17,7 +17,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 xy−4x−4y＝−10 を満たす正の整数の組(x, y)をすべて求めてください。順序の異なる組も区別します。
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 両辺に16を加えると(x−4)(y−4)＝6です。両因数が正のときは(5,10)、(6,7)、(7,6)、(10,5)。両因数が負のときは(1,2)、(2,1)も得られ、計6組です。
 
@@ -25,7 +25,13 @@ xとyが正でも、x−4とy−4は−3まで取れます。負の約数の組�
 
 [一橋大学経済学部の対策](https://kurodaschool.jp/specialty/hitotsubashi-keizai/) ／ [一橋大学の令和8年度出題意図等（大学公式）](https://juken.hit-u.ac.jp/admission/info/ito_26.html)
 
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+**45分の無料「一橋大・配点診断」**
+
+志望学部の配点表と、いま持っている答案を並べ、4教科のどこから手をつけるかを決めます。答案1通と模試の結果があれば足ります。通話が苦手な場合はテキストだけでも実施できます。
+
+[一橋大・配点診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-hitotsubashi-strategy&source=site#consultation-flow)
 
 ## 一橋大学を目指すときに、先に分ける3つ
 
@@ -492,3 +498,54 @@ LINEで無料相談・登録1分
 | 一橋大学 ソーシャル・データサイエンス学部 一般選抜 後期日程（2026年度） | 東京一科レベル | **34点** | 16位／19方式 | 倍率 3／科目負担 95／受験者層 3／最低点 3／認知度 66 | ★★☆☆☆ 穴場度2 | 実質倍率 約17.86倍（算出）／合格最低点率 70.1%／科目数 2／志願者 500人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 一橋大対策とあわせて使える無料ツール・一次データ
+
+一橋大の数学・英語・論述対策とあわせて、参考書ルート・勉強計画表・共通テスト平均点で現在地を整理できます。
+
+- [志望校別参考書ルート（日東駒専・MARCH・早慶・旧帝大・東京一工）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：24分野の進め方と印刷用ガイド
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：試験日と勉強時間から週別・日別配分を逆算
+- [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：共テボーダー・配点戦略の確認に活用
+- [とりあえず塾を探している人向けの選び方と45分無料相談の使い方](https://kurodaschool.jp/juku/toriaezu-juku/)：入塾を迷っている段階の確認点
+- [一橋大学・東京科学大学合格コース（オンライン個別指導の受講形態・料金）](https://kurodaschool.jp/online-juku/ichibashi-titech/)：週次計画・記述添削の進め方と料金
+
+## 一橋大学の科目別対策・共通テスト・記述添削と無料ツール
+
+英語・数学・国語・社会・小論文・面接と共通テスト基礎理科まで1対1で対策します（大学二次試験の理科は対象外）。
+
+一橋大学の関連対策： [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/) ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/) ／ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%A5%E8%A9%A6%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/hitotsubashi/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+## 出題データ・逆引きで確かめる
+
+形式・分野傾向・配点の見方は、検証方法と出典を明記した公開データで確認できます。
+
+- [逆引き：確率が頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+- [逆引き：記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+
+## 一橋大学の配点・出題データを、学部選びと得点計画につなげる
+
+一橋大学対策は、学部ごとの配点と出題の型を先に押さえると、科目ごとの優先順位が決めやすくなります。下のデータページで一橋大学の配点・日程・出題傾向を確認し、逆引きデータで他大学との違いを見比べ、計算ツールで自分の得点配分に落とし込んでください。数字の読み方に迷ったら、答案と志望学部を添えて相談できます。
+
+- [一橋大学2027｜前期後期の配点と日程・募集人員](https://kurodaschool.jp/data/hitotsubashi-2027/)
+- [一橋大学数学データ｜2019〜2026年40問の分野別一覧](https://kurodaschool.jp/data/hitotsubashi-math/)
+- [一橋法学部の過去問対策](https://kurodaschool.jp/specialty/hitotsubashi-hogaku/)
+- [一橋経済学部対策](https://kurodaschool.jp/specialty/hitotsubashi-keizai/)
+- [一橋社会学部の参考書ルート](https://kurodaschool.jp/specialty/hitotsubashi-shakai/)
+- [一橋商学部の方式](https://kurodaschool.jp/specialty/hitotsubashi-shogaku/)
+- [一橋商 数学の過去問対策](https://kurodaschool.jp/specialty/hitotsubashi-shogaku-sugaku/)
+- [一橋小論文の方式](https://kurodaschool.jp/specialty/hitotsubashi-shoronbun/)
+- [記述配点比率が高い大学](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。

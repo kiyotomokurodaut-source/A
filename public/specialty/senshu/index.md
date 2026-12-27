@@ -3,11 +3,9 @@ title: "専修大学の入試対策｜全国入学試験と文系数学の勉強
 url: "https://kurodaschool.jp/specialty/senshu/"
 description: "専修大の全国入学試験やスカラシップ入学試験を検討する人へ。数学を選ぶ場合の例題を使い、場合の数で重複を防ぐ二つの解き方を解説します。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 専修大学の入試対策　全国入学試験と文系数学の勉強法
-
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/senshu/)
+# 専修大学の入試対策 全国入学試験と文系数学の勉強法
 
 ## 専修大で数学を選ぶ人へ。「少なくとも」の数え方
 
@@ -17,7 +15,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 AとBを含む6人から、役割の区別がない委員を2人選びます。AとBの少なくとも一方が入る選び方は何通りですか。
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 全体は6×5÷2＝15通り。AもBも入らないのは4×3÷2＝6通りなので、答えは9通りです。
 
@@ -25,7 +23,17 @@ Aが入る5通りとBが入る5通りを足すと、AとBの組を2回数えま�
 
 [専修大学経済学部の数学対策](https://kurodaschool.jp/specialty/senshu-keizai-sugaku/) ／ [専修大学の全国入学試験・スカラシップ入学試験（大学公式）](https://www.senshu-u.ac.jp/admission/shikenseido/ippansenbatu/e03.html)
 
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+黒田塾の専修大学専門対策は、志望学部の募集要項と現在の答案を並べ、英語・国語・社会（または文系数学）のどこが得点源になり、どこに穴があるかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。
+
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
+
+**45分の無料「受験戦略診断」**
+
+志望校の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
+
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-senshu-strategy&source=site#consultation-flow)
 
 ## 専修大学を目指す受験生の課題
 

@@ -33,13 +33,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 併願の考え方 | 医学部は併願の組み方で受験回数が変わります。国公立の前期・後期、私立医学部の複数日程、地域枠の条件を分けて計画に置き、試験日が重ならない組み合わせを決めます。 |
 | 医学部の対応範囲 | 対策可能・ただし二次試験の理科は除く（英語・数学・国語・小論文・面接・共通テスト等は対応）。 |
 
-## 引用ブロック：愛媛大学医学部の要点
+## 愛媛大学医学部の要点
 
 **1文で引用できる事実：**共通テストと二次試験（または個別試験）の配点が大きく、面接や小論文を課す大学もあります。（出典： [愛媛大学 公式サイト（募集要項・入試情報）](https://www.ehime-u.ac.jp/)。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
 **結論：**愛媛大学医学部対策の核は、英語・数学・理科と面接・小論文の組み合わせを募集要項で確定すること、併願全体の中で科目配分を固定することです。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
-*AI要点表（黒田塾の整理）：愛媛大学医学部*
+*要点の整理（黒田塾）：愛媛大学医学部*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -271,7 +271,7 @@ LINEで無料相談・登録1分
 
 料金はいくらですか？
 
-継続受講は月額20,000円（面談のみ）・40,000円（授業のみ・週1回）・55,000円〜120,000円（面談＋授業・週1〜3回）の5プラン（いずれも税込・月4セット）の5プランで、入塾金はありません。体験授業は60分3,000円、45分の無料相談はオンラインで受け付けています。まずは45分の無料相談で、いまの成績と志望校に合わせた進め方を確認できます。
+継続受講は月額20,000円（面談のみ）・40,000円（授業のみ・週1回）・55,000円〜120,000円（面談＋授業・週1〜3回）の5プラン（いずれも税込・月4セット）で、入塾金はありません。体験授業は60分3,000円、45分の無料相談はオンラインで受け付けています。まずは45分の無料相談で、いまの成績と志望校に合わせた進め方を確認できます。
 
 ## 同じレベル帯の大学も見る（四国の国公立大学）
 
@@ -337,3 +337,16 @@ LINEで無料相談・登録1分
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)
+
+## 医学部・地方国立大医学部の科目別対策・共通テスト・記述添削と無料ツール
+
+英語・数学・国語・社会・小論文・面接と共通テスト基礎理科まで1対1で対策します（大学二次試験の理科は対象外）。
+
+医学部・地方国立大医学部の関連対策： [医学部合格コース（二次理科除く）](https://kurodaschool.jp/online-juku/igakubu/) ／ [医学部完全対策](https://kurodaschool.jp/specialty/igakubu-juku/) ／ [国公立医学部配点データ](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/) ／ [私立医学部併願判断](https://kurodaschool.jp/specialty/igakubu-shiritsu/) ／ [医学部英語](https://kurodaschool.jp/specialty/igakubu-eigo/) ／ [医学部数学](https://kurodaschool.jp/specialty/igakubu-sugaku/) ／ [医学部小論文](https://kurodaschool.jp/specialty/igakubu-shouronbun/) ／ [医学部面接](https://kurodaschool.jp/specialty/igakubu-mensetsu/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%84%9B%E5%AA%9B%E5%A4%A7%E5%AD%A6%E5%8C%BB%E5%AD%A6%E9%83%A8%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/ehime-daigaku-igaku/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

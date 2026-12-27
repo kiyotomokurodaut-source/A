@@ -3,11 +3,9 @@ title: "東京科学大学の入試対策｜旧東工大・理工学系の物理
 url: "https://kurodaschool.jp/specialty/tokyo-kagaku/"
 description: "東京科学大の理工学系を目指す人向けに、物理の答案を式と単位から検算する方法を解説。摩擦のある面を滑る物体の停止距離を例に練習できます。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 東京科学大学の入試対策　旧東工大・理工学系の物理の勉強法
-
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/tokyo-kagaku/)
+# 東京科学大学の入試対策 旧東工大・理工学系の物理の勉強法
 
 ## 東京科学大の理工学系に向けて、物理の式を検算する
 
@@ -17,7 +15,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 動摩擦係数μが一定で正の水平面上を、質量mの物体が初速vで滑って止まります。重力加速度の大きさをgとし、空気抵抗を無視します。初速を2倍にすると停止距離は何倍ですか。
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 停止距離をdとすると、摩擦で失われるエネルギーはμmgdです。初めの運動エネルギーと等しいので、μmgd＝mv²/2 より d＝v²/(2μg)。初速を2倍にすれば距離は4倍です。
 
@@ -25,7 +23,23 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 [東京科学大学工学院の対策](https://kurodaschool.jp/specialty/tokyo-kagaku-kogakuin/) ／ [東京科学大学の入試問題（大学公式）](https://admissions.isct.ac.jp/ja/013/undergraduate/examination-questions)
 
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月27日
+
+東京科学大学は、旧・東京工業大学の理工学系6学院と、旧・東京医科歯科大学の医歯学系2学部で構成されています。2027年度の入試は、理工学系と医歯学系で募集要項そのものが別に作られており、配点も日程も共通テストの使い方も異なります。
+
+理工学系の一般選抜（前期日程）は、個別テスト750点（数学300・英語150・物理150・化学150）で判定し、共通テストは志願者が募集人員の3.5倍を超えたときの第1段階選抜にだけ使います。医歯学系は前期と後期に分かれ、医学科・歯学科の前期は共通テスト180点＋個別360点の540点、面接は配点なしで一定の水準以上かどうかを見られます。
+
+このページでは、2027年度の募集要項に載っている募集人員・配点・時間割・出願・総合型と女子枠・医歯学系の特別選抜を整理します。同じ理系の [東京理科大](https://kurodaschool.jp/specialty/tokyo-rika/)や [上智](https://kurodaschool.jp/specialty/sophia/)の方式と並べると、自分が受けるべき方式が決めやすくなります。
+
+**45分の無料「受験戦略診断」**
+
+東京科学大学の系と学院、受ける方式、現在の答案を並べ、科目ごとの配分を決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
+
+[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-tokyo-kagaku-strategy&source=site#consultation-flow)
+
+2027年度入学者選抜（2026年度実施）向けの整理です。募集人員・配点・日程・方式は年度によって変わります。出願の前に、必ず東京科学大学の学生募集要項と学校の進路指導で確認してください。
 
 ## 東京科学大学を目指す受験生の課題
 
@@ -563,3 +577,26 @@ LINEで無料相談・登録1分
 | 東京科学大学 医学部 医学科 一般選抜 前期日程（2026年度） | 医学部レベル | **46点** | 26位／52方式 | 倍率 70／科目負担 7／受験者層 44／最低点 35／認知度 74 | ★★☆☆☆ 穴場度2 | 実質倍率 約3.14倍（算出）／合格最低点率 69.5%／科目数 5／志願者 251人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 東京科学大対策とあわせて使える無料ツール・一次データ
+
+東京科学大の英語・数学対策とあわせて、参考書ルート・勉強計画表・共通テスト平均点で計画を整理できます（大学二次試験の理科は対象外）。
+
+- [志望校別参考書ルート（日東駒専・MARCH・早慶・旧帝大・東京一工）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：24分野の進め方と印刷用ガイド
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：試験日と勉強時間から週別・日別配分を逆算
+- [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：共テボーダー・配点戦略の確認に活用
+- [とりあえず塾を探している人向けの選び方と45分無料相談の使い方](https://kurodaschool.jp/juku/toriaezu-juku/)：入塾を迷っている段階の確認点
+- [一橋大学・東京科学大学合格コース（オンライン個別指導の受講形態・料金）](https://kurodaschool.jp/online-juku/ichibashi-titech/)：週次計画・記述添削の進め方と料金
+
+## 東京科学大学の科目別対策・共通テスト・記述添削と無料ツール
+
+英語・数学・国語・社会・小論文・面接と共通テスト基礎理科まで1対1で対策します（大学二次試験の理科は対象外）。
+
+東京科学大学の関連対策： [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/) ／ [一橋・東京科学大コース](https://kurodaschool.jp/online-juku/ichibashi-titech/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%A5%E8%A9%A6%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/tokyo-kagaku/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。

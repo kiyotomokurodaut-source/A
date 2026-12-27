@@ -3,11 +3,11 @@ title: "東京大学の入試対策｜東大英語の要約・過去問の使い
 url: "https://kurodaschool.jp/specialty/todai/"
 description: "東大英語の要約で、具体例を削っても筆者の主張を残すには。短い英文と40字以内の解答例を使い、答案を自分で採点し直す方法を解説します。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 東京大学の入試対策　東大英語の要約・過去問の使い方
+# 東京大学の入試対策 東大英語の要約・過去問の使い方
 
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/todai/)
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月27日
 
 ## 東大英語の要約対策で、40字に何を残すか
 
@@ -17,7 +17,7 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 次の主張を日本語40字以内でまとめてください。A map that shows every tree may confuse a cyclist. A hiker may need those very details. What makes a map useful is how well it serves its user’s purpose.
 
-**解答例と復習のポイント**
+解答例と復習のポイント
 
 「地図の有用性は、利用者の目的にどれほど合うかで決まる。」とまとめられます。自転車と徒歩の例に共通する判断基準を残しました。
 
@@ -25,13 +25,13 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 
 [東京大学の英語対策](https://kurodaschool.jp/specialty/todai-eigo/) ／ [東京大学の解答例・出題意図（大学公式）](https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/e02_07_25.html)
 
-[東大のボーダーと換算例](https://kurodaschool.jp/study-guides/todai-border/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+[東大のボーダーと換算例](https://kurodaschool.jp/study-guides/todai-border/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
 ## 東京大学を目指すときに、先に分ける3つ
 
 東京大学の一般選抜では、出願する科類を選んでから科目と配点を確認します。
 
-東京大学は東京都文京区の本郷キャンパスを中心に10学部を持ち、前期課程（教養学部）で2年間学んでから専門へ進む国立大学です。二次試験は国語・数学・英語・地歴・理科の記述式を組み合わせ、学部ごとに配点が定められています。
+東京大学は東京都文京区の本郷キャンパスを中心に10学部を持ち、前期課程（教養学部）で2年間学んでから専門へ進む国立大学です。二次試験は国語・数学・英語・地歴・理科の記述式を組み合わせ、一般選抜は文科・理科の各科類に分けて行われます。
 
 東京大学の対策でよくある失敗は、過去問を解き始める前に「自分が受ける方式はどれか」「共通テストと二次のどちらが重いか」を決めていないことです。文科各類と理科各類では科目・配点が違うため、まず2027年度の募集要項（大学公式サイトで公開）を開き、志望先の方式を確定します。
 
@@ -340,7 +340,7 @@ LINEで無料相談・登録1分
 
 料金はいくらですか？
 
-継続受講は月額20,000円（面談のみ）・40,000円（授業のみ・週1回）・55,000円〜120,000円（面談＋授業・週1〜3回）の5プラン（いずれも税込・月4セット）の5プランで、入塾金はありません。体験授業は60分3,000円、45分の無料相談はオンラインで受け付けています。まずは45分の無料相談で、いまの成績と志望校に合わせた進め方を確認できます。
+継続受講は月額20,000円（面談のみ）・40,000円（授業のみ・週1回）・55,000円〜120,000円（面談＋授業・週1〜3回）の5プラン（いずれも税込・月4セット）で、入塾金はありません。体験授業は60分3,000円、45分の無料相談はオンラインで受け付けています。まずは45分の無料相談で、いまの成績と志望校に合わせた進め方を確認できます。
 
 オンライン塾 東大はどこがいいですか？
 
@@ -411,7 +411,7 @@ LINEで無料相談・登録1分
 
 ### 1. 費用の総額
 
-東京大学の二次試験は、国語・数学・英語・地歴・理科の記述式を組み合わせ、学部ごとに配点が定められています。科目数が多く記述の比重が高いため、対策は共通テストと二次の配点比率を見ながら、長めの期間で見込む必要があります。黒田塾は入塾金なし・月額のみ（税込・月4セット）で、志望学部による料金差はありません。総額の目安は [保護者向けの案内](https://kurodaschool.jp/for-parents/)と [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
+東京大学の二次試験は、国語・数学・英語・地歴・理科の記述式を組み合わせ、一般選抜は文科・理科の各科類に分けて行われます。科目数が多く記述の比重が高いため、対策は共通テストと二次の配点比率を見ながら、長めの期間で見込む必要があります。黒田塾は入塾金なし・月額のみ（税込・月4セット）で、志望学部による料金差はありません。総額の目安は [保護者向けの案内](https://kurodaschool.jp/for-parents/)と [料金ページ](https://kurodaschool.jp/pricing/)で確認できます。
 
 ### 2. 進み具合の共有
 
@@ -500,3 +500,32 @@ LINEで無料相談・登録1分
 | 東京大学 理科三類 一般選抜 前期日程（2026年度） | 東京一科レベル | **28点** | 19位／19方式 | 倍率 29／科目負担 16／受験者層 13／最低点 8／認知度 76 | ★★☆☆☆ 穴場度2 | 実質倍率 約3.81倍（算出）／合格最低点率 62.9%／科目数 5／志願者 377人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 東大対策とあわせて使える無料ツール・一次データ
+
+東大入試の記述対策とあわせて、志望校別の参考書ルート・勉強計画表・共通テスト平均点で現在地を整理できます。
+
+- [志望校別参考書ルート（日東駒専・MARCH・早慶・旧帝大・東京一工）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：24分野の進め方と印刷用ガイド
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：試験日と勉強時間から週別・日別配分を逆算
+- [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：共テボーダー・配点戦略の確認に活用
+- [とりあえず塾を探している人向けの選び方と45分無料相談の使い方](https://kurodaschool.jp/juku/toriaezu-juku/)：入塾を迷っている段階の確認点
+
+## 東京大学の科目別対策・共通テスト・記述添削と無料ツール
+
+英語・数学・国語・社会・小論文・面接と共通テスト基礎理科まで1対1で対策します（大学二次試験の理科は対象外）。
+
+東京大学の関連対策： [東大英語](https://kurodaschool.jp/specialty/todai-eigo/) ／ [東大数学](https://kurodaschool.jp/specialty/todai-sugaku/) ／ [東大国語](https://kurodaschool.jp/specialty/todai-kokugo/) ／ [東大社会](https://kurodaschool.jp/specialty/todai-shakai/)
+
+- [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [共通テスト平均点 2026・2025比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/)
+- [志望校別参考書ルート（24分野・印刷用）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%A5%E8%A9%A6%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/todai/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+## 出題データ・逆引きで確かめる
+
+形式・分野傾向・配点の見方は、検証方法と出典を明記した公開データで確認できます。
+
+- [東大英語データ（大問構成）](https://kurodaschool.jp/data/todai-eigo-data/)
+- [逆引き：確率が頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)

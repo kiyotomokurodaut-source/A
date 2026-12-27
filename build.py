@@ -7723,7 +7723,11 @@ def facts_payload(pages: list[Page]) -> dict:
             "tools": [
                 f"{SITE}/tools/", f"{SITE}/tools/goukaku-haibun/", f"{SITE}/tools/hensachi-kansan/",
                 f"{SITE}/tools/kakomon-mokuhyo/", f"{SITE}/tools/kyotsu-tokuten-chosei/",
-                f"{SITE}/tools/naishin-keisan/",
+                f"{SITE}/tools/naishin-keisan/", f"{SITE}/tools/benkyo-keikaku/",
+                f"{SITE}/data/kyotsu-heikinten/", f"{SITE}/daigaku-juken/sankosho-route/level-betsu/",
+            ],
+            "entryGuides": [
+                f"{SITE}/juku/toriaezu-juku/", f"{SITE}/area/", f"{SITE}/chiho-juku/",
             ],
         },
         "namingNote": NAMING_NOTE,
@@ -8189,11 +8193,11 @@ def write_llms(pages: list[Page]) -> str:
             "東京23区・多摩・横浜川崎・大阪・京都・神戸・名古屋・福岡など主要都市圏と都内の対面授業（応相談）。",
             f"- [逆転合格・掛け持ち併用・二次直前・参考書ルート・偏差値帯（全50ページ）]({SITE}/juku/): "
             "E判定からの逆転、掛け持ち併用、二次直前、参考書ルート、偏差値帯別の戦略。",
-            f"- [英検利用・共通テスト利用・学部系統別・高3時期別・地方オンライン（55ページ）]({SITE}/site-map/): 英検・共テ利用の手順、学部系統別の小論文・面接、高3夏秋冬、地方オンライン。",
-            f"- [宅浪・一浪、中高一貫校生、推薦書類面接、共通テスト分野別、体験・転塾、私大データ（67ページ）]({SITE}/site-map/): 宅浪・中高一貫・推薦・共通テスト分野別・私大データ。",
-            f"- [MARCH残り4大学の令和9年度データ（青山学院・立教・中央・法政）と記述・併願・模試の対策]({SITE}/site-map/): 青学・立教・中央・法政の2027年度一般選抜と記述・併願・模試の対策。",
-            f"- [関関同立4大学の令和9年度データ（関西・関西学院・同志社・立命館）と共通テスト大問別ほか（59ページ）]({SITE}/site-map/): 関関同立の2027年度一般選抜と共通テスト大問別ほか。",
-            f"- [難関国公立4大学の令和9年度データ（一橋・東京科学・阪大・東北）と科目別攻略ほか（56ページ）]({SITE}/site-map/): 難関国公立の科目別攻略と参考書・復習の進め方ほか。",
+            f"- [とりあえず塾を探している人へ]({SITE}/juku/toriaezu-juku/): 入塾を迷う段階の比較軸と45分無料相談の使い方。",
+            f"- [無料ツール・一次データ]({SITE}/tools/benkyo-keikaku/): 勉強計画表自動作成・共テ平均点（/data/kyotsu-heikinten/）・志望校別参考書ルート24分野（/daigaku-juken/sankosho-route/level-betsu/）。",
+            f"- [地方・近くに塾がない人向け]({SITE}/chiho-juku/): 地方・離島から東大・京大・早慶・MARCH・医学部（二次理科除く）を目指す対策。",
+            f"- [国公立二次・共テ全教科]({SITE}/kokuritsu-koryaku/): 東大・京大・一橋国語/社会/数学/英語・東京科学・旧帝大、記述（/kijutsu/）、共テ（/kyotsu-taisaku/・/kyotsu-daimon/・/study-guides/kyotsu-rika-kiso/）。",
+            f"- [全一覧]({SITE}/site-map/): 英検・推薦・小論文ほか（全URLはllms-full.txt）。",
         ]
     _major_hubs = [
         ("東大", "todai"), ("京大", "kyodai"), ("一橋", "hitotsubashi"),

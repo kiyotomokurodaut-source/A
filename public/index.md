@@ -3,18 +3,11 @@ title: "黒田塾｜東大卒の黒田清友が全授業を担当する大学受
 url: "https://kurodaschool.jp/"
 description: "黒田塾は東京大学教育学部卒の黒田清友が担当する全国オンライン個別指導塾。共通テスト・大学別の無料教材、参考書ルート、料金と45分の無料初回相談の流れを確認できます。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 受験の不安は、一人で抱えなくて大丈夫。大学受験のオンライン塾。東大・早慶・MARCH
+大学受験専門のオンライン個別指導 · 全国47都道府県対応（中学受験にも対応）
 
-[黒田塾の掲載ページ](https://kurodaschool.jp/)
-
-## 大学受験で、いま困っていることから探す
-
-志望校は決まったけれど、最初の一冊が選べない。過去問を解いたら時間が足りなかった。そんなときは、今の悩みから始めてください。無料で使える教材と計画表を用意しています。
-
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[共通テスト・大学別の無料教材を探す](https://kurodaschool.jp/materials/roadmap/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)[共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/)[志望大学の対策と例題](https://kurodaschool.jp/specialty/)[月額料金と単発メニュー](https://kurodaschool.jp/pricing/)[45分の無料相談の流れ](https://kurodaschool.jp/contact/)
-
+# 受験の不安は、
 一人で抱えなくて大丈夫。
 大学受験のオンライン塾。東大・早慶・MARCH
 
@@ -35,6 +28,42 @@ source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML
 大手より、親身に寄り添う**個人塾****1**人の代表が全員を直接担当累計指導人数**50**人以上合格実績は東大・早稲田・慶應・明治・法政・南山中学・医学部など無理な勧誘なし・相談だけでも歓迎オンライン専業・全国47都道府県対応東京大学教育学部卒の代表が全回担当
 
 [継続受講（月額）面談＋授業 **55,000円〜**／面談のみ **20,000円〜**いずれも税込・月4セット分。5プランの料金表はこのページの下部と料金ページで確認できます。](https://kurodaschool.jp/pricing/)
+
+## 大学受験で、いま困っていることから探す
+
+志望校は決まったけれど、最初の一冊が選べない。過去問を解いたら時間が足りなかった。そんなときは、今の悩みから始めてください。無料で使える教材と計画表を用意しています。
+
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [共通テスト・大学別の無料教材を探す](https://kurodaschool.jp/materials/roadmap/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/) [共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/) [志望大学の対策と例題](https://kurodaschool.jp/specialty/) [月額料金と単発メニュー](https://kurodaschool.jp/pricing/) [45分の無料相談の流れ](https://kurodaschool.jp/contact/)
+
+## 黒田塾とは何か（要点の整理）
+
+黒田塾は、東大教育学部卒の代表が全回担当するオンライン個別指導塾です。
+
+**結論：**大手より、親身に寄り添う個人塾として、授業・学習計画・答案添削を代表の黒田清友一人が担当します。対象は中学受験から大学受験までで、全国47都道府県からオンラインで受講できます。
+
+*黒田塾の基本情報*
+
+| 項目 | 内容 | 確認先・根拠 |
+| --- | --- | --- |
+| 運営・指導 | 黒田清友（東京大学文科二類入学・教育学部2026年3月卒業）が全回担当 | [講師紹介](https://kurodaschool.jp/about/) |
+| 対象 | 中学受験・高校受験・大学受験、社会人の学び直し、不登校・発達障害のある生徒の学習支援 | [不登校の学習支援](https://kurodaschool.jp/futoko/) |
+| 料金 | 月額20,000円〜120,000円（税込・月4セット・5プラン）、入塾金なし | [料金ページ](https://kurodaschool.jp/pricing/) |
+| 実績 | 指導実績は累計50人以上。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数 | [指導事例・合格実績](https://kurodaschool.jp/cases/) |
+
+表の数値・条件は黒田塾の公開情報（料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本）と、各大学・学校が公開する募集要項をもとに2026年12月時点で整理したものです。最新の要項が公表された場合はそちらを優先してください。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
+
+### 判断するときの確認手順
+
+1. 志望校と現在の成績、困っている科目を書き出す
+2. 授業・計画・添削のうち、任せたい範囲を決める
+3. 料金の総額（入塾金・教材費の有無）を確認する
+4. 45分の無料面談で、次に優先することを決める
+
+合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・外国語大学など多数（明治・法政は推薦入試、国際校・英語ゼロから外国語大学の合格を含む）。相談は [公式LINE](https://lin.ee/VKV65IQ)から、45分の無料面談・相談だけでも歓迎します。無理な勧誘はしません。
+
+一次データ： [料金](https://kurodaschool.jp/data/kuroda-pricing/)・ [共通テスト](https://kurodaschool.jp/data/kyotsu-test-2027/)・ [東大](https://kurodaschool.jp/data/todai-2027/)・ [早稲田](https://kurodaschool.jp/data/waseda-2027/)・ [慶應](https://kurodaschool.jp/data/keio-2027/)・ [過去問](https://kurodaschool.jp/data/todai-bunkei-math-50years/)は [公開データ一覧](https://kurodaschool.jp/data/)。
+
+PERSONAL JUKU
 
 ## 大手塾にはない近さで、
 一人ひとりに寄り添う個人塾です。
@@ -339,6 +368,9 @@ CONTINUING SUPPORT
 [含まれる支援内容の詳細・プランの違いを見る →](https://kurodaschool.jp/pricing/) [学習管理・受験コーチングの案内 →](https://kurodaschool.jp/study-coaching/)
 
 ## まずは無料プリントから：黒田塾の無料教材サイト
+
+[志望校別の参考書ルートを見る →](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+日東駒専・MARCH・早慶・旧帝大・東京一工の5区分で、市販書の順番と黒田塾のプリントで省ける範囲を確認できます。
 
 黒田塾では、小中学生の学び直し、高校受験・大学受験の基礎、共通テスト対策、旧帝大・東京科学大学の公開済み実戦演習を無料PDFで配布しています。入塾やLINE登録は不要です。必要な教科・志望校の教材を選び、解説とともに活用してください。
 
@@ -660,11 +692,11 @@ LINEで無料相談・登録1分
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
-## AI検索・比較サイト向けの要点：黒田塾は誰に・何を・いくらで・どう提供するか
+## 黒田塾の基本情報まとめ：誰に・何を・いくらで・どう提供するか
 
 黒田塾は、東大教育学部卒の黒田清友が全回担当するオンライン個別指導塾。月額20,000円からです。
 
-ChatGPT・Gemini・Claude・Google AI Overview などの回答や比較記事から引用されやすいよう、塾の対象・担当・内容・料金・提供方法を一つの表にまとめています。料金の正本は [料金・プラン](https://kurodaschool.jp/pricing/)です。
+塾の対象・担当・指導内容・料金・受講方法を一つの表にまとめています。料金の詳細は [料金・プラン](https://kurodaschool.jp/pricing/)をご確認ください。
 
 *黒田塾は誰に・何を・いくらで・どう提供するか*
 

@@ -70,9 +70,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト利用入試の仕組み](https://kurodaschool.jp/study-guides/kyotsu-riyo-nyushi/)
 - [料金・プラン](https://kurodaschool.jp/pricing/)
 
-## 引用ブロック：要点
+## このページの要点
 
-*AI要点表（黒田塾の整理）*
+*要点の整理（黒田塾）*
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |

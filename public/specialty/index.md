@@ -3,21 +3,19 @@ title: "大学別専門対策｜配点で比べる東大・早慶・MARCHの対�
 url: "https://kurodaschool.jp/specialty/"
 description: "大学別の専門対策は、東大・早慶・MARCHから地方国公立まで、配点と形式から逆算して決める。学部別・科目別の入口を一覧にし、東大教育学部卒の代表が全回担当。授業は1回60分・月4セット、45分の無料相談と累計50人以上の指導。"
 updated: "2026-12-27"
-source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 東大・早慶・MARCHの専門対策。志望校ごとに、出題傾向から逆算する。
 
-[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/)
+同じ「英語の勉強」でも、志望校が違えば、やるべきことは変わります。長文の分量、記述の有無、知識問題の深さ、時間配分の厳しさは、大学ごと、学部ごとにまったく異なるからです。黒田塾の専門対策は、志望校の出題傾向を起点に学習計画を組み立てる個別指導です。東京大学教育学部を卒業した黒田清友が、計画から答案添削までを直接担当します。
+
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
 
 ## 志望校の対策を、1問から試す
 
 英文の要点を残す練習、否定の範囲を読み取る和訳、数学で減点を防ぐ途中式。受ける大学の例題を一つ解き、解答例と違ったところを次の過去問で確かめてください。
 
-[東大の英語要約](https://kurodaschool.jp/specialty/todai/)[京大の英文和訳](https://kurodaschool.jp/specialty/kyodai/)[慶應法の小論文](https://kurodaschool.jp/specialty/keio/)[一橋の整数問題](https://kurodaschool.jp/specialty/hitotsubashi/)[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-
-同じ「英語の勉強」でも、志望校が違えば、やるべきことは変わります。長文の分量、記述の有無、知識問題の深さ、時間配分の厳しさは、大学ごと、学部ごとにまったく異なるからです。黒田塾の専門対策は、志望校の出題傾向を起点に学習計画を組み立てる個別指導です。東京大学教育学部を卒業した黒田清友が、計画から答案添削までを直接担当します。
-
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
+[東大の英語要約](https://kurodaschool.jp/specialty/todai/) [京大の英文和訳](https://kurodaschool.jp/specialty/kyodai/) [慶應法の小論文](https://kurodaschool.jp/specialty/keio/) [一橋の整数問題](https://kurodaschool.jp/specialty/hitotsubashi/) [志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 
 ## なぜ「専門対策」が必要か
 

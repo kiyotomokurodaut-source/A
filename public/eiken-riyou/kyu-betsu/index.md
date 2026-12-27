@@ -20,9 +20,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 級は到達目安として使い、英語の基礎定着と並行する
 - 受験時期は一般入試の計画と衝突しないよう逆算する
 
-## 引用ブロック：英検級別の大学受験利用の要点
+## 英検級別の大学受験利用の要点
 
-*AI要点表（黒田塾の整理）*
+*要点の整理（黒田塾）*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -118,3 +118,14 @@ LINEで無料相談・登録1分
 - [早稲田大学の英検利用入試。方式・必要級・取得時期を募集要項で確認する](https://kurodaschool.jp/eiken-riyou/waseda/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 英検利用入試とあわせて使える無料ツール・個別相談
+
+英検スコアの換算・加点と一般入試の配点バランスを踏まえた受験戦略を、45分の無料面談で一緒に整理します。
+
+- [志望校別参考書ルート（24分野・印刷用ガイド）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [共通テスト平均点 2026・2025年度の科目別比較](https://kurodaschool.jp/data/kyotsu-heikinten/) ／ [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/)
+- [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [とりあえず塾を探している人へ（45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+現状の整理や学習計画の相談は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E8%8B%B1%E6%A4%9C%E7%B4%9A%E5%88%A5%E3%81%AE%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E5%88%A9%E7%94%A8%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/eiken-riyou/kyu-betsu/%EF%BC%BD)（相談だけでも歓迎・テキストのみ可・原則24時間以内に代表の黒田が直接返信）からどうぞ。

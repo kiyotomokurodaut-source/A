@@ -20,9 +20,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 落ちる答案は根拠の省略と条件の拾い漏れが典型
 - 型は添削と解き直しで再現できるまで直せる
 
-## 引用ブロック：受かる答案と落ちる答案の違いの要点
+## 受かる答案と落ちる答案の違いの要点
 
-*AI要点表（黒田塾の整理）*
+*要点の整理（黒田塾）*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
@@ -119,3 +119,16 @@ LINEで無料相談・登録1分
 - [理系数学の記述対策。論証の理由を書き、場合分けとグラフを答案に残す](https://kurodaschool.jp/kijutsu/rikei-sugaku/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 国公立二次試験（東大・京大・一橋・東京科学大・旧帝大）の記述対策・答案添削
+
+東大教育学部卒の代表・黒田清友が、英語・数学・国語・地歴論述・小論文の二次記述答案を1対1で直接添削します（大学二次試験の理科は対象外）。単発添削1答案3,000円から試せます。
+
+難関国公立の二次対策ハブ： [東大二次](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)） ／ [京大二次](https://kurodaschool.jp/specialty/kyodai/)（[京大コース](https://kurodaschool.jp/online-juku/kyodai/)） ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)・ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)・ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/)・ [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/)・ [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [旧帝大・難関国公立攻略一覧](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/) ／ [記述添削専門コース](https://kurodaschool.jp/online-juku/tensaku/)
+
+- [志望校別参考書ルート（旧帝大・東京一工対応・24分野）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：二次記述までの参考書と終了条件
+- [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：共テ〜二次本番までの逆算スケジュール
+- [共通テスト平均点 2026・2025年度の科目別比較](https://kurodaschool.jp/data/kyotsu-heikinten/) ／ [共通テスト全12科目対策](https://kurodaschool.jp/kyotsu/)
+- [とりあえず塾を探している人へ（入塾金0円・季節講習別建てなし・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+過去問の添削や二次配点に合わせた計画づくりは、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%8F%97%E3%81%8B%E3%82%8B%E7%AD%94%E6%A1%88%E3%81%A8%E8%90%BD%E3%81%A1%E3%82%8B%E7%AD%94%E6%A1%88%E3%81%AE%E9%81%95%E3%81%84%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%A4%A7%E5%AD%A6%E3%83%BB%E5%AD%A6%E9%83%A8%E3%81%A8%E4%BB%8A%E3%81%AE%E8%A8%98%E8%BF%B0%E7%AD%94%E6%A1%88%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E5%AF%BE%E7%AD%96%E3%83%BB%E6%B7%BB%E5%89%8A%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/kijutsu/ukaru-toan/%EF%BC%BD)（答案の写真を送っての相談も可・無理な勧誘なし・原則24時間以内に返信）からご相談ください。
