@@ -2,14 +2,24 @@
 title: "共通テスト数学の対策｜ⅠA・ⅡBCの時間配分と撤退ライン｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu/suugaku/"
 description: "共通テスト数学Ⅰ・AとⅡ・B・Cの対策を、70分・100点の時間配分、大問ごとの目標時間、撤退ライン、選択問題の選び方、過去問の回し方まで整理します。"
-updated: "2026-12-20"
+updated: "2026-12-27"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト数学の対策は、70分の時間配分と撤退ラインを先に決める。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月27日
 
 共通テスト数学は、数学Ⅰ・Aと数学Ⅱ・B・Cがそれぞれ70分・100点です。時間内に解き切れないことが最大の失点原因になるため、まず大問ごとの時間配分と撤退ラインを決めることから始めます。
+
+## 共通テスト数学・学び直しの無料PDF
+
+黒田塾の独自教材を登録不要で利用できます。基礎が不安な人は学び直し、共通テストを受験する人はⅠA・ⅡBCの校訂試読版へ進みましょう。
+
+- [数学を、もう一度。（325ページ）](https://drive.google.com/file/d/1D8P5kX3_1btWf4-95gxC_qYCtf7BYIGQ/view)
+- [共通テスト数学ⅠA（221ページ）](https://drive.google.com/file/d/1k3tlxuDcRxNWB6HcJNdAWu_y2Tps8zyg/view)
+- [共通テスト数学ⅡBC（224ページ）](https://drive.google.com/file/d/1_m2zqB4qw8n5DBPunyQa1M_qvaJKagHk/view)
+
+[数学の無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-math.html)。大学入試センターの公式問題ではなく、全範囲網羅・得点を保証するものではありません。
 
 **この記事の要点**
 
