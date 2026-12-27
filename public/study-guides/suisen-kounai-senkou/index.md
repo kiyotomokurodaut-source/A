@@ -259,3 +259,15 @@ LINEで無料相談・登録1分
 - 校内選考を通過した後の書類では、活動報告書の出来が差になります。書き方の型を確認しておきましょう。 [活動報告書の書き方｜総合型・推薦の書類を添削で仕上げる](https://kurodaschool.jp/study-guides/katsudo-houkokusho/)
 
 推薦・総合型の書類や評定の進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
+
+## 総合型・学校推薦型選抜と一般併願の関連ガイド
+
+志望理由書・小論文・面接対策と一般選抜の基礎固めを両立するためのページをまとめています。
+
+- [総合型選抜・学校推薦型選抜対策ハブ](https://kurodaschool.jp/suisen/)
+- [推薦入試の志望理由書・小論文・面接対策](https://kurodaschool.jp/suisen-taisaku/)
+- [小論文・記述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [推薦と一般選抜の併願戦略ガイド](https://kurodaschool.jp/heigan-senryaku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%8C%87%E5%AE%9A%E6%A0%A1%E6%8E%A8%E8%96%A6%E3%81%AE%E6%A0%A1%E5%86%85%E9%81%B8%E8%80%83%E3%81%AF%E3%80%81%E5%AD%A6%E6%A0%A1%E3%81%AE%E4%B8%AD%E3%81%AE%E9%81%B8%E8%80%83%E3%80%82%E5%9F%BA%E6%BA%96%E3%81%A8%E6%99%82%E6%9C%9F%E3%82%92%E5%85%88%E3%81%AB%E7%9F%A5%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E6%8E%A8%E8%96%A6%E3%83%BB%E5%B0%8F%E8%AB%96%E6%96%87%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

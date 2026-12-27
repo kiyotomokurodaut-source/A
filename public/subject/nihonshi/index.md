@@ -256,3 +256,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学受験の算数は、単元の優先順と1問の時間から組み直す](https://kurodaschool.jp/subject/sansu/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 教科別の得点力を伸ばす関連ガイド・無料ツール
+
+教科ごとの基礎固めから共通テスト・二次記述まで、志望校に合わせた進め方を整理できます。
+
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [記述・論述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%97%A5%E6%9C%AC%E5%8F%B2%E3%81%AE%E5%8B%89%E5%BC%B7%E6%B3%95%E3%81%AF%E3%80%81%E6%99%82%E4%BB%A3%E5%8C%BA%E5%88%86%E3%83%BB%E5%8F%B2%E6%96%99%E5%95%8F%E9%A1%8C%E3%83%BB%E8%AB%96%E8%BF%B0%E3%81%AE%E9%A0%86%E3%81%AB%E5%9B%BA%E3%82%81%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

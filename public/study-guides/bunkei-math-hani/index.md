@@ -165,3 +165,16 @@ LINEで無料相談・登録1分
 [まずは質問だけ、LINEで送る](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AD%A6%E7%BF%92%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8C%E6%96%87%E7%B3%BB%E6%95%B0%E5%AD%A6%E3%81%AE%E7%AF%84%E5%9B%B2%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%EF%BC%9F%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%A8%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E3%81%AE%E5%87%BA%E9%A1%8C%E7%AF%84%E5%9B%B2%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E7%BF%92%E3%81%AE%E5%84%AA%E5%85%88%E9%A0%86%E4%BD%8D%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/bunkei-math-hani/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=study-guides-bunkei-math-hani&source=r28anx#consultation-form)
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／返信は原則24時間以内／無理な勧誘はしません
+
+## 学習計画づくりと受験対策を進める関連ガイド・無料ツール
+
+今の課題に合う教材選びと週間計画の設計を、無料ツールとあわせて進められます。
+
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%96%87%E7%B3%BB%E6%95%B0%E5%AD%A6%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%EF%BC%9F%E6%95%B0%E5%AD%A6%E2%85%A0A%E3%83%BB%E2%85%A1B%E3%83%BBC%E3%81%AE%E7%AF%84%E5%9B%B2%E3%81%A8%E5%A4%A7%E5%AD%A6%E5%88%A5%E3%81%AE%E7%A2%BA%E8%AA%8D%E6%89%8B%E9%A0%86%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%8B%89%E5%BC%B7%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

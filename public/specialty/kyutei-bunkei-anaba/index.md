@@ -176,3 +176,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 大阪大学 医学部 医学科 一般選抜 前期日程（2026年度） | 2 | 2 | 1 | 1 | 2 | ★★☆☆☆ 穴場度2 | 実質倍率 約2.59倍（算出）／合格最低点率 76.6%／科目数 4／志願者 249人 |
 
 北海道大学・東北大学・名古屋大学法学部は科目数だけが確認できているため、総合は付けていません。採点方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で公開しています。
+
+## 国公立大学の共通テスト＋二次試験対策 関連ガイド
+
+共通テストの得点率確保と二次記述の添削をバランスよく進めるためのガイドと無料ツールです。
+
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト平均点・ボーダーデータ](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [記述・論述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%97%A7%E5%B8%9D%E5%A4%A7%E3%81%AE%E6%96%87%E7%B3%BB%E3%81%A7%E6%95%B0%E5%AD%A6%E3%83%BB%E7%A4%BE%E4%BC%9A%E3%82%92%E5%A4%96%E3%81%9B%E3%82%8B%E5%AD%A6%E9%83%A8%EF%BC%9A%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E3%81%AE%E7%A7%91%E7%9B%AE%E3%82%92%E5%A4%A7%E5%AD%A6%E3%81%94%E3%81%A8%E3%81%AB%E6%AF%94%E3%81%B9%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%9B%BD%E5%85%AC%E7%AB%8B%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%83%BB%E4%BA%8C%E6%AC%A1%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+※大学二次試験の理科は対象外です（英語・数学・国語・社会・小論文・面接、および共通テスト理科基礎に対応）。

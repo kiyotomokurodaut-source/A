@@ -284,3 +284,15 @@ LINEで無料相談・登録1分
 LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診断（登録不要）](https://kurodaschool.jp/shindan/)／ [通話なしのフォーム相談](https://kurodaschool.jp/contact/?topic=study-guides-koubo-suisen-taisaku&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 総合型・学校推薦型選抜と一般併願の関連ガイド
+
+志望理由書・小論文・面接対策と一般選抜の基礎固めを両立するためのページをまとめています。
+
+- [総合型選抜・学校推薦型選抜対策ハブ](https://kurodaschool.jp/suisen/)
+- [推薦入試の志望理由書・小論文・面接対策](https://kurodaschool.jp/suisen-taisaku/)
+- [小論文・記述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [推薦と一般選抜の併願戦略ガイド](https://kurodaschool.jp/heigan-senryaku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%85%AC%E5%8B%9F%E6%8E%A8%E8%96%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%80%82%E5%87%BA%E9%A1%98%E6%9D%A1%E4%BB%B6%E3%81%8B%E3%82%89%E9%80%86%E7%AE%97%E3%81%97%E3%81%A6%E3%80%81%E6%9B%B8%E9%A1%9E%E3%81%A8%E9%9D%A2%E6%8E%A5%E3%82%92%E4%BB%95%E4%B8%8A%E3%81%92%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E6%8E%A8%E8%96%A6%E3%83%BB%E5%B0%8F%E8%AB%96%E6%96%87%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

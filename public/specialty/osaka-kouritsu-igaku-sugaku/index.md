@@ -1,5 +1,5 @@
 ---
-title: "大阪公立大学医学部数学の方式｜記述と合計設計｜黒田塾"
+title: "大阪公立大学医学部数学の方式｜2次試験対策・記述と合計設計｜黒田塾"
 url: "https://kurodaschool.jp/specialty/osaka-kouritsu-igaku-sugaku/"
 description: "大阪公立大学医学部医学科の数学は、二次の記述で方針と途中式の質が得点を分けます。参考書ルート・時間配分・失点分類を固有の事実とあわせて整理。相談だけでも歓迎。"
 updated: "2026-12-23"

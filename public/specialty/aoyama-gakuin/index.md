@@ -1,5 +1,5 @@
 ---
-title: "青山学院大学の入試対策｜青学の方式選びと経済学部の数学｜黒田塾"
+title: "青山学院大学の入試対策｜配点・最低点から逆算【2027年度】"
 url: "https://kurodaschool.jp/specialty/aoyama-gakuin/"
 description: "青山学院大の入試で数学を使う人へ。経済学部の受験方式を確認し、二次関数の最小値を求める例題で、整数条件を見落とした答案の直し方を学べます。"
 updated: "2026-12-27"
@@ -638,3 +638,14 @@ MARCH全体の比べ方は [MARCHで古文がいらない方式](https://kurodas
 ## 日本史・世界史の詳細対策ガイド
 
 [青山学院大学の日本史対策](https://kurodaschool.jp/specialty/aoyama-gakuin-nihonshi/)
+
+## 【2027年度】配点・合格最低点・併願チェック表と速報枠
+
+| 確認項目 | 2027年度の確認先・逆算ポイント |
+| --- | --- |
+| **1. 募集人員・配点・最低点推移** | [青山学院大学 2027年度データDB（配点・最低点・倍率）](https://kurodaschool.jp/data/aoyama-2027/)（最新要項と照合） |
+| **2. 共通テスト利用・ボーダー** | [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/) ／ [共通テスト全科目対策](https://kurodaschool.jp/kyotsu/) |
+| **3. 記述・小論文・数学比率** | [記述比率逆引きDB](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/) ／ [小論文配点DB](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/) |
+| **4. 大学全体・2次／専門対策** | [青山学院大学総合ハブ](https://kurodaschool.jp/specialty/aoyama-gakuin/) ／ [MARCH対策オンライン個別指導](https://kurodaschool.jp/online-juku/march/) |
+
+**2027年度入試（2027年2月上旬〜中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。

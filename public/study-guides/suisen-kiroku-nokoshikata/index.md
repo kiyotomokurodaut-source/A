@@ -98,3 +98,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。累計50人以上を指導してきました。合格実績は東大・早稲田・慶應・明治・法政・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。教育メディア「みんなの学校新聞」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 総合型・学校推薦型選抜と一般併願の関連ガイド
+
+志望理由書・小論文・面接対策と一般選抜の基礎固めを両立するためのページをまとめています。
+
+- [総合型選抜・学校推薦型選抜対策ハブ](https://kurodaschool.jp/suisen/)
+- [推薦入試の志望理由書・小論文・面接対策](https://kurodaschool.jp/suisen-taisaku/)
+- [小論文・記述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [推薦と一般選抜の併願戦略ガイド](https://kurodaschool.jp/heigan-senryaku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%8E%A8%E8%96%A6%E6%BA%96%E5%82%99%E3%81%AE%E8%A8%98%E9%8C%B2%E3%81%AE%E6%AE%8B%E3%81%97%E6%96%B9%EF%BC%9A%E9%AB%983%E3%81%A7%E6%9B%B8%E9%A1%9E%E3%81%AB%E5%9B%B0%E3%82%89%E3%81%AA%E3%81%84%E3%81%9F%E3%82%81%E3%81%AB%E3%80%81%E9%AB%981%E3%83%BB%E9%AB%982%E3%81%A7%E6%AE%8B%E3%81%97%E3%81%A6%E3%81%8A%E3%81%8F%E3%82%82%E3%81%AE%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E6%8E%A8%E8%96%A6%E3%83%BB%E5%B0%8F%E8%AB%96%E6%96%87%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

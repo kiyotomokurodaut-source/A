@@ -1,0 +1,82 @@
+---
+title: "共通テスト化学基礎｜中和滴定と酸化還元の計算の型【2027】"
+url: "https://kurodaschool.jp/kyotsu/kagaku-kiso/"
+description: "共通テスト化学基礎（30分・50点）の対策ガイド。つまずきやすいモル計算・中和滴定・酸化還元反応の整理法と、短期間で8割超を狙う演習ルートを黒田塾が解説します。"
+updated: "2026-12-27"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
+---
+# 共通テスト化学基礎対策｜物質量（モル）・中和滴定・酸化還元で高得点を取る手順
+
+共通テスト化学基礎は「物質量（モル）」「酸と塩基（中和滴定）」「酸化還元（電池・金属のイオン化傾向）」の3本柱を正確に押さえれば、高得点が安定する科目です。
+
+## 共通テスト化学基礎で高得点を取る3つの重点手順
+
+### 物質量（モル）の換算を1つの軸で統一する
+
+質量・気体体積・粒子数・モル濃度の変換を毎回単位付きで立式する習慣をつけると、中和・酸化還元計算まで一気に解けるようになります。
+
+### 周期表・化学結合・イオン化傾向の知識を確実に得点源にする
+
+知識問題でのケアレスミスをなくすため、頻出事項を薄い参考書1冊で繰り返し確認します。
+
+### 実験操作（器具の使い方・滴定曲線）の定番問題を網羅
+
+ホールピペット・ビュレット・指示薬の変色域など、共通テスト定番の実験設問を過去問で仕上げます。
+
+黒田塾は大学受験の理科基礎科目（物理基礎・化学基礎・生物基礎・地学基礎）の学習計画・基礎指導に対応しています（大学二次試験の理科は対象外）。
+
+## 共通テスト全科目対策ガイド・無料ツール
+
+[英語（総合）](https://kurodaschool.jp/kyotsu/eigo/) [英語リーディング](https://kurodaschool.jp/kyotsu/eigo-reading/) [英語リスニング](https://kurodaschool.jp/kyotsu/eigo-listening/) [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) [現代文](https://kurodaschool.jp/kyotsu/gendaibun/) [古文](https://kurodaschool.jp/kyotsu/kobun/) [漢文](https://kurodaschool.jp/kyotsu/kanbun/) [日本史](https://kurodaschool.jp/kyotsu/nihonshi/) [世界史](https://kurodaschool.jp/kyotsu/sekaishi/) [地理](https://kurodaschool.jp/kyotsu/chiri/) [現代社会・公共](https://kurodaschool.jp/kyotsu/gendai-shakai/) [倫理（公共・倫理）](https://kurodaschool.jp/kyotsu/rinri/) [政治経済（公共・政経）](https://kurodaschool.jp/kyotsu/seikei/) [物理基礎](https://kurodaschool.jp/kyotsu/butsuri-kiso/) [生物基礎](https://kurodaschool.jp/kyotsu/seibutsu-kiso/) [地学基礎](https://kurodaschool.jp/kyotsu/chigaku-kiso/) [物理](https://kurodaschool.jp/kyotsu/butsuri/) [化学](https://kurodaschool.jp/kyotsu/kagaku/) [生物](https://kurodaschool.jp/kyotsu/seibutsu/) [地学](https://kurodaschool.jp/kyotsu/chigaku/) [情報I](https://kurodaschool.jp/kyotsu/joho/) [理科（科目選択ガイド）](https://kurodaschool.jp/kyotsu/rika/)
+
+- [共通テスト平均点・目標点データ一覧](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [国公立 2次試験対策（大学別・科目別記述攻略）](https://kurodaschool.jp/kokuritsu-koryaku/)
+
+## よくある質問
+
+化学基礎のモル計算が苦手でも間に合いますか？
+
+はい、単位を揃える基本手順に絞って演習すれば数週間で計算問題の苦手意識を解消できます。
+
+化学基礎と生物基礎・地学基礎のどれと組み合わせるのがよいですか？
+
+文系では化学基礎＋生物基礎、または化学基礎＋地学基礎が多く、暗記と計算のバランスで選べます。
+
+入塾金や季節講習の追加費用はありますか？
+
+入塾金0円・季節講習の別建て費用なしです。料金の正本は/pricing/をご確認ください。
+
+## 45分無料相談・共通テスト計画づくり（公式LINE）
+
+志望校の配点と現在の模試結果をもとに、東大教育学部卒の代表・黒田清友が1対1で科目別スケジュールを整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%8C%96%E5%AD%A6%E5%9F%BA%E7%A4%8E%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%8B%89%E5%BC%B7%E8%A8%88%E7%94%BB%E3%81%A8%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 【2027年度版】この科目固有の解法と配点・時間配分データ
+
+中和滴定の計算を1つの型（価数×モル濃度×体積）に固定し、酸化数の処理順と実験器具の誤り選択肢パターンを潰して30分で高得点を安定させます。
+
+### 計算型×出題頻度（30分・50点目安）
+
+| テーマ | 出題頻度 | 固定する計算の型 |
+| --- | --- | --- |
+| 物質量（モル）換算 | 最頻出 | すべて「mol」を中心に単位付きで立式 |
+| 中和滴定・pH | 最頻出 | a・c・V = b・c'・V' と指示薬の変色域 |
+| 酸化還元・イオン化傾向 | 最頻出 | 半反応式の電子e⁻数を揃えて合体 |
+| 原子構造・化学結合・物質の分類 | 最頻出 | 周期表1〜20番＋共有/イオン/金属結合の性質 |
+
+### 実験操作・知識問題のチェック表
+
+| 器具・操作 | 正しい扱い | 定番の誤り選択肢 |
+| --- | --- | --- |
+| ホールピペット・ビュレット | 使う溶液で共洗いする | 純水で濡れたまま使う（濃度希釈） |
+| コニカルビーカー | 純水で濡れていても可（共洗い不要） | 使う溶液で共洗いしてしまう |
+| メスフラスコ | 標線まで純水で希釈（加熱厳禁） | 加熱乾燥させる |
+
+### 2027年共通テスト（1/16・1/17）当日講評・速報枠
+
+試験当日（2027年1月16日・17日）の終了後、本枠および [2027年共通テスト速報・講評ページ](https://kurodaschool.jp/kyotsu/sokuho-2027/)にて難易度・出題傾向の変化を順次更新します。
+
+※配点・出題構成は年度により変更される場合があります。最新の公式要項は [独立行政法人 大学入試センター公表資料](https://www.dnc.ac.jp/)で必ずご確認ください。

@@ -156,3 +156,18 @@ TOEICや英検にもつながりますか？
 無料教材＝入口、本家＝一人ひとりに合わせたオーダーメイド教材、という使い分けです。本家・黒田塾では学年・志望校・答案の癖に合わせ、無料教材よりさらに高いクオリティの教材を作ります。無料教材で気づいたつまずきは [公式LINE](https://lin.ee/VKV65IQ)で共有してください。無料面談・相談だけでも歓迎です。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 中学受験の学習計画・塾選びに役立つ関連ページ
+
+お子さまの現在の定着状況に合わせて、無理のない週間スケジュールを組み立てましょう。
+
+- [中学受験対策ハブ](https://kurodaschool.jp/chugaku-juken/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [塾選び・転塾前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+- [黒田塾の料金・プラン（入塾金・季節講習別建てなし）](https://kurodaschool.jp/pricing/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E4%B8%AD%E5%AD%A6%E8%8B%B1%E8%AA%9E%E3%81%AE%E5%AD%A6%E3%81%B3%E7%9B%B4%E3%81%97%E3%81%AF%E3%80%81%E6%96%87%E3%81%AE%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E3%81%8B%E3%82%89%E7%B5%84%E3%81%BF%E7%9B%B4%E3%81%99%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+小中学生の45分無料面談は保護者の同席をお願いしています。
+
+関連ハブ： [大人の学び直し・社会人再受験・高卒認定 総合ハブ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)

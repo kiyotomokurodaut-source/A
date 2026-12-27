@@ -1,5 +1,5 @@
 ---
-title: "早稲田政治経済（科目）対策の塾｜選べる学部・型｜黒田塾"
+title: "早稲田政治経済（科目）対策の塾対策｜配点・最低点から逆算【2027年度】"
 url: "https://kurodaschool.jp/specialty/waseda-seikei-kamoku/"
 description: "早稲田政治経済対策の塾なら黒田塾。政治・経済科目を選べる学部・型を志望学部・方式ごとに確認し、東大教育学部卒の塾長が計画と答案添削を一人で担当します。45分の無料相談あり。"
 updated: "2026-12-23"
@@ -239,3 +239,16 @@ LINEで無料相談・登録1分
 - [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%97%A9%E7%A8%B2%E7%94%B0%E6%94%BF%E6%B2%BB%E7%B5%8C%E6%B8%88%EF%BC%88%E7%A7%91%E7%9B%AE%EF%BC%89%E5%AF%BE%E7%AD%96%E3%81%AE%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/waseda-seikei-kamoku/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+早慶専門の個別指導・料金比較はこちら： [早慶 塾 オンライン個別指導（現役・浪人・入塾金0円）](https://kurodaschool.jp/specialty/sokei-juku/)
+
+## 【2027年度】配点・合格最低点・併願チェック表と速報枠
+
+| 確認項目 | 2027年度の確認先・逆算ポイント |
+| --- | --- |
+| **1. 募集人員・配点・最低点推移** | [早稲田大学 2027年度データDB（配点・最低点・倍率）](https://kurodaschool.jp/data/waseda-2027/)（最新要項と照合） |
+| **2. 共通テスト利用・ボーダー** | [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/) ／ [共通テスト全科目対策](https://kurodaschool.jp/kyotsu/) |
+| **3. 記述・小論文・数学比率** | [記述比率逆引きDB](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/) ／ [小論文配点DB](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/) |
+| **4. 大学全体・2次／専門対策** | [早稲田大学総合ハブ](https://kurodaschool.jp/specialty/waseda/) ／ [早慶 塾 オンライン個別指導](https://kurodaschool.jp/specialty/sokei-juku/) |
+
+**2027年度入試（2027年2月中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。

@@ -232,3 +232,15 @@ LINEで無料相談・登録1分
 ## 書類の前に、現在地と志望理由を確かめる
 
 推薦の不合格・辞退・合格取消の準備は、志望校の条件と今の成績・活動の整理から始めると、書く内容が定まります。 [2分診断で困っている教科を整理する（無料・登録不要）](https://kurodaschool.jp/shindan/)で、困っている教科と次に優先することを整理してから相談できます。公式LINEでの無料相談は相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
+
+## 総合型・学校推薦型選抜と一般併願の関連ガイド
+
+志望理由書・小論文・面接対策と一般選抜の基礎固めを両立するためのページをまとめています。
+
+- [総合型選抜・学校推薦型選抜対策ハブ](https://kurodaschool.jp/suisen/)
+- [推薦入試の志望理由書・小論文・面接対策](https://kurodaschool.jp/suisen-taisaku/)
+- [小論文・記述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [推薦と一般選抜の併願戦略ガイド](https://kurodaschool.jp/heigan-senryaku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%8E%A8%E8%96%A6%E3%81%AE%E4%B8%8D%E5%90%88%E6%A0%BC%E3%83%BB%E8%BE%9E%E9%80%80%E3%83%BB%E5%90%88%E6%A0%BC%E5%8F%96%E6%B6%88%E3%80%82%E6%B1%BA%E3%81%BE%E3%82%8B%E6%9D%A1%E4%BB%B6%E3%82%92%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%8B%E3%82%89%E5%87%BA%E9%A1%98%E3%81%99%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E6%8E%A8%E8%96%A6%E3%83%BB%E5%B0%8F%E8%AB%96%E6%96%87%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

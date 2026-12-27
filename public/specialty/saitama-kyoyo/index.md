@@ -1,5 +1,5 @@
 ---
-title: "埼玉大学教養学部対策｜東大卒塾長が直接指導｜黒田塾"
+title: "埼玉大学教養学部対策｜2次試験・共通テストの傾向と勉強法｜黒田塾"
 url: "https://kurodaschool.jp/specialty/saitama-kyoyo/"
 description: "埼玉大学教養学部の受験対策。英語・数学・国語の幅広い科目から、志望校の方式に合わせて選ぶ。2027年度の募集要項で配点と科目を確認し、東大教育学部卒の塾長が計画と答案添削を一人で担当します。45分の無料相談あり。"
 updated: "2026-12-20"
@@ -317,3 +317,18 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 国公立大学の共通テスト＋二次試験対策 関連ガイド
+
+共通テストの得点率確保と二次記述の添削をバランスよく進めるためのガイドと無料ツールです。
+
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト平均点・ボーダーデータ](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [記述・論述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%9F%BC%E7%8E%89%E5%A4%A7%E5%AD%A6%E6%95%99%E9%A4%8A%E5%AD%A6%E9%83%A8%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%AF%E3%80%81%E8%8B%B1%E8%AA%9E%E3%83%BB%E6%95%B0%E5%AD%A6%E3%83%BB%E5%9B%BD%E8%AA%9E%E3%81%AE%E5%B9%85%E5%BA%83%E3%81%84%E7%A7%91%E7%9B%AE%E3%81%8B%E3%82%89%E3%80%81%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%AE%E6%96%B9%E5%BC%8F%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A6%E9%81%B8%E3%81%B6%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%9B%BD%E5%85%AC%E7%AB%8B%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%83%BB%E4%BA%8C%E6%AC%A1%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+※大学二次試験の理科は対象外です（英語・数学・国語・社会・小論文・面接、および共通テスト理科基礎に対応）。

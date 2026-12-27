@@ -181,3 +181,15 @@ LINEで無料相談・登録1分
 - 総合型に挑戦する場合も、国公立の一般選抜との併願設計を先に決めておくと書類に集中できます。 [総合型選抜と国公立一般選抜の併願設計](https://kurodaschool.jp/study-guides/sogogata-kokuritsu-heigan/)
 
 推薦・総合型の書類や評定の進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
+
+## 総合型・学校推薦型選抜と一般併願の関連ガイド
+
+志望理由書・小論文・面接対策と一般選抜の基礎固めを両立するためのページをまとめています。
+
+- [総合型選抜・学校推薦型選抜対策ハブ](https://kurodaschool.jp/suisen/)
+- [推薦入試の志望理由書・小論文・面接対策](https://kurodaschool.jp/suisen-taisaku/)
+- [小論文・記述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [推薦と一般選抜の併願戦略ガイド](https://kurodaschool.jp/heigan-senryaku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E7%B7%8F%E5%90%88%E5%9E%8B%E3%81%AE%E6%9B%B8%E9%A1%9E%E3%81%AF%E3%80%81%E9%96%A2%E5%BF%83%E3%83%86%E3%83%BC%E3%83%9E%E3%81%A8%E5%AD%A6%E3%81%B3%E3%81%AE%E8%A8%88%E7%94%BB%E3%81%A7%E6%B1%BA%E3%81%BE%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E6%8E%A8%E8%96%A6%E3%83%BB%E5%B0%8F%E8%AB%96%E6%96%87%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

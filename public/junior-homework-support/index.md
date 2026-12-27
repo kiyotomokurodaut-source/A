@@ -144,3 +144,16 @@ LINEで無料相談・登録1分
 学校の進度に合わせにくい時期でも、無料プリントなら自分のペースで基礎の現在地を確かめられます。できるところから戻るのが、再開の近道です。 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で、まず現在地とつまずきを見つけてください。
 
 位置づけは明確で、無料教材＝入口、本家・黒田塾では生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つけた課題を、そのまま個別最適化した教材と指導につなげられるのが本家の強みです。
+
+## 志望校合格に向けた学習計画・関連ガイド
+
+今の課題に合う対策ページと無料ツールを組み合わせて、無理のない学習計画を組み立てられます。
+
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%A1%BE%E3%81%AE%E5%AE%BF%E9%A1%8C%E3%81%8C%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E3%80%82%E7%AE%97%E6%95%B0%E3%81%AE%E8%A7%A3%E3%81%8D%E7%9B%B4%E3%81%97%E3%82%82%E6%AE%8B%E3%81%A3%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

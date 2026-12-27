@@ -205,3 +205,15 @@ LINEで無料相談・登録1分
 数値は各ページの公式要項・入試問題に基づき、黒田塾が整理したものです。年度や方式は必ず最新の公式発表と照らして確認してください。詳しい使い方は [公開データ一覧](https://kurodaschool.jp/data/)からたどれます。
 
 自分の現在地から順番を決めたい場合は、 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=data-waseda-shogaku-math)ところから始めてください。結果をもとに、公式LINEで無料相談・相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。
+
+## データをもとに志望校の学習計画を組む関連ガイド
+
+配点・平均点・ボーダーの傾向を踏まえて、科目別の優先順位と参考書ルートを確認できます。
+
+- [共通テスト平均点・目標点データ一覧](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6%E5%95%86%E5%AD%A6%E9%83%A8%E3%81%AE%E6%95%B0%E5%AD%A6%E3%83%87%E3%83%BC%E3%82%BF%E3%80%82%E5%BD%A2%E5%BC%8F%E3%81%A8%E5%88%86%E9%87%8E%E5%82%BE%E5%90%91%E3%82%92%E3%80%81%E6%A4%9C%E8%A8%BC%E3%81%A7%E3%81%8D%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%A7%E4%B8%A6%E3%81%B9%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

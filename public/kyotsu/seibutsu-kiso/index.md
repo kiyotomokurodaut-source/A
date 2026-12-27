@@ -1,0 +1,81 @@
+---
+title: "共通テスト生物基礎｜実験考察とグラフの読み方【2027年度】"
+url: "https://kurodaschool.jp/kyotsu/seibutsu-kiso/"
+description: "共通テスト生物基礎（30分・50点）の対策ガイド。計算負担が少なく文系受験生に人気の生物基礎で、用語暗記から実験考察・グラフ読解まで8割〜満点を狙う手順を解説します。"
+updated: "2026-12-27"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
+---
+# 共通テスト生物基礎対策｜体内環境・免疫・生態系と実験考察問題の攻略法
+
+共通テスト生物基礎は計算問題が少なく取り組みやすい一方、近年は「初見の実験データ・グラフから論理的に推論する問題」が増えており、対照実験の読み方が鍵になります。
+
+## 共通テスト生物基礎で高得点を取る3つの重点手順
+
+### 細胞・遺伝子・体内環境（ホルモン・免疫）・生態系の4分野を体系整理
+
+用語をバラバラに覚えず、フィードバック調節や免疫の流れを矢印図でつなげて理解します。
+
+### 実験考察問題では「対照実験の条件差」を最初に確認する
+
+実験群と対照群で何が1つだけ違うのかをマーキングすれば、初見のグラフでも選択肢の誤りを論理的に切れます。
+
+### 過去問・予想問題で30分以内の読み切りリズムを作る
+
+文章量が増えても焦らず処理できるよう、設問のリード文から先に要点をつかむ練習を重ねます。
+
+黒田塾は大学受験の理科基礎科目（物理基礎・化学基礎・生物基礎・地学基礎）の学習計画・基礎指導に対応しています（大学二次試験の理科は対象外）。
+
+## 共通テスト全科目対策ガイド・無料ツール
+
+[英語（総合）](https://kurodaschool.jp/kyotsu/eigo/) [英語リーディング](https://kurodaschool.jp/kyotsu/eigo-reading/) [英語リスニング](https://kurodaschool.jp/kyotsu/eigo-listening/) [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) [現代文](https://kurodaschool.jp/kyotsu/gendaibun/) [古文](https://kurodaschool.jp/kyotsu/kobun/) [漢文](https://kurodaschool.jp/kyotsu/kanbun/) [日本史](https://kurodaschool.jp/kyotsu/nihonshi/) [世界史](https://kurodaschool.jp/kyotsu/sekaishi/) [地理](https://kurodaschool.jp/kyotsu/chiri/) [現代社会・公共](https://kurodaschool.jp/kyotsu/gendai-shakai/) [倫理（公共・倫理）](https://kurodaschool.jp/kyotsu/rinri/) [政治経済（公共・政経）](https://kurodaschool.jp/kyotsu/seikei/) [物理基礎](https://kurodaschool.jp/kyotsu/butsuri-kiso/) [化学基礎](https://kurodaschool.jp/kyotsu/kagaku-kiso/) [地学基礎](https://kurodaschool.jp/kyotsu/chigaku-kiso/) [物理](https://kurodaschool.jp/kyotsu/butsuri/) [化学](https://kurodaschool.jp/kyotsu/kagaku/) [生物](https://kurodaschool.jp/kyotsu/seibutsu/) [地学](https://kurodaschool.jp/kyotsu/chigaku/) [情報I](https://kurodaschool.jp/kyotsu/joho/) [理科（科目選択ガイド）](https://kurodaschool.jp/kyotsu/rika/)
+
+- [共通テスト平均点・目標点データ一覧](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [国公立 2次試験対策（大学別・科目別記述攻略）](https://kurodaschool.jp/kokuritsu-koryaku/)
+
+## よくある質問
+
+生物基礎はいつから始めれば間に合いますか？
+
+他科目との兼ね合いによりますが、夏〜秋に講義系1冊＋問題集1冊を回し、秋後半から過去問・予想問題演習に入ると安定して8割超を狙えます。
+
+理科基礎2科目の学習計画をまとめて相談できますか？
+
+はい、英数国社・情報Iを含めた共通テスト全体の時間配分と週次計画を45分無料面談で整理します。
+
+小中高生の面談は保護者同席が必要ですか？
+
+はい、小中高生の無料面談は保護者の同席をお願いしています。
+
+## 45分無料相談・共通テスト計画づくり（公式LINE）
+
+志望校の配点と現在の模試結果をもとに、東大教育学部卒の代表・黒田清友が1対1で科目別スケジュールを整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E7%94%9F%E7%89%A9%E5%9F%BA%E7%A4%8E%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%8B%89%E5%BC%B7%E8%A8%88%E7%94%BB%E3%81%A8%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 【2027年度版】この科目固有の解法と配点・時間配分データ
+
+実験問題は「目的→操作（対照実験の差）→結果」の順で整理し、グラフの縦軸・横軸・単位を先に確認してから選択肢の飛躍を切ります。
+
+### 分野・実験テーマ別の配点目安（30分・50点）
+
+| 分野 | 配点目安 | 頻出実験・考察テーマ |
+| --- | --- | --- |
+| 生物の特徴・遺伝子 | 15〜20点 | DNA複製・転写翻訳・細胞周期のグラフ |
+| 体内環境の維持（ホルモン・免疫） | 15〜20点 | 血糖値調節・腎臓の再吸収・獲得免疫 |
+| 植生と生態系 | 10〜15点 | 光合成曲線・遷移・窒素循環・外来種 |
+
+### 実験考察3ステップ処理手順
+
+| ステップ | 確認すること | 誤答選択肢の特徴 |
+| --- | --- | --- |
+| 1. 目的と条件差 | 実験群と対照群で何だけを変えたか | 実験していない要因を原因と断定 |
+| 2. グラフ軸確認 | 縦軸・横軸の項目と単位・対数目盛 | 増加率と絶対量を混同した記述 |
+| 3. 結論照合 | 結果から直接言える範囲だけに絞る | 「常に」「すべて」など過度な一般化 |
+
+### 2027年共通テスト（1/16・1/17）当日講評・速報枠
+
+試験当日（2027年1月16日・17日）の終了後、本枠および [2027年共通テスト速報・講評ページ](https://kurodaschool.jp/kyotsu/sokuho-2027/)にて難易度・出題傾向の変化を順次更新します。
+
+※配点・出題構成は年度により変更される場合があります。最新の公式要項は [独立行政法人 大学入試センター公表資料](https://www.dnc.ac.jp/)で必ずご確認ください。

@@ -443,3 +443,5 @@ LINEで無料相談・登録1分
 - [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：試験日と勉強時間から週別・日別配分を逆算
 - [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：共テ利用入試の目標設定に活用
 - [とりあえず塾を探している人向けの選び方と45分無料相談の使い方](https://kurodaschool.jp/juku/toriaezu-juku/)：入塾を迷っている段階の確認点
+
+早慶専門の個別指導・料金比較はこちら： [早慶 塾 オンライン個別指導（現役・浪人・入塾金0円）](https://kurodaschool.jp/specialty/sokei-juku/)

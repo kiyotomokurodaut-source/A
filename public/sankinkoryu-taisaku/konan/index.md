@@ -212,3 +212,15 @@ LINEで無料相談・登録1分
 | 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
 | 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
 | 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
+
+## 産近甲龍・関西私大の合格に向けた関連ガイド
+
+一般選抜・公募推薦・共通テスト利用のバランスと参考書ルートを整理できます。
+
+- [関関同立対策オンライン個別指導](https://kurodaschool.jp/online-juku/kankandoritsu/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [併願戦略ガイド](https://kurodaschool.jp/heigan-senryaku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E7%94%B2%E5%8D%97%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%A5%E8%A9%A6%E5%AF%BE%E7%AD%96%E3%80%82%E4%B8%80%E8%88%AC%E9%81%B8%E6%8A%9C%E3%81%AE%E7%A7%91%E7%9B%AE%E3%81%A8%E8%8B%B1%E8%AA%9E%E3%81%AE%E6%89%B1%E3%81%84%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

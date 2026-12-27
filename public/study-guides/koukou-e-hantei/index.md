@@ -209,3 +209,16 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 高校受験の内申・過去問対策に役立つ関連ページ
+
+英数国社理（高校受験範囲）の基礎固めから志望校別の過去問演習まで整理できます。
+
+- [高校受験対策ハブ](https://kurodaschool.jp/koko-juken/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [塾選び・転塾前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+- [黒田塾の料金・プラン（入塾金・季節講習別建てなし）](https://kurodaschool.jp/pricing/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E9%AB%98%E6%A0%A1%E5%8F%97%E9%A8%93%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%81%A7E%E5%88%A4%E5%AE%9A%E3%81%8C%E5%87%BA%E3%81%9F%E3%82%89%E3%80%81%E5%86%85%E7%94%B3%E3%81%A8%E5%BD%93%E6%97%A5%E7%82%B9%E3%81%AE%E3%81%A9%E3%81%A1%E3%82%89%E3%81%AB%E5%B7%AE%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%E3%82%92%E5%85%88%E3%81%AB%E8%A6%8B%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%AB%98%E6%A0%A1%E5%8F%97%E9%A8%93%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+中学生の45分無料面談は保護者の同席をお願いしています。

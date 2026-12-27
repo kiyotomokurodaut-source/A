@@ -3715,3 +3715,9 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 検証: ga4_r28.py 不足0・重複0、build.py --check 全パス、llms.txt 49,940 bytes（50KB未満）、禁止事項スキャン追加分は否定文のみ、料金は /pricing/ 正本どおり、支払い方法は未記載を維持。
 - sitemap 3,056 URL（新規45ページ: 科目別専門ページ44＋/juku/toriaezu-juku/）。
 - 未公開キュー r552〜r557 は Gemini 側の配線と競合するため今回は統合せず別途扱い。
+
+## 2026-12-28 Gemini Step1-27 一括反映（Muse）
+- Gemini 作成パッケージ（Step 1〜27）を origin/main f8016ce55 土台で適用・検証し、本人の指示で1回 push。
+- 検証: ga4 不足0・重複0、build --check 全パス、sitemap 3,107 URL、llms.txt 49,940 bytes、禁止事項スキャン追加分0件。
+- 主な新規: /specialty/sokei-juku/、/nijishiken/ と二次試験上位10校、/kyotsu/sokuho-2027/、共通テスト全科目の2027仕様化、主要21大学211学部の2027仕様化。
+- r558・r559（wt-gemini）と r552〜r557（wt-r444）は今回含めず未公開のまま。

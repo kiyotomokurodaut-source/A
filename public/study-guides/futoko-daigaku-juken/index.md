@@ -340,3 +340,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 対面や通話が負担な時期は、テキストで進める授業から再開する方法があります。 [不登校のオンライン授業｜通話なし・テキストで進める方法](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
 
 不登校・通信制からの進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
+
+## 自分のペースで学び直すための関連ガイド
+
+黒田塾では学習支援・個別指導の範囲で、現在の学力と生活リズムに合わせた学習計画を一緒に設計します。
+
+- [不登校からの学習支援・受験再開ガイド](https://kurodaschool.jp/futoko/)
+- [無料・自分のペースで組める勉強計画ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [黒田塾の料金・プラン（面談のみ月20,000円〜）](https://kurodaschool.jp/pricing/)
+- [塾選びで迷ったときの整理ガイド](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E4%B8%8D%E7%99%BB%E6%A0%A1%E3%81%8B%E3%82%89%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%99%E3%82%8B%E3%81%A8%E3%81%8D%E3%81%AF%E3%80%81%E5%87%BA%E9%A1%98%E8%B3%87%E6%A0%BC%E3%81%A8%E8%AA%BF%E6%9F%BB%E6%9B%B8%E3%81%8B%E3%82%89%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E5%86%8D%E9%96%8B%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+※医療・診断・療育ではなく、学習支援・個別指導の範囲でのサポートです。小中高生の無料面談は保護者同席をお願いしています。
+
+関連ハブ： [不登校からの学習支援・受験再開ガイド（総合一覧）](https://kurodaschool.jp/futoko/) ｜ [高卒認定試験対策ハブ](https://kurodaschool.jp/kousotsu-nintei/) ｜ [学び直し・再受験総合ハブ](https://kurodaschool.jp/manabinaoshi/)

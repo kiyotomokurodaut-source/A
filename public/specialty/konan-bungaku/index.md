@@ -1,5 +1,5 @@
 ---
-title: "甲南大学文学部対策｜東大卒塾長が直接指導｜黒田塾"
+title: "甲南大学文学部対策｜入試傾向・過去問・勉強法｜黒田塾"
 url: "https://kurodaschool.jp/specialty/konan-bungaku/"
 description: "甲南大学文学部の受験対策。英語・国語・地歴の記述力を配点から逆算する。2027年度の募集要項で配点と科目を確認し、東大教育学部卒の塾長が計画と答案添削を一人で担当します。45分の無料相談あり。"
 updated: "2026-12-20"
@@ -320,3 +320,15 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 産近甲龍・関西私大の受験対策に役立つ関連ガイド
+
+公募推薦・一般選抜・共通テスト利用の配分と参考書ルートを整理できます。
+
+- [産近甲龍対策ハブ](https://kurodaschool.jp/sankinkoryu-taisaku/)
+- [関関同立対策オンライン個別指導](https://kurodaschool.jp/online-juku/kankandoritsu/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E7%94%B2%E5%8D%97%E5%A4%A7%E5%AD%A6%E6%96%87%E5%AD%A6%E9%83%A8%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%AF%E3%80%81%E8%8B%B1%E8%AA%9E%E3%83%BB%E5%9B%BD%E8%AA%9E%E3%83%BB%E5%9C%B0%E6%AD%B4%E3%81%AE%E8%A8%98%E8%BF%B0%E5%8A%9B%E3%82%92%E9%85%8D%E7%82%B9%E3%81%8B%E3%82%89%E9%80%86%E7%AE%97%E3%81%99%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%96%A2%E8%A5%BF%E7%A7%81%E5%A4%A7%E3%81%AE%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

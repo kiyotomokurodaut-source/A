@@ -745,3 +745,18 @@ LINEで無料相談・登録1分
 黒田塾（大学受験・オンライン）のことが合いそうなご家庭が身近にあれば、 [紹介プログラムのご案内。紹介した方へ、単発添削かスポット相談の特典をお渡しします。](https://kurodaschool.jp/referral/)をご案内ください。紹介された方にも、まずは [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)ところから始めていただけます。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 目的・入試方式別の主要対策ハブ
+
+共通テスト全科目から国公立二次記述、不登校・大人の学び直し、全国エリア別オンライン個別指導まで、主要ガイドへすぐ移動できます。
+
+- [共通テスト全12科目対策ハブ（英数国社・理科基礎・情報I）](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策ハブ（旧帝大・地方国公立）](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [記述・論述・小論文添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [総合型選抜・学校推薦型選抜対策ハブ](https://kurodaschool.jp/suisen/)
+- [大人の学び直し・社会人再受験・高卒認定 総合ハブ](https://kurodaschool.jp/manabinaoshi/)
+- [高卒認定試験対策ハブ（科目免除・大学進学）](https://kurodaschool.jp/kousotsu-nintei/)
+- [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+- [全国47都道府県エリア別 オンライン個別指導ガイド](https://kurodaschool.jp/area/)
+
+注目特集： [国公立 2次試験対策（上位10大学 記述・論述ハブ）](https://kurodaschool.jp/nijishiken/) ｜ [2027年共通テスト速報・講評と出願戦略](https://kurodaschool.jp/kyotsu/sokuho-2027/) ｜ [早慶対策オンライン個別指導塾](https://kurodaschool.jp/specialty/sokei-juku/)

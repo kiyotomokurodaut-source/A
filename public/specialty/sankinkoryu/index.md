@@ -287,3 +287,15 @@ LINEで無料相談・登録1分
 | 5位 | 甲南大学 理工学部 宇宙理学・量子物理工学科 一般選抜 前期日程・一般方式（2教科判定）（2026年度） | **78点** | 72 | 88 | 91 | 96 | 44 | ★★★★☆ 穴場度4 | 実質倍率 約3.13倍（算出）／合格最低点率 53.0%／科目数 2／志願者 147人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 産近甲龍・関西私大の受験対策に役立つ関連ガイド
+
+公募推薦・一般選抜・共通テスト利用の配分と参考書ルートを整理できます。
+
+- [産近甲龍対策ハブ](https://kurodaschool.jp/sankinkoryu-taisaku/)
+- [関関同立対策オンライン個別指導](https://kurodaschool.jp/online-juku/kankandoritsu/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E7%94%A3%E8%BF%91%E7%94%B2%E9%BE%8D%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%AF%E3%80%81%E6%96%B9%E5%BC%8F%E3%81%AE%E9%81%B8%E3%81%B3%E6%96%B9%E3%81%A8%E6%A8%99%E6%BA%96%E5%95%8F%E9%A1%8C%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%A7%E6%B1%BA%E3%81%BE%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%96%A2%E8%A5%BF%E7%A7%81%E5%A4%A7%E3%81%AE%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

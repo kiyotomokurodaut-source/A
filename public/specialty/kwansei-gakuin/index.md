@@ -1,5 +1,5 @@
 ---
-title: "関西学院大学対策なら黒田塾｜傾斜と均等、2つの配点型"
+title: "関西学院大学対策なら黒田塾対策｜配点・最低点から逆算【2027年度】"
 url: "https://kurodaschool.jp/specialty/kwansei-gakuin/"
 description: "関西学院大学は傾斜配点型と均等配点型があり、同じ学部でも得意科目の活き方が変わる。2つの配点型を比べ、自分の得点の形に合う方を選ぶ。塾長が全回担当し、45分の無料相談、原則24時間以内の返信、累計50人以上の指導。"
 updated: "2026-12-23"
@@ -872,3 +872,14 @@ LINEで無料相談・登録1分
 ## 科目別の詳細対策ガイド
 
 [関西学院大学の英語対策](https://kurodaschool.jp/specialty/kwansei-gakuin-eigo/) ／ [関西学院大学の国語対策](https://kurodaschool.jp/specialty/kwansei-gakuin-kokugo/)
+
+## 【2027年度】配点・合格最低点・併願チェック表と速報枠
+
+| 確認項目 | 2027年度の確認先・逆算ポイント |
+| --- | --- |
+| **1. 募集人員・配点・最低点推移** | [関西学院大学 2027年度データDB（配点・最低点・倍率）](https://kurodaschool.jp/data/kwansei-2027/)（最新要項と照合） |
+| **2. 共通テスト利用・ボーダー** | [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/) ／ [共通テスト全科目対策](https://kurodaschool.jp/kyotsu/) |
+| **3. 記述・小論文・数学比率** | [記述比率逆引きDB](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/) ／ [小論文配点DB](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/) |
+| **4. 大学全体・2次／専門対策** | [関西学院大学総合ハブ](https://kurodaschool.jp/specialty/kwansei-gakuin/) ／ [関関同立対策オンライン個別指導](https://kurodaschool.jp/online-juku/kankandoritsu/) |
+
+**2027年度入試（2027年2月上旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。

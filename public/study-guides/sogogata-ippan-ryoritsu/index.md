@@ -343,3 +343,15 @@ LINEで無料相談・登録1分
 - 女子大の推薦・総合型も、一般選抜との両立を前提に併願を組むのが基本です。 [女子大の推薦・総合型と併願の組み方](https://kurodaschool.jp/study-guides/joshi-dai-suisen-heigan/)
 
 推薦・総合型の書類や評定の進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
+
+## 総合型・学校推薦型選抜と一般併願の関連ガイド
+
+志望理由書・小論文・面接対策と一般選抜の基礎固めを両立するためのページをまとめています。
+
+- [総合型選抜・学校推薦型選抜対策ハブ](https://kurodaschool.jp/suisen/)
+- [推薦入試の志望理由書・小論文・面接対策](https://kurodaschool.jp/suisen-taisaku/)
+- [小論文・記述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [推薦と一般選抜の併願戦略ガイド](https://kurodaschool.jp/heigan-senryaku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E7%B7%8F%E5%90%88%E5%9E%8B%E3%83%BB%E6%8E%A8%E8%96%A6%E3%81%A8%E4%B8%80%E8%88%AC%E9%81%B8%E6%8A%9C%E3%81%AF%E3%80%81%E4%B8%A1%E7%AB%8B%E3%81%A7%E3%81%8D%E3%82%8B%E3%80%82%E3%81%9F%E3%81%A0%E3%81%97%E9%A0%86%E7%95%AA%E3%82%92%E6%B1%BA%E3%82%81%E3%81%A6%E3%81%8B%E3%82%89%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E6%8E%A8%E8%96%A6%E3%83%BB%E5%B0%8F%E8%AB%96%E6%96%87%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

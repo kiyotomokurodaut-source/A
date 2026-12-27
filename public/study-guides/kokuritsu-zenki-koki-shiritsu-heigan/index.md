@@ -157,3 +157,18 @@ LINEで無料相談・登録1分
 **著者・監修： [黒田清友](https://kurodaschool.jp/about/)**（黒田塾代表）
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+
+## 国公立二次試験・記述力を伸ばす関連ガイドと無料ツール
+
+二次試験は過去問の添削と失点パターンの修正が鍵になります。計画作成とあわせて活用してください。
+
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [記述・論述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [東大受験対策ハブ](https://kurodaschool.jp/specialty/todai/)
+- [京大受験対策ハブ](https://kurodaschool.jp/specialty/kyodai/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%9B%BD%E5%85%AC%E7%AB%8B%E4%BD%B5%E9%A1%98%E3%81%AF%E3%80%81%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%BE%8C%E3%81%AE%E5%88%A4%E6%96%AD%E3%81%A8%E6%89%8B%E7%B6%9A%E3%81%8D%E6%9C%9F%E9%99%90%E3%81%A7%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%9B%BD%E5%85%AC%E7%AB%8B%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E3%81%AE%E5%AF%BE%E7%AD%96%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+※大学二次試験の理科は対象外です（英語・数学・国語・社会・小論文・面接に対応）。

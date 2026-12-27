@@ -1,5 +1,5 @@
 ---
-title: "共通テスト公共・政治経済の対策｜政経75点の配点と計算問題｜黒田塾"
+title: "共通テスト公共・政治経済｜配点と計算・資料の攻略【2027年度】"
 url: "https://kurodaschool.jp/kyotsu/seikei/"
 description: "共通テスト公共・政治経済（60分100点・6大問）の対策を、公共25点・政治経済75点の配点、計算問題とグラフの処理、連動型設問の解き方、60分の時間配分まで整理します。"
 updated: "2026-12-20"
@@ -184,3 +184,34 @@ LINEで無料相談・登録1分
 - [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 共通テストの配点設計や科目別の伸び悩みは、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%85%AC%E5%85%B1%E3%83%BB%E6%94%BF%E6%B2%BB%E7%B5%8C%E6%B8%88%E3%81%AE%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E7%9B%AE%E6%A8%99%E7%82%B9%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%81%AE%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/kyotsu/seikei/%EF%BC%BD)（45分無料面談・テキスト相談のみOK・原則24時間以内に代表の黒田が返信）からそのままご相談ください。
+
+## 共通テスト 全科目別対策一覧（英数国社・理科基礎・専門理科・情報I）
+
+[共通テスト英語（総合）](https://kurodaschool.jp/kyotsu/eigo/) [共通テスト英語リーディング](https://kurodaschool.jp/kyotsu/eigo-reading/) [共通テスト英語リスニング](https://kurodaschool.jp/kyotsu/eigo-listening/) [共通テスト数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) [共通テスト現代文](https://kurodaschool.jp/kyotsu/gendaibun/) [共通テスト古文](https://kurodaschool.jp/kyotsu/kobun/) [共通テスト漢文](https://kurodaschool.jp/kyotsu/kanbun/) [共通テスト日本史](https://kurodaschool.jp/kyotsu/nihonshi/) [共通テスト世界史](https://kurodaschool.jp/kyotsu/sekaishi/) [共通テスト地理](https://kurodaschool.jp/kyotsu/chiri/) [共通テスト現代社会・公共](https://kurodaschool.jp/kyotsu/gendai-shakai/) [共通テスト倫理（公共・倫理）](https://kurodaschool.jp/kyotsu/rinri/) [共通テスト物理基礎](https://kurodaschool.jp/kyotsu/butsuri-kiso/) [共通テスト化学基礎](https://kurodaschool.jp/kyotsu/kagaku-kiso/) [共通テスト生物基礎](https://kurodaschool.jp/kyotsu/seibutsu-kiso/) [共通テスト地学基礎](https://kurodaschool.jp/kyotsu/chigaku-kiso/) [共通テスト物理](https://kurodaschool.jp/kyotsu/butsuri/) [共通テスト化学](https://kurodaschool.jp/kyotsu/kagaku/) [共通テスト生物](https://kurodaschool.jp/kyotsu/seibutsu/) [共通テスト地学](https://kurodaschool.jp/kyotsu/chigaku/) [共通テスト情報I](https://kurodaschool.jp/kyotsu/joho/) [共通テスト理科（科目選択ガイド）](https://kurodaschool.jp/kyotsu/rika/)
+
+## 【2027年度版】この科目固有の解法と配点・時間配分データ
+
+公共25点＋政治経済75点の構成を踏まえ、憲法・統治機構の正誤、需要供給・為替・GDP等の計算問題、統計グラフの読み取りを型化して時間内に処理します。
+
+### 分野別配点と目安時間（60分・100点目安）
+
+| パート・分野 | 配点目安 | 目安時間 |
+| --- | --- | --- |
+| 公共（共通テーマ・資料） | 25点 | 14分 |
+| 政治分野（憲法・選挙・地方自治・国際） | 35点 | 20分 |
+| 経済分野（市場・金融・財政・労働・貿易） | 40点 | 21分 |
+| 計算検算・見直し | — | 5分 |
+
+### 頻出計算・グラフのチェック項目
+
+| テーマ | 確認ポイント | よくある失点 |
+| --- | --- | --- |
+| 需要・供給曲線 | 曲線自体のシフトか線上の移動か | 価格変動とシフト要因を混同 |
+| 為替・貿易 | 円高＝1ドルあたりの円が減少 | 輸出有利・輸入有利の向きを逆にする |
+| 選挙制度・議席配分 | ドント式の割り算を丁寧に書く | 端数処理と定数確認のケアレスミス |
+
+### 2027年共通テスト（1/16・1/17）当日講評・速報枠
+
+試験当日（2027年1月16日・17日）の終了後、本枠および [2027年共通テスト速報・講評ページ](https://kurodaschool.jp/kyotsu/sokuho-2027/)にて難易度・出題傾向の変化を順次更新します。
+
+※配点・出題構成は年度により変更される場合があります。最新の公式要項は [独立行政法人 大学入試センター公表資料](https://www.dnc.ac.jp/)で必ずご確認ください。

@@ -315,3 +315,15 @@ LINEで無料相談・登録1分
 | 単発利用・体験 | 無料相談45分 0円／体験授業60分 3,000円／単発添削1答案 3,000円／スポット相談60分 12,000円 |
 
 料金の正本は [料金・プラン](https://kurodaschool.jp/pricing/)をご確認ください。志望校やご予算に合わせた最適なプラン配分は、 [公式LINE（@670gzfpd）の45分無料相談](https://lin.ee/VKV65IQ)でそのまま整理できます（無理な勧誘なし・原則24時間以内に返信）。
+
+## 志望校合格に向けた学習計画・関連ガイド
+
+出題傾向に合わせた教材選定と日々の学習スケジュールを、無料ツールとあわせて整理できます。
+
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
+- [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E8%8B%B1%E8%AA%9E%20%E5%A1%BE%E3%81%AF%E3%80%81%E5%9C%9F%E5%8F%B0%E3%83%BB%E9%95%B7%E6%96%87%E3%83%BB%E8%8B%B1%E4%BD%9C%E6%96%87%E3%82%92%E5%88%86%E3%81%91%E3%81%A6%E5%A4%B1%E7%82%B9%E3%82%92%E6%AD%A2%E3%82%81%E3%82%8B%E5%A1%BE%E3%82%92%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

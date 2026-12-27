@@ -220,3 +220,18 @@ LINEで無料相談・登録1分
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=study-guides-futoko-koukou-juken)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+
+## 高校受験の内申・過去問対策に役立つ関連ページ
+
+英数国社理（高校受験範囲）の基礎固めから志望校別の過去問演習まで整理できます。
+
+- [高校受験対策ハブ](https://kurodaschool.jp/koko-juken/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [塾選び・転塾前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+- [黒田塾の料金・プラン（入塾金・季節講習別建てなし）](https://kurodaschool.jp/pricing/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E9%AB%98%E6%A0%A1%E5%87%BA%E9%A1%98%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E5%86%85%E7%94%B3%E3%81%A8%E9%9D%A2%E6%8E%A5%E3%81%AE%E5%82%99%E3%81%88%E6%96%B9%E3%80%82%E4%B8%8D%E7%99%BB%E6%A0%A1%E3%81%8B%E3%82%89%E3%81%AE%E9%AB%98%E6%A0%A1%E5%8F%97%E9%A8%93%E3%81%AF%E3%80%81%E5%88%B6%E5%BA%A6%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%AB%98%E6%A0%A1%E5%8F%97%E9%A8%93%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+中学生の45分無料面談は保護者の同席をお願いしています。
+
+関連ハブ： [不登校からの学習支援・受験再開ガイド（総合一覧）](https://kurodaschool.jp/futoko/) ｜ [高卒認定試験対策ハブ](https://kurodaschool.jp/kousotsu-nintei/) ｜ [学び直し・再受験総合ハブ](https://kurodaschool.jp/manabinaoshi/)

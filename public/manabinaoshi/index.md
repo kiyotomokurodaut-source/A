@@ -1,0 +1,59 @@
+---
+title: "大人の学び直し・社会人再受験・高卒認定の個別指導ハブ｜黒田塾"
+url: "https://kurodaschool.jp/manabinaoshi/"
+description: "中学英語・数学のやり直しから高卒認定・社会人入試・大学再受験まで、東大教育学部卒の代表・黒田清友が1対1で学習計画と指導を行うオンライン個別指導ガイドです。"
+updated: "2026-12-27"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
+---
+# 大人の学び直し・社会人再受験・高卒認定 総合ガイド
+
+「何から手をつければいいかわからない」「仕事や家事と両立しながら基礎からやり直したい」という社会人・再受験生・学び直し希望者向けに、科目別の手順と関連ガイドをまとめました。
+
+## 目的別：学び直し・社会人・再受験・高卒認定ガイド
+
+ブランクの長さや目標（基礎のやり直し・高卒認定・大学再受験・資格や英語の土台づくり）に合わせて、今の自分に近いガイドから読み進められます。
+
+- [大人の学び直しの始め方（文系・基礎から）](https://kurodaschool.jp/study-guides/manabinaoshi-bunkei-hajimekata/)
+- [中学英語からの学び直しロードマップ](https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-eigo/)
+- [中学数学からの学び直しロードマップ](https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-sugaku/)
+- [大人の英語学び直しガイド](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)
+- [大人の数学学び直しガイド](https://kurodaschool.jp/study-guides/otona-sugaku-manabinaoshi/)
+- [国語の学び直しガイド](https://kurodaschool.jp/study-guides/manabinaoshi-kokugo/)
+- [社会科の学び直しガイド](https://kurodaschool.jp/study-guides/manabinaoshi-shakai/)
+- [理科基礎の学び直しガイド](https://kurodaschool.jp/study-guides/manabinaoshi-rika-kiso/)
+- [学び直しの目標設定と継続のコツ](https://kurodaschool.jp/study-guides/manabinaoshi-mokuhyo-settei/)
+- [大人の学び直しに合う個別指導塾の選び方](https://kurodaschool.jp/study-guides/manabinaoshi-juku/)
+
+## 社会人受験・大学再受験・高卒認定・不登校からの再開
+
+- [社会人向け個別指導塾ガイド](https://kurodaschool.jp/juku/shakaijin/) / [社会人向けオンライン塾](https://kurodaschool.jp/online-juku/shakaijin/)
+- [大学再受験対策ハブ](https://kurodaschool.jp/specialty/saijuken/) / [仕事・家事と両立する再受験スケジュール](https://kurodaschool.jp/saijuken-schedule/)
+- [高卒認定試験対策ハブ（科目免除・勉強法・大学受験）](https://kurodaschool.jp/kousotsu-nintei/)
+- [不登校からの学習支援・受験再開ガイド](https://kurodaschool.jp/futoko/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/) / [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+
+## 黒田塾の学び直し・再受験サポートの特徴
+
+黒田塾は「大手より、親身に寄り添う個人塾」として、代表の黒田清友（東京大学教育学部卒）が計画設計から授業・添削まで一貫して担当します。全国47都道府県オンライン対応（東京都内は対面も応相談）、入塾金0円・季節講習の別建て費用なしで、面談のみ月20,000円（30分×4）から無理のないペースで始められます。
+
+対応科目：英語・数学（算数）・国語・社会・小論文・面接、および中学受験・高校受験・大学受験基礎科目の理科（大学二次試験の理科は対象外）。
+
+## よくある質問
+
+中学レベルからブランクがあっても学び直しできますか？
+
+はい、中学英語・中学数学の基礎から現状に合わせて教材とペースを設計します。
+
+仕事をしながら週1回や面談のみでも続けられますか？
+
+はい、面談のみ月20,000円（30分×4）や授業のみ週1回月40,000円など、生活リズムに合わせて選べます。
+
+高卒認定から大学受験まで一貫して相談できますか？
+
+はい、高卒認定試験の科目計画から共通テスト・大学受験対策まで一貫してサポートします（大学二次試験の理科は対象外）。
+
+## 45分無料相談・学習計画づくり（公式LINE）
+
+現在の状況や志望校に合わせて、東大教育学部卒の代表・黒田清友が1対1で学習方針を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%A4%A7%E4%BA%BA%E3%81%AE%E5%AD%A6%E3%81%B3%E7%9B%B4%E3%81%97%E3%83%BB%E7%A4%BE%E4%BC%9A%E4%BA%BA%E5%86%8D%E5%8F%97%E9%A8%93%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E7%8F%BE%E5%9C%A8%E3%81%AE%E7%8A%B6%E6%B3%81%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E6%96%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

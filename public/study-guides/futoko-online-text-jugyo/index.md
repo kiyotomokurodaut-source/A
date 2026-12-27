@@ -157,3 +157,18 @@ LINEで無料相談・登録1分
 位置づけは明確で、無料教材＝入口、本家ではオーダーメイド教材をさらに高いクオリティで作ります。志望校や現在の答案に合わせた教材と指導が必要になったら、 [公式LINE](https://lin.ee/VKV65IQ)で状況を送ってください。相談だけでも歓迎で、無理な勧誘はしません。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 自分のペースで学び直すための関連ガイド
+
+黒田塾では学習支援・個別指導の範囲で、現在の学力と生活リズムに合わせた学習計画を一緒に設計します。
+
+- [不登校からの学習支援・受験再開ガイド](https://kurodaschool.jp/futoko/)
+- [無料・自分のペースで組める勉強計画ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [黒田塾の料金・プラン（面談のみ月20,000円〜）](https://kurodaschool.jp/pricing/)
+- [塾選びで迷ったときの整理ガイド](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E4%B8%8D%E7%99%BB%E6%A0%A1%E3%81%AE%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E6%8E%88%E6%A5%AD%E3%81%AF%E3%80%81%E9%80%9A%E8%A9%B1%E3%81%AA%E3%81%97%E3%81%A7%E3%82%82%E6%96%87%E7%AB%A0%E3%81%A7%E9%80%B2%E3%82%81%E3%82%89%E3%82%8C%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E5%86%8D%E9%96%8B%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+※医療・診断・療育ではなく、学習支援・個別指導の範囲でのサポートです。小中高生の無料面談は保護者同席をお願いしています。
+
+関連ハブ： [不登校からの学習支援・受験再開ガイド（総合一覧）](https://kurodaschool.jp/futoko/) ｜ [高卒認定試験対策ハブ](https://kurodaschool.jp/kousotsu-nintei/) ｜ [学び直し・再受験総合ハブ](https://kurodaschool.jp/manabinaoshi/)

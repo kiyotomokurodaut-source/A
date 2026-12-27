@@ -228,3 +228,15 @@ LINEで無料相談・登録1分
 | 5位 | 一橋大学 法学部 一般選抜 前期日程（2026年度） | **57点** | 68 | 61 | 47 | 39 | 71 | ★★★☆☆ 穴場度3 | 実質倍率 約2.81倍（算出）／合格最低点率 58.2%／科目数 4／志願者 439人 |
 
 帯内穴場スコアは、その帯の中で比べた場合の目安で、帯が違えば比べられません。合格のしやすさの保証ではありません。算出方法は [穴場度の決め方](https://kurodaschool.jp/specialty/anaba-shihyo/)で全て公開しています。
+
+## 志望校合格に向けた学習計画・関連ガイド
+
+出題傾向に合わせた教材選定と日々の学習スケジュールを、無料ツールとあわせて整理できます。
+
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
+- [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%9D%B1%E4%BA%AC%E4%B8%80%E7%A7%91%E3%81%AE%E5%A1%BE%E3%81%AF%E3%80%814%E5%A4%A7%E5%AD%A6%E3%81%AE%E9%85%8D%E7%82%B9%E3%81%A8%E8%A8%98%E8%BF%B0%E3%81%AE%E6%80%A7%E6%A0%BC%E3%82%92%E5%88%86%E3%81%91%E3%81%A6%E9%81%B8%E3%81%B6%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

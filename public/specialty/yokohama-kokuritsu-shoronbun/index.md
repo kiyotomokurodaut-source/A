@@ -1,5 +1,5 @@
 ---
-title: "横浜国立大学小論文の過去問対策｜学部の形式差｜黒田塾"
+title: "横浜国立大学小論文の過去問対策｜2次試験対策・学部の形式差｜黒田塾"
 url: "https://kurodaschool.jp/specialty/yokohama-kokuritsu-shoronbun/"
 description: "横浜国立大学の小論文は、教育学部・都市科学部など学部・方式ごとに課され方が分かれます。参考書ルート・時間配分・失点分類を固有の事実とあわせて整理。相談だけでも歓迎。"
 updated: "2026-12-20"

@@ -1,5 +1,5 @@
 ---
-title: "大阪公立大学数学の過去問対策｜部分点の答案型｜黒田塾"
+title: "大阪公立大学数学の過去問対策｜2次試験対策・部分点の答案型｜黒田塾"
 url: "https://kurodaschool.jp/specialty/osaka-kouritsu-sugaku/"
 description: "大阪公立大学の数学は学部・学域で出題範囲と配点が異なります。参考書ルート・時間配分・失点分類を固有の事実とあわせて整理。相談だけでも歓迎。"
 updated: "2026-12-23"

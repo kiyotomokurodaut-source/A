@@ -1,0 +1,43 @@
+---
+title: "2027年共通テスト速報・講評｜難易度・平均点予想と出願戦略｜黒田塾"
+url: "https://kurodaschool.jp/kyotsu/sokuho-2027/"
+description: "2027年大学入学共通テスト（1/16・1/17）の科目別難易度講評・出題傾向速報と、自己採点後の国公立出願・2次試験切替戦略をまとめた特設ページです。"
+updated: "2026-12-27"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
+---
+# 2027年共通テスト速報・科目別講評｜難易度変化と自己採点後の出願・2次切替戦略
+
+2027年共通テストの科目別講評と、自己採点後に迷わず出願・2次試験対策へ切り替えるための判断手順をまとめています。
+
+## 2027年共通テスト（1/16・1/17）試験当日の講評・難易度更新予定
+
+本ページは2027年大学入学共通テスト（2027年1月16日・17日実施）の科目別難易度講評・出題傾向の変化・自己採点後の国公立出願および私大共テ利用戦略をまとめる専用ページです。試験当日は各科目終了後、順次講評を追記します。
+
+- **1日目（1/16）更新予定**：地理歴史・公民（[日本史](https://kurodaschool.jp/kyotsu/nihonshi/)・ [世界史](https://kurodaschool.jp/kyotsu/sekaishi/)・ [地理](https://kurodaschool.jp/kyotsu/chiri/)・ [公共・現代社会](https://kurodaschool.jp/kyotsu/gendai-shakai/)・ [倫理](https://kurodaschool.jp/kyotsu/rinri/)・ [政経](https://kurodaschool.jp/kyotsu/seikei/)）、国語（[現代文](https://kurodaschool.jp/kyotsu/gendaibun/)・ [古文](https://kurodaschool.jp/kyotsu/kobun/)・ [漢文](https://kurodaschool.jp/kyotsu/kanbun/)）、英語（[リーディング](https://kurodaschool.jp/kyotsu/eigo-reading/)・ [リスニング](https://kurodaschool.jp/kyotsu/eigo-listening/)）
+- **2日目（1/17）更新予定**：理科（[物理基礎](https://kurodaschool.jp/kyotsu/butsuri-kiso/)・ [化学基礎](https://kurodaschool.jp/kyotsu/kagaku-kiso/)・ [生物基礎](https://kurodaschool.jp/kyotsu/seibutsu-kiso/)・ [地学基礎](https://kurodaschool.jp/kyotsu/chigaku-kiso/)・ [物理](https://kurodaschool.jp/kyotsu/butsuri/)・ [化学](https://kurodaschool.jp/kyotsu/kagaku/)・ [生物](https://kurodaschool.jp/kyotsu/seibutsu/)・ [地学](https://kurodaschool.jp/kyotsu/chigaku/)）、 [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/)、 [情報I](https://kurodaschool.jp/kyotsu/joho/)
+
+## 自己採点後にすぐやるべき3ステップ（出願・2次切替）
+
+1. **傾斜配点で志望校の持ち点を計算する**：素点合計ではなく、志望大学の共通テスト圧縮・傾斜配点で判定を確認します（[共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)）。
+2. **国公立の前期・後期出願と私大共テ利用を確定する**：2次逆転が可能な配点比率か、足切りラインに余裕があるかを客観データで判断します。
+3. **1/18から即座に2次試験・私大過去問モードへ切り替える**： [国公立 2次試験対策ハブ](https://kurodaschool.jp/nijishiken/)・ [早慶対策](https://kurodaschool.jp/specialty/sokei-juku/)・ [無料勉強計画ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)を活用し、残り40日の学習配分を固定します。
+
+## よくある質問
+
+共通テストの自己採点結果をもとに国公立の出願校相談はできますか？
+
+はい、公式LINE（@670gzfpd）から45分無料面談をご予約いただければ、傾斜配点と2次配点比率を踏まえて出願と直前計画を整理します。
+
+試験当日の講評はどの科目が更新されますか？
+
+英語・数学・国語・社会・理科基礎・情報Iを中心に、全体の難易度感と2次試験への切替ポイントを順次更新します。
+
+直前期の単発添削（1答案3,000円）だけでも利用できますか？
+
+はい、共通テスト後から2次試験直前までの単発添削・スポット相談（60分12,000円）のみの利用も歓迎しています。
+
+## 45分無料相談・学習計画づくり（公式LINE）
+
+東大教育学部卒の代表・黒田清友が1対1で現状を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C2027%E5%B9%B4%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E9%80%9F%E5%A0%B1%E3%83%BB%E8%AC%9B%E8%A9%95%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E8%87%AA%E5%B7%B1%E6%8E%A1%E7%82%B9%E5%BE%8C%E3%81%AE%E5%87%BA%E9%A1%98%E3%83%BB2%E6%AC%A1%E8%A9%A6%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

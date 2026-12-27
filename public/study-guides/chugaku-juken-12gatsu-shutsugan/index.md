@@ -236,3 +236,16 @@ LINEで無料相談・登録1分
 [無料受験戦略診断の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-juken-12gatsu-shutsugan&source=site#consultation-flow)
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 中学受験の学習計画・塾選びに役立つ関連ページ
+
+お子さまの現在の定着状況に合わせて、無理のない週間スケジュールを組み立てましょう。
+
+- [中学受験対策ハブ](https://kurodaschool.jp/chugaku-juken/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [塾選び・転塾前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+- [黒田塾の料金・プラン（入塾金・季節講習別建てなし）](https://kurodaschool.jp/pricing/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%932027%EF%BD%9C12%E6%9C%88%E3%81%AB%E5%87%BA%E9%A1%98%E3%81%8C%E5%A7%8B%E3%81%BE%E3%82%8B%E5%AD%A6%E6%A0%A1%E4%B8%80%E8%A6%A7%E3%81%A8%E5%87%BA%E9%A1%98%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+小中学生の45分無料面談は保護者の同席をお願いしています。

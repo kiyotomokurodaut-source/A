@@ -1,5 +1,5 @@
 ---
-title: "横浜市立大学国際商学部対策（よこはましりつ・会計）｜黒田塾"
+title: "横浜市立大学国際商学部対策（よこはましりつ・会計）｜2次試験対策・｜黒田塾"
 url: "https://kurodaschool.jp/specialty/yokohama-shiritsu-kokusai-sho/"
 description: "横浜市立大学国際商学部の受験対策。英語の配点と選択科目の広さを生かして、商業・経営系の科目構成を組む。2027年度の募集要項で配点と科目を確認し、東大教育学部卒の塾長が計画と答案添削を一人で担当します。45分の無料相談あり。"
 updated: "2026-12-20"
@@ -292,3 +292,18 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 国公立大学の共通テスト＋二次試験対策 関連ガイド
+
+共通テストの得点率確保と二次記述の添削をバランスよく進めるためのガイドと無料ツールです。
+
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト平均点・ボーダーデータ](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [記述・論述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E7%AB%8B%E5%A4%A7%E5%AD%A6%E5%9B%BD%E9%9A%9B%E5%95%86%E5%AD%A6%E9%83%A8%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%AF%E3%80%81%E8%8B%B1%E8%AA%9E%E3%81%AE%E9%85%8D%E7%82%B9%E3%81%A8%E9%81%B8%E6%8A%9E%E7%A7%91%E7%9B%AE%E3%81%AE%E5%BA%83%E3%81%95%E3%82%92%E7%94%9F%E3%81%8B%E3%81%97%E3%81%A6%E3%80%81%E5%95%86%E6%A5%AD%E3%83%BB%E7%B5%8C%E5%96%B6%E7%B3%BB%E3%81%AE%E7%A7%91%E7%9B%AE%E6%A7%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%9B%BD%E5%85%AC%E7%AB%8B%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%83%BB%E4%BA%8C%E6%AC%A1%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+※大学二次試験の理科は対象外です（英語・数学・国語・社会・小論文・面接、および共通テスト理科基礎に対応）。

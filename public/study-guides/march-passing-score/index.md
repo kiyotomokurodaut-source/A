@@ -199,3 +199,16 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 難関私大（早慶・MARCH・関関同立）対策の関連ガイド・無料ツール
+
+学部ごとの出題傾向に合わせた参考書ルートと過去問演習の順序を整理できます。
+
+- [早慶（早稲田・慶應）対策オンライン個別指導](https://kurodaschool.jp/online-juku/sokei/)
+- [MARCH対策オンライン個別指導](https://kurodaschool.jp/online-juku/march/)
+- [関関同立対策オンライン個別指導](https://kurodaschool.jp/online-juku/kankandoritsu/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8CMARCH%E3%81%AE%E5%90%88%E6%A0%BC%E6%9C%80%E4%BD%8E%E7%82%B9%E3%81%AF%E3%80%81%E5%BE%97%E7%82%B9%E8%AA%BF%E6%95%B4%E5%BE%8C%E3%81%AE%E6%95%B0%E5%AD%97%E3%81%A8%E3%81%97%E3%81%A6%E8%AA%AD%E3%82%80%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%9B%A3%E9%96%A2%E7%A7%81%E5%A4%A7%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

@@ -164,3 +164,18 @@ LINEで無料相談・登録1分
 無料教材はあくまで入口です。本家・黒田塾では、無料教材を入口としつつ、生徒一人ひとりの学年・志望校・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料教材で見つけた課題や、どこから戻るか迷う点は [公式LINE](https://lin.ee/VKV65IQ)から送ってください。無料面談・相談だけでも歓迎で、無理な勧誘はしません。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
+
+## 中学受験の学習計画・塾選びに役立つ関連ページ
+
+お子さまの現在の定着状況に合わせて、無理のない週間スケジュールを組み立てましょう。
+
+- [中学受験対策ハブ](https://kurodaschool.jp/chugaku-juken/)
+- [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [塾選び・転塾前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+- [黒田塾の料金・プラン（入塾金・季節講習別建てなし）](https://kurodaschool.jp/pricing/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E4%B8%8D%E7%99%BB%E6%A0%A1%E3%81%AE%E4%B8%AD%E5%AD%A6%E7%94%9F%E3%81%AE%E5%8B%89%E5%BC%B7%E3%81%AF%E3%80%81%E6%8A%9C%E3%81%91%E3%81%9F%E5%8D%98%E5%85%83%E3%81%8B%E3%82%89%E5%B0%8F%E3%81%95%E3%81%8F%E5%86%8D%E9%96%8B%E3%81%99%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E5%AD%A6%E7%BF%92%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+小中学生の45分無料面談は保護者の同席をお願いしています。
+
+関連ハブ： [不登校からの学習支援・受験再開ガイド（総合一覧）](https://kurodaschool.jp/futoko/) ｜ [高卒認定試験対策ハブ](https://kurodaschool.jp/kousotsu-nintei/) ｜ [学び直し・再受験総合ハブ](https://kurodaschool.jp/manabinaoshi/)

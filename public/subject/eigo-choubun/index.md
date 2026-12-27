@@ -320,3 +320,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [政治・経済の勉強法は、制度の比較表と計算問題で決まる](https://kurodaschool.jp/subject/seikei/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 教科別の得点力を伸ばす関連ガイド・無料ツール
+
+教科ごとの基礎固めから共通テスト・二次記述まで、志望校に合わせた進め方を整理できます。
+
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [記述・論述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E8%8B%B1%E8%AA%9E%E9%95%B7%E6%96%87%E3%81%AF%E3%80%81%E7%B2%BE%E8%AA%AD%E3%81%A7%E8%AA%AD%E3%82%81%E3%82%8B%E5%A0%B4%E6%89%80%E3%82%92%E5%A2%97%E3%82%84%E3%81%97%E3%81%A6%E3%81%8B%E3%82%89%E9%80%9F%E3%81%8F%E3%81%99%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

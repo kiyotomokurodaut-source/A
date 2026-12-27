@@ -340,3 +340,16 @@ LINEで無料相談・登録1分
 - [とりあえず塾を探している人へ（45分無料相談の使い方）](https://kurodaschool.jp/juku/toriaezu-juku/) ／ [全国47都道府県・地域別ガイド](https://kurodaschool.jp/area/)
 
 無理な勧誘はありません。現状の整理だけでも、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%AE%B6%E5%BA%AD%E6%95%99%E5%B8%AB%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E7%8F%BE%E5%9C%A8%E3%81%AE%E5%A1%BE%E3%82%84%E5%AE%B6%E5%BA%AD%E5%AD%A6%E7%BF%92%E3%81%AE%E7%8A%B6%E6%B3%81%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/junior-high-exam/%EF%BC%BD)（45分無料面談・テキスト相談のみOK・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+## 志望校合格に向けた学習計画・関連ガイド
+
+今の課題に合う対策ページと無料ツールを組み合わせて、無理のない学習計画を組み立てられます。
+
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E5%AE%B6%E5%BA%AD%E6%95%99%E5%B8%AB%E3%83%BB%E5%AD%A6%E7%BF%92%E7%AE%A1%E7%90%86%E3%80%82%E5%A1%BE%E3%81%AE%E5%AE%BF%E9%A1%8C%E3%81%A8%E5%BE%A9%E7%BF%92%E3%82%92%E6%94%AF%E3%81%88%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

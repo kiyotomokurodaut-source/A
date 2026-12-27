@@ -1,5 +1,5 @@
 ---
-title: "慶應法学部対策｜英語・地歴と論述力の仕上げ｜黒田塾"
+title: "慶應法学部対策｜配点・最低点から逆算【2027年度】"
 url: "https://kurodaschool.jp/specialty/keio-hogaku/"
 description: "慶應義塾大学法学部の対策なら黒田塾。英語・地歴と論述力の配分を確認し、東大教育学部卒の代表が計画から答案添削まで一人で担当します。45分の無料相談あり。東大卒の代表が担当します。"
 updated: "2026-12-23"
@@ -526,3 +526,20 @@ A方式には評定の数値基準がありません。B方式は、調査書の
 形式・分野傾向・配点の見方は、検証方法と出典を明記した公開データで確認できます。
 
 - [逆引き：小論文配点がある学部](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/)
+
+早慶専門の個別指導・料金比較はこちら： [早慶 塾 オンライン個別指導（現役・浪人・入塾金0円）](https://kurodaschool.jp/specialty/sokei-juku/)
+
+## 【2027年度】配点・合格最低点・併願チェック表と速報枠
+
+| 確認項目 | 2027年度の確認先・逆算ポイント |
+| --- | --- |
+| **1. 募集人員・配点・最低点推移** | [慶應義塾大学 2027年度データDB（配点・最低点・倍率）](https://kurodaschool.jp/data/keio-2027/)（最新要項と照合） |
+| **2. 共通テスト利用・ボーダー** | [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/) ／ [共通テスト全科目対策](https://kurodaschool.jp/kyotsu/) |
+| **3. 記述・小論文・数学比率** | [記述比率逆引きDB](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/) ／ [小論文配点DB](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/) |
+| **4. 大学全体・2次／専門対策** | [慶應義塾大学総合ハブ](https://kurodaschool.jp/specialty/keio/) ／ [早慶 塾 オンライン個別指導](https://kurodaschool.jp/specialty/sokei-juku/) |
+
+- [過去問DB：keio-hogaku-chireki](https://kurodaschool.jp/kakomon-db/keio-hogaku-chireki/)
+- [過去問DB：keio-hogaku-eigo](https://kurodaschool.jp/kakomon-db/keio-hogaku-eigo/)
+- [過去問DB：keio-hogaku-shoronbun](https://kurodaschool.jp/kakomon-db/keio-hogaku-shoronbun/)
+
+**2027年度入試（2027年2月中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。

@@ -227,3 +227,18 @@ MARCH直前1か月の塾の費用はいくらですか？
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 国公立二次試験・記述力を伸ばす関連ガイドと無料ツール
+
+二次試験は過去問の添削と失点パターンの修正が鍵になります。計画作成とあわせて活用してください。
+
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [記述・論述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
+- [東大受験対策ハブ](https://kurodaschool.jp/specialty/todai/)
+- [京大受験対策ハブ](https://kurodaschool.jp/specialty/kyodai/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8CMARCH%E3%81%AE%E7%9B%B4%E5%89%8D1%E3%81%8B%E6%9C%88%E3%81%AF%E3%80%81%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E6%96%B9%E5%BC%8F%E3%81%AE%E9%81%8E%E5%8E%BB%E5%95%8F%E3%82%92%E5%B9%B4%E5%BA%A6%E3%81%94%E3%81%A8%E3%81%AB%E8%A7%A3%E3%81%8D%E3%80%81%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%88%A9%E7%94%A8%E3%82%82%E5%90%AB%E3%82%81%E3%81%A6%E5%87%BA%E9%A1%98%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%9B%BD%E5%85%AC%E7%AB%8B%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E3%81%AE%E5%AF%BE%E7%AD%96%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+※大学二次試験の理科は対象外です（英語・数学・国語・社会・小論文・面接に対応）。

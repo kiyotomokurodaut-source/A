@@ -300,3 +300,16 @@ MARCHの小論文について、小論文は知識がないと書けませんか
 形式・分野傾向・配点の見方は、検証方法と出典を明記した公開データで確認できます。
 
 - [逆引き：小論文配点がある学部](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/)
+
+## 難関私大（早慶・MARCH・関関同立）対策の関連ガイド・無料ツール
+
+志望大学群の過去問演習と参考書ルートを、現在の学力から逆算して設計できます。
+
+- [早慶対策オンライン個別指導](https://kurodaschool.jp/online-juku/sokei/)
+- [MARCH対策オンライン個別指導](https://kurodaschool.jp/online-juku/march/)
+- [関関同立対策オンライン個別指導](https://kurodaschool.jp/online-juku/kankandoritsu/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8CMARCH%E5%B0%8F%E8%AB%96%E6%96%87%E3%81%AE%E5%8F%82%E8%80%83%E6%9B%B8%E3%83%AB%E3%83%BC%E3%83%88%EF%BD%9C%E8%A6%81%E7%B4%84%E3%81%8B%E3%82%89%E6%B7%BB%E5%89%8A%E3%81%AE%E9%A0%86%E7%95%AA%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%9B%A3%E9%96%A2%E7%A7%81%E5%A4%A7%E3%81%AE%E5%AF%BE%E7%AD%96%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

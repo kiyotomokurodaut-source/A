@@ -56,3 +56,16 @@ KURODA SCHOOL / BOOK
 黒田清友（くろだ きよとも）。東京大学文科二類に現役合格し、東京大学教育学部を2026年3月に卒業。黒田塾の代表として、中学受験から大学受験までの教科指導や学習管理を一人で担当しています。経歴と指導実績は [講師紹介](https://kurodaschool.jp/about/)にまとめています。
 
 本書のテーマでもある「自分の頭で考える学び方」は、無料面談でもお話ししています。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 志望校合格に向けた学習計画・関連ガイド
+
+今の課題に合う対策ページと無料ツールを組み合わせて、無理のない学習計画を組み立てられます。
+
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E8%91%97%E6%9B%B8%E3%80%8EChatGPT%E3%83%BBClaude%E3%81%AB%E6%80%9D%E8%80%83%E3%81%AE%E4%B8%BB%E5%B0%8E%E6%A8%A9%E3%82%92%E5%A5%AA%E3%82%8F%E3%82%8C%E3%81%AA%E3%81%84%E3%81%9F%E3%82%81%E3%81%AB%E3%80%8F%E3%81%8C%E5%AE%8C%E6%88%90%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

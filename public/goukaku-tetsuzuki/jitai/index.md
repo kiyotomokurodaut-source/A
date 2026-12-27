@@ -219,3 +219,16 @@ LINEで無料相談・登録1分
 - [大学の入学手続きの流れ。書類・納付・期限の順番を整理する](https://kurodaschool.jp/goukaku-tetsuzuki/tetsuzuki-nagare/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 志望校合格に向けた学習計画・関連ガイド
+
+今の課題に合う対策ページと無料ツールを組み合わせて、無理のない学習計画を組み立てられます。
+
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%90%88%E6%A0%BC%E3%81%97%E3%81%9F%E5%A4%A7%E5%AD%A6%E3%82%92%E8%BE%9E%E9%80%80%E3%81%99%E3%82%8B%E3%81%A8%E3%81%8D%E3%80%82%E9%80%A3%E7%B5%A1%E3%81%AE%E6%89%8B%E9%A0%86%E3%81%A8%E6%9C%9F%E9%99%90%E3%82%92%E6%95%B4%E7%90%86%E3%81%99%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

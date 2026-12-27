@@ -234,3 +234,18 @@ LINEで無料相談・登録1分
 - 仕事と両立する場合は、週単位で確保できる時間を先に固定してから科目配分を決めます。 [働きながら受験勉強 週10時間の作り方｜平日と休日の配分](https://kurodaschool.jp/saijuken-schedule/shigoto-10jikan/)
 
 浪人・再受験の進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
+
+## 学習計画づくりと受験対策を進める関連ガイド・無料ツール
+
+今の課題に合う教材選びと週間計画の設計を、無料ツールとあわせて進められます。
+
+- [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
+- [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
+- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
+- [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
+
+[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%86%8D%E5%8F%97%E9%A8%93%E3%81%AE%E5%8B%89%E5%BC%B7%E6%B3%95%E3%81%AF%E3%80%81%E4%BD%BF%E3%81%88%E3%82%8B%E6%99%82%E9%96%93%E3%82%92%E7%A7%91%E7%9B%AE%E3%81%AB%E9%85%8D%E5%88%86%E3%81%97%E3%80%81%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%A7%E5%A4%B1%E7%82%B9%E3%81%AE%E5%9E%8B%E3%82%92%E6%BD%B0%E3%81%99%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%8B%89%E5%BC%B7%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+関連ハブ： [大人の学び直し・社会人再受験・高卒認定 総合ハブ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)
