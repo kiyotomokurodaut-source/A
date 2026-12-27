@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大学受験の勉強計画表を自動作成｜過去問と参考書を逆算できる無料ツール｜黒田塾</title><meta name="description" content="試験日と曜日ごとの勉強時間を入力すると、参考書の残り単元・過去問・復習を週別、日別に配分。時間が足りないときに減らす量も分かります。登録不要で印刷とCSV保存に対応。"><meta name="theme-color" content="#f8f7f2">
+<link rel="canonical" href="https://kurodaschool.jp/tools/benkyo-keikaku/"><link rel="alternate" type="text/markdown" href="/tools/benkyo-keikaku/index.md"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:site_name" content="黒田塾"><meta property="og:locale" content="ja_JP"><meta property="og:type" content="website"><meta property="og:title" content="大学受験の勉強計画表を自動作成｜過去問と参考書を逆算できる無料ツール｜黒田塾"><meta property="og:description" content="試験日と曜日ごとの勉強時間を入力すると、参考書の残り単元・過去問・復習を週別、日別に配分。時間が足りないときに減らす量も分かります。登録不要で印刷とCSV保存に対応。"><meta property="og:url" content="https://kurodaschool.jp/tools/benkyo-keikaku/"><meta property="og:image" content="https://kurodaschool.jp/og-card.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="大学受験の勉強計画表を自動作成｜過去問と参考書を逆算できる無料ツール｜黒田塾"><meta name="twitter:description" content="試験日と曜日ごとの勉強時間を入力すると、参考書の残り単元・過去問・復習を週別、日別に配分。時間が足りないときに減らす量も分かります。登録不要で印刷とCSV保存に対応。"><meta name="twitter:image" content="https://kurodaschool.jp/og-card.png">
+<link rel="stylesheet" href="/assets/study-room-6575e3a5ad49.css"><script defer src="/assets/study-room-d4aeea929af6.js"></script><style>
+#kplan {--kp-dark:#123f3a;--kp-ink:#1d3435;--kp-sub:#465e5a;--kp-line:#c9dad3;--kp-bg:#eef6f2;--kp-red:#a54121;box-sizing:border-box;isolation:isolate;max-width:1000px;margin:1.5rem auto 2.5rem;color:var(--kp-ink);background:white;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic Medium",Meiryo,sans-serif;font-size:16px;line-height:1.7;overflow-wrap:anywhere}
+#kplan * {box-sizing:border-box;min-width:0}
+#kplan [hidden]{display:none!important}
+#kplan p,#kplan h2,#kplan h3,#kplan dl,#kplan dd,#kplan form,#kplan label,#kplan fieldset,#kplan ol,#kplan li{margin:0;padding:0;border:0;background:transparent;box-shadow:none;text-align:left;color:inherit;line-height:inherit}
+#kplan h2,#kplan h3{font-family:inherit;font-size:1.18rem;font-weight:720;letter-spacing:.02em;line-height:1.52}
+#kplan h2::before,#kplan h3::before,#kplan li::before,#kplan h2::after,#kplan h3::after,#kplan li::after{display:none}
+#kplan :focus-visible{outline:3px solid #b85830;outline-offset:4px}
+#kplan input,#kplan select,#kplan button{margin:0;max-width:100%;font:inherit;letter-spacing:normal;min-height:44px;border:1px solid #7e9d95;border-radius:8px;padding:.5rem .66rem;line-height:1.4;color:var(--kp-dark);background:#fff;box-shadow:none}
+#kplan input,#kplan select{display:block;width:100%;font-size:16px;font-weight:570;font-variant-numeric:tabular-nums}
+#kplan input[type=date]{appearance:none;min-width:0}
+#kplan input[type=number]{appearance:textfield;-moz-appearance:textfield;text-align:center}
+#kplan input[type=number]::-webkit-inner-spin-button,#kplan input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+#kplan button,#kplan select,#kplan summary{cursor:pointer}
+#kplan button{font-size:.94rem;font-weight:660;text-align:center;transition:background-color .16s ease}
+#kplan button:hover{background:var(--kp-bg);color:var(--kp-dark)}
+#kplan .kp-key{background:var(--kp-dark);color:white;padding:.88rem 1.2rem;font-size:1.075rem;border:1px solid var(--kp-dark);width:100%}
+#kplan .kp-key:hover{background:#206b5f}
+#kplan .kp-call{padding:1rem 1.25rem;background:var(--kp-dark);color:white;border-radius:13px 13px 0 0;border-top:4px solid #d68854}
+#kplan .kp-call b{font-size:1.16rem;display:block;margin-bottom:.28rem}
+#kplan .kp-call p{font-size:.96rem;color:#e5f7ee}
+#kplan .kp-form{padding:clamp(.86rem,3vw,1.55rem);border:1px solid var(--kp-line);border-top:0;border-radius:0 0 13px 13px;display:grid;gap:1.15rem}
+#kplan .kp-group{border-top:1px solid var(--kp-line);padding-top:1rem}
+#kplan .kp-form h2{margin-bottom:.58rem;display:flex;align-items:baseline;gap:.5rem;color:var(--kp-dark)}
+#kplan .kp-no{font-size:.95rem;font-variant-numeric:tabular-nums;color:var(--kp-red);font-weight:750}
+#kplan .kp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,168px),1fr));gap:.8rem}
+#kplan .kp-grid label{display:flex;flex-direction:column;justify-content:space-between;gap:.32rem;font-weight:660;font-size:.96rem}
+#kplan .kp-muted{font-size:.91rem;color:var(--kp-sub);margin-top:.46rem}
+#kplan .kp-weekinputs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.42rem}
+#kplan .kp-weekinputs label{text-align:center;color:var(--kp-dark);font-weight:660;font-size:.96rem}
+#kplan .kp-weekinputs label:nth-last-child(-n+2){color:var(--kp-red)}
+#kplan .kp-weekinputs input{padding:.56rem .05rem;margin-top:.2rem}
+#kplan .kp-sets{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.8rem 0 .2rem}
+#kplan .kp-sets b{flex:1 0 9em;font-size:.99rem;color:var(--kp-dark)}
+#kplan .kp-sets button{font-size:.91rem;padding:.42rem .64rem;min-height:40px}
+#kplan .kp-error, #kplan .kp-alert{margin-top:.5rem;background:#fff4ed;border-left:4px solid #bf542c;color:#793016;padding:.82rem 1.05rem}
+#kplan .kp-result{margin:1.35rem auto;padding-top:.45rem;scroll-margin-top:6rem}
+#kplan .kp-result h2{color:var(--kp-dark);font-size:1.32rem}
+#kplan .kp-fig{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;background:var(--kp-bg);padding:1rem;border-radius:10px;margin:.9rem 0}
+#kplan .kp-fig dt{color:var(--kp-sub);font-weight:600;font-size:.92rem}
+#kplan .kp-fig dd{font-size:1.04rem;color:var(--kp-dark);font-weight:650}
+#kplan .kp-fig dd strong{font-size:1.75rem;line-height:1.2;font-variant-numeric:tabular-nums}
+#kplan .kp-chart{height:16px;display:flex;background:#e6ebe9;overflow:hidden;border-radius:6px}
+#kplan .kp-chart span{display:block;height:100%}
+#kplan .kp-legend{display:flex;flex-wrap:wrap;gap:.28rem .95rem;margin:.6rem 0 .86rem;font-size:.92rem}
+#kplan .kp-legend i{display:inline-block;height:.72rem;width:.72rem;border-radius:2px;margin-right:.3rem}
+#kplan .kp-actions{display:flex;gap:.6rem;margin-top:.95rem;flex-wrap:wrap}
+#kplan .kp-actions button:first-child{color:white;background:var(--kp-dark)}
+#kplan .kp-weeks details{border:1px solid var(--kp-line);border-radius:10px;margin:.7rem auto;padding:0;box-shadow:none;background:white;overflow:visible}
+#kplan summary{display:list-item;color:var(--kp-dark);padding:.88rem 1rem;font-weight:700;font-size:1.02rem;background:#f5f8f6;border-radius:10px;list-style:revert}
+#kplan summary::after,#kplan summary::before{display:none}
+#kplan .kp-weeknote{display:block;font-size:.92rem;font-weight:500;padding-left:1.03rem;color:var(--kp-sub)}
+#kplan .kp-day{display:grid;grid-template-columns:minmax(6.5rem,.85fr) minmax(0,3.7fr) auto;gap:.25rem .66rem;border-top:1px solid #dae4df;padding:.78rem 1rem;align-items:baseline;font-size:.96rem}
+#kplan .kp-day time{font-variant-numeric:tabular-nums;font-weight:650;color:var(--kp-dark)}
+#kplan .kp-day b{color:var(--kp-red);font-size:.91rem;text-align:right;white-space:nowrap}
+#kplan .kp-free{color:var(--kp-sub);font-size:.9rem}
+#kplan .kp-reading{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--kp-line)}
+#kplan .kp-reading h2{font-size:1.35rem;color:var(--kp-dark)}
+#kplan .kp-reading h3{margin:1.2rem 0 .3rem;font-size:1.07rem}
+#kplan .kp-reading p{margin:.6rem 0}
+#kplan .kp-reading a{color:#086453;text-underline-offset:.17em;text-decoration:underline}
+#kplan .kp-reading ol{list-style:decimal;padding-left:1.42rem}
+#kplan .kp-reading li{display:list-item;margin:.55rem 0}
+#kplan .kp-eq{padding:.95rem 1.1rem;background:var(--kp-bg);border-radius:9px;font-variant-numeric:tabular-nums}
+#kplan .kp-hint{color:var(--kp-dark);background:var(--kp-bg);border-left:4px solid #298570;padding:.82rem 1.05rem}
+@media(max-width:620px){
+ #kplan .kp-weekinputs{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #kplan .kp-fig{gap:.35rem;padding:.8rem .6rem}
+ #kplan .kp-fig dd{font-size:.88rem}
+ #kplan .kp-fig dt{font-size:.86rem}
+ #kplan .kp-fig dd strong{font-size:1.4rem}
+ #kplan .kp-day{grid-template-columns:1fr auto;padding:.68rem .8rem}
+ #kplan .kp-day div{grid-row:2;grid-column:1/-1}
+ #kplan .kp-day b{grid-row:1;grid-column:2}
+ #kplan .kp-sets b{flex-basis:100%}
+ #kplan .kp-actions button{flex:auto}
+}
+@media(max-width:390px){#kplan .kp-fig{grid-template-columns:1fr}#kplan .kp-fig>div{display:flex;align-items:baseline;justify-content:space-between}}
+@media print{
+ #kplan{font-size:10pt;color:#111;margin:0;padding:0}
+ #kplan .kp-call,#kplan .kp-form,#kplan .kp-reading,#kplan .kp-actions,#kplan .kp-chart,#kplan .kp-legend,#kplan .kp-displayonly{display:none!important}
+ #kplan .kp-weeks details{break-inside:avoid;overflow:visible;border:0;margin:1rem auto}
+ #kplan summary,#kplan .kp-day{color:#111;font-size:10pt;padding:.35em 0}
+ #kplan .kp-fig{grid-template-columns:1fr 1fr 1fr;padding:.4em}
+ #kplan .kp-result h2{font-size:14pt}
+ #kplan .kp-weeks details::details-content{display:block!important;content-visibility:visible}
+}
+</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://kurodaschool.jp/tools/benkyo-keikaku/#main","name":"大学受験の勉強計画表を自動作成","url":"https://kurodaschool.jp/tools/benkyo-keikaku/","description":"試験日と曜日ごとの勉強時間を入力すると、参考書の残り単元・過去問・復習を週別、日別に配分。時間が足りないときに減らす量も分かります。登録不要で印刷とCSV保存に対応。","inLanguage":"ja","dateModified":"2026-12-27","datePublished":"2026-12-27","isAccessibleForFree":true,"publisher":{"@type":"EducationalOrganization","name":"黒田塾","url":"https://kurodaschool.jp/"},"applicationCategory":"EducationalApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":"https://kurodaschool.jp/","name":"黒田塾"},{"@type":"ListItem","position":2,"item":"https://kurodaschool.jp/tools/","name":"無料ツール"},{"@type":"ListItem","position":3,"item":"https://kurodaschool.jp/tools/benkyo-keikaku/","name":"大学受験の勉強計画表を自動作成"}]}]}</script><!-- r28:ga4:start --><script async src="https://www.googletagmanager.com/gtag/js?id=G-QBX05P7M5T"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config', 'G-QBX05P7M5T', {allow_google_signals:false,allow_ad_personalization_signals:false});</script><script defer src="/assets/analytics-r28.js"></script><!-- r28:ga4:end --></head>
+<body class="ks-new"><a class="ks-skip" href="#main-content">本文へ移動</a>
+<header><div class="ks-top"><a class="ks-logo" href="/">黒田塾</a><nav aria-label="主なページ"><a href="/specialty/">大学別対策</a><a href="/daigaku-juken/sankosho-route/level-betsu/">参考書ルート</a><a href="/tools/">無料ツール</a><a href="/pricing/">料金</a><a href="/contact/">無料相談</a></nav></div></header>
+<main id="main-content"><nav class="ks-crumb" aria-label="パンくず"><a href="/">黒田塾</a> / <a href="/tools/">無料ツール</a></nav>
+<article><h1>大学受験の勉強計画表を自動作成</h1><div class="ks-meta">黒田塾　<time datetime="2026-12-27">2026年12月27日</time></div>
+
+<div id="kplan">
+ <div class="kp-call">
+  <b>今のペースで、過去問の解き直しまで終わる？</b>
+  <p>1科目ずつ計画を立てます。参考書の残りと過去問を入力すると、試験前日までの時間に収まる量を日ごとに割り振ります。登録不要。計算はこの画面内で完結します。</p>
+ </div>
+ <form class="kp-form" id="kplan-form" autocomplete="off">
+  <div>
+   <h2><span class="kp-no">01</span> 何日使えるか</h2>
+   <div class="kp-grid">
+    <label>勉強を始める日<input id="kplan-start" type="date" min="2000-01-01" max="2199-12-31" required></label>
+    <label>試験日<input id="kplan-end" type="date" min="2000-01-02" max="2199-12-31" required></label>
+    <label>科目<select id="kplan-subj"><option>英語</option><option>数学</option><option>国語</option><option>現代文</option><option>古文</option><option>漢文</option><option>日本史</option><option>世界史</option><option>地理</option><option>公共・倫理</option><option>公共・政治経済</option><option>物理</option><option>化学</option><option>生物</option><option>地学</option><option>理科基礎</option><option>情報Ⅰ</option><option>小論文</option><option>その他</option></select></label>
+   </div>
+   <p class="kp-muted" id="kplan-window">最初の例は、開始日から試験前日までの4週間です。</p>
+  </div>
+  <div class="kp-group">
+   <h2><span class="kp-no">02</span> この科目に使える時間</h2>
+   <p class="kp-muted" id="kplan-dnote">曜日ごとに分単位で入力。部活や休みに充てる日は0分にします。</p>
+   <div class="kp-weekinputs" role="group" aria-label="各曜日に学習できる時間" aria-describedby="kplan-dnote">
+    <label>月<input type="number" aria-label="月曜日の分数" min="0" max="1440" step="1" inputmode="numeric" value="30" required></label>
+    <label>火<input type="number" aria-label="火曜日の分数" min="0" max="1440" step="1" inputmode="numeric" value="30" required></label>
+    <label>水<input type="number" aria-label="水曜日の分数" min="0" max="1440" step="1" inputmode="numeric" value="30" required></label>
+    <label>木<input type="number" aria-label="木曜日の分数" min="0" max="1440" step="1" inputmode="numeric" value="30" required></label>
+    <label>金<input type="number" aria-label="金曜日の分数" min="0" max="1440" step="1" inputmode="numeric" value="30" required></label>
+    <label>土<input type="number" aria-label="土曜日の分数" min="0" max="1440" step="1" inputmode="numeric" value="120" required></label>
+    <label>日<input type="number" aria-label="日曜日の分数" min="0" max="1440" step="1" inputmode="numeric" value="90" required></label>
+   </div>
+   <div class="kp-sets"><b id="kplan-total">週6時間</b><button type="button" data-kplan="4">週4時間に設定</button><button type="button" data-kplan="6">週6時間</button><button type="button" data-kplan="10">週10時間</button></div>
+  </div>
+  <div class="kp-group">
+   <h2><span class="kp-no">03</span> 参考書と過去問の残り</h2>
+   <div class="kp-grid">
+    <label>残りの単元数<input id="kplan-units" type="number" min="0" max="9999" inputmode="numeric" value="36" required></label>
+    <label>1単元の時間（分）<input id="kplan-lesson" type="number" min="1" max="1440" inputmode="numeric" value="30" required></label>
+   </div>
+   <p class="kp-muted">新しい範囲を解き、答え合わせをするまでを1単元とします。問題集なら「例題3問で1単元」のようにそろえます。</p>
+   <div class="kp-grid" style="margin-top:1rem">
+    <label>過去問の年数<input id="kplan-years" type="number" min="0" max="100" inputmode="numeric" value="4" required></label>
+    <label>1年分の試験時間（分）<input id="kplan-test" type="number" min="1" max="1440" inputmode="numeric" value="90" required></label>
+    <label>1年分の復習時間（分）<input id="kplan-review" type="number" min="0" max="1440" inputmode="numeric" value="45" required></label>
+   </div>
+   <p class="kp-muted">試験時間は実際の入試に合わせてください。復習には採点、失点の分析、解き直しを含めます。</p>
+   <div class="kp-grid" style="margin-top:1rem"><label>時間が足りないときの優先順位<select id="kplan-priority"><option value="exam">過去問とその復習を先に確保する</option><option value="book">参考書の残り単元を先に確保する</option></select></label></div>
+  </div>
+  <div><button type="submit" class="kp-key">試験前日までの計画表を作る</button><p id="kplan-error" class="kp-error" hidden role="alert"></p><p id="kplan-prompt" class="kp-muted" role="status"></p></div>
+ </form>
+ <noscript><p>自動計算にはJavaScriptが必要です。下の計算例を使うと手書きでも予定を立てられます。</p></noscript>
+ <div id="kplan-result" class="kp-result" hidden>
+  <h2 tabindex="-1" id="kplan-rhead">勉強計画表</h2>
+  <p id="kplan-sub" class="kp-muted"></p>
+  <div id="kplan-summary"></div>
+  <div class="kp-actions"><button id="kplan-csv" data-ga-event="plan_csv" data-ga-tool="study_plan" type="button">日別のCSVを保存</button><button type="button" id="kplan-print" data-ga-event="plan_print" data-ga-tool="study_plan">全週を印刷・PDF保存</button><button type="button" id="kplan-edit">条件を見直す</button></div>
+  <div class="kp-weeks" id="kplan-weeks"></div>
+  <p class="kp-muted kp-displayonly">単元と過去問には、取り組む順に番号を振っています。ページを閉じると入力は消えるため、残したい場合は保存してください。</p>
+ </div>
+ <div class="kp-reading">
+  <h2>試験日から逆算する勉強計画の立て方</h2>
+  <ol>
+   <li><b>先に休む日を決める。</b> 火曜が部活なら0分。英語と数学に各1時間使う日なら、英語の計画には60分だけを入れます。今週だけ予定が違う場合は、まず1週間分だけ作ってみてください。</li>
+   <li><b>参考書を小さく区切る。</b> 例題を3問解き、解説を閉じて解き直すまでの時間を測ります。重い章は前半・後半に分け、優先したい単元から番号を振ります。</li>
+   <li><b>過去問の順番を決める。</b> 1本目は今の弱点を見つける回、最後の1本は時間配分を試す回にします。同じ学部・方式の未見の問題を最後に残します。</li>
+  </ol>
+  <h3>計算例　試験まで4週間、週6時間の場合</h3>
+  <div class="kp-eq">
+   平日30分×5日＋土曜120分＋日曜90分＝週360分。<br>
+   4週間で使える時間は1,440分。<br>
+   過去問4年分に、演習90分と復習45分を毎回取ると540分。<br>
+   参考書に使えるのは900分。1単元30分なら<b>30単元</b>です。
+  </div>
+  <p>残り36単元なら6単元分、計180分が足りません。例えば、解法を説明できる例題が重なる6単元を後回しにします。全部必要なら週45分を追加し、もう一度計算します。</p>
+  <h3>毎日60分あれば、90分の過去問を解けますか？</h3>
+  <p>この計画表では、過去問は1日1年分まで、途中で区切らずに解く想定です。毎日60分では90分の通し演習を入れられません。平日を1日30分減らし、その30分を土曜に移すと、週の合計を変えずに90分を確保できます。</p>
+  <h3>どの順番で日程を決めますか？</h3>
+  <p>選んだ優先順位で取り組む量を決めます。次に、試験時間を確保できる日から過去問をなるべく等間隔で配置し、各回を解いた後に復習を入れます。終わらない復習は次の学習日に回します。参考書は空いた時間に前から順に入れ、単元の途中で時間が切れたら続きを次の日に回します。</p>
+  <h3>予定が崩れた日はどうしますか？</h3>
+  <p>翌日を開始日にし、未着手の年数と残りの単元数で作り直します。解き終えた過去問の復習が残っていたら、その分を予定から先に引いてください。「予備」と表示される時間には新しい教材を足さず、前日分の解き直しや休憩に使えます。</p>
+  <h3>何を残すか迷ったときに</h3>
+  <p><a href="/daigaku-juken/sankosho-route/level-betsu/">志望校別の参考書ルートと、プリントで省ける範囲</a><br><a href="/study-guides/kakomon-nannenbun-yarubeki/">過去問は何年分やるべきか</a><br><a href="/study-guides/kakomon-fukushu-jikan/">過去問の復習時間の決め方</a></p>
+  <p>自分で優先順位を決めにくいときは、志望学部と手持ちの本、直近の過去問で落とした設問をまとめて、<a href="/contact/">黒田塾に学習計画を相談する</a>こともできます。</p>
+ </div>
+</div>
+<script>
+(function(){
+'use strict';
+const root=document.getElementById('kplan');
+const el=id=>root.querySelector('#kplan-'+id);
+const times=Array.from(root.querySelectorAll('.kp-weekinputs input'));
+const dateOf=n=>new Date(n*86400000).toISOString().slice(0,10);
+function parseDate(s){
+ if(!/^(20|21)\d\d-\d\d-\d\d$/.test(s))return NaN;
+ const n=Date.parse(s+'T00:00:00Z')/86400000;
+ return Number.isInteger(n)&&dateOf(n)===s?n:NaN;
+}
+const wkday=n=>(n+3)%7;
+const dayName=n=>'月火水木金土日'[wkday(n)];
+const shortDate=n=>{const d=new Date(n*86400000);return (d.getUTCMonth()+1)+'/'+d.getUTCDate()+'（'+dayName(n)+'）';};
+const fmt=n=>(n>=60?Math.floor(n/60)+'時間':'')+(n%60||!n?n%60+'分':'');
+const sum=ns=>ns.reduce((a,b)=>a+b,0);
+const padRange=(a,b)=>a===b?String(a):a+'〜'+b;
+function plan(c){
+ const {start,end,slots,units,lesson,years,test,review,priority}=c;
+ const n=end-start;
+ if(!Number.isInteger(start)||!Number.isInteger(end)||n<1)throw Error('試験日には勉強を始める日の翌日以降を指定してください。');
+ if(n>1100)throw Error('1回で作れるのは1,100日分までです。まず直近の模試などを目標に期間を短くしてください。');
+ const ok=(v,min,max)=>Number.isSafeInteger(v)&&v>=min&&v<=max;
+ if(slots.length!==7||!slots.every(v=>ok(v,0,1440))||!ok(units,0,9999)||!ok(lesson,1,1440)||!ok(years,0,100)||!ok(test,1,1440)||!ok(review,0,1440))throw Error('分数と数量は入力欄の範囲内の整数で指定してください。');
+ if(!units&&!years)throw Error('残りの単元数か、過去問の年数のどちらかに1以上を入力してください。');
+ const rows=Array.from({length:n},(_,i)=>({day:start+i,cap:slots[wkday(start+i)],exam:0,review:0,book:0,jobs:[]}));
+ const free=rows.map(r=>r.cap);
+ const avail=sum(free);
+ if(!avail)throw Error('指定した期間に勉強できる日がありません。試験前日までに含まれる曜日に時間を設定してください。');
+ const need=units*lesson+years*(test+review);
+ const eligible=rows.map((r,i)=>i).filter(i=>free[i]>=test);
+ const suffix=Array(n+1).fill(0);
+ for(let i=n-1;i>=0;i--)suffix[i]=free[i]+suffix[i+1];
+ const cost=test+review;
+ // Earliest possible dates give the most time for later reviews.
+ const possible=k=>k<=eligible.length&&eligible.slice(0,k).every((d,j)=>suffix[d]>=(k-j)*cost);
+ let maxYears=Math.min(years,eligible.length,Math.floor(avail/cost));
+ while(maxYears&&!possible(maxYears))maxYears--;
+ let taken=maxYears;
+ if(priority==='book'){
+  const forBook=Math.min(units,Math.floor(avail/lesson))*lesson;
+  taken=Math.min(maxYears,Math.floor((avail-forBook)/cost));
+ }
+ const covered=Math.min(units,Math.floor((avail-taken*cost)/lesson));
+ const testDays=[];
+ let upper=eligible.length;
+ for(let k=taken-1;k>=0;k--){
+  const target=(k+.35)*n/taken-.5;
+  let best=k;
+  for(let j=k+1;j<upper;j++){
+   if(suffix[eligible[j]]<(taken-k)*cost)break;
+   if(Math.abs(eligible[j]-target)<Math.abs(eligible[best]-target))best=j;
+  }
+  const i=eligible[best];testDays[k]=i;upper=best;
+  rows[i].exam=test;free[i]-=test;
+  rows[i].jobs.push('過去問'+(k+1)+'年目を通しで解く '+test+'分');
+ }
+ for(let k=0;k<taken;k++){
+  let pending=review;
+  for(let j=testDays[k];j<n&&pending;j++){
+   const m=Math.min(free[j],pending);
+   if(m){rows[j].review+=m;rows[j].jobs.push('過去問'+(k+1)+'年目の復習 '+m+'分');free[j]-=m;pending-=m;}
+  }
+  if(pending)throw Error('復習の割り当てを再計算してください。');
+ }
+ let done=0;
+ for(let i=0;i<n;i++){
+  const m=Math.min(free[i],covered*lesson-done),r=rows[i];
+  if(m){
+   const first=Math.floor(done/lesson)+1,last=Math.ceil((done+m)/lesson);
+   const desc='単元'+padRange(first,last)+(done%lesson?'（続きから）':'')+((done+m)%lesson?'（途中まで）':'');
+   r.jobs.push(desc+' '+m+'分');r.book=m;done+=m;free[i]-=m;
+  }
+  r.slack=free[i];r.used=r.cap-r.slack;
+  if(!r.cap)r.jobs.push('休み');
+ }
+ return {c,rows,avail,need,taken,covered,maxYears,left:sum(free),exam:taken*test,review:taken*review,book:covered*lesson,slotCount:eligible.length};
+}
+function explain(r){
+ const {c,rows,avail,need,taken,covered,maxYears,left,slotCount}=r;
+ const lines=[],du=c.units-covered,dy=c.years-taken;
+ if(need>avail)lines.push('希望量を全部こなすには合計'+fmt(need-avail)+'不足します。');
+ if(c.years>slotCount)lines.push(c.test+'分をまとめて取れるのは'+slotCount+'日です。過去問を増やすなら、別の日の時間を移して通し演習のできる日を確保してください。');
+ else if(maxYears<c.years&&avail>=c.years*(c.test+c.review))lines.push('演習後の復習まで入る日が足りません。過去問を解く日を早められるよう、期間の前半に長い時間を取ってください。');
+ if(du)lines.push('参考書は'+du+'単元を後回しにします。まず、解法を自力で説明できる重複問題から外してください。');
+ if(dy)lines.push('過去問は'+dy+'年分を見送る計算です。'+(c.priority==='book'&&maxYears>taken?'過去問を優先すると復習込みで'+maxYears+'年分まで入ります。':''));
+ if(!du&&!dy)lines.push('希望した量をすべて入れられます。'+(left?'予備の'+fmt(left)+'は遅れの調整や休息に使えます。':'予備時間がないため、予定が崩れたら残量で作り直しましょう。'));
+ if(taken&&!c.review)lines.push('復習は0分の設定です。採点・解き直しが別に必要な場合は時間を追加してください。');
+ return lines.join('');
+}
+function summary(r){
+ const {c,avail,need,taken,covered,book,exam,review,left}=r;
+ const parts=[['参考書',book,'#14675b'],['過去問',exam,'#305579'],['復習',review,'#b55c32'],['予備',left,'#d2dbd6']];
+ const fig=(t,a,u)=>'<div><dt>'+t+'</dt><dd><strong>'+a+'</strong>'+u+'</dd></div>';
+ return '<dl class="kp-fig">'+fig('参考書',covered,' / '+c.units+'単元')+fig('過去問',taken,' / '+c.years+'年分')+fig('予備時間',Math.floor(left/60),'時間'+(left%60)+'分')+'</dl>'+
+ '<p>使える時間は<b>'+fmt(avail)+'</b>。希望量をすべて入れると'+fmt(need)+'です。</p>'+
+ '<div class="kp-chart" aria-hidden="true">'+parts.map(a=>'<span style="width:'+(100*a[1]/avail)+'%;background:'+a[2]+'"></span>').join('')+'</div>'+
+ '<div class="kp-legend">'+parts.map(a=>'<span><i style="background:'+a[2]+'"></i>'+a[0]+' '+fmt(a[1])+'</span>').join('')+'</div>'+
+ '<p class="'+(covered<c.units||taken<c.years?'kp-alert':'kp-hint')+'">'+explain(r)+'</p>';
+}
+function weekly(rows){
+ let html='';
+ for(let i=0;i<rows.length;i+=7){
+  const w=rows.slice(i,i+7),total=k=>sum(w.map(r=>r[k]));
+  html+='<details'+(i?'':' open')+'><summary>第'+(1+i/7)+'週　'+shortDate(w[0].day)+(w.length>1?' 〜 '+shortDate(w[w.length-1].day):'')+'<span class="kp-weeknote">参考書 '+total('book')+'分　過去問 '+total('exam')+'分　復習 '+total('review')+'分　予備 '+total('slack')+'分</span></summary>';
+  html+=w.map(r=>'<div class="kp-day"><time datetime="'+dateOf(r.day)+'">'+shortDate(r.day)+'</time><div>'+r.jobs.join('<br>')+(r.slack?'<div class="kp-free">予備 '+r.slack+'分</div>':'')+'</div><b>'+r.used+' / '+r.cap+'分</b></div>').join('')+'</details>';
+ }
+ return html;
+}
+function asCSV(r){
+ const q=v=>'"'+String(v).replace(/"/g,'""')+'"';
+ const header=['日付','曜日','週','科目','学習内容','参考書（分）','過去問（分）','復習（分）','予備（分）','計画（分）','上限（分）','完了欄'];
+ return '\ufeff'+[header,...r.rows.map((x,i)=>[dateOf(x.day),dayName(x.day),Math.floor(i/7)+1,r.c.subject,x.jobs.join(' ／ ')||'予備',x.book,x.exam,x.review,x.slack,x.used,x.cap,''])].map(row=>row.map(q).join(',')).join('\r\n')+'\r\n';
+}
+const today=Math.floor((Date.now()+9*3600000)/86400000);
+el('start').value=dateOf(today);el('end').value=dateOf(today+28);
+const value=id=>el(id).valueAsNumber;
+const read=()=>({start:parseDate(el('start').value),end:parseDate(el('end').value),slots:times.map(t=>t.valueAsNumber),units:value('units'),lesson:value('lesson'),years:value('years'),test:value('test'),review:value('review'),priority:el('priority').value,subject:el('subj').value});
+let last=null,closed=[];
+function refresh(){
+ const c=read(),n=c.end-c.start;
+ el('window').textContent=n>0?'開始日を含めて'+n+'日間。試験当日は予定に含めません。':'試験日を開始日の翌日以降に設定してください。';
+ el('total').textContent=c.slots.every(m=>Number.isInteger(m)&&m>=0&&m<=1440)?'合計　週'+fmt(sum(c.slots)):'各曜日の分数を入力';
+ el('error').hidden=true;
+ if(last){last=null;el('result').hidden=true;el('prompt').textContent='条件を変更しました。計画表を作り直してください。';}
+}
+function draw(go){
+ try{
+  const c=read(),r=plan(c);
+  el('rhead').textContent=c.subject+'の勉強計画表　'+r.rows.length+'日間';
+  el('sub').textContent=dateOf(c.start)+' 〜 '+dateOf(c.end-1)+'　試験日 '+dateOf(c.end)+'　／　'+(c.priority==='book'?'参考書を優先':'過去問を優先');
+  el('summary').innerHTML=summary(r);el('weeks').innerHTML=weekly(r.rows);
+  el('error').hidden=true;el('prompt').textContent=go?'計画表を作成しました。':'下に初期設定での試算を表示しています。';
+  el('result').hidden=false;last=r;
+  if(go){document.dispatchEvent(new Event('ks:plan-built'));el('rhead').focus({preventScroll:true});el('result').scrollIntoView({block:'start'});}
+ }catch(err){
+  el('error').textContent=err.message;el('error').hidden=false;el('result').hidden=true;last=null;el('prompt').textContent='';
+ }
+}
+root.querySelectorAll('[data-kplan]').forEach(b=>b.addEventListener('click',()=>{
+ const set={'4':[20,20,20,20,20,100,40],'6':[30,30,30,30,30,120,90],'10':[60,60,60,60,60,180,120]}[b.dataset.kplan];
+ times.forEach((x,i)=>x.value=set[i]);refresh();
+}));
+el('form').addEventListener('input',refresh);
+el('form').addEventListener('change',refresh);
+el('form').addEventListener('submit',e=>{e.preventDefault();draw(true);});
+el('csv').addEventListener('click',()=>{
+ if(!last)return;
+ const blob=new Blob([asCSV(last)],{type:'text/csv;charset=utf-8'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='黒田塾_勉強計画表_'+last.c.subject+'_'+dateOf(last.c.start)+'.csv';
+ root.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+});
+el('edit').addEventListener('click',()=>{el('start').focus({preventScroll:true});root.scrollIntoView({block:'start'});});
+el('print').addEventListener('click',()=>window.print());
+window.addEventListener('beforeprint',()=>{if(closed.length)return;closed=Array.from(el('weeks').querySelectorAll('details:not([open])'));closed.forEach(d=>d.open=true);});
+window.addEventListener('afterprint',()=>{closed.forEach(d=>d.open=false);closed=[];});
+refresh();draw(false);
+})();
+</script>
+
+</article><section class="ks-pane"><h2>使える時間が少ない日には</h2><p>学校のある日と休みの日で予定を変えた一週間の記入例があります。</p><div class="ks-links"><a href="/study-guides/heijitsu-2jikan-keikaku/">平日2時間の週間計画例</a><a href="/data/kyotsu-heikinten/">共通テストの科目別平均点を比較</a></div></section></main>
+<footer><nav aria-label="塾について"><a href="/about/">講師紹介</a><a href="/online-juku/">オンライン指導</a><a href="/contact/">無料相談</a><a href="/privacy/">個人情報の取り扱い</a><a href="/legal/">特定商取引法に基づく表記</a></nav><p>© 黒田塾</p></footer></body></html>

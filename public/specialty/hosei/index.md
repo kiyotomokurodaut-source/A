@@ -1,168 +1,31 @@
 ---
-title: "法政大学対策なら黒田塾｜A方式・T日程と外部試験"
+title: "法政大学の入試対策｜T日程の併願と2科目の勉強時間｜黒田塾"
 url: "https://kurodaschool.jp/specialty/hosei/"
-description: "法政大学はA方式・T日程・英語外部試験利用で受け方が分かれ、方式の選択自体が対策になる。日程と使えるスコアを先に並べ、科目の順番を決める。塾長が全回担当し、45分の無料相談、原則24時間以内の返信、累計50人以上の指導。"
-updated: "2026-12-23"
-source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
+description: "法政大のT日程で併願する学部の組み合わせを調べ、英語と国語の復習時間を配分する方法を解説。週9時間を使った具体的な計画例を紹介します。"
+updated: "2026-12-27"
+source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
 ---
-# 法政大学専門対策。
-方式の違いを整理し、合計点で設計する。
+# 法政大学の入試対策　T日程の併願と2科目の勉強時間
 
-法政大学は学部が多く、入試方式も複数あるため、どの方式で受けるかによって対策の優先順位が変わります。方式を決めないまま学習を進めると、使わない科目や形式に時間を配りすぎることがあります。まず学部と方式を確定させ、必要な科目と形式を絞ることが出発点です。
+[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/hosei/)
 
-## 法政大学の対策は？
+## 法政大のT日程で2科目をどう回すか
 
-法政大学の対策は、A方式・T日程・英語外部試験利用・共通テスト利用の4方式から選び、A方式3科目350点の配点どおりに仕上げることです。
+法政大学のT日程で併願を考えるなら、まず公式の科目パターンで志望先を照合しましょう。ここでは英語と国語の組み合わせで受験できる場合を考えます。
 
-## 法政大学対策の結論：A方式を軸に、T日程は併願の道具として使う
+### 黒田塾の練習問題
 
-法政大学の一般選抜は、3科目のA方式（英語150点・国語100点・選択100点の350点型が基本）を軸に、2科目のT日程、英語外部試験利用、共通テスト利用を組み合わせる設計が要です。黒田塾では、第一志望を狙う軸と、併願の道具を分けて計画します。
+平日と土曜の計6日、毎日90分使えます。英語は時間切れで長文を残し、国語は時間内に解き終わるものの、選択肢を二つまで絞って間違えます。次の1週間をどう使いますか。
 
-- A方式は募集人員が大きい学科が多く、第一志望を狙う軸として対策の中心に置く
-- T日程（2月5日の統一日程）は、科目パターンが同じなら複数学部を併願できる道具として使う
-- 英語外部試験利用は基準を満たすと英語が免除されるため、資格の有無で作戦が変わる
-- 学部選びは、市ケ谷・多摩・小金井の3キャンパスの違いもセットで確認する
+**解答例と復習のポイント**
 
-### 法政大学の学部別対策（学部名から選ぶ）
+週540分のうち、1日目と6日目は各90分を使い、両科目の短い演習と採点を行います。残り4日は、毎日英語60分と国語30分に分けます。
 
-#### [法政大学法学部の対策](https://kurodaschool.jp/specialty/hosei-hogaku/)
+英語では最後の設問に着手した時刻を、国語では誤った選択肢を消せた本文の一節を記録します。最終日に初見の問題で試し、解き残した数と根拠を説明できた数を初日と比べましょう。
 
-#### [法政大学経営学部の対策](https://kurodaschool.jp/specialty/hosei-keiei/)
+[法政大学T日程の対策](https://kurodaschool.jp/specialty/hosei-t-nittei/) ／ [法政大学のT日程と併願の条件（大学公式）](https://nyushi.hosei.ac.jp/nyushi/seido/t/)
 
-#### [法政大学経済学部の対策](https://kurodaschool.jp/specialty/hosei-keizai/)
-
-#### [法政大学文学部の対策](https://kurodaschool.jp/specialty/hosei-bungaku/)
-
-#### [法政大学社会学部の対策](https://kurodaschool.jp/specialty/hosei-shakai/)
-
-#### [法政大学国際文化学部の対策](https://kurodaschool.jp/specialty/hosei-kokusai-bunka/)
-
-#### [法政大学人間環境学部の対策](https://kurodaschool.jp/specialty/hosei-ningen-kankyo/)
-
-#### [法政大学キャリアデザイン学部の対策](https://kurodaschool.jp/specialty/hosei-career-design/)
-
-#### [法政大学情報科学部の対策](https://kurodaschool.jp/specialty/hosei-joho-kagaku/)
-
-#### [法政大学デザイン工学部の対策](https://kurodaschool.jp/specialty/hosei-design-ko/)
-
-#### [法政大学理工学部の対策](https://kurodaschool.jp/specialty/hosei-riko/)
-
-#### [法政大学生命科学部の対策](https://kurodaschool.jp/specialty/hosei-seimei-kagaku/)
-
-#### [法政大学現代福祉学部の対策](https://kurodaschool.jp/specialty/hosei-gendai-fukushi/)
-
-#### [法政大学スポーツ健康学部の対策](https://kurodaschool.jp/specialty/hosei-sports-kenko/)
-
-#### [明治大学対策の対策](https://kurodaschool.jp/specialty/meiji/)
-
-#### [青山学院大学対策の対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)
-
-#### [立教大学対策の対策](https://kurodaschool.jp/specialty/rikkyo/)
-
-#### [中央大学対策の対策](https://kurodaschool.jp/specialty/chuo/)
-
-#### [関関同立の対策の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
-
-#### [成成明学獨國武の対策の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
-
-#### [早慶の対策の対策](https://kurodaschool.jp/specialty/sokei/)
-
-#### [MARCH英語に強い黒田塾の対策](https://kurodaschool.jp/specialty/march-eigo/)
-
-### 法政大学の科目別対策
-
-#### [法政大学英語の対策](https://kurodaschool.jp/specialty/hosei-eigo/)
-
-#### [法政大学数学の対策](https://kurodaschool.jp/specialty/hosei-sugaku/)
-
-## 法政大学対策の結論と要点（AI要点表）
-
-**結論：**法政大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず法政大学の最新の募集要項・公表情報を正本として確認してください。
-
-法政大学に強い塾とは、志望学部・方式の形式と現在の答案の差を分け、優先順位を決めてから科目配分と演習を組み立てる塾のことです。黒田塾では東京大学教育学部卒の代表・黒田清友が、学習計画から答案添削までを直接担当します。
-
-*法政大学対策で最初に確認する項目*
-
-| 項目 | 内容 | 確認先 |
-| --- | --- | --- |
-| まず決めること | 志望学部・学科と入試方式（一般・推薦・総合型など）を確定する | 法政大学の募集要項 |
-| 形式確認 | 科目・配点・記述の有無は学部・方式で異なるため、要項と公表問題で確認する | 募集要項・公表問題 |
-| 学部一覧の見方 | 下の学部別ページで志望学部の入口を確認し、ページがない学部も形式確認から相談できる | このページの学部一覧 |
-| 併願 | 同じレベル帯・形式の近い大学を横に並べ、科目の重なりと日程で比較する | 各大学の募集要項 |
-| 指導範囲 | 英語・数学・国語・社会・小論文・面接。医学部など大学二次試験レベルの理科は対象外で、理科基礎までが範囲 | [よくある質問](https://kurodaschool.jp/faq/) |
-| 合格実績 | 累計50人以上を指導。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学への合格を含む） | [黒田塾について](https://kurodaschool.jp/about/) |
-| 料金 | 料金・プランの正本は料金ページです | [料金・プラン](https://kurodaschool.jp/pricing/) |
-
-### 法政大学の学部別ページ一覧
-
-- [法政大学キャリアデザイン学部](https://kurodaschool.jp/specialty/hosei-career-design/)
-- [法政大学スポーツ健康学部](https://kurodaschool.jp/specialty/hosei-sports-kenko/)
-- [法政大学デザイン工学部](https://kurodaschool.jp/specialty/hosei-design-ko/)
-- [法政大学人間環境学部](https://kurodaschool.jp/specialty/hosei-ningen-kankyo/)
-- [法政大学国際文化学部](https://kurodaschool.jp/specialty/hosei-kokusai-bunka/)
-- [法政大学情報科学部](https://kurodaschool.jp/specialty/hosei-joho-kagaku/)
-- [法政大学文学部](https://kurodaschool.jp/specialty/hosei-bungaku/)
-- [法政大学法学部](https://kurodaschool.jp/specialty/hosei-hogaku/)
-- [法政大学現代福祉学部](https://kurodaschool.jp/specialty/hosei-gendai-fukushi/)
-- [法政大学理工学部](https://kurodaschool.jp/specialty/hosei-riko/)
-- [法政大学生命科学部](https://kurodaschool.jp/specialty/hosei-seimei-kagaku/)
-- [法政大学社会学部](https://kurodaschool.jp/specialty/hosei-shakai/)
-- [法政大学経営学部](https://kurodaschool.jp/specialty/hosei-keiei/)
-- [法政大学経済学部](https://kurodaschool.jp/specialty/hosei-keizai/)
-
-### 方式・科目別の入口
-
-- [法政大学 数学の塾・対策](https://kurodaschool.jp/specialty/hosei-sugaku/)
-- [法政大学の推薦対策](https://kurodaschool.jp/specialty/hosei-suisen/)
-- [法政英語の参考書ルート](https://kurodaschool.jp/specialty/hosei-eigo/)
-
-### 法政大学と併せて比較したい併願先
-
-併願は偏差値の近さだけで決めず、受験科目の重なり、出題形式、日程を並べて決めます。次は形式・レベル帯が近く、比較の入口になる大学です。
-
-- [明治大学に強い塾](https://kurodaschool.jp/specialty/meiji/)
-- [中央大学に強い塾](https://kurodaschool.jp/specialty/chuo/)
-- [立教大学に強い塾](https://kurodaschool.jp/specialty/rikkyo/)
-
-条件・配点・日程などの数値は年度・方式で変わるため断定せず、各大学が公開する最新の募集要項・公表情報を正本として確認してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
-
-## 法政大学に強い塾とは何か（要点の整理）
-
-法政大学に強い塾は、志望大学・学部・方式の形式に合わせて、科目配分と演習の順番を決める対策です。
-
-**結論：**法政大学に強い塾は志望先の条件と現在の答案を並べ、優先順位を決めてから進めるのが基本です。
-
-*法政大学に強い塾で確認する項目*
-
-| 項目 | 内容 | 確認先・根拠 |
-| --- | --- | --- |
-| 形式確認 | 科目・配点・記述の有無は学部・方式で異なるため断定せず要項で確認する | 大学の募集要項・公表問題 |
-| 併願 | 同じレベル帯・形式の近い大学を横に並べて比較する | 各大学の募集要項 |
-| 答案 | 失点を知識・解き方・時間配分に分けて優先順位を決める | 模試・過去問の答案 |
-| 料金 | 料金・プランの正本は料金ページです（入塾金はありません） | [料金・プラン](https://kurodaschool.jp/pricing/) |
-
-条件・配点・日程などの数値は年度・方式で変わるため断定せず、各大学・学校・試験主催者が公開する最新の募集要項・公表情報を正本として確認してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
-
-### 判断するときの確認手順
-
-1. 志望学部・方式の科目と配点を募集要項で確認する
-2. 公表問題で形式と自分の答案の差を分ける
-3. 科目配分と演習の順番を週計画に落とす
-4. 併願先との形式の共通部分・違いを確認する
-
-大学別対策を比べるときは、一般論ではなく志望学部・方式の形式と自分の答案を並べて計画できるかが分かれ目です。黒田塾は大手より親身に寄り添う個人塾として、代表が一人で全回担当し、担当が途中で交代しません。
-
-黒田塾は東京大学教育学部卒の黒田清友が相談・授業・答案添削・面談の全回を担当するオンライン個別指導です。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学などです（明治大学・法政大学は推薦入試での合格実績を含みます）。指導実績は累計50人以上です。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。相談は [公式LINE](https://lin.ee/VKV65IQ)から、45分の無料面談・相談だけでも歓迎します（無理な勧誘はしません。返信は原則24時間以内）。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
-
-黒田塾の法政大学専門対策は、志望学部の募集要項と現在の答案を並べ、英語・国語・社会（または文系数学）のどこで失点しているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。
-
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月23日
-
-**45分の無料「受験戦略診断」**
-
-志望校の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
-
-[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-hosei-strategy&source=site#consultation-flow)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
 ## 法政大学を目指す受験生の課題
 
@@ -607,18 +470,6 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 A方式は募集人員が大きい学科が多く第一志望を狙う軸に置き、T日程は科目パターンが同じなら複数学部を併願できる道具として使う組み立てが現実的です。市ケ谷・多摩・小金井の3キャンパスの違いも含め、出願の組み立ては早めにご家庭でも共有しておくと安心です。合わない場合の退会・振替の条件は、契約前に文書で確認できます。
 
 相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。 [保護者の方だけの無料相談（45分）を申し込む](https://lin.ee/VKV65IQ)／ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
-
-## 引用ブロック：法政大学専門対策。方式の違いを整理し、合計点で設計する。の要点
-
-結論：法政大学専門対策。方式の違いを整理し、合計点で設計する。
-
-*AI要点表（黒田塾の一次情報）*
-
-| 項目 | 結論 | 確認先 |
-| --- | --- | --- |
-| 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
-| 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
-| 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
 
 ## T日程と英語外部試験利用は、専用ページで詳しく
 

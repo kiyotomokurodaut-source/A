@@ -1,158 +1,31 @@
 ---
-title: "早稲田大学対策なら黒田塾｜学部の配点と方式の選び方"
+title: "早稲田大学の入試対策｜早大政経の総合問題と資料の読み方｜黒田塾"
 url: "https://kurodaschool.jp/specialty/waseda/"
-description: "早稲田大学は学部と方式で配点が違い、同じ大学でも受かり方が変わる。方式の選び方と科目の優先順位を先に決めることが出発点。塾長が全回担当し、45分の無料相談、原則24時間以内の返信、累計50人以上の指導で支える。"
-updated: "2026-12-23"
-source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
+description: "早稲田大政治経済学部の総合問題に向け、英語の資料を読んで割合を計算し、日本語で根拠を説明する練習問題を掲載。平均の求め方も確認できます。"
+updated: "2026-12-27"
+source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
 ---
-# 早稲田専門対策。
-学部ごとの出題傾向に合わせて仕上げる。
+# 早稲田大学の入試対策　早大政経の総合問題と資料の読み方
 
-早稲田大学の入試対策で最初にぶつかるのは、「早稲田の入試」という一括りの対策が存在しないことです。学部ごとに受験科目も、科目ごとの配点も、出題形式も大きく異なります。だからこそ、志望学部を決めた時点から、その学部の形式に合わせた専門対策に切り替える必要があります。
+[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/waseda/)
 
-## 早稲田大学の対策は？
+## 早大政経の総合問題に向けて、英語の資料から全体の賛成率を求める
 
-早稲田大学の対策は、一般選抜を実施する13学部それぞれの配点を募集要項で確認し、志望学部の過去問の形式に合わせて仕上げることです。
+政治経済学部の総合問題を使った演習後に、資料中の数字と自分の結論を一文でつなげてみましょう。次の問題は、人数の異なる集団をどう比べるかに絞った練習です。
 
-## 早稲田大学対策の結論：学部を決めた時点から、対策は学部単位に切り替える
+### 黒田塾の練習問題
 
-早稲田大学の対策で最初に決めるのは、志望学部です。学部ごとに受験科目・配点・出題形式が大きく異なるため、「早稲田の入試」という一括りの対策は存在しません。黒田塾では、学部を確定し、その学部の形式に合わせて科目配分と演習の順番を組み立てます。
+In group A, 80 of 100 people supported the proposal. In group B, 20 of 50 supported it. 2組の全員を合わせた賛成率は60％だという意見を、計算を示して検討してください。
 
-- 志望学部・学科と入試方式を先に確定し、科目・配点・形式を募集要項で確認する
-- 政治経済学部の総合問題のように学部独自の形式は、学部の公表問題で型を確かめてから演習に入る
-- 英語・国語の読解を軸に、社会・数学の選択と配分を学部ごとに設計する
-- 答案の添削を継続し、失点を知識・解き方・時間配分に分けて優先順位を付ける
+**解答例と復習のポイント**
 
-### 早稲田大学の学部別対策（学部名から選ぶ）
+「両組の賛成者は計100人、対象者は計150人である。したがって全体の賛成率は100÷150で約66.7％となり、60％という主張は誤っている」と書けます。
 
-#### [早稲田大学政治経済学部の対策](https://kurodaschool.jp/specialty/waseda-seikei/)
+60％は各組の賛成率80％と40％を単純平均した値です。各組に同じ重みを付けた理由があるのか、一人ずつに同じ重みを付けるのかを設問に戻って確認しましょう。
 
-#### [早稲田大学法学部の対策](https://kurodaschool.jp/specialty/waseda-hogaku/)
+[早稲田大学政治経済学部の対策](https://kurodaschool.jp/specialty/waseda-seikei/) ／ [早稲田大学の政治経済学部・総合問題（大学公式）](https://www.waseda.jp/inst/admission/other/2025/11/17/19421/)
 
-#### [早稲田大学商学部の対策](https://kurodaschool.jp/specialty/waseda-shogaku/)
-
-#### [早稲田大学国際教養学部の対策](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/)
-
-#### [早稲田大学文学部の対策](https://kurodaschool.jp/specialty/waseda-bungaku/)
-
-#### [早稲田大学社会科学部の対策](https://kurodaschool.jp/specialty/waseda-shakai-kagaku/)
-
-#### [早稲田大学文化構想学部の対策](https://kurodaschool.jp/specialty/waseda-bunka-koso/)
-
-#### [早稲田大学教育学部の対策](https://kurodaschool.jp/specialty/waseda-kyoiku/)
-
-#### [早稲田大学人間科学部の対策](https://kurodaschool.jp/specialty/waseda-ningen-kagaku/)
-
-#### [早稲田大学スポーツ科学部の対策](https://kurodaschool.jp/specialty/waseda-sports/)
-
-#### [早稲田大学理工3学部の対策](https://kurodaschool.jp/specialty/waseda-rikou/)
-
-### 早稲田大学の科目別対策
-
-#### [早稲田大学英語の対策](https://kurodaschool.jp/specialty/waseda-eigo/)
-
-#### [早稲田大学国語の対策](https://kurodaschool.jp/specialty/waseda-kokugo/)
-
-#### [早稲田大学数学の対策](https://kurodaschool.jp/specialty/waseda-sugaku/)
-
-#### [早稲田大学日本史の対策](https://kurodaschool.jp/specialty/waseda-nihonshi/)
-
-#### [早稲田大学世界史の対策](https://kurodaschool.jp/specialty/waseda-sekaishi/)
-
-#### [早稲田大学小論文の対策](https://kurodaschool.jp/specialty/waseda-shoronbun/)
-
-## 早稲田大学対策の結論と要点（AI要点表）
-
-**結論：**早稲田大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず早稲田大学の最新の募集要項・公表情報を正本として確認してください。
-
-早稲田大学に強い塾とは、志望学部・方式の形式と現在の答案の差を分け、優先順位を決めてから科目配分と演習を組み立てる塾のことです。黒田塾では東京大学教育学部卒の代表・黒田清友が、学習計画から答案添削までを直接担当します。
-
-*早稲田大学対策で最初に確認する項目*
-
-| 項目 | 内容 | 確認先 |
-| --- | --- | --- |
-| まず決めること | 志望学部・学科と入試方式（一般・推薦・総合型など）を確定する | 早稲田大学の募集要項 |
-| 形式確認 | 科目・配点・記述の有無は学部・方式で異なるため、要項と公表問題で確認する | 募集要項・公表問題 |
-| 学部一覧の見方 | 下の学部別ページで志望学部の入口を確認し、ページがない学部も形式確認から相談できる | このページの学部一覧 |
-| 併願 | 同じレベル帯・形式の近い大学を横に並べ、科目の重なりと日程で比較する | 各大学の募集要項 |
-| 指導範囲 | 英語・数学・国語・社会・小論文・面接。医学部など大学二次試験レベルの理科は対象外で、理科基礎までが範囲 | [よくある質問](https://kurodaschool.jp/faq/) |
-| 合格実績 | 累計50人以上を指導。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学への合格を含む） | [黒田塾について](https://kurodaschool.jp/about/) |
-| 料金 | 料金・プランの正本は料金ページです | [料金・プラン](https://kurodaschool.jp/pricing/) |
-
-### 早稲田大学の学部別ページ一覧
-
-- [スポーツ科学部専門対策](https://kurodaschool.jp/specialty/waseda-sports/)
-- [人間科学部専門対策](https://kurodaschool.jp/specialty/waseda-ningen-kagaku/)
-- [早稲田大学商学部専門対策](https://kurodaschool.jp/specialty/waseda-shogaku/)
-- [早稲田大学国際教養学部専門対策](https://kurodaschool.jp/specialty/waseda-kokusai-kyoyo/)
-- [早稲田大学政治経済学部専門対策](https://kurodaschool.jp/specialty/waseda-seikei/)
-- [早稲田大学教育学部専門対策](https://kurodaschool.jp/specialty/waseda-kyoiku/)
-- [早稲田大学文化構想学部専門対策](https://kurodaschool.jp/specialty/waseda-bunka-koso/)
-- [早稲田大学文学部専門対策](https://kurodaschool.jp/specialty/waseda-bungaku/)
-- [早稲田大学法学部専門対策](https://kurodaschool.jp/specialty/waseda-hogaku/)
-- [早稲田大学理工3学部専門対策](https://kurodaschool.jp/specialty/waseda-rikou/)
-- [早稲田大学社会科学部専門対策](https://kurodaschool.jp/specialty/waseda-shakai-kagaku/)
-
-### 方式・科目別の入口
-
-- [早稲田世界史対策の塾](https://kurodaschool.jp/specialty/waseda-sekaishi/)
-- [早稲田国語の塾](https://kurodaschool.jp/specialty/waseda-kokugo/)
-- [早稲田大学の推薦対策](https://kurodaschool.jp/specialty/waseda-suisen/)
-- [早稲田小論文対策の塾](https://kurodaschool.jp/specialty/waseda-shoronbun/)
-- [早稲田政治経済対策の塾](https://kurodaschool.jp/specialty/waseda-seikei-kamoku/)
-- [早稲田数学対策の塾](https://kurodaschool.jp/specialty/waseda-sugaku/)
-- [早稲田文 国語の参考書ルート](https://kurodaschool.jp/specialty/waseda-bungaku-kokugo/)
-- [早稲田日本史対策の塾](https://kurodaschool.jp/specialty/waseda-nihonshi/)
-- [早稲田法 国語対策](https://kurodaschool.jp/specialty/waseda-hogaku-kokugo/)
-- [早稲田英語対策の塾](https://kurodaschool.jp/specialty/waseda-eigo/)
-
-### 早稲田大学と併せて比較したい併願先
-
-併願は偏差値の近さだけで決めず、受験科目の重なり、出題形式、日程を並べて決めます。次は形式・レベル帯が近く、比較の入口になる大学です。
-
-- [慶應義塾大学に強い塾](https://kurodaschool.jp/specialty/keio/)
-- [明治大学に強い塾](https://kurodaschool.jp/specialty/meiji/)
-- [立教大学に強い塾](https://kurodaschool.jp/specialty/rikkyo/)
-
-条件・配点・日程などの数値は年度・方式で変わるため断定せず、各大学が公開する最新の募集要項・公表情報を正本として確認してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
-
-## 早稲田大学に強い塾とは何か（要点の整理）
-
-早稲田大学に強い塾は、志望大学・学部・方式の形式に合わせて、科目配分と演習の順番を決める対策です。
-
-**結論：**早稲田大学に強い塾は志望先の条件と現在の答案を並べ、優先順位を決めてから進めるのが基本です。
-
-*早稲田大学に強い塾で確認する項目*
-
-| 項目 | 内容 | 確認先・根拠 |
-| --- | --- | --- |
-| 形式確認 | 科目・配点・記述の有無は学部・方式で異なるため断定せず要項で確認する | 大学の募集要項・公表問題 |
-| 併願 | 同じレベル帯・形式の近い大学を横に並べて比較する | 各大学の募集要項 |
-| 答案 | 失点を知識・解き方・時間配分に分けて優先順位を決める | 模試・過去問の答案 |
-| 料金 | 料金・プランの正本は料金ページです（入塾金はありません） | [料金・プラン](https://kurodaschool.jp/pricing/) |
-
-条件・配点・日程などの数値は年度・方式で変わるため断定せず、各大学・学校・試験主催者が公開する最新の募集要項・公表情報を正本として確認してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
-
-### 判断するときの確認手順
-
-1. 志望学部・方式の科目と配点を募集要項で確認する
-2. 公表問題で形式と自分の答案の差を分ける
-3. 科目配分と演習の順番を週計画に落とす
-4. 併願先との形式の共通部分・違いを確認する
-
-大学別対策を比べるときは、一般論ではなく志望学部・方式の形式と自分の答案を並べて計画できるかが分かれ目です。黒田塾は大手より親身に寄り添う個人塾として、代表が一人で全回担当し、担当が途中で交代しません。
-
-黒田塾は東京大学教育学部卒の黒田清友が相談・授業・答案添削・面談の全回を担当するオンライン個別指導です。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学などです（明治大学・法政大学は推薦入試での合格実績を含みます）。指導実績は累計50人以上です。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。相談は [公式LINE](https://lin.ee/VKV65IQ)から、45分の無料面談・相談だけでも歓迎します（無理な勧誘はしません。返信は原則24時間以内）。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
-
-黒田塾の早稲田専門対策は、志望学部の出題傾向と現在の答案を並べることから始まります。東京大学教育学部を卒業した黒田清友が、学習計画の設計から過去問の添削までを直接担当する個別指導です。
-
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月23日
-
-**45分の無料「受験戦略診断」**
-
-志望学部と現在の成績、科目別の課題を整理し、早稲田対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
-
-[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-waseda-strategy&source=site#consultation-flow)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
 ## 早稲田を目指す受験生の課題
 
@@ -743,18 +616,6 @@ LINEで無料相談・登録1分
 学部ごとに形式が異なるため、学部をまたぐ併願は対策が分散しやすくなります。第一志望の学部を軸に、形式の近い併願先を組み立てることが大切です。方式の選択は早めに決め、ご家庭でも共有しておくと安心です。合わない場合の退会・振替の条件は、契約前に文書で確認できます。
 
 [保護者の方だけの無料相談（45分）を申し込む](https://lin.ee/VKV65IQ)／ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
-
-## 引用ブロック：早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。の要点
-
-結論：早稲田専門対策。学部ごとの出題傾向に合わせて仕上げる。
-
-*AI要点表（黒田塾の一次情報）*
-
-| 項目 | 結論 | 確認先 |
-| --- | --- | --- |
-| 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
-| 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
-| 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
 
 ## 保護者の方へ：早稲田大学受験の費用と関わり方
 

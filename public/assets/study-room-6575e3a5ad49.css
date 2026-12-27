@@ -1,0 +1,48 @@
+.ks-pane,.ks-pane *{box-sizing:border-box}
+main .ks-pane,.ks-pane{margin:1.6rem auto 2rem;width:100%;max-width:900px;padding:clamp(1.05rem,3.5vw,2.15rem);border:1px solid #bfd7cc;border-top:4px solid #176258;border-radius:0 0 14px 14px;background:#f5faf7;color:#163933;text-align:left;line-height:1.92;overflow-wrap:anywhere;font-family:"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;scroll-margin-top:6rem}
+main .ks-pane h2,.ks-pane h2,.ks-pane h3{font-size:clamp(1.22rem,3vw,1.55rem);color:#123f38;font-weight:700;margin:0 0 .75em;border:0;padding:0;line-height:1.55;letter-spacing:.02em;background:none}
+main .ks-pane h2:before,main .ks-pane h3:before{display:none}
+.ks-pane h3{font-size:1.07rem;margin:1.3rem 0 .4rem}
+main .ks-pane p,.ks-pane p,main .ks-pane li,.ks-pane li{font-size:1rem;line-height:1.95;margin:.65em 0;color:inherit}
+.ks-pane ul,.ks-pane ol{margin:.75rem 0;padding-left:1.4rem}
+main .ks-pane a,.ks-pane a{color:#07584e;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em;font-weight:600}
+.ks-pane details{background:#fff;padding:.78em 1.05em;border:1px solid #c1d8d0;border-radius:.6rem;margin:1.1rem 0}
+.ks-pane summary{color:#15554b;cursor:pointer;font-weight:700}
+.ks-pane details[open] summary{padding-bottom:.4em;border-bottom:1px solid #dbe7e2}
+.ks-pane :focus-visible,.ks-new :focus-visible{outline:3px solid #b94617;outline-offset:4px}
+.ks-pane :last-child{margin-bottom:0}
+.ks-pane .ks-links,.ks-links{display:flex;flex-wrap:wrap;gap:.65em 1.3em;align-items:baseline;margin:1.1rem 0 0;padding-top:.8rem;border-top:1px solid #c6dad2}
+.ks-pane .ks-links a{font-size:.94rem;font-weight:700}
+.ks-pane .ks-example{font-size:.88rem;color:#4a605b}
+.ks-calc{margin:1.5rem 0 .9rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85em;align-items:end}
+.ks-calc label{font-size:.92rem;line-height:1.5;font-weight:600}
+.ks-calc input{display:block;width:100%;padding:.55em .65em;font:inherit;font-size:1.05rem;line-height:1.4;background:#fff;border:1px solid #70968e;border-radius:6px;margin-top:.35rem;color:#153932}
+.ks-calc output{background:#e0f0e9;font-weight:700;color:#164d42;padding:.75em 1em;border-radius:6px;grid-column:1/-1}
+@media(max-width:530px){.ks-calc{grid-template-columns:1fr 1fr}.ks-calc label:last-of-type{grid-column:1/-1}.ks-pane .ks-links{display:grid;gap:.7em}}
+.ks-new{margin:0;background:#f8f7f2;color:#193632;line-height:1.9;letter-spacing:.015em;font:16px/1.9 "Hiragino Sans","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+.ks-new *{box-sizing:border-box}
+.ks-new a{color:#145b52;text-underline-offset:.25em}
+.ks-new header{background:#fff;border-bottom:1px solid #d3ded9}
+.ks-new .ks-top{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 2rem;justify-content:space-between;padding:1rem 0;margin:auto;width:min(1100px,92%)}
+.ks-logo{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;text-decoration:none;letter-spacing:.14em;font-size:1.55rem;font-weight:800}
+.ks-top nav,.ks-new footer nav,.ks-crumb{display:flex;gap:.55em 1.3em;flex-wrap:wrap;font-size:.9rem}
+.ks-new .ks-top nav a,.ks-new footer a{text-decoration:none;font-weight:600}
+.ks-new .ks-top nav a:hover,.ks-new footer a:hover{text-decoration:underline}
+.ks-new main,.ks-new footer{width:min(960px,94%);margin:auto}
+.ks-new .ks-crumb{color:#49615a;padding:1.1rem .3rem;gap:.7em;font-size:.84rem}
+.ks-new article{background:#fff;border:1px solid #e3e7e0;padding:clamp(1rem,4vw,3.2rem);border-radius:15px}
+.ks-new h1{font:700 clamp(1.48rem,4vw,2.25rem)/1.56 "Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.02em;color:#103e38;margin:0 auto .5em;text-wrap:pretty}
+.ks-new .ks-meta{margin:0 auto 1.7em;font-size:.85em;color:#596e65;border-bottom:1px solid #cbd9d3;padding-bottom:1em}
+.ks-new h2{line-height:1.55;font-size:clamp(1.22rem,3vw,1.56rem);margin-top:1.9rem}
+.ks-new footer{padding:2rem .5rem 4rem;color:#526b63}
+.ks-new footer p{font-size:.89rem}
+.ks-new table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.ks-new th,.ks-new td{padding:.6em .7em;text-align:left;border:1px solid #cfded9}
+.ks-new thead{background:#144b43;color:white}
+.ks-new tbody tr:nth-child(even){background:#f2f6f5}
+.ks-new caption{margin:.5em 0;font-weight:600;text-align:left}
+.ks-new .ks-act{display:inline-block;border-radius:7px;padding:.65em 1.2em;background:#11544b;color:white;border:0;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.ks-skip{position:absolute;top:-300px;left:2rem;background:white;padding:.5em;z-index:20}
+.ks-skip:focus{top:0}
+@media(max-width:540px){.ks-new .ks-top nav{font-size:.83rem;gap:.3rem 1rem}.ks-new th,.ks-new td{padding:.56em .32em;font-size:.9rem}.ks-new .ks-act{font-size:.92em}}
+@media print{.ks-new header,.ks-crumb,.ks-new footer,.ks-new .ks-pane,.ks-act,.ks-new .ks-meta,.ks-new .ks-skip{display:none!important}.ks-new main,.ks-new article{background:#fff;width:100%;margin:0;border:0;padding:0}.ks-new{background:white}.ks-new h1{font-size:16pt}.ks-calc{display:none}}

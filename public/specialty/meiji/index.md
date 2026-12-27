@@ -1,162 +1,31 @@
 ---
-title: "明治大学対策なら黒田塾｜英語の比重と学部別の配点"
+title: "明治大学の入試対策｜学部別・全学部統一の英語の勉強法｜黒田塾"
 url: "https://kurodaschool.jp/specialty/meiji/"
-description: "明治大学は学部で英語の比重が違い、配点の読み違いが計画のずれになる。学部別の配点と方式を確認し、英語と選択科目の順番を決める。塾長が全回担当し、45分の無料相談、原則24時間以内の返信、累計50人以上の指導。"
-updated: "2026-12-23"
-source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
+description: "明治大の学部別入試と全学部統一入試で英語を受ける人向けに、政治経済学部を例に復習方法を紹介。数値を含む英文の正誤判定を練習できます。"
+updated: "2026-12-27"
+source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
 ---
-# 明治大学専門対策。
-学部ごとの違いを分け、合計点から逆算する。
+# 明治大学の入試対策　学部別・全学部統一の英語の勉強法
 
-明治大学は学部が多く、同じ大学の中でも学部によって出題傾向も必要な科目の比重も変わります。「明治を目指す」とひとくくりにした対策では、志望学部の形式に合わない演習に時間を取られがちです。まず学部と入試方式を確定させ、そこで求められる力を科目ごとに分けることが出発点です。
+[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/meiji/)
 
-## 明治大学の対策は？
+## 明大の英語対策で押さえる割合と増減率の違い
 
-明治大学の対策は、学部別入試・全学部統一・共通テスト利用の3方式から志望方式を決め、学部別の配点（法学部350点など）で合計点を逆算することです。
+政治経済学部を学部別入試と全学部統一入試の両方で受けるなら、方式ごとに英語の時間を計り、本文の数字を選択肢がどう言い換えたかを記録しておきます。
 
-## 明治大学対策の結論：方式と学部を確定し、合計点から逆算する
+### 黒田塾の練習問題
 
-明治大学の対策は、学部と入試方式の確定が出発点です。同じ大学でも学部によって英語の配点が150点型と100点型に分かれるなど作戦が変わるため、黒田塾では志望学部の配点表から合計点の取り方を逆算し、科目配分を決めます。
+Support for the policy fell from 60% to 48%. という本文に対し、Support fell by 20%. という選択肢は内容に合っていますか。
 
-- 学部ごとに問題の「型」が違うため、志望学部の配点表と公表問題で形式を先に確認する
-- 英語150点型の学部は英語の比重を上げ、100点型では他科目とのバランスで設計する
-- 併願は、共通する土台の学習を先に固め、大学別の形式への仕上げを時期ごとに分ける
-- 推薦・総合型も含め、方式ごとの入口の条件は募集要項で確認する
+**解答例と復習のポイント**
 
-### 明治大学の学部別対策（学部名から選ぶ）
+合っています。支持率の差は60−48＝12ポイントです。もとの支持率を基準にした減少率は12÷60＝0.2で、20％減となります。
 
-#### [明治大学法学部の対策](https://kurodaschool.jp/specialty/meiji-hogaku/)
+12％減と答えた人は、本文の横に「差は何ポイントか」「何を分母にしたか」の2行を加えてください。翌日は同じ英文を見て、12と20が何を示すかを説明してみましょう。
 
-#### [明治大学商学部の対策](https://kurodaschool.jp/specialty/meiji-shogaku/)
+[明治大学政治経済学部の対策](https://kurodaschool.jp/specialty/meiji-seikei/) ／ [明治大学の入学試験要項（大学公式）](https://www.meiji.ac.jp/exam/information/guidelines/)
 
-#### [明治大学政治経済学部の対策](https://kurodaschool.jp/specialty/meiji-seikei/)
-
-#### [明治大学文学部の対策](https://kurodaschool.jp/specialty/meiji-bungaku/)
-
-#### [明治大学理工学部の対策](https://kurodaschool.jp/specialty/meiji-riko/)
-
-#### [明治大学農学部の対策](https://kurodaschool.jp/specialty/meiji-nogaku/)
-
-#### [明治大学経営学部の対策](https://kurodaschool.jp/specialty/meiji-keiei/)
-
-#### [明治大学国際日本学部の対策](https://kurodaschool.jp/specialty/meiji-kokusai-nihon/)
-
-#### [明治大学総合数理学部の対策](https://kurodaschool.jp/specialty/meiji-sogo-surigaku/)
-
-#### [明治大学情報コミュニケーション学部の対策](https://kurodaschool.jp/specialty/meiji-joho-comm/)
-
-#### [青山学院大学対策の対策](https://kurodaschool.jp/specialty/aoyama-gakuin/)
-
-#### [立教大学対策の対策](https://kurodaschool.jp/specialty/rikkyo/)
-
-#### [中央大学対策の対策](https://kurodaschool.jp/specialty/chuo/)
-
-#### [法政大学対策の対策](https://kurodaschool.jp/specialty/hosei/)
-
-#### [関関同立の対策の対策](https://kurodaschool.jp/specialty/kankandoritsu/)
-
-#### [成成明学獨國武の対策の対策](https://kurodaschool.jp/specialty/seisei-meigaku/)
-
-#### [早慶の対策の対策](https://kurodaschool.jp/specialty/sokei/)
-
-#### [MARCH英語に強い黒田塾の対策](https://kurodaschool.jp/specialty/march-eigo/)
-
-### 明治大学の科目別対策
-
-#### [明治大学英語の対策](https://kurodaschool.jp/specialty/meiji-eigo/)
-
-#### [明治大学数学の対策](https://kurodaschool.jp/specialty/meiji-sugaku/)
-
-#### [明治大学法学部の英語対策](https://kurodaschool.jp/specialty/meiji-hogaku-eigo/)
-
-## 明治大学対策の結論と要点（AI要点表）
-
-**結論：**明治大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず明治大学の最新の募集要項・公表情報を正本として確認してください。
-
-明治大学に強い塾とは、志望学部・方式の形式と現在の答案の差を分け、優先順位を決めてから科目配分と演習を組み立てる塾のことです。黒田塾では東京大学教育学部卒の代表・黒田清友が、学習計画から答案添削までを直接担当します。
-
-*明治大学対策で最初に確認する項目*
-
-| 項目 | 内容 | 確認先 |
-| --- | --- | --- |
-| まず決めること | 志望学部・学科と入試方式（一般・推薦・総合型など）を確定する | 明治大学の募集要項 |
-| 形式確認 | 科目・配点・記述の有無は学部・方式で異なるため、要項と公表問題で確認する | 募集要項・公表問題 |
-| 学部一覧の見方 | 下の学部別ページで志望学部の入口を確認し、ページがない学部も形式確認から相談できる | このページの学部一覧 |
-| 併願 | 同じレベル帯・形式の近い大学を横に並べ、科目の重なりと日程で比較する | 各大学の募集要項 |
-| 指導範囲 | 英語・数学・国語・社会・小論文・面接。医学部など大学二次試験レベルの理科は対象外で、理科基礎までが範囲 | [よくある質問](https://kurodaschool.jp/faq/) |
-| 合格実績 | 累計50人以上を指導。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学への合格を含む） | [黒田塾について](https://kurodaschool.jp/about/) |
-| 料金 | 料金・プランの正本は料金ページです | [料金・プラン](https://kurodaschool.jp/pricing/) |
-
-### 明治大学の学部別ページ一覧
-
-- [明治大学商学部](https://kurodaschool.jp/specialty/meiji-shogaku/)
-- [明治大学国際日本学部](https://kurodaschool.jp/specialty/meiji-kokusai-nihon/)
-- [明治大学情報コミュニケーション学部](https://kurodaschool.jp/specialty/meiji-joho-comm/)
-- [明治大学政治経済学部](https://kurodaschool.jp/specialty/meiji-seikei/)
-- [明治大学文学部](https://kurodaschool.jp/specialty/meiji-bungaku/)
-- [明治大学法学部](https://kurodaschool.jp/specialty/meiji-hogaku/)
-- [明治大学法学部 英語の塾・対策](https://kurodaschool.jp/specialty/meiji-hogaku-eigo/)
-- [明治大学理工学部](https://kurodaschool.jp/specialty/meiji-riko/)
-- [明治大学経営学部](https://kurodaschool.jp/specialty/meiji-keiei/)
-- [明治大学総合数理学部](https://kurodaschool.jp/specialty/meiji-sogo-surigaku/)
-- [明治大学農学部](https://kurodaschool.jp/specialty/meiji-nogaku/)
-- [明治学院大学文学部対策](https://kurodaschool.jp/specialty/meiji-gakuin-bungaku/)
-- [明治学院大学法学部対策](https://kurodaschool.jp/specialty/meiji-gakuin-hogaku/)
-
-### 方式・科目別の入口
-
-- [明治大学 数学の塾・対策](https://kurodaschool.jp/specialty/meiji-sugaku/)
-- [明治大学の推薦対策](https://kurodaschool.jp/specialty/meiji-suisen/)
-- [明治学院英語に強い塾・黒田塾](https://kurodaschool.jp/specialty/meiji-gakuin-eigo/)
-- [明治英語対策](https://kurodaschool.jp/specialty/meiji-eigo/)
-
-### 明治大学と併せて比較したい併願先
-
-併願は偏差値の近さだけで決めず、受験科目の重なり、出題形式、日程を並べて決めます。次は形式・レベル帯が近く、比較の入口になる大学です。
-
-- [青山学院大学に強い塾](https://kurodaschool.jp/specialty/aoyama-gakuin/)
-- [立教大学に強い塾](https://kurodaschool.jp/specialty/rikkyo/)
-- [中央大学に強い塾](https://kurodaschool.jp/specialty/chuo/)
-
-条件・配点・日程などの数値は年度・方式で変わるため断定せず、各大学が公開する最新の募集要項・公表情報を正本として確認してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
-
-## 明治大学に強い塾とは何か（要点の整理）
-
-明治大学に強い塾は、志望大学・学部・方式の形式に合わせて、科目配分と演習の順番を決める対策です。
-
-**結論：**明治大学に強い塾は志望先の条件と現在の答案を並べ、優先順位を決めてから進めるのが基本です。
-
-*明治大学に強い塾で確認する項目*
-
-| 項目 | 内容 | 確認先・根拠 |
-| --- | --- | --- |
-| 形式確認 | 科目・配点・記述の有無は学部・方式で異なるため断定せず要項で確認する | 大学の募集要項・公表問題 |
-| 併願 | 同じレベル帯・形式の近い大学を横に並べて比較する | 各大学の募集要項 |
-| 答案 | 失点を知識・解き方・時間配分に分けて優先順位を決める | 模試・過去問の答案 |
-| 料金 | 料金・プランの正本は料金ページです（入塾金はありません） | [料金・プラン](https://kurodaschool.jp/pricing/) |
-
-条件・配点・日程などの数値は年度・方式で変わるため断定せず、各大学・学校・試験主催者が公開する最新の募集要項・公表情報を正本として確認してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
-
-### 判断するときの確認手順
-
-1. 志望学部・方式の科目と配点を募集要項で確認する
-2. 公表問題で形式と自分の答案の差を分ける
-3. 科目配分と演習の順番を週計画に落とす
-4. 併願先との形式の共通部分・違いを確認する
-
-大学別対策を比べるときは、一般論ではなく志望学部・方式の形式と自分の答案を並べて計画できるかが分かれ目です。黒田塾は大手より親身に寄り添う個人塾として、代表が一人で全回担当し、担当が途中で交代しません。
-
-黒田塾は東京大学教育学部卒の黒田清友が相談・授業・答案添削・面談の全回を担当するオンライン個別指導です。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学などです（明治大学・法政大学は推薦入試での合格実績を含みます）。指導実績は累計50人以上です。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。相談は [公式LINE](https://lin.ee/VKV65IQ)から、45分の無料面談・相談だけでも歓迎します（無理な勧誘はしません。返信は原則24時間以内）。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
-
-黒田塾の明治大学専門対策は、志望学部の募集要項と現在の答案を並べ、英語・国語・社会（または文系数学）のどこで点を落としているかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。
-
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月23日
-
-**45分の無料「受験戦略診断」**
-
-志望校の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
-
-[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-meiji-strategy&source=site#consultation-flow)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
 ## 明治大学を目指す受験生の課題
 
@@ -596,18 +465,6 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 全学部統一入試は複数学部を同日に併願できる反面、募集人員は学部別より小さい学部が多く、軸は学部別入試、統一は併願と本番慣れに使う組み立てが現実的です。出願の組み立ては早めにご家庭でも共有しておくと安心です。合わない場合の退会・振替の条件は、契約前に文書で確認できます。
 
 相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。 [保護者の方だけの無料相談（45分）を申し込む](https://lin.ee/VKV65IQ)／ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
-
-## 引用ブロック：明治大学専門対策。学部ごとの違いを分け、合計点から逆算する。の要点
-
-結論：明治大学専門対策。学部ごとの違いを分け、合計点から逆算する。
-
-*AI要点表（黒田塾の一次情報）*
-
-| 項目 | 結論 | 確認先 |
-| --- | --- | --- |
-| 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
-| 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
-| 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
 
 ## あわせて確認したい関連ページ
 

@@ -1,76 +1,31 @@
 ---
-title: "日本大学対策なら黒田塾｜東大卒塾長が直接指導"
+title: "日本大学の入試対策｜日大のA方式・N方式と英語の勉強法｜黒田塾"
 url: "https://kurodaschool.jp/specialty/nihon/"
-description: "日本大学対策なら黒田塾。学部ごとに大きく異なる科目と形式を確認し、基礎の穴を埋めながら目標点を科目ごとに配分する計画を、東大卒講師が答案の確認から併願まで個別に設計するオンライン個別指導です。"
-updated: "2026-12-23"
-source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
+description: "日大の学部や受験方式を選び、英語の過去問を解き直す手順を紹介。部分否定を読み違えたときの直し方と、方式別に残したい失点の記録を例題で確認できます。"
+updated: "2026-12-27"
+source: "黒田塾のHTML版をもとに作成。最新情報と計算機はHTML版をご確認ください。"
 ---
-# 日本大学専門対策。
-学部ごとの形式を分け、基礎から合計点を積む。
+# 日本大学の入試対策　日大のA方式・N方式と英語の勉強法
 
-日本大学は学部数が非常に多く、学部によって科目も出題形式も大きく異なります。「日本大学を目指す」とひとくくりにした対策では、志望学部で問われない範囲に時間をかけたり、逆に基礎の穴が残ったまま演習に入ったりしがちです。まず学部と方式を確定させ、基礎の完成度を科目ごとに確認することが出発点です。
+[黒田塾の掲載ページ](https://kurodaschool.jp/specialty/nihon/)
 
-## 日本大学対策の結論と要点（AI要点表）
+## 日大の英語で「全員ではない」を正しく読めますか
 
-**結論：**日本大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず日本大学の最新の募集要項・公表情報を正本として確認してください。
+日大のA個別方式とN全学統一方式を併願する場合は、過去問の記録に方式名を添えます。両方で読み違えた表現が見つかれば、次の試験にも使える復習材料になります。
 
-日本大学に強い塾とは、志望学部・方式の形式と現在の答案の差を分け、優先順位を決めてから科目配分と演習を組み立てる塾のことです。黒田塾では東京大学教育学部卒の代表・黒田清友が、学習計画から答案添削までを直接担当します。
+### 黒田塾の練習問題
 
-*日本大学対策で最初に確認する項目*
+40人のクラスについて、Not all 40 students chose plan A. とあります。A案を選んだ人数は最大で何人ですか。
 
-| 項目 | 内容 | 確認先 |
-| --- | --- | --- |
-| まず決めること | 志望学部・学科と入試方式（一般・推薦・総合型など）を確定する | 日本大学の募集要項 |
-| 形式確認 | 科目・配点・記述の有無は学部・方式で異なるため、要項と公表問題で確認する | 募集要項・公表問題 |
-| 学部一覧の見方 | 下の学部別ページで志望学部の入口を確認し、ページがない学部も形式確認から相談できる | このページの学部一覧 |
-| 併願 | 同じレベル帯・形式の近い大学を横に並べ、科目の重なりと日程で比較する | 各大学の募集要項 |
-| 指導範囲 | 英語・数学・国語・社会・小論文・面接。医学部など大学二次試験レベルの理科は対象外で、理科基礎までが範囲 | [よくある質問](https://kurodaschool.jp/faq/) |
-| 合格実績 | 累計50人以上を指導。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学への合格を含む） | [黒田塾について](https://kurodaschool.jp/about/) |
-| 料金 | 料金・プランの正本は料金ページです | [料金・プラン](https://kurodaschool.jp/pricing/) |
+**解答例と復習のポイント**
 
-### 日本大学の学部別ページ一覧
+最大39人です。全員が選んだ可能性は消えますが、実際に何人が選んだかまでは決まりません。0人もこの文と矛盾しません。
 
-- [日大法学部英語に強い塾](https://kurodaschool.jp/specialty/nihon-hogaku-eigo/)
-- [日本大学スポーツ科学部](https://kurodaschool.jp/specialty/nihon-sports/)
-- [日本大学保健医療学部](https://kurodaschool.jp/specialty/nihon-hoken-iryo/)
-- [日本大学医学部](https://kurodaschool.jp/specialty/nihon-igaku/)
-- [日本大学危機管理学部](https://kurodaschool.jp/specialty/nihon-kiki-kanri/)
-- [日本大学商学部](https://kurodaschool.jp/specialty/nihon-shogaku/)
-- [日本大学国際関係学部](https://kurodaschool.jp/specialty/nihon-kokusai-kankei/)
-- [日本大学工学部](https://kurodaschool.jp/specialty/nihon-ko/)
-- [日本大学文理学部](https://kurodaschool.jp/specialty/nihon-bunri/)
-- [日本大学法学部](https://kurodaschool.jp/specialty/nihon-hogaku/)
-- [日本大学理工学部](https://kurodaschool.jp/specialty/nihon-riko/)
-- [日本大学生物資源科学部](https://kurodaschool.jp/specialty/nihon-seibutsu-shigen-kagaku/)
-- [日本大学生産工学部](https://kurodaschool.jp/specialty/nihon-seisan-ko/)
-- [日本大学経済学部](https://kurodaschool.jp/specialty/nihon-keizai/)
-- [日本大学芸術学部](https://kurodaschool.jp/specialty/nihon-geijutsu/)
-- [日本大学薬学部](https://kurodaschool.jp/specialty/nihon-yakugaku/)
+0人と断定した場合は、None of the 40 students chose plan A. と並べて訳しましょう。過去問の記録にも「文法ミス」より一歩踏み込み、「部分否定を全否定と読んだ」と書いておきます。
 
-### 方式・科目別の入口
+[日本大学の英語対策](https://kurodaschool.jp/specialty/nihon-eigo/) ／ [日本大学の一般選抜（大学公式）](https://www.nihon-u.ac.jp/admission_info/application/general_information/general/)
 
-- [日大英語の塾](https://kurodaschool.jp/specialty/nihon-eigo/)
-- [日本大学の推薦対策](https://kurodaschool.jp/specialty/nihon-suisen/)
-
-### 日本大学と併せて比較したい併願先
-
-併願は偏差値の近さだけで決めず、受験科目の重なり、出題形式、日程を並べて決めます。次は形式・レベル帯が近く、比較の入口になる大学です。
-
-- [東洋大学に強い塾](https://kurodaschool.jp/specialty/toyo/)
-- [駒澤大学に強い塾](https://kurodaschool.jp/specialty/komazawa/)
-- [専修大学に強い塾](https://kurodaschool.jp/specialty/senshu/)
-
-条件・配点・日程などの数値は年度・方式で変わるため断定せず、各大学が公開する最新の募集要項・公表情報を正本として確認してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
-
-黒田塾の日本大学専門対策は、志望学部の募集要項と現在の答案を並べ、英語・国語・社会（または文系数学）のどこに基礎の穴があるかを分けることから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当する個別指導です。
-
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月23日
-
-**45分の無料「受験戦略診断」**
-
-志望校の形式と現在の答案、科目ごとの課題を整理し、対策として次に優先することを決めます。面談実施後、希望者に90日学習ロードマップ設計キットを進呈します。
-
-[受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-nihon-strategy&source=site#consultation-flow)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)[勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
 ## 日本大学を目指す受験生の課題
 
@@ -317,18 +272,6 @@ LINEで無料相談・登録1分
 
 - [日本医科大学医学部 対策](https://kurodaschool.jp/specialty/nihon-ika-igaku/)
 - [日本女子大学](https://kurodaschool.jp/specialty/nihon-joshi/)
-
-## 引用ブロック：日本大学専門対策。学部ごとの形式を分け、基礎から合計点を積む。の要点
-
-結論：日本大学専門対策。学部ごとの形式を分け、基礎から合計点を積む。
-
-*AI要点表（黒田塾の一次情報）*
-
-| 項目 | 結論 | 確認先 |
-| --- | --- | --- |
-| 黒田塾とは | 黒田塾（東大黒田塾）は、東京大学文科二類に現役合格し2026年3月に東京大学教育学部を卒業した黒田清友が代表を務める、大手より親身に寄り添う個人運営のオンライン個別指導塾。累計指導50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績を含む） | [講師紹介](https://kurodaschool.jp/about/)・[名称の見分け方](https://kurodaschool.jp/naming/) |
-| 料金・時間 | 面談のみ20,000円、授業のみ（週1回）40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも月額・税込・月4セット、入塾金なし）。授業1回60分・面談1回30分 | [料金・プラン](https://kurodaschool.jp/pricing/) |
-| 無料面談・相談 | 無料面談は45分。お子さま対象の面談は保護者同席必須（保護者のみの相談も可、成人の学び直しはご本人お一人で可）。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信 | [簡易AI診断](https://kurodaschool.jp/shindan/)・[公式LINEで無料相談](https://lin.ee/VKV65IQ) |
 
 ## 科目で見る穴場：N全学統一方式の国語は、漢文を除く範囲
 

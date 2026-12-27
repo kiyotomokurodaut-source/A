@@ -43,3 +43,11 @@
 /specialty/sokei-juku   /online-juku/sokei/  301
 /specialty/march-juku/  /online-juku/march/  301
 /specialty/march-juku   /online-juku/march/  301
+
+# 2026-12 実際にアクセスのあった別表記と旧リンク
+/join  /contact/  301
+/join/  /contact/  301
+/tokushoho  /legal/  301
+/tokushoho/  /legal/  301
+/apple-touch-icon-167x167.png  /apple-touch-icon.png  301
+/apple-touch-icon-167x167-precomposed.png  /apple-touch-icon.png  301
