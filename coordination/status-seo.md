@@ -3734,3 +3734,5 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 
 ## 2026-12-28 Gemini Step53-57（安全設計ZIP）公開（Muse）
 - 新規25ページ（主要16都市・高CV 8ページ・費用シミュレーター）＋Step 57 GSC低CTR 30ページのタイトル/説明リライト＋ハブ追記パッチを適用。build --check 全パス（sitemap 3,408 URL）、GA4 不足0・重複0。
+
+- 2026-12-28 21:45頃 Step71（JSON-LD強化）を公開（push 1回）。あわせて並行コミット由来の日付不整合7件（/kyotsu/eigo/ 等4ページの meta last-modified / article:modified_time を Article dateModified 2026-12-28 に統一）を修正し build --check 全パスを確認してから公開。Step71のリンクパッチは対象ページがStep58-70側のため未適用（ZIP到着待ち）。

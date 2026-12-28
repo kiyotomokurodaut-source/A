@@ -54,9 +54,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 第5〜8問 | 52分（累計78分） | 61点。第5〜8問は13・12・13・14分を目安にする |
 | 見直し | 2分（累計80分） | 保留した設問とマークを確認する |
 
-出典：[大学入試センター・令和9年度出題方法](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00005360.pdf&n=r9.pdf)、[令和8年度本試験の配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)。配分は黒田塾の練習例です。[大問別の詳細な時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)もご覧ください。
+出典： [大学入試センター・令和9年度出題方法](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00005360.pdf&n=r9.pdf)、 [令和8年度本試験の配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)。配分は黒田塾の練習例です。 [大問別の詳細な時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-time/)もご覧ください。
 
-実戦練習には[共通テスト英語リーディング無料PDF](https://drive.google.com/file/d/1I38CQzPtZ4rP-3f-LaLPMnHKfDQLS_Fs/view)（32頁、非公式校訂試読版）を利用できます。80分で解き、大問ごとの終了時刻と誤答根拠を記録し、翌日に再試してください。[無料英語教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-english)。リスニング音源は含まれません。
+実戦練習には [共通テスト英語リーディング無料PDF](https://drive.google.com/file/d/1I38CQzPtZ4rP-3f-LaLPMnHKfDQLS_Fs/view)（32頁、非公式校訂試読版）を利用できます。80分で解き、大問ごとの終了時刻と誤答根拠を記録し、翌日に再試してください。 [無料英語教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-english)。リスニング音源はこのPDFには含まれません。
 
 ## 共通テスト英語リスニングは、どう対策する？
 

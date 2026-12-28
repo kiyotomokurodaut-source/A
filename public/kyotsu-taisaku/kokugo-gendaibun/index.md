@@ -73,9 +73,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 第5問（漢文）45点 | 15分 | 累計87分 |
 | 見直し | 3分 | 累計90分 |
 
-配点は[2027年度公式出題方法](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00005360.pdf&n=r9.pdf)と[2026年度本試験の正解・配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)を参照。各大問の内訳は2026年度実績、時間は練習例です。解く順は変更可能です。
+配点は [2027年度公式出題方法](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00005360.pdf&n=r9.pdf)と [2026年度本試験の正解・配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)を参照。各大問の内訳は2026年度実績、時間は練習例です。解く順は変更可能です。
 
-現代文を55分で解いた後、間違えた選択肢について、主語・条件・程度・因果関係を本文と照合します。[共通テスト現代文無料PDF](https://drive.google.com/file/d/1I0TSEQNtGmsEnFn1bSB6rKkhAV0idvvS/view)（非公式校訂試読版）で演習し、[国語の無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-japanese)も活用してください。
+現代文を55分で解いた後、間違えた選択肢について、主語・条件・程度・因果関係を本文と照合します。 [共通テスト現代文無料PDF](https://drive.google.com/file/d/1I0TSEQNtGmsEnFn1bSB6rKkhAV0idvvS/view)（非公式校訂試読版）で演習し、 [国語の無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-japanese)も活用してください。
 
 ## 黒田塾で共通テスト国語の現代文を相談するときの進め方
 
