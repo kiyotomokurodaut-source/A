@@ -3750,3 +3750,5 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 2026-12-28 23:58頃 Step77適用: aio-guides-index.json（第5のAIO層）＋新規8ページ（北大・神戸大・筑波大・横浜国立大の二次残り1か月＋塾比較4記事）＋発見リンク/配線。aio索引の参照URL52件は #organization 断片を除き全件実在を確認。build --check・seo_health_check 全パス、sitemap 3,526 URL。これで Gemini Step 58〜77＋タイトル改善105件の全バッチが検証済み・公開待ち（本番は3,409 URL）。
 
 - 2026-12-29 00:15頃 未公開キュー r552〜r569（被リンク補完18ラウンド）を生成スクリプト再実行方式で本バッチへ統合（cherry-pickのunion解決は重複破損したため破棄し、冪等スクリプト方式に切替。5ラウンドはGemini配線と重なるリンクをスキップして完走）。追加でMARCHハブから march-heigan-senryaku へ配線しサイト全体の低被リンク（1件以下）が0件に。build --check・seo_health_check 全パス、sitemap 3,526 URL不変。本バッチ（Step58-77＋タイトル105件＋r552-r569）が公開待ちの最終形。
+
+- 2026-12-29 00:09-00:20 本人指示で一括バッチを公開（push c6e79f2fd、ライブ sitemap 3,526 URL・新規ページ全200・MARCH新タイトル反映を確認）。IndexNow へ新規117 URL＋aio-guides-index.json＝118件を両エンドポイントへ送信（200）。
