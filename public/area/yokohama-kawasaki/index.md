@@ -256,3 +256,5 @@ LINEで無料相談・登録1分
 関連都市ページ： [相模原市のオンライン塾・個別指導](https://kurodaschool.jp/area/sagamihara/)
 
 近隣エリア： [藤沢のオンライン個別指導・大学受験塾](https://kurodaschool.jp/area/fujisawa/)
+
+市別案内： [川崎市のオンライン個別指導・受験塾](https://kurodaschool.jp/area/kawasaki/)

@@ -391,3 +391,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [家だと勉強しない子向けの学習管理](https://kurodaschool.jp/online-juku/sabori-kanri/)
 
 塾選び比較： [中学受験の塾おすすめ比較｜大手集団と個別・オンライン併用の選び方](https://kurodaschool.jp/juku/chugaku-juken-osusume/)
+
+定番ガイド： [算数の苦手克服法](https://kurodaschool.jp/chugaku-juken/sansu-nigate-kokufuku/) ｜ [国語読解のコツ](https://kurodaschool.jp/chugaku-juken/kokugo-dokkai-kotsu/) ｜ [過去問の始め方](https://kurodaschool.jp/chugaku-juken/kakomon-hajimekata/)

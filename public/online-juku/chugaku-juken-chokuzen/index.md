@@ -48,3 +48,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [保護者向け受験サポートチェックリスト](https://kurodaschool.jp/for-parents/juken-support-checklist/)
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
 - [代表プロフィール・合格実績](https://kurodaschool.jp/about/)
+
+基礎から確認： [算数の苦手克服法](https://kurodaschool.jp/chugaku-juken/sansu-nigate-kokufuku/) ｜ [国語読解のコツ](https://kurodaschool.jp/chugaku-juken/kokugo-dokkai-kotsu/) ｜ [過去問の始め方](https://kurodaschool.jp/chugaku-juken/kakomon-hajimekata/)

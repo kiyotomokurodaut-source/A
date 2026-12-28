@@ -503,3 +503,5 @@ LINEで無料相談・登録1分
 学年・目的別： [高1・高2東大ロードマップ](https://kurodaschool.jp/online-juku/ko1-ko2-todai-start/) ｜ [中学受験の直前1か月対策](https://kurodaschool.jp/online-juku/chugaku-juken-chokuzen/)
 
 比較： [大手予備校とオンライン個人塾の違い・併用法](https://kurodaschool.jp/juku/oote-yobiko-kojin-hikaku/)
+
+高校受験の方： [高校受験のオンライン個別指導・対策総合ガイド](https://kurodaschool.jp/koukou-juken/)

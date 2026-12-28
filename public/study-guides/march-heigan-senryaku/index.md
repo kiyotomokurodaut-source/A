@@ -46,3 +46,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [MARCHの合格最低点まとめ](https://kurodaschool.jp/specialty/march-gokakusaiteiten/)
 - [英検準1級の大学入試優遇ガイド](https://kurodaschool.jp/study-guides/eiken-jun1-daigaku-riyo/)
 - [私立大学の共通テスト利用の狙い方](https://kurodaschool.jp/kyotsu/kyotsu-riyo-neraime-shiritsu/)
+
+関連： [上智大学とMARCHの比較](https://kurodaschool.jp/study-guides/jochi-march-hikaku/)

@@ -57,3 +57,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [山形県のオンライン塾・個別指導](https://kurodaschool.jp/area/yamagata/)
 - [青森県のオンライン塾・個別指導](https://kurodaschool.jp/area/aomori/)
 - [福島県のオンライン塾・個別指導](https://kurodaschool.jp/area/fukushima/)
+
+県内エリア： [盛岡市のオンライン個別指導・受験塾](https://kurodaschool.jp/area/morioka/)

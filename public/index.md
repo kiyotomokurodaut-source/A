@@ -760,3 +760,5 @@ LINEで無料相談・登録1分
 - [全国47都道府県エリア別 オンライン個別指導ガイド](https://kurodaschool.jp/area/)
 
 注目特集： [国公立 2次試験対策（上位10大学 記述・論述ハブ）](https://kurodaschool.jp/nijishiken/) ｜ [2027年共通テスト速報・講評と出願戦略](https://kurodaschool.jp/kyotsu/sokuho-2027/) ｜ [早慶対策オンライン個別指導塾](https://kurodaschool.jp/specialty/sokei-juku/)
+
+受験区分別ガイド： [中学受験対策](https://kurodaschool.jp/chugaku-juken/) ｜ [高校受験対策](https://kurodaschool.jp/koukou-juken/) ｜ [大学受験対策](https://kurodaschool.jp/daigaku-juken/)

@@ -993,3 +993,5 @@ LINEで無料相談・登録1分
 注目記事： [英語長文の速読3ステップ](https://kurodaschool.jp/study-guides/eigo-chobun-sokudoku-step/) ｜ [数学の過去問復習法](https://kurodaschool.jp/study-guides/suugaku-kakomon-fukushu/) ｜ [現代文記述の書き方](https://kurodaschool.jp/study-guides/gendaibun-kijutsu-kotsu/) ｜ [過去問が届かない時の逆転法](https://kurodaschool.jp/study-guides/kakomon-todokanai-gyakuten/)
 
 難関私大対策： [早慶の過去問は何年分解く？](https://kurodaschool.jp/study-guides/soukei-kakomon-nensu/) ｜ [MARCHの併願戦略](https://kurodaschool.jp/study-guides/march-heigan-senryaku/)
+
+志望校・併願選び： [上智とMARCHの比較](https://kurodaschool.jp/study-guides/jochi-march-hikaku/) ｜ [産近甲龍の合格戦略](https://kurodaschool.jp/study-guides/sankinkoryu-goukaku-strategy/) ｜ [地方国公立大学の選び方](https://kurodaschool.jp/study-guides/kokkouritsu-chihou-erabikata/) ｜ [学部・学科の選び方](https://kurodaschool.jp/study-guides/daigaku-gakubu-erabikata/)

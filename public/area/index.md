@@ -292,3 +292,5 @@ LINEで無料相談・登録1分
 追加エリア案内： [川越（埼玉）](https://kurodaschool.jp/area/kawagoe/) ｜ [藤沢（神奈川）](https://kurodaschool.jp/area/fujisawa/) ｜ [吹田（大阪）](https://kurodaschool.jp/area/suita/) ｜ [倉敷（岡山）](https://kurodaschool.jp/area/kurashiki/) ｜ [福山（広島）](https://kurodaschool.jp/area/fukuyama/) ｜ [久留米（福岡）](https://kurodaschool.jp/area/kurume/)
 
 追加エリア案内： [市川（千葉）](https://kurodaschool.jp/area/ichikawa/) ｜ [松戸（千葉）](https://kurodaschool.jp/area/matsudo/) ｜ [豊橋（愛知）](https://kurodaschool.jp/area/toyohashi/) ｜ [岡崎（愛知）](https://kurodaschool.jp/area/okazaki/) ｜ [尼崎（兵庫）](https://kurodaschool.jp/area/amagasaki/) ｜ [四日市（三重）](https://kurodaschool.jp/area/yokkaichi/)
+
+追加エリア案内： [文京区（東京）](https://kurodaschool.jp/area/bunkyo/) ｜ [世田谷区（東京）](https://kurodaschool.jp/area/setagaya/) ｜ [渋谷区（東京）](https://kurodaschool.jp/area/shibuya/) ｜ [練馬区（東京）](https://kurodaschool.jp/area/nerima/) ｜ [川崎市（神奈川）](https://kurodaschool.jp/area/kawasaki/) ｜ [旭川市（北海道）](https://kurodaschool.jp/area/asahikawa/) ｜ [盛岡市（岩手）](https://kurodaschool.jp/area/morioka/)
