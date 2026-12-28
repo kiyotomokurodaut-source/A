@@ -507,3 +507,18 @@ LINEで無料相談・登録1分
 高校受験の方： [高校受験のオンライン個別指導・対策総合ガイド](https://kurodaschool.jp/koukou-juken/)
 
 多様な進路・再出発： [高卒認定から大学受験](https://kurodaschool.jp/online-juku/kousotsu-nintei-daigaku/) ｜ [通信制高校から国公立大](https://kurodaschool.jp/online-juku/tsushin-koukou-kokuritsu/) ｜ [社会人の大学再受験](https://kurodaschool.jp/online-juku/saijuken-shakaijin-plan/) ｜ [空白期間からの学習再開](https://kurodaschool.jp/online-juku/kuhaku-kikan-saikai/)
+
+## 手軽に始めたい・まず様子を見たい方へ
+
+- [なんとなく塾に入りたい](https://kurodaschool.jp/juku/nantonaku-juku-erabikata/)
+- [手軽に始められる塾](https://kurodaschool.jp/juku/tegaru-juku-online/)
+- [月2万円台のオンライン塾](https://kurodaschool.jp/juku/yasui-juku-tsukigaku/)
+- [無料相談・体験の活用法](https://kurodaschool.jp/juku/muryou-taiken-juku-tsukaikata/)
+- [勧誘がない塾の見分け方](https://kurodaschool.jp/juku/kanyu-shitsukokunai-juku/)
+- [中学生の初めての塾](https://kurodaschool.jp/juku/juku-hajimete-chugakusei/)
+- [高校生の初めての塾](https://kurodaschool.jp/juku/juku-hajimete-kokosei/)
+- [部活と両立・無理のない塾](https://kurodaschool.jp/juku/shukudai-sukunai-juku/)
+- [塾が必要か迷うときの判断基準](https://kurodaschool.jp/juku/hitsuyou-ka-mayou-juku/)
+- [塾の乗り換え・見直し](https://kurodaschool.jp/juku/yametai-juku-norikae/)
+- [送迎・通塾ゼロのオンライン塾](https://kurodaschool.jp/juku/tsugaku-jikan-muda-online/)
+- [平均層が塾で伸びる始め方](https://kurodaschool.jp/juku/seiseki-futsu-juku/)

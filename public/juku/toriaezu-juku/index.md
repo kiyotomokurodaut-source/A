@@ -85,3 +85,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト平均点 2026・2025年度の科目別比較](https://kurodaschool.jp/data/kyotsu-heikinten/)
 
 志望校別の対策ページ： [東大](https://kurodaschool.jp/online-juku/todai/) ／ [京大](https://kurodaschool.jp/online-juku/kyodai/) ／ [一橋・東京科学大](https://kurodaschool.jp/online-juku/ichibashi-titech/) ／ [医学部（二次理科除く）](https://kurodaschool.jp/online-juku/igakubu/) ／ [早慶](https://kurodaschool.jp/online-juku/sokei/) ／ [MARCH](https://kurodaschool.jp/online-juku/march/) ／ [成成明学](https://kurodaschool.jp/online-juku/seiseimeigaku/) ／ [関関同立](https://kurodaschool.jp/online-juku/kankandoritsu/) ／ [地域別ガイド](https://kurodaschool.jp/area/)
+
+## あわせて読みたい「気軽に始める塾選び」
+
+- [なんとなく塾に入りたい人が失敗しない選び方](https://kurodaschool.jp/juku/nantonaku-juku-erabikata/)
+- [手軽に始められる塾の条件](https://kurodaschool.jp/juku/tegaru-juku-online/)
+- [月2万円から始められるオンライン塾の選び方](https://kurodaschool.jp/juku/yasui-juku-tsukigaku/)
+- [しつこい勧誘がない塾の見分け方](https://kurodaschool.jp/juku/kanyu-shitsukokunai-juku/)
+- [無料相談・体験だけ受けても大丈夫？](https://kurodaschool.jp/juku/muryou-taiken-juku-tsukaikata/)

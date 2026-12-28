@@ -48,3 +48,28 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学受験対策ハブ](https://kurodaschool.jp/chugaku-juken/)
 - [保護者向け受験サポートチェックリスト](https://kurodaschool.jp/for-parents/juken-support-checklist/)
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
+
+## 都道府県別の公立高校受験対策（主要20都道府県）
+
+お住まいの地域の入試制度・内申点の考え方・通塾ゼロのオンライン個別指導の活用法をまとめました。
+
+- [北海道の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hokkaido/)
+- [宮城県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-miyagi/)
+- [福島県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-fukushima/)
+- [茨城県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-ibaraki/)
+- [栃木県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-tochigi/)
+- [群馬県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-gunma/)
+- [埼玉県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-saitama/)
+- [千葉県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-chiba/)
+- [東京都の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-tokyo/)
+- [神奈川県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-kanagawa/)
+- [新潟県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-niigata/)
+- [長野県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-nagano/)
+- [静岡県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-shizuoka/)
+- [愛知県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-aichi/)
+- [京都府の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-kyoto/)
+- [大阪府の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-osaka/)
+- [兵庫県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hyogo/)
+- [岡山県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-okayama/)
+- [広島県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hiroshima/)
+- [福岡県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-fukuoka/)

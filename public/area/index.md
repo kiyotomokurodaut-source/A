@@ -294,3 +294,26 @@ LINEで無料相談・登録1分
 追加エリア案内： [市川（千葉）](https://kurodaschool.jp/area/ichikawa/) ｜ [松戸（千葉）](https://kurodaschool.jp/area/matsudo/) ｜ [豊橋（愛知）](https://kurodaschool.jp/area/toyohashi/) ｜ [岡崎（愛知）](https://kurodaschool.jp/area/okazaki/) ｜ [尼崎（兵庫）](https://kurodaschool.jp/area/amagasaki/) ｜ [四日市（三重）](https://kurodaschool.jp/area/yokkaichi/)
 
 追加エリア案内： [文京区（東京）](https://kurodaschool.jp/area/bunkyo/) ｜ [世田谷区（東京）](https://kurodaschool.jp/area/setagaya/) ｜ [渋谷区（東京）](https://kurodaschool.jp/area/shibuya/) ｜ [練馬区（東京）](https://kurodaschool.jp/area/nerima/) ｜ [川崎市（神奈川）](https://kurodaschool.jp/area/kawasaki/) ｜ [旭川市（北海道）](https://kurodaschool.jp/area/asahikawa/) ｜ [盛岡市（岩手）](https://kurodaschool.jp/area/morioka/)
+
+## 都道府県別の高校受験ガイド（主要20都道府県）
+
+- [北海道の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hokkaido/)
+- [宮城県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-miyagi/)
+- [福島県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-fukushima/)
+- [茨城県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-ibaraki/)
+- [栃木県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-tochigi/)
+- [群馬県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-gunma/)
+- [埼玉県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-saitama/)
+- [千葉県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-chiba/)
+- [東京都の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-tokyo/)
+- [神奈川県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-kanagawa/)
+- [新潟県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-niigata/)
+- [長野県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-nagano/)
+- [静岡県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-shizuoka/)
+- [愛知県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-aichi/)
+- [京都府の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-kyoto/)
+- [大阪府の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-osaka/)
+- [兵庫県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hyogo/)
+- [岡山県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-okayama/)
+- [広島県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hiroshima/)
+- [福岡県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-fukuoka/)

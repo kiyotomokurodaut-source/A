@@ -869,3 +869,20 @@ LINEで無料相談・登録1分
 比較ガイド： [大手予備校とオンライン個人塾の違い（費用・管理・併用）](https://kurodaschool.jp/juku/oote-yobiko-kojin-hikaku/)
 
 塾選び完全ガイド： [学習管理型塾の選び方](https://kurodaschool.jp/juku/gakushu-kanri-juku-hikaku/) ｜ [オンライン家庭教師の料金相場](https://kurodaschool.jp/juku/online-kateikyoshi-souba/) ｜ [記述添削サービスの選び方](https://kurodaschool.jp/juku/kijutsu-tensaku-hikaku/) ｜ [塾なし東大合格の条件と限界](https://kurodaschool.jp/juku/juku-nashi-todai-goukaku/)
+
+## なんとなく塾に通いたい・手軽に始めたい方へ
+
+志望校がまだ決まっていない段階や、通塾・勧誘の不安を減らして小さく試したい方向けのガイドです。
+
+- [なんとなく塾に入りたい](https://kurodaschool.jp/juku/nantonaku-juku-erabikata/)
+- [手軽に始められる塾](https://kurodaschool.jp/juku/tegaru-juku-online/)
+- [月2万円台のオンライン塾](https://kurodaschool.jp/juku/yasui-juku-tsukigaku/)
+- [無料相談・体験の活用法](https://kurodaschool.jp/juku/muryou-taiken-juku-tsukaikata/)
+- [勧誘がない塾の見分け方](https://kurodaschool.jp/juku/kanyu-shitsukokunai-juku/)
+- [中学生の初めての塾](https://kurodaschool.jp/juku/juku-hajimete-chugakusei/)
+- [高校生の初めての塾](https://kurodaschool.jp/juku/juku-hajimete-kokosei/)
+- [部活と両立・無理のない塾](https://kurodaschool.jp/juku/shukudai-sukunai-juku/)
+- [塾が必要か迷うときの判断基準](https://kurodaschool.jp/juku/hitsuyou-ka-mayou-juku/)
+- [塾の乗り換え・見直し](https://kurodaschool.jp/juku/yametai-juku-norikae/)
+- [送迎・通塾ゼロのオンライン塾](https://kurodaschool.jp/juku/tsugaku-jikan-muda-online/)
+- [平均層が塾で伸びる始め方](https://kurodaschool.jp/juku/seiseki-futsu-juku/)
