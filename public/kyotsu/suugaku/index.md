@@ -30,14 +30,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | やらないこと | 1問に固執して後半の大問を落とすこと | 撤退ラインを事前に決める |
 | 確認先 | 大学入試センターの公表資料 | 選択問題の構成は年度で変わる |
 
-## 共通テスト数学ⅠA・ⅡBCの無料PDF教材
-
-黒田塾の無料校訂試読版です。大学入試センターの公式問題ではありません。基礎問題を解き、迷う単元を絞ってから時間を計った演習へ進みます。出題方法の最終確認は大学入試センターの公式資料を使用してください。
-
-- [共通テスト数学ⅠA 221頁（無料校訂試読版PDF）](https://drive.google.com/file/d/1k3tlxuDcRxNWB6HcJNdAWu_y2Tps8zyg/view)
-- [共通テスト数学ⅡBC 224頁（無料校訂試読版PDF）](https://drive.google.com/file/d/1_m2zqB4qw8n5DBPunyQa1M_qvaJKagHk/view)
-- [数学の無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-math.html)
-
 ## 共通テスト数学の配点と時間は？
 
 共通テスト数学は、数学Ⅰ・Aと数学Ⅱ・B・Cがそれぞれ70分・100点の試験です。
@@ -45,6 +37,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 共通テスト数学は、数学Ⅰ・Aと数学Ⅱ・B・Cがそれぞれ70分・100点で実施されます。各70分の中で大問を解き切る必要があり、時間配分が得点を大きく左右します。
 
 令和9年度の数学Ⅱ・B・Cは、数列・統計的な推測・ベクトル・平面上の曲線と複素数平面の4項目から3項目を選択します。2026年度本試験では第1〜3問が必答、第4〜7問から3問を選ぶ形式でした。
+
+## 共通テスト数学ⅠA・ⅡBCの無料PDF教材
+
+黒田塾の無料校訂試読版です。大学入試センターの公式問題ではありません。基礎問題を解き、迷う単元を絞ってから時間を計った演習へ進みます。出題方法の最終確認は大学入試センターの公式資料を使用してください。
+
+- [共通テスト数学ⅠA 221頁（無料校訂試読版PDF）](https://drive.google.com/file/d/1k3tlxuDcRxNWB6HcJNdAWu_y2Tps8zyg/view)
+- [共通テスト数学ⅡBC 224頁（無料校訂試読版PDF）](https://drive.google.com/file/d/1_m2zqB4qw8n5DBPunyQa1M_qvaJKagHk/view)
+- [数学の無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-math.html)
 
 ## 共通テスト数学の時間配分はどうする？
 

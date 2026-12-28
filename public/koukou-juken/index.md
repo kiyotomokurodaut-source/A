@@ -105,3 +105,20 @@ Step 82の主要20都道府県とあわせ、全国47都道府県すべての公
 - [宮崎県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-miyazaki/)
 - [鹿児島県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-kagoshima/)
 - [沖縄県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-okinawa/)
+
+## 地域・選抜別の専門対策＆状況別ガイド（12記事）
+
+難関公立の独自問題・特色検査から、高専受験・離島オンライン・不登校からの高校受験・定期テスト80点・模試活用・直前3か月逆転まで専門ページを拡充しました。
+
+- [都立自校作成問題の対策](https://kurodaschool.jp/koukou-juken/jiko-sakusei-taisaku/)
+- [大阪府C問題の攻略法](https://kurodaschool.jp/koukou-juken/osaka-c-mondai/)
+- [神奈川県の特色検査対策](https://kurodaschool.jp/koukou-juken/kanagawa-tokushoku-kensa/)
+- [埼玉県の学校選択問題対策](https://kurodaschool.jp/koukou-juken/saitama-gakkou-sentaku/)
+- [愛知県のマークシート対策](https://kurodaschool.jp/koukou-juken/aichi-marksheet-strategy/)
+- [難関私立高校の対策](https://kurodaschool.jp/koukou-juken/nankan-shiritsu-koukou/)
+- [離島・塾がない地域の対策](https://kurodaschool.jp/koukou-juken/ritou-hekichi-online/)
+- [高専受験の対策と勉強法](https://kurodaschool.jp/koukou-juken/kosen-juken-taisaku/)
+- [不登校からの高校受験](https://kurodaschool.jp/koukou-juken/futoko-koukou-juken/)
+- [定期テスト80点以上の型](https://kurodaschool.jp/koukou-juken/teiki-test-80ten/)
+- [模試の判定の見方と復習法](https://kurodaschool.jp/koukou-juken/moshi-handan-hyouka/)
+- [直前3か月の逆転戦略](https://kurodaschool.jp/koukou-juken/koukou-juken-taiki-chuu/)
