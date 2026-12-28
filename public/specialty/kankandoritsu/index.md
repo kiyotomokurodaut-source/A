@@ -1,5 +1,5 @@
 ---
-title: "関関同立完全対策なら黒田塾"
+title: "関関同立の入試対策｜過去問・配点と攻略法【2027年度】"
 url: "https://kurodaschool.jp/specialty/kankandoritsu/"
 description: "関関同立は4大学で配点・日程・英語の条件が違い、第一志望の決め方で併願の組み方が変わる。4大学の配点と日程を並べ、逆算で科目の順番を決める。東大教育学部卒の代表が全回担当し、45分の無料相談と累計50人以上の指導で進める。"
 updated: "2026-12-27"
@@ -619,3 +619,10 @@ LINEで無料相談・登録1分
 - [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：試験日と勉強時間から週別・日別配分を逆算
 - [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：共テ利用入試の目標設定に活用
 - [とりあえず塾を探している人向けの選び方と45分無料相談の使い方](https://kurodaschool.jp/juku/toriaezu-juku/)：入塾を迷っている段階の確認点
+
+## 関西学院大学 教科別の詳細対策ページ
+
+- [関西学院大学の数学対策](https://kurodaschool.jp/specialty/kwansei-sugaku/)
+- [関西学院大学の日本史対策](https://kurodaschool.jp/specialty/kwansei-nihonshi/)
+- [関西学院大学の世界史対策](https://kurodaschool.jp/specialty/kwansei-sekaishi/)
+- [関西学院大学の政治・経済対策](https://kurodaschool.jp/specialty/kwansei-seikei/)

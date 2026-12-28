@@ -252,3 +252,9 @@ LINEで無料相談・登録1分
 | **4. 大学全体・2次／専門対策** | [立教大学総合ハブ](https://kurodaschool.jp/specialty/rikkyo/) ／ [MARCH対策オンライン個別指導](https://kurodaschool.jp/online-juku/march/) |
 
 **2027年度入試（2027年2月上旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。
+
+## 科目別の詳細対策（学部特化）
+
+- [立教 経営学部の国語対策](https://kurodaschool.jp/specialty/rikkyo-keiei-kokugo/)
+- [立教 経営学部の日本史対策](https://kurodaschool.jp/specialty/rikkyo-keiei-nihonshi/)
+- [立教 経営学部の世界史対策](https://kurodaschool.jp/specialty/rikkyo-keiei-sekaishi/)

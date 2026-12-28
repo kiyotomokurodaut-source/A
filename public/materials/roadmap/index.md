@@ -54,7 +54,7 @@ KURODA SCHOOL / FREE MATERIALS
 
 1. 小学国語 学び直し大全／中学国語 学び直し大全（読む力の土台）
 2. 中学英語 学び直し全範囲（高校英語への橋渡しに「中学英語総点検」）
-3. 数学の学び直し 中学数学から数学Ⅲ・Cまで： [数学を、もう一度。（325ページ・無料PDF）](https://drive.google.com/file/d/1D8P5kX3_1btWf4-95gxC_qYCtf7BYIGQ/view)
+3. 数学の学び直し 中学数学から数学Ⅲ・Cまで
 4. 中学理科 学び直し徹底講義／中学社会 学び直し大全
 5. 仕上げに「英語学び直し診断（ER02 あなたはどこから戻る）」で現在地を再確認
 
@@ -75,9 +75,7 @@ KURODA SCHOOL / FREE MATERIALS
 
 ### 共通テスト｜数学
 
-- [共通テスト 数学ⅠA：基礎・実戦の校訂試読版（221ページ・無料PDF）](https://drive.google.com/file/d/1k3tlxuDcRxNWB6HcJNdAWu_y2Tps8zyg/view)
-- [共通テスト 数学ⅡBC：基礎・実戦の校訂試読版（224ページ・無料PDF）](https://drive.google.com/file/d/1_m2zqB4qw8n5DBPunyQa1M_qvaJKagHk/view)
-- [数学の無料教材一覧（学び直し・共通テスト）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-math.html)
+- [共通テスト 数学ⅠA：基礎・実戦本冊（221ページ・無料PDF）](https://drive.google.com/file/d/1k3tlxuDcRxNWB6HcJNdAWu_y2Tps8zyg/view)
 
 ### 共通テスト｜英語・国語
 
@@ -249,13 +247,6 @@ LINEで無料相談・登録1分
 - [黒田塾 倫理 教材サンプル（K10）。](https://kurodaschool.jp/materials/samples/k10-rinri/)
 - [黒田塾 物理基礎 教材サンプル（K11）。](https://kurodaschool.jp/materials/samples/k11-physics-basic/)
 - [黒田塾 化学基礎 教材サンプル（K12）。](https://kurodaschool.jp/materials/samples/k12-chemistry-basic/)
-- [黒田塾 生物基礎 教材サンプル（K13）。](https://kurodaschool.jp/materials/samples/k13-biology-basic/)
-- [黒田塾 地学基礎 教材サンプル（K14）。](https://kurodaschool.jp/materials/samples/k14-earth-basic/)
-- [黒田塾 物理 教材サンプル（K15）。](https://kurodaschool.jp/materials/samples/k15-physics/)
-- [黒田塾 化学 教材サンプル（K16）。](https://kurodaschool.jp/materials/samples/k16-chemistry/)
-- [黒田塾 生物 教材サンプル（K17）。](https://kurodaschool.jp/materials/samples/k17-biology/)
-- [黒田塾 地学 教材サンプル（K18）。](https://kurodaschool.jp/materials/samples/k18-earth/)
-- [黒田塾 情報 教材サンプル（K19）。](https://kurodaschool.jp/materials/samples/k19-joho/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
 

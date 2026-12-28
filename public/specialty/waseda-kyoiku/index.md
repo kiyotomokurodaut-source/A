@@ -357,3 +357,10 @@ LINEで無料相談・登録1分
 - [過去問DB：waseda-kyoiku-kokugo](https://kurodaschool.jp/kakomon-db/waseda-kyoiku-kokugo/)
 
 **2027年度入試（2027年2月中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。
+
+## 科目別の詳細対策（学部特化）
+
+- [早稲田 教育学部の日本史対策](https://kurodaschool.jp/specialty/waseda-kyoiku-nihonshi/)
+- [早稲田 教育学部の世界史対策](https://kurodaschool.jp/specialty/waseda-kyoiku-sekaishi/)
+- [早稲田 教育学部の数学対策](https://kurodaschool.jp/specialty/waseda-kyoiku-sugaku/)
+- [早稲田 教育学部の国語対策](https://kurodaschool.jp/specialty/waseda-kyoiku-kokugo/)

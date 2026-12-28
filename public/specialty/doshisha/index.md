@@ -823,3 +823,11 @@ LINEで無料相談・登録1分
 ## 日本史・世界史の詳細対策ガイド
 
 [同志社大学の日本史対策](https://kurodaschool.jp/specialty/doshisha-nihonshi/) ／ [同志社大学の世界史対策](https://kurodaschool.jp/specialty/doshisha-sekaishi/)
+
+## 教科別の詳細対策ページ
+
+- [同志社大学の政治・経済対策](https://kurodaschool.jp/specialty/doshisha-seikei/)
+
+## 科目別の詳細対策（学部特化）
+
+- [同志社 グローバル・コミュニケーション学部の英語対策](https://kurodaschool.jp/specialty/doshisha-global-eigo/)

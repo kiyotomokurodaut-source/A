@@ -671,3 +671,9 @@ LINEで無料相談・登録1分
 ## 日本史・世界史の詳細対策ガイド
 
 [立命館大学の日本史対策](https://kurodaschool.jp/specialty/ritsumeikan-nihonshi/)
+
+## 教科別の詳細対策ページ
+
+- [立命館大学の数学対策](https://kurodaschool.jp/specialty/ritsumeikan-sugaku/)
+- [立命館大学の世界史対策](https://kurodaschool.jp/specialty/ritsumeikan-sekaishi/)
+- [立命館大学の政治・経済対策](https://kurodaschool.jp/specialty/ritsumeikan-seikei/)

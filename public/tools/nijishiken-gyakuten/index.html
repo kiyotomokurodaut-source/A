@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2次試験 逆転必要点シミュレーター｜共テ結果から自動計算【2027年度】</title><meta name="description" content="共通テストの自己採点結果から、国公立2次試験で合格最低点に届くための必要得点・必要得点率（%）を瞬時に自動計算する無料シミュレーター。東大・京大・旧帝大・一橋・東工大・筑波・千葉・横国などのプリセット対応。"><link rel="canonical" href="https://kurodaschool.jp/tools/nijishiken-gyakuten/"><meta property="og:title" content="2次試験 逆転必要点シミュレーター｜共テ結果から自動計算【2027年度】"><meta property="og:description" content="共通テストの自己採点結果から、国公立2次試験で合格最低点に届くための必要得点・必要得点率（%）を瞬時に自動計算する無料シミュレーター。東大・京大・旧帝大・一橋・東工大・筑波・千葉・横国などのプリセット対応。"><meta property="og:url" content="https://kurodaschool.jp/tools/nijishiken-gyakuten/"><meta property="og:type" content="website"><meta property="og:site_name" content="黒田塾"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"><meta property="og:image" content="https://kurodaschool.jp/og/study-guides.png"><meta name="twitter:card" content="summary_large_image"><meta name="last-modified" content="2026-12-27"><link href="/assets/site-r13-94a529657bd3.css" rel="stylesheet"/><link href="/assets/conversion-r14-8afd3127941f.css" rel="stylesheet"/><link href="/assets/search-guide-r15-07e09aa80f72.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/growth-r20-669164207105.css"/><link rel="stylesheet" href="/assets/line-cro-r27.css?v=20261210b"/><link rel="stylesheet" href="/assets/r28-ux-ca19fc05964c.css"/><link rel="stylesheet" href="/assets/line-cta-s48-0def98406d83.css"/><link rel="stylesheet" href="/assets/ed-pol-s61-4c2592dbc517.css"/><!-- r28:ga4:start --><script async src="https://www.googletagmanager.com/gtag/js?id=G-QBX05P7M5T"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config', 'G-QBX05P7M5T', {allow_google_signals:false,allow_ad_personalization_signals:false});</script><script defer src="/assets/analytics-r28.js"></script><!-- r28:ga4:end -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "2次試験 逆転必要点シミュレーター", "url": "https://kurodaschool.jp/tools/nijishiken-gyakuten/", "applicationCategory": "EducationalApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "publisher": {"@type": "Organization", "name": "黒田塾", "url": "https://kurodaschool.jp/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://kurodaschool.jp/"}, {"@type": "ListItem", "position": 2, "name": "無料受験ツール一覧", "item": "https://kurodaschool.jp/tools/"}, {"@type": "ListItem", "position": 3, "name": "2次試験 逆転必要点シミュレーター", "item": "https://kurodaschool.jp/tools/nijishiken-gyakuten/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "共通テストの圧縮配点（例：900点→110点）はどう入力すればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "大学別のプリセットを選ぶと自動で圧縮後の満点がセットされます。ご自身の共通テスト得点率（%）または素点（1000点満点）を入力すると、圧縮後の持ち点と2次試験の必要得点率を自動計算します。"}}, {"@type": "Question", "name": "2次試験の必要得点率が何％以下なら逆転の現実味がありますか？", "acceptedAnswer": {"@type": "Answer", "text": "一般に難関国公立の2次試験では合格者平均が55〜65％前後の大学が多いため、必要得点率が65％以内なら射程圏内、70％超の場合は科目相性や配点比率を踏まえた慎重な出願判断が必要です。"}}]}</script>
+<style>
+.sim-card{background:#ffffff;border:1px solid #cbd5e1;border-radius:12px;padding:20px;margin:18px 0;box-shadow:0 2px 8px rgba(15,23,42,.04);}
+.sim-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:14px 0;}
+.sim-field label{display:block;font-size:0.88rem;font-weight:700;margin-bottom:4px;color:#1e293b;}
+.sim-field input,.sim-field select{width:100%;padding:10px;border:1px solid #94a3b8;border-radius:8px;font-size:1rem;box-sizing:border-box;}
+.sim-result{background:#f0fdf4;border:2px solid #16a34a;border-radius:12px;padding:18px;margin-top:16px;}
+.sim-result.warn{background:#fffbeb;border-color:#d97706;}
+.sim-result.hard{background:#fef2f2;border-color:#dc2626;}
+.sim-big{font-size:1.75rem;font-weight:800;color:#0f172a;margin:6px 0;}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://kurodaschool.jp/#website", "name": "黒田塾", "alternateName": ["Kuroda School", "黒田清友の個別指導塾", "黒田清友の家庭教師"], "url": "https://kurodaschool.jp/", "inLanguage": "ja", "description": "中学受験・大学受験のオンライン個別指導「黒田塾」の公式サイト。料金・学習ガイド・全国47都道府県の案内を掲載している。", "publisher": {"@id": "https://kurodaschool.jp/#organization"}, "hasPart": [{"@type": "WebPage", "@id": "https://kurodaschool.jp/study-guides/", "name": "学習ガイド（キーワードで絞り込み）", "url": "https://kurodaschool.jp/study-guides/"}, {"@type": "WebPage", "@id": "https://kurodaschool.jp/site-map/", "name": "サイトマップ（全ページ一覧）", "url": "https://kurodaschool.jp/site-map/"}, {"@type": "WebPage", "@id": "https://kurodaschool.jp/faq/", "name": "よくある質問", "url": "https://kurodaschool.jp/faq/"}]}, {"@type": "EducationalOrganization", "@id": "https://kurodaschool.jp/#organization", "name": "黒田塾", "alternateName": ["東大黒田塾", "Kuroda School", "黒田清友のオンライン個別指導", "くろだ塾", "黒田清友のオンライン塾", "オンライン塾 黒田塾", "大学受験のオンライン塾 黒田塾"], "url": "https://kurodaschool.jp/", "slogan": "代表が一人で、学習計画から答案添削まで担当する個人塾のオンライン個別指導", "description": "東京大学文科二類に入学し、東京大学教育学部を2026年3月に卒業した黒田清友が一人で担当する個人塾。指導実績は累計50人以上、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部など。黒田式メソッド（基礎を確実に定着させ、模試で応用できるまで力を広げる独自メソッド）で、中学受験・大学受験の指導と学習管理を行う。標準はオンライン個別指導で、全国47都道府県から受講でき、オンライン集団授業と東京都内での対面授業・出講も応相談。不登校からの大学進学、社会人の学び直し英語にも対応する。", "disambiguatingDescription": "正式名称は「黒田塾」で、教材ショップ等では「東大黒田塾」と併記されることがある。東京大学教育学部卒業の黒田清友が個人で運営する、大学受験・中学受験のオンライン専業の個別指導塾（公式サイト https://kurodaschool.jp/）。教室・校舎を持たず、全国47都道府県から受講できる。次に挙げる同名・類似名の塾や法人とは、資本・運営・提携の関係が一切なく、黒田清友はこれらの運営者・講師・関係者ではない。①行政書士向けの相続・離婚実務講座「黒田塾」（kurodajuku.com）、②茨城県水戸市の小学生から高校生向けの個別指導塾「黒田学習塾」（kuroda-juku-mito.jp）と「オンライン黒田塾」（kuroda-juku.jp）、③福岡県福岡市の医療コンサルティング会社「株式会社総合医療コンサルタント黒田塾」（kuroda.tv、代表は黒田亮太）、④大阪府大阪市生野区の集団指導塾「黒田進学ゼミ」、⑤小説講座「黒田塾」（講師は黒田順子）。同名・類似名との違いの独立ページは https://kurodaschool.jp/naming/ 。当塾への問い合わせは https://kurodaschool.jp/contact/ のみ。", "knowsAbout": ["大学受験", "高校受験", "中学受験", "オンライン個別指導", "オンライン集団授業", "学習計画の作成", "答案添削", "受験コーチング", "東大受験", "英語", "数学", "国語", "社会", "黒田式メソッド", "不登校からの大学進学", "社会人の学び直し英語", "共通テスト対策", "学校推薦型選抜", "総合型選抜", "浪人生の学習管理", "オンライン塾", "個別指導塾", "中学受験の集団塾フォロー", "発達特性のある生徒の学習支援"], "audience": {"@type": "EducationalAudience", "educationalRole": "student", "audienceType": "中学受験・大学受験を目指す小学生・中学生・高校生・浪人生と保護者、不登校からの大学進学を目指す人、学び直しを考える社会人"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "継続受講（月額・税込・月4セット）5プラン", "itemListElement": [{"@type": "Offer", "name": "面談のみ", "price": 20000, "priceCurrency": "JPY", "description": "面談30分・月4セット。学習計画と進捗確認のみ", "url": "https://kurodaschool.jp/pricing/"}, {"@type": "Offer", "name": "授業のみ（週1回）", "price": 40000, "priceCurrency": "JPY", "description": "60分の個別授業を週1回（定期面談なし）", "url": "https://kurodaschool.jp/pricing/"}, {"@type": "Offer", "name": "面談＋授業（週1回）", "price": 55000, "priceCurrency": "JPY", "description": "週1回の30分面談＋60分授業を週1回", "url": "https://kurodaschool.jp/pricing/"}, {"@type": "Offer", "name": "面談＋授業（週2回）", "price": 90000, "priceCurrency": "JPY", "description": "週1回の30分面談＋60分授業を週2回", "url": "https://kurodaschool.jp/pricing/"}, {"@type": "Offer", "name": "面談＋授業（週3回）", "price": 120000, "priceCurrency": "JPY", "description": "週1回の30分面談＋60分授業を週3回", "url": "https://kurodaschool.jp/pricing/"}]}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59", "description": "オンライン相談の受付（LINE・相談文・電話）。面談と指導はビデオ通話またはテキストで、予約制。教室・校舎は持たず、全国47都道府県から受講できる。"}], "areaServed": [{"@type": "Country", "name": "日本"}, {"@type": "AdministrativeArea", "name": "北海道"}, {"@type": "AdministrativeArea", "name": "青森県"}, {"@type": "AdministrativeArea", "name": "岩手県"}, {"@type": "AdministrativeArea", "name": "宮城県"}, {"@type": "AdministrativeArea", "name": "秋田県"}, {"@type": "AdministrativeArea", "name": "山形県"}, {"@type": "AdministrativeArea", "name": "福島県"}, {"@type": "AdministrativeArea", "name": "茨城県"}, {"@type": "AdministrativeArea", "name": "栃木県"}, {"@type": "AdministrativeArea", "name": "群馬県"}, {"@type": "AdministrativeArea", "name": "埼玉県"}, {"@type": "AdministrativeArea", "name": "千葉県"}, {"@type": "AdministrativeArea", "name": "東京都"}, {"@type": "AdministrativeArea", "name": "神奈川県"}, {"@type": "AdministrativeArea", "name": "新潟県"}, {"@type": "AdministrativeArea", "name": "富山県"}, {"@type": "AdministrativeArea", "name": "石川県"}, {"@type": "AdministrativeArea", "name": "福井県"}, {"@type": "AdministrativeArea", "name": "山梨県"}, {"@type": "AdministrativeArea", "name": "長野県"}, {"@type": "AdministrativeArea", "name": "岐阜県"}, {"@type": "AdministrativeArea", "name": "静岡県"}, {"@type": "AdministrativeArea", "name": "愛知県"}, {"@type": "AdministrativeArea", "name": "三重県"}, {"@type": "AdministrativeArea", "name": "滋賀県"}, {"@type": "AdministrativeArea", "name": "京都府"}, {"@type": "AdministrativeArea", "name": "大阪府"}, {"@type": "AdministrativeArea", "name": "兵庫県"}, {"@type": "AdministrativeArea", "name": "奈良県"}, {"@type": "AdministrativeArea", "name": "和歌山県"}, {"@type": "AdministrativeArea", "name": "鳥取県"}, {"@type": "AdministrativeArea", "name": "島根県"}, {"@type": "AdministrativeArea", "name": "岡山県"}, {"@type": "AdministrativeArea", "name": "広島県"}, {"@type": "AdministrativeArea", "name": "山口県"}, {"@type": "AdministrativeArea", "name": "徳島県"}, {"@type": "AdministrativeArea", "name": "香川県"}, {"@type": "AdministrativeArea", "name": "愛媛県"}, {"@type": "AdministrativeArea", "name": "高知県"}, {"@type": "AdministrativeArea", "name": "福岡県"}, {"@type": "AdministrativeArea", "name": "佐賀県"}, {"@type": "AdministrativeArea", "name": "長崎県"}, {"@type": "AdministrativeArea", "name": "熊本県"}, {"@type": "AdministrativeArea", "name": "大分県"}, {"@type": "AdministrativeArea", "name": "宮崎県"}, {"@type": "AdministrativeArea", "name": "鹿児島県"}, {"@type": "AdministrativeArea", "name": "沖縄県"}], "founder": {"@id": "https://kurodaschool.jp/#teacher"}, "logo": "https://kurodaschool.jp/favicon.png", "image": "https://kurodaschool.jp/og-card.png", "publishingPrinciples": "https://kurodaschool.jp/about/#editorial-policy", "availableLanguage": "ja", "knowsLanguage": "ja", "sameAs": ["https://x.com/kurodaschool", "https://note.com/iris_ruins", "https://note.com/large_coyote3612", "https://zenn.dev/kurodaschool", "https://qiita.com/kiyotomokurodaut-source", "https://kurodajuku.booth.pm/", "https://coconala.com/users/6410593", "https://np-schools.com/news/29554/", "https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/", "https://lin.ee/VKV65IQ", "https://juku.ameba.jp/b00021083/", "https://www.instagram.com/kuroda411/", "https://www.threads.net/@kurodaschool"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "url": "https://kurodaschool.jp/contact/", "availableLanguage": "ja", "areaServed": "JP"}}, {"@type": "Person", "@id": "https://kurodaschool.jp/#teacher", "name": "黒田清友", "alternateName": ["Kiyotomo Kuroda", "くろだ きよとも"], "jobTitle": "黒田塾 代表", "url": "https://kurodaschool.jp/about/", "image": "https://kurodaschool.jp/profile.jpg", "description": "東京大学文科二類に入学し、東京大学教育学部を2026年3月に卒業。黒田塾の代表として、個別授業・学習計画・答案添削を一人で担当する。指導実績は累計50人以上、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部など。", "alumniOf": {"@type": "CollegeOrUniversity", "name": "東京大学教育学部"}, "disambiguatingDescription": "正式名称は「黒田塾」で、教材ショップ等では「東大黒田塾」と併記されることがある。東京大学教育学部卒業の個人指導者・黒田清友。茨城県水戸市の「黒田学習塾」「オンライン黒田塾」、福岡市の「株式会社総合医療コンサルタント黒田塾」（代表は黒田亮太）、大阪市の「黒田進学ゼミ」、行政書士向け講座の「黒田塾」（kurodajuku.com）の運営者・講師・関係者ではない。", "worksFor": {"@id": "https://kurodaschool.jp/#organization"}, "knowsAbout": ["東京大学受験", "東大英語", "東大数学", "大学受験", "高校受験", "中学受験", "学習計画", "受験コーチング", "英語", "数学", "国語", "社会", "黒田式メソッド", "不登校からの大学進学", "社会人の学び直し英語", "共通テスト", "学校推薦型選抜", "総合型選抜", "浪人生", "オンライン個別指導", "早慶受験", "MARCH受験", "文系数学", "答案添削"], "sameAs": ["https://x.com/kurodaschool", "https://note.com/iris_ruins", "https://note.com/large_coyote3612", "https://zenn.dev/kurodaschool", "https://qiita.com/kiyotomokurodaut-source", "https://kurodajuku.booth.pm/", "https://coconala.com/users/6410593", "https://np-schools.com/news/29554/", "https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/", "https://lin.ee/VKV65IQ", "https://juku.ameba.jp/b00021083/", "https://www.instagram.com/kuroda411/", "https://www.threads.net/@kurodaschool"]}]}</script>
+</head><body><header>
+<div class="wrap nav">
+<a aria-label="黒田塾 トップページ" class="logo" href="/">
+<svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M12 3C10 8 5 11 3 12c2 1 7 4 9 9 2-5 7-8 9-9-2-1-7-4-9-9Z" fill="#b1922f"></path><path d="M12 6v13" stroke="#fbfaf7" stroke-width="1.1"></path></svg>
+      黒田塾
+    </a>
+<nav aria-label="主要ページと指導案内" class="nav-links">
+<a href="/#method">黒田式とは</a>
+<a href="/pricing/">継続受講（月額）</a>
+<a href="/materials/">教材プラン（買い切り）</a>
+<a href="/about/">講師紹介</a>
+<a href="/study-guides/">学び方ガイド</a>
+</nav>
+<a class="nav-cta" href="https://lin.ee/VKV65IQ" rel="noopener" target="_blank" data-line-cta="specialty-waseda-line-1">無料相談を申し込む</a><a class="nav-cta" href="tel:09084732403" data-tel-cta="header" style="background:#fff;color:#182d40;border:1px solid #182d40;margin-left:8px">電話で相談</a>
+</div>
+<details class="mobile-menu wrap"><summary>指導案内・学習ガイドを開く</summary><nav aria-label="モバイルメニュー"><a href="/">トップページ</a><a href="/online-tutoring/">オンライン家庭教師</a><a href="/junior-high-exam/">中学受験</a><a href="/university-exam/">大学受験</a><a href="/study-guides/">学習ガイド</a><a href="/cases/">指導事例</a><a href="/futoko/">不登校の子の学習支援</a><a href="/hattatsu/">発達障害・グレーゾーンの学習支援</a><a href="/about/">講師紹介</a><a href="/pricing/">料金</a><a href="/faq/">よくある質問</a><a href="/contact/?topic=specialty-todai-kokugo&amp;source=site#consultation-flow" rel="nofollow">無料受験診断</a><a href="/study-coaching/">学習管理のみ</a><a href="/juku/">塾を探している方へ</a><a href="/online-juku/todai/">東大受験</a></nav></details></header><main class="container" style="max-width:860px;margin:0 auto;padding:24px 16px;">
+<nav aria-label="パンくずリスト" style="font-size:0.88rem;margin-bottom:14px;"><a href="/">ホーム</a> &gt; <a href="/tools/">無料ツール一覧</a> &gt; <span>2次試験 逆転必要点シミュレーター</span></nav>
+<h1>2次試験 逆転必要点シミュレーター｜共テ結果から自動計算【2027年度】</h1>
+<p>共通テストの自己採点結果から、<strong>「国公立2次試験で何点（何％）取れば合格最低点に届くか」</strong>を登録不要・完全無料で自動計算できるシミュレーターです。志望校の配点と合格最低点は必ず最新の募集要項・公式発表に合わせて微調整してください。</p>
+
+<section class="sim-card" aria-label="逆転必要点シミュレーター">
+  <h2>1. 志望校プリセットと共通テスト得点を入力</h2>
+  <div class="sim-grid">
+    <div class="sim-field">
+      <label for="preset">志望校プリセット（目安配点）</label>
+      <select id="preset">
+        <option value="custom">カスタム入力（自由設定）</option>
+        <option value="todai_bun">東京大学 文科（共テ110 / 2次440 / 目標355）</option>
+        <option value="todai_ri">東京大学 理科（共テ110 / 2次440 / 目標325）</option>
+        <option value="kyodai_bun">京都大学 文系例（共テ250 / 2次550 / 目標520）</option>
+        <option value="kyodai_ri">京都大学 理系例（共テ250 / 2次750 / 目標600）</option>
+        <option value="hitotsubashi">一橋大学 経済例（共テ230 / 2次770 / 目標620）</option>
+        <option value="osaka">大阪大学 例（共テ300 / 2次600 / 目標590）</option>
+        <option value="tohoku">東北大学 例（共テ450 / 2次600 / 目標710）</option>
+        <option value="nagoya">名古屋大学 例（共テ450 / 2次600 / 目標700）</option>
+        <option value="kyushu">九州大学 例（共テ450 / 2次600 / 目標690）</option>
+        <option value="hokudai">北海道大学 例（共テ300 / 2次450 / 目標480）</option>
+        <option value="kobe">神戸大学 例（共テ400 / 2次400 / 目標560）</option>
+        <option value="tsukuba">筑波大学 例（共テ900 / 2次800 / 目標1180）</option>
+        <option value="chiba">千葉大学 例（共テ450 / 2次600 / 目標680）</option>
+        <option value="yokohama">横浜国立大学 経済例（共テ450 / 2次600 / 目標710）</option>
+      </select>
+    </div>
+    <div class="sim-field">
+      <label for="ct_rate">あなたの共通テスト得点率（%）</label>
+      <input id="ct_rate" type="number" min="0" max="100" step="0.5" value="80">
+    </div>
+    <div class="sim-field">
+      <label for="ct_max">共通テスト 圧縮後満点</label>
+      <input id="ct_max" type="number" min="1" max="2000" value="110">
+    </div>
+    <div class="sim-field">
+      <label for="niji_max">2次試験 満点</label>
+      <input id="niji_max" type="number" min="1" max="3000" value="440">
+    </div>
+    <div class="sim-field">
+      <label for="pass_line">目標合計点（合格最低点目安）</label>
+      <input id="pass_line" type="number" min="1" max="5000" value="355">
+    </div>
+  </div>
+  <div id="sim_out" class="sim-result" role="status" aria-live="polite">
+    <div><strong>計算結果</strong></div>
+    <div class="sim-big" id="out_main">—</div>
+    <p id="out_detail" style="margin:6px 0 0;"></p>
+    <p id="out_advice" style="margin:8px 0 0;font-weight:600;"></p>
+  </div>
+</section>
+
+<script>
+(function(){
+  const PRESETS = {
+    todai_bun: [110, 440, 355],
+    todai_ri: [110, 440, 325],
+    kyodai_bun: [250, 550, 520],
+    kyodai_ri: [250, 750, 600],
+    hitotsubashi: [230, 770, 620],
+    osaka: [300, 600, 590],
+    tohoku: [450, 600, 710],
+    nagoya: [450, 600, 700],
+    kyushu: [450, 600, 690],
+    hokudai: [300, 450, 480],
+    kobe: [400, 400, 560],
+    tsukuba: [900, 800, 1180],
+    chiba: [450, 600, 680],
+    yokohama: [450, 600, 710]
+  };
+  const elPreset = document.getElementById('preset');
+  const elRate = document.getElementById('ct_rate');
+  const elCtMax = document.getElementById('ct_max');
+  const elNijiMax = document.getElementById('niji_max');
+  const elPass = document.getElementById('pass_line');
+  const elBox = document.getElementById('sim_out');
+  const elMain = document.getElementById('out_main');
+  const elDetail = document.getElementById('out_detail');
+  const elAdvice = document.getElementById('out_advice');
+
+  function calc(){
+    const rate = Math.max(0, Math.min(100, parseFloat(elRate.value) || 0));
+    const ctMax = Math.max(1, parseFloat(elCtMax.value) || 1);
+    const nijiMax = Math.max(1, parseFloat(elNijiMax.value) || 1);
+    const passLine = Math.max(1, parseFloat(elPass.value) || 1);
+    const ctScore = ctMax * (rate / 100);
+    const needNiji = Math.max(0, passLine - ctScore);
+    const needPct = (needNiji / nijiMax) * 100;
+    const ratio2 = (nijiMax / (ctMax + nijiMax)) * 100;
+
+    elMain.textContent = "2次試験 必要点：" + needNiji.toFixed(1) + " / " + nijiMax + "点（" + needPct.toFixed(1) + "%）";
+    elDetail.textContent = "共テ持ち点（圧縮後）：" + ctScore.toFixed(1) + " / " + ctMax + "点 ｜ 2次配点比率：" + ratio2.toFixed(0) + "%";
+
+    elBox.className = "sim-result";
+    if (needPct > 100) {
+      elBox.className = "sim-result hard";
+      elAdvice.textContent = "判定：2次満点でも目標点に届かない計算です。配点比率や出願先の見直しを検討してください。";
+    } else if (needPct >= 70) {
+      elBox.className = "sim-result hard";
+      elAdvice.textContent = "判定：逆転ハードルが高め（70%超）。得意科目での爆発力か、2次比率がさらに高い学部との比較検討が必要です。";
+    } else if (needPct >= 58) {
+      elBox.className = "sim-result warn";
+      elAdvice.textContent = "判定：十分に勝負できる逆転圏内（58〜70%）。過去問の配点が重い大問に絞った記述添削が最優先です。";
+    } else {
+      elAdvice.textContent = "判定：有力圏内（58%未満）。難問に手を出さず、標準問題の完答とケアレスミス防止で確実に逃げ切れます。";
+    }
+  }
+
+  elPreset.addEventListener('change', function(){
+    const p = PRESETS[this.value];
+    if (p) {
+      elCtMax.value = p[0];
+      elNijiMax.value = p[1];
+      elPass.value = p[2];
+    }
+    calc();
+  });
+  [elRate, elCtMax, elNijiMax, elPass].forEach(el => el.addEventListener('input', calc));
+  elPreset.value = 'todai_bun';
+  calc();
+})();
+</script>
+
+<h2>2. 必要得点率ごとの出願・直前期アクション基準</h2>
+<table><thead><tr><th>2次必要得点率</th><th>出願判断の目安</th><th>残り期間の優先アクション</th></tr></thead><tbody>
+<tr><td>55%未満</td><td>有力・逃げ切り圏</td><td>標準問題の完答精度を上げ、時間配分の事故を防ぐ</td></tr>
+<tr><td>55〜65%</td><td>現実的な勝負・逆転圏</td><td>配点が重い英語・数学・論述の過去問を添削付きで5年分回す</td></tr>
+<tr><td>65〜72%</td><td>挑戦圏（科目相性次第）</td><td>得点源科目で75%以上を狙えるか過去問で検証し、併願先を固める</td></tr>
+<tr><td>72%超</td><td>慎重判断ライン</td><td>2次配点比率・傾斜配点が自分に有利な別大学・別学部も同時比較</td></tr>
+</tbody></table>
+
+<h2>3. 出願判断・2次試験までの40日計画を一緒に整理しませんか？</h2>
+<p>「この点数で第一志望に突っ込むべきか、下げて確実に取るべきか」「残り期間でどの大問を捨てて何に集中すべきか」でお悩みの方は、東大教育学部卒の代表・黒田清友による45分無料相談をご利用ください（英語・数学・国語・社会・小論文・面接に対応／※大学二次試験の理科は対象外）。</p>
+<p><a class="btn" href="https://lin.ee/VKV65IQ" rel="noopener noreferrer" target="_blank" style="display:inline-block;background:#06c755;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700;">公式LINEで45分無料相談を予約する</a></p>
+
+<section style="border-top:1px solid #e2e8f0;padding-top:14px;margin-top:24px;">
+<h2>関連ページ・無料ツール</h2>
+<ul>
+<li><a href="/nijishiken/">国公立2次試験対策ハブ（主要25大学一覧）</a></li>
+<li><a href="/kyotsu/sokuho-2027/">2027年度 共通テスト速報・出願戦略まとめ</a></li>
+<li><a href="/tools/benkyo-keikaku/">勉強計画自動生成ツール（無料）</a></li>
+<li><a href="/tools/goukaku-haibun/">合格点までの科目配分シミュレータ</a></li>
+<li><a href="/data/kyotsu-heikinten/">共通テスト平均点・目標点データベース</a></li>
+</ul>
+<p style="font-size:0.88rem;color:#475569;">制作・監修：黒田清友（東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜本ツールはサイト・ブログ・SNSでの紹介・リンクを歓迎しています。</p>
+</section>
+</main><footer><div class="wrap"><p class="footer-group"><strong>サービス</strong></p><nav aria-label="サービス" class="footer-links"><a href="/pricing/">継続受講の料金</a><a href="/materials/">教材プラン</a><a href="/online-tutoring/">オンライン塾（個別指導）</a><a href="/study-coaching/">学習管理・コーチング</a></nav><p class="footer-group"><strong>黒田塾について</strong></p><nav aria-label="黒田塾について" class="footer-links"><a href="/#method">黒田式メソッド</a><a href="/about/">講師紹介</a><a href="/contact/?topic=specialty-todai-kokugo&amp;source=site#consultation-flow" rel="nofollow">お問い合わせ</a></nav><p class="footer-group"><strong>学び方ガイド</strong></p><nav aria-label="学び方ガイド" class="footer-links"><a href="/study-guides/">学習ガイド一覧</a></nav><!-- s98:free-footer --><p class="footer-group"><strong>無料教材</strong></p><nav aria-label="無料教材" class="footer-links"><a href="https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/" target="_blank" rel="noopener">黒田塾 学び直し教室（無料プリント）</a></nav><!-- d121:footer --><p class="footer-group"><strong>状況から探す</strong></p><nav aria-label="状況から探す" class="footer-links"><a href="/daigaku-juken/juku-nashi/">塾なしで大学受験</a><a href="/chugaku-juken/juku-nashi/">塾なしで中学受験</a><a href="/specialty/tsushin-kou/">通信制高校からの大学受験</a><a href="/nagare/">黒田塾の進め方</a></nav><p class="footer-group"><strong>ほかの大学の対策</strong></p><nav aria-label="ほかの大学の対策" class="footer-links"><a href="/specialty/nitto-komasen/">日東駒専の塾</a><a href="/specialty/icu/">ICU対策</a><a href="/specialty/dokkyo/">獨協大学対策</a><a href="/specialty/meiji/">明治大学対策</a><a href="/specialty/keio-hogaku/">慶應法学部対策</a></nav><!-- /d121:footer --><p>黒田塾｜講師：黒田清友（東京大学教育学部卒・黒田塾代表）</p><p>電話での無料相談（45分）：<a href="tel:09084732403" data-tel-cta="footer">090-8473-2403</a>（受付時間：月〜金 10:00〜21:00／土 10:00〜18:00／日曜休み）</p><p>© 2026 Kuroda Juku — Private Tutor</p><small class="release-marker">公開版 2026-11-24</small></div><nav class="footer-nav legal-nav" aria-label="販売条件と個人情報"><a href="/materials/terms/">教材の購入条件</a><a href="/legal/">特定商取引法に基づく表記</a><a href="/privacy/">プライバシーポリシー</a></nav><!-- s61:edpol:start --><div class="ed-pol"><p><strong>制作・監修</strong>：黒田塾（塾長 黒田清友・東京大学教育学部卒）｜<strong>作成方法</strong>：指導現場で見てきたつまずきと、大学・試験主催者が公開する入試要項・過去問の分析をもとに作成。AIは下書きの補助に使い、公開前に人間が事実確認と監修を行う｜<strong>目的</strong>：受験生と保護者が、志望校と現在地に合わせて学習の順序を自分で決められるようにするため｜<a href="/about/#editorial-policy">編集方針と誤りの連絡先</a></p></div><!-- s61:edpol:end -->
+<p class="footer-group"><strong>目的から塾を探す</strong></p>
+<nav aria-label="目的から塾を探す" class="footer-links"><a href="/online-juku/todai/">東大対策の塾</a><a href="/specialty/kyodai-juku/">京大の塾</a><a href="/online-juku/sokei/">早慶対策の塾</a><a href="/online-juku/march/">MARCH塾</a><a href="/specialty/kankandoritsu-juku/">関関同立の塾</a><a href="/specialty/kyutei-juku/">旧帝大の塾</a><a href="/specialty/igakubu-juku/">医学部の塾</a><a href="/junior-high-exam/">中学受験の個別指導</a><a href="/hoshu/">補習塾（オンライン）</a><a href="/chiho-juku/">近くに塾がない方のオンライン塾</a><a href="/futoko/">不登校の子の学習支援</a><a href="/hattatsu/">発達障害・グレーゾーンの学習支援</a><a href="/cases/">指導事例</a></nav>
+<p class="footer-group"><strong>大学別・地方別に塾を探す</strong></p>
+<nav aria-label="大学別・地方別に塾を探す" class="footer-links"><a href="/specialty/sophia/">上智大学対策の塾</a><a href="/specialty/seisei-meigaku/">成成明学対策の塾</a><a href="/specialty/hitotsubashi/">一橋大学対策の塾</a><a href="/specialty/tokyo-kagaku/">東京科学大学対策の塾</a><a href="/specialty/igakubu-juku/">医学部対策の塾</a><a href="/specialty/tohoku-dai/">東北大学対策の塾</a><a href="/specialty/kyushu-dai/">九州大学対策の塾</a><a href="/specialty/hokudai/">北海道大学対策の塾</a><a href="/specialty/sankinkoryu/">産近甲龍対策の塾</a><a href="/specialty/kinoka-senko/">金岡千広対策の塾</a><a href="/study-guides/juku-heiyou-norikae/">今の塾との併用・乗り換え</a><a href="/specialty/hokkaido/">北海道の塾</a><a href="/specialty/tohoku-chiho/">東北地方の塾</a><a href="/specialty/kanto-chiho/">関東地方の塾</a><a href="/specialty/chubu-chiho/">中部地方の塾</a><a href="/specialty/kinki-chiho/">近畿地方の塾</a><a href="/specialty/chugoku-chiho/">中国地方の塾</a><a href="/specialty/shikoku-chiho/">四国地方の塾</a><a href="/specialty/kyushu-okinawa/">九州・沖縄の塾</a></nav>
+<!-- r400:wave-f --><section class="wave-f-related"><h2>関連ページ</h2><p>同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。</p><ul><li><a href="/kakomon-db/todai-kokugo-gendaibun4/">東京大学 文科 文科国語 現代文（随筆・表現）の記述の対策</a></li></ul><p><a href="/shindan/">無料の簡易AI診断</a>で現在地を確認できます。入口として<a href="https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/" target="_blank" rel="noopener">無料教材</a>も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は<a href="/pricing/">料金・プラン</a>が正本です。<a href="https://lin.ee/VKV65IQ" target="_blank" rel="noopener">公式LINE</a>での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。</p></section></footer></body></html>

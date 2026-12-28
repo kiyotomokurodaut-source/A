@@ -649,3 +649,17 @@ MARCH全体の比べ方は [MARCHで古文がいらない方式](https://kurodas
 | **4. 大学全体・2次／専門対策** | [青山学院大学総合ハブ](https://kurodaschool.jp/specialty/aoyama-gakuin/) ／ [MARCH対策オンライン個別指導](https://kurodaschool.jp/online-juku/march/) |
 
 **2027年度入試（2027年2月上旬〜中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。
+
+## 教科別の詳細対策ページ
+
+- [青山学院大学の数学対策](https://kurodaschool.jp/specialty/aoyama-gakuin-sugaku/)
+- [青山学院大学の世界史対策](https://kurodaschool.jp/specialty/aoyama-gakuin-sekaishi/)
+- [青山学院大学の政治・経済対策](https://kurodaschool.jp/specialty/aoyama-gakuin-seikei/)
+
+## 科目別の詳細対策（学部特化）
+
+- [青山学院 国際政治経済学部の国語対策](https://kurodaschool.jp/specialty/aoyama-kokusai-kokugo/)
+- [青山学院 国際政治経済学部の日本史対策](https://kurodaschool.jp/specialty/aoyama-kokusai-nihonshi/)
+- [青山学院 国際政治経済学部の世界史対策](https://kurodaschool.jp/specialty/aoyama-kokusai-sekaishi/)
+- [青山学院 経済学部の数学対策](https://kurodaschool.jp/specialty/aoyama-keizai-sugaku/)
+- [青山学院 経済学部の英語対策](https://kurodaschool.jp/specialty/aoyama-keizai-eigo/)

@@ -348,3 +348,8 @@ LINEで無料相談・登録1分
 - [過去問DB：keio-bungaku-shoronbun](https://kurodaschool.jp/kakomon-db/keio-bungaku-shoronbun/)
 
 **2027年度入試（2027年2月中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。
+
+## 科目別の詳細対策（学部特化）
+
+- [慶應 文学部の日本史対策](https://kurodaschool.jp/specialty/keio-bungaku-nihonshi/)
+- [慶應 文学部の英語対策](https://kurodaschool.jp/specialty/keio-bungaku-eigo/)

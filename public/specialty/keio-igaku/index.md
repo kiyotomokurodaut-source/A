@@ -582,3 +582,7 @@ LINEで無料相談・登録1分
 - [過去問DB：keio-igaku-sugaku](https://kurodaschool.jp/kakomon-db/keio-igaku-sugaku/)
 
 **2027年度入試（2027年2月中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。
+
+## 科目別の詳細対策（学部特化）
+
+- [慶應 医学部の英語対策](https://kurodaschool.jp/specialty/keio-igaku-eigo/)

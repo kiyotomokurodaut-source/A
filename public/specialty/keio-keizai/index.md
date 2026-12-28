@@ -345,3 +345,9 @@ A方式とB方式のどちらで出るかで、英語・数学・小論文の配
 - [過去問DB：keio-keizai-jiyu-eisakubun](https://kurodaschool.jp/kakomon-db/keio-keizai-jiyu-eisakubun/)
 
 **2027年度入試（2027年2月中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。
+
+## 科目別の詳細対策（学部特化）
+
+- [慶應 経済学部の日本史対策](https://kurodaschool.jp/specialty/keio-keizai-nihonshi/)
+- [慶應 経済学部の小論文対策](https://kurodaschool.jp/specialty/keio-keizai-shoronbun/)
+- [慶應 経済学部の世界史対策](https://kurodaschool.jp/specialty/keio-keizai-sekaishi/)

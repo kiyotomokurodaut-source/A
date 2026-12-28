@@ -64,3 +64,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 東大教育学部卒の代表・黒田清友が1対1で京都大学の2次記述対策を設計します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%A6%E3%81%AE2%E6%AC%A1%E8%A9%A6%E9%A8%93%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%822%E6%AC%A1%E8%A8%98%E8%BF%B0%E3%81%AE%E6%B7%BB%E5%89%8A%E3%81%A8%E5%AF%BE%E7%AD%96%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 教科別の詳細対策ページ
+
+- [京都大学の日本史対策](https://kurodaschool.jp/specialty/kyodai-nihonshi/)
+- [京都大学の世界史対策](https://kurodaschool.jp/specialty/kyodai-sekaishi/)
+- [京都大学の地理対策](https://kurodaschool.jp/specialty/kyodai-chiri/)

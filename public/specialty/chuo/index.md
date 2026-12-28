@@ -577,3 +577,8 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 ## 日本史・世界史の詳細対策ガイド
 
 [中央大学の日本史対策](https://kurodaschool.jp/specialty/chuo-nihonshi/)
+
+## 教科別の詳細対策ページ
+
+- [中央大学の世界史対策](https://kurodaschool.jp/specialty/chuo-sekaishi/)
+- [中央大学の政治・経済対策](https://kurodaschool.jp/specialty/chuo-seikei/)

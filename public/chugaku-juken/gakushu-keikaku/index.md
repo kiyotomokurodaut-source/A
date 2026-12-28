@@ -195,11 +195,6 @@ LINEで無料相談・登録1分
 - [中学受験算数の計算は、正確さを固定してから速度を上げる](https://kurodaschool.jp/chugaku-juken/sansu-keisan/)
 - [中学受験社会は、分野ごとの整理と資料読み取りを結び付ける](https://kurodaschool.jp/chugaku-juken/shakai/)
 - [小5の夏は、弱点単元を特定して小6の演習に備える時期](https://kurodaschool.jp/chugaku-juken/sho5-natsu/)
-- [小6の夏は、過去問の復習まで含めた完了量で管理する](https://kurodaschool.jp/chugaku-juken/sho6-natsu/)
-- [中学受験のストレスは、減らす順番を決めると軽くなる](https://kurodaschool.jp/chugaku-juken/stress/)
-- [中学受験の転塾は、理由を1つに絞れたときだけ動く](https://kurodaschool.jp/chugaku-juken/tenshuku/)
-- [中学受験で塾についていけないときは、まず「どの層」で止まっているかを見る](https://kurodaschool.jp/chugaku-juken/tsuiteikenai/)
-- [「塾を辞めたい」と言われたとき、決める前に分けること](https://kurodaschool.jp/chugaku-juken/yametai/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
 

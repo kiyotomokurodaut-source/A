@@ -510,3 +510,13 @@ MARCHを目指す場合の塾の選び方は [オンライン塾 MARCH](https://
 ## 日本史・世界史の詳細対策ガイド
 
 [立教大学の日本史対策](https://kurodaschool.jp/specialty/rikkyo-nihonshi/)
+
+## 教科別の詳細対策ページ
+
+- [立教大学の数学対策](https://kurodaschool.jp/specialty/rikkyo-sugaku/)
+- [立教大学の世界史対策](https://kurodaschool.jp/specialty/rikkyo-sekaishi/)
+- [立教大学の政治・経済対策](https://kurodaschool.jp/specialty/rikkyo-seikei/)
+
+## 科目別の詳細対策（学部特化）
+
+- [立教 異文化コミュニケーション学部の国語対策](https://kurodaschool.jp/specialty/rikkyo-ibunka-kokugo/)

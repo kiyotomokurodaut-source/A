@@ -315,3 +315,10 @@ A方式とB方式はどちらが受かりやすいですか？
 - [過去問DB：keio-shogaku-sugaku](https://kurodaschool.jp/kakomon-db/keio-shogaku-sugaku/)
 
 **2027年度入試（2027年2月中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。
+
+## 科目別の詳細対策（学部特化）
+
+- [慶應 商学部の日本史対策](https://kurodaschool.jp/specialty/keio-shogaku-nihonshi/)
+- [慶應 商学部の世界史対策](https://kurodaschool.jp/specialty/keio-shogaku-sekaishi/)
+- [慶應 商学部の英語対策](https://kurodaschool.jp/specialty/keio-shogaku-eigo/)
+- [慶應 商学部の論文テスト対策](https://kurodaschool.jp/specialty/keio-shogaku-ronbun/)

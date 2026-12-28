@@ -284,3 +284,9 @@ A方式では英語200点・合計400点、T日程では英語200点・合計300
 | **4. 大学全体・2次／専門対策** | [法政大学総合ハブ](https://kurodaschool.jp/specialty/hosei/) ／ [MARCH対策オンライン個別指導](https://kurodaschool.jp/online-juku/march/) |
 
 **2027年度入試（2027年2月上旬〜中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。
+
+## 科目別の詳細対策（学部特化）
+
+- [法政 法学部の国語対策](https://kurodaschool.jp/specialty/hosei-hogaku-kokugo/)
+- [法政 法学部の日本史対策](https://kurodaschool.jp/specialty/hosei-hogaku-nihonshi/)
+- [法政 法学部の英語対策](https://kurodaschool.jp/specialty/hosei-hogaku-eigo/)

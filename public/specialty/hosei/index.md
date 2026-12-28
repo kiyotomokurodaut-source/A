@@ -915,3 +915,12 @@ MARCH全体の比べ方は [MARCHで古文がいらない方式](https://kurodas
 ## 日本史・世界史の詳細対策ガイド
 
 [法政大学の日本史対策](https://kurodaschool.jp/specialty/hosei-nihonshi/)
+
+## 教科別の詳細対策ページ
+
+- [法政大学の世界史対策](https://kurodaschool.jp/specialty/hosei-sekaishi/)
+- [法政大学の政治・経済対策](https://kurodaschool.jp/specialty/hosei-seikei/)
+
+## 科目別の詳細対策（学部特化）
+
+- [法政 グローバル教養学部（GIS）の英語対策](https://kurodaschool.jp/specialty/hosei-gis-eigo/)

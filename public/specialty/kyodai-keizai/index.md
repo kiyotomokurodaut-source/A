@@ -416,3 +416,7 @@ LINEで無料相談・登録1分
 | **4. 大学全体・2次／専門対策** | [京都大学総合ハブ](https://kurodaschool.jp/specialty/kyodai/) ／ [京都大学 2次試験対策【2027年度】](https://kurodaschool.jp/nijishiken/kyodai/) |
 
 **2027年度入試（2027年2月25日・26日）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。
+
+## 科目別の詳細対策（学部特化）
+
+- [京都 経済学部の英語対策](https://kurodaschool.jp/specialty/kyodai-keizai-eigo/)

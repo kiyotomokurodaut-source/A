@@ -140,14 +140,6 @@ LINEで無料相談・登録1分
 - [化学重要問題集の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/kagaku-juyo/)
 - [化学の新研究の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/kagaku-shinkenkyu/)
 - [漢文早覚え速答法の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/kanbun-hayaoboe/)
-- [文系数学の良問プラチカの使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/platika-bunkei/)
-- [良問の風 物理の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/ryomon-kaze/)
-- [生物の新研究の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/seibutsu-shinkenkyu/)
-- [詳説日本史の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/shosetsu-nihonshi/)
-- [詳説世界史の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/shosetsu-sekaishi/)
-- [竹岡広信の英作文が面白いほど書ける本の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/takeoka-eisakubun/)
-- [富井の古典文法をはじめからていねいにの使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/tomii-koten-bunpo/)
-- [やさしい理系数学の使い方。レベルと順番を間違えない。](https://kurodaschool.jp/sankosho-db/yasashii-rikei/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
 

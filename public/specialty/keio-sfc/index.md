@@ -371,3 +371,7 @@ SFCの数学は、数学Ⅲまで必要ですか？
 - [過去問DB：keio-sfc-sugaku](https://kurodaschool.jp/kakomon-db/keio-sfc-sugaku/)
 
 **2027年度入試（2027年2月中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。
+
+## 科目別の詳細対策（学部特化）
+
+- [慶應 SFC（総合政策・環境情報）の数学対策](https://kurodaschool.jp/specialty/keio-sfc-sugaku/)

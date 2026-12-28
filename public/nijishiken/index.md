@@ -66,3 +66,23 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [九州大学の2次試験対策【2027年度】（配点比率・部分点の型・2/25速報枠）](https://kurodaschool.jp/nijishiken/kyushu/)
 - [北海道大学の2次試験対策【2027年度】（配点比率・部分点の型・2/25速報枠）](https://kurodaschool.jp/nijishiken/hokudai/)
 - [神戸大学の2次試験対策【2027年度】（配点比率・部分点の型・2/25速報枠）](https://kurodaschool.jp/nijishiken/kobe/)
+
+## 全国主要 国公立15大学の2次試験対策（追加公開）
+
+- [筑波大学の2次試験対策](https://kurodaschool.jp/nijishiken/tsukuba/)（学群別の配点比率と記述の型）
+- [千葉大学の2次試験対策](https://kurodaschool.jp/nijishiken/chiba/)（英語の記述処理と学部別配点）
+- [横浜国立大学の2次試験対策](https://kurodaschool.jp/nijishiken/yokohama-kokuritsu/)（2次高配点の英語・数学と小論文）
+- [大阪公立大学の2次試験対策](https://kurodaschool.jp/nijishiken/osaka-koritsu/)（統合後の記述傾向と配点攻略）
+- [広島大学の2次試験対策](https://kurodaschool.jp/nijishiken/hiroshima/)（英語長文・要約と配点選択戦略）
+- [金沢大学の2次試験対策](https://kurodaschool.jp/nijishiken/kanazawa/)（学域別の配点比率と標準記述）
+- [岡山大学の2次試験対策](https://kurodaschool.jp/nijishiken/okayama/)（英語の記述構成と数学の標準完答）
+- [東京都立大学の2次試験対策](https://kurodaschool.jp/nijishiken/tokyo-toritsu/)（学部別の独自配点と記述攻略）
+- [東京外国語大学の2次試験対策](https://kurodaschool.jp/nijishiken/tufs/)（英語リスニング・スピーキングと世界史論述）
+- [お茶の水女子大学の2次試験対策](https://kurodaschool.jp/nijishiken/ochanomizu/)（文系論述・英語精読と理系記述）
+- [東京農工大学の2次試験対策](https://kurodaschool.jp/nijishiken/tuat/)（数学の計算力と英語読解の攻略）
+- [電気通信大学の2次試験対策](https://kurodaschool.jp/nijishiken/uec/)（情報理工学域の数学・英語2次対策）
+- [熊本大学の2次試験対策](https://kurodaschool.jp/nijishiken/kumamoto/)（標準記述の完成度と学部別配点）
+- [新潟大学の2次試験対策](https://kurodaschool.jp/nijishiken/niigata/)（共テ比率と2次記述の得点戦略）
+- [信州大学の2次試験対策](https://kurodaschool.jp/nijishiken/shinshu/)（学部別2次科目と標準記述の型）
+
+**無料ツール：** [2次試験 逆転必要点シミュレーター](https://kurodaschool.jp/tools/nijishiken-gyakuten/)で、共通テスト自己採点から2次必要得点率をすぐ試算できます。

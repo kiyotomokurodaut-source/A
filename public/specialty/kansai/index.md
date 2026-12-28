@@ -671,3 +671,9 @@ AO入試は学部で差が大きく、2026年度は全体で志願829人・合�
 ## 日本史・世界史の詳細対策ガイド
 
 [関西大学の日本史対策](https://kurodaschool.jp/specialty/kansai-nihonshi/)
+
+## 教科別の詳細対策ページ
+
+- [関西大学の数学対策](https://kurodaschool.jp/specialty/kansai-sugaku/)
+- [関西大学の世界史対策](https://kurodaschool.jp/specialty/kansai-sekaishi/)
+- [関西大学の政治・経済対策](https://kurodaschool.jp/specialty/kansai-seikei/)
