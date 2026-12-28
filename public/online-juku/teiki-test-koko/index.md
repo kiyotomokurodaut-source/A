@@ -25,9 +25,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 例えば数学が50問あり、1問平均3分なら初回は150分。6日なら1日25分が目安です。これは勉強時間の計画例であって、評定や得点上昇を保証するものではありません。
 
-指定校推薦は校内選考、学校長推薦、大学側の要件を別々に確認しましょう。評定以外に出願書類や面接等の評価を用いる場合があります。[文部科学省 令和9年度大学入学者選抜実施要項](https://www.mext.go.jp/content/20260529-mxt_daigakuc02-100001251_1.pdf)、[学習評価の在り方ハンドブック](https://www.mext.go.jp/content/20240425-mxt_kyoiku01-000035713_06.pdf)を参照。
+指定校推薦は校内選考、学校長推薦、大学側の要件を別々に確認しましょう。評定以外に出願書類や面接等の評価を用いる場合があります。 [文部科学省 令和9年度大学入学者選抜実施要項](https://www.mext.go.jp/content/20260529-mxt_daigakuc02-100001251_1.pdf)、 [学習評価の在り方ハンドブック](https://www.mext.go.jp/content/20240425-mxt_kyoiku01-000035713_06.pdf)を参照。
 
-基礎問題の補強は[無料教材一覧](https://kurodaschool.jp/materials/roadmap/)から、入試との両立は[定期テスト対策総合ガイド](https://kurodaschool.jp/online-juku/teiki-test/)から確認できます。
+基礎問題の補強は [無料教材一覧](https://kurodaschool.jp/materials/roadmap/)から、入試との両立は [定期テスト対策総合ガイド](https://kurodaschool.jp/online-juku/teiki-test/)から確認できます。
 
 ## 2. 黒田塾が選ばれる3つの理由（全国47都道府県オンライン対応）
 

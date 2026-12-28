@@ -102,7 +102,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 過去問で時間配分を測る
 
-公式資料：[令和9年度 出題教科・科目の出題方法等](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00005360.pdf&n=r9.pdf)、[令和8年度 本試験の正解・配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)、[年度別平均点](https://www.dnc.ac.jp/kyotsu/suii/R3_.html)。
+公式資料： [令和9年度 出題教科・科目の出題方法等](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00005360.pdf&n=r9.pdf)、 [令和8年度 本試験の正解・配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)、 [年度別平均点](https://www.dnc.ac.jp/kyotsu/suii/R3_.html)。
 
 配分を測るには、2025年度・2026年度の2年分を本番と同じ90分で解きます。2024年度以前は旧課程で時間・大問構成が違うため、時間を計る用途には向きません。
 

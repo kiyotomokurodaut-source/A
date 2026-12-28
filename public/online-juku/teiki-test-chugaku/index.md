@@ -25,7 +25,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 例：数学のワーク40問を1問平均3分で解くなら120分、6日で1日20分です。理科・社会など他科目の時間と提出期限も含めて配分します。点数の改善幅は個人差があり、内申点への換算は一律ではありません。内申・評定には定期テスト以外の学習状況も反映されます。学校の評価基準や都道府県の高校入試要項を確認してください（[文部科学省 中学校の指導要録に記載する事項](https://www.mext.go.jp/b_menu/hakusho/nc/attach/1415198.htm)）。
 
-戻る単元は[無料教材一覧](https://kurodaschool.jp/materials/roadmap/)、学年を問わない全体計画は[定期テスト対策総合ガイド](https://kurodaschool.jp/online-juku/teiki-test/)を活用できます。
+戻る単元は [無料教材一覧](https://kurodaschool.jp/materials/roadmap/)、学年を問わない全体計画は [定期テスト対策総合ガイド](https://kurodaschool.jp/online-juku/teiki-test/)を活用できます。
 
 ## 2. 黒田塾が選ばれる3つの理由（全国47都道府県オンライン対応）
 

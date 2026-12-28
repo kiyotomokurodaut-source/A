@@ -28,11 +28,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **一般選抜：**個別試験や共通テストの必要科目・配点・受験資格を確認。
 - **総合型・学校推薦型選抜：**志望理由書、活動歴、面接、学力評価、学校長推薦、評定など応募条件と評価項目を確認。条件は大学・学部ごとに異なります。
 
-参考：[文部科学省 高卒認定試験の概要](https://www.mext.go.jp/a_menu/koutou/shiken/mext_01319.html)、[大学受験等について](https://www.mext.go.jp/a_menu/koutou/shiken/mext_01777.html)、[令和9年度大学入学者選抜実施要項](https://www.mext.go.jp/content/20260529-mxt_daigakuc02-100001251_1.pdf)。志望先の個別要件は大学の公式募集要項が正本です。
+参考： [文部科学省 高卒認定試験の概要](https://www.mext.go.jp/a_menu/koutou/shiken/mext_01319.html)、 [大学受験等について](https://www.mext.go.jp/a_menu/koutou/shiken/mext_01777.html)、 [令和9年度大学入学者選抜実施要項](https://www.mext.go.jp/content/20260529-mxt_daigakuc02-100001251_1.pdf)。志望先の個別要件は大学の公式募集要項が正本です。
 
 ### 最初の1週間の小さな計画例
 
-月〜金は1日20分（計100分）、週末は20分の復習（計120分）から始める例です。中学英語の文法・数学の計算など一つのテーマを選び、解答を見ずにできるかを週末に確認。学校のレポート提出や通学予定を優先して調整します。まずは[学び直し総合ガイド](https://kurodaschool.jp/manabinaoshi/)と[無料教材一覧](https://kurodaschool.jp/materials/roadmap/)を使う方法もあります。
+月〜金は1日20分（計100分）、週末は20分の復習（計120分）から始める例です。中学英語の文法・数学の計算など一つのテーマを選び、解答を見ずにできるかを週末に確認。学校のレポート提出や通学予定を優先して調整します。まずは [学び直し総合ガイド](https://kurodaschool.jp/manabinaoshi/)と [無料教材一覧](https://kurodaschool.jp/materials/roadmap/)を使う方法もあります。
 
 ## 黒田塾のサポート範囲と安心できる環境
 

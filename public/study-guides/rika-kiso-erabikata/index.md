@@ -37,7 +37,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [大学入試センター・令和9年度共通テストQ&A（Q10、Q13）](https://www.dnc.ac.jp/kyotsu/faq.html)で試験時間と科目数の扱いを確認できます。
 
-選択に迷ったら、既習の2～3分野を各30分で試し、正答率だけでなく、復習にかかる時間を記録します。選んだ2分野で60分の通し演習を行い、時間配分を調整してください。[理科基礎の無料演習教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-science)から練習できます。
+選択に迷ったら、既習の2～3分野を各30分で試し、正答率だけでなく、復習にかかる時間を記録します。選んだ2分野で60分の通し演習を行い、時間配分を調整してください。 [理科基礎の無料演習教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-science)から練習できます。
 
 ## 4科目の性質の違い：計算寄りと暗記寄り
 
