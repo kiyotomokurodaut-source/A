@@ -277,3 +277,15 @@ LINEで無料相談・登録1分
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E7%84%A1%E6%96%99%E6%95%99%E6%9D%90%E3%83%AD%E3%83%BC%E3%83%89%E3%83%9E%E3%83%83%E3%83%97%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 大学別数学の無料教材5冊（2026年12月28日追加）
+
+独自記述演習47頁。各4大問、解答解説・自己採点基準付き。大学公式過去問ではありません。登録不要。
+
+- [金沢大学前期理系 数学（10頁）](https://drive.google.com/file/d/1MXSkVnuqQZjJHh3txF1j_2QmPhd_uww5/view)
+- [熊本大学医学部医学科・数学③ 数学（10頁）](https://drive.google.com/file/d/1VUgftBcaiZmPJqIuSgOysTWAaTFzRMPN/view)
+- [静岡大学理学部数学科 数学（9頁）](https://drive.google.com/file/d/1XE2Vf1DA1xoFwHeDKdu--MPNSVAv-u8w/view)
+- [名古屋市立大学医学部医学科 数学（8頁）](https://drive.google.com/file/d/1lTFWkDLCGpLHWQXh5iFMKf2GV6SvsF5M/view)
+- [東京海洋大学海洋工学部 数学（10頁）](https://drive.google.com/file/d/1hNpr1nyR07Wv_ZE6W_V1p66EI6zLXnK8/view)
+
+[各教材の詳細・ハイライト](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-math-new)
