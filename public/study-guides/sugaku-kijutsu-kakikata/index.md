@@ -59,3 +59,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [古文読解のコツ](https://kurodaschool.jp/study-guides/kobun-dokkai-shugo/)
 - [漢文の句法・白文の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho-oboekata/)
 - [共通テストで時間が足りない原因と科目別の時短対策【2027】](https://kurodaschool.jp/study-guides/kyotsu-jikan-tarinai/)
+
+復習手順： [数学過去問の復習法｜自力完答に変える3ステップ](https://kurodaschool.jp/study-guides/suugaku-kakomon-fukushu/)

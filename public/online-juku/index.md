@@ -499,3 +499,5 @@ LINEで無料相談・登録1分
 あわせて読む： [不登校・通信制高校から大学受験するロードマップと塾選び](https://kurodaschool.jp/online-juku/futoko-tsushin-daigaku/)
 
 あわせて確認： [大学進学か浪人か迷った時の判断基準](https://kurodaschool.jp/online-juku/shingaku-mayou-soudan/) ｜ [浪人生の1日スケジュール管理術](https://kurodaschool.jp/study-guides/ronin-seikatsu-schedule/)
+
+学年・目的別： [高1・高2東大ロードマップ](https://kurodaschool.jp/online-juku/ko1-ko2-todai-start/) ｜ [中学受験の直前1か月対策](https://kurodaschool.jp/online-juku/chugaku-juken-chokuzen/)

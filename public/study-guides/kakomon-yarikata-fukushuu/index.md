@@ -57,3 +57,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## あわせて読みたい関連ガイド
 
 - [勉強の集中力を上げる方法](https://kurodaschool.jp/study-guides/shuchuryoku-ageru-benkyo/)
+
+点差がある時： [過去問で合格最低点に届かない時の優先順位と逆転法](https://kurodaschool.jp/study-guides/kakomon-todokanai-gyakuten/)

@@ -58,3 +58,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [転塾・塾を変えたいときの判断基準と失敗しない切り替えタイミング](https://kurodaschool.jp/juku/tenjuku-timing-erabikata/)
 - [高校受験の塾おすすめ比較](https://kurodaschool.jp/juku/koko-juken-osusume/)
+
+直前対策： [中学受験の直前1か月対策｜算数・国語・親の関わり方](https://kurodaschool.jp/online-juku/chugaku-juken-chokuzen/)

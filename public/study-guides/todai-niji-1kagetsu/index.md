@@ -59,3 +59,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東大25カ年の正しい使い方｜文理別の優先年度と復習法](https://kurodaschool.jp/study-guides/todai-25kanen-tsukaikata/)
 - [東大の合格最低点と得点目標｜科類別の安全圏ライン](https://kurodaschool.jp/study-guides/todai-goukaku-saiteiten/)
 - [大学受験の答案添削サービス｜1答案3,000円からの活用法](https://kurodaschool.jp/daigaku-juken/tensaku/)
+
+他大学の残り1か月戦略： [京大](https://kurodaschool.jp/study-guides/kyodai-niji-1kagetsu/) ｜ [一橋大](https://kurodaschool.jp/study-guides/hitotsubashi-niji-1kagetsu/) ｜ [大阪大](https://kurodaschool.jp/study-guides/handai-niji-1kagetsu/) ｜ [東北大](https://kurodaschool.jp/study-guides/tohoku-niji-1kagetsu/) ｜ [名古屋大](https://kurodaschool.jp/study-guides/meidai-niji-1kagetsu/) ｜ [九州大](https://kurodaschool.jp/study-guides/kyudai-niji-1kagetsu/)

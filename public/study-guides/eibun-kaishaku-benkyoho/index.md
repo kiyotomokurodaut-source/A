@@ -58,3 +58,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [漢文の句法・白文の覚え方](https://kurodaschool.jp/study-guides/kanbun-kuho-oboekata/)
 
 英語外部試験の活用： [英検準1級の大学入試優遇ガイド｜加点・得点換算・免除校の狙い方](https://kurodaschool.jp/study-guides/eiken-jun1-daigaku-riyo/)
+
+次のステップ： [英語長文を速く読む3ステップ（精読から速読へ）](https://kurodaschool.jp/study-guides/eigo-chobun-sokudoku-step/)
