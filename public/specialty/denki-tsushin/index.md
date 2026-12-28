@@ -10,6 +10,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 電気通信大学を目指す受験生にとって大切なのは、大学名の印象ではなく、志望学部の入試方式と科目構成に合わせて学習の順序を並べ替えることです。東京都調布市にキャンパスを置く、情報理工学域の1学域からなる理工系の国立大学です。情報系・融合系・理工系の類に分かれて入学し、入学後に専門プログラムへ進む仕組みが特色です。情報通信分野に重点を置く単科大学として、首都圏の理系志望者から根強い人気があります。一般的な受験勉強をそのまま続けると、比重の高い科目の仕上げが遅れたり、併願校との形式の違いに直前期で慌てたりします。まず学部と方式を確定させ、現在の答案との差を科目ごとに分けることが出発点です。
 
+## 無料PDFで実戦演習
+
+理系英文3題18問（15頁）と、化学・物理の独自演習（各単科60分想定、各9頁）です。理科2科目の練習では120分を目安とし、単位・条件・答案の根拠まで確認します。理科PDFの無料公開と個別指導の対応範囲は別です。
+
+- [電気通信大学・英語（無料PDF）](https://drive.google.com/file/d/1s2RwvD9Jh6yzlrgmsML6AxAFD6M2aGmV/view)
+- [化学 問題（無料PDF）](https://drive.google.com/file/d/1VjbdQ8bgII-lLAS2ns4OTJvk5W6oM0eV/view)
+- [化学 解答（無料PDF）](https://drive.google.com/file/d/1YlBeu4woW_0aj4ZUJLzq19CVvjNKMTqH/view)
+- [物理 問題（無料PDF）](https://drive.google.com/file/d/1HvM9oPn1Wj--O7Ue4wZVdFNP2iwv76SO/view)
+- [物理 解答（無料PDF）](https://drive.google.com/file/d/13aropifZjzHneRJvGARp0y0YJSrkQLbq/view)
+
+黒田塾の独自・非公式の校訂試読版です。本番問題の転載ではなく、通し模試や得点の保証ではありません。[教材の詳細・無料一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#uec)。PDF閲覧に相談やLINE登録は不要です。
+
 ## 電気通信大学対策の要点
 
 **定義：**電気通信大学対策とは、このページで扱う入試・学習テーマについて、大学・試験主催者が公開する公式情報（学生募集要項など）と黒田塾の指導の考え方を整理したものです。科目・配点・日程などの数値は年度と方式で変わるため、最終確認は各大学・各機関の公式発表で行ってください。

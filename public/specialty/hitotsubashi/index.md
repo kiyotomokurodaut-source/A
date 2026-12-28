@@ -9,6 +9,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 指導・執筆： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
 
+## 無料PDFで実戦演習
+
+400字論述6題と60字論述6題（13頁）。因果関係と要点の選び方を練習し、書き終えたら採点基準で不足した根拠を確認します。
+
+- [一橋大学・地歴記述演習（無料PDF）](https://drive.google.com/file/d/1SIZVmeyFNfwjRmDY5COLzyqnbOlkpWa6/view)
+
+黒田塾の独自・非公式の校訂試読版です。本番問題の転載ではなく、通し模試や得点の保証ではありません。[教材の詳細・無料一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#hitotsubashi)。PDF閲覧に相談やLINE登録は不要です。
+
 ## 一橋数学の整数問題で、正の整数解を漏らさず求める
 
 経済学部を志望して一橋大の数学を演習する人は、解答欄に「これで候補を調べ尽くした」と説明できる一行があるかを見直しましょう。
