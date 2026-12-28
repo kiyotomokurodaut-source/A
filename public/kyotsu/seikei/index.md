@@ -7,6 +7,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト公共・政治経済の対策は、政経75点の配点と計算問題から固める。
 
+
+## 共通テスト 公共・政治・経済の無料演習PDF
+
+大問構成・配点の数値は令和8年度本試験を参考にしたものです。2027年度の個別配点や構成は固定されていません。 [大学入試センター公式資料](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)
+
+- [公共・政治・経済：独自模試（34ページ・無料PDF）](https://drive.google.com/file/d/1CERJ_3d86sX19N6eneCR836Pl87m42hO/view)
+- [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social)
+
+黒田塾独自の教材です。大学入試センターの公式問題ではありません。登録・購入は不要です。
+
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
 
 共通テストの公共・政治経済は60分・100点・6大問で、公共の範囲25点、政治経済の範囲75点です。政治・経済の知識に加えて、計算問題やグラフの読み取り、連動型の設問が出ます。

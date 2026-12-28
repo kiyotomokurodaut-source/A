@@ -7,6 +7,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト公共・倫理の対策は、倫理75点の分野別配分から立てる。
 
+
+## 共通テスト 公共・倫理の無料演習PDF
+
+大問構成・配点の数値は令和8年度本試験を参考にしたものです。2027年度の個別配点や構成は固定されていません。 [大学入試センター公式資料](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)
+
+- [公共・倫理：独自模試（39ページ・無料PDF）](https://drive.google.com/file/d/1d9SNsvkF8a1iwRYv_QW_vvUkhd4jt3jW/view)
+- [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social)
+
+黒田塾独自の教材です。大学入試センターの公式問題ではありません。登録・購入は不要です。
+
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
 
 共通テストの公共・倫理は60分・100点・6大問で、公共の範囲25点、倫理の範囲75点です。倫理は源流思想・日本思想・西洋近現代・心理学と生命倫理・現代社会に分かれ、分野ごとの配点を踏まえて対策します。
