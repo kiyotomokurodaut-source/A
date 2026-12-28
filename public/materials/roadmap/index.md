@@ -191,7 +191,7 @@ KURODA SCHOOL / FREE MATERIALS
 
 公式LINE： [友だち追加はこちら](https://lin.ee/VKV65IQ)（アカウント @670gzfpd）
 
-教材を教科・レベルから直接探したい場合は、 [無料教材ツリー](https://kuroda-free-tree.kghf5vw5p5.chatgpt.site/)から教材を探せます。使う順番に迷う場合は、このロードマップのルートA〜Dに戻って確認してください。
+教材を教科・レベルから直接探したい場合は、 [教科別・志望校別の無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027)から教材を探せます。使う順番に迷う場合は、このロードマップのルートA〜Dに戻って確認してください。
 
 ## よくある質問
 
