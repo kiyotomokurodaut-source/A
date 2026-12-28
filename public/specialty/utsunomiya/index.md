@@ -2,7 +2,7 @@
 title: "宇都宮大学対策なら黒田塾｜過去問・配点と攻略法【2027年度】"
 url: "https://kurodaschool.jp/specialty/utsunomiya/"
 description: "宇都宮大学対策なら黒田塾。学部・方式ごとに科目と形式を確認し、答案から課題を分けて週単位の計画に落とす、東大卒塾長が一人で担当するオンライン個別指導です。宇大受験の併願設計まで見ます。"
-updated: "2026-12-27"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 宇都宮大学対策。
@@ -69,6 +69,25 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 共通テスト対策では、志望学部が求める科目を漏れなく固めることが出発点です。国際学部や地域デザイン科学部を目指す場合は英語と国語・社会の安定感が、工学部・農学部では数学と理科の記述力が合否を左右しやすくなります。データサイエンス経営学部では数学への対応が鍵になるため、文系志望でも数学から逃げずに基礎を固めておきましょう。秋以降は共通テストの時間配分演習と個別検査の過去問演習を曜日で分けて回すと、どちらも中途半端にならずに済みます。
 
 過去問演習では、正解した問題よりも「根拠を説明できない正解」を拾い直すことが大切です。偶然の正解を実力と数えると、本番で崩れます。答案の記録を残し、面談で失点原因を分類しながら次の一週間の課題を決めます。
+
+## 宇都宮大学前期・理科の無料記述演習PDF（物理・化学・生物）
+
+2027年度の一般選抜では、工学部基盤工学科の前期個別学力検査は物理（物理基礎を含む）・化学（化学基礎を含む）から1科目を選択します。農学部生物生産イノベーション科学科などは化学・生物から1科目を選択します。学科により科目が異なるため、募集要項の40〜41ページにある志望学科の欄を確認してください。
+
+- **物理・15頁（5大問30小問）**：力学、熱、波動、電磁気、原子。条件を図示して、符号と単位が揃うまで式を確認する。 [問題・答案用紙](https://drive.google.com/file/d/120KrngnqFJMznlGOcLHt5YzwlBCxmDLW/view) ／ [解答解説・採点基準](https://drive.google.com/file/d/1LmTyCzQfGgkc16UUTCpy8uDkfNsBGItN/view)
+- **化学・12頁（3大問30小問）**：電気分解、有機化学、気体平衡。反応式・量的関係を先に書き、丸めは最後に行う。 [問題・答案用紙](https://drive.google.com/file/d/1GEFPZsU01ysxVTtiJDJc150_MA6gK4n4/view) ／ [解答解説・採点基準](https://drive.google.com/file/d/1KJ1Y3lUsBxBEzW_NQShE3DhwCQvFgDQM/view)
+- **生物・12頁（3大問27小問）**：呼吸、遺伝、生態系。実験の対照条件と観測値から説明できる結論を区別する。 [問題・答案用紙](https://drive.google.com/file/d/1qWD8MIu45wdOAebd1u6ppXMAHRcxjHxL/view) ／ [解答解説・採点基準](https://drive.google.com/file/d/1L6FrePaffrBo21MbtrYuWn66Jk9peI5l/view)
+
+志望学科で必要な理科だけを選んで初回は解答を見ずに解き、翌日に採点基準で根拠・計算・記述を点検します。全教材は黒田塾独自の記述演習・独立校訂版で、大学公式問題ではなく実受験者による難度・時間の実測もしていません。PDFは無料、入塾・LINE登録不要です。なお大学二次試験レベルの理科そのものの個別指導は黒田塾の担当外で、学校や予備校と分担します。
+
+出願前は公式情報を確認してください：
+
+- [宇都宮大学・令和9年度一般選抜学生募集要項（PDF）](https://admission.utsunomiya-u.ac.jp/docs/R9_ippansenbatsu3.pdf)
+- [宇都宮大学・過去の学部入試問題](https://admission.utsunomiya-u.ac.jp/entrance-exam-info/past-entrance-exam-questions/faculty-entrance-exam.php)
+- [宇都宮大学・一般選抜の解答例・出題の意図](https://admission.utsunomiya-u.ac.jp/entrance-exam-info/faculty-entrance-exam/sample-answers.php)
+- [黒田塾・大学別無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027)
+
+志望校の配点と今の答案から学習計画を確認したい方は、[公式LINEの45分無料相談](https://lin.ee/VKV65IQ)をご利用ください。相談だけでも歓迎します。
 
 ## 対策の進め方
 
