@@ -569,3 +569,12 @@ LINEで無料相談・登録1分
 - [大阪公立大学の英語対策](https://kurodaschool.jp/specialty/osaka-kouritsu-eigo/)
 - [大阪公立大学の国語対策](https://kurodaschool.jp/specialty/osaka-kouritsu-kokugo/)
 - [大阪公立大学の数学対策](https://kurodaschool.jp/specialty/osaka-kouritsu-sugaku/)
+
+
+## 大阪公立大学の最新公式資料（2026年12月28日確認）
+
+旧入試サイトにはシステム障害により閲覧できない部分があるため、現在は大学公式臨時サイトで募集要項と日程、2024～2026年度過去問・出題意図を確認できます。
+
+- [大学公式・2027年度入試情報](https://www.omu.moe/news/2026-10-23-0b60dfc2.html)
+- [2027年度学生募集要項](https://www.omu.moe/news/2026-10-07-b4ebd48d.html)
+- [2024～2026年度の公式過去問・出題意図](https://www.omu.moe/news/2026-10-15-5d486c56.html)
