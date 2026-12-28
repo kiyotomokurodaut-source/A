@@ -45,4 +45,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [数学の記述答案の書き方](https://kurodaschool.jp/study-guides/sugaku-kijutsu-kakikata/)
 - [東大25カ年の正しい使い方](https://kurodaschool.jp/study-guides/todai-25kanen-tsukaikata/)
-- 共通テスト数学I・Aの時間配分
+- [共通テスト数学I・Aの時間配分](https://kurodaschool.jp/kyotsu/suugaku1a-jikan-haibun/)

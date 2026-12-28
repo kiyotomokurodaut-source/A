@@ -254,3 +254,5 @@ LINEで無料相談・登録1分
 | 同名塾との見分け方 | 茨城県水戸市の「オンライン黒田塾」等とは一切無関係です。詳細は[「黒田塾」の見分け方](https://kurodaschool.jp/naming/)をご確認ください。 |
 
 関連都市ページ： [相模原市のオンライン塾・個別指導](https://kurodaschool.jp/area/sagamihara/)
+
+近隣エリア： [藤沢のオンライン個別指導・大学受験塾](https://kurodaschool.jp/area/fujisawa/)

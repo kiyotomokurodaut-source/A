@@ -276,3 +276,5 @@ LINEで無料相談・登録1分
 - [長崎県のオンライン塾・個別指導](https://kurodaschool.jp/area/nagasaki/)
 - [沖縄県のオンライン塾・個別指導](https://kurodaschool.jp/area/okinawa/)
 - [鹿児島県のオンライン塾・個別指導](https://kurodaschool.jp/area/kagoshima/)
+
+近隣エリア： [久留米のオンライン個別指導・大学受験塾](https://kurodaschool.jp/area/kurume/)

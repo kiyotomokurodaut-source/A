@@ -64,3 +64,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 他の共通テスト科目別対策
 
 - [共通テスト物理基礎対策](https://kurodaschool.jp/kyotsu/butsuri-kiso/)
+
+選択戦略： [共通テスト数学II・B・Cの時間配分と選択問題の選び方](https://kurodaschool.jp/kyotsu/suugaku2bc-sentaku-senryaku/)

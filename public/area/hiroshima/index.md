@@ -267,3 +267,5 @@ LINEで無料相談・登録1分
 - [徳島県のオンライン塾・個別指導](https://kurodaschool.jp/area/tokushima/)
 - [岡山のオンライン塾](https://kurodaschool.jp/area/okayama/)
 - [島根県のオンライン塾・個別指導](https://kurodaschool.jp/area/shimane/)
+
+近隣エリア： [福山のオンライン個別指導・大学受験塾](https://kurodaschool.jp/area/fukuyama/)

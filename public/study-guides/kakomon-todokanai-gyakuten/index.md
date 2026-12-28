@@ -44,5 +44,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 関連ページ
 
 - [東大の合格最低点と得点目標](https://kurodaschool.jp/study-guides/todai-goukaku-saiteiten/)
-- 早稲田・慶應の過去問は何年分解く？
-- 共通テスト自己採点ボーダーの見方
+- [早稲田・慶應の過去問は何年分解く？](https://kurodaschool.jp/study-guides/soukei-kakomon-nensu/)
+- [共通テスト自己採点ボーダーの見方](https://kurodaschool.jp/kyotsu/jiko-saiten-border-mikata/)

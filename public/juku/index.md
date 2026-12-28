@@ -865,3 +865,5 @@ LINEで無料相談・登録1分
 - [塾の体験授業・無料面談で確認すべき7つのチェックリスト](https://kurodaschool.jp/juku/taiken-jugyo-checklist/)
 
 費用・選び方： [浪人1年間の費用相場比較](https://kurodaschool.jp/juku/ronin-hiyou-hikaku/) ｜ [オンライン個別指導の失敗しない選び方7項目](https://kurodaschool.jp/study-guides/kobetsu-shido-hikaku-check/)
+
+比較ガイド： [大手予備校とオンライン個人塾の違い（費用・管理・併用）](https://kurodaschool.jp/juku/oote-yobiko-kojin-hikaku/)

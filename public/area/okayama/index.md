@@ -210,3 +210,5 @@ LINEで無料相談・登録1分
 - [山口県のオンライン塾・個別指導](https://kurodaschool.jp/area/yamaguchi/)
 - [島根県のオンライン塾・個別指導](https://kurodaschool.jp/area/shimane/)
 - [鳥取県のオンライン塾・個別指導](https://kurodaschool.jp/area/tottori/)
+
+近隣エリア： [倉敷のオンライン個別指導・大学受験塾](https://kurodaschool.jp/area/kurashiki/)

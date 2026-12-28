@@ -45,6 +45,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- 保護者向け受験サポートチェックリスト
+- [保護者向け受験サポートチェックリスト](https://kurodaschool.jp/for-parents/juken-support-checklist/)
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
 - [代表プロフィール・合格実績](https://kurodaschool.jp/about/)

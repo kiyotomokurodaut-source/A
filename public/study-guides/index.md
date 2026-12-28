@@ -991,3 +991,5 @@ LINEで無料相談・登録1分
 最新ガイド： [東大二次残り1か月戦略](https://kurodaschool.jp/study-guides/todai-niji-1kagetsu/) ｜ [英検準1級の大学入試優遇](https://kurodaschool.jp/study-guides/eiken-jun1-daigaku-riyo/) ｜ [浪人生の1日スケジュール](https://kurodaschool.jp/study-guides/ronin-seikatsu-schedule/) ｜ [オンライン個別指導の選び方7項目](https://kurodaschool.jp/study-guides/kobetsu-shido-hikaku-check/)
 
 注目記事： [英語長文の速読3ステップ](https://kurodaschool.jp/study-guides/eigo-chobun-sokudoku-step/) ｜ [数学の過去問復習法](https://kurodaschool.jp/study-guides/suugaku-kakomon-fukushu/) ｜ [現代文記述の書き方](https://kurodaschool.jp/study-guides/gendaibun-kijutsu-kotsu/) ｜ [過去問が届かない時の逆転法](https://kurodaschool.jp/study-guides/kakomon-todokanai-gyakuten/)
+
+難関私大対策： [早慶の過去問は何年分解く？](https://kurodaschool.jp/study-guides/soukei-kakomon-nensu/) ｜ [MARCHの併願戦略](https://kurodaschool.jp/study-guides/march-heigan-senryaku/)

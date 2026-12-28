@@ -59,3 +59,5 @@ C判定やD判定が出ても、すぐに志望校を下げる必要はありま
 - [共通テスト失敗からの逆転戦略｜二次比率と出願校の選び方](https://kurodaschool.jp/nijishiken/kyotsu-shippai-gyakuten/)
 - [東大二次試験の残り1か月戦略｜過去問・添削・時間配分](https://kurodaschool.jp/study-guides/todai-niji-1kagetsu/)
 - [共通テスト自己採点のやり方とミスを防ぐ確認手順](https://kurodaschool.jp/study-guides/kyotsu-jiko-saiten-yarikata/)
+
+関連： [共通テスト自己採点ボーダーの見方｜判定と逆転点差の計算](https://kurodaschool.jp/kyotsu/jiko-saiten-border-mikata/)

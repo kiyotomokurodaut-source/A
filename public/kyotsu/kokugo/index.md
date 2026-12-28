@@ -65,3 +65,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [共通テスト公共対策](https://kurodaschool.jp/kyotsu/kokyo/)
 - [共通テスト日本史対策](https://kurodaschool.jp/kyotsu/nihonshi/)
+
+解答順： [共通テスト国語の大問を解く順番｜90分の時間配分](https://kurodaschool.jp/kyotsu/kokugo-daimon-junban/)

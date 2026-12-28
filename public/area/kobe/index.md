@@ -264,3 +264,5 @@ LINEで無料相談・登録1分
 関連都市ページ： [西宮市のオンライン塾・個別指導](https://kurodaschool.jp/area/nishinomiya/)
 
 関連都市ページ： [姫路市のオンライン塾・個別指導](https://kurodaschool.jp/area/himeji/)
+
+近隣エリア： [尼崎](https://kurodaschool.jp/area/amagasaki/)

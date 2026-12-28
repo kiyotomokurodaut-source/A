@@ -468,3 +468,5 @@ LINEで無料相談・登録1分
 - [中学生の塾費用・月謝の相場と年間総額](https://kurodaschool.jp/juku/chugakusei-juku-hiyou/)
 - [高校生の塾・予備校費用の相場と節約術](https://kurodaschool.jp/juku/kokosei-juku-hiyou/)
 - [塾の体験授業・無料面談で確認すべき7つのポイント](https://kurodaschool.jp/juku/taiken-jugyo-checklist/)
+
+保護者向け： [受験サポートチェックリスト（費用と期限の確認）](https://kurodaschool.jp/for-parents/juken-support-checklist/)

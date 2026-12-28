@@ -103,3 +103,5 @@ LINEで無料相談・登録1分
 ## [塾・予備校の年間費用シミュレーター（無料）](https://kurodaschool.jp/tools/juku-hiyou-hikaku/)
 
 入塾金・季節講習を含めた大手塾相場と黒田塾の年間総額を学年・コース別に即時比較できます。
+
+共通テスト新ツール： [傾斜配点シミュレーター（無料）](https://kurodaschool.jp/tools/kyotsu-keisha-calc/) ｜ [科目別時間配分プランナー（無料）](https://kurodaschool.jp/tools/kyotsu-jikan-planner/)

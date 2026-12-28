@@ -51,3 +51,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト科目別対策一覧へ戻る](https://kurodaschool.jp/kyotsu/)
 
 執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
+
+出願戦略： [私立大学の共通テスト利用の狙い方](https://kurodaschool.jp/kyotsu/kyotsu-riyo-neraime-shiritsu/)

@@ -59,3 +59,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
 
 あわせて確認： [共通テスト本番の緊張対策｜前日の睡眠・当日の集中法と休み時間](https://kurodaschool.jp/kyotsu/honban-mental-sleep/)
+
+万が一の備え： [共通テスト追試験の条件と申請手順](https://kurodaschool.jp/kyotsu/tsuishi-jouken-tetsuzuki/)

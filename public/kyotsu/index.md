@@ -317,3 +317,7 @@ LINEで無料相談・登録1分
 年間計画： [2027年度 大学受験の年間スケジュール｜高3・浪人の月別計画](https://kurodaschool.jp/daigaku-juken/nenkan-schedule-2027/)
 
 直前・自己採点後： [共通テスト本番の緊張・睡眠対策](https://kurodaschool.jp/kyotsu/honban-mental-sleep/) ｜ [自己採点後から出願までの1週間行動計画](https://kurodaschool.jp/kyotsu/saiten-go-1w-koudou/)
+
+直前・科目別攻略： [自己採点ボーダーの見方](https://kurodaschool.jp/kyotsu/jiko-saiten-border-mikata/) ｜ [英語リスニングのコツ](https://kurodaschool.jp/kyotsu/eigo-listening-kotsu/) ｜ [情報I直前対策](https://kurodaschool.jp/kyotsu/joho1-chokuzen-taisaku/) ｜ [数学1A時間配分](https://kurodaschool.jp/kyotsu/suugaku1a-jikan-haibun/) ｜ [数学2BC選択戦略](https://kurodaschool.jp/kyotsu/suugaku2bc-sentaku-senryaku/) ｜ [国語の解く順番](https://kurodaschool.jp/kyotsu/kokugo-daimon-junban/) ｜ [理科基礎1か月完成](https://kurodaschool.jp/kyotsu/rikakiso-1kagetsu-kansei/) ｜ [地歴公民の過去問復習法](https://kurodaschool.jp/kyotsu/shakai-kako-mon-fukushu/) ｜ [私立共テ利用の狙い方](https://kurodaschool.jp/kyotsu/kyotsu-riyo-neraime-shiritsu/) ｜ [追試験の条件と手順](https://kurodaschool.jp/kyotsu/tsuishi-jouken-tetsuzuki/)
+
+無料ツール： [共通テスト傾斜配点シミュレーター](https://kurodaschool.jp/tools/kyotsu-keisha-calc/) ｜ [共通テスト時間配分プランナー](https://kurodaschool.jp/tools/kyotsu-jikan-planner/)

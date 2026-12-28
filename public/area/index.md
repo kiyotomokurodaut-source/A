@@ -288,3 +288,7 @@ LINEで無料相談・登録1分
 ## 政令指定都市・主要都市別のオンライン塾対応
 
 [相模原市（神奈川県）](https://kurodaschool.jp/area/sagamihara/) [堺市（大阪府）](https://kurodaschool.jp/area/sakai/) [浜松市（静岡県）](https://kurodaschool.jp/area/hamamatsu/) [船橋市（千葉県）](https://kurodaschool.jp/area/funabashi/) [柏市（千葉県）](https://kurodaschool.jp/area/kashiwa/) [町田市（東京都）](https://kurodaschool.jp/area/machida/) [八王子市（東京都）](https://kurodaschool.jp/area/hachioji/) [川口市（埼玉県）](https://kurodaschool.jp/area/kawaguchi/) [西宮市（兵庫県）](https://kurodaschool.jp/area/nishinomiya/) [姫路市（兵庫県）](https://kurodaschool.jp/area/himeji/) [つくば市（茨城県）](https://kurodaschool.jp/area/tsukuba/) [高崎市（群馬県）](https://kurodaschool.jp/area/takasaki/) [郡山市（福島県）](https://kurodaschool.jp/area/koriyama/) [松本市（長野県）](https://kurodaschool.jp/area/matsumoto/) [豊田市（愛知県）](https://kurodaschool.jp/area/toyota/) [那覇市（沖縄県）](https://kurodaschool.jp/area/naha/)
+
+追加エリア案内： [川越（埼玉）](https://kurodaschool.jp/area/kawagoe/) ｜ [藤沢（神奈川）](https://kurodaschool.jp/area/fujisawa/) ｜ [吹田（大阪）](https://kurodaschool.jp/area/suita/) ｜ [倉敷（岡山）](https://kurodaschool.jp/area/kurashiki/) ｜ [福山（広島）](https://kurodaschool.jp/area/fukuyama/) ｜ [久留米（福岡）](https://kurodaschool.jp/area/kurume/)
+
+追加エリア案内： [市川（千葉）](https://kurodaschool.jp/area/ichikawa/) ｜ [松戸（千葉）](https://kurodaschool.jp/area/matsudo/) ｜ [豊橋（愛知）](https://kurodaschool.jp/area/toyohashi/) ｜ [岡崎（愛知）](https://kurodaschool.jp/area/okazaki/) ｜ [尼崎（兵庫）](https://kurodaschool.jp/area/amagasaki/) ｜ [四日市（三重）](https://kurodaschool.jp/area/yokkaichi/)

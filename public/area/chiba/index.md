@@ -284,3 +284,5 @@ LINEで無料相談・登録1分
 関連都市ページ： [船橋市のオンライン塾・個別指導](https://kurodaschool.jp/area/funabashi/)
 
 関連都市ページ： [柏市のオンライン塾・個別指導](https://kurodaschool.jp/area/kashiwa/)
+
+近隣エリア： [市川](https://kurodaschool.jp/area/ichikawa/) ｜ [松戸](https://kurodaschool.jp/area/matsudo/)

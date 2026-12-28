@@ -57,3 +57,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [静岡のオンライン塾](https://kurodaschool.jp/area/shizuoka/)
 - [静岡のオンライン塾](https://kurodaschool.jp/area/shizuoka/)
 - [岐阜県のオンライン塾・個別指導](https://kurodaschool.jp/area/gifu/)
+
+近隣エリア： [四日市](https://kurodaschool.jp/area/yokkaichi/)

@@ -248,3 +248,5 @@ LINEで無料相談・登録1分
 - [滋賀県のオンライン塾・個別指導](https://kurodaschool.jp/area/shiga/)
 
 関連都市ページ： [堺市のオンライン塾・個別指導](https://kurodaschool.jp/area/sakai/)
+
+近隣エリア： [吹田のオンライン個別指導・大学受験塾](https://kurodaschool.jp/area/suita/)

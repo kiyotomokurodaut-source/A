@@ -88,3 +88,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 試験当日（2027年1月16日・17日）の終了後、本枠および [2027年共通テスト速報・講評ページ](https://kurodaschool.jp/kyotsu/sokuho-2027/)にて難易度・出題傾向の変化を順次更新します。
 
 ※配点・出題構成は年度により変更される場合があります。最新の公式要項は [独立行政法人 大学入試センター公表資料](https://www.dnc.ac.jp/)で必ずご確認ください。
+
+短期完成： [共通テスト理科基礎を1か月で8割に仕上げる勉強法](https://kurodaschool.jp/kyotsu/rikakiso-1kagetsu-kansei/)
