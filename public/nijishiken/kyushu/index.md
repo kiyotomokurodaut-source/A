@@ -68,3 +68,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [九州大学の日本史対策](https://kurodaschool.jp/specialty/kyushu-nihonshi/)
 - [九州大学の世界史対策](https://kurodaschool.jp/specialty/kyushu-sekaishi/)
 - [九州大学の地理対策](https://kurodaschool.jp/specialty/kyushu-chiri/)
+
+## 他の国公立大学 2次試験対策
+
+- [名古屋大学の2次試験対策](https://kurodaschool.jp/nijishiken/nagoya/)
+- [新潟大学の2次試験対策](https://kurodaschool.jp/nijishiken/niigata/)
+- [京都大学の2次試験対策](https://kurodaschool.jp/nijishiken/kyodai/)

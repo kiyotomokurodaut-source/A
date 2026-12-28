@@ -204,3 +204,10 @@ LINEで無料相談・登録1分
 | 指導形態・所在地 | 教室を持たないオンライン専業の個人塾（特商法上の住所は[特定商取引法に基づく表記](https://kurodaschool.jp/legal/)の通り請求に応じて開示） |
 | 連絡先・受付 | 公式LINE（[@670gzfpd](https://lin.ee/VKV65IQ)）／電話 090-8473-2403（オンライン相談は24時間受付・原則24時間以内に返信） |
 | 同名塾との見分け方 | 茨城県水戸市の「オンライン黒田塾」等とは一切無関係です。詳細は[「黒田塾」の見分け方](https://kurodaschool.jp/naming/)をご確認ください。 |
+
+## 甲信越・北陸エリアのオンライン塾・地域別対策
+
+- [富山県のオンライン塾・個別指導](https://kurodaschool.jp/area/toyama/)
+- [福井県のオンライン塾・個別指導](https://kurodaschool.jp/area/fukui/)
+- [長野県のオンライン塾・個別指導](https://kurodaschool.jp/area/nagano/)
+- [山梨県のオンライン塾・個別指導](https://kurodaschool.jp/area/yamanashi/)

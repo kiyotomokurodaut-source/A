@@ -1,5 +1,5 @@
 ---
-title: "共通テスト地理｜統計表と地形図の処理手順【2027年度】"
+title: "共通テスト地理対策｜統計表と地形図の処理手順【2027年度】"
 url: "https://kurodaschool.jp/kyotsu/chiri/"
 description: "共通テスト地理探究（60分100点（令和8年度は6大問30問））の対策を、配点13・12・21・17・20・17点の構成、統計と地図の読み方、組合せ問題の解き方、時間配分まで整理します。"
 updated: "2026-12-20"
@@ -7,13 +7,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト地理の対策は、統計と地図を配点どおりに読めるようにする。
 
-
 ## 共通テスト 地理総合・地理探究の無料演習PDF
 
 大問構成・配点の数値は令和8年度本試験を参考にしたものです。2027年度の個別配点や構成は固定されていません。 [大学入試センター公式資料](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)
 
-- [地理総合・地理探究：独自模試（36ページ・無料PDF）](https://drive.google.com/file/d/1zut678B9zb_a5zcqDc1PKjGAEZmmO2Jl/view)
-- [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social)
+[地理総合・地理探究：独自模試（36ページ・無料PDF）](https://drive.google.com/file/d/1zut678B9zb_a5zcqDc1PKjGAEZmmO2Jl/view) ／ [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social)
 
 黒田塾独自の教材です。大学入試センターの公式問題ではありません。登録・購入は不要です。
 

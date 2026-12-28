@@ -1,5 +1,5 @@
 ---
-title: "共通テスト日本史｜歴史総合25点と資料の読み方【2027年度】"
+title: "共通テスト日本史対策｜歴史総合25点と資料の読み方【2027年度】"
 url: "https://kurodaschool.jp/kyotsu/nihonshi/"
 description: "共通テスト日本史探究（60分100点（令和8年度は6大問））の対策を、歴史総合25点＋各15点の配点、資料問題の読み方、正誤組合せの切り方、60分の時間配分まで整理します。"
 updated: "2026-12-20"
@@ -7,13 +7,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト日本史の対策は、歴史総合と資料問題から配点どおりに取る。
 
-
 ## 共通テスト 歴史総合・日本史探究の無料演習PDF
 
 令和8年度本試験の大問構成・配点を参考にした学習目安です。2027年度の大問構成や個別配点は確定していません。 [大学入試センター公式資料](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)
 
-- [歴史総合・日本史探究：基礎・実戦本冊（校訂試読版）（263ページ・無料PDF）](https://drive.google.com/file/d/1YGGwXFhs_2jf_eCKKSU_5TSvQXvM7OMK/view)
-- [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social)
+[歴史総合・日本史探究：基礎・実戦本冊（校訂試読版）（263ページ・無料PDF）](https://drive.google.com/file/d/1YGGwXFhs_2jf_eCKKSU_5TSvQXvM7OMK/view) ／ [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social)
 
 黒田塾オリジナル教材です。公式過去問ではありません。登録・購入は不要です。
 

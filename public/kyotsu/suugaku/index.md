@@ -7,19 +7,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト数学の対策は、70分の時間配分と撤退ラインを先に決める。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月27日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
 
 共通テスト数学は、数学Ⅰ・Aと数学Ⅱ・B・Cがそれぞれ70分・100点です。時間内に解き切れないことが最大の失点原因になるため、まず大問ごとの時間配分と撤退ラインを決めることから始めます。
-
-## 共通テスト数学・学び直しの無料PDF
-
-黒田塾の独自教材を登録不要で利用できます。基礎が不安な人は学び直し、共通テストを受験する人はⅠA・ⅡBCの校訂試読版へ進みましょう。
-
-- [数学を、もう一度。（325ページ）](https://drive.google.com/file/d/1D8P5kX3_1btWf4-95gxC_qYCtf7BYIGQ/view)
-- [共通テスト数学ⅠA（221ページ）](https://drive.google.com/file/d/1k3tlxuDcRxNWB6HcJNdAWu_y2Tps8zyg/view)
-- [共通テスト数学ⅡBC（224ページ）](https://drive.google.com/file/d/1_m2zqB4qw8n5DBPunyQa1M_qvaJKagHk/view)
-
-[数学の無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-math.html)。大学入試センターの公式問題ではなく、全範囲網羅・得点を保証するものではありません。
 
 **この記事の要点**
 
@@ -193,3 +183,8 @@ LINEで無料相談・登録1分
 - [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 共通テストの配点設計や科目別の伸び悩みは、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E6%95%B0%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%A8%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E7%9B%AE%E6%A8%99%E7%82%B9%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%81%AE%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/kyotsu/suugaku/%EF%BC%BD)（45分無料面談・テキスト相談のみOK・原則24時間以内に代表の黒田が返信）からそのままご相談ください。
+
+## 関連する共通テスト対策
+
+- [共通テスト数学IA対策](https://kurodaschool.jp/kyotsu/suugaku-1a/)
+- [共通テスト数学IIBC対策](https://kurodaschool.jp/kyotsu/suugaku-2bc/)

@@ -51,31 +51,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 北海道・東北
 
-[北海道](https://kurodaschool.jp/specialty/hokkaido/) ／ [青森県](https://kurodaschool.jp/specialty/aomori/) ／ [岩手県](https://kurodaschool.jp/specialty/iwate/) ／ [宮城県](https://kurodaschool.jp/specialty/miyagi/) ／ [秋田県](https://kurodaschool.jp/specialty/akita/) ／ [山形県](https://kurodaschool.jp/specialty/yamagata/) ／ [福島県](https://kurodaschool.jp/specialty/fukushima/)
-
 ### 関東
-
-[茨城県](https://kurodaschool.jp/specialty/ibaraki/) ／ [栃木県](https://kurodaschool.jp/specialty/tochigi/) ／ [群馬県](https://kurodaschool.jp/specialty/gunma/) ／ [埼玉県](https://kurodaschool.jp/specialty/saitama-ken/) ／ [千葉県](https://kurodaschool.jp/specialty/chiba-ken/) ／ [東京都](https://kurodaschool.jp/specialty/tokyo/) ／ [神奈川県](https://kurodaschool.jp/specialty/kanagawa/)
 
 ### 中部
 
-[新潟県](https://kurodaschool.jp/specialty/niigata/) ／ [富山県](https://kurodaschool.jp/specialty/toyama/) ／ [石川県](https://kurodaschool.jp/specialty/ishikawa/) ／ [福井県](https://kurodaschool.jp/specialty/fukui/) ／ [山梨県](https://kurodaschool.jp/specialty/yamanashi/) ／ [長野県](https://kurodaschool.jp/specialty/nagano/) ／ [岐阜県](https://kurodaschool.jp/specialty/gifu/) ／ [静岡県](https://kurodaschool.jp/specialty/shizuoka/) ／ [愛知県](https://kurodaschool.jp/specialty/aichi/) ／ [三重県](https://kurodaschool.jp/specialty/mie/)
-
 ### 近畿
-
-[滋賀県](https://kurodaschool.jp/specialty/shiga/) ／ [京都府](https://kurodaschool.jp/specialty/kyoto/) ／ [大阪府](https://kurodaschool.jp/specialty/osaka-fu/) ／ [兵庫県](https://kurodaschool.jp/specialty/hyogo/) ／ [奈良県](https://kurodaschool.jp/specialty/nara/) ／ [和歌山県](https://kurodaschool.jp/specialty/wakayama/)
 
 ### 中国
 
-[鳥取県](https://kurodaschool.jp/specialty/tottori/) ／ [島根県](https://kurodaschool.jp/specialty/shimane/) ／ [岡山県](https://kurodaschool.jp/specialty/okayama/) ／ [広島県](https://kurodaschool.jp/specialty/hiroshima/) ／ [山口県](https://kurodaschool.jp/specialty/yamaguchi/)
-
 ### 四国
 
-[徳島県](https://kurodaschool.jp/specialty/tokushima/) ／ [香川県](https://kurodaschool.jp/specialty/kagawa/) ／ [愛媛県](https://kurodaschool.jp/specialty/ehime/) ／ [高知県](https://kurodaschool.jp/specialty/kochi/)
-
 ### 九州・沖縄
-
-[福岡県](https://kurodaschool.jp/specialty/fukuoka/) ／ [佐賀県](https://kurodaschool.jp/specialty/saga/) ／ [長崎県](https://kurodaschool.jp/specialty/nagasaki/) ／ [熊本県](https://kurodaschool.jp/specialty/kumamoto/) ／ [大分県](https://kurodaschool.jp/specialty/oita/) ／ [宮崎県](https://kurodaschool.jp/specialty/miyazaki/) ／ [鹿児島県](https://kurodaschool.jp/specialty/kagoshima/) ／ [沖縄県](https://kurodaschool.jp/specialty/okinawa/)
 
 ## 料金は、全国どこでも同じ
 
@@ -265,3 +251,36 @@ LINEで無料相談・登録1分
 | 指導形態・所在地 | 教室を持たないオンライン専業の個人塾（特商法上の住所は[特定商取引法に基づく表記](https://kurodaschool.jp/legal/)の通り請求に応じて開示） |
 | 連絡先・受付 | 公式LINE（[@670gzfpd](https://lin.ee/VKV65IQ)）／電話 090-8473-2403（オンライン相談は24時間受付・原則24時間以内に返信） |
 | 同名塾との見分け方 | 茨城県水戸市の「オンライン黒田塾」等とは一切無関係です。詳細は[「黒田塾」の見分け方](https://kurodaschool.jp/naming/)をご確認ください。 |
+
+## 全国47都道府県 完全対応エリア（追加30県）
+
+- [青森県のオンライン塾・個別指導](https://kurodaschool.jp/area/aomori/)（青森・弘前・八戸）
+- [岩手県のオンライン塾・個別指導](https://kurodaschool.jp/area/iwate/)（盛岡・一関・花巻）
+- [秋田県のオンライン塾・個別指導](https://kurodaschool.jp/area/akita/)（秋田・横手・大館）
+- [山形県のオンライン塾・個別指導](https://kurodaschool.jp/area/yamagata/)（山形・米沢・鶴岡）
+- [福島県のオンライン塾・個別指導](https://kurodaschool.jp/area/fukushima/)（福島・郡山・いわき）
+- [茨城県のオンライン塾・個別指導](https://kurodaschool.jp/area/ibaraki/)（水戸・つくば・土浦）
+- [群馬県のオンライン塾・個別指導](https://kurodaschool.jp/area/gunma/)（前橋・高崎・太田）
+- [富山県のオンライン塾・個別指導](https://kurodaschool.jp/area/toyama/)（富山・高岡）
+- [福井県のオンライン塾・個別指導](https://kurodaschool.jp/area/fukui/)（福井・敦賀）
+- [山梨県のオンライン塾・個別指導](https://kurodaschool.jp/area/yamanashi/)（甲府・富士吉田）
+- [長野県のオンライン塾・個別指導](https://kurodaschool.jp/area/nagano/)（長野・松本・上田）
+- [岐阜県のオンライン塾・個別指導](https://kurodaschool.jp/area/gifu/)（岐阜・大垣・多治見）
+- [三重県のオンライン塾・個別指導](https://kurodaschool.jp/area/mie/)（津・四日市・伊勢）
+- [滋賀県のオンライン塾・個別指導](https://kurodaschool.jp/area/shiga/)（大津・草津・彦根）
+- [奈良県のオンライン塾・個別指導](https://kurodaschool.jp/area/nara/)（奈良・橿原・生駒）
+- [和歌山県のオンライン塾・個別指導](https://kurodaschool.jp/area/wakayama/)（和歌山・田辺）
+- [鳥取県のオンライン塾・個別指導](https://kurodaschool.jp/area/tottori/)（鳥取・米子）
+- [島根県のオンライン塾・個別指導](https://kurodaschool.jp/area/shimane/)（松江・出雲）
+- [山口県のオンライン塾・個別指導](https://kurodaschool.jp/area/yamaguchi/)（山口・下関・宇部）
+- [徳島県のオンライン塾・個別指導](https://kurodaschool.jp/area/tokushima/)（徳島・鳴門）
+- [香川県のオンライン塾・個別指導](https://kurodaschool.jp/area/kagawa/)（高松・丸亀）
+- [愛媛県のオンライン塾・個別指導](https://kurodaschool.jp/area/ehime/)（松山・今治・新居浜）
+- [高知県のオンライン塾・個別指導](https://kurodaschool.jp/area/kochi/)（高知・南国）
+- [佐賀県のオンライン塾・個別指導](https://kurodaschool.jp/area/saga/)（佐賀・唐津・鳥栖）
+- [長崎県のオンライン塾・個別指導](https://kurodaschool.jp/area/nagasaki/)（長崎・佐世保・諫早）
+- [熊本県のオンライン塾・個別指導](https://kurodaschool.jp/area/kumamoto/)（熊本・八代）
+- [大分県のオンライン塾・個別指導](https://kurodaschool.jp/area/oita/)（大分・別府）
+- [宮崎県のオンライン塾・個別指導](https://kurodaschool.jp/area/miyazaki/)（宮崎・都城・延岡）
+- [鹿児島県のオンライン塾・個別指導](https://kurodaschool.jp/area/kagoshima/)（鹿児島・霧島・鹿屋）
+- [沖縄県のオンライン塾・個別指導](https://kurodaschool.jp/area/okinawa/)（那覇・浦添・沖縄市）

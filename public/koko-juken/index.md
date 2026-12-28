@@ -348,3 +348,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [とりあえず塾を探している人へ（45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/) ／ [全国47都道府県・地域別ガイド](https://kurodaschool.jp/area/)
 
 無理な勧誘はありません。現状の整理だけでも、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E9%AB%98%E6%A0%A1%E5%8F%97%E9%A8%93%E3%81%AE%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E9%AB%98%E6%A0%A1%E3%83%BB%E5%86%85%E7%94%B3%E3%82%84%E6%A8%A1%E8%A9%A6%E3%81%AE%E7%8A%B6%E6%B3%81%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%AB%98%E6%A0%A1%E5%8F%97%E9%A8%93%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/koko-juken/%EF%BC%BD)（45分無料面談・テキスト相談のみOK・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+## オンライン高校受験・定期テスト対策
+
+- [中学生の定期テスト対策オンライン塾](https://kurodaschool.jp/online-juku/teiki-test-chugaku/)
+- [部活と勉強を両立するオンライン塾](https://kurodaschool.jp/online-juku/bukatsu-ryoritsu/)

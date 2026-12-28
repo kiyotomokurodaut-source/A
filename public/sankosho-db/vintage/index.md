@@ -1,5 +1,5 @@
 ---
-title: "英文法・語法Vintageの使い方｜レベル・順番・失敗｜黒田塾"
+title: "英文法・語法Vintageの使い方｜レベル・順番・失敗【2027年度】"
 url: "https://kurodaschool.jp/sankosho-db/vintage/"
 description: "英文法・語法Vintage（いいずな書店）のレベル・対象・用途・併用・代替・順番・よくある失敗を整理。英語・文法語法で共通テスト〜難関私大水準を狙う人の判断材料と、黒田塾のオーダーメイド教材との位置づけを解説します。"
 updated: "2026-12-21"

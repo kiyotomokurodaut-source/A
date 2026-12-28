@@ -1,5 +1,5 @@
 ---
-title: "E判定からMARCH｜科目配分を絞って立て直す｜黒田塾"
+title: "E判定からMARCH｜科目配分を絞って立て直す｜黒田塾【2027年度】"
 url: "https://kurodaschool.jp/juku/gyakuten-march/"
 description: "MARCHの模試でE判定のとき、志望校・方式ごとの科目と配点を確認して立て直します。英語と選択科目の配分、過去問の解き直し、塾に任せる範囲を東大卒の塾長がまとめました。"
 updated: "2026-12-20"

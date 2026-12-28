@@ -64,3 +64,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [黒田塾の料金・コース一覧（入塾金0円）](https://kurodaschool.jp/pricing/)
 
 執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [編集方針](https://kurodaschool.jp/about/)
+
+## 他の国公立大学 2次試験対策
+
+- [横浜国立大学の2次試験対策](https://kurodaschool.jp/nijishiken/yokohama-kokuritsu/)
+- [千葉大学の2次試験対策](https://kurodaschool.jp/nijishiken/chiba/)
+- [東京外国語大学の2次試験対策](https://kurodaschool.jp/nijishiken/tufs/)

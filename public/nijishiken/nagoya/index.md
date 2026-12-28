@@ -69,3 +69,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [名古屋大学の日本史対策](https://kurodaschool.jp/specialty/nagoya-nihonshi/)
 - [名古屋大学の世界史対策](https://kurodaschool.jp/specialty/nagoya-sekaishi/)
 - [名古屋大学の地理対策](https://kurodaschool.jp/specialty/nagoya-chiri/)
+
+## 他の国公立大学 2次試験対策
+
+- [新潟大学の2次試験対策](https://kurodaschool.jp/nijishiken/niigata/)
+- [お茶の水女子大学の2次試験対策](https://kurodaschool.jp/nijishiken/ochanomizu/)
+- [九州大学の2次試験対策](https://kurodaschool.jp/nijishiken/kyushu/)

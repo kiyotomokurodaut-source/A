@@ -1,5 +1,5 @@
 ---
-title: "Focus Gold 数学の使い方｜レベル・順番・失敗｜黒田塾"
+title: "Focus Gold 数学の使い方｜レベル・順番・失敗【2027年度】"
 url: "https://kurodaschool.jp/sankosho-db/focus-gold/"
 description: "Focus Gold 数学（新興出版社啓林館）のレベル・対象・用途・併用・代替・順番・よくある失敗を整理。数学・網羅系で共通テスト〜難関大水準を狙う人の判断材料と、黒田塾のオーダーメイド教材との位置づけを解説します。"
 updated: "2026-12-27"

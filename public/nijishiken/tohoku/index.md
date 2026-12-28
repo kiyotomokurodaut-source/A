@@ -67,3 +67,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東北大学の国語対策](https://kurodaschool.jp/specialty/tohoku-kokugo/)
 - [東北大学の日本史対策](https://kurodaschool.jp/specialty/tohoku-nihonshi/)
 - [東北大学の世界史対策](https://kurodaschool.jp/specialty/tohoku-sekaishi/)
+
+## 他の国公立大学 2次試験対策
+
+- [東京科学大学の2次試験対策](https://kurodaschool.jp/nijishiken/tokyo-kagaku/)
+- [東京都立大学の2次試験対策](https://kurodaschool.jp/nijishiken/tokyo-toritsu/)
+- [東京大学の2次試験対策](https://kurodaschool.jp/nijishiken/todai/)

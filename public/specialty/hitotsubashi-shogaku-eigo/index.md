@@ -59,3 +59,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [黒田塾の料金・コース一覧（入塾金0円）](https://kurodaschool.jp/pricing/)
 
 執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール・指導方針](https://kurodaschool.jp/about/)
+
+## 関連する大学・学部別の対策ページ
+
+- [兵庫県立大学の英語対策](https://kurodaschool.jp/specialty/hyogo-kenritsu-eigo/)
+- [茨城大学の英語対策](https://kurodaschool.jp/specialty/ibaraki-eigo/)
+- [一橋経済学部の数学対策](https://kurodaschool.jp/specialty/hitotsubashi-keizai-sugaku/)

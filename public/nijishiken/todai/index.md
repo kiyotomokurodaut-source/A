@@ -76,3 +76,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東京 理科一類の数学対策](https://kurodaschool.jp/specialty/todai-ri1-sugaku/)
 - [東京 理科一類の英語対策](https://kurodaschool.jp/specialty/todai-ri1-eigo/)
 - [東京 理科二類の数学対策](https://kurodaschool.jp/specialty/todai-ri2-sugaku/)
+
+## 他の国公立大学 2次試験対策
+
+- [東北大学の2次試験対策](https://kurodaschool.jp/nijishiken/tohoku/)
+- [東京科学大学の2次試験対策](https://kurodaschool.jp/nijishiken/tokyo-kagaku/)
+- [信州大学の2次試験対策](https://kurodaschool.jp/nijishiken/shinshu/)

@@ -1,5 +1,5 @@
 ---
-title: "共通テスト公共・政治経済｜配点と計算・資料の攻略【2027年度】"
+title: "共通テスト公共・政治経済対策｜配点と計算・資料の攻略【2027】"
 url: "https://kurodaschool.jp/kyotsu/seikei/"
 description: "共通テスト公共・政治経済（60分100点・6大問）の対策を、公共25点・政治経済75点の配点、計算問題とグラフの処理、連動型設問の解き方、60分の時間配分まで整理します。"
 updated: "2026-12-20"
@@ -7,13 +7,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト公共・政治経済の対策は、政経75点の配点と計算問題から固める。
 
-
 ## 共通テスト 公共・政治・経済の無料演習PDF
 
 大問構成・配点の数値は令和8年度本試験を参考にしたものです。2027年度の個別配点や構成は固定されていません。 [大学入試センター公式資料](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)
 
-- [公共・政治・経済：独自模試（34ページ・無料PDF）](https://drive.google.com/file/d/1CERJ_3d86sX19N6eneCR836Pl87m42hO/view)
-- [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social)
+[公共・政治・経済：独自模試（34ページ・無料PDF）](https://drive.google.com/file/d/1CERJ_3d86sX19N6eneCR836Pl87m42hO/view) ／ [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social)
 
 黒田塾独自の教材です。大学入試センターの公式問題ではありません。登録・購入は不要です。
 
@@ -225,3 +223,7 @@ LINEで無料相談・登録1分
 試験当日（2027年1月16日・17日）の終了後、本枠および [2027年共通テスト速報・講評ページ](https://kurodaschool.jp/kyotsu/sokuho-2027/)にて難易度・出題傾向の変化を順次更新します。
 
 ※配点・出題構成は年度により変更される場合があります。最新の公式要項は [独立行政法人 大学入試センター公表資料](https://www.dnc.ac.jp/)で必ずご確認ください。
+
+## 関連する共通テスト対策
+
+- [共通テスト公共対策（倫理・政経比較）](https://kurodaschool.jp/kyotsu/kokyo/)

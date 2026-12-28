@@ -7,13 +7,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト情報Iの対策は、プログラミングとデータ分析の2大問から固める。
 
-
 ## 共通テスト 情報Ⅰの無料演習PDF
 
 令和8年度本試験の大問構成・配点を参考にした学習目安です。2027年度の大問構成や個別配点は確定していません。 [大学入試センター公式資料](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)
 
-- [情報Ⅰ：独自模試（32ページ・無料PDF）](https://drive.google.com/file/d/1PmhhqMZ2a7GyxDnJSoN7MNbCl-1QLkzl/view)
-- [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-information)
+[情報Ⅰ：独自模試（32ページ・無料PDF）](https://drive.google.com/file/d/1PmhhqMZ2a7GyxDnJSoN7MNbCl-1QLkzl/view) ／ [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-information)
 
 黒田塾オリジナル教材です。公式過去問ではありません。登録・購入は不要です。
 

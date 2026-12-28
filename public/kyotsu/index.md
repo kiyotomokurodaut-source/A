@@ -1,5 +1,5 @@
 ---
-title: "共通テスト科目別対策｜12科目の対策と時間配分｜黒田塾"
+title: "共通テスト科目別対策｜全28ページの配点・時間配分と攻略法【2027年度】｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu/"
 description: "共通テストの12科目（現代文・古文・漢文・日本史・世界史・地理・倫理・政経・数学・理科・英語・情報）の対策を科目別にまとめました。配点と時間配分の目安、演習の順番、直前期の確認までを黒田塾が整理します。"
 updated: "2026-12-27"
@@ -299,3 +299,7 @@ LINEで無料相談・登録1分
 [共通テスト英語（総合）](https://kurodaschool.jp/kyotsu/eigo/) [共通テスト英語リーディング](https://kurodaschool.jp/kyotsu/eigo-reading/) [共通テスト英語リスニング](https://kurodaschool.jp/kyotsu/eigo-listening/) [共通テスト数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) [共通テスト現代文](https://kurodaschool.jp/kyotsu/gendaibun/) [共通テスト古文](https://kurodaschool.jp/kyotsu/kobun/) [共通テスト漢文](https://kurodaschool.jp/kyotsu/kanbun/) [共通テスト日本史](https://kurodaschool.jp/kyotsu/nihonshi/) [共通テスト世界史](https://kurodaschool.jp/kyotsu/sekaishi/) [共通テスト地理](https://kurodaschool.jp/kyotsu/chiri/) [共通テスト現代社会・公共](https://kurodaschool.jp/kyotsu/gendai-shakai/) [共通テスト倫理（公共・倫理）](https://kurodaschool.jp/kyotsu/rinri/) [共通テスト政治経済（公共・政経）](https://kurodaschool.jp/kyotsu/seikei/) [共通テスト物理基礎](https://kurodaschool.jp/kyotsu/butsuri-kiso/) [共通テスト化学基礎](https://kurodaschool.jp/kyotsu/kagaku-kiso/) [共通テスト生物基礎](https://kurodaschool.jp/kyotsu/seibutsu-kiso/) [共通テスト地学基礎](https://kurodaschool.jp/kyotsu/chigaku-kiso/) [共通テスト物理](https://kurodaschool.jp/kyotsu/butsuri/) [共通テスト化学](https://kurodaschool.jp/kyotsu/kagaku/) [共通テスト生物](https://kurodaschool.jp/kyotsu/seibutsu/) [共通テスト地学](https://kurodaschool.jp/kyotsu/chigaku/) [共通テスト情報I](https://kurodaschool.jp/kyotsu/joho/) [共通テスト理科（科目選択ガイド）](https://kurodaschool.jp/kyotsu/rika/)
 
 特設ページ： [2027年共通テスト速報・講評（難易度・平均点予想と自己採点後の出願戦略）](https://kurodaschool.jp/kyotsu/sokuho-2027/)
+
+## 主要科目の個別対策ガイド（新課程2027年度対応）
+
+[共通テスト数学IA対策](https://kurodaschool.jp/kyotsu/suugaku-1a/) [共通テスト数学IIBC対策](https://kurodaschool.jp/kyotsu/suugaku-2bc/) [共通テスト国語対策（90分・全5題）](https://kurodaschool.jp/kyotsu/kokugo/) [共通テスト公共対策（倫理・政経比較）](https://kurodaschool.jp/kyotsu/kokyo/)

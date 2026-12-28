@@ -36,6 +36,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 計算結果は学習計画のたたき台であり、合否判定や合格保証ではありません。
 - 用語の意味は [受験用語辞典](https://kurodaschool.jp/terms/)、料金は [料金・プラン（正本）](https://kurodaschool.jp/pricing/)で確認してください。
 - [**2次試験 逆転必要点シミュレーター【2027年度】**](https://kurodaschool.jp/tools/nijishiken-gyakuten/)：共通テスト得点率から2次試験の必要得点・必要得点率を自動計算
+- [**英検CSEスコア 早慶・MARCH・関関同立 利用チェッカー【2027年度】**](https://kurodaschool.jp/tools/eiken-kyotsu-checker/)：CSEスコアから英語免除・満点換算・加点の対象大学を自動判定
 
 医学部志望の方へ：黒田塾では医学部対策も可能ですが、二次試験の理科は除きます。科目の組み立ては志望校の要項で確認したうえでご相談ください。
 

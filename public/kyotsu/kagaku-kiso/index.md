@@ -1,5 +1,5 @@
 ---
-title: "共通テスト化学基礎｜中和滴定と酸化還元の計算の型【2027】"
+title: "共通テスト化学基礎対策｜中和滴定と酸化還元の計算の型【2027】"
 url: "https://kurodaschool.jp/kyotsu/kagaku-kiso/"
 description: "共通テスト化学基礎（50点・演習目安30分）の対策ガイド。つまずきやすいモル計算・中和滴定・酸化還元反応の整理法と、短期間で8割超を狙う演習ルートを黒田塾が解説します。"
 updated: "2026-12-27"
@@ -7,13 +7,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト化学基礎対策｜物質量（モル）・中和滴定・酸化還元で高得点を取る手順
 
-
 ## 共通テスト 化学基礎の無料演習PDF
 
 令和9年度共通テストでは、理科基礎4範囲から2つを選択し、合計60分・100点で解答します。各範囲50点で、解く順序と時間配分は自由です。このページの30分は1範囲の演習目安です。 [大学入試センター公式資料](https://www.dnc.ac.jp/kyotsu/faq.html)
 
-- [化学基礎：独自模試（14ページ・無料PDF）](https://drive.google.com/file/d/1hqm0LhNrwpddUfgSMZs9jgLO5ud4G7EI/view)
-- [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-science)
+[化学基礎：独自模試（14ページ・無料PDF）](https://drive.google.com/file/d/1hqm0LhNrwpddUfgSMZs9jgLO5ud4G7EI/view) ／ [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-science)
 
 黒田塾オリジナル教材です。公式過去問ではありません。登録・購入は不要です。
 

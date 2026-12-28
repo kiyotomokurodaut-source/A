@@ -68,7 +68,7 @@ KURODA SCHOOL / FREE MATERIALS
 
 1. 小学国語 学び直し大全／中学国語 学び直し大全（読む力の土台）
 2. 中学英語 学び直し全範囲（高校英語への橋渡しに「中学英語総点検」）
-3. 数学の学び直し 中学数学から数学Ⅲ・Cまで：[数学を、もう一度。（325ページ・無料PDF）](https://drive.google.com/file/d/1D8P5kX3_1btWf4-95gxC_qYCtf7BYIGQ/view)
+3. 数学の学び直し 中学数学から数学Ⅲ・Cまで： [数学を、もう一度。（325ページ・無料PDF）](https://drive.google.com/file/d/1D8P5kX3_1btWf4-95gxC_qYCtf7BYIGQ/view)
 4. 中学理科 学び直し徹底講義／中学社会 学び直し大全
 5. 仕上げに「英語学び直し診断（ER02 あなたはどこから戻る）」で現在地を再確認
 
@@ -280,7 +280,7 @@ LINEで無料相談・登録1分
 
 ## 大学別数学の無料教材5冊（2026年12月28日追加）
 
-独自記述演習47頁。各4大問、解答解説・自己採点基準付き。大学公式過去問ではありません。登録不要。
+独自記述演習47頁。各4大問、解答解説・自己採点基準付きです。大学公式の過去問ではありません。登録不要で閲覧できます。
 
 - [金沢大学前期理系 数学（10頁）](https://drive.google.com/file/d/1MXSkVnuqQZjJHh3txF1j_2QmPhd_uww5/view)
 - [熊本大学医学部医学科・数学③ 数学（10頁）](https://drive.google.com/file/d/1VUgftBcaiZmPJqIuSgOysTWAaTFzRMPN/view)

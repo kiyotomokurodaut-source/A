@@ -68,3 +68,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [北海道大学の日本史対策](https://kurodaschool.jp/specialty/hokudai-nihonshi/)
 - [北海道大学の世界史対策](https://kurodaschool.jp/specialty/hokudai-sekaishi/)
 - [北海道大学の地理対策](https://kurodaschool.jp/specialty/hokudai-chiri/)
+
+## 他の国公立大学 2次試験対策
+
+- [金沢大学の2次試験対策](https://kurodaschool.jp/nijishiken/kanazawa/)
+- [神戸大学の2次試験対策](https://kurodaschool.jp/nijishiken/kobe/)
+- [一橋大学の2次試験対策](https://kurodaschool.jp/nijishiken/hitotsubashi/)

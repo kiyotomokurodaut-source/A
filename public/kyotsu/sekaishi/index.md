@@ -1,5 +1,5 @@
 ---
-title: "共通テスト世界史｜地域別配点から解く順番を決める【2027年度】"
+title: "共通テスト世界史対策｜地域別配点から解く順番を決める【2027年度】"
 url: "https://kurodaschool.jp/kyotsu/sekaishi/"
 description: "共通テスト世界史探究（60分100点（令和8年度は5大問））の対策を、歴史総合25点を含む配点、資料問題の内訳、地図・統計・図版の読み方、60分の時間配分まで整理します。"
 updated: "2026-12-20"
@@ -7,13 +7,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト世界史の対策は、歴史総合と資料問題を配点どおりに取る。
 
-
 ## 共通テスト 歴史総合・世界史探究の無料演習PDF
 
 大問構成・配点の数値は令和8年度本試験を参考にしたものです。2027年度の個別配点や構成は固定されていません。 [大学入試センター公式資料](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)
 
-- [歴史総合・世界史探究：独自模試（38ページ・無料PDF）](https://drive.google.com/file/d/1zO9pNHENek4uDmlIYbLkugEyeqcDwN6j/view)
-- [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social)
+[歴史総合・世界史探究：独自模試（38ページ・無料PDF）](https://drive.google.com/file/d/1zO9pNHENek4uDmlIYbLkugEyeqcDwN6j/view) ／ [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social)
 
 黒田塾独自の教材です。大学入試センターの公式問題ではありません。登録・購入は不要です。
 

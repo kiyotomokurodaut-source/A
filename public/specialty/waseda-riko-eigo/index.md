@@ -59,3 +59,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [黒田塾の料金・コース一覧（入塾金0円）](https://kurodaschool.jp/pricing/)
 
 執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール・指導方針](https://kurodaschool.jp/about/)
+
+## 関連する大学・学部別の対策ページ
+
+- [早稲田基幹・創造・先進理工学部の数学対策](https://kurodaschool.jp/specialty/waseda-riko-sugaku/)
+- [早稲田政治経済学部の総合問題対策](https://kurodaschool.jp/specialty/waseda-seikei-sogomondai/)
+- [早稲田人間科学部の数学対策](https://kurodaschool.jp/specialty/waseda-ningen-sugaku/)

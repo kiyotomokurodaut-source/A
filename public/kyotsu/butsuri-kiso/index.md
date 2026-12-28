@@ -1,5 +1,5 @@
 ---
-title: "共通テスト物理基礎｜4分野の配点から捨て問を決める【2027年度】"
+title: "共通テスト物理基礎対策｜4分野の配点から捨て問を決める【2027年度】"
 url: "https://kurodaschool.jp/kyotsu/butsuri-kiso/"
 description: "共通テスト物理基礎（50点・演習目安30分）の対策ガイド。文系受験生でも高得点が狙える力学・波・電気の公式整理、実験グラフの読み方、過去問演習の進め方を黒田塾が解説します。"
 updated: "2026-12-27"
@@ -7,13 +7,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト物理基礎対策｜力学・熱・波・電気の公式理解とグラフ読解で満点を狙う
 
-
 ## 共通テスト 物理基礎の無料演習PDF
 
 令和9年度共通テストでは、理科基礎4範囲から2つを選択し、合計60分・100点で解答します。各範囲50点で、解く順序と時間配分は自由です。このページの30分は1範囲の演習目安です。 [大学入試センター公式資料](https://www.dnc.ac.jp/kyotsu/faq.html)
 
-- [物理基礎：独自模試（14ページ・無料PDF）](https://drive.google.com/file/d/1D2oRe3HWq-2gN0Ayg_lJ-N8CP4wy1uju/view)
-- [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-science)
+[物理基礎：独自模試（14ページ・無料PDF）](https://drive.google.com/file/d/1D2oRe3HWq-2gN0Ayg_lJ-N8CP4wy1uju/view) ／ [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-science)
 
 黒田塾オリジナル教材です。公式過去問ではありません。登録・購入は不要です。
 

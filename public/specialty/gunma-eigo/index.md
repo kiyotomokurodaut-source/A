@@ -51,3 +51,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 群馬大学の志望学部の配点と現在の模試結果をもとに、東大教育学部卒の代表・黒田清友が1対1で対策方針を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E7%BE%A4%E9%A6%AC%E5%A4%A7%E5%AD%A6%E3%81%AE%E8%8B%B1%E8%AA%9E%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E7%BE%A4%E9%A6%AC%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E6%96%B9%E9%87%9D%E3%81%A8%E5%8B%89%E5%BC%B7%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 関連する大学・学部別の対策ページ
+
+- [浜松医科大学 医学部対策](https://kurodaschool.jp/specialty/hamamatsu-ika-igaku/)
+- [一橋経済学部の数学対策](https://kurodaschool.jp/specialty/hitotsubashi-keizai-sugaku/)
+- [岐阜大学の英語対策](https://kurodaschool.jp/specialty/gifu-eigo/)

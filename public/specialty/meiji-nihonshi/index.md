@@ -46,3 +46,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [明治大学入試対策トップ](https://kurodaschool.jp/specialty/meiji/) ／ [MARCH合格コース](https://kurodaschool.jp/online-juku/march/) ／ [志望校別参考書ルート（24分野）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) ／ [勉強計画表自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/) ／ [共通テスト平均点比較](https://kurodaschool.jp/data/kyotsu-heikinten/) ／ [共通テスト全12科目](https://kurodaschool.jp/kyotsu/) ／ [とりあえず塾を探している人へ](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 過去問の添削や学部別の優先順位は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6%E3%81%AE%E6%97%A5%E6%9C%AC%E5%8F%B2%E5%AF%BE%E7%AD%96%EF%BD%9C%E5%AD%A6%E9%83%A8%E5%88%A5%E3%81%AE%E5%87%BA%E9%A1%8C%E5%82%BE%E5%90%91%E3%81%A8%E5%8F%B2%E6%96%99%E3%83%BB%E8%A8%98%E8%BF%B0%E7%94%A8%E8%AA%9E%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%92%E6%96%B9%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%81%A8%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%83%BB%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%81%AE%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/meiji-nihonshi/%EF%BC%BD)（相談だけでも歓迎・無理な勧誘なし・原則24時間以内に代表の黒田が直接返信）。
+
+## 関連する大学・学部別の対策ページ
+
+- [明治 理工学部の数学対策](https://kurodaschool.jp/specialty/meiji-riko-sugaku/)
+- [明治政治経済学部の英語対策](https://kurodaschool.jp/specialty/meiji-seikei-eigo/)
+- [明治経営学部の英語対策](https://kurodaschool.jp/specialty/meiji-keiei-eigo/)

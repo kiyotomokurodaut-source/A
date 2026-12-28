@@ -1,5 +1,5 @@
 ---
-title: "共通テスト生物基礎｜実験考察とグラフの読み方【2027年度】"
+title: "共通テスト生物基礎対策｜実験考察とグラフの読み方【2027年度】"
 url: "https://kurodaschool.jp/kyotsu/seibutsu-kiso/"
 description: "共通テスト生物基礎（50点・演習目安30分）の対策ガイド。計算負担が少なく文系受験生に人気の生物基礎で、用語暗記から実験考察・グラフ読解まで8割〜満点を狙う手順を解説します。"
 updated: "2026-12-27"
@@ -7,13 +7,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 共通テスト生物基礎対策｜体内環境・免疫・生態系と実験考察問題の攻略法
 
-
 ## 共通テスト 生物基礎の無料演習PDF
 
 令和9年度共通テストでは、理科基礎4範囲から2つを選択し、合計60分・100点で解答します。各範囲50点で、解く順序と時間配分は自由です。このページの30分は1範囲の演習目安です。 [大学入試センター公式資料](https://www.dnc.ac.jp/kyotsu/faq.html)
 
-- [生物基礎：独自模試（15ページ・無料PDF）](https://drive.google.com/file/d/19hu6oZOpbFoTKCBxRBGu4sC9wvqYLsrI/view)
-- [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-science)
+[生物基礎：独自模試（15ページ・無料PDF）](https://drive.google.com/file/d/19hu6oZOpbFoTKCBxRBGu4sC9wvqYLsrI/view) ／ [関連教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-science)
 
 黒田塾オリジナル教材です。公式過去問ではありません。登録・購入は不要です。
 

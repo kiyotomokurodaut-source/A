@@ -72,3 +72,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 科目別の詳細対策（学部特化）
 
 - [大阪 外国語学部の英語対策](https://kurodaschool.jp/specialty/osaka-gaigo-eigo/)
+
+## 他の国公立大学 2次試験対策
+
+- [信州大学の2次試験対策](https://kurodaschool.jp/nijishiken/shinshu/)
+- [東京大学の2次試験対策](https://kurodaschool.jp/nijishiken/todai/)
+- [大阪公立大学の2次試験対策](https://kurodaschool.jp/nijishiken/osaka-koritsu/)
