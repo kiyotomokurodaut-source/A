@@ -43,3 +43,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C2027%E5%B9%B4%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E9%80%9F%E5%A0%B1%E3%83%BB%E8%AC%9B%E8%A9%95%E3%80%8D%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E8%87%AA%E5%B7%B1%E6%8E%A1%E7%82%B9%E5%BE%8C%E3%81%AE%E5%87%BA%E9%A1%98%E3%83%BB2%E6%AC%A1%E8%A9%A6%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
 **自己採点後すぐ使える無料ツール：** [2次試験 逆転必要点シミュレーター](https://kurodaschool.jp/tools/nijishiken-gyakuten/)（東大・京大・旧帝大・筑波・千葉・横国ほか対応）
+
+## 自己採点後にすぐ確認すべき出願・2次切替ガイド
+
+- [バンザイシステム・共通テストリサーチの正しい見方【2027】](https://kurodaschool.jp/kyotsu/banzai-research-hikaku/)
+- [共通テスト失敗・D/E判定から2次試験で逆転する戦略](https://kurodaschool.jp/nijishiken/kyotsu-shippai-gyakuten/)
+- [国公立後期・中期日程の戦略と穴場学部の見極め方](https://kurodaschool.jp/nijishiken/koki-chuki-senryaku/)
+- [私立大学・共通テスト利用後期の出願戦略](https://kurodaschool.jp/kyotsu/shiritsu-koki-riyo/)
+
+前日・当日確認： [共通テスト持ち物チェックリスト｜受験票・時計・服装の注意点](https://kurodaschool.jp/kyotsu/mochimono-checklist/)

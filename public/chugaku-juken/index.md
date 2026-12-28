@@ -389,3 +389,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [中高一貫校の内部進学・定期テスト対策](https://kurodaschool.jp/online-juku/chuko-ikkan/)
 - [家だと勉強しない子向けの学習管理](https://kurodaschool.jp/online-juku/sabori-kanri/)
+
+塾選び比較： [中学受験の塾おすすめ比較｜大手集団と個別・オンライン併用の選び方](https://kurodaschool.jp/juku/chugaku-juken-osusume/)

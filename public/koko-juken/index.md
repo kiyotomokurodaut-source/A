@@ -353,3 +353,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [中学生の定期テスト対策オンライン塾](https://kurodaschool.jp/online-juku/teiki-test-chugaku/)
 - [部活と勉強を両立するオンライン塾](https://kurodaschool.jp/online-juku/bukatsu-ryoritsu/)
+
+## 新学年別の中学生・高校受験準備ガイド
+
+- [新中1の塾はいつから？英語・数学の先取り準備](https://kurodaschool.jp/online-juku/shin-chu1-junbi/)
+- [新中2の中だるみ対策と内申点アップの勉強法](https://kurodaschool.jp/online-juku/shin-chu2-benkyo/)
+- [新中3の高校受験塾はいつから？年間学習計画](https://kurodaschool.jp/online-juku/shin-chu3-juken/)
+
+塾選び比較： [高校受験の塾おすすめ比較｜集団・個別・オンラインの選び方【2027】](https://kurodaschool.jp/juku/koko-juken-osusume/)

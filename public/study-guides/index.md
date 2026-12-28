@@ -956,3 +956,36 @@ LINEで無料相談・登録1分
 - [定時制高校という選択肢](https://kurodaschool.jp/study-guides/futoko-teijisei-koukou/)
 
 制度の扱いは学校・自治体により異なるため、各ページでは確認先まで含めて整理しています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。公式LINEで相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。小中高生の無料面談は、保護者の同席をお願いしています。
+
+## 王道の勉強法・集中力・過去問活用ガイド
+
+- [効率的な暗記のやり方｜忘却曲線に逆らわない記憶定着7つの型](https://kurodaschool.jp/study-guides/anki-koritsu-hoho/)
+- [過去問のやり方・復習法｜解きっぱなしを防ぎ合格点へ伸ばす手順](https://kurodaschool.jp/study-guides/kakomon-yarikata-fukushuu/)
+- [復習のベストなタイミングとやり方｜1日後・1週間後・1か月後の法則](https://kurodaschool.jp/study-guides/fukushuu-timing-hoho/)
+- [勉強の集中力を上げる方法｜スマホ・環境・時間区切りの実践術](https://kurodaschool.jp/study-guides/shuchuryoku-ageru-benkyo/)
+- [勉強中の眠気対策｜今すぐ効くリセット法と夜の睡眠リズム設計](https://kurodaschool.jp/study-guides/benkyo-nemuke-taisaku/)
+- [テスト前日・一夜漬けの現実的な乗り切り方と次回への立て直し術](https://kurodaschool.jp/study-guides/ichiyazuke-test-zenjitsu/)
+- [ポモドーロ勉強法のやり方｜25分集中＋5分休憩を受験勉強に活かすコツ](https://kurodaschool.jp/study-guides/pomodoro-benkyoho/)
+- [勉強のやる気が出ないときの対処法｜5分ルールで机に向かう仕組み化](https://kurodaschool.jp/study-guides/benkyo-yaruki-denai/)
+
+## 科目別トレーニング・スランプ脱出・内申対策ガイド
+
+- [英語音読の効果と正しいやり方｜速読力とリスニングを同時に伸ばす](https://kurodaschool.jp/study-guides/eigo-ondoku-koka/)
+- [シャドーイングの正しいやり方｜共通テスト・難関大リスニング攻略](https://kurodaschool.jp/study-guides/shadowing-eigo-benkyoho/)
+- [数学のケアレスミスをなくす方法｜計算・符号・条件見落とし防止](https://kurodaschool.jp/study-guides/sugaku-careless-miss/)
+- [赤本はいつから買う・解くべき？学年別の開始時期と使い方](https://kurodaschool.jp/study-guides/akahon-itsukara-tsukaikata/)
+- [参考書は何冊やるべき？1科目ごとの適正冊数と順番](https://kurodaschool.jp/study-guides/sankosho-nansatsu-erabikata/)
+- [スマホ依存で勉強できないときの対策｜制限ルールと脱却ステップ](https://kurodaschool.jp/study-guides/smartphone-izon-benkyo/)
+- [勉強のスランプから抜け出す方法｜停滞期の原因と対処](https://kurodaschool.jp/study-guides/benkyo-slump-dakkyaku/)
+- [内申点の上げ方と定期テスト90点以上の取り方](https://kurodaschool.jp/study-guides/naishinten-agekata-teikitest/)
+
+## 英文解釈・英文法・記述数学・古漢・時間配分の決定版ガイド
+
+- [英文解釈の勉強法｜精読力を上げて長文がスラスラ読める手順](https://kurodaschool.jp/study-guides/eibun-kaishaku-benkyoho/)
+- [英文法の勉強法｜丸暗記せず問題演習・長文読解に活かすコツ](https://kurodaschool.jp/study-guides/eibunpo-benkyoho/)
+- [共通テストで時間が足りない原因と科目別の時短対策【2027】](https://kurodaschool.jp/study-guides/kyotsu-jikan-tarinai/)
+- [数学の記述答案の書き方｜減点されず部分点を拾い切る構成術](https://kurodaschool.jp/study-guides/sugaku-kijutsu-kakikata/)
+- [古文読解のコツ｜主語特定と敬語・接続助詞の読み方手順](https://kurodaschool.jp/study-guides/kobun-dokkai-shugo/)
+- [漢文の句法・白文の覚え方｜短期間で8割取る優先順位](https://kurodaschool.jp/study-guides/kanbun-kuho-oboekata/)
+
+最新ガイド： [東大二次残り1か月戦略](https://kurodaschool.jp/study-guides/todai-niji-1kagetsu/) ｜ [英検準1級の大学入試優遇](https://kurodaschool.jp/study-guides/eiken-jun1-daigaku-riyo/) ｜ [浪人生の1日スケジュール](https://kurodaschool.jp/study-guides/ronin-seikatsu-schedule/) ｜ [オンライン個別指導の選び方7項目](https://kurodaschool.jp/study-guides/kobetsu-shido-hikaku-check/)

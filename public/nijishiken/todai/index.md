@@ -82,3 +82,22 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東北大学の2次試験対策](https://kurodaschool.jp/nijishiken/tohoku/)
 - [東京科学大学の2次試験対策](https://kurodaschool.jp/nijishiken/tokyo-kagaku/)
 - [信州大学の2次試験対策](https://kurodaschool.jp/nijishiken/shinshu/)
+
+## 東大受験 科類別・データ・勉強法完全ガイド
+
+- [東大合格に必要な勉強時間は？高1〜高3別の1日スケジュール](https://kurodaschool.jp/study-guides/todai-benkyo-jikan/)
+- [東大の合格最低点と目標点配分｜文一〜理三の最新傾向【2027】](https://kurodaschool.jp/study-guides/todai-goukaku-saiteiten/)
+- [東大の25カ年・過去問の使い方｜いつから何年分解くべきか](https://kurodaschool.jp/study-guides/todai-25kanen-tsukaikata/)
+- [東大文科一類（文一）の対策・配点・目標点と勉強法](https://kurodaschool.jp/specialty/todai-bun1-taisaku/)
+- [東大文科二類（文二）の対策・配点・目標点と勉強法](https://kurodaschool.jp/specialty/todai-bun2-taisaku/)
+- [東大文科三類（文三）の対策・配点・目標点と勉強法](https://kurodaschool.jp/specialty/todai-bun3-taisaku/)
+- [東大理科一類（理一）の対策・配点・目標点と勉強法](https://kurodaschool.jp/specialty/todai-ri1-taisaku/)
+- [東大理科二類（理二）の対策・配点・目標点と勉強法](https://kurodaschool.jp/specialty/todai-ri2-taisaku/)
+
+## 東大受験 模試・地方公立・推薦・進振り・理三ガイド
+
+- [東大冠模試（東大オープン・東大実戦）の受け方と復習法](https://kurodaschool.jp/study-guides/todai-kanmuri-moshi/)
+- [地方公立高校から東大現役合格する戦略と学習計画](https://kurodaschool.jp/study-guides/todai-chihou-kouritsu/)
+- [東大の進学選択（進振り）とは？文一〜理三の選び方と底点](https://kurodaschool.jp/study-guides/todai-shinfuri-kiso/)
+- [東大推薦入試（学校推薦型選抜）の対策・書類・面接攻略](https://kurodaschool.jp/specialty/todai-suisen-nyushi/)
+- [東大理科三類（理三）の対策・配点・目標点と勉強法](https://kurodaschool.jp/specialty/todai-ri3-taisaku/)

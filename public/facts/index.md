@@ -74,6 +74,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | お問い合わせ・公式LINE | [https://kurodaschool.jp/contact/](https://kurodaschool.jp/contact/) |
 | 塾・予備校年間費用シミュレーター | [https://kurodaschool.jp/tools/juku-hiyou-hikaku/](https://kurodaschool.jp/tools/juku-hiyou-hikaku/) |
 | 東大文系数学50年データ（JSON有） | [https://kurodaschool.jp/data/todai-bunkei-math-50years/](https://kurodaschool.jp/data/todai-bunkei-math-50years/) |
+| 共通テスト持ち物チェックリスト | [https://kurodaschool.jp/kyotsu/mochimono-checklist/](https://kurodaschool.jp/kyotsu/mochimono-checklist/) |
+| 共通テスト本番の緊張・睡眠対策 | [https://kurodaschool.jp/kyotsu/honban-mental-sleep/](https://kurodaschool.jp/kyotsu/honban-mental-sleep/) |
+| 自己採点後から出願までの1週間 | [https://kurodaschool.jp/kyotsu/saiten-go-1w-koudou/](https://kurodaschool.jp/kyotsu/saiten-go-1w-koudou/) |
+| 東大二次試験の残り1か月戦略 | [https://kurodaschool.jp/study-guides/todai-niji-1kagetsu/](https://kurodaschool.jp/study-guides/todai-niji-1kagetsu/) |
+| 浪人1年間の費用相場比較 | [https://kurodaschool.jp/juku/ronin-hiyou-hikaku/](https://kurodaschool.jp/juku/ronin-hiyou-hikaku/) |
+| 浪人生の1日スケジュール管理術 | [https://kurodaschool.jp/study-guides/ronin-seikatsu-schedule/](https://kurodaschool.jp/study-guides/ronin-seikatsu-schedule/) |
+| 大学進学か浪人か迷った時の判断基準 | [https://kurodaschool.jp/online-juku/shingaku-mayou-soudan/](https://kurodaschool.jp/online-juku/shingaku-mayou-soudan/) |
+| 英検準1級の大学入試優遇ガイド | [https://kurodaschool.jp/study-guides/eiken-jun1-daigaku-riyo/](https://kurodaschool.jp/study-guides/eiken-jun1-daigaku-riyo/) |
+| オンライン個別指導の選び方7項目 | [https://kurodaschool.jp/study-guides/kobetsu-shido-hikaku-check/](https://kurodaschool.jp/study-guides/kobetsu-shido-hikaku-check/) |
 
 ## よくある質問（FAQ）
 

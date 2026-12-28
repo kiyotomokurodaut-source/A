@@ -56,3 +56,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [神田外語大学対策（英語重視・英検利用）](https://kurodaschool.jp/specialty/kanda-gaigo-daigaku/)
 - [武庫川女子大学対策（公募推薦・一般選抜）](https://kurodaschool.jp/specialty/mukogawa-joshi-daigaku/)
 - [同志社女子大学対策（英語・国語対策）](https://kurodaschool.jp/specialty/doshisha-joshi-daigaku/)
+
+あわせて確認： [不登校・通信制高校からの大学進学ガイド（学習計画・基礎固め）](https://kurodaschool.jp/online-juku/futoko-tsushin-daigaku/)

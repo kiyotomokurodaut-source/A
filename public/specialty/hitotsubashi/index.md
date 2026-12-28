@@ -1,7 +1,7 @@
 ---
 title: "一橋大学の入試対策｜2次試験対策・一橋数学の整数問題と記述のコツ｜黒田塾"
 url: "https://kurodaschool.jp/specialty/hitotsubashi/"
-description: "一橋大の数学で整数解を漏れなく調べる手順を、経済学部志望者向けの例題で解説。因数分解の後に負の約数を調べる理由と検算方法が分かります。東大教育学部卒の代表・黒田清友が学習計画から個別指導・添削まで一貫担当。入塾金0円・全国オンライン対応・45分無料相談あり。"
+description: "一橋大の数学で整数解を漏れなく調べる手順を、経済学部志望者向けの例題で解説。因数分解の後に負の約数を調べる理由と検算方法が分かります。"
 updated: "2026-12-27"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -15,7 +15,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [一橋大学・地歴記述演習（無料PDF）](https://drive.google.com/file/d/1SIZVmeyFNfwjRmDY5COLzyqnbOlkpWa6/view)
 
-黒田塾の独自・非公式の校訂試読版です。本番問題の転載ではなく、通し模試や得点の保証ではありません。[教材の詳細・無料一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#hitotsubashi)。PDF閲覧に相談やLINE登録は不要です。
+黒田塾の独自・非公式の校訂試読版です。本番問題の転載ではなく、通し模試や得点の保証ではありません。 [教材の詳細・無料一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#hitotsubashi)。PDF閲覧に相談やLINE登録は不要です。
 
 ## 一橋数学の整数問題で、正の整数解を漏らさず求める
 

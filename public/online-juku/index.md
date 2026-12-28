@@ -486,3 +486,16 @@ LINEで無料相談・登録1分
 - [偏差値40・45から逆転合格する勉強法とオンライン塾選び](https://kurodaschool.jp/online-juku/gyakuten-goukaku/)
 - [宅浪で失敗しない学習管理・オンライン塾の活用法](https://kurodaschool.jp/online-juku/takuro-kanri/)
 - [総合型選抜・小論文対策のオンライン個別指導](https://kurodaschool.jp/online-juku/sogogata-shoronbun/)
+
+## 新学年別（新中1〜新高3）の塾選び・先取り勉強法
+
+- [新中1の塾はいつから？入学前の英語・数学先取りと定期テスト準備](https://kurodaschool.jp/online-juku/shin-chu1-junbi/)
+- [新中2の中だるみ対策｜内申点と定期テストを上げる勉強法](https://kurodaschool.jp/online-juku/shin-chu2-benkyo/)
+- [新中3の高校受験塾はいつから？内申UPと合格の年間計画](https://kurodaschool.jp/online-juku/shin-chu3-juken/)
+- [新高1の予習・塾はいつから？深海魚にならない英語・数学対策](https://kurodaschool.jp/online-juku/shin-ko1-shinkaigyo/)
+- [新高2の大学受験勉強はいつから？部活両立で差をつける科目順](https://kurodaschool.jp/online-juku/shin-ko2-juken/)
+- [新高3の大学受験は何から始める？志望校別ロードマップ](https://kurodaschool.jp/online-juku/shin-ko3-start/)
+
+あわせて読む： [不登校・通信制高校から大学受験するロードマップと塾選び](https://kurodaschool.jp/online-juku/futoko-tsushin-daigaku/)
+
+あわせて確認： [大学進学か浪人か迷った時の判断基準](https://kurodaschool.jp/online-juku/shingaku-mayou-soudan/) ｜ [浪人生の1日スケジュール管理術](https://kurodaschool.jp/study-guides/ronin-seikatsu-schedule/)

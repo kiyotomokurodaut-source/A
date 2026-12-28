@@ -474,3 +474,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E5%A1%BE%E9%81%B8%E3%81%B3%E3%80%80%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%AE%E9%85%8D%E7%82%B9%E3%81%8B%E3%82%89%E5%8F%97%E8%AC%9B%E7%A7%91%E7%9B%AE%E3%82%92%E6%B1%BA%E3%82%81%E3%82%8B%E6%96%B9%E6%B3%95%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 新学年別の大学受験スタートガイド
+
+- [新高1で深海魚にならない予習と塾選び](https://kurodaschool.jp/online-juku/shin-ko1-shinkaigyo/)
+- [新高2の受験勉強はいつから？部活両立の優先順](https://kurodaschool.jp/online-juku/shin-ko2-juken/)
+- [新高3の受験勉強は何から始める？年間計画](https://kurodaschool.jp/online-juku/shin-ko3-start/)
+
+年間計画： [大学受験の年間スケジュール｜出願・共通テスト・2次試験の日程表【2027】](https://kurodaschool.jp/daigaku-juken/nenkan-schedule-2027/)

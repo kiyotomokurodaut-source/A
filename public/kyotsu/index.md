@@ -303,3 +303,17 @@ LINEで無料相談・登録1分
 ## 主要科目の個別対策ガイド（新課程2027年度対応）
 
 [共通テスト数学IA対策](https://kurodaschool.jp/kyotsu/suugaku-1a/) [共通テスト数学IIBC対策](https://kurodaschool.jp/kyotsu/suugaku-2bc/) [共通テスト国語対策（90分・全5題）](https://kurodaschool.jp/kyotsu/kokugo/) [共通テスト公共対策（倫理・政経比較）](https://kurodaschool.jp/kyotsu/kokyo/)
+
+## 共通テスト後（自己採点・出願・後期利用）の戦略ガイド
+
+- [共通テストリサーチ・バンザイシステムの見方と出願判断【2027】](https://kurodaschool.jp/kyotsu/banzai-research-hikaku/)
+- [私立大学・共通テスト利用後期の出願戦略とボーダーの読み方【2027】](https://kurodaschool.jp/kyotsu/shiritsu-koki-riyo/)
+- [共通テスト失敗・D/E判定から2次試験で逆転できる大学と戦略【2027】](https://kurodaschool.jp/nijishiken/kyotsu-shippai-gyakuten/)
+
+直前対策： [共通テストで時間が足りない原因と科目別の時短対策【2027】](https://kurodaschool.jp/study-guides/kyotsu-jikan-tarinai/)
+
+当日チェック： [共通テスト持ち物チェックリスト｜服装・時計・忘れ物対処【2027】](https://kurodaschool.jp/kyotsu/mochimono-checklist/)
+
+年間計画： [2027年度 大学受験の年間スケジュール｜高3・浪人の月別計画](https://kurodaschool.jp/daigaku-juken/nenkan-schedule-2027/)
+
+直前・自己採点後： [共通テスト本番の緊張・睡眠対策](https://kurodaschool.jp/kyotsu/honban-mental-sleep/) ｜ [自己採点後から出願までの1週間行動計画](https://kurodaschool.jp/kyotsu/saiten-go-1w-koudou/)

@@ -847,3 +847,21 @@ LINEで無料相談・登録1分
 - [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [とりあえず塾を探している人へ（45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 現状の整理や学習計画の相談は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A1%BE%E3%81%AB%E5%85%A5%E3%82%8B%E3%81%B9%E3%81%8D%E3%81%8B%E8%BF%B7%E3%81%A3%E3%81%9F%E3%82%89%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/juku/%EF%BC%BD)（相談だけでも歓迎・テキストのみ可・原則24時間以内に代表の黒田が直接返信）からどうぞ。
+
+## 後悔しない塾選び・比較ガイド【2027】
+
+- [高校受験の塾おすすめ比較｜集団・個別・オンラインの選び方](https://kurodaschool.jp/juku/koko-juken-osusume/)
+- [中学受験の塾おすすめ比較｜大手集団と個別・オンライン併用](https://kurodaschool.jp/juku/chugaku-juken-osusume/)
+- [転塾・塾を変えたいときの判断基準と失敗しない切り替えタイミング](https://kurodaschool.jp/juku/tenjuku-timing-erabikata/)
+- [個人塾と大手塾はどっちがいい？費用・面倒見・合格実績の徹底比較](https://kurodaschool.jp/juku/kojin-juku-vs-ote/)
+- [家庭教師とオンライン塾の違いは？料金・指導品質の比較](https://kurodaschool.jp/juku/kateikyoshi-vs-online-juku/)
+
+## 塾の費用相場・指導形式・体験授業チェックガイド
+
+- [中学生の塾費用・月謝の相場は？年間総額と抑えるコツ](https://kurodaschool.jp/juku/chugakusei-juku-hiyou/)
+- [高校生の塾・予備校費用の相場は？高1〜高3の年間総額](https://kurodaschool.jp/juku/kokosei-juku-hiyou/)
+- [個別指導は1対1と1対2どっちがいい？料金と指導密度を比較](https://kurodaschool.jp/juku/kobetsu-1tai1-vs-1tai2/)
+- [学習管理型塾（コーチング塾）とは？向いている子と選び方](https://kurodaschool.jp/juku/gakushu-kanri-gata-juku/)
+- [塾の体験授業・無料面談で確認すべき7つのチェックリスト](https://kurodaschool.jp/juku/taiken-jugyo-checklist/)
+
+費用・選び方： [浪人1年間の費用相場比較](https://kurodaschool.jp/juku/ronin-hiyou-hikaku/) ｜ [オンライン個別指導の失敗しない選び方7項目](https://kurodaschool.jp/study-guides/kobetsu-shido-hikaku-check/)

@@ -86,3 +86,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [信州大学の2次試験対策](https://kurodaschool.jp/nijishiken/shinshu/)（学部別2次科目と標準記述の型）
 
 **無料ツール：** [2次試験 逆転必要点シミュレーター](https://kurodaschool.jp/tools/nijishiken-gyakuten/)で、共通テスト自己採点から2次必要得点率をすぐ試算できます。
+
+## 共通テスト後の出願・逆転戦略ガイド
+
+- [共通テスト失敗・D/E判定から2次試験で逆転できる大学と戦略【2027】](https://kurodaschool.jp/nijishiken/kyotsu-shippai-gyakuten/)
+- [国公立後期・中期日程の戦略と穴場学部の見極め方【2027】](https://kurodaschool.jp/nijishiken/koki-chuki-senryaku/)
+- [バンザイシステム・共通テストリサーチの見方と出願判断](https://kurodaschool.jp/kyotsu/banzai-research-hikaku/)
+
+直前仕上げ： [東大二次試験の残り1か月戦略（過去問・添削・時間配分）](https://kurodaschool.jp/study-guides/todai-niji-1kagetsu/)
