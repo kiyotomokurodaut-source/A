@@ -246,3 +246,5 @@ LINEで無料相談・登録1分
 - [奈良県のオンライン塾・個別指導](https://kurodaschool.jp/area/nara/)
 - [和歌山県のオンライン塾・個別指導](https://kurodaschool.jp/area/wakayama/)
 - [滋賀県のオンライン塾・個別指導](https://kurodaschool.jp/area/shiga/)
+
+関連都市ページ： [堺市のオンライン塾・個別指導](https://kurodaschool.jp/area/sakai/)

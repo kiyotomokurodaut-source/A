@@ -212,3 +212,5 @@ LINEで無料相談・登録1分
 - [岐阜県のオンライン塾・個別指導](https://kurodaschool.jp/area/gifu/)
 - [岐阜県のオンライン塾・個別指導](https://kurodaschool.jp/area/gifu/)
 - [三重県のオンライン塾・個別指導](https://kurodaschool.jp/area/mie/)
+
+関連都市ページ： [浜松市のオンライン塾・個別指導](https://kurodaschool.jp/area/hamamatsu/)

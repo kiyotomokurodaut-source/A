@@ -57,3 +57,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [富山県のオンライン塾・個別指導](https://kurodaschool.jp/area/toyama/)
 - [山梨県のオンライン塾・個別指導](https://kurodaschool.jp/area/yamanashi/)
 - [福井県のオンライン塾・個別指導](https://kurodaschool.jp/area/fukui/)
+
+関連都市ページ： [松本市のオンライン塾・個別指導](https://kurodaschool.jp/area/matsumoto/)

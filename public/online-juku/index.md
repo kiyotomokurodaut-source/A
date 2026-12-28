@@ -475,3 +475,14 @@ LINEで無料相談・登録1分
 - [部活と両立できるオンライン塾](https://kurodaschool.jp/online-juku/bukatsu-ryoritsu/)
 - [中高一貫校向けオンライン塾](https://kurodaschool.jp/online-juku/chuko-ikkan/)
 - [オンライン塾に必要な機材・環境と親の付き添いQ&A【2027年度】](https://kurodaschool.jp/online-juku/kizai-junbi/)
+
+## 塾選びの悩み解消・逆転合格ガイド
+
+- [個別指導塾は意味ない？成績が伸びない5つの原因と対策](https://kurodaschool.jp/online-juku/kobetsu-iminai/)
+- [大手予備校についていけない原因と個人塾への切替戦略](https://kurodaschool.jp/online-juku/ote-yobiko-tsuiteikenai/)
+- [映像授業で成績が伸びない原因｜見るだけで終わらせない対策](https://kurodaschool.jp/online-juku/eizo-jugyo-nobinai/)
+- [夏期講習・冬期講習は高すぎる？別建て不要の塾選び](https://kurodaschool.jp/online-juku/kisetsu-koshu-iranai/)
+- [家で集中できない・自習室がないときのオンライン学習管理](https://kurodaschool.jp/online-juku/jishushitsu-shuchu/)
+- [偏差値40・45から逆転合格する勉強法とオンライン塾選び](https://kurodaschool.jp/online-juku/gyakuten-goukaku/)
+- [宅浪で失敗しない学習管理・オンライン塾の活用法](https://kurodaschool.jp/online-juku/takuro-kanri/)
+- [総合型選抜・小論文対策のオンライン個別指導](https://kurodaschool.jp/online-juku/sogogata-shoronbun/)

@@ -57,3 +57,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [岩手県のオンライン塾・個別指導](https://kurodaschool.jp/area/iwate/)
 - [山形県のオンライン塾・個別指導](https://kurodaschool.jp/area/yamagata/)
 - [秋田県のオンライン塾・個別指導](https://kurodaschool.jp/area/akita/)
+
+関連都市ページ： [郡山市のオンライン塾・個別指導](https://kurodaschool.jp/area/koriyama/)

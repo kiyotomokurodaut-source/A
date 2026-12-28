@@ -284,3 +284,7 @@ LINEで無料相談・登録1分
 - [宮崎県のオンライン塾・個別指導](https://kurodaschool.jp/area/miyazaki/)（宮崎・都城・延岡）
 - [鹿児島県のオンライン塾・個別指導](https://kurodaschool.jp/area/kagoshima/)（鹿児島・霧島・鹿屋）
 - [沖縄県のオンライン塾・個別指導](https://kurodaschool.jp/area/okinawa/)（那覇・浦添・沖縄市）
+
+## 政令指定都市・主要都市別のオンライン塾対応
+
+[相模原市（神奈川県）](https://kurodaschool.jp/area/sagamihara/) [堺市（大阪府）](https://kurodaschool.jp/area/sakai/) [浜松市（静岡県）](https://kurodaschool.jp/area/hamamatsu/) [船橋市（千葉県）](https://kurodaschool.jp/area/funabashi/) [柏市（千葉県）](https://kurodaschool.jp/area/kashiwa/) [町田市（東京都）](https://kurodaschool.jp/area/machida/) [八王子市（東京都）](https://kurodaschool.jp/area/hachioji/) [川口市（埼玉県）](https://kurodaschool.jp/area/kawaguchi/) [西宮市（兵庫県）](https://kurodaschool.jp/area/nishinomiya/) [姫路市（兵庫県）](https://kurodaschool.jp/area/himeji/) [つくば市（茨城県）](https://kurodaschool.jp/area/tsukuba/) [高崎市（群馬県）](https://kurodaschool.jp/area/takasaki/) [郡山市（福島県）](https://kurodaschool.jp/area/koriyama/) [松本市（長野県）](https://kurodaschool.jp/area/matsumoto/) [豊田市（愛知県）](https://kurodaschool.jp/area/toyota/) [那覇市（沖縄県）](https://kurodaschool.jp/area/naha/)

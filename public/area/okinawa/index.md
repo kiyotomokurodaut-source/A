@@ -57,3 +57,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [佐賀県のオンライン塾・個別指導](https://kurodaschool.jp/area/saga/)
 - [鹿児島県のオンライン塾・個別指導](https://kurodaschool.jp/area/kagoshima/)
 - [宮崎県のオンライン塾・個別指導](https://kurodaschool.jp/area/miyazaki/)
+
+関連都市ページ： [那覇市のオンライン塾・個別指導](https://kurodaschool.jp/area/naha/)

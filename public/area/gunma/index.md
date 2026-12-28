@@ -57,3 +57,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [茨城県のオンライン塾・個別指導](https://kurodaschool.jp/area/ibaraki/)
 - [茨城県のオンライン塾・個別指導](https://kurodaschool.jp/area/ibaraki/)
 - [千葉のオンライン塾](https://kurodaschool.jp/area/chiba/)
+
+関連都市ページ： [高崎市のオンライン塾・個別指導](https://kurodaschool.jp/area/takasaki/)
