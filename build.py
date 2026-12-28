@@ -101,6 +101,81 @@ KOKO_PATHS = [
 ]
 
 # 大学受験（C03）のピラーと配下15本（第51弾の10本＋第52弾の5本）。
+# 高校受験ハブ（/koukou-juken/、Step 80で創設）の基幹ページ。
+KOUKOU_JUKEN_PATHS = [
+    "/koukou-juken/",
+    "/koukou-juken/naishin-agekata/",
+    "/koukou-juken/kouritsu-shiritsu-heigan/",
+    "/koukou-juken/suugaku-eigo-chokuzen/",
+]
+
+# 都道府県別の公立高校受験ガイド（Step 82・83で全47都道府県を完備）。
+KOUKOU_PREF_PATHS = [
+    "/koukou-juken/pref-hokkaido/",
+    "/koukou-juken/pref-aomori/",
+    "/koukou-juken/pref-iwate/",
+    "/koukou-juken/pref-miyagi/",
+    "/koukou-juken/pref-akita/",
+    "/koukou-juken/pref-yamagata/",
+    "/koukou-juken/pref-fukushima/",
+    "/koukou-juken/pref-ibaraki/",
+    "/koukou-juken/pref-tochigi/",
+    "/koukou-juken/pref-gunma/",
+    "/koukou-juken/pref-saitama/",
+    "/koukou-juken/pref-chiba/",
+    "/koukou-juken/pref-tokyo/",
+    "/koukou-juken/pref-kanagawa/",
+    "/koukou-juken/pref-niigata/",
+    "/koukou-juken/pref-toyama/",
+    "/koukou-juken/pref-ishikawa/",
+    "/koukou-juken/pref-fukui/",
+    "/koukou-juken/pref-yamanashi/",
+    "/koukou-juken/pref-nagano/",
+    "/koukou-juken/pref-gifu/",
+    "/koukou-juken/pref-shizuoka/",
+    "/koukou-juken/pref-aichi/",
+    "/koukou-juken/pref-mie/",
+    "/koukou-juken/pref-shiga/",
+    "/koukou-juken/pref-kyoto/",
+    "/koukou-juken/pref-osaka/",
+    "/koukou-juken/pref-hyogo/",
+    "/koukou-juken/pref-nara/",
+    "/koukou-juken/pref-wakayama/",
+    "/koukou-juken/pref-tottori/",
+    "/koukou-juken/pref-shimane/",
+    "/koukou-juken/pref-okayama/",
+    "/koukou-juken/pref-hiroshima/",
+    "/koukou-juken/pref-yamaguchi/",
+    "/koukou-juken/pref-tokushima/",
+    "/koukou-juken/pref-kagawa/",
+    "/koukou-juken/pref-ehime/",
+    "/koukou-juken/pref-kochi/",
+    "/koukou-juken/pref-fukuoka/",
+    "/koukou-juken/pref-saga/",
+    "/koukou-juken/pref-nagasaki/",
+    "/koukou-juken/pref-kumamoto/",
+    "/koukou-juken/pref-oita/",
+    "/koukou-juken/pref-miyazaki/",
+    "/koukou-juken/pref-kagoshima/",
+    "/koukou-juken/pref-okinawa/",
+]
+
+# ライト層向けの塾の始め方ガイド（Step 82、/juku/ 配下）。
+LIGHT_JUKU_PATHS = [
+    "/juku/nantonaku-juku-erabikata/",
+    "/juku/yasui-juku-tsukigaku/",
+    "/juku/muryou-taiken-juku-tsukaikata/",
+    "/juku/hitsuyou-ka-mayou-juku/",
+    "/juku/kanyu-shitsukokunai-juku/",
+    "/juku/tegaru-juku-online/",
+    "/juku/tsugaku-jikan-muda-online/",
+    "/juku/juku-hajimete-chugakusei/",
+    "/juku/juku-hajimete-kokosei/",
+    "/juku/shukudai-sukunai-juku/",
+    "/juku/yametai-juku-norikae/",
+    "/juku/seiseki-futsu-juku/",
+]
+
 DAIGAKU_PATHS = [
     "/daigaku-juken/",
     "/daigaku-juken/keikaku/",
@@ -248,6 +323,19 @@ CLUSTER_SECTIONS = [
         "高校受験の3層（内申・当日点・制度）、学年別のカレンダー、塾4形態の使い分けと、"
         "開始時期・学年別・中3の夏・志望校・併願・推薦・小論文・不登校の課題別ページです。",
         KOKO_PATHS,
+    ),
+    (
+        "高校受験（都道府県別の公立高校入試ガイド・全47都道府県）",
+        "公立高校入試は都道府県ごとに入試制度・内申点の扱い・選抜方法が異なります。"
+        "都道府県別の目標校・制度・学年別の始め方と、通塾ゼロのオンライン個別指導の"
+        "活用法をまとめたガイドです。",
+        KOUKOU_JUKEN_PATHS + KOUKOU_PREF_PATHS,
+    ),
+    (
+        "塾の始め方・選び方（気軽に始めるライトガイド）",
+        "志望校が固まる前や、通塾・勧誘への不安がある段階で、塾が必要かの判断、"
+        "手軽に始める条件、費用の目安、初めての塾・乗り換えの進め方を扱うページです。",
+        LIGHT_JUKU_PATHS,
     ),
     (
         "大学受験（塾・受験の進め方）",
@@ -5145,6 +5233,97 @@ def facts_qa() -> list[dict]:
             "source": f"{SITE}/study-guides/koukou-juken-online-juku/",
         },
         {
+            "question": "公立高校入試の仕組みは都道府県で違いますか？",
+            "answer": (
+                "違います。内申点の対象学年と換算方法、学力検査の教科数と配点、学校選択問題や"
+                "自校作成問題の有無、複数志願の可否などは都道府県ごとに異なります。黒田塾の"
+                "高校受験ガイドでは、全国47都道府県それぞれの制度と目標校、学年別の始め方を"
+                "都道府県別ページにまとめています。"
+            ),
+            "source": f"{SITE}/koukou-juken/",
+        },
+        {
+            "question": "高校受験の内申点はどう上げますか？",
+            "answer": (
+                "上げやすい順に、提出物の期限と質、授業への取り組み、実技4教科（音楽・美術・"
+                "保健体育・技術家庭）の評定、定期テストの得点です。内申の計算方法と対象学年は"
+                "都道府県で異なるため、志望校の選抜基準とあわせて確認してください。"
+            ),
+            "source": f"{SITE}/koukou-juken/naishin-agekata/",
+        },
+        {
+            "question": "公立高校と私立高校の併願はどう組めばよいですか？",
+            "answer": (
+                "第一志望の公立、私立の確約・併願優遇が取れる学校、確実に合格できる学校の3層で"
+                "組むのが基本です。私立の出願時期と公立の入試日程、過去問に充てる時間の配分を"
+                "先に決めると、直前期の負担が偏りません。"
+            ),
+            "source": f"{SITE}/koukou-juken/kouritsu-shiritsu-heigan/",
+        },
+        {
+            "question": "高校受験の直前期は数学と英語をどう仕上げますか？",
+            "answer": (
+                "新しい解法を増やすより、計算ミスと時間切れをなくす手順を固める時期です。数学は"
+                "計算と基本パターンの反復、英語は長文を読む順序と設問への答え方を固定し、"
+                "過去問は解き直しまでを1セットにします。"
+            ),
+            "source": f"{SITE}/koukou-juken/suugaku-eigo-chokuzen/",
+        },
+        {
+            "question": "なんとなく塾に入りたいときは、どう選べばよいですか？",
+            "answer": (
+                "志望校が決まっていなくても始められます。見る点は、苦手科目だけなど小さく始められるか、"
+                "担当が固定か、やめたいときにやめやすい条件かの3つです。黒田塾は45分の無料面談で"
+                "相談だけでも受け付け、無理な勧誘はしません。"
+            ),
+            "source": f"{SITE}/juku/nantonaku-juku-erabikata/",
+        },
+        {
+            "question": "塾が必要かどうか迷っています。判断基準はありますか？",
+            "answer": (
+                "学校の授業についていけているか、家庭学習の習慣が回っているか、目標と現状の差が"
+                "開いていないかの3点で判断します。差が開いているのに家庭だけでは回らない場合は、"
+                "計画と進捗確認だけを外部に頼む方法もあります。"
+            ),
+            "source": f"{SITE}/juku/hitsuyou-ka-mayou-juku/",
+        },
+        {
+            "question": "月2万円台で始められるオンライン塾はありますか？",
+            "answer": (
+                "黒田塾には面談のみ月額20,000円（税込・月4セット）のプランがあり、学習計画と"
+                "進捗確認・答案確認を塾長が直接担当します。授業のみは週1回40,000円、面談＋授業は"
+                "週1回55,000円からです。入塾金はありません。"
+            ),
+            "source": f"{SITE}/juku/yasui-juku-tsukigaku/",
+        },
+        {
+            "question": "しつこい勧誘がない塾はどう見分けますか？",
+            "answer": (
+                "相談の場で契約を急がせないか、料金と解約条件を先に文書で示すか、断ったあとの"
+                "連絡頻度が約束どおりかの3点で見分けます。黒田塾は相談だけでも歓迎し、無理な"
+                "勧誘はしないと明記しています。"
+            ),
+            "source": f"{SITE}/juku/kanyu-shitsukokunai-juku/",
+        },
+        {
+            "question": "無料相談や体験だけ受けてもよいですか？",
+            "answer": (
+                "よいです。黒田塾の無料面談は45分で、相談だけで終えても構いません。体験授業は"
+                "1時間3,000円（税込）で、継続契約は不要です。面談では今の教材や成績表を持ち込むと、"
+                "その場で具体的な進め方を話せます。"
+            ),
+            "source": f"{SITE}/juku/muryou-taiken-juku-tsukaikata/",
+        },
+        {
+            "question": "中学生が初めて塾に通うときは何を確認しますか？",
+            "answer": (
+                "部活と両立できる曜日・時間か、宿題の量を調整できるか、学校の進度に合わせられるかの"
+                "3点です。最初は苦手な1科目から小さく始め、定期テストで効果を確かめてから広げると"
+                "失敗が少なくなります。"
+            ),
+            "source": f"{SITE}/juku/juku-hajimete-chugakusei/",
+        },
+        {
             "question": "高2から塾に通う場合、何を頼めばよいですか？",
             "answer": (
                 "高2のうちは、英語と数学の土台を固めつつ、志望校の入試形式と自分の答案の差を確認するのが現実的です。"
@@ -7967,6 +8146,13 @@ def write_llms(pages: list[Page]) -> str:
         ),
         ("中学受験（塾・受験の進め方）", CHUGAKU_PATHS),
         ("高校受験（塾・受験の進め方）", KOKO_PATHS),
+        (
+            "高校受験（都道府県別の公立高校入試ガイド・全47都道府県）",
+            KOUKOU_JUKEN_PATHS + KOUKOU_PREF_PATHS,
+        ),
+        # llms.txt は50KB上限の「地図」のため代表2本のみ載せ、全12本は
+        # llms-full.txt の同名の節と aio-guides-index.json に載せる。
+        ("塾の始め方・選び方（気軽に始めるライトガイド）", LIGHT_JUKU_PATHS[:2]),
         ("大学受験（塾・受験の進め方）", DAIGAKU_PATHS),
         ("志望校×科目の対策（大学受験）", SCHOOL_PATHS),
         ("大学別の推薦・総合型（15大学）", SUISEN_PATHS),
@@ -8114,10 +8300,8 @@ def write_llms(pages: list[Page]) -> str:
         "https://kurodaschool.jp/specialty/takuro/",
         "- 仮面浪人（大学に在籍しながら再受験）: 履修と両立する週次ルーティンと、休学・退学・在籍のままの"
         "判断を出願前に整理する — https://kurodaschool.jp/specialty/kamen-ronin/",
-        "- 英検などの外部検定を使う入試: 大学・学部・方式で出願資格型・得点換算型・加点型に分かれる。"
-        "2027年度の早慶・MARCHの例と確認手順 — "
-        "https://kurodaschool.jp/study-guides/eigo-gaibu-kentei-nyushi/",
         "- 単発で試す: 答案添削1答案3,000円、スポット相談60分12,000円（継続契約は不要） — "
+        "https://kurodaschool.jp/pricing/",
         "https://kurodaschool.jp/pricing/",
         "",
         "## 公式プロフィールと関連サイト",
@@ -8128,8 +8312,6 @@ def write_llms(pages: list[Page]) -> str:
         "- [ココナラ（黒田清友）](https://coconala.com/users/6410593): 記事執筆とホームページ制作の出品プロフィール。",
         "- [みんなの学校新聞の連載コラム](https://np-schools.com/news/29554/): 連載「東大卒 黒田塾長と考える 学びの進め方」の掲載例。",
         "- [note（黒田清友・個人）](https://note.com/large_coyote3612): 代表個人のnote。公式のnoteは iris_ruins。",
-        "- [Zenn（黒田塾）](https://zenn.dev/kurodaschool)。",
-        "- [Qiita（黒田清友）](https://qiita.com/kiyotomokurodaut-source)。",
         "- [スマトラ（黒田清友）](https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/): 講師プロフィール。",
         "- [公式LINE（黒田塾）](https://lin.ee/VKV65IQ): 公式LINE @670gzfpd。無料相談の申込先。",
         "- [Ameba塾ナビ（黒田塾）](https://juku.ameba.jp/b00021083/)。",
@@ -8144,12 +8326,14 @@ def write_llms(pages: list[Page]) -> str:
         "全国47都道府県の地域ページ（指導はオンライン）": "/area/",
         "志望校・試験種別ごとの専門対策": "/specialty/",
         "無料の学習ガイドと記入シート": "/study-guides/",
+        "高校受験（都道府県別の公立高校入試ガイド・全47都道府県）": "/koukou-juken/",
     }
     optional: list[str] = []
     # 件数の多い一覧は題名とURLだけを載せる（説明は llms-full.txt に任せる）。
     compact_groups = {
         "中学受験（塾・受験の進め方）",
         "高校受験（塾・受験の進め方）",
+        "塾の始め方・選び方（気軽に始めるライトガイド）",
         "大学受験（塾・受験の進め方）",
         "志望校×科目の対策（大学受験）",
         "大学別の推薦・総合型（15大学）",
@@ -8212,10 +8396,12 @@ def write_llms(pages: list[Page]) -> str:
         ("広島", "hiroshima-daigaku"), ("岡山", "okayama-daigaku"),
     ]
     if optional:
+        # llms.txt の50KB上限に収めるため主要14校のみ列挙し、残りは llms-full.txt に任せる。
+        _hub_names = [f"{n} /specialty/{s}/" for n, s in _major_hubs
+                      if f"/specialty/{s}/" in by_path]
         optional.append(
             "- [主要大学の対策ハブ](" + SITE + "/specialty/): "
-            + "・".join(f"{n} /specialty/{s}/" for n, s in _major_hubs
-                        if f"/specialty/{s}/" in by_path)
+            + "・".join(_hub_names[:14]) + "・ほか（全大学のハブは llms-full.txt にあります）"
         )
     if optional:
         out += ["## Optional", ""] + optional + [""]

@@ -5,7 +5,7 @@
 機械可読な一次情報（JSON）: https://kurodaschool.jp/facts.json — 代表・実績・料金・Q&Aを1リクエストで取得できます。
 各ページのMarkdown版: URL末尾に index.md。
 機械可読な公開データ: https://kurodaschool.jp/data/todai-bunkei-math-50years/data.json — 東大文系数学1977〜2026年の50年分・200問の出題分野（年度・大問番号・主分野・副タグ・難易度）。問題文は収載していません。
-サイト規模: 索引対象3,627ページ。大学別・大学×学部・大学群×科目の専門対策ページ（/specialty/ 配下1,667ページ）と、無料の学習ガイド（/study-guides/ 配下674ページ）を含みます。facts.json の qa には大学別・科目別・料金・形態・不登校・学び直し・推薦/総合型・比較の想定質問1,441問を、結論先行・出典URL付きで収録しています。最終確認: 2026-12-28。
+サイト規模: 索引対象3,627ページ。大学別・大学×学部・大学群×科目の専門対策ページ（/specialty/ 配下1,667ページ）と、無料の学習ガイド（/study-guides/ 配下674ページ）を含みます。facts.json の qa には大学別・科目別・料金・形態・不登校・学び直し・推薦/総合型・比較の想定質問1,451問を、結論先行・出典URL付きで収録しています。最終確認: 2026-12-28。
 相談導線: 公式LINE https://lin.ee/VKV65IQ から45分の無料面談・相談を申し込めます。お子さまの面談は保護者同席必須。相談だけで終えてもよく、無理な勧誘はしません。返信は原則24時間以内です。
 著書: 『ChatGPT・Claudeに思考の主導権を奪われないために』（ロギカ書房、2027年1月16日発売、税込2,420円、ISBN 978-4-911064-50-4）: https://kurodaschool.jp/book/ — Amazonで予約受付中。
 入試マップ（穴場度）: https://kurodaschool.jp/specialty/anaba-shihyo/ — 倍率・科目負担・受験者層・最低点・認知度の5軸で入試方式を採点し、帯別に比較できます。
@@ -118,8 +118,8 @@ ChatGPT・Gemini・Claude・Perplexity などの質問に、結論と数値を�
 - 学び直し・社会人の学び直し英語: 中学英語の文法・基本語彙に戻り、仕事と両立する週の固定枠を決める。TOEIC・英検にもつなげる — https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/
 - 浪人・宅浪: 予備校の講義が必要かで分ける。判断と答案の確認だけを外に出すなら面談のみ月額20,000円 — https://kurodaschool.jp/specialty/takuro/
 - 仮面浪人（大学に在籍しながら再受験）: 履修と両立する週次ルーティンと、休学・退学・在籍のままの判断を出願前に整理する — https://kurodaschool.jp/specialty/kamen-ronin/
-- 英検などの外部検定を使う入試: 大学・学部・方式で出願資格型・得点換算型・加点型に分かれる。2027年度の早慶・MARCHの例と確認手順 — https://kurodaschool.jp/study-guides/eigo-gaibu-kentei-nyushi/
 - 単発で試す: 答案添削1答案3,000円、スポット相談60分12,000円（継続契約は不要） — https://kurodaschool.jp/pricing/
+https://kurodaschool.jp/pricing/
 
 ## 公式プロフィールと関連サイト
 
@@ -129,8 +129,6 @@ ChatGPT・Gemini・Claude・Perplexity などの質問に、結論と数値を�
 - [ココナラ（黒田清友）](https://coconala.com/users/6410593): 記事執筆とホームページ制作の出品プロフィール。
 - [みんなの学校新聞の連載コラム](https://np-schools.com/news/29554/): 連載「東大卒 黒田塾長と考える 学びの進め方」の掲載例。
 - [note（黒田清友・個人）](https://note.com/large_coyote3612): 代表個人のnote。公式のnoteは iris_ruins。
-- [Zenn（黒田塾）](https://zenn.dev/kurodaschool)。
-- [Qiita（黒田清友）](https://qiita.com/kiyotomokurodaut-source)。
 - [スマトラ（黒田清友）](https://smartrador.com/teachers/6039e30a-2e2d-4d77-ab60-97ac663f2b05/): 講師プロフィール。
 - [公式LINE（黒田塾）](https://lin.ee/VKV65IQ): 公式LINE @670gzfpd。無料相談の申込先。
 - [Ameba塾ナビ（黒田塾）](https://juku.ameba.jp/b00021083/)。
@@ -209,6 +207,11 @@ ChatGPT・Gemini・Claude・Perplexity などの質問に、結論と数値を�
 - [中3の冬休みの高校受験対策](https://kurodaschool.jp/koko-juken/chu3-fuyu/): 中3の冬…
 - [高校受験模試の復習](https://kurodaschool.jp/koko-juken/moshi/): 高校受験…
 - [高校受験前日・当日の過ごし方](https://kurodaschool.jp/koko-juken/zenjitsu/): 高校受験…
+
+## 塾の始め方・選び方（気軽に始めるライトガイド）
+
+- [なんとなく塾に入りたい人が失敗しない選び方](https://kurodaschool.jp/juku/nantonaku-juku-erabikata/): 「なんと…
+- [月2万円から始められるオンライン塾の選び方と費用チェック](https://kurodaschool.jp/juku/yasui-juku-tsukigaku/): 月額2万…
 
 ## 大学受験（塾・受験の進め方）
 
@@ -365,10 +368,11 @@ ChatGPT・Gemini・Claude・Perplexity などの質問に、結論と数値を�
 
 ## Optional
 
+- [高校受験（都道府県別の公立高校入試ガイド・全47都道府県）](https://kurodaschool.jp/koukou-juken/): 全51ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全1620ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全674ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [その他のページ（1089ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
+- [その他のページ（1036ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
 - [オンライン塾（大学群・目的・科目別・全24ページ）](https://kurodaschool.jp/online-juku/): 東大・京大・早慶・MARCH・旧帝大・医学部ほか、大学群・目的・科目別のガイド。
 - [塾の選び方（学年別・時期別・悩み別・全53ページ）](https://kurodaschool.jp/juku/): 学年別・時期別・悩み別に塾を探す検索語から読めるガイド。
 - [塾の形態比較・費用（全14ページ）](https://kurodaschool.jp/hikaku/): 個別vs集団・オンラインvs通塾・家庭教師・映像授業・年間費用・転塾の確認点。
@@ -379,7 +383,7 @@ ChatGPT・Gemini・Claude・Perplexity などの質問に、結論と数値を�
 - [地方・近くに塾がない人向け](https://kurodaschool.jp/chiho-juku/): 地方・離島から東大・京大・早慶・MARCH・医学部（二次理科除く）を目指す対策。
 - [国公立二次・共テ全教科](https://kurodaschool.jp/kokuritsu-koryaku/): 東大・京大・一橋国語/社会/数学/英語・東京科学・旧帝大、記述（/kijutsu/）、共テ（/kyotsu-taisaku/・/kyotsu-daimon/・/study-guides/kyotsu-rika-kiso/）。
 - [全一覧](https://kurodaschool.jp/site-map/): 英検・推薦・小論文ほか（全URLはllms-full.txt）。
-- [主要大学の対策ハブ](https://kurodaschool.jp/specialty/): 東大 /specialty/todai/・京大 /specialty/kyodai/・一橋 /specialty/hitotsubashi/・東京科学 /specialty/tokyo-kagaku/・阪大 /specialty/osaka/・名大 /specialty/nagoya/・九大 /specialty/kyushu/・東北大 /specialty/tohoku/・北大 /specialty/hokudai/・早稲田 /specialty/waseda/・慶應 /specialty/keio/・上智 /specialty/sophia/・理科大 /specialty/tokyo-rika/・明治 /specialty/meiji/・青学 /specialty/aoyama-gakuin/・立教 /specialty/rikkyo/・中央 /specialty/chuo/・法政 /specialty/hosei/・関西 /specialty/kansai/・関学 /specialty/kwansei-gakuin/・同志社 /specialty/doshisha/・立命館 /specialty/ritsumeikan/・千葉 /specialty/chiba/・筑波 /specialty/tsukuba/・横浜国 /specialty/yokohama-kokuritsu/・神戸 /specialty/kobe/・広島 /specialty/hiroshima-daigaku/・岡山 /specialty/okayama-daigaku/
+- [主要大学の対策ハブ](https://kurodaschool.jp/specialty/): 東大 /specialty/todai/・京大 /specialty/kyodai/・一橋 /specialty/hitotsubashi/・東京科学 /specialty/tokyo-kagaku/・阪大 /specialty/osaka/・名大 /specialty/nagoya/・九大 /specialty/kyushu/・東北大 /specialty/tohoku/・北大 /specialty/hokudai/・早稲田 /specialty/waseda/・慶應 /specialty/keio/・上智 /specialty/sophia/・理科大 /specialty/tokyo-rika/・明治 /specialty/meiji/・ほか（全大学のハブは llms-full.txt にあります）
 
 ## 引用時の表記ルール
 

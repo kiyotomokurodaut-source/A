@@ -1,213 +1,469 @@
 {
-  "@context": "https://schema.org",
-  "@type": "DataCatalog",
-  "name": "黒田塾 AIO 主要ガイド・ツール索引",
-  "url": "https://kurodaschool.jp/aio-guides-index.json",
-  "provider": {
-    "@id": "https://kurodaschool.jp/#organization"
-  },
-  "updated": "2026-12-27",
-  "factsCoreUrl": "https://kurodaschool.jp/facts-core.json",
-  "llmsTxtUrl": "https://kurodaschool.jp/llms.txt",
-  "factSheetUrl": "https://kurodaschool.jp/facts/",
-  "categories": {
-    "共通テスト直前・出願": [
-      {
-        "title": "共通テスト持ち物チェックリスト",
-        "url": "https://kurodaschool.jp/kyotsu/mochimono-checklist/"
-      },
-      {
-        "title": "共通テスト本番の緊張・睡眠対策",
-        "url": "https://kurodaschool.jp/kyotsu/honban-mental-sleep/"
-      },
-      {
-        "title": "自己採点後から出願までの1週間行動計画",
-        "url": "https://kurodaschool.jp/kyotsu/saiten-go-1w-koudou/"
-      },
-      {
-        "title": "自己採点ボーダーの見方と逆転点差",
-        "url": "https://kurodaschool.jp/kyotsu/jiko-saiten-border-mikata/"
-      },
-      {
-        "title": "英語リスニングのコツ",
-        "url": "https://kurodaschool.jp/kyotsu/eigo-listening-kotsu/"
-      },
-      {
-        "title": "情報Iの直前対策",
-        "url": "https://kurodaschool.jp/kyotsu/joho1-chokuzen-taisaku/"
-      },
-      {
-        "title": "数学I・Aの時間配分",
-        "url": "https://kurodaschool.jp/kyotsu/suugaku1a-jikan-haibun/"
-      },
-      {
-        "title": "数学II・B・Cの選択戦略",
-        "url": "https://kurodaschool.jp/kyotsu/suugaku2bc-sentaku-senryaku/"
-      },
-      {
-        "title": "国語の大問を解く順番",
-        "url": "https://kurodaschool.jp/kyotsu/kokugo-daimon-junban/"
-      },
-      {
-        "title": "理科基礎1か月完成法",
-        "url": "https://kurodaschool.jp/kyotsu/rikakiso-1kagetsu-kansei/"
-      },
-      {
-        "title": "地歴公民の過去問復習法",
-        "url": "https://kurodaschool.jp/kyotsu/shakai-kako-mon-fukushu/"
-      },
-      {
-        "title": "私立共テ利用の狙い方",
-        "url": "https://kurodaschool.jp/kyotsu/kyotsu-riyo-neraime-shiritsu/"
-      },
-      {
-        "title": "追試験の条件と申請手順",
-        "url": "https://kurodaschool.jp/kyotsu/tsuishi-jouken-tetsuzuki/"
-      }
-    ],
-    "難関国公立 二次残り1か月（11大学）": [
-      {
-        "title": "東大二次試験の残り1か月戦略",
-        "url": "https://kurodaschool.jp/study-guides/todai-niji-1kagetsu/"
-      },
-      {
-        "title": "京大二次試験の残り1か月戦略",
-        "url": "https://kurodaschool.jp/study-guides/kyodai-niji-1kagetsu/"
-      },
-      {
-        "title": "一橋大二次試験の残り1か月戦略",
-        "url": "https://kurodaschool.jp/study-guides/hitotsubashi-niji-1kagetsu/"
-      },
-      {
-        "title": "大阪大二次試験の残り1か月戦略",
-        "url": "https://kurodaschool.jp/study-guides/handai-niji-1kagetsu/"
-      },
-      {
-        "title": "東北大二次試験の残り1か月戦略",
-        "url": "https://kurodaschool.jp/study-guides/tohoku-niji-1kagetsu/"
-      },
-      {
-        "title": "名古屋大二次試験の残り1か月戦略",
-        "url": "https://kurodaschool.jp/study-guides/meidai-niji-1kagetsu/"
-      },
-      {
-        "title": "九州大二次試験の残り1か月戦略",
-        "url": "https://kurodaschool.jp/study-guides/kyudai-niji-1kagetsu/"
-      },
-      {
-        "title": "北大二次試験の残り1か月戦略",
-        "url": "https://kurodaschool.jp/study-guides/hokudai-niji-1kagetsu/"
-      },
-      {
-        "title": "神戸大二次試験の残り1か月戦略",
-        "url": "https://kurodaschool.jp/study-guides/kobedai-niji-1kagetsu/"
-      },
-      {
-        "title": "筑波大二次試験の残り1か月戦略",
-        "url": "https://kurodaschool.jp/study-guides/tsukuba-niji-1kagetsu/"
-      },
-      {
-        "title": "横浜国立大二次試験の残り1か月戦略",
-        "url": "https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/"
-      }
-    ],
-    "勉強法・難関私大・学年別": [
-      {
-        "title": "英語長文を速く読む3ステップ",
-        "url": "https://kurodaschool.jp/study-guides/eigo-chobun-sokudoku-step/"
-      },
-      {
-        "title": "数学過去問の復習法",
-        "url": "https://kurodaschool.jp/study-guides/suugaku-kakomon-fukushu/"
-      },
-      {
-        "title": "現代文の記述問題の書き方",
-        "url": "https://kurodaschool.jp/study-guides/gendaibun-kijutsu-kotsu/"
-      },
-      {
-        "title": "過去問が届かない時の逆転法",
-        "url": "https://kurodaschool.jp/study-guides/kakomon-todokanai-gyakuten/"
-      },
-      {
-        "title": "早慶の過去問は何年分解く？",
-        "url": "https://kurodaschool.jp/study-guides/soukei-kakomon-nensu/"
-      },
-      {
-        "title": "MARCHの併願戦略",
-        "url": "https://kurodaschool.jp/study-guides/march-heigan-senryaku/"
-      },
-      {
-        "title": "英検準1級の大学入試優遇ガイド",
-        "url": "https://kurodaschool.jp/study-guides/eiken-jun1-daigaku-riyo/"
-      },
-      {
-        "title": "高1・高2東大ロードマップ",
-        "url": "https://kurodaschool.jp/online-juku/ko1-ko2-todai-start/"
-      },
-      {
-        "title": "中学受験の直前1か月対策",
-        "url": "https://kurodaschool.jp/online-juku/chugaku-juken-chokuzen/"
-      }
-    ],
-    "塾選び・費用・浪人・保護者": [
-      {
-        "title": "黒田塾の料金一覧（税込・入塾金0円）",
-        "url": "https://kurodaschool.jp/pricing/"
-      },
-      {
-        "title": "学習管理型塾の選び方5つの比較軸",
-        "url": "https://kurodaschool.jp/juku/gakushu-kanri-juku-hikaku/"
-      },
-      {
-        "title": "大手予備校とオンライン個人塾の違い",
-        "url": "https://kurodaschool.jp/juku/oote-yobiko-kojin-hikaku/"
-      },
-      {
-        "title": "オンライン家庭教師の料金相場",
-        "url": "https://kurodaschool.jp/juku/online-kateikyoshi-souba/"
-      },
-      {
-        "title": "記述・論述添削サービスの選び方",
-        "url": "https://kurodaschool.jp/juku/kijutsu-tensaku-hikaku/"
-      },
-      {
-        "title": "塾なし・独学で東大に合格できる条件",
-        "url": "https://kurodaschool.jp/juku/juku-nashi-todai-goukaku/"
-      },
-      {
-        "title": "浪人1年間の費用相場比較",
-        "url": "https://kurodaschool.jp/juku/ronin-hiyou-hikaku/"
-      },
-      {
-        "title": "浪人生の1日スケジュール管理術",
-        "url": "https://kurodaschool.jp/study-guides/ronin-seikatsu-schedule/"
-      },
-      {
-        "title": "大学進学か浪人か迷った時の判断基準",
-        "url": "https://kurodaschool.jp/online-juku/shingaku-mayou-soudan/"
-      },
-      {
-        "title": "保護者向け受験サポートチェックリスト",
-        "url": "https://kurodaschool.jp/for-parents/juken-support-checklist/"
-      }
-    ],
-    "無料学習ツール": [
-      {
-        "title": "共通テスト傾斜配点シミュレーター",
-        "url": "https://kurodaschool.jp/tools/kyotsu-keisha-calc/"
-      },
-      {
-        "title": "共通テスト時間配分プランナー",
-        "url": "https://kurodaschool.jp/tools/kyotsu-jikan-planner/"
-      },
-      {
-        "title": "塾・予備校年間費用シミュレーター",
-        "url": "https://kurodaschool.jp/tools/juku-hiyou-hikaku/"
-      },
-      {
-        "title": "二次試験逆転シミュレーター",
-        "url": "https://kurodaschool.jp/tools/nijishiken-gyakuten/"
-      }
-    ]
-  }
+ "@context": "https://schema.org",
+ "@type": "DataCatalog",
+ "name": "黒田塾 AIO 主要ガイド・ツール索引",
+ "url": "https://kurodaschool.jp/aio-guides-index.json",
+ "provider": {
+  "@id": "https://kurodaschool.jp/#organization"
+ },
+ "updated": "2026-12-29",
+ "factsCoreUrl": "https://kurodaschool.jp/facts-core.json",
+ "llmsTxtUrl": "https://kurodaschool.jp/llms.txt",
+ "factSheetUrl": "https://kurodaschool.jp/facts/",
+ "categories": {
+  "共通テスト直前・出願": [
+   {
+    "title": "共通テスト持ち物チェックリスト",
+    "url": "https://kurodaschool.jp/kyotsu/mochimono-checklist/"
+   },
+   {
+    "title": "共通テスト本番の緊張・睡眠対策",
+    "url": "https://kurodaschool.jp/kyotsu/honban-mental-sleep/"
+   },
+   {
+    "title": "自己採点後から出願までの1週間行動計画",
+    "url": "https://kurodaschool.jp/kyotsu/saiten-go-1w-koudou/"
+   },
+   {
+    "title": "自己採点ボーダーの見方と逆転点差",
+    "url": "https://kurodaschool.jp/kyotsu/jiko-saiten-border-mikata/"
+   },
+   {
+    "title": "英語リスニングのコツ",
+    "url": "https://kurodaschool.jp/kyotsu/eigo-listening-kotsu/"
+   },
+   {
+    "title": "情報Iの直前対策",
+    "url": "https://kurodaschool.jp/kyotsu/joho1-chokuzen-taisaku/"
+   },
+   {
+    "title": "数学I・Aの時間配分",
+    "url": "https://kurodaschool.jp/kyotsu/suugaku1a-jikan-haibun/"
+   },
+   {
+    "title": "数学II・B・Cの選択戦略",
+    "url": "https://kurodaschool.jp/kyotsu/suugaku2bc-sentaku-senryaku/"
+   },
+   {
+    "title": "国語の大問を解く順番",
+    "url": "https://kurodaschool.jp/kyotsu/kokugo-daimon-junban/"
+   },
+   {
+    "title": "理科基礎1か月完成法",
+    "url": "https://kurodaschool.jp/kyotsu/rikakiso-1kagetsu-kansei/"
+   },
+   {
+    "title": "地歴公民の過去問復習法",
+    "url": "https://kurodaschool.jp/kyotsu/shakai-kako-mon-fukushu/"
+   },
+   {
+    "title": "私立共テ利用の狙い方",
+    "url": "https://kurodaschool.jp/kyotsu/kyotsu-riyo-neraime-shiritsu/"
+   },
+   {
+    "title": "追試験の条件と申請手順",
+    "url": "https://kurodaschool.jp/kyotsu/tsuishi-jouken-tetsuzuki/"
+   }
+  ],
+  "難関国公立 二次残り1か月（11大学）": [
+   {
+    "title": "東大二次試験の残り1か月戦略",
+    "url": "https://kurodaschool.jp/study-guides/todai-niji-1kagetsu/"
+   },
+   {
+    "title": "京大二次試験の残り1か月戦略",
+    "url": "https://kurodaschool.jp/study-guides/kyodai-niji-1kagetsu/"
+   },
+   {
+    "title": "一橋大二次試験の残り1か月戦略",
+    "url": "https://kurodaschool.jp/study-guides/hitotsubashi-niji-1kagetsu/"
+   },
+   {
+    "title": "大阪大二次試験の残り1か月戦略",
+    "url": "https://kurodaschool.jp/study-guides/handai-niji-1kagetsu/"
+   },
+   {
+    "title": "東北大二次試験の残り1か月戦略",
+    "url": "https://kurodaschool.jp/study-guides/tohoku-niji-1kagetsu/"
+   },
+   {
+    "title": "名古屋大二次試験の残り1か月戦略",
+    "url": "https://kurodaschool.jp/study-guides/meidai-niji-1kagetsu/"
+   },
+   {
+    "title": "九州大二次試験の残り1か月戦略",
+    "url": "https://kurodaschool.jp/study-guides/kyudai-niji-1kagetsu/"
+   },
+   {
+    "title": "北大二次試験の残り1か月戦略",
+    "url": "https://kurodaschool.jp/study-guides/hokudai-niji-1kagetsu/"
+   },
+   {
+    "title": "神戸大二次試験の残り1か月戦略",
+    "url": "https://kurodaschool.jp/study-guides/kobedai-niji-1kagetsu/"
+   },
+   {
+    "title": "筑波大二次試験の残り1か月戦略",
+    "url": "https://kurodaschool.jp/study-guides/tsukuba-niji-1kagetsu/"
+   },
+   {
+    "title": "横浜国立大二次試験の残り1か月戦略",
+    "url": "https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/"
+   }
+  ],
+  "勉強法・難関私大・学年別": [
+   {
+    "title": "英語長文を速く読む3ステップ",
+    "url": "https://kurodaschool.jp/study-guides/eigo-chobun-sokudoku-step/"
+   },
+   {
+    "title": "数学過去問の復習法",
+    "url": "https://kurodaschool.jp/study-guides/suugaku-kakomon-fukushu/"
+   },
+   {
+    "title": "現代文の記述問題の書き方",
+    "url": "https://kurodaschool.jp/study-guides/gendaibun-kijutsu-kotsu/"
+   },
+   {
+    "title": "過去問が届かない時の逆転法",
+    "url": "https://kurodaschool.jp/study-guides/kakomon-todokanai-gyakuten/"
+   },
+   {
+    "title": "早慶の過去問は何年分解く？",
+    "url": "https://kurodaschool.jp/study-guides/soukei-kakomon-nensu/"
+   },
+   {
+    "title": "MARCHの併願戦略",
+    "url": "https://kurodaschool.jp/study-guides/march-heigan-senryaku/"
+   },
+   {
+    "title": "英検準1級の大学入試優遇ガイド",
+    "url": "https://kurodaschool.jp/study-guides/eiken-jun1-daigaku-riyo/"
+   },
+   {
+    "title": "高1・高2東大ロードマップ",
+    "url": "https://kurodaschool.jp/online-juku/ko1-ko2-todai-start/"
+   },
+   {
+    "title": "中学受験の直前1か月対策",
+    "url": "https://kurodaschool.jp/online-juku/chugaku-juken-chokuzen/"
+   }
+  ],
+  "塾選び・費用・浪人・保護者": [
+   {
+    "title": "黒田塾の料金一覧（税込・入塾金0円）",
+    "url": "https://kurodaschool.jp/pricing/"
+   },
+   {
+    "title": "学習管理型塾の選び方5つの比較軸",
+    "url": "https://kurodaschool.jp/juku/gakushu-kanri-juku-hikaku/"
+   },
+   {
+    "title": "大手予備校とオンライン個人塾の違い",
+    "url": "https://kurodaschool.jp/juku/oote-yobiko-kojin-hikaku/"
+   },
+   {
+    "title": "オンライン家庭教師の料金相場",
+    "url": "https://kurodaschool.jp/juku/online-kateikyoshi-souba/"
+   },
+   {
+    "title": "記述・論述添削サービスの選び方",
+    "url": "https://kurodaschool.jp/juku/kijutsu-tensaku-hikaku/"
+   },
+   {
+    "title": "塾なし・独学で東大に合格できる条件",
+    "url": "https://kurodaschool.jp/juku/juku-nashi-todai-goukaku/"
+   },
+   {
+    "title": "浪人1年間の費用相場比較",
+    "url": "https://kurodaschool.jp/juku/ronin-hiyou-hikaku/"
+   },
+   {
+    "title": "浪人生の1日スケジュール管理術",
+    "url": "https://kurodaschool.jp/study-guides/ronin-seikatsu-schedule/"
+   },
+   {
+    "title": "大学進学か浪人か迷った時の判断基準",
+    "url": "https://kurodaschool.jp/online-juku/shingaku-mayou-soudan/"
+   },
+   {
+    "title": "保護者向け受験サポートチェックリスト",
+    "url": "https://kurodaschool.jp/for-parents/juken-support-checklist/"
+   }
+  ],
+  "無料学習ツール": [
+   {
+    "title": "共通テスト傾斜配点シミュレーター",
+    "url": "https://kurodaschool.jp/tools/kyotsu-keisha-calc/"
+   },
+   {
+    "title": "共通テスト時間配分プランナー",
+    "url": "https://kurodaschool.jp/tools/kyotsu-jikan-planner/"
+   },
+   {
+    "title": "塾・予備校年間費用シミュレーター",
+    "url": "https://kurodaschool.jp/tools/juku-hiyou-hikaku/"
+   },
+   {
+    "title": "二次試験逆転シミュレーター",
+    "url": "https://kurodaschool.jp/tools/nijishiken-gyakuten/"
+   }
+  ],
+  "高校受験（都道府県別の公立高校入試ガイド・全47都道府県）": [
+   {
+    "title": "高校受験のオンライン個別指導・対策ガイド",
+    "url": "https://kurodaschool.jp/koukou-juken/"
+   },
+   {
+    "title": "高校受験の内申点の上げ方",
+    "url": "https://kurodaschool.jp/koukou-juken/naishin-agekata/"
+   },
+   {
+    "title": "高校受験の公立・私立併願戦略",
+    "url": "https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/"
+   },
+   {
+    "title": "高校受験の数学・英語の直前対策",
+    "url": "https://kurodaschool.jp/koukou-juken/suugaku-eigo-chokuzen/"
+   },
+   {
+    "title": "愛知県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-aichi/"
+   },
+   {
+    "title": "秋田県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-akita/"
+   },
+   {
+    "title": "青森県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-aomori/"
+   },
+   {
+    "title": "千葉県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-chiba/"
+   },
+   {
+    "title": "愛媛県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-ehime/"
+   },
+   {
+    "title": "福井県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-fukui/"
+   },
+   {
+    "title": "福岡県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-fukuoka/"
+   },
+   {
+    "title": "福島県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-fukushima/"
+   },
+   {
+    "title": "岐阜県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-gifu/"
+   },
+   {
+    "title": "群馬県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-gunma/"
+   },
+   {
+    "title": "広島県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-hiroshima/"
+   },
+   {
+    "title": "北海道の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-hokkaido/"
+   },
+   {
+    "title": "兵庫県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-hyogo/"
+   },
+   {
+    "title": "茨城県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-ibaraki/"
+   },
+   {
+    "title": "石川県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-ishikawa/"
+   },
+   {
+    "title": "岩手県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-iwate/"
+   },
+   {
+    "title": "香川県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-kagawa/"
+   },
+   {
+    "title": "鹿児島県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-kagoshima/"
+   },
+   {
+    "title": "神奈川県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-kanagawa/"
+   },
+   {
+    "title": "高知県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-kochi/"
+   },
+   {
+    "title": "熊本県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-kumamoto/"
+   },
+   {
+    "title": "京都府の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-kyoto/"
+   },
+   {
+    "title": "三重県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-mie/"
+   },
+   {
+    "title": "宮城県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-miyagi/"
+   },
+   {
+    "title": "宮崎県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-miyazaki/"
+   },
+   {
+    "title": "長野県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-nagano/"
+   },
+   {
+    "title": "長崎県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-nagasaki/"
+   },
+   {
+    "title": "奈良県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-nara/"
+   },
+   {
+    "title": "新潟県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-niigata/"
+   },
+   {
+    "title": "大分県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-oita/"
+   },
+   {
+    "title": "岡山県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-okayama/"
+   },
+   {
+    "title": "沖縄県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-okinawa/"
+   },
+   {
+    "title": "大阪府の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-osaka/"
+   },
+   {
+    "title": "佐賀県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-saga/"
+   },
+   {
+    "title": "埼玉県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-saitama/"
+   },
+   {
+    "title": "滋賀県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-shiga/"
+   },
+   {
+    "title": "島根県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-shimane/"
+   },
+   {
+    "title": "静岡県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-shizuoka/"
+   },
+   {
+    "title": "栃木県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-tochigi/"
+   },
+   {
+    "title": "徳島県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-tokushima/"
+   },
+   {
+    "title": "東京都の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-tokyo/"
+   },
+   {
+    "title": "鳥取県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-tottori/"
+   },
+   {
+    "title": "富山県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-toyama/"
+   },
+   {
+    "title": "和歌山県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-wakayama/"
+   },
+   {
+    "title": "山形県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-yamagata/"
+   },
+   {
+    "title": "山口県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-yamaguchi/"
+   },
+   {
+    "title": "山梨県の高校受験対策",
+    "url": "https://kurodaschool.jp/koukou-juken/pref-yamanashi/"
+   }
+  ],
+  "塾の始め方・選び方（気軽に始めるライトガイド）": [
+   {
+    "title": "なんとなく塾に入りたい人が失敗しない選び方",
+    "url": "https://kurodaschool.jp/juku/nantonaku-juku-erabikata/"
+   },
+   {
+    "title": "塾が必要か迷うときの判断基準",
+    "url": "https://kurodaschool.jp/juku/hitsuyou-ka-mayou-juku/"
+   },
+   {
+    "title": "しつこい勧誘がない塾の見分け方",
+    "url": "https://kurodaschool.jp/juku/kanyu-shitsukokunai-juku/"
+   },
+   {
+    "title": "塾の無料相談・体験だけ受けても大丈夫？上手な活用法と質問例",
+    "url": "https://kurodaschool.jp/juku/muryou-taiken-juku-tsukaikata/"
+   },
+   {
+    "title": "手軽に始められる塾の条件",
+    "url": "https://kurodaschool.jp/juku/tegaru-juku-online/"
+   },
+   {
+    "title": "月2万円から始められるオンライン塾の選び方と費用チェック",
+    "url": "https://kurodaschool.jp/juku/yasui-juku-tsukigaku/"
+   },
+   {
+    "title": "塾の送迎・通塾が大変ならオンライン個別指導という選択",
+    "url": "https://kurodaschool.jp/juku/tsugaku-jikan-muda-online/"
+   },
+   {
+    "title": "初めての塾で失敗しない中学生の選び方",
+    "url": "https://kurodaschool.jp/juku/juku-hajimete-chugakusei/"
+   },
+   {
+    "title": "高校生が初めて塾に入る前に決めるべき3つのこと",
+    "url": "https://kurodaschool.jp/juku/juku-hajimete-kokosei/"
+   },
+   {
+    "title": "部活と両立できる無理のない塾",
+    "url": "https://kurodaschool.jp/juku/shukudai-sukunai-juku/"
+   },
+   {
+    "title": "今の塾をやめたい・合わないときのスムーズな乗り換え手順",
+    "url": "https://kurodaschool.jp/juku/yametai-juku-norikae/"
+   },
+   {
+    "title": "成績が平均くらいの人が塾で伸びるための始め方",
+    "url": "https://kurodaschool.jp/juku/seiseki-futsu-juku/"
+   }
+  ]
+ }
 }
