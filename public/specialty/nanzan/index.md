@@ -85,6 +85,21 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 過去問演習では、正解した問題よりも「根拠を説明できない正解」を拾い直すことが大切です。偶然の正解を実力と数えると、本番で崩れます。答案の記録を残し、面談で失点原因を分類しながら次の一週間の課題を決めます。
 
+## 南山大学・全学統一入試の英語対策｜無料PDF
+
+空所補充12題と誤文指摘12題、計24題の文法・語法演習を、問題・解答解説計12ページで無料公開しています。30分を目安に解き、誤答の理由まで説明できる状態を目指してください。大学の公式過去問ではなく、黒田塾独自の校訂済み分野別演習です。本番の全学統一入試を再現した模試ではありません。
+
+- [南山大学全学統一入試 英語文法・語法24題（問題PDF）](https://drive.google.com/file/d/1ORO-68VAv_y8keupL7JtYs2TItH8WZbS/view)
+- [解答解説PDF](https://drive.google.com/file/d/1N0qJc17c5AL9UJL2oNL8Gzyw6tKU9DUP/view)
+
+2027年度の全学統一入試は、個別学力試験型と共通テスト併用型で科目・配点を確認します。文法・語法演習だけで英語対策を終わらせず、大学公式の過去問題で読解や形式、時間配分も確認してください。
+
+- [南山大学公式・2027年度全学統一入試（個別学力試験型）](https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/2027/zengaku_kobetsu.pdf)
+- [南山大学公式・2027年度全学統一入試（共通テスト併用型）](https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/2027/zengaku_kyotsu.pdf)
+- [南山大学公式・過去問題と出題の意図・解答例](https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/kakomon.html)
+
+採点後、迷った問題を品詞・語法・構文に分けて再演習すると、残り時間を使いやすくなります。解き方や学習計画に迷う場合は[公式LINEの無料相談](https://lin.ee/VKV65IQ)でご相談ください。
+
 ## 対策の進め方
 
 | 段階 | 主な目的 | 終了条件の例 |
