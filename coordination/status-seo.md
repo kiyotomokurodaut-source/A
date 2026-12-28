@@ -3740,3 +3740,5 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 2026-12-28 22:10頃 Step73（AIO特化パック）を最新本番 37c373a2f へ適用・検証し未公開キューへ積載（コミットは次行参照）: 新規 facts-core.json（27,730B）・/.well-known/llms.txt・/facts/ 公式ファクトシートを追加、主要5ページへ発見リンク、4ページから /facts/ へ文脈リンク、_headers 追加。build --check・seo_health_check 全パス、sitemap 3,409 URL。/facts/ 内と facts-core の主要ガイド表にあった未着ページ（Step58-72側）へのリンク9件は404回避のため除去し、facts-core の pageCount は実数3,409へ修正。Step58-72到着後にリンク復元が可能。
 
 - 2026-12-28 22:55頃 Step 58〜72を一括適用（新規69ページ: Step53-68の新規55＋Step69の6＋Step72の8、Step59の汎用description 135ページ一掃、Step70の5ハブへのCollectionPage+ItemList、Step71のリンクパッチ4件を適用）。あわせてStep73で外した /facts/・facts-core のリンク9件を復元。build --check・seo_health_check 全パス、sitemap 3,478 URL。同pushでタイトル改善105件（下記コミット参照）。
+
+- 2026-12-28 22:56 タイトル改善105件を同梱: 汎用型「○○の入試対策｜過去問・配点と攻略法」だった大学群・大学別ハブ105ページのタイトルを、大学群は「○○完全対策なら黒田塾｜○大学の配点・過去問を徹底対策」、個別大学は「○○対策なら黒田塾｜過去問・配点と攻略法」へ変更（本人の指示による）。
