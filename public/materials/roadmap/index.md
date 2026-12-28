@@ -44,6 +44,20 @@ KURODA SCHOOL / FREE MATERIALS
 
 [最新版の無料教材サイトを開く ↗](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
 
+## 教科・志望大学から無料PDFを探す
+
+無料PDFは登録不要です。各一覧では、公開中の教材を学習用・演習用に分けて確認できます。
+
+### 共通テスト
+
+[英語リーディング](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-english) ／ [国語（現代文・古文）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-japanese) ／ [数学ⅠA・ⅡBC](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-math) ／ [地理歴史・公民](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social) ／ [理科・理科基礎](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-science) ／ [情報Ⅰ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-information)
+
+### 大学別
+
+[東大](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/todai) ／ [京大](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/kyodai) ／ [北大](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/hokudai) ／ [東北大](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/tohoku) ／ [名大](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/nagoya) ／ [阪大](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/osaka) ／ [九大](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/kyushu) ／ [東京科学大](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/science-tokyo)
+
+[共通テスト・大学別教材の総合一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027)
+
 ## 使い方の原則（全ルート共通）
 
 1. **現在地を知る**：いきなり難しい教材に手を付けず、まず「学び直し診断」や基礎教材で抜けている範囲を確認する
