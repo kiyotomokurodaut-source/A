@@ -368,11 +368,11 @@ https://kurodaschool.jp/pricing/
 
 ## Optional
 
-- [高校受験（都道府県別の公立高校入試ガイド・全47都道府県）](https://kurodaschool.jp/koukou-juken/): 全51ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
+- [高校受験（都道府県別の公立高校入試ガイド・全47都道府県）](https://kurodaschool.jp/koukou-juken/): 全63ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [全国47都道府県の地域ページ（指導はオンライン）](https://kurodaschool.jp/area/): 全47ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [志望校・試験種別ごとの専門対策](https://kurodaschool.jp/specialty/): 全1620ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
 - [無料の学習ガイドと記入シート](https://kurodaschool.jp/study-guides/): 全674ページ。URLと要約は https://kurodaschool.jp/llms-full.txt の同名の節にあります。
-- [その他のページ（1048ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
+- [その他のページ（1036ページ）](https://kurodaschool.jp/site-map/): サイトマップ。全ページのURLと要約は https://kurodaschool.jp/llms-full.txt にあります。
 - [オンライン塾（大学群・目的・科目別・全24ページ）](https://kurodaschool.jp/online-juku/): 東大・京大・早慶・MARCH・旧帝大・医学部ほか、大学群・目的・科目別のガイド。
 - [塾の選び方（学年別・時期別・悩み別・全53ページ）](https://kurodaschool.jp/juku/): 学年別・時期別・悩み別に塾を探す検索語から読めるガイド。
 - [塾の形態比較・費用（全14ページ）](https://kurodaschool.jp/hikaku/): 個別vs集団・オンラインvs通塾・家庭教師・映像授業・年間費用・転塾の確認点。

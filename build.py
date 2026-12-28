@@ -107,6 +107,19 @@ KOUKOU_JUKEN_PATHS = [
     "/koukou-juken/naishin-agekata/",
     "/koukou-juken/kouritsu-shiritsu-heigan/",
     "/koukou-juken/suugaku-eigo-chokuzen/",
+    # Step 85: 地域・選抜・状況別の専門ページ12本
+    "/koukou-juken/jiko-sakusei-taisaku/",
+    "/koukou-juken/osaka-c-mondai/",
+    "/koukou-juken/kanagawa-tokushoku-kensa/",
+    "/koukou-juken/saitama-gakkou-sentaku/",
+    "/koukou-juken/aichi-marksheet-strategy/",
+    "/koukou-juken/nankan-shiritsu-koukou/",
+    "/koukou-juken/ritou-hekichi-online/",
+    "/koukou-juken/kosen-juken-taisaku/",
+    "/koukou-juken/futoko-koukou-juken/",
+    "/koukou-juken/teiki-test-80ten/",
+    "/koukou-juken/moshi-handan-hyouka/",
+    "/koukou-juken/koukou-juken-taiki-chuu/",
 ]
 
 # 都道府県別の公立高校受験ガイド（Step 82・83で全47都道府県を完備）。
