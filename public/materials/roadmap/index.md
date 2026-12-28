@@ -189,7 +189,7 @@ KURODA SCHOOL / FREE MATERIALS
 
 「自分の場合はどれから始めるべきか」は、学年・志望校・今の成績によって変わります。公式LINEで無料相談（45分・オンライン）をしていますので、ロードマップの使い方ごと相談してください。相談だけでも歓迎です。無理な勧誘はしません。
 
-公式LINE： [友だち追加はこちら](https://lin.ee/ZMVkeM9)（アカウント @670gzfpd）
+公式LINE： [友だち追加はこちら](https://lin.ee/VKV65IQ)（アカウント @670gzfpd）
 
 教材を教科・レベルから直接探したい場合は、 [無料教材ツリー](https://kuroda-free-tree.kghf5vw5p5.chatgpt.site/)から教材を探せます。使う順番に迷う場合は、このロードマップのルートA〜Dに戻って確認してください。
 
@@ -276,7 +276,7 @@ LINEで無料相談・登録1分
 - [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
-[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E7%84%A1%E6%96%99%E6%95%99%E6%9D%90%E3%83%AD%E3%83%BC%E3%83%89%E3%83%9E%E3%83%83%E3%83%97%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+[LINEで45分無料相談を希望する（日時は返信で調整）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E7%84%A1%E6%96%99%E6%95%99%E6%9D%90%E3%83%AD%E3%83%BC%E3%83%89%E3%83%9E%E3%83%83%E3%83%97%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
 ## 大学別数学の無料教材5冊（2026年12月28日追加）
 
