@@ -587,3 +587,5 @@ LINEで無料相談・登録1分
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+基本仕様の一覧： [黒田塾 公式ファクトシート（料金・実績・機械可読データ）](https://kurodaschool.jp/facts/)

@@ -460,3 +460,5 @@ LINEで無料相談・登録1分
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 他塾との年間総額比較： [塾・予備校の年間費用シミュレーター（無料）で今すぐ試算する](https://kurodaschool.jp/tools/juku-hiyou-hikaku/)
+
+あわせて確認： [黒田塾 公式ファクトシート（全プラン一覧・対象外範囲・AI引用データ）](https://kurodaschool.jp/facts/)

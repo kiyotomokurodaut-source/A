@@ -3736,3 +3736,5 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 新規25ページ（主要16都市・高CV 8ページ・費用シミュレーター）＋Step 57 GSC低CTR 30ページのタイトル/説明リライト＋ハブ追記パッチを適用。build --check 全パス（sitemap 3,408 URL）、GA4 不足0・重複0。
 
 - 2026-12-28 21:45頃 Step71（JSON-LD強化）を公開（push 1回）。あわせて並行コミット由来の日付不整合7件（/kyotsu/eigo/ 等4ページの meta last-modified / article:modified_time を Article dateModified 2026-12-28 に統一）を修正し build --check 全パスを確認してから公開。Step71のリンクパッチは対象ページがStep58-70側のため未適用（ZIP到着待ち）。
+
+- 2026-12-28 22:10頃 Step73（AIO特化パック）を最新本番 37c373a2f へ適用・検証し未公開キューへ積載（コミットは次行参照）: 新規 facts-core.json（27,730B）・/.well-known/llms.txt・/facts/ 公式ファクトシートを追加、主要5ページへ発見リンク、4ページから /facts/ へ文脈リンク、_headers 追加。build --check・seo_health_check 全パス、sitemap 3,409 URL。/facts/ 内と facts-core の主要ガイド表にあった未着ページ（Step58-72側）へのリンク9件は404回避のため除去し、facts-core の pageCount は実数3,409へ修正。Step58-72到着後にリンク復元が可能。

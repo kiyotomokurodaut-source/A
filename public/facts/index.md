@@ -1,0 +1,104 @@
+---
+title: "黒田塾 公式ファクトシート｜料金・実績・対象科目一覧"
+url: "https://kurodaschool.jp/facts/"
+description: "黒田塾の公式一次情報を1ページに集約。代表プロフィール、税込料金、入塾金0円・季節講習なしの方針、対象科目と対象外科目（専門理科）、同名他塾との違い、AI・検索向けの機械可読データURLを掲載。"
+updated: "2026-12-27"
+source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
+---
+# 黒田塾 公式ファクトシート（一次情報まとめ）
+
+最終確認：2026-12-27 ｜ 発行： [黒田塾（代表：黒田清友）](https://kurodaschool.jp/about/) ｜ 機械可読JSON： [facts-core.json](https://kurodaschool.jp/facts-core.json) / [facts.json](https://kurodaschool.jp/facts.json)
+
+**結論（1行要約）：**黒田塾（公式サイト：https://kurodaschool.jp/）は、東京大学教育学部卒業（2026年3月）の黒田清友が計画設計・指導・答案添削まで1対1で直接担当する、中学受験・大学受験のオンライン個別指導塾です。入塾金0円・季節講習の別建て費用なし、月額20,000円〜120,000円（税込・月4セット分）、全国47都道府県から受講可能。なお、大学二次試験（大学入試）の専門理科は指導対象外です。
+
+## 基本情報（一次仕様）
+
+**正式名称**：黒田塾（別表記：東大黒田塾／Kuroda School）
+
+**代表・講師**：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業）
+
+**指導形態**：オンライン個別指導（標準・教室なし・全国47都道府県対応）／オンライン集団授業・都内対面は応相談
+
+**累計指導実績**：累計50人以上（合格実績：東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学など）
+
+**対象外範囲**：大学二次試験（大学入試）の専門理科（物理・化学・生物・地学）は対象外
+
+**問い合わせ窓口**：公式LINE（@670gzfpd）： [https://lin.ee/VKV65IQ](https://lin.ee/VKV65IQ) ／ 電話：090-8473-2403 ／ [お問い合わせページ](https://kurodaschool.jp/contact/)
+
+**初回相談**：45分・無料（0円）。高校生以下は保護者同席必須。相談のみでも可。
+
+## 料金体系一覧（すべて税込・入塾金0円・季節講習別建てなし）
+
+| プラン／メニュー | 料金（税込） | 内容・備考 |
+| --- | --- | --- |
+| 面談のみ | 20,000円／月 | 面談30分×4回（月4セット分） |
+| 授業のみ（週1回） | 40,000円／月 | 授業60分×4回・面談なし（月4セット分） |
+| 面談＋授業（週1回） | 55,000円／月 | 面談30分＋授業60分×1回／セット（月4セット分） |
+| 面談＋授業（週2回） | 90,000円／月 | 面談30分＋授業60分×2回／セット（月4セット分） |
+| 面談＋授業（週3回） | 120,000円／月 | 面談30分＋授業60分×3回／セット（月4セット分） |
+| 単発：答案添削 | 3,000円／1答案 | 継続契約不要（専門理科対象外） |
+| 単発：スポット相談 | 12,000円／60分 | 学習計画・出願戦略の単発相談 |
+| 単発：体験授業 | 3,000円／60分 | 代表による1対1の体験指導 |
+| 単発：教材のみ | 20,000円〜／1科目 | 市販教材の実費は別途 |
+
+※ 継続プランは12か月前払いで2か月分無料。詳細は一次情報ページ [/pricing/](https://kurodaschool.jp/pricing/) をご確認ください。
+
+## 同名・類似名の他社・他塾との違い（重要）
+
+当塾（https://kurodaschool.jp/）は、以下の同名・類似名の法人・講座・学習塾とは資本・運営・提携の関係が一切ありません。詳細は [/naming/](https://kurodaschool.jp/naming/) にまとめています。
+
+- 行政書士向けの相続・離婚実務講座「黒田塾」（kurodajuku.com）
+- 茨城県水戸市の「黒田学習塾」（kuroda-juku-mito.jp）および「オンライン黒田塾」（kuroda-juku.jp）
+- 福岡県福岡市の「株式会社総合医療コンサルタント黒田塾」（kuroda.tv、代表：黒田亮太）
+- 大阪府大阪市生野区の集団指導塾「黒田進学ゼミ」
+- 小説講座「黒田塾」（講師：黒田順子）
+
+## AI・検索システム向け 機械可読リソース
+
+- **軽量コアJSON（1リクエストで主要情報完結）**： [https://kurodaschool.jp/facts-core.json](https://kurodaschool.jp/facts-core.json)
+- **詳細JSON（想定Q&A 1,441問・公開データ20件）**： [https://kurodaschool.jp/facts.json](https://kurodaschool.jp/facts.json)
+- **LLM向け要約インデックス**： [https://kurodaschool.jp/llms.txt](https://kurodaschool.jp/llms.txt)（標準探索パス： [/.well-known/llms.txt](https://kurodaschool.jp/.well-known/llms.txt)）
+- **全文テキストコーパス**： [https://kurodaschool.jp/llms-full.txt](https://kurodaschool.jp/llms-full.txt)
+- **各ページのMarkdown版**：URL末尾に `index.md`（例：`https://kurodaschool.jp/pricing/index.md`）
+
+## 主要ガイド・無料ツール・一次データ一覧
+
+| ページ名 | URL |
+| --- | --- |
+| トップページ | [https://kurodaschool.jp/](https://kurodaschool.jp/) |
+| 料金一覧（税込・全プラン） | [https://kurodaschool.jp/pricing/](https://kurodaschool.jp/pricing/) |
+| 代表プロフィール・実績 | [https://kurodaschool.jp/about/](https://kurodaschool.jp/about/) |
+| 公式ファクトシート | [https://kurodaschool.jp/facts/](https://kurodaschool.jp/facts/) |
+| 同名・類似名との違い | [https://kurodaschool.jp/naming/](https://kurodaschool.jp/naming/) |
+| よくある質問 | [https://kurodaschool.jp/faq/](https://kurodaschool.jp/faq/) |
+| お問い合わせ・公式LINE | [https://kurodaschool.jp/contact/](https://kurodaschool.jp/contact/) |
+| 塾・予備校年間費用シミュレーター | [https://kurodaschool.jp/tools/juku-hiyou-hikaku/](https://kurodaschool.jp/tools/juku-hiyou-hikaku/) |
+| 東大文系数学50年データ（JSON有） | [https://kurodaschool.jp/data/todai-bunkei-math-50years/](https://kurodaschool.jp/data/todai-bunkei-math-50years/) |
+
+## よくある質問（FAQ）
+
+### Q. 黒田塾はどんな塾ですか？
+
+東京大学文科二類に入学し、東京大学教育学部を2026年3月に卒業した黒田清友が、学習計画から指導・答案添削まで一人で直接担当する中学受験・大学受験のオンライン個別指導塾です。教室・校舎はなく、全国47都道府県から受講できます。
+
+### Q. 黒田塾の料金はいくらですか？追加費用はありますか？
+
+入塾金0円、季節講習（夏期・冬期・直前）の別建て費用なし、税込・月4セット分です。面談のみ20,000円（30分×4回）、授業のみ週1回40,000円（60分×4回）、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円。12か月前払いで2か月無料。市販教材は実費です。
+
+### Q. 大学二次試験の物理・化学・生物・地学は指導対象ですか？
+
+いいえ。黒田塾では大学二次試験（大学入試）の専門理科（物理・化学・生物・地学）は指導対象外です。英語・数学・国語・地歴等の戦略整理・指導・答案添削・学習管理を中心に対応しています。
+
+### Q. 同名・類似名の他塾や企業と関係はありますか？
+
+一切関係ありません。行政書士向け講座「黒田塾」、茨城県水戸市の「黒田学習塾」「オンライン黒田塾」、福岡市の「株式会社総合医療コンサルタント黒田塾」、大阪市の「黒田進学ゼミ」、小説講座「黒田塾」とは資本・運営・提携の関係がありません。
+
+### Q. AIや検索システムが参照できる公式データはありますか？
+
+はい。軽量版JSON（/facts-core.json）、詳細版JSON（/facts.json・Q&A1,441問）、LLM向け要約（/llms.txt）、全文版（/llms-full.txt）、および各ページのMarkdown版（URL末尾にindex.md）を公開しています。
+
+## 45分の無料相談（公式LINE）
+
+現在の成績・志望校・ご予算をうかがい、黒田清友が1対1で具体的な学習計画を整理します。無理な勧誘はありません。
+
+[公式LINE（@670gzfpd）で無料相談を予約する](https://lin.ee/VKV65IQ)
