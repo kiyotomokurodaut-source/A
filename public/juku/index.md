@@ -867,3 +867,5 @@ LINEで無料相談・登録1分
 費用・選び方： [浪人1年間の費用相場比較](https://kurodaschool.jp/juku/ronin-hiyou-hikaku/) ｜ [オンライン個別指導の失敗しない選び方7項目](https://kurodaschool.jp/study-guides/kobetsu-shido-hikaku-check/)
 
 比較ガイド： [大手予備校とオンライン個人塾の違い（費用・管理・併用）](https://kurodaschool.jp/juku/oote-yobiko-kojin-hikaku/)
+
+塾選び完全ガイド： [学習管理型塾の選び方](https://kurodaschool.jp/juku/gakushu-kanri-juku-hikaku/) ｜ [オンライン家庭教師の料金相場](https://kurodaschool.jp/juku/online-kateikyoshi-souba/) ｜ [記述添削サービスの選び方](https://kurodaschool.jp/juku/kijutsu-tensaku-hikaku/) ｜ [塾なし東大合格の条件と限界](https://kurodaschool.jp/juku/juku-nashi-todai-goukaku/)

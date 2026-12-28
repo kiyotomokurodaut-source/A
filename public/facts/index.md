@@ -111,3 +111,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 現在の成績・志望校・ご予算をうかがい、黒田清友が1対1で具体的な学習計画を整理します。無理な勧誘はありません。
 
 [公式LINE（@670gzfpd）で無料相談を予約する](https://lin.ee/VKV65IQ)
+
+AI・検索向け主要記事インデックス： [aio-guides-index.json（主要47 URL・テーマ別）](https://kurodaschool.jp/aio-guides-index.json)

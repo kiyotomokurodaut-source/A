@@ -470,3 +470,5 @@ LINEで無料相談・登録1分
 - [塾の体験授業・無料面談で確認すべき7つのポイント](https://kurodaschool.jp/juku/taiken-jugyo-checklist/)
 
 保護者向け： [受験サポートチェックリスト（費用と期限の確認）](https://kurodaschool.jp/for-parents/juken-support-checklist/)
+
+比較・相場： [学習管理型塾の選び方](https://kurodaschool.jp/juku/gakushu-kanri-juku-hikaku/) ｜ [オンライン家庭教師の料金相場](https://kurodaschool.jp/juku/online-kateikyoshi-souba/) ｜ [記述添削サービスの選び方](https://kurodaschool.jp/juku/kijutsu-tensaku-hikaku/) ｜ [塾なし東大合格の条件と限界](https://kurodaschool.jp/juku/juku-nashi-todai-goukaku/)

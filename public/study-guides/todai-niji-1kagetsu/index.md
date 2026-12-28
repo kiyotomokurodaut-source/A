@@ -61,3 +61,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験の答案添削サービス｜1答案3,000円からの活用法](https://kurodaschool.jp/daigaku-juken/tensaku/)
 
 他大学の残り1か月戦略： [京大](https://kurodaschool.jp/study-guides/kyodai-niji-1kagetsu/) ｜ [一橋大](https://kurodaschool.jp/study-guides/hitotsubashi-niji-1kagetsu/) ｜ [大阪大](https://kurodaschool.jp/study-guides/handai-niji-1kagetsu/) ｜ [東北大](https://kurodaschool.jp/study-guides/tohoku-niji-1kagetsu/) ｜ [名古屋大](https://kurodaschool.jp/study-guides/meidai-niji-1kagetsu/) ｜ [九州大](https://kurodaschool.jp/study-guides/kyudai-niji-1kagetsu/)
+
+関連4大学： [北大](https://kurodaschool.jp/study-guides/hokudai-niji-1kagetsu/) ｜ [神戸大](https://kurodaschool.jp/study-guides/kobedai-niji-1kagetsu/) ｜ [筑波大](https://kurodaschool.jp/study-guides/tsukuba-niji-1kagetsu/) ｜ [横浜国立大](https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/)
