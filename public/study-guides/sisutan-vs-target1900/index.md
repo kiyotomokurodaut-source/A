@@ -56,3 +56,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [青チャート vs 基礎問題精講](https://kurodaschool.jp/study-guides/aochart-vs-kisoseiko/)
 - [英文法ポラリス vs ネクステージ](https://kurodaschool.jp/study-guides/polaris-vs-nextstage/)
+
+覚え方： [英単語を短期間で覚えるコツ｜1日回転数と復習法](https://kurodaschool.jp/study-guides/eitango-tanki-kioku/)

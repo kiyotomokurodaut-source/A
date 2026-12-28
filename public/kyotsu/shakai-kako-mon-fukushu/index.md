@@ -47,3 +47,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト世界史対策](https://kurodaschool.jp/kyotsu/sekaishi/)
 - [共通テスト地理対策](https://kurodaschool.jp/kyotsu/chiri/)
 - [共通テスト公共・政治経済・倫理対策](https://kurodaschool.jp/kyotsu/kokyo/)
+
+科目別： [世界史タテ・ヨコ整理](https://kurodaschool.jp/study-guides/sekaishi-tateyoko-benkyoho/) ｜ [日本史論述・過去問](https://kurodaschool.jp/study-guides/nihonshi-ronjutsu-kotsu/) ｜ [地理の統計・グラフ](https://kurodaschool.jp/study-guides/chiri-toukei-yomikata/)

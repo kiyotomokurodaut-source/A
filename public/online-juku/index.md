@@ -505,3 +505,5 @@ LINEで無料相談・登録1分
 比較： [大手予備校とオンライン個人塾の違い・併用法](https://kurodaschool.jp/juku/oote-yobiko-kojin-hikaku/)
 
 高校受験の方： [高校受験のオンライン個別指導・対策総合ガイド](https://kurodaschool.jp/koukou-juken/)
+
+多様な進路・再出発： [高卒認定から大学受験](https://kurodaschool.jp/online-juku/kousotsu-nintei-daigaku/) ｜ [通信制高校から国公立大](https://kurodaschool.jp/online-juku/tsushin-koukou-kokuritsu/) ｜ [社会人の大学再受験](https://kurodaschool.jp/online-juku/saijuken-shakaijin-plan/) ｜ [空白期間からの学習再開](https://kurodaschool.jp/online-juku/kuhaku-kikan-saikai/)

@@ -39,6 +39,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- 関関同立の併願戦略
-- 日東駒専の合格戦略
+- [関関同立の併願戦略](https://kurodaschool.jp/study-guides/kankandoritsu-heigan-senryaku/)
+- [日東駒専の合格戦略](https://kurodaschool.jp/study-guides/nittokomasen-goukaku-strategy/)
 - [私立大学の共通テスト利用の狙い方](https://kurodaschool.jp/kyotsu/kyotsu-riyo-neraime-shiritsu/)

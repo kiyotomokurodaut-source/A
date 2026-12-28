@@ -48,3 +48,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [私立大学の共通テスト利用の狙い方](https://kurodaschool.jp/kyotsu/kyotsu-riyo-neraime-shiritsu/)
 
 関連： [上智大学とMARCHの比較](https://kurodaschool.jp/study-guides/jochi-march-hikaku/)
+
+関連する私大戦略： [関関同立の併願戦略](https://kurodaschool.jp/study-guides/kankandoritsu-heigan-senryaku/) ｜ [日東駒専の合格戦略](https://kurodaschool.jp/study-guides/nittokomasen-goukaku-strategy/)

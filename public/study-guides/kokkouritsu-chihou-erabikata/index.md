@@ -38,5 +38,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 関連ページ
 
 - [共通テスト傾斜配点シミュレーター（無料）](https://kurodaschool.jp/tools/kyotsu-keisha-calc/)
-- 国公立の後期・中期日程の攻略法
+- [国公立の後期・中期日程の攻略法](https://kurodaschool.jp/kyotsu/koki-chuki-kouryaku/)
 - [全国47都道府県・エリア別案内](https://kurodaschool.jp/area/)

@@ -54,3 +54,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [英文解釈の勉強法](https://kurodaschool.jp/study-guides/eibun-kaishaku-benkyoho/)
 - [数学の記述答案の書き方](https://kurodaschool.jp/study-guides/sugaku-kijutsu-kakikata/)
+
+基礎語彙： [古文単語の覚え方｜多義語と現代語の意味ズレ攻略](https://kurodaschool.jp/study-guides/kobun-tango-tagigo/)

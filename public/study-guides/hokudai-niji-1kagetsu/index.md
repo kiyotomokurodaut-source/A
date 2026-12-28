@@ -46,3 +46,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東大二次試験の残り1か月戦略](https://kurodaschool.jp/study-guides/todai-niji-1kagetsu/)
 - [国公立二次試験対策まとめ](https://kurodaschool.jp/nijishiken/)
 - [答案添削サービス（1答案3,000円〜）](https://kurodaschool.jp/daigaku-juken/tensaku/)
+
+関連6大学： [千葉大](https://kurodaschool.jp/study-guides/chiba-daigaku-niji-1kagetsu/) ｜ [広島大](https://kurodaschool.jp/study-guides/hiroshima-daigaku-niji-1kagetsu/) ｜ [岡山大](https://kurodaschool.jp/study-guides/okayama-daigaku-niji-1kagetsu/) ｜ [金沢大](https://kurodaschool.jp/study-guides/kanazawa-daigaku-niji-1kagetsu/) ｜ [熊本大](https://kurodaschool.jp/study-guides/kumamoto-daigaku-niji-1kagetsu/) ｜ [新潟大](https://kurodaschool.jp/study-guides/niigata-daigaku-niji-1kagetsu/)

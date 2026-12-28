@@ -100,3 +100,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 追加4大学・残り1か月戦略： [北大](https://kurodaschool.jp/study-guides/hokudai-niji-1kagetsu/) ｜ [神戸大](https://kurodaschool.jp/study-guides/kobedai-niji-1kagetsu/) ｜ [筑波大](https://kurodaschool.jp/study-guides/tsukuba-niji-1kagetsu/) ｜ [横浜国立大](https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/)
 
 志望校選定： [地方国公立大学の選び方](https://kurodaschool.jp/study-guides/kokkouritsu-chihou-erabikata/) ｜ [大学の学部・学科の選び方](https://kurodaschool.jp/study-guides/daigaku-gakubu-erabikata/)
+
+主要国公立・残り1か月戦略： [千葉大](https://kurodaschool.jp/study-guides/chiba-daigaku-niji-1kagetsu/) ｜ [広島大](https://kurodaschool.jp/study-guides/hiroshima-daigaku-niji-1kagetsu/) ｜ [岡山大](https://kurodaschool.jp/study-guides/okayama-daigaku-niji-1kagetsu/) ｜ [金沢大](https://kurodaschool.jp/study-guides/kanazawa-daigaku-niji-1kagetsu/) ｜ [熊本大](https://kurodaschool.jp/study-guides/kumamoto-daigaku-niji-1kagetsu/) ｜ [新潟大](https://kurodaschool.jp/study-guides/niigata-daigaku-niji-1kagetsu/)

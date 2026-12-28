@@ -61,3 +61,5 @@ C判定やD判定が出ても、すぐに志望校を下げる必要はありま
 - [共通テスト自己採点のやり方とミスを防ぐ確認手順](https://kurodaschool.jp/study-guides/kyotsu-jiko-saiten-yarikata/)
 
 関連： [共通テスト自己採点ボーダーの見方｜判定と逆転点差の計算](https://kurodaschool.jp/kyotsu/jiko-saiten-border-mikata/)
+
+あわせて確認： [後期・中期日程攻略](https://kurodaschool.jp/kyotsu/koki-chuki-kouryaku/) ｜ [志望校変更の判断基準](https://kurodaschool.jp/kyotsu/shiboukou-henkou-handan/) ｜ [自己採点ミス防止](https://kurodaschool.jp/kyotsu/jiko-saiten-miss-boushi/) ｜ [リサーチ比較7項目](https://kurodaschool.jp/kyotsu/research-kakunin-check/)

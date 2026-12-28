@@ -995,3 +995,7 @@ LINEで無料相談・登録1分
 難関私大対策： [早慶の過去問は何年分解く？](https://kurodaschool.jp/study-guides/soukei-kakomon-nensu/) ｜ [MARCHの併願戦略](https://kurodaschool.jp/study-guides/march-heigan-senryaku/)
 
 志望校・併願選び： [上智とMARCHの比較](https://kurodaschool.jp/study-guides/jochi-march-hikaku/) ｜ [産近甲龍の合格戦略](https://kurodaschool.jp/study-guides/sankinkoryu-goukaku-strategy/) ｜ [地方国公立大学の選び方](https://kurodaschool.jp/study-guides/kokkouritsu-chihou-erabikata/) ｜ [学部・学科の選び方](https://kurodaschool.jp/study-guides/daigaku-gakubu-erabikata/)
+
+科目別・基礎攻略： [英単語の短期暗記法](https://kurodaschool.jp/study-guides/eitango-tanki-kioku/) ｜ [古文単語の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-tagigo/) ｜ [世界史タテ・ヨコ整理法](https://kurodaschool.jp/study-guides/sekaishi-tateyoko-benkyoho/) ｜ [日本史の過去問・論述対策](https://kurodaschool.jp/study-guides/nihonshi-ronjutsu-kotsu/) ｜ [地理の統計・グラフ攻略](https://kurodaschool.jp/study-guides/chiri-toukei-yomikata/) ｜ [小論文の書き方基本](https://kurodaschool.jp/study-guides/shouronbun-kakikata-kihon/)
+
+私大併願・英作文： [関関同立の併願戦略](https://kurodaschool.jp/study-guides/kankandoritsu-heigan-senryaku/) ｜ [日東駒専の合格戦略](https://kurodaschool.jp/study-guides/nittokomasen-goukaku-strategy/) ｜ [自由英作文の書き方](https://kurodaschool.jp/study-guides/jiyuu-eisakubun-kakikata/) ｜ [英語要約問題の解き方](https://kurodaschool.jp/study-guides/eigo-yoyaku-kotsu/)

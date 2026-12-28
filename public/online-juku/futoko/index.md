@@ -302,3 +302,5 @@ LINEで無料相談・登録1分
 関連ハブ： [不登校からの学習支援・受験再開ガイド（総合一覧）](https://kurodaschool.jp/futoko/) ｜ [高卒認定試験対策ハブ](https://kurodaschool.jp/kousotsu-nintei/) ｜ [学び直し・再受験総合ハブ](https://kurodaschool.jp/manabinaoshi/)
 
 通信制からの大学進学： [不登校・通信制高校から大学受験を目指す学習計画ガイド](https://kurodaschool.jp/online-juku/futoko-tsushin-daigaku/)
+
+関連ガイド： [高卒認定から大学受験](https://kurodaschool.jp/online-juku/kousotsu-nintei-daigaku/) ｜ [通信制高校から国公立大](https://kurodaschool.jp/online-juku/tsushin-koukou-kokuritsu/) ｜ [空白期間からの学習再開](https://kurodaschool.jp/online-juku/kuhaku-kikan-saikai/)
