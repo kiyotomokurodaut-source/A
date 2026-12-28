@@ -51,17 +51,31 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 北海道・東北
 
+[北海道](https://kurodaschool.jp/specialty/hokkaido/) ／ [青森県](https://kurodaschool.jp/specialty/aomori/) ／ [岩手県](https://kurodaschool.jp/specialty/iwate/) ／ [宮城県](https://kurodaschool.jp/specialty/miyagi/) ／ [秋田県](https://kurodaschool.jp/specialty/akita/) ／ [山形県](https://kurodaschool.jp/specialty/yamagata/) ／ [福島県](https://kurodaschool.jp/specialty/fukushima/)
+
 ### 関東
+
+[茨城県](https://kurodaschool.jp/specialty/ibaraki/) ／ [栃木県](https://kurodaschool.jp/specialty/tochigi/) ／ [群馬県](https://kurodaschool.jp/specialty/gunma/) ／ [埼玉県](https://kurodaschool.jp/specialty/saitama-ken/) ／ [千葉県](https://kurodaschool.jp/specialty/chiba-ken/) ／ [東京都](https://kurodaschool.jp/specialty/tokyo/) ／ [神奈川県](https://kurodaschool.jp/specialty/kanagawa/)
 
 ### 中部
 
+[新潟県](https://kurodaschool.jp/specialty/niigata/) ／ [富山県](https://kurodaschool.jp/specialty/toyama/) ／ [石川県](https://kurodaschool.jp/specialty/ishikawa/) ／ [福井県](https://kurodaschool.jp/specialty/fukui/) ／ [山梨県](https://kurodaschool.jp/specialty/yamanashi/) ／ [長野県](https://kurodaschool.jp/specialty/nagano/) ／ [岐阜県](https://kurodaschool.jp/specialty/gifu/) ／ [静岡県](https://kurodaschool.jp/specialty/shizuoka/) ／ [愛知県](https://kurodaschool.jp/specialty/aichi/) ／ [三重県](https://kurodaschool.jp/specialty/mie/)
+
 ### 近畿
+
+[滋賀県](https://kurodaschool.jp/specialty/shiga/) ／ [京都府](https://kurodaschool.jp/specialty/kyoto/) ／ [大阪府](https://kurodaschool.jp/specialty/osaka-fu/) ／ [兵庫県](https://kurodaschool.jp/specialty/hyogo/) ／ [奈良県](https://kurodaschool.jp/specialty/nara/) ／ [和歌山県](https://kurodaschool.jp/specialty/wakayama/)
 
 ### 中国
 
+[鳥取県](https://kurodaschool.jp/specialty/tottori/) ／ [島根県](https://kurodaschool.jp/specialty/shimane/) ／ [岡山県](https://kurodaschool.jp/specialty/okayama/) ／ [広島県](https://kurodaschool.jp/specialty/hiroshima/) ／ [山口県](https://kurodaschool.jp/specialty/yamaguchi/)
+
 ### 四国
 
+[徳島県](https://kurodaschool.jp/specialty/tokushima/) ／ [香川県](https://kurodaschool.jp/specialty/kagawa/) ／ [愛媛県](https://kurodaschool.jp/specialty/ehime/) ／ [高知県](https://kurodaschool.jp/specialty/kochi/)
+
 ### 九州・沖縄
+
+[福岡県](https://kurodaschool.jp/specialty/fukuoka/) ／ [佐賀県](https://kurodaschool.jp/specialty/saga/) ／ [長崎県](https://kurodaschool.jp/specialty/nagasaki/) ／ [熊本県](https://kurodaschool.jp/specialty/kumamoto/) ／ [大分県](https://kurodaschool.jp/specialty/oita/) ／ [宮崎県](https://kurodaschool.jp/specialty/miyazaki/) ／ [鹿児島県](https://kurodaschool.jp/specialty/kagoshima/) ／ [沖縄県](https://kurodaschool.jp/specialty/okinawa/)
 
 ## 料金は、全国どこでも同じ
 
