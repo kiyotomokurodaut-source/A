@@ -54,7 +54,7 @@ KURODA SCHOOL / FREE MATERIALS
 
 1. 小学国語 学び直し大全／中学国語 学び直し大全（読む力の土台）
 2. 中学英語 学び直し全範囲（高校英語への橋渡しに「中学英語総点検」）
-3. 数学の学び直し 中学数学から数学Ⅲ・Cまで
+3. 数学の学び直し 中学数学から数学Ⅲ・Cまで：[数学を、もう一度。（325ページ・無料PDF）](https://drive.google.com/file/d/1D8P5kX3_1btWf4-95gxC_qYCtf7BYIGQ/view)
 4. 中学理科 学び直し徹底講義／中学社会 学び直し大全
 5. 仕上げに「英語学び直し診断（ER02 あなたはどこから戻る）」で現在地を再確認
 
@@ -75,7 +75,9 @@ KURODA SCHOOL / FREE MATERIALS
 
 ### 共通テスト｜数学
 
-- [共通テスト 数学ⅠA：基礎・実戦本冊（221ページ・無料PDF）](https://drive.google.com/file/d/1k3tlxuDcRxNWB6HcJNdAWu_y2Tps8zyg/view)
+- [共通テスト 数学ⅠA：基礎・実戦の校訂試読版（221ページ・無料PDF）](https://drive.google.com/file/d/1k3tlxuDcRxNWB6HcJNdAWu_y2Tps8zyg/view)
+- [共通テスト 数学ⅡBC：基礎・実戦の校訂試読版（224ページ・無料PDF）](https://drive.google.com/file/d/1_m2zqB4qw8n5DBPunyQa1M_qvaJKagHk/view)
+- [数学の無料教材一覧（学び直し・共通テスト）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-math)
 
 ### 共通テスト｜英語・国語
 
