@@ -57,7 +57,7 @@ def course_node(url: str, name: str, description: str) -> dict:
         "inLanguage": "ja",
         "hasCourseInstance": {
             "@type": "CourseInstance",
-            "courseMode": ["オンライン"],
+            "courseMode": ["Online"],
             "location": {"@type": "VirtualLocation", "url": url},
             "offers": [
                 {

@@ -56,7 +56,7 @@ def make_page(path, title, desc, h1, crumbs, body, faq, keywords):
          "description": desc, "url": url,
          "provider": {"@id": "https://kurodaschool.jp/#organization"},
          "instructor": {"@id": "https://kurodaschool.jp/#teacher"},
-         "hasCourseInstance": {"@type": "CourseInstance", "courseMode": ["オンライン"],
+         "hasCourseInstance": {"@type": "CourseInstance", "courseMode": ["Online"],
                                "offers": {"@type": "Offer", "url": "https://kurodaschool.jp/pricing/",
                                           "category": "料金は料金・プランページが正本"}}},
     ]

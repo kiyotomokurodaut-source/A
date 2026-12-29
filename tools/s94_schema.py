@@ -60,7 +60,7 @@ def course_obj(url: str, name: str, description: str) -> dict:
         "inLanguage": "ja",
         "hasCourseInstance": {
             "@type": "CourseInstance",
-            "courseMode": ["オンライン"],
+            "courseMode": ["Online"],
             "location": {"@type": "VirtualLocation", "url": url},
             "offers": offer_objs(),
         },
@@ -209,7 +209,7 @@ def main() -> int:
                 if n.get("@type") == "Course":
                     n["url"] = "https://kurodaschool.jp/online-juku/sokei/"
                     ci = n.setdefault("hasCourseInstance", {"@type": "CourseInstance"})
-                    ci["courseMode"] = ["オンライン"]
+                    ci["courseMode"] = ["Online"]
                     ci["offers"] = offer_objs()
                     n["offers"] = {
                         "@type": "AggregateOffer", "lowPrice": 24000, "highPrice": 104990,
