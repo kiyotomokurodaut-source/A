@@ -23,6 +23,56 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 通塾時間をゼロにして部活と勉強を両立したいご家庭や、集団塾の進度が合わず個別に弱点を埋めたい中学生に最適です。大学進学まで見据えた基礎学力の定着を重視しています。
 
+## 2027年度（令和9年度）公立高校入試の主な日程（都道府県別）
+
+39都道府県について、一般選抜（県によって呼び方が違い、一般入学者選抜・後期選抜・第一次募集などと呼ばれます）の学力検査日と合格発表日を、各教育委員会の公式発表で確かめて並べました（2026年12月29日時点）。推薦・特色選抜の日程や追検査、発表の時刻は、県名のリンク先の各ページにまとめています。
+
+*2027年度 公立高校入試の学力検査日と合格発表日（都道府県別）*
+
+| 都道府県 | 学力検査（一般選抜など） | 合格発表 |
+| --- | --- | --- |
+| [北海道](https://kurodaschool.jp/koukou-juken/pref-hokkaido/) | 3月3日（水） | 3月16日（火） |
+| [青森県](https://kurodaschool.jp/koukou-juken/pref-aomori/) | 3月4日（木） | 3月12日（金） |
+| [岩手県](https://kurodaschool.jp/koukou-juken/pref-iwate/) | 3月4日（木）・5日（金） | 3月15日（月） |
+| [宮城県](https://kurodaschool.jp/koukou-juken/pref-miyagi/) | 3月3日（水） | 3月15日（月） |
+| [秋田県](https://kurodaschool.jp/koukou-juken/pref-akita/) | 3月4日（木） | 3月12日（金） |
+| [山形県](https://kurodaschool.jp/koukou-juken/pref-yamagata/) | 3月7日（日） | 3月17日（水） |
+| [福島県](https://kurodaschool.jp/koukou-juken/pref-fukushima/) | 3月3日（水） | 3月15日（月） |
+| [茨城県](https://kurodaschool.jp/koukou-juken/pref-ibaraki/) | 2月25日（木） | 3月11日（木） |
+| [栃木県](https://kurodaschool.jp/koukou-juken/pref-tochigi/) | 2月24日（水） | 3月12日（金） |
+| [群馬県](https://kurodaschool.jp/koukou-juken/pref-gunma/) | 2月16日（火）・17日（水） | 3月3日（水） |
+| [埼玉県](https://kurodaschool.jp/koukou-juken/pref-saitama/) | 2月25日（木） | 3月5日（金） |
+| [千葉県](https://kurodaschool.jp/koukou-juken/pref-chiba/) | 2月16日（火）・17日（水） | 3月2日（火） |
+| [東京都](https://kurodaschool.jp/koukou-juken/pref-tokyo/) | 2月21日（日） | 3月1日（月） |
+| [神奈川県](https://kurodaschool.jp/koukou-juken/pref-kanagawa/) | 2月16日（火） | 2月26日（金） |
+| [山梨県](https://kurodaschool.jp/koukou-juken/pref-yamanashi/) | 3月3日（水）・4日（木） | 3月11日（木） |
+| [長野県](https://kurodaschool.jp/koukou-juken/pref-nagano/) | 3月9日（火） | 3月18日（木） |
+| [富山県](https://kurodaschool.jp/koukou-juken/pref-toyama/) | 3月9日（火）・10日（水） | 3月18日（木） |
+| [石川県](https://kurodaschool.jp/koukou-juken/pref-ishikawa/) | 3月9日（火）・10日（水） | 3月17日（水） |
+| [福井県](https://kurodaschool.jp/koukou-juken/pref-fukui/) | 2月18日（木）・19日（金） | 3月3日（水） |
+| [岐阜県](https://kurodaschool.jp/koukou-juken/pref-gifu/) | 3月3日（水） | 3月12日（金） |
+| [静岡県](https://kurodaschool.jp/koukou-juken/pref-shizuoka/) | 3月3日（水）・4日（木） | 3月12日（金） |
+| [愛知県](https://kurodaschool.jp/koukou-juken/pref-aichi/) | 2月24日（水） | 3月8日（月） |
+| [三重県](https://kurodaschool.jp/koukou-juken/pref-mie/) | 3月9日（火） | 3月16日（火） |
+| [滋賀県](https://kurodaschool.jp/koukou-juken/pref-shiga/) | 3月3日（水） | 3月11日（木） |
+| [大阪府](https://kurodaschool.jp/koukou-juken/pref-osaka/) | 3月10日（水） | 3月18日（木） |
+| [奈良県](https://kurodaschool.jp/koukou-juken/pref-nara/) | 2月24日（水）・25日（木） | 3月8日（月） |
+| [和歌山県](https://kurodaschool.jp/koukou-juken/pref-wakayama/) | 3月10日（水） | 3月18日（木） |
+| [岡山県](https://kurodaschool.jp/koukou-juken/pref-okayama/) | 3月9日（火） | 3月17日（水） |
+| [広島県](https://kurodaschool.jp/koukou-juken/pref-hiroshima/) | 2月24日（水）から（26日は予備日） | 3月8日（月） |
+| [島根県](https://kurodaschool.jp/koukou-juken/pref-shimane/) | 3月3日（水） | 3月12日（金） |
+| [山口県](https://kurodaschool.jp/koukou-juken/pref-yamaguchi/) | 3月9日（火） | 3月16日（火） |
+| [福岡県](https://kurodaschool.jp/koukou-juken/pref-fukuoka/) | 3月9日（火） | 3月18日（木） |
+| [佐賀県](https://kurodaschool.jp/koukou-juken/pref-saga/) | 3月2日（火）・3日（水） | 3月10日（水） |
+| [長崎県](https://kurodaschool.jp/koukou-juken/pref-nagasaki/) | 2月16日（火）・17日（水） | 3月4日（木） |
+| [熊本県](https://kurodaschool.jp/koukou-juken/pref-kumamoto/) | 3月4日（木）・5日（金） | 3月12日（金） |
+| [大分県](https://kurodaschool.jp/koukou-juken/pref-oita/) | 3月3日（水）・4日（木） | 3月12日（金） |
+| [宮崎県](https://kurodaschool.jp/koukou-juken/pref-miyazaki/) | 3月3日（水）・4日（木） | 3月17日（水） |
+| [鹿児島県](https://kurodaschool.jp/koukou-juken/pref-kagoshima/) | 3月3日（水）・4日（木） | 3月12日（金） |
+| [沖縄県](https://kurodaschool.jp/koukou-juken/pref-okinawa/) | 3月3日（水）・4日（木） | 3月17日（水） |
+
+学力検査が2月中旬の県と3月上旬の県では、私立高校の入試からの間隔が大きく違います。自分の県の日程から逆算して、過去問を解き始める時期を決めてください。日程は変更されることがあるため、出願の前に必ず教育委員会の発表と志望校の案内で確かめてください。ここにない県は、公式の日程を確かめられしだい追加します。
+
 ## 学年ごとに、高校受験で先にやること
 
 高校受験は中3の1年だけで決まるものではありません。多くの都道府県で、内申点（調査書の評定）が中1〜中3のどこから入るかが決まっているため、学年ごとにやることが変わります。対象学年や配点の比率は都道府県の公式発表で確かめてください。
