@@ -93,7 +93,7 @@ def fix_level_bc(rel: str, raw: str) -> str:
         return raw
     bc = (f'{BC_MARK}<nav aria-label="パンくずリスト"><ol class="breadcrumbs"><li><a href="/">黒田塾</a></li>'
           '<li><a href="/daigaku-juken/">大学受験</a></li>'
-          '<li><a href="/daigaku-juken/sankosho-route/">大学受験 参考書 ルート</a></li>'
+          '<li><a href="/daigaku-juken/sankosho-route/">参考書ルートの組み方</a></li>'
           '<li aria-current="page">志望校別参考書ルート</li></ol></nav>')
     return raw[:m.end()] + bc + raw[m.end():]
 
