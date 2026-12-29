@@ -3829,7 +3829,7 @@ LINEで無料相談・登録1分
 
 - [共通テストで失敗したと感じたら](https://kurodaschool.jp/study-guides/kyotsu-shippai/)
 
-## あわせて読む（判断系ガイド）
+## あわせて読む（ボーダーと共通テスト利用の判断）
 
 - [共通テストがボーダーに届かないとき](https://kurodaschool.jp/study-guides/kyotsu-border-todokanai/)
 - [共通テスト利用で落ちたとき](https://kurodaschool.jp/study-guides/kyotsu-riyo-ochita/)
@@ -3840,7 +3840,7 @@ LINEで無料相談・登録1分
 
 出願の判断に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)
 
-## 出願と判断であわせて確認したいこと
+## 倍率と後期日程もあわせて確認する
 
 - 自己採点後の出願判断では、ボーダーだけでなく倍率の読み方も合わせて確認すると判断がぶれにくくなります。 [倍率の読み方｜志願倍率と実質倍率の違いで判断](https://kurodaschool.jp/study-guides/bairitsu-yomikata/)
 - 前期の結果が見えてきたら、後期日程を受けるかどうかの判断基準も先に用意しておきましょう。 [後期日程を受けるか｜前期の手応えと配点で判断](https://kurodaschool.jp/study-guides/kouki-ukerubeki/)
