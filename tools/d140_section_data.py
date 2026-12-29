@@ -1717,3 +1717,17 @@ PAGES["koukou-juken/pref-aomori"] = _pref_sched("青森県", [
     ("再募集の検査", "3月17日（水）"),
 ], "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-gakyo/files/nyuugakusyasenbatsuyoukou2027_01.pdf", "青森県教育委員会",
    "検査は3月上旬のため、私立高校の入試が終わったあとの時期を、県立の過去問の仕上げに使えます。")
+
+PAGES["koukou-juken/pref-saga"] = _pref_sched("佐賀県", [
+    ("特別選抜の学力検査等", "2月2日（火）（合格（内定）発表は2月8日（月））"),
+    ("一般選抜の学力検査等", "3月2日（火）・3日（水）（追検査は3月8日（月））"),
+    ("一般選抜の合格者発表", "3月10日（水）"),
+], "https://www.pref.saga.lg.jp/kyouiku/kiji003120758/3_120758_398887_up_qypagkxq.pdf", "佐賀県教育委員会",
+   "一般選抜は2日間続くため、本番前に、2日続けて過去問を解く日を何回か作っておきます。")
+
+PAGES["koukou-juken/pref-miyazaki"] = _pref_sched("宮崎県", [
+    ("推薦入学者選抜等の検査", "2月3日（水）"),
+    ("一般入学者選抜の学力検査", "3月3日（水）・4日（木）"),
+    ("一般入学者選抜の合格者発表", "3月17日（水）"),
+], "https://www.pref.miyazaki.lg.jp/documents/109134/109134_20260909144123-1.pdf", "宮崎県教育委員会",
+   "推薦入学者選抜を受ける場合も、3月の学力検査に向けた勉強は止めずに続けておきます。")
