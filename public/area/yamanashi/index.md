@@ -67,3 +67,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 山梨県の定期テスト対策や高校受験・大学受験にも対応していますか？
 
 はい。小学生（中学受験）・中学生（定期テスト・高校受験）・高校生・既卒生（山梨大学・都留文科大学・早慶MARCHほか偏差値45以上の国公立・私立大全般）まで一貫対応しています（大学二次試験の理科は対象外）。
+
+## このページで挙げた大学の対策と、山梨県の高校入試
+
+- [都留文科大学の対策](https://kurodaschool.jp/specialty/tsuru-bunka-daigaku/)
+- [山梨大学の対策](https://kurodaschool.jp/specialty/yamanashi-daigaku/)
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [山梨県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-yamanashi/)

@@ -286,3 +286,13 @@ LINEで無料相談・登録1分
 - [奈良県のオンライン塾・個別指導](https://kurodaschool.jp/area/nara/)
 - [滋賀県のオンライン塾・個別指導](https://kurodaschool.jp/area/shiga/)
 - [和歌山県のオンライン塾・個別指導](https://kurodaschool.jp/area/wakayama/)
+
+## このページで挙げた大学の対策と、京都府の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [早稲田大学の対策](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学の対策](https://kurodaschool.jp/specialty/keio/)
+- [法政大学の対策](https://kurodaschool.jp/specialty/hosei/)
+- [京都府立大学の対策](https://kurodaschool.jp/specialty/kyoto-furitsu/)
+- [京都工芸繊維大学の対策](https://kurodaschool.jp/specialty/kyoto-kogei/)
+- [京都府の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-kyoto/)

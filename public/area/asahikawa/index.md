@@ -47,3 +47,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
 - [中学受験対策ハブ](https://kurodaschool.jp/chugaku-juken/)
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
+
+## このページで挙げた大学の対策と、北海道の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [北海道の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hokkaido/)

@@ -264,3 +264,13 @@ LINEで無料相談・登録1分
 関連都市ページ： [町田市のオンライン塾・個別指導](https://kurodaschool.jp/area/machida/)
 
 関連都市ページ： [八王子市のオンライン塾・個別指導](https://kurodaschool.jp/area/hachioji/)
+
+## このページで挙げた大学の対策と、東京都の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [早稲田大学の対策](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学の対策](https://kurodaschool.jp/specialty/keio/)
+- [法政大学の対策](https://kurodaschool.jp/specialty/hosei/)
+- [東京外国語大学の対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)
+- [東京都立大学の対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)
+- [東京都の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-tokyo/)

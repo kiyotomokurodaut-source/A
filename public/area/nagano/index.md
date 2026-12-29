@@ -69,3 +69,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 長野県の定期テスト対策や高校受験・大学受験にも対応していますか？
 
 はい。小学生（中学受験）・中学生（定期テスト・高校受験）・高校生・既卒生（信州大学・名古屋大学・早慶MARCHほか偏差値45以上の国公立・私立大全般）まで一貫対応しています（大学二次試験の理科は対象外）。
+
+## このページで挙げた大学の対策と、長野県の高校入試
+
+- [名古屋大学の対策](https://kurodaschool.jp/specialty/nagoya/)
+- [信州大学の対策](https://kurodaschool.jp/specialty/shinshu/)
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [長野県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-nagano/)

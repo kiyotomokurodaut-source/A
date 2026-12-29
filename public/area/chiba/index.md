@@ -286,3 +286,13 @@ LINEで無料相談・登録1分
 関連都市ページ： [柏市のオンライン塾・個別指導](https://kurodaschool.jp/area/kashiwa/)
 
 近隣エリア： [市川](https://kurodaschool.jp/area/ichikawa/) ｜ [松戸](https://kurodaschool.jp/area/matsudo/)
+
+## このページで挙げた大学の対策と、千葉県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [早稲田大学の対策](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学の対策](https://kurodaschool.jp/specialty/keio/)
+- [法政大学の対策](https://kurodaschool.jp/specialty/hosei/)
+- [千葉大学の対策](https://kurodaschool.jp/specialty/chiba/)
+- [東京理科大学の対策](https://kurodaschool.jp/specialty/tokyo-rika/)
+- [千葉県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-chiba/)

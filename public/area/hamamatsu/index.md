@@ -66,3 +66,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [船橋市のオンライン塾（千葉県）](https://kurodaschool.jp/area/funabashi/)
 - [柏市のオンライン塾（千葉県）](https://kurodaschool.jp/area/kashiwa/)
 - [堺市のオンライン塾（大阪府）](https://kurodaschool.jp/area/sakai/)
+
+## このページで挙げた大学の対策と、静岡県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [静岡県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-shizuoka/)

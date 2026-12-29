@@ -67,3 +67,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 宮崎県の定期テスト対策や高校受験・大学受験にも対応していますか？
 
 はい。小学生（中学受験）・中学生（定期テスト・高校受験）・高校生・既卒生（宮崎大学・九州大学・鹿児島大学ほか偏差値45以上の国公立・私立大全般）まで一貫対応しています（大学二次試験の理科は対象外）。
+
+## このページで挙げた大学の対策と、宮崎県の高校入試
+
+- [九州大学の対策](https://kurodaschool.jp/specialty/kyushu/)
+- [鹿児島大学の対策](https://kurodaschool.jp/specialty/kagoshima-daigaku/)
+- [宮崎大学の対策](https://kurodaschool.jp/specialty/miyazaki-daigaku/)
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [宮崎県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-miyazaki/)

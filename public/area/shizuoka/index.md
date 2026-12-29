@@ -214,3 +214,13 @@ LINEで無料相談・登録1分
 - [三重県のオンライン塾・個別指導](https://kurodaschool.jp/area/mie/)
 
 関連都市ページ： [浜松市のオンライン塾・個別指導](https://kurodaschool.jp/area/hamamatsu/)
+
+## このページで挙げた大学の対策と、静岡県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [東海大学の対策](https://kurodaschool.jp/specialty/tokai-daigaku/)
+- [日本大学の対策](https://kurodaschool.jp/specialty/nihon/)
+- [早稲田大学の対策](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学の対策](https://kurodaschool.jp/specialty/keio/)
+- [法政大学の対策](https://kurodaschool.jp/specialty/hosei/)
+- [静岡県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-shizuoka/)

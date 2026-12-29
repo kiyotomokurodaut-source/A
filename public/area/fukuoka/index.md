@@ -278,3 +278,13 @@ LINEで無料相談・登録1分
 - [鹿児島県のオンライン塾・個別指導](https://kurodaschool.jp/area/kagoshima/)
 
 近隣エリア： [久留米のオンライン個別指導・大学受験塾](https://kurodaschool.jp/area/kurume/)
+
+## このページで挙げた大学の対策と、福岡県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [九州大学の対策](https://kurodaschool.jp/specialty/kyushu/)
+- [早稲田大学の対策](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学の対策](https://kurodaschool.jp/specialty/keio/)
+- [法政大学の対策](https://kurodaschool.jp/specialty/hosei/)
+- [福岡女子大学の対策](https://kurodaschool.jp/specialty/fukuoka-joshi-daigaku/)
+- [福岡県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-fukuoka/)

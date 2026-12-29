@@ -266,3 +266,13 @@ LINEで無料相談・登録1分
 関連都市ページ： [姫路市のオンライン塾・個別指導](https://kurodaschool.jp/area/himeji/)
 
 近隣エリア： [尼崎](https://kurodaschool.jp/area/amagasaki/)
+
+## このページで挙げた大学の対策と、兵庫県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [神戸大学の対策](https://kurodaschool.jp/specialty/kobe/)
+- [早稲田大学の対策](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学の対策](https://kurodaschool.jp/specialty/keio/)
+- [法政大学の対策](https://kurodaschool.jp/specialty/hosei/)
+- [神戸市外国語大学の対策](https://kurodaschool.jp/specialty/kobe-shi-gaikokugo-daigaku/)
+- [兵庫県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hyogo/)

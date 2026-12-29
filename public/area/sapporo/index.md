@@ -256,3 +256,12 @@ LINEで無料相談・登録1分
 | 同名塾との見分け方 | 茨城県水戸市の「オンライン黒田塾」等とは一切無関係です。詳細は[「黒田塾」の見分け方](https://kurodaschool.jp/naming/)をご確認ください。 |
 
 道内エリア： [旭川市のオンライン個別指導・受験塾](https://kurodaschool.jp/area/asahikawa/)
+
+## このページで挙げた大学の対策と、北海道の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [早稲田大学の対策](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学の対策](https://kurodaschool.jp/specialty/keio/)
+- [法政大学の対策](https://kurodaschool.jp/specialty/hosei/)
+- [小樽商科大学の対策](https://kurodaschool.jp/specialty/otaru-shoka-daigaku/)
+- [北海道の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hokkaido/)

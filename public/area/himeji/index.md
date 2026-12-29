@@ -66,3 +66,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [つくば市のオンライン塾（茨城県）](https://kurodaschool.jp/area/tsukuba/)
 - [高崎市のオンライン塾（群馬県）](https://kurodaschool.jp/area/takasaki/)
 - [西宮市のオンライン塾（兵庫県）](https://kurodaschool.jp/area/nishinomiya/)
+
+## このページで挙げた大学の対策と、兵庫県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [兵庫県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hyogo/)

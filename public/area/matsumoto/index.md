@@ -66,3 +66,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [豊田市のオンライン塾（愛知県）](https://kurodaschool.jp/area/toyota/)
 - [那覇市のオンライン塾（沖縄県）](https://kurodaschool.jp/area/naha/)
 - [郡山市のオンライン塾（福島県）](https://kurodaschool.jp/area/koriyama/)
+
+## このページで挙げた大学の対策と、長野県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [長野県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-nagano/)

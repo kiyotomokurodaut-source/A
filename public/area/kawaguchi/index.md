@@ -66,3 +66,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [西宮市のオンライン塾（兵庫県）](https://kurodaschool.jp/area/nishinomiya/)
 - [姫路市のオンライン塾（兵庫県）](https://kurodaschool.jp/area/himeji/)
 - [八王子市のオンライン塾（東京都）](https://kurodaschool.jp/area/hachioji/)
+
+## このページで挙げた大学の対策と、埼玉県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [埼玉県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-saitama/)

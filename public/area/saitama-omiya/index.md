@@ -252,3 +252,13 @@ LINEで無料相談・登録1分
 関連都市ページ： [川口市のオンライン塾・個別指導](https://kurodaschool.jp/area/kawaguchi/)
 
 近隣エリア： [川越のオンライン個別指導・大学受験塾](https://kurodaschool.jp/area/kawagoe/)
+
+## このページで挙げた大学の対策と、埼玉県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [早稲田大学の対策](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学の対策](https://kurodaschool.jp/specialty/keio/)
+- [法政大学の対策](https://kurodaschool.jp/specialty/hosei/)
+- [埼玉大学の対策](https://kurodaschool.jp/specialty/saitama/)
+- [埼玉県立大学の対策](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku/)
+- [埼玉県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-saitama/)

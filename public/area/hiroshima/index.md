@@ -277,3 +277,13 @@ LINEで無料相談・登録1分
 - [島根県のオンライン塾・個別指導](https://kurodaschool.jp/area/shimane/)
 
 近隣エリア： [福山のオンライン個別指導・大学受験塾](https://kurodaschool.jp/area/fukuyama/)
+
+## このページで挙げた大学の対策と、広島県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [早稲田大学の対策](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学の対策](https://kurodaschool.jp/specialty/keio/)
+- [法政大学の対策](https://kurodaschool.jp/specialty/hosei/)
+- [県立広島大学の対策](https://kurodaschool.jp/specialty/kenritsu-hiroshima-daigaku/)
+- [広島市立大学の対策](https://kurodaschool.jp/specialty/hiroshima-shiritsu-daigaku/)
+- [広島県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hiroshima/)

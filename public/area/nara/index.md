@@ -67,3 +67,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 奈良県の定期テスト対策や高校受験・大学受験にも対応していますか？
 
 はい。小学生（中学受験）・中学生（定期テスト・高校受験）・高校生・既卒生（奈良女子大学・奈良県立医大・京大・阪大・関関同立ほか偏差値45以上の国公立・私立大全般）まで一貫対応しています（大学二次試験の理科は対象外）。
+
+## このページで挙げた大学の対策と、奈良県の高校入試
+
+- [奈良女子大学の対策](https://kurodaschool.jp/specialty/nara-joshi/)
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [奈良県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-nara/)

@@ -66,3 +66,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [那覇市のオンライン塾（沖縄県）](https://kurodaschool.jp/area/naha/)
 - [相模原市のオンライン塾（神奈川県）](https://kurodaschool.jp/area/sagamihara/)
 - [松本市のオンライン塾（長野県）](https://kurodaschool.jp/area/matsumoto/)
+
+## このページで挙げた大学の対策と、愛知県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [愛知県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-aichi/)

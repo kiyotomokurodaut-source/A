@@ -66,3 +66,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [郡山市のオンライン塾（福島県）](https://kurodaschool.jp/area/koriyama/)
 - [松本市のオンライン塾（長野県）](https://kurodaschool.jp/area/matsumoto/)
 - [つくば市のオンライン塾（茨城県）](https://kurodaschool.jp/area/tsukuba/)
+
+## このページで挙げた大学の対策と、群馬県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [群馬県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-gunma/)

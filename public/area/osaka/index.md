@@ -250,3 +250,13 @@ LINEで無料相談・登録1分
 関連都市ページ： [堺市のオンライン塾・個別指導](https://kurodaschool.jp/area/sakai/)
 
 近隣エリア： [吹田のオンライン個別指導・大学受験塾](https://kurodaschool.jp/area/suita/)
+
+## このページで挙げた大学の対策と、大阪府の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [早稲田大学の対策](https://kurodaschool.jp/specialty/waseda/)
+- [慶應義塾大学の対策](https://kurodaschool.jp/specialty/keio/)
+- [法政大学の対策](https://kurodaschool.jp/specialty/hosei/)
+- [近畿大学の対策](https://kurodaschool.jp/specialty/kindai/)
+- [摂南大学の対策](https://kurodaschool.jp/specialty/setsunan-daigaku/)
+- [大阪府の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-osaka/)

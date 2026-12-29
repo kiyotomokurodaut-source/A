@@ -66,3 +66,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [相模原市のオンライン塾（神奈川県）](https://kurodaschool.jp/area/sagamihara/)
 - [堺市のオンライン塾（大阪府）](https://kurodaschool.jp/area/sakai/)
 - [豊田市のオンライン塾（愛知県）](https://kurodaschool.jp/area/toyota/)
+
+## このページで挙げた大学の対策と、沖縄県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [沖縄県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-okinawa/)

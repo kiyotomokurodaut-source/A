@@ -53,3 +53,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
 - [黒田塾 公式ファクトシート（一次情報まとめ）](https://kurodaschool.jp/facts/)
 - [塾・予備校の年間費用シミュレーター（無料）](https://kurodaschool.jp/tools/juku-hiyou-hikaku/)
+
+## このページで挙げた大学の対策と、岡山県の高校入試
+
+- [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
+- [岡山県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-okayama/)
