@@ -2,12 +2,12 @@
 title: "高2の冬に親ができること｜新高3の始動を支える関わり方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/parents-kou2-fuyu/"
 description: "高2の冬は、お子さんが受験生へ切り替わる始動期。親が先回りしすぎても、放置しても始動は遅れる。親子で受験までの見通しを共有すること、情報と実務の整理、声かけの置き方、塾を検討する時期の考え方を、保護者向けに整理。45分の無料相談で進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高2の冬に親ができること：新高3の始動を支える関わり方と実務の整理
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 高2の冬は、お子さんが「受験生になる」始動期です。この時期、保護者の関わり方は両極に寄りがちです。心配のあまり先回りして志望校や塾を決めてしまうと本人の反発を招き、本人に任せきりにすると始動そのものが春までずれ込むことがあります。親の役割は、勉強の中身に踏み込むことではなく、見通しと環境と実務を整えることです。このページでは、高2の冬に保護者ができることを、見通しの共有、情報と実務の整理、声かけ、塾の検討の4つに分けて整理します。
 
@@ -137,6 +137,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=parents-kou2-fuyu)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-parents-kou2-fuyu&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（保護者）
+- [子どもが推薦を希望したら](https://kurodaschool.jp/study-guides/suisen-hogosha/)（保護者）
+- [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
+- [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)（保護者）
 
 ## この記事の著者
 

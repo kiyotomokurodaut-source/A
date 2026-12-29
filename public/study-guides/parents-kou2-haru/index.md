@@ -2,12 +2,12 @@
 title: "高2の春に保護者ができること｜受験学年の前に整える3つの支援｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/parents-kou2-haru/"
 description: "高2の春は受験学年に入る前の最後の準備期間です。保護者ができるのは、情報の整理・学習環境づくり・費用の見通しの3つ。口出ししすぎない関わり方と、志望校調べへの付き合い方を整理。45分の無料相談で相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高2の春に保護者ができること：受験学年の前に整える3つの支援
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 高2の春は、お子さまが受験学年に入る直前の時期です。「何かしてあげたいが、何をすればいいか分からない」「勉強のことに口を出すと喧嘩になる」という相談は、この時期に多くなります。保護者の役割は、勉強そのものを教えることではなく、情報・環境・費用の3つを先に整えておくことです。このページでは、高2の春に保護者ができる支援と、口出しの線引きを整理します。
 
@@ -136,6 +136,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=parents-kou2-haru)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-parents-kou2-haru&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（保護者）
+- [子どもが推薦を希望したら](https://kurodaschool.jp/study-guides/suisen-hogosha/)（保護者）
+- [大学受験の保護者支援](https://kurodaschool.jp/study-guides/parents-university-exam/)（保護者）
+- [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
 
 ## この記事の著者
 

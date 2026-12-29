@@ -2,12 +2,12 @@
 title: "体調不良・インフルエンザで受験できないとき｜追試験と欠席の扱いの確認手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kesseki-tsuishiken/"
 description: "試験当日に熱が出た、インフルエンザにかかった。追試験や別日程の扱いは大学ごとに異なり、募集要項が正本になる。当日の朝の行動順序と、無理に受けるか欠席するかの判断、残りの日程への切り替え方を整理。45分の無料相談で直前期の進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 体調不良・インフルエンザで受験できないとき：追試験と欠席の扱いの確認手順
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 試験の前日や当日の朝に熱が出る、インフルエンザと診断される——直前期には誰にでも起こり得ます。このとき最も困るのは、「追試験はあるのか」「欠席したらどうなるのか」が大学によってまったく違うことです。共通テストには追試験の制度がありますが、私立大学や国公立大学の個別試験では、追試験・別日程の有無も、連絡の方法も、各大学が募集要項で定めています。このページでは、私立・国公立の個別試験を中心に、当日の朝に確認する順序と、無理に受けるかどうかの判断の置き方、残りの日程への切り替え方を整理します。共通テストの追試験の条件と手続きは、専用のページで扱います。
 
@@ -97,6 +97,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kesseki-tsuishiken)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kesseki-tsuishiken&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [やる気が出ないときの立て直し方](https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/)（メンタル）
+- [睡眠は勉強の枠を決める前提](https://kurodaschool.jp/study-guides/suimin-jikan-benkyo/)（メンタル）
+- [子どものやる気を引き出す声かけ](https://kurodaschool.jp/study-guides/kodomo-yaruki-koekake/)（メンタル）
+- [受験期の不安への学習支援](https://kurodaschool.jp/study-guides/juken-fuan-support/)（メンタル）
 
 ## この記事の著者
 

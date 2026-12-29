@@ -2,12 +2,12 @@
 title: "共通テストで失敗したとき｜2日目と出願の順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-shippai/"
 description: "共通テストで失敗したと感じたら、1日目の夜は自己採点の断定を避け、2日目の配分を先に決める。出願の3分岐と二次の立て直し順を整理する。45分の無料相談と累計50人以上の指導で、出願判断を一緒に点検する。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストで失敗したと感じたら：2日目と出願で取り返す順番
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 共通テストの1日目が終わって「失敗した」と感じる夜は、受験期間で最も判断を誤りやすい時間です。実際には、得点の確定は自己採点まで分からず、2日目と出願の組み直しで結果の幅はまだ動きます。このページでは、1日目の夜にやること・やらないこと、2日目の受け方、自己採点後の出願の3分岐を、順番に整理します。
 
@@ -123,6 +123,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-shippai)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-shippai&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト・出願）
+- [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)（共通テスト・出願）
+- [MARCH 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-march/)（共通テスト・出願）
+- [MARCH共通テスト利用と一般の併願設計](https://kurodaschool.jp/study-guides/march-kyotsu-riyo-to-ippan/)（共通テスト・出願）
 
 ## この記事の著者
 

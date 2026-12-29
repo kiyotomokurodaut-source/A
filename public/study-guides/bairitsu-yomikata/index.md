@@ -110,6 +110,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=bairitsu-yomikata)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-bairitsu-yomikata&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
 
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [勉強場所の選び方](https://kurodaschool.jp/study-guides/benkyo-basho-erabi/)（）
+- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)（）
+- [勉強のスランプから抜け出す方法](https://kurodaschool.jp/study-guides/benkyo-slump-dakkyaku/)（）
+- [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)（）
+
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。累計50人以上を指導してきました。合格実績は東大・早稲田・慶應・明治・法政・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。教育メディア「みんなの学校新聞」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

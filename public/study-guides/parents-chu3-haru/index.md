@@ -2,12 +2,12 @@
 title: "中3の春に保護者が確認すること｜受験までの見通しと費用｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/parents-chu3-haru/"
 description: "中3の春は、保護者が1年の見通しを立てる時期です。受験までの流れ、費用が動く時期と項目、家庭で担う役割と学校・塾との分担の確認事項を整理。45分の無料相談で中3の進め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中3の春に保護者が確認すること：受験までの1年の見通しと、費用・役割の整理
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 お子さまが中学3年生になる春、保護者の方から多いのは、「1年を通して何が起きるのか分からない」「費用はどれくらい見ておけばいいのか」という相談です。受験の学習そのものは本人が進めますが、全体の見通しを持つこと、費用の見通しを立てること、手続きと生活を支えることは、家庭の役割です。春のうちに見通しを持っておくと、その後の各時期の判断が落ち着きます。このページでは、中3の春に保護者が確認しておくことを、流れ・費用・役割の3つに分けて整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=parents-chu3-haru)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-parents-chu3-haru&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（保護者）
+- [子どもが推薦を希望したら](https://kurodaschool.jp/study-guides/suisen-hogosha/)（保護者）
+- [大学受験の保護者支援](https://kurodaschool.jp/study-guides/parents-university-exam/)（保護者）
+- [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)（保護者）
 
 ## この記事の著者
 

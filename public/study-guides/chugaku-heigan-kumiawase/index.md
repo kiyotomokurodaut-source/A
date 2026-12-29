@@ -2,12 +2,12 @@
 title: "中学受験の併願の組み方｜第一志望を軸にした日程の作り方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-heigan-kumiawase/"
 description: "中学受験の併願は、受ける学校の数ではなく日程の組み方で決まります。第一志望を軸にした考え方、午前・午後入試の使い方、連日受験の負担、安全校の置き方を整理。45分の無料相談で併願と直前期の進め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の併願の組み方：第一志望を軸に、無理のない受験日程を作る考え方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 出願の時期が近づくと、「第一志望は決まってきたけれど、ほかに何校受ければいいのか」「連日で受験して、子どもが持ちこたえられるのか」という相談が増えます。併願で迷う原因の多くは、学校の数ではなく、日程の組み方を先に決めていないことです。このページでは、併願の目的の整理から、第一志望を軸にした日程の作り方、安全校の置き方、決めた後の実務までを整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=chugaku-heigan-kumiawase)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-heigan-kumiawase&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [小学生の塾](https://kurodaschool.jp/study-guides/shogakusei-juku/)（中学受験）
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
+- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 
 ## この記事の著者
 

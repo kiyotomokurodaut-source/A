@@ -2,12 +2,12 @@
 title: "志望学部を変えるか｜配点と得意科目で判断する｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shibou-gakubu-kaeru/"
 description: "志望学部を変える判断は、大学を変えるより先に配点と得意科目の相性で確かめる。同じ大学の2つの学部で配点が違う場合を並べ、変える場合と変えない場合の進め方を整理。45分の無料相談で学部の選び方を相談できる。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 志望学部を変えるか：大学を変える前に確かめること
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 志望校の得点が届かないとき、多くの受験生は「大学を下げる」方向に考えます。しかしその前に、同じ大学の中で学部を変える選択肢があります。学部が変われば配点も形式も変わり、同じ得意科目でも届き方が変わります。このページでは、大学を変える前に、学部で確かめる判断を整理します。
 
@@ -95,6 +95,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=shibou-gakubu-kaeru)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-shibou-gakubu-kaeru&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [志望校変更はいつまで可能か](https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/)（）
+- [志望校をやめとけと言われたら](https://kurodaschool.jp/study-guides/shiboko-yametoke/)（）
+- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)（）
+- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)（）
 
 ## この記事の著者
 

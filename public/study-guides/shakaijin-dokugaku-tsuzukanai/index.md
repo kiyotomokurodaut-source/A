@@ -2,12 +2,12 @@
 title: "社会人の独学が続かない理由｜やめ時ではなく直し方で考える｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shakaijin-dokugaku-tsuzukanai/"
 description: "社会人の独学が続かないのは、意志の弱さより計画と記録の設計の問題であることが多くあります。続かない理由の分け方、負荷の直し方、小さく再開する手順を整理。45分の無料相談で学び直しの立て直しを相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 社会人の独学が続かない理由：意志の問題にする前に、設計を直す
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 社会人の学び直しで多い相談が、「独学を始めたのに続かない」「教材を買ったまま手が止まった」というものです。続かない理由を意志の弱さで片づけると、次に始めても同じ場所で止まります。実際には、計画の置き方、1回あたりの負荷、記録の残し方といった設計の問題であることが多く、設計は直せます。このページでは、独学が止まる理由の分け方と、立て直しの手順を整理します。
 
@@ -100,6 +100,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=shakaijin-dokugaku-tsuzukanai)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-shakaijin-dokugaku-tsuzukanai&source=site#consultation-flow)｜ [社会人向けの案内をまとめて読む](https://kurodaschool.jp/juku/shakaijin/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)（）
+- [社会人の勉強時間の作り方](https://kurodaschool.jp/study-guides/shakaijin-benkyo-jikan/)（）
+- [志望校をやめとけと言われたら](https://kurodaschool.jp/study-guides/shiboko-yametoke/)（）
+- [成成明学の受験対策](https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/)（）
 
 ## この記事の著者
 

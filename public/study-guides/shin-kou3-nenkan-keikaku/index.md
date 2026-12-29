@@ -2,12 +2,12 @@
 title: "新高3の年間計画の立て方｜逆算で作る受験勉強の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shin-kou3-nenkan-keikaku/"
 description: "新高3の年間計画は、本番から逆算して「いつまでに・何を」を置くところから作ります。模試の日程の組み込み方、科目ごとの到達目標の置き方、計画が崩れたときの直し方を整理。45分の無料相談で年間計画を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 新高3の年間計画の立て方：本番から逆算して作る手順
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 新高3になると、「計画を立てなければ」と思いながら、何から置けばいいか分からないまま春が過ぎるケースが多くあります。年間計画は、気合いの入った予定表を作ることではなく、本番の日程から逆算して「いつまでに・何を・どこまで」を科目ごとに置く作業です。このページでは、年間計画を作る手順と、崩れたときの直し方を整理します。なお、入試制度の日程そのものは別のページで月別に整理しているため、ここでは計画の「作り方」に絞ります。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=shin-kou3-nenkan-keikaku)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-shin-kou3-nenkan-keikaku&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画・習慣）
+- [全統模試の復習](https://kurodaschool.jp/study-guides/zentou-moshi-review/)（計画）
+- [予習シリーズの対策と受けた後の進め方](https://kurodaschool.jp/study-guides/yoshu-series/)（計画）
+- [横国二次試験の残り1か月戦略](https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/)（計画）
 
 ## この記事の著者
 

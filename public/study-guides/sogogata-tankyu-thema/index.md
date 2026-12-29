@@ -2,12 +2,12 @@
 title: "探究活動のテーマの決め方｜総合型・推薦で使える探究の積み上げ方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/sogogata-tankyu-thema/"
 description: "総合型選抜・学校推薦型選抜で材料になる探究活動について、テーマの決め方（教科の興味・身近な疑問・進路との接続）、進め方の型（問い→調べる→整理・分析→まとめ）、高1・高2の時期別の積み上げ方と記録の残し方を整理。45分の無料相談で推薦準備の進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 探究活動のテーマの決め方：総合型・推薦で使える探究を、高1・高2から積み上げる進め方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 総合型選抜や学校推薦型選抜を考え始めた高1・高2から、「探究活動って、結局何をすればいいのか」という相談を受けます。学校の「総合的な探究の時間」はあるものの、テーマが決まらない、調べ学習で終わってしまう、入試にどうつながるのか分からない——この状態のまま高3を迎えると、志望理由書を書く段階で材料が足りなくなります。このページでは、テーマの決め方の入口と、入試の材料になる形で積み上げる進め方を整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=sogogata-tankyu-thema)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-sogogata-tankyu-thema&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [総合型選抜](https://kurodaschool.jp/study-guides/sogogata-yametoke/)（）
+- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)（）
+- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)（）
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
 
 ## この記事の著者
 

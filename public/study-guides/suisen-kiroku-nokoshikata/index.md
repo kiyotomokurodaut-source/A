@@ -2,12 +2,12 @@
 title: "推薦準備の記録の残し方｜高1・高2のうちに残しておく活動・成績・気づきの記録｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/suisen-kiroku-nokoshikata/"
 description: "総合型選抜・学校推薦型選抜の書類（志望理由書・活動報告書）は、高3で思い出して書くのではなく高1・高2の記録から作ります。残す記録の5種類（活動・成績・資格・読書と気づき・成果物）と月1回の棚卸しのやり方を整理。45分の無料相談で推薦準備を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 推薦準備の記録の残し方：高3で書類に困らないために、高1・高2で残しておくもの
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 志望理由書や活動報告書を高3の夏に書き始めて、「高校で何をしてきたか、思い出せない」と止まってしまう生徒は少なくありません。活動そのものはしていたのに、時期も内容も曖昧で、書類に使える形になっていない——原因は能力ではなく、記録が残っていないことです。このページでは、推薦準備として高1・高2のうちに残しておく記録の種類と、無理なく続く残し方を整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=suisen-kiroku-nokoshikata)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-suisen-kiroku-nokoshikata&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
+- [推薦で合格した後に一般の勉強を続けるか](https://kurodaschool.jp/study-guides/suisen-gokaku-go/)（）
+- [学校推薦がもらえないとき](https://kurodaschool.jp/study-guides/suisen-moraenai/)（）
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
 
 ## この記事の著者
 

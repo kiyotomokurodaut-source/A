@@ -2,12 +2,12 @@
 title: "共通テスト利用で落ちたとき｜一般への切り替え判断｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-riyo-ochita/"
 description: "共通テスト利用の不合格は、得点の位置が分かる結果でもある。私大一般の中心は2月で、出願締切が残る大学を探し、過去問の仕上がりと残り期間で切り替えを判断する順番を整理。45分の無料相談で出願先を相談できる。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト利用で落ちたとき：一般への切り替えを判断する順番
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 共通テスト利用の結果が不合格だったとき、「受験が終わった」と感じる受験生は少なくありません。しかし利用方式の結果は、自分の得点の位置を教えてくれる情報でもあります。私大の一般選抜は2月が中心で、出願締切がまだ残っている大学もあります。このページでは、切り替えるかどうかを数字で判断する順番を整理します。
 
@@ -135,6 +135,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-riyo-ochita)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-riyo-ochita&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東北大の共通テストボーダー2027](https://kurodaschool.jp/study-guides/tohoku-border/)（共通テスト）
+- [東大ボーダー・足切り2027](https://kurodaschool.jp/study-guides/todai-border/)（共通テスト）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
+- [シャドーイングの正しいやり方](https://kurodaschool.jp/study-guides/shadowing-eigo-benkyoho/)（共通テスト）
 
 ## この記事の著者
 

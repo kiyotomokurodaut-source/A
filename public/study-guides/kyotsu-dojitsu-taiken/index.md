@@ -2,12 +2,12 @@
 title: "共通テスト同日体験受験（高2）｜受け方と結果の活かし方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-dojitsu-taiken/"
 description: "高2が共通テスト本番と同じ日に同じ問題を解く同日体験受験の意味、未習範囲がある前提での受け方、判定の割り引き方、その後3月までの動き方を整理。45分の無料相談で高2の受験スタートを相談できる。"
-updated: "2026-12-25"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高2の共通テスト同日体験受験：本番の問題を今解く意味と、結果の使い方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月25日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月29日
 
 共通テストの本番当日、一部の予備校では高2・高1が本番と同じ問題を同じ日に解く「同日体験受験」が実施されます。まだ習っていない範囲が残る状態で本番の問題を解くことに、意味があるのかと迷う人もいます。結論から言えば、点数を競うためではなく、「本番の形式と自分の現在地の差」を1年前に知るための機会として使うと価値があります。このページでは、受け方と結果の見方、その後の動き方を整理します。
 
@@ -121,6 +121,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-dojitsu-taiken)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-dojitsu-taiken&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東北大の共通テストボーダー2027](https://kurodaschool.jp/study-guides/tohoku-border/)（共通テスト）
+- [東大ボーダー・足切り2027](https://kurodaschool.jp/study-guides/todai-border/)（共通テスト）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
+- [シャドーイングの正しいやり方](https://kurodaschool.jp/study-guides/shadowing-eigo-benkyoho/)（共通テスト）
 
 ## この記事の著者
 

@@ -2,12 +2,12 @@
 title: "中学受験の新学年、最初の1か月で確認すること｜早期の調整｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-shingakunen-saisho-1kagetsu/"
 description: "中学受験の新学年は、授業の進み方と宿題の量が一段上がります。最初の1か月で家庭が確認する3つのサインと、様子がおかしいときの調整の順番を整理。45分の無料相談で新学年の進め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の新学年、最初の1か月で確認すること：つまずきを早く見つける家庭の見方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 中学受験の新学年が始まると、授業の進み方、宿題の量、テストの間隔が前の学年と変わります。最初の1か月は、子どもも家庭も新しいリズムに慣れる期間です。この時期に大切なのは、成績の上がり下がりに一喜一憂することではなく、「どこで負担がかかっているか」を早く見つけて、小さく調整することです。このページでは、最初の1か月で家庭が確認するサインと、調整の順番を整理します。
 
@@ -108,6 +108,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=chugaku-shingakunen-saisho-1kagetsu)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-shingakunen-saisho-1kagetsu&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [小学生の塾](https://kurodaschool.jp/study-guides/shogakusei-juku/)（中学受験）
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
+- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 
 ## この記事の著者
 

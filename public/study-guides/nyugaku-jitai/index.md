@@ -2,12 +2,12 @@
 title: "合格後の入学辞退の手続き｜連絡の進め方と入学金の扱い｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/nyugaku-jitai/"
 description: "先に合格した大学へ入学金を納めた後、第一志望に合格すると、進学しない大学への辞退の連絡が必要になる。辞退が必要になる場面、連絡の進め方の原則、入学金と授業料の扱いの一般的な考え方、辞退の前後で確認する順序を整理。45分の無料相談で手続きの進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 合格後の入学辞退の手続き：連絡の進め方と、入学金の扱いの確認
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 併願を組むと、先に結果が出た大学へ入学手続きを済ませた後に、第一志望や繰り上げ合格で進学先が変わることがあります。そのとき必要になるのが、進学しない大学への入学辞退の連絡です。辞退は珍しいことではなく、大学側も毎年多数の辞退を前提に補欠・繰り上げの仕組みを運用しています。ただし、連絡の方法と期限、納めたお金の扱いは大学ごとに定められています。このページでは、辞退が必要になる場面と、連絡の進め方の原則、入学金・授業料の扱いの一般的な考え方、確認の順序を整理します。具体的な方法は、必ず進学しない大学の手続き要項と案内で確認してください。
 
@@ -97,6 +97,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=nyugaku-jitai)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-nyugaku-jitai&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
+- [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)（出願）
+- [短大併願は編入学まで含めた進路設計で決める](https://kurodaschool.jp/study-guides/tanki-daigaku-heigan-sekkei/)（出願）
 
 ## この記事の著者
 

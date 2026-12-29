@@ -2,12 +2,12 @@
 title: "高校受験の過去問の使い方｜何年分・いつから・解き直し｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-kakomon-tsukaikata/"
 description: "高校入試の過去問は、解くことより解いた後の直しと時間配分の確認で差がつきます。始める時期、解く年数の目安、公立と私立での使い方の違い、解き直しの手順を整理。45分の無料相談で過去問と直前期の計画を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校受験の過去問の使い方：始める時期・解く年数・解き直しの手順
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 中3の冬になると、「過去問は買ったけれど、解くだけで終わっている」「何年分解けばいいのか分からない」という相談が増えます。過去問は、点数を測るためだけの道具ではありません。出題の傾向、時間配分、自分の弱点の出方を確認するための材料です。使い方の順番が決まっていないと、解いた年数だけが増えて、力に変わりません。このページでは、高校受験の過去問の使い方を、時期・年数・解き直しの手順に分けて整理します。
 
@@ -114,6 +114,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=koukou-kakomon-tsukaikata)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-koukou-kakomon-tsukaikata&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東大過去問の復習法](https://kurodaschool.jp/study-guides/todai-kakomon-review/)（過去問・復習）
+- [東大の25カ年・過去問の使い方](https://kurodaschool.jp/study-guides/todai-25kanen-tsukaikata/)（過去問・復習）
+- [数学過去問の復習法](https://kurodaschool.jp/study-guides/suugaku-kakomon-fukushu/)（過去問・復習）
+- [早稲田・慶應の過去問は何年分解く？開始時期と復習法](https://kurodaschool.jp/study-guides/soukei-kakomon-nensu/)（過去問・復習）
 
 ## この記事の著者
 

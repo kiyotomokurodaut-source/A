@@ -2,12 +2,12 @@
 title: "不登校の期間は志望理由書に書くべきか｜書く・書かないの判断と書き方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/futoko-shibou-riyusho/"
 description: "総合型選抜や学校推薦型選抜の志望理由書・自己推薦書で、不登校の期間を書くべきか迷う生徒・保護者向けに、書く・書かないの判断基準、書く場合の構成（事実→立て直し→志望との接続）、面接で聞かれたときの備えを整理。45分の無料相談で書類の進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校の期間は志望理由書に書くべきか：判断の基準と、書く場合の書き方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 総合型選抜や学校推薦型選抜を考えるとき、「不登校の期間があったことを、志望理由書に書いた方がいいのか」という迷いが出てきます。書かなければ不利になるのではないか、書けばマイナスに見られるのではないか——どちらも決めつけはできません。このページでは、書くかどうかを判断する基準と、書く場合に評価へつなげる構成を整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=futoko-shibou-riyusho)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-shibou-riyusho&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [志望理由書の添削なら黒田塾](https://kurodaschool.jp/study-guides/shibou-riyusho-tensaku/)（志望理由書）
+- [志望理由書の例文](https://kurodaschool.jp/study-guides/shibou-riyusho-reibun/)（志望理由書）
+- [経済学部の志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho-keizai-gakubu/)（志望理由書）
+- [志望理由の組み立てと練習法](https://kurodaschool.jp/study-guides/mensetsu-taisaku/)（志望理由書）
 
 ## この記事の著者
 

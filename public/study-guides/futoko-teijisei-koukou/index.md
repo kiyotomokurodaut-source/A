@@ -2,12 +2,12 @@
 title: "定時制高校という選択肢｜仕組みと不登校からの高校受験での位置づけ｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/futoko-teijisei-koukou/"
 description: "定時制高校の仕組み（夜間・昼間の部、修業年限と三修制、単位制との組み合わせ）と、不登校からの高校受験で全日制・通信制と比べるときの確認軸、その後の大学進学の可能性を保護者向けに整理。45分の無料相談（保護者同席）で進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 定時制高校という選択肢：仕組みと、不登校からの高校受験での位置づけ
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 高校受験を考えるとき、全日制と通信制の間に「定時制」という選択肢があります。もともとは働きながら学ぶ人のための課程ですが、現在は、夕方から夜の時間帯に学ぶ形や、昼間に授業を行う定時制など、学校ごとに形が多様になっています。このページでは、定時制高校の仕組み（部の置き方、修業年限と三修制、単位制との組み合わせ）と、不登校からの高校受験で比べるときの確認軸、その後の進路の考え方を整理します。制度や募集の形は自治体・学校により異なるため、最終確認は各自治体の案内と各校の募集要項で行ってください。
 
@@ -108,6 +108,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=futoko-teijisei-koukou)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-teijisei-koukou&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)（）
+- [不登校の出席扱い制度](https://kurodaschool.jp/study-guides/futoko-shusseki-atsukai/)（）
+- [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)（）
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)（）
 
 ## この記事の著者
 

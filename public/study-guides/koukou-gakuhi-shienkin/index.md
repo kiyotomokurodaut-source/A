@@ -2,12 +2,12 @@
 title: "私立高校の学費と就学支援金｜負担の見積もりと確認先｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-gakuhi-shienkin/"
 description: "私立高校の学費は、授業料のほかに入学金や施設費などがかかります。就学支援金など負担を軽くする制度の枠組み、金額の確認先、3年間の総額の見積もり方を整理。45分の無料相談で費用と受験計画を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 私立高校の学費と就学支援金：3年間の負担の見積もり方と、制度の確認先
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 志望校を考えるとき、「私立高校は学費が高い」という印象だけで候補から外してしまう家庭があります。一方で、授業料以外の費用を見落としたまま決めて、入学後に負担の大きさに気づく家庭もあります。学費は、内訳と支援制度を分けて見れば、見積もりができる対象です。このページでは、私立高校の学費の内訳、負担を軽くする制度の枠組み、金額の確認先、3年間の総額の出し方を整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=koukou-gakuhi-shienkin)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-koukou-gakuhi-shienkin&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
+- [後期日程を受けるか](https://kurodaschool.jp/study-guides/kouki-ukerubeki/)（）
+- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
+- [高3の春は夏の演習の土台を最終確認する](https://kurodaschool.jp/study-guides/kou3-haru-benkyo/)（）
 
 ## この記事の著者
 

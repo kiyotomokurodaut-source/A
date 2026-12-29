@@ -2,12 +2,12 @@
 title: "文系科目の学び直しの始め方｜英語・国語・歴史の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/manabinaoshi-bunkei-hajimekata/"
 description: "英語・国語・日本史や世界史など、文系科目を学び直す社会人向けに、始める科目の決め方、現在地の確認方法、科目ごとの入口の違いを整理。45分の無料相談で自分の現在地に合った始め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 文系科目の学び直しの始め方：英語・国語・歴史は、入口が違う
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 社会人の学び直しで相談が多いのは、文系科目です。英語をもう一度やりたい、国語の読み方を取り戻したい、歴史を流れから理解し直したい。ただ、文系科目は科目ごとに「何から始めるか」が異なり、学生時代の順番のまま始めると遠回りになります。このページでは、英語・国語・歴史（日本史・世界史）を学び直すときの、科目の決め方、現在地の確認方法、科目ごとの入口の違いを整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=manabinaoshi-bunkei-hajimekata)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-manabinaoshi-bunkei-hajimekata&source=site#consultation-flow)｜ [社会人向けの案内をまとめて読む](https://kurodaschool.jp/juku/shakaijin/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東大英語リスニング対策](https://kurodaschool.jp/study-guides/todai-listening/)（英語）
+- [東大英語の自由英作文](https://kurodaschool.jp/study-guides/todai-english-writing/)（英語）
+- [東大英語の時間配分解く順番と120分の使い方](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)（英語）
+- [東大英語の要約対策](https://kurodaschool.jp/study-guides/todai-english-summary/)（英語）
 
 ## この記事の著者
 

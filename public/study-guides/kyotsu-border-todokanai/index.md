@@ -2,12 +2,12 @@
 title: "共通テストがボーダーに届かないとき｜出願を変える判断｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-border-todokanai/"
 description: "共通テストの自己採点がボーダーに届かないとき、出願を変えるかは二次との配点比率と得点差で決める。幅が小さい場合と大きい場合の2つの進め方、前期・中期・後期の使い方を整理。45分の無料相談で出願先を相談できる。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストがボーダーに届かないとき：出願を変える判断の順番
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 自己採点がボーダーに届かなかったとき、多くの受験生は「もう終わった」か「奇跡を信じる」の両極に寄ります。実際にはその中間に、数字で確かめられる判断があります。ボーダーは合格最低点そのものではなく、届き方にも幅があります。このページでは、届かない幅と配点比率から、出願を変えるか変えないかを決める順番を整理します。
 
@@ -144,6 +144,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-border-todokanai)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-border-todokanai&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト・出願）
+- [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)（共通テスト・出願）
+- [共通テスト後の保護者の関わり方](https://kurodaschool.jp/study-guides/parents-kyotsu-ato/)（共通テスト・出願）
+- [MARCH 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-march/)（共通テスト・出願）
 
 ## この記事の著者
 

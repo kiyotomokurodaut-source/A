@@ -2,12 +2,12 @@
 title: "不登校の出席扱い制度｜学校外の学びが在籍校の出席になる仕組みと進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/futoko-shusseki-atsukai/"
 description: "不登校の生徒がフリースクールや教育支援センター、オンライン学習などで学んだ場合に、在籍校の出席として扱われる「出席扱い」の制度の仕組み、認められる条件の考え方、在籍校への相談の進め方、調査書や大学受験への影響を整理。45分の無料相談で学習の進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校の出席扱い制度：学校外の学びを在籍校の出席にする仕組みと、大学受験への影響
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 学校に行けない期間があっても、フリースクールや教育支援センター、自宅でのオンライン学習など、学校の外で学んでいる生徒は少なくありません。その学びが在籍校の「出席」として扱われるかどうかで、調査書の出席日数や、推薦入試の出願条件への影響が変わります。このページでは、出席扱いの制度の仕組み、認められるための条件の考え方、在籍校への相談の進め方を整理します。
 
@@ -116,6 +116,15 @@ IT等を活用した自宅学習が出席扱いの対象になりうるという
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=futoko-shusseki-atsukai)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-shusseki-atsukai&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [定時制高校という選択肢](https://kurodaschool.jp/study-guides/futoko-teijisei-koukou/)（）
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)（）
+- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)（）
+- [高校を中退したら大学受験はどうなる](https://kurodaschool.jp/study-guides/futoko-koukou-chutai/)（）
 
 ## この記事の著者
 

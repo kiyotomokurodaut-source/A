@@ -2,12 +2,12 @@
 title: "高校を中退したら大学受験はどうなる｜高卒認定・通信制編入・再入学の選択肢｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/futoko-koukou-chutai/"
 description: "高校を中退した、または中退を考えている生徒・保護者向けに、大学受験の出願資格の考え方、高卒認定試験・通信制高校への編入・高校への再入学という3つの選択肢の違いと進め方、中退前に在籍校で確認すべきことを整理。45分の無料相談で進路の整理を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校を中退したら大学受験はどうなる：資格の取り方と3つの進路の選択肢
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 高校を中退すると、大学受験はできなくなる——そう思われがちですが、実際には出願資格を得る道は複数あります。ただし、選ぶ道によって、資格が得られる時期も、学習の進め方も、手続きも変わります。このページでは、中退後に大学を目指すための3つの選択肢の違いと、中退を決める前に確認しておくべきことを整理します。なお、このページは中退そのものを勧めるものではありません。まず在籍校への相談が先です。
 
@@ -108,6 +108,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=futoko-koukou-chutai)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-koukou-chutai&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)（）
+- [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)（）
+- [不登校の出席扱い制度](https://kurodaschool.jp/study-guides/futoko-shusseki-atsukai/)（）
+- [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)（）
 
 ## この記事の著者
 

@@ -2,12 +2,12 @@
 title: "滑り止めに合格して浪人するか｜進学との判断｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/gokaku-ari-ronin/"
 description: "滑り止めに合格した状態での浪人は、入学金の納入期限までに決める判断。進学して得る4年間と浪人で狙う差を並べ、費用と再受験の条件を確認する順番を整理。45分の無料相談で進学と浪人の判断を相談できる。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 滑り止めに合格して浪人するか：期限の内側で決める判断
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 滑り止めに合格したのに第一志望に届かなかったとき、「進学するか、浪人するか」は合格発表の直後に迫られます。しかも入学金の納入期限が先に来るため、考える時間は限られます。このページでは、期限の内側で、進学の側と浪人の側に残るものを並べて判断する順番を整理します。
 
@@ -107,6 +107,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=gokaku-ari-ronin)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-gokaku-ari-ronin&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [合格後・入学前の勉強](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)（）
+- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)（）
+- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)（）
+- [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)（）
 
 ## この記事の著者
 

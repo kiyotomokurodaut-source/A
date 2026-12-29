@@ -105,6 +105,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=heigan-zenochi)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-heigan-zenochi&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
 
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
+- [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)（出願）
+- [短大併願は編入学まで含めた進路設計で決める](https://kurodaschool.jp/study-guides/tanki-daigaku-heigan-sekkei/)（出願）
+
 ## この記事の著者
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業。累計50人以上を指導してきました。合格実績は東大・早稲田・慶應・明治・法政・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。教育メディア「みんなの学校新聞」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。

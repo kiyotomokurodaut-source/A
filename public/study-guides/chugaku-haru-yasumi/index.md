@@ -2,12 +2,12 @@
 title: "中学受験の春休みの過ごし方｜新小5・新小6の復習範囲と計画｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-haru-yasumi/"
 description: "中学受験の春休みは、新学年が始まった直後の短い調整期間です。新小5は小4範囲の復習、新小6は小5範囲の総復習と、学年別の復習範囲と計画の立て方を整理。45分の無料相談で春休みの進め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の春休みの過ごし方：新小5・新小6の学年別の復習範囲と、短い休みの計画の立て方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 中学受験の新学年は、多くの進学塾で2月に始まります。その直後に来る春休みは、新学年の授業が始まってから最初のまとまった休みです。「春休みに何をさせればいいのか」という相談を受けることがありますが、答えは学年で分かれます。新小5は前の学年の範囲の確認、新小6は受験学年の土台の総仕上げが中心です。このページでは、春休みの位置づけと、学年別の復習範囲、短い休みだからこそ効く計画の立て方を整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=chugaku-haru-yasumi)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-haru-yasumi&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [中学受験の集団塾フォロー](https://kurodaschool.jp/study-guides/chugaku-juku-follow/)（中学受験・復習）
+- [小学生の塾](https://kurodaschool.jp/study-guides/shogakusei-juku/)（中学受験）
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
+- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
 
 ## この記事の著者
 

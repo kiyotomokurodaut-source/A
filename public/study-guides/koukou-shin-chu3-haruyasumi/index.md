@@ -2,12 +2,12 @@
 title: "新中3の春休みの過ごし方｜中1・中2の総復習の範囲と計画｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-shin-chu3-haruyasumi/"
 description: "新中3の春休みは、中1・中2の総復習で穴を埋める、まとまった最後の期間です。復習範囲の切り方、英語・数学を中心にした進め方、計画の立て方を整理。45分の無料相談で春休みと新学期の進め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 新中3の春休みの過ごし方：中1・中2の総復習の範囲の切り方と計画の立て方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 中学3年生になる春休みは、高校受験に向けた準備の中で、特別な位置にある期間です。学校の授業が止まるため、中1・中2の内容をまとめて振り返れる一方で、期間は2週間前後と短く、全部を復習しようとすると中途半端に終わります。「何をどこまでやればいいのか」が決まらないまま春休みが過ぎることが、この時期のいちばんの無駄です。このページでは、春休みにやることの意味、復習範囲の切り方、計画の立て方を整理します。
 
@@ -108,6 +108,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=koukou-shin-chu3-haruyasumi)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-koukou-shin-chu3-haruyasumi&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [全統模試の復習](https://kurodaschool.jp/study-guides/zentou-moshi-review/)（計画・復習）
+- [進研模試の見直し方](https://kurodaschool.jp/study-guides/shinken-moshi-review/)（計画・復習）
+- [共通テスト冬休みの過ごし方](https://kurodaschool.jp/study-guides/kyotsu-winter-break/)（計画・復習）
+- [共通テスト漢文 句形と書き下しの年間計画](https://kurodaschool.jp/study-guides/kyotsu-kanbun/)（計画・復習）
 
 ## この記事の著者
 

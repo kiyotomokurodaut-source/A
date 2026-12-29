@@ -2,12 +2,12 @@
 title: "中3の1年の流れ｜高校受験の年間スケジュールと節目｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-chu3-nenkan-nagare/"
 description: "中3の1年は、定期テスト・模試・三者面談・学校説明会・出願・入試と節目が続きます。春から入試までの流れの全体像と、時期ごとに確認することを整理。45分の無料相談で1年の進め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中3の1年の流れ：高校受験までの年間スケジュールと、節目ごとの確認順
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 中学3年生の1年は、定期テスト、模試、三者面談、学校説明会、志望校の確定、出願、入試と、節目が途切れなく続きます。全体の流れが見えていないと、その都度慌てることになり、勉強以外の手続きに追われて肝心の学習が後回しになります。逆に、1年の節目を先に押さえておけば、各時期にやることは絞れます。このページでは、中3の春から入試後までの流れを、時期ごとに整理します。なお、公立高校入試の日程や選抜の仕組みは都道府県によって異なります。正確な日程は、都道府県の教育委員会と各学校の案内で確認してください。
 
@@ -100,6 +100,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=koukou-chu3-nenkan-nagare)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-koukou-chu3-nenkan-nagare&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [全統模試の復習](https://kurodaschool.jp/study-guides/zentou-moshi-review/)（計画）
+- [予習シリーズの対策と受けた後の進め方](https://kurodaschool.jp/study-guides/yoshu-series/)（計画）
+- [横国二次試験の残り1か月戦略](https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/)（計画）
+- [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
 
 ## この記事の著者
 

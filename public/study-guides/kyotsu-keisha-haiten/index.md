@@ -2,12 +2,12 @@
 title: "共通テストの傾斜配点と換算の仕組み｜出願で損をしない読み方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-keisha-haiten/"
 description: "傾斜配点があると、共通テストの素点の合計と志望校での得点は一致しない。換算の仕組み、募集要項での確認手順、自己採点を換算後に直して比べる出願判断の進め方を整理。45分の無料相談で出願の組み方を相談できる。"
-updated: "2026-12-25"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストの傾斜配点：自己採点を、志望校の物差しに換算してから比べる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月25日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月29日
 
 共通テストの自己採点が終わると、多くの受験生が素点の合計で志望校との距離を測ります。ところが、傾斜配点を採用する大学では、素点の合計がそのまま合否の物差しにはなりません。科目ごとの比重を変えて換算するため、素点では届いていても換算後には届かない、逆に素点では不利でも換算後に順位が入れ替わることがあります。このページでは、傾斜配点の仕組みと、募集要項での確認手順、出願判断への活かし方を整理します。
 
@@ -125,6 +125,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-keisha-haiten)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-keisha-haiten&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト・出願）
+- [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)（共通テスト・出願）
+- [共通テスト後の保護者の関わり方](https://kurodaschool.jp/study-guides/parents-kyotsu-ato/)（共通テスト・出願）
+- [MARCH 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-march/)（共通テスト・出願）
 
 ## この記事の著者
 

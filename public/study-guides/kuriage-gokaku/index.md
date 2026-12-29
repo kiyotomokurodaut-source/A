@@ -2,12 +2,12 @@
 title: "繰り上げ合格・補欠合格の仕組み｜連絡の来方と待つ間の判断｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kuriage-gokaku/"
 description: "補欠合格と繰り上げ合格（追加合格）の仕組み、連絡が来る方法と時期、手続き期限の短さ、他の大学の手続きと重なったときの判断軸を整理。数値は大学・年度で違うため、確認先と進め方に絞って解説。45分の無料相談で手続きの優先順位を相談できる。"
-updated: "2026-12-25"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 繰り上げ合格・補欠合格：連絡はいつ、どう来て、待つ間は何を決めておくか
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月25日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月29日
 
 補欠合格は、合格とも不合格とも言い切れない宙ぶらりんな状態で、多くの受験生と保護者が「いつまで待てばいいのか」「他の大学の手続きを進めてよいのか」で迷います。繰り上げの人数や時期は大学・年度で大きく違い、一律の正解はありません。だからこそ、仕組みと連絡の来方、手続き期限の付き合い方を先に押さえ、待つ間の判断を感情ではなく期限で決めることが大切です。このページでは、その整理をします。
 
@@ -101,6 +101,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kuriage-gokaku)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kuriage-gokaku&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
+- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
+- [理科基礎の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-rika-kiso/)（）
+- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
 
 ## この記事の著者
 

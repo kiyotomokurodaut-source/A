@@ -2,12 +2,12 @@
 title: "通信制高校の仕組みと選び方｜登校の型・単位制・サポート校との違い｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/tsushinsei-gakkou-erabi/"
 description: "通信制高校の仕組み（単位制、レポート・スクーリング・試験による単位修得、登校頻度の型の違い）と、サポート校との違い、学校を選ぶときの確認軸を、進学先を検討する生徒・保護者向けに整理。45分の無料相談（保護者同席）で進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 通信制高校の仕組みと選び方：登校の型・単位制・サポート校との違いから確認する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 通信制高校は、学校ごとに登校の頻度も、学びの進め方も、費用も大きく異なります。「通信制ならどこも同じ」ではなく、仕組みを理解したうえで、自分の状況に合う学校を選ぶことが大切です。このページでは、通信制高校の基本の仕組み（単位制と、レポート・スクーリング・試験による単位修得）、登校の型の違い、サポート校との違い、そして選ぶときの確認軸を整理します。なお、黒田塾は塾であり、特定の通信制高校を紹介・あっせんする立場ではありません。学校選びそのものの判断材料を整理するページです。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=tsushinsei-gakkou-erabi)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-tsushinsei-gakkou-erabi&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [通信制高校のレポートの進め方](https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/)（）
+- [得意科目重視方式の仕組み](https://kurodaschool.jp/study-guides/tokui-kamoku-jushi-nyushi/)（）
+- [通信制高校のスクーリング](https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/)（）
+- [スマホの時間を減らす方法](https://kurodaschool.jp/study-guides/sumaho-jikan-herasu/)（）
 
 ## この記事の著者
 

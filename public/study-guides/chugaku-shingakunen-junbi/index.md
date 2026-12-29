@@ -2,12 +2,12 @@
 title: "中学受験の新学年準備｜新小4・新小5・新小6が冬にやること｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-shingakunen-junbi/"
 description: "多くの進学塾では2月に新学年が始まります。新小4・新小5・新小6が冬のうちにやる準備（計算・漢字の基礎確認、学習習慣、塾の体験と説明会、家庭の役割分担）を学年別に整理。45分の無料相談で進め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の新学年準備：新小4・新小5・新小6が、2月のスタートまでに冬にやること
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 多くの進学塾では、2月から新学年の授業が始まります。冬休みに入ると、「この冬、何を準備すればいいのか」という相談が増えます。これから中学受験を始めるご家庭と、すでに通塾しているご家庭では、冬にやるべきことが違います。学年によっても違います。このページでは、新学年の開始に向けた準備を、新小4・新小5・新小6に分けて整理します。
 
@@ -124,6 +124,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=chugaku-shingakunen-junbi)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-shingakunen-junbi&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [小学生の塾](https://kurodaschool.jp/study-guides/shogakusei-juku/)（中学受験）
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
+- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 
 ## この記事の著者
 

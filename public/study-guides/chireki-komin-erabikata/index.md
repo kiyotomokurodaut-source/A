@@ -2,12 +2,12 @@
 title: "地歴・公民の選び方｜日本史・世界史・地理と公共から決める3つの視点｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chireki-komin-erabikata/"
 description: "地歴・公民は、日本史・世界史・地理と、公共・倫理／公共・政治・経済の組み合わせで決まります。志望校で使える科目、暗記量と資料読解の配分、学校の授業の3視点で選び方を整理。45分の無料相談で科目選択を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 地歴・公民の選び方：地歴3科目と公民を、3つの視点で比べる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 文系の科目選択で長く効いてくるのが、地歴・公民の組み合わせです。地歴は日本史・世界史・地理から、公民は公共を軸に倫理や政治・経済との組み合わせから選びますが、「暗記が少なそう」「なんとなく好き」という理由だけで決めると、志望校で使えない科目だったり、直前期に暗記が集中したりします。このページでは、地歴・公民を決める3つの視点と、決める順番を整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=chireki-komin-erabikata)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-chireki-komin-erabikata&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [地歴論述の添削なら黒田塾](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)（日本史・世界史）
+- [世界史の横のつながり](https://kurodaschool.jp/study-guides/sekaishi-yoko/)（世界史）
+- [世界史のタテとヨコを整理する勉強法](https://kurodaschool.jp/study-guides/sekaishi-tateyoko-benkyoho/)（世界史）
+- [大学受験 世界史 参考書ルート](https://kurodaschool.jp/study-guides/sekaishi-route-juken/)（世界史）
 
 ## この記事の著者
 

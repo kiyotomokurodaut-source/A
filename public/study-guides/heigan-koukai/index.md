@@ -2,12 +2,12 @@
 title: "併願で後悔する3つの型｜出願前に防ぐ確認点｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/heigan-koukai/"
 description: "併願の後悔は、受けすぎ・日程の重なり・入学手続きの期限の3型に分かれる。出願前に確認すれば防げる点を、費用と日程の表で整理する。45分の無料相談と累計50人以上の指導で、出願の組み立てを点検する。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 併願で後悔する3つの型と、出願前に防ぐ確認点
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 併願の後悔の多くは、合否そのものではなく、出願の組み立ての段階で防げた失敗から生まれます。受けすぎて仕上げが崩れる、日程が重なって受けられない、入学手続きの期限と費用で詰まる。この3型は、出願前に表へ並べれば見える形になります。このページでは、3つの型と防ぐ確認点を整理します。
 
@@ -116,6 +116,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=heigan-koukai)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-heigan-koukai&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
+- [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)（出願）
+- [短大併願は編入学まで含めた進路設計で決める](https://kurodaschool.jp/study-guides/tanki-daigaku-heigan-sekkei/)（出願）
 
 ## この記事の著者
 

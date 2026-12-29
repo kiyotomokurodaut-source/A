@@ -2,12 +2,12 @@
 title: "不合格発表のあと、保護者ができること｜声かけと次の一手の整理｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/parents-fugokaku-taio/"
 description: "志望校の不合格が分かった直後に、保護者が避けたい声かけと、まず確認する次の一手（後期日程・3月入試・繰り上げ合格）の順番、進学か浪人かの判断を期限で区切る考え方を整理。45分の無料相談で今後の進め方を相談できる。"
-updated: "2026-12-25"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不合格発表のあと：保護者はまず声かけを整え、次の一手を期限順に確認する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月25日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月29日
 
 志望校の不合格が分かった日、保護者の方が一番迷うのは「何と言えばいいのか」と「この先どうすればいいのか」です。本人が一番傷ついている日に、家庭の動揺が重なると、次の一手の判断まで感情で引っ張られてしまいます。このページでは、発表直後の声かけの考え方と、残っている受け皿を確認する順番、進学か浪人かの判断を期限で区切る方法を整理します。
 
@@ -129,6 +129,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=parents-fugokaku-taio)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-parents-fugokaku-taio&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [共通テスト後の保護者の関わり方](https://kurodaschool.jp/study-guides/parents-kyotsu-ato/)（保護者・出願）
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
+- [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)（保護者）
 
 ## この記事の著者
 

@@ -2,12 +2,12 @@
 title: "高2の3学期の過ごし方｜高3の0学期にやることと春休みへの引き継ぎ｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kou2-3gakki/"
 description: "高2の3学期は、冬休みの切り替えと春休みの本格始動の間にある「高3の0学期」。学校がある期間だからこそ量より継続の設計が要る。3学期にやること、定期テストとの付き合い方、春休みへの引き継ぎを整理。45分の無料相談で新高3の進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高2の3学期の過ごし方：「高3の0学期」にやることと、春休みへの引き継ぎ
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 高2の冬休みに「受験生に切り替える」と決めても、3学期が始まると学校の授業と定期テストに流され、気づけば春休みという人は少なくありません。3学期は、冬休み（まとまった時間で切り替える期間）と春休み（本格始動の期間）の間にある、学校と並行しながら受験勉強を「続ける型」を作る期間です。このページでは、3学期の位置づけと、やることの絞り方、定期テストとの付き合い方、春休みへの引き継ぎを整理します。
 
@@ -120,6 +120,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kou2-3gakki)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kou2-3gakki&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [全統模試の復習](https://kurodaschool.jp/study-guides/zentou-moshi-review/)（計画）
+- [予習シリーズの対策と受けた後の進め方](https://kurodaschool.jp/study-guides/yoshu-series/)（計画）
+- [横国二次試験の残り1か月戦略](https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/)（計画）
+- [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）
 
 ## この記事の著者
 

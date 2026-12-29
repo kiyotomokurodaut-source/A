@@ -2,12 +2,12 @@
 title: "浪人の判断｜合格点との差を科目別に測る順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/ronin-handan/"
 description: "浪人の判断は、合格最低点との差を科目別に分けて測るところから始める。差の大きさで変わる1年の設計、進学と迷うときの分け方、決める期限を整理する。45分の無料相談と累計50人以上の指導で、現在地から判断材料を示す。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 浪人するか迷ったら：合格点との差を科目別に測って決める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 浪人するかどうかは、気持ちの強さではなく、数字で測れる部分が大きい判断です。合格最低点との差がどれくらいで、どの科目に残っているのか。差の姿によって、1年で埋まる見込みも、1年の設計も変わります。このページでは、差の測り方と、進学と迷うときの分け方、決める期限を整理します。保護者の視点での整理は [浪人をさせるかの判断](https://kurodaschool.jp/study-guides/parents-ronin-handan/)に分けています。
 
@@ -105,6 +105,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=ronin-handan)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-ronin-handan&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [大学受験の参考書の選び方と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)（）
+- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)（）
+- [参考書は何冊やるべき？1科目ごとの適正冊数と順番](https://kurodaschool.jp/study-guides/sankosho-nansatsu-erabikata/)（）
+- [理科基礎の選び方](https://kurodaschool.jp/study-guides/rika-kiso-erabikata/)（）
 
 ## この記事の著者
 

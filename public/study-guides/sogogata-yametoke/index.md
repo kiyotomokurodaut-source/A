@@ -2,12 +2,12 @@
 title: "総合型選抜｜やめとけと言われる理由と向く人｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/sogogata-yametoke/"
 description: "総合型選抜がやめとけと言われる理由は、準備の重さと一般選抜との両立の難しさにある。向く人と向かない人の分岐、一般と並べる設計、やめる判断の時期を整理する。45分の無料相談と累計50人以上の指導で進め方を決める。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 総合型選抜はやめとけ？言われる理由と、向く人・向かない人の分岐
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 「総合型選抜はやめとけ」という言葉は、受験の相談でよく聞かれます。ただしこの言葉は、総合型そのものの否定ではなく、準備の重さと一般選抜との両立を設計しないまま始めることへの警告として使われることが多いものです。このページでは、やめとけと言われる理由を分け、向く人と向かない人の分岐、やめる判断の時期を整理します。
 
@@ -106,6 +106,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=sogogata-yametoke)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-sogogata-yametoke&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)（）
+- [探究活動のテーマの決め方](https://kurodaschool.jp/study-guides/sogogata-tankyu-thema/)（）
+- [早慶の目標得点の置き方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
+- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)（）
 
 ## この記事の著者
 

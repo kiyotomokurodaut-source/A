@@ -2,12 +2,12 @@
 title: "中学受験の算数、新学年前の総点検｜新小5・新小6の確認単元｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-sansu-shingakunen-tenken/"
 description: "算数は積み上げの科目で、前の学年の穴は新学年の単元の理解を止めます。新学年が始まる前に、前の学年の範囲を単元ごとに点検する手順と、新小5・新小6が確認する単元を整理。45分の無料相談で点検の進め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の算数、新学年前の総点検：前の学年の範囲を単元ごとに確認する手順
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 算数は、前の学年の理解の上に次の単元が積み上がる科目です。新学年が始まってから「授業が急に分からなくなった」という場合、原因が新学年の単元そのものではなく、前の学年の範囲の穴にあることは少なくありません。このページでは、新学年が始まる前（始まった直後の春休みを含む時期）に、前の学年の算数の範囲を点検する手順と、新小5・新小6が確認する単元を整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=chugaku-sansu-shingakunen-tenken)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-sansu-shingakunen-tenken&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [小学生の塾](https://kurodaschool.jp/study-guides/shogakusei-juku/)（中学受験）
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
+- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 
 ## この記事の著者
 

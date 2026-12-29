@@ -2,12 +2,12 @@
 title: "共通テスト後の追加出願｜まだ間に合う出願の増やし方と判断基準｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-ato-tsuika-shutsugan/"
 description: "共通テストが終わった後でも、出願先を増やせる余地は残っている。私立の共通テスト利用の後付け出願、一般選抜の後期・3月入試、国公立の中期・後期日程という3つの選択肢と、追加するかどうかの判断基準、確認の手順を整理。45分の無料相談で出願の組み立てを相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト後の追加出願：まだ間に合う出願の増やし方と、追加するかどうかの判断基準
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 共通テストの自己採点が終わると、「出願先はもう変えられない」と思い込む人がいますが、実際には共通テスト後に増やせる出願はいくつか残っています。私立大学の共通テスト利用には共通テスト後に出願できる方式を設ける大学があり、一般選抜にも後期日程や3月実施の入試を置く大学があります。国公立の中期・後期日程も、自己採点を見てから判断する設計です。一方で、追加には検定料も対策の時間もかかります。このページでは、追加できる出願の種類と、追加するかどうかを決める判断基準、確認の手順を整理します。出願先そのものの判断（どの大学に出すか）は、自己採点後の出願判断のページで扱います。
 
@@ -97,6 +97,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-ato-tsuika-shutsugan)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-ato-tsuika-shutsugan&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト・出願）
+- [再受験 共通テスト](https://kurodaschool.jp/study-guides/saijuken-kyotsu/)（共通テスト・出願）
+- [共通テスト後の保護者の関わり方](https://kurodaschool.jp/study-guides/parents-kyotsu-ato/)（共通テスト・出願）
+- [MARCH 直前1か月](https://kurodaschool.jp/study-guides/niji-1month-march/)（共通テスト・出願）
 
 ## この記事の著者
 

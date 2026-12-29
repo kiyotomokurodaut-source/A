@@ -2,12 +2,12 @@
 title: "模試A判定でも落ちるか｜直前期の判断と落とし穴｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/moshi-a-hantei/"
 description: "A判定は模試の時点の位置で、本番の合格を保証しない。判定が出た後に落ちる3つの型と、直前期に確認する過去問の得点・形式対応・当日の運びを整理。45分の無料相談で直前期の進め方を相談できる。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 模試A判定でも落ちるか：判定が示すものと示さないもの
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 模試でA判定が出ると、安心して勉強の密度が落ちる受験生がいます。一方で、A判定から本番で落ちる例は毎年あります。判定は模試の時点・模試の形式での位置を示すもので、本番の形式対応や当日の運びまでは含みません。このページでは、A判定の後に落ちる型と、直前期に確認する順番を整理します。
 
@@ -119,6 +119,15 @@ A判定でも、本番形式の通し演習は必要ですか？
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=moshi-a-hantei)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-moshi-a-hantei&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [全統模試の復習](https://kurodaschool.jp/study-guides/zentou-moshi-review/)（模試）
+- [東大冠模試（東大オープン・東大実戦）の受け方と復習法【2027】](https://kurodaschool.jp/study-guides/todai-kanmuri-moshi/)（模試）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（模試）
+- [駿台全国模試を受けた後はこうする](https://kurodaschool.jp/study-guides/sundai-moshi-review/)（模試）
 
 ## この記事の著者
 

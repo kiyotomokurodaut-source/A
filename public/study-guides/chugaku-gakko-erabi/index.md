@@ -2,12 +2,12 @@
 title: "中学受験の学校選びの進め方｜見学・説明会の使い方と決める順番｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/chugaku-gakko-erabi/"
 description: "中学受験の学校選びは、偏差値の表だけでは決められません。通学時間・校風・教育方針など条件の整理、学校見学・説明会・文化祭の使い方、親子で決める順番を整理。45分の無料相談で学校選びと学習の進め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 中学受験の学校選びの進め方：見学・説明会の使い方と、志望校を決める順番
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 中学受験を考え始めた保護者の方から、「志望校は、そもそも何を見て決めればいいのか」という相談を受けます。偏差値の表は手元にあるのに、わが子に合う学校かどうかは表からは分からない。学校の数が多すぎて、候補の出し方から迷ってしまう——学校選びで止まる原因の多くは、情報の不足ではなく、比べる条件と順番が決まっていないことです。このページでは、学校選びの条件の整理、見学・説明会の使い方、親子で決める順番を整理します。
 
@@ -100,6 +100,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=chugaku-gakko-erabi)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-chugaku-gakko-erabi&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [小学生の塾](https://kurodaschool.jp/study-guides/shogakusei-juku/)（中学受験）
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
+- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 
 ## この記事の著者
 

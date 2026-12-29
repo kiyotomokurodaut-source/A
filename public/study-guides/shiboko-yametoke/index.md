@@ -2,12 +2,12 @@
 title: "志望校をやめとけと言われたら｜確かめる数字｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shiboko-yametoke/"
 description: "志望校をやめとけと言われたら、感覚ではなく配点・模試の差分・残り期間の3つの数字で確かめる。言う側の根拠の聞き方、続ける場合と変える場合の分け方を整理する。45分の無料相談と累計50人以上の指導で判断材料を示す。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 志望校を「やめとけ」と言われたら：感覚ではなく数字で確かめる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 先生や家族から「その志望校はやめておけ」と言われる場面は、受験の途中で多くの人に訪れます。その言葉が、データに基づく助言なのか、印象の表明なのかで、受け止め方は変わります。このページでは、言われた側が自分で確かめられる3つの数字と、続ける場合・変える場合の分け方を整理します。
 
@@ -87,6 +87,15 @@ E判定なら変えるべきですか？
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=shiboko-yametoke)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-shiboko-yametoke&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [志望学部を変えるか](https://kurodaschool.jp/study-guides/shibou-gakubu-kaeru/)（）
+- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)（）
+- [志望校変更はいつまで可能か](https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/)（）
+- [社会人の独学が続かない理由](https://kurodaschool.jp/study-guides/shakaijin-dokugaku-tsuzukanai/)（）
 
 ## この記事の著者
 

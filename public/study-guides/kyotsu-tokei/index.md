@@ -2,12 +2,12 @@
 title: "共通テストの時計ルール｜試験室に時計はない前提の時間管理｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-tokei/"
 description: "共通テストの試験室には、頼れる時計がない前提で当日を設計する。大学入試センターの受験案内に基づく腕時計のルール（使えない時計の種類）、科目ごとの目標時刻の決め方、時計を忘れた場合の対処を整理。45分の無料相談で直前期の進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストの時計ルール：試験室に時計はない前提で、当日の時間を見る方法
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 共通テストの直前対策というと問題演習に目が向きますが、当日の出来を左右する実務の一つが「時間の見方」です。試験室に正確な時計がある前提で時間配分を組んでいると、当日に計画の土台が崩れます。大学入試センターの受験案内では、試験室の時計は正確でない場合があるため自分の時計を持参するよう案内されており、使える時計にも条件があります。このページでは、時計のルールと、科目ごとの目標時刻の決め方、トラブル時の対処を整理します。
 
@@ -96,6 +96,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-tokei)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-tokei&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東北大の共通テストボーダー2027](https://kurodaschool.jp/study-guides/tohoku-border/)（共通テスト）
+- [東大ボーダー・足切り2027](https://kurodaschool.jp/study-guides/todai-border/)（共通テスト）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
+- [シャドーイングの正しいやり方](https://kurodaschool.jp/study-guides/shadowing-eigo-benkyoho/)（共通テスト）
 
 ## この記事の著者
 

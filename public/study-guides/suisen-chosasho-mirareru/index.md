@@ -2,12 +2,12 @@
 title: "調査書では何が見られるか｜成績・出欠・特別活動の記載と推薦入試への影響｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/"
 description: "大学入試で高校から提出される調査書について、記載される主な項目（学習成績の状況、出欠の記録、特別活動の記録など）、選抜の種類による扱われ方の違い、欠席・遅刻が多い場合の考え方、高1・高2のうちにできることを整理。45分の無料相談で相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 調査書では何が見られるか：記載される項目と、推薦入試での扱われ方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 推薦入試を考え始めた生徒・保護者から、「調査書には何が書かれているのか」「欠席が多いと、やはり不利なのか」という質問をよく受けます。調査書は本人の手元に届かない書類のため、中身が見えない分だけ不安が大きくなりがちです。このページでは、調査書に記載される主な項目と、選抜の種類による扱われ方の違い、高1・高2のうちに意識できることを整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=suisen-chosasho-mirareru)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-suisen-chosasho-mirareru&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
+- [滑り止めなしの受験](https://kurodaschool.jp/study-guides/suberidome-nashi/)（）
+- [推薦で合格した後に一般の勉強を続けるか](https://kurodaschool.jp/study-guides/suisen-gokaku-go/)（）
+- [滑り止めは何校受けるか](https://kurodaschool.jp/study-guides/suberidome-nankou/)（）
 
 ## この記事の著者
 

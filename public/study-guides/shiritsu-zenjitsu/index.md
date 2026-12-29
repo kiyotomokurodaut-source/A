@@ -2,12 +2,12 @@
 title: "私立大学一般入試の前日の過ごし方｜確認リストと勉強の切り上げ方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/shiritsu-zenjitsu/"
 description: "私立大学の一般入試は試験日が複数あり、前日が何度も来る。大学ごとに違う開始時刻・会場・持ち物の確認、前日にやることとやらないこと、連日受験のときの前日の整え方を整理。45分の無料相談で直前期の進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 私立大学一般入試の前日の過ごし方：確認リストと、勉強の切り上げ方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 私立大学の一般入試では、2月を中心に試験日が複数並び、「前日」が何度もやってきます。しかも私立は、試験の開始時刻も会場も、持ち物や計算機などの扱いも大学ごとに異なります。前日の役割は、新しい勉強をすることではなく、翌日の条件をそろえ、確認を終えて、早く切り上げることです。このページでは、私立の前日にやる確認と、勉強の切り上げ方、連日受験のときの前日の整え方を整理します。直前1か月の全体計画は、私立大学一般入試の直前対策のページで扱います。
 
@@ -106,6 +106,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=shiritsu-zenjitsu)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-shiritsu-zenjitsu&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [スマホ依存で勉強できないときの対策](https://kurodaschool.jp/study-guides/smartphone-izon-benkyo/)（）
+- [私立の何割は配点に換算して判断する](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)（）
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
+- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)（）
 
 ## この記事の著者
 

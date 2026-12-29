@@ -2,12 +2,12 @@
 title: "滑り止めは何校受けるか｜数と日程と費用で決める｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/suberidome-nankou/"
 description: "滑り止めの校数は、第一志望の対策時間を守れる範囲と日程の重なり、受験料の総額で決める。校数を増やすと1校あたりの過去問量が減る逆側も並べ、決める順番を整理。45分の無料相談で併願の組み立てを相談できる。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 滑り止めは何校受けるか：数より先に決める3点
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 「滑り止めは何校受けるべきですか」という質問に、校数だけの正解はありません。校数は、日程・費用・過去問量の3点が決まれば自然に決まります。逆に校数から先に決めると、第一志望の対策時間を削るか、受けても仕上がらない併願が増えます。このページでは、校数を決める順番を整理します。
 
@@ -119,6 +119,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=suberidome-nankou)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-suberidome-nankou&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [滑り止めなしの受験](https://kurodaschool.jp/study-guides/suberidome-nashi/)（）
+- [素点は換算・調整と分けて読む](https://kurodaschool.jp/study-guides/soten-yomikata/)（）
+- [調査書では何が見られるか](https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/)（）
+- [早慶の目標得点の置き方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
 
 ## この記事の著者
 

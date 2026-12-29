@@ -2,12 +2,12 @@
 title: "高校受験の出願手続きの流れ｜Web出願と調査書の確認｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/koukou-shutsugan-tetsuzuki/"
 description: "高校受験の出願は、Web出願が広がり、中学校を通す書類と家庭で進める手続きが混ざります。全体の流れ、調査書・検定料・締切の確認のしかたを整理。45分の無料相談で出願と直前期の進め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高校受験の出願手続きの流れ：Web出願・調査書・検定料で迷わないための確認順
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 中3の冬、出願の時期が近づくと、「手続きは学校がやってくれるのか、家庭でやるのか」「Web出願とは何をすることなのか」という相談が増えます。高校受験の出願は、公立と私立で進め方が違い、同じ公立でも都道府県によって手続きが異なります。家庭が担う部分と中学校を通す部分が混ざるため、全体像が見えないまま締切だけが近づくことが、不安の正体です。このページでは、出願の全体の流れと、確認の順番を整理します。
 
@@ -92,6 +92,15 @@ Web出願は、締切当日に入力すれば間に合いますか？
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=koukou-shutsugan-tetsuzuki)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-koukou-shutsugan-tetsuzuki&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [通信制高校からの大学受験](https://kurodaschool.jp/study-guides/tsushinsei-daigaku-juken/)（出願）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（出願）
+- [旧帝大と地方国公立の併願](https://kurodaschool.jp/study-guides/teidai-chiho-heigan/)（出願）
+- [短大併願は編入学まで含めた進路設計で決める](https://kurodaschool.jp/study-guides/tanki-daigaku-heigan-sekkei/)（出願）
 
 ## この記事の著者
 

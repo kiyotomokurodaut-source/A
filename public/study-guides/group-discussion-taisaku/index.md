@@ -2,12 +2,12 @@
 title: "グループディスカッション対策（総合型選抜）｜進め方と発言の作り方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/group-discussion-taisaku/"
 description: "総合型選抜のグループディスカッションで見られるのは、正解を当てる力ではなく、話し合いを結論へ進める動き。当日の流れの型、発言の切り口、発言できないときの入り方、練習の進め方を整理。45分の無料相談で面接・GDの準備を相談できる。"
-updated: "2026-12-25"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # グループディスカッション対策：正解探しではなく、話し合いを結論へ進める練習をする
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月25日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月29日
 
 総合型選抜や学校推薦型選抜でグループディスカッション（集団討論）が課されると、「何を話せばいいのか分からない」「発言できなかったら終わりなのでは」と不安になる人が多くいます。見られているのは知識の量や発言の多さではなく、意見の違いを整理し、限られた時間の中でグループを結論へ近づける動きです。このページでは、当日の流れの型と発言の作り方、練習の進め方を整理します。
 
@@ -99,6 +99,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=group-discussion-taisaku)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-group-discussion-taisaku&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)（）
+- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)（）
+- [テスト前日・一夜漬けの現実的な乗り切り方と次回への立て直し術](https://kurodaschool.jp/study-guides/ichiyazuke-test-zenjitsu/)（）
+- [合格後・入学前の勉強](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)（）
 
 ## この記事の著者
 

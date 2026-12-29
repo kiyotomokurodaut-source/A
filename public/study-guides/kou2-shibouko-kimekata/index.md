@@ -2,12 +2,12 @@
 title: "高2の春からの志望校の決め方｜調べ方と絞り込みの手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kou2-shibouko-kimekata/"
 description: "高2の春は志望校を決める時期です。学部から逆算する調べ方、模試の志望校欄の使い方、オープンキャンパスの確認項目、候補を3段階に分ける絞り込みの手順を整理。45分の無料相談で志望校の決め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 高2の春からの志望校の決め方：調べ方と絞り込みの手順
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 「志望校はまだ決まっていない」という高2は少なくありませんが、志望校が決まらないまま受験学年に入ると、科目選択・模試の判定の見方・勉強の優先順位のすべてが曖昧なまま進んでしまいます。逆に、高2の春に候補を持っておけば、受験学年の勉強は「その大学に届かせるための作業」に変わります。このページでは、志望校を調べる順番と、候補を絞り込む手順を整理します。
 
@@ -100,6 +100,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kou2-shibouko-kimekata)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kou2-shibouko-kimekata&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [高3の秋から推薦・総合型の準備は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-suisen-junbi/)（）
+- [国公立大学入試変更点](https://kurodaschool.jp/study-guides/kokuritsu-nyushi-henkoten-kakunin/)（）
+- [高3の春は夏の演習の土台を最終確認する](https://kurodaschool.jp/study-guides/kou3-haru-benkyo/)（）
+- [地方国公立大学の選び方](https://kurodaschool.jp/study-guides/kokkouritsu-chihou-erabikata/)（）
 
 ## この記事の著者
 

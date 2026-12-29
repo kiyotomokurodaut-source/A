@@ -2,12 +2,12 @@
 title: "理系の理科選択｜物理・化学・生物・地学の決め方と比較の軸｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/rika-kamoku-sentaku/"
 description: "理系の理科選択は、志望学部の指定・科目の性質・学習量の3つの軸で決まります。物理・化学・生物・地学それぞれの特徴と、選び直しが利く時期を整理。45分の無料相談で科目選択を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 理系の理科選択：物理・化学・生物・地学を、3つの軸で比べる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 理系に進むと決めた後に待っているのが、理科の科目選択です。「物理は難しそうだから生物」「暗記が得意だから生物」という決め方をして、志望学部の受験科目に合わず後から困るケースは少なくありません。理科の選択は、得意・不得意の前に、志望学部で使えるかどうかで候補が絞られます。このページでは、物理・化学・生物・地学を比べる3つの軸と、決める順番を整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=rika-kamoku-sentaku)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-rika-kamoku-sentaku&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [理科基礎の選び方](https://kurodaschool.jp/study-guides/rika-kiso-erabikata/)（）
+- [英文法ポラリス vs ネクステージ](https://kurodaschool.jp/study-guides/polaris-vs-nextstage/)（）
+- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)（）
+- [オープンキャンパスの使い方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)（）
 
 ## この記事の著者
 

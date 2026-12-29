@@ -2,12 +2,12 @@
 title: "不登校・通信制の模試の受け方｜会場が難しいときの選択肢と結果の見方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/futoko-moshi-ukekata/"
 description: "不登校や通信制高校の生徒が模試を受ける意味、会場受験が難しいときの選択肢の確認方法、判定の割り引き方、受けられない期間に過去問で現在地を測る方法を整理。45分の無料相談で学習の再開と模試の使い方を相談できる。"
-updated: "2026-12-25"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校・通信制の模試の受け方：受けられる形を探し、判定は割り引いて使う
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月25日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月25日 ｜ 更新日：2026年12月29日
 
 不登校の期間がある生徒や通信制高校の生徒にとって、模試は「受けた方がいいと分かっているけれど、会場に行くこと自体が難しい」「学校経由の申込がないので受け方が分からない」という壁になりがちです。模試は合否を決めるものではなく、現在地を測る道具です。このページでは、受ける意味、受けられる形の探し方、結果の割り引き方、受けられない期間の代替策を整理します。
 
@@ -93,6 +93,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=futoko-moshi-ukekata)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-moshi-ukekata&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [全統模試の復習](https://kurodaschool.jp/study-guides/zentou-moshi-review/)（模試）
+- [東大冠模試（東大オープン・東大実戦）の受け方と復習法【2027】](https://kurodaschool.jp/study-guides/todai-kanmuri-moshi/)（模試）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（模試）
+- [駿台全国模試を受けた後はこうする](https://kurodaschool.jp/study-guides/sundai-moshi-review/)（模試）
 
 ## この記事の著者
 

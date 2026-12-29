@@ -2,12 +2,12 @@
 title: "共通テスト自己採点のやり方｜解答速報の使い方と採点ミスを防ぐ手順｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/kyotsu-jiko-saiten-yarikata/"
 description: "共通テストの自己採点は、問題冊子に残した解答の控えと正解の照合が前提になる。大学入試センターが公表する正解・配点を正本とする理由、科目ごとの採点手順、自己採点がずれる典型的な原因と防ぎ方を整理。45分の無料相談で出願判断を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テストの自己採点のやり方：解答速報との照合手順と、採点ミスを防ぐ進め方
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 共通テストが終わると、合否判断の出発点になるのが自己採点です。ところが、自己採点は「速報を見て丸を数える」だけの作業ではなく、問題冊子に残した自分の解答の控えと、公表された正解・配点を、科目ごとに正確に照合する作業です。ここでずれた点数は、その後の出願判断全体を狂わせます。このページでは、自己採点そのものの手順と、ずれる原因の防ぎ方に絞って整理します。採点が終わった後の出願の決め方は、自己採点後の出願判断のページで扱います。
 
@@ -104,6 +104,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-jiko-saiten-yarikata)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kyotsu-jiko-saiten-yarikata&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [東北大の共通テストボーダー2027](https://kurodaschool.jp/study-guides/tohoku-border/)（共通テスト）
+- [東大ボーダー・足切り2027](https://kurodaschool.jp/study-guides/todai-border/)（共通テスト）
+- [東大の足切り（第一段階選抜）とは](https://kurodaschool.jp/study-guides/todai-ashikiri/)（共通テスト）
+- [シャドーイングの正しいやり方](https://kurodaschool.jp/study-guides/shadowing-eigo-benkyoho/)（共通テスト）
 
 ## この記事の著者
 

@@ -2,12 +2,12 @@
 title: "学び直しの目標設定｜社会人が目的別に決める勉強の進め方｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/manabinaoshi-mokuhyo-settei/"
 description: "社会人の学び直しは、目標の置き方で科目も進め方も変わります。資格・検定、教養、再受験・進学、仕事の基礎という目的別の目標の決め方と、期間の見積もり方を整理。45分の無料相談で目的に合った進め方を相談できます。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 学び直しの目標設定：社会人は「何のためか」で進め方が変わる
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 「何か勉強を始めたい」という気持ちで学び直しを始める社会人は多くいます。ただ、目標が曖昧なままだと、科目の選び方も、教材のレベルも、続ける基準も決まらず、途中で手が止まりやすくなります。目標設定は、やる気を出すための儀式ではなく、進め方を決めるための作業です。このページでは、社会人の学び直しで多い4つの目的ごとに、目標の置き方と進め方の違いを整理します。
 
@@ -93,6 +93,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=manabinaoshi-mokuhyo-settei)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-manabinaoshi-mokuhyo-settei&source=site#consultation-flow)｜ [社会人向けの案内をまとめて読む](https://kurodaschool.jp/juku/shakaijin/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（習慣）
+- [数学のケアレスミスをなくす方法](https://kurodaschool.jp/study-guides/sugaku-careless-miss/)（習慣）
+- [新高3の春休みの勉強法](https://kurodaschool.jp/study-guides/spring-break-shin-kou3/)（習慣）
+- [勉強の集中力を上げる方法](https://kurodaschool.jp/study-guides/shuchuryoku-ageru-benkyo/)（習慣）
 
 ## この記事の著者
 

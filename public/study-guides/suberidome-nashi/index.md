@@ -2,12 +2,12 @@
 title: "滑り止めなしの受験｜成立する条件と危ない条件｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/suberidome-nashi/"
 description: "滑り止めなしの受験は、第一志望の形式と自分の得点が安定している場合にだけ成立する。成立する条件と危ない条件、途中で変える判断の時期を整理する。45分の無料相談と累計50人以上の指導で、出願の組み立てを点検する。"
-updated: "2026-12-23"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 滑り止めなしで受ける受験は成立するか：条件で分けて考える
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月23日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
 「滑り止めは受けない」という選択をする受験生は、毎年一定数います。第一志望に集中したい、費用を抑えたい、浪人を視野に入れている。理由はさまざまですが、成立するかどうかは理由ではなく条件で決まります。このページでは、滑り止めなしが成立する条件と危ない条件、途中で変える判断の時期を整理します。
 
@@ -111,6 +111,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=suberidome-nashi)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-suberidome-nashi&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [調査書では何が見られるか](https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/)（）
+- [滑り止めは何校受けるか](https://kurodaschool.jp/study-guides/suberidome-nankou/)（）
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
+- [素点は換算・調整と分けて読む](https://kurodaschool.jp/study-guides/soten-yomikata/)（）
 
 ## この記事の著者
 

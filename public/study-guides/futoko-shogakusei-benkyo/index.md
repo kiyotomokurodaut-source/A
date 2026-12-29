@@ -2,12 +2,12 @@
 title: "不登校の小学生の勉強｜遅れの見取り方と中学進学への備え｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/futoko-shogakusei-benkyo/"
 description: "不登校の小学生の学習の遅れを単元ごとに確かめる見取り方、中学の土台になる単元の優先順位、在籍校との連絡や出席の扱いの確認先、中学進学の選択肢の調べ方を保護者向けに整理。45分の無料相談（保護者同席）で進め方を相談できる。"
-updated: "2026-12-26"
+updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 不登校の小学生の勉強：遅れの見取り方と、中学進学への備え
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月26日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月26日 ｜ 更新日：2026年12月29日
 
 小学生の子どもが学校に行けない期間が続くと、「学習の遅れがこのまま広がるのではないか」「中学校でついていけるのか」と、保護者の不安は大きくなります。小学校の学習は、中学校の内容の土台になる単元がはっきりしているため、遅れは「学年」ではなく「単元」で見取れば、戻る順番が決められます。このページでは、遅れの見取り方、優先すべき単元の考え方、在籍校との連絡や出席の扱いの確認先、中学進学の選択肢の調べ方を整理します。
 
@@ -92,6 +92,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 [無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=futoko-shogakusei-benkyo)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-shogakusei-benkyo&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [小学生の塾](https://kurodaschool.jp/study-guides/shogakusei-juku/)（中学受験）
+- [小学生の塾の成績が上がらないとき](https://kurodaschool.jp/study-guides/shogakusei-juku-seiseki/)（中学受験）
+- [過去問はいつから解くか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)（中学受験）
+- [集団塾とオンライン個別指導の併用](https://kurodaschool.jp/study-guides/junior-high-online-tutoring/)（中学受験）
 
 ## この記事の著者
 
