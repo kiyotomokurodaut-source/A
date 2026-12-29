@@ -62,3 +62,22 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [立命館理工学部の数学対策](https://kurodaschool.jp/specialty/ritsumeikan-riko-sugaku/)
 - [立命館大学の政治・経済対策](https://kurodaschool.jp/specialty/ritsumeikan-seikei/)
 - [立命館経済学部の英語対策](https://kurodaschool.jp/specialty/ritsumeikan-keizai-eigo/)
+
+## 立命館大学の学部別ページ
+
+立命館大学の日本史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [立命館大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/ritsumeikan/)
+- [立命館大学文学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-bungaku/)
+- [立命館大学映像学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-eizo/)
+- [立命館大学グローバル教養学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-global-kyoyo/)
+- [立命館大学法学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-hogaku/)
+- [立命館大学情報理工学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-joho-riko/)
+- [立命館大学経済学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-keizai/)
+- [立命館大学理工学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-riko/)
+- [立命館大学産業社会学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-sangyo-shakai/)
+- [立命館大学生命科学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-seimei-kagaku/)
+- [立命館大学政策科学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-seisaku-kagaku/)
+- [立命館大学食マネジメント学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-shoku-management/)
+- [立命館大学総合心理学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-sogo-shinri/)
+- [立命館大学薬学部の対策](https://kurodaschool.jp/specialty/ritsumeikan-yakugaku/)

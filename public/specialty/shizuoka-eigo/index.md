@@ -63,3 +63,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [英単語を短期間で覚えるコツ｜1日回転数と復習法](https://kurodaschool.jp/study-guides/eitango-tanki-kioku/)
+
+## 静岡大学の学部別ページ
+
+静岡大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [静岡大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/shizuoka-daigaku/)
+- [静岡大学人文社会科学部の対策](https://kurodaschool.jp/specialty/shizuoka-daigaku-jinbun-shakai-kagaku/)
+- [静岡大学工学部の対策](https://kurodaschool.jp/specialty/shizuoka-daigaku-ko/)
+- [静岡大学教育学部の対策](https://kurodaschool.jp/specialty/shizuoka-daigaku-kyoiku/)
+- [静岡大学農学部の対策](https://kurodaschool.jp/specialty/shizuoka-daigaku-nogaku/)
+- [静岡大学理学部の対策](https://kurodaschool.jp/specialty/shizuoka-daigaku-rigaku/)

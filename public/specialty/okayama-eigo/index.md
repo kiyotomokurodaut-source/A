@@ -59,3 +59,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [岡山大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/okayama-daigaku-niji-1kagetsu/)
+
+## 岡山大学の学部別ページ
+
+岡山大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [岡山大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/okayama-daigaku/)
+- [岡山大学文学部の対策](https://kurodaschool.jp/specialty/okayama-daigaku-bungaku/)
+- [岡山大学法学部の対策](https://kurodaschool.jp/specialty/okayama-daigaku-hogaku/)
+- [岡山大学医学部の対策](https://kurodaschool.jp/specialty/okayama-daigaku-igaku/)
+- [岡山大学工学部の対策](https://kurodaschool.jp/specialty/okayama-daigaku-ko/)
+- [岡山大学教育学部の対策](https://kurodaschool.jp/specialty/okayama-daigaku-kyoiku/)
+- [岡山大学農学部の対策](https://kurodaschool.jp/specialty/okayama-daigaku-nogaku/)
+- [岡山大学理学部の対策](https://kurodaschool.jp/specialty/okayama-daigaku-rigaku/)
+- [岡山大学歯学部の対策](https://kurodaschool.jp/specialty/okayama-daigaku-shika/)
+- [岡山大学薬学部の対策](https://kurodaschool.jp/specialty/okayama-daigaku-yakugaku/)

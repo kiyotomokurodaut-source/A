@@ -62,3 +62,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [青山学院大学の政治・経済対策](https://kurodaschool.jp/specialty/aoyama-gakuin-seikei/)
 - [青山学院大学の世界史対策](https://kurodaschool.jp/specialty/aoyama-gakuin-sekaishi/)
 - [青山学院 文学部の国語対策](https://kurodaschool.jp/specialty/aoyama-bungaku-kokugo/)
+
+## 青山学院大学の学部別ページ
+
+青山学院大学の日本史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [青山学院大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+- [青山学院大学文学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-bungaku/)
+- [青山学院大学地球社会共生学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-chikyu-shakai/)
+- [青山学院大学コミュニティ人間科学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-community-ningen/)
+- [青山学院大学法学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-hogaku/)
+- [青山学院大学経営学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-keiei/)
+- [青山学院大学教育人間科学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-kyoiku-ningen/)
+- [青山学院大学理工学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-riko/)
+- [青山学院大学社会情報学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-shakai-joho/)
+- [青山学院大学総合文化政策学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-sogo-bunka-seisaku/)

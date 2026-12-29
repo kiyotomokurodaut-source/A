@@ -57,3 +57,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [信州大学の英語対策](https://kurodaschool.jp/specialty/shinshu-eigo/)
 - [静岡大学の英語対策](https://kurodaschool.jp/specialty/shizuoka-eigo/)
 - [芝浦工業大学対策・合格戦略](https://kurodaschool.jp/specialty/shibaura-kogyo-taisaku/)
+
+## 滋賀大学の学部別ページ
+
+滋賀大学の数学は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [滋賀大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/shiga-daigaku/)
+- [滋賀大学データサイエンス学部の対策](https://kurodaschool.jp/specialty/shiga-daigaku-data-science/)
+- [滋賀大学経済学部の対策](https://kurodaschool.jp/specialty/shiga-daigaku-keizai/)
+- [滋賀大学教育学部の対策](https://kurodaschool.jp/specialty/shiga-daigaku-kyoiku/)

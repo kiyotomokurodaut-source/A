@@ -68,3 +68,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [拓殖大学の総合入試対策ページへ戻る](https://kurodaschool.jp/specialty/takushoku-daigaku/)
 - [全国大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
 - [塾の切り替え・併用 診断チェックツール（無料）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+
+## 拓殖大学の学部別ページ
+
+拓殖大学の政治・経済は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [拓殖大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/takushoku-daigaku/)
+- [拓殖大学商学部の対策](https://kurodaschool.jp/specialty/takushoku-daigaku-shogaku/)

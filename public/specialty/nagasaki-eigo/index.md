@@ -57,3 +57,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [日本大学 医学部の入試対策](https://kurodaschool.jp/specialty/nichidai-igaku/)
 - [新潟大学の英語対策](https://kurodaschool.jp/specialty/niigata-eigo/)
 - [武庫川女子大学対策・合格戦略](https://kurodaschool.jp/specialty/mukogawa-joshi-daigaku/)
+
+## 長崎大学の学部別ページ
+
+長崎大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [長崎大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/nagasaki-daigaku/)
+- [長崎大学医学部の対策](https://kurodaschool.jp/specialty/nagasaki-daigaku-igaku/)
+- [長崎大学環境科学部の対策](https://kurodaschool.jp/specialty/nagasaki-daigaku-kankyo-kagaku/)
+- [長崎大学経済学部の対策](https://kurodaschool.jp/specialty/nagasaki-daigaku-keizai/)
+- [長崎大学工学部の対策](https://kurodaschool.jp/specialty/nagasaki-daigaku-ko/)
+- [長崎大学教育学部の対策](https://kurodaschool.jp/specialty/nagasaki-daigaku-kyoiku/)

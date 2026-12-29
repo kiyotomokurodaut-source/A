@@ -61,3 +61,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [問題・解答解説PDFを無料で読む](https://drive.google.com/file/d/1MXSkVnuqQZjJHh3txF1j_2QmPhd_uww5/view) ／ [大学別数学教材の一覧とハイライト](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-math-new)
 
 2026年12月28日公開。大学の公式過去問ではありません。120分は独自演習の想定時間であり、受験者による難度・時間の実測は未実施です。志望学部・方式ごとの科目は最新の募集要項でご確認ください。登録不要で利用できます。
+
+## 金沢大学の学部別ページ
+
+金沢大学の数学は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [金沢大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kanazawa-daigaku/)
+- [金沢大学理工学域の対策](https://kurodaschool.jp/specialty/kanazawa-daigaku-riko-gakuiki/)
+- [金沢大学融合学域の対策](https://kurodaschool.jp/specialty/kanazawa-daigaku-yugo/)

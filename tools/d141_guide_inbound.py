@@ -73,7 +73,8 @@ def main() -> int:
             missing += 1
             continue
         raw = path.read_text(encoding="utf-8")
-        body = re.sub(re.escape(MARK_S) + r".*?" + re.escape(MARK_E) + r"\n?", "", raw, flags=re.S)
+        PAT = re.compile(re.escape(MARK_S) + r".*?" + re.escape(MARK_E) + r"\n?", re.S)
+        body = PAT.sub("", raw)
         items = [g for g in guides if f'href="/study-guides/{g}/"' not in body]
         if items:
             lis = "".join(f'<li><a href="/study-guides/{g}/">{title_of(g)}</a></li>' for g in items)
@@ -82,8 +83,11 @@ def main() -> int:
                      f'<ul>{lis}</ul></section>{MARK_E}\n')
         else:
             chunk = ""
-        new = body
-        if chunk:
+        if PAT.search(raw):
+            new = PAT.sub(lambda _m: chunk, raw, count=1)
+        else:
+            new = body
+        if chunk and not PAT.search(raw):
             for anchor in ("</article>\n</main>", "</article></main>", "</main>"):
                 if anchor in new:
                     new = new.replace(anchor, chunk + anchor, 1)

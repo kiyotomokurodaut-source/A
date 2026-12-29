@@ -63,3 +63,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [現代文の記述問題の書き方｜部分点を落とさない構成](https://kurodaschool.jp/study-guides/gendaibun-kijutsu-kotsu/)
+
+## 大阪公立大学の学部別ページ
+
+大阪公立大学の国語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [大阪公立大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/osaka-kouritsu/)
+- [大阪公立大学文学部の対策](https://kurodaschool.jp/specialty/osaka-kouritsu-bungaku/)
+- [大阪公立大学法学部の対策](https://kurodaschool.jp/specialty/osaka-kouritsu-hogaku/)
+- [大阪公立大学医学部の対策](https://kurodaschool.jp/specialty/osaka-kouritsu-igaku/)
+- [大阪公立大学看護学部の対策](https://kurodaschool.jp/specialty/osaka-kouritsu-kango/)
+- [大阪公立大学工学部の対策](https://kurodaschool.jp/specialty/osaka-kouritsu-ko/)
+- [大阪公立大学農学部の対策](https://kurodaschool.jp/specialty/osaka-kouritsu-nogaku/)
+- [大阪公立大学理学部の対策](https://kurodaschool.jp/specialty/osaka-kouritsu-rigaku/)
+- [大阪公立大学商学部の対策](https://kurodaschool.jp/specialty/osaka-kouritsu-shogaku/)

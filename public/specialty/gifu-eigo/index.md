@@ -57,3 +57,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [群馬大学の英語対策](https://kurodaschool.jp/specialty/gunma-eigo/)
 - [浜松医科大学 医学部対策](https://kurodaschool.jp/specialty/hamamatsu-ika-igaku/)
 - [愛媛大学の英語対策](https://kurodaschool.jp/specialty/ehime-eigo/)
+
+## 岐阜大学の学部別ページ
+
+岐阜大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [岐阜大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/gifu-daigaku/)
+- [岐阜大学地域科学部の対策](https://kurodaschool.jp/specialty/gifu-daigaku-chiiki-kagaku/)
+- [岐阜大学医学部の対策](https://kurodaschool.jp/specialty/gifu-daigaku-igaku/)
+- [岐阜大学工学部の対策](https://kurodaschool.jp/specialty/gifu-daigaku-ko/)
+- [岐阜大学教育学部の対策](https://kurodaschool.jp/specialty/gifu-daigaku-kyoiku/)
+- [岐阜大学応用生物科学部の対策](https://kurodaschool.jp/specialty/gifu-daigaku-oyo-seibutsu/)

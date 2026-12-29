@@ -88,3 +88,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [日本史の過去問・論述対策｜因果関係で定着させるコツ](https://kurodaschool.jp/study-guides/nihonshi-ronjutsu-kotsu/)
+
+## 九州大学の学部別ページ
+
+九州大学の日本史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [九州大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kyushu/)
+- [九州大学文学部の対策](https://kurodaschool.jp/specialty/kyushu-bungaku/)
+- [九州大学芸術工学部の対策](https://kurodaschool.jp/specialty/kyushu-geijutsu-ko/)
+- [九州大学医学部の対策](https://kurodaschool.jp/specialty/kyushu-igaku/)
+- [九州大学工学部の対策](https://kurodaschool.jp/specialty/kyushu-ko/)
+- [九州大学教育学部の対策](https://kurodaschool.jp/specialty/kyushu-kyoiku/)
+- [九州大学共創学部の対策](https://kurodaschool.jp/specialty/kyushu-kyoso/)
+- [九州大学農学部の対策](https://kurodaschool.jp/specialty/kyushu-nogaku/)
+- [九州大学歯学部の対策](https://kurodaschool.jp/specialty/kyushu-shika/)
+- [九州大学薬学部の対策](https://kurodaschool.jp/specialty/kyushu-yakugaku/)

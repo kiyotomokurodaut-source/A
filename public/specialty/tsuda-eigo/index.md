@@ -379,3 +379,10 @@ LINEで無料相談・登録1分
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%B4%A5%E7%94%B0%E5%A1%BE%E5%A4%A7%E8%8B%B1%E8%AA%9E%E3%81%AE%E9%81%8E%E5%8E%BB%E5%95%8F%E5%AF%BE%E7%AD%96%EF%BD%9C%E5%AD%A6%E8%8A%B8%E5%AD%A6%E9%83%A8%E3%81%A8%E7%B7%8F%E5%90%88%E6%94%BF%E7%AD%96%E5%AD%A6%E9%83%A8%E3%81%AE%E5%88%86%E3%81%91%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 津田塾大学の学部別ページ
+
+津田塾大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [津田塾大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/tsuda/)
+- [津田塾大学学芸学部の対策](https://kurodaschool.jp/specialty/tsuda-gakugei/)

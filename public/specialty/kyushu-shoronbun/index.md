@@ -293,3 +293,18 @@ LINEで無料相談・登録1分
 - [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%B9%9D%E5%B7%9E%E5%A4%A7%E5%AD%A6%20%E5%B0%8F%E8%AB%96%E6%96%87%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/kyushu-shoronbun/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+## 九州大学の学部別ページ
+
+九州大学の小論文は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [九州大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kyushu/)
+- [九州大学文学部の対策](https://kurodaschool.jp/specialty/kyushu-bungaku/)
+- [九州大学芸術工学部の対策](https://kurodaschool.jp/specialty/kyushu-geijutsu-ko/)
+- [九州大学医学部の対策](https://kurodaschool.jp/specialty/kyushu-igaku/)
+- [九州大学工学部の対策](https://kurodaschool.jp/specialty/kyushu-ko/)
+- [九州大学教育学部の対策](https://kurodaschool.jp/specialty/kyushu-kyoiku/)
+- [九州大学共創学部の対策](https://kurodaschool.jp/specialty/kyushu-kyoso/)
+- [九州大学農学部の対策](https://kurodaschool.jp/specialty/kyushu-nogaku/)
+- [九州大学歯学部の対策](https://kurodaschool.jp/specialty/kyushu-shika/)
+- [九州大学薬学部の対策](https://kurodaschool.jp/specialty/kyushu-yakugaku/)

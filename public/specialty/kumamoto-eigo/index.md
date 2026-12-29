@@ -59,3 +59,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [熊本大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/kumamoto-daigaku-niji-1kagetsu/)
+
+## 熊本大学の学部別ページ
+
+熊本大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [熊本大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kumamoto-daigaku/)
+- [熊本大学文学部の対策](https://kurodaschool.jp/specialty/kumamoto-daigaku-bungaku/)
+- [熊本大学医学部の対策](https://kurodaschool.jp/specialty/kumamoto-daigaku-igaku/)
+- [熊本大学経済学部の対策](https://kurodaschool.jp/specialty/kumamoto-daigaku-keizai/)
+- [熊本大学工学部の対策](https://kurodaschool.jp/specialty/kumamoto-daigaku-ko/)
+- [熊本大学教育学部の対策](https://kurodaschool.jp/specialty/kumamoto-daigaku-kyoiku/)

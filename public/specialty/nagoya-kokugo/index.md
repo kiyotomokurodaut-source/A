@@ -88,3 +88,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [現代文の記述問題の書き方｜部分点を落とさない構成](https://kurodaschool.jp/study-guides/gendaibun-kijutsu-kotsu/)
+
+## 名古屋大学の学部別ページ
+
+名古屋大学の国語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [名古屋大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/nagoya/)
+- [名古屋大学文学部の対策](https://kurodaschool.jp/specialty/nagoya-bungaku/)
+- [名古屋大学医学部の対策](https://kurodaschool.jp/specialty/nagoya-igaku/)
+- [名古屋大学情報学部の対策](https://kurodaschool.jp/specialty/nagoya-joho/)
+- [名古屋大学教育学部の対策](https://kurodaschool.jp/specialty/nagoya-kyoiku/)
+- [名古屋大学農学部の対策](https://kurodaschool.jp/specialty/nagoya-nogaku/)
+- [名古屋大学理学部の対策](https://kurodaschool.jp/specialty/nagoya-rigaku/)

@@ -277,3 +277,16 @@ LINEで無料相談・登録1分
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [神戸大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/kobedai-niji-1kagetsu/)
+
+## 神戸大学の学部別ページ
+
+神戸大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [神戸大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kobe/)
+- [神戸大学文学部の対策](https://kurodaschool.jp/specialty/kobe-bungaku/)
+- [神戸大学医学部の対策](https://kurodaschool.jp/specialty/kobe-igaku/)
+- [神戸大学海洋政策科学部の対策](https://kurodaschool.jp/specialty/kobe-kaiyo-seisaku/)
+- [神戸大学経済学部の対策](https://kurodaschool.jp/specialty/kobe-keizai/)
+- [神戸大学国際人間科学部の対策](https://kurodaschool.jp/specialty/kobe-kokusai-ningen-kagaku/)
+- [神戸大学農学部の対策](https://kurodaschool.jp/specialty/kobe-nogaku/)
+- [神戸大学理学部の対策](https://kurodaschool.jp/specialty/kobe-rigaku/)

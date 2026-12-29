@@ -57,3 +57,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [三重大学の英語対策](https://kurodaschool.jp/specialty/mie-eigo/)
 - [桃山学院大学対策・合格戦略](https://kurodaschool.jp/specialty/momoyama-gakuin-daigaku/)
 - [関西学院商学部の英語対策](https://kurodaschool.jp/specialty/kwansei-shogaku-eigo/)
+
+## 京都府立大学の学部別ページ
+
+京都府立大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [京都府立大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kyoto-furitsu/)
+- [京都府立大学文学部の対策](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku-bungaku/)
+- [京都府立大学公共政策学部の対策](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku-kokyo-seisaku/)
+- [京都府立大学生命環境学部の対策](https://kurodaschool.jp/specialty/kyoto-furitsu-daigaku-seimei-kankyo/)

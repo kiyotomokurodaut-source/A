@@ -344,3 +344,13 @@ LINEで無料相談・登録1分
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%A5%88%E8%89%AF%E5%A5%B3%E5%AD%90%E5%A4%A7%E8%8B%B1%E8%AA%9E%E3%81%AE%E5%8F%82%E8%80%83%E6%9B%B8%E3%83%AB%E3%83%BC%E3%83%88%EF%BD%9C%E5%89%8D%E6%9C%9F%E3%83%BB%E5%BE%8C%E6%9C%9F%E3%81%A7%E5%A4%89%E3%82%8F%E3%82%8B%E7%A7%91%E7%9B%AE%E6%A7%8B%E6%88%90%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%9B%BD%E5%85%AC%E7%AB%8B%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%83%BB%E4%BA%8C%E6%AC%A1%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
 ※大学二次試験の理科は対象外です（英語・数学・国語・社会・小論文・面接、および共通テスト理科基礎に対応）。
+
+## 奈良女子大学の学部別ページ
+
+奈良女子大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [奈良女子大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/nara-joshi/)
+- [奈良女子大学文学部の対策](https://kurodaschool.jp/specialty/nara-joshi-daigaku-bungaku/)
+- [奈良女子大学工学部の対策](https://kurodaschool.jp/specialty/nara-joshi-daigaku-ko/)
+- [奈良女子大学理学部の対策](https://kurodaschool.jp/specialty/nara-joshi-daigaku-rigaku/)
+- [奈良女子大学生活環境学部の対策](https://kurodaschool.jp/specialty/nara-joshi-daigaku-seikatsu-kankyo/)

@@ -57,3 +57,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [名古屋大学の地理対策](https://kurodaschool.jp/specialty/nagoya-chiri/)
 - [名古屋法学部の英語対策](https://kurodaschool.jp/specialty/nagoya-hogaku-eigo/)
 - [名古屋大学の世界史対策](https://kurodaschool.jp/specialty/nagoya-sekaishi/)
+
+## 名古屋市立大学の学部別ページ
+
+名古屋市立大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [名古屋市立大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/nagoya-shiritsu/)
+- [名古屋市立大学人文社会学部の対策](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-jinbun-shakai/)
+- [名古屋市立大学看護学部の対策](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-kango/)
+- [名古屋市立大学経済学部の対策](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-keizai/)
+- [名古屋市立大学総合生命理学部の対策](https://kurodaschool.jp/specialty/nagoya-shiritsu-daigaku-sogo-seimei-ri/)
+- [名古屋市立大学医学部の対策](https://kurodaschool.jp/specialty/nagoya-shiritsu-igaku/)

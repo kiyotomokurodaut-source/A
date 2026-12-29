@@ -82,3 +82,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 黒田塾では大阪大学の世界史の添削や個別指導に対応していますか？
 
 はい。東大教育学部卒の代表・黒田清友が、学習計画から個別指導・記述答案の添削（単発1答案3,000円〜／月額コース）まで一貫担当します（なお、大学二次試験の理科は対象外です）。
+
+## 大阪大学の学部別ページ
+
+大阪大学の世界史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [大阪大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/osaka/)
+- [大阪大学外国語学部の対策](https://kurodaschool.jp/specialty/osaka-gaikokugo/)
+- [大阪大学法学部の対策](https://kurodaschool.jp/specialty/osaka-hogaku/)
+- [大阪大学基礎工学部の対策](https://kurodaschool.jp/specialty/osaka-kiso-ko/)
+- [大阪大学人間科学部の対策](https://kurodaschool.jp/specialty/osaka-ningen-kagaku/)
+- [大阪大学理学部の対策](https://kurodaschool.jp/specialty/osaka-rigaku/)
+- [大阪大学歯学部の対策](https://kurodaschool.jp/specialty/osaka-shika/)
+- [大阪大学薬学部の対策](https://kurodaschool.jp/specialty/osaka-yakugaku/)

@@ -281,3 +281,12 @@ LINEで無料相談・登録1分
 - [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E7%8D%A8%E5%8D%94%E8%8B%B1%E8%AA%9E%E3%81%AE%E5%8F%82%E8%80%83%E6%9B%B8%E3%83%AB%E3%83%BC%E3%83%88%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%81%A8%E6%A8%A1%E8%A9%A6%E3%83%BB%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%AF%BE%E7%AD%96%E3%81%AE%E9%A0%86%E7%95%AA%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/dokkyo-eigo/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+## 獨協大学の学部別ページ
+
+獨協大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [獨協大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/dokkyo/)
+- [獨協大学外国語学部の対策](https://kurodaschool.jp/specialty/dokkyo-gaikokugo/)
+- [獨協大学法学部の対策](https://kurodaschool.jp/specialty/dokkyo-hogaku/)
+- [獨協大学国際教養学部の対策](https://kurodaschool.jp/specialty/dokkyo-kokusai-kyoyo/)

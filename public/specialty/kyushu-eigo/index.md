@@ -292,3 +292,18 @@ LINEで無料相談・登録1分
 
 - [大学受験の自由英作文の書き方｜型と減点防止法](https://kurodaschool.jp/study-guides/jiyuu-eisakubun-kakikata/)
 - [九州大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/kyudai-niji-1kagetsu/)
+
+## 九州大学の学部別ページ
+
+九州大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [九州大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kyushu/)
+- [九州大学文学部の対策](https://kurodaschool.jp/specialty/kyushu-bungaku/)
+- [九州大学芸術工学部の対策](https://kurodaschool.jp/specialty/kyushu-geijutsu-ko/)
+- [九州大学医学部の対策](https://kurodaschool.jp/specialty/kyushu-igaku/)
+- [九州大学工学部の対策](https://kurodaschool.jp/specialty/kyushu-ko/)
+- [九州大学教育学部の対策](https://kurodaschool.jp/specialty/kyushu-kyoiku/)
+- [九州大学共創学部の対策](https://kurodaschool.jp/specialty/kyushu-kyoso/)
+- [九州大学農学部の対策](https://kurodaschool.jp/specialty/kyushu-nogaku/)
+- [九州大学歯学部の対策](https://kurodaschool.jp/specialty/kyushu-shika/)
+- [九州大学薬学部の対策](https://kurodaschool.jp/specialty/kyushu-yakugaku/)

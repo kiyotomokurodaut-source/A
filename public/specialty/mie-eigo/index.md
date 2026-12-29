@@ -57,3 +57,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [桃山学院大学対策・合格戦略](https://kurodaschool.jp/specialty/momoyama-gakuin-daigaku/)
 - [武庫川女子大学対策・合格戦略](https://kurodaschool.jp/specialty/mukogawa-joshi-daigaku/)
 - [京都府立大学の英語対策](https://kurodaschool.jp/specialty/kyoto-furitsu-eigo/)
+
+## 三重大学の学部別ページ
+
+三重大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [三重大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/mie-daigaku/)
+- [三重大学医学部の対策](https://kurodaschool.jp/specialty/mie-daigaku-igaku/)
+- [三重大学人文学部の対策](https://kurodaschool.jp/specialty/mie-daigaku-jinbun/)
+- [三重大学工学部の対策](https://kurodaschool.jp/specialty/mie-daigaku-ko/)
+- [三重大学教育学部の対策](https://kurodaschool.jp/specialty/mie-daigaku-kyoiku/)
+- [三重大学生物資源学部の対策](https://kurodaschool.jp/specialty/mie-daigaku-seibutsu-shigen/)

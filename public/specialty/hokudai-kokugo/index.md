@@ -81,3 +81,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 黒田塾では北海道大学の国語の添削や個別指導に対応していますか？
 
 はい。東大教育学部卒の代表・黒田清友が、学習計画から個別指導・記述答案の添削（単発1答案3,000円〜／月額コース）まで一貫担当します（なお、大学二次試験の理科は対象外です）。
+
+## 北海道大学の学部別ページ
+
+北海道大学の国語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [北海道大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/hokudai/)
+- [北海道大学医学部の対策](https://kurodaschool.jp/specialty/hokudai-igaku/)
+- [北海道大学獣医学部の対策](https://kurodaschool.jp/specialty/hokudai-jui/)
+- [北海道大学教育学部の対策](https://kurodaschool.jp/specialty/hokudai-kyoiku/)
+- [北海道大学農学部の対策](https://kurodaschool.jp/specialty/hokudai-nogaku/)
+- [北海道大学理学部の対策](https://kurodaschool.jp/specialty/hokudai-rigaku/)
+- [北海道大学歯学部の対策](https://kurodaschool.jp/specialty/hokudai-shika/)
+- [北海道大学水産学部の対策](https://kurodaschool.jp/specialty/hokudai-suisan/)
+- [北海道大学薬学部の対策](https://kurodaschool.jp/specialty/hokudai-yakugaku/)

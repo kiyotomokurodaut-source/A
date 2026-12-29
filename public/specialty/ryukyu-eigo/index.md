@@ -69,3 +69,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [埼玉大学の英語対策](https://kurodaschool.jp/specialty/saitama-eigo/)
 - [摂南大学対策・合格戦略](https://kurodaschool.jp/specialty/setsunan-daigaku/)
 - [追手門学院大学対策・合格戦略](https://kurodaschool.jp/specialty/otemon-gakuin-daigaku/)
+
+## 琉球大学の学部別ページ
+
+琉球大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [琉球大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/ryukyu/)
+- [琉球大学医学部の対策](https://kurodaschool.jp/specialty/ryukyu-daigaku-igaku/)
+- [琉球大学人文社会学部の対策](https://kurodaschool.jp/specialty/ryukyu-daigaku-jinbun-shakai/)
+- [琉球大学工学部の対策](https://kurodaschool.jp/specialty/ryukyu-daigaku-ko/)
+- [琉球大学教育学部の対策](https://kurodaschool.jp/specialty/ryukyu-daigaku-kyoiku/)
+- [琉球大学農学部の対策](https://kurodaschool.jp/specialty/ryukyu-daigaku-nogaku/)

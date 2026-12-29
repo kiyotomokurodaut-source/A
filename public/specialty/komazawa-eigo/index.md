@@ -276,3 +276,15 @@ LINEで無料相談・登録1分
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E9%A7%92%E6%BE%A4%E8%8B%B1%E8%AA%9E%E3%81%AE%E5%8F%82%E8%80%83%E6%9B%B8%E3%83%AB%E3%83%BC%E3%83%88%EF%BD%9C%E8%AA%9E%E5%BD%99%E3%83%BB%E6%96%87%E6%B3%95%E3%81%A8%E5%BD%A2%E5%BC%8F%E5%88%A5%E6%BC%94%E7%BF%92%E3%81%AE%E9%A0%86%E7%95%AA%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 駒澤大学の学部別ページ
+
+駒澤大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [駒澤大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/komazawa/)
+- [駒澤大学仏教学部の対策](https://kurodaschool.jp/specialty/komazawa-bukkyo/)
+- [駒澤大学文学部の対策](https://kurodaschool.jp/specialty/komazawa-bungaku/)
+- [駒澤大学グローバル・メディア・スタディーズ学部の対策](https://kurodaschool.jp/specialty/komazawa-global-media/)
+- [駒澤大学法学部の対策](https://kurodaschool.jp/specialty/komazawa-hogaku/)
+- [駒澤大学医療健康科学部の対策](https://kurodaschool.jp/specialty/komazawa-iryo-kenko/)
+- [駒澤大学経営学部の対策](https://kurodaschool.jp/specialty/komazawa-keiei/)

@@ -293,3 +293,16 @@ LINEで無料相談・登録1分
 
 - [大学受験の自由英作文の書き方｜型と減点防止法](https://kurodaschool.jp/study-guides/jiyuu-eisakubun-kakikata/)
 - [大阪大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/handai-niji-1kagetsu/)
+
+## 大阪大学の学部別ページ
+
+大阪大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [大阪大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/osaka/)
+- [大阪大学外国語学部の対策](https://kurodaschool.jp/specialty/osaka-gaikokugo/)
+- [大阪大学法学部の対策](https://kurodaschool.jp/specialty/osaka-hogaku/)
+- [大阪大学基礎工学部の対策](https://kurodaschool.jp/specialty/osaka-kiso-ko/)
+- [大阪大学人間科学部の対策](https://kurodaschool.jp/specialty/osaka-ningen-kagaku/)
+- [大阪大学理学部の対策](https://kurodaschool.jp/specialty/osaka-rigaku/)
+- [大阪大学歯学部の対策](https://kurodaschool.jp/specialty/osaka-shika/)
+- [大阪大学薬学部の対策](https://kurodaschool.jp/specialty/osaka-yakugaku/)

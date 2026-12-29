@@ -67,3 +67,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [摂南大学対策・合格戦略](https://kurodaschool.jp/specialty/setsunan-daigaku/)
 - [芝浦工業大学対策・合格戦略](https://kurodaschool.jp/specialty/shibaura-kogyo-taisaku/)
 - [琉球大学の英語対策](https://kurodaschool.jp/specialty/ryukyu-eigo/)
+
+## 埼玉大学の学部別ページ
+
+埼玉大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [埼玉大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/saitama/)
+- [埼玉大学工学部の対策](https://kurodaschool.jp/specialty/saitama-ko/)
+- [埼玉大学教育学部の対策](https://kurodaschool.jp/specialty/saitama-kyoiku/)
+- [埼玉大学教養学部の対策](https://kurodaschool.jp/specialty/saitama-kyoyo/)
+- [埼玉大学理学部の対策](https://kurodaschool.jp/specialty/saitama-rigaku/)

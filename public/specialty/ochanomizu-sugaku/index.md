@@ -69,3 +69,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [追手門学院大学対策・合格戦略](https://kurodaschool.jp/specialty/otemon-gakuin-daigaku/)
 - [琉球大学の英語対策](https://kurodaschool.jp/specialty/ryukyu-eigo/)
 - [お茶の水女子大学の国語対策](https://kurodaschool.jp/specialty/ochanomizu-kokugo/)
+
+## お茶の水女子大学の学部別ページ
+
+お茶の水女子大学の数学は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [お茶の水女子大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/ochanomizu/)
+- [お茶の水女子大学文教育学部の対策](https://kurodaschool.jp/specialty/ochanomizu-bunkyoiku/)
+- [お茶の水女子大学共創工学部の対策](https://kurodaschool.jp/specialty/ochanomizu-kyoso-ko/)
+- [お茶の水女子大学理学部の対策](https://kurodaschool.jp/specialty/ochanomizu-rigaku/)
+- [お茶の水女子大学生活科学部の対策](https://kurodaschool.jp/specialty/ochanomizu-seikatsu-kagaku/)

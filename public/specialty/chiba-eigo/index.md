@@ -275,3 +275,15 @@ LINEで無料相談・登録1分
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [千葉大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/chiba-daigaku-niji-1kagetsu/)
+
+## 千葉大学の学部別ページ
+
+千葉大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [千葉大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/chiba/)
+- [千葉大学文学部の対策](https://kurodaschool.jp/specialty/chiba-bungaku/)
+- [千葉大学園芸学部の対策](https://kurodaschool.jp/specialty/chiba-engei/)
+- [千葉大学医学部の対策](https://kurodaschool.jp/specialty/chiba-igaku/)
+- [千葉大学看護学部の対策](https://kurodaschool.jp/specialty/chiba-kango/)
+- [千葉大学教育学部の対策](https://kurodaschool.jp/specialty/chiba-kyoiku/)
+- [千葉大学理学部の対策](https://kurodaschool.jp/specialty/chiba-rigaku/)

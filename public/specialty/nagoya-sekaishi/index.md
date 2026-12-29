@@ -83,3 +83,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 黒田塾では名古屋大学の世界史の添削や個別指導に対応していますか？
 
 はい。東大教育学部卒の代表・黒田清友が、学習計画から個別指導・記述答案の添削（単発1答案3,000円〜／月額コース）まで一貫担当します（なお、大学二次試験の理科は対象外です）。
+
+## 名古屋大学の学部別ページ
+
+名古屋大学の世界史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [名古屋大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/nagoya/)
+- [名古屋大学文学部の対策](https://kurodaschool.jp/specialty/nagoya-bungaku/)
+- [名古屋大学医学部の対策](https://kurodaschool.jp/specialty/nagoya-igaku/)
+- [名古屋大学情報学部の対策](https://kurodaschool.jp/specialty/nagoya-joho/)
+- [名古屋大学教育学部の対策](https://kurodaschool.jp/specialty/nagoya-kyoiku/)
+- [名古屋大学農学部の対策](https://kurodaschool.jp/specialty/nagoya-nogaku/)
+- [名古屋大学理学部の対策](https://kurodaschool.jp/specialty/nagoya-rigaku/)

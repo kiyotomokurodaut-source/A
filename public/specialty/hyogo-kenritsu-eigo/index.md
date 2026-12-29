@@ -57,3 +57,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [茨城大学の英語対策](https://kurodaschool.jp/specialty/ibaraki-eigo/)
 - [国際基督教大学（ICU）対策・合格戦略](https://kurodaschool.jp/specialty/icu-kokusai-kirisutokyo/)
 - [一橋商学部の英語対策](https://kurodaschool.jp/specialty/hitotsubashi-shogaku-eigo/)
+
+## 兵庫県立大学の学部別ページ
+
+兵庫県立大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [兵庫県立大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku/)
+- [兵庫県立大学看護学部の対策](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-kango/)
+- [兵庫県立大学工学部の対策](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-ko/)
+- [兵庫県立大学国際商経学部の対策](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-kokusai-shokei/)
+- [兵庫県立大学理学部の対策](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-rigaku/)
+- [兵庫県立大学社会情報科学部の対策](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-shakai-joho/)

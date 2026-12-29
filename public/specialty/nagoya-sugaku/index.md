@@ -309,3 +309,15 @@ LINEで無料相談・登録1分
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [名古屋大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/meidai-niji-1kagetsu/)
+
+## 名古屋大学の学部別ページ
+
+名古屋大学の数学は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [名古屋大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/nagoya/)
+- [名古屋大学文学部の対策](https://kurodaschool.jp/specialty/nagoya-bungaku/)
+- [名古屋大学医学部の対策](https://kurodaschool.jp/specialty/nagoya-igaku/)
+- [名古屋大学情報学部の対策](https://kurodaschool.jp/specialty/nagoya-joho/)
+- [名古屋大学教育学部の対策](https://kurodaschool.jp/specialty/nagoya-kyoiku/)
+- [名古屋大学農学部の対策](https://kurodaschool.jp/specialty/nagoya-nogaku/)
+- [名古屋大学理学部の対策](https://kurodaschool.jp/specialty/nagoya-rigaku/)

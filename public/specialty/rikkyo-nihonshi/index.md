@@ -66,3 +66,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [立教大学の政治・経済対策](https://kurodaschool.jp/specialty/rikkyo-seikei/)
 - [立教大学の世界史対策](https://kurodaschool.jp/specialty/rikkyo-sekaishi/)
 - [立教 経済学部の数学対策](https://kurodaschool.jp/specialty/rikkyo-keizai-sugaku/)
+
+## 立教大学の学部別ページ
+
+立教大学の日本史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [立教大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/rikkyo/)
+- [立教大学コミュニティ福祉学部の対策](https://kurodaschool.jp/specialty/rikkyo-community-fukushi/)
+- [立教大学現代心理学部の対策](https://kurodaschool.jp/specialty/rikkyo-genzai-shinri/)
+- [立教大学法学部の対策](https://kurodaschool.jp/specialty/rikkyo-hogaku/)
+- [立教大学異文化コミュニケーション学部の対策](https://kurodaschool.jp/specialty/rikkyo-ibunka-comm/)
+- [立教大学観光学部の対策](https://kurodaschool.jp/specialty/rikkyo-kanko/)
+- [立教大学経営学部の対策](https://kurodaschool.jp/specialty/rikkyo-keiei/)
+- [立教大学経済学部の対策](https://kurodaschool.jp/specialty/rikkyo-keizai/)
+- [立教大学理学部の対策](https://kurodaschool.jp/specialty/rikkyo-rigaku/)
+- [立教大学スポーツウエルネス学部の対策](https://kurodaschool.jp/specialty/rikkyo-sports-wellness/)

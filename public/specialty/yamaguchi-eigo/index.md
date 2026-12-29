@@ -57,3 +57,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [横浜市立大学の英語対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-eigo/)
 - [旭川医科大学 医学部対策](https://kurodaschool.jp/specialty/asahikawa-ika-igaku/)
 - [山形大学の英語対策](https://kurodaschool.jp/specialty/yamagata-eigo/)
+
+## 山口大学の学部別ページ
+
+山口大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [山口大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/yamaguchi-daigaku/)
+- [山口大学医学部の対策](https://kurodaschool.jp/specialty/yamaguchi-daigaku-igaku/)
+- [山口大学人文学部の対策](https://kurodaschool.jp/specialty/yamaguchi-daigaku-jinbun/)
+- [山口大学経済学部の対策](https://kurodaschool.jp/specialty/yamaguchi-daigaku-keizai/)
+- [山口大学工学部の対策](https://kurodaschool.jp/specialty/yamaguchi-daigaku-ko/)
+- [山口大学教育学部の対策](https://kurodaschool.jp/specialty/yamaguchi-daigaku-kyoiku/)

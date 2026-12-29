@@ -68,3 +68,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東京医科大学の入試対策](https://kurodaschool.jp/specialty/tokyo-ika-igaku-taisaku/)
 - [東京農業大学対策・合格戦略](https://kurodaschool.jp/specialty/tokyo-nogyo-daigaku/)
 - [東京外国語大学の英語対策](https://kurodaschool.jp/specialty/tokyo-gaigo-eigo/)
+
+## 東京外国語大学の学部別ページ
+
+東京外国語大学の世界史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [東京外国語大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/tokyo-gaigo/)
+- [東京外国語大学外国語学部の対策](https://kurodaschool.jp/specialty/tokyo-gaigo-gaikokugo/)
+- [東京外国語大学国際日本学部の対策](https://kurodaschool.jp/specialty/tokyo-gaigo-kokusai-nihon/)
+- [東京外国語大学国際社会学部の対策](https://kurodaschool.jp/specialty/tokyo-gaigo-kokusai-shakai-gakubu/)

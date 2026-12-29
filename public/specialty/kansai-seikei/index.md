@@ -79,3 +79,22 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 黒田塾では関西大学の政治・経済の添削や個別指導に対応していますか？
 
 はい。東大教育学部卒の代表・黒田清友が、学習計画から個別指導・記述答案の添削（単発1答案3,000円〜／月額コース）まで一貫担当します（なお、大学二次試験の理科は対象外です）。
+
+## 関西大学の学部別ページ
+
+関西大学の政治・経済は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [関西大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kansai/)
+- [関西大学文学部の対策](https://kurodaschool.jp/specialty/kansai-bungaku/)
+- [関西大学外国語学部の対策](https://kurodaschool.jp/specialty/kansai-gaikokugo/)
+- [関西大学法学部の対策](https://kurodaschool.jp/specialty/kansai-hogaku/)
+- [関西大学化学生命工学部の対策](https://kurodaschool.jp/specialty/kansai-kagaku-seimei-ko/)
+- [関西大学環境都市工学部の対策](https://kurodaschool.jp/specialty/kansai-kankyo-toshi-ko/)
+- [関西大学経済学部の対策](https://kurodaschool.jp/specialty/kansai-keizai/)
+- [関西大学人間健康学部の対策](https://kurodaschool.jp/specialty/kansai-ningen-kenko/)
+- [関西大学政策創造学部の対策](https://kurodaschool.jp/specialty/kansai-seisaku-sozo/)
+- [関西大学社会学部の対策](https://kurodaschool.jp/specialty/kansai-shakai/)
+- [関西大学社会安全学部の対策](https://kurodaschool.jp/specialty/kansai-shakai-anzen/)
+- [関西大学商学部の対策](https://kurodaschool.jp/specialty/kansai-shogaku/)
+- [関西大学総合情報学部の対策](https://kurodaschool.jp/specialty/kansai-sogo-joho/)
+- [関西大学システム理工学部の対策](https://kurodaschool.jp/specialty/kansai-system-riko/)

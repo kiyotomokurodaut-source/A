@@ -62,3 +62,22 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [同志社商学部の英語対策](https://kurodaschool.jp/specialty/doshisha-shogaku-eigo/)
 - [同志社グローバル・コミュニケーション学部の英語対策](https://kurodaschool.jp/specialty/doshisha-global-eigo/)
 - [同志社大学の政治・経済対策](https://kurodaschool.jp/specialty/doshisha-seikei/)
+
+## 同志社大学の学部別ページ
+
+同志社大学の世界史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [同志社大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/doshisha/)
+- [同志社大学文学部の対策](https://kurodaschool.jp/specialty/doshisha-bungaku/)
+- [同志社大学文化情報学部の対策](https://kurodaschool.jp/specialty/doshisha-bunka-joho/)
+- [同志社大学グローバル地域文化学部の対策](https://kurodaschool.jp/specialty/doshisha-global-chiiki-bunka/)
+- [同志社大学グローバル・コミュニケーション学部の対策](https://kurodaschool.jp/specialty/doshisha-global-comm/)
+- [同志社大学法学部の対策](https://kurodaschool.jp/specialty/doshisha-hogaku/)
+- [同志社大学理工学部の対策](https://kurodaschool.jp/specialty/doshisha-riko/)
+- [同志社大学生命医科学部の対策](https://kurodaschool.jp/specialty/doshisha-seimei-i/)
+- [同志社大学政策学部の対策](https://kurodaschool.jp/specialty/doshisha-seisaku/)
+- [同志社大学社会学部の対策](https://kurodaschool.jp/specialty/doshisha-shakai/)
+- [同志社大学神学部の対策](https://kurodaschool.jp/specialty/doshisha-shingaku/)
+- [同志社大学心理学部の対策](https://kurodaschool.jp/specialty/doshisha-shinri/)
+- [同志社大学商学部の対策](https://kurodaschool.jp/specialty/doshisha-shogaku/)
+- [同志社大学スポーツ健康科学部の対策](https://kurodaschool.jp/specialty/doshisha-sports-kenko-kagaku/)

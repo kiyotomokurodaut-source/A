@@ -88,3 +88,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [日本史の過去問・論述対策｜因果関係で定着させるコツ](https://kurodaschool.jp/study-guides/nihonshi-ronjutsu-kotsu/)
+
+## 北海道大学の学部別ページ
+
+北海道大学の日本史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [北海道大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/hokudai/)
+- [北海道大学医学部の対策](https://kurodaschool.jp/specialty/hokudai-igaku/)
+- [北海道大学獣医学部の対策](https://kurodaschool.jp/specialty/hokudai-jui/)
+- [北海道大学教育学部の対策](https://kurodaschool.jp/specialty/hokudai-kyoiku/)
+- [北海道大学農学部の対策](https://kurodaschool.jp/specialty/hokudai-nogaku/)
+- [北海道大学理学部の対策](https://kurodaschool.jp/specialty/hokudai-rigaku/)
+- [北海道大学歯学部の対策](https://kurodaschool.jp/specialty/hokudai-shika/)
+- [北海道大学水産学部の対策](https://kurodaschool.jp/specialty/hokudai-suisan/)
+- [北海道大学薬学部の対策](https://kurodaschool.jp/specialty/hokudai-yakugaku/)

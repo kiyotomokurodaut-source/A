@@ -63,3 +63,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [大学受験の自由英作文の書き方｜型と減点防止法](https://kurodaschool.jp/study-guides/jiyuu-eisakubun-kakikata/)
+
+## 鹿児島大学の学部別ページ
+
+鹿児島大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [鹿児島大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kagoshima-daigaku/)
+- [鹿児島大学法文学部の対策](https://kurodaschool.jp/specialty/kagoshima-daigaku-houbun/)
+- [鹿児島大学医学部の対策](https://kurodaschool.jp/specialty/kagoshima-daigaku-igaku/)
+- [鹿児島大学工学部の対策](https://kurodaschool.jp/specialty/kagoshima-daigaku-ko/)
+- [鹿児島大学教育学部の対策](https://kurodaschool.jp/specialty/kagoshima-daigaku-kyoiku/)
+- [鹿児島大学農学部の対策](https://kurodaschool.jp/specialty/kagoshima-daigaku-nogaku/)

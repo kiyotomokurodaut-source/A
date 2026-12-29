@@ -75,3 +75,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [新潟大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/niigata-daigaku-niji-1kagetsu/)
+
+## 新潟大学の学部別ページ
+
+新潟大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [新潟大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/niigata-daigaku/)
+- [新潟大学医学部の対策](https://kurodaschool.jp/specialty/niigata-daigaku-igaku/)
+- [新潟大学人文学部の対策](https://kurodaschool.jp/specialty/niigata-daigaku-jinbun/)
+- [新潟大学工学部の対策](https://kurodaschool.jp/specialty/niigata-daigaku-ko/)
+- [新潟大学教育学部の対策](https://kurodaschool.jp/specialty/niigata-daigaku-kyoiku/)

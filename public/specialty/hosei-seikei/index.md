@@ -79,3 +79,21 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 黒田塾では法政大学の政治・経済の添削や個別指導に対応していますか？
 
 はい。東大教育学部卒の代表・黒田清友が、学習計画から個別指導・記述答案の添削（単発1答案3,000円〜／月額コース）まで一貫担当します（なお、大学二次試験の理科は対象外です）。
+
+## 法政大学の学部別ページ
+
+法政大学の政治・経済は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [法政大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/hosei/)
+- [法政大学文学部の対策](https://kurodaschool.jp/specialty/hosei-bungaku/)
+- [法政大学キャリアデザイン学部の対策](https://kurodaschool.jp/specialty/hosei-career-design/)
+- [法政大学デザイン工学部の対策](https://kurodaschool.jp/specialty/hosei-design-ko/)
+- [法政大学現代福祉学部の対策](https://kurodaschool.jp/specialty/hosei-gendai-fukushi/)
+- [法政大学情報科学部の対策](https://kurodaschool.jp/specialty/hosei-joho-kagaku/)
+- [法政大学経営学部の対策](https://kurodaschool.jp/specialty/hosei-keiei/)
+- [法政大学経済学部の対策](https://kurodaschool.jp/specialty/hosei-keizai/)
+- [法政大学人間環境学部の対策](https://kurodaschool.jp/specialty/hosei-ningen-kankyo/)
+- [法政大学理工学部の対策](https://kurodaschool.jp/specialty/hosei-riko/)
+- [法政大学生命科学部の対策](https://kurodaschool.jp/specialty/hosei-seimei-kagaku/)
+- [法政大学社会学部の対策](https://kurodaschool.jp/specialty/hosei-shakai/)
+- [法政大学スポーツ健康学部の対策](https://kurodaschool.jp/specialty/hosei-sports-kenko/)

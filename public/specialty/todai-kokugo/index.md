@@ -328,3 +328,18 @@ LINEで無料相談・登録1分
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [現代文の記述問題の書き方｜部分点を落とさない構成](https://kurodaschool.jp/study-guides/gendaibun-kijutsu-kotsu/)
+
+## 東京大学の学部別ページ
+
+東京大学の国語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [東京大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/todai/)
+- [東京大学文学部の対策](https://kurodaschool.jp/specialty/todai-bungaku/)
+- [東京大学法学部の対策](https://kurodaschool.jp/specialty/todai-hogaku/)
+- [東京大学経済学部の対策](https://kurodaschool.jp/specialty/todai-keizai/)
+- [東京大学工学部の対策](https://kurodaschool.jp/specialty/todai-ko/)
+- [東京大学教育学部の対策](https://kurodaschool.jp/specialty/todai-kyoiku/)
+- [東京大学教養学部の対策](https://kurodaschool.jp/specialty/todai-kyoyo/)
+- [東京大学農学部の対策](https://kurodaschool.jp/specialty/todai-nogaku/)
+- [東京大学理学部の対策](https://kurodaschool.jp/specialty/todai-rigaku/)
+- [東京大学薬学部の対策](https://kurodaschool.jp/specialty/todai-yakugaku/)

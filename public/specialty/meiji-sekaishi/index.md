@@ -62,3 +62,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [明治 商学部の英語対策](https://kurodaschool.jp/specialty/meiji-shogaku-eigo/)
 - [明治 商学部の国語対策](https://kurodaschool.jp/specialty/meiji-shogaku-kokugo/)
 - [明治政治経済学部の世界史対策](https://kurodaschool.jp/specialty/meiji-seikei-sekaishi/)
+
+## 明治大学の学部別ページ
+
+明治大学の世界史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [明治大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/meiji/)
+- [明治大学文学部の対策](https://kurodaschool.jp/specialty/meiji-bungaku/)
+- [明治大学情報コミュニケーション学部の対策](https://kurodaschool.jp/specialty/meiji-joho-comm/)
+- [明治大学国際日本学部の対策](https://kurodaschool.jp/specialty/meiji-kokusai-nihon/)
+- [明治大学農学部の対策](https://kurodaschool.jp/specialty/meiji-nogaku/)
+- [明治大学理工学部の対策](https://kurodaschool.jp/specialty/meiji-riko/)
+- [明治大学商学部の対策](https://kurodaschool.jp/specialty/meiji-shogaku/)
+- [明治大学総合数理学部の対策](https://kurodaschool.jp/specialty/meiji-sogo-surigaku/)

@@ -57,3 +57,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [旭川医科大学 医学部対策](https://kurodaschool.jp/specialty/asahikawa-ika-igaku/)
 - [防衛医科大学校対策](https://kurodaschool.jp/specialty/boei-ika-eigo-sugaku/)
 - [山口大学の英語対策](https://kurodaschool.jp/specialty/yamaguchi-eigo/)
+
+## 横浜市立大学の学部別ページ
+
+横浜市立大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [横浜市立大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/yokohama-shiritsu/)
+- [横浜市立大学データサイエンス学部の対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-data-science/)
+- [横浜市立大学医学部の対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-igaku/)
+- [横浜市立大学国際教養学部の対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-kokusai-kyoyo/)
+- [横浜市立大学国際商学部の対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-kokusai-sho/)
+- [横浜市立大学理学部の対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-rigaku/)

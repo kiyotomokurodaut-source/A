@@ -69,3 +69,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [静岡大学の英語対策](https://kurodaschool.jp/specialty/shizuoka-eigo/)
 - [昭和医科大学（昭和大学）医学部対策](https://kurodaschool.jp/specialty/showa-igaku-eigo-sugaku/)
 - [滋賀大学の数学対策](https://kurodaschool.jp/specialty/shiga-sugaku/)
+
+## 信州大学の学部別ページ
+
+信州大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [信州大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/shinshu/)
+- [信州大学医学部の対策](https://kurodaschool.jp/specialty/shinshu-daigaku-igaku/)
+- [信州大学人文学部の対策](https://kurodaschool.jp/specialty/shinshu-daigaku-jinbun/)
+- [信州大学経済学部の対策](https://kurodaschool.jp/specialty/shinshu-daigaku-keizai/)
+- [信州大学工学部の対策](https://kurodaschool.jp/specialty/shinshu-daigaku-ko/)
+- [信州大学教育学部の対策](https://kurodaschool.jp/specialty/shinshu-daigaku-kyoiku/)

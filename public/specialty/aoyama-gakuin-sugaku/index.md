@@ -79,3 +79,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 黒田塾では青山学院大学の数学の添削や個別指導に対応していますか？
 
 はい。東大教育学部卒の代表・黒田清友が、学習計画から個別指導・記述答案の添削（単発1答案3,000円〜／月額コース）まで一貫担当します（なお、大学二次試験の理科は対象外です）。
+
+## 青山学院大学の学部別ページ
+
+青山学院大学の数学は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [青山学院大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+- [青山学院大学文学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-bungaku/)
+- [青山学院大学地球社会共生学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-chikyu-shakai/)
+- [青山学院大学コミュニティ人間科学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-community-ningen/)
+- [青山学院大学法学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-hogaku/)
+- [青山学院大学経営学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-keiei/)
+- [青山学院大学教育人間科学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-kyoiku-ningen/)
+- [青山学院大学理工学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-riko/)
+- [青山学院大学社会情報学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-shakai-joho/)
+- [青山学院大学総合文化政策学部の対策](https://kurodaschool.jp/specialty/aoyama-gakuin-sogo-bunka-seisaku/)

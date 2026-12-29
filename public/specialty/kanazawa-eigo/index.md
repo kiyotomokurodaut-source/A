@@ -268,3 +268,11 @@ LINEで無料相談・登録1分
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [金沢大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/kanazawa-daigaku-niji-1kagetsu/)
+
+## 金沢大学の学部別ページ
+
+金沢大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [金沢大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kanazawa-daigaku/)
+- [金沢大学理工学域の対策](https://kurodaschool.jp/specialty/kanazawa-daigaku-riko-gakuiki/)
+- [金沢大学融合学域の対策](https://kurodaschool.jp/specialty/kanazawa-daigaku-yugo/)

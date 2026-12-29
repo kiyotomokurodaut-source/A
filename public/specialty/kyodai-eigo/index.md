@@ -77,3 +77,13 @@ SVOCと修飾関係・指示語・省略を正確に押さえたうえで、日�
 
 - [東大・難関大の英語要約問題の解き方｜字数制限とコツ](https://kurodaschool.jp/study-guides/eigo-yoyaku-kotsu/)
 - [京大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/kyodai-niji-1kagetsu/)
+
+## 京都大学の学部別ページ
+
+京都大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [京都大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kyodai/)
+- [京都大学教育学部の対策](https://kurodaschool.jp/specialty/kyodai-kyoiku/)
+- [京都大学農学部の対策](https://kurodaschool.jp/specialty/kyodai-nogaku/)
+- [京都大学総合人間学部の対策](https://kurodaschool.jp/specialty/kyodai-sogo-ningen/)
+- [京都大学薬学部の対策](https://kurodaschool.jp/specialty/kyodai-yakugaku/)

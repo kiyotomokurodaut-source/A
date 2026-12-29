@@ -89,3 +89,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [世界史のタテとヨコを整理する勉強法｜流れの作り方](https://kurodaschool.jp/study-guides/sekaishi-tateyoko-benkyoho/)
+
+## 京都大学の学部別ページ
+
+京都大学の世界史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [京都大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kyodai/)
+- [京都大学教育学部の対策](https://kurodaschool.jp/specialty/kyodai-kyoiku/)
+- [京都大学農学部の対策](https://kurodaschool.jp/specialty/kyodai-nogaku/)
+- [京都大学総合人間学部の対策](https://kurodaschool.jp/specialty/kyodai-sogo-ningen/)
+- [京都大学薬学部の対策](https://kurodaschool.jp/specialty/kyodai-yakugaku/)

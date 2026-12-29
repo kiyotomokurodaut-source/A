@@ -62,3 +62,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中央大学の政治・経済対策](https://kurodaschool.jp/specialty/chuo-seikei/)
 - [中央大学の世界史対策](https://kurodaschool.jp/specialty/chuo-sekaishi/)
 - [中央 経済学部の英語対策](https://kurodaschool.jp/specialty/chuo-keizai-eigo/)
+
+## 中央大学の学部別ページ
+
+中央大学の日本史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [中央大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/chuo/)
+- [中央大学文学部の対策](https://kurodaschool.jp/specialty/chuo-bungaku/)
+- [中央大学国際情報学部の対策](https://kurodaschool.jp/specialty/chuo-kokusai-joho/)
+- [中央大学国際経営学部の対策](https://kurodaschool.jp/specialty/chuo-kokusai-keiei/)
+- [中央大学理工学部の対策](https://kurodaschool.jp/specialty/chuo-riko/)
+- [中央大学商学部の対策](https://kurodaschool.jp/specialty/chuo-shogaku/)
+- [中央大学総合政策学部の対策](https://kurodaschool.jp/specialty/chuo-sogo-seisaku/)

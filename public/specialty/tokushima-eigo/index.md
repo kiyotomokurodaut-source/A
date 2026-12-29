@@ -57,3 +57,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [山形大学の英語対策](https://kurodaschool.jp/specialty/yamagata-eigo/)
 - [山口大学の英語対策](https://kurodaschool.jp/specialty/yamaguchi-eigo/)
 - [東邦大学 医学部対策](https://kurodaschool.jp/specialty/toho-igaku-eigo-sugaku/)
+
+## 徳島大学の学部別ページ
+
+徳島大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [徳島大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/tokushima-daigaku/)
+- [徳島大学医学部の対策](https://kurodaschool.jp/specialty/tokushima-daigaku-igaku/)
+- [徳島大学教育学部の対策](https://kurodaschool.jp/specialty/tokushima-daigaku-kyoiku/)
+- [徳島大学理工学部の対策](https://kurodaschool.jp/specialty/tokushima-daigaku-riko/)
+- [徳島大学生物資源産業学部の対策](https://kurodaschool.jp/specialty/tokushima-daigaku-seibutsu-shigen-sangyo/)
+- [徳島大学歯学部の対策](https://kurodaschool.jp/specialty/tokushima-daigaku-shika/)

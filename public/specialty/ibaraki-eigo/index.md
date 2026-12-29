@@ -57,3 +57,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [国際基督教大学（ICU）対策・合格戦略](https://kurodaschool.jp/specialty/icu-kokusai-kirisutokyo/)
 - [国際医療福祉大学 医学部対策](https://kurodaschool.jp/specialty/iuhw-igaku/)
 - [兵庫県立大学の英語対策](https://kurodaschool.jp/specialty/hyogo-kenritsu-eigo/)
+
+## 茨城大学の学部別ページ
+
+茨城大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [茨城大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/ibaraki-daigaku/)
+- [茨城大学人文社会科学部の対策](https://kurodaschool.jp/specialty/ibaraki-daigaku-jinbun-shakai-kagaku/)
+- [茨城大学工学部の対策](https://kurodaschool.jp/specialty/ibaraki-daigaku-ko/)
+- [茨城大学教育学部の対策](https://kurodaschool.jp/specialty/ibaraki-daigaku-kyoiku/)
+- [茨城大学農学部の対策](https://kurodaschool.jp/specialty/ibaraki-daigaku-nogaku/)
+- [茨城大学理学部の対策](https://kurodaschool.jp/specialty/ibaraki-daigaku-rigaku/)

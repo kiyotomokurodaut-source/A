@@ -63,3 +63,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [地方国公立大学の選び方｜配点比率と後期日程のコツ](https://kurodaschool.jp/study-guides/kokkouritsu-chihou-erabikata/)
+
+## 愛媛大学の学部別ページ
+
+愛媛大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [愛媛大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/ehime-daigaku/)
+- [愛媛大学法文学部の対策](https://kurodaschool.jp/specialty/ehime-daigaku-houbun/)
+- [愛媛大学医学部の対策](https://kurodaschool.jp/specialty/ehime-daigaku-igaku/)
+- [愛媛大学工学部の対策](https://kurodaschool.jp/specialty/ehime-daigaku-ko/)
+- [愛媛大学教育学部の対策](https://kurodaschool.jp/specialty/ehime-daigaku-kyoiku/)
+- [愛媛大学農学部の対策](https://kurodaschool.jp/specialty/ehime-daigaku-nogaku/)

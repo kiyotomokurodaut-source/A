@@ -321,3 +321,21 @@ LINEで無料相談・登録1分
 - [とりあえず塾を探している人へ（入塾金0円・45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 志望学部・教科別の優先順位や過去問添削（単発1答案3,000円〜）は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%B3%95%E6%94%BF%E8%8B%B1%E8%AA%9E%E3%81%AE%E5%8F%82%E8%80%83%E6%9B%B8%E3%83%AB%E3%83%BC%E3%83%88%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E5%AD%A6%E9%83%A8%E3%83%BB%E7%8F%BE%E7%8A%B6%E3%81%AE%E6%A8%A1%E8%A9%A6%E3%82%84%E9%81%8E%E5%8E%BB%E5%95%8F%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E6%95%99%E7%A7%91%E5%88%A5%E3%81%AE%E5%AF%BE%E7%AD%96%E9%A0%86%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/hosei-eigo/%EF%BC%BD)（相談だけでも歓迎・原則24時間以内に代表の黒田が直接返信）からご相談ください。
+
+## 法政大学の学部別ページ
+
+法政大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [法政大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/hosei/)
+- [法政大学文学部の対策](https://kurodaschool.jp/specialty/hosei-bungaku/)
+- [法政大学キャリアデザイン学部の対策](https://kurodaschool.jp/specialty/hosei-career-design/)
+- [法政大学デザイン工学部の対策](https://kurodaschool.jp/specialty/hosei-design-ko/)
+- [法政大学現代福祉学部の対策](https://kurodaschool.jp/specialty/hosei-gendai-fukushi/)
+- [法政大学情報科学部の対策](https://kurodaschool.jp/specialty/hosei-joho-kagaku/)
+- [法政大学経営学部の対策](https://kurodaschool.jp/specialty/hosei-keiei/)
+- [法政大学経済学部の対策](https://kurodaschool.jp/specialty/hosei-keizai/)
+- [法政大学人間環境学部の対策](https://kurodaschool.jp/specialty/hosei-ningen-kankyo/)
+- [法政大学理工学部の対策](https://kurodaschool.jp/specialty/hosei-riko/)
+- [法政大学生命科学部の対策](https://kurodaschool.jp/specialty/hosei-seimei-kagaku/)
+- [法政大学社会学部の対策](https://kurodaschool.jp/specialty/hosei-shakai/)
+- [法政大学スポーツ健康学部の対策](https://kurodaschool.jp/specialty/hosei-sports-kenko/)

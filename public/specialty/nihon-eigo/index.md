@@ -281,3 +281,22 @@ LINEで無料相談・登録1分
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%97%A5%E5%A4%A7%E8%8B%B1%E8%AA%9E%E3%81%AE%E5%8F%82%E8%80%83%E6%9B%B8%E3%83%AB%E3%83%BC%E3%83%88%EF%BD%9C%E5%AD%A6%E9%83%A8%E5%BD%A2%E5%BC%8F%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%82%8B%E9%A0%86%E7%95%AA%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 日本大学の学部別ページ
+
+日本大学の英語は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [日本大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/nihon/)
+- [日本大学文理学部の対策](https://kurodaschool.jp/specialty/nihon-bunri/)
+- [日本大学芸術学部の対策](https://kurodaschool.jp/specialty/nihon-geijutsu/)
+- [日本大学保健医療学部の対策](https://kurodaschool.jp/specialty/nihon-hoken-iryo/)
+- [日本大学医学部の対策](https://kurodaschool.jp/specialty/nihon-igaku/)
+- [日本大学危機管理学部の対策](https://kurodaschool.jp/specialty/nihon-kiki-kanri/)
+- [日本大学工学部の対策](https://kurodaschool.jp/specialty/nihon-ko/)
+- [日本大学国際関係学部の対策](https://kurodaschool.jp/specialty/nihon-kokusai-kankei/)
+- [日本大学理工学部の対策](https://kurodaschool.jp/specialty/nihon-riko/)
+- [日本大学生物資源科学部の対策](https://kurodaschool.jp/specialty/nihon-seibutsu-shigen-kagaku/)
+- [日本大学生産工学部の対策](https://kurodaschool.jp/specialty/nihon-seisan-ko/)
+- [日本大学商学部の対策](https://kurodaschool.jp/specialty/nihon-shogaku/)
+- [日本大学スポーツ科学部の対策](https://kurodaschool.jp/specialty/nihon-sports/)
+- [日本大学薬学部の対策](https://kurodaschool.jp/specialty/nihon-yakugaku/)

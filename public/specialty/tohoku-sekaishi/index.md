@@ -88,3 +88,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [世界史のタテとヨコを整理する勉強法｜流れの作り方](https://kurodaschool.jp/study-guides/sekaishi-tateyoko-benkyoho/)
+
+## 東北大学の学部別ページ
+
+東北大学の世界史は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [東北大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/tohoku/)
+- [東北大学法学部の対策](https://kurodaschool.jp/specialty/tohoku-hogaku/)
+- [東北大学医学部の対策](https://kurodaschool.jp/specialty/tohoku-igaku/)
+- [東北大学教育学部の対策](https://kurodaschool.jp/specialty/tohoku-kyoiku/)
+- [東北大学農学部の対策](https://kurodaschool.jp/specialty/tohoku-nogaku/)
+- [東北大学理学部の対策](https://kurodaschool.jp/specialty/tohoku-rigaku/)
+- [東北大学歯学部の対策](https://kurodaschool.jp/specialty/tohoku-shika/)
+- [東北大学薬学部の対策](https://kurodaschool.jp/specialty/tohoku-yakugaku/)
