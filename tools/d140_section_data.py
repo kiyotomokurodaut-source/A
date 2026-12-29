@@ -1759,3 +1759,17 @@ PAGES["koukou-juken/pref-shimane"] = _pref_sched("島根県", [
     ("合格発表（特色選抜・一般選抜）", "3月12日（金）10時"),
 ], "https://www.pref.shimane.lg.jp/education/kyoiku/senbatsu/senbatsu_info/index.data/R9_nyuugakusyasenbatsujissiyoukou.pdf", "島根県教育委員会",
    "特色選抜で学力検査を受ける場合は1月20日が本番になるため、冬休み中に5教科の過去問を一通り解き終えておきます。")
+
+PAGES["koukou-juken/pref-nagasaki"] = _pref_sched("長崎県", [
+    ("特別選抜の検査", "1月26日（火）（合格者発表は1月29日（金）14時）"),
+    ("一般選抜の学力検査", "2月16日（火）・17日（水）"),
+    ("一般選抜の合格者発表", "3月4日（木）14時"),
+], "https://www.pref.nagasaki.jp/doc/53004.html", "長崎県教育委員会",
+   "一般選抜の学力検査は2月中旬で、ほかの県より早めです。1月のうちに5教科の過去問を一通り終えておきます。")
+
+PAGES["koukou-juken/pref-yamaguchi"] = _pref_sched("山口県", [
+    ("特色選抜の個人面接・学校独自検査", "2月9日（火）（学校によっては2月10日（水）も）"),
+    ("第一次募集の学力検査", "3月9日（火）"),
+    ("合格者発表（特色選抜・第一次募集）", "3月16日（火）午前10時"),
+], "https://www.pref.yamaguchi.lg.jp/uploaded/life/353652_683067_misc.pdf", "山口県教育委員会",
+   "特色選抜の合格者発表は第一次募集と同じ3月16日です。特色選抜を受けたあとも、3月9日の学力検査に向けた勉強は続けておきます。")
