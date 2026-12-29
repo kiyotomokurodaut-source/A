@@ -306,3 +306,10 @@ LINEで無料相談・登録1分
 - [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E9%96%A2%E9%96%A2%E5%90%8C%E7%AB%8B%E8%8B%B1%E8%AA%9E%E3%81%AE%E9%81%8E%E5%8E%BB%E5%95%8F%E5%AF%BE%E7%AD%96%EF%BD%9C4%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%BD%A2%E5%BC%8F%E5%B7%AE%E3%81%A8%E9%85%8D%E5%88%86%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%9B%A3%E9%96%A2%E7%A7%81%E5%A4%A7%E3%81%AE%E5%AF%BE%E7%AD%96%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [英語長文を速く読む3ステップ｜精読から速読へ](https://kurodaschool.jp/study-guides/eigo-chobun-sokudoku-step/)
+- [英単語を短期間で覚えるコツ｜1日回転数と復習法](https://kurodaschool.jp/study-guides/eitango-tanki-kioku/)

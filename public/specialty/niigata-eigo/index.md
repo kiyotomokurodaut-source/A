@@ -69,3 +69,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [日本医科大学の入試対策](https://kurodaschool.jp/specialty/nippon-ika-igaku/)
 - [お茶の水女子大学の国語対策](https://kurodaschool.jp/specialty/ochanomizu-kokugo/)
 - [日本大学 医学部の入試対策](https://kurodaschool.jp/specialty/nichidai-igaku/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [新潟大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/niigata-daigaku-niji-1kagetsu/)

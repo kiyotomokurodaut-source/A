@@ -64,3 +64,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
 
 時間戦略： [共通テスト数学I・Aの時間配分｜70分で崩れない解き方](https://kurodaschool.jp/kyotsu/suugaku1a-jikan-haibun/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [青チャート vs 基礎問題精講｜どっちがいい？偏差値別の使い分け](https://kurodaschool.jp/study-guides/aochart-vs-kisoseiko/)

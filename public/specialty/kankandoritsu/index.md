@@ -626,3 +626,9 @@ LINEで無料相談・登録1分
 - [関西学院大学の日本史対策](https://kurodaschool.jp/specialty/kwansei-nihonshi/)
 - [関西学院大学の世界史対策](https://kurodaschool.jp/specialty/kwansei-sekaishi/)
 - [関西学院大学の政治・経済対策](https://kurodaschool.jp/specialty/kwansei-seikei/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [関関同立の併願戦略｜日程の組み方と方式の使い分け](https://kurodaschool.jp/study-guides/kankandoritsu-heigan-senryaku/)

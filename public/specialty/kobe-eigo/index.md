@@ -271,3 +271,9 @@ LINEで無料相談・登録1分
 - [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1_irY7tfzKXg45LNvbeJMCjCpx1vN9xPX/view)
 
 [公開教材一覧と詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kobe) ／ [45分無料相談の案内](https://kurodaschool.jp/contact/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [神戸大二次試験の残り1か月戦略｜過去問・答案添削](https://kurodaschool.jp/study-guides/kobedai-niji-1kagetsu/)

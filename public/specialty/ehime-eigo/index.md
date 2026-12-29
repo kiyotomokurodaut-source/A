@@ -57,3 +57,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [岐阜大学の英語対策](https://kurodaschool.jp/specialty/gifu-eigo/)
 - [群馬大学の英語対策](https://kurodaschool.jp/specialty/gunma-eigo/)
 - [防衛医科大学校対策](https://kurodaschool.jp/specialty/boei-ika-eigo-sugaku/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [地方国公立大学の選び方｜配点比率と後期日程のコツ](https://kurodaschool.jp/study-guides/kokkouritsu-chihou-erabikata/)

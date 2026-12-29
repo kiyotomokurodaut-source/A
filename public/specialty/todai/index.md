@@ -547,3 +547,10 @@ LINEで無料相談・登録1分
 
 - [東大英語データ（大問構成）](https://kurodaschool.jp/data/todai-eigo-data/)
 - [逆引き：確率が頻出の大学](https://kurodaschool.jp/data/gyakubiki-kakuritsu/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [地方公立高校から東大現役合格する戦略｜中高一貫に追いつく計画](https://kurodaschool.jp/study-guides/todai-chihou-kouritsu/)
+- [東大の進学選択（進振り）とは？文一〜理三の選び方と底点の仕組み](https://kurodaschool.jp/study-guides/todai-shinfuri-kiso/)

@@ -647,3 +647,10 @@ MARCHは5大学で学部・方式ごとに科目・配点が異なり、英語�
 - [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：試験日と勉強時間から週別・日別配分を逆算
 - [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：共テ利用入試の目標設定に活用
 - [とりあえず塾を探している人向けの選び方と45分無料相談の使い方](https://kurodaschool.jp/juku/toriaezu-juku/)：入塾を迷っている段階の確認点
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [日東駒専の合格戦略｜3科目の優先順位と併願のコツ](https://kurodaschool.jp/study-guides/nittokomasen-goukaku-strategy/)
+- [上智大学とMARCHの比較｜難易度・方式・併願戦略](https://kurodaschool.jp/study-guides/jochi-march-hikaku/)

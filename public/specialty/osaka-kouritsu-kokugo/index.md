@@ -57,3 +57,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大阪大学の日本史対策](https://kurodaschool.jp/specialty/osaka-nihonshi/)
 - [大阪大学の世界史対策](https://kurodaschool.jp/specialty/osaka-sekaishi/)
 - [大阪公立大学の英語対策](https://kurodaschool.jp/specialty/osaka-kouritsu-eigo/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [現代文の記述問題の書き方｜部分点を落とさない構成](https://kurodaschool.jp/study-guides/gendaibun-kijutsu-kotsu/)

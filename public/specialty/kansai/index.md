@@ -681,3 +681,9 @@ AO入試は学部で差が大きく、2026年度は全体で志願829人・合�
 ## 併願先として確認したいページ
 
 - [産近甲龍の合格戦略](https://kurodaschool.jp/study-guides/sankinkoryu-goukaku-strategy/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [関関同立の併願戦略｜日程の組み方と方式の使い分け](https://kurodaschool.jp/study-guides/kankandoritsu-heigan-senryaku/)

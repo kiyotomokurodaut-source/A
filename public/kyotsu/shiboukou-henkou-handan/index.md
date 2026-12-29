@@ -60,3 +60,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト傾斜配点シミュレーター（無料）](https://kurodaschool.jp/tools/kyotsu-keisha-calc/)
 - [国公立の後期・中期日程の攻略法](https://kurodaschool.jp/kyotsu/koki-chuki-kouryaku/)
 - [大学進学か浪人か迷った時の判断基準](https://kurodaschool.jp/online-juku/shingaku-mayou-soudan/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [過去問で合格最低点に届かない時の優先順位と逆転法](https://kurodaschool.jp/study-guides/kakomon-todokanai-gyakuten/)

@@ -221,3 +221,9 @@ LINEで無料相談・登録1分
 ## 関連する共通テスト対策
 
 - [共通テスト国語対策（90分・全5題）](https://kurodaschool.jp/kyotsu/kokugo/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [古文単語の覚え方｜多義語と現代語の意味ズレ攻略](https://kurodaschool.jp/study-guides/kobun-tango-tagigo/)

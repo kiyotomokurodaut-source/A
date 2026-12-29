@@ -57,3 +57,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [神田外語大学対策・合格戦略](https://kurodaschool.jp/specialty/kanda-gaigo-daigaku/)
 - [神戸学院大学対策・合格戦略](https://kurodaschool.jp/specialty/kobe-gakuin-daigaku/)
 - [順天堂大学 医学部対策](https://kurodaschool.jp/specialty/juntendo-igaku-eigo-sugaku/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [大学受験の自由英作文の書き方｜型と減点防止法](https://kurodaschool.jp/study-guides/jiyuu-eisakubun-kakikata/)

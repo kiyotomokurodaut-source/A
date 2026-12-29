@@ -559,3 +559,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
 - [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [大学の学部・学科の選び方｜後悔しない調べ方と逆算](https://kurodaschool.jp/study-guides/daigaku-gakubu-erabikata/)

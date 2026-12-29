@@ -239,3 +239,10 @@ LINEで無料相談・登録1分
 ## 共通テスト 全科目別対策一覧（英数国社・理科基礎・専門理科・情報I）
 
 [共通テスト英語リーディング](https://kurodaschool.jp/kyotsu/eigo-reading/) [共通テスト英語リスニング](https://kurodaschool.jp/kyotsu/eigo-listening/) [共通テスト数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) [共通テスト現代文](https://kurodaschool.jp/kyotsu/gendaibun/) [共通テスト古文](https://kurodaschool.jp/kyotsu/kobun/) [共通テスト漢文](https://kurodaschool.jp/kyotsu/kanbun/) [共通テスト日本史](https://kurodaschool.jp/kyotsu/nihonshi/) [共通テスト世界史](https://kurodaschool.jp/kyotsu/sekaishi/) [共通テスト地理](https://kurodaschool.jp/kyotsu/chiri/) [共通テスト現代社会・公共](https://kurodaschool.jp/kyotsu/gendai-shakai/) [共通テスト倫理（公共・倫理）](https://kurodaschool.jp/kyotsu/rinri/) [共通テスト政治経済（公共・政経）](https://kurodaschool.jp/kyotsu/seikei/) [共通テスト物理基礎](https://kurodaschool.jp/kyotsu/butsuri-kiso/) [共通テスト化学基礎](https://kurodaschool.jp/kyotsu/kagaku-kiso/) [共通テスト生物基礎](https://kurodaschool.jp/kyotsu/seibutsu-kiso/) [共通テスト地学基礎](https://kurodaschool.jp/kyotsu/chigaku-kiso/) [共通テスト物理](https://kurodaschool.jp/kyotsu/butsuri/) [共通テスト化学](https://kurodaschool.jp/kyotsu/kagaku/) [共通テスト生物](https://kurodaschool.jp/kyotsu/seibutsu/) [共通テスト地学](https://kurodaschool.jp/kyotsu/chigaku/) [共通テスト情報I](https://kurodaschool.jp/kyotsu/joho/) [共通テスト理科（科目選択ガイド）](https://kurodaschool.jp/kyotsu/rika/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [英単語を短期間で覚えるコツ｜1日回転数と復習法](https://kurodaschool.jp/study-guides/eitango-tanki-kioku/)
+- [システム英単語 vs ターゲット1900｜違いと志望校別の選び方](https://kurodaschool.jp/study-guides/sisutan-vs-target1900/)

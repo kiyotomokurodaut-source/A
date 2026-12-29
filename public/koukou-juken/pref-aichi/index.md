@@ -96,3 +96,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [三重県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-mie/)
 - [静岡県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-shizuoka/)
 - [長野県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-nagano/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [内申点の上げ方と定期テスト90点以上の取り方｜提出物・授業態度まで](https://kurodaschool.jp/study-guides/naishinten-agekata-teikitest/)

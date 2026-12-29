@@ -57,3 +57,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [昭和医科大学（昭和大学）医学部対策](https://kurodaschool.jp/specialty/showa-igaku-eigo-sugaku/)
 - [拓殖大学対策・合格戦略](https://kurodaschool.jp/specialty/takushoku-daigaku/)
 - [信州大学の英語対策](https://kurodaschool.jp/specialty/shinshu-eigo/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [英単語を短期間で覚えるコツ｜1日回転数と復習法](https://kurodaschool.jp/study-guides/eitango-tanki-kioku/)

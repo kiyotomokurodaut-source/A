@@ -586,3 +586,11 @@ LINEで無料相談・登録1分
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%81%AE%E5%80%8B%E5%88%A5%E6%8C%87%E5%B0%8E%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%8B%E3%82%89%E9%80%86%E7%AE%97%E3%81%97%E3%81%9F%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E3%82%B3%E3%83%BC%E3%83%81%E3%83%B3%E3%82%B0%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [大学の学部・学科の選び方｜後悔しない調べ方と逆算](https://kurodaschool.jp/study-guides/daigaku-gakubu-erabikata/)
+- [過去問で合格最低点に届かない時の優先順位と逆転法](https://kurodaschool.jp/study-guides/kakomon-todokanai-gyakuten/)
+- [赤本はいつから買う・解くべき？学年別の開始時期と効果的な使い方](https://kurodaschool.jp/study-guides/akahon-itsukara-tsukaikata/)

@@ -57,3 +57,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [浜松医科大学 医学部対策](https://kurodaschool.jp/specialty/hamamatsu-ika-igaku/)
 - [一橋経済学部の数学対策](https://kurodaschool.jp/specialty/hitotsubashi-keizai-sugaku/)
 - [岐阜大学の英語対策](https://kurodaschool.jp/specialty/gifu-eigo/)
+
+## この話題の学習ガイド
+
+このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
+
+- [地方国公立大学の選び方｜配点比率と後期日程のコツ](https://kurodaschool.jp/study-guides/kokkouritsu-chihou-erabikata/)
