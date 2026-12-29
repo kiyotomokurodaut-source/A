@@ -1472,3 +1472,16 @@ PAGES["manabinaoshi"] = """
 <p>仕事や家事で時間が取れない週があっても、やめずに量を減らして続けることを優先します。1人で計画を立てるのが難しいときは、面談だけのプランで計画と記録を一緒に確かめることもできます。</p>
 </section>
 """
+
+PAGES["online-juku/futoko-tsushin-daigaku"] = """
+<section><h2>レポート・スクーリングと受験勉強を両立する1週間の例</h2>
+<p>通信制高校から大学受験を目指す場合は、卒業に必要なレポートとスクーリングを先に予定に入れ、残りの時間で受験勉強を進めます。</p>
+<div class="table-scroll"><table class="guide-table"><caption>1週間の組み方（例）</caption><thead><tr><th scope="col">曜日</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">週のはじめ</th><td>その週に出すレポートと、スクーリングの日を確かめる</td></tr>
+<tr><th scope="row">平日</th><td>午前は体を起こす時間に合わせて短めに、英語・数学の基礎を進める。午後にレポートを書く</td></tr>
+<tr><th scope="row">スクーリングの日</th><td>受験勉強は単語の確認など、短く終わるものだけにする</td></tr>
+<tr><th scope="row">週の終わり</th><td>レポートの提出状況と、受験勉強の進み具合を振り返る</td></tr>
+</tbody></table></div>
+<p>体調や気持ちの波がある時期は、量を減らしてでも毎日少しずつ続けることを優先します。黒田塾ではテキストのやり取りだけで進めることもでき、計画は相談しながら一緒に決めます。</p>
+</section>
+"""
