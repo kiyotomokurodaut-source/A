@@ -67,3 +67,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 使える曜日が分かったら、次は取り組む教材と試験日を決めます。相談するときは、実際にかかった時間と解き直した答案が手元にあると具体的に話せます。
 
 [志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/) [45分の無料相談の流れ](https://kurodaschool.jp/contact/)
+
+学習の進め方に迷ったら、黒田塾の [公式LINEで無料相談（45分・オンライン）](https://lin.ee/VKV65IQ)ができます。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。

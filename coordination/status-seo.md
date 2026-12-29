@@ -3774,3 +3774,7 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 変更（tools/d128_eeat_speed.py、--check あり）: 署名行のない学習ガイド72本に byline（日付は各ページの Article JSON-LD）。SpeakableSpecification のない467ページに WebPage/Article の speakable（h1）。GTM の preconnect/dns-prefetch を736ページに。growth-r20 CSS を、r20 系クラスを使っていない3,654ページから外した（.btn の規則は .r20-guide-cta 配下だけ）。
 - md_link_r26 を再実行し、Markdown 版への alternate リンクを732ページに。
 - 監査: build --check・validate_release 通過。
+
+## d129（2026-12-29 JST）Article画像・閉じタグ・相談導線（改善サイクル3巡目）
+- 変更（tools/d129_schema_cta.py、--check あり）: image のない Article JSON-LD 354ページに各ページの og:image。</body></html> 抜け3ページ（/online-juku/march/・/suisen/・/terms/）を閉じた。本文に公式LINEへのリンクがない4ページに相談の一文（無料・45分・返信は原則24時間以内）。/daigaku-juken/sankosho-route/level-betsu/ に画面上のパンくず。
+- 監査: build --check・validate_release 通過。
