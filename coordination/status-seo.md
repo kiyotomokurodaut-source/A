@@ -3816,3 +3816,4 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - d140 第4便（2026-12-29 JST）: 塾選び（/juku/）の短いページ21本に実践の節を加筆（問い合わせ前のメモ、家での過ごし方、子どもとの話し方、候補の絞り方、契約内容の確認、費用の見積もりなど）。黒田塾の条件は /pricing/ と既存ページの記載だけを使用。d140は計79本。
 - d141（2026-12-29 JST）: 被リンク5本未満だった学習ガイド34本に、内容の近いページ69本から文脈リンクを追加（「この話題の学習ガイド」ブロック、tools/d141_guide_inbound.py）。監査 #75 は WARN 34本 → PASS。全体 PASS 73 / WARN 7 / FAIL 2（FAIL は r27 CRO の2件のみ）。
 - d142（2026-12-29 JST）: 質問形のH2/H3がなかった学習ガイド64本で、既存FAQの質問（summary）を h3 として読める形に（見た目はインラインstyleで据え置き、FAQ本文・構造化データは不変）。heijitsu-2jikan-keikaku はH2を1本質問形に。監査 #26 WARN 64本 → PASS、全体 PASS 74 / WARN 6 / FAIL 2。
+- d143（2026-12-29 JST）: SpeakableSpecification のなかった無料ツール7本と /data/kyotsu-heikinten/ に、WebApplication/Dataset を mainEntity に持つ WebPage ノード（speakable 付き）を追加。監査 #64 PASS、全体 PASS 75 / WARN 5 / FAIL 2。
