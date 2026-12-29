@@ -2934,3 +2934,31 @@ EXTRA2["sisutan-vs-target1900"] = """
 <p>学校で配られている単語帳がある場合は、小テストと合わせて使えるため、まずはそれを仕上げることも考えます。</p>
 </section>
 """
+
+def _niji_official(univ: str, hub: str, src: str, rows: list[tuple[str, str]], tip: str) -> str:
+    trs = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
+    return f"""
+<section><h2>{univ}の2027年度一般選抜の日程（大学の募集要項で確認）</h2>
+<p>{univ}が公表している令和9年度（2027年度）一般選抜の学生募集要項で、2026年12月29日に確かめた主な日程です。</p>
+<div class="table-scroll"><table class="guide-table"><caption>{univ} 2027年度一般選抜の主な日程</caption><thead><tr><th scope="col">項目</th><th scope="col">日程</th></tr></thead><tbody>{trs}</tbody></table></div>
+<p>{tip}学部ごとの配点や科目は<a href="/specialty/{hub}/">{univ}の対策ページ</a>から確かめる手順をまとめています。最終的には<a href="{src}" rel="noopener" target="_blank">大学の学生募集要項</a>で確かめてください。</p>
+</section>
+"""
+
+EXTRA2["kumamoto-daigaku-niji-1kagetsu"] = _niji_official("熊本大学", "kumamoto-daigaku",
+    "https://www.kumamoto-u.ac.jp/nyuushi/gakubunyushi/bosyuyoukou/jemy7y/a1s0x/R9_ippan_bosyuyoko.pdf", [
+    ("出願期間", "2027年1月25日（月）から2月3日（水）17時まで（必着）"),
+    ("前期日程の個別学力検査等", "2月25日（木）全学部・学環、2月26日（金）教育学部・医学部医学科・医学部保健学科検査技術科学専攻・薬学部"),
+    ("前期日程の合格者発表", "3月10日（水）11時（予定）"),
+    ("後期日程の個別学力検査等", "3月12日（金）（文学部・法学部・理学部・工学部）"),
+    ("後期日程の合格者発表", "3月23日（火）11時（予定）"),
+], "教育学部・医学部医学科・薬学部などは前期が2日間になるため、残り1か月のうちに、2日続けて本番と同じ時間割で解く練習を入れておきます。")
+
+EXTRA2["niigata-daigaku-niji-1kagetsu"] = _niji_official("新潟大学", "niigata-daigaku",
+    "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf", [
+    ("出願期間", "2027年1月25日（月）から2月3日（水）まで（必着）"),
+    ("前期日程の個別学力検査等", "2月25日（木）・26日（金）・27日（土）（27日は医学部医学科のみ）"),
+    ("前期日程の合格発表", "3月8日（月）10時"),
+    ("後期日程の個別学力検査等", "3月12日（金）"),
+    ("後期日程の合格発表", "3月22日（月・祝）10時"),
+], "前期の合格発表は3月8日で、後期の試験はその4日後です。前期の試験が終わったら、発表を待たずに後期の科目の練習に切り替えます。")
