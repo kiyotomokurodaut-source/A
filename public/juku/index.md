@@ -898,3 +898,17 @@ LINEで無料相談・登録1分
 - [オンライン塾のサボり防止](https://kurodaschool.jp/juku/online-juku-nagara-boushi/)
 - [塾に通う意味ある？](https://kurodaschool.jp/juku/juku-kayu-imi-aru/)
 - [無料：塾選び比較チェックシート](https://kurodaschool.jp/juku/juku-erabi-free-sheet/)
+
+## 大手予備校・個別指導の代替比較＆よくある悩みガイド
+
+- [武田塾の代替・比較｜管理型と1対1指導の違い](https://kurodaschool.jp/juku/takedajuku-daitai-hikaku/)
+- [四谷学院の代替・比較｜55段階とオンライン個別](https://kurodaschool.jp/juku/yotsuyagakuin-daitai-hikaku/)
+- [代々木ゼミナールの代替・比較｜講義と1対1併用](https://kurodaschool.jp/juku/yozemi-daitai-hikaku/)
+- [トライ・家庭教師の代替・比較｜オンライン指導](https://kurodaschool.jp/juku/try-kobetsu-daitai-hikaku/)
+- [塾なし独学の限界とオンライン塾切り替え基準](https://kurodaschool.jp/juku/juku-nashi-vs-online-juku/)
+- [塾代が高すぎる・季節講習が重い時の見直し法](https://kurodaschool.jp/juku/juku-heiyou-okane-kakarusugi/)
+
+## 塾選び・見直しに使える無料インタラクティブツール（登録不要）
+
+- [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)

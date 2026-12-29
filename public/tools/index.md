@@ -105,3 +105,8 @@ LINEで無料相談・登録1分
 入塾金・季節講習を含めた大手塾相場と黒田塾の年間総額を学年・コース別に即時比較できます。
 
 共通テスト新ツール： [傾斜配点シミュレーター（無料）](https://kurodaschool.jp/tools/kyotsu-keisha-calc/) ｜ [科目別時間配分プランナー（無料）](https://kurodaschool.jp/tools/kyotsu-jikan-planner/)
+
+## 塾選び・見直しに使える無料インタラクティブツール（登録不要）
+
+- [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)

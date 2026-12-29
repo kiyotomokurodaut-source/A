@@ -554,3 +554,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E4%BF%9D%E8%AD%B7%E8%80%85%E3%81%AE%E6%96%B9%E3%81%B8%E3%80%82%E6%8E%88%E6%A5%AD%E3%82%92%E5%A2%97%E3%82%84%E3%81%99%E5%89%8D%E3%81%AB%E3%80%81%E4%BB%8A%E3%81%AE%E5%9B%B0%E3%82%8A%E3%81%94%E3%81%A8%E3%81%A8%E5%BF%85%E8%A6%81%E3%81%AA%E6%94%AF%E6%8F%B4%E3%82%92%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
 実践ガイド： [保護者向け受験サポートチェックリスト（声かけ・費用・出願期限）](https://kurodaschool.jp/for-parents/juken-support-checklist/)
+
+## 塾選び・見直しに使える無料インタラクティブツール（登録不要）
+
+- [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
