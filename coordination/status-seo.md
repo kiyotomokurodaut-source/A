@@ -3778,3 +3778,4 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 ## d129（2026-12-29 JST）Article画像・閉じタグ・相談導線（改善サイクル3巡目）
 - 変更（tools/d129_schema_cta.py、--check あり）: image のない Article JSON-LD 354ページに各ページの og:image。</body></html> 抜け3ページ（/online-juku/march/・/suisen/・/terms/）を閉じた。本文に公式LINEへのリンクがない4ページに相談の一文（無料・45分・返信は原則24時間以内）。/daigaku-juken/sankosho-route/level-betsu/ に画面上のパンくず。
 - 監査: build --check・validate_release 通過。
+- d130（2026-12-29 JST）: トップから4クリックかかっていた61ページ（大学×学部×科目と新設大学ページ）へのリンク節を /specialty/zenkoku-gakubu/ に置き、全ページ3クリック以内に（tools/d130_crawl_depth.py）。重複H2「関連ページ」（546ページ）は r566〜r570 の wave-f-related 節と重なるため触らない。
