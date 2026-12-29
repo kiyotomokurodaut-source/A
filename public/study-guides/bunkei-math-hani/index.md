@@ -70,7 +70,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 東大では統計的な推測は共通テストで選ばなくても個別試験の対策が必要です。京大でも共通テストで選ぶなら対策が必要ですが、文系数学の個別試験には指定されていません。共通テストで使わない分野と個別試験で出ない分野の両方を確認してから勉強量を調整しましょう。
 
-根拠：[東京大学 令和9年度募集要項（文科各類）](https://www.u-tokyo.ac.jp/content/400303085.pdf#page=27)、[京都大学 令和9年度一般選抜学生募集要項](https://www.kyoto-u.ac.jp/sites/default/files/inline-files/ippanbosyuyokoR9_all-e9ded31caa8bc1217e2e9550bbd0b094.pdf)、[大学入試センター 令和9年度出題方法](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00005360.pdf&n=r9.pdf)。
+根拠： [東京大学 令和9年度募集要項（文科各類）](https://www.u-tokyo.ac.jp/content/400303085.pdf#page=27)、 [京都大学 令和9年度一般選抜学生募集要項](https://www.kyoto-u.ac.jp/sites/default/files/inline-files/ippanbosyuyokoR9_all-e9ded31caa8bc1217e2e9550bbd0b094.pdf)、 [大学入試センター 令和9年度出題方法](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00005360.pdf&n=r9.pdf)。
 
 [無料の学び直し数学・共通テスト数学ⅠA・ⅡBC教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-math.html)から、必要な単元だけを練習できます。
 
@@ -190,4 +190,4 @@ LINEで無料相談・登録1分
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
-[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%96%87%E7%B3%BB%E6%95%B0%E5%AD%A6%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%EF%BC%9F%E6%95%B0%E5%AD%A6%E2%85%A0A%E3%83%BB%E2%85%A1B%E3%83%BBC%E3%81%AE%E7%AF%84%E5%9B%B2%E3%81%A8%E5%A4%A7%E5%AD%A6%E5%88%A5%E3%81%AE%E7%A2%BA%E8%AA%8D%E6%89%8B%E9%A0%86%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%8B%89%E5%BC%B7%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+[公式LINEで45分無料相談を予約する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E6%96%87%E7%B3%BB%E6%95%B0%E5%AD%A6%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%EF%BC%9F%E6%95%B0%E5%AD%A6%E2%85%A0A%E3%83%BB%E2%85%A1B%E3%83%BBC%E3%81%AE%E7%AF%84%E5%9B%B2%E3%81%A8%E5%A4%A7%E5%AD%A6%E5%88%A5%E3%81%AE%E7%A2%BA%E8%AA%8D%E6%89%8B%E9%A0%86%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%8B%89%E5%BC%B7%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

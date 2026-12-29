@@ -65,7 +65,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 工学部 | 83〜86%（情報86%・建築85%・物理工85%・電気電子工84%・地球工83%・理工化学83%） |
 | 農学部 | 82〜84%（資源生物科学84%・応用生命科学84%・食品生物科学84%・森林科学83%・地域環境工83%・食料・環境経済82%） |
 
-予想の出典：[河合塾Kei-Net「京都大学 偏差値（ボーダーライン）」](https://search.keinet.ne.jp/1280/general/border_rate/)2027年度入試・方式別ランク（2026年12月29日確認）。ボーダーは年度によって変動します。出願時は最新の公表値と、大学の募集要項をあわせて確認してください。
+予想の出典： [河合塾Kei-Net「京都大学 偏差値（ボーダーライン）」](https://search.keinet.ne.jp/1280/general/border_rate/)2027年度入試・方式別ランク（2026年12月29日確認）。ボーダーは年度によって変動します。出願時は最新の公表値と、大学の募集要項をあわせて確認してください。
 
 ## 得点率は「換算後の点数」に直してから比べる
 
@@ -91,7 +91,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 Web出願登録・検定料納入は1月25日10時から2月3日17時まで。出願書類は1月25日から2月3日17時必着。第1段階選抜の結果は2月10日10時頃の予定なので、その発表を待って出願を決めることはできません。
 
-根拠：[京都大学 令和9年度一般選抜学生募集要項](https://www.kyoto-u.ac.jp/sites/default/files/inline-files/ippanbosyuyokoR9_all-e9ded31caa8bc1217e2e9550bbd0b094.pdf)（8〜9・24〜25・31ページなど、2026年12月29日確認）。[2026年度の大学公式入試結果](https://www.kyoto-u.ac.jp/ja/admissions/undergrad/jisshijokyo)は過去実績です。最新要項の注記と出願資格を必ずご確認ください。
+根拠： [京都大学 令和9年度一般選抜学生募集要項](https://www.kyoto-u.ac.jp/sites/default/files/inline-files/ippanbosyuyokoR9_all-e9ded31caa8bc1217e2e9550bbd0b094.pdf)（8〜9・24〜25・31ページなど、2026年12月29日確認）。 [2026年度の大学公式入試結果](https://www.kyoto-u.ac.jp/ja/admissions/undergrad/jisshijokyo)は過去実績です。最新要項の注記と出願資格を必ずご確認ください。
 
 [科目別得点を整理して無料相談へ](https://kurodaschool.jp/contact/?topic=study-guides-kyodai-border&source=r9-weighting#consultation-form)（45分。大学別の勉強計画・準備の相談）
 
@@ -223,6 +223,6 @@ LINEで無料相談・登録1分
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 
-[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E4%BA%AC%E5%A4%A7%E3%81%AE%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%83%9C%E3%83%BC%E3%83%80%E3%83%BC2027%E3%80%80%E5%AD%A6%E9%83%A8%E3%83%BB%E5%AD%A6%E7%A7%91%E5%88%A5%E3%81%AE%E4%BA%88%E6%83%B3%E5%BE%97%E7%82%B9%E7%8E%87%E3%81%A8%E6%8F%9B%E7%AE%97%E4%BE%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%9B%BD%E5%85%AC%E7%AB%8B%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E3%81%AE%E5%AF%BE%E7%AD%96%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+[公式LINEで45分無料相談を予約する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E4%BA%AC%E5%A4%A7%E3%81%AE%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%83%9C%E3%83%BC%E3%83%80%E3%83%BC2027%E3%80%80%E5%AD%A6%E9%83%A8%E3%83%BB%E5%AD%A6%E7%A7%91%E5%88%A5%E3%81%AE%E4%BA%88%E6%83%B3%E5%BE%97%E7%82%B9%E7%8E%87%E3%81%A8%E6%8F%9B%E7%AE%97%E4%BE%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%9B%BD%E5%85%AC%E7%AB%8B%E4%BA%8C%E6%AC%A1%E8%A9%A6%E9%A8%93%E3%81%AE%E5%AF%BE%E7%AD%96%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
 ※大学二次試験の理科は対象外です（英語・数学・国語・社会・小論文・面接に対応）。

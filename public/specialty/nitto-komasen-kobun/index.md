@@ -45,7 +45,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 日本大学の2027年度N全学統一方式（法学部・経済学部等）、東洋大学・専修大学・駒澤大学の2027年度公式情報を確認しました。表は国語を課す代表的方式の比較で、全学部・全方式への一律の適用ではありません。専修大学ネットワーク情報学科は国語の現代文のみを判定に利用する方式があります。
 
-根拠（2027年度公式情報）：[日本大学 法学部N全学統一方式](https://www.law.nihon-u.ac.jp/learn/examination/schedule/type-n/) ・ [日本大学 経済学部一般選抜](https://www.eco.nihon-u.ac.jp/admission/system/general/) ・ [東洋大学 2027年度一般選抜要項](https://www.toyo.ac.jp/nyushi/admission/admission-data/requirements-general/) ・ [駒澤大学 2027年度出題科目](https://think.komazawa-u.ac.jp/admission/2027ad/) ・ [駒澤大学 T方式](https://think.komazawa-u.ac.jp/admission/list/general_t/) ・ [駒澤大学 共通テスト利用前期](https://think.komazawa-u.ac.jp/admission/list/center/) ・ [専修大学 全国・全学部入試の公式案内](https://www.senshu-u.ac.jp/admission/topics/topics02.html) ・ [専修大学 入試FAQ](https://mobile.senshu-u.ac.jp/admission/faq.html) ・ [専修大学ネットワーク情報学部入試制度](https://ni.ne.senshu-u.ac.jp/admission/)
+根拠（2027年度公式情報）： [日本大学 法学部N全学統一方式](https://www.law.nihon-u.ac.jp/learn/examination/schedule/type-n/) ・ [日本大学 経済学部一般選抜](https://www.eco.nihon-u.ac.jp/admission/system/general/) ・ [東洋大学 2027年度一般選抜要項](https://www.toyo.ac.jp/nyushi/admission/admission-data/requirements-general/) ・ [駒澤大学 2027年度出題科目](https://think.komazawa-u.ac.jp/admission/2027ad/) ・ [駒澤大学 T方式](https://think.komazawa-u.ac.jp/admission/list/general_t/) ・ [駒澤大学 共通テスト利用前期](https://think.komazawa-u.ac.jp/admission/list/center/) ・ [専修大学 全国・全学部入試の公式案内](https://www.senshu-u.ac.jp/admission/topics/topics02.html) ・ [専修大学 入試FAQ](https://mobile.senshu-u.ac.jp/admission/faq.html) ・ [専修大学ネットワーク情報学部入試制度](https://ni.ne.senshu-u.ac.jp/admission/)
 
 ## 古文まで外せる方式
 

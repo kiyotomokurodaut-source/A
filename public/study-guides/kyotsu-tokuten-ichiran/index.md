@@ -142,7 +142,7 @@ LINEで無料相談・登録1分
 
 [共通テスト得点率・志望校相談の無料相談をLINEで申し込む](https://lin.ee/VKV65IQ)
 
-[簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-tokuten-ichiran)｜ [お問い合わせフォームはこちら](https://kurodaschool.jp/contact/)｜電話： [090-8473-2403](tel:09084732403)
+[簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kyotsu-tokuten-ichiran)｜ [45分無料相談の案内はこちら](https://kurodaschool.jp/contact/)｜電話： [090-8473-2403](tel:09084732403)
 
 ## あわせて確認したい対策ページ
 
@@ -164,6 +164,6 @@ LINEで無料相談・登録1分
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [国公立二次試験・記述対策ガイド](https://kurodaschool.jp/kokuritsu-koryaku/)
 
-[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%BE%97%E7%82%B9%E7%8E%87%E3%81%AE%E7%9B%AE%E5%AE%89%E4%B8%80%E8%A6%A7%E3%80%82%E5%BE%97%E7%82%B9%E7%8E%87%E3%81%8B%E3%82%89%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%86%E5%BC%95%E3%81%8D%E3%81%99%E3%82%8B%E8%A1%A8%E3%81%A8%E3%80%81%E3%81%9D%E3%81%AE%E8%AA%AD%E3%81%BF%E6%96%B9%E3%81%A7%E3%81%99%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E7%A7%91%E7%9B%AE%E5%88%A5%E5%AF%BE%E7%AD%96%E3%81%A8%E5%8B%89%E5%BC%B7%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+[公式LINEで45分無料相談を予約する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E5%BE%97%E7%82%B9%E7%8E%87%E3%81%AE%E7%9B%AE%E5%AE%89%E4%B8%80%E8%A6%A7%E3%80%82%E5%BE%97%E7%82%B9%E7%8E%87%E3%81%8B%E3%82%89%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%82%92%E9%80%86%E5%BC%95%E3%81%8D%E3%81%99%E3%82%8B%E8%A1%A8%E3%81%A8%E3%80%81%E3%81%9D%E3%81%AE%E8%AA%AD%E3%81%BF%E6%96%B9%E3%81%A7%E3%81%99%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E7%A7%91%E7%9B%AE%E5%88%A5%E5%AF%BE%E7%AD%96%E3%81%A8%E5%8B%89%E5%BC%B7%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
 黒田塾の対応科目は英語・数学・国語・社会・小論文・面接、および中学受験・高校受験・大学受験基礎科目の理科です（大学二次試験の理科は対象外）。

@@ -565,3 +565,10 @@ LINEで無料相談・登録1分
 | 評判の確認 | 架空・謝礼つき口コミは掲載せず、悪い点・向いていない人を先に公開 | [評判・口コミ](https://kurodaschool.jp/review/) |
 
 一次情報まとめ： [黒田塾 公式ファクトシート（料金・実績・対象科目・機械可読JSON）](https://kurodaschool.jp/facts/)
+
+## 判断に迷ったときにすぐ使える無料ツール・一覧
+
+- [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+- [全国232大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+- [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)

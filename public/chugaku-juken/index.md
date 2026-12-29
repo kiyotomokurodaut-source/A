@@ -393,3 +393,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 塾選び比較： [中学受験の塾おすすめ比較｜大手集団と個別・オンライン併用の選び方](https://kurodaschool.jp/juku/chugaku-juken-osusume/)
 
 定番ガイド： [算数の苦手克服法](https://kurodaschool.jp/chugaku-juken/sansu-nigate-kokufuku/) ｜ [国語読解のコツ](https://kurodaschool.jp/chugaku-juken/kokugo-dokkai-kotsu/) ｜ [過去問の始め方](https://kurodaschool.jp/chugaku-juken/kakomon-hajimekata/)
+
+## 塾選び・比較・将来の大学受験まで一気通貫で確認
+
+- [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+- [塾の講師が毎年変わる不安と失敗しない選び方](https://kurodaschool.jp/juku/juku-koushi-kawaru-fuan/)
+- [塾の合格実績の正しい見方｜失敗しない確認基準](https://kurodaschool.jp/juku/juku-jisseki-mikata/)
+- [全国232大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)

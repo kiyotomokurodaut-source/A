@@ -762,3 +762,23 @@ LINEで無料相談・登録1分
 注目特集： [国公立 2次試験対策（上位10大学 記述・論述ハブ）](https://kurodaschool.jp/nijishiken/) ｜ [2027年共通テスト速報・講評と出願戦略](https://kurodaschool.jp/kyotsu/sokuho-2027/) ｜ [早慶対策オンライン個別指導塾](https://kurodaschool.jp/specialty/sokei-juku/)
 
 受験区分別ガイド： [中学受験対策](https://kurodaschool.jp/chugaku-juken/) ｜ [高校受験対策](https://kurodaschool.jp/koukou-juken/) ｜ [大学受験対策](https://kurodaschool.jp/daigaku-juken/)
+
+## 目的別の主力ガイド・無料ツール・全国大学一覧
+
+### 大学・学部別対策
+
+- [全国232大学・学部別マスター一覧（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+- [共通テスト2027難易度予想・科目別対策](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/)
+- [共通テスト英語リーディング80分時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-reading-order/)
+
+### 無料診断・比較ツール（登録不要）
+
+- [塾の切り替え・併用 診断チェックツール](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+- [塾・予備校 年間費用比較シミュレーター](https://kurodaschool.jp/tools/juku-hiyou-hikaku/)
+
+### 主要予備校との比較・併用
+
+- 河合塾・駿台・東進
+- 鉄緑会・北九州予備校
+- [武田塾](https://kurodaschool.jp/juku/takedajuku-daitai-hikaku/)・ [四谷学院](https://kurodaschool.jp/juku/yotsuyagakuin-daitai-hikaku/)・ [代ゼミ](https://kurodaschool.jp/juku/yozemi-daitai-hikaku/)・ [トライ等](https://kurodaschool.jp/juku/try-kobetsu-daitai-hikaku/)

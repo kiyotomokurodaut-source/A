@@ -13,7 +13,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 2027年度一般選抜（前期日程）：文学部の個別試験では地理歴史か数学の一方を選び、地理歴史では地理総合・地理探究、日本史系、世界史系から1科目を選びます。地理を選んだ場合は2月25日10:00〜11:30、100点。文学部の総配点は共通テスト260点、個別試験400点、合計660点です。外国語学部の個別試験では地理歴史を選ぶ場合は歴史総合・世界史探究に限られ、地理は選べません。人間科学部・法学部・経済学部も個別試験に地理歴史はありません。共通テストの選択条件とは区別してください。
 
-出典：[令和9年度入試の公式ページ](https://www.osaka-u.ac.jp/ja/admissions/faculty/general/2027)／[令和9年度一般選抜学生募集要項（文学部7〜8頁、外国語学部11〜12頁）](https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/R9_bosyuyoukou.pdf/@@download/file)。
+出典： [令和9年度入試の公式ページ](https://www.osaka-u.ac.jp/ja/admissions/faculty/general/2027)／ [令和9年度一般選抜学生募集要項（文学部7〜8頁、外国語学部11〜12頁）](https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/R9_bosyuyoukou.pdf/@@download/file)。
 
 ## 2. 地理論述で押さえること
 

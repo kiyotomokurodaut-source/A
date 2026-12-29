@@ -24,7 +24,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 例：算数の解き直しが12問で1問平均6分なら72分。3日で進めるなら1日24分が目安です。単元・宿題量・睡眠時間に応じて調整します。
 
-[中学受験ガイド](https://kurodaschool.jp/chugaku-juken/) ／ [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
+[中学受験ガイド](https://kurodaschool.jp/chugaku-juken/)／ [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
 
 ## 2. 黒田塾が選ばれる3つの理由（全国47都道府県オンライン対応）
 
@@ -72,3 +72,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校受験オンライン塾・個別指導](https://kurodaschool.jp/online-juku/koko-juken/)
 - [部活と両立できるオンライン塾](https://kurodaschool.jp/online-juku/bukatsu-ryoritsu/)
 - [高校生の定期テスト・評定平均対策オンライン塾](https://kurodaschool.jp/online-juku/teiki-test-koko/)
+
+## 無料相談・体験授業
+
+無料相談と体験授業の詳細は上のよくある質問をご覧ください。

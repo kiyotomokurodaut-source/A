@@ -1006,3 +1006,22 @@ LINEで無料相談・登録1分
 - [共通テスト2027 直前3日間の最終確認リスト](https://kurodaschool.jp/kyotsu/2027-chokuzen-3days-check/)
 - [共通テスト2027 当日の休み時間・切り替え術](https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/)
 - [共通テスト2027 自己採点後から2次試験の挽回法](https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/)
+
+## 2028年度入試・2027年春の新学年スタート完全特集（16ガイド）
+
+- [共通テスト2028英語対策｜高2冬からの読解・リスニング](https://kurodaschool.jp/study-guides/kyotsu-2028-eigo/)
+- [共通テスト2028数学対策｜1A・2BCの始め方と優先順位](https://kurodaschool.jp/study-guides/kyotsu-2028-sugaku/)
+- [共通テスト2028国語対策｜新課程・実用文の解き方と計画](https://kurodaschool.jp/study-guides/kyotsu-2028-kokugo/)
+- [共通テスト2028情報Ⅰ対策｜いつから始める？満点戦略](https://kurodaschool.jp/study-guides/kyotsu-2028-joho/)
+- [共通テスト2028地歴公民｜日本史・世界史・地理の選び方](https://kurodaschool.jp/study-guides/kyotsu-2028-shakai/)
+- [共通テスト2028理科基礎の選び方｜文系が点を稼ぐ戦略](https://kurodaschool.jp/study-guides/kyotsu-2028-rikakiso/)
+- [東大2028受験はいつから？現高2の年間戦略](https://kurodaschool.jp/study-guides/todai-2028-start/)
+- [早慶2028受験はいつから？高2冬の英語・社会計画](https://kurodaschool.jp/study-guides/sokei-2028-start/)
+- [MARCH2028受験対策｜高2から逆算する3科目戦略](https://kurodaschool.jp/study-guides/march-2028-start/)
+- [2028年度入試の浪人計画｜春から崩れない塾選び](https://kurodaschool.jp/study-guides/rounin-2028-start/)
+- [新高1の勉強法と塾選び｜高校入学前の春準備](https://kurodaschool.jp/study-guides/shinko1-koko-start-2027/)
+- [春期講習は本当に必要？大手と個人塾の費用構造比較](https://kurodaschool.jp/juku/shunki-koshu-toshin-kawai-sundai/)
+- [新学年の塾選びで保護者が確認すべき5項目](https://kurodaschool.jp/juku/shingakunen-juku-erabi-parents/)
+- [新高3の部活と受験勉強の両立｜春からの塾選び](https://kurodaschool.jp/juku/shinko3-bukatsu-ryoritsu-juku/)
+- [新高2で部活と勉強を両立するコツ｜1日60分管理法](https://kurodaschool.jp/juku/shinko2-bukatsu-benkyo-2027/)
+- [新中1の塾はいつから？中学入学前の春準備](https://kurodaschool.jp/juku/shin-chu1-juku-itsukara-2027/)

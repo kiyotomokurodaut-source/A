@@ -2,7 +2,7 @@
 title: "ページ一覧｜指導案内・無料の例題と学習シート｜黒田塾"
 url: "https://kurodaschool.jp/site-map/"
 description: "黒田塾のオンライン家庭教師、中学受験、大学受験、講師紹介、学習ガイドの一覧。英語・数学の例題、学習計画・宿題管理・模試の復習シートへ進めます。"
-updated: "2026-12-30"
+updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # ページ一覧
@@ -1089,3 +1089,13 @@ LINEで無料相談・登録1分
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E3%83%9A%E3%83%BC%E3%82%B8%E4%B8%80%E8%A6%A7%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 最新主力ハブ・無料ツール・主要予備校比較
+
+- [全国大学・学部別対策 マスター一覧表（232大学・検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+- [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+- 河合塾との比較・併用ガイド ／ 駿台 ／ 東進 ／ 鉄緑会 ／ 北九州予備校
+- [武田塾の代替・比較](https://kurodaschool.jp/juku/takedajuku-daitai-hikaku/) ／ [四谷学院](https://kurodaschool.jp/juku/yotsuyagakuin-daitai-hikaku/) ／ [代々木ゼミナール](https://kurodaschool.jp/juku/yozemi-daitai-hikaku/) ／ [トライ・家庭教師](https://kurodaschool.jp/juku/try-kobetsu-daitai-hikaku/)
+- [講師が毎年変わる不安と選び方](https://kurodaschool.jp/juku/juku-koushi-kawaru-fuan/) ／ [中高一貫校の大学受験塾](https://kurodaschool.jp/juku/chukoikkan-daigakujuken-juku/) ／ [総合型選抜の塾選び](https://kurodaschool.jp/juku/sougougata-senbatsu-juku-erabi/) ／ [順位貼り出しがつらい子の選び方](https://kurodaschool.jp/juku/juku-rank-juni-tsurai/) ／ [オンライン塾の契約トラブル回避](https://kurodaschool.jp/juku/online-juku-keiyaku-check/) ／ [合格実績の正しい見方](https://kurodaschool.jp/juku/juku-jisseki-mikata/)
+- [共通テスト2027 年末年始計画](https://kurodaschool.jp/kyotsu/2027-nenmatsu-nenshi-plan/) ／ [直前3日間確認](https://kurodaschool.jp/kyotsu/2027-chokuzen-3days-check/) ／ [当日切り替え術](https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/) ／ [自己採点後の2次挽回](https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/)

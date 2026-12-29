@@ -17,7 +17,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [リーディング無料PDFを開く](https://drive.google.com/file/d/1I38CQzPtZ4rP-3f-LaLPMnHKfDQLS_Fs/view) ／ [無料英語教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-english)
 
-過去問の音声・正解は[大学入試センター公式](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)へ。
+過去問の音声・正解は [大学入試センター公式](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)へ。
 
 **この記事の要点**
 
@@ -88,6 +88,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ### 案内文で時刻を取り違えない練習（黒田塾オリジナル）
 
 The bus leaves at 8:20. Online bookings close at 7:50. By what time must you book online?
+
+解答・解説を見る
 
 正解：7:50。8:20は出発時刻で、予約の締切ではありません。設問の book online by を確認し、本文の Online bookings close と対応させます。情報検索型の問題は必要な情報を狙って読むのが有効ですが、要旨・構成を問う問題では段落の役割と全体の流れを押さえます。
 

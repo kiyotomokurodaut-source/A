@@ -24,7 +24,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 例：数学ワーク30問を1問平均4分で進めるなら初回は120分。4日なら1日30分、誤答の解き直しは別に時間を設定します。定期テストの得点だけで調査書の評価が決まるわけではありません。
 
-[中学生の定期テスト対策](https://kurodaschool.jp/online-juku/teiki-test-chugaku/) ／ [高校受験ガイド](https://kurodaschool.jp/koko-juken/)
+[中学生の定期テスト対策](https://kurodaschool.jp/online-juku/teiki-test-chugaku/)／ [高校受験ガイド](https://kurodaschool.jp/koko-juken/)
 
 ## 2. 黒田塾が選ばれる3つの理由（全国47都道府県オンライン対応）
 
@@ -73,3 +73,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [部活と両立できるオンライン塾](https://kurodaschool.jp/online-juku/bukatsu-ryoritsu/)
 - [中高一貫校向けオンライン塾](https://kurodaschool.jp/online-juku/chuko-ikkan/)
 - [中学受験オンライン塾・個別指導](https://kurodaschool.jp/online-juku/chugaku-juken/)
+
+## 無料相談・体験授業
+
+無料相談と体験授業の詳細は上のよくある質問をご覧ください。

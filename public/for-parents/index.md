@@ -565,3 +565,19 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [大学の学部・学科の選び方｜後悔しない調べ方と逆算](https://kurodaschool.jp/study-guides/daigaku-gakubu-erabikata/)
+
+## 保護者・受験生のリアルな悩み解決ガイド（塾選び・契約・実績）
+
+- [塾の講師が毎年変わる不安と失敗しない選び方](https://kurodaschool.jp/juku/juku-koushi-kawaru-fuan/)
+- [中高一貫校の大学受験塾](https://kurodaschool.jp/juku/chukoikkan-daigakujuken-juku/)
+- [総合型選抜の塾選び](https://kurodaschool.jp/juku/sougougata-senbatsu-juku-erabi/)
+- [塾の順位・成績貼り出しがつらい子の選び方](https://kurodaschool.jp/juku/juku-rank-juni-tsurai/)
+- [オンライン塾の契約トラブル回避](https://kurodaschool.jp/juku/online-juku-keiyaku-check/)
+- [塾の合格実績の正しい見方](https://kurodaschool.jp/juku/juku-jisseki-mikata/)
+
+## 判断に迷ったときにすぐ使える無料ツール・一覧
+
+- [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+- [全国232大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+- [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)

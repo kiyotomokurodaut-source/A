@@ -51,11 +51,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 | 段階 | 進め方と確認 | 無料PDF・関連ページ |
 | --- | --- | --- |
-| 1　単語 | 既習20語を意味だけでなく例文で確認する。毎日10〜15分、翌日再確認。 | [理解する英単語帳・本編Day 1〜40（407頁）](https://kuroda-free-print-pdfs.kghf5vw5p5.chatgpt.site/pdf/dec20-books-words-core-a.pdf) |
-| 2　文法 | 時制・不定詞・関係詞など苦手単元の例題→演習。選択根拠を1行で書く。 | [高速英文法（164頁）](https://kuroda-free-print-pdfs.kghf5vw5p5.chatgpt.site/pdf/course-grammar.pdf) |
-| 3　英文解釈 | 主節の主語と動詞を指し、修飾部分を括る。初見3文で説明できるか。 | [英文解釈（17頁・8講）](https://kuroda-free-print-pdfs.kghf5vw5p5.chatgpt.site/pdf/course-eninterp.pdf) |
-| 4　長文 | 1題を時間計測し、設問の根拠に線を引く。次の日に誤答箇所だけ解き直す。 | [英語長文読解（19頁・9講）](https://kuroda-free-print-pdfs.kghf5vw5p5.chatgpt.site/pdf/course-enlong.pdf) |
-| 5　志望校別 | 出題される記述・要約・英作文・リスニングなどを過去問で確認。必要な形式だけ演習。 | [志望校別一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) |
+| 1 単語 | 既習20語を意味だけでなく例文で確認する。毎日10〜15分、翌日再確認。 | [理解する英単語帳・本編Day 1〜40（407頁）](https://kuroda-free-print-pdfs.kghf5vw5p5.chatgpt.site/pdf/dec20-books-words-core-a.pdf) |
+| 2 文法 | 時制・不定詞・関係詞など苦手単元の例題→演習。選択根拠を1行で書く。 | [高速英文法（164頁）](https://kuroda-free-print-pdfs.kghf5vw5p5.chatgpt.site/pdf/course-grammar.pdf) |
+| 3 英文解釈 | 主節の主語と動詞を指し、修飾部分を括る。初見3文で説明できるか。 | [英文解釈（17頁・8講）](https://kuroda-free-print-pdfs.kghf5vw5p5.chatgpt.site/pdf/course-eninterp.pdf) |
+| 4 長文 | 1題を時間計測し、設問の根拠に線を引く。次の日に誤答箇所だけ解き直す。 | [英語長文読解（19頁・9講）](https://kuroda-free-print-pdfs.kghf5vw5p5.chatgpt.site/pdf/course-enlong.pdf) |
+| 5 志望校別 | 出題される記述・要約・英作文・リスニングなどを過去問で確認。必要な形式だけ演習。 | [志望校別一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) |
 
 1日60分の例：単語15分、文法・解釈20分、短い長文または前日の誤答25分。英作文・リスニングが必要なら、週のうち読解の枠を一部入れ替えます。時間は目安です。
 
@@ -326,4 +326,4 @@ LINEで無料相談・登録1分
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
-[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E8%8B%B1%E8%AA%9E%E3%81%AE%E5%8F%82%E8%80%83%E6%9B%B8%E3%83%AB%E3%83%BC%E3%83%88%E3%81%AF%E3%80%81%E5%8D%98%E8%AA%9E%E3%83%BB%E6%96%87%E6%B3%95%E3%83%BB%E9%95%B7%E6%96%87%E3%83%BB%E8%8B%B1%E4%BD%9C%E6%96%87%E3%81%AE%E9%A0%86%E3%81%AB1%E5%86%8A%E3%81%9A%E3%81%A4%E7%B5%82%E3%82%8F%E3%82%89%E3%81%9B%E3%80%81%E6%9B%B8%E3%81%84%E3%81%9F%E7%AD%94%E6%A1%88%E3%81%A7%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%8B%89%E5%BC%B7%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+[公式LINEで45分無料相談を予約する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E8%8B%B1%E8%AA%9E%E3%81%AE%E5%8F%82%E8%80%83%E6%9B%B8%E3%83%AB%E3%83%BC%E3%83%88%E3%81%AF%E3%80%81%E5%8D%98%E8%AA%9E%E3%83%BB%E6%96%87%E6%B3%95%E3%83%BB%E9%95%B7%E6%96%87%E3%83%BB%E8%8B%B1%E4%BD%9C%E6%96%87%E3%81%AE%E9%A0%86%E3%81%AB1%E5%86%8A%E3%81%9A%E3%81%A4%E7%B5%82%E3%82%8F%E3%82%89%E3%81%9B%E3%80%81%E6%9B%B8%E3%81%84%E3%81%9F%E7%AD%94%E6%A1%88%E3%81%A7%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%8B%89%E5%BC%B7%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

@@ -43,7 +43,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 古文 | 単語と助動詞・敬語を確認し、文章の人物・主語を追う。 | [理解する古文単語帳600（244頁）](https://kuroda-free-print-pdfs.kghf5vw5p5.chatgpt.site/pdf/dec20-books-kobun.pdf) | 文脈に合う語義を選び、訳の根拠を説明する |
 | 日本史 | 通史の流れ→人物・制度の確認→資料・論述演習。 | [日本史の学び直し（258頁）](https://kuroda-free-print-pdfs.kghf5vw5p5.chatgpt.site/pdf/dec20-books-japanese-history.pdf) | 出来事の順序と因果関係を説明できる |
 
-理科や社会の他科目も、[無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)から必要な範囲を探せます。入試日程・必要科目は志望大学の最新募集要項で確認し、基礎が通ったら過去問へ。掲載教材は公式過去問ではなく、合格や到達点を保証するものではありません。
+理科や社会の他科目も、 [無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)から必要な範囲を探せます。入試日程・必要科目は志望大学の最新募集要項で確認し、基礎が通ったら過去問へ。掲載教材は公式過去問ではなく、合格や到達点を保証するものではありません。
 
 ## 参考書ルートを1週間の予定に落とす例
 
@@ -60,7 +60,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 英語は月～木に文法の誤答と単語、金曜に短い初見長文、土曜に別の長文で根拠を確認。数学は月～木に例題と類題、金曜に以前の誤答、土曜に未見の基本問題で再確認。選択科目は前日分を思い出してから新しい範囲へ。日曜は予備日にします。
 
-土曜に数学の未見10題が6題正解なら、翌週は同じ教材で4題の誤答原因を復習します。10題中8題以上正解しても、記述や志望校形式は別に確認してから次の段階へ進みます。英語に不安があれば[大学受験英語の教材を積む順番](https://kurodaschool.jp/study-guides/eigo-route-juken/)、時間配分の優先順位は[配点から科目の目標を逆算する方法](https://kurodaschool.jp/daigaku-juken/soten-gyakusan/)を参照してください。
+土曜に数学の未見10題が6題正解なら、翌週は同じ教材で4題の誤答原因を復習します。10題中8題以上正解しても、記述や志望校形式は別に確認してから次の段階へ進みます。英語に不安があれば [大学受験英語の教材を積む順番](https://kurodaschool.jp/study-guides/eigo-route-juken/)、時間配分の優先順位は [配点から科目の目標を逆算する方法](https://kurodaschool.jp/daigaku-juken/soten-gyakusan/)を参照してください。
 
 ## ルートが崩れる3つの理由
 

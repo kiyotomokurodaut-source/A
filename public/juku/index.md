@@ -912,3 +912,38 @@ LINEで無料相談・登録1分
 
 - [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
 - [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+
+## 保護者・受験生のリアルな悩み解決ガイド（塾選び・契約・実績）
+
+- [塾の講師が毎年変わる不安と失敗しない選び方](https://kurodaschool.jp/juku/juku-koushi-kawaru-fuan/)
+- [中高一貫校の大学受験塾](https://kurodaschool.jp/juku/chukoikkan-daigakujuken-juku/)
+- [総合型選抜の塾選び](https://kurodaschool.jp/juku/sougougata-senbatsu-juku-erabi/)
+- [塾の順位・成績貼り出しがつらい子の選び方](https://kurodaschool.jp/juku/juku-rank-juni-tsurai/)
+- [オンライン塾の契約トラブル回避](https://kurodaschool.jp/juku/online-juku-keiyaku-check/)
+- [塾の合格実績の正しい見方](https://kurodaschool.jp/juku/juku-jisseki-mikata/)
+
+## 判断に迷ったときにすぐ使える無料ツール・一覧
+
+- [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+- [全国232大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+- [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)
+
+## 2028年度入試・2027年春の新学年スタート完全特集（16ガイド）
+
+- [共通テスト2028英語対策｜高2冬からの読解・リスニング](https://kurodaschool.jp/study-guides/kyotsu-2028-eigo/)
+- [共通テスト2028数学対策｜1A・2BCの始め方と優先順位](https://kurodaschool.jp/study-guides/kyotsu-2028-sugaku/)
+- [共通テスト2028国語対策｜新課程・実用文の解き方と計画](https://kurodaschool.jp/study-guides/kyotsu-2028-kokugo/)
+- [共通テスト2028情報Ⅰ対策｜いつから始める？満点戦略](https://kurodaschool.jp/study-guides/kyotsu-2028-joho/)
+- [共通テスト2028地歴公民｜日本史・世界史・地理の選び方](https://kurodaschool.jp/study-guides/kyotsu-2028-shakai/)
+- [共通テスト2028理科基礎の選び方｜文系が点を稼ぐ戦略](https://kurodaschool.jp/study-guides/kyotsu-2028-rikakiso/)
+- [東大2028受験はいつから？現高2の年間戦略](https://kurodaschool.jp/study-guides/todai-2028-start/)
+- [早慶2028受験はいつから？高2冬の英語・社会計画](https://kurodaschool.jp/study-guides/sokei-2028-start/)
+- [MARCH2028受験対策｜高2から逆算する3科目戦略](https://kurodaschool.jp/study-guides/march-2028-start/)
+- [2028年度入試の浪人計画｜春から崩れない塾選び](https://kurodaschool.jp/study-guides/rounin-2028-start/)
+- [新高1の勉強法と塾選び｜高校入学前の春準備](https://kurodaschool.jp/study-guides/shinko1-koko-start-2027/)
+- [春期講習は本当に必要？大手と個人塾の費用構造比較](https://kurodaschool.jp/juku/shunki-koshu-toshin-kawai-sundai/)
+- [新学年の塾選びで保護者が確認すべき5項目](https://kurodaschool.jp/juku/shingakunen-juku-erabi-parents/)
+- [新高3の部活と受験勉強の両立｜春からの塾選び](https://kurodaschool.jp/juku/shinko3-bukatsu-ryoritsu-juku/)
+- [新高2で部活と勉強を両立するコツ｜1日60分管理法](https://kurodaschool.jp/juku/shinko2-bukatsu-benkyo-2027/)
+- [新中1の塾はいつから？中学入学前の春準備](https://kurodaschool.jp/juku/shin-chu1-juku-itsukara-2027/)

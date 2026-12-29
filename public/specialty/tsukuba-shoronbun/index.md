@@ -76,13 +76,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 筑波大学人文学類・後期小論文｜2027年度の配点と無料演習PDF
 
-令和9年度（2027年度）の人文・文化学群人文学類の一般選抜後期は、共通テスト735点、個別検査の小論文400点、合計1135点です。3月12日（金）10時から12時までの120分で、日本語の文章を読み、人文学への適性、論理的な思考力、表現力を示す形式です。推薦入試とは別の方式で、比較文化学類と日本語・日本文化学類に後期日程はありません。[公式募集要項（16・36頁）](https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/10/R9_kobetu_sec-v2.pdf)で確認できます。
+令和9年度（2027年度）の人文・文化学群人文学類の一般選抜後期は、共通テスト735点、個別検査の小論文400点、合計1135点です。3月12日（金）10時から12時までの120分で、日本語の文章を読み、人文学への適性、論理的な思考力、表現力を示す形式です。推薦入試とは別の方式で、比較文化学類と日本語・日本文化学類に後期日程はありません。 [公式募集要項（16・36頁）](https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/10/R9_kobetu_sec-v2.pdf)で確認できます。
 
 [筑波大学人文学類後期 小論文独自演習（無料PDF・全11頁）](https://drive.google.com/file/d/1f6VJJAy20MweKx_7TKp2BMzQP3l7IHjn/view)は、独自課題文を読み、800字以内の論述2題に取り組む教材です。本文・答案用紙・解答解説・採点要素が入っており、大学の公式過去問ではありません。120分は公式日程に合わせ、問題別100点・合計200点は教材独自の配点です。難易度や所要時間を受験者集団で実測したものではありません。
 
 初回は課題文とメモに25分、2題を各40分、残り15分を見直しに使います。第1問では資料の成り立ちや数量的証拠が示すことと、そこから言い切れないことを分けます。第2問では本文と異なる事例を挙げ、筆者の考えを当てはめ、その限界と補う方法を論じます。解答例と比較する際は結論が同じかではなく、設問の要求に答え、根拠が結論を支えるかを確かめましょう。
 
-[大学公式過去問題・出題意図](https://ac.tsukuba.ac.jp/examination/exam_questions/)／[無料教材一覧（筑波）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#tsukuba)／[人文学類後期の答案・45分無料相談](https://kurodaschool.jp/contact/?topic=tsukuba-jinbun-shoronbun&source=free-materials#consultation-flow)。無料PDFは登録・入塾不要です。個別添削や授業は別途有料です。
+[大学公式過去問題・出題意図](https://ac.tsukuba.ac.jp/examination/exam_questions/)／ [無料教材一覧（筑波）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#tsukuba)／ [人文学類後期の答案・45分無料相談](https://kurodaschool.jp/contact/?topic=tsukuba-jinbun-shoronbun&source=free-materials#consultation-flow)。無料PDFは登録・入塾不要です。個別添削や授業は別途有料です。
 
 ## 筑波大学の小論文の出題形式と傾向
 
