@@ -388,3 +388,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
   - [保護者の声かけと学習サポートの距離感](https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/)
   - [ICT・自宅学習の出席扱い制度の確認先](https://kurodaschool.jp/study-guides/futoko-shusseki-atsukai/)
   - [大人の学び直し・高卒認定・再受験総合ハブ](https://kurodaschool.jp/manabinaoshi/)
+
+## 通信制高校からの大学受験
+
+  - [通信制高校から東大・国公立大学を目指す学習戦略](https://kurodaschool.jp/online-juku/tsushin-koukou-kokuritsu/)

@@ -68,3 +68,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [鎌倉女子大学の総合入試対策ページへ戻る](https://kurodaschool.jp/specialty/kamakura-joshi-daigaku/)
 - [全国大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
 - [塾の切り替え・併用 診断チェックツール（無料）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+
+## 神奈川の大学の学部ページ
+
+- [相模女子大学 学芸学部](https://kurodaschool.jp/specialty/sagami-joshi-daigaku-gakugei/)
+- [相模女子大学 人間社会学部](https://kurodaschool.jp/specialty/sagami-joshi-daigaku-ningen-shakai/)

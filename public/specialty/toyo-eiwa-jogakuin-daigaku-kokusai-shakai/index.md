@@ -68,3 +68,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東洋英和女学院大学の総合入試対策ページへ戻る](https://kurodaschool.jp/specialty/toyo-eiwa-jogakuin-daigaku/)
 - [全国大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
 - [塾の切り替え・併用 診断チェックツール（無料）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+
+## 東京の女子大学の学部ページ
+
+- [清泉女子大学 文学部](https://kurodaschool.jp/specialty/seisen-joshi-daigaku-bungaku/)
+- [聖心女子大学 現代教養学部](https://kurodaschool.jp/specialty/seishin-joshi-daigaku-gendai-kyoyo/)
+- [東洋英和女学院大学 人間科学部](https://kurodaschool.jp/specialty/toyo-eiwa-jogakuin-daigaku-ningen-kagaku/)

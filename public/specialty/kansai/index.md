@@ -677,3 +677,7 @@ AO入試は学部で差が大きく、2026年度は全体で志願829人・合�
 - [関西大学の数学対策](https://kurodaschool.jp/specialty/kansai-sugaku/)
 - [関西大学の世界史対策](https://kurodaschool.jp/specialty/kansai-sekaishi/)
 - [関西大学の政治・経済対策](https://kurodaschool.jp/specialty/kansai-seikei/)
+
+## 併願先として確認したいページ
+
+- [産近甲龍の合格戦略](https://kurodaschool.jp/study-guides/sankinkoryu-goukaku-strategy/)

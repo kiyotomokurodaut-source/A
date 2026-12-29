@@ -68,3 +68,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [名桜大学の総合入試対策ページへ戻る](https://kurodaschool.jp/specialty/meio-daigaku/)
 - [全国大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
 - [塾の切り替え・併用 診断チェックツール（無料）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+
+## 九州・沖縄の大学の学部ページ
+
+- [九州産業大学 経済学部](https://kurodaschool.jp/specialty/kyushu-sangyo-keizai/)
+- [九州産業大学 商学部](https://kurodaschool.jp/specialty/kyushu-sangyo-shogaku/)

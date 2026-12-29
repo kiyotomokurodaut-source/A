@@ -138,3 +138,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 中学生の45分無料面談は保護者の同席をお願いしています。
 
 関連ハブ： [不登校からの学習支援・受験再開ガイド（総合一覧）](https://kurodaschool.jp/futoko/) ｜ [高卒認定試験対策ハブ](https://kurodaschool.jp/kousotsu-nintei/) ｜ [学び直し・再受験総合ハブ](https://kurodaschool.jp/manabinaoshi/)
+
+## 通信制高校からの大学受験
+
+- [通信制高校から東大・国公立大学を目指す学習戦略](https://kurodaschool.jp/online-juku/tsushin-koukou-kokuritsu/)
+- [社会人の大学再受験の勉強法](https://kurodaschool.jp/online-juku/saijuken-shakaijin-plan/)

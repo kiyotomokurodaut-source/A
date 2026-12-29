@@ -72,9 +72,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 塾の比較と相談の関連ページ
 
-- [武田塾の代替・比較](https://kurodaschool.jp/juku/takedajuku-daitai-hikaku/)
 - [四谷学院の代替・比較](https://kurodaschool.jp/juku/yotsuyagakuin-daitai-hikaku/)
 - [代々木ゼミナールの代替・比較](https://kurodaschool.jp/juku/yozemi-daitai-hikaku/)
 - [塾なし独学の限界とオンライン塾への切り替え基準](https://kurodaschool.jp/juku/juku-nashi-vs-online-juku/)
 - [塾代が高すぎるときの見直し法](https://kurodaschool.jp/juku/juku-heiyou-okane-kakarusugi/)
+- [オンライン塾のながら受講を防ぐ仕組み](https://kurodaschool.jp/juku/online-juku-nagara-boushi/)
 - [黒田塾の料金・プラン](https://kurodaschool.jp/pricing/)

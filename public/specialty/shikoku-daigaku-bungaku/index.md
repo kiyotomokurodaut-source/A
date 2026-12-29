@@ -68,3 +68,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [四国大学の総合入試対策ページへ戻る](https://kurodaschool.jp/specialty/shikoku-daigaku/)
 - [全国大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
 - [塾の切り替え・併用 診断チェックツール（無料）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+
+## 近畿・四国の大学の文学部ページ
+
+- [奈良大学 文学部](https://kurodaschool.jp/specialty/nara-daigaku-bungaku/)

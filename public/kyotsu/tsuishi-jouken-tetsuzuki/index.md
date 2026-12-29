@@ -61,3 +61,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト2027 自己採点後から2次試験の挽回法](https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/)
 - [共通テスト情報Ⅰの直前対策](https://kurodaschool.jp/kyotsu/joho1-chokuzen-taisaku/)
 - [共通テスト理科基礎を1か月で仕上げる勉強法](https://kurodaschool.jp/kyotsu/rikakiso-1kagetsu-kansei/)
+- [共通テスト時間配分プランナー（無料）](https://kurodaschool.jp/tools/kyotsu-jikan-planner/)

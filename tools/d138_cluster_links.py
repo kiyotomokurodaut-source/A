@@ -98,6 +98,25 @@ JUKU = [
     ("online-juku-nagara-boushi", "オンライン塾のながら受講を防ぐ仕組み"),
     ("juku-toiawase-kowai", "塾への問い合わせが不安な人の相談の進め方"),
 ]
+UNIV = [  # 地域の近い大学の学部ページ（大学ページと一覧からしかリンクがなかったもの）
+    ("神奈川の大学の学部ページ", [("kamakura-joshi-daigaku-jido", "鎌倉女子大学 児童学部"), ("sagami-joshi-daigaku-gakugei", "相模女子大学 学芸学部"), ("sagami-joshi-daigaku-ningen-shakai", "相模女子大学 人間社会学部")]),
+    ("東京の女子大学の学部ページ", [("seisen-joshi-daigaku-bungaku", "清泉女子大学 文学部"), ("seishin-joshi-daigaku-gendai-kyoyo", "聖心女子大学 現代教養学部"), ("toyo-eiwa-jogakuin-daigaku-kokusai-shakai", "東洋英和女学院大学 国際社会学部"), ("toyo-eiwa-jogakuin-daigaku-ningen-kagaku", "東洋英和女学院大学 人間科学部")]),
+    ("埼玉・千葉の大学の学部ページ", [("josai-daigaku-gendai-seisaku", "城西大学 現代政策学部"), ("josai-daigaku-keizai", "城西大学 経済学部"), ("reitaku-daigaku-gaikokugo", "麗澤大学 外国語学部"), ("reitaku-daigaku-kokusai", "麗澤大学 国際学部")]),
+    ("九州・沖縄の大学の学部ページ", [("kyushu-sangyo-keizai", "九州産業大学 経済学部"), ("kyushu-sangyo-shogaku", "九州産業大学 商学部"), ("meio-daigaku-kokusai", "名桜大学 国際学部")]),
+    ("東北の大学の学部ページ", [("tohoku-fukushi-kyoiku", "東北福祉大学 教育学部"), ("tohoku-fukushi-sogo-fukushi", "東北福祉大学 総合福祉学部")]),
+    ("近畿・四国の大学の文学部ページ", [("nara-daigaku-bungaku", "奈良大学 文学部"), ("shikoku-daigaku-bungaku", "四国大学 文学部")]),
+]
+EXTRA = [  # (リンクを置くページ, 印, 見出し, [(リンク先, 文言)])
+    ("study-guides/march-exam-guide", "x1", "あわせて比べたいページ", [("/study-guides/jochi-march-hikaku/", "上智大学とMARCHの比較")]),
+    ("specialty/sophia", "x1", "上智大学と併願校を比べる", [("/study-guides/jochi-march-hikaku/", "上智大学とMARCHの比較｜難易度・方式・併願戦略")]),
+    ("study-guides/kobun-tango-bunpo", "x1", "古文単語をさらに固める", [("/study-guides/kobun-tango-tagigo/", "古文単語の覚え方｜多義語と現代語の意味ズレ")]),
+    ("study-guides/kyotsu-kobun", "x1", "古文単語をさらに固める", [("/study-guides/kobun-tango-tagigo/", "古文単語の覚え方｜多義語と現代語の意味ズレ")]),
+    ("study-guides/kankandoritsu-exam-guide", "x1", "あわせて確認したい併願先", [("/study-guides/sankinkoryu-goukaku-strategy/", "産近甲龍の合格戦略｜3科目の優先順位と関関同立併願")]),
+    ("specialty/kansai", "x1", "併願先として確認したいページ", [("/study-guides/sankinkoryu-goukaku-strategy/", "産近甲龍の合格戦略")]),
+    ("study-guides/shakaijin-nyushi", "x1", "社会人の受験の進め方", [("/online-juku/saijuken-shakaijin-plan/", "社会人の大学再受験の勉強法｜仕事と両立する時間術")]),
+    ("study-guides/futoko-koukou-chutai", "x1", "通信制高校からの大学受験", [("/online-juku/tsushin-koukou-kokuritsu/", "通信制高校から東大・国公立大学を目指す学習戦略"), ("/online-juku/saijuken-shakaijin-plan/", "社会人の大学再受験の勉強法")]),
+    ("futoko", "x1", "通信制高校からの大学受験", [("/online-juku/tsushin-koukou-kokuritsu/", "通信制高校から東大・国公立大学を目指す学習戦略")]),
+]
 DEAD = re.compile(r'<section><h2>関連ページ</h2><ul>\s*<li>河合塾と黒田塾の比較・併用ガイド</li>\s*<li>駿台と黒田塾の比較・併用ガイド</li>\s*<li>東進と黒田塾の比較・併用ガイド</li>\s*<li>黒田塾の実績・料金・特徴まとめ</li>\s*</ul></section>')
 
 
@@ -146,11 +165,18 @@ def plan() -> dict[Path, list[tuple[str, str]]]:
         items = [(f"/koukou-juken/{KOUKOU[(i + d) % n][0]}/", KOUKOU[(i + d) % n][1]) for d in (1, 2, 3)]
         add(f"koukou-juken/{slug}", "koukou", block("koukou", "高校受験のほかの悩み別ページ", items))
     for slug, _t in KYOTSU:
-        items = [(f"/kyotsu/{s}/", t) for s, t in KYOTSU if s != slug]
+        items = [(f"/kyotsu/{s}/", t) for s, t in KYOTSU if s != slug] + [("/tools/kyotsu-jikan-planner/", "共通テスト時間配分プランナー（無料）")]
         add(f"kyotsu/{slug}", "kyotsu", block("kyotsu", "共通テスト直前期にあわせて読むページ", items))
-    for slug, _t in JUKU:
-        items = [(f"/juku/{s}/", t) for s, t in JUKU if s != slug][:5] + [("/pricing/", "黒田塾の料金・プラン")]
+    m = len(JUKU)
+    for i, (slug, _t) in enumerate(JUKU):
+        items = [(f"/juku/{JUKU[(i + d) % m][0]}/", JUKU[(i + d) % m][1]) for d in range(1, 6)] + [("/pricing/", "黒田塾の料金・プラン")]
         add(f"juku/{slug}", "juku", block("juku", "塾の比較と相談の関連ページ", items))
+    for heading, members in UNIV:
+        for slug, _t in members:
+            items = [(f"/specialty/{s2}/", t2) for s2, t2 in members if s2 != slug]
+            add(f"specialty/{slug}", "near", block("near", heading, items))
+    for rel, mark, heading, items in EXTRA:
+        add(rel, mark, block(mark, heading, items))
     return jobs
 
 

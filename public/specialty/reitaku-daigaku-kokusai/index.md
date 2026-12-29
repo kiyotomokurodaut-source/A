@@ -68,3 +68,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [麗澤大学の総合入試対策ページへ戻る](https://kurodaschool.jp/specialty/reitaku-daigaku/)
 - [全国大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
 - [塾の切り替え・併用 診断チェックツール（無料）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+
+## 埼玉・千葉の大学の学部ページ
+
+- [城西大学 現代政策学部](https://kurodaschool.jp/specialty/josai-daigaku-gendai-seisaku/)
+- [城西大学 経済学部](https://kurodaschool.jp/specialty/josai-daigaku-keizai/)
+- [麗澤大学 外国語学部](https://kurodaschool.jp/specialty/reitaku-daigaku-gaikokugo/)
