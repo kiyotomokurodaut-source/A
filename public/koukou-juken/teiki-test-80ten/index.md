@@ -48,3 +48,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [公立・私立の併願戦略](https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/)
 - [手軽に始められるオンライン塾の条件](https://kurodaschool.jp/juku/tegaru-juku-online/)
 - [なんとなく塾に入りたい人が失敗しない選び方](https://kurodaschool.jp/juku/nantonaku-juku-erabikata/)
+
+## 高校受験のほかの悩み別ページ
+
+- [不登校からの高校受験](https://kurodaschool.jp/koukou-juken/futoko-koukou-juken/)
+- [高専受験の対策と勉強法](https://kurodaschool.jp/koukou-juken/kosen-juken-taisaku/)
+- [中3秋・冬からの高校受験ロードマップ](https://kurodaschool.jp/koukou-juken/koukou-juken-taiki-chuu/)

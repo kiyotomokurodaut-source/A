@@ -49,3 +49,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト「情報I」対策まとめ](https://kurodaschool.jp/kyotsu/joho/)
 - [共通テストで時間が足りない原因と科目別対策](https://kurodaschool.jp/study-guides/kyotsu-jikan-tarinai/)
 - [共通テスト持ち物チェックリスト](https://kurodaschool.jp/kyotsu/mochimono-checklist/)
+
+## 共通テスト直前期にあわせて読むページ
+
+- [共通テスト2027 年末年始の過ごし方と直前計画](https://kurodaschool.jp/kyotsu/2027-nenmatsu-nenshi-plan/)
+- [共通テスト2027 直前3日間の最終確認リスト](https://kurodaschool.jp/kyotsu/2027-chokuzen-3days-check/)
+- [共通テスト2027 当日の休み時間・切り替え術](https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/)
+- [共通テスト追試験の条件と申請手順](https://kurodaschool.jp/kyotsu/tsuishi-jouken-tetsuzuki/)
+- [共通テスト2027 自己採点後から2次試験の挽回法](https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/)
+- [共通テスト理科基礎を1か月で仕上げる勉強法](https://kurodaschool.jp/kyotsu/rikakiso-1kagetsu-kansei/)

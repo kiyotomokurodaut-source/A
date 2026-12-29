@@ -48,3 +48,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [公立・私立の併願戦略](https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/)
 - [手軽に始められるオンライン塾の条件](https://kurodaschool.jp/juku/tegaru-juku-online/)
 - [なんとなく塾に入りたい人が失敗しない選び方](https://kurodaschool.jp/juku/nantonaku-juku-erabikata/)
+
+## 大阪府の高校受験の全体像
+
+- [大阪府の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-osaka/)
+- [京都府の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-kyoto/)
+- [兵庫県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hyogo/)

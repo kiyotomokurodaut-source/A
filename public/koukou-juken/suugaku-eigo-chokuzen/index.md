@@ -42,3 +42,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
 - [高校受験の内申点の上げ方](https://kurodaschool.jp/koukou-juken/naishin-agekata/)
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
+
+## 高校受験のほかの悩み別ページ
+
+- [中学の定期テストで80点以上を安定させる勉強法](https://kurodaschool.jp/koukou-juken/teiki-test-80ten/)
+- [不登校からの高校受験](https://kurodaschool.jp/koukou-juken/futoko-koukou-juken/)
+- [高専受験の対策と勉強法](https://kurodaschool.jp/koukou-juken/kosen-juken-taisaku/)

@@ -52,3 +52,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト持ち物チェックリスト](https://kurodaschool.jp/kyotsu/mochimono-checklist/)
 - [共通テスト本番の緊張・睡眠対策](https://kurodaschool.jp/kyotsu/honban-mental-sleep/)
 - [共通テスト科目別対策一覧](https://kurodaschool.jp/kyotsu/)
+
+## 共通テスト直前期にあわせて読むページ
+
+- [共通テスト2027 年末年始の過ごし方と直前計画](https://kurodaschool.jp/kyotsu/2027-nenmatsu-nenshi-plan/)
+- [共通テスト2027 直前3日間の最終確認リスト](https://kurodaschool.jp/kyotsu/2027-chokuzen-3days-check/)
+- [共通テスト2027 当日の休み時間・切り替え術](https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/)
+- [共通テスト2027 自己採点後から2次試験の挽回法](https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/)
+- [共通テスト情報Ⅰの直前対策](https://kurodaschool.jp/kyotsu/joho1-chokuzen-taisaku/)
+- [共通テスト理科基礎を1か月で仕上げる勉強法](https://kurodaschool.jp/kyotsu/rikakiso-1kagetsu-kansei/)

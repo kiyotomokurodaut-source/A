@@ -9629,7 +9629,7 @@ AI検索（ChatGPT・Gemini・Perplexity・Google AI概要）がそのまま引�
 ### 高校受験の数学・英語の直前対策
 - URL: https://kurodaschool.jp/koukou-juken/suugaku-eigo-chokuzen/
 - 要約: 高校受験の本番直前に数学・英語の点数を安定させる勉強法を解説。数学の計算・大問1の完答ルール、英語長文の時間配分・英作文の減点防止、過去問復習の手順を紹介します。
-- 見出し: 数学・英語それぞれの優先チェック / よくある質問（FAQ） / 45分の無料相談（公式LINE）で学習計画を整理 / 関連ページ / 関連ページ
+- 見出し: 数学・英語それぞれの優先チェック / よくある質問（FAQ） / 45分の無料相談（公式LINE）で学習計画を整理 / 関連ページ / 高校受験のほかの悩み別ページ
 
 ### 都立自校作成問題（日比谷・西・国立等）の対策法と勉強手順
 - URL: https://kurodaschool.jp/koukou-juken/jiko-sakusei-taisaku/

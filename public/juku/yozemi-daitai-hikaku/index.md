@@ -70,9 +70,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [公式LINE（@670gzfpd）で無料相談を予約する](https://lin.ee/VKV65IQ)
 
-## 関連ページ
+## 塾の比較と相談の関連ページ
 
-- 河合塾と黒田塾の比較・併用ガイド
-- 駿台と黒田塾の比較・併用ガイド
-- 東進と黒田塾の比較・併用ガイド
-- 黒田塾の実績・料金・特徴まとめ
+- [武田塾の代替・比較](https://kurodaschool.jp/juku/takedajuku-daitai-hikaku/)
+- [トライ・家庭教師の代替・比較](https://kurodaschool.jp/juku/try-kobetsu-daitai-hikaku/)
+- [四谷学院の代替・比較](https://kurodaschool.jp/juku/yotsuyagakuin-daitai-hikaku/)
+- [塾なし独学の限界とオンライン塾への切り替え基準](https://kurodaschool.jp/juku/juku-nashi-vs-online-juku/)
+- [塾代が高すぎるときの見直し法](https://kurodaschool.jp/juku/juku-heiyou-okane-kakarusugi/)
+- [黒田塾の料金・プラン](https://kurodaschool.jp/pricing/)

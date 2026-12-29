@@ -86,3 +86,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 学力検査の傾斜配点・学校独自問題・特色検査の有無
 - 外部検定（英検等）の活用・加点や推薦選抜の条件
 - 出願期間・志願変更期間・検査日・合格発表日のスケジュール
+
+## 大阪府独自の入試と、近くの都道府県の高校受験
+
+入試の仕組みは都道府県ごとに違います。通学できる範囲の県や、隣の県の制度も確かめるときにどうぞ。
+
+- [大阪府公立高校入試のC問題の攻略](https://kurodaschool.jp/koukou-juken/osaka-c-mondai/)
+- [京都府の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-kyoto/)
+- [兵庫県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hyogo/)
+- [奈良県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-nara/)
+- [和歌山県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-wakayama/)

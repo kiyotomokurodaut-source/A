@@ -62,3 +62,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 自己採点後の出願戦略や2次試験の優先順位整理を、代表・黒田清友が1対1で伴走します。小中高生の無料相談は保護者様ご同席必須／大学二次試験の専門理科は対象外です。
 
 [公式LINE（@670gzfpd）で無料相談を予約する](https://lin.ee/VKV65IQ)
+
+## 共通テスト直前期にあわせて読むページ
+
+- [共通テスト2027 年末年始の過ごし方と直前計画](https://kurodaschool.jp/kyotsu/2027-nenmatsu-nenshi-plan/)
+- [共通テスト2027 当日の休み時間・切り替え術](https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/)
+- [共通テスト追試験の条件と申請手順](https://kurodaschool.jp/kyotsu/tsuishi-jouken-tetsuzuki/)
+- [共通テスト2027 自己採点後から2次試験の挽回法](https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/)
+- [共通テスト情報Ⅰの直前対策](https://kurodaschool.jp/kyotsu/joho1-chokuzen-taisaku/)
+- [共通テスト理科基礎を1か月で仕上げる勉強法](https://kurodaschool.jp/kyotsu/rikakiso-1kagetsu-kansei/)

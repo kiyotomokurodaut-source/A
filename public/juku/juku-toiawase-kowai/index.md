@@ -56,3 +56,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [地方・近くに塾がない場合の選び方](https://kurodaschool.jp/juku/chiho-juku-nai/)
 - [全国47都道府県の高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
 - [料金・プラン一覧（入塾金0円）](https://kurodaschool.jp/pricing/)
+
+## 塾の比較と相談の関連ページ
+
+- [武田塾の代替・比較](https://kurodaschool.jp/juku/takedajuku-daitai-hikaku/)
+- [トライ・家庭教師の代替・比較](https://kurodaschool.jp/juku/try-kobetsu-daitai-hikaku/)
+- [四谷学院の代替・比較](https://kurodaschool.jp/juku/yotsuyagakuin-daitai-hikaku/)
+- [代々木ゼミナールの代替・比較](https://kurodaschool.jp/juku/yozemi-daitai-hikaku/)
+- [塾なし独学の限界とオンライン塾への切り替え基準](https://kurodaschool.jp/juku/juku-nashi-vs-online-juku/)
+- [黒田塾の料金・プラン](https://kurodaschool.jp/pricing/)

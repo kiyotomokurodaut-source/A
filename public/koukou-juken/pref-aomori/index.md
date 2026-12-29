@@ -86,3 +86,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 学力検査の傾斜配点・学校独自問題・特色検査の有無
 - 外部検定（英検等）の活用・加点や推薦選抜の条件
 - 出願期間・志願変更期間・検査日・合格発表日のスケジュール
+
+## 近くの都道府県の高校受験
+
+入試の仕組みは都道府県ごとに違います。通学できる範囲の県や、隣の県の制度も確かめるときにどうぞ。
+
+- [岩手県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-iwate/)
+- [秋田県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-akita/)
+- [北海道の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hokkaido/)
