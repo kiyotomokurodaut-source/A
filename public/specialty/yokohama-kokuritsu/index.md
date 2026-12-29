@@ -441,6 +441,8 @@ LINEで無料相談・登録1分
 
 保護者様だけのご相談もできます（無料・45分・オンライン。お子さまの面談は保護者様の同席が必須です）。 [LINEで無料相談する](https://lin.ee/VKV65IQ) ／ [保護者の方への案内を読む](https://kurodaschool.jp/for-parents/)
 
+二次試験の直前期は、 [横浜国立大学二次試験の残り1か月の進め方](https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/)も確かめてください。
+
 ## 横浜国立大学対策についてよくある質問
 
 横浜国立大学の2027年度・一般選抜は、どんな募集人員と日程ですか？

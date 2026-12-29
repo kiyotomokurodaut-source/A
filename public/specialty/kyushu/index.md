@@ -338,6 +338,8 @@ LINEで無料相談・登録1分
 
 保護者様だけのご相談もできます（無料・45分・オンライン。お子さまの面談は保護者様の同席が必須です）。 [LINEで無料相談する](https://lin.ee/VKV65IQ) ／ [保護者の方への案内を読む](https://kurodaschool.jp/for-parents/)
 
+二次試験の直前期は、 [九州大学二次試験の残り1か月の進め方](https://kurodaschool.jp/study-guides/kyudai-niji-1kagetsu/)も確かめてください。
+
 ## 九州大学対策についてよくある質問
 
 九州大学の2027年度・前期日程は、どんな募集人員と配点ですか？

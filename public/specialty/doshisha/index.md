@@ -256,7 +256,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **「英語の基準点を安定して超えられるか不安」「今出川と京田辺で学部を迷っている」**という段階でも構いません。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)（相談だけでも歓迎です。無理な勧誘はしません。原則24時間以内に返信します。大手より、親身に寄り添う個人塾として、志望校の配点と今の答案を並べて一緒に整理します。）
 
-出典： [同志社大学 学部入試情報サイト](https://gakubunyushi.doshisha.ac.jp/)／ [河合塾Kei-Netのボーダーラインをもとにした学部別偏差値の整理](https://onikanri.singeki.com/doshisha-charts/)／ [スタディサプリ進路「同志社大学」（2026年度納入金）](http://shingakunet.com/gakko/SC000472/?gad_campaignid=21133102442&vos=evzsadp0001x20870855_cpn_21126215469)。学費・偏差値は年度により変わります。
+出典： [同志社大学 学部入試情報サイト](https://gakubunyushi.doshisha.ac.jp/)／ [河合塾Kei-Netのボーダーラインをもとにした学部別偏差値の整理](https://onikanri.singeki.com/doshisha-charts/)／ [スタディサプリ進路「同志社大学」（2026年度納入金）](https://shingakunet.com/gakko/SC000472/)。学費・偏差値は年度により変わります。
 
 ## 同志社大学の入試分析：合格最低点の見方（2026年度）
 
