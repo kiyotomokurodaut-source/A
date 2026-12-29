@@ -72,3 +72,21 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 黒田塾では関西学院大学の政治・経済の添削や個別指導に対応していますか？
 
 はい。東大教育学部卒の代表・黒田清友が、学習計画から個別指導・記述答案の添削（単発1答案3,000円〜／月額コース）まで一貫担当します（なお、大学二次試験の理科は対象外です）。
+
+## 関西学院大学の学部別ページ
+
+関西学院大学の政治・経済は、学部と入試方式によって配点や試験時間、出題の形が変わります。志望学部のページと学生募集要項で条件を確かめてから、このページの手順を当てはめてください。
+
+- [関西学院大学の入試対策（大学トップ）](https://kurodaschool.jp/specialty/kwansei-gakuin/)
+- [関西学院大学文学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-bungaku/)
+- [関西学院大学法学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-hogaku/)
+- [関西学院大学建築学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-kenchiku/)
+- [関西学院大学工学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-ko/)
+- [関西学院大学国際学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-kokusai/)
+- [関西学院大学教育学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-kyoiku/)
+- [関西学院大学人間福祉学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-ningen-fukushi/)
+- [関西学院大学理学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-rigaku/)
+- [関西学院大学生命環境学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-seimei-kankyo/)
+- [関西学院大学社会学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-shakai/)
+- [関西学院大学神学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-shingaku/)
+- [関西学院大学総合政策学部の対策](https://kurodaschool.jp/specialty/kwansei-gakuin-sogo-seisaku/)

@@ -14,6 +14,7 @@ SP = PUB / "specialty"
 SUB = {"eigo": "英語", "sugaku": "数学", "kokugo": "国語", "nihonshi": "日本史", "sekaishi": "世界史",
        "chiri": "地理", "seikei": "政治・経済", "kobun": "古文", "shoronbun": "小論文"}
 SKIP_PREFIX = ("waseda", "keio", "sodai", "sokei", "kyutei", "march", "kankandoritsu", "seisei-meigaku", "nitto", "sankin")
+ALIAS = {"kwansei": "kwansei-gakuin"}
 MARK_S, MARK_E = "<!-- d144:faculty -->", "<!-- /d144:faculty -->"
 TAIL = re.compile(rf"-({'|'.join(SUB)}|suisen|juku|online-juku|taisaku)$")
 
@@ -36,7 +37,7 @@ def plan():
         if not m or s.startswith(SKIP_PREFIX):
             continue
         p, subj = m.group(1), SUB[m.group(2)]
-        hub = next((h for h in (p + "-daigaku", p) if h in have), None)
+        hub = next((h for h in (p + "-daigaku", p, ALIAS.get(p, "")) if h in have), None)
         if not hub:
             continue
         nm = re.match(r"^(.+?大学)", title(hub))
@@ -45,7 +46,7 @@ def plan():
         univ = nm.group(1)
         facs, seen = [], set()
         for x in slugs:
-            if x == s or not x.startswith(hub + "-") or TAIL.search(x):
+            if x == s or not (x.startswith(hub + "-") or x.startswith(p + "-")) or TAIL.search(x):
                 continue
             t = short(title(x))
             fm = re.match(rf"^{re.escape(univ)}\s*([^（(｜\s]+?(?:学部|学類|学域|学院))", t)
