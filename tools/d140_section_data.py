@@ -1576,3 +1576,43 @@ PAGES["koukou-juken/pref-aichi"] = _pref_sched("愛知県", [
     ("合格発表", "3月8日（月）10時〜（Web出願システムで発表）"),
 ], "https://www.pref.aichi.jp/uploaded/attachment/640066.pdf", "愛知県教育委員会",
    "マークシート方式の解答に慣れておくため、過去問は解答用紙の形式まで本番に近づけて練習します。")
+
+PAGES["koukou-juken/pref-fukuoka"] = _pref_sched("福岡県", [
+    ("推薦入学者選抜の学力検査等", "2月2日（火）・3日（水）（検査の方法は選抜・学校で異なる）"),
+    ("一般入学者選抜の学力検査", "3月9日（火）"),
+    ("合格発表（推薦・一般とも）", "3月18日（木）午前9時"),
+], "https://www.pref.fukuoka.lg.jp/site/kyouiku/kennittei.html", "福岡県教育委員会",
+   "推薦の合格発表も一般と同じ3月18日のため、推薦を受ける場合も、一般入試の学力検査に向けた準備を続けておきます。")
+
+PAGES["koukou-juken/pref-kagoshima"] = _pref_sched("鹿児島県", [
+    ("推薦入学者選抜", "2月2日（火）（面接・作文等）"),
+    ("一般入学者選抜の学力検査", "3月3日（水）国語・理科・英語、3月4日（木）社会・数学"),
+    ("第一次入学者選抜の合格者発表", "3月12日（金）"),
+], "https://www.pref.kagoshima.jp/ba05/kyoiku-bunka/school/koukou/nyushi/r4/r9nittei.html", "鹿児島県教育委員会",
+   "学力検査は2日間で科目が分かれるため、過去問も同じ組み合わせ・同じ順番で解いて、当日の流れに慣れておきます。")
+
+PAGES["koukou-juken/pref-miyagi"] = _pref_sched("宮城県", [
+    ("第一次募集の学力検査等", "3月3日（水）"),
+    ("追試験", "3月9日（火）"),
+    ("合格発表", "3月15日（月）"),
+], "https://www.pref.miyagi.jp/soshiki/kyou-kikaku/happyou251224-2.html", "宮城県教育委員会",
+   "出願期間などの細かい日程は、教育委員会の発表資料の別紙と、中学校からの案内で確かめてください。")
+
+PAGES["koukou-juken/pref-hiroshima"] = _pref_sched("広島県", [
+    ("一次選抜の出願登録期間（併設型高校を除く）", "1月21日（木）〜2月2日（火）"),
+    ("一次選抜の検査日（併設型高校を除く）", "2月24日（水）〜26日（金）（26日は予備日）"),
+    ("一次選抜の合格発表（併設型高校を除く）", "3月8日（月）"),
+], "https://www.pref.hiroshima.lg.jp/site/kyouiku/clip91-6.html", "広島県教育委員会",
+   "県立広島・県立三次・福山市立福山の併設型高校は日程が早い（検査は2月3日・4日）ため、受ける場合は別の日程で計画します。")
+
+PAGES["koukou-juken/pref-ibaraki"] = _pref_sched("茨城県", [
+    ("一般入学者選抜の学力検査", "2月25日（木）"),
+    ("合格発表", "3月11日（木）9時（第1希望校・第2希望校とも同日）"),
+], "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2026/07/R9_HS_leaflet.pdf", "茨城県教育委員会",
+   "第2希望校を書くかどうかで受け方が変わるため、出願前に中学校の先生と相談して決めます。")
+
+PAGES["koukou-juken/pref-shizuoka"] = _pref_sched("静岡県", [
+    ("一般選抜の学力検査等", "3月3日（水）・4日（木）"),
+    ("一般選抜の合格者発表", "3月12日（金）正午以降（Web出願システムで確認）"),
+], "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/082/226/r9anatahe2_1-11.pdf", "静岡県教育委員会",
+   "学力検査は3月上旬のため、私立高校の入試が終わったあとの時期を、公立の過去問の仕上げに使えます。")
