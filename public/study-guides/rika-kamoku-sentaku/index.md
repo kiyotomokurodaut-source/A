@@ -97,10 +97,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [理科基礎の選び方](https://kurodaschool.jp/study-guides/rika-kiso-erabikata/)（）
-- [英文法ポラリス vs ネクステージ](https://kurodaschool.jp/study-guides/polaris-vs-nextstage/)（）
-- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)（）
-- [オープンキャンパスの使い方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)（）
+- [理科基礎の選び方](https://kurodaschool.jp/study-guides/rika-kiso-erabikata/)
+- [英文法ポラリス vs ネクステージ](https://kurodaschool.jp/study-guides/polaris-vs-nextstage/)
+- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)
+- [オープンキャンパスの使い方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)
 
 ## この記事の著者
 

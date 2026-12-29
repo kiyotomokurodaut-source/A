@@ -105,10 +105,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)（）
-- [社会人の勉強時間の作り方](https://kurodaschool.jp/study-guides/shakaijin-benkyo-jikan/)（）
-- [志望校をやめとけと言われたら](https://kurodaschool.jp/study-guides/shiboko-yametoke/)（）
-- [成成明学の受験対策](https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/)（）
+- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)
+- [社会人の勉強時間の作り方](https://kurodaschool.jp/study-guides/shakaijin-benkyo-jikan/)
+- [志望校をやめとけと言われたら](https://kurodaschool.jp/study-guides/shiboko-yametoke/)
+- [成成明学の受験対策](https://kurodaschool.jp/study-guides/seiseimeigaku-exam-guide/)
 
 ## この記事の著者
 

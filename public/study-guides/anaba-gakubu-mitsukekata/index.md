@@ -132,10 +132,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [勉強場所の選び方](https://kurodaschool.jp/study-guides/benkyo-basho-erabi/)（）
-- [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)（）
-- [勉強法が分からないときの始め方](https://kurodaschool.jp/study-guides/benkyoho-wakaranai/)（）
-- [夜間学部・夜間主コースの入試の選び方](https://kurodaschool.jp/study-guides/yakan-gakubu-nyushi-erabikata/)（）
+- [勉強場所の選び方](https://kurodaschool.jp/study-guides/benkyo-basho-erabi/)
+- [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)
+- [勉強法が分からないときの始め方](https://kurodaschool.jp/study-guides/benkyoho-wakaranai/)
+- [夜間学部・夜間主コースの入試の選び方](https://kurodaschool.jp/study-guides/yakan-gakubu-nyushi-erabikata/)
 
 ## この記事の著者
 

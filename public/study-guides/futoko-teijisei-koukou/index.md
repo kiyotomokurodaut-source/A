@@ -113,10 +113,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)（）
-- [不登校の出席扱い制度](https://kurodaschool.jp/study-guides/futoko-shusseki-atsukai/)（）
-- [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)（）
-- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)（）
+- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)
+- [不登校の出席扱い制度](https://kurodaschool.jp/study-guides/futoko-shusseki-atsukai/)
+- [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
 
 ## この記事の著者
 

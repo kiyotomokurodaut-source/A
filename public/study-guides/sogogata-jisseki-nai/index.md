@@ -153,10 +153,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)（）
-- [私立大学は何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)（）
-- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)（）
-- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)（）
+- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)
+- [私立大学は何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)
+- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)
+- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)
 
 ## 関連する学習ガイド
 

@@ -148,10 +148,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
-- [素点の読み方](https://kurodaschool.jp/study-guides/soten-yomikata/)（）
-- [推薦入試の書類の書き方と注意点](https://kurodaschool.jp/study-guides/suisen-shorui-kakikata/)（）
-- [早慶の目標得点の置き方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
+- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)
+- [素点の読み方](https://kurodaschool.jp/study-guides/soten-yomikata/)
+- [推薦入試の書類の書き方と注意点](https://kurodaschool.jp/study-guides/suisen-shorui-kakikata/)
+- [早慶の目標得点の置き方](https://kurodaschool.jp/study-guides/sokei-passing-score/)
 
 ## 関連する学習ガイド
 

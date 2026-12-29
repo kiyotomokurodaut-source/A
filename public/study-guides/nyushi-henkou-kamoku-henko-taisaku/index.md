@@ -132,10 +132,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [オープンキャンパスの使い方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)（）
-- [入試の配点変更の読み方と対策配分](https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/)（）
-- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)（）
-- [大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/)（）
+- [オープンキャンパスの使い方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)
+- [入試の配点変更の読み方と対策配分](https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/)
+- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)
+- [大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/)
 
 ## この記事の著者
 

@@ -104,10 +104,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)（）
-- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)（）
-- [テスト前日・一夜漬けの現実的な乗り切り方と次回への立て直し術](https://kurodaschool.jp/study-guides/ichiyazuke-test-zenjitsu/)（）
-- [合格後・入学前の勉強](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)（）
+- [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)
+- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)
+- [テスト前日・一夜漬けの現実的な乗り切り方と次回への立て直し術](https://kurodaschool.jp/study-guides/ichiyazuke-test-zenjitsu/)
+- [合格後・入学前の勉強](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)
 
 ## この記事の著者
 

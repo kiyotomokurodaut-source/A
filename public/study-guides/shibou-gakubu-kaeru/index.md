@@ -64,6 +64,22 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学別の専門対策](https://kurodaschool.jp/specialty/)
 - [大学受験の塾の選び方](https://kurodaschool.jp/daigaku-juken/)
 
+## 学部を比べるときに作る比較表
+
+候補の学部が二つ以上あるときは、同じ項目で並べると判断しやすくなります。次の表を、志望学部と候補学部について埋めてみてください。
+
+*学部を比べる項目の例*
+
+| 項目 | 確かめること |
+| --- | --- |
+| 配点 | 得意科目と苦手科目の配点が、それぞれ何点か |
+| 形式 | 記述・小論文・面接の有無と、自分が練習できているか |
+| 過去問の得点 | 同じ年度の過去問を解いたとき、合格最低点との差がどれだけか |
+| 学びの内容 | 授業や研究の分野が、自分が4年間続けたい内容か |
+| 試験日 | ほかの受験校の日程と重ならないか |
+
+表を埋めると、得点の面では有利でも学びの面で迷う、といった違いが見えてきます。その迷いを家族や先生と話すときも、表があると何について迷っているかを伝えやすくなります。配点と日程は、必ずその年の募集要項で確かめてください。
+
 ## 黒田塾の進め方と料金
 
 黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。
@@ -100,10 +116,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [志望校変更はいつまで可能か](https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/)（）
-- [志望校をやめとけと言われたら](https://kurodaschool.jp/study-guides/shiboko-yametoke/)（）
-- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)（）
-- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)（）
+- [志望校変更はいつまで可能か](https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/)
+- [志望校をやめとけと言われたら](https://kurodaschool.jp/study-guides/shiboko-yametoke/)
+- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)
+- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)
 
 ## この記事の著者
 

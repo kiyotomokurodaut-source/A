@@ -106,10 +106,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
-- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
-- [理科基礎の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-rika-kiso/)（）
-- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
+- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)
+- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)
+- [理科基礎の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-rika-kiso/)
+- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)
 
 ## この記事の著者
 

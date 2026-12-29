@@ -132,10 +132,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大学受験が間に合わないときの優先順位](https://kurodaschool.jp/study-guides/juken-maniawanai-yuusenjun/)（）
-- [医学部受験対策の総整理](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)（）
-- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)（）
-- [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)（）
+- [大学受験が間に合わないときの優先順位](https://kurodaschool.jp/study-guides/juken-maniawanai-yuusenjun/)
+- [医学部受験対策の総整理](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)
+- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)
+- [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)
 
 ## この記事の著者
 

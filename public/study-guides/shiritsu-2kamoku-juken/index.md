@@ -141,10 +141,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [私立大学は何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)（）
-- [志望校変更はいつまで可能か](https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/)（）
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
-- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)（）
+- [私立大学は何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)
+- [志望校変更はいつまで可能か](https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/)
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
+- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)
 
 ## この記事の著者
 

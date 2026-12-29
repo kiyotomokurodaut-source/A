@@ -114,10 +114,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [勉強場所の選び方](https://kurodaschool.jp/study-guides/benkyo-basho-erabi/)（）
-- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)（）
-- [勉強のスランプから抜け出す方法](https://kurodaschool.jp/study-guides/benkyo-slump-dakkyaku/)（）
-- [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)（）
+- [勉強場所の選び方](https://kurodaschool.jp/study-guides/benkyo-basho-erabi/)
+- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)
+- [勉強のスランプから抜け出す方法](https://kurodaschool.jp/study-guides/benkyo-slump-dakkyaku/)
+- [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)
 
 ## この記事の著者
 

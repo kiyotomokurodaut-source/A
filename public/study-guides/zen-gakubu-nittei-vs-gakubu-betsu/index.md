@@ -150,10 +150,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)（）
-- [夜間学部・夜間主コースの入試の選び方](https://kurodaschool.jp/study-guides/yakan-gakubu-nyushi-erabikata/)（）
-- [勉強場所の選び方](https://kurodaschool.jp/study-guides/benkyo-basho-erabi/)（）
-- [早稲田大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/waseda-nyushi-henkoten-kakunin/)（）
+- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)
+- [夜間学部・夜間主コースの入試の選び方](https://kurodaschool.jp/study-guides/yakan-gakubu-nyushi-erabikata/)
+- [勉強場所の選び方](https://kurodaschool.jp/study-guides/benkyo-basho-erabi/)
+- [早稲田大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/waseda-nyushi-henkoten-kakunin/)
 
 ## この記事の著者
 

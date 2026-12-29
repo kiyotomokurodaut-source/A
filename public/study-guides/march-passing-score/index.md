@@ -145,10 +145,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
-- [MARCH入試変更点の確認方法](https://kurodaschool.jp/study-guides/march-nyushi-henkoten-kakunin/)（）
-- [三角関数が苦手な人の戻り方](https://kurodaschool.jp/study-guides/math-sankaku-kansu/)（）
-- [社会の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-shakai/)（）
+- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
+- [MARCH入試変更点の確認方法](https://kurodaschool.jp/study-guides/march-nyushi-henkoten-kakunin/)
+- [三角関数が苦手な人の戻り方](https://kurodaschool.jp/study-guides/math-sankaku-kansu/)
+- [社会の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-shakai/)
 
 ## 関連する学習ガイド
 

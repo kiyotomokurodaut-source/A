@@ -124,10 +124,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [滑り止めなしの受験](https://kurodaschool.jp/study-guides/suberidome-nashi/)（）
-- [素点は換算・調整と分けて読む](https://kurodaschool.jp/study-guides/soten-yomikata/)（）
-- [調査書では何が見られるか](https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/)（）
-- [早慶の目標得点の置き方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
+- [滑り止めなしの受験](https://kurodaschool.jp/study-guides/suberidome-nashi/)
+- [素点は換算・調整と分けて読む](https://kurodaschool.jp/study-guides/soten-yomikata/)
+- [調査書では何が見られるか](https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/)
+- [早慶の目標得点の置き方](https://kurodaschool.jp/study-guides/sokei-passing-score/)
 
 ## この記事の著者
 

@@ -3796,3 +3796,5 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - d133（2026-12-29 JST、第6便）: 型のページの残り12本（青学・立教・関大・関学・立命館の数学、青学・中央・法政・関大・関学・立教・立命館の政経）に練習の節と大学ページへのリンクを加筆。12/28の型のページ42本すべてに独自の節が入った。d133は計83本。関大の60分の記載元は /specialty/kansai/ に直した。
 - 2026-12-29 JST メモ: 早慶など学部×科目ページ（Step系が12/28に作成、12/29も「AI検索向け」の節を追加中）は他の作業が進行中のため、d133の加筆対象から外した。
 - d135（2026-12-29 JST）: JSON-LD の Course の courseMode ["オンライン"] を Google が受け付ける ["Online"] に置き換え（1,444ページ、本文・日付は不変。tools/d135_course_mode.py）。同じ値を書き込む add_course_schema_r24.py・r397i_generate.py・s94_schema.py の定数も "Online" に変更し、再実行で戻らないようにした。
+- 2026-12-29 16:20 UTC 計測（Yahoo!、ログアウト）: 「明治大学 日本史 対策」は上位10件に kurodaschool.jp なし（上位は塾ブログ・知恵袋・学部別の対策記事）。「site:kurodaschool.jp 大学 対策」は約2,460件ヒットし、/specialty/zenkoku-gakubu/・/nijishiken/・/online-juku/ が上位。索引には入っている。
+- d134 修正（2026-12-29 JST）: d134で入れた関連ガイド欄に、共通テーマのない組み合わせで空の括弧「（）」が出ていた93ページを直した（d134_related_fill.py が空の括弧を外すように変更）。d131第7便: heijitsu-2jikan-keikaku・shibou-gakubu-kaeru・shiboko-yametoke・gokaku-ari-ronin の4本に節を加筆（d131は計64本。「次に試すこと」の節の前にも差し込めるようにした）。

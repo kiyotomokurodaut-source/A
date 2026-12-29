@@ -150,10 +150,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [慶應商 A方式とB方式どちらが有利か](https://kurodaschool.jp/study-guides/keio-sho-a-vs-b/)（）
-- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)（）
-- [国公立大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/kokuritsu-nyushi-henkoten-kakunin/)（）
-- [大学受験が間に合わないときの優先順位](https://kurodaschool.jp/study-guides/juken-maniawanai-yuusenjun/)（）
+- [慶應商 A方式とB方式どちらが有利か](https://kurodaschool.jp/study-guides/keio-sho-a-vs-b/)
+- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)
+- [国公立大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/kokuritsu-nyushi-henkoten-kakunin/)
+- [大学受験が間に合わないときの優先順位](https://kurodaschool.jp/study-guides/juken-maniawanai-yuusenjun/)
 
 ## 関連する学習ガイド
 

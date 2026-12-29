@@ -153,10 +153,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [早慶の目標得点の置き方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
-- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)（）
-- [素点の読み方](https://kurodaschool.jp/study-guides/soten-yomikata/)（）
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
+- [早慶の目標得点の置き方](https://kurodaschool.jp/study-guides/sokei-passing-score/)
+- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)
+- [素点の読み方](https://kurodaschool.jp/study-guides/soten-yomikata/)
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
 
 ## 関連する学習ガイド
 

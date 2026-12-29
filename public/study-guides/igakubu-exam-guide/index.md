@@ -159,10 +159,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [受験勉強は1日何時間やればよいか](https://kurodaschool.jp/study-guides/juken-benkyo-1nichi-nanjikan/)（）
-- [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)（）
-- [大学受験が間に合わないときの優先順位](https://kurodaschool.jp/study-guides/juken-maniawanai-yuusenjun/)（）
-- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)（）
+- [受験勉強は1日何時間やればよいか](https://kurodaschool.jp/study-guides/juken-benkyo-1nichi-nanjikan/)
+- [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)
+- [大学受験が間に合わないときの優先順位](https://kurodaschool.jp/study-guides/juken-maniawanai-yuusenjun/)
+- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)
 
 ## 関連する学習ガイド
 

@@ -168,10 +168,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/)（）
-- [地方から二次試験を受けに行く準備](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)（）
-- [入試の配点変更の読み方と対策配分](https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/)（）
-- [何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/)（）
+- [大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/)
+- [地方から二次試験を受けに行く準備](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)
+- [入試の配点変更の読み方と対策配分](https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/)
+- [何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/)
 
 ## 関連する学習ガイド
 

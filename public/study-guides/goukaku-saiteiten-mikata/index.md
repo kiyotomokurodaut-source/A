@@ -145,10 +145,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)（）
-- [合格後・入学前の勉強](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)（）
-- [医学部受験対策の総整理](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)（）
-- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)（）
+- [志望校で親子が対立したとき](https://kurodaschool.jp/study-guides/hogosha-shibouko-oya-ko/)
+- [合格後・入学前の勉強](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)
+- [医学部受験対策の総整理](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)
+- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)
 
 ## この記事の著者
 

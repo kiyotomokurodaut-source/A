@@ -28,6 +28,7 @@ TODAY_JA = "2026年12月29日"
 FAQ = re.compile(r'<section[^>]*>\s*<h2[^>]*>よくある質問（FAQ）</h2>')
 FLOW = re.compile(r'<section[^>]*>\s*<h2[^>]*>黒田塾の進め方と料金</h2>')
 FAQ2 = re.compile(r'<section id="faq">\s*<h2[^>]*>よくある質問</h2>')
+NEXT = re.compile(r'<section[^>]*>\s*<h2[^>]*>次に試すこと</h2>')
 
 
 def mark(slug: str) -> tuple[str, str]:
@@ -55,7 +56,7 @@ def apply(slug: str, body: str, raw: str) -> str:
         if cur and cur.group(0) == block:
             return raw
         return bump(raw[:cur.start()] + block + raw[cur.end():])
-    m = FAQ.search(raw) or FLOW.search(raw) or FAQ2.search(raw)
+    m = FAQ.search(raw) or FLOW.search(raw) or FAQ2.search(raw) or NEXT.search(raw)
     if not m:
         print(f"  （FAQの位置なし）{slug}")
         return raw

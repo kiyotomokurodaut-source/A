@@ -141,10 +141,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [通信制高校のレポートの進め方](https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/)（）
-- [スマホの時間を減らす方法](https://kurodaschool.jp/study-guides/sumaho-jikan-herasu/)（）
-- [通信制高校のスクーリング](https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/)（）
-- [推薦入試の書類の書き方と注意点](https://kurodaschool.jp/study-guides/suisen-shorui-kakikata/)（）
+- [通信制高校のレポートの進め方](https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/)
+- [スマホの時間を減らす方法](https://kurodaschool.jp/study-guides/sumaho-jikan-herasu/)
+- [通信制高校のスクーリング](https://kurodaschool.jp/study-guides/tsushinsei-screening-junbi/)
+- [推薦入試の書類の書き方と注意点](https://kurodaschool.jp/study-guides/suisen-shorui-kakikata/)
 
 ## この記事の著者
 

@@ -277,10 +277,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)（）
-- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)（）
-- [合格後・入学前の勉強](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)（）
-- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)（）
+- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)
+- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)
+- [合格後・入学前の勉強](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
 
 ## 学費と塾費用を、1枚の表に並べる。
 

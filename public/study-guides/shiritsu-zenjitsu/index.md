@@ -111,10 +111,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [スマホ依存で勉強できないときの対策](https://kurodaschool.jp/study-guides/smartphone-izon-benkyo/)（）
-- [私立の何割は配点に換算して判断する](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)（）
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
-- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)（）
+- [スマホ依存で勉強できないときの対策](https://kurodaschool.jp/study-guides/smartphone-izon-benkyo/)
+- [私立の何割は配点に換算して判断する](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
+- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)
 
 ## この記事の著者
 

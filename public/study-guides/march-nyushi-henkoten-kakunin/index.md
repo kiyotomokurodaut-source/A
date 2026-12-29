@@ -141,10 +141,10 @@ MARCH5大学で変更点は共通ですか？
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [MARCHの目標得点の置き方](https://kurodaschool.jp/study-guides/march-passing-score/)（）
-- [社会の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-shakai/)（）
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
-- [理科基礎の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-rika-kiso/)（）
+- [MARCHの目標得点の置き方](https://kurodaschool.jp/study-guides/march-passing-score/)
+- [社会の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-shakai/)
+- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
+- [理科基礎の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-rika-kiso/)
 
 ## この記事の著者
 

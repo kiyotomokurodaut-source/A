@@ -116,10 +116,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [調査書では何が見られるか](https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/)（）
-- [滑り止めは何校受けるか](https://kurodaschool.jp/study-guides/suberidome-nankou/)（）
-- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
-- [素点は換算・調整と分けて読む](https://kurodaschool.jp/study-guides/soten-yomikata/)（）
+- [調査書では何が見られるか](https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/)
+- [滑り止めは何校受けるか](https://kurodaschool.jp/study-guides/suberidome-nankou/)
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)
+- [素点は換算・調整と分けて読む](https://kurodaschool.jp/study-guides/soten-yomikata/)
 
 ## この記事の著者
 

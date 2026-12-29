@@ -132,10 +132,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [入試の科目変更への対策の切り替え方](https://kurodaschool.jp/study-guides/nyushi-henkou-kamoku-henko-taisaku/)（）
-- [大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/)（）
-- [オープンキャンパスの使い方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)（）
-- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)（）
+- [入試の科目変更への対策の切り替え方](https://kurodaschool.jp/study-guides/nyushi-henkou-kamoku-henko-taisaku/)
+- [大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/)
+- [オープンキャンパスの使い方](https://kurodaschool.jp/study-guides/opencampus-tsukaikata/)
+- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)
 
 ## この記事の著者
 

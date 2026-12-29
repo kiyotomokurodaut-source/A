@@ -97,10 +97,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [総合型選抜](https://kurodaschool.jp/study-guides/sogogata-yametoke/)（）
-- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)（）
-- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)（）
-- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)（）
+- [総合型選抜](https://kurodaschool.jp/study-guides/sogogata-yametoke/)
+- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)
+- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)
+- [総合型選抜で活動実績がないときの戦い方](https://kurodaschool.jp/study-guides/sogogata-jisseki-nai/)
 
 ## この記事の著者
 

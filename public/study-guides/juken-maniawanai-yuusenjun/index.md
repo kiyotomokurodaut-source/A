@@ -150,10 +150,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)（）
-- [受験勉強は1日何時間やればよいか](https://kurodaschool.jp/study-guides/juken-benkyo-1nichi-nanjikan/)（）
-- [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)（）
-- [医学部受験対策の総整理](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)（）
+- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)
+- [受験勉強は1日何時間やればよいか](https://kurodaschool.jp/study-guides/juken-benkyo-1nichi-nanjikan/)
+- [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)
+- [医学部受験対策の総整理](https://kurodaschool.jp/study-guides/igakubu-exam-guide/)
 
 ## この記事の著者
 

@@ -135,10 +135,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [MARCH入試変更点の確認方法](https://kurodaschool.jp/study-guides/march-nyushi-henkoten-kakunin/)（）
-- [理科基礎の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-rika-kiso/)（）
-- [MARCHの目標得点の置き方](https://kurodaschool.jp/study-guides/march-passing-score/)（）
-- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)（）
+- [MARCH入試変更点の確認方法](https://kurodaschool.jp/study-guides/march-nyushi-henkoten-kakunin/)
+- [理科基礎の学び直し](https://kurodaschool.jp/study-guides/manabinaoshi-rika-kiso/)
+- [MARCHの目標得点の置き方](https://kurodaschool.jp/study-guides/march-passing-score/)
+- [旧帝大の足切り（二段階選抜）の仕組みと確認手順](https://kurodaschool.jp/study-guides/kyutei-ashikiri/)
 
 ## この記事の著者
 

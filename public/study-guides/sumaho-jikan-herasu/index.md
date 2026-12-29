@@ -123,10 +123,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [得意科目重視方式の仕組み](https://kurodaschool.jp/study-guides/tokui-kamoku-jushi-nyushi/)（）
-- [推薦入試の書類の書き方と注意点](https://kurodaschool.jp/study-guides/suisen-shorui-kakikata/)（）
-- [通信制高校のレポートの進め方](https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/)（）
-- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
+- [得意科目重視方式の仕組み](https://kurodaschool.jp/study-guides/tokui-kamoku-jushi-nyushi/)
+- [推薦入試の書類の書き方と注意点](https://kurodaschool.jp/study-guides/suisen-shorui-kakikata/)
+- [通信制高校のレポートの進め方](https://kurodaschool.jp/study-guides/tsushinsei-report-susumekata/)
+- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)
 
 ## この記事の著者
 

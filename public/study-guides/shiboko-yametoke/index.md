@@ -56,6 +56,18 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [早稲田大学を志望して親が反対したとき](https://kurodaschool.jp/specialty/waseda-hantai/)
 - [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)
 
+## 言われた相手と話すときの進め方
+
+「やめとけ」と言った相手とは、対立したまま終わるより、数字を一緒に見る場を作るほうが前に進みます。話す前に、次の三つを用意しておきます。
+
+1. **志望学部の配点表**：どの科目が何点かを、募集要項から書き出しておきます。
+2. **直近の模試や過去問の得点**：科目ごとの得点と、合格最低点との差を並べておきます。
+3. **残りの期間でやることの一覧**：差がある科目について、何をどの順番で進めるかを書いておきます。
+
+話すときは、相手がどの理由で心配しているのかを先に聞きます。学力の距離なら得点の差を、時期なら残りの期間の計画を、費用なら受験と進学にかかる総額を見せます。相手の心配に合った数字を出すと、話が感情のぶつかり合いになりにくくなります。
+
+話し合いのあとは、次の模試や過去問の結果を確かめる日を決めておきます。その日にもう一度数字を見て、続けるか変えるかを決め直すと、お互いに納得しやすくなります。
+
 ## 黒田塾の進め方と料金
 
 黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。
@@ -92,10 +104,10 @@ E判定なら変えるべきですか？
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [志望学部を変えるか](https://kurodaschool.jp/study-guides/shibou-gakubu-kaeru/)（）
-- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)（）
-- [志望校変更はいつまで可能か](https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/)（）
-- [社会人の独学が続かない理由](https://kurodaschool.jp/study-guides/shakaijin-dokugaku-tsuzukanai/)（）
+- [志望学部を変えるか](https://kurodaschool.jp/study-guides/shibou-gakubu-kaeru/)
+- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)
+- [志望校変更はいつまで可能か](https://kurodaschool.jp/study-guides/shiboukou-henkou-itsumade/)
+- [社会人の独学が続かない理由](https://kurodaschool.jp/study-guides/shakaijin-dokugaku-tsuzukanai/)
 
 ## この記事の著者
 

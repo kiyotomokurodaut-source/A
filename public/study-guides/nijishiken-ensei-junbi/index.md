@@ -142,10 +142,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)（）
-- [何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/)（）
-- [大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/)（）
-- [三角関数が苦手な人の戻り方](https://kurodaschool.jp/study-guides/math-sankaku-kansu/)（）
+- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)
+- [何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/)
+- [大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/nyushi-henkoten-kakunin-houhou/)
+- [三角関数が苦手な人の戻り方](https://kurodaschool.jp/study-guides/math-sankaku-kansu/)
 
 ## 関連する学習ガイド
 

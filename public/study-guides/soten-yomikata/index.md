@@ -116,10 +116,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
-- [早慶の目標得点の置き方](https://kurodaschool.jp/study-guides/sokei-passing-score/)（）
-- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
-- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)（）
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)
+- [早慶の目標得点の置き方](https://kurodaschool.jp/study-guides/sokei-passing-score/)
+- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)
+- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)
 
 ## この記事の著者
 

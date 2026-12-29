@@ -110,10 +110,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [推薦準備の記録の残し方](https://kurodaschool.jp/study-guides/suisen-kiroku-nokoshikata/)（）
-- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
-- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)（）
-- [調査書では何が見られるか](https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/)（）
+- [推薦準備の記録の残し方](https://kurodaschool.jp/study-guides/suisen-kiroku-nokoshikata/)
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)
+- [指定校推薦の校内選考](https://kurodaschool.jp/study-guides/suisen-kounai-senkou/)
+- [調査書では何が見られるか](https://kurodaschool.jp/study-guides/suisen-chosasho-mirareru/)
 
 ## この記事の著者
 

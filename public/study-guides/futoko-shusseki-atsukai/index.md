@@ -121,10 +121,10 @@ IT等を活用した自宅学習が出席扱いの対象になりうるという
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [定時制高校という選択肢](https://kurodaschool.jp/study-guides/futoko-teijisei-koukou/)（）
-- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)（）
-- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)（）
-- [高校を中退したら大学受験はどうなる](https://kurodaschool.jp/study-guides/futoko-koukou-chutai/)（）
+- [定時制高校という選択肢](https://kurodaschool.jp/study-guides/futoko-teijisei-koukou/)
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
+- [学部再編・学科統合時の入試の確認点](https://kurodaschool.jp/study-guides/gakubu-saiben-nyushi-kakunin/)
+- [高校を中退したら大学受験はどうなる](https://kurodaschool.jp/study-guides/futoko-koukou-chutai/)
 
 ## この記事の著者
 

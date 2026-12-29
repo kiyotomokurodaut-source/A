@@ -145,10 +145,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [直前期に捨てる問題の決め方](https://kurodaschool.jp/study-guides/chokuzen-suteru-mondai/)（）
-- [勉強法が分からないときの始め方](https://kurodaschool.jp/study-guides/benkyoho-wakaranai/)（）
-- [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)（）
-- [勉強場所の選び方](https://kurodaschool.jp/study-guides/benkyo-basho-erabi/)（）
+- [直前期に捨てる問題の決め方](https://kurodaschool.jp/study-guides/chokuzen-suteru-mondai/)
+- [勉強法が分からないときの始め方](https://kurodaschool.jp/study-guides/benkyoho-wakaranai/)
+- [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)
+- [勉強場所の選び方](https://kurodaschool.jp/study-guides/benkyo-basho-erabi/)
 
 ## 関連する学習ガイド
 

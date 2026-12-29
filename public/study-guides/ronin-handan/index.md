@@ -110,10 +110,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [大学受験の参考書の選び方と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)（）
-- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)（）
-- [参考書は何冊やるべき？1科目ごとの適正冊数と順番](https://kurodaschool.jp/study-guides/sankosho-nansatsu-erabikata/)（）
-- [理科基礎の選び方](https://kurodaschool.jp/study-guides/rika-kiso-erabikata/)（）
+- [大学受験の参考書の選び方と問題集の進め方](https://kurodaschool.jp/study-guides/sankosho-mondaisyu-susumekata/)
+- [浪人生の勉強時間は何時間？1日の時間割の例と崩れない組み方](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)
+- [参考書は何冊やるべき？1科目ごとの適正冊数と順番](https://kurodaschool.jp/study-guides/sankosho-nansatsu-erabikata/)
+- [理科基礎の選び方](https://kurodaschool.jp/study-guides/rika-kiso-erabikata/)
 
 ## この記事の著者
 

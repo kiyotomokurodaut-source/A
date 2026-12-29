@@ -135,10 +135,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)（）
-- [直前期に捨てる問題の決め方](https://kurodaschool.jp/study-guides/chokuzen-suteru-mondai/)（）
-- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)（）
-- [文理選択の決め方](https://kurodaschool.jp/study-guides/bunri-sentaku/)（）
+- [不登校の高校生の勉強](https://kurodaschool.jp/study-guides/futoko-koukosei-benkyo/)
+- [直前期に捨てる問題の決め方](https://kurodaschool.jp/study-guides/chokuzen-suteru-mondai/)
+- [不登校のオンライン授業](https://kurodaschool.jp/study-guides/futoko-online-text-jugyo/)
+- [文理選択の決め方](https://kurodaschool.jp/study-guides/bunri-sentaku/)
 
 ## この記事の著者
 

@@ -140,10 +140,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)（）
-- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)（）
-- [私立大学は何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)（）
-- [社会人の勉強時間の作り方](https://kurodaschool.jp/study-guides/shakaijin-benkyo-jikan/)（）
+- [私立大学2科目受験の向き不向き](https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/)
+- [社会人の大学受験](https://kurodaschool.jp/study-guides/shakaijin-nyushi/)
+- [私立大学は何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/shiritsu-naniwari-goukaku-kangaekata/)
+- [社会人の勉強時間の作り方](https://kurodaschool.jp/study-guides/shakaijin-benkyo-jikan/)
 
 ## この記事の著者
 

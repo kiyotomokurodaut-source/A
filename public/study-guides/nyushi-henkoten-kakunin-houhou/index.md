@@ -141,10 +141,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [入試の配点変更の読み方と対策配分](https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/)（）
-- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)（）
-- [入試の科目変更への対策の切り替え方](https://kurodaschool.jp/study-guides/nyushi-henkou-kamoku-henko-taisaku/)（）
-- [地方から二次試験を受けに行く準備](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)（）
+- [入試の配点変更の読み方と対策配分](https://kurodaschool.jp/study-guides/nyushi-henkou-haiten-henko-yomikata/)
+- [日東駒専の受験対策](https://kurodaschool.jp/study-guides/nittokomasen-exam-guide/)
+- [入試の科目変更への対策の切り替え方](https://kurodaschool.jp/study-guides/nyushi-henkou-kamoku-henko-taisaku/)
+- [地方から二次試験を受けに行く準備](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)
 
 ## この記事の著者
 

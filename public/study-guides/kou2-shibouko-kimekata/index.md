@@ -105,10 +105,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [高3の秋から推薦・総合型の準備は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-suisen-junbi/)（）
-- [国公立大学入試変更点](https://kurodaschool.jp/study-guides/kokuritsu-nyushi-henkoten-kakunin/)（）
-- [高3の春は夏の演習の土台を最終確認する](https://kurodaschool.jp/study-guides/kou3-haru-benkyo/)（）
-- [地方国公立大学の選び方](https://kurodaschool.jp/study-guides/kokkouritsu-chihou-erabikata/)（）
+- [高3の秋から推薦・総合型の準備は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-suisen-junbi/)
+- [国公立大学入試変更点](https://kurodaschool.jp/study-guides/kokuritsu-nyushi-henkoten-kakunin/)
+- [高3の春は夏の演習の土台を最終確認する](https://kurodaschool.jp/study-guides/kou3-haru-benkyo/)
+- [地方国公立大学の選び方](https://kurodaschool.jp/study-guides/kokkouritsu-chihou-erabikata/)
 
 ## この記事の著者
 

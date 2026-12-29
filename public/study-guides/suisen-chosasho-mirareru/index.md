@@ -97,10 +97,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
-- [滑り止めなしの受験](https://kurodaschool.jp/study-guides/suberidome-nashi/)（）
-- [推薦で合格した後に一般の勉強を続けるか](https://kurodaschool.jp/study-guides/suisen-gokaku-go/)（）
-- [滑り止めは何校受けるか](https://kurodaschool.jp/study-guides/suberidome-nankou/)（）
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)
+- [滑り止めなしの受験](https://kurodaschool.jp/study-guides/suberidome-nashi/)
+- [推薦で合格した後に一般の勉強を続けるか](https://kurodaschool.jp/study-guides/suisen-gokaku-go/)
+- [滑り止めは何校受けるか](https://kurodaschool.jp/study-guides/suberidome-nankou/)
 
 ## この記事の著者
 

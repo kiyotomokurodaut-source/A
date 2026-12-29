@@ -68,6 +68,21 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [浪人の学習計画](https://kurodaschool.jp/study-guides/gap-year-study-plan/)
 - [浪人の勉強時間](https://kurodaschool.jp/study-guides/ronin-benkyo-jikan/)
 
+## 判断の期限までの数日の使い方
+
+合格発表から入学手続の期限までは、数日しかないこともあります。限られた日数の中で、次の順番で進めると判断がまとまりやすくなります。
+
+*期限までの進め方の一例*
+
+| 段階 | やること |
+| --- | --- |
+| 発表の当日 | 入学手続の期限と金額を確かめ、家族と共有する |
+| 翌日 | 第一志望の得点開示の方法を確かめ、自己採点や模試から科目ごとの差を書き出す |
+| 2〜3日目 | 浪人する場合の1年の進め方と費用、進学する場合の学びと進路を並べる |
+| 期限の前日まで | 家族と数字を見ながら決める。迷いが残るなら、入学金を払って選択肢を残すかを決める |
+
+得点開示の時期は大学によって違い、手続の期限に間に合わないこともあります。その場合は、自己採点や模試の結果から見込みを立てて判断します。期限と開示の時期は、それぞれの大学の案内で確かめてください。
+
 ## 黒田塾の進め方と料金
 
 黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。
@@ -112,10 +127,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [合格後・入学前の勉強](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)（）
-- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)（）
-- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)（）
-- [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)（）
+- [合格後・入学前の勉強](https://kurodaschool.jp/study-guides/gokaku-go-nyugaku-mae/)
+- [ゲームと勉強の両立](https://kurodaschool.jp/study-guides/game-benkyo-ryoritsu/)
+- [合格最低点の見方](https://kurodaschool.jp/study-guides/goukaku-saiteiten-mikata/)
+- [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)
 
 ## この記事の著者
 

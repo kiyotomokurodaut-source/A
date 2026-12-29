@@ -122,10 +122,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [勉強法が分からないときの始め方](https://kurodaschool.jp/study-guides/benkyoho-wakaranai/)（）
-- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)（）
-- [文理選択の決め方](https://kurodaschool.jp/study-guides/bunri-sentaku/)（）
-- [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)（）
+- [勉強法が分からないときの始め方](https://kurodaschool.jp/study-guides/benkyoho-wakaranai/)
+- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)
+- [文理選択の決め方](https://kurodaschool.jp/study-guides/bunri-sentaku/)
+- [全学部日程と学部別日程どちらが受かりやすいか](https://kurodaschool.jp/study-guides/zen-gakubu-nittei-vs-gakubu-betsu/)
 
 ## この記事の著者
 

@@ -21,6 +21,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import related_links_r31 as R  # noqa: E402
 from d131_guides_enrich import bump  # noqa: E402
 
+EMPTY = '<span class="r31-theme">（）</span>'
 BLOCK = re.compile(re.escape(R.START) + r"(.*?)" + re.escape(R.END), re.S)
 
 
@@ -38,13 +39,20 @@ def main() -> int:
     changed = 0
     for url in sorted(idx):
         info = idx[url]
+        if EMPTY in info["raw"]:
+            # 共通の科目・テーマがない組み合わせで空の括弧が出るため、括弧ごと外す
+            new = info["raw"].replace(EMPTY, "")
+            changed += 1
+            if not a.check:
+                info["path"].write_text(new, encoding="utf-8")
+            continue
         if not short(info["raw"]):
             continue
         chunk = R.block(url, idx, inbound)
         if not chunk:
             print(f"  （候補なし）{url}")
             continue
-        new = R.insert(info["raw"], chunk)
+        new = R.insert(info["raw"], chunk).replace(EMPTY, "")
         if new == info["raw"]:
             continue
         if short(new):

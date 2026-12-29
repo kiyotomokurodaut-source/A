@@ -150,10 +150,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [国公立大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/kokuritsu-nyushi-henkoten-kakunin/)（）
-- [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)（）
-- [高3の秋から推薦・総合型の準備は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-suisen-junbi/)（）
-- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)（）
+- [国公立大学入試変更点の確認方法](https://kurodaschool.jp/study-guides/kokuritsu-nyushi-henkoten-kakunin/)
+- [関関同立の受験科目と入試方式](https://kurodaschool.jp/study-guides/kankandoritsu-exam-subjects/)
+- [高3の秋から推薦・総合型の準備は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-suisen-junbi/)
+- [書き下し文の書き方](https://kurodaschool.jp/study-guides/kakikudashi/)
 
 ## この記事の著者
 

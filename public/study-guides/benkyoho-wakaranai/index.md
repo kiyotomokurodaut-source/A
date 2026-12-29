@@ -143,10 +143,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [文理選択の決め方](https://kurodaschool.jp/study-guides/bunri-sentaku/)（）
-- [勉強場所の選び方](https://kurodaschool.jp/study-guides/benkyo-basho-erabi/)（）
-- [直前期に捨てる問題の決め方](https://kurodaschool.jp/study-guides/chokuzen-suteru-mondai/)（）
-- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)（）
+- [文理選択の決め方](https://kurodaschool.jp/study-guides/bunri-sentaku/)
+- [勉強場所の選び方](https://kurodaschool.jp/study-guides/benkyo-basho-erabi/)
+- [直前期に捨てる問題の決め方](https://kurodaschool.jp/study-guides/chokuzen-suteru-mondai/)
+- [穴場学部の見つけ方と注意点](https://kurodaschool.jp/study-guides/anaba-gakubu-mitsukekata/)
 
 ## この記事の著者
 

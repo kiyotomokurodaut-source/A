@@ -139,10 +139,10 @@ LINEで無料相談・登録1分
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [素点の読み方](https://kurodaschool.jp/study-guides/soten-yomikata/)（）
-- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)（）
-- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)（）
-- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)（）
+- [素点の読み方](https://kurodaschool.jp/study-guides/soten-yomikata/)
+- [早慶受験対策の全体像](https://kurodaschool.jp/study-guides/sokei-exam-guide/)
+- [推薦で不合格になったら](https://kurodaschool.jp/study-guides/suisen-fugoukaku/)
+- [総合型選抜 プレゼンテーション対策](https://kurodaschool.jp/study-guides/sogogata-presentation/)
 
 ## 関連する学習ガイド
 

@@ -130,10 +130,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/)（）
-- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)（）
-- [地方から二次試験を受けに行く準備](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)（）
-- [MARCHの目標得点の置き方](https://kurodaschool.jp/study-guides/march-passing-score/)（）
+- [何割取れば合格かの考え方](https://kurodaschool.jp/study-guides/naniwari-toreba-gokaku/)
+- [教材カタログ](https://kurodaschool.jp/study-guides/materials-catalog/)
+- [地方から二次試験を受けに行く準備](https://kurodaschool.jp/study-guides/nijishiken-ensei-junbi/)
+- [MARCHの目標得点の置き方](https://kurodaschool.jp/study-guides/march-passing-score/)
 
 ## 関連する学習ガイド
 

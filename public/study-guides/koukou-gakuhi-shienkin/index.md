@@ -97,10 +97,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
-- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)（）
-- [後期日程を受けるか](https://kurodaschool.jp/study-guides/kouki-ukerubeki/)（）
-- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)（）
-- [高3の春は夏の演習の土台を最終確認する](https://kurodaschool.jp/study-guides/kou3-haru-benkyo/)（）
+- [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)
+- [後期日程を受けるか](https://kurodaschool.jp/study-guides/kouki-ukerubeki/)
+- [校内選考の基準と通らない時の対策](https://kurodaschool.jp/study-guides/kounai-senko/)
+- [高3の春は夏の演習の土台を最終確認する](https://kurodaschool.jp/study-guides/kou3-haru-benkyo/)
 
 ## この記事の著者
 
