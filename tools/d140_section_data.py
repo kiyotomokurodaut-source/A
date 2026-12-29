@@ -1786,3 +1786,10 @@ PAGES["koukou-juken/pref-nara"] = _pref_sched("奈良県", [
     ("一次選抜の合格者発表", "3月8日（月）午後2時（Webで本人に通知）"),
 ], "https://www.pref.nara.lg.jp/documents/25974/r9_a01_nyugakusyasenbatsu_ichijisenbatsu.pdf", "奈良県教育委員会",
    "一次選抜は2月下旬の2日間です。私立高校の入試が終わったあとの2週間ほどを、県立の過去問と学校独自検査の準備に使えるよう計画しておきます。")
+
+PAGES["koukou-juken/pref-ishikawa"] = _pref_sched("石川県", [
+    ("推薦入学の面接等", "2月8日（月）（選考結果の通知は2月12日（金）午前10時）"),
+    ("一般入学の学力検査等", "3月9日（火）国語・理科・英語、3月10日（水）社会・数学"),
+    ("合格者の発表（推薦・一般とも）", "3月17日（水）正午"),
+], "https://www.pref.ishikawa.lg.jp/kyoiku/gakkou/senbatu/documents/r9youkou.pdf", "石川県教育委員会",
+   "学力検査は1日目が国語・理科・英語、2日目が社会・数学です。本番前の練習でも、この組み合わせと順番で過去問を解いておきます。")
