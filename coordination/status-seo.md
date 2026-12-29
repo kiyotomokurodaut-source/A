@@ -3818,3 +3818,4 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - d142（2026-12-29 JST）: 質問形のH2/H3がなかった学習ガイド64本で、既存FAQの質問（summary）を h3 として読める形に（見た目はインラインstyleで据え置き、FAQ本文・構造化データは不変）。heijitsu-2jikan-keikaku はH2を1本質問形に。監査 #26 WARN 64本 → PASS、全体 PASS 74 / WARN 6 / FAIL 2。
 - d143（2026-12-29 JST）: SpeakableSpecification のなかった無料ツール7本と /data/kyotsu-heikinten/ に、WebApplication/Dataset を mainEntity に持つ WebPage ノード（speakable 付き）を追加。監査 #64 PASS、全体 PASS 75 / WARN 5 / FAIL 2。
 - d144（2026-12-29 JST）: 大学×科目ページ153本に「{大学}の学部別ページ」ブロックを追加（大学トップ＋タイトルが同じ大学名で始まる学部ページのみ、最大14本）。旧帝・早慶・MARCH等のグループページと早慶の個別ページは対象外。d141/d144 は既存ブロックをその場で置き換える方式に修正（相互の冪等性を確認）。
+- d145（2026-12-29 JST）: aio-guides-index.json の「難関国公立 二次残り1か月」カテゴリを11本→公開中の17本に同期（千葉・広島・金沢・熊本・新潟・岡山を追加、カテゴリ名も17大学に）。
