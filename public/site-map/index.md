@@ -2,10 +2,18 @@
 title: "ページ一覧｜指導案内・無料の例題と学習シート｜黒田塾"
 url: "https://kurodaschool.jp/site-map/"
 description: "黒田塾のオンライン家庭教師、中学受験、大学受験、講師紹介、学習ガイドの一覧。英語・数学の例題、学習計画・宿題管理・模試の復習シートへ進めます。"
-updated: "2026-12-21"
+updated: "2026-12-30"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # ページ一覧
+
+## 黒田塾の無料教材を探す
+
+無料教材を探している方は、まず学年・科目から選べる無料教材室へ進んでください。下記のPDF教材は、黒田塾の公開済み独自教材をまとめたものです。個別の指導・オーダーメイド教材とは別です。
+
+- [学年別・教科別の無料教材（学び直し・中高受験）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
+- [共通テスト・大学受験2027年度の無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027)
+- [大学名・科目で検索する大学別無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027)
 
 ## 指導・料金・相談
 

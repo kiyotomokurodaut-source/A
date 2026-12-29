@@ -30,6 +30,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | やらないこと | 漢詩の知識を広く集めること | 句形と手順の再現が先 |
 | 確認先 | 大学入試センターの公表資料 | 大問構成は年度で変わる |
 
+## 無料PDFで演習・復習する
+
+[理解する漢文句法帳 早慶深化版（104ページ・無料PDF）](https://kuroda-free-print-pdfs.kghf5vw5p5.chatgpt.site/pdf/dec20-books-kanbun.pdf)。黒田塾の独自教材（非公式）。句形・訓読の基礎から発展まで確認する教材。共通テスト専用模試ではない。
+
 ## 共通テスト漢文の配点と時間は？
 
 共通テスト漢文は45点・目安17分。国語200点・90分の5大問のうち最後の大問です。
@@ -178,7 +182,7 @@ LINEで無料相談・登録1分
 
 英語・数学・国語・地歴公民・共通テスト理科基礎まで、志望校の配点から逆算して1対1で対策します（大学二次試験の理科は対象外）。
 
-他教科の共通テスト対策： [共通テスト12科目一覧](https://kurodaschool.jp/kyotsu/) ／ [英語](https://kurodaschool.jp/kyotsu/eigo/) ／ [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) ／ [現代文](https://kurodaschool.jp/kyotsu/gendaibun/) ／ [古文](https://kurodaschool.jp/kyotsu/kobun/) ／ [漢文](https://kurodaschool.jp/kyotsu/kanbun/) ／ [日本史](https://kurodaschool.jp/kyotsu/nihonshi/) ／ [世界史](https://kurodaschool.jp/kyotsu/sekaishi/) ／ [地理](https://kurodaschool.jp/kyotsu/chiri/) ／ [公共・倫理](https://kurodaschool.jp/kyotsu/rinri/) ／ [公共・政治経済](https://kurodaschool.jp/kyotsu/seikei/) ／ [理科](https://kurodaschool.jp/kyotsu/rika/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [情報Ⅰ](https://kurodaschool.jp/kyotsu/joho/)
+他教科の共通テスト対策： [共通テスト科目別一覧](https://kurodaschool.jp/kyotsu/) ／ [英語](https://kurodaschool.jp/kyotsu/eigo/) ／ [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) ／ [現代文](https://kurodaschool.jp/kyotsu/gendaibun/) ／ [古文](https://kurodaschool.jp/kyotsu/kobun/) ／ [漢文](https://kurodaschool.jp/kyotsu/kanbun/) ／ [日本史](https://kurodaschool.jp/kyotsu/nihonshi/) ／ [世界史](https://kurodaschool.jp/kyotsu/sekaishi/) ／ [地理](https://kurodaschool.jp/kyotsu/chiri/) ／ [公共・倫理](https://kurodaschool.jp/kyotsu/rinri/) ／ [公共・政治経済](https://kurodaschool.jp/kyotsu/seikei/) ／ [理科](https://kurodaschool.jp/kyotsu/rika/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [情報Ⅰ](https://kurodaschool.jp/kyotsu/joho/)
 
 - [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：目標点と配点バランスを確認
 - [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：本番日から週別・日別配分を逆算

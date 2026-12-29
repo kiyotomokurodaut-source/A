@@ -232,44 +232,8 @@ def fix_hidden_faq(raw: str) -> str:
 
 
 def fix_course_price(raw: str) -> str:
-    if '"Course"' not in raw:
-        return raw
-
-    def fn(data):
-        changed = False
-        nodes = nodes_of(data)
-        for n in nodes:
-            if isinstance(n, dict) and n.get("@type") == "Course":
-                hci = n.get("hasCourseInstance")
-                if isinstance(hci, dict):
-                    off = hci.get("offers")
-                else:
-                    off = n.get("offers")
-                opts = off if isinstance(off, list) else ([off] if isinstance(off, dict) else [])
-                if not opts:
-                    n["hasCourseInstance"] = {
-                        "@type": "CourseInstance",
-                        "courseMode": "online",
-                        "offers": {
-                            "@type": "Offer",
-                            "price": 24000,
-                            "priceCurrency": "JPY",
-                            "category": "月額（税込・月4セット分）",
-                            "url": "https://kurodaschool.jp/pricing/",
-                        },
-                    }
-                    changed = True
-                    continue
-                for o in opts:
-                    if isinstance(o, dict) and not o.get("price"):
-                        o["price"] = int(o.get("lowPrice") or 24000)
-                        if not o.get("priceCurrency"):
-                            o["priceCurrency"] = "JPY"
-                        changed = True
-        return data, changed
-
-    return rewrite_jsonld(raw, fn)
-
+    # Never infer an unspecified price: the official pricing page is authoritative.
+    return raw
 
 def fix_sokei_bc(raw: str) -> str:
     if '"早慶対策のオンライン塾"' not in raw:

@@ -31,10 +31,10 @@ PRICING = PUBLIC / "pricing" / "index.html"
 # Course名 → ( @id 断片, 月4セット分の学習時間 ISO8601 )
 COURSE_EXTRA = {
     "黒田塾の継続受講（面談のみ）": ("course-interview-only", "PT2H"),
-    "黒田塾の継続受講（授業のみ（週1回））": ("course-lesson-only", "PT6H"),
-    "黒田塾の継続受講（面談＋授業（週1回））": ("course-week1", "PT8H"),
-    "黒田塾の継続受講（面談＋授業（週2回））": ("course-week2", "PT14H"),
-    "黒田塾の継続受講（面談＋授業（週3回））": ("course-week3", "PT20H"),
+    "黒田塾の継続受講（授業のみ（週1回））": ("course-lesson-only", "PT4H"),
+    "黒田塾の継続受講（面談＋授業（週1回））": ("course-week1", "PT6H"),
+    "黒田塾の継続受講（面談＋授業（週2回））": ("course-week2", "PT10H"),
+    "黒田塾の継続受講（面談＋授業（週3回））": ("course-week3", "PT14H"),
 }
 TEACHES = "大学受験（英語・数学・国語・社会・小論文・面接）と中学受験"
 PREREQ = "なし（45分の無料相談で現在地を確認してから決めます）"
@@ -63,8 +63,8 @@ def enrich_course(node: dict) -> bool:
             node[k] = v
             changed = True
     inst = node.get("hasCourseInstance")
-    if isinstance(inst, dict) and inst.get("courseWorkload") != workload:
-        inst["courseWorkload"] = workload
+    if isinstance(inst, dict) and "courseWorkload" in inst:
+        del inst["courseWorkload"]
         changed = True
     return changed
 

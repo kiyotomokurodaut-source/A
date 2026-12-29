@@ -357,4 +357,4 @@ LINEで無料相談・登録1分
 - **南山大学全学統一英語**： [問題PDF](https://drive.google.com/file/d/1ORO-68VAv_y8keupL7JtYs2TItH8WZbS/view) ／ [解答解説PDF](https://drive.google.com/file/d/1N0qJc17c5AL9UJL2oNL8Gzyw6tKU9DUP/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#nanzan-english)
 - **公立諏訪東京理科大学工学部中期数学**： [無料PDF](https://drive.google.com/file/d/17udA5y9wHRv7-zUSBw43e-fCCZjTHH4o/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#suwa-math)
 
-[大学別45教材の一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027) ／ [45分無料相談の案内](https://kurodaschool.jp/contact/)
+[大学別無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027) ／ [45分無料相談の案内](https://kurodaschool.jp/contact/)

@@ -22,79 +22,229 @@ Disallow: /*?*topic=
 
 User-agent: GPTBot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Claude-User
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: GoogleOther
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Applebot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Bingbot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 Crawl-delay: 1
 
 User-agent: CCBot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: cohere-ai
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: YouBot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Diffbot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: MistralAI-User
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: DuckAssistBot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: Bytespider
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 User-agent: AI2Bot
 Allow: /
+Disallow: /*?*print=
+Disallow: /*?*plan=
+Disallow: /*?*sheet=
+Disallow: /*?*utm_
+Disallow: /*?*source=
+Disallow: /*?*topic=
 
 Sitemap: https://kurodaschool.jp/sitemap.xml
 Sitemap: https://kurodaschool.jp/sitemap-index.xml

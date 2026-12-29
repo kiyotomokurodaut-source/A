@@ -139,7 +139,7 @@ LINEで無料相談・登録1分
 
 [LINEで無料相談する](https://lin.ee/VKV65IQ)
 
-[お問い合わせフォームはこちら](https://kurodaschool.jp/contact/)｜電話： [090-8473-2403](tel:09084732403)
+[45分無料相談の案内はこちら](https://kurodaschool.jp/contact/)｜電話： [090-8473-2403](tel:09084732403)
 
 ## あわせて確認したい対策ページ
 

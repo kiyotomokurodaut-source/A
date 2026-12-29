@@ -143,22 +143,6 @@ ORG_NODE = {
             for name, price, note in PLANS
         ],
     },
-    "openingHoursSpecification": [
-        {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-                "Monday", "Tuesday", "Wednesday", "Thursday",
-                "Friday", "Saturday", "Sunday",
-            ],
-            "opens": "00:00",
-            "closes": "23:59",
-            "description": (
-                "オンライン相談の受付（LINE・相談文・電話）。"
-                "面談と指導はビデオ通話またはテキストで、予約制。"
-                "教室・校舎は持たず、全国47都道府県から受講できる。"
-            ),
-        }
-    ],
     "areaServed": AREA_SERVED,
     "founder": {"@id": f"{SITE}/#teacher"},
     "logo": f"{SITE}/favicon.png",
@@ -170,6 +154,9 @@ ORG_NODE = {
     "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "customer support",
+        "telephone": "+81-90-8473-2403",
+        "hoursAvailable": [{'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], 'opens': '10:00', 'closes': '21:00'}, {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Saturday'], 'opens': '10:00', 'closes': '18:00'}],
+        "description": '電話受付：月〜金10:00〜21:00、土10:00〜18:00、日曜休み。公式LINEは24時間受け付け、返信は原則24時間以内。面談・指導は予約制。',
         "url": f"{SITE}/contact/",
         "availableLanguage": "ja",
         "areaServed": "JP",
