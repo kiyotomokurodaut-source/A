@@ -22,8 +22,8 @@ def main() -> int:
     for rel in PAGES:
         path = PUB / rel / "index.html"
         raw = path.read_text(encoding="utf-8")
-        if MARK in raw:
-            continue
+        raw = re.sub(re.escape(MARK) + r'<script type="application/ld\+json">.*?</script>\n', "", raw, flags=re.S) if MARK in raw else raw
+        orig = path.read_text(encoding="utf-8")
         canon = re.search(r'<link rel="canonical" href="([^"]+)"', raw).group(1)
         title = html.unescape(re.search(r"<title>([^<]+)</title>", raw).group(1)).strip()
         desc = re.search(r'<meta name="description" content="([^"]*)"', raw)
@@ -32,7 +32,7 @@ def main() -> int:
             d = json.loads(b)
             for n in (d.get("@graph", [d]) if isinstance(d, dict) else d):
                 if n.get("@type") in ("WebApplication", "Dataset"):
-                    main_id = n.get("@id") or n.get("url")
+                    main_id = n.get("@id")
         sel = ["h1", ".answer-box"] if 'class="answer-box"' in raw else ["h1", "main p"]
         node = {"@context": "https://schema.org", "@type": "WebPage", "@id": canon + "#webpage", "url": canon,
                 "name": title, "inLanguage": "ja",
@@ -44,7 +44,7 @@ def main() -> int:
             node["mainEntity"] = {"@id": main_id}
         block = MARK + '<script type="application/ld+json">' + json.dumps(node, ensure_ascii=False, separators=(",", ":")) + "</script>\n"
         new = raw.replace("</head>", block + "</head>", 1)
-        if new != raw:
+        if new != orig:
             changed += 1
             if not a.check:
                 path.write_text(new, encoding="utf-8")
