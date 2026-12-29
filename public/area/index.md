@@ -318,9 +318,9 @@ LINEで無料相談・登録1分
 - [広島県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hiroshima/)
 - [福岡県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-fukuoka/)
 
-## 都道府県別の公立高校受験対策（残り27県・全国47都道府県完備）
+## 都道府県別の公立高校受験対策（そのほかの27県）
 
-Step 82の主要20都道府県とあわせ、全国47都道府県すべての公立高校受験ガイドがそろいました。
+全国47都道府県すべての公立高校受験ガイドがあります。
 
 - [青森県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-aomori/)
 - [岩手県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-iwate/)

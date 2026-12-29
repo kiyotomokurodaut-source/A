@@ -23,6 +23,39 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 通塾時間をゼロにして部活と勉強を両立したいご家庭や、集団塾の進度が合わず個別に弱点を埋めたい中学生に最適です。大学進学まで見据えた基礎学力の定着を重視しています。
 
+## 学年ごとに、高校受験で先にやること
+
+高校受験は中3の1年だけで決まるものではありません。多くの都道府県で、内申点（調査書の評定）が中1〜中3のどこから入るかが決まっているため、学年ごとにやることが変わります。対象学年や配点の比率は都道府県の公式発表で確かめてください。
+
+*学年別の重点（一例）*
+
+| 学年 | 先にやること | あわせて読むページ |
+| --- | --- | --- |
+| 中1 | 定期テストの勉強の型と、提出物を期限内に出す習慣を作る | [定期テスト80点以上の型](https://kurodaschool.jp/koukou-juken/teiki-test-80ten/) |
+| 中2 | 英語・数学の苦手単元を残さない。内申点が入る県では評定を落とさない | [内申点の上げ方](https://kurodaschool.jp/koukou-juken/naishin-agekata/) |
+| 中3の春〜夏 | 中1・中2の総復習と、模試で今の位置を知る | [新中3の春休みの総復習](https://kurodaschool.jp/study-guides/koukou-shin-chu3-haruyasumi/) |
+| 中3の秋〜冬 | 志望校と併願校を決め、過去問で形式に慣れる | [高校受験の過去問の使い方](https://kurodaschool.jp/study-guides/koukou-kakomon-tsukaikata/) |
+
+中3の1年の流れは [中3の1年（受験学年）の進め方](https://kurodaschool.jp/study-guides/koukou-chu3-nenkan-nagare/)にまとめています。
+
+## 内申点と当日の点数は、両方を見て計画する
+
+公立高校の入試では、内申点と当日の学力検査の点数を合わせて合否を決める県が多く、その比率は都道府県や高校によって違います。内申点の比重が大きい県では定期テストと提出物、当日点の比重が大きい県や独自問題のある高校では入試問題の演習に、時間を多く回します。
+
+- **まず確かめること**：住んでいる都道府県の選抜方法（内申点の対象学年と、当日点との比率）。都道府県別のページで、確認先と考え方をまとめています。
+- **独自問題・特色検査がある場合**： [都立自校作成問題](https://kurodaschool.jp/koukou-juken/jiko-sakusei-taisaku/)、 [大阪府のC問題](https://kurodaschool.jp/koukou-juken/osaka-c-mondai/)、 [神奈川県の特色検査](https://kurodaschool.jp/koukou-juken/kanagawa-tokushoku-kensa/)、 [埼玉県の学校選択問題](https://kurodaschool.jp/koukou-juken/saitama-gakkou-sentaku/)のように、通常の問題とは別の対策が要ります。
+- **私立との併願**：日程と手続きの期限を先に並べてから受け方を決めます。 [公立・私立の併願戦略](https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/)と [出願手続きの進め方](https://kurodaschool.jp/study-guides/koukou-shutsugan-tetsuzuki/)をあわせて確かめてください。
+
+## 黒田塾での1か月の進め方
+
+黒田塾の面談＋授業のプランでは、面談（1回30分）と授業（1回60分）を1セットとして、月4セットで進めます（面談のみ・授業のみのプランもあります）。代表の黒田清友が、計画と授業の両方を担当します。
+
+1. **面談**：定期テストの日程、提出物、模試の結果を見て、その週にやることを決めます。
+2. **授業**：英語・数学を中心に、間違えた問題の解き直しと、入試の形式に合わせた演習を行います。高校受験の理科は全範囲に対応します。
+3. **宿題の確認**：次の面談で、宿題のどこでつまずいたかを確かめ、計画を直します。
+
+保護者の方は [高校受験での保護者の役割](https://kurodaschool.jp/study-guides/parents-chu3-haru/)、費用の見通しは [高等学校等就学支援金と3年間の学費](https://kurodaschool.jp/study-guides/koukou-gakuhi-shienkin/)も参考にしてください。
+
 ## 黒田塾の指導形態と料金
 
 標準はオンライン個別指導（全国47都道府県対応・教室なし）。東京都内での対面・出講も応相談です。継続プランは面談のみ20,000円／授業のみ週1回40,000円／面談＋授業 週1回55,000円・週2回90,000円・週3回120,000円（すべて税込・月4セット分）。
@@ -49,7 +82,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [保護者向け受験サポートチェックリスト](https://kurodaschool.jp/for-parents/juken-support-checklist/)
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
 
-## 都道府県別の公立高校受験対策（主要20都道府県）
+## 都道府県別の公立高校受験対策（北海道から福岡まで20都道府県）
 
 お住まいの地域の入試制度・内申点の考え方・通塾ゼロのオンライン個別指導の活用法をまとめました。
 
@@ -74,9 +107,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [広島県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hiroshima/)
 - [福岡県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-fukuoka/)
 
-## 都道府県別の公立高校受験対策（残り27県・全国47都道府県完備）
+## 都道府県別の公立高校受験対策（そのほかの27県）
 
-Step 82の主要20都道府県とあわせ、全国47都道府県すべての公立高校受験ガイドがそろいました。
+上の20都道府県とあわせて、全国47都道府県すべての公立高校受験ガイドがあります。
 
 - [青森県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-aomori/)
 - [岩手県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-iwate/)
