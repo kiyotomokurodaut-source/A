@@ -1793,3 +1793,17 @@ PAGES["koukou-juken/pref-ishikawa"] = _pref_sched("石川県", [
     ("合格者の発表（推薦・一般とも）", "3月17日（水）正午"),
 ], "https://www.pref.ishikawa.lg.jp/kyoiku/gakkou/senbatu/documents/r9youkou.pdf", "石川県教育委員会",
    "学力検査は1日目が国語・理科・英語、2日目が社会・数学です。本番前の練習でも、この組み合わせと順番で過去問を解いておきます。")
+
+PAGES["koukou-juken/pref-yamanashi"] = _pref_sched("山梨県", [
+    ("前期募集の検査", "1月28日（木）・29日（金）"),
+    ("後期募集の学力検査等", "3月3日（水）・4日（木）"),
+    ("入学許可予定者の発表（前期・後期とも）", "3月11日（木）"),
+], "https://www.pref.yamanashi.jp/documents/84777/r9kihonziko.pdf", "山梨県教育委員会",
+   "前期募集の結果は後期募集と同じ3月11日に発表されます。前期を受けたあとも、3月の学力検査に向けた勉強は止めずに続けます。")
+
+PAGES["koukou-juken/pref-iwate"] = _pref_sched("岩手県", [
+    ("一次募集（一般入試・特色入試）の本検査", "3月4日（木）・5日（金）"),
+    ("追検査", "3月10日（水）・11日（木）"),
+    ("合格者発表", "3月15日（月）"),
+], "https://www.pref.iwate.jp/kyouikubunka/kyouiku/gakkou/senbatsu/1086539.html", "岩手県教育委員会",
+   "本検査は3月上旬の2日間です。私立高校の入試が終わったあとの時期を、県立の過去問を2日続けて解く練習に使えます。")
