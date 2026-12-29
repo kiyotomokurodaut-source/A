@@ -86,6 +86,61 @@ def body() -> str:
 """ + ME + "\n"
 
 
+FAQ_MS, FAQ_ME = "<!-- d150:faq -->", "<!-- /d150:faq -->"
+FAQ_Q = "2027年度の公立高校入試の学力検査はいつですか？"
+
+
+def faq_answer() -> str:
+    import re
+    firsts = []
+    for slug, name, test, ann in ROWS:
+        m = re.match(r"(\d{1,2})月(\d{1,2})日（(.)）", test)
+        firsts.append(((int(m.group(1)), int(m.group(2))), m.group(0), name))
+    lo = min(f[0] for f in firsts)
+    hi = max(f[0] for f in firsts)
+    lo_names = "・".join(f[2] for f in firsts if f[0] == lo)
+    hi_names = "・".join(f[2] for f in firsts if f[0] == hi)
+    lo_d = next(f[1] for f in firsts if f[0] == lo)
+    hi_d = next(f[1] for f in firsts if f[0] == hi)
+    return (f"都道府県によって違います。2026年12月29日に各教育委員会の発表で確かめた{len(ROWS)}都道府県では、"
+            f"一般選抜などの学力検査が最も早く始まるのは{lo_names}の{lo_d}、最も遅く始まるのは{hi_names}の{hi_d}です。"
+            f"都道府県別の学力検査日と合格発表日は、このページの日程一覧にまとめています。")
+
+
+def add_faq(raw: str) -> str:
+    import json
+    import re
+    ans = faq_answer()
+    item = (FAQ_MS + f'<div class="faq-item"><h3>Q. {FAQ_Q}</h3><p>{ans}</p></div>' + FAQ_ME)
+    if FAQ_MS in raw:
+        i, j = raw.index(FAQ_MS), raw.index(FAQ_ME) + len(FAQ_ME)
+        raw = raw[:i] + item + raw[j:]
+    else:
+        h = raw.index("<h2>よくある質問（FAQ）</h2>")
+        end = raw.index("</section>", h)
+        raw = raw[:end] + "\n" + item + raw[end:]
+
+    def fix_ld(m: re.Match) -> str:
+        js = m.group(1)
+        d = json.loads(js)
+        seps = next((sp for sp in ((",", ":"), (", ", ": ")) if json.dumps(d, ensure_ascii=False, separators=sp) == js), None)
+        if seps is None:
+            return m.group(0)
+        changed = False
+        for n in d.get("@graph", [d]) if isinstance(d, dict) else []:
+            if isinstance(n, dict) and n.get("@type") == "FAQPage":
+                q = {"@type": "Question", "name": FAQ_Q, "acceptedAnswer": {"@type": "Answer", "text": ans}}
+                ents = [e for e in n["mainEntity"] if e.get("name") != FAQ_Q]
+                ents.append(q)
+                n["mainEntity"] = ents
+                changed = True
+        if not changed:
+            return m.group(0)
+        return m.group(0).replace(js, json.dumps(d, ensure_ascii=False, separators=seps))
+
+    return re.sub(r'<script type="application/ld\+json">(.*?)</script>', fix_ld, raw, flags=re.S)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
@@ -101,6 +156,9 @@ def main() -> int:
         new = raw.replace(ANCHOR, b + ANCHOR, 1)
     else:
         raise SystemExit("d150: 差し込み位置が見つからない")
+    new = add_faq(new)
+    if FAQ_Q not in new.split("</head>")[0]:
+        raise SystemExit("d150: FAQの構造化データに追加できなかった")
     changed = int(new != raw)
     if changed and not a.check:
         path.write_text(new, encoding="utf-8")
