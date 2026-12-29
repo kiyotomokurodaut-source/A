@@ -1,0 +1,331 @@
+{
+  "name": "黒田塾 学部別対策ページ一覧（地方国公立・中堅私立）",
+  "updated": "2026-12-29",
+  "count": 54,
+  "pages": [
+    {
+      "university": "愛知大学",
+      "faculty": "法学部",
+      "title": "愛知大学法学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/aichi-daigaku-hougaku/"
+    },
+    {
+      "university": "愛知大学",
+      "faculty": "経済学部",
+      "title": "愛知大学経済学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/aichi-daigaku-keizai/"
+    },
+    {
+      "university": "愛知大学",
+      "faculty": "文学部",
+      "title": "愛知大学文学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/aichi-daigaku-bungaku/"
+    },
+    {
+      "university": "神奈川大学",
+      "faculty": "法学部",
+      "title": "神奈川大学法学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kanagawa-daigaku-hougaku/"
+    },
+    {
+      "university": "神奈川大学",
+      "faculty": "経済学部",
+      "title": "神奈川大学経済学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kanagawa-daigaku-keizai/"
+    },
+    {
+      "university": "神奈川大学",
+      "faculty": "外国語学部",
+      "title": "神奈川大学外国語学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kanagawa-daigaku-gaikokugo/"
+    },
+    {
+      "university": "神田外語大学",
+      "faculty": "外国語学部",
+      "title": "神田外語大学外国語学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kanda-gaigo-daigaku-gaikokugo/"
+    },
+    {
+      "university": "神田外語大学",
+      "faculty": "グローバル・リベラルアーツ学部",
+      "title": "神田外語大学グローバル・リベラルアーツ学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kanda-gaigo-daigaku-gla/"
+    },
+    {
+      "university": "東北学院大学",
+      "faculty": "文学部",
+      "title": "東北学院大学文学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/tohoku-gakuin-bungaku/"
+    },
+    {
+      "university": "東北学院大学",
+      "faculty": "経済学部",
+      "title": "東北学院大学経済学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/tohoku-gakuin-keizai/"
+    },
+    {
+      "university": "東北学院大学",
+      "faculty": "法学部",
+      "title": "東北学院大学法学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/tohoku-gakuin-hougaku/"
+    },
+    {
+      "university": "摂南大学",
+      "faculty": "法学部",
+      "title": "摂南大学法学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/setsunan-daigaku-hougaku/"
+    },
+    {
+      "university": "摂南大学",
+      "faculty": "経済学部",
+      "title": "摂南大学経済学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/setsunan-daigaku-keizai/"
+    },
+    {
+      "university": "追手門学院大学",
+      "faculty": "心理学部",
+      "title": "追手門学院大学心理学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/otemon-gakuin-daigaku-shinri/"
+    },
+    {
+      "university": "追手門学院大学",
+      "faculty": "社会学部",
+      "title": "追手門学院大学社会学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/otemon-gakuin-daigaku-shakai/"
+    },
+    {
+      "university": "神戸学院大学",
+      "faculty": "法学部",
+      "title": "神戸学院大学法学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kobe-gakuin-daigaku-hougaku/"
+    },
+    {
+      "university": "神戸学院大学",
+      "faculty": "経済学部",
+      "title": "神戸学院大学経済学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kobe-gakuin-daigaku-keizai/"
+    },
+    {
+      "university": "広島市立大学",
+      "faculty": "国際学部",
+      "title": "広島市立大学国際学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/hiroshima-shiritsu-daigaku-kokusai/"
+    },
+    {
+      "university": "山梨県立大学",
+      "faculty": "国際政策学部",
+      "title": "山梨県立大学国際政策学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/yamanashi-kenritsu-daigaku-kokusai/"
+    },
+    {
+      "university": "山梨県立大学",
+      "faculty": "人間福祉学部",
+      "title": "山梨県立大学人間福祉学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/yamanashi-kenritsu-daigaku-fukushi/"
+    },
+    {
+      "university": "熊本県立大学",
+      "faculty": "文学部",
+      "title": "熊本県立大学文学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kumamoto-kenritsu-daigaku-bungaku/"
+    },
+    {
+      "university": "熊本県立大学",
+      "faculty": "総合管理学部",
+      "title": "熊本県立大学総合管理学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kumamoto-kenritsu-daigaku-sogokanri/"
+    },
+    {
+      "university": "山口県立大学",
+      "faculty": "国際文化学部",
+      "title": "山口県立大学国際文化学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/yamaguchi-kenritsu-daigaku-kokusai/"
+    },
+    {
+      "university": "山口県立大学",
+      "faculty": "社会福祉学部",
+      "title": "山口県立大学社会福祉学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/yamaguchi-kenritsu-daigaku-fukushi/"
+    },
+    {
+      "university": "滋賀県立大学",
+      "faculty": "人間文化学部",
+      "title": "滋賀県立大学人間文化学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/shiga-kenritsu-daigaku-ningen-bunka/"
+    },
+    {
+      "university": "滋賀県立大学",
+      "faculty": "人間看護学部",
+      "title": "滋賀県立大学人間看護学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/shiga-kenritsu-daigaku-kango/"
+    },
+    {
+      "university": "岡山県立大学",
+      "faculty": "保健福祉学部",
+      "title": "岡山県立大学保健福祉学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/okayama-kenritsu-daigaku-hoken-fukushi/"
+    },
+    {
+      "university": "岡山県立大学",
+      "faculty": "デザイン学部",
+      "title": "岡山県立大学デザイン学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/okayama-kenritsu-daigaku-design/"
+    },
+    {
+      "university": "静岡文化芸術大学",
+      "faculty": "文化政策学部",
+      "title": "静岡文化芸術大学文化政策学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/shizuoka-bunka-geijutsu-daigaku-bunka-seisaku/"
+    },
+    {
+      "university": "静岡文化芸術大学",
+      "faculty": "デザイン学部",
+      "title": "静岡文化芸術大学デザイン学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/shizuoka-bunka-geijutsu-daigaku-design/"
+    },
+    {
+      "university": "島根県立大学",
+      "faculty": "国際関係学部",
+      "title": "島根県立大学国際関係学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/shimane-kenritsu-daigaku-kokusai/"
+    },
+    {
+      "university": "島根県立大学",
+      "faculty": "看護栄養学部",
+      "title": "島根県立大学看護栄養学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/shimane-kenritsu-daigaku-kango-eiyo/"
+    },
+    {
+      "university": "奈良県立大学",
+      "faculty": "地域創造学部",
+      "title": "奈良県立大学地域創造学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/nara-kenritsu-daigaku-chiiki-sozo/"
+    },
+    {
+      "university": "宮崎公立大学",
+      "faculty": "人文学部",
+      "title": "宮崎公立大学人文学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/miyazaki-koritsu-daigaku-jinbun/"
+    },
+    {
+      "university": "青森公立大学",
+      "faculty": "経営経済学部",
+      "title": "青森公立大学経営経済学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/aomori-koritsu-daigaku-keiei-keizai/"
+    },
+    {
+      "university": "福知山公立大学",
+      "faculty": "地域経営学部",
+      "title": "福知山公立大学地域経営学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/fukuchiyama-koritsu-daigaku-chiiki-keiei/"
+    },
+    {
+      "university": "神奈川県立保健福祉大学",
+      "faculty": "保健福祉学部",
+      "title": "神奈川県立保健福祉大学保健福祉学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kanagawa-kenritsu-hoken-fukushi-daigaku-hoken-fukushi/"
+    },
+    {
+      "university": "文教大学",
+      "faculty": "教育学部",
+      "title": "文教大学教育学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/bunkyo-daigaku-kyoiku/"
+    },
+    {
+      "university": "文教大学",
+      "faculty": "文学部",
+      "title": "文教大学文学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/bunkyo-daigaku-bungaku/"
+    },
+    {
+      "university": "文教大学",
+      "faculty": "国際学部",
+      "title": "文教大学国際学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/bunkyo-daigaku-kokusai/"
+    },
+    {
+      "university": "久留米大学",
+      "faculty": "文学部",
+      "title": "久留米大学文学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kurume-bungaku/"
+    },
+    {
+      "university": "久留米大学",
+      "faculty": "法学部",
+      "title": "久留米大学法学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kurume-hougaku/"
+    },
+    {
+      "university": "久留米大学",
+      "faculty": "経済学部",
+      "title": "久留米大学経済学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/kurume-keizai/"
+    },
+    {
+      "university": "松山大学",
+      "faculty": "経済学部",
+      "title": "松山大学経済学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/matsuyama-keizai/"
+    },
+    {
+      "university": "松山大学",
+      "faculty": "経営学部",
+      "title": "松山大学経営学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/matsuyama-keiei/"
+    },
+    {
+      "university": "松山大学",
+      "faculty": "法学部",
+      "title": "松山大学法学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/matsuyama-hougaku/"
+    },
+    {
+      "university": "広島修道大学",
+      "faculty": "人文学部",
+      "title": "広島修道大学人文学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/hiroshima-shudo-jinbun/"
+    },
+    {
+      "university": "広島修道大学",
+      "faculty": "法学部",
+      "title": "広島修道大学法学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/hiroshima-shudo-hougaku/"
+    },
+    {
+      "university": "広島修道大学",
+      "faculty": "経済科学部",
+      "title": "広島修道大学経済科学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/hiroshima-shudo-keizai-kagaku/"
+    },
+    {
+      "university": "愛知学院大学",
+      "faculty": "文学部",
+      "title": "愛知学院大学文学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/aichi-gakuin-bungaku/"
+    },
+    {
+      "university": "愛知学院大学",
+      "faculty": "心身科学部",
+      "title": "愛知学院大学心身科学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/aichi-gakuin-shinshin-kagaku/"
+    },
+    {
+      "university": "愛知学院大学",
+      "faculty": "法学部",
+      "title": "愛知学院大学法学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/aichi-gakuin-hougaku/"
+    },
+    {
+      "university": "拓殖大学",
+      "faculty": "商学部",
+      "title": "拓殖大学商学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/takushoku-daigaku-shogaku/"
+    },
+    {
+      "university": "拓殖大学",
+      "faculty": "政経学部",
+      "title": "拓殖大学政経学部対策｜傾向・過去問・勉強法｜黒田塾",
+      "url": "https://kurodaschool.jp/specialty/takushoku-daigaku-seikei/"
+    }
+  ]
+}
