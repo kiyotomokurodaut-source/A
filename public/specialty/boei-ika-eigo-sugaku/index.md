@@ -45,3 +45,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [愛媛大学の英語対策](https://kurodaschool.jp/specialty/ehime-eigo/)
 - [岐阜大学の英語対策](https://kurodaschool.jp/specialty/gifu-eigo/)
 - [旭川医科大学 医学部対策](https://kurodaschool.jp/specialty/asahikawa-ika-igaku/)
+
+## あわせて多い質問
+
+黒田塾では防衛医科大学校のどの科目に対応していますか？
+
+英語・数学・小論文・面接の個別指導と過去問添削に対応しています。なお、大学二次試験・私立医学部個別の理科（物理・化学・生物）は対象外です。

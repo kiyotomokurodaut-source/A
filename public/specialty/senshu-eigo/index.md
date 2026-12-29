@@ -122,7 +122,7 @@ LINEでは「専修英語について相談したいです。学年・志望校�
 
 黒田塾の独自技能別演習で、大学公式問題や通し模試ではありません。受験者による難度・所要時間の実測はありません。PDFは登録不要、無料です。
 
-関連・一次情報：[専修大学英語の教材ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#senshu-english) ／ [専修大学・入学試験要項](https://www.senshu-u.ac.jp/admission/admission_guidelines.html) ／ [2027年度一般選抜前期入学試験](https://www.senshu-u.ac.jp/admission/shikenseido/ippansenbatu/e04.html) ／ [英語外部試験の利用条件（大学公式）](https://www.senshu-u.ac.jp/admission/topics/topics04.html)
+関連・一次情報： [専修大学英語の教材ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#senshu-english) ／ [専修大学・入学試験要項](https://www.senshu-u.ac.jp/admission/admission_guidelines.html) ／ [2027年度一般選抜前期入学試験](https://www.senshu-u.ac.jp/admission/shikenseido/ippansenbatu/e04.html) ／ [英語外部試験の利用条件（大学公式）](https://www.senshu-u.ac.jp/admission/topics/topics04.html)
 
 [公式LINEで45分無料相談](https://lin.ee/VKV65IQ)：志望方式と現在の答案をお知らせください。
 

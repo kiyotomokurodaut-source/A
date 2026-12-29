@@ -52,3 +52,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [部活と両立できるオンライン塾](https://kurodaschool.jp/online-juku/bukatsu-ryoritsu/)
 - [中高一貫校向けオンライン塾](https://kurodaschool.jp/online-juku/chuko-ikkan/)
 - [中学受験オンライン塾・個別指導](https://kurodaschool.jp/online-juku/chugaku-juken/)
+
+## あわせて多い質問
+
+まずは相談や体験だけ受けることはできますか？
+
+はい。公式LINE（@670gzfpd）から45分無料相談（0円）および体験授業（60分3,000円）をお申し込みいただけます。小中高生の無料面談は保護者同席で実施しています。

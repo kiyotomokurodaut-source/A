@@ -105,16 +105,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 2027年度一般選抜前期（2月25日）は生物資源科学科・応用生命科学科ともに共通テスト950点（6教科8科目、理科2科目）、個別数学200点・理科200点で総点1350点です。数学はⅠ・Ⅱ・Ａ・Ｂ（数列）・Ｃ（ベクトル）でⅢは含まれず、理科は物理・化学・生物のうち1科目。数学も理科も80分で、個別英語はありません。化学必須と決めつけずに、選択科目を早めに確定しましょう。
 
-出典：[静岡大学 2027年度一般選抜募集要項（42〜43・71頁）](https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_yoko_ippan.pdf)、[大学公式の過去問・出題意図](https://www.shizuoka.ac.jp/nyushi/information/kakomon/)。後期・入試変更・出願条件は最新の公式要項を確認してください。
+出典： [静岡大学 2027年度一般選抜募集要項（42〜43・71頁）](https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_yoko_ippan.pdf)、 [大学公式の過去問・出題意図](https://www.shizuoka.ac.jp/nyushi/information/kakomon/)。後期・入試変更・出願条件は最新の公式要項を確認してください。
 
 ### 化学・生物の無料記述演習
 
 どちらも黒田塾の独自校訂演習で4大問28問、各12頁（問題と解説の合計）。80分目安で解き、採点基準で途中式・記述の根拠を確認します。大学公式問題ではなく、受験者の難度・所要時間の実測はありません。
 
-- 化学：電離度と共通イオン、分解平衡、沈殿量、有機反応と高分子。[教材紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-chem) ／ [問題PDF](https://drive.google.com/file/d/1EbO2zBBYoovUDiUXhUNNsIlHcCkN0ff7/view) ／ [解答解説PDF](https://drive.google.com/file/d/1xcymJZ2pSi9nDPJxDZEBO-7PwycFj_pd/view)
-- 生物：神経と阻害実験、光合成収支、連鎖と条件付き確率、植生更新データ。[教材紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-bio) ／ [問題PDF](https://drive.google.com/file/d/1M4MUWYDVx3Fvd2jH2-1z0eVr9ljIb7WI/view) ／ [解答解説PDF](https://drive.google.com/file/d/1acqZzlfp8XiH_Lg7JpofqTq6DzKLkeNi/view)
+- 化学：電離度と共通イオン、分解平衡、沈殿量、有機反応と高分子。 [教材紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-chem) ／ [問題PDF](https://drive.google.com/file/d/1EbO2zBBYoovUDiUXhUNNsIlHcCkN0ff7/view) ／ [解答解説PDF](https://drive.google.com/file/d/1xcymJZ2pSi9nDPJxDZEBO-7PwycFj_pd/view)
+- 生物：神経と阻害実験、光合成収支、連鎖と条件付き確率、植生更新データ。 [教材紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-bio) ／ [問題PDF](https://drive.google.com/file/d/1M4MUWYDVx3Fvd2jH2-1z0eVr9ljIb7WI/view) ／ [解答解説PDF](https://drive.google.com/file/d/1acqZzlfp8XiH_Lg7JpofqTq6DzKLkeNi/view)
 
-初回は時間を測って解答し、翌日に失点理由を「知識」「条件の読み落とし」「計算・記述」に分けて再試します。大学二次試験レベルの理科の個別指導は対象外です。無料PDFは自学用に利用でき、英語・数学や学習計画は[45分無料相談](https://kurodaschool.jp/contact/#consultation-flow)で整理できます。
+初回は時間を測って解答し、翌日に失点理由を「知識」「条件の読み落とし」「計算・記述」に分けて再試します。大学二次試験レベルの理科の個別指導は対象外です。無料PDFは自学用に利用でき、英語・数学や学習計画は [45分無料相談](https://kurodaschool.jp/contact/#consultation-flow)で整理できます。
 
 ## 静岡大学農学部の出題傾向と、対策で押さえる科目
 

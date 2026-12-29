@@ -20,7 +20,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 長崎大学に強い塾・黒田塾の要点
 
-**1文で引用できる事実：**2027年度一般選抜では、多文化社会学部の前期は共通テスト420点、個別学力検査等460点（英語200点、小論文200点、面接またはペーパー・インタビュー30点、調査書30点）。2月25日の小論文は120分で、オランダ特別コースは面接、その他4コースはペーパー・インタビューです。後期日程は実施しません。（出典：[2027年度公式募集要項（PDF36～37・47ページ）](https://www.nagasaki-u.ac.jp/nyugaku/admission/selection/file/R09/2027_Ippan-Youkou.pdf#page=37)）
+**1文で引用できる事実：**2027年度一般選抜では、多文化社会学部の前期は共通テスト420点、個別学力検査等460点（英語200点、小論文200点、面接またはペーパー・インタビュー30点、調査書30点）。2月25日の小論文は120分で、オランダ特別コースは面接、その他4コースはペーパー・インタビューです。後期日程は実施しません。（出典： [2027年度公式募集要項（PDF36～37・47ページ）](https://www.nagasaki-u.ac.jp/nyugaku/admission/selection/file/R09/2027_Ippan-Youkou.pdf#page=37)）
 
 **結論：**長崎大学対策の核は、志望学部の形式を先に確定し、科目ごとの失点原因を答案から分けて、週単位の計画で潰していくことです。東大卒の塾長が計画から添削まで一人で一貫して見ます。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
@@ -75,7 +75,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 分類制度と異なる人々の経験を題材にした独自論説3資料を読み、200・600・800字の設問を120分目安で解きます。答案用紙・解答例・独自採点基準付き。大学公式問題ではなく、実際の受験者による難度・所要時間の測定はしていません。
 
-[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1AVN5vkRpYSo8-FCIECXn8VBuXhBlvIct/view)｜[無料教材の紹介ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#nagasaki-hss)
+[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1AVN5vkRpYSo8-FCIECXn8VBuXhBlvIct/view)｜ [無料教材の紹介ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#nagasaki-hss)
 
 ### この教材の使い方
 
@@ -83,7 +83,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 2. 600字では制度の作用、数え方、自由記述だけで解決しない理由を整理する。
 3. 800字の意見論述は別の事例を挙げ、利点・問題点・見直し方まで書く。英語と面接・ペーパー・インタビューは別途演習する。
 
-公式問題等は [大学公式の公開資料](https://www.nagasaki-u.ac.jp/nyugaku/admission/profile/) を確認してください。答案の見直しや学習計画については [45分の無料相談](/contact/?topic=specialty-nagasaki-daigaku&source=site#consultation-flow) をご利用ください。
+公式問題等は [大学公式の公開資料](https://www.nagasaki-u.ac.jp/nyugaku/admission/profile/) を確認してください。答案の見直しや学習計画については [45分の無料相談](https://kurodaschool.jp/contact/?topic=specialty-nagasaki-daigaku&source=site#consultation-flow) をご利用ください。
 
 ## 対策の進め方
 

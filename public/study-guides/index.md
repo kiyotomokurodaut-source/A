@@ -999,3 +999,10 @@ LINEで無料相談・登録1分
 科目別・基礎攻略： [英単語の短期暗記法](https://kurodaschool.jp/study-guides/eitango-tanki-kioku/) ｜ [古文単語の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-tagigo/) ｜ [世界史タテ・ヨコ整理法](https://kurodaschool.jp/study-guides/sekaishi-tateyoko-benkyoho/) ｜ [日本史の過去問・論述対策](https://kurodaschool.jp/study-guides/nihonshi-ronjutsu-kotsu/) ｜ [地理の統計・グラフ攻略](https://kurodaschool.jp/study-guides/chiri-toukei-yomikata/) ｜ [小論文の書き方基本](https://kurodaschool.jp/study-guides/shouronbun-kakikata-kihon/)
 
 私大併願・英作文： [関関同立の併願戦略](https://kurodaschool.jp/study-guides/kankandoritsu-heigan-senryaku/) ｜ [日東駒専の合格戦略](https://kurodaschool.jp/study-guides/nittokomasen-goukaku-strategy/) ｜ [自由英作文の書き方](https://kurodaschool.jp/study-guides/jiyuu-eisakubun-kakikata/) ｜ [英語要約問題の解き方](https://kurodaschool.jp/study-guides/eigo-yoyaku-kotsu/)
+
+## 共通テスト2027 直前〜本番・自己採点後ガイド
+
+- [共通テスト2027 年末年始の過ごし方と直前計画](https://kurodaschool.jp/kyotsu/2027-nenmatsu-nenshi-plan/)
+- [共通テスト2027 直前3日間の最終確認リスト](https://kurodaschool.jp/kyotsu/2027-chokuzen-3days-check/)
+- [共通テスト2027 当日の休み時間・切り替え術](https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/)
+- [共通テスト2027 自己採点後から2次試験の挽回法](https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/)

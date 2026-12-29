@@ -126,14 +126,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 前期は和訳、数値・表の読み取り、要約と意見英作文。後期は和訳・資料読解・複数資料を使う統合英作文で、独自教材の200点換算をそのまま本番配点と混同しないようにしましょう。
 
-- **前期英語（全12頁、問題10頁・解答2頁）**：[問題PDF](https://drive.google.com/file/d/1ekxCT3SjBMYPUeO8F-Ym8mVxNvFIVjQA/view) ／ [解答解説PDF](https://drive.google.com/file/d/17hvHzgovPMpUaE6rDwTN6-esh8_y5yqu/view) ／ [教材一覧・内容紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shiga-econ-ds-front-english)
-- **後期英語（全13頁、問題9頁・解答4頁）**：[問題PDF](https://drive.google.com/file/d/1Iy9VjxA5mZigy4RvyprLpYF4kkkSXRng/view) ／ [解答解説PDF](https://drive.google.com/file/d/1oG0cS1jmLdA4SJFjmvt1N0oNGl18nRwl/view) ／ [教材一覧・内容紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shiga-econ-ds-late-english)
+- **前期英語（全12頁、問題10頁・解答2頁）**： [問題PDF](https://drive.google.com/file/d/1ekxCT3SjBMYPUeO8F-Ym8mVxNvFIVjQA/view) ／ [解答解説PDF](https://drive.google.com/file/d/17hvHzgovPMpUaE6rDwTN6-esh8_y5yqu/view) ／ [教材一覧・内容紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shiga-econ-ds-front-english)
+- **後期英語（全13頁、問題9頁・解答4頁）**： [問題PDF](https://drive.google.com/file/d/1Iy9VjxA5mZigy4RvyprLpYF4kkkSXRng/view) ／ [解答解説PDF](https://drive.google.com/file/d/1oG0cS1jmLdA4SJFjmvt1N0oNGl18nRwl/view) ／ [教材一覧・内容紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shiga-econ-ds-late-english)
 
 黒田塾の独自実戦演習です。すべて90分目安・独自200点換算。大学公式の過去問や公式採点基準ではなく、受験者による難度・時間の実測は未実施です。受験形式や非公開の原文を完全再現したものではありません。
 
 [滋賀大学2027年度一般選抜学生募集要項（PDF）](https://www.shiga-u.ac.jp/wp/wp-content/uploads/R9ippan.pdf) ／ [公式過去問・解答例](https://www.shiga-u.ac.jp/admission/examination_info/past_ex/)で出題範囲と日程を確認してください。
 
-無料教材の利用だけでも歓迎です。[45分の無料相談](https://kurodaschool.jp/contact/)では、志望方式に応じた失点の分析と学習計画を整理します。継続指導は別途有料です。
+無料教材の利用だけでも歓迎です。 [45分の無料相談](https://kurodaschool.jp/contact/)では、志望方式に応じた失点の分析と学習計画を整理します。継続指導は別途有料です。
 
 ## 滋賀大学経済学部の配点から逆算する、科目別の優先順位
 

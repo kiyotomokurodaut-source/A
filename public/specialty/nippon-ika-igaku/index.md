@@ -45,3 +45,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [お茶の水女子大学の国語対策](https://kurodaschool.jp/specialty/ochanomizu-kokugo/)
 - [お茶の水女子大学の数学対策](https://kurodaschool.jp/specialty/ochanomizu-sugaku/)
 - [新潟大学の英語対策](https://kurodaschool.jp/specialty/niigata-eigo/)
+
+## あわせて多い質問
+
+黒田塾では日本医科大学のどの科目に対応していますか？
+
+英語・数学・小論文・面接の個別指導と過去問添削に対応しています。なお、大学二次試験・私立医学部個別の理科（物理・化学・生物）は対象外です。

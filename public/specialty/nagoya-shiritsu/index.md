@@ -20,7 +20,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 名古屋市立大学に強い塾・黒田塾の要点
 
-**1文で引用できる事実：**2027年度芸術工学部前期の配点は共通テスト500点、個別テスト等750点（数学300点、英語300点、実技150点）。2月25日に各120分で実施します。数学はⅠ・Ⅱ・A、Bの数列、Cのベクトルが出題範囲で、数学Ⅲは課されません。（出典：[2027年度公式募集要項（PDF40～41ページ）](https://www.nagoya-cu.ac.jp/media/R9ippan-bosyuyoko1026.pdf#page=40)）
+**1文で引用できる事実：**2027年度芸術工学部前期の配点は共通テスト500点、個別テスト等750点（数学300点、英語300点、実技150点）。2月25日に各120分で実施します。数学はⅠ・Ⅱ・A、Bの数列、Cのベクトルが出題範囲で、数学Ⅲは課されません。（出典： [2027年度公式募集要項（PDF40～41ページ）](https://www.nagoya-cu.ac.jp/media/R9ippan-bosyuyoko1026.pdf#page=40)）
 
 **結論：**名古屋市立大学対策の核は、志望学部の形式を先に確定し、科目ごとの失点原因を答案から分けて、週単位の計画で潰していくことです。東大卒の塾長が計画から添削まで一人で一貫して見ます。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
@@ -75,7 +75,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 空間ベクトル、条件付き確率、数列、三次関数と微積分の4大問12小問を120分目安で練習する記述演習。解答解説・部分点例付き。大学公式問題ではなく、独自100点尺度で採点するもので、本番の難度・時間実測はありません。
 
-[無料PDF（問題・解答解説）](https://drive.google.com/file/d/19nWPCnV1gy2-ZVphdgdBTz1bE5gcFDC5/view)｜[無料教材の紹介ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#ncu-art-math)
+[無料PDF（問題・解答解説）](https://drive.google.com/file/d/19nWPCnV1gy2-ZVphdgdBTz1bE5gcFDC5/view)｜ [無料教材の紹介ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#ncu-art-math)
 
 ### この教材の使い方
 
@@ -83,7 +83,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 2. 確率は条件の集合を先に限定し、分母を取り違えない。数列は一般項と和を確認する。
 3. 微積分では接線の本数と面積の条件を整理する。数学以外の英語・実技も別途対策する。
 
-公式問題等は [大学公式の公開資料](https://www.nagoya-cu.ac.jp/sda/examination/) を確認してください。答案の見直しや学習計画については [45分の無料相談](/contact/?topic=specialty-nagoya-shiritsu&source=site#consultation-flow) をご利用ください。
+公式問題等は [大学公式の公開資料](https://www.nagoya-cu.ac.jp/sda/examination/) を確認してください。答案の見直しや学習計画については [45分の無料相談](https://kurodaschool.jp/contact/?topic=specialty-nagoya-shiritsu&source=site#consultation-flow) をご利用ください。
 
 ## 対策の進め方
 

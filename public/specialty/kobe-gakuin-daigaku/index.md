@@ -68,3 +68,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [工学院大学対策・合格戦略](https://kurodaschool.jp/specialty/kogakuin-taisaku/)
 - [関西学院国際学部の英語対策](https://kurodaschool.jp/specialty/kwansei-kokusai-eigo/)
 - [神田外語大学対策・合格戦略](https://kurodaschool.jp/specialty/kanda-gaigo-daigaku/)
+
+## 学部別の入試対策・勉強法ガイド
+
+- [法学部の入試対策](https://kurodaschool.jp/specialty/kobe-gakuin-daigaku-hougaku/)
+- [経済学部の入試対策](https://kurodaschool.jp/specialty/kobe-gakuin-daigaku-keizai/)

@@ -98,7 +98,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [南山大学公式・2027年度全学統一入試（共通テスト併用型）](https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/2027/zengaku_kyotsu.pdf)
 - [南山大学公式・過去問題と出題の意図・解答例](https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/kakomon.html)
 
-採点後、迷った問題を品詞・語法・構文に分けて再演習すると、残り時間を使いやすくなります。解き方や学習計画に迷う場合は[公式LINEの無料相談](https://lin.ee/VKV65IQ)でご相談ください。
+採点後、迷った問題を品詞・語法・構文に分けて再演習すると、残り時間を使いやすくなります。解き方や学習計画に迷う場合は [公式LINEの無料相談](https://lin.ee/VKV65IQ)でご相談ください。
 
 ## 対策の進め方
 

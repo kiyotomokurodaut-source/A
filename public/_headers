@@ -64,6 +64,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 # One exact asset rule per URL; no conflicting wildcard cache rules.
+/assets/study-room-6575e3a5ad49.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/study-room-d4aeea929af6.js
+  Cache-Control: public, max-age=31536000, immutable
+
 /assets/acquisition-context-r22-bafa9a64e65c.js
   Cache-Control: public, max-age=31536000, immutable
 

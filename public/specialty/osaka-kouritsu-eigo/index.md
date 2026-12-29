@@ -15,7 +15,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [大阪公立大学・英語 和文英訳演習（無料PDF）](https://drive.google.com/file/d/1vWBs-RcrcTYJMky6dKsDmzWusPgJxcs8/view)
 
-黒田塾の独自・非公式の校訂試読版です。本番問題の転載ではなく、通し模試や得点の保証ではありません。[教材の詳細・無料一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#omu)。PDF閲覧に相談やLINE登録は不要です。
+黒田塾の独自・非公式の校訂試読版です。本番問題の転載ではなく、通し模試や得点の保証ではありません。 [教材の詳細・無料一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#omu)。PDF閲覧に相談やLINE登録は不要です。
 
 ## 大阪公立大学合格に向けた3つの重点ポイント
 

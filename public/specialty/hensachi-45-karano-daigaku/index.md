@@ -58,3 +58,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [同志社女子大学対策（英語・国語対策）](https://kurodaschool.jp/specialty/doshisha-joshi-daigaku/)
 
 あわせて確認： [不登校・通信制高校からの大学進学ガイド（学習計画・基礎固め）](https://kurodaschool.jp/online-juku/futoko-tsushin-daigaku/)
+
+## あわせて多い質問
+
+まずは相談や体験だけ受けることはできますか？
+
+はい。公式LINE（@670gzfpd）から45分無料相談（0円）および体験授業（60分3,000円）をお申し込みいただけます。小中高生の無料面談は保護者同席で実施しています。

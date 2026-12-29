@@ -130,7 +130,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 地域文化の継承をめぐる書き下ろし課題文と架空の比較表を使い、200字の説明と600字の論述を60分目安で練習します。答案用紙・解答例・採点基準付き。大学公式問題ではなく、実際の受験者による難度・所要時間の測定はしていません。
 
-[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1Qh5_CiWXknrkA5ST_7eEtdWPt2v4L3mX/view)｜[無料教材の紹介ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#akita-culture)
+[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1Qh5_CiWXknrkA5ST_7eEtdWPt2v4L3mX/view)｜ [無料教材の紹介ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#akita-culture)
 
 ### この教材の使い方
 
@@ -138,7 +138,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 2. 表の延べ来訪回数と実人数を区別し、見込み値を確定的な成果と扱わない。
 3. 600字論述では提案、根拠、実施上の課題を示す。自分の答案を解答例と照合し、別途面接対策も進める。
 
-公式問題等は [大学公式の公開資料](https://www.akita-u.ac.jp/honbu/exam/ex_pastissues.html) を確認してください。答案の見直しや学習計画については [45分の無料相談](/contact/?topic=specialty-akita-daigaku-kyoiku-bunka&source=site#consultation-flow) をご利用ください。
+公式問題等は [大学公式の公開資料](https://www.akita-u.ac.jp/honbu/exam/ex_pastissues.html) を確認してください。答案の見直しや学習計画については [45分の無料相談](https://kurodaschool.jp/contact/?topic=specialty-akita-daigaku-kyoiku-bunka&source=site#consultation-flow) をご利用ください。
 
 ## 秋田大学教育文化学部の配点から逆算する、科目別の優先順位
 

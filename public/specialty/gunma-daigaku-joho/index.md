@@ -113,7 +113,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾の独自実戦演習で大学公式問題・公式模試ではありません。難度・所要時間の受験者実測はありません。PDFは登録不要、無料です。
 
-関連・一次情報：[情報学部前期数学の教材ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-mat-info-math) ／ [群馬大学・一般選抜募集要項](https://www.gunma-u.ac.jp/admission/g2107/g30171) ／ [2027年度一般選抜学生募集要項（PDF）](https://www.gunma-u.ac.jp/wp-content/uploads/2026/10/2027ippan2.pdf)
+関連・一次情報： [情報学部前期数学の教材ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-mat-info-math) ／ [群馬大学・一般選抜募集要項](https://www.gunma-u.ac.jp/admission/g2107/g30171) ／ [2027年度一般選抜学生募集要項（PDF）](https://www.gunma-u.ac.jp/wp-content/uploads/2026/10/2027ippan2.pdf)
 
 [公式LINEで45分無料相談](https://lin.ee/VKV65IQ)：志望方式と現在の答案をお知らせください。
 

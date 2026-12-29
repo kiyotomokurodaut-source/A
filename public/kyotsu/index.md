@@ -339,3 +339,10 @@ LINEで無料相談・登録1分
 無料ツール： [共通テスト傾斜配点シミュレーター](https://kurodaschool.jp/tools/kyotsu-keisha-calc/) ｜ [共通テスト時間配分プランナー](https://kurodaschool.jp/tools/kyotsu-jikan-planner/)
 
 出願・リサーチ・後期対策： [国公立の後期・中期日程攻略](https://kurodaschool.jp/kyotsu/koki-chuki-kouryaku/) ｜ [志望校変更の判断基準](https://kurodaschool.jp/kyotsu/shiboukou-henkou-handan/) ｜ [自己採点ミス防止手順](https://kurodaschool.jp/kyotsu/jiko-saiten-miss-boushi/) ｜ [リサーチ比較チェックリスト](https://kurodaschool.jp/kyotsu/research-kakunin-check/)
+
+## 共通テスト2027 直前〜本番・自己採点後ガイド
+
+- [共通テスト2027 年末年始の過ごし方と直前計画](https://kurodaschool.jp/kyotsu/2027-nenmatsu-nenshi-plan/)
+- [共通テスト2027 直前3日間の最終確認リスト](https://kurodaschool.jp/kyotsu/2027-chokuzen-3days-check/)
+- [共通テスト2027 当日の休み時間・切り替え術](https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/)
+- [共通テスト2027 自己採点後から2次試験の挽回法](https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/)

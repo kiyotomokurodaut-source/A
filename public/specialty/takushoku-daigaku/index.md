@@ -68,3 +68,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東邦大学 医学部対策](https://kurodaschool.jp/specialty/toho-igaku-eigo-sugaku/)
 - [徳島大学の英語対策](https://kurodaschool.jp/specialty/tokushima-eigo/)
 - [昭和医科大学（昭和大学）医学部対策](https://kurodaschool.jp/specialty/showa-igaku-eigo-sugaku/)
+
+## 学部別の入試対策・勉強法ガイド
+
+- [商学部の入試対策](https://kurodaschool.jp/specialty/takushoku-daigaku-shogaku/)
+- [政経学部の入試対策](https://kurodaschool.jp/specialty/takushoku-daigaku-seikei/)

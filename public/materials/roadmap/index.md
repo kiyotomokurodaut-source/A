@@ -296,64 +296,65 @@ LINEで無料相談・登録1分
 
 ### 数学・理科
 
-- [東京海洋大学 生物](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kaiyo_biology)：[問題PDF](https://drive.google.com/file/d/1FTTL2wREAFcredI9-bTKX5khC--d3DTG/view) ／ [解答解説PDF](https://drive.google.com/file/d/1m9JG69TjnOzFepJ2lNzXO417kg4yD5KQ/view)
-- [電気通信大学 化学](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#uec_chemistry)：[問題PDF](https://drive.google.com/file/d/1VjbdQ8bgII-lLAS2ns4OTJvk5W6oM0eV/view) ／ [解答解説PDF](https://drive.google.com/file/d/1YlBeu4woW_0aj4ZUJLzq19CVvjNKMTqH/view)
-- [電気通信大学 物理](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#uec_physics)：[問題PDF](https://drive.google.com/file/d/1HvM9oPn1Wj--O7Ue4wZVdFNP2iwv76SO/view) ／ [解答解説PDF](https://drive.google.com/file/d/13aropifZjzHneRJvGARp0y0YJSrkQLbq/view)
-- [神戸大学 化学](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kobe-chem)：[問題PDF](https://drive.google.com/file/d/1YtpBzk_S-1tNRJaLJ8VO5xgvu0qH-BZV/view) ／ [解答解説PDF](https://drive.google.com/file/d/1LR0IFiyrAbBkREfFN6bucOFqd-0nbF_3/view)
-- [三重大学 工学部 数学](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#mie)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1uAMHjhzFcjhV5RVJxROJc_pJg77Why5_/view)
+- [東京海洋大学 生物](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kaiyo_biology)： [問題PDF](https://drive.google.com/file/d/1FTTL2wREAFcredI9-bTKX5khC--d3DTG/view) ／ [解答解説PDF](https://drive.google.com/file/d/1m9JG69TjnOzFepJ2lNzXO417kg4yD5KQ/view)
+- [電気通信大学 化学](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#uec_chemistry)： [問題PDF](https://drive.google.com/file/d/1VjbdQ8bgII-lLAS2ns4OTJvk5W6oM0eV/view) ／ [解答解説PDF](https://drive.google.com/file/d/1YlBeu4woW_0aj4ZUJLzq19CVvjNKMTqH/view)
+- [電気通信大学 物理](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#uec_physics)： [問題PDF](https://drive.google.com/file/d/1HvM9oPn1Wj--O7Ue4wZVdFNP2iwv76SO/view) ／ [解答解説PDF](https://drive.google.com/file/d/13aropifZjzHneRJvGARp0y0YJSrkQLbq/view)
+- [神戸大学 化学](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kobe-chem)： [問題PDF](https://drive.google.com/file/d/1YtpBzk_S-1tNRJaLJ8VO5xgvu0qH-BZV/view) ／ [解答解説PDF](https://drive.google.com/file/d/1LR0IFiyrAbBkREfFN6bucOFqd-0nbF_3/view)
+- [三重大学 工学部 数学](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#mie)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1uAMHjhzFcjhV5RVJxROJc_pJg77Why5_/view)
 
 ### 英語
 
-- [神戸大学 英語](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kobe)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1_irY7tfzKXg45LNvbeJMCjCpx1vN9xPX/view)
-- [大阪公立大学 英語](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#omu)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1vWBs-RcrcTYJMky6dKsDmzWusPgJxcs8/view)
-- [早稲田大学 国際教養系 英語](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#sils)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1xB46o9Xo8_seO1buChmWnOuawNdmXT-3/view)
-- [電気通信大学 英語](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#uec)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1s2RwvD9Jh6yzlrgmsML6AxAFD6M2aGmV/view)
-- [駒澤大学GMS 英語](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#komazawa)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1jmEj3HSYNfvfJnV17fD5fJGHwZE4O3OU/view)
+- [神戸大学 英語](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kobe)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1_irY7tfzKXg45LNvbeJMCjCpx1vN9xPX/view)
+- [大阪公立大学 英語](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#omu)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1vWBs-RcrcTYJMky6dKsDmzWusPgJxcs8/view)
+- [早稲田大学 国際教養系 英語](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#sils)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1xB46o9Xo8_seO1buChmWnOuawNdmXT-3/view)
+- [電気通信大学 英語](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#uec)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1s2RwvD9Jh6yzlrgmsML6AxAFD6M2aGmV/view)
+- [駒澤大学GMS 英語](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#komazawa)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1jmEj3HSYNfvfJnV17fD5fJGHwZE4O3OU/view)
 
 ### 国語・小論文
 
-- [筑波大学 人文学類 後期 小論文](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#tsukuba)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1f6VJJAy20MweKx_7TKp2BMzQP3l7IHjn/view)
-- [神戸大学 法学部 後期 小論文](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kobe-law)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1PRTcD-pkQyfuhjcKWPrCcQsTKVfpkhXu/view)
-- [お茶の水女子大学 後期 小論文](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#ocha)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/16opEyzbEIiSkvOlGx9LW1hb9hiPein_I/view)
-- [新潟大学 国語2方式](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#niigata)：[人文・教育型PDF](https://drive.google.com/file/d/1zG_WDnL8OafDRWtvSp_HP-BpyXDdA3Tz/view) ／ [現代文2題型PDF](https://drive.google.com/file/d/1PrS6Y79sqBHVLcOanGl-OnI6W3WYLeez/view)
-- [奈良県立医科大学 小論文](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#nara)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1RkBhEAwPwSkAQKsq3K3yQo1PFqdZ3X9X/view)
-- [都留文科大学 学校教育学科 中期小論文](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#tsuru)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1Qdw8AzMP_Wjv_mdDY8t0hPFdV8WM__48/view)
+- [筑波大学 人文学類 後期 小論文](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#tsukuba)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1f6VJJAy20MweKx_7TKp2BMzQP3l7IHjn/view)
+- [神戸大学 法学部 後期 小論文](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kobe-law)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1PRTcD-pkQyfuhjcKWPrCcQsTKVfpkhXu/view)
+- [お茶の水女子大学 後期 小論文](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#ocha)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/16opEyzbEIiSkvOlGx9LW1hb9hiPein_I/view)
+- [新潟大学 国語2方式](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#niigata)： [人文・教育型PDF](https://drive.google.com/file/d/1zG_WDnL8OafDRWtvSp_HP-BpyXDdA3Tz/view) ／ [現代文2題型PDF](https://drive.google.com/file/d/1PrS6Y79sqBHVLcOanGl-OnI6W3WYLeez/view)
+- [奈良県立医科大学 小論文](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#nara)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1RkBhEAwPwSkAQKsq3K3yQo1PFqdZ3X9X/view)
+- [都留文科大学 学校教育学科 中期小論文](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#tsuru)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1Qdw8AzMP_Wjv_mdDY8t0hPFdV8WM__48/view)
 
 ### 地歴・総合問題
 
-- [一橋大学 世界史](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#hitotsubashi)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1SIZVmeyFNfwjRmDY5COLzyqnbOlkpWa6/view)
-- [早稲田大学 政治経済学部 総合問題](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#waseda-seikei)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1NILdcEhv89S0i4LjTfmUiBIVbuIkgi7r/view)
-- [千葉大学 法政経学部 後期 総合テスト](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#chiba)：[無料PDF（問題・解答解説）](https://drive.google.com/file/d/1FhMpGVue3n12_rxsYwhn6N0F_womGjYx/view)
+- [一橋大学 世界史](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#hitotsubashi)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1SIZVmeyFNfwjRmDY5COLzyqnbOlkpWa6/view)
+- [早稲田大学 政治経済学部 総合問題](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#waseda-seikei)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1NILdcEhv89S0i4LjTfmUiBIVbuIkgi7r/view)
+- [千葉大学 法政経学部 後期 総合テスト](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#chiba)： [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1FhMpGVue3n12_rxsYwhn6N0F_womGjYx/view)
 
 [全教材の詳細・ハイライト一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027)
 
-
 ## 大学別無料演習：追加25教材（2026年12月28日）
 
-数学・英語・理科・小論文の独自実戦・分野別演習。登録なしで閲覧できます。大学公式問題・得点保証ではありません。二次理科は個別指導対象外ですが、教材は無料公開しています。
+数学・英語・理科・小論文の独自実戦演習と分野別演習を追加。問題・解答解説は登録なしで閲覧できます。大学公式問題ではなく、本番難度・得点を保証するものではありません。二次理科は個別指導の対象外ですが、教材は無料公開しています。
 
-- 静岡大学前期化学：[問題PDF](https://drive.google.com/file/d/1EbO2zBBYoovUDiUXhUNNsIlHcCkN0ff7/view) ／ [解答解説PDF](https://drive.google.com/file/d/1xcymJZ2pSi9nDPJxDZEBO-7PwycFj_pd/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-chem)
-- 静岡大学前期生物：[問題PDF](https://drive.google.com/file/d/1M4MUWYDVx3Fvd2jH2-1z0eVr9ljIb7WI/view) ／ [解答解説PDF](https://drive.google.com/file/d/1acqZzlfp8XiH_Lg7JpofqTq6DzKLkeNi/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-bio)
-- 長崎大学多文化社会学部前期小論文：[無料PDF](https://drive.google.com/file/d/1AVN5vkRpYSo8-FCIECXn8VBuXhBlvIct/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#nagasaki-hss)
-- 秋田大学地域文化学科後期小論文：[無料PDF](https://drive.google.com/file/d/1Qh5_CiWXknrkA5ST_7eEtdWPt2v4L3mX/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#akita-culture)
-- 専修大学一般選抜英語整序：[無料PDF](https://drive.google.com/file/d/1NsXlAyTSnYbgTG-pK5vLBdhBfn7BnGKk/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#senshu-english)
-- 名古屋市立大学芸術工学部前期数学：[無料PDF](https://drive.google.com/file/d/19nWPCnV1gy2-ZVphdgdBTz1bE5gcFDC5/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#ncu-art-math)
-- 群馬大学医学部数学：[無料PDF](https://drive.google.com/file/d/1kSD4J-cYkWHiqmvLcSPDVOB2XqmPq8yc/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-med-math)
-- 神戸大学国際人間科学部3学科小論文：[無料PDF](https://drive.google.com/file/d/1K6nhYZhkWjNMoHT93A9vGX3OlzFCshuI/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kobe-human-essay)
-- 神戸大学グローバル文化小論文：[無料PDF](https://drive.google.com/file/d/1flyx65P8D42f7gU0dyYw96oWZDZwxz4D/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kobe-global-essay)
-- 宇都宮大学化学：[問題PDF](https://drive.google.com/file/d/1GEFPZsU01ysxVTtiJDJc150_MA6gK4n4/view) ／ [解答解説PDF](https://drive.google.com/file/d/1KJ1Y3lUsBxBEzW_NQShE3DhwCQvFgDQM/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#utsunomiya-chem)
-- 宇都宮大学物理：[問題PDF](https://drive.google.com/file/d/120KrngnqFJMznlGOcLHt5YzwlBCxmDLW/view) ／ [解答解説PDF](https://drive.google.com/file/d/1LmTyCzQfGgkc16UUTCpy8uDkfNsBGItN/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#utsunomiya-phys)
-- 宇都宮大学生物：[問題PDF](https://drive.google.com/file/d/1qWD8MIu45wdOAebd1u6ppXMAHRcxjHxL/view) ／ [解答解説PDF](https://drive.google.com/file/d/1L6FrePaffrBo21MbtrYuWn66Jk9peI5l/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#utsunomiya-bio)
-- 山形大学人文社会科学部社会科学系後期小論文：[無料PDF](https://drive.google.com/file/d/10H_X3aZ_QA1RJ1zuNEFqF2zg35xqpEZd/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#yamagata-social-essay)
-- 広島大学経済学部後期小論文：[無料PDF](https://drive.google.com/file/d/1m-AH6WDPRxeVPOekK_704twuNvO8wIKr/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#hiroshima-econ-essay)
-- 愛媛大学法文学部後期小論文：[無料PDF](https://drive.google.com/file/d/1LpkFqqwTYj9fXO-aGIhU4RGW_1E1ml-E/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#ehime-human-essay)
-- 会津大学コンピュータ理工学部前期数学：[無料PDF](https://drive.google.com/file/d/18DF5B1BPvvUYjz4sCl7BvxjMeE9ts4_U/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#aizu-math)
-- 群馬大学理工学部物質・環境類／情報学部前期数学：[無料PDF](https://drive.google.com/file/d/1Gk9TRiCaHJ3ao6mhp3VCOJMqwggoq6f3/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-mat-info-math)
-- 群馬大学理工学部電子・機械類前期数学：[無料PDF](https://drive.google.com/file/d/1zs8tLiasqPBcSaV4ExjeYkY-uI5eolG0/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-elec-math)
-- 滋賀大学経済・データサイエンス学部前期英語：[問題PDF](https://drive.google.com/file/d/1ekxCT3SjBMYPUeO8F-Ym8mVxNvFIVjQA/view) ／ [解答解説PDF](https://drive.google.com/file/d/17hvHzgovPMpUaE6rDwTN6-esh8_y5yqu/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shiga-econ-ds-front-english)
-- 滋賀大学経済・データサイエンス学部後期英語：[問題PDF](https://drive.google.com/file/d/1Iy9VjxA5mZigy4RvyprLpYF4kkkSXRng/view) ／ [解答解説PDF](https://drive.google.com/file/d/1oG0cS1jmLdA4SJFjmvt1N0oNGl18nRwl/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shiga-econ-ds-late-english)
-- 滋賀大学教育学部前期英語：[問題PDF](https://drive.google.com/file/d/1UlVDvKZJ397LtgmeHq75QpSWlrM6RK0b/view) ／ [解答解説PDF](https://drive.google.com/file/d/1v_7L3AnZY3WP7BFRl_7KX2JGH9OzchBc/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shiga-edu-english)
-- 高知県立大学看護学部前期小論文：[無料PDF](https://drive.google.com/file/d/1AC36tqsrceTOtO8F5R2OlOosoVRyGfZ8/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kochi-nursing-essay)
-- 山口大学前期化学：[問題PDF](https://drive.google.com/file/d/1hHZY48mrjFV-V-ovJcBcc_lIbuyBVnr5/view) ／ [解答解説PDF](https://drive.google.com/file/d/1QjjPCJxFHmjWUDD1U32wCLvx89B-oq_P/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#yamaguchi-chem)
-- 南山大学全学統一英語：[問題PDF](https://drive.google.com/file/d/1ORO-68VAv_y8keupL7JtYs2TItH8WZbS/view) ／ [解答解説PDF](https://drive.google.com/file/d/1N0qJc17c5AL9UJL2oNL8Gzyw6tKU9DUP/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#nanzan-english)
-- 公立諏訪東京理科大学工学部中期数学：[無料PDF](https://drive.google.com/file/d/17udA5y9wHRv7-zUSBw43e-fCCZjTHH4o/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#suwa-math)
+- **静岡大学前期化学**： [問題PDF](https://drive.google.com/file/d/1EbO2zBBYoovUDiUXhUNNsIlHcCkN0ff7/view) ／ [解答解説PDF](https://drive.google.com/file/d/1xcymJZ2pSi9nDPJxDZEBO-7PwycFj_pd/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-chem)
+- **静岡大学前期生物**： [問題PDF](https://drive.google.com/file/d/1M4MUWYDVx3Fvd2jH2-1z0eVr9ljIb7WI/view) ／ [解答解説PDF](https://drive.google.com/file/d/1acqZzlfp8XiH_Lg7JpofqTq6DzKLkeNi/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-bio)
+- **長崎大学多文化社会学部前期小論文**： [無料PDF](https://drive.google.com/file/d/1AVN5vkRpYSo8-FCIECXn8VBuXhBlvIct/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#nagasaki-hss)
+- **秋田大学地域文化学科後期小論文**： [無料PDF](https://drive.google.com/file/d/1Qh5_CiWXknrkA5ST_7eEtdWPt2v4L3mX/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#akita-culture)
+- **専修大学一般選抜英語整序**： [無料PDF](https://drive.google.com/file/d/1NsXlAyTSnYbgTG-pK5vLBdhBfn7BnGKk/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#senshu-english)
+- **名古屋市立大学芸術工学部前期数学**： [無料PDF](https://drive.google.com/file/d/19nWPCnV1gy2-ZVphdgdBTz1bE5gcFDC5/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#ncu-art-math)
+- **群馬大学医学部数学**： [無料PDF](https://drive.google.com/file/d/1kSD4J-cYkWHiqmvLcSPDVOB2XqmPq8yc/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-med-math)
+- **神戸大学国際人間科学部3学科小論文**： [無料PDF](https://drive.google.com/file/d/1K6nhYZhkWjNMoHT93A9vGX3OlzFCshuI/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kobe-human-essay)
+- **神戸大学グローバル文化小論文**： [無料PDF](https://drive.google.com/file/d/1flyx65P8D42f7gU0dyYw96oWZDZwxz4D/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kobe-global-essay)
+- **宇都宮大学化学**： [問題PDF](https://drive.google.com/file/d/1GEFPZsU01ysxVTtiJDJc150_MA6gK4n4/view) ／ [解答解説PDF](https://drive.google.com/file/d/1KJ1Y3lUsBxBEzW_NQShE3DhwCQvFgDQM/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#utsunomiya-chem)
+- **宇都宮大学物理**： [問題PDF](https://drive.google.com/file/d/120KrngnqFJMznlGOcLHt5YzwlBCxmDLW/view) ／ [解答解説PDF](https://drive.google.com/file/d/1LmTyCzQfGgkc16UUTCpy8uDkfNsBGItN/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#utsunomiya-phys)
+- **宇都宮大学生物**： [問題PDF](https://drive.google.com/file/d/1qWD8MIu45wdOAebd1u6ppXMAHRcxjHxL/view) ／ [解答解説PDF](https://drive.google.com/file/d/1L6FrePaffrBo21MbtrYuWn66Jk9peI5l/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#utsunomiya-bio)
+- **山形大学人文社会科学部社会科学系後期小論文**： [無料PDF](https://drive.google.com/file/d/10H_X3aZ_QA1RJ1zuNEFqF2zg35xqpEZd/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#yamagata-social-essay)
+- **広島大学経済学部後期小論文**： [無料PDF](https://drive.google.com/file/d/1m-AH6WDPRxeVPOekK_704twuNvO8wIKr/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#hiroshima-econ-essay)
+- **愛媛大学法文学部後期小論文**： [無料PDF](https://drive.google.com/file/d/1LpkFqqwTYj9fXO-aGIhU4RGW_1E1ml-E/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#ehime-human-essay)
+- **会津大学コンピュータ理工学部前期数学**： [無料PDF](https://drive.google.com/file/d/18DF5B1BPvvUYjz4sCl7BvxjMeE9ts4_U/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#aizu-math)
+- **群馬大学理工学部物質・環境類／情報学部前期数学**： [無料PDF](https://drive.google.com/file/d/1Gk9TRiCaHJ3ao6mhp3VCOJMqwggoq6f3/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-mat-info-math)
+- **群馬大学理工学部電子・機械類前期数学**： [無料PDF](https://drive.google.com/file/d/1zs8tLiasqPBcSaV4ExjeYkY-uI5eolG0/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-elec-math)
+- **滋賀大学経済・データサイエンス学部前期英語**： [問題PDF](https://drive.google.com/file/d/1ekxCT3SjBMYPUeO8F-Ym8mVxNvFIVjQA/view) ／ [解答解説PDF](https://drive.google.com/file/d/17hvHzgovPMpUaE6rDwTN6-esh8_y5yqu/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shiga-econ-ds-front-english)
+- **滋賀大学経済・データサイエンス学部後期英語**： [問題PDF](https://drive.google.com/file/d/1Iy9VjxA5mZigy4RvyprLpYF4kkkSXRng/view) ／ [解答解説PDF](https://drive.google.com/file/d/1oG0cS1jmLdA4SJFjmvt1N0oNGl18nRwl/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shiga-econ-ds-late-english)
+- **滋賀大学教育学部前期英語**： [問題PDF](https://drive.google.com/file/d/1UlVDvKZJ397LtgmeHq75QpSWlrM6RK0b/view) ／ [解答解説PDF](https://drive.google.com/file/d/1v_7L3AnZY3WP7BFRl_7KX2JGH9OzchBc/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shiga-edu-english)
+- **高知県立大学看護学部前期小論文**： [無料PDF](https://drive.google.com/file/d/1AC36tqsrceTOtO8F5R2OlOosoVRyGfZ8/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#kochi-nursing-essay)
+- **山口大学前期化学**： [問題PDF](https://drive.google.com/file/d/1hHZY48mrjFV-V-ovJcBcc_lIbuyBVnr5/view) ／ [解答解説PDF](https://drive.google.com/file/d/1QjjPCJxFHmjWUDD1U32wCLvx89B-oq_P/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#yamaguchi-chem)
+- **南山大学全学統一英語**： [問題PDF](https://drive.google.com/file/d/1ORO-68VAv_y8keupL7JtYs2TItH8WZbS/view) ／ [解答解説PDF](https://drive.google.com/file/d/1N0qJc17c5AL9UJL2oNL8Gzyw6tKU9DUP/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#nanzan-english)
+- **公立諏訪東京理科大学工学部中期数学**： [無料PDF](https://drive.google.com/file/d/17udA5y9wHRv7-zUSBw43e-fCCZjTHH4o/view) ／ [教材詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#suwa-math)
+
+[大学別45教材の一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027) ／ [45分無料相談の案内](https://kurodaschool.jp/contact/)

@@ -68,3 +68,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [芝浦工業大学対策・合格戦略](https://kurodaschool.jp/specialty/shibaura-kogyo-taisaku/)
 - [滋賀大学の数学対策](https://kurodaschool.jp/specialty/shiga-sugaku/)
 - [埼玉大学の英語対策](https://kurodaschool.jp/specialty/saitama-eigo/)
+
+## 学部別の入試対策・勉強法ガイド
+
+- [法学部の入試対策](https://kurodaschool.jp/specialty/setsunan-daigaku-hougaku/)
+- [経済学部の入試対策](https://kurodaschool.jp/specialty/setsunan-daigaku-keizai/)

@@ -52,3 +52,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校受験オンライン塾・個別指導](https://kurodaschool.jp/online-juku/koko-juken/)
 - [部活と両立できるオンライン塾](https://kurodaschool.jp/online-juku/bukatsu-ryoritsu/)
 - [高校生の定期テスト・評定平均対策オンライン塾](https://kurodaschool.jp/online-juku/teiki-test-koko/)
+
+## あわせて多い質問
+
+まずは相談や体験だけ受けることはできますか？
+
+はい。公式LINE（@670gzfpd）から45分無料相談（0円）および体験授業（60分3,000円）をお申し込みいただけます。小中高生の無料面談は保護者同席で実施しています。

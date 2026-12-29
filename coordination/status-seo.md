@@ -3764,3 +3764,8 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 2026-12-29 04:35頃 AIO強化を未公開キューへ実装（本人が選択肢で「AIO強化に進む」を選択）。build.py に高校受験47都道府県＋ライト層12ページのパスリストを追加し、llms.txt（ハブポインタ＋ライト代表2本、49,825 bytesで50KB上限内）・llms-full.txt（同名2節を新設）・facts.json（新規Q&A 10問、総数1,451問）・aio-guides-index.json（2カテゴリ・63件追加、総110件）へ反映。llms.txt の50KB調整として主要大学ハブ列挙を14校＋ほかへ短縮、英検の状況別行とZenn/Qiita行を削除。build --check・seo_health_check 全パス、低被リンク0。sitemap 3,627 URL のまま。
 
 - 2026-12-29 07:52 公開完了: 未公開キュー全体（r570〜r573・Step78〜80・82・83・85・AIO強化）を origin/main f07d00715 へ統合し 5d78d8668 として1回プッシュ。ライブ sitemap 3,639 URL を確認、新規ページ抜き取り8件すべて200、llms.txt 49,825 bytes・aio-guides-index 110件をライブ確認。IndexNow へ新規113 URL を両エンドポイントへ送信し両方200。続けて Step85 の専門12ページを aio-guides-index（122件）と llms-full 高校受験節（63ページ）へ反映し、次キューとしてコミット（全チェックパス）。Step81・Step84 は未着（県別ページ等からのブロックリンクはアンカー保留のまま公開）。
+
+## d127（2026-12-29 JST）構造化データと画面の一致（改善サイクル1巡目）
+- 点検: 3,742ページで title・description 重複0、JSON-LD 構文エラー0、canonical 不一致0。deep #134 で FAQPage の質問306問（259ページ、specialty・area・nijishiken・online-juku・tools）が画面に出ていなかった。aio #58 で /contact/ の組織定義だけ説明文が違った。aio #79 学習ガイド ItemList 538/673。deep #107 study-room の2アセットに Cache-Control なし。
+- 変更（tools/d127_schema_visible.py、--check あり）: 非表示のFAQを同じ文言で </main> 直前の「あわせて多い質問」（details）に表示。/contact/ の組織定義を共通に。guides_itemlist_r31 を再実行して673件に。_headers に study-room 2件の immutable 規則を追記（netlify_prepare の出力は他の規則を消すため手で追加）。
+- 監査: build --check・validate_release 通過。

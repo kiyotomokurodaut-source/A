@@ -45,3 +45,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大阪経済学部の数学対策](https://kurodaschool.jp/specialty/osaka-keizai-sugaku/)
 - [大阪工学部の英語対策](https://kurodaschool.jp/specialty/osaka-ko-eigo/)
 - [大阪医学部の数学対策](https://kurodaschool.jp/specialty/osaka-igaku-sugaku/)
+
+## あわせて多い質問
+
+黒田塾では大阪医科薬科大学 医学部のどの科目に対応していますか？
+
+英語・数学・小論文・面接の個別指導と過去問添削に対応しています。なお、大学二次試験・私立医学部個別の理科（物理・化学・生物）は対象外です。

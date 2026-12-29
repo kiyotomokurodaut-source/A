@@ -65,3 +65,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [青山学院大学の世界史対策](https://kurodaschool.jp/specialty/aoyama-gakuin-sekaishi/)
 - [青山学院大学の数学対策](https://kurodaschool.jp/specialty/aoyama-gakuin-sugaku/)
 - [青山学院大学の日本史対策](https://kurodaschool.jp/specialty/aoyama-gakuin-nihonshi/)
+
+## あわせて多い質問
+
+黒田塾では青山学院大学の政治・経済の添削や個別指導に対応していますか？
+
+はい。東大教育学部卒の代表・黒田清友が、学習計画から個別指導・記述答案の添削（単発1答案3,000円〜／月額コース）まで一貫担当します（なお、大学二次試験の理科は対象外です）。

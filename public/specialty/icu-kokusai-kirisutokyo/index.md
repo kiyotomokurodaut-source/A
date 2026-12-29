@@ -68,3 +68,7 @@ ICU対策で最も重要なのは、講義聴解を含むATLASのノートテイ
 - [国際医療福祉大学 医学部対策](https://kurodaschool.jp/specialty/iuhw-igaku/)
 - [自治医科大学 医学部対策](https://kurodaschool.jp/specialty/jichi-ika-eigo-sugaku/)
 - [茨城大学の英語対策](https://kurodaschool.jp/specialty/ibaraki-eigo/)
+
+## 学部別の入試対策・勉強法ガイド
+
+- [教養学部の入試対策](https://kurodaschool.jp/specialty/icu-kokusai-kirisutokyo-kyoyo/)

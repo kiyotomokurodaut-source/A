@@ -68,3 +68,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [琉球大学の英語対策](https://kurodaschool.jp/specialty/ryukyu-eigo/)
 - [埼玉大学の英語対策](https://kurodaschool.jp/specialty/saitama-eigo/)
 - [お茶の水女子大学の数学対策](https://kurodaschool.jp/specialty/ochanomizu-sugaku/)
+
+## 学部別の入試対策・勉強法ガイド
+
+- [心理学部の入試対策](https://kurodaschool.jp/specialty/otemon-gakuin-daigaku-shinri/)
+- [社会学部の入試対策](https://kurodaschool.jp/specialty/otemon-gakuin-daigaku-shakai/)

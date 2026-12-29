@@ -52,3 +52,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [家だと勉強しない子向けオンライン塾](https://kurodaschool.jp/online-juku/sabori-kanri/)
 - [中学生の定期テスト対策オンライン塾](https://kurodaschool.jp/online-juku/teiki-test-chugaku/)
 - [オンライン塾は意味ない？失敗する理由と後悔しない選び方【2027年度】](https://kurodaschool.jp/online-juku/iminai-erabikata/)
+
+## あわせて多い質問
+
+まずは相談や体験だけ受けることはできますか？
+
+はい。公式LINE（@670gzfpd）から45分無料相談（0円）および体験授業（60分3,000円）をお申し込みいただけます。小中高生の無料面談は保護者同席で実施しています。

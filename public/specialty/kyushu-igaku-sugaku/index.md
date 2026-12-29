@@ -64,3 +64,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [九州 経済学部の数学対策](https://kurodaschool.jp/specialty/kyushu-keizai-sugaku/)
 - [九州 工学部の英語対策](https://kurodaschool.jp/specialty/kyushu-ko-eigo/)
 - [九州 法学部の英語対策](https://kurodaschool.jp/specialty/kyushu-hogaku-eigo/)
+
+## あわせて多い質問
+
+黒田塾では九州大学医学部の数学の添削や個別指導に対応していますか？
+
+はい。東大教育学部卒の代表・黒田清友が学習計画から個別指導・記述答案の添削（単発1答案3,000円〜／月額コース）まで一貫担当します（なお、大学二次試験の理科は対象外です）。

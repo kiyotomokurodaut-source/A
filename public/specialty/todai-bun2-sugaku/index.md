@@ -65,3 +65,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東京文科三類の英語対策](https://kurodaschool.jp/specialty/todai-bun3-eigo/)
 - [東京文科三類の国語対策](https://kurodaschool.jp/specialty/todai-bun3-kokugo/)
 - [東京 文科二類の英語対策](https://kurodaschool.jp/specialty/todai-bun2-eigo/)
+
+## あわせて多い質問
+
+黒田塾では東京大学文科二類の数学の添削や個別指導に対応していますか？
+
+はい。東大教育学部卒の代表・黒田清友が学習計画から個別指導・記述答案の添削（単発1答案3,000円〜／月額コース）まで一貫担当します（なお、大学二次試験の理科は対象外です）。

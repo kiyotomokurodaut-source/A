@@ -45,3 +45,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東京農業大学対策・合格戦略](https://kurodaschool.jp/specialty/tokyo-nogyo-daigaku/)
 - [東京都市大学対策・合格戦略](https://kurodaschool.jp/specialty/tokyo-toshi-taisaku/)
 - [東京外国語大学の世界史対策](https://kurodaschool.jp/specialty/tokyo-gaigo-sekaishi/)
+
+## あわせて多い質問
+
+黒田塾では東京医科大学のどの科目に対応していますか？
+
+英語・数学・小論文・面接の個別指導と過去問添削に対応しています。なお、大学二次試験・私立医学部個別の理科（物理・化学・生物）は対象外です。

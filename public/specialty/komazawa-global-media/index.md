@@ -198,6 +198,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 料金は月額20,000円（面談のみ）・40,000円（授業のみ・週1回）・55,000円〜120,000円（面談＋授業・週1〜3回）の5プラン（いずれも税込・月4セット）です。入塾金はなく、体験授業は60分3,000円、45分の無料相談はオンラインで受け付けています。
 - 合格を保証するものではありません。学習計画の作成と答案の添削を通じて、合格までの道筋を一緒に作ります。
 
+## 駒澤大学GMS 英語の無料PDF
+
+図表読解と会話補充の3セット30問。全120選択肢の解説で、正答だけでなく他の選択肢が違う理由を確認する。
+
+黒田塾の独自演習・校訂版です。大学公式問題の転載や、得点・本番難度の保証ではありません。PDFは登録不要で閲覧できます。
+
+- [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1jmEj3HSYNfvfJnV17fD5fJGHwZE4O3OU/view)
+
+[公開教材一覧と詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#komazawa) ／ [45分無料相談の案内](https://kurodaschool.jp/contact/)
+
 ## 参考にした一次情報
 
 科目・配点・制度は年度ごとに変わるため、次の公式情報で最新の内容を確認してください。
@@ -333,14 +343,3 @@ LINEで無料相談・登録1分
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E9%A7%92%E6%BE%A4%E5%A4%A7%E5%AD%A6%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%BB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%BB%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3%E3%83%BC%E3%82%BA%E5%AD%A6%E9%83%A8%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%AF%E3%80%81%E8%8B%B1%E8%AA%9E%E3%81%AE%E9%81%8B%E7%94%A8%E5%8A%9B%E3%81%A8%E5%A4%96%E9%83%A8%E6%A4%9C%E5%AE%9A%E3%83%BB%E5%B0%8F%E8%AB%96%E6%96%87%E3%82%92%E3%80%81%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
-
-
-## 駒澤大学GMS 英語の無料PDF
-
-図表読解と会話補充の3セット30問。全120選択肢の解説で、正答だけでなく他の選択肢が違う理由を確認する。
-
-黒田塾の独自演習・校訂版です。大学公式問題の転載や、得点・本番難度の保証ではありません。PDFは登録不要で閲覧できます。
-
-- [無料PDF（問題・解答解説）](https://drive.google.com/file/d/1jmEj3HSYNfvfJnV17fD5fJGHwZE4O3OU/view)
-- [公開教材一覧と詳細](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#komazawa)
-- [45分無料相談の案内](https://kurodaschool.jp/contact/)

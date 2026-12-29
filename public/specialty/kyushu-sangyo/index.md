@@ -248,3 +248,8 @@ LINEで無料相談・登録1分
 | **4. 大学全体・2次／専門対策** | [九州大学総合ハブ](https://kurodaschool.jp/specialty/kyushu/) ／ [九州大学 2次試験対策【2027年度】](https://kurodaschool.jp/nijishiken/kyushu/) |
 
 **2027年度入試（2027年2月25日・26日）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。
+
+## 学部別の入試対策・勉強法ガイド
+
+- [商学部の入試対策](https://kurodaschool.jp/specialty/kyushu-sangyo-shogaku/)
+- [経済学部の入試対策](https://kurodaschool.jp/specialty/kyushu-sangyo-keizai/)

@@ -64,3 +64,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [京都大学の地理対策](https://kurodaschool.jp/specialty/kyodai-chiri/)
 - [京都 法学部の英語対策](https://kurodaschool.jp/specialty/kyodai-hogaku-eigo/)
 - [京都大学の世界史対策](https://kurodaschool.jp/specialty/kyodai-sekaishi/)
+
+## あわせて多い質問
+
+黒田塾では京都大学文学部の国語の添削や個別指導に対応していますか？
+
+はい。東大教育学部卒の代表・黒田清友が学習計画から個別指導・記述答案の添削（単発1答案3,000円〜／月額コース）まで一貫担当します（なお、大学二次試験の理科は対象外です）。

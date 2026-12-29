@@ -45,3 +45,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [鹿児島大学の英語対策](https://kurodaschool.jp/specialty/kagoshima-eigo/)
 - [神田外語大学対策・合格戦略](https://kurodaschool.jp/specialty/kanda-gaigo-daigaku/)
 - [東京慈恵会医科大学対策](https://kurodaschool.jp/specialty/jikei-igaku-eigo-sugaku/)
+
+## あわせて多い質問
+
+黒田塾では順天堂大学 医学部のどの科目に対応していますか？
+
+英語・数学・小論文・面接の個別指導と過去問添削に対応しています。なお、大学二次試験・私立医学部個別の理科（物理・化学・生物）は対象外です。

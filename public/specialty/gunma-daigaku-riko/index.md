@@ -114,7 +114,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 いずれも黒田塾の独自実戦演習で大学公式問題・公式模試ではありません。目安時間・自己採点配点は教材の設計値で、受験者による難度や所要時間の実測はありません。PDFは登録不要、無料です。大学二次試験レベルの理科の個別指導は対象外です。
 
-関連・一次情報：[物質・環境類／情報学部数学の教材ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-mat-info-math) ／ [電子・機械類数学の教材ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-elec-math) ／ [群馬大学・一般選抜募集要項](https://www.gunma-u.ac.jp/admission/g2107/g30171) ／ [2027年度一般選抜学生募集要項（PDF）](https://www.gunma-u.ac.jp/wp-content/uploads/2026/10/2027ippan2.pdf)
+関連・一次情報： [物質・環境類／情報学部数学の教材ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-mat-info-math) ／ [電子・機械類数学の教材ページ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#gunma-elec-math) ／ [群馬大学・一般選抜募集要項](https://www.gunma-u.ac.jp/admission/g2107/g30171) ／ [2027年度一般選抜学生募集要項（PDF）](https://www.gunma-u.ac.jp/wp-content/uploads/2026/10/2027ippan2.pdf)
 
 [公式LINEで45分無料相談](https://lin.ee/VKV65IQ)：志望方式と現在の答案をお知らせください。
 

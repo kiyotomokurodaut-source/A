@@ -105,8 +105,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 2027年度一般選抜の前期は2月25日。共通テストは6教科8科目で理科2科目、個別試験は数学と理科1科目です。数学は数学科・物理学科・化学科・創造理学コースで数学Ⅲまで、生物科学科・地球科学科は数学Ⅲなし（数学Ｂは数列、数学Ｃはベクトル）。個別理科は全学科とも80分です。
 
+*2027年度理学部前期の配点・数学時間・理科選択*
+
 | 学科・コース | 共通テスト配点 | 個別配点 | 数学時間 | 個別理科条件 |
-| --- | ---: | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | 数学科 | 940 | 数学400／理科選択200 | 120分 | 物理・化学・生物・地学から1科目 |
 | 物理学科 | 940 | 数学200／物理200 | 120分 | 物理必須 |
 | 化学科 | 940 | 数学100／化学300 | 120分 | 化学必須 |
@@ -114,17 +116,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 地球科学科 | 940 | 数学200／理科選択300 | 80分 | 物理・化学・生物・地学から1科目 |
 | 創造理学（グローバル人材育成）コース | 575 | 数学100／理科選択100 | 120分 | 物理・化学・生物・地学から1科目 |
 
-
-出典：[静岡大学 2027年度一般選抜募集要項（31〜36・71頁）](https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_yoko_ippan.pdf)、[大学公式の過去問・出題意図](https://www.shizuoka.ac.jp/nyushi/information/kakomon/)。後期・入試変更・出願条件は最新の公式要項を確認してください。
+出典： [静岡大学 2027年度一般選抜募集要項（31〜36・71頁）](https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_yoko_ippan.pdf)、 [大学公式の過去問・出題意図](https://www.shizuoka.ac.jp/nyushi/information/kakomon/)。後期・入試変更・出願条件は最新の公式要項を確認してください。
 
 ### 化学・生物の無料記述演習
 
 どちらも黒田塾の独自校訂演習で4大問28問、各12頁（問題と解説の合計）。80分目安で解き、採点基準で途中式・記述の根拠を確認します。大学公式問題ではなく、受験者の難度・所要時間の実測はありません。
 
-- 化学：電離度と共通イオン、分解平衡、沈殿量、有機反応と高分子。[教材紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-chem) ／ [問題PDF](https://drive.google.com/file/d/1EbO2zBBYoovUDiUXhUNNsIlHcCkN0ff7/view) ／ [解答解説PDF](https://drive.google.com/file/d/1xcymJZ2pSi9nDPJxDZEBO-7PwycFj_pd/view)
-- 生物：神経と阻害実験、光合成収支、連鎖と条件付き確率、植生更新データ。[教材紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-bio) ／ [問題PDF](https://drive.google.com/file/d/1M4MUWYDVx3Fvd2jH2-1z0eVr9ljIb7WI/view) ／ [解答解説PDF](https://drive.google.com/file/d/1acqZzlfp8XiH_Lg7JpofqTq6DzKLkeNi/view)
+- 化学：電離度と共通イオン、分解平衡、沈殿量、有機反応と高分子。 [教材紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-chem) ／ [問題PDF](https://drive.google.com/file/d/1EbO2zBBYoovUDiUXhUNNsIlHcCkN0ff7/view) ／ [解答解説PDF](https://drive.google.com/file/d/1xcymJZ2pSi9nDPJxDZEBO-7PwycFj_pd/view)
+- 生物：神経と阻害実験、光合成収支、連鎖と条件付き確率、植生更新データ。 [教材紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#shizuoka-bio) ／ [問題PDF](https://drive.google.com/file/d/1M4MUWYDVx3Fvd2jH2-1z0eVr9ljIb7WI/view) ／ [解答解説PDF](https://drive.google.com/file/d/1acqZzlfp8XiH_Lg7JpofqTq6DzKLkeNi/view)
 
-初回は時間を測って解答し、翌日に失点理由を「知識」「条件の読み落とし」「計算・記述」に分けて再試します。大学二次試験レベルの理科の個別指導は対象外です。無料PDFは自学用に利用でき、英語・数学や学習計画は[45分無料相談](https://kurodaschool.jp/contact/#consultation-flow)で整理できます。
+初回は時間を測って解答し、翌日に失点理由を「知識」「条件の読み落とし」「計算・記述」に分けて再試します。大学二次試験レベルの理科の個別指導は対象外です。無料PDFは自学用に利用でき、英語・数学や学習計画は [45分無料相談](https://kurodaschool.jp/contact/#consultation-flow)で整理できます。
 
 ## 静岡大学理学部の出題傾向と、対策で押さえる科目
 

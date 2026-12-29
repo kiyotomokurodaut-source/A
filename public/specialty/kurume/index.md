@@ -227,3 +227,9 @@ LINEで無料相談・登録1分
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E4%B9%85%E7%95%99%E7%B1%B3%E5%A4%A7%E5%AD%A6%E5%AF%BE%E7%AD%96%E3%80%82%E7%A6%8F%E5%B2%A1%E7%9C%8C%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82%E3%81%AB%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9%E3%82%92%E7%BD%AE%E3%81%8F%E7%A7%81%E7%AB%8B%E5%A4%A7%E5%AD%A6%E3%81%A7%E3%80%81%E6%96%87%E3%83%BB%E4%BA%BA%E9%96%93%E5%81%A5%E5%BA%B7%E3%83%BB%E6%B3%95%E3%83%BB%E7%B5%8C%E6%B8%88%E3%83%BB%E5%95%86%E3%83%BB%E5%8C%BB%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 学部別の入試対策・勉強法ガイド
+
+- [文学部の入試対策](https://kurodaschool.jp/specialty/kurume-bungaku/)
+- [法学部の入試対策](https://kurodaschool.jp/specialty/kurume-hougaku/)
+- [経済学部の入試対策](https://kurodaschool.jp/specialty/kurume-keizai/)

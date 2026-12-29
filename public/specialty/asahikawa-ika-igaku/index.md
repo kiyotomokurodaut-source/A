@@ -46,3 +46,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [防衛医科大学校対策](https://kurodaschool.jp/specialty/boei-ika-eigo-sugaku/)
 - [愛媛大学の英語対策](https://kurodaschool.jp/specialty/ehime-eigo/)
 - [横浜市立大学の英語対策](https://kurodaschool.jp/specialty/yokohama-shiritsu-eigo/)
+
+## あわせて多い質問
+
+旭川医科大学医学部の面接対策はいつから始めるべきですか？
+
+共通テスト直後の1月下旬から、志望動機・地域医療への関心・高校やこれまでの経験を深掘りし、模擬面接で第三者からフィードバックを受けるのが効果的です。
+
+黒田塾では旭川医科大学医学部のどの科目に対応していますか？
+
+英語・数学・国語・社会・小論文・面接、および共通テスト基礎科目の理科に対応しています。なお、大学二次試験の理科（物理・化学・生物）は対象外です。

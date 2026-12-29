@@ -68,3 +68,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [武庫川女子大学対策・合格戦略](https://kurodaschool.jp/specialty/mukogawa-joshi-daigaku/)
 - [長崎大学の英語対策](https://kurodaschool.jp/specialty/nagasaki-eigo/)
 - [三重大学の英語対策](https://kurodaschool.jp/specialty/mie-eigo/)
+
+## 学部別の入試対策・勉強法ガイド
+
+- [経済学部の入試対策](https://kurodaschool.jp/specialty/momoyama-gakuin-daigaku-keizai/)
+- [社会学部の入試対策](https://kurodaschool.jp/specialty/momoyama-gakuin-daigaku-shakai/)
+- [法学部の入試対策](https://kurodaschool.jp/specialty/momoyama-gakuin-daigaku-hougaku/)

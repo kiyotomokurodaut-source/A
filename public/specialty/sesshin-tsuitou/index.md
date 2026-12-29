@@ -53,3 +53,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [神戸学院大学対策（入試傾向・勉強法）](https://kurodaschool.jp/specialty/kobe-gakuin-daigaku/)
 - [追手門学院大学対策（2科目型・一般選抜）](https://kurodaschool.jp/specialty/otemon-gakuin-daigaku/)
 - [桃山学院大学対策（基礎固め・合格戦略）](https://kurodaschool.jp/specialty/momoyama-gakuin-daigaku/)
+
+## あわせて多い質問
+
+まずは相談や体験だけ受けることはできますか？
+
+はい。公式LINE（@670gzfpd）から45分無料相談（0円）および体験授業（60分3,000円）をお申し込みいただけます。小中高生の無料面談は保護者同席で実施しています。

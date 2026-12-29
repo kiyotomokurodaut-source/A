@@ -98,7 +98,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [問題・解答解説PDF（無料）](https://drive.google.com/file/d/17udA5y9wHRv7-zUSBw43e-fCCZjTHH4o/view) ／ [教材紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#suwa-math) ／ [2027年度一般選抜募集要項（4〜7頁）](https://www.sus.ac.jp/wp-content/uploads/2026/11/2027_ippan_youkou_all.pdf) ／ [公式過去問・解答例](https://www.sus.ac.jp/admissions/under_graduate/ippan_a/)
 
-数学の記述や併願計画は[45分無料相談](https://kurodaschool.jp/contact/#consultation-flow)で確認できます。
+数学の記述や併願計画は [45分無料相談](https://kurodaschool.jp/contact/#consultation-flow)で確認できます。
 
 ## 長野県の高校から難関大・医学部を狙うときの考え方
 

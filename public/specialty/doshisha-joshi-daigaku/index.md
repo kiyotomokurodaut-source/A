@@ -68,3 +68,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [同志社経済学部の英語対策](https://kurodaschool.jp/specialty/doshisha-keizai-eigo/)
 - [同志社大学の日本史対策](https://kurodaschool.jp/specialty/doshisha-nihonshi/)
 - [同志社 法学部の国語対策](https://kurodaschool.jp/specialty/doshisha-hogaku-kokugo/)
+
+## 学部別の入試対策・勉強法ガイド
+
+- [表象文化学部の入試対策](https://kurodaschool.jp/specialty/doshisha-joshi-daigaku-hyosho-bunka/)
+- [現代社会学部の入試対策](https://kurodaschool.jp/specialty/doshisha-joshi-daigaku-gendai-shakai/)
