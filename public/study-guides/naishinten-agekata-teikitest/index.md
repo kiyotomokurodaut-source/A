@@ -100,7 +100,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [テスト前日・一夜漬けの乗り切り方](https://kurodaschool.jp/study-guides/ichiyazuke-test-zenjitsu/)
 - [評定平均とは？計算方法と推薦基準](https://kurodaschool.jp/terms/hyotei-heikin/)
 
-執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
+執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-29｜ [代表プロフィール](https://kurodaschool.jp/about/)
 
 ## あわせて読みたい関連ガイド
 

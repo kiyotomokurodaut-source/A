@@ -96,7 +96,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [参考書は何冊やるべき？適正冊数と順番](https://kurodaschool.jp/study-guides/sankosho-nansatsu-erabikata/)
 - [勉強法ガイド一覧へ戻る](https://kurodaschool.jp/study-guides/)
 
-執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
+執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-29｜ [代表プロフィール](https://kurodaschool.jp/about/)
 
 ## あわせて読みたい関連ガイド
 

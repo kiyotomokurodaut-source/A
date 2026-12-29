@@ -94,7 +94,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [効率的な暗記のやり方](https://kurodaschool.jp/study-guides/anki-koritsu-hoho/)
 - [勉強のやる気が出ないときの対処法](https://kurodaschool.jp/study-guides/benkyo-yaruki-denai/)
 
-執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
+執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-29｜ [代表プロフィール](https://kurodaschool.jp/about/)
 
 ## あわせて読みたい関連ガイド
 
