@@ -6,6 +6,9 @@ from __future__ import annotations
 import argparse
 import sys
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from d131_guides_enrich import bump  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from d140_section_data import PAGES  # noqa: E402
@@ -160,6 +163,8 @@ def main() -> int:
     if FAQ_Q not in new.split("</head>")[0]:
         raise SystemExit("d150: FAQの構造化データに追加できなかった")
     changed = int(new != raw)
+    if changed:
+        new = bump(new)
     if changed and not a.check:
         path.write_text(new, encoding="utf-8")
     print(f"d150 koukou_sched_hub: {'未適用' if a.check else '更新'} {changed}ページ（{len(ROWS)}都道府県）")
