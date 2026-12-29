@@ -227,3 +227,5 @@ LINEで無料相談・登録1分
 - [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [とりあえず塾を探している人へ（45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 現状の整理や学習計画の相談は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%9C%B0%E6%96%B9%E5%9C%A8%E4%BD%8F%E3%81%A7%E8%BF%91%E3%81%8F%E3%81%AB%E5%A1%BE%E3%81%8C%E3%81%AA%E3%81%84%E3%81%A8%E3%81%8D%E3%81%AE%E9%81%B8%E6%8A%9E%E8%82%A2%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/juku/chiho-juku-nai/%EF%BC%BD)（相談だけでも歓迎・テキストのみ可・原則24時間以内に代表の黒田が直接返信）からどうぞ。
+
+**無料配布：**候補の2〜3社を「年間総額・担当者・勧誘有無」でそのまま比較できる [塾選び・年間総額＆相性 比較チェックシート（保存・印刷OK）](https://kurodaschool.jp/juku/juku-erabi-free-sheet/) もご活用ください。

@@ -522,3 +522,15 @@ LINEで無料相談・登録1分
 - [塾の乗り換え・見直し](https://kurodaschool.jp/juku/yametai-juku-norikae/)
 - [送迎・通塾ゼロのオンライン塾](https://kurodaschool.jp/juku/tsugaku-jikan-muda-online/)
 - [平均層が塾で伸びる始め方](https://kurodaschool.jp/juku/seiseki-futsu-juku/)
+
+## 「塾どうすれば？」「どこがいい？」よくある迷い解決ガイド＆無料シート
+
+- [塾どうすればいい？](https://kurodaschool.jp/juku/dousureba-wakaranai/)
+- [塾はどこがいい？](https://kurodaschool.jp/juku/doko-ga-ii-mayou/)
+- [塾はいつから？](https://kurodaschool.jp/juku/itsukara-kayoihajimeru/)
+- [塾って何するの？](https://kurodaschool.jp/juku/juku-nani-suru/)
+- [塾に行きたくないとき](https://kurodaschool.jp/juku/juku-ikitakunai-taisho/)
+- [塾への問い合わせが怖い](https://kurodaschool.jp/juku/juku-toiawase-kowai/)
+- [オンライン塾のサボり防止](https://kurodaschool.jp/juku/online-juku-nagara-boushi/)
+- [塾に通う意味ある？](https://kurodaschool.jp/juku/juku-kayu-imi-aru/)
+- [無料：塾選び比較チェックシート](https://kurodaschool.jp/juku/juku-erabi-free-sheet/)

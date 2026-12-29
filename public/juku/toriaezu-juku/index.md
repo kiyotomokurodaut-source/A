@@ -101,3 +101,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [月2万円から始められるオンライン塾の選び方](https://kurodaschool.jp/juku/yasui-juku-tsukigaku/)
 - [しつこい勧誘がない塾の見分け方](https://kurodaschool.jp/juku/kanyu-shitsukokunai-juku/)
 - [無料相談・体験だけ受けても大丈夫？](https://kurodaschool.jp/juku/muryou-taiken-juku-tsukaikata/)
+
+**無料配布：**候補の2〜3社を「年間総額・担当者・勧誘有無」でそのまま比較できる [塾選び・年間総額＆相性 比較チェックシート（保存・印刷OK）](https://kurodaschool.jp/juku/juku-erabi-free-sheet/) もご活用ください。
