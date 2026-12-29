@@ -1459,3 +1459,16 @@ PAGES["online-juku/teiki-test-koko"] = """
 <p>提出物も評価に入ることが多いため、テスト勉強と同じ一覧で期限を管理します。</p>
 </section>
 """
+
+PAGES["manabinaoshi"] = """
+<section><h2>学び直しを始める最初の4週間</h2>
+<p>学び直しは、最初の1か月で「続けられる形」を作れるかが大切です。次の順で進めると、無理なく始められます。</p>
+<div class="table-scroll"><table class="guide-table"><caption>最初の4週間の進め方（例）</caption><thead><tr><th scope="col">週</th><th scope="col">やること</th><th scope="col">あわせて読むページ</th></tr></thead><tbody>
+<tr><th scope="row">1週目</th><td>目的を一つに決め、使える時間を1週間分書き出す</td><td><a href="/study-guides/manabinaoshi-mokuhyo-settei/">学び直しの目標設定</a></td></tr>
+<tr><th scope="row">2週目</th><td>1科目だけに絞り、中学の教科書レベルから現在地を確かめる</td><td><a href="/study-guides/manabinaoshi-chugaku-eigo/">中学英語から</a>・<a href="/study-guides/manabinaoshi-chugaku-sugaku/">中学数学から</a></td></tr>
+<tr><th scope="row">3週目</th><td>毎日同じ時刻に、短い時間でも勉強する</td><td><a href="/study-guides/manabinaoshi-bunkei-hajimekata/">文系科目の学び直しの始め方</a></td></tr>
+<tr><th scope="row">4週目</th><td>1か月の記録を見て、続ける量と2科目目を始めるかを決める</td><td><a href="/study-guides/manabinaoshi-juku/">学び直しに合う塾の選び方</a></td></tr>
+</tbody></table></div>
+<p>仕事や家事で時間が取れない週があっても、やめずに量を減らして続けることを優先します。1人で計画を立てるのが難しいときは、面談だけのプランで計画と記録を一緒に確かめることもできます。</p>
+</section>
+"""
