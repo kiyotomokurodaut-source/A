@@ -433,6 +433,14 @@
     </image:image>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/rikkyo-nihonshi/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/rikkyo-kokugo/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/nagoya-shiritsu/</loc>
     <lastmod>2026-12-29</lastmod>
     <image:image>
@@ -455,6 +463,18 @@
       <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
       <image:title>黒田清友（黒田塾代表）</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/meiji-sekaishi/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/meiji-nihonshi/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/meiji-kokugo/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kochi/</loc>
@@ -487,6 +507,14 @@
       <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
       <image:title>黒田清友（黒田塾代表）</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/hosei-nihonshi/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/hosei-kokugo/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/hiroshima/</loc>
@@ -531,6 +559,22 @@
       <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
       <image:title>黒田清友（黒田塾代表）</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chuo-nihonshi/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/chuo-kokugo/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/aoyama-gakuin-nihonshi/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/specialty/aoyama-gakuin-kokugo/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/akita-daigaku-kyoiku-bunka/</loc>
@@ -1757,14 +1801,6 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/rikkyo-nihonshi/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/rikkyo-kokugo/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/rikkyo-keizai-sugaku/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
@@ -2133,10 +2169,6 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/meiji-sekaishi/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/meiji-seikei-sekaishi/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
@@ -2154,14 +2186,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/meiji-riko-sugaku/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/meiji-nihonshi/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/meiji-kokugo/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
@@ -2869,14 +2893,6 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/hosei-nihonshi/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/hosei-kokugo/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/hosei-keizai-eigo/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
@@ -3149,14 +3165,6 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/specialty/chuo-nihonshi/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/chuo-kokugo/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/specialty/chuo-keizai-eigo/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
@@ -3262,14 +3270,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/aoyama-gakuin-seikei/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/aoyama-gakuin-nihonshi/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/aoyama-gakuin-kokugo/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
