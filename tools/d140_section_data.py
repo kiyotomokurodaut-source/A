@@ -1745,3 +1745,17 @@ PAGES["koukou-juken/pref-fukui"] = _pref_sched("福井県", [
     ("一般入学者選抜の合格者発表", "3月3日（水）午後2時以降"),
 ], "https://www.pref.fukui.lg.jp/doc/koukou/nyugaku/r9zissiyoukou_d/fil/R09youkou.pdf", "福井県教育委員会",
    "一般選抜の学力検査は2日間あります。冬休みのうちに、2日続けて過去問を解く日を作っておきます。")
+
+PAGES["koukou-juken/pref-akita"] = _pref_sched("秋田県", [
+    ("特色選抜・一般選抜（1次募集）の学力検査等", "3月4日（木）（面接の形態や志願者数により3月5日（金）に行う場合あり）"),
+    ("追検査等", "3月10日（水）"),
+    ("合否通知", "3月12日（金）（各高校が決めた時刻にWEB出願システムで通知）"),
+], "https://www.pref.akita.lg.jp/pages/archive/99375", "秋田県教育委員会",
+   "特色選抜と一般選抜は同じ日に学力検査があるため、どちらで受ける場合も5教科の仕上げを最後まで続けます。")
+
+PAGES["koukou-juken/pref-shimane"] = _pref_sched("島根県", [
+    ("特色選抜の学力検査（県の検査を使う場合）", "1月20日（水）（合格内定の通知は1月28日（木）10時以降）"),
+    ("一般選抜の学力検査", "3月3日（水）"),
+    ("合格発表（特色選抜・一般選抜）", "3月12日（金）10時"),
+], "https://www.pref.shimane.lg.jp/education/kyoiku/senbatsu/senbatsu_info/index.data/R9_nyuugakusyasenbatsujissiyoukou.pdf", "島根県教育委員会",
+   "特色選抜で学力検査を受ける場合は1月20日が本番になるため、冬休み中に5教科の過去問を一通り解き終えておきます。")
