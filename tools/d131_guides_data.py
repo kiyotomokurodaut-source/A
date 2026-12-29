@@ -2727,3 +2727,68 @@ EXTRA2["kanazawa-daigaku-niji-1kagetsu"] = _niji_facts("金沢大学", "kanazawa
     "人文学類は525点＋800点の1,325点、法学類は950点＋1,500点の2,450点、国際学類は1,050点＋1,800点の2,850点です。",
     "医学類は共通テスト950点・個別2,100点に口述300点を加えた3,050点です。",
 ], "後期日程がないため、前期日程の個別試験に向けた過去問の仕上げを、共通テストの翌週から始めます。")
+
+EXTRA2["eibun-kaishaku-benkyoho"] = """
+<section><h2>1文を読み解く手順の例</h2>
+<p>たとえば次の英文を読むとします。</p>
+<p><strong>The idea that people learn best when they are relaxed is supported by many teachers.</strong></p>
+<ol>
+<li><strong>動詞を探す</strong>：learn、are、is supported の3つがあります。文全体の動詞は、どれかを考えます。</li>
+<li><strong>まとまりに括弧を付ける</strong>：that の後ろの「people learn best when they are relaxed」は、The idea の内容を説明するまとまりです。</li>
+<li><strong>SとVを決める</strong>：主語は The idea（that 〜）、文全体の動詞は is supported です。</li>
+<li><strong>訳を組み立てる</strong>：「人はリラックスしているときに最もよく学ぶという考えは、多くの教師に支持されている。」</li>
+</ol>
+<p>主語が長い文は、最初に出てくる動詞を文全体の動詞と取り違えやすくなります。括弧でまとまりをくくってから、残った動詞を探すと間違いを防げます。</p>
+</section>
+"""
+
+EXTRA2["eigo-ondoku-koka"] = """
+<section><h2>1つの長文で1週間音読する例</h2>
+<p>音読は、同じ文章を何日か続けて読むと効果が出やすくなります。一度精読した長文を使う場合の例です。</p>
+<div class="table-scroll"><table class="guide-table"><caption>1週間の音読の進め方（例）</caption><thead><tr><th scope="col">日</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">1〜2日目</th><td>意味を確かめながら、文の区切りごとにゆっくり読む</td></tr>
+<tr><th scope="row">3〜4日目</th><td>音声があれば聞いてから、同じ速さを目指して読む</td></tr>
+<tr><th scope="row">5〜6日目</th><td>日本語の意味を思い浮かべながら、止まらずに読む</td></tr>
+<tr><th scope="row">7日目</th><td>黙読で読み、1日目より速く意味が取れるかを確かめる</td></tr>
+</tbody></table></div>
+<p>意味が分からない部分があるまま音読を続けても効果は出にくいため、最初の2日で意味を確かめきることが大切です。</p>
+</section>
+"""
+
+EXTRA2["anki-koritsu-hoho"] = """
+<section><h2>暗記カードを作るときの例</h2>
+<p>暗記カードは、1枚に1つのことだけを書くと、覚えたかどうかを確かめやすくなります。</p>
+<ul>
+<li><strong>表に問い、裏に答え</strong>：表に「承久の乱で敗れた上皇は？」、裏に「後鳥羽上皇」のように書きます。</li>
+<li><strong>答えが1つに決まる問いにする</strong>：「鎌倉時代の出来事」のように答えが多くなる問いは、覚えたかを判断できません。</li>
+<li><strong>間違えたカードを分ける</strong>：答えられなかったカードは別の束にして、翌日にもう一度確かめます。</li>
+<li><strong>自分の言葉で書く</strong>：教科書の文をそのまま写すより、短い言葉で書いたほうが思い出しやすくなります。</li>
+</ul>
+<p>カードを作ること自体に時間をかけすぎないよう、1日に作る枚数を決めておきます。</p>
+</section>
+"""
+
+EXTRA2["kakomon-yarikata-fukushuu"] = """
+<section><h2>過去問を1回分解いたあとの90分の使い方</h2>
+<p>過去問を解いた日は、解いた時間とは別に、復習の時間を確保しておきます。たとえば90分の場合の例です。</p>
+<ol>
+<li><strong>20分：採点と、落とした問題の分類</strong>：知識が足りなかった、時間が足りなかった、読み違えた、に分けます。</li>
+<li><strong>40分：落とした問題の解き直し</strong>：解説を読んだあと、解説を閉じて自分で解き直します。</li>
+<li><strong>20分：覚えることの書き出し</strong>：知らなかった単語・用語・公式を、ノートやカードに書きます。</li>
+<li><strong>10分：次に解くときの決めごと</strong>：解く順番や時間配分で、次に変えることを一つ決めます。</li>
+</ol>
+<p>復習の時間が取れない日は、過去問を解く日を後ろにずらしてでも、解いた日のうちに最初の20分だけは終えておきます。</p>
+</section>
+"""
+
+EXTRA2["benkyo-slump-dakkyaku"] = """
+<section><h2>スランプのときの1日の計画の例</h2>
+<p>スランプのときは、新しいことを増やすより、できることを確かめる計画にすると、少しずつ調子を取り戻しやすくなります。</p>
+<ul>
+<li><strong>最初の30分</strong>：一度解けた問題を解き直し、解けることを確かめます。</li>
+<li><strong>次の時間</strong>：いつも使っている問題集を、いつもの量だけ進めます。</li>
+<li><strong>最後の15分</strong>：その日にできたことを3つ書き出します。</li>
+</ul>
+<p>模試や過去問の点数が下がった直後は、点数だけで判断せず、どの問題で点を落としたかを確かめてから計画を見直します。</p>
+</section>
+"""
