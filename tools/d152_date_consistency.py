@@ -10,7 +10,8 @@ import re
 from pathlib import Path
 
 PUB = Path(__file__).resolve().parent.parent / "public"
-BY = re.compile(r'(<p class="byline">[^\n]*?公開日：)<time datetime="([\d-]+)">(\d{4})年(\d{1,2})月(\d{1,2})日</time>( ｜ 更新日：)<time datetime="([\d-]+)">(\d{4})年(\d{1,2})月(\d{1,2})日</time>(</p>)')
+BY = re.compile(r'(<p class="byline">[^\n]*?公開日：)(?:<time datetime="[\d-]+">)?(\d{4})年(\d{1,2})月(\d{1,2})日(?:</time>)?(\s*｜\s*更新日：)(?:<time datetime="[\d-]+">)?(\d{4})年(\d{1,2})月(\d{1,2})日(?:</time>)?')
+BY1 = re.compile(r'(<p class="byline">(?:(?!公開日)[^\n])*?(?:更新日|内容更新)：)(?:<time datetime="[\d-]+">)?(\d{4})年(\d{1,2})月(\d{1,2})日(?:</time>)?')
 DP = re.compile(r'"datePublished":\s*"(\d{4}-\d{2}-\d{2})"')
 DM = re.compile(r'("dateModified":\s*")(\d{4}-\d{2}-\d{2})(")')
 LM = re.compile(r'(<meta content=")(\d{4}-\d{2}-\d{2})(" name="last-modified"/>)')
@@ -28,19 +29,29 @@ def iso(y: str, m: str, d: str) -> str:
 
 def fix(s: str) -> str:
     m = BY.search(s)
+    one = None
     if not m:
-        return s
-    pub_txt = iso(m.group(3), m.group(4), m.group(5))
-    mod_txt = iso(m.group(8), m.group(9), m.group(10))
-    dps = DP.findall(s)
-    pub = min(dps) if dps else pub_txt
-    cands = [mod_txt] + [x[1] for x in DM.findall(s)] + [x[1] for x in LM.findall(s)]
-    mod = max(cands)
-    if mod < pub:
-        mod = pub
-    by = (f'{m.group(1)}<time datetime="{pub}">{ja(pub)}</time>{m.group(6)}'
-          f'<time datetime="{mod}">{ja(mod)}</time>{m.group(11)}')
-    s = s[:m.start()] + by + s[m.end():]
+        one = BY1.search(s)
+        if not one:
+            return s
+    dms = [x[1] for x in DM.findall(s)] + [x[1] for x in LM.findall(s)]
+    if m:
+        pub_txt = iso(m.group(2), m.group(3), m.group(4))
+        mod_txt = iso(m.group(6), m.group(7), m.group(8))
+        dps = DP.findall(s)
+        pub = min(dps) if dps else pub_txt
+        mod = max([mod_txt] + dms)
+        if mod < pub:
+            mod = pub
+        by = (f'{m.group(1)}<time datetime="{pub}">{ja(pub)}</time>{m.group(5)}'
+              f'<time datetime="{mod}">{ja(mod)}</time>')
+        s = s[:m.start()] + by + s[m.end():]
+    else:
+        mod = max([iso(one.group(2), one.group(3), one.group(4))] + dms)
+        dps = DP.findall(s)
+        if dps and mod < min(dps):
+            mod = min(dps)
+        s = s[:one.start()] + f'{one.group(1)}<time datetime="{mod}">{ja(mod)}</time>' + s[one.end():]
     s = DM.sub(lambda x: x.group(1) + mod + x.group(3), s)
     s = LM.sub(lambda x: x.group(1) + mod + x.group(3), s)
     s = AM.sub(lambda x: x.group(1) + mod + x.group(3), s)

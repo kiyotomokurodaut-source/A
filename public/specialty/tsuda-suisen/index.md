@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 津田塾の推薦・総合型対策は、学部の方式確認から始める
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日｜更新日：2026年12月20日
+執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日｜更新日：2026年12月21日
 
 **このページの役割：**津田塾大学の**推薦・総合型選抜**の対策です。一般選抜の大学全体の正本は [津田塾大学専門対策](https://kurodaschool.jp/specialty/tsuda/)、学部別の対策は [津田塾大学学芸学部対策](https://kurodaschool.jp/specialty/tsuda-gakugei/)をご覧ください。
 
