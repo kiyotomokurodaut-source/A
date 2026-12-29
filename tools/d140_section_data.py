@@ -1522,3 +1522,57 @@ PAGES["juku/juku-nashi-vs-online-juku"] = """
 <p>独学を続けながら、答案の添削や面談だけを外に頼む方法もあります。</p>
 </section>
 """
+
+# --- 第8便：都府県の公立高校入試 2027年度の日程（各教育委員会の公式発表で確認、2026-12-29） ---
+def _pref_sched(pref: str, rows: list[tuple[str, str]], src: str, src_name: str, tip: str) -> str:
+    trs = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
+    return f"""
+<section><h2>{pref}の2027年度（令和9年度）公立高校入試の主な日程</h2>
+<p>{src_name}の公式発表（2026年12月29日に確認）による、主な日程です。</p>
+<div class="table-scroll"><table class="guide-table"><caption>{pref}の令和9年度 公立高校入試の主な日程</caption><thead><tr><th scope="col">項目</th><th scope="col">日程</th></tr></thead><tbody>{trs}</tbody></table></div>
+<p>{tip}日程は変更されることがあるため、出願の前に<a href="{src}" rel="noopener" target="_blank">{src_name}の発表</a>と、志望校の案内で確かめてください。</p>
+</section>
+"""
+
+PAGES["koukou-juken/pref-tokyo"] = _pref_sched("東京都", [
+    ("推薦に基づく選抜", "1月26日（火）・27日（水）実施、2月2日（火）合格発表"),
+    ("第一次募集・分割前期募集の出願（書類提出）", "1月29日（金）〜2月4日（木）"),
+    ("第一次募集・分割前期募集の学力検査", "2月21日（日）"),
+    ("第一次募集・分割前期募集の合格発表", "3月1日（月）"),
+], "https://www.kyoiku.metro.tokyo.lg.jp/ja/information/press/2026/05/2026052805", "東京都教育委員会",
+   "推薦に基づく選抜から学力検査まで約4週間あるため、推薦を受ける場合も、学力検査に向けた過去問演習は止めずに続けます。")
+
+PAGES["koukou-juken/pref-kanagawa"] = _pref_sched("神奈川県", [
+    ("共通選抜の志願情報申請期間", "1月25日（月）〜1月29日（金）"),
+    ("志願変更期間", "2月4日（木）〜2月9日（火）"),
+    ("学力検査等（共通検査）", "2月16日（火）（特色検査・面接は2月16日〜18日）"),
+    ("合格者の発表", "2月26日（金）"),
+], "https://www.pref.kanagawa.jp/docs/dc4/nyusen/nyusen/r9/r9nyusen-nittei.html", "神奈川県教育委員会",
+   "特色検査を実施する高校を受ける場合は、共通検査と特色検査の両方の練習を、2月16日から逆算して計画に入れます。")
+
+PAGES["koukou-juken/pref-osaka"] = _pref_sched("大阪府", [
+    ("特別入学者選抜の学力検査など", "2月18日（木）（実技検査・面接などは2月19日（金））"),
+    ("一般入学者選抜の学力検査等", "3月10日（水）"),
+    ("一般入学者選抜の合格発表", "3月18日（木）"),
+], "https://www.pref.osaka.lg.jp/documents/142803/r9_nittei.pdf", "大阪府教育委員会",
+   "一般入学者選抜は3月上旬と遅めのため、私立高校の入試が終わったあとの期間を、公立の過去問の仕上げに使えます。")
+
+PAGES["koukou-juken/pref-saitama"] = _pref_sched("埼玉県", [
+    ("学力検査", "2月25日（木）"),
+    ("入学許可候補者の発表", "3月5日（金）"),
+], "https://www.pref.saitama.lg.jp/f2208/news/page/news2025052203.html", "埼玉県教育委員会",
+   "学校選択問題を実施する高校を受ける場合は、どちらの問題で受けるかを確かめてから、過去問を選びます。")
+
+PAGES["koukou-juken/pref-chiba"] = _pref_sched("千葉県", [
+    ("志願者情報の登録と入学検査料の納付", "1月12日（火）〜2月1日（月）"),
+    ("出願書類の提出", "2月2日（火）〜2月4日（木）"),
+    ("学力検査等", "2月16日（火）・17日（水）"),
+    ("入学許可候補者の発表", "3月2日（火）"),
+], "https://www.pref.chiba.lg.jp/kyouiku/shidou/nyuushi/koukou/r9/r9nyushinittei.html", "千葉県教育委員会",
+   "学力検査は2日間にわたるため、本番前に、2日続けて過去問を解く日を何回か作っておきます。")
+
+PAGES["koukou-juken/pref-aichi"] = _pref_sched("愛知県", [
+    ("一般選抜の学力検査", "2月24日（水）"),
+    ("合格発表", "3月8日（月）10時〜（Web出願システムで発表）"),
+], "https://www.pref.aichi.jp/uploaded/attachment/640066.pdf", "愛知県教育委員会",
+   "マークシート方式の解答に慣れておくため、過去問は解答用紙の形式まで本番に近づけて練習します。")
