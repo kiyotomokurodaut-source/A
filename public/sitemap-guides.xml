@@ -1,11 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://kurodaschool.jp/study-guides/suugaku-kakomon-fukushu/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/sugaku-kijutsu-kakikata/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/sugaku-careless-miss/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/smartphone-izon-benkyo/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/sisutan-vs-target1900/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -17,7 +29,15 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/shadowing-eigo-benkyoho/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/sekaishi-tateyoko-benkyoho/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/sankosho-nansatsu-erabikata/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -30,6 +50,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/pomodoro-benkyoho/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/polaris-vs-nextstage/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -89,6 +113,10 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/kobetsu-shido-hikaku-check/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/kanbun-kuho-oboekata/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -141,6 +169,14 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/daigaku-gakubu-erabikata/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/chiri-toukei-yomikata/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/benkyo-yaruki-denai/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -150,6 +186,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/benkyo-nemuke-taisaku/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/aochart-vs-kisoseiko/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -233,35 +273,11 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/suugaku-kakomon-fukushu/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/soukei-kakomon-nensu/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/smartphone-izon-benkyo/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/sisutan-vs-target1900/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/shadowing-eigo-benkyoho/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/sankosho-nansatsu-erabikata/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/sankinkoryu-goukaku-strategy/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/polaris-vs-nextstage/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
@@ -341,10 +357,6 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/kobetsu-shido-hikaku-check/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/kobedai-niji-1kagetsu/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
@@ -401,23 +413,11 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/daigaku-gakubu-erabikata/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/chiri-toukei-yomikata/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/chiba-daigaku-niji-1kagetsu/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/study-guides/bunkei-math-hani/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/aochart-vs-kisoseiko/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
