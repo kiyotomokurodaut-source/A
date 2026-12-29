@@ -15,13 +15,18 @@ ITEMS = {
     "kyotsu": (
         "2027年（令和9年度）の共通テストはいつですか？",
         "本試験は2027年1月16日（土）・17日（日）、追・再試験は1月23日（土）・24日（日）です（大学入試センターの発表で、2026年12月29日に確認）。試験場と時間割は、受験票と大学入試センターの案内で確かめてください。",
-        '<a href="https://www.dnc.ac.jp/kyotsu/shiken_jouhou/r9/" rel="noopener" target="_blank">大学入試センターの発表</a>',
+        ("大学入試センターの発表", "https://www.dnc.ac.jp/kyotsu/shiken_jouhou/r9/"),
+    ),
+    "university-exam": (
+        "2027年度の国公立大学の二次試験（個別試験）はいつですか？",
+        "国立大学協会が示す2027年度の日程では、出願期間は1月25日（月）から2月3日（水）、前期日程の試験は2月25日（木）から、後期日程の試験は3月12日（金）以降です。合格発表は前期が3月6日（土）から10日（水）、後期が3月20日（土）から24日（水）の間で、大学・学部によって日程が違うため、志望校の募集要項で確かめてください（2026年12月29日に確認）。",
+        ("国立大学協会が示す2027年度の日程", "https://www.janu.jp/exam/"),
     ),
 }
 
 
 def visible(rel: str, q: str, a: str, link: str) -> str:
-    a_html = a.replace("大学入試センターの発表", link, 1) if link else a
+    a_html = a.replace(link[0], f'<a href="{link[1]}" rel="noopener" target="_blank">{link[0]}</a>', 1) if link else a
     ms, me = f"<!-- d153:{rel} -->", f"<!-- /d153:{rel} -->"
     return ms + f'<details class="answer-box"><summary>{q}</summary><p>{a_html}</p></details>' + me
 
@@ -34,7 +39,7 @@ def apply(rel: str, raw: str) -> str:
         i, j = raw.index(ms), raw.index(me) + len(me)
         raw = raw[:i] + block + raw[j:]
     else:
-        h = re.search(r"<h2[^>]*>よくある質問[^<]*</h2>", raw)
+        h = re.search(r"<h2[^>]*>[^<]*よくある質問[^<]*</h2>", raw)
         if not h:
             raise SystemExit(f"d153: {rel} にFAQ見出しがない")
         sec_end = raw.index("</section>", h.end())

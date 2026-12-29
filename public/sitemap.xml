@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/university-exam/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -8483,14 +8491,6 @@
   <url>
     <loc>https://kurodaschool.jp/specialty/akita-daigaku/</loc>
     <lastmod>2026-12-22</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/university-exam/</loc>
-    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
       <image:title>黒田清友（黒田塾代表）</image:title>
