@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
-from d131_guides_data import EXTRA, GUIDES  # noqa: E402
+from d131_guides_data import EXTRA, EXTRA2, GUIDES  # noqa: E402
 
 PUBLIC = ROOT / "public" / "study-guides"
 TODAY = "2026-12-29"
@@ -69,7 +69,7 @@ def main() -> int:
     a = ap.parse_args()
     changed = 0
     for slug, body in GUIDES.items():
-        body = body + EXTRA.get(slug, "")
+        body = body + EXTRA.get(slug, "") + EXTRA2.get(slug, "")
         f = PUBLIC / slug / "index.html"
         if not f.exists():
             print(f"  （ページなし）{slug}")
