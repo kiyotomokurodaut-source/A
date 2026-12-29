@@ -3769,3 +3769,8 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 点検: 3,742ページで title・description 重複0、JSON-LD 構文エラー0、canonical 不一致0。deep #134 で FAQPage の質問306問（259ページ、specialty・area・nijishiken・online-juku・tools）が画面に出ていなかった。aio #58 で /contact/ の組織定義だけ説明文が違った。aio #79 学習ガイド ItemList 538/673。deep #107 study-room の2アセットに Cache-Control なし。
 - 変更（tools/d127_schema_visible.py、--check あり）: 非表示のFAQを同じ文言で </main> 直前の「あわせて多い質問」（details）に表示。/contact/ の組織定義を共通に。guides_itemlist_r31 を再実行して673件に。_headers に study-room 2件の immutable 規則を追記（netlify_prepare の出力は他の規則を消すため手で追加）。
 - 監査: build --check・validate_release 通過。
+
+## d128（2026-12-29 JST）執筆者表示・読み上げ指定・表示速度（改善サイクル2巡目）
+- 変更（tools/d128_eeat_speed.py、--check あり）: 署名行のない学習ガイド72本に byline（日付は各ページの Article JSON-LD）。SpeakableSpecification のない467ページに WebPage/Article の speakable（h1）。GTM の preconnect/dns-prefetch を736ページに。growth-r20 CSS を、r20 系クラスを使っていない3,654ページから外した（.btn の規則は .r20-guide-cta 配下だけ）。
+- md_link_r26 を再実行し、Markdown 版への alternate リンクを732ページに。
+- 監査: build --check・validate_release 通過。
