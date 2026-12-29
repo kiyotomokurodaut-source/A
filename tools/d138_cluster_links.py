@@ -152,6 +152,8 @@ def plan() -> dict[Path, list[tuple[str, str]]]:
         if slug in local_by_pref:
             k, t = local_by_pref[slug]
             items.insert(0, (f"/koukou-juken/{k}/", t))
+        if (PUB / "area" / slug / "index.html").exists():
+            items.append((f"/area/{slug}/", f"{name}のオンライン塾・個別指導"))
         head = f"{name}独自の入試と、近くの都道府県の高校受験" if slug in local_by_pref else "近くの都道府県の高校受験"
         add(f"koukou-juken/pref-{slug}", "near",
             block("near", head, items,

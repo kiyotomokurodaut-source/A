@@ -94,3 +94,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [広島県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hiroshima/)
 - [島根県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-shimane/)
 - [福岡県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-fukuoka/)
+- [山口県のオンライン塾・個別指導](https://kurodaschool.jp/area/yamaguchi/)

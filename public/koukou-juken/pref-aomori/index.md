@@ -94,3 +94,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [岩手県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-iwate/)
 - [秋田県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-akita/)
 - [北海道の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-hokkaido/)
+- [青森県のオンライン塾・個別指導](https://kurodaschool.jp/area/aomori/)

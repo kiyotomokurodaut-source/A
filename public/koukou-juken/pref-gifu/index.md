@@ -95,3 +95,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [滋賀県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-shiga/)
 - [長野県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-nagano/)
 - [富山県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-toyama/)
+- [岐阜県のオンライン塾・個別指導](https://kurodaschool.jp/area/gifu/)

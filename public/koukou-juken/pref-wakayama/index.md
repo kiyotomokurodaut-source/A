@@ -94,3 +94,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大阪府の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-osaka/)
 - [奈良県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-nara/)
 - [三重県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-mie/)
+- [和歌山県のオンライン塾・個別指導](https://kurodaschool.jp/area/wakayama/)

@@ -94,3 +94,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [宮崎県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-miyazaki/)
 - [熊本県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-kumamoto/)
 - [沖縄県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-okinawa/)
+- [鹿児島県のオンライン塾・個別指導](https://kurodaschool.jp/area/kagoshima/)

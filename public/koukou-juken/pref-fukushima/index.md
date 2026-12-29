@@ -95,3 +95,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [山形県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-yamagata/)
 - [茨城県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-ibaraki/)
 - [栃木県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-tochigi/)
+- [福島県のオンライン塾・個別指導](https://kurodaschool.jp/area/fukushima/)
