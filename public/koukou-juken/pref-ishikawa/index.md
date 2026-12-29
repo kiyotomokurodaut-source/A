@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 一般入学の学力検査等 | 3月9日（火）国語・理科・英語、3月10日（水）社会・数学 |
 | 合格者の発表（推薦・一般とも） | 3月17日（水）正午 |
 
-学力検査は1日目が国語・理科・英語、2日目が社会・数学です。本番前の練習でも、この組み合わせと順番で過去問を解いておきます。日程は変更されることがあるため、出願の前に [石川県教育委員会の発表](https://www.pref.ishikawa.lg.jp/kyoiku/gakkou/senbatu/documents/r9youkou.pdf)と、志望校の案内で確かめてください。
+学力検査は1日目が国語・理科・英語、2日目が社会・数学です。本番前の練習でも、この組み合わせと順番で過去問を解いておきます。日程は変更されることがあるため、出願の前に [石川県教育委員会の発表](https://www.pref.ishikawa.lg.jp/kyoiku/gakkou/senbatu/documents/r9youkou.pdf)と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、 [都道府県別の日程一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)で比べられます。
 
 ## よくある質問（FAQ）
 

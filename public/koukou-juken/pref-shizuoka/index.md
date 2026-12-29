@@ -47,7 +47,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 一般選抜の学力検査等 | 3月3日（水）・4日（木） |
 | 一般選抜の合格者発表 | 3月12日（金）正午以降（Web出願システムで確認） |
 
-学力検査は3月上旬のため、私立高校の入試が終わったあとの時期を、公立の過去問の仕上げに使えます。日程は変更されることがあるため、出願の前に [静岡県教育委員会の発表](https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/082/226/r9anatahe2_1-11.pdf)と、志望校の案内で確かめてください。
+学力検査は3月上旬のため、私立高校の入試が終わったあとの時期を、公立の過去問の仕上げに使えます。日程は変更されることがあるため、出願の前に [静岡県教育委員会の発表](https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/082/226/r9anatahe2_1-11.pdf)と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、 [都道府県別の日程一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)で比べられます。
 
 ## よくある質問（FAQ）
 

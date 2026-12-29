@@ -1530,7 +1530,7 @@ def _pref_sched(pref: str, rows: list[tuple[str, str]], src: str, src_name: str,
 <section><h2>{pref}の2027年度（令和9年度）公立高校入試の主な日程</h2>
 <p>{src_name}の公式発表（2026年12月29日に確認）による、主な日程です。</p>
 <div class="table-scroll"><table class="guide-table"><caption>{pref}の令和9年度 公立高校入試の主な日程</caption><thead><tr><th scope="col">項目</th><th scope="col">日程</th></tr></thead><tbody>{trs}</tbody></table></div>
-<p>{tip}日程は変更されることがあるため、出願の前に<a href="{src}" rel="noopener" target="_blank">{src_name}の発表</a>と、志望校の案内で確かめてください。</p>
+<p>{tip}日程は変更されることがあるため、出願の前に<a href="{src}" rel="noopener" target="_blank">{src_name}の発表</a>と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、<a href="/koukou-juken/#kouritsu-nittei-2027">都道府県別の日程一覧</a>で比べられます。</p>
 </section>
 """
 

@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 追検査 | 3月10日（水）・11日（木） |
 | 合格者発表 | 3月15日（月） |
 
-本検査は3月上旬の2日間です。私立高校の入試が終わったあとの時期を、県立の過去問を2日続けて解く練習に使えます。日程は変更されることがあるため、出願の前に [岩手県教育委員会の発表](https://www.pref.iwate.jp/kyouikubunka/kyouiku/gakkou/senbatsu/1086539.html)と、志望校の案内で確かめてください。
+本検査は3月上旬の2日間です。私立高校の入試が終わったあとの時期を、県立の過去問を2日続けて解く練習に使えます。日程は変更されることがあるため、出願の前に [岩手県教育委員会の発表](https://www.pref.iwate.jp/kyouikubunka/kyouiku/gakkou/senbatsu/1086539.html)と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、 [都道府県別の日程一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)で比べられます。
 
 ## よくある質問（FAQ）
 

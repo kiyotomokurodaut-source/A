@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 選抜結果の通知 | 3月12日（金）9時 |
 | 再募集の検査 | 3月17日（水） |
 
-検査は3月上旬のため、私立高校の入試が終わったあとの時期を、県立の過去問の仕上げに使えます。日程は変更されることがあるため、出願の前に [青森県教育委員会の発表](https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-gakyo/files/nyuugakusyasenbatsuyoukou2027_01.pdf)と、志望校の案内で確かめてください。
+検査は3月上旬のため、私立高校の入試が終わったあとの時期を、県立の過去問の仕上げに使えます。日程は変更されることがあるため、出願の前に [青森県教育委員会の発表](https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-gakyo/files/nyuugakusyasenbatsuyoukou2027_01.pdf)と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、 [都道府県別の日程一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)で比べられます。
 
 ## よくある質問（FAQ）
 

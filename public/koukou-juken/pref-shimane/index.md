@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 一般選抜の学力検査 | 3月3日（水） |
 | 合格発表（特色選抜・一般選抜） | 3月12日（金）10時 |
 
-特色選抜で学力検査を受ける場合は1月20日が本番になるため、冬休み中に5教科の過去問を一通り解き終えておきます。日程は変更されることがあるため、出願の前に [島根県教育委員会の発表](https://www.pref.shimane.lg.jp/education/kyoiku/senbatsu/senbatsu_info/index.data/R9_nyuugakusyasenbatsujissiyoukou.pdf)と、志望校の案内で確かめてください。
+特色選抜で学力検査を受ける場合は1月20日が本番になるため、冬休み中に5教科の過去問を一通り解き終えておきます。日程は変更されることがあるため、出願の前に [島根県教育委員会の発表](https://www.pref.shimane.lg.jp/education/kyoiku/senbatsu/senbatsu_info/index.data/R9_nyuugakusyasenbatsujissiyoukou.pdf)と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、 [都道府県別の日程一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)で比べられます。
 
 ## よくある質問（FAQ）
 

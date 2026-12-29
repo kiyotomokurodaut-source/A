@@ -78,7 +78,7 @@ def body() -> str:
     trs = "".join(
         f'<tr><th scope="row"><a href="/koukou-juken/pref-{s}/">{n}</a></th><td>{t}</td><td>{a}</td></tr>'
         for s, n, t, a in ROWS)
-    return MS + f"""<section><h2>2027年度（令和9年度）公立高校入試の主な日程（都道府県別）</h2>
+    return MS + f"""<section id="kouritsu-nittei-2027"><h2>2027年度（令和9年度）公立高校入試の主な日程（都道府県別）</h2>
 <p>{len(ROWS)}都道府県について、一般選抜（県によって呼び方が違い、一般入学者選抜・後期選抜・第一次募集などと呼ばれます）の学力検査日と合格発表日を、各教育委員会の公式発表で確かめて並べました（2026年12月29日時点）。推薦・特色選抜の日程や追検査、発表の時刻は、県名のリンク先の各ページにまとめています。</p>
 <div class="table-scroll"><table class="guide-table"><caption>2027年度 公立高校入試の学力検査日と合格発表日（都道府県別）</caption><thead><tr><th scope="col">都道府県</th><th scope="col">学力検査（一般選抜など）</th><th scope="col">合格発表</th></tr></thead><tbody>{trs}</tbody></table></div>
 <p>学力検査が2月中旬の県と3月上旬の県では、私立高校の入試からの間隔が大きく違います。自分の県の日程から逆算して、過去問を解き始める時期を決めてください。日程は変更されることがあるため、出願の前に必ず教育委員会の発表と志望校の案内で確かめてください。ここにない県は、公式の日程を確かめられしだい追加します。</p>

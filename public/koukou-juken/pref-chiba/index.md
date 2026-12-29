@@ -49,7 +49,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 学力検査等 | 2月16日（火）・17日（水） |
 | 入学許可候補者の発表 | 3月2日（火） |
 
-学力検査は2日間にわたるため、本番前に、2日続けて過去問を解く日を何回か作っておきます。日程は変更されることがあるため、出願の前に [千葉県教育委員会の発表](https://www.pref.chiba.lg.jp/kyouiku/shidou/nyuushi/koukou/r9/r9nyushinittei.html)と、志望校の案内で確かめてください。
+学力検査は2日間にわたるため、本番前に、2日続けて過去問を解く日を何回か作っておきます。日程は変更されることがあるため、出願の前に [千葉県教育委員会の発表](https://www.pref.chiba.lg.jp/kyouiku/shidou/nyuushi/koukou/r9/r9nyushinittei.html)と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、 [都道府県別の日程一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)で比べられます。
 
 ## よくある質問（FAQ）
 

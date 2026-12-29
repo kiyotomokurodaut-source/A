@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 一般入学者選抜の学力検査等 | 2月18日（木）・19日（金） |
 | 一般入学者選抜の合格者発表 | 3月3日（水）午後2時以降 |
 
-一般選抜の学力検査は2日間あります。冬休みのうちに、2日続けて過去問を解く日を作っておきます。日程は変更されることがあるため、出願の前に [福井県教育委員会の発表](https://www.pref.fukui.lg.jp/doc/koukou/nyugaku/r9zissiyoukou_d/fil/R09youkou.pdf)と、志望校の案内で確かめてください。
+一般選抜の学力検査は2日間あります。冬休みのうちに、2日続けて過去問を解く日を作っておきます。日程は変更されることがあるため、出願の前に [福井県教育委員会の発表](https://www.pref.fukui.lg.jp/doc/koukou/nyugaku/r9zissiyoukou_d/fil/R09youkou.pdf)と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、 [都道府県別の日程一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)で比べられます。
 
 ## よくある質問（FAQ）
 

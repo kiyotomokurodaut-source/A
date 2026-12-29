@@ -47,7 +47,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 一般入学者選抜の学力検査 | 2月25日（木） |
 | 合格発表 | 3月11日（木）9時（第1希望校・第2希望校とも同日） |
 
-第2希望校を書くかどうかで受け方が変わるため、出願前に中学校の先生と相談して決めます。日程は変更されることがあるため、出願の前に [茨城県教育委員会の発表](https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2026/07/R9_HS_leaflet.pdf)と、志望校の案内で確かめてください。
+第2希望校を書くかどうかで受け方が変わるため、出願前に中学校の先生と相談して決めます。日程は変更されることがあるため、出願の前に [茨城県教育委員会の発表](https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2026/07/R9_HS_leaflet.pdf)と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、 [都道府県別の日程一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)で比べられます。
 
 ## よくある質問（FAQ）
 

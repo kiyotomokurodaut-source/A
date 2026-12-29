@@ -49,7 +49,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 後期選抜の実施日 | 3月9日（火） |
 | 後期選抜の入学予定者の発表 | 3月18日（木） |
 
-前期選抜を受ける場合も、後期選抜まで約4週間あるため、後期の学力検査に向けた勉強は続けておきます。日程は変更されることがあるため、出願の前に [長野県教育委員会の発表](https://www.pref.nagano.lg.jp/kyoiku/koko/saiyo-nyuushi/shiken/ko/r9/documents/r9_konittei.pdf)と、志望校の案内で確かめてください。
+前期選抜を受ける場合も、後期選抜まで約4週間あるため、後期の学力検査に向けた勉強は続けておきます。日程は変更されることがあるため、出願の前に [長野県教育委員会の発表](https://www.pref.nagano.lg.jp/kyoiku/koko/saiyo-nyuushi/shiken/ko/r9/documents/r9_konittei.pdf)と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、 [都道府県別の日程一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)で比べられます。
 
 ## よくある質問（FAQ）
 

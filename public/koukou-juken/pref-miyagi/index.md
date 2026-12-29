@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 追試験 | 3月9日（火） |
 | 合格発表 | 3月15日（月） |
 
-出願期間などの細かい日程は、教育委員会の発表資料の別紙と、中学校からの案内で確かめてください。日程は変更されることがあるため、出願の前に [宮城県教育委員会の発表](https://www.pref.miyagi.jp/soshiki/kyou-kikaku/happyou251224-2.html)と、志望校の案内で確かめてください。
+出願期間などの細かい日程は、教育委員会の発表資料の別紙と、中学校からの案内で確かめてください。日程は変更されることがあるため、出願の前に [宮城県教育委員会の発表](https://www.pref.miyagi.jp/soshiki/kyou-kikaku/happyou251224-2.html)と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、 [都道府県別の日程一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)で比べられます。
 
 ## よくある質問（FAQ）
 

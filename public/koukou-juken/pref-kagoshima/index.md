@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 一般入学者選抜の学力検査 | 3月3日（水）国語・理科・英語、3月4日（木）社会・数学 |
 | 第一次入学者選抜の合格者発表 | 3月12日（金） |
 
-学力検査は2日間で科目が分かれるため、過去問も同じ組み合わせ・同じ順番で解いて、当日の流れに慣れておきます。日程は変更されることがあるため、出願の前に [鹿児島県教育委員会の発表](https://www.pref.kagoshima.jp/ba05/kyoiku-bunka/school/koukou/nyushi/r4/r9nittei.html)と、志望校の案内で確かめてください。
+学力検査は2日間で科目が分かれるため、過去問も同じ組み合わせ・同じ順番で解いて、当日の流れに慣れておきます。日程は変更されることがあるため、出願の前に [鹿児島県教育委員会の発表](https://www.pref.kagoshima.jp/ba05/kyoiku-bunka/school/koukou/nyushi/r4/r9nittei.html)と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、 [都道府県別の日程一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)で比べられます。
 
 ## よくある質問（FAQ）
 
