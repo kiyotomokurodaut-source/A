@@ -1221,6 +1221,14 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/kyotsu/suugaku-2bc/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/suugaku-1a/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/kyotsu/sokuho-2027/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -1238,6 +1246,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/kyotsu/seikei/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/seibutsu-kiso/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -1265,11 +1277,23 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/kyotsu/kokyo/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/kokugo/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/kyotsu/kokugo-daimon-junban/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/kyotsu/koki-chuki-kouryaku/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/kagaku/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -1297,7 +1321,27 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/kyotsu/eigo-reading/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/eigo-listening/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/kyotsu/eigo-listening-kotsu/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/chigaku-kiso/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/butsuri/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/butsuri-kiso/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -1558,10 +1602,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/kyotsu/eigo/</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/eigo-reading/</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
@@ -4181,35 +4221,11 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/kyotsu/suugaku-2bc/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/suugaku-1a/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/kyotsu/seibutsu/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/kyotsu/seibutsu-kiso/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/kyotsu/saiten-go-1w-koudou/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/kokyo/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/kokugo/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/kagaku/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
@@ -4221,23 +4237,7 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/kyotsu/eigo-listening/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/kyotsu/chigaku/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/chigaku-kiso/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/butsuri/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/butsuri-kiso/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
