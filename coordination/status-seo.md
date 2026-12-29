@@ -3779,3 +3779,4 @@ origin側（r166の更新日・本文）を採ってから s68 の文脈リン�
 - 変更（tools/d129_schema_cta.py、--check あり）: image のない Article JSON-LD 354ページに各ページの og:image。</body></html> 抜け3ページ（/online-juku/march/・/suisen/・/terms/）を閉じた。本文に公式LINEへのリンクがない4ページに相談の一文（無料・45分・返信は原則24時間以内）。/daigaku-juken/sankosho-route/level-betsu/ に画面上のパンくず。
 - 監査: build --check・validate_release 通過。
 - d130（2026-12-29 JST）: トップから4クリックかかっていた61ページ（大学×学部×科目と新設大学ページ）へのリンク節を /specialty/zenkoku-gakubu/ に置き、全ページ3クリック以内に（tools/d130_crawl_depth.py）。重複H2「関連ページ」（546ページ）は r566〜r570 の wave-f-related 節と重なるため触らない。
+- d131（2026-12-29 JST、第1便）: 本文の短い学習ガイド10本（赤本・暗記・眠気・スランプ・やる気・英文解釈・英文法・音読・復習・過去問）に3節ずつ加筆（tools/d131_guides_data.py / d131_guides_enrich.py、FAQ節の直前、数値・統計なし）。本文は各1,300〜1,500字→2,200〜2,600字（deep #125 の基準3,000字には未達）。日付は 2026-12-29 に更新。
