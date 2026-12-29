@@ -1703,3 +1703,17 @@ PAGES["koukou-juken/pref-wakayama"] = _pref_sched("和歌山県", [
     ("一般選抜の合格発表", "3月18日（木）"),
 ], "https://www.pref.wakayama.lg.jp/prefg/500200/d00221979_d/fil/09nyuusinittei.pdf", "和歌山県教育委員会",
    "県の資料には、日程の一部を変更する場合があると書かれています。一般選抜は3月中旬なので、私立高校の入試のあとも公立の過去問に時間を回せます。")
+
+PAGES["koukou-juken/pref-yamagata"] = _pref_sched("山形県", [
+    ("前期（特色）選抜の検査", "A日程 1月19日（火）、B日程 2月2日（火）"),
+    ("後期（一般）選抜の学力検査", "3月7日（日）（音楽科・体育科の適性検査は3月8日（月））"),
+    ("合格者発表（前期・後期とも）", "3月17日（水）"),
+], "https://www200.pref.yamagata.jp/documents/49031/r09sennbatsujissiyoukou.pdf", "山形県教育委員会",
+   "後期（一般）選抜の学力検査は日曜日の実施です。前期選抜を受ける場合も、後期の学力検査に向けた勉強は続けておきます。")
+
+PAGES["koukou-juken/pref-aomori"] = _pref_sched("青森県", [
+    ("入学者選抜の検査", "3月4日（木）"),
+    ("選抜結果の通知", "3月12日（金）9時"),
+    ("再募集の検査", "3月17日（水）"),
+], "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-gakyo/files/nyuugakusyasenbatsuyoukou2027_01.pdf", "青森県教育委員会",
+   "検査は3月上旬のため、私立高校の入試が終わったあとの時期を、県立の過去問の仕上げに使えます。")
