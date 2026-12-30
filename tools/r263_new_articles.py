@@ -18,6 +18,7 @@
 継続受講は月額24,000円から・入塾金なし）。未確認の数値・条件は書かない。
 """
 import json, pathlib, re
+from urllib.parse import quote
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATE = "2026-12-14"
@@ -81,6 +82,16 @@ def build_article(spec):
     assert m, f"[{spec['slug']}] anx lead not found"
     html = html[:m.start()] + m.group(1) + spec["short"] + m.group(2) + html[m.end():]
     print(f"  [{spec['slug']}] anx lead updated")
+
+    # 相談リンクのURLエンコード済み短題も、元記事から引き継がない。
+    donor_labels = {
+        "kokuritsu-koki-taisaku": "共通テスト後の切り替え方",
+        "koukou-juken-chokuzen": "中3から高校受験は間に合うか",
+        "chugaku-juken-chokuzen": "中学受験2027",
+    }
+    if spec["slug"] in donor_labels:
+        html = html.replace(quote(donor_labels[spec["slug"]], safe=""),
+                            quote(spec["short"], safe=""))
 
     # 日付（このページ自身の datePublished / dateModified / last-modified）
     html, n1 = re.subn(r'"datePublished":\s*"[^"]*"', f'"datePublished": "{DATE}"', html)
