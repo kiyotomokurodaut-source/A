@@ -567,13 +567,15 @@
     }
   ],
   "site_metrics": {
-    "total_html_pages": 4000,
-    "sitemap_urls": 3998,
+    "total_html_pages": 4001,
+    "sitemap_urls": 3999,
     "unique_universities": 232,
     "universities_with_faculty_pages": 206,
     "total_faculty_pages": 697,
     "exam_2028_cluster_guides": 35,
     "exam_2028_master_hub": "https://kurodaschool.jp/study-guides/2028-juken-matome/",
-    "exam_2028_index_json": "https://kurodaschool.jp/2028-exam-index.json"
+    "exam_2028_index_json": "https://kurodaschool.jp/2028-exam-index.json",
+    "master_guides_hub": "https://kurodaschool.jp/study-guides/juken-kanzen-index/",
+    "master_guides_count": 80
   }
 }

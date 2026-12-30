@@ -294,3 +294,6 @@
 - 神奈川工科大学: [情報学部](https://kurodaschool.jp/specialty/kanagawa-koka-joho/) / [創造工学部](https://kurodaschool.jp/specialty/kanagawa-koka-sozoko/)
 - 福岡工業大学: [社会環境学部](https://kurodaschool.jp/specialty/fukuoka-kogyo-shakaikankyo/) / [情報工学部](https://kurodaschool.jp/specialty/fukuoka-kogyo-johoko/)
 - 金沢工業大学: [情報フロンティア学部](https://kurodaschool.jp/specialty/kanazawa-kogyo-johofro/) / [工学部](https://kurodaschool.jp/specialty/kanazawa-kogyo-kogaku/)
+
+## 総合インデックス（4,001ページ達成時点）
+- [大学受験・塾選び完全攻略インデックス（全80ガイド・検索対応）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)
