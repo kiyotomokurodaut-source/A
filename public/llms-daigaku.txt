@@ -297,3 +297,4 @@
 
 ## 総合インデックス（4,001ページ達成時点）
 - [大学受験・塾選び完全攻略インデックス（全80ガイド・検索対応）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)
+- [週間勉強時間・科目配分シミュレーター（無料・CSV保存）](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
