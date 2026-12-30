@@ -543,5 +543,27 @@
     "matchedPages": 1122,
     "facultyPages": 673,
     "universitiesWithFacultyPages": 194
-  }
+  },
+  "prepSchoolComparisonGuides": [
+    {
+      "title": "河合塾との比較・併用",
+      "url": "https://kurodaschool.jp/juku/kawaijuku-heiyou-hikaku/"
+    },
+    {
+      "title": "駿台予備学校との比較・併用",
+      "url": "https://kurodaschool.jp/juku/sundai-heiyou-hikaku/"
+    },
+    {
+      "title": "東進との比較・併用",
+      "url": "https://kurodaschool.jp/juku/toshin-heiyou-hikaku/"
+    },
+    {
+      "title": "鉄緑会との比較・併用",
+      "url": "https://kurodaschool.jp/juku/tetsuryokukai-heiyou-hikaku/"
+    },
+    {
+      "title": "北九州予備校との比較",
+      "url": "https://kurodaschool.jp/juku/kitakyushu-yobiko-hikaku/"
+    }
+  ]
 }
