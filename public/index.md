@@ -779,6 +779,24 @@ LINEで無料相談・登録1分
 
 ### 主要予備校との比較・併用
 
-- 河合塾・駿台・東進
-- 鉄緑会・北九州予備校
+- [河合塾](https://kurodaschool.jp/juku/kawaijuku-heiyou-hikaku/)・ [駿台](https://kurodaschool.jp/juku/sundai-heiyou-hikaku/)・ [東進](https://kurodaschool.jp/juku/toshin-heiyou-hikaku/)
+- [鉄緑会](https://kurodaschool.jp/juku/tetsuryokukai-heiyou-hikaku/)・ [北九州予備校](https://kurodaschool.jp/juku/kitakyushu-yobiko-hikaku/)
 - [武田塾](https://kurodaschool.jp/juku/takedajuku-daitai-hikaku/)・ [四谷学院](https://kurodaschool.jp/juku/yotsuyagakuin-daitai-hikaku/)・ [代ゼミ](https://kurodaschool.jp/juku/yozemi-daitai-hikaku/)・ [トライ等](https://kurodaschool.jp/juku/try-kobetsu-daitai-hikaku/)
+
+## 2028年度入試・2027年春の新学年スタート完全ガイド（全35本）
+
+共通テスト2028の科目別対策、東大・旧帝大・早慶・MARCH・関関同立・医学部・中高受験・春期講習0円比較まで、キーワード検索つきで一覧できます。
+
+[▶ 2028年度入試・2027年春スタート完全ガイド（全35本）を開く](https://kurodaschool.jp/study-guides/2028-juken-matome/)
+
+## 総合インデックス：大学受験・塾選び完全攻略（全80ガイド）
+
+参考書ルート・過去問・英検・記述/小論文添削・共通テスト直前/後の切り替え・受験当日の持ち物/費用・通信制/社会人/保護者サポートまで、キーワード検索できる総まとめページです。
+
+[→ 大学受験・塾選び完全攻略インデックス（全80ガイド）を開く](https://kurodaschool.jp/study-guides/juken-kanzen-index/)
+
+## 無料ツール：週間勉強時間・科目配分シミュレーター（CSV保存）
+
+平日・休日の勉強時間と志望区分を入力するだけで、復習枠を含めた科目別の週間配分を自動計算してCSV保存できます（登録不要）。
+
+[→ 週間勉強時間・科目配分シミュレーターを使う](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)

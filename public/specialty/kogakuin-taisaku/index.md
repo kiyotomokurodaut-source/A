@@ -68,3 +68,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [関西学院国際学部の英語対策](https://kurodaschool.jp/specialty/kwansei-kokusai-eigo/)
 - [関西学院商学部の英語対策](https://kurodaschool.jp/specialty/kwansei-shogaku-eigo/)
 - [神戸学院大学対策・合格戦略](https://kurodaschool.jp/specialty/kobe-gakuin-daigaku/)
+
+## 学部別の受験対策ガイド
+
+- [工学院大学 情報学部の受験対策・学習計画](https://kurodaschool.jp/specialty/kogakuin-joho/)
+- [工学院大学 建築学部の受験対策・学習計画](https://kurodaschool.jp/specialty/kogakuin-kenchiku/)

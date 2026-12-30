@@ -37,7 +37,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [春期講習は本当に必要？大手と個人塾の費用構造比較](https://kurodaschool.jp/juku/shunki-koshu-toshin-kawai-sundai/)
 - [新学年の塾選びで保護者が確認すべき5項目](https://kurodaschool.jp/juku/shingakunen-juku-erabi-parents/)
 - [新高3の部活と受験勉強の両立｜春からの塾選び](https://kurodaschool.jp/juku/shinko3-bukatsu-ryoritsu-juku/)
-- 共通テスト2028対策はいつから？新高3年間計画
+- [共通テスト2028対策はいつから？新高3年間計画](https://kurodaschool.jp/study-guides/kyotsu-2028-start/)
 - [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)
 
 ## すぐ使える無料ツール・全国一覧

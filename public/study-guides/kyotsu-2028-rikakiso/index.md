@@ -37,7 +37,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [MARCH2028受験対策｜高2から逆算する3科目戦略](https://kurodaschool.jp/study-guides/march-2028-start/)
 - [2028年度入試の浪人計画｜春から崩れない塾選び](https://kurodaschool.jp/study-guides/rounin-2028-start/)
 - [新高1の勉強法と塾選び｜高校入学前の春準備](https://kurodaschool.jp/study-guides/shinko1-koko-start-2027/)
-- 共通テスト2028対策はいつから？新高3年間計画
+- [共通テスト2028対策はいつから？新高3年間計画](https://kurodaschool.jp/study-guides/kyotsu-2028-start/)
 - [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)
 
 ## すぐ使える無料ツール・全国一覧

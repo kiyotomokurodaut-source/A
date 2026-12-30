@@ -944,3 +944,9 @@ TEAPスコア利用方式で、TEAPに代えて英検CSEスコア（準1級・1�
 ## 上智大学と併願校を比べる
 
 - [上智大学とMARCHの比較｜難易度・方式・併願戦略](https://kurodaschool.jp/study-guides/jochi-march-hikaku/)
+
+## 上智大学 学部別ガイド（新規追加）
+
+- [法学部の入試対策｜英語・国語・社会の学習戦略](https://kurodaschool.jp/specialty/sophia-hogaku/)
+- [経済学部の入試対策｜英語・数学と方式選び](https://kurodaschool.jp/specialty/sophia-keizai/)
+- [文学部の入試対策｜英語・国語・小論文の磨き方](https://kurodaschool.jp/specialty/sophia-bungaku/)

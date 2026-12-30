@@ -110,3 +110,9 @@ LINEで無料相談・登録1分
 
 - [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
 - [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+
+## 無料ツール：週間勉強時間・科目配分シミュレーター（CSV保存）
+
+平日・休日の勉強時間と志望区分を入力するだけで、復習枠を含めた科目別の週間配分を自動計算してCSV保存できます（登録不要）。
+
+[→ 週間勉強時間・科目配分シミュレーターを使う](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)

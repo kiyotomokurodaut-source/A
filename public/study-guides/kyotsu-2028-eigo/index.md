@@ -37,7 +37,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト2028情報Ⅰ対策｜いつから始める？満点戦略](https://kurodaschool.jp/study-guides/kyotsu-2028-joho/)
 - [共通テスト2028地歴公民｜日本史・世界史・地理の選び方](https://kurodaschool.jp/study-guides/kyotsu-2028-shakai/)
 - [共通テスト2028理科基礎の選び方｜文系が点を稼ぐ戦略](https://kurodaschool.jp/study-guides/kyotsu-2028-rikakiso/)
-- 共通テスト2028対策はいつから？新高3年間計画
+- [共通テスト2028対策はいつから？新高3年間計画](https://kurodaschool.jp/study-guides/kyotsu-2028-start/)
 - [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)
 
 ## すぐ使える無料ツール・全国一覧

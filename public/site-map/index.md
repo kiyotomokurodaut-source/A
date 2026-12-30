@@ -1095,7 +1095,7 @@ LINEで無料相談・登録1分
 - [全国大学・学部別対策 マスター一覧表（232大学・検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
 - [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
 - [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
-- 河合塾との比較・併用ガイド ／ 駿台 ／ 東進 ／ 鉄緑会 ／ 北九州予備校
+- [河合塾との比較・併用ガイド](https://kurodaschool.jp/juku/kawaijuku-heiyou-hikaku/) ／ [駿台](https://kurodaschool.jp/juku/sundai-heiyou-hikaku/) ／ [東進](https://kurodaschool.jp/juku/toshin-heiyou-hikaku/) ／ [鉄緑会](https://kurodaschool.jp/juku/tetsuryokukai-heiyou-hikaku/) ／ [北九州予備校](https://kurodaschool.jp/juku/kitakyushu-yobiko-hikaku/)
 - [武田塾の代替・比較](https://kurodaschool.jp/juku/takedajuku-daitai-hikaku/) ／ [四谷学院](https://kurodaschool.jp/juku/yotsuyagakuin-daitai-hikaku/) ／ [代々木ゼミナール](https://kurodaschool.jp/juku/yozemi-daitai-hikaku/) ／ [トライ・家庭教師](https://kurodaschool.jp/juku/try-kobetsu-daitai-hikaku/)
 - [講師が毎年変わる不安と選び方](https://kurodaschool.jp/juku/juku-koushi-kawaru-fuan/) ／ [中高一貫校の大学受験塾](https://kurodaschool.jp/juku/chukoikkan-daigakujuken-juku/) ／ [総合型選抜の塾選び](https://kurodaschool.jp/juku/sougougata-senbatsu-juku-erabi/) ／ [順位貼り出しがつらい子の選び方](https://kurodaschool.jp/juku/juku-rank-juni-tsurai/) ／ [オンライン塾の契約トラブル回避](https://kurodaschool.jp/juku/online-juku-keiyaku-check/) ／ [合格実績の正しい見方](https://kurodaschool.jp/juku/juku-jisseki-mikata/)
 - [共通テスト2027 年末年始計画](https://kurodaschool.jp/kyotsu/2027-nenmatsu-nenshi-plan/) ／ [直前3日間確認](https://kurodaschool.jp/kyotsu/2027-chokuzen-3days-check/) ／ [当日切り替え術](https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/) ／ [自己採点後の2次挽回](https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/)

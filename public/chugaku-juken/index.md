@@ -401,3 +401,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾の講師が毎年変わる不安と失敗しない選び方](https://kurodaschool.jp/juku/juku-koushi-kawaru-fuan/)
 - [塾の合格実績の正しい見方｜失敗しない確認基準](https://kurodaschool.jp/juku/juku-jisseki-mikata/)
 - [全国232大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+
+## 2028年度入試 先取りガイド
+
+- [中学受験2028（新小6）春からの年間計画](https://kurodaschool.jp/chugaku-juken/2028-shin-sho6-start/)
+
+## 2028年度入試・2027年春の新学年スタート完全ガイド（全35本）
+
+共通テスト2028の科目別対策、東大・旧帝大・早慶・MARCH・関関同立・医学部・中高受験・春期講習0円比較まで、キーワード検索つきで一覧できます。
+
+[▶ 2028年度入試・2027年春スタート完全ガイド（全35本）を開く](https://kurodaschool.jp/study-guides/2028-juken-matome/)

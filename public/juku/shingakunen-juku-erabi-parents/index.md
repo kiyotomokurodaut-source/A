@@ -37,7 +37,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [新中1の塾はいつから？中学入学前の春準備](https://kurodaschool.jp/juku/shin-chu1-juku-itsukara-2027/)
 - [共通テスト2028英語対策｜高2冬からの読解・リスニング](https://kurodaschool.jp/study-guides/kyotsu-2028-eigo/)
 - [共通テスト2028数学対策｜1A・2BCの始め方と優先順位](https://kurodaschool.jp/study-guides/kyotsu-2028-sugaku/)
-- 共通テスト2028対策はいつから？新高3年間計画
+- [共通テスト2028対策はいつから？新高3年間計画](https://kurodaschool.jp/study-guides/kyotsu-2028-start/)
 - [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)
 
 ## すぐ使える無料ツール・全国一覧

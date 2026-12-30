@@ -37,7 +37,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [新高1の勉強法と塾選び｜高校入学前の春準備](https://kurodaschool.jp/study-guides/shinko1-koko-start-2027/)
 - [春期講習は本当に必要？大手と個人塾の費用構造比較](https://kurodaschool.jp/juku/shunki-koshu-toshin-kawai-sundai/)
 - [新学年の塾選びで保護者が確認すべき5項目](https://kurodaschool.jp/juku/shingakunen-juku-erabi-parents/)
-- 共通テスト2028対策はいつから？新高3年間計画
+- [共通テスト2028対策はいつから？新高3年間計画](https://kurodaschool.jp/study-guides/kyotsu-2028-start/)
 - [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)
 
 ## すぐ使える無料ツール・全国一覧

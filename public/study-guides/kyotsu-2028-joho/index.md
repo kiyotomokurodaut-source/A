@@ -37,7 +37,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東大2028受験はいつから？現高2の年間戦略](https://kurodaschool.jp/study-guides/todai-2028-start/)
 - [早慶2028受験はいつから？高2冬の英語・社会計画](https://kurodaschool.jp/study-guides/sokei-2028-start/)
 - [MARCH2028受験対策｜高2から逆算する3科目戦略](https://kurodaschool.jp/study-guides/march-2028-start/)
-- 共通テスト2028対策はいつから？新高3年間計画
+- [共通テスト2028対策はいつから？新高3年間計画](https://kurodaschool.jp/study-guides/kyotsu-2028-start/)
 - [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)
 
 ## すぐ使える無料ツール・全国一覧

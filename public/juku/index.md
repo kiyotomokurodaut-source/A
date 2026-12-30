@@ -947,3 +947,147 @@ LINEで無料相談・登録1分
 - [新高3の部活と受験勉強の両立｜春からの塾選び](https://kurodaschool.jp/juku/shinko3-bukatsu-ryoritsu-juku/)
 - [新高2で部活と勉強を両立するコツ｜1日60分管理法](https://kurodaschool.jp/juku/shinko2-bukatsu-benkyo-2027/)
 - [新中1の塾はいつから？中学入学前の春準備](https://kurodaschool.jp/juku/shin-chu1-juku-itsukara-2027/)
+
+## 主要予備校・進学塾との比較・併用ガイド
+
+河合塾・駿台・東進・鉄緑会・北九州予備校などの強みを踏まえ、オンライン1対1個別指導との併用・切り替えの判断基準を中立的に整理しています。
+
+- [河合塾と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/kawaijuku-heiyou-hikaku/)
+- [駿台予備学校と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/sundai-heiyou-hikaku/)
+- [東進と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/toshin-heiyou-hikaku/)
+- [鉄緑会と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/tetsuryokukai-heiyou-hikaku/)
+- [北九州予備校と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/kitakyushu-yobiko-hikaku/)
+
+## 2028年度入試・2027年春の新学年スタート特集
+
+- [共通テスト2028対策はいつから？新高3年間計画](https://kurodaschool.jp/study-guides/kyotsu-2028-start/)
+- [2028年度大学入試の塾選び](https://kurodaschool.jp/study-guides/daigakujuken-2028-juku-erabi/)
+- [春期講習は高い・必要？別建て0円塾との比較](https://kurodaschool.jp/juku/shunki-koshu-iranai-hikaku/)
+- [新高2の塾はいつから？文理選択後の学習管理](https://kurodaschool.jp/juku/shinko2-juku-itsukara/)
+- [新高3で塾を変えるべき？春前の見直し3基準](https://kurodaschool.jp/juku/shin-ko3-juku-switch-2027/)
+- [新中3の高校受験は春から何をする？塾選び基準](https://kurodaschool.jp/juku/shin-chu3-koukoujuken-haru/)
+
+## 2028年度入試 志望校帯別・中高受験・再受験ガイド（12本）
+
+- [関関同立2028受験対策｜高2冬からの3科目戦略](https://kurodaschool.jp/study-guides/kankandoritsu-2028-start/)
+- [旧帝大2028受験はいつから？現高2の年間戦略](https://kurodaschool.jp/study-guides/kyutei-2028-start/)
+- [地方国公立2028受験対策｜共テ配点と逆算計画](https://kurodaschool.jp/study-guides/chihou-kokkoritsu-2028-start/)
+- [医学部2028受験の学習計画｜英数管理と注意点](https://kurodaschool.jp/study-guides/igakubu-2028-start/)
+- [日東駒専2028受験対策｜英語中心の基礎逆転計画](https://kurodaschool.jp/study-guides/nitto-komasen-2028-start/)
+- [産近甲龍2028受験対策｜高2冬〜春の3科目計画](https://kurodaschool.jp/study-guides/sankinkoryu-2028-start/)
+- [総合型・学校推薦型2028対策｜評定と書類計画](https://kurodaschool.jp/study-guides/sougougata-2028-start/)
+- [中学受験2028（新小6）春からの年間計画](https://kurodaschool.jp/chugaku-juken/2028-shin-sho6-start/)
+- [高校受験2028（新中3）春からの年間計画](https://kurodaschool.jp/koukou-juken/2028-shin-chu3-start/)
+- [高校受験2028の内申点対策｜定期テスト逆算表](https://kurodaschool.jp/koukou-juken/2028-naishin-strategy/)
+- [通信制高校・不登校からの2028大学受験計画](https://kurodaschool.jp/study-guides/tsushin-futoko-2028-daigaku/)
+- [社会人の2028大学再受験｜無理なく続く学習計画](https://kurodaschool.jp/study-guides/saijuken-shakaijin-2028/)
+
+## 2028年度入試・2027年春の新学年スタート完全ガイド（全35本）
+
+共通テスト2028の科目別対策、東大・旧帝大・早慶・MARCH・関関同立・医学部・中高受験・春期講習0円比較まで、キーワード検索つきで一覧できます。
+
+[▶ 2028年度入試・2027年春スタート完全ガイド（全35本）を開く](https://kurodaschool.jp/study-guides/2028-juken-matome/)
+
+## 直前対策・オンライン塾の始め方・保護者チェックリスト（10ガイド）
+
+- [オンライン塾に必要な機材・タブレット・Wi-Fi環境](https://kurodaschool.jp/online-juku/tablet-pc-wifi-setup/)
+- [オンライン塾の質問対応は使いやすい？活用コツと注意点](https://kurodaschool.jp/online-juku/shitsumon-line-katsuyo/)
+- [カメラオフでも受講できる？オンライン個別指導の始め方](https://kurodaschool.jp/online-juku/camera-off-soudan/)
+- [共通テスト失敗・大爆死からの出願切り替え判断手順](https://kurodaschool.jp/study-guides/kyotsu-dame-shigan-kirikae-2027/)
+- [共通テスト後から国公立二次までの残り1か月の勉強計画](https://kurodaschool.jp/study-guides/kyotsu-after-niji-20days-plan/)
+- [私立大学一般入試2月の直前対策｜試験前日と連戦管理](https://kurodaschool.jp/study-guides/shiritsu-ippan-chokuzen-feb/)
+- [大学受験にかかる年間費用モデル｜高3・浪人の塾代比較](https://kurodaschool.jp/study-guides/juken-hiyou-nenkan-model/)
+- [今の塾を春前に退会・休会する手順と角を立てない伝え方](https://kurodaschool.jp/juku/juku-kaiyaku-timing-spring/)
+- [塾の無料相談・体験授業で聞くべき質問10選（保護者向け）](https://kurodaschool.jp/juku/muryo-soudan-shitumon-list/)
+- [個人塾と大手予備校どちらが合う？1分でわかる判断表](https://kurodaschool.jp/juku/kojin-juku-vs-oote-checklist/)
+
+## 参考書ルート・進路比較・保護者サポート特集（20ガイド）
+
+- [英単語の覚え方｜忘れない高速反復サイクル](https://kurodaschool.jp/study-guides/eigo-tango-oboekata-2027/)
+- [英文法の参考書ルート｜基礎から長文読解への橋渡し](https://kurodaschool.jp/study-guides/eigo-bunpo-sankosho-route-2027/)
+- [英語長文の速読トレーニング｜精読から時間内完答へ](https://kurodaschool.jp/study-guides/eigo-chobun-sokudoku-drill-2027/)
+- [数学の網羅系参考書ルート｜例題周回で偏差値を伸ばす](https://kurodaschool.jp/study-guides/sugaku-mora-sankosho-route-2027/)
+- [古文単語と助動詞を30日で仕上げる最短ルート](https://kurodaschool.jp/study-guides/kobun-tango-bunpo-30days/)
+- [漢文句法を14日で完成させる短期集中プラン](https://kurodaschool.jp/study-guides/kanbun-kuho-14days-plan/)
+- [日本史通史の進め方｜暗記で終わらせず得点源にする手順](https://kurodaschool.jp/study-guides/nihonshi-tsushi-route-2027/)
+- [世界史通史の進め方｜タテ×ヨコ整理で伸びる勉強法](https://kurodaschool.jp/study-guides/sekaishi-tsushi-route-2027/)
+- [国公立と私立どちらを選ぶ？学費・科目・併願の判断軸](https://kurodaschool.jp/study-guides/kokkoritsu-vs-shiritsu-erabikata/)
+- [早慶とMARCHの決定的な差｜高3夏までに埋めるべき壁](https://kurodaschool.jp/study-guides/sokei-vs-march-sa-umetaka/)
+- [MARCHと関関同立の違い｜入試傾向・併願・対策のコツ](https://kurodaschool.jp/study-guides/march-vs-kankandoritsu-hikaku/)
+- [高校の文理選択で後悔しない3基準｜高1・高2向け](https://kurodaschool.jp/study-guides/bunkei-vs-rikei-sentaku-ko1/)
+- [指定校推薦と一般入試どちらを選ぶ？後悔しない判断表](https://kurodaschool.jp/study-guides/shiteiko-vs-ippan-handan/)
+- [共通テスト利用入試の上手な使い方｜私立併願のコツ](https://kurodaschool.jp/study-guides/kyotsu-riyo-heigan-strategy/)
+- [塾を休む・振替するときの連絡マナーと学習リカバリー](https://kurodaschool.jp/juku/juku-yasumu-renraku-kotsu/)
+- [塾に通っているのに成績が上がらない3つの原因チェック](https://kurodaschool.jp/juku/seiseki-agaranai-3genin-check/)
+- [模試のE判定から逆転するための分析手順｜落ち込まない見方](https://kurodaschool.jp/juku/moshi-hantei-e-karano-gyakuten/)
+- [家で勉強しない子どもへの関わり方｜習慣を作る3ステップ](https://kurodaschool.jp/juku/benkyo-shukan-tsukuranai-taiou/)
+- [受験生のスマホ対策｜意志に頼らず勉強に集中する5ルール](https://kurodaschool.jp/juku/sumaho-seigen-jukensei-rule/)
+- [受験生の睡眠時間は何時間が正解？記憶と集中を落とさないコツ](https://kurodaschool.jp/juku/jukensei-suimin-jikan-shuchu/)
+
+## 過去問・英検・記述/小論文添削・春休み2週間計画（10ガイド）
+
+- [過去問10年分の正しい使い方｜いつから何周する？](https://kurodaschool.jp/study-guides/kakomon-10nen-yarikata-2027/)
+- [過去問で合格点に届かないときの3つの立て直し手順](https://kurodaschool.jp/study-guides/kakomon-ten-todokanai-taisaku/)
+- [英検2級は大学受験でどう使える？高2冬からの計画](https://kurodaschool.jp/study-guides/eiken-2kyu-daigakujuken-2028/)
+- [英検準1級の大学受験メリットと対策スケジュール](https://kurodaschool.jp/study-guides/eiken-jun1kyu-daigakujuken-2028/)
+- [自由英作文の書き方と採点基準｜減点されない型](https://kurodaschool.jp/study-guides/jiyu-eisakubun-kotsu-2028/)
+- [現代文記述で部分点を確実に拾う3ステップ](https://kurodaschool.jp/study-guides/gendaibun-kijutsu-ten-torikata/)
+- [小論文600〜800字の基本構成｜減点を防ぐ手順](https://kurodaschool.jp/study-guides/shoronbun-katachi-600ji-2028/)
+- [共通テスト自己採点のミスを防ぐ確実なチェック法](https://kurodaschool.jp/study-guides/jiko-saiten-miss-herasu-2027/)
+- [答案添削だけ塾に頼むのはアリ？費用と活用手順](https://kurodaschool.jp/juku/tensaku-dake-juku-tsukaikata/)
+- [春休み（2週間）だけで差をつける学年別勉強計画](https://kurodaschool.jp/juku/haruyasumi-dake-benkyo-keikaku-2027/)
+
+## 科目別得点力アップ・地方/共働き/担当固定ガイド（10本）
+
+- [数学の記述答案で部分点を落とさない書き方と減点例](https://kurodaschool.jp/study-guides/sugaku-kijutsu-bubunten-2028/)
+- [英語リスニングを30日で伸ばすシャドーイング手順](https://kurodaschool.jp/study-guides/listening-shadowing-30days-2028/)
+- [日本史・世界史の論述問題で得点する構成テンプレ](https://kurodaschool.jp/study-guides/shakai-ronjutsu-kotsu-2028/)
+- [情報Ⅰの疑似言語（プログラミング）を確実に解くコツ](https://kurodaschool.jp/study-guides/joho1-gijigengo-trace-kotsu/)
+- [共通テスト地理の統計・グラフ読解で失点しないコツ](https://kurodaschool.jp/study-guides/chiri-tokei-yomitori-2028/)
+- [現代文の選択肢2択で毎回外す人の見分け方](https://kurodaschool.jp/study-guides/kokugo-gendaibun-sentakushi-2028/)
+- [地方の進学校から難関大を狙うオンライン塾の選び方](https://kurodaschool.jp/juku/chiho-shingakko-online-juku-erabi/)
+- [共働き家庭でも送り迎え不要で続くオンライン塾活用法](https://kurodaschool.jp/juku/tomobataraki-katei-online-juku/)
+- [兄弟・姉妹の塾代が重いご家庭の費用見直しポイント](https://kurodaschool.jp/juku/kyodai-shimai-juku-hiyou-hikaku/)
+- [塾で講師が変わるのが嫌な人へ｜担当固定のメリット](https://kurodaschool.jp/juku/juku-chuzoku-shinrai-koushi-kotei/)
+
+## 受験当日・費用・大学群別攻略・保護者サポート特集（20本）
+
+- [大学受験の持ち物チェックリスト｜前日に確認する品目](https://kurodaschool.jp/study-guides/juken-mochimono-checklist-2027/)
+- [受験で使える時計のルール｜止まらない選び方と注意点](https://kurodaschool.jp/study-guides/shiken-tojitsu-tokei-katsuyo/)
+- [遠方受験のホテル予約と前泊チェック｜失敗しない基準](https://kurodaschool.jp/study-guides/enpo-juken-hotel-yoyaku-kotsu/)
+- [大学出願ミスを防ぐ最終チェック表｜写真・振込・締切](https://kurodaschool.jp/study-guides/shutsugan-miss-boushi-checklist/)
+- [大学受験料の目安と併願校数の決め方｜節約のコツ](https://kurodaschool.jp/study-guides/jukenryo-heigan-yosan-model/)
+- [私立大学の入学金・手続き締切｜無駄払いを防ぐ順序](https://kurodaschool.jp/study-guides/nyugakukin-kigen-shikin-plan/)
+- [国公立の中期・後期日程の選び方｜前期との併願設計](https://kurodaschool.jp/study-guides/kouki-nittei-chuki-heigan-kotsu/)
+- [共通テスト直前1週間の過ごし方｜伸びる最終確認表](https://kurodaschool.jp/study-guides/kyotsu-oikomi-7days-menu/)
+- [日東駒専の英語対策｜高2冬から8割を狙う学習手順](https://kurodaschool.jp/study-guides/nitto-komasen-eigo-kotsu-2028/)
+- [産近甲龍の入試傾向と併願戦略｜関関同立との両立](https://kurodaschool.jp/study-guides/sankinkoryu-heigan-strategy-2028/)
+- [成成明学獨國武の対策と併願バランス｜MARCHとの差](https://kurodaschool.jp/study-guides/seiseimeigaku-taisaku-2028/)
+- [5S（埼玉・信州・静岡・滋賀・新潟）の対策と特徴](https://kurodaschool.jp/study-guides/5s-chihou-kokkoritsu-guide-2028/)
+- [旧帝大文系で数学を武器にする年間計画と過去問手順](https://kurodaschool.jp/study-guides/kyuteidai-bunkei-suugaku-2028/)
+- [難関女子大（津田塾・日本女子・東京女子）の対策比較](https://kurodaschool.jp/study-guides/joshidai-gosanke-taisaku-2028/)
+- [受験生の親ができるサポートとNG声かけ｜距離感のコツ](https://kurodaschool.jp/juku/jukensei-oya-seishikata-kotsu/)
+- [併願校に落ちた日の子どもの支え方｜本命へつなぐ対応](https://kurodaschool.jp/juku/goukaku-happyo-ochita-kirikae/)
+- [受験の不安で焦って勉強が手につかないときの整理法](https://kurodaschool.jp/juku/juken-fuan-nemurenai-yoru-taisho/)
+- [合格決定後から大学入学までにやっておきたい英語準備](https://kurodaschool.jp/juku/sotsugyomae-daigaku-eigo-junbi/)
+- [高2の冬にやっておかないと後悔する受験準備5選](https://kurodaschool.jp/juku/ko2-fuyu-koko-goukaku-check/)
+- [志望校・学部が決まらない高1・高2の決め方3ステップ](https://kurodaschool.jp/juku/shinro-shiboko-kimaranai-kotsu/)
+
+## 総合インデックス：大学受験・塾選び完全攻略（全80ガイド）
+
+参考書ルート・過去問・英検・記述/小論文添削・共通テスト直前/後の切り替え・受験当日の持ち物/費用・通信制/社会人/保護者サポートまで、キーワード検索できる総まとめページです。
+
+[→ 大学受験・塾選び完全攻略インデックス（全80ガイド）を開く](https://kurodaschool.jp/study-guides/juken-kanzen-index/)
+
+## オンライン塾準備・比較・総合型選抜・春スタート特集（10本）
+
+- [オンライン塾に必要なPC・タブレットと通信環境の準備](https://kurodaschool.jp/juku/online-juku-pc-tablet-junbi/)
+- [カメラオフでも受講できる？オンライン塾の緊張対策](https://kurodaschool.jp/juku/online-juku-camera-off-soudan/)
+- [オンライン塾の無料体験で必ず聞くべき質問10選](https://kurodaschool.jp/juku/online-juku-taiken-check-10/)
+- [個別指導塾と集団塾の選び方｜向いている子の違い](https://kurodaschool.jp/juku/kobetsu-juku-shudan-chigai-erabi/)
+- [家庭教師とオンライン個別指導の違い｜費用と安心感](https://kurodaschool.jp/juku/kateikyoshi-vs-online-kobetsu/)
+- [総合型選抜の面接でよく聞かれる質問と回答の型](https://kurodaschool.jp/study-guides/shukatsu-ao-mensetsu-jiko-pr/)
+- [志望理由書で落ちやすいNG例と書き直す3ステップ](https://kurodaschool.jp/study-guides/shibouriyusho-ng-pattern-2028/)
+- [部活・委員会の経験を総合型選抜で活かす書き方](https://kurodaschool.jp/study-guides/gakko-kagai-katsudo-ao-katsuyo/)
+- [高1の春で差がつく英語・数学のスタートダッシュ手順](https://kurodaschool.jp/study-guides/kou1-spring-start-eigo-sugaku/)
+- [中学受験の算数が伸びない子の復習ノート改善法](https://kurodaschool.jp/study-guides/chugaku-juken-sansu-fukushu-kotsu/)
