@@ -120,3 +120,30 @@ LINEで無料相談・登録1分
 ## 無料ツール：併願日程・連戦疲労チェッカー
 
 [併願日程・連戦疲労チェッカー（最大8校・重複/3連戦/本命前日を自動検出・CSV保存）](https://kurodaschool.jp/tools/heigan-nittei-checker/)
+
+## 総費用シミュレーター＆成約・直前ガイド（Step 131）
+
+- [**大学受験 総費用シミュレーター（無料・登録不要・CSV保存）**](https://kurodaschool.jp/tools/juken-hiyou-sougaku-keisan/)
+- [大学受験にかかる総費用の内訳と節約ポイント](https://kurodaschool.jp/study-guides/daigaku-juken-hiyou-heikin-uchi-wake/)
+- [共通テスト後の3パターン別行動計画｜A〜E判定の切替](https://kurodaschool.jp/study-guides/2027-kyotsu-go-dousuru-3pattern/)
+- [オンライン個別指導が続く子・続かない子の違いと対策](https://kurodaschool.jp/study-guides/online-juku-tsuzukerareru-ko-tokucho/)
+- [そのまま送れる｜45分無料相談LINE予約メッセージ例文](https://kurodaschool.jp/study-guides/muryosodan-yoyaku-line-reibun/)
+- [2028年度入試の浪人・宅浪スタート計画と生活リズム](https://kurodaschool.jp/study-guides/2028-kousotsu-saishiken-ronin-start/)
+
+## 逆算ツール・比較・教科別立て直し・体験公開（Step 132）
+
+- [**入試本番からの逆算マイルストーン作成ツール（無料・CSV保存）**](https://kurodaschool.jp/tools/mokuhyo-gyakusan-schedule/)
+- [オンライン1対1個別指導 vs 映像授業予備校の違い](https://kurodaschool.jp/hikaku/online-kobetsu-vs-eizo-jugyo/)
+- [英語長文が読めない3つの原因と2週間立て直し手順](https://kurodaschool.jp/study-guides/eigo-chobun-yomenai-3genin/)
+- [数学の計算ミスを本番で減らす5つのチェックルール](https://kurodaschool.jp/study-guides/sugaku-keisan-miss-herasu-5rule/)
+- [黒田塾の45分無料相談・60分体験授業の当日タイムライン](https://kurodaschool.jp/study-guides/kurodajuku-taiken-nagare-60min/)
+- [全17無料ツール機械可読カタログ（tools-index.json）](https://kurodaschool.jp/tools-index.json)
+
+## 合格点ギャップ計算・過去問復習・現代文/小論文/高校受験（Step 133）
+
+- [**合格最低点ギャップ計算ツール（無料・CSV保存）**](https://kurodaschool.jp/tools/kaku-shiken-score-gap/)
+- [過去問1年分を無駄にしない復習ノートの作り方｜失点3分類](https://kurodaschool.jp/study-guides/kakomon-1nenbun-fukushu-notebook/)
+- [模試E判定・D判定から逆転を狙う3つの現実的条件](https://kurodaschool.jp/study-guides/moshi-hantei-e-gyakuten-joken/)
+- [現代文の二択で毎回外す人のための選択肢消去3ステップ](https://kurodaschool.jp/study-guides/kokugo-gendaibun-sentakushi-2taku/)
+- [小論文600〜800字の基本構成テンプレート｜減点されないコツ](https://kurodaschool.jp/study-guides/shoronbun-kiso-800ji-kousei/)
+- [2028年度高校受験・中2冬〜春のスタート計画と内申対策](https://kurodaschool.jp/study-guides/2028-koko-juken-naishin-spring-start/)

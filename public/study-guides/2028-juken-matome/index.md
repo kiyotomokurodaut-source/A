@@ -151,3 +151,21 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東大教育学部卒の代表が1対1で学習計画を伴走する理由](https://kurodaschool.jp/study-guides/todaisei-1tai1-benkyo-keikaku-shien/)
 - [受験生への保護者様の声かけ｜直前期・新学年のOK/NG例](https://kurodaschool.jp/study-guides/hogosha-muke-juken-koe-kake-ng-ok/)
 - [2028年度入試の年間スケジュール総覧｜高2冬〜2028年3月](https://kurodaschool.jp/study-guides/2028-shiritsu-kokkouritsu-nenkan-schedule/)
+
+## 総費用シミュレーター＆成約・直前ガイド（Step 131）
+
+- [**大学受験 総費用シミュレーター（無料・登録不要・CSV保存）**](https://kurodaschool.jp/tools/juken-hiyou-sougaku-keisan/)
+- [大学受験にかかる総費用の内訳と節約ポイント](https://kurodaschool.jp/study-guides/daigaku-juken-hiyou-heikin-uchi-wake/)
+- [共通テスト後の3パターン別行動計画｜A〜E判定の切替](https://kurodaschool.jp/study-guides/2027-kyotsu-go-dousuru-3pattern/)
+- [オンライン個別指導が続く子・続かない子の違いと対策](https://kurodaschool.jp/study-guides/online-juku-tsuzukerareru-ko-tokucho/)
+- [そのまま送れる｜45分無料相談LINE予約メッセージ例文](https://kurodaschool.jp/study-guides/muryosodan-yoyaku-line-reibun/)
+- [2028年度入試の浪人・宅浪スタート計画と生活リズム](https://kurodaschool.jp/study-guides/2028-kousotsu-saishiken-ronin-start/)
+
+## 合格点ギャップ計算・過去問復習・現代文/小論文/高校受験（Step 133）
+
+- [**合格最低点ギャップ計算ツール（無料・CSV保存）**](https://kurodaschool.jp/tools/kaku-shiken-score-gap/)
+- [過去問1年分を無駄にしない復習ノートの作り方｜失点3分類](https://kurodaschool.jp/study-guides/kakomon-1nenbun-fukushu-notebook/)
+- [模試E判定・D判定から逆転を狙う3つの現実的条件](https://kurodaschool.jp/study-guides/moshi-hantei-e-gyakuten-joken/)
+- [現代文の二択で毎回外す人のための選択肢消去3ステップ](https://kurodaschool.jp/study-guides/kokugo-gendaibun-sentakushi-2taku/)
+- [小論文600〜800字の基本構成テンプレート｜減点されないコツ](https://kurodaschool.jp/study-guides/shoronbun-kiso-800ji-kousei/)
+- [2028年度高校受験・中2冬〜春のスタート計画と内申対策](https://kurodaschool.jp/study-guides/2028-koko-juken-naishin-spring-start/)

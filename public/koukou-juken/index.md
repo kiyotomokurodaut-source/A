@@ -174,3 +174,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 共通テスト2028の科目別対策、東大・旧帝大・早慶・MARCH・関関同立・医学部・中高受験・春期講習0円比較まで、キーワード検索つきで一覧できます。
 
 [▶ 2028年度入試・2027年春スタート完全ガイド（全35本）を開く](https://kurodaschool.jp/study-guides/2028-juken-matome/)
+
+## 合格点ギャップ計算・過去問復習・現代文/小論文/高校受験（Step 133）
+
+- [**合格最低点ギャップ計算ツール（無料・CSV保存）**](https://kurodaschool.jp/tools/kaku-shiken-score-gap/)
+- [過去問1年分を無駄にしない復習ノートの作り方｜失点3分類](https://kurodaschool.jp/study-guides/kakomon-1nenbun-fukushu-notebook/)
+- [模試E判定・D判定から逆転を狙う3つの現実的条件](https://kurodaschool.jp/study-guides/moshi-hantei-e-gyakuten-joken/)
+- [現代文の二択で毎回外す人のための選択肢消去3ステップ](https://kurodaschool.jp/study-guides/kokugo-gendaibun-sentakushi-2taku/)
+- [小論文600〜800字の基本構成テンプレート｜減点されないコツ](https://kurodaschool.jp/study-guides/shoronbun-kiso-800ji-kousei/)
+- [2028年度高校受験・中2冬〜春のスタート計画と内申対策](https://kurodaschool.jp/study-guides/2028-koko-juken-naishin-spring-start/)
