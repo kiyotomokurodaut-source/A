@@ -153,3 +153,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [総合型選抜の志望理由書｜添削で伸びる5つのチェック軸](https://kurodaschool.jp/study-guides/sogo-gata-shiganriyusho-tensaku-point/)
 - [不登校・通信制からの学習リズム作り｜無理のない学習支援](https://kurodaschool.jp/study-guides/toukou-saikai-benkyo-ritumu-shien/)
 - [高1冬〜春の基礎固め｜2028年度入試へ向けた英数優先計画](https://kurodaschool.jp/study-guides/kou1-fuyu-haru-kiso-katame-2028/)
+
+## 医学部活用・国公立出願・切り替え・春休みチェック（Step 125追加）
+
+- [医学部志望の英語・数学優先計画｜専門理科対象外の活用法](https://kurodaschool.jp/study-guides/igakubu-eigo-sugaku-yusen-keikaku/)
+- [国公立二次出願前の最終確認｜傾斜配点と足切り対策](https://kurodaschool.jp/study-guides/2027-kokkouritsu-shigan-shinkoku-check/)
+- [予備校・他塾からオンライン個別へ切り替える判断基準](https://kurodaschool.jp/study-guides/yobiko-juku-kirikae-taiming-2027/)
+- [春休みから2028年度入試へ動く全学年チェックリスト](https://kurodaschool.jp/study-guides/haruyasumi-juken-start-checklist-2028/)
