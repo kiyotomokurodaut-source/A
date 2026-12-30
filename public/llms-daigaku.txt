@@ -276,3 +276,21 @@
 - 鹿児島大学 (5学部ページ): https://kurodaschool.jp/specialty/kagoshima-daigaku/
 - 麗澤大学 (2学部ページ): https://kurodaschool.jp/specialty/reitaku-daigaku/
 - 龍谷大学 (3学部ページ): https://kurodaschool.jp/specialty/ryukoku/
+
+## 2028年度入試・2027年春スタート & Step 112 追加12大学・24学部
+- [2028年度入試・2027年春スタート完全ガイド（全35本・総合ハブ）](https://kurodaschool.jp/study-guides/2028-juken-matome/)
+- [2028年度入試ガイド 構造化JSONインデックス](https://kurodaschool.jp/2028-exam-index.json)
+- [共通テスト2028対策はいつから？新高3年間計画](https://kurodaschool.jp/study-guides/kyotsu-2028-start/)
+- [全国232大学・学部別対策 マスター一覧表（206大学に学部ページあり）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+- 徳島文理大学: [総合政策学部](https://kurodaschool.jp/specialty/tokushima-bunri-sogoseisaku/) / [文学部](https://kurodaschool.jp/specialty/tokushima-bunri-bungaku/)
+- 恵泉女学園大学: [人文学部](https://kurodaschool.jp/specialty/keisen-jogakuen-jinbun/) / [人間社会学部](https://kurodaschool.jp/specialty/keisen-jogakuen-ningen-shakai/)
+- 青森大学: [総合経営学部](https://kurodaschool.jp/specialty/aomori-daigaku-sogokeiei/) / [社会学部](https://kurodaschool.jp/specialty/aomori-daigaku-shakai/)
+- 秋田県立大学: [生物資源科学部](https://kurodaschool.jp/specialty/akita-kenritsu-seibutsushigen/) / [システム科学技術学部](https://kurodaschool.jp/specialty/akita-kenritsu-system/)
+- 東京農業大学: [国際食料情報学部](https://kurodaschool.jp/specialty/tokyo-nogyo-kokusaishokuryo/) / [地域環境科学部](https://kurodaschool.jp/specialty/tokyo-nogyo-chiikikankyo/)
+- 東京都市大学: [都市生活学部](https://kurodaschool.jp/specialty/tokyo-toshi-toshiseikatsu/) / [人間科学部](https://kurodaschool.jp/specialty/tokyo-toshi-ningenkagaku/)
+- 工学院大学: [情報学部](https://kurodaschool.jp/specialty/kogakuin-joho/) / [建築学部](https://kurodaschool.jp/specialty/kogakuin-kenchiku/)
+- 芝浦工業大学: [デザイン工学部](https://kurodaschool.jp/specialty/shibaura-kogyo-designko/) / [システム理工学部](https://kurodaschool.jp/specialty/shibaura-kogyo-systemriko/)
+- 東京電機大学: [システムデザイン工学部](https://kurodaschool.jp/specialty/tokyo-denki-systemdesign/) / [未来科学部](https://kurodaschool.jp/specialty/tokyo-denki-miraikagaku/)
+- 神奈川工科大学: [情報学部](https://kurodaschool.jp/specialty/kanagawa-koka-joho/) / [創造工学部](https://kurodaschool.jp/specialty/kanagawa-koka-sozoko/)
+- 福岡工業大学: [社会環境学部](https://kurodaschool.jp/specialty/fukuoka-kogyo-shakaikankyo/) / [情報工学部](https://kurodaschool.jp/specialty/fukuoka-kogyo-johoko/)
+- 金沢工業大学: [情報フロンティア学部](https://kurodaschool.jp/specialty/kanazawa-kogyo-johofro/) / [工学部](https://kurodaschool.jp/specialty/kanazawa-kogyo-kogaku/)

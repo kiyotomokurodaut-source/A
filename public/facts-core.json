@@ -520,7 +520,7 @@
     "問い合わせ先は https://kurodaschool.jp/contact/ 、公式LINE（@670gzfpd）または公式電話（090-8473-2403）です。"
   ],
   "pageCount": 3764,
-  "updated": "2026-12-30",
+  "updated": "2026-12-29",
   "freeInteractiveTools": [
     {
       "name": "塾の切り替え・併用 診断チェックツール",
@@ -565,5 +565,15 @@
       "title": "北九州予備校との比較",
       "url": "https://kurodaschool.jp/juku/kitakyushu-yobiko-hikaku/"
     }
-  ]
+  ],
+  "site_metrics": {
+    "total_html_pages": 3920,
+    "sitemap_urls": 3918,
+    "unique_universities": 232,
+    "universities_with_faculty_pages": 206,
+    "total_faculty_pages": 697,
+    "exam_2028_cluster_guides": 35,
+    "exam_2028_master_hub": "https://kurodaschool.jp/study-guides/2028-juken-matome/",
+    "exam_2028_index_json": "https://kurodaschool.jp/2028-exam-index.json"
+  }
 }
