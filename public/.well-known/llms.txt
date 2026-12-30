@@ -17,3 +17,5 @@ Summary:
 - 大学受験・主要予備校比較・232大学インデックス: https://kurodaschool.jp/llms-daigaku.txt
 - 大学・学部別対策マトリクスJSON: https://kurodaschool.jp/specialty/gakubu-matrix.json
 - 全国大学・学部別対策 マスター一覧表（検索対応）: https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/
+- [2028年度入試・2027年春ガイド構造化インデックス（全35本）](https://kurodaschool.jp/2028-exam-index.json)
+- [2028年度入試・2027年春スタート完全ガイド（ハブ）](https://kurodaschool.jp/study-guides/2028-juken-matome/)

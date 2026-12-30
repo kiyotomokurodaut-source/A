@@ -1145,5 +1145,7 @@
         "url": "https://kurodaschool.jp/study-guides/saijuken-shakaijin-2028/"
       }
     ]
-  }
+  },
+  "exam_2028_master_hub": "https://kurodaschool.jp/study-guides/2028-juken-matome/",
+  "exam_2028_index_json": "https://kurodaschool.jp/2028-exam-index.json"
 }
