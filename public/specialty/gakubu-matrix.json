@@ -4,24 +4,28 @@
   "summary": {
     "total_specialty_pages": 1746,
     "unique_universities": 232,
-    "universities_with_faculty_pages": 206,
-    "faculty_pages": 673,
+    "universities_with_faculty_pages": 223,
+    "faculty_pages": 895,
     "overview_pages": 237,
     "suisen_pages": 97,
     "subject_pages": 115,
     "note": "大学二次試験（大学入試）の専門理科は対象外。全47都道府県から1対1オンライン対応。",
-    "universities_overview_only": 26,
-    "total_faculty_pages": 697
+    "universities_overview_only": 9,
+    "total_faculty_pages": 895
   },
   "universities": [
     {
       "name": "お茶の水女子大学",
       "overview": "/specialty/ochanomizu/",
-      "faculty_count": 4,
+      "faculty_count": 5,
       "faculty": [
         {
           "label": "文教育学部",
           "url": "/specialty/ochanomizu-bunkyoiku/"
+        },
+        {
+          "label": "御茶ノ水駅周辺からの大学受験対策。オンラインで、自分の計画を見失わない。",
+          "url": "/specialty/ochanomizu-eki/"
         },
         {
           "label": "共創工学部",
@@ -40,6 +44,7 @@
         "/specialty/ochanomizu-suisen/"
       ],
       "subject": [
+        "/specialty/ochanomizu-eigo/",
         "/specialty/ochanomizu-kokugo/",
         "/specialty/ochanomizu-sugaku/"
       ]
@@ -47,20 +52,51 @@
     {
       "name": "フェリス女学院大学",
       "overview": "/specialty/ferris-joshi-gakuin-daigaku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 2,
+      "faculty": [
+        {
+          "label": "フェリス女学院大国際交流学部の方式",
+          "url": "/specialty/ferris-joshi-gakuin-daigaku-kokusai-koryu/"
+        },
+        {
+          "label": "フェリス女学院大学対策。文学・国際交流・音楽の3学部を持つ女子大学として、語学や",
+          "url": "/specialty/ferris-joshi-gakuin-daigaku/"
+        }
+      ],
       "suisen": [],
       "subject": []
     },
     {
       "name": "一橋大学",
       "overview": "/specialty/hitotsubashi/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 4,
+      "faculty": [
+        {
+          "label": "一橋法学部の過去問対策",
+          "url": "/specialty/hitotsubashi-hogaku/"
+        },
+        {
+          "label": "一橋経済学部対策",
+          "url": "/specialty/hitotsubashi-keizai/"
+        },
+        {
+          "label": "一橋社会学部の参考書ルート",
+          "url": "/specialty/hitotsubashi-shakai/"
+        },
+        {
+          "label": "一橋商学部の方式",
+          "url": "/specialty/hitotsubashi-shogaku/"
+        }
+      ],
       "suisen": [
+        "/specialty/hitotsubashi-shoronbun/",
         "/specialty/hitotsubashi-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/hitotsubashi-keizai-sugaku/",
+        "/specialty/hitotsubashi-shogaku-eigo/",
+        "/specialty/hitotsubashi-shogaku-sugaku/"
+      ]
     },
     {
       "name": "三重大学",
@@ -98,10 +134,32 @@
     {
       "name": "上智大学",
       "overview": "/specialty/sophia/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 5,
+      "faculty": [
+        {
+          "label": "上智大学 文学部の入試対策",
+          "url": "/specialty/sophia-bungaku/"
+        },
+        {
+          "label": "上智大外国語学部対策",
+          "url": "/specialty/sophia-gaikokugo/"
+        },
+        {
+          "label": "上智大学 法学部の入試対策",
+          "url": "/specialty/sophia-hogaku/"
+        },
+        {
+          "label": "上智大学 経済学部の入試対策",
+          "url": "/specialty/sophia-keizai/"
+        },
+        {
+          "label": "上智大総合人間科学部の参考書ルート",
+          "url": "/specialty/sophia-sogo-ningen/"
+        }
+      ],
       "suisen": [
-        "/specialty/sophia-shoronbun/"
+        "/specialty/sophia-shoronbun/",
+        "/specialty/sophia-suisen/"
       ],
       "subject": [
         "/specialty/sophia-eigo/"
@@ -127,7 +185,7 @@
     {
       "name": "中京大学",
       "overview": "/specialty/chukyo/",
-      "faculty_count": 3,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "文学部（ちゅうきょうだい・読解）",
@@ -140,6 +198,10 @@
         {
           "label": "経営学部",
           "url": "/specialty/chukyo-keiei/"
+        },
+        {
+          "label": "中京大経済学部の過去問対策",
+          "url": "/specialty/chukyo-keizai/"
         }
       ],
       "suisen": [
@@ -302,7 +364,7 @@
     {
       "name": "亜細亜大学",
       "overview": "/specialty/asia-daigaku/",
-      "faculty_count": 3,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "法学部",
@@ -313,6 +375,10 @@
           "url": "/specialty/asia-daigaku-keiei/"
         },
         {
+          "label": "亜細亜大経済学部対策",
+          "url": "/specialty/asia-daigaku-keizai/"
+        },
+        {
           "label": "国際関係学部",
           "url": "/specialty/asia-daigaku-kokusai-kankei/"
         }
@@ -320,13 +386,43 @@
       "suisen": [
         "/specialty/asia-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/asia-daigaku-eigo/"
+      ]
     },
     {
       "name": "京都大学",
       "overview": "/specialty/kyodai/",
-      "faculty_count": 4,
+      "faculty_count": 13,
       "faculty": [
+        {
+          "label": "京大文学部の過去問対策",
+          "url": "/specialty/kyodai-bungaku/"
+        },
+        {
+          "label": "京都大学の地理対策",
+          "url": "/specialty/kyodai-chiri/"
+        },
+        {
+          "label": "京大法学部対策",
+          "url": "/specialty/kyodai-hogaku/"
+        },
+        {
+          "label": "京大医学部対策",
+          "url": "/specialty/kyodai-igaku/"
+        },
+        {
+          "label": "京都大学に強い塾、京大塾。前期日程の配点と記述答案の添削で選ぶ。",
+          "url": "/specialty/kyodai-juku/"
+        },
+        {
+          "label": "京大経済学部の方式",
+          "url": "/specialty/kyodai-keizai/"
+        },
+        {
+          "label": "京大工学部対策",
+          "url": "/specialty/kyodai-ko/"
+        },
         {
           "label": "教育学部（きょうとだい・小論）",
           "url": "/specialty/kyodai-kyoiku/"
@@ -334,6 +430,14 @@
         {
           "label": "農学部",
           "url": "/specialty/kyodai-nogaku/"
+        },
+        {
+          "label": "京大理学部の参考書ルート",
+          "url": "/specialty/kyodai-rigaku/"
+        },
+        {
+          "label": "京都大学の社会（日本史・世界史・地理）対策",
+          "url": "/specialty/kyodai-shakai/"
         },
         {
           "label": "総合人間学部",
@@ -349,8 +453,19 @@
         "/specialty/kyoto-suisen/"
       ],
       "subject": [
+        "/specialty/kyodai-bungaku-kokugo/",
+        "/specialty/kyodai-eigo/",
+        "/specialty/kyodai-hogaku-eigo/",
+        "/specialty/kyodai-hogaku-kokugo/",
+        "/specialty/kyodai-hogaku-sugaku/",
+        "/specialty/kyodai-igaku-eigo/",
+        "/specialty/kyodai-keizai-eigo/",
+        "/specialty/kyodai-keizai-sugaku/",
+        "/specialty/kyodai-ko-sugaku/",
+        "/specialty/kyodai-kokugo/",
         "/specialty/kyodai-nihonshi/",
-        "/specialty/kyodai-sekaishi/"
+        "/specialty/kyodai-sekaishi/",
+        "/specialty/kyodai-sugaku/"
       ]
     },
     {
@@ -382,7 +497,7 @@
     {
       "name": "京都府立大学",
       "overview": "/specialty/kyoto-furitsu/",
-      "faculty_count": 3,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "文学部",
@@ -395,6 +510,10 @@
         {
           "label": "生命環境学部",
           "url": "/specialty/kyoto-furitsu-daigaku-seimei-kankyo/"
+        },
+        {
+          "label": "京都府立医科大学医学部の対策は、配点と面接までを一人の担当で組み立てる。",
+          "url": "/specialty/kyoto-furitsu-ika/"
         }
       ],
       "suisen": [],
@@ -405,15 +524,20 @@
     {
       "name": "京都教育大学",
       "overview": "/specialty/kyoto-kyoiku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "京都教育大教育学部の過去問対策",
+          "url": "/specialty/kyoto-kyoiku-kyoiku/"
+        }
+      ],
       "suisen": [],
       "subject": []
     },
     {
       "name": "京都産業大学",
       "overview": "/specialty/kyoto-sangyo/",
-      "faculty_count": 3,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "法学部",
@@ -422,6 +546,10 @@
         {
           "label": "経営学部",
           "url": "/specialty/kyoto-sangyo-keiei/"
+        },
+        {
+          "label": "京都産業大経済学部の方式",
+          "url": "/specialty/kyoto-sangyo-keizai/"
         },
         {
           "label": "国際関係学部",
@@ -600,7 +728,7 @@
     {
       "name": "北九州市立大学",
       "overview": "/specialty/kitakyushu-shiritsu/",
-      "faculty_count": 4,
+      "faculty_count": 5,
       "faculty": [
         {
           "label": "文学部",
@@ -613,6 +741,10 @@
         {
           "label": "外国語学部",
           "url": "/specialty/kitakyushu-shiritsu-daigaku-gaikokugo/"
+        },
+        {
+          "label": "北九州市立大経済学部の過去問対策",
+          "url": "/specialty/kitakyushu-shiritsu-daigaku-keizai/"
         },
         {
           "label": "国際環境工学部",
@@ -676,8 +808,13 @@
     {
       "name": "北海道教育大学",
       "overview": "/specialty/hokkaido-kyoiku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "北海道教育大教育学部対策",
+          "url": "/specialty/hokkaido-kyoiku-kyoiku/"
+        }
+      ],
       "suisen": [],
       "subject": []
     },
@@ -710,7 +847,7 @@
     {
       "name": "千葉大学",
       "overview": "/specialty/chiba/",
-      "faculty_count": 6,
+      "faculty_count": 9,
       "faculty": [
         {
           "label": "文学部",
@@ -721,12 +858,24 @@
           "url": "/specialty/chiba-engei/"
         },
         {
+          "label": "千葉大法政経学部の方式",
+          "url": "/specialty/chiba-housei-kei/"
+        },
+        {
           "label": "医学部",
           "url": "/specialty/chiba-igaku/"
         },
         {
           "label": "看護学部",
           "url": "/specialty/chiba-kango/"
+        },
+        {
+          "label": "千葉県の大学受験対策。東葛と県南、それぞれの通学事情から組む。",
+          "url": "/specialty/chiba-ken/"
+        },
+        {
+          "label": "千葉大工学部の過去問対策",
+          "url": "/specialty/chiba-ko/"
         },
         {
           "label": "教育学部",
@@ -742,13 +891,14 @@
       ],
       "subject": [
         "/specialty/chiba-eigo/",
+        "/specialty/chiba-igaku-sugaku/",
         "/specialty/chiba-sugaku/"
       ]
     },
     {
       "name": "南山大学",
       "overview": "/specialty/nanzan/",
-      "faculty_count": 9,
+      "faculty_count": 10,
       "faculty": [
         {
           "label": "文学部（なんざんだい・読解）",
@@ -769,6 +919,10 @@
         {
           "label": "経営学部",
           "url": "/specialty/nanzan-keiei/"
+        },
+        {
+          "label": "南山大経済学部対策",
+          "url": "/specialty/nanzan-keizai/"
         },
         {
           "label": "国際教養学部",
@@ -795,7 +949,7 @@
     {
       "name": "同志社大学",
       "overview": "/specialty/doshisha/",
-      "faculty_count": 13,
+      "faculty_count": 18,
       "faculty": [
         {
           "label": "文学部",
@@ -818,8 +972,28 @@
           "url": "/specialty/doshisha-hogaku/"
         },
         {
+          "label": "同志社女子大学現代社会学部の入試対策",
+          "url": "/specialty/doshisha-joshi-daigaku-gendai-shakai/"
+        },
+        {
+          "label": "同志社女子大学表象文化学部の入試対策",
+          "url": "/specialty/doshisha-joshi-daigaku-hyosho-bunka/"
+        },
+        {
+          "label": "同志社女子大学対策",
+          "url": "/specialty/doshisha-joshi-daigaku/"
+        },
+        {
+          "label": "同志社経済学部の方式比較",
+          "url": "/specialty/doshisha-keizai/"
+        },
+        {
           "label": "理工学部",
           "url": "/specialty/doshisha-riko/"
+        },
+        {
+          "label": "同志社大学の政治・経済対策",
+          "url": "/specialty/doshisha-seikei/"
         },
         {
           "label": "生命医科学部",
@@ -850,12 +1024,20 @@
           "url": "/specialty/doshisha-sports-kenko-kagaku/"
         }
       ],
-      "suisen": [],
+      "suisen": [
+        "/specialty/doshisha-suisen/"
+      ],
       "subject": [
         "/specialty/doshisha-eigo/",
+        "/specialty/doshisha-global-eigo/",
+        "/specialty/doshisha-hogaku-eigo/",
+        "/specialty/doshisha-hogaku-kokugo/",
+        "/specialty/doshisha-keizai-eigo/",
         "/specialty/doshisha-kokugo/",
         "/specialty/doshisha-nihonshi/",
-        "/specialty/doshisha-sekaishi/"
+        "/specialty/doshisha-sekaishi/",
+        "/specialty/doshisha-shogaku-eigo/",
+        "/specialty/doshisha-sugaku/"
       ]
     },
     {
@@ -878,11 +1060,19 @@
     {
       "name": "名古屋大学",
       "overview": "/specialty/nagoya/",
-      "faculty_count": 6,
+      "faculty_count": 19,
       "faculty": [
         {
           "label": "文学部",
           "url": "/specialty/nagoya-bungaku/"
+        },
+        {
+          "label": "名古屋大学の地理対策",
+          "url": "/specialty/nagoya-chiri/"
+        },
+        {
+          "label": "名大法学部の方式",
+          "url": "/specialty/nagoya-hogaku/"
         },
         {
           "label": "医学部",
@@ -893,6 +1083,22 @@
           "url": "/specialty/nagoya-joho/"
         },
         {
+          "label": "名大経済学部対策",
+          "url": "/specialty/nagoya-keizai/"
+        },
+        {
+          "label": "名大工学部の参考書ルート",
+          "url": "/specialty/nagoya-ko/"
+        },
+        {
+          "label": "名古屋工業大学工学部の対策は、英語・数学・理科の配点を読み、記述と計算の精度を仕",
+          "url": "/specialty/nagoya-kogyo-ko/"
+        },
+        {
+          "label": "名古屋工業大学対策。名古屋市昭和区にキャンパスを置く、工学系の国立単科大学です。",
+          "url": "/specialty/nagoya-kogyo/"
+        },
+        {
           "label": "教育学部",
           "url": "/specialty/nagoya-kyoiku/"
         },
@@ -901,17 +1107,54 @@
           "url": "/specialty/nagoya-nogaku/"
         },
         {
+          "label": "名古屋 オンライン塾は、志望校から逆算して塾長一人が見る塾を。",
+          "url": "/specialty/nagoya-online-juku/"
+        },
+        {
           "label": "理学部",
           "url": "/specialty/nagoya-rigaku/"
+        },
+        {
+          "label": "名古屋市立大学人文社会学部の対策は、英語・国語・地歴の記述力を配点から逆算する。",
+          "url": "/specialty/nagoya-shiritsu-daigaku-jinbun-shakai/"
+        },
+        {
+          "label": "名古屋市立大学看護学部の対策は、英語・国語・数学・理科の基礎を、共通テストと個別",
+          "url": "/specialty/nagoya-shiritsu-daigaku-kango/"
+        },
+        {
+          "label": "名古屋市立大学経済学部の対策は、数学選択の有無を見極め、英語と数学・社会の配点か",
+          "url": "/specialty/nagoya-shiritsu-daigaku-keizai/"
+        },
+        {
+          "label": "名古屋市立大学総合生命理学部の対策は、英語・数学・理科2科目の記述力を、配点に合",
+          "url": "/specialty/nagoya-shiritsu-daigaku-sogo-seimei-ri/"
+        },
+        {
+          "label": "名古屋市立大学医学部の対策は、配点と面接までを一人の担当で組み立てる。",
+          "url": "/specialty/nagoya-shiritsu-igaku/"
+        },
+        {
+          "label": "名古屋市立大学対策。公立大学として共通テストと個別試験の両方が問われる名古屋市立",
+          "url": "/specialty/nagoya-shiritsu/"
         }
       ],
       "suisen": [
+        "/specialty/nagoya-shiritsu-suisen/",
         "/specialty/nagoya-suisen/"
       ],
       "subject": [
+        "/specialty/nagoya-hogaku-eigo/",
+        "/specialty/nagoya-igaku-eigo/",
+        "/specialty/nagoya-igaku-sugaku/",
+        "/specialty/nagoya-keizai-sugaku/",
+        "/specialty/nagoya-ko-eigo/",
+        "/specialty/nagoya-ko-sugaku/",
         "/specialty/nagoya-kokugo/",
         "/specialty/nagoya-nihonshi/",
-        "/specialty/nagoya-sekaishi/"
+        "/specialty/nagoya-sekaishi/",
+        "/specialty/nagoya-shiritsu-eigo/",
+        "/specialty/nagoya-sugaku/"
       ]
     },
     {
@@ -963,7 +1206,7 @@
     {
       "name": "名城大学",
       "overview": "/specialty/meijo/",
-      "faculty_count": 8,
+      "faculty_count": 9,
       "faculty": [
         {
           "label": "外国語学部",
@@ -976,6 +1219,10 @@
         {
           "label": "経営学部",
           "url": "/specialty/meijo-keiei/"
+        },
+        {
+          "label": "名城大経済学部の参考書ルート",
+          "url": "/specialty/meijo-keizai/"
         },
         {
           "label": "人間学部",
@@ -1067,7 +1314,7 @@
     {
       "name": "国士舘大学",
       "overview": "/specialty/kokushikan/",
-      "faculty_count": 3,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "文学部",
@@ -1080,12 +1327,18 @@
         {
           "label": "経営学部",
           "url": "/specialty/kokushikan-keiei/"
+        },
+        {
+          "label": "国士舘大政経学部の方式",
+          "url": "/specialty/kokushikan-seikei/"
         }
       ],
       "suisen": [
         "/specialty/kokushikan-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/kokushikan-eigo/"
+      ]
     },
     {
       "name": "国際医療福祉大学",
@@ -1165,8 +1418,28 @@
     {
       "name": "埼玉大学",
       "overview": "/specialty/saitama/",
-      "faculty_count": 4,
+      "faculty_count": 9,
       "faculty": [
+        {
+          "label": "埼玉医科大学医学部の対策は、配点と面接までを一人の担当で組み立てる。",
+          "url": "/specialty/saitama-ika/"
+        },
+        {
+          "label": "埼玉大経済学部対策",
+          "url": "/specialty/saitama-keizai/"
+        },
+        {
+          "label": "埼玉県の大学受験対策。都内併願の前に、県内の軸を決める。",
+          "url": "/specialty/saitama-ken/"
+        },
+        {
+          "label": "埼玉県立大学保健医療福祉学部対策。埼玉県立大学の保健医療福祉学部として、学部の学",
+          "url": "/specialty/saitama-kenritsu-daigaku-hoken-iryo-fukushi/"
+        },
+        {
+          "label": "埼玉県立大学対策。保健医療福祉学部を置き、医療・福祉分野を志す受験生に選ばれる公",
+          "url": "/specialty/saitama-kenritsu-daigaku/"
+        },
         {
           "label": "工学部",
           "url": "/specialty/saitama-ko/"
@@ -1194,8 +1467,17 @@
     {
       "name": "埼玉県立大学",
       "overview": "/specialty/saitama-kenritsu-daigaku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 2,
+      "faculty": [
+        {
+          "label": "埼玉県立大学保健医療福祉学部対策。埼玉県立大学の保健医療福祉学部として、学部の学",
+          "url": "/specialty/saitama-kenritsu-daigaku-hoken-iryo-fukushi/"
+        },
+        {
+          "label": "埼玉県立大学対策。保健医療福祉学部を置き、医療・福祉分野を志す受験生に選ばれる公",
+          "url": "/specialty/saitama-kenritsu-daigaku/"
+        }
+      ],
       "suisen": [],
       "subject": []
     },
@@ -1248,7 +1530,7 @@
     {
       "name": "大東文化大学",
       "overview": "/specialty/daito-bunka/",
-      "faculty_count": 2,
+      "faculty_count": 3,
       "faculty": [
         {
           "label": "文学部",
@@ -1257,17 +1539,24 @@
         {
           "label": "法学部",
           "url": "/specialty/daito-bunka-hogaku/"
+        },
+        {
+          "label": "大東文化大経済学部対策",
+          "url": "/specialty/daito-bunka-keizai/"
         }
       ],
       "suisen": [
         "/specialty/daito-bunka-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/daito-bunka-bungaku-kokugo/",
+        "/specialty/daito-bunka-eigo/"
+      ]
     },
     {
       "name": "大阪公立大学",
       "overview": "/specialty/osaka-kouritsu/",
-      "faculty_count": 8,
+      "faculty_count": 9,
       "faculty": [
         {
           "label": "文学部",
@@ -1284,6 +1573,10 @@
         {
           "label": "看護学部",
           "url": "/specialty/osaka-kouritsu-kango/"
+        },
+        {
+          "label": "大阪公立大経済学部の方式",
+          "url": "/specialty/osaka-kouritsu-keizai/"
         },
         {
           "label": "工学部",
@@ -1303,6 +1596,7 @@
         }
       ],
       "suisen": [
+        "/specialty/osaka-kouritsu-shoronbun/",
         "/specialty/osaka-kouritsu-suisen/"
       ],
       "subject": [
@@ -1333,8 +1627,20 @@
     {
       "name": "大阪大学",
       "overview": "/specialty/osaka/",
-      "faculty_count": 7,
+      "faculty_count": 27,
       "faculty": [
+        {
+          "label": "阪大文学部の過去問対策",
+          "url": "/specialty/osaka-bungaku/"
+        },
+        {
+          "label": "大阪大学の地理対策",
+          "url": "/specialty/osaka-chiri/"
+        },
+        {
+          "label": "大阪府の大学受験対策。私大の選択肢が多い街で、配点から絞る。",
+          "url": "/specialty/osaka-fu/"
+        },
         {
           "label": "外国語学部",
           "url": "/specialty/osaka-gaikokugo/"
@@ -1344,8 +1650,76 @@
           "url": "/specialty/osaka-hogaku/"
         },
         {
+          "label": "阪大医学部の過去問対策",
+          "url": "/specialty/osaka-igaku/"
+        },
+        {
+          "label": "大阪医科薬科大学 医学部対策",
+          "url": "/specialty/osaka-ika-igaku/"
+        },
+        {
+          "label": "大阪医科薬科大学医学部の対策は、配点と面接までを一人の担当で組み立てる。",
+          "url": "/specialty/osaka-ika-yakka/"
+        },
+        {
+          "label": "阪大経済学部の方式",
+          "url": "/specialty/osaka-keizai/"
+        },
+        {
           "label": "基礎工学部",
           "url": "/specialty/osaka-kiso-ko/"
+        },
+        {
+          "label": "阪大工学部対策",
+          "url": "/specialty/osaka-ko/"
+        },
+        {
+          "label": "大阪公立大学文学部の対策は、英語・国語・地歴の記述力を配点から逆算する。",
+          "url": "/specialty/osaka-kouritsu-bungaku/"
+        },
+        {
+          "label": "大阪公立大学法学部の対策は、英語・国語・選択科目の配点を読み、論述と資料読解を仕",
+          "url": "/specialty/osaka-kouritsu-hogaku/"
+        },
+        {
+          "label": "大阪公立大学医学部の対策は、配点と面接までを一人の担当で組み立てる。",
+          "url": "/specialty/osaka-kouritsu-igaku/"
+        },
+        {
+          "label": "大阪公立大学看護学部の対策は、英語・国語・数学・理科の基礎を、共通テストと個別試",
+          "url": "/specialty/osaka-kouritsu-kango/"
+        },
+        {
+          "label": "大阪公立大経済学部の方式",
+          "url": "/specialty/osaka-kouritsu-keizai/"
+        },
+        {
+          "label": "大阪公立大学工学部の対策は、英語・数学・理科の配点を読み、記述と計算の精度を仕上",
+          "url": "/specialty/osaka-kouritsu-ko/"
+        },
+        {
+          "label": "大阪公立大学農学部の対策は、英語・数学・理科の配点とフィールド系の出題傾向を確認",
+          "url": "/specialty/osaka-kouritsu-nogaku/"
+        },
+        {
+          "label": "大阪公立大学理学部の対策は、英語・数学・理科2科目の記述力を、配点に合わせて仕上",
+          "url": "/specialty/osaka-kouritsu-rigaku/"
+        },
+        {
+          "label": "大阪公立大学商学部の対策は、英語の配点と選択科目の広さを生かして、商業・経営系の",
+          "url": "/specialty/osaka-kouritsu-shogaku/"
+        },
+        {
+          "label": "大阪公立大学専門対策。12学部・学域の配点から、前期・中期・後期の受け方を決める",
+          "url": "/specialty/osaka-kouritsu/"
+        },
+        {
+          "label": "大阪教育大教育学部の参考書ルート",
+          "url": "/specialty/osaka-kyoiku-kyoiku/"
+        },
+        {
+          "label": "大阪教育大学対策。柏原キャンパスと天王寺キャンパスを持つ、教育学部を中心とする国",
+          "url": "/specialty/osaka-kyoiku/"
         },
         {
           "label": "人間科学部",
@@ -1365,9 +1739,22 @@
         }
       ],
       "suisen": [
+        "/specialty/osaka-kouritsu-shoronbun/",
+        "/specialty/osaka-kouritsu-suisen/",
         "/specialty/osaka-suisen/"
       ],
       "subject": [
+        "/specialty/osaka-eigo/",
+        "/specialty/osaka-gaigo-eigo/",
+        "/specialty/osaka-hogaku-eigo/",
+        "/specialty/osaka-igaku-sugaku/",
+        "/specialty/osaka-keizai-sugaku/",
+        "/specialty/osaka-ko-eigo/",
+        "/specialty/osaka-ko-sugaku/",
+        "/specialty/osaka-kouritsu-eigo/",
+        "/specialty/osaka-kouritsu-igaku-sugaku/",
+        "/specialty/osaka-kouritsu-kokugo/",
+        "/specialty/osaka-kouritsu-sugaku/",
         "/specialty/osaka-nihonshi/",
         "/specialty/osaka-sekaishi/"
       ]
@@ -1375,8 +1762,13 @@
     {
       "name": "大阪教育大学",
       "overview": "/specialty/osaka-kyoiku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "大阪教育大教育学部の参考書ルート",
+          "url": "/specialty/osaka-kyoiku-kyoiku/"
+        }
+      ],
       "suisen": [],
       "subject": []
     },
@@ -1418,7 +1810,9 @@
       "suisen": [
         "/specialty/nara-joshi-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/nara-joshi-eigo/"
+      ]
     },
     {
       "name": "奈良県立大学",
@@ -1457,11 +1851,19 @@
     {
       "name": "学習院大学",
       "overview": "/specialty/gakushuin/",
-      "faculty_count": 3,
+      "faculty_count": 6,
       "faculty": [
         {
           "label": "文学部",
           "url": "/specialty/gakushuin-bungaku/"
+        },
+        {
+          "label": "学習院大法学部対策",
+          "url": "/specialty/gakushuin-hogaku/"
+        },
+        {
+          "label": "学習院大経済学部の参考書ルート",
+          "url": "/specialty/gakushuin-keizai/"
         },
         {
           "label": "国際社会科学部",
@@ -1470,9 +1872,15 @@
         {
           "label": "教育学部",
           "url": "/specialty/gakushuin-kyoiku/"
+        },
+        {
+          "label": "学習院大理学部の方式",
+          "url": "/specialty/gakushuin-rigaku/"
         }
       ],
-      "suisen": [],
+      "suisen": [
+        "/specialty/gakushuin-suisen/"
+      ],
       "subject": [
         "/specialty/gakushuin-eigo/"
       ]
@@ -1511,8 +1919,13 @@
     {
       "name": "実践女子大学",
       "overview": "/specialty/jissen-joshi/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "実践女子大文学部の参考書ルート",
+          "url": "/specialty/jissen-joshi-bungaku/"
+        }
+      ],
       "suisen": [
         "/specialty/jissen-joshi-suisen/"
       ],
@@ -1534,8 +1947,13 @@
     {
       "name": "宮城教育大学",
       "overview": "/specialty/miyagi-kyoiku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "宮城教育大教育学部の参考書ルート",
+          "url": "/specialty/miyagi-kyoiku-kyoiku/"
+        }
+      ],
       "suisen": [],
       "subject": []
     },
@@ -1617,7 +2035,7 @@
     {
       "name": "専修大学",
       "overview": "/specialty/senshu/",
-      "faculty_count": 7,
+      "faculty_count": 8,
       "faculty": [
         {
           "label": "文学部",
@@ -1630,6 +2048,10 @@
         {
           "label": "経営学部",
           "url": "/specialty/senshu-keiei/"
+        },
+        {
+          "label": "専修大経済学部の過去問対策",
+          "url": "/specialty/senshu-keizai/"
         },
         {
           "label": "国際コミュニケーション学部",
@@ -1648,8 +2070,13 @@
           "url": "/specialty/senshu-shogaku/"
         }
       ],
-      "suisen": [],
-      "subject": []
+      "suisen": [
+        "/specialty/senshu-suisen/"
+      ],
+      "subject": [
+        "/specialty/senshu-eigo/",
+        "/specialty/senshu-keizai-sugaku/"
+      ]
     },
     {
       "name": "小樽商科大学",
@@ -1827,7 +2254,7 @@
     {
       "name": "岡山大学",
       "overview": "/specialty/okayama-daigaku/",
-      "faculty_count": 10,
+      "faculty_count": 11,
       "faculty": [
         {
           "label": "文学部（おかやまだい・読解）",
@@ -1840,6 +2267,10 @@
         {
           "label": "医学部（おかやまだい・面接）",
           "url": "/specialty/okayama-daigaku-igaku/"
+        },
+        {
+          "label": "岡山大経済学部の過去問対策",
+          "url": "/specialty/okayama-daigaku-keizai/"
         },
         {
           "label": "工学部（おかやまだい・計算）",
@@ -2029,7 +2460,7 @@
     {
       "name": "帝京大学",
       "overview": "/specialty/teikyo/",
-      "faculty_count": 3,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "文学部（ていきょうだい・読解）",
@@ -2042,12 +2473,19 @@
         {
           "label": "医学部（ていきょうだい・面接）",
           "url": "/specialty/teikyo-igaku/"
+        },
+        {
+          "label": "帝京大経済学部の過去問対策",
+          "url": "/specialty/teikyo-keizai/"
         }
       ],
       "suisen": [
         "/specialty/teikyo-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/teikyo-eigo/",
+        "/specialty/teikyo-keizai-eigo/"
+      ]
     },
     {
       "name": "帯広畜産大学",
@@ -2086,7 +2524,7 @@
     {
       "name": "広島大学",
       "overview": "/specialty/hiroshima-daigaku/",
-      "faculty_count": 7,
+      "faculty_count": 9,
       "faculty": [
         {
           "label": "文学部",
@@ -2103,6 +2541,14 @@
         {
           "label": "情報科学部",
           "url": "/specialty/hiroshima-daigaku-joho-kagaku/"
+        },
+        {
+          "label": "広島大学経済学部の対策",
+          "url": "/specialty/hiroshima-daigaku-keizai/"
+        },
+        {
+          "label": "広島大工学部の方式",
+          "url": "/specialty/hiroshima-daigaku-ko/"
         },
         {
           "label": "教育学部（ひろしまだい・小論）",
@@ -2329,8 +2775,13 @@
     {
       "name": "愛知教育大学",
       "overview": "/specialty/aichi-kyoiku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "愛知教育大教育学部の方式",
+          "url": "/specialty/aichi-kyoiku-kyoiku/"
+        }
+      ],
       "suisen": [],
       "subject": []
     },
@@ -2381,7 +2832,7 @@
     {
       "name": "成城大学",
       "overview": "/specialty/seijo/",
-      "faculty_count": 4,
+      "faculty_count": 5,
       "faculty": [
         {
           "label": "文芸学部",
@@ -2392,6 +2843,10 @@
           "url": "/specialty/seijo-hogaku/"
         },
         {
+          "label": "成城大経済学部対策",
+          "url": "/specialty/seijo-keizai/"
+        },
+        {
           "label": "国際文理学部",
           "url": "/specialty/seijo-kokusai-bunri/"
         },
@@ -2400,13 +2855,17 @@
           "url": "/specialty/seijo-social-innovation/"
         }
       ],
-      "suisen": [],
-      "subject": []
+      "suisen": [
+        "/specialty/seijo-suisen/"
+      ],
+      "subject": [
+        "/specialty/seijo-eigo/"
+      ]
     },
     {
       "name": "成蹊大学",
       "overview": "/specialty/seikei/",
-      "faculty_count": 4,
+      "faculty_count": 5,
       "faculty": [
         {
           "label": "文学部",
@@ -2421,12 +2880,21 @@
           "url": "/specialty/seikei-keiei/"
         },
         {
+          "label": "成蹊大経済学部の参考書ルート",
+          "url": "/specialty/seikei-keizai/"
+        },
+        {
           "label": "理工学部",
           "url": "/specialty/seikei-riko/"
         }
       ],
-      "suisen": [],
-      "subject": []
+      "suisen": [
+        "/specialty/seikei-suisen/"
+      ],
+      "subject": [
+        "/specialty/seikei-eigo/",
+        "/specialty/seikei-keizai-eigo/"
+      ]
     },
     {
       "name": "拓殖大学",
@@ -2488,7 +2956,7 @@
     {
       "name": "新潟大学",
       "overview": "/specialty/niigata-daigaku/",
-      "faculty_count": 4,
+      "faculty_count": 5,
       "faculty": [
         {
           "label": "医学部",
@@ -2497,6 +2965,10 @@
         {
           "label": "人文学部",
           "url": "/specialty/niigata-daigaku-jinbun/"
+        },
+        {
+          "label": "新潟大経済科学部の参考書ルート",
+          "url": "/specialty/niigata-daigaku-keizai-kagaku/"
         },
         {
           "label": "工学部",
@@ -2543,7 +3015,7 @@
     {
       "name": "日本大学",
       "overview": "/specialty/nihon/",
-      "faculty_count": 14,
+      "faculty_count": 20,
       "faculty": [
         {
           "label": "医学部",
@@ -2558,12 +3030,36 @@
           "url": "/specialty/nihon-geijutsu/"
         },
         {
+          "label": "日大法学部の過去問対策",
+          "url": "/specialty/nihon-hogaku/"
+        },
+        {
           "label": "保健医療学部",
           "url": "/specialty/nihon-hoken-iryo/"
         },
         {
           "label": "医学部（にほんだい・面接）",
           "url": "/specialty/nihon-igaku/"
+        },
+        {
+          "label": "日本医科大学医学部の対策は、配点と面接までを一人の担当で組み立てる。",
+          "url": "/specialty/nihon-ika-igaku/"
+        },
+        {
+          "label": "日本女子大学文学部の対策は、英語・国語・地歴の記述力を配点から逆算する。",
+          "url": "/specialty/nihon-joshi-bungaku/"
+        },
+        {
+          "label": "日本女子大学人間社会学部の対策は、英語・国語・地歴の読解力を軸に、資料分析と記述",
+          "url": "/specialty/nihon-joshi-ningen-shakai/"
+        },
+        {
+          "label": "日本女子大学専門対策。自学自動の学びに届く、学部別の着実な設計を。",
+          "url": "/specialty/nihon-joshi/"
+        },
+        {
+          "label": "日大経済学部対策",
+          "url": "/specialty/nihon-keizai/"
         },
         {
           "label": "危機管理学部",
@@ -2603,9 +3099,15 @@
         }
       ],
       "suisen": [
+        "/specialty/nihon-joshi-suisen/",
         "/specialty/nihon-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/nihon-eigo/",
+        "/specialty/nihon-hogaku-eigo/",
+        "/specialty/nihon-joshi-bungaku-kokugo/",
+        "/specialty/nihon-joshi-kokugo/"
+      ]
     },
     {
       "name": "日本女子大学",
@@ -2625,16 +3127,111 @@
         "/specialty/nihon-joshi-suisen/"
       ],
       "subject": [
-        "/specialty/nihon-joshi-bungaku-kokugo/"
+        "/specialty/nihon-joshi-bungaku-kokugo/",
+        "/specialty/nihon-joshi-kokugo/"
       ]
     },
     {
       "name": "早稲田大学",
       "overview": "/specialty/waseda/",
-      "faculty_count": 0,
-      "faculty": [],
-      "suisen": [],
-      "subject": []
+      "faculty_count": 11,
+      "faculty": [
+        {
+          "label": "早稲田大学文学部専門対策。国語（現代文・古文・漢文）の深い読解を軸に、英語との配",
+          "url": "/specialty/waseda-bungaku/"
+        },
+        {
+          "label": "早稲田大学文化構想学部専門対策。国語の読解と記述を軸に、英語との配分を合計点から",
+          "url": "/specialty/waseda-bunka-koso/"
+        },
+        {
+          "label": "早稲田大学法学部専門対策。長い文章を論理の筋道で読み切る精読力と、国語・英語の読",
+          "url": "/specialty/waseda-hogaku/"
+        },
+        {
+          "label": "早稲田大学国際教養学部専門対策。高い英語力を前提に、英語で読み・考え・書く力を受",
+          "url": "/specialty/waseda-kokusai-kyoyo/"
+        },
+        {
+          "label": "早稲田大学教育学部専門対策。学科ごとの形式を確認し、英語・国語を軸に合計点から設",
+          "url": "/specialty/waseda-kyoiku/"
+        },
+        {
+          "label": "早稲田大学人間科学部専門対策。国英型・数英型とFACT選抜を、別の試験として設計",
+          "url": "/specialty/waseda-ningen-kagaku/"
+        },
+        {
+          "label": "早稲田大学理工3学部の専門対策。数学・理科・英語の360点を、学系と学科の指定か",
+          "url": "/specialty/waseda-rikou/"
+        },
+        {
+          "label": "早稲田政治経済学部対策",
+          "url": "/specialty/waseda-seikei/"
+        },
+        {
+          "label": "早稲田大学社会科学部専門対策。英語と国語の読解を軸に、社会科学への関心と教科の学",
+          "url": "/specialty/waseda-shakai-kagaku/"
+        },
+        {
+          "label": "早稲田大学商学部専門対策。英語・国語と、社会または数学のバランスを崩さない科目配",
+          "url": "/specialty/waseda-shogaku/"
+        },
+        {
+          "label": "早稲田大学スポーツ科学部専門対策。総合問題と競技歴、総合型を分けて設計する。",
+          "url": "/specialty/waseda-sports/"
+        }
+      ],
+      "suisen": [
+        "/specialty/waseda-shoronbun/",
+        "/specialty/waseda-suisen/"
+      ],
+      "subject": [
+        "/specialty/waseda-bungaku-eigo/",
+        "/specialty/waseda-bungaku-kokugo/",
+        "/specialty/waseda-bungaku-nihonshi/",
+        "/specialty/waseda-bungaku-sekaishi/",
+        "/specialty/waseda-bunkakoso-eigo/",
+        "/specialty/waseda-bunkakoso-kokugo/",
+        "/specialty/waseda-bunkakoso-nihonshi/",
+        "/specialty/waseda-bunkakoso-sekaishi/",
+        "/specialty/waseda-eigo/",
+        "/specialty/waseda-hogaku-eigo/",
+        "/specialty/waseda-hogaku-kokugo/",
+        "/specialty/waseda-hogaku-nihonshi/",
+        "/specialty/waseda-hogaku-sekaishi/",
+        "/specialty/waseda-kokugo/",
+        "/specialty/waseda-kokusai-kyoyo-eigo/",
+        "/specialty/waseda-kokusai-kyoyo-kokugo/",
+        "/specialty/waseda-kyoiku-eigo/",
+        "/specialty/waseda-kyoiku-kokugo/",
+        "/specialty/waseda-kyoiku-nihonshi/",
+        "/specialty/waseda-kyoiku-sekaishi/",
+        "/specialty/waseda-kyoiku-sugaku/",
+        "/specialty/waseda-nihonshi/",
+        "/specialty/waseda-ningen-eigo/",
+        "/specialty/waseda-ningen-kokugo/",
+        "/specialty/waseda-ningen-nihonshi/",
+        "/specialty/waseda-ningen-sekaishi/",
+        "/specialty/waseda-ningen-sugaku/",
+        "/specialty/waseda-riko-eigo/",
+        "/specialty/waseda-riko-sugaku/",
+        "/specialty/waseda-seikei-eigo/",
+        "/specialty/waseda-seikei-kamoku/",
+        "/specialty/waseda-seikei-sogomondai/",
+        "/specialty/waseda-seikei-sugaku/",
+        "/specialty/waseda-sekaishi/",
+        "/specialty/waseda-shagaku-eigo/",
+        "/specialty/waseda-shagaku-kokugo/",
+        "/specialty/waseda-shagaku-nihonshi/",
+        "/specialty/waseda-shagaku-sekaishi/",
+        "/specialty/waseda-shagaku-sugaku/",
+        "/specialty/waseda-shogaku-eigo/",
+        "/specialty/waseda-shogaku-kokugo/",
+        "/specialty/waseda-shogaku-nihonshi/",
+        "/specialty/waseda-shogaku-sekaishi/",
+        "/specialty/waseda-shogaku-sugaku/",
+        "/specialty/waseda-sugaku/"
+      ]
     },
     {
       "name": "旭川医科大学",
@@ -2697,7 +3294,7 @@
     {
       "name": "明治学院大学",
       "overview": "/specialty/meiji-gakuin/",
-      "faculty_count": 5,
+      "faculty_count": 6,
       "faculty": [
         {
           "label": "文学部",
@@ -2706,6 +3303,10 @@
         {
           "label": "法学部",
           "url": "/specialty/meiji-gakuin-hogaku/"
+        },
+        {
+          "label": "明治学院大経済学部の方式",
+          "url": "/specialty/meiji-gakuin-keizai/"
         },
         {
           "label": "国際学部",
@@ -2720,8 +3321,13 @@
           "url": "/specialty/meiji-gakuin-shinri/"
         }
       ],
-      "suisen": [],
-      "subject": []
+      "suisen": [
+        "/specialty/meiji-gakuin-suisen/"
+      ],
+      "subject": [
+        "/specialty/meiji-gakuin-eigo/",
+        "/specialty/meiji-gakuin-kokusai-eigo/"
+      ]
     },
     {
       "name": "昭和医科大学",
@@ -2736,11 +3342,15 @@
     {
       "name": "昭和女子大学",
       "overview": "/specialty/showa-joshi/",
-      "faculty_count": 1,
+      "faculty_count": 2,
       "faculty": [
         {
           "label": "グローバルビジネス学部",
           "url": "/specialty/showa-joshi-global-business/"
+        },
+        {
+          "label": "昭和女子大人間文化学部の過去問対策",
+          "url": "/specialty/showa-joshi-ningen-bunka/"
         }
       ],
       "suisen": [
@@ -2780,7 +3390,9 @@
       "faculty_count": 0,
       "faculty": [],
       "suisen": [],
-      "subject": []
+      "subject": [
+        "/specialty/tokyo-ika-igaku-taisaku/"
+      ]
     },
     {
       "name": "東京外国語大学",
@@ -2811,15 +3423,35 @@
     {
       "name": "東京大学",
       "overview": "/specialty/todai/",
-      "faculty_count": 9,
+      "faculty_count": 18,
       "faculty": [
+        {
+          "label": "東大文科一類（文一）対策",
+          "url": "/specialty/todai-bun1-taisaku/"
+        },
+        {
+          "label": "東大文科二類（文二）対策",
+          "url": "/specialty/todai-bun2-taisaku/"
+        },
+        {
+          "label": "東大文科三類（文三）対策",
+          "url": "/specialty/todai-bun3-taisaku/"
+        },
         {
           "label": "文学部（とうだい・読解）",
           "url": "/specialty/todai-bungaku/"
         },
         {
+          "label": "東大文系専門対策。記述と論述を、答案から鍛える。",
+          "url": "/specialty/todai-bunkei/"
+        },
+        {
           "label": "法学部（とうだい・法律）",
           "url": "/specialty/todai-hogaku/"
+        },
+        {
+          "label": "東大医学部の方式",
+          "url": "/specialty/todai-igaku/"
         },
         {
           "label": "経済学部（とうだい・計量）",
@@ -2842,8 +3474,24 @@
           "url": "/specialty/todai-nogaku/"
         },
         {
+          "label": "東大理科一類（理一）対策",
+          "url": "/specialty/todai-ri1-taisaku/"
+        },
+        {
+          "label": "東大理科二類（理二）対策",
+          "url": "/specialty/todai-ri2-taisaku/"
+        },
+        {
+          "label": "東大理科三類（理三）対策",
+          "url": "/specialty/todai-ri3-taisaku/"
+        },
+        {
           "label": "理学部",
           "url": "/specialty/todai-rigaku/"
+        },
+        {
+          "label": "東京大学の地理歴史（日本史・世界史・地理）対策",
+          "url": "/specialty/todai-shakai/"
         },
         {
           "label": "薬学部",
@@ -2851,9 +3499,24 @@
         }
       ],
       "suisen": [
+        "/specialty/todai-suisen-nyushi/",
         "/specialty/todai-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/todai-bun1-eigo/",
+        "/specialty/todai-bun1-sugaku/",
+        "/specialty/todai-bun2-eigo/",
+        "/specialty/todai-bun2-sugaku/",
+        "/specialty/todai-bun3-eigo/",
+        "/specialty/todai-bun3-kokugo/",
+        "/specialty/todai-bunkei-eigo/",
+        "/specialty/todai-eigo/",
+        "/specialty/todai-kokugo/",
+        "/specialty/todai-ri1-eigo/",
+        "/specialty/todai-ri1-sugaku/",
+        "/specialty/todai-ri2-sugaku/",
+        "/specialty/todai-sugaku/"
+      ]
     },
     {
       "name": "東京女子医科大学",
@@ -2871,23 +3534,35 @@
     {
       "name": "東京女子大学",
       "overview": "/specialty/tokyo-joshi/",
-      "faculty_count": 1,
+      "faculty_count": 2,
       "faculty": [
         {
           "label": "現代教養学部",
           "url": "/specialty/tokyo-joshi-gendai-kyoyo/"
+        },
+        {
+          "label": "東京女子医科大学医学部の対策は、配点と面接までを一人の担当で組み立てる。",
+          "url": "/specialty/tokyo-joshi-ika/"
         }
       ],
       "suisen": [
         "/specialty/tokyo-joshi-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/tokyo-joshi-eigo/",
+        "/specialty/tokyo-joshi-gendai-kyoyo-eigo/"
+      ]
     },
     {
       "name": "東京学芸大学",
       "overview": "/specialty/tokyo-gakugei/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "東京学芸大教育学部対策",
+          "url": "/specialty/tokyo-gakugei-kyoiku/"
+        }
+      ],
       "suisen": [
         "/specialty/tokyo-gakugei-suisen/"
       ],
@@ -2940,8 +3615,21 @@
     {
       "name": "東京理科大学",
       "overview": "/specialty/tokyo-rika/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 3,
+      "faculty": [
+        {
+          "label": "東京理科大学 経営学部の対策",
+          "url": "/specialty/tokyo-rika-keiei/"
+        },
+        {
+          "label": "東京理科大学 工学部の入試対策",
+          "url": "/specialty/tokyo-rika-kogakubu/"
+        },
+        {
+          "label": "東京理科大学 理学部第一部の対策",
+          "url": "/specialty/tokyo-rika-rigakubu/"
+        }
+      ],
       "suisen": [
         "/specialty/tokyo-rika-suisen/"
       ],
@@ -2953,12 +3641,43 @@
     {
       "name": "東京科学大学",
       "overview": "/specialty/tokyo-kagaku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 7,
+      "faculty": [
+        {
+          "label": "東京科学大学物質理工学院の対策は、英語・数学・理科の配点を読み、記述と計算の精度",
+          "url": "/specialty/tokyo-kagaku-busshitsu-riko/"
+        },
+        {
+          "label": "東京科学大医学部の方式",
+          "url": "/specialty/tokyo-kagaku-igaku/"
+        },
+        {
+          "label": "東京科学大学情報理工学院の対策は、数学と理科の基礎を固め、英語と情報系の出題傾向",
+          "url": "/specialty/tokyo-kagaku-joho-riko-gakuin/"
+        },
+        {
+          "label": "東京科学大学環境・社会理工学院の対策は、英語・数学・理科の配点を読み、記述と計算",
+          "url": "/specialty/tokyo-kagaku-kankyo-shakai-riko/"
+        },
+        {
+          "label": "東京科学大工学院の方式",
+          "url": "/specialty/tokyo-kagaku-kogakuin/"
+        },
+        {
+          "label": "東京科学大理学院の参考書ルート",
+          "url": "/specialty/tokyo-kagaku-rigakuin/"
+        },
+        {
+          "label": "東京科学大学生命理工学院の対策は、英語・数学・理科2科目の記述力を、配点に合わせ",
+          "url": "/specialty/tokyo-kagaku-seimei-riko/"
+        }
+      ],
       "suisen": [
         "/specialty/tokyo-kagaku-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/tokyo-kagaku-sugaku/"
+      ]
     },
     {
       "name": "東京農工大学",
@@ -3014,7 +3733,7 @@
     {
       "name": "東京都立大学",
       "overview": "/specialty/tokyo-toritsu/",
-      "faculty_count": 6,
+      "faculty_count": 7,
       "faculty": [
         {
           "label": "法学部",
@@ -3023,6 +3742,10 @@
         {
           "label": "人文社会学部",
           "url": "/specialty/tokyo-toritsu-jinbun-shakai/"
+        },
+        {
+          "label": "都立大経済経営学部の過去問対策",
+          "url": "/specialty/tokyo-toritsu-keizai-keiei/"
         },
         {
           "label": "健康福祉学部",
@@ -3082,8 +3805,48 @@
     {
       "name": "東北大学",
       "overview": "/specialty/tohoku/",
-      "faculty_count": 7,
+      "faculty_count": 20,
       "faculty": [
+        {
+          "label": "東北大文学部の参考書ルート",
+          "url": "/specialty/tohoku-bungaku/"
+        },
+        {
+          "label": "東北地方で大学受験の塾を探している方へ",
+          "url": "/specialty/tohoku-chiho/"
+        },
+        {
+          "label": "東北大学志望の塾選び 過去問添削を個別指導で試す方法",
+          "url": "/specialty/tohoku-dai/"
+        },
+        {
+          "label": "東北福祉大学教育学部の入試対策",
+          "url": "/specialty/tohoku-fukushi-kyoiku/"
+        },
+        {
+          "label": "東北福祉大学総合福祉学部の入試対策",
+          "url": "/specialty/tohoku-fukushi-sogo-fukushi/"
+        },
+        {
+          "label": "東北福祉大学対策。宮城県仙台市にある私立大学で、総合福祉・共生まちづくり・教育・",
+          "url": "/specialty/tohoku-fukushi/"
+        },
+        {
+          "label": "東北学院大学文学部の入試対策",
+          "url": "/specialty/tohoku-gakuin-bungaku/"
+        },
+        {
+          "label": "東北学院大学法学部の入試対策",
+          "url": "/specialty/tohoku-gakuin-hougaku/"
+        },
+        {
+          "label": "東北学院大学経済学部の入試対策",
+          "url": "/specialty/tohoku-gakuin-keizai/"
+        },
+        {
+          "label": "東北学院大学対策。宮城県仙台市を中心にキャンパスを持つ私立大学で、文・経済・経営",
+          "url": "/specialty/tohoku-gakuin/"
+        },
         {
           "label": "法学部",
           "url": "/specialty/tohoku-hogaku/"
@@ -3091,6 +3854,18 @@
         {
           "label": "医学部",
           "url": "/specialty/tohoku-igaku/"
+        },
+        {
+          "label": "東北医科薬科大学医学部の対策は、配点と面接までを一人の担当で組み立てる。",
+          "url": "/specialty/tohoku-ika-yakka/"
+        },
+        {
+          "label": "東北大経済学部の方式",
+          "url": "/specialty/tohoku-keizai/"
+        },
+        {
+          "label": "東北大工学部対策",
+          "url": "/specialty/tohoku-ko/"
         },
         {
           "label": "教育学部",
@@ -3117,6 +3892,12 @@
         "/specialty/tohoku-suisen/"
       ],
       "subject": [
+        "/specialty/tohoku-eigo/",
+        "/specialty/tohoku-hogaku-eigo/",
+        "/specialty/tohoku-igaku-sugaku/",
+        "/specialty/tohoku-keizai-sugaku/",
+        "/specialty/tohoku-ko-eigo/",
+        "/specialty/tohoku-ko-sugaku/",
         "/specialty/tohoku-kokugo/",
         "/specialty/tohoku-nihonshi/",
         "/specialty/tohoku-sekaishi/"
@@ -3163,11 +3944,23 @@
     {
       "name": "東洋大学",
       "overview": "/specialty/toyo/",
-      "faculty_count": 11,
+      "faculty_count": 15,
       "faculty": [
         {
           "label": "文学部",
           "url": "/specialty/toyo-bungaku/"
+        },
+        {
+          "label": "東洋英和女学院大学国際社会学部の入試対策",
+          "url": "/specialty/toyo-eiwa-jogakuin-daigaku-kokusai-shakai/"
+        },
+        {
+          "label": "東洋英和女学院大学人間科学部の入試対策",
+          "url": "/specialty/toyo-eiwa-jogakuin-daigaku-ningen-kagaku/"
+        },
+        {
+          "label": "東洋英和女学院大学対策。人間科学と国際社会の2学部を持つ女子大学です。方式と配点",
+          "url": "/specialty/toyo-eiwa-jogakuin-daigaku/"
         },
         {
           "label": "法学部",
@@ -3180,6 +3973,10 @@
         {
           "label": "経営学部",
           "url": "/specialty/toyo-keiei/"
+        },
+        {
+          "label": "東洋大経済学部の参考書ルート",
+          "url": "/specialty/toyo-keizai/"
         },
         {
           "label": "健康スポーツ科学部",
@@ -3210,8 +4007,13 @@
           "url": "/specialty/toyo-sogo-joho/"
         }
       ],
-      "suisen": [],
-      "subject": []
+      "suisen": [
+        "/specialty/toyo-suisen/"
+      ],
+      "subject": [
+        "/specialty/toyo-eigo/",
+        "/specialty/toyo-kokusai-eigo/"
+      ]
     },
     {
       "name": "東洋英和女学院大学",
@@ -3233,7 +4035,7 @@
     {
       "name": "東海大学",
       "overview": "/specialty/tokai-daigaku/",
-      "faculty_count": 3,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "文学部",
@@ -3244,6 +4046,10 @@
           "url": "/specialty/tokai-daigaku-hogaku/"
         },
         {
+          "label": "東海大政治経済学部の過去問対策",
+          "url": "/specialty/tokai-daigaku-keizai/"
+        },
+        {
           "label": "工学部",
           "url": "/specialty/tokai-daigaku-ko/"
         }
@@ -3251,7 +4057,10 @@
       "suisen": [
         "/specialty/tokai-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/tokai-daigaku-eigo/",
+        "/specialty/tokai-daigaku-ko-sugaku/"
+      ]
     },
     {
       "name": "東邦大学",
@@ -3313,8 +4122,12 @@
     {
       "name": "横浜国立大学",
       "overview": "/specialty/yokohama-kokuritsu/",
-      "faculty_count": 3,
+      "faculty_count": 5,
       "faculty": [
+        {
+          "label": "横国経営学部の方式",
+          "url": "/specialty/yokohama-kokuritsu-keiei/"
+        },
         {
           "label": "経済学部",
           "url": "/specialty/yokohama-kokuritsu-keizai/"
@@ -3324,11 +4137,16 @@
           "url": "/specialty/yokohama-kokuritsu-kyoiku/"
         },
         {
+          "label": "横国理工学部の過去問対策",
+          "url": "/specialty/yokohama-kokuritsu-riko/"
+        },
+        {
           "label": "都市科学部",
           "url": "/specialty/yokohama-kokuritsu-toshi-kagaku/"
         }
       ],
       "suisen": [
+        "/specialty/yokohama-kokuritsu-shoronbun/",
         "/specialty/yokohama-kokuritsu-suisen/"
       ],
       "subject": [
@@ -3390,11 +4208,15 @@
     {
       "name": "武蔵大学",
       "overview": "/specialty/musashi/",
-      "faculty_count": 3,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "人文学部",
           "url": "/specialty/musashi-jinbun/"
+        },
+        {
+          "label": "武蔵大経済学部の参考書ルート",
+          "url": "/specialty/musashi-keizai/"
         },
         {
           "label": "国際教養学部",
@@ -3408,12 +4230,14 @@
       "suisen": [
         "/specialty/musashi-suisen/"
       ],
-      "subject": []
+      "subject": [
+        "/specialty/musashi-eigo/"
+      ]
     },
     {
       "name": "法政大学",
       "overview": "/specialty/hosei/",
-      "faculty_count": 12,
+      "faculty_count": 16,
       "faculty": [
         {
           "label": "文学部",
@@ -3432,6 +4256,10 @@
           "url": "/specialty/hosei-gendai-fukushi/"
         },
         {
+          "label": "法政法学部の過去問の回し方",
+          "url": "/specialty/hosei-hogaku/"
+        },
+        {
           "label": "情報科学部",
           "url": "/specialty/hosei-joho-kagaku/"
         },
@@ -3444,12 +4272,20 @@
           "url": "/specialty/hosei-keizai/"
         },
         {
+          "label": "法政国際文化学部の方式の読み方",
+          "url": "/specialty/hosei-kokusai-bunka/"
+        },
+        {
           "label": "人間環境学部",
           "url": "/specialty/hosei-ningen-kankyo/"
         },
         {
           "label": "理工学部",
           "url": "/specialty/hosei-riko/"
+        },
+        {
+          "label": "法政大学の政治・経済対策",
+          "url": "/specialty/hosei-seikei/"
         },
         {
           "label": "生命科学部",
@@ -3462,13 +4298,28 @@
         {
           "label": "スポーツ健康学部",
           "url": "/specialty/hosei-sports-kenko/"
+        },
+        {
+          "label": "法政大学のT日程：2科目250点の受け方と、英語が免除になる使い方",
+          "url": "/specialty/hosei-t-nittei/"
         }
       ],
-      "suisen": [],
+      "suisen": [
+        "/specialty/hosei-suisen/"
+      ],
       "subject": [
+        "/specialty/hosei-eigo/",
+        "/specialty/hosei-gis-eigo/",
+        "/specialty/hosei-hogaku-eigo/",
+        "/specialty/hosei-hogaku-kokugo/",
+        "/specialty/hosei-hogaku-nihonshi/",
+        "/specialty/hosei-keiei-eigo/",
+        "/specialty/hosei-keizai-eigo/",
         "/specialty/hosei-kokugo/",
         "/specialty/hosei-nihonshi/",
-        "/specialty/hosei-sekaishi/"
+        "/specialty/hosei-sekaishi/",
+        "/specialty/hosei-shakai-eigo/",
+        "/specialty/hosei-sugaku/"
       ]
     },
     {
@@ -3485,6 +4336,7 @@
         "/specialty/tsuda-suisen/"
       ],
       "subject": [
+        "/specialty/tsuda-eigo/",
         "/specialty/tsuda-gakugei-eigo/"
       ]
     },
@@ -3623,7 +4475,7 @@
     {
       "name": "獨協大学",
       "overview": "/specialty/dokkyo/",
-      "faculty_count": 3,
+      "faculty_count": 5,
       "faculty": [
         {
           "label": "外国語学部",
@@ -3634,12 +4486,24 @@
           "url": "/specialty/dokkyo-hogaku/"
         },
         {
+          "label": "獨協医科大学医学部の対策は、配点と面接までを一人の担当で組み立てる。",
+          "url": "/specialty/dokkyo-ika/"
+        },
+        {
+          "label": "獨協大経済学部の過去問対策",
+          "url": "/specialty/dokkyo-keizai/"
+        },
+        {
           "label": "国際教養学部",
           "url": "/specialty/dokkyo-kokusai-kyoyo/"
         }
       ],
-      "suisen": [],
-      "subject": []
+      "suisen": [
+        "/specialty/dokkyo-suisen/"
+      ],
+      "subject": [
+        "/specialty/dokkyo-eigo/"
+      ]
     },
     {
       "name": "琉球大学",
@@ -3685,7 +4549,7 @@
     {
       "name": "甲南大学",
       "overview": "/specialty/konan/",
-      "faculty_count": 3,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "文学部",
@@ -3698,9 +4562,15 @@
         {
           "label": "経営学部",
           "url": "/specialty/konan-keiei/"
+        },
+        {
+          "label": "甲南大経済学部対策",
+          "url": "/specialty/konan-keizai/"
         }
       ],
-      "suisen": [],
+      "suisen": [
+        "/specialty/konan-suisen/"
+      ],
       "subject": []
     },
     {
@@ -3791,11 +4661,35 @@
     {
       "name": "神戸大学",
       "overview": "/specialty/kobe/",
-      "faculty_count": 7,
+      "faculty_count": 18,
       "faculty": [
         {
           "label": "文学部",
           "url": "/specialty/kobe-bungaku/"
+        },
+        {
+          "label": "神戸市外国語大学外国語学部の対策は、英語の運用力と外部検定・小論文を、配点と方式",
+          "url": "/specialty/kobe-gaidai-gaikokugo/"
+        },
+        {
+          "label": "神戸市外国語大学に強いオンライン塾。東大教育学部卒の塾長が、神戸市外国語大学の配",
+          "url": "/specialty/kobe-gaidai/"
+        },
+        {
+          "label": "神戸学院大学法学部の入試対策",
+          "url": "/specialty/kobe-gakuin-daigaku-hougaku/"
+        },
+        {
+          "label": "神戸学院大学経済学部の入試対策",
+          "url": "/specialty/kobe-gakuin-daigaku-keizai/"
+        },
+        {
+          "label": "神戸学院大学対策",
+          "url": "/specialty/kobe-gakuin-daigaku/"
+        },
+        {
+          "label": "神戸大法学部の過去問対策",
+          "url": "/specialty/kobe-hogaku/"
         },
         {
           "label": "医学部",
@@ -3806,8 +4700,16 @@
           "url": "/specialty/kobe-kaiyo-seisaku/"
         },
         {
+          "label": "神戸大経営学部の方式",
+          "url": "/specialty/kobe-keiei/"
+        },
+        {
           "label": "経済学部",
           "url": "/specialty/kobe-keizai/"
+        },
+        {
+          "label": "神戸大工学部対策",
+          "url": "/specialty/kobe-ko/"
         },
         {
           "label": "国際人間科学部",
@@ -3818,14 +4720,29 @@
           "url": "/specialty/kobe-nogaku/"
         },
         {
+          "label": "神戸 オンライン塾は、志望校から逆算して塾長一人が見る塾を。",
+          "url": "/specialty/kobe-online-juku/"
+        },
+        {
           "label": "理学部",
           "url": "/specialty/kobe-rigaku/"
+        },
+        {
+          "label": "神戸市外国語大学外国語学部対策。神戸市外国語大学の外国語学部として、学部の学びと",
+          "url": "/specialty/kobe-shi-gaikokugo-daigaku-gaikokugo/"
+        },
+        {
+          "label": "神戸市外国語大学対策。外国語学部を置く公立大学として、語学を軸に国際分野を志す受",
+          "url": "/specialty/kobe-shi-gaikokugo-daigaku/"
         }
       ],
       "suisen": [
+        "/specialty/kobe-shi-gaikokugo-suisen/",
+        "/specialty/kobe-shoronbun/",
         "/specialty/kobe-suisen/"
       ],
       "subject": [
+        "/specialty/kobe-eigo/",
         "/specialty/kobe-igaku-eigo/",
         "/specialty/kobe-kokugo/",
         "/specialty/kobe-shoronbun/",
@@ -3915,7 +4832,7 @@
     {
       "name": "福岡大学",
       "overview": "/specialty/fukuoka-daigaku/",
-      "faculty_count": 10,
+      "faculty_count": 11,
       "faculty": [
         {
           "label": "法学部",
@@ -3928,6 +4845,10 @@
         {
           "label": "人文学部",
           "url": "/specialty/fukuoka-daigaku-jinbun/"
+        },
+        {
+          "label": "福岡大経済学部の方式",
+          "url": "/specialty/fukuoka-daigaku-keizai/"
         },
         {
           "label": "工学部（ふくおかだい・計算）",
@@ -3996,8 +4917,13 @@
     {
       "name": "福岡教育大学",
       "overview": "/specialty/fukuoka-kyoiku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "福岡教育大教育学部の過去問対策",
+          "url": "/specialty/fukuoka-kyoiku-kyoiku/"
+        }
+      ],
       "suisen": [],
       "subject": []
     },
@@ -4080,7 +5006,7 @@
     {
       "name": "立命館大学",
       "overview": "/specialty/ritsumeikan/",
-      "faculty_count": 13,
+      "faculty_count": 16,
       "faculty": [
         {
           "label": "文学部",
@@ -4103,8 +5029,16 @@
           "url": "/specialty/ritsumeikan-joho-riko/"
         },
         {
+          "label": "立命館経営の参考書ルート",
+          "url": "/specialty/ritsumeikan-keiei/"
+        },
+        {
           "label": "経済学部",
           "url": "/specialty/ritsumeikan-keizai/"
+        },
+        {
+          "label": "立命館国際関係学部の方式比較",
+          "url": "/specialty/ritsumeikan-kokusai-kankei/"
         },
         {
           "label": "理工学部",
@@ -4113,6 +5047,10 @@
         {
           "label": "産業社会学部",
           "url": "/specialty/ritsumeikan-sangyo-shakai/"
+        },
+        {
+          "label": "立命館大学の政治・経済対策",
+          "url": "/specialty/ritsumeikan-seikei/"
         },
         {
           "label": "生命科学部",
@@ -4135,11 +5073,17 @@
           "url": "/specialty/ritsumeikan-yakugaku/"
         }
       ],
-      "suisen": [],
+      "suisen": [
+        "/specialty/ritsumeikan-suisen/"
+      ],
       "subject": [
         "/specialty/ritsumeikan-eigo/",
+        "/specialty/ritsumeikan-hogaku-eigo/",
+        "/specialty/ritsumeikan-keizai-eigo/",
         "/specialty/ritsumeikan-kokugo/",
+        "/specialty/ritsumeikan-kokusai-kankei-eigo/",
         "/specialty/ritsumeikan-nihonshi/",
+        "/specialty/ritsumeikan-riko-sugaku/",
         "/specialty/ritsumeikan-sekaishi/",
         "/specialty/ritsumeikan-sugaku/"
       ]
@@ -4201,11 +5145,15 @@
     {
       "name": "筑波大学",
       "overview": "/specialty/tsukuba/",
-      "faculty_count": 4,
+      "faculty_count": 7,
       "faculty": [
         {
           "label": "芸術専門学群",
           "url": "/specialty/tsukuba-geijutsu-senmon/"
+        },
+        {
+          "label": "筑波大人文・文化学群対策",
+          "url": "/specialty/tsukuba-jinbun-bunka-gun/"
         },
         {
           "label": "情報学群",
@@ -4216,8 +5164,16 @@
           "url": "/specialty/tsukuba-ningen-gakugun/"
         },
         {
+          "label": "筑波大理工学群の過去問対策",
+          "url": "/specialty/tsukuba-riko-gun/"
+        },
+        {
           "label": "生命環境学群",
           "url": "/specialty/tsukuba-seimei-kankyo-gakugun/"
+        },
+        {
+          "label": "筑波大社会・国際学群の参考書ルート",
+          "url": "/specialty/tsukuba-shakai-kokusai-gun/"
         }
       ],
       "suisen": [
@@ -4360,7 +5316,7 @@
     {
       "name": "西南学院大学",
       "overview": "/specialty/seinan-gakuin/",
-      "faculty_count": 7,
+      "faculty_count": 8,
       "faculty": [
         {
           "label": "文学部",
@@ -4373,6 +5329,10 @@
         {
           "label": "法学部",
           "url": "/specialty/seinan-gakuin-hogaku/"
+        },
+        {
+          "label": "西南学院大経済学部対策",
+          "url": "/specialty/seinan-gakuin-keizai/"
         },
         {
           "label": "国際文化学部",
@@ -4412,8 +5372,13 @@
     {
       "name": "跡見学園女子大学",
       "overview": "/specialty/atomi/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "跡見学園女子大文学部の方式",
+          "url": "/specialty/atomi-bungaku/"
+        }
+      ],
       "suisen": [
         "/specialty/atomi-suisen/"
       ],
@@ -4430,7 +5395,7 @@
     {
       "name": "近畿大学",
       "overview": "/specialty/kindai/",
-      "faculty_count": 3,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "文芸学部",
@@ -4443,6 +5408,10 @@
         {
           "label": "経営学部",
           "url": "/specialty/kindai-keiei/"
+        },
+        {
+          "label": "近畿大経済学部の過去問対策",
+          "url": "/specialty/kindai-keizai/"
         }
       ],
       "suisen": [
@@ -4500,8 +5469,12 @@
     {
       "name": "金沢大学",
       "overview": "/specialty/kanazawa-daigaku/",
-      "faculty_count": 2,
+      "faculty_count": 3,
       "faculty": [
+        {
+          "label": "金沢大人間社会学域対策",
+          "url": "/specialty/kanazawa-daigaku-ningen-shakai/"
+        },
         {
           "label": "理工学域",
           "url": "/specialty/kanazawa-daigaku-riko-gakuiki/"
@@ -4647,8 +5620,17 @@
     {
       "name": "関東学院大学",
       "overview": "/specialty/kanto-gakuin-daigaku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 2,
+      "faculty": [
+        {
+          "label": "関東学院大法学部の参考書ルート",
+          "url": "/specialty/kanto-gakuin-daigaku-hogaku/"
+        },
+        {
+          "label": "関東学院大学対策。文系から理工・看護まで幅広い学部を持ち、学部ごとに方式と科目の",
+          "url": "/specialty/kanto-gakuin-daigaku/"
+        }
+      ],
       "suisen": [
         "/specialty/kanto-gakuin-suisen/"
       ],
@@ -4670,7 +5652,7 @@
     {
       "name": "関西大学",
       "overview": "/specialty/kansai/",
-      "faculty_count": 13,
+      "faculty_count": 16,
       "faculty": [
         {
           "label": "文学部",
@@ -4683,6 +5665,14 @@
         {
           "label": "法学部",
           "url": "/specialty/kansai-hogaku/"
+        },
+        {
+          "label": "関西医科大学の入試対策",
+          "url": "/specialty/kansai-ika-igaku/"
+        },
+        {
+          "label": "関西医科大学医学部の対策は、配点と面接までを一人の担当で組み立てる。",
+          "url": "/specialty/kansai-ika/"
         },
         {
           "label": "化学生命工学部",
@@ -4701,16 +5691,20 @@
           "url": "/specialty/kansai-ningen-kenko/"
         },
         {
+          "label": "関西大学の政治・経済対策",
+          "url": "/specialty/kansai-seikei/"
+        },
+        {
           "label": "政策創造学部",
           "url": "/specialty/kansai-seisaku-sozo/"
         },
         {
-          "label": "社会学部",
-          "url": "/specialty/kansai-shakai/"
-        },
-        {
           "label": "社会安全学部",
           "url": "/specialty/kansai-shakai-anzen/"
+        },
+        {
+          "label": "社会学部",
+          "url": "/specialty/kansai-shakai/"
         },
         {
           "label": "商学部の回し方",
@@ -4730,6 +5724,8 @@
       ],
       "subject": [
         "/specialty/kansai-eigo/",
+        "/specialty/kansai-hogaku-eigo/",
+        "/specialty/kansai-keizai-eigo/",
         "/specialty/kansai-kokugo/",
         "/specialty/kansai-nihonshi/",
         "/specialty/kansai-sekaishi/",
@@ -4739,7 +5735,7 @@
     {
       "name": "関西学院大学",
       "overview": "/specialty/kwansei-gakuin/",
-      "faculty_count": 12,
+      "faculty_count": 14,
       "faculty": [
         {
           "label": "文学部",
@@ -4748,6 +5744,10 @@
         {
           "label": "法学部",
           "url": "/specialty/kwansei-gakuin-hogaku/"
+        },
+        {
+          "label": "関西学院経済の参考書ルート",
+          "url": "/specialty/kwansei-gakuin-keizai/"
         },
         {
           "label": "建築学部",
@@ -4786,11 +5786,17 @@
           "url": "/specialty/kwansei-gakuin-shingaku/"
         },
         {
+          "label": "関西学院商学部の方式の読み方",
+          "url": "/specialty/kwansei-gakuin-shogaku/"
+        },
+        {
           "label": "総合政策学部",
           "url": "/specialty/kwansei-gakuin-sogo-seisaku/"
         }
       ],
-      "suisen": [],
+      "suisen": [
+        "/specialty/kwansei-gakuin-suisen/"
+      ],
       "subject": [
         "/specialty/kwansei-gakuin-eigo/",
         "/specialty/kwansei-gakuin-kokugo/",
@@ -4825,7 +5831,7 @@
     {
       "name": "青山学院大学",
       "overview": "/specialty/aoyama-gakuin/",
-      "faculty_count": 9,
+      "faculty_count": 10,
       "faculty": [
         {
           "label": "文学部",
@@ -4856,6 +5862,10 @@
           "url": "/specialty/aoyama-gakuin-riko/"
         },
         {
+          "label": "青山学院大学の政治・経済対策",
+          "url": "/specialty/aoyama-gakuin-seikei/"
+        },
+        {
           "label": "社会情報学部",
           "url": "/specialty/aoyama-gakuin-shakai-joho/"
         },
@@ -4868,6 +5878,7 @@
         "/specialty/aoyama-gakuin-suisen/"
       ],
       "subject": [
+        "/specialty/aoyama-gakuin-eigo/",
         "/specialty/aoyama-gakuin-kokugo/",
         "/specialty/aoyama-gakuin-nihonshi/",
         "/specialty/aoyama-gakuin-sekaishi/",
@@ -5034,7 +6045,7 @@
     {
       "name": "駒澤大学",
       "overview": "/specialty/komazawa/",
-      "faculty_count": 6,
+      "faculty_count": 7,
       "faculty": [
         {
           "label": "仏教学部",
@@ -5059,10 +6070,19 @@
         {
           "label": "経営学部",
           "url": "/specialty/komazawa-keiei/"
+        },
+        {
+          "label": "駒澤大経済学部の方式",
+          "url": "/specialty/komazawa-keizai/"
         }
       ],
-      "suisen": [],
-      "subject": []
+      "suisen": [
+        "/specialty/komazawa-suisen/"
+      ],
+      "subject": [
+        "/specialty/komazawa-eigo/",
+        "/specialty/komazawa-keiei-eigo/"
+      ]
     },
     {
       "name": "高崎経済大学",
@@ -5211,7 +6231,7 @@
     {
       "name": "龍谷大学",
       "overview": "/specialty/ryukoku/",
-      "faculty_count": 3,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "文学部",
@@ -5224,9 +6244,15 @@
         {
           "label": "経営学部",
           "url": "/specialty/ryukoku-keiei/"
+        },
+        {
+          "label": "龍谷大経済学部の参考書ルート",
+          "url": "/specialty/ryukoku-keizai/"
         }
       ],
-      "suisen": [],
+      "suisen": [
+        "/specialty/ryukoku-suisen/"
+      ],
       "subject": []
     }
   ]

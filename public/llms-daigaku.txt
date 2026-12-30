@@ -298,3 +298,17 @@
 ## 総合インデックス（4,001ページ達成時点）
 - [大学受験・塾選び完全攻略インデックス（全80ガイド・検索対応）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)
 - [週間勉強時間・科目配分シミュレーター（無料・CSV保存）](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+
+# step124: 東京理科大学・上智大学 学部別追加 & 2027/2028直前ガイド
+- https://kurodaschool.jp/specialty/tokyo-rika-rigakubu/
+- https://kurodaschool.jp/specialty/tokyo-rika-kogakubu/
+- https://kurodaschool.jp/specialty/tokyo-rika-keiei/
+- https://kurodaschool.jp/specialty/sophia-hogaku/
+- https://kurodaschool.jp/specialty/sophia-keizai/
+- https://kurodaschool.jp/specialty/sophia-bungaku/
+- https://kurodaschool.jp/study-guides/2027-kyotsu-jikoseiten-check-list/
+- https://kurodaschool.jp/study-guides/shiritsu-heigan-shibokou-jyunban/
+- https://kurodaschool.jp/study-guides/online-kobetsu-juku-muryosodan-yoyaku-mae/
+- https://kurodaschool.jp/study-guides/sogo-gata-shiganriyusho-tensaku-point/
+- https://kurodaschool.jp/study-guides/toukou-saikai-benkyo-ritumu-shien/
+- https://kurodaschool.jp/study-guides/kou1-fuyu-haru-kiso-katame-2028/
