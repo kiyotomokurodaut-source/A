@@ -4,14 +4,14 @@
   "summary": {
     "total_specialty_pages": 1746,
     "unique_universities": 232,
-    "universities_with_faculty_pages": 223,
-    "faculty_pages": 895,
+    "universities_with_faculty_pages": 229,
+    "faculty_pages": 901,
     "overview_pages": 237,
     "suisen_pages": 97,
     "subject_pages": 115,
     "note": "大学二次試験（大学入試）の専門理科は対象外。全47都道府県から1対1オンライン対応。",
-    "universities_overview_only": 9,
-    "total_faculty_pages": 895
+    "universities_overview_only": 3,
+    "total_faculty_pages": 901
   },
   "universities": [
     {
@@ -3332,8 +3332,13 @@
     {
       "name": "昭和医科大学",
       "overview": "/specialty/showa-igaku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "昭和医科大学 医学部の入試対策",
+          "url": "/specialty/showa-igaku-igakubu/"
+        }
+      ],
       "suisen": [],
       "subject": [
         "/specialty/showa-igaku-eigo-sugaku/"
@@ -3387,8 +3392,13 @@
     {
       "name": "東京医科大学",
       "overview": "/specialty/tokyo-ika/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "東京医科大学 医学部の入試対策",
+          "url": "/specialty/tokyo-ika-igakubu/"
+        }
+      ],
       "suisen": [],
       "subject": [
         "/specialty/tokyo-ika-igaku-taisaku/"
@@ -3584,8 +3594,13 @@
     {
       "name": "東京慈恵会医科大学",
       "overview": "/specialty/jikei-igaku/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "東京慈恵会医科大学 医学部の入試対策",
+          "url": "/specialty/jikei-igaku-igakubu/"
+        }
+      ],
       "suisen": [],
       "subject": [
         "/specialty/jikei-igaku-eigo-sugaku/"
@@ -4541,8 +4556,13 @@
     {
       "name": "産業医科大学",
       "overview": "/specialty/sangyo-ika/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "産業医科大学 医学部の入試対策",
+          "url": "/specialty/sangyo-ika-igakubu/"
+        }
+      ],
       "suisen": [],
       "subject": []
     },
@@ -5243,8 +5263,13 @@
     {
       "name": "自治医科大学",
       "overview": "/specialty/jichi-ika/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "自治医科大学 医学部の入試対策",
+          "url": "/specialty/jichi-ika-igakubu/"
+        }
+      ],
       "suisen": [],
       "subject": [
         "/specialty/jichi-ika-eigo-sugaku/"
@@ -5808,8 +5833,13 @@
     {
       "name": "防衛医科大学",
       "overview": "/specialty/boei-ika/",
-      "faculty_count": 0,
-      "faculty": [],
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "防衛医科大学 医学部の入試対策",
+          "url": "/specialty/boei-ika-igakubu/"
+        }
+      ],
       "suisen": [],
       "subject": [
         "/specialty/boei-ika-eigo-sugaku/"
