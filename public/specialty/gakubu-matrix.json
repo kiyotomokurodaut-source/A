@@ -2,16 +2,16 @@
   "updated": "2026-12-29",
   "site": "https://kurodaschool.jp",
   "summary": {
-    "total_specialty_pages": 1746,
-    "unique_universities": 232,
-    "universities_with_faculty_pages": 229,
-    "faculty_pages": 901,
-    "overview_pages": 237,
+    "total_specialty_pages": 1806,
+    "unique_universities": 262,
+    "universities_with_faculty_pages": 259,
+    "faculty_pages": 931,
+    "overview_pages": 267,
     "suisen_pages": 97,
     "subject_pages": 115,
     "note": "大学二次試験（大学入試）の専門理科は対象外。全47都道府県から1対1オンライン対応。",
     "universities_overview_only": 3,
-    "total_faculty_pages": 901
+    "total_faculty_pages": 931
   },
   "universities": [
     {
@@ -469,6 +469,19 @@
       ]
     },
     {
+      "name": "京都女子大学",
+      "overview": "/specialty/kyoto-joshi/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "文学部",
+          "url": "/specialty/kyoto-joshi-bungaku/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "京都工芸繊維大学",
       "overview": "/specialty/kyoto-kogei/",
       "faculty_count": 1,
@@ -529,6 +542,19 @@
         {
           "label": "京都教育大教育学部の過去問対策",
           "url": "/specialty/kyoto-kyoiku-kyoiku/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
+      "name": "京都橘大学",
+      "overview": "/specialty/kyoto-tachibana/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "国際英語学部",
+          "url": "/specialty/kyoto-tachibana-kokusai-eigo/"
         }
       ],
       "suisen": [],
@@ -652,6 +678,19 @@
       "subject": []
     },
     {
+      "name": "公立はこだて未来大学",
+      "overview": "/specialty/hakodate-mirai/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "システム情報科学部",
+          "url": "/specialty/hakodate-mirai-system-joho/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "共立女子大学",
       "overview": "/specialty/kyoritsu-joshi/",
       "faculty_count": 1,
@@ -726,6 +765,19 @@
       ]
     },
     {
+      "name": "前橋工科大学",
+      "overview": "/specialty/maebashi-koka/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "工学部",
+          "url": "/specialty/maebashi-koka-kogakubu/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "北九州市立大学",
       "overview": "/specialty/kitakyushu-shiritsu/",
       "faculty_count": 5,
@@ -749,6 +801,32 @@
         {
           "label": "国際環境工学部",
           "url": "/specialty/kitakyushu-shiritsu-daigaku-kokusai-kankyo-ko/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
+      "name": "北星学園大学",
+      "overview": "/specialty/hokusei-gakuen/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "文学部",
+          "url": "/specialty/hokusei-gakuen-bungaku/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
+      "name": "北海学園大学",
+      "overview": "/specialty/hokkaigakuen/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "法学部",
+          "url": "/specialty/hokkaigakuen-hogaku/"
         }
       ],
       "suisen": [],
@@ -894,6 +972,19 @@
         "/specialty/chiba-igaku-sugaku/",
         "/specialty/chiba-sugaku/"
       ]
+    },
+    {
+      "name": "千葉工業大学",
+      "overview": "/specialty/chiba-kogyo/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "工学部",
+          "url": "/specialty/chiba-kogyo-kogakubu/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
     },
     {
       "name": "南山大学",
@@ -1291,6 +1382,19 @@
       "subject": []
     },
     {
+      "name": "和歌山県立医科大学",
+      "overview": "/specialty/wakayama-kenritsu-ika/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "医学部",
+          "url": "/specialty/wakayama-kenritsu-ika-igakubu/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "四国大学",
       "overview": "/specialty/shikoku-daigaku/",
       "faculty_count": 1,
@@ -1510,6 +1614,19 @@
       "suisen": [
         "/specialty/oita-suisen/"
       ],
+      "subject": []
+    },
+    {
+      "name": "大分県立看護科学大学",
+      "overview": "/specialty/oita-kango/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "看護学部",
+          "url": "/specialty/oita-kango-kango/"
+        }
+      ],
+      "suisen": [],
       "subject": []
     },
     {
@@ -1760,6 +1877,19 @@
       ]
     },
     {
+      "name": "大阪工業大学",
+      "overview": "/specialty/osaka-kogyo/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "工学部",
+          "url": "/specialty/osaka-kogyo-kogakubu/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "大阪教育大学",
       "overview": "/specialty/osaka-kyoiku/",
       "faculty_count": 1,
@@ -1813,6 +1943,19 @@
       "subject": [
         "/specialty/nara-joshi-eigo/"
       ]
+    },
+    {
+      "name": "奈良県立医科大学",
+      "overview": "/specialty/nara-kenritsu-ika/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "医学部",
+          "url": "/specialty/nara-kenritsu-ika-igakubu/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
     },
     {
       "name": "奈良県立大学",
@@ -1945,6 +2088,19 @@
       "subject": []
     },
     {
+      "name": "宮城大学",
+      "overview": "/specialty/miyagi-daigaku/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "事業構想学群",
+          "url": "/specialty/miyagi-daigaku-jigyo-koso/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "宮城教育大学",
       "overview": "/specialty/miyagi-kyoiku/",
       "faculty_count": 1,
@@ -2033,6 +2189,19 @@
       "subject": []
     },
     {
+      "name": "富山県立大学",
+      "overview": "/specialty/toyama-kenritsu/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "工学部",
+          "url": "/specialty/toyama-kenritsu-kogakubu/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "専修大学",
       "overview": "/specialty/senshu/",
       "faculty_count": 8,
@@ -2086,6 +2255,19 @@
         {
           "label": "商学部",
           "url": "/specialty/otaru-shoka-daigaku-shogaku/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
+      "name": "尾道市立大学",
+      "overview": "/specialty/onomichi-shiritsu/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "経済情報学部",
+          "url": "/specialty/onomichi-shiritsu-keizai-joho/"
         }
       ],
       "suisen": [],
@@ -2308,6 +2490,19 @@
         "/specialty/okayama-eigo/",
         "/specialty/okayama-sugaku/"
       ]
+    },
+    {
+      "name": "岡山理科大学",
+      "overview": "/specialty/okayama-rika/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "理学部",
+          "url": "/specialty/okayama-rika-rigakubu/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
     },
     {
       "name": "岡山県立大学",
@@ -2572,6 +2767,19 @@
       ]
     },
     {
+      "name": "広島工業大学",
+      "overview": "/specialty/hiroshima-kogyo/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "工学部",
+          "url": "/specialty/hiroshima-kogyo-kogakubu/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "広島市立大学",
       "overview": "/specialty/hiroshima-shiritsu-daigaku/",
       "faculty_count": 1,
@@ -2780,6 +2988,19 @@
         {
           "label": "愛知教育大教育学部の方式",
           "url": "/specialty/aichi-kyoiku-kyoiku/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
+      "name": "愛知淑徳大学",
+      "overview": "/specialty/aichi-shukutoku/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "交流文化学部",
+          "url": "/specialty/aichi-shukutoku-koryu-bunka/"
         }
       ],
       "suisen": [],
@@ -3695,6 +3916,19 @@
       ]
     },
     {
+      "name": "東京経済大学",
+      "overview": "/specialty/tokyo-keizai/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "経済学部",
+          "url": "/specialty/tokyo-keizai-keizai/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "東京農工大学",
       "overview": "/specialty/tokyo-noko/",
       "faculty_count": 2,
@@ -4135,6 +4369,19 @@
       "subject": []
     },
     {
+      "name": "桜美林大学",
+      "overview": "/specialty/obirin/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "リベラルアーツ学群",
+          "url": "/specialty/obirin-liberal-arts/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "横浜国立大学",
       "overview": "/specialty/yokohama-kokuritsu/",
       "faculty_count": 5,
@@ -4248,6 +4495,32 @@
       "subject": [
         "/specialty/musashi-eigo/"
       ]
+    },
+    {
+      "name": "武蔵野大学",
+      "overview": "/specialty/musashino-daigaku/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "法学部",
+          "url": "/specialty/musashino-daigaku-hogaku/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
+      "name": "沖縄国際大学",
+      "overview": "/specialty/okinawa-kokusai/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "総合文化学部",
+          "url": "/specialty/okinawa-kokusai-sogo-bunka/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
     },
     {
       "name": "法政大学",
@@ -4521,6 +4794,19 @@
       ]
     },
     {
+      "name": "玉川大学",
+      "overview": "/specialty/tamagawa/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "教育学部",
+          "url": "/specialty/tamagawa-kyoiku/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "琉球大学",
       "overview": "/specialty/ryukyu/",
       "faculty_count": 5,
@@ -4594,6 +4880,19 @@
       "subject": []
     },
     {
+      "name": "白百合女子大学",
+      "overview": "/specialty/shirayuri/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "文学部",
+          "url": "/specialty/shirayuri-bungaku/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "相模女子大学",
       "overview": "/specialty/sagami-joshi-daigaku/",
       "faculty_count": 2,
@@ -4623,6 +4922,19 @@
       "suisen": [
         "/specialty/kenritsu-hiroshima-suisen/"
       ],
+      "subject": []
+    },
+    {
+      "name": "石川県立大学",
+      "overview": "/specialty/ishikawa-kenritsu/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "生物資源環境学部",
+          "url": "/specialty/ishikawa-kenritsu-seibutsu-shigen/"
+        }
+      ],
+      "suisen": [],
       "subject": []
     },
     {
@@ -4850,6 +5162,19 @@
       "subject": []
     },
     {
+      "name": "福井県立大学",
+      "overview": "/specialty/fukui-kenritsu/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "経済学部",
+          "url": "/specialty/fukui-kenritsu-keizai/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "福岡大学",
       "overview": "/specialty/fukuoka-daigaku/",
       "faculty_count": 11,
@@ -4948,6 +5273,19 @@
       "subject": []
     },
     {
+      "name": "福岡県立大学",
+      "overview": "/specialty/fukuoka-kenritsu/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "人間社会学部",
+          "url": "/specialty/fukuoka-kenritsu-ningen-shakai/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
       "name": "福島大学",
       "overview": "/specialty/fukushima-daigaku/",
       "faculty_count": 3,
@@ -5018,6 +5356,19 @@
         {
           "label": "システム科学技術学部",
           "url": "/specialty/akita-kenritsu-system/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
+    },
+    {
+      "name": "立命館アジア太平洋大学",
+      "overview": "/specialty/apu-ritsumeikan/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "国際経営学部",
+          "url": "/specialty/apu-ritsumeikan-kokusai-keiei/"
         }
       ],
       "suisen": [],
@@ -5161,6 +5512,19 @@
         "/specialty/rikkyo-sekaishi/",
         "/specialty/rikkyo-sugaku/"
       ]
+    },
+    {
+      "name": "立正大学",
+      "overview": "/specialty/rissho/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "法学部",
+          "url": "/specialty/rissho-hogaku/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
     },
     {
       "name": "筑波大学",
@@ -5324,6 +5688,19 @@
       "subject": [
         "/specialty/ibaraki-eigo/"
       ]
+    },
+    {
+      "name": "茨城県立医療大学",
+      "overview": "/specialty/ibaraki-iryo/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "保健医療学部",
+          "url": "/specialty/ibaraki-iryo-hoken-iryo/"
+        }
+      ],
+      "suisen": [],
+      "subject": []
     },
     {
       "name": "藤田医科大学",
@@ -6206,6 +6583,19 @@
       "suisen": [
         "/specialty/tottori-suisen/"
       ],
+      "subject": []
+    },
+    {
+      "name": "鳥取環境大学",
+      "overview": "/specialty/tottori-kankyo/",
+      "faculty_count": 1,
+      "faculty": [
+        {
+          "label": "経営学部",
+          "url": "/specialty/tottori-kankyo-keiei/"
+        }
+      ],
+      "suisen": [],
       "subject": []
     },
     {

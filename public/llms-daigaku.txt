@@ -324,3 +324,78 @@
 - https://kurodaschool.jp/study-guides/2027-kokkouritsu-shigan-shinkoku-check/
 - https://kurodaschool.jp/study-guides/yobiko-juku-kirikae-taiming-2027/
 - https://kurodaschool.jp/study-guides/haruyasumi-juken-start-checklist-2028/
+
+# step126: リンク獲得無料ツール（併願日程・連戦疲労チェッカー）
+- https://kurodaschool.jp/tools/heigan-nittei-checker/
+
+# step127: 全国主要大学 追加30校（全259個別大学カバー）
+- https://kurodaschool.jp/specialty/hokkaigakuen/
+- https://kurodaschool.jp/specialty/hokusei-gakuen/
+- https://kurodaschool.jp/specialty/hakodate-mirai/
+- https://kurodaschool.jp/specialty/miyagi-daigaku/
+- https://kurodaschool.jp/specialty/maebashi-koka/
+- https://kurodaschool.jp/specialty/ibaraki-iryo/
+- https://kurodaschool.jp/specialty/chiba-kogyo/
+- https://kurodaschool.jp/specialty/tokyo-keizai/
+- https://kurodaschool.jp/specialty/tamagawa/
+- https://kurodaschool.jp/specialty/obirin/
+- https://kurodaschool.jp/specialty/rissho/
+- https://kurodaschool.jp/specialty/musashino-daigaku/
+- https://kurodaschool.jp/specialty/shirayuri/
+- https://kurodaschool.jp/specialty/aichi-shukutoku/
+- https://kurodaschool.jp/specialty/toyama-kenritsu/
+- https://kurodaschool.jp/specialty/ishikawa-kenritsu/
+- https://kurodaschool.jp/specialty/fukui-kenritsu/
+- https://kurodaschool.jp/specialty/nara-kenritsu-ika/
+- https://kurodaschool.jp/specialty/wakayama-kenritsu-ika/
+- https://kurodaschool.jp/specialty/osaka-kogyo/
+- https://kurodaschool.jp/specialty/kyoto-joshi/
+- https://kurodaschool.jp/specialty/kyoto-tachibana/
+- https://kurodaschool.jp/specialty/hiroshima-kogyo/
+- https://kurodaschool.jp/specialty/okayama-rika/
+- https://kurodaschool.jp/specialty/onomichi-shiritsu/
+- https://kurodaschool.jp/specialty/tottori-kankyo/
+- https://kurodaschool.jp/specialty/apu-ritsumeikan/
+- https://kurodaschool.jp/specialty/fukuoka-kenritsu/
+- https://kurodaschool.jp/specialty/oita-kango/
+- https://kurodaschool.jp/specialty/okinawa-kokusai/
+
+# step128: 全国追加30大学の看板学部ページ（個別259/259校100.0%完備）
+- https://kurodaschool.jp/specialty/hokkaigakuen-hogaku/
+- https://kurodaschool.jp/specialty/hokusei-gakuen-bungaku/
+- https://kurodaschool.jp/specialty/hakodate-mirai-system-joho/
+- https://kurodaschool.jp/specialty/miyagi-daigaku-jigyo-koso/
+- https://kurodaschool.jp/specialty/maebashi-koka-kogakubu/
+- https://kurodaschool.jp/specialty/ibaraki-iryo-hoken-iryo/
+- https://kurodaschool.jp/specialty/chiba-kogyo-kogakubu/
+- https://kurodaschool.jp/specialty/tokyo-keizai-keizai/
+- https://kurodaschool.jp/specialty/tamagawa-kyoiku/
+- https://kurodaschool.jp/specialty/obirin-liberal-arts/
+- https://kurodaschool.jp/specialty/rissho-hogaku/
+- https://kurodaschool.jp/specialty/musashino-daigaku-hogaku/
+- https://kurodaschool.jp/specialty/shirayuri-bungaku/
+- https://kurodaschool.jp/specialty/aichi-shukutoku-koryu-bunka/
+- https://kurodaschool.jp/specialty/toyama-kenritsu-kogakubu/
+- https://kurodaschool.jp/specialty/ishikawa-kenritsu-seibutsu-shigen/
+- https://kurodaschool.jp/specialty/fukui-kenritsu-keizai/
+- https://kurodaschool.jp/specialty/nara-kenritsu-ika-igakubu/
+- https://kurodaschool.jp/specialty/wakayama-kenritsu-ika-igakubu/
+- https://kurodaschool.jp/specialty/osaka-kogyo-kogakubu/
+- https://kurodaschool.jp/specialty/kyoto-joshi-bungaku/
+- https://kurodaschool.jp/specialty/kyoto-tachibana-kokusai-eigo/
+- https://kurodaschool.jp/specialty/hiroshima-kogyo-kogakubu/
+- https://kurodaschool.jp/specialty/okayama-rika-rigakubu/
+- https://kurodaschool.jp/specialty/onomichi-shiritsu-keizai-joho/
+- https://kurodaschool.jp/specialty/tottori-kankyo-keiei/
+- https://kurodaschool.jp/specialty/apu-ritsumeikan-kokusai-keiei/
+- https://kurodaschool.jp/specialty/fukuoka-kenritsu-ningen-shakai/
+- https://kurodaschool.jp/specialty/oita-kango-kango/
+- https://kurodaschool.jp/specialty/okinawa-kokusai-sogo-bunka/
+
+# step129: 全国259大学検索ディレクトリ & 高意図5本（4,101 HTML到達）
+- https://kurodaschool.jp/specialty/zenkoku-259-ichiran/
+- https://kurodaschool.jp/study-guides/2027-shiritsu-kuriage-goukaku-machikata/
+- https://kurodaschool.jp/study-guides/2027-kyotsu-riyo-shiritsu-erabi/
+- https://kurodaschool.jp/study-guides/todaisei-1tai1-benkyo-keikaku-shien/
+- https://kurodaschool.jp/study-guides/hogosha-muke-juken-koe-kake-ng-ok/
+- https://kurodaschool.jp/study-guides/2028-shiritsu-kokkouritsu-nenkan-schedule/

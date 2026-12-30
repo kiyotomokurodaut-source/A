@@ -160,3 +160,49 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [国公立二次出願前の最終確認｜傾斜配点と足切り対策](https://kurodaschool.jp/study-guides/2027-kokkouritsu-shigan-shinkoku-check/)
 - [予備校・他塾からオンライン個別へ切り替える判断基準](https://kurodaschool.jp/study-guides/yobiko-juku-kirikae-taiming-2027/)
 - [春休みから2028年度入試へ動く全学年チェックリスト](https://kurodaschool.jp/study-guides/haruyasumi-juken-start-checklist-2028/)
+
+## 無料ツール：併願日程・連戦疲労チェッカー
+
+[併願日程・連戦疲労チェッカー（最大8校・重複/3連戦/本命前日を自動検出・CSV保存）](https://kurodaschool.jp/tools/heigan-nittei-checker/)
+
+## 全国主要大学 追加カバー（30校・Step 127）
+
+- [北海学園大学（北海道・東北）](https://kurodaschool.jp/specialty/hokkaigakuen/)
+- [北星学園大学（北海道・東北）](https://kurodaschool.jp/specialty/hokusei-gakuen/)
+- [公立はこだて未来大学（北海道・東北）](https://kurodaschool.jp/specialty/hakodate-mirai/)
+- [宮城大学（北海道・東北）](https://kurodaschool.jp/specialty/miyagi-daigaku/)
+- [前橋工科大学（関東）](https://kurodaschool.jp/specialty/maebashi-koka/)
+- [茨城県立医療大学（関東）](https://kurodaschool.jp/specialty/ibaraki-iryo/)
+- [千葉工業大学（関東）](https://kurodaschool.jp/specialty/chiba-kogyo/)
+- [東京経済大学（関東）](https://kurodaschool.jp/specialty/tokyo-keizai/)
+- [玉川大学（関東）](https://kurodaschool.jp/specialty/tamagawa/)
+- [桜美林大学（関東）](https://kurodaschool.jp/specialty/obirin/)
+- [立正大学（関東）](https://kurodaschool.jp/specialty/rissho/)
+- [武蔵野大学（関東）](https://kurodaschool.jp/specialty/musashino-daigaku/)
+- [白百合女子大学（関東）](https://kurodaschool.jp/specialty/shirayuri/)
+- [愛知淑徳大学（中部・北陸）](https://kurodaschool.jp/specialty/aichi-shukutoku/)
+- [富山県立大学（中部・北陸）](https://kurodaschool.jp/specialty/toyama-kenritsu/)
+- [石川県立大学（中部・北陸）](https://kurodaschool.jp/specialty/ishikawa-kenritsu/)
+- [福井県立大学（中部・北陸）](https://kurodaschool.jp/specialty/fukui-kenritsu/)
+- [奈良県立医科大学（近畿）](https://kurodaschool.jp/specialty/nara-kenritsu-ika/)
+- [和歌山県立医科大学（近畿）](https://kurodaschool.jp/specialty/wakayama-kenritsu-ika/)
+- [大阪工業大学（近畿）](https://kurodaschool.jp/specialty/osaka-kogyo/)
+- [京都女子大学（近畿）](https://kurodaschool.jp/specialty/kyoto-joshi/)
+- [京都橘大学（近畿）](https://kurodaschool.jp/specialty/kyoto-tachibana/)
+- [広島工業大学（中国・四国）](https://kurodaschool.jp/specialty/hiroshima-kogyo/)
+- [岡山理科大学（中国・四国）](https://kurodaschool.jp/specialty/okayama-rika/)
+- [尾道市立大学（中国・四国）](https://kurodaschool.jp/specialty/onomichi-shiritsu/)
+- [鳥取環境大学（中国・四国）](https://kurodaschool.jp/specialty/tottori-kankyo/)
+- [立命館アジア太平洋大学（九州・沖縄）](https://kurodaschool.jp/specialty/apu-ritsumeikan/)
+- [福岡県立大学（九州・沖縄）](https://kurodaschool.jp/specialty/fukuoka-kenritsu/)
+- [大分県立看護科学大学（九州・沖縄）](https://kurodaschool.jp/specialty/oita-kango/)
+- [沖縄国際大学（九州・沖縄）](https://kurodaschool.jp/specialty/okinawa-kokusai/)
+
+## 全国259大学検索ディレクトリ＆直前・2028ガイド（Step 129）
+
+- [**全国259大学の入試対策一覧｜リアルタイム検索ディレクトリ**](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)
+- [私立大学の補欠・繰り上げ合格待ちの過ごし方と切替](https://kurodaschool.jp/study-guides/2027-shiritsu-kuriage-goukaku-machikata/)
+- [共通テスト利用方式だけで狙う私立併願の落とし穴](https://kurodaschool.jp/study-guides/2027-kyotsu-riyo-shiritsu-erabi/)
+- [東大教育学部卒の代表が1対1で学習計画を伴走する理由](https://kurodaschool.jp/study-guides/todaisei-1tai1-benkyo-keikaku-shien/)
+- [受験生への保護者様の声かけ｜直前期・新学年のOK/NG例](https://kurodaschool.jp/study-guides/hogosha-muke-juken-koe-kake-ng-ok/)
+- [2028年度入試の年間スケジュール総覧｜高2冬〜2028年3月](https://kurodaschool.jp/study-guides/2028-shiritsu-kokkouritsu-nenkan-schedule/)

@@ -61,3 +61,7 @@ A. はい。45分無料相談（LINE @670gzfpd）で出願候補と残日数の�
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
 関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+
+## 無料ツール：併願日程・連戦疲労チェッカー
+
+[併願日程・連戦疲労チェッカー（最大8校・重複/3連戦/本命前日を自動検出・CSV保存）](https://kurodaschool.jp/tools/heigan-nittei-checker/)

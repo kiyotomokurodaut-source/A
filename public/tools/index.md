@@ -116,3 +116,7 @@ LINEで無料相談・登録1分
 平日・休日の勉強時間と志望区分を入力するだけで、復習枠を含めた科目別の週間配分を自動計算してCSV保存できます（登録不要）。
 
 [→ 週間勉強時間・科目配分シミュレーターを使う](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+
+## 無料ツール：併願日程・連戦疲労チェッカー
+
+[併願日程・連戦疲労チェッカー（最大8校・重複/3連戦/本命前日を自動検出・CSV保存）](https://kurodaschool.jp/tools/heigan-nittei-checker/)

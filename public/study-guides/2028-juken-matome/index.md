@@ -142,3 +142,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [国公立二次出願前の最終確認｜傾斜配点と足切り対策](https://kurodaschool.jp/study-guides/2027-kokkouritsu-shigan-shinkoku-check/)
 - [予備校・他塾からオンライン個別へ切り替える判断基準](https://kurodaschool.jp/study-guides/yobiko-juku-kirikae-taiming-2027/)
 - [春休みから2028年度入試へ動く全学年チェックリスト](https://kurodaschool.jp/study-guides/haruyasumi-juken-start-checklist-2028/)
+
+## 全国259大学検索ディレクトリ＆直前・2028ガイド（Step 129）
+
+- [**全国259大学の入試対策一覧｜リアルタイム検索ディレクトリ**](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)
+- [私立大学の補欠・繰り上げ合格待ちの過ごし方と切替](https://kurodaschool.jp/study-guides/2027-shiritsu-kuriage-goukaku-machikata/)
+- [共通テスト利用方式だけで狙う私立併願の落とし穴](https://kurodaschool.jp/study-guides/2027-kyotsu-riyo-shiritsu-erabi/)
+- [東大教育学部卒の代表が1対1で学習計画を伴走する理由](https://kurodaschool.jp/study-guides/todaisei-1tai1-benkyo-keikaku-shien/)
+- [受験生への保護者様の声かけ｜直前期・新学年のOK/NG例](https://kurodaschool.jp/study-guides/hogosha-muke-juken-koe-kake-ng-ok/)
+- [2028年度入試の年間スケジュール総覧｜高2冬〜2028年3月](https://kurodaschool.jp/study-guides/2028-shiritsu-kokkouritsu-nenkan-schedule/)
