@@ -7045,3 +7045,122 @@ _ADD48 = {
 for _k, _v in _ADD48.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD49 = {
+"daigakujuken-2028-juku-erabi": """
+<section><h2>体験の前に聞いておく質問の例</h2>
+<ol>
+<li>入塾後に担当する講師は誰で、高3の入試まで変わらないか。</li>
+<li>春期・夏期・冬期講習は必須か、費用は月謝とは別か。</li>
+<li>今の成績と志望校から、どんな1年の計画になるか。</li>
+<li>宿題の量と、終わったかを確かめる方法。</li>
+<li>解約の決まりと、払った費用の扱い。</li>
+</ol>
+</section>
+<section><h2>高2の冬から春の塾の使い方の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>2028年度入試に向けた高2の冬から春の塾の使い方の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">塾でやること</th></tr></thead><tbody>
+<tr><th scope="row">1〜2月</th><td>志望校の候補と入試科目を確かめ、1年の計画を立てる</td></tr>
+<tr><th scope="row">3月</th><td>英語・数学の基礎の抜けを確かめ、春休みの計画を決める</td></tr>
+<tr><th scope="row">4月以降</th><td>毎週の計画と、定期テスト・模試の結果に合わせた見直し</td></tr>
+</tbody></table></div>
+</section>
+""",
+"2028-kousotsu-saishiken-ronin-start": """
+<section><h2>浪人の1年でよくあるつまずきと直し方</h2>
+<ul>
+<li><strong>参考書を買い込みすぎる</strong>：科目ごとに1冊に絞り、終わってから次に進みます。</li>
+<li><strong>夏に生活のリズムが崩れる</strong>：起きる時刻だけは毎日そろえ、記録を付けます。</li>
+<li><strong>得意科目ばかりやる</strong>：週の計画で、苦手科目の時間を先に決めます。</li>
+<li><strong>過去問を始めるのが遅れる</strong>：夏の終わりには志望校の過去問を1年分見ておきます。</li>
+</ul>
+</section>
+""",
+"2028-koko-juken-naishin-spring-start": """
+<section><h2>中2の冬によくあるつまずきと直し方</h2>
+<ul>
+<li><strong>部活が忙しくて勉強が続かない</strong>：平日は1日20〜30分だけ、英語か数学を決めて続けます。</li>
+<li><strong>提出物がテスト前にたまる</strong>：授業の進みに合わせて、その週のうちにワークを進めます。</li>
+<li><strong>志望校が決まらない</strong>：通える範囲の高校を3つ書き出し、春休みに説明会の日程を調べます。</li>
+</ul>
+</section>
+""",
+"hogosha-muke-juken-koe-kake-ng-ok": """
+<section><h2>声をかけるタイミングの目安</h2>
+<ul>
+<li><strong>声をかけてよいとき</strong>：休憩中、食事のとき、本人から話しかけてきたとき。</li>
+<li><strong>控えたいとき</strong>：机に向かって集中しているとき、試験の直前、模試の結果を見た直後。</li>
+</ul>
+<p>結果について話すときは、本人が落ち着いてから、本人の言葉を先に聞くようにします。</p>
+</section>
+""",
+"yobiko-juku-kirikae-taiming-2027": """
+<section><h2>時期ごとの切り替えの注意</h2>
+<div class="table-scroll"><table class="guide-table"><caption>塾や予備校を切り替える時期ごとの注意の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">注意すること</th></tr></thead><tbody>
+<tr><th scope="row">春（新学年の前）</th><td>春期講習の申し込みの前に決める</td></tr>
+<tr><th scope="row">夏の前</th><td>夏期講習の申し込みと、夏の計画を合わせて考える</td></tr>
+<tr><th scope="row">秋以降</th><td>過去問の時期なので、新しい塾での計画の立て直しに時間をかけすぎない</td></tr>
+</tbody></table></div>
+</section>
+""",
+"todaisei-1tai1-benkyo-keikaku-shien": """
+<section><h2>面談の前に生徒が準備すること</h2>
+<ol>
+<li>1週間の計画のうち、終わった範囲と終わらなかった範囲。</li>
+<li>解けなかった問題と、質問したいこと。</li>
+<li>次の週の学校の行事や定期テストの予定。</li>
+</ol>
+<p>準備があると、面談の時間を計画の見直しと理解の確かめに使えます。</p>
+</section>
+""",
+"2027-shiritsu-kuriage-goukaku-machikata": """
+<section><h2>繰り上げ合格の連絡を待つ間の準備表</h2>
+<div class="table-scroll"><table class="guide-table"><caption>繰り上げ合格を待つ間の準備の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">準備すること</th></tr></thead><tbody>
+<tr><th scope="row">連絡の受け方</th><td>大学が示す連絡の方法と期間をメモし、家族と共有する</td></tr>
+<tr><th scope="row">手続き</th><td>入学金などの支払いの方法と、締切までの日数を確かめる</td></tr>
+<tr><th scope="row">ほかの大学</th><td>すでに合格した大学の手続きの期限と、どちらを選ぶかの方針</td></tr>
+<tr><th scope="row">勉強</th><td>後期日程などを受ける場合は、その対策を続ける</td></tr>
+</tbody></table></div>
+</section>
+""",
+"moshi-hantei-e-gyakuten-joken": """
+<section><h2>次の模試までの4週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>次の模試までの4週間の一例</caption><thead><tr><th scope="col">週</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">1週目</th><td>前の模試の間違えた問題を解き直し、原因を分ける</td></tr>
+<tr><th scope="row">2〜3週目</th><td>配点が大きく、得点が低い科目の基本問題を集中して練習する</td></tr>
+<tr><th scope="row">4週目</th><td>練習した範囲の問題を時間を計って解き、伸びを確かめる</td></tr>
+</tbody></table></div>
+</section>
+""",
+"2028-shiritsu-kokkouritsu-nenkan-schedule": """
+<section><h2>参考にできる2027年度の日程</h2>
+<p>2028年度入試の日程はまだ発表されていないため、参考として2027年度の日程を示します。2027年度の共通テストの本試験は1月16日（土）・17日（日）、国公立大学の出願期間は1月25日（月）〜2月3日（水）、前期日程の試験は2月25日（木）から、後期日程の試験は3月12日（金）以降です（大学入試センターと国立大学協会の発表で2026年12月31日に確認）。2028年度の日程は、発表されたら必ず確かめてください。</p>
+</section>
+""",
+"sugaku-mora-sankosho-route-2027": """
+<section><h2>網羅系の参考書でよくあるつまずき</h2>
+<ul>
+<li><strong>1周目で全部を解こうとする</strong>：基本の例題だけに絞り、2周目から広げます。</li>
+<li><strong>解説を読んで分かったつもりになる</strong>：翌日に解説を見ずに解き直します。</li>
+<li><strong>周回の間があきすぎる</strong>：1冊を2〜3か月で1周する計画を立て、週ごとの範囲を決めます。</li>
+</ul>
+</section>
+""",
+"online-juku-tsuzukerareru-ko-tokucho": """
+<section><h2>始めて最初の1か月で確かめること</h2>
+<ol>
+<li>決めた曜日と時間に、毎回授業を受けられているか。</li>
+<li>宿題が終わっているか、終わらない場合の理由は何か。</li>
+<li>授業で分からなかったところを質問できているか。</li>
+</ol>
+<p>1か月たったら、本人と保護者の方、講師で振り返り、時間や量を調整します。</p>
+</section>
+""",
+"daigaku-juken-hiyou-heikin-uchi-wake": """
+<section><h2>予算を立てる時期</h2>
+<p>受験費用の予算は、出願先を考え始める高3の秋に一度立て、共通テストのあとに出願先が決まった時点で見直します。2027年度の国公立大学の出願期間は1月25日（月）〜2月3日（水）、前期日程の入学手続きの締切は3月15日（月）です（国立大学協会の入試日程で2026年12月31日に確認）。私立大学の検定料や入学金の納入期限は、各大学の募集要項で確かめてください。</p>
+</section>
+""",
+}
+for _k, _v in _ADD49.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
