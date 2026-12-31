@@ -23,8 +23,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 from d131_guides_data import EXTRA, EXTRA2, GUIDES  # noqa: E402
 
 PUBLIC = ROOT / "public" / "study-guides"
-TODAY = "2026-12-31"
-TODAY_JA = "2026年12月31日"
+TODAY = "2027-01-01"
+TODAY_JA = "2027年1月1日"
 FAQ = re.compile(r'<section[^>]*>\s*<h2[^>]*>よくある質問（FAQ）</h2>')
 FLOW = re.compile(r'<section[^>]*>\s*<h2[^>]*>黒田塾の進め方と料金</h2>')
 FAQ2 = re.compile(r'<section id="faq">\s*<h2[^>]*>よくある質問</h2>')
