@@ -232,3 +232,7 @@ LINEで無料相談・登録1分
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E9%AB%98%E5%8D%92%E8%AA%8D%E5%AE%9A%E3%81%8B%E3%82%89%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E3%80%82%E5%87%BA%E9%A1%98%E8%B3%87%E6%A0%BC%E3%81%A8%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88%E3%83%BB%E5%80%8B%E5%88%A5%E8%A9%A6%E9%A8%93%E3%82%92%E9%A0%86%E7%95%AA%E3%81%AB%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
 関連ハブ： [大人の学び直し・社会人再受験・高卒認定 総合ハブ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)
+
+## 相談の前に、現在地だけ先に確かめる
+
+高卒認定から大学受験の進め方は、学年や空白期間よりも、いま解ける範囲から決まります。 [2分の簡易AI診断で現在地を確認する（無料・登録不要）](https://kurodaschool.jp/shindan/)で、困っている教科と次に優先することを整理してから相談できます。公式LINEでの無料相談は相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。

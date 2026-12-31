@@ -241,3 +241,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [難関国公立の二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [とりあえず塾を探している人へ（45分無料相談）](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 現状の整理や学習計画の相談は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%A1%BE%E3%81%AE%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%A8%E5%AF%BE%E7%AD%96%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/hikaku/online-demerit/%EF%BC%BD)（相談だけでも歓迎・テキストのみ可・原則24時間以内に代表の黒田が直接返信）からどうぞ。
+
+## 次に確かめること
+
+オンライン塾のデメリットを確認した後は、 [オンライン塾 おすすめ 大学受験の判断表](https://kurodaschool.jp/online-juku/osusume/)の判断軸と突き合わせると、任せる範囲が決めやすくなります。

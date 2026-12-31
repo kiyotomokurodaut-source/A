@@ -264,3 +264,11 @@ GDP・経済成長率・為替・財政の4種類です。それぞれ最初に�
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%94%BF%E6%B2%BB%E3%83%BB%E7%B5%8C%E6%B8%88%E3%81%AE%E5%8B%89%E5%BC%B7%E6%B3%95%E3%81%AF%E3%80%81%E5%88%B6%E5%BA%A6%E3%81%AE%E6%AF%94%E8%BC%83%E8%A1%A8%E3%81%A8%E8%A8%88%E7%AE%97%E5%95%8F%E9%A1%8C%E3%81%A7%E6%B1%BA%E3%81%BE%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 関連ページ
+
+教材サンプルは、科目ごとの進め方とあわせて確認すると全体像がつかめます。関連ページもご覧ください。
+
+- [黒田塾 政治・経済 教材サンプル（K09）](https://kurodaschool.jp/materials/samples/k09-seikei/)
+
+入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

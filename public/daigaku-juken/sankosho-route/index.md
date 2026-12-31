@@ -307,3 +307,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [大学受験の小論文は、型を決めて時間内に書き、添削で直す回数で決まる](https://kurodaschool.jp/daigaku-juken/shouronbun/)
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
+
+## 関連ページ
+
+参考書は単体ではなく、順番と組み合わせで効果が変わります。関連する参考書・ルートもあわせて確認してください。
+
+- [良問の風 物理の使い方](https://kurodaschool.jp/sankosho-db/ryomon-kaze/)
+
+料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
