@@ -10553,3 +10553,22 @@ _ADD91 = {
 for _k, _v in _ADD91.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_HIROSHIMA_FUKUOKA_IKKAN = """
+<section><h2>2027年度 広島県立・福岡県立の中学校の日程</h2>
+<p><a href="https://www.pref.hiroshima.lg.jp/uploaded/attachment/666919.pdf" rel="noopener" target="_blank">広島県教育委員会の実施要項</a>と<a href="https://www.pref.fukuoka.lg.jp/uploaded/attachment/284850.pdf" rel="noopener" target="_blank">福岡県教育委員会の日程</a>で確かめた、2027年度（令和9年度）入学の主な日程です（2027年1月1日に確認）。</p>
+<div class="table-scroll"><table class="guide-table"><caption>2027年度 広島県立・福岡県立の中学校の主な日程</caption><thead><tr><th scope="col">学校</th><th scope="col">検査日</th><th scope="col">発表</th></tr></thead><tbody>
+<tr><th scope="row">広島県立広島中学校・三次中学校</th><td>適性検査 1月17日（日）</td><td>1月21日（木）</td></tr>
+<tr><th scope="row">福岡県立中学校・中等教育学校</th><td>面接・適性検査・作文 1月10日（日）</td><td>1月19日（火）</td></tr>
+</tbody></table></div>
+<p>どちらも出願はすでに締め切られています（広島は1月7日（木）消印有効、福岡は2026年12月10日（木）まで）。福岡は検査が面接・適性検査・作文の3つなので、作文と面接で話す内容をつなげて準備しておくと、当日に迷いません。</p>
+</section>
+"""
+
+_ADD92 = {
+"/chugaku-juken/tekisei-kensa/": _HIROSHIMA_FUKUOKA_IKKAN,
+"chugaku-koritsu-ikkan": _HIROSHIMA_FUKUOKA_IKKAN,
+}
+for _k, _v in _ADD92.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v

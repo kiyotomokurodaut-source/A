@@ -153,6 +153,14 @@
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/area/kurume/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/kitakyushu/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/area/kawaguchi/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
@@ -169,11 +177,23 @@
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/area/hiroshima/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/area/hachioji/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/area/funabashi/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/fukuyama/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/fukuoka/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
@@ -1093,10 +1113,6 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/area/kurume/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/area/kurashiki/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -1114,10 +1130,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/area/kobe/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/kitakyushu/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -1145,10 +1157,6 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/area/hiroshima/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/area/himeji/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -1165,15 +1173,7 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/area/fukuyama/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/area/fukushima/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/fukuoka/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
