@@ -100,7 +100,7 @@ JANU = '<a href="https://www.janu.jp/exam/" rel="noopener" target="_blank">国�
 
 def block(name: str) -> str:
     return f"""{A}<section id="nittei-2027"><h2>{name}を含む国公立大学の2027年度一般選抜の主な日程</h2>
-<p>{JANU}（2026年12月31日に確認）では、2027年度の国公立大学の一般選抜の主な日程は次のとおりです。{name}の個別の試験日、試験科目、中期日程の有無は、{name}の学生募集要項で確かめてください。</p>
+<p>{JANU}（2026年12月31日に確認）では、2027年度の国公立大学の一般選抜の主な日程は次のとおりです。後期日程を行わない大学・学部もあります。{name}の個別の試験日、試験科目、後期日程・中期日程の有無は、{name}の学生募集要項で確かめてください。</p>
 <div class="table-scroll"><table class="guide-table"><caption>2027年度 国公立大学の一般選抜の主な日程</caption><thead><tr><th scope="col">項目</th><th scope="col">前期日程</th><th scope="col">後期日程</th></tr></thead><tbody>
 <tr><th scope="row">出願期間</th><td colspan="2">1月25日（月）〜2月3日（水）</td></tr>
 <tr><th scope="row">試験</th><td>2月25日（木）から</td><td>3月12日（金）以降</td></tr>
@@ -119,6 +119,13 @@ def main() -> int:
         p = PUB / "specialty" / slug / "index.html"
         raw = p.read_text(encoding="utf-8")
         if A in raw:
+            i = raw.find(A); j = raw.find(B, i) + len(B)
+            if raw[i:j] + "\n" == block(name) or raw[i:j] == block(name).rstrip("\n"):
+                continue
+            new = bump(raw[:i] + block(name).rstrip("\n") + raw[j:])
+            n += 1
+            if not a.check:
+                p.write_text(new, encoding="utf-8")
             continue
         i = raw.find('<section id="faq">')
         if i < 0:
