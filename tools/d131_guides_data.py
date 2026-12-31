@@ -5666,3 +5666,94 @@ _ADD34 = {
 for _k, _v in _ADD34.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD35 = {
+"/koukou-juken/ritou-hekichi-online/": """
+<section><h2>通信環境と機器の確かめ方</h2>
+<ul>
+<li><strong>通信の速さ</strong>：授業の時間帯に、ビデオ通話が途切れずにできるかを、無料相談のときに確かめます。</li>
+<li><strong>使う機器</strong>：画面の大きいタブレットやパソコンがあると、問題や板書が見やすくなります。スマートフォンでも受けられます。</li>
+<li><strong>手元を映す方法</strong>：ノートを映すためのスタンドや、写真を送る方法を決めておきます。</li>
+<li><strong>通信が切れたとき</strong>：電話やLINEで連絡を取り、つながり直す手順を前もって決めておきます。</li>
+</ul>
+</section>
+<section><h2>模試や情報を自分で取りに行く方法</h2>
+<p>近くに塾がない地域では、模試や入試の情報が入りにくいことがあります。都道府県の教育委員会が出す入学者選抜の資料を読み、学校の先生にも、受けられる模試や会場を相談します。オンラインの授業では、資料の読み方や、模試の結果の見方も一緒に確かめます。</p>
+</section>
+""",
+"/koukou-juken/kosen-juken-taisaku/": """
+<section><h2>中3の1年の進め方の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>高専を受ける中3の1年の進め方の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">4〜7月</th><td>数学・理科の中1・中2の範囲の抜けを埋める。志望する高専の学校説明会の日程を確かめる</td></tr>
+<tr><th scope="row">8〜10月</th><td>過去問を1年分解き、出題の形式と時間配分を確かめる。推薦選抜の条件を確かめる</td></tr>
+<tr><th scope="row">11月〜試験</th><td>過去問を時間を計って解き、間違えた分野を問題集で練習する</td></tr>
+</tbody></table></div>
+<p>選抜の方法や日程は高専ごとに違うため、志望する高専の募集要項で確かめてください。</p>
+</section>
+""",
+"/koukou-juken/suugaku-eigo-chokuzen/": """
+<section><h2>直前期の過去問の解き方</h2>
+<ol>
+<li><strong>本番と同じ時間で解く</strong>：時計を置き、本番と同じ時間で、数学か英語の1年分を解きます。</li>
+<li><strong>大問ごとの時間を記録する</strong>：どの大問に時間がかかったかを書き出します。</li>
+<li><strong>落とした問題を分ける</strong>：計算ミスや読み違いで落とした問題と、解き方が分からなかった問題を分けます。</li>
+<li><strong>翌日に解き直す</strong>：落とした問題だけを、翌日にもう一度解きます。</li>
+</ol>
+<p>試験の前日は新しい過去問を解かず、これまでに間違えた問題を見直して早めに休みます。</p>
+</section>
+""",
+"/koukou-juken/koukou-juken-taiki-chuu/": """
+<section><h2>過去問で「あと5〜10点」を見つける手順</h2>
+<ol>
+<li><strong>落とした問題に印を付ける</strong>：過去問を解いたら、落とした問題すべてに印を付けます。</li>
+<li><strong>取れたはずの問題を選ぶ</strong>：印の中から、基本問題や計算、用語の問題など、練習すれば取れる問題を選びます。</li>
+<li><strong>その分野を練習する</strong>：選んだ問題の分野を、問題集で集中的に練習します。</li>
+<li><strong>次の年度で確かめる</strong>：次に解く年度の過去問で、同じ分野の問題が取れたかを確かめます。</li>
+</ol>
+</section>
+""",
+"/koukou-juken/saitama-gakkou-sentaku/": """
+<section><h2>2027年度の埼玉県公立高校入試の日程</h2>
+<p>埼玉県の2027年度の公立高校入試の学力検査は2月25日（木）、入学許可候補者の発表は3月5日（金）です（埼玉県教育委員会の発表を2026年12月に確かめたもの）。埼玉県の入試の流れは<a href="/koukou-juken/pref-saitama/">埼玉県の高校入試のページ</a>にまとめています。ほかの都道府県の日程は<a href="/koukou-juken/#kouritsu-nittei-2027">公立高校入試の日程一覧</a>にまとめています。学校選択問題を実施する高校は、埼玉県教育委員会の発表で確かめてください。</p>
+</section>
+""",
+"/koukou-juken/aichi-marksheet-strategy/": """
+<section><h2>2027年度の愛知県公立高校入試の日程</h2>
+<p>愛知県の2027年度の公立高校入試の学力検査は2月24日（水）、合格発表は3月8日（月）です（愛知県教育委員会の発表を2026年12月に確かめたもの）。愛知県の入試の流れは<a href="/koukou-juken/pref-aichi/">愛知県の高校入試のページ</a>にまとめています。ほかの都道府県の日程は<a href="/koukou-juken/#kouritsu-nittei-2027">公立高校入試の日程一覧</a>にまとめています。出願の手続きや面接の有無などは、愛知県教育委員会の入学者選抜の資料で確かめてください。</p>
+</section>
+""",
+"/chugaku-juken/kakomon-hajimekata/": """
+<section><h2>過去問の1回分の進め方</h2>
+<ol>
+<li><strong>本番と同じ時間で解く</strong>：保護者の方が時間を計り、本番と同じ時間で解きます。</li>
+<li><strong>採点して記録する</strong>：大問ごとの得点と、時間が足りたかを記録表に書きます。</li>
+<li><strong>解き直す問題を選ぶ</strong>：正答率が高そうな基本問題で落としたもの、計算や漢字のミスから選びます。</li>
+<li><strong>数日後に解き直す</strong>：選んだ問題を、解説を見ずにもう一度解きます。</li>
+</ol>
+<p>合格最低点や配点が公表されている学校は、学校の案内で確かめ、記録表に書き添えておきます。</p>
+</section>
+""",
+"/chugaku-juken/kokugo-dokkai-kotsu/": """
+<section><h2>記述問題の答えの作り方の手順</h2>
+<ol>
+<li><strong>文末を決める</strong>：「なぜですか」なら「〜から。」、「どういうことですか」なら「〜こと。」で終えます。</li>
+<li><strong>本文の言葉を探す</strong>：傍線部の前後から、答えに使える言葉に線を引きます。</li>
+<li><strong>つないで短くまとめる</strong>：線を引いた言葉を、文末に合うようにつなぎます。</li>
+<li><strong>字数を確かめる</strong>：指定の字数の8割以上を目安に書き、多すぎるときは同じ内容の言い換えを削ります。</li>
+</ol>
+</section>
+""",
+"/chugaku-juken/sansu-nigate-kokufuku/": """
+<section><h2>毎日10分の計算と一行題の進め方</h2>
+<div class="table-scroll"><table class="guide-table"><caption>毎日10分の算数の練習の一例</caption><thead><tr><th scope="col">時間</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">最初の5分</th><td>計算問題を3〜5問、途中の式を書いて解く</td></tr>
+<tr><th scope="row">次の4分</th><td>割合・比・速さなどの一行題を1〜2問、線分図を書いて解く</td></tr>
+<tr><th scope="row">最後の1分</th><td>丸付けをして、間違えた問題に日付を書く</td></tr>
+</tbody></table></div>
+<p>間違えた問題は、翌日の10分の最初に、もう一度解きます。</p>
+</section>
+""",
+}
+for _k, _v in _ADD35.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
