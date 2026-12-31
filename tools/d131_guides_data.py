@@ -4797,3 +4797,113 @@ _ADD26 = {
 for _k, _v in _ADD26.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD27 = {
+"kousotsu-nintei-daigakujuken-2028": """
+<section><h2>高卒認定と大学受験を並行する計画の例</h2>
+<p>高等学校卒業程度認定試験（高卒認定）の試験日程、科目、出願の方法は、文部科学省の案内で確かめてください。次の表は、高卒認定の合格から大学受験までを並行して進める一例です。</p>
+<div class="table-scroll"><table class="guide-table"><caption>高卒認定と大学受験を並行する計画の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">高卒認定</th><th scope="col">大学受験</th></tr></thead><tbody>
+<tr><th scope="row">最初の数か月</th><td>必要な科目と、免除できる科目を確かめる</td><td>英語・数学・国語の基礎を、中学の範囲から確かめ直す</td></tr>
+<tr><th scope="row">高卒認定の試験まで</th><td>過去問で出題の形式に慣れる</td><td>基礎の参考書を続け、志望校の科目を調べる</td></tr>
+<tr><th scope="row">高卒認定の合格後</th><td>合格の証明書の受け取り方を確かめる</td><td>志望校の過去問と、共通テストの対策に時間を移す</td></tr>
+</tbody></table></div>
+</section>
+<section><h2>出願の前に確かめること</h2>
+<p>高卒認定の合格者が大学に出願するときは、合格の証明書などの書類が必要になります。志望校の募集要項で、必要な書類と、高卒認定の合格見込みで出願できるかを確かめます。</p>
+</section>
+""",
+"sogo-gata-shiganriyusho-tensaku-point": """
+<section><h2>添削を受ける前に自分で確かめること</h2>
+<ul>
+<li><strong>大学の求める学生像と合っているか</strong>：志望校が公表しているアドミッション・ポリシーと、自分の書いた内容を並べて読みます。</li>
+<li><strong>その大学でなければならない理由があるか</strong>：大学の名前を別の大学に置き換えても通じる文になっていないかを確かめます。</li>
+<li><strong>経験と学びたいことがつながっているか</strong>：自分の経験から、大学で学びたいことへの流れが説明できるかを確かめます。</li>
+<li><strong>字数と書式</strong>：指定された字数と書式を守っているかを確かめます。</li>
+</ul>
+</section>
+<section><h2>添削のあとの直し方</h2>
+<p>添削で指摘された箇所は、すぐに文を直す前に、なぜ直す必要があるのかを確かめます。指摘の理由が分かると、ほかの段落でも同じ直しが必要かを自分で判断できます。直した文書は、数日おいてから声に出して読み、意味の通りにくい文がないかを確かめます。</p>
+</section>
+""",
+"eibunpo-wakaranai-junban": """
+<section><h2>英文法を学ぶ順番の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>英文法を学ぶ順番の一例</caption><thead><tr><th scope="col">順番</th><th scope="col">単元</th><th scope="col">できるようになること</th></tr></thead><tbody>
+<tr><th scope="row">1</th><td>文型・品詞</td><td>文の主語・動詞・目的語・補語を見分けられる</td></tr>
+<tr><th scope="row">2</th><td>時制・助動詞</td><td>いつのことを言っているか、話し手の考えを読み取れる</td></tr>
+<tr><th scope="row">3</th><td>受動態・不定詞・動名詞・分詞</td><td>動詞の形が変わったときの意味を取れる</td></tr>
+<tr><th scope="row">4</th><td>関係詞・接続詞</td><td>長い文の、どこからどこまでが一つのまとまりかが分かる</td></tr>
+<tr><th scope="row">5</th><td>比較・仮定法</td><td>比べる表現や、事実と違う仮定の表現を読み取れる</td></tr>
+</tbody></table></div>
+<p>一つの単元を学んだら、その単元の例文を、主語と動詞に印を付けながら訳す練習をします。</p>
+</section>
+""",
+"sugaku-kijutsu-bubunten-2028": """
+<section><h2>答案を自分で採点する練習</h2>
+<p>記述の答案は、解き終わったあとに、自分で採点する練習をすると、減点されやすい書き方に気づけます。</p>
+<ol>
+<li><strong>解答例を、採点の区切りに分ける</strong>：解答例を読み、「ここまで書けていれば部分点」と思えるところで線を引きます。</li>
+<li><strong>自分の答案と比べる</strong>：区切りごとに、自分の答案に同じ内容が書けているかを確かめます。</li>
+<li><strong>書けていない説明を書き足す</strong>：書けていなかった説明を、赤で答案に書き足します。</li>
+</ol>
+<p>同じ種類の書き落としが何度も出る場合は、答案を書き終えたときに確かめる項目として、ノートの表紙に書いておきます。</p>
+</section>
+""",
+"sugaku-mora-sankosho-route-2027": """
+<section><h2>網羅系の参考書の周回の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>網羅系の参考書を周回する一例</caption><thead><tr><th scope="col">周回</th><th scope="col">解く問題</th><th scope="col">ねらい</th></tr></thead><tbody>
+<tr><th scope="row">1周目</th><td>各単元の基本の例題だけ</td><td>単元ごとの解き方の流れをつかむ</td></tr>
+<tr><th scope="row">2周目</th><td>1周目に解けなかった例題と、標準の例題</td><td>解き方の最初の一手を、自分で思い出せるようにする</td></tr>
+<tr><th scope="row">3周目</th><td>2周目までに印が付いた例題だけ</td><td>苦手な型をなくす</td></tr>
+</tbody></table></div>
+<p>周回のたびに、解けなかった例題に印を付け、印の数が減っているかで進み具合を確かめます。</p>
+</section>
+""",
+"eigo-bunpo-sankosho-route-2027": """
+<section><h2>問題集で間違えたときの直し方</h2>
+<p>文法の問題集で間違えたときは、正しい答えを覚えるだけで終わらせず、次の順に確かめます。</p>
+<ol>
+<li><strong>正解の理由を一行で書く</strong>：「主語が三人称単数なので」「後ろに名詞がないので」など、選んだ理由を書きます。</li>
+<li><strong>ほかの選択肢がなぜ違うかを確かめる</strong>：選ばなかった選択肢が、どんな場合なら正しくなるかを考えます。</li>
+<li><strong>参考書の該当ページに戻る</strong>：説明を読み直し、同じ単元の例文を確かめます。</li>
+</ol>
+<p>同じ問題集の2周目では、問題を解くと同時に、正解の理由を言えるかを確かめます。</p>
+</section>
+""",
+"gakko-kagai-katsudo-ao-katsuyo": """
+<section><h2>活動を書き出すときの整理の表</h2>
+<div class="table-scroll"><table class="guide-table"><caption>活動を書き出すときの項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">書くこと</th></tr></thead><tbody>
+<tr><th scope="row">活動の内容</th><td>いつ、どこで、どんな活動をしたか</td></tr>
+<tr><th scope="row">気づいた課題</th><td>活動の中で、何が問題だと感じたか</td></tr>
+<tr><th scope="row">自分の工夫</th><td>課題に対して、自分が考えて行動したこと</td></tr>
+<tr><th scope="row">結果と学び</th><td>工夫の結果どうなったか、そこから何を学んだか</td></tr>
+<tr><th scope="row">大学とのつながり</th><td>その学びを、大学でどう深めたいか</td></tr>
+</tbody></table></div>
+<p>活動ごとにこの表を埋め、大学の求める学生像に近い活動から、志望理由書や面接で話す材料に選びます。</p>
+</section>
+""",
+"shibouriyusho-ng-pattern-2028": """
+<section><h2>書き直すときの確かめ方</h2>
+<p>志望理由書を書き直すときは、段落ごとに次の質問に答えられるかを確かめます。</p>
+<ul>
+<li><strong>経験の段落</strong>：その経験から、何に気づき、何を考えたかが書かれているか。</li>
+<li><strong>大学で学びたいことの段落</strong>：その大学の授業、ゼミ、研究の中で、具体的に何を学びたいかが書かれているか。</li>
+<li><strong>将来の段落</strong>：大学での学びを、卒業後にどう生かしたいかが、経験とつながる形で書かれているか。</li>
+</ul>
+<p>大学の授業やゼミの内容は、大学のホームページやパンフレットで確かめ、自分の言葉で書きます。</p>
+</section>
+""",
+"kokkoritsu-vs-shiritsu-erabikata": """
+<section><h2>家族で比べるときの表</h2>
+<div class="table-scroll"><table class="guide-table"><caption>国公立と私立を家族で比べる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">学費</th><td>候補の大学の入学金と授業料を、各大学の案内で確かめる</td></tr>
+<tr><th scope="row">受験科目</th><td>共通テストと個別試験で必要な科目の数を確かめる</td></tr>
+<tr><th scope="row">学べる分野</th><td>学びたい分野の学部・学科があるか、授業やゼミの内容を確かめる</td></tr>
+<tr><th scope="row">通学と生活</th><td>自宅から通えるか、一人暮らしの費用がかかるかを確かめる</td></tr>
+</tbody></table></div>
+<p>表の項目ごとに、本人と家族がそれぞれ大事だと思う順位を付けて比べると、話し合いがしやすくなります。</p>
+</section>
+""",
+}
+for _k, _v in _ADD27.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
