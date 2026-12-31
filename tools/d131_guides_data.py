@@ -9996,3 +9996,89 @@ _ADD80 = {
 for _k, _v in _ADD80.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD81 = {
+"/tools/juku-erabi-scorecard/": """
+<section><h2>点数が近い塾で迷ったとき</h2>
+<p>合計点が近い場合は、家族で最も大事だと決めた項目の点数を比べます。それでも決まらない場合は、本人が「続けられそう」と感じたほうを選びます。迷ったまま両方に申し込むより、1か月だけ試して見直す時期を決めておくほうが、比べやすくなります。</p>
+</section>
+""",
+"/tools/kyotsu-jikan-planner/": """
+<section><h2>プランナーの結果を過去問で試す</h2>
+<ol>
+<li>プランナーで出した大問ごとの時間を、問題冊子の表紙に書きます。</li>
+<li>過去問を本番と同じ時間で解き、大問ごとにかかった時間を記録します。</li>
+<li>目安とずれた大問を確かめ、次の練習で時間の配分を直します。</li>
+</ol>
+<p>2027年の共通テストの本試験は1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。</p>
+</section>
+""",
+"/juku/shingakunen-juku-kirikae-2027/": """
+<section><h2>切り替える場合の手続きの順番</h2>
+<ol>
+<li>新しい塾の体験や相談を受け、通う塾を決めます。</li>
+<li>新しい塾の最初の授業の日を決めます。</li>
+<li>今の塾に、規約で決められた期限までに退会を伝えます。</li>
+</ol>
+<p>この順番にすると、授業のない期間ができにくくなります。</p>
+</section>
+""",
+"/tools/kyotsu-keisha-calc/": """
+<section><h2>傾斜配点を確かめるときに見る資料</h2>
+<ul>
+<li>志望校の学生募集要項の、共通テストの利用教科・科目と配点の表。</li>
+<li>大学の入試情報のページで公表されている、前年度からの変更点。</li>
+<li>選択科目がある場合の、科目ごとの扱い（高得点の科目を使うかなど）。</li>
+</ul>
+</section>
+""",
+"/online-juku/tsugaku-jikan-zero-benkyo-zoka/": """
+<section><h2>増えた時間を使い切らないための工夫</h2>
+<p>通塾の時間がなくなった分を、すべて勉強に回そうとすると続きにくくなります。増えた時間の半分ほどを勉強に、残りを休みや睡眠に使うと、長く続けやすくなります。1か月続けたら、勉強の時間を増やすかどうかを見直します。</p>
+</section>
+""",
+"/tools/juku-kirikae-shindan/": """
+<section><h2>診断の結果を家族で話すときの順番</h2>
+<ol>
+<li>本人が今の塾で困っていることを先に聞きます。</li>
+<li>診断の結果と、本人の話が合っているかを確かめます。</li>
+<li>切り替えるか、今の塾で相談してみるかを一緒に決めます。</li>
+</ol>
+</section>
+""",
+"/juku/todofuken-betsu-erabikata-online/": """
+<section><h2>地域の入試日程に合わせた計画の立て方</h2>
+<p>公立高校の入試日程は都道府県によって違い、学力検査が2月中旬の県と3月上旬の県があります。オンライン塾で計画を立てるときは、住んでいる都道府県の学力検査の日から逆算して、過去問を始める時期を決めます。都道府県ごとの日程は、高校受験のページの一覧で比べられます。</p>
+</section>
+""",
+"/online-juku/chiho-shingakuko-nan-kan-dai-taisaku/": """
+<section><h2>地方の進学校から難関大を目指す1年の流れの例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>地方の進学校から難関大を目指す高3の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">4〜7月</th><td>学校の課題を優先しながら、英語・数学の基礎を固める</td></tr>
+<tr><th scope="row">8〜10月</th><td>志望校の過去問を始め、記述の答案の添削を受ける</td></tr>
+<tr><th scope="row">11〜12月</th><td>共通テストの対策を増やし、二次の答案の直しを続ける</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/gakushu-kanri-juku-hikaku/": """
+<section><h2>学習管理を受けながら自分で身につけたいこと</h2>
+<ul>
+<li>1週間の計画を、自分で立ててから面談で見てもらう。</li>
+<li>計画どおりに進まなかった理由を、自分で書き出す。</li>
+<li>模試のあとに、次に何を直すかを自分で決める。</li>
+</ul>
+</section>
+""",
+"/juku/kijutsu-tensaku-hikaku/": """
+<section><h2>添削を選ぶときに確かめること</h2>
+<ul>
+<li>答案が返ってくるまでの日数。</li>
+<li>減点の理由と、直し方まで書いてもらえるか。</li>
+<li>書き直した答案を、もう一度見てもらえるか。</li>
+</ul>
+</section>
+""",
+}
+for _k, _v in _ADD81.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
