@@ -10532,3 +10532,24 @@ _ADD90 = {
 for _k, _v in _ADD90.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_AICHI_IKKAN = """
+<section><h2>2027年度 愛知県立附属中学校の日程</h2>
+<p><a href="https://www.pref.aichi.jp/uploaded/attachment/589413.pdf" rel="noopener" target="_blank">愛知県教育委員会の発表</a>で確かめた、2027年度（令和9年度）入学の主な日程です（2027年1月1日に確認）。</p>
+<div class="table-scroll"><table class="guide-table"><caption>2027年度 愛知県立附属中学校の主な日程（音楽コース以外）</caption><thead><tr><th scope="col">項目</th><th scope="col">日程</th></tr></thead><tbody>
+<tr><th scope="row">1次選抜（適性検査）</th><td>1月9日（土）</td></tr>
+<tr><th scope="row">1次合格者の発表</th><td>1月13日（水）</td></tr>
+<tr><th scope="row">2次選抜（面接）</th><td>1月16日（土）</td></tr>
+<tr><th scope="row">合格発表</th><td>1月22日（金）</td></tr>
+</tbody></table></div>
+<p>1次選抜から2次選抜の面接まで1週間ほどしかないため、面接で話す内容は1次選抜の前から準備しておきます。</p>
+</section>
+"""
+
+_ADD91 = {
+"/chugaku-juken/tekisei-kensa/": _AICHI_IKKAN,
+"chugaku-koritsu-ikkan": _AICHI_IKKAN,
+}
+for _k, _v in _ADD91.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
