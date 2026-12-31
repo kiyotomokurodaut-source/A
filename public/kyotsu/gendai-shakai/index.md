@@ -2,7 +2,7 @@
 title: "共通テスト現代社会は廃止？公共・政経・倫理への移行対策【2027】"
 url: "https://kurodaschool.jp/kyotsu/gendai-shakai/"
 description: "旧「現代社会」は廃止。2027年度の公共を含む3種類の受験科目、選択禁止の組合せ、旧課程の知識を活かす方法を整理します。"
-updated: "2026-12-29"
+updated: "2026-12-31"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 共通テスト現代社会・公共対策｜新課程「公共」の資料読解・政治経済・倫理を攻略
@@ -39,6 +39,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [国公立 2次試験対策（大学別・科目別記述攻略）](https://kurodaschool.jp/kokuritsu-koryaku/)
+
+## 「公共」の勉強を始める順番
+
+1. 学校の教科書で、公共の単元の流れを一通り確かめます。
+2. 選ぶ科目（公共、倫理／公共、政治・経済）に合わせ、もう一方の範囲の参考書を進めます。
+3. 試作問題や過去問で、資料や会話文の読み取りに慣れます。
+
+2027年の共通テストの本試験は1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。
 
 ## よくある質問
 
