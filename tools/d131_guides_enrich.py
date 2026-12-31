@@ -46,6 +46,7 @@ def bump(raw: str) -> str:
                  rf'\g<1><time datetime="{TODAY}">{TODAY_JA}</time>', raw)
     raw = re.sub(r'<meta content="\d{4}-\d{2}-\d{2}" property="article:modified_time"/>',
                  f'<meta content="{TODAY}" property="article:modified_time"/>', raw)
+    raw = re.sub(r'最終更新：\d{4}-\d{2}-\d{2}', f'最終更新：{TODAY}', raw)
     return raw
 
 
@@ -71,7 +72,7 @@ def main() -> int:
     changed = 0
     for slug, body in GUIDES.items():
         body = body + EXTRA.get(slug, "") + EXTRA2.get(slug, "")
-        f = PUBLIC / slug / "index.html"
+        f = (ROOT / "public" / slug.strip("/") / "index.html") if slug.startswith("/") else (PUBLIC / slug / "index.html")
         if not f.exists():
             print(f"  （ページなし）{slug}")
             continue

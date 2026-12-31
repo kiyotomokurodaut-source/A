@@ -57,4 +57,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校生の定期テスト・評定対策オンライン塾](https://kurodaschool.jp/online-juku/teiki-test-koko/)
 - [中高一貫校の内部進学・定期テスト対策](https://kurodaschool.jp/online-juku/chuko-ikkan/)
 
-執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
+執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-29｜ [代表プロフィール](https://kurodaschool.jp/about/)

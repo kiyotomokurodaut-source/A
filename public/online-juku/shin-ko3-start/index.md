@@ -64,7 +64,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト科目別対策一覧（2027年度）](https://kurodaschool.jp/kyotsu/)
 - [塾・予備校の年間費用シミュレーター（無料）](https://kurodaschool.jp/tools/juku-hiyou-hikaku/)
 
-執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
+執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-29｜ [代表プロフィール](https://kurodaschool.jp/about/)
 
 あわせて確認： [2027年度 大学受験の年間スケジュール｜出願・模試・共テの全体像](https://kurodaschool.jp/daigaku-juken/nenkan-schedule-2027/)
 

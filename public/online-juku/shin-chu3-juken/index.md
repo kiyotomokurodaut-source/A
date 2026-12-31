@@ -59,7 +59,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [塾・予備校の年間費用シミュレーター（無料）](https://kurodaschool.jp/tools/juku-hiyou-hikaku/)
 - [夏期講習・冬期講習は高すぎる？別建て不要の理由](https://kurodaschool.jp/online-juku/kisetsu-koshu-iranai/)
 
-執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
+執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-29｜ [代表プロフィール](https://kurodaschool.jp/about/)
 
 ## 無料教材から確認する
 

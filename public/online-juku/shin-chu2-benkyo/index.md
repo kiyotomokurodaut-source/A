@@ -62,4 +62,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [中学生の定期テスト対策オンライン塾](https://kurodaschool.jp/online-juku/teiki-test-chugaku/)
 - [家だと勉強しない子向けの学習管理](https://kurodaschool.jp/online-juku/sabori-kanri/)
 
-執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
+執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-29｜ [代表プロフィール](https://kurodaschool.jp/about/)

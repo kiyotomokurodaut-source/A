@@ -5496,3 +5496,80 @@ _ADD32 = {
 for _k, _v in _ADD32.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD33 = {
+"/online-juku/chiho-shingakuko-nan-kan-dai-taisaku/": """
+<section><h2>学校の課題を取捨選択する手順</h2>
+<ol>
+<li><strong>課題を一覧にする</strong>：1週間に出る学校の課題を、科目ごとに書き出します。</li>
+<li><strong>提出が必要なものを先に決める</strong>：提出が必要で成績に関わる課題は、必ずやる側に入れます。</li>
+<li><strong>志望校の配点と照らし合わせる</strong>：提出のない演習のうち、志望校の入試で使わない科目や、すでに解ける範囲の問題は、量を減らせないかを担任や教科の先生に相談します。</li>
+<li><strong>空いた時間の使い道を決める</strong>：減らせた時間を、志望校の過去問や、記述答案の練習にあてます。</li>
+</ol>
+</section>
+<section><h2>オンラインで記述答案の添削を受ける流れ</h2>
+<p>書いた答案は、写真やスキャンで講師に送り、授業の中で直すところを一緒に確かめます。直された答案は、同じ問題をもう一度書き直して、次の授業で見てもらいます。答案と直しを1冊のノートにまとめておくと、同じ間違いを繰り返していないかを確かめられます。</p>
+</section>
+""",
+"/online-juku/tsugaku-jikan-zero-benkyo-zoka/": """
+<section><h2>通塾時間がなくなった分の使い方の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>通塾にかかっていた時間の使い方の一例</caption><thead><tr><th scope="col">使い道</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">授業の直後</th><td>授業で扱った問題を、その場で解き直す</td></tr>
+<tr><th scope="row">暗記</th><td>英単語や古文単語を、授業の前後に15分ずつ確かめる</td></tr>
+<tr><th scope="row">睡眠</th><td>寝る時刻を早めて、翌日の集中力を保つ</td></tr>
+</tbody></table></div>
+<p>浮いた時間をすべて勉強に回すより、一部を睡眠や休憩にあてるほうが、長く続けやすくなります。</p>
+</section>
+<section><h2>自宅で授業を受けるときの準備</h2>
+<p>授業の5分前には机に座り、教材とノート、筆記用具、手元を映すカメラを用意します。授業の時間は、家族にも伝えておき、静かに受けられるようにします。授業が終わったら、次の授業までにやる宿題をノートに書き出してから席を立ちます。</p>
+</section>
+""",
+"/online-juku/saijuken-shakaijin-plan/": """
+<section><h2>募集要項で比べる項目</h2>
+<div class="table-scroll"><table class="guide-table"><caption>社会人の再受験で入試方式を比べる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">出願の条件</th><td>年齢、職務経験、卒業後の年数などの条件があるか</td></tr>
+<tr><th scope="row">試験の科目</th><td>学科試験の科目の数、小論文や面接があるか</td></tr>
+<tr><th scope="row">日程</th><td>出願期間と試験日が、仕事の繁忙期と重ならないか</td></tr>
+<tr><th scope="row">入学後</th><td>夜間や週末の授業があるか、学費の支払い方法</td></tr>
+</tbody></table></div>
+<p>条件は大学ごと、年度ごとに違うため、受ける年度の募集要項で確かめてください。</p>
+</section>
+""",
+"/online-juku/kuhaku-kikan-saikai/": """
+<section><h2>2か月目の基礎の確かめ方</h2>
+<p>学習のリズムが戻ってきた2か月目は、どこまで戻ればよいかを確かめる時期です。</p>
+<ol>
+<li><strong>英語</strong>：中学の文法の基本問題を解き、解けなかった単元から戻ります。</li>
+<li><strong>数学</strong>：正負の数、文字式、方程式、関数の基本問題を解き、解けなかった単元から戻ります。</li>
+<li><strong>国語</strong>：短い文章を読み、段落ごとの内容を一行で書けるかを確かめます。</li>
+</ol>
+<p>解けなかった単元を一覧にしておくと、3か月目に志望校からの計画を立てるときの材料になります。</p>
+</section>
+<section><h2>ご家庭でお願いしたいこと</h2>
+<p>再開した直後は、勉強した量よりも、決めた時間に机に向かえたことを認めてあげてください。心身の不調が気になる場合は、医療機関や専門の相談窓口にもご相談ください。黒田塾が行うのは学習の支援と計画づくりです。</p>
+</section>
+""",
+"/online-juku/tsushin-koukou-kokuritsu/": """
+<section><h2>外部の模試を予定に入れる手順</h2>
+<ol>
+<li><strong>受ける模試を決める</strong>：共通テスト形式の模試と、志望校の記述形式に近い模試を、年に数回ずつ選びます。</li>
+<li><strong>申し込みの締切を確かめる</strong>：模試の実施団体の案内で、申し込みの方法と締切を確かめ、カレンダーに書き込みます。</li>
+<li><strong>レポートやスクーリングと重ならないかを確かめる</strong>：重なる場合は、別の日程の模試を選びます。</li>
+<li><strong>結果を計画に反映する</strong>：成績表が返ってきたら、点数の低い分野を次の1か月の計画に加えます。</li>
+</ol>
+</section>
+""",
+"/online-juku/kousotsu-nintei-daigaku/": """
+<section><h2>高認の合格から大学の出願までに確かめること</h2>
+<ul>
+<li><strong>合格の証明書</strong>：大学の出願に必要な証明書の種類と、受け取りにかかる期間を、文部科学省の案内で確かめます。</li>
+<li><strong>合格見込みでの出願</strong>：高認の合格見込みで出願できるかを、志望校の募集要項で確かめます。</li>
+<li><strong>共通テストの出願</strong>：高認の合格者が共通テストに出願するときの手続きを、大学入試センターの案内で確かめます。</li>
+</ul>
+<p>試験の日程と手続きは年度で変わることがあるため、受ける年度の公式の案内で確かめてください。</p>
+</section>
+""",
+}
+for _k, _v in _ADD33.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
