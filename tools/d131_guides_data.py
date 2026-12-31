@@ -6821,3 +6821,74 @@ _ADD44 = {
 for _k, _v in _ADD44.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD45 = {
+"2027-kyotsu-jikoseiten-check-list": """
+<section><h2>2027年の自己採点の流れ</h2>
+<p>2027年の共通テストの本試験は1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。自己採点は、大学入試センターが公表する正解と配点を使って行います。</p>
+<div class="table-scroll"><table class="guide-table"><caption>2027年の共通テストの自己採点の流れの一例</caption><thead><tr><th scope="col">時期</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">1日目の夜</th><td>問題冊子に写した答えがそろっているかを確かめ、翌日の準備をして早めに休む</td></tr>
+<tr><th scope="row">2日目の夜〜翌日</th><td>全科目を採点し、時間をおいてもう一度採点する</td></tr>
+<tr><th scope="row">採点のあと</th><td>予備校の判定サービスに入力し、入力した点数を見直す</td></tr>
+</tbody></table></div>
+</section>
+""",
+"2027-kyotsu-go-dousuru-3pattern": """
+<section><h2>出願先を3つの型に分ける表</h2>
+<div class="table-scroll"><table class="guide-table"><caption>国公立の出願先を3つの型で比べる一例</caption><thead><tr><th scope="col">型</th><th scope="col">考え方</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">挑戦</th><td>二次試験で逆転を狙う</td><td>二次の配点の割合、第1段階選抜の有無</td></tr>
+<tr><th scope="row">相応</th><td>今の得点で合格の目安に近い</td><td>二次の過去問の得点と、合格の目安との差</td></tr>
+<tr><th scope="row">安全</th><td>確実に合格を取りに行く</td><td>本当に進学したい大学か、学びたいことがあるか</td></tr>
+</tbody></table></div>
+<p>前期・後期の組み合わせを、3つの型のどれにするかを家族と話し合い、出願期間（1月25日〜2月3日）の前に決めます。</p>
+</section>
+""",
+"jiko-saiten-miss-herasu-2027": """
+<section><h2>採点の記録表の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>共通テストの自己採点の記録表の一例</caption><thead><tr><th scope="col">科目</th><th scope="col">1回目の採点</th><th scope="col">2回目の採点</th><th scope="col">判定サービスへの入力</th></tr></thead><tbody>
+<tr><th scope="row">英語（リーディング・リスニング）</th><td>点</td><td>点</td><td>済・未</td></tr>
+<tr><th scope="row">数学</th><td>点</td><td>点</td><td>済・未</td></tr>
+<tr><th scope="row">国語</th><td>点</td><td>点</td><td>済・未</td></tr>
+<tr><th scope="row">理科・地歴公民・情報</th><td>点</td><td>点</td><td>済・未</td></tr>
+</tbody></table></div>
+<p>1回目と2回目の点数が違う科目は、もう一度、問題ごとに確かめます。</p>
+</section>
+""",
+"kyotsu-oikomi-7days-menu": """
+<section><h2>2027年1月9日（土）から15日（金）の7日間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>共通テスト前の7日間の割り振りの一例</caption><thead><tr><th scope="col">日</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">1月9日（土）</th><td>1日目の科目を本番と同じ時間割で解く</td></tr>
+<tr><th scope="row">1月10日（日）</th><td>2日目の科目を本番と同じ時間割で解く</td></tr>
+<tr><th scope="row">1月11日（月）〜13日（水）</th><td>9日・10日に間違えた問題と、これまでのミスのノートの見直し</td></tr>
+<tr><th scope="row">1月14日（木）</th><td>暗記科目の確かめと、持ち物の準備</td></tr>
+<tr><th scope="row">1月15日（金）</th><td>新しい問題は解かず、受験票と試験場までの道順を確かめて早めに休む</td></tr>
+</tbody></table></div>
+<p>本試験は1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。</p>
+</section>
+""",
+"juken-mochimono-checklist-2027": """
+<section><h2>前日の夜に確かめる順番</h2>
+<ol>
+<li><strong>受験票</strong>：印刷した受験票と、写真付きの身分証明書をかばんに入れます。</li>
+<li><strong>筆記用具</strong>：黒鉛筆（H・F・HB）とプラスチック製の消しゴムを、予備も含めて入れます。</li>
+<li><strong>時計</strong>：使える時計か（音がしない、計算などの機能がない）を確かめて入れます。</li>
+<li><strong>そのほか</strong>：昼食、飲み物、上着、交通費を用意します。</li>
+<li><strong>道順</strong>：試験場までの道順と、家を出る時刻を確かめます。</li>
+</ol>
+<p>持ち物の決まりは、大学入試センターの令和9年度「受験上の注意」で確かめてください。</p>
+</section>
+""",
+"2027-kokkouritsu-shigan-shinkoku-check": """
+<section><h2>出願期間（1月25日〜2月3日）の動き方の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>2027年度の国公立の出願期間の動き方の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">出願期間の前</th><td>出願先を決め、インターネット出願の登録と書類の準備を済ませる</td></tr>
+<tr><th scope="row">1月25日（月）から</th><td>早めに出願の手続きをし、検定料を払う</td></tr>
+<tr><th scope="row">出願のあと</th><td>受理の確認と、受験票の受け取り方法を確かめる</td></tr>
+<tr><th scope="row">2月3日（水）まで</th><td>締切の時刻と、必着か消印有効かを、各大学の募集要項で確かめる</td></tr>
+</tbody></table></div>
+</section>
+""",
+}
+for _k, _v in _ADD45.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
