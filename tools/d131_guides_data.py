@@ -7363,3 +7363,107 @@ _ADD51 = {
 for _k, _v in _ADD51.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD52 = {
+"daigakujuken-2028-juku-erabi": """
+<section><h2>塾を決めたあとの最初の1か月</h2>
+<p>塾を決めたら、最初の1か月で、学習計画が自分の生活に合っているかを確かめます。部活や学校の課題と両立できているか、宿題が終わっているか、授業で分からなかったところを質問できているかを、週ごとに記録します。合わないところがあれば、1か月目の終わりに塾と相談して、量や曜日を調整します。</p>
+</section>
+""",
+"sugaku-kijutsu-bubunten-2028": """
+<section><h2>部分点を取りに行く書き方の例</h2>
+<ul>
+<li><strong>最後まで解けないとき</strong>：方針と、途中まで求めた値を書いておきます。</li>
+<li><strong>小問に分かれているとき</strong>：前の小問の答えを使う場合は、その答えを使っていることを明記します。</li>
+<li><strong>計算が合わないとき</strong>：どこまでが正しい計算かが分かるように、式を消さずに残します。</li>
+</ul>
+<p>部分点の基準は大学ごとに公表されていないことが多いため、答案の筋道が採点者に伝わることを優先します。</p>
+</section>
+""",
+"joho1-gijigengo-trace-kotsu": """
+<section><h2>条件分岐が入るときのトレースの例</h2>
+<pre><code>x = 7
+もし x % 2 == 0 ならば:
+    表示する("偶数")
+そうでなければ:
+    表示する("奇数")</code></pre>
+<p>xは7で、7を2で割った余りは1なので、条件 x % 2 == 0 は成り立たず、「奇数」が表示されます。条件が成り立つかどうかを、トレース表の横に「真」「偽」と書いておくと、どちらの処理に進んだかを見失いません。</p>
+</section>
+""",
+"listening-shadowing-30days-2028": """
+<section><h2>教材の選び方</h2>
+<ul>
+<li><strong>スクリプトがある</strong>：聞き取れなかった箇所を文字で確かめられる教材を選びます。</li>
+<li><strong>少しやさしい</strong>：スクリプトを読めば意味がほぼ分かる難しさのものを選びます。</li>
+<li><strong>1つの音声が短い</strong>：最初は1分前後の音声から始めます。</li>
+</ul>
+<p>受験に使う場合は、共通テストのリスニングの過去問や、志望校の過去問の音声も使えます。</p>
+</section>
+""",
+"sugaku-shoumei-kakenai-kotsu": """
+<section><h2>よく使う根拠の書き方</h2>
+<div class="table-scroll"><table class="guide-table"><caption>証明でよく使う根拠の書き方の一例</caption><thead><tr><th scope="col">場面</th><th scope="col">書き方の例</th></tr></thead><tbody>
+<tr><th scope="row">仮定を使う</th><td>「仮定より」</td></tr>
+<tr><th scope="row">前の式を使う</th><td>「（1）より」「①、②より」</td></tr>
+<tr><th scope="row">定理を使う</th><td>「三平方の定理より」など、定理の名前を書く</td></tr>
+<tr><th scope="row">結論を書く</th><td>「よって、〜である。」</td></tr>
+</tbody></table></div>
+</section>
+""",
+"sekaishi-tsushi-route-2027": """
+<section><h2>ヨコのつながりを確かめる表の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>同じ時期の地域ごとの出来事を並べる表の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">ヨーロッパ</th><th scope="col">中国</th><th scope="col">西アジア</th></tr></thead><tbody>
+<tr><th scope="row">（時期を書く）</th><td>（出来事を書く）</td><td>（出来事を書く）</td><td>（出来事を書く）</td></tr>
+</tbody></table></div>
+<p>通史を2周目に読むときに、この表を自分で埋めると、同じ時期にほかの地域で何が起きていたかが整理できます。</p>
+</section>
+""",
+"sokei-vs-march-sa-umetaka": """
+<section><h2>差を埋める練習の1週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>早慶とMARCHの差を埋める英語の1週間の一例</caption><thead><tr><th scope="col">曜日</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">月・水・金</th><td>早慶の過去問の長文を1題精読し、分からない語と文を確かめる</td></tr>
+<tr><th scope="row">火・木</th><td>前日の長文を音読し、時間を計ってもう一度読む</td></tr>
+<tr><th scope="row">土</th><td>志望学部の過去問を1年分、時間を計って解く</td></tr>
+<tr><th scope="row">日</th><td>1週間の間違いの直しと、単語の確かめ</td></tr>
+</tbody></table></div>
+</section>
+""",
+"bunkei-vs-rikei-sentaku-ko1": """
+<section><h2>迷ったときの話し合いの進め方</h2>
+<ol>
+<li>本人が、興味のある分野と、得意・苦手な科目を書き出します。</li>
+<li>保護者の方と一緒に、興味のある分野の学部が求める科目を調べます。</li>
+<li>担任の先生に、学校の文理の科目と、途中で変えられるかを聞きます。</li>
+<li>3つをそろえて、家族で決めます。</li>
+</ol>
+</section>
+""",
+"kyotsu-riyo-heigan-strategy": """
+<section><h2>2027年の日程と出願の時期</h2>
+<p>2027年の共通テストの本試験は1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。共通テスト利用方式には、共通テストの前に出願を締め切る方式と、共通テストのあとに出願できる方式があります。出願を考えている大学ごとに締切を確かめ、共通テストの前に締め切る方式は、自己採点を見ずに出願することになる点を踏まえて選びます。</p>
+</section>
+""",
+"sugaku-bunshoudai-dekinai-shiki": """
+<section><h2>文章題の例</h2>
+<p>「1個120円のりんごと1個80円のみかんを合わせて10個買い、代金は1,000円だった。りんごは何個か」という問題では、りんごの個数をx個とすると、みかんは（10−x）個です。代金の関係から、120x＋80（10−x）＝1,000という式が立ちます。これを解くと40x＝200で、x＝5です。りんご5個とみかん5個で、代金は600円＋400円＝1,000円となり、問題の条件に合います。</p>
+</section>
+""",
+"chiri-tokei-yomitori-2028": """
+<section><h2>統計の問題の練習の進め方</h2>
+<ol>
+<li>共通テストの過去問や問題集から、統計の問題だけを集めて解きます。</li>
+<li>間違えた問題は、どの原則を当てはめれば解けたかを一行で書きます。</li>
+<li>同じ原則を使う問題を、別の年度の過去問で探して解きます。</li>
+</ol>
+<p>統計の数値は年によって変わるため、具体的な数値を覚えるより、原則から考える練習を優先します。</p>
+</section>
+""",
+"eigo-chobun-yomenai-3genin": """
+<section><h2>原因が直ったかを確かめる方法</h2>
+<p>2週間の練習のあとに、最初に使った長文とは別の、同じくらいの難しさの長文を時間を計って読みます。印の付いた単語の数、意味が取れなかった文の数、設問の正答数を、最初の長文の記録と比べます。数字が改善していれば、次の原因の練習に進みます。</p>
+</section>
+""",
+}
+for _k, _v in _ADD52.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
