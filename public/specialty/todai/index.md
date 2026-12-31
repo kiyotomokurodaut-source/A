@@ -569,3 +569,11 @@ LINEで無料相談・登録1分
 
 - [地方公立高校から東大現役合格する戦略｜中高一貫に追いつく計画](https://kurodaschool.jp/study-guides/todai-chihou-kouritsu/)
 - [東大の進学選択（進振り）とは？文一〜理三の選び方と底点の仕組み](https://kurodaschool.jp/study-guides/todai-shinfuri-kiso/)
+
+## 関連ページ
+
+同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。
+
+- [東京大学 理科 生物 実験考察・記述の対策](https://kurodaschool.jp/kakomon-db/todai-seibutsu/)
+
+入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

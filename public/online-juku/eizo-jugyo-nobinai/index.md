@@ -70,3 +70,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [夏期講習・冬期講習は高すぎる？別建て不要の塾選び](https://kurodaschool.jp/online-juku/kisetsu-koshu-iranai/)
 - [家で集中できない・自習室がないときのオンライン学習管理](https://kurodaschool.jp/online-juku/jishushitsu-shuchu/)
+
+## 映像授業で伸びない原因とあわせて、ながら聴きを防ぐ仕組みも確認しておく
+
+関連するテーマも、全体の計画の中に位置づけておくことが大切です。オンライン塾の「ながら聴き」を防ぐ3つの仕組みをまとめました。
+
+- [オンライン塾の「ながら聴き」を防ぐ3つの仕組み](https://kurodaschool.jp/juku/online-juku-nagara-boushi/)｜オンライン授業がサボり・ながら聴きにならないための仕組みを確認する
+
+一人で抱え込まず、まずは状況を聞かせてください。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 無料の診断と教材
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。

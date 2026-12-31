@@ -70,3 +70,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [英検準1級の大学入試優遇ガイド](https://kurodaschool.jp/study-guides/eiken-jun1-daigaku-riyo/)
 - [新高3スタートガイド](https://kurodaschool.jp/online-juku/shin-ko3-start/)
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
+
+## 無料の診断と教材
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。

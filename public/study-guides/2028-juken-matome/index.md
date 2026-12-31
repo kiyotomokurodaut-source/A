@@ -169,3 +169,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [現代文の二択で毎回外す人のための選択肢消去3ステップ](https://kurodaschool.jp/study-guides/kokugo-gendaibun-sentakushi-2taku/)
 - [小論文600〜800字の基本構成テンプレート｜減点されないコツ](https://kurodaschool.jp/study-guides/shoronbun-kiso-800ji-kousei/)
 - [2028年度高校受験・中2冬〜春のスタート計画と内申対策](https://kurodaschool.jp/study-guides/2028-koko-juken-naishin-spring-start/)
+
+## 無料の診断と教材
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

@@ -90,3 +90,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 他大学の残り1か月戦略： [京大](https://kurodaschool.jp/study-guides/kyodai-niji-1kagetsu/) ｜ [一橋大](https://kurodaschool.jp/study-guides/hitotsubashi-niji-1kagetsu/) ｜ [大阪大](https://kurodaschool.jp/study-guides/handai-niji-1kagetsu/) ｜ [東北大](https://kurodaschool.jp/study-guides/tohoku-niji-1kagetsu/) ｜ [名古屋大](https://kurodaschool.jp/study-guides/meidai-niji-1kagetsu/) ｜ [九州大](https://kurodaschool.jp/study-guides/kyudai-niji-1kagetsu/)
 
 関連4大学： [北大](https://kurodaschool.jp/study-guides/hokudai-niji-1kagetsu/) ｜ [神戸大](https://kurodaschool.jp/study-guides/kobedai-niji-1kagetsu/) ｜ [筑波大](https://kurodaschool.jp/study-guides/tsukuba-niji-1kagetsu/) ｜ [横浜国立大](https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/)
+
+## 無料の診断と教材
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。

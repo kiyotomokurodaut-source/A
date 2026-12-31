@@ -240,3 +240,9 @@ LINEで無料相談・登録1分
 現状の整理や学習計画の相談は、 [公式LINE（@670gzfpd）で無料相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E7%A4%BE%E4%BC%9A%E4%BA%BA%E3%81%AE%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E9%80%B2%E3%82%81%E6%96%B9%E3%82%92%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/juku/shakaijin/%EF%BC%BD)（相談だけでも歓迎・テキストのみ可・原則24時間以内に代表の黒田が直接返信）からどうぞ。
 
 関連ハブ： [大人の学び直し・社会人再受験・高卒認定 総合ハブ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)
+
+## 無料教材を入口に、現在地から組み直す
+
+学び直しは、最初から全部を解き直すより、つまずきの場所を特定する方が先です。 [学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)を入口に現在地を測り、「社会人の塾」で戻るべき範囲を絞ってください。
+
+位置づけは明確で、無料教材＝入口、本家ではオーダーメイド教材をさらに高いクオリティで作ります。志望校や現在の答案に合わせた教材と指導が必要になったら、 [公式LINE](https://lin.ee/VKV65IQ)で状況を送ってください。相談だけでも歓迎で、無理な勧誘はしません。

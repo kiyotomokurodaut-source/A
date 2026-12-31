@@ -74,3 +74,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [清泉女子大学 文学部](https://kurodaschool.jp/specialty/seisen-joshi-daigaku-bungaku/)
 - [聖心女子大学 現代教養学部](https://kurodaschool.jp/specialty/seishin-joshi-daigaku-gendai-kyoyo/)
 - [東洋英和女学院大学 人間科学部](https://kurodaschool.jp/specialty/toyo-eiwa-jogakuin-daigaku-ningen-kagaku/)
+
+## 無料の診断と教材
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。

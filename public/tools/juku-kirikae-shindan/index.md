@@ -62,3 +62,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 大学二次試験（大学入試）の専門理科は対象外。小中高生の無料相談は保護者様ご同席必須です。代表・黒田清友が1対1で「現状維持か併用か切り替えか」を客観的に整理します。
 
 [公式LINE（@670gzfpd）で無料相談を予約する](https://lin.ee/VKV65IQ)
+
+## 無料の診断と教材
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。

@@ -268,3 +268,11 @@ MARCHの日本史対策はいつから始めればいいですか？
 - [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8CMARCH%E6%97%A5%E6%9C%AC%E5%8F%B2%E3%81%AE%E9%81%8E%E5%8E%BB%E5%95%8F%E5%AF%BE%E7%AD%96%EF%BD%9C5%E5%A4%A7%E5%AD%A6%E3%81%AE%E6%96%B9%E5%BC%8F%E5%B7%AE%E3%81%A8%E5%8F%B2%E6%96%99%E5%95%8F%E9%A1%8C%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%9B%A3%E9%96%A2%E7%A7%81%E5%A4%A7%E3%81%AE%E5%AF%BE%E7%AD%96%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 関連ページ
+
+同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。
+
+- [東京大学 文科 日本史 史料・論述の大問の対策](https://kurodaschool.jp/kakomon-db/todai-nihonshi-ronjutsu/)
+
+入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

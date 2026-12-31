@@ -56,3 +56,15 @@ A. 公式LINE（@670gzfpd）からご予約いただけます（小中高生は�
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
 関連： [鳥取環境大学 全体ガイド](https://kurodaschool.jp/specialty/tottori-kankyo/)｜ [併願日程・連戦疲労チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+
+## 経営・事業構想系の対策とあわせて、宮城大学事業構想学群の対策も確認しておく
+
+関連するテーマも、全体の計画の中に位置づけておくことが大切です。宮城大学 事業構想学群の入試対策｜優先科目と計画｜黒田塾をまとめました。
+
+- [宮城大学 事業構想学群の入試対策｜優先科目と計画｜黒田塾](https://kurodaschool.jp/specialty/miyagi-daigaku-jigyo-koso/)｜宮城大学事業構想学群の優先科目と学習計画の立て方を確認する
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 無料の診断と教材
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

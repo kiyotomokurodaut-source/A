@@ -76,3 +76,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [オンライン塾ガイド](https://kurodaschool.jp/online-juku/)
 - [とりあえず塾に入りたい人へ](https://kurodaschool.jp/juku/toriaezu-juku/)
 - [料金・プラン一覧（入塾金0円）](https://kurodaschool.jp/pricing/)
+
+## なんとなくの塾選びとあわせて、塾が必要かどうかの判断も確認しておく
+
+関連するテーマも、全体の計画の中に位置づけておくことが大切です。塾は必要か迷ったときの判断ガイドをまとめました。
+
+- [塾は必要か迷ったときの判断ガイド](https://kurodaschool.jp/juku/hitsuyou-ka-mayou-juku/)｜通塾すべきか独学で進めるべきか、状況別の判断軸を確認する
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に黒田が直接返信します。
+
+## 無料の診断と教材
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。

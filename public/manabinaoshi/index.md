@@ -85,3 +85,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%A4%A7%E4%BA%BA%E3%81%AE%E5%AD%A6%E3%81%B3%E7%9B%B4%E3%81%97%E3%83%BB%E7%A4%BE%E4%BC%9A%E4%BA%BA%E5%86%8D%E5%8F%97%E9%A8%93%E3%82%AC%E3%82%A4%E3%83%89%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E7%8F%BE%E5%9C%A8%E3%81%AE%E7%8A%B6%E6%B3%81%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E6%96%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
 実践ガイド： [社会人の大学再受験の勉強法｜仕事と両立する時間術](https://kurodaschool.jp/online-juku/saijuken-shakaijin-plan/)
+
+## 無料の診断と教材
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。

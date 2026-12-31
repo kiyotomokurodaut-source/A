@@ -96,3 +96,7 @@ A. はい。単発答案添削（3,000円・税込）や60分体験授業（3,00
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
 関連： [数学がわからないときに戻る単元](https://kurodaschool.jp/study-guides/sugaku-wakaranai-modorikata/)｜ [数学の文章題ができないときの立式法](https://kurodaschool.jp/study-guides/sugaku-bunshoudai-dekinai-shiki/)｜ [数学の計算ミスを減らす5ルール](https://kurodaschool.jp/study-guides/sugaku-keisan-miss-herasu-5rule/)
+
+## 無料の診断と教材
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

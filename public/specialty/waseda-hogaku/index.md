@@ -382,3 +382,26 @@ LINEで無料相談・登録1分
 - [早稲田 法学部の英語対策](https://kurodaschool.jp/specialty/waseda-hogaku-eigo/)
 - [早稲田 法学部の日本史対策](https://kurodaschool.jp/specialty/waseda-hogaku-nihonshi/)
 - [早稲田 法学部の世界史対策](https://kurodaschool.jp/specialty/waseda-hogaku-sekaishi/)
+
+## 関連ページ
+
+同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。
+
+- [早稲田大学 法学部 英語 正誤指摘・空所補充の対策](https://kurodaschool.jp/kakomon-db/waseda-hogaku-seigo/)
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+
+## 早稲田法学部の配点確認は、早稲田大学データと得点配分ツールで
+
+早稲田法学部は、早稲田大学の入試方式の中でどの科目が効くかを押さえることが出発点です。配点データと逆引きで確認し、過去問演習の目標点に換算してください。
+
+- [早稲田大学の一般選抜2027｜13学部の配点・日程](https://kurodaschool.jp/data/waseda-2027/)
+- [早稲田商学部数学データ｜形式・分野傾向と検証方法](https://kurodaschool.jp/data/waseda-shogaku-math/)
+- [早稲田大学対策の全体像](https://kurodaschool.jp/specialty/waseda/)
+- [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
+- [数学配点が高い学部](https://kurodaschool.jp/data/gyakubiki-sugaku-haiten/)
+- [合格点までの科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)
+- [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
+- [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
+
+集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。

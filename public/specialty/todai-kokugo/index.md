@@ -343,3 +343,11 @@ LINEで無料相談・登録1分
 - [東京大学農学部の対策](https://kurodaschool.jp/specialty/todai-nogaku/)
 - [東京大学理学部の対策](https://kurodaschool.jp/specialty/todai-rigaku/)
 - [東京大学薬学部の対策](https://kurodaschool.jp/specialty/todai-yakugaku/)
+
+## 関連ページ
+
+同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。
+
+- [東京大学 文科 文科国語 現代文（随筆・表現）の記述の対策](https://kurodaschool.jp/kakomon-db/todai-kokugo-gendaibun4/)
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

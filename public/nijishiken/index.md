@@ -119,3 +119,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 志望校選定： [地方国公立大学の選び方](https://kurodaschool.jp/study-guides/kokkouritsu-chihou-erabikata/) ｜ [大学の学部・学科の選び方](https://kurodaschool.jp/study-guides/daigaku-gakubu-erabikata/)
 
 主要国公立・残り1か月戦略： [千葉大](https://kurodaschool.jp/study-guides/chiba-daigaku-niji-1kagetsu/) ｜ [広島大](https://kurodaschool.jp/study-guides/hiroshima-daigaku-niji-1kagetsu/) ｜ [岡山大](https://kurodaschool.jp/study-guides/okayama-daigaku-niji-1kagetsu/) ｜ [金沢大](https://kurodaschool.jp/study-guides/kanazawa-daigaku-niji-1kagetsu/) ｜ [熊本大](https://kurodaschool.jp/study-guides/kumamoto-daigaku-niji-1kagetsu/) ｜ [新潟大](https://kurodaschool.jp/study-guides/niigata-daigaku-niji-1kagetsu/)
+
+## 無料の診断と教材
+
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。

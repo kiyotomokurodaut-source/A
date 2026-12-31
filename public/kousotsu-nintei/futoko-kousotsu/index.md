@@ -232,3 +232,13 @@ LINEで無料相談・登録1分
 関連ハブ： [不登校からの学習支援・受験再開ガイド（総合一覧）](https://kurodaschool.jp/futoko/) ｜ [高卒認定試験対策ハブ](https://kurodaschool.jp/kousotsu-nintei/) ｜ [学び直し・再受験総合ハブ](https://kurodaschool.jp/manabinaoshi/)
 
 関連ハブ： [大人の学び直し・社会人再受験・高卒認定 総合ハブ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)
+
+## 現在地を確認する無料教材の使い方
+
+学校の進度に合わせる前に、自分のペースで基礎を確認する入口として [無料教材サイト](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。「不登校から高卒認定と大学受験」で必要な範囲が見えたら、そこから計画を組み立てます。
+
+無料教材はあくまで入口です。本家・黒田塾では、無料教材を入口としつつ、生徒一人ひとりの学年・志望校・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料教材で見つけた課題や、どこから戻るか迷う点は [公式LINE](https://lin.ee/VKV65IQ)から送ってください。無料面談・相談だけでも歓迎で、無理な勧誘はしません。
+
+## いまのペースから、次の一手を小さく決める
+
+不登校から高卒認定と大学受験で迷っている場合は、まず現在の学習量と使える時間を整理すると、無理のない再開の順番が見えてきます。 [2分の簡易AI診断で現在地を確認する（無料・登録不要）](https://kurodaschool.jp/shindan/)で、困っている教科と次に優先することを整理してから相談できます。公式LINEでの無料相談は相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)が正本です。
