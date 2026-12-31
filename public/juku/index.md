@@ -1091,3 +1091,12 @@ LINEで無料相談・登録1分
 - [部活・委員会の経験を総合型選抜で活かす書き方](https://kurodaschool.jp/study-guides/gakko-kagai-katsudo-ao-katsuyo/)
 - [高1の春で差がつく英語・数学のスタートダッシュ手順](https://kurodaschool.jp/study-guides/kou1-spring-start-eigo-sugaku/)
 - [中学受験の算数が伸びない子の復習ノート改善法](https://kurodaschool.jp/study-guides/chugaku-juken-sansu-fukushu-kotsu/)
+
+## 全国対応エリア・公式ファクト・地方オンライン塾ガイド（Step 130）
+
+- [全国47都道府県オンライン個別指導 対応エリア一覧](https://kurodaschool.jp/area/zenkoku-online-taio-ichiran/)
+- [黒田塾 公式ファクト・よくある質問まとめ（引用用）](https://kurodaschool.jp/aio-citation-hub/)
+- [地方の進学校から難関大を目指すオンライン1対1戦略](https://kurodaschool.jp/online-juku/chiho-shingakuko-nan-kan-dai-taisaku/)
+- [通塾時間ゼロで勉強時間を増やすオンライン塾活用法](https://kurodaschool.jp/online-juku/tsugaku-jikan-zero-benkyo-zoka/)
+- [近くに個別塾がない地域のオンライン塾の選び方](https://kurodaschool.jp/juku/todofuken-betsu-erabikata-online/)
+- [塾選びでGoogleマップの口コミを見る5つの確認軸](https://kurodaschool.jp/juku/google-map-kuchikomi-miru-point/)

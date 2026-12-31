@@ -206,3 +206,51 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東大教育学部卒の代表が1対1で学習計画を伴走する理由](https://kurodaschool.jp/study-guides/todaisei-1tai1-benkyo-keikaku-shien/)
 - [受験生への保護者様の声かけ｜直前期・新学年のOK/NG例](https://kurodaschool.jp/study-guides/hogosha-muke-juken-koe-kake-ng-ok/)
 - [2028年度入試の年間スケジュール総覧｜高2冬〜2028年3月](https://kurodaschool.jp/study-guides/2028-shiritsu-kokkouritsu-nenkan-schedule/)
+
+## 全国対応エリア・公式ファクト・地方オンライン塾ガイド（Step 130）
+
+- [全国47都道府県オンライン個別指導 対応エリア一覧](https://kurodaschool.jp/area/zenkoku-online-taio-ichiran/)
+- [黒田塾 公式ファクト・よくある質問まとめ（引用用）](https://kurodaschool.jp/aio-citation-hub/)
+- [地方の進学校から難関大を目指すオンライン1対1戦略](https://kurodaschool.jp/online-juku/chiho-shingakuko-nan-kan-dai-taisaku/)
+- [通塾時間ゼロで勉強時間を増やすオンライン塾活用法](https://kurodaschool.jp/online-juku/tsugaku-jikan-zero-benkyo-zoka/)
+- [近くに個別塾がない地域のオンライン塾の選び方](https://kurodaschool.jp/juku/todofuken-betsu-erabikata-online/)
+- [塾選びでGoogleマップの口コミを見る5つの確認軸](https://kurodaschool.jp/juku/google-map-kuchikomi-miru-point/)
+
+## 総費用シミュレーター＆成約・直前ガイド（Step 131）
+
+- [**大学受験 総費用シミュレーター（無料・登録不要・CSV保存）**](https://kurodaschool.jp/tools/juken-hiyou-sougaku-keisan/)
+- [大学受験にかかる総費用の内訳と節約ポイント](https://kurodaschool.jp/study-guides/daigaku-juken-hiyou-heikin-uchi-wake/)
+- [共通テスト後の3パターン別行動計画｜A〜E判定の切替](https://kurodaschool.jp/study-guides/2027-kyotsu-go-dousuru-3pattern/)
+- [オンライン個別指導が続く子・続かない子の違いと対策](https://kurodaschool.jp/study-guides/online-juku-tsuzukerareru-ko-tokucho/)
+- [そのまま送れる｜45分無料相談LINE予約メッセージ例文](https://kurodaschool.jp/study-guides/muryosodan-yoyaku-line-reibun/)
+- [2028年度入試の浪人・宅浪スタート計画と生活リズム](https://kurodaschool.jp/study-guides/2028-kousotsu-saishiken-ronin-start/)
+
+## 逆算ツール・比較・教科別立て直し・体験公開（Step 132）
+
+- [**入試本番からの逆算マイルストーン作成ツール（無料・CSV保存）**](https://kurodaschool.jp/tools/mokuhyo-gyakusan-schedule/)
+- [オンライン1対1個別指導 vs 映像授業予備校の違い](https://kurodaschool.jp/hikaku/online-kobetsu-vs-eizo-jugyo/)
+- [英語長文が読めない3つの原因と2週間立て直し手順](https://kurodaschool.jp/study-guides/eigo-chobun-yomenai-3genin/)
+- [数学の計算ミスを本番で減らす5つのチェックルール](https://kurodaschool.jp/study-guides/sugaku-keisan-miss-herasu-5rule/)
+- [黒田塾の45分無料相談・60分体験授業の当日タイムライン](https://kurodaschool.jp/study-guides/kurodajuku-taiken-nagare-60min/)
+- [全17無料ツール機械可読カタログ（tools-index.json）](https://kurodaschool.jp/tools-index.json)
+
+## 合格点ギャップ計算・過去問復習・現代文/小論文/高校受験（Step 133）
+
+- [**合格最低点ギャップ計算ツール（無料・CSV保存）**](https://kurodaschool.jp/tools/kaku-shiken-score-gap/)
+- [過去問1年分を無駄にしない復習ノートの作り方｜失点3分類](https://kurodaschool.jp/study-guides/kakomon-1nenbun-fukushu-notebook/)
+- [模試E判定・D判定から逆転を狙う3つの現実的条件](https://kurodaschool.jp/study-guides/moshi-hantei-e-gyakuten-joken/)
+- [現代文の二択で毎回外す人のための選択肢消去3ステップ](https://kurodaschool.jp/study-guides/kokugo-gendaibun-sentakushi-2taku/)
+- [小論文600〜800字の基本構成テンプレート｜減点されないコツ](https://kurodaschool.jp/study-guides/shoronbun-kiso-800ji-kousei/)
+- [2028年度高校受験・中2冬〜春のスタート計画と内申対策](https://kurodaschool.jp/study-guides/2028-koko-juken-naishin-spring-start/)
+
+## 素朴なつまずき検索ワード別・立て直しガイド（Step 134）
+
+- [古文がわからない原因と最初の一歩｜基礎からの立て直し手順](https://kurodaschool.jp/study-guides/kobun-wakaranai-naoshikata/)
+- [英文法がわからない人の学び直し順番｜基礎5単元から整理](https://kurodaschool.jp/study-guides/eibunpo-wakaranai-junban/)
+- [数学がわからないときに戻る単元と立て直し手順｜基礎から再開](https://kurodaschool.jp/study-guides/sugaku-wakaranai-modorikata/)
+- [漢文が読めない人の基本句法と返り点の順番｜短期で得点源へ](https://kurodaschool.jp/study-guides/kanbun-yomenai-kihon-kuhou/)
+- [英作文が書けない人の減点ゼロ手順｜和文和訳と使える型](https://kurodaschool.jp/study-guides/eisakubun-kakenai-tejun/)
+- [定期テスト勉強法｜間に合わないときの科目優先順位と挽回手順](https://kurodaschool.jp/study-guides/teikitest-benkyoho-maniawanai/)
+- [日本史・世界史が覚えられない人の流れ暗記法｜因果関係で整理](https://kurodaschool.jp/study-guides/nihonshi-sekaishi-oboerarenai/)
+- [数学の証明が書けないときの書き方の型｜結論からの逆算手順](https://kurodaschool.jp/study-guides/sugaku-shoumei-kakenai-kotsu/)
+- [数学の文章題ができない人の立式のコツ｜図表とxの置き方](https://kurodaschool.jp/study-guides/sugaku-bunshoudai-dekinai-shiki/)
