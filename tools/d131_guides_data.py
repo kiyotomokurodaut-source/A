@@ -6412,3 +6412,153 @@ _ADD41["/juku/juken-fuan-nemurenai-yoru-taisho/"] = """
 for _k, _v in _ADD41.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD42 = {
+"/juku/sotsugyomae-daigaku-eigo-junbi/": """
+<section><h2>入学までの1日30分の英語の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>入学までの英語の1日30分の一例</caption><thead><tr><th scope="col">時間</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">10分</th><td>短い音声を聞き、スクリプトで聞き取れなかった箇所を確かめる</td></tr>
+<tr><th scope="row">10分</th><td>受験で使った単語帳の範囲を確かめ直す</td></tr>
+<tr><th scope="row">10分</th><td>英文を1段落読み、要点を日本語で一行にまとめる</td></tr>
+</tbody></table></div>
+<p>入学する大学のクラス分けテストの有無や形式は、大学からの案内で確かめてください。</p>
+</section>
+""",
+"/juku/juku-rank-juni-tsurai/": """
+<section><h2>自分の伸びを記録する方法</h2>
+<p>順位の代わりに、自分の記録を比べます。毎週、科目ごとに解いた問題の数、正解した数、解き直して解けた数を書き、前の週と比べます。数字が増えていれば、順位が変わらなくても力は伸びています。記録は、本人だけでなく保護者の方とも共有すると、声かけの材料になります。</p>
+</section>
+""",
+"/juku/online-juku-pc-tablet-junbi/": """
+<section><h2>機器ごとに確かめること</h2>
+<div class="table-scroll"><table class="guide-table"><caption>オンライン授業の機器ごとに確かめる項目の一例</caption><thead><tr><th scope="col">機器</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">パソコン</th><td>カメラとマイクが使えるか、画面共有ができるか</td></tr>
+<tr><th scope="row">タブレット</th><td>画面の大きさ、手元を映すスタンドがあるか</td></tr>
+<tr><th scope="row">スマートフォン</th><td>画面が小さいため、答案の写真を送る用に使えるか</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/juku-ikitakunai-taisho/": """
+<section><h2>原因ごとの見直しの例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>塾に行きたくない原因ごとの見直しの一例</caption><thead><tr><th scope="col">原因</th><th scope="col">見直し</th></tr></thead><tbody>
+<tr><th scope="row">授業の速さが合わない</th><td>個別指導や、進み方を相談できる形を考える</td></tr>
+<tr><th scope="row">通塾で疲れる</th><td>回数を減らす、オンラインに切り替える</td></tr>
+<tr><th scope="row">宿題が多い</th><td>量を塾と相談する</td></tr>
+<tr><th scope="row">人間関係</th><td>塾の先生に相談する、別の塾を考える</td></tr>
+</tbody></table></div>
+<p>気持ちの落ち込みが続く場合は、学校の先生や専門の相談窓口にも相談してください。</p>
+</section>
+""",
+"/juku/juku-chuzoku-shinrai-koushi-kotei/": """
+<section><h2>入塾の前に担当について確かめる質問</h2>
+<ul>
+<li>入塾後、担当の講師は誰か。年度が変わっても同じ講師か。</li>
+<li>講師が変わる場合、これまでの記録はどう引き継がれるか。</li>
+<li>学習計画を立てる人と、授業をする人は同じか。</li>
+</ul>
+<p>黒田塾は、代表の黒田清友が学習計画から授業まで一人で担当します。</p>
+</section>
+""",
+"/juku/tomobataraki-katei-online-juku/": """
+<section><h2>家庭と塾の役割を分ける例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>共働き家庭と塾の役割分担の一例</caption><thead><tr><th scope="col">役割</th><th scope="col">家庭</th><th scope="col">塾</th></tr></thead><tbody>
+<tr><th scope="row">学習計画</th><td>週に一度、計画を一緒に見る</td><td>計画を立て、毎週直す</td></tr>
+<tr><th scope="row">宿題</th><td>机に向かう時間を確保する</td><td>量を決め、終わったかを確かめる</td></tr>
+<tr><th scope="row">生活</th><td>睡眠と食事を整える</td><td>生活のリズムの崩れに気づいたら伝える</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/yasui-juku-tsukigaku/": """
+<section><h2>年間の総額の計算のしかた</h2>
+<p>年間の総額は、月謝に12をかけ、入塾金、季節講習（春期・夏期・冬期）、教材費、管理費を足して計算します。同じ月謝でも、季節講習が必須かどうかで総額が大きく変わります。候補の塾ごとに同じ式で計算し、並べて比べます。料金は各塾の公式の案内で確かめてください。黒田塾は入塾金と季節講習の費用がかかりません。</p>
+</section>
+""",
+"/juku/jukensei-oya-seishikata-kotsu/": """
+<section><h2>保護者の方が受け持つと助かる準備</h2>
+<ul>
+<li><strong>出願の書類と締切</strong>：受ける学校ごとの出願期間と必要な書類を一覧にします。</li>
+<li><strong>受験料と入学金の支払い</strong>：支払いの期限を一覧にし、家族の予定表に入れます。</li>
+<li><strong>試験当日の移動</strong>：試験場までの道順と時間、宿泊が必要かを確かめます。</li>
+<li><strong>体調</strong>：睡眠と食事を整え、試験の前の週は生活のリズムを試験の時刻に合わせます。</li>
+</ul>
+</section>
+""",
+"/juku/shinro-shiboko-kimaranai-kotsu/": """
+<section><h2>仮の志望校を決める手順</h2>
+<ol>
+<li><strong>興味のある分野を書き出す</strong>：好きな科目、気になる仕事、読んで面白かった本などから、学びたい分野を3つ書きます。</li>
+<li><strong>学部を調べる</strong>：その分野を学べる学部を、大学の案内で調べます。</li>
+<li><strong>条件を決める</strong>：国公立か私立か、自宅から通えるか、学費の目安を家族と話します。</li>
+<li><strong>1〜2校を仮に決める</strong>：条件に合う大学を1〜2校選び、入試科目を確かめます。</li>
+</ol>
+</section>
+""",
+"/juku/tensaku-dake-juku-tsukaikata/": """
+<section><h2>添削を頼む答案の選び方</h2>
+<ul>
+<li>志望校の過去問で、配点の大きい記述の問題。</li>
+<li>自分で解答例と比べても、どこが違うのか分からなかった答案。</li>
+<li>同じ種類の問題で、何度も点が伸びない答案。</li>
+</ul>
+<p>添削を受けた答案は、指摘を反映して書き直し、同じ問題でもう一度見てもらうと、直したことが身についたかを確かめられます。</p>
+</section>
+""",
+"/juku/juku-yasumu-renraku-kotsu/": """
+<section><h2>連絡に書く内容の例</h2>
+<ol>
+<li>休む日と、休む授業。</li>
+<li>休む理由（体調不良、学校行事など、簡単で構いません）。</li>
+<li>振替の希望（希望する日時を2〜3つ）。</li>
+<li>休む間に進めておく宿題の確かめ。</li>
+</ol>
+<p>体調不良のときは、回復を優先し、遅れは翌週以降に少しずつ取り戻します。</p>
+</section>
+""",
+"/juku/kyodai-shimai-juku-hiyou-hikaku/": """
+<section><h2>兄弟姉妹の費用を比べる表</h2>
+<div class="table-scroll"><table class="guide-table"><caption>兄弟姉妹の塾の費用を比べる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">上の子</th><th scope="col">下の子</th></tr></thead><tbody>
+<tr><th scope="row">学年と目標</th><td></td><td></td></tr>
+<tr><th scope="row">必要な指導の形</th><td>授業、面談、添削のどれが要るか</td><td>授業、面談、添削のどれが要るか</td></tr>
+<tr><th scope="row">年間の総額</th><td>月謝×12＋入塾金＋季節講習＋教材費</td><td>月謝×12＋入塾金＋季節講習＋教材費</td></tr>
+</tbody></table></div>
+<p>子どもごとに必要な指導の形を決めてから、費用を比べます。</p>
+</section>
+""",
+"/juku/juku-erabi-free-sheet/": """
+<section><h2>シートを埋めたあとの決め方</h2>
+<ol>
+<li><strong>譲れない項目を決める</strong>：10項目のうち、家庭として譲れない項目を2〜3個選びます。</li>
+<li><strong>譲れない項目で候補を絞る</strong>：譲れない項目を満たさない塾を外します。</li>
+<li><strong>残りの項目で比べる</strong>：残った候補を、ほかの項目の点で比べます。</li>
+<li><strong>体験で確かめる</strong>：最後に、無料相談や体験授業で、本人に合うかを確かめます。</li>
+</ol>
+</section>
+""",
+"/juku/benkyo-shukan-tsukuranai-taiou/": """
+<section><h2>1日15分から始める2週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>家で勉強する習慣をつくる2週間の一例</caption><thead><tr><th scope="col">期間</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">1週目</th><td>毎日同じ時刻に15分、学校のワークを1ページだけ解く</td></tr>
+<tr><th scope="row">2週目</th><td>15分を20分にし、前の日に間違えた問題を最初に解き直す</td></tr>
+</tbody></table></div>
+<p>決めた時間に机に向かえた日に印を付けていくと、続いていることが目に見えます。</p>
+</section>
+""",
+"/juku/online-juku-nagara-boushi/": """
+<section><h2>授業のあとの確かめ方</h2>
+<p>授業が終わったら、その日に扱った問題を1問、解説を見ずに解き直します。解けなかった場合は、授業を聞いていたつもりでも理解が追いついていない合図です。次の授業の最初に、その問題をもう一度確かめてもらいます。授業のノートは、授業中に書いたものをそのまま残し、きれいに清書する時間は解き直しに回します。</p>
+</section>
+""",
+"/juku/online-juku-taiken-check-10/": """
+<section><h2>体験のあとに家族で話すこと</h2>
+<ul>
+<li>説明が分かりやすかったか、質問しやすかったか（本人の感想）。</li>
+<li>担当の講師が入塾後も変わらないか、年間の総額はいくらか（保護者の方が確かめたこと）。</li>
+<li>ほかの候補と比べて、どこがよく、どこが気になるか。</li>
+</ul>
+<p>体験の当日に決めず、家に帰ってから話し合って決めて構いません。</p>
+</section>
+""",
+}
+for _k, _v in _ADD42.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
