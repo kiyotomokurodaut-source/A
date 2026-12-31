@@ -957,6 +957,14 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/specialty/kyutei/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/specialty/kyoto-kyoiku/</loc>
     <lastmod>2026-12-31</lastmod>
     <image:image>
@@ -1661,6 +1669,10 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/kokuritsu-koryaku/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/juku/yasui-juku-tsukigaku/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -1985,7 +1997,19 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/honban/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/hikaku/online-kobetsu-vs-eizo-jugyo/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/heigan-senryaku/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/goukaku-tetsuzuki/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -5523,14 +5547,6 @@
   <url>
     <loc>https://kurodaschool.jp/specialty/march/</loc>
     <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/specialty/kyutei/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://kurodaschool.jp/specialty/kyushu/</loc>
@@ -13125,10 +13141,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/kokuritsu-koryaku/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/koko-juken/online/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -13705,10 +13717,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/honban/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/hikaku/online-juku-osusume/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -13789,10 +13797,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/heigan-senryaku/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/hattatsu/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -13834,10 +13838,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/goukaku-tetsuzuki/happyou/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/goukaku-tetsuzuki/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>

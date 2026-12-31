@@ -9714,3 +9714,13 @@ _ADD75 = {
 for _k, _v in _ADD75.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD76 = {
+"/kokuritsu-koryaku/": _after_kyotsu_table(),
+"/heigan-senryaku/": _after_kyotsu_table(),
+"/honban/": _after_kyotsu_table(),
+"/goukaku-tetsuzuki/": _after_kyotsu_table(),
+}
+for _k, _v in _ADD76.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v

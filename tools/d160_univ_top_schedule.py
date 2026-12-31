@@ -18,6 +18,7 @@ UNIVS = {
     "ehime-daigaku": "愛媛大学", "ryukyu": "琉球大学", "ochanomizu": "お茶の水女子大学",
     "nara-joshi": "奈良女子大学", "shiga-daigaku": "滋賀大学",
     # 2026-12-31 追加（国立・公立の大学トップで日程がなかったもの）
+    "kyutei": "旧帝大",
     "aichi-kyoiku": "愛知教育大学",
     "akita-daigaku": "秋田大学",
     "denki-tsushin": "電気通信大学",
