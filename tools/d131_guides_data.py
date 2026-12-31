@@ -7265,3 +7265,101 @@ _ADD50 = {
 for _k, _v in _ADD50.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD51 = {
+"kurodajuku-taiken-nagare-60min": """
+<section><h2>相談のあとによくある質問</h2>
+<ul>
+<li><strong>その場で決める必要はありますか</strong>：ありません。ご家庭で話し合ってから、公式LINEでお知らせください。</li>
+<li><strong>体験授業だけ受けられますか</strong>：受けられます。体験授業は1時間3,000円です。</li>
+<li><strong>入塾金はかかりますか</strong>：かかりません。</li>
+<li><strong>誰が教えますか</strong>：代表の黒田清友が、学習計画から授業まで担当します。</li>
+</ul>
+</section>
+""",
+"kokyomi-suisen-hyotei-kankei": """
+<section><h2>評定平均を保つための高1・高2の過ごし方</h2>
+<p>推薦や総合型選抜で評定平均の基準がある場合、高3になってから上げるのは難しいため、高1・高2の定期テストと提出物が大切になります。テストの2週間前からワークを進め、提出物は期限より前に出す習慣を付けます。評定平均の計算に入る学年や教科は大学ごとに違うため、志望校の募集要項で確かめてください。</p>
+</section>
+""",
+"teiki-test-2weeks-plan-2028": """
+<section><h2>テストが返ってきたあとの直し方</h2>
+<ol>
+<li>間違えた問題を、答えを見ずにもう一度解きます。</li>
+<li>解けなかった問題は、教科書やノートの該当ページに戻って確かめます。</li>
+<li>間違えた理由を一行で書き、次のテストの前に見返すノートにまとめます。</li>
+</ol>
+</section>
+""",
+"eibunpo-wakaranai-junban": """
+<section><h2>文法の理解を確かめる方法</h2>
+<p>文法の単元を学んだら、その単元の例文を、何も見ずに日本語から英語にできるかを確かめます。英語にできない場合は、例文の形をもう一度確かめます。英語にできた例文は、長文の中で同じ形が出てきたときに、意味が取れるかを確かめます。</p>
+</section>
+""",
+"kanbun-kuho-14days-plan": """
+<section><h2>14日間が終わったあとの続け方</h2>
+<p>14日間で句法をひととおり覚えたら、毎日1題、短い漢文を読み、句法に印を付けながら書き下す練習を続けます。共通テストの漢文の過去問や予想問題を、時間を計って解き、間違えた句法をノートにまとめます。週に一度、14日間で使った例文を声に出して読み返すと、忘れにくくなります。</p>
+</section>
+""",
+"kokugo-gendaibun-sentakushi-2taku": """
+<section><h2>本番で時間を守るための手順</h2>
+<p>選択肢を部分に分けて確かめる方法は、慣れないうちは時間がかかります。本番では、まず本文と明らかに食い違う選択肢を先に落とし、残った2つだけを部分に分けて確かめます。1問にかける時間の上限を決め、超えたら印を付けて次に進み、最後に戻ります。</p>
+</section>
+""",
+"eigo-bunpo-sankosho-route-2027": """
+<section><h2>参考書を進める順番の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>英文法の参考書を進める順番の一例</caption><thead><tr><th scope="col">段階</th><th scope="col">使う教材</th><th scope="col">目標</th></tr></thead><tbody>
+<tr><th scope="row">1</th><td>説明の詳しい講義型の参考書</td><td>単元ごとの考え方を理解する</td></tr>
+<tr><th scope="row">2</th><td>問題数の多い問題集</td><td>正解の理由を一行で言えるようにする</td></tr>
+<tr><th scope="row">3</th><td>長文や過去問</td><td>文法の知識を使って文の意味を取る</td></tr>
+</tbody></table></div>
+</section>
+""",
+"eiken-2kyu-daigakujuken-2028": """
+<section><h2>2級の準備の1週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>英検2級の準備の1週間の一例</caption><thead><tr><th scope="col">曜日</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">月〜金</th><td>単語帳の範囲を確かめ、短い長文を1題読む</td></tr>
+<tr><th scope="row">土</th><td>過去問のライティングを時間を計って書き、添削を受ける</td></tr>
+<tr><th scope="row">日</th><td>リスニングの過去問を1回分解き、スクリプトで確かめる</td></tr>
+</tbody></table></div>
+<p>試験の形式は、英検の公式サイトで最新の情報を確かめてください。</p>
+</section>
+""",
+"teikitest-benkyoho-maniawanai": """
+<section><h2>次のテストで間に合わせるための準備</h2>
+<p>テストが終わったら、次のテストの日程を確かめ、その3週間前に勉強を始める日を予定表に書き込みます。授業の進みに合わせて、ワークをその週のうちに解いておくと、テスト前に慌てずに済みます。今回間に合わなかった理由を一行で書き、次の計画に生かします。</p>
+</section>
+""",
+"sugaku-keisan-miss-herasu-5rule": """
+<section><h2>本番の答案での見直しの順番</h2>
+<ol>
+<li>問題文の最後の一文を読み直し、求めるものと答えが合っているかを確かめます。</li>
+<li>条件（範囲、整数など）に合っているかを確かめます。</li>
+<li>符号を変えた行だけを、もう一度確かめます。</li>
+<li>時間が残っていれば、簡単な値を代入して確かめます。</li>
+</ol>
+</section>
+""",
+"nihonshi-tsushi-route-2027": """
+<section><h2>通史を進めるときのつまずきと直し方</h2>
+<ul>
+<li><strong>細かい用語で止まる</strong>：1周目は太字の用語だけを押さえ、細かい用語は2周目に回します。</li>
+<li><strong>時代のつながりが分からない</strong>：時代ごとに、前の時代から何が変わったかを一行で書きます。</li>
+<li><strong>史料問題が苦手</strong>：教科書の史料を読み、どの時代の何の出来事かを確かめます。</li>
+</ul>
+</section>
+""",
+"shoronbun-katachi-600ji-2028": """
+<section><h2>600字と800字での段落の字数の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>小論文の段落ごとの字数の一例</caption><thead><tr><th scope="col">段落</th><th scope="col">600字の場合</th><th scope="col">800字の場合</th></tr></thead><tbody>
+<tr><th scope="row">序論（結論）</th><td>約80字</td><td>約100字</td></tr>
+<tr><th scope="row">本論1（理由）</th><td>約200字</td><td>約250字</td></tr>
+<tr><th scope="row">本論2（反対の視点）</th><td>約200字</td><td>約250字</td></tr>
+<tr><th scope="row">結論</th><td>約120字</td><td>約200字</td></tr>
+</tbody></table></div>
+</section>
+""",
+}
+for _k, _v in _ADD51.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
