@@ -6682,3 +6682,142 @@ _ADD43 = {
 for _k, _v in _ADD43.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD44 = {
+"/juku/ko2-fuyu-koko-goukaku-check/": """
+<section><h2>高2の冬に1回だけ過去問を見る手順</h2>
+<ol>
+<li><strong>志望校の過去問を1年分用意する</strong>：大学の公式サイトや市販の過去問集で、最新に近い年度を選びます。</li>
+<li><strong>時間を計らずに解く</strong>：解けない問題があっても構いません。どんな形式の問題が出るかを確かめます。</li>
+<li><strong>今の力との差を書き出す</strong>：解けなかった理由を、単語、文法、計算、記述の書き方などに分けて書きます。</li>
+<li><strong>春からの計画に入れる</strong>：書き出した差を、春からの英語・数学の計画に加えます。</li>
+</ol>
+</section>
+""",
+"/juku/kateikyoshi-vs-online-juku/": """
+<section><h2>比べるときの表の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>訪問型の家庭教師とオンライン個別指導を比べる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">費用</th><td>授業料のほかに、交通費や管理費がかかるか</td></tr>
+<tr><th scope="row">講師</th><td>住んでいる地域で、志望校の対策ができる講師が見つかるか</td></tr>
+<tr><th scope="row">家庭の準備</th><td>部屋の準備、オンラインの場合は機器と通信</td></tr>
+<tr><th scope="row">日程</th><td>授業の日時の変更のしやすさ</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/kojin-juku-vs-oote-checklist/": """
+<section><h2>1週間の自習の記録で判断する</h2>
+<p>どちらが合うかは、今の1週間の自習の様子で判断できます。毎日、予定した勉強ができたか、分からない問題を誰かに質問できたかを1週間記録します。予定どおりに進み、周りと競うことで力が出るなら大手予備校の集団授業が合いやすく、予定が崩れがちで、質問できずに止まる問題が多いなら、1対1で計画と質問を見てもらえる個人塾が合いやすくなります。</p>
+</section>
+""",
+"/juku/muryou-taiken-juku-tsukaikata/": """
+<section><h2>2〜3社を比べるときの表</h2>
+<div class="table-scroll"><table class="guide-table"><caption>無料相談・体験のあとに比べる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめたこと</th></tr></thead><tbody>
+<tr><th scope="row">提案された計画</th><td>今の成績と志望校から、具体的な計画が出てきたか</td></tr>
+<tr><th scope="row">担当</th><td>入塾後に誰が教えるか、変わることがあるか</td></tr>
+<tr><th scope="row">年間の総額</th><td>入塾金、季節講習、教材費を含めた合計</td></tr>
+<tr><th scope="row">本人の感想</th><td>説明が分かりやすく、質問しやすかったか</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/juku-hajimete-kokosei/": """
+<section><h2>学校と塾の役割分担の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>高校生の学校と塾の役割分担の一例</caption><thead><tr><th scope="col">場面</th><th scope="col">学校</th><th scope="col">塾</th></tr></thead><tbody>
+<tr><th scope="row">授業</th><td>全科目の授業と定期テスト</td><td>英語・数学など配点の大きい科目の弱点</td></tr>
+<tr><th scope="row">課題</th><td>学校の課題を期限までに出す</td><td>課題の量に合わせて宿題を調整する</td></tr>
+<tr><th scope="row">計画</th><td>学校の行事と定期テストの日程</td><td>受験までの長い計画と、週ごとの計画</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/tenjuku-timing-erabikata/": """
+<section><h2>転塾の前に今の塾で試すこと</h2>
+<ul>
+<li>宿題の量や授業の進み方について、今の塾の先生に相談する。</li>
+<li>担当の講師を変えてもらえるかを聞く。</li>
+<li>受講している講座を減らして、復習の時間を作れるかを試す。</li>
+</ul>
+<p>相談しても変わらない場合や、試しても成績や習慣が変わらない場合に、転塾を考えます。</p>
+</section>
+""",
+"/juku/juku-kaiyaku-timing-spring/": """
+<section><h2>春の退会のスケジュールの例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>春に塾を切り替えるときのスケジュールの一例</caption><thead><tr><th scope="col">時期</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">1月</th><td>今の塾の契約書で、退会の締切と春期講習の申し込みの締切を確かめる</td></tr>
+<tr><th scope="row">2月</th><td>次の塾の無料相談・体験を受けて決める</td></tr>
+<tr><th scope="row">締切まで</th><td>今の塾に退会を伝え、最後の授業の日を確かめる</td></tr>
+<tr><th scope="row">3月</th><td>次の塾の授業を始め、間があかないようにする</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/shinko2-juku-itsukara/": """
+<section><h2>週1回の学習管理で確かめること</h2>
+<ol>
+<li><strong>先週の計画</strong>：英語・数学の予定した範囲が終わったか。</li>
+<li><strong>定期テストの準備</strong>：テストの範囲が出ていれば、ワークが予定どおり進んでいるか。</li>
+<li><strong>模試の復習</strong>：模試のあとなら、間違えた問題を解き直したか。</li>
+<li><strong>次の週</strong>：部活や学校の予定に合わせて、次の週の量を決める。</li>
+</ol>
+</section>
+""",
+"/juku/koko-juken-osusume/": """
+<section><h2>塾を選ぶ前に家庭で確かめること</h2>
+<ul>
+<li><strong>住んでいる都道府県の入試の仕組み</strong>：学力検査と調査書の比率を、教育委員会の資料で確かめます。2027年度の日程は<a href="/koukou-juken/#kouritsu-nittei-2027">公立高校入試の日程一覧</a>にまとめています。</li>
+<li><strong>部活の予定</strong>：引退の時期と、平日に勉強できる時間を確かめます。</li>
+<li><strong>今の成績</strong>：定期テストと模試の成績を、科目ごとに並べます。</li>
+</ul>
+</section>
+""",
+"/juku/gakushu-kanri-gata-juku/": """
+<section><h2>学習管理型の塾に入る前に決めること</h2>
+<ol>
+<li><strong>自分で解ける範囲を確かめる</strong>：参考書を自分で進められるか、分からないときに止まってしまうかを確かめます。</li>
+<li><strong>質問の方法を確かめる</strong>：分からない問題を誰に、どうやって質問できるかを塾に聞きます。</li>
+<li><strong>確かめ方を確かめる</strong>：進んだ範囲を、問題を解いて確かめる時間があるかを聞きます。</li>
+</ol>
+</section>
+""",
+"/juku/shinko2-bukatsu-benkyo-2027/": """
+<section><h2>部活の忙しさに合わせた3つの型</h2>
+<div class="table-scroll"><table class="guide-table"><caption>部活の忙しさに合わせた1日の勉強の一例</caption><thead><tr><th scope="col">日の種類</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">とても忙しい日</th><td>英単語10分と、数学の解き直し1問</td></tr>
+<tr><th scope="row">ふつうの日</th><td>英語30分と数学30分</td></tr>
+<tr><th scope="row">休みの日</th><td>1週間分の復習と、学校の課題</td></tr>
+</tbody></table></div>
+<p>どの日も、英語と数学をゼロにしないことを優先します。</p>
+</section>
+""",
+"/juku/tegaru-juku-online/": """
+<section><h2>始めるまでの流れ</h2>
+<ol>
+<li><strong>公式LINEで相談を申し込む</strong>：学年、相談したいこと、希望の日時を送ります。</li>
+<li><strong>45分の無料相談</strong>：今の課題と学習計画を整理します。小学生・中学生・高校生は保護者の方の同席をお願いしています。</li>
+<li><strong>体験授業（1時間3,000円）</strong>：希望する場合は、実際の授業と同じ形で受けられます。</li>
+<li><strong>受講を始める</strong>：プランと曜日・時間を決めて始めます。入塾金はかかりません。</li>
+</ol>
+</section>
+""",
+"/juku/kojin-juku-vs-ote/": """
+<section><h2>個人塾に質問しておくこと</h2>
+<ul>
+<li>代表が自分で教えるのか、ほかの講師が教えるのか。</li>
+<li>模試は塾で受けられるか、外部の模試を受ける必要があるか。</li>
+<li>代表が病気などで休んだときの授業の扱い。</li>
+<li>年間の総額と、解約の決まり。</li>
+</ul>
+</section>
+""",
+"/juku/online-juku-keiyaku-check/": """
+<section><h2>契約書で線を引いて読むところ</h2>
+<ol>
+<li>月額のほかにかかる費用（入会金、教材費、システム利用料、季節講習）。</li>
+<li>解約の申し出の期限と方法。</li>
+<li>途中で解約した場合の、払った費用の扱い。</li>
+<li>授業を休んだ場合の振替の決まり。</li>
+<li>使う機器を用意する必要があるか、費用がかかるか。</li>
+</ol>
+</section>
+""",
+}
+for _k, _v in _ADD44.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
