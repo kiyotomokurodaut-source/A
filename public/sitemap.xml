@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/tools/mokuhyo-gyakusan-schedule/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/tools/kyotsu-jikan-planner/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/tools/kaku-shiken-score-gap/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/tools/juku-kirikae-shindan/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/tools/juku-erabi-scorecard/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/tools/heigan-nittei-checker/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/yobiko-juku-kirikae-taiming-2027/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -1153,10 +1177,6 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/tools/kaku-shiken-score-gap/</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/shiritsu-2kamoku-juken/</loc>
     <lastmod>2026-12-30</lastmod>
     <image:image>
@@ -1321,15 +1341,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/tools/mokuhyo-gyakusan-schedule/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/tools/juken-hiyou-sougaku-keisan/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/tools/heigan-nittei-checker/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -3513,19 +3525,7 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/tools/kyotsu-jikan-planner/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/tools/juku-kirikae-shindan/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/tools/juku-hiyou-hikaku/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/tools/juku-erabi-scorecard/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
