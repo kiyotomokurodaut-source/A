@@ -10525,3 +10525,10 @@ _ADD89 = {
 for _k, _v in _ADD89.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD90 = {
+"/chugaku-juken/": _TOKYO_KOURITSU_IKKAN + _SHUTOKEN_KENRITSU_IKKAN,
+}
+for _k, _v in _ADD90.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
