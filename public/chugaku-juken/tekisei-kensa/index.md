@@ -164,10 +164,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | --- | --- | --- |
 | [神奈川県立中等教育学校](https://www.pref.kanagawa.jp/docs/dc4/chuutou/youkou.html) | 2月3日（水） | 2月10日（水） |
 | [横浜市立横浜サイエンスフロンティア高等学校附属中学校](https://www.city.yokohama.lg.jp/kosodate-kyoiku/kyoiku/sesaku/hischool/tekiseikensa.files/0045_20261102.pdf) | 2月3日（水） | 2月10日（水）午前10時 |
+| [横浜市立南高等学校附属中学校](https://www.city.yokohama.lg.jp/kosodate-kyoiku/kyoiku/sesaku/hischool/tekiseikensa.files/0049_20261105.pdf) | 2月3日（水） | 2月10日（水）午前10時 |
 | [千葉県立中学校](https://www.pref.chiba.lg.jp/kyouiku/shidou/nyuushi/kenchu/r9/2026kenchunittei.html) | 一次検査 2026年12月5日（土）、二次検査 1月24日（日） | 一次 12月16日（水）、二次 2月1日（月） |
 | [埼玉県立伊奈学園中学校](https://www.pref.saitama.lg.jp/f2208/news/page/news2026061601.html) | 第1次選考（作文）1月16日（土）、第2次選考（面接）1月23日（土） | 第1次 1月21日（木）、第2次 1月28日（木） |
 
-神奈川県立中等教育学校と横浜サイエンスフロンティア高校附属中学校の検査日は、都立中高一貫校の適性検査と同じ2月3日です。同じ日に受けられるのは1校なので、どこを受けるかを出願の前に決めます。
+神奈川県立中等教育学校と横浜市立の2校（横浜サイエンスフロンティア高校附属中・南高校附属中）の検査日は、都立中高一貫校の適性検査と同じ2月3日です。同じ日に受けられるのは1校なので、どこを受けるかを出願の前に決めます。
 
 ## 2027年度 愛知県立附属中学校の日程
 
