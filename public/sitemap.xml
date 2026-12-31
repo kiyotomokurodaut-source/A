@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/tools/nijishiken-gyakuten/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/tools/mokuhyo-gyakusan-schedule/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/tools/kyotsu-keisha-calc/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -22,6 +30,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/tools/heigan-nittei-checker/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/tools/gakushukeikaku-simulator/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -781,6 +793,10 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/manabinaoshi/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/kyotsu/tsuishi-jouken-tetsuzuki/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -809,6 +825,10 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/kyotsu/mochimono-checklist/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/kyotsu/kyotsu-riyo-neraime-shiritsu/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -833,11 +853,19 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/kyotsu/2027-nenmatsu-nenshi-plan/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/2027-chokuzen-3days-check/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -858,6 +886,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/koukou-juken/nankan-shiritsu-koukou/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/koukou-juken/naishin-agekata/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -1161,6 +1193,14 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/hikaku/online-kobetsu-vs-eizo-jugyo/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/for-parents/juken-support-checklist/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/daigaku-juken/nenkan-schedule-2027/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -1174,6 +1214,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/chugaku-juken/kakomon-hajimekata/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/chugaku-juken/2028-shin-sho6-start/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -1342,10 +1386,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/tools/juken-hiyou-sougaku-keisan/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/tools/gakushukeikaku-simulator/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -3089,10 +3129,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/manabinaoshi/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/kyotsu/suugaku/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -3138,10 +3174,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/kyotsu/nihonshi/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/mochimono-checklist/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -3206,14 +3238,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/kyotsu/banzai-research-hikaku/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/2027-chokuzen-3days-check/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -3389,10 +3413,6 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/koukou-juken/naishin-agekata/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/koukou-juken/moshi-handan-hyouka/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -3465,10 +3485,6 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/hikaku/online-kobetsu-vs-eizo-jugyo/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/faq/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -3493,10 +3509,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/chugaku-juken/2028-shin-sho6-start/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/chugaku-juken/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -3515,14 +3527,6 @@
   <url>
     <loc>https://kurodaschool.jp/kyotsu-taisaku/kokugo-gendaibun/</loc>
     <lastmod>2026-12-28</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/tools/nijishiken-gyakuten/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/tools/kyotsu-keisha-calc/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/tools/juku-hiyou-hikaku/</loc>
@@ -5994,10 +5998,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/hikaku/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/for-parents/juken-support-checklist/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>

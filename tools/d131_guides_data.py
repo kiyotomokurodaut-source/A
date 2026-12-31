@@ -6948,3 +6948,100 @@ _ADD47 = {
 for _k, _v in _ADD47.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD48 = {
+"/tools/kyotsu-keisha-calc/": """
+<section><h2>換算の計算の例</h2>
+<p>たとえば、英語の素点が200点満点中160点で、志望学部の英語の配点が100点の場合、換算点は160÷200×100で80点です。同じように各科目を換算して足したものが、その学部の共通テストの換算点になります。</p>
+<div class="table-scroll"><table class="guide-table"><caption>傾斜配点の換算の例</caption><thead><tr><th scope="col">科目</th><th scope="col">素点</th><th scope="col">学部の配点</th><th scope="col">換算点</th></tr></thead><tbody>
+<tr><th scope="row">英語</th><td>160／200</td><td>100</td><td>80</td></tr>
+<tr><th scope="row">数学</th><td>150／200</td><td>50</td><td>37.5</td></tr>
+</tbody></table></div>
+<p>配点は大学・学部・年度ごとに違うため、志望学部の最新の募集要項の数字を入力してください。</p>
+</section>
+""",
+"/for-parents/juken-support-checklist/": """
+<section><h2>2027年1〜3月の家庭の予定表の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>受験期の家庭の予定表の一例（大学受験・国公立）</caption><thead><tr><th scope="col">日付</th><th scope="col">できごと</th><th scope="col">家庭で確かめること</th></tr></thead><tbody>
+<tr><th scope="row">1月16日・17日</th><td>共通テストの本試験</td><td>受験票の印刷、身分証明書、試験場までの道順</td></tr>
+<tr><th scope="row">1月25日〜2月3日</th><td>国公立大学の出願期間</td><td>出願先の決定、検定料の支払い</td></tr>
+<tr><th scope="row">2月25日から</th><td>国公立大学の前期日程の試験</td><td>宿泊と移動の予約</td></tr>
+<tr><th scope="row">3月15日まで</th><td>前期日程の入学手続きの締切</td><td>入学金などの支払いの準備</td></tr>
+</tbody></table></div>
+<p>日程は、大学入試センターと国立大学協会の発表で2026年12月31日に確かめたものです。私立大学の日程は、各大学の案内で確かめて書き足してください。</p>
+</section>
+""",
+"/hikaku/online-kobetsu-vs-eizo-jugyo/": """
+<section><h2>自分に合う形を確かめる方法</h2>
+<ol>
+<li><strong>1週間、映像授業の視聴と演習の時間を記録する</strong>：見た時間と、問題を解いた時間を分けて書きます。</li>
+<li><strong>理解を確かめる</strong>：見た講座の問題を、解説を見ずに解けるかを確かめます。</li>
+<li><strong>判断する</strong>：演習の時間が確保でき、問題も解けているなら映像授業が合っています。見るだけで演習が進まない、解けない問題で止まるといった場合は、1対1で計画と理解を確かめる形が合っています。</li>
+</ol>
+</section>
+""",
+"/tools/gakushukeikaku-simulator/": """
+<section><h2>計算の例</h2>
+<p>たとえば、平日に1日2時間、休日に1日5時間勉強する場合、1週間の勉強時間は2×5＋5×2で20時間です。このうち15%の3時間を復習の時間として先に確保し、残りの17時間を科目に割り振ります。計算した配分は目安なので、志望校の配点や苦手な科目に合わせて調整してください。</p>
+</section>
+""",
+"/tools/nijishiken-gyakuten/": """
+<section><h2>計算の例</h2>
+<p>たとえば、共通テストの配点が200点、二次試験の配点が400点、合計600点の学部で、合格の目安を420点とします。共通テストの換算点が150点なら、二次試験で必要な点は420−150で270点、二次の満点400点に対して67.5%です。</p>
+<p>2027年度の国公立大学の前期日程の試験は2月25日（木）からです（国立大学協会の入試日程で2026年12月31日に確認）。合格の目安の点は、大学が公表する合格最低点や予備校の資料をもとに、自分で入力してください。</p>
+</section>
+""",
+"/manabinaoshi/": """
+<section><h2>目的ごとの最初の一歩</h2>
+<div class="table-scroll"><table class="guide-table"><caption>学び直しの目的ごとの最初の一歩の一例</caption><thead><tr><th scope="col">目的</th><th scope="col">最初の一歩</th></tr></thead><tbody>
+<tr><th scope="row">大学の再受験</th><td>志望校の入試方式と科目を、募集要項で確かめる</td></tr>
+<tr><th scope="row">高卒認定</th><td>必要な科目と免除できる科目を、文部科学省の案内で確かめる</td></tr>
+<tr><th scope="row">英語の学び直し</th><td>中学の文法の問題を解き、どこから戻るかを決める</td></tr>
+<tr><th scope="row">学習の再開</th><td>毎日同じ時刻に15〜30分、机に向かう</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/kyotsu/2027-tojitsu-jikanwari-shuchu/": """
+<section><h2>2日間の過ごし方の決め方</h2>
+<p>2027年の共通テストの本試験は1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。科目ごとの試験時間と時間割は、受験票と一緒に案内される資料で確かめ、次のことを前もって決めておきます。</p>
+<ul>
+<li>1日目の夜にやること（翌日の科目の見直しを少しと、早めの就寝）。</li>
+<li>昼食をとる時刻と、食べるもの。</li>
+<li>休み時間に見るもの（ミスのノートなど、短い時間で見られるもの）。</li>
+</ul>
+</section>
+""",
+"/kyotsu/2027-chokuzen-3days-check/": """
+<section><h2>1月13日（水）から15日（金）の3日間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>共通テスト直前3日間の一例</caption><thead><tr><th scope="col">日</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">1月13日（水）</th><td>ミスのノートと、間違えた問題の見直し</td></tr>
+<tr><th scope="row">1月14日（木）</th><td>暗記科目の確かめと、受験票の印刷・持ち物の準備</td></tr>
+<tr><th scope="row">1月15日（金）</th><td>試験場までの道順を確かめ、本番と同じ時刻に起きて寝る</td></tr>
+</tbody></table></div>
+<p>本試験は1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。</p>
+</section>
+""",
+"/kyotsu/mochimono-checklist/": """
+<section><h2>大学入試センターの「受験上の注意」で確かめた決まり</h2>
+<p>大学入試センターの令和9年度「受験上の注意」（2026年12月31日に確認）では、受験票は出願サイトから各自で印刷したものが必要で、スマートフォンなどの画面表示では入場できません。身分証明書は、氏名と生年月日が書かれ、顔写真が付いていて、試験日に有効なものです。鉛筆は黒鉛筆（H、F、HB）で、鉛筆削りは電動式・大型のもの・ナイフ類は使えません。時計は、計算などの機能があるもの、秒針の音がするもの、大型のものは使えません。詳しくは""" + _DNC + """で確かめてください。</p>
+</section>
+""",
+"/chugaku-juken/2028-shin-sho6-start/": """
+<section><h2>集団塾の宿題を仕分ける手順</h2>
+<ol>
+<li><strong>宿題を一覧にする</strong>：1週間に出る宿題を、科目と問題番号で書き出します。</li>
+<li><strong>3つに分ける</strong>：必ず解く問題（基本・標準）、時間があれば解く問題、今は飛ばす問題に分けます。</li>
+<li><strong>解き直しの時間を先に取る</strong>：前の週に間違えた問題の解き直しの時間を、新しい宿題より先に確保します。</li>
+<li><strong>塾の先生に伝える</strong>：飛ばした問題があれば、塾の先生に相談しておきます。</li>
+</ol>
+</section>
+""",
+"/koukou-juken/naishin-agekata/": """
+<section><h2>評定の付け方を確かめる方法</h2>
+<p>評定は、定期テストの点数のほか、提出物や授業での取り組みなどを合わせて付けられます。何がどのくらい評価されるかは学校や教科によって違うため、学校の説明や、教科の先生の話で確かめます。調査書に入る学年や教科、計算の方法は都道府県によって違うため、住んでいる都道府県の入学者選抜の資料で確かめてください。2027年度の各都道府県の日程は<a href="/koukou-juken/#kouritsu-nittei-2027">公立高校入試の日程一覧</a>にまとめています。</p>
+</section>
+""",
+}
+for _k, _v in _ADD48.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v

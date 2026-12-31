@@ -33,6 +33,7 @@ FAQ3 = re.compile(r'<section[^>]*>\s*<h2[^>]*>\d+\. よくある質問（FAQ）<
 FAQ4 = re.compile(r'<h2[^>]*>\d+\. よくある質問（FAQ）</h2>')
 NIJI = re.compile(r'<(?:section|div)[^>]*>\s*<h2[^>]*>2027年度 前期2次試験')
 FAQ5 = re.compile(r'<h2[^>]*>よくある質問（FAQ）</h2>')
+FAQ6 = re.compile(r'<h2[^>]*>(?:よくある質問|関連ページ・無料ツール)</h2>')
 PRICE = re.compile(r'<section[^>]*>\s*<h2[^>]*>黒田塾の料金プラン比較')
 
 
@@ -62,11 +63,15 @@ def apply(slug: str, body: str, raw: str) -> str:
         if cur and cur.group(0) == block:
             return raw
         return bump(raw[:cur.start()] + block + raw[cur.end():])
-    m = FAQ.search(raw) or FLOW.search(raw) or FAQ2.search(raw) or NEXT.search(raw) or FAQ3.search(raw) or PRICE.search(raw) or FAQ4.search(raw) or NIJI.search(raw) or FAQ5.search(raw)
+    m = FAQ.search(raw) or FLOW.search(raw) or FAQ2.search(raw) or NEXT.search(raw) or FAQ3.search(raw) or PRICE.search(raw) or FAQ4.search(raw) or NIJI.search(raw) or FAQ5.search(raw) or FAQ6.search(raw)
     if not m:
         print(f"  （FAQの位置なし）{slug}")
         return raw
-    return bump(raw[:m.start()] + block + raw[m.start():])
+    pos = m.start()
+    k = raw.rfind("<section", 0, pos)
+    if k >= 0 and re.fullmatch(r'<section[^>]*>\s*', raw[k:pos]):
+        pos = k  # 見出しだけの節の中に入れず、その節の手前に置く
+    return bump(raw[:pos] + block + raw[pos:])
 
 
 def main() -> int:
