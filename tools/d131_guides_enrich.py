@@ -51,7 +51,7 @@ def bump(raw: str) -> str:
                  rf'\g<1><time datetime="{TODAY}">{TODAY_JA}</time>', raw)
     raw = re.sub(r'<meta content="\d{4}-\d{2}-\d{2}" property="article:modified_time"/>',
                  f'<meta content="{TODAY}" property="article:modified_time"/>', raw)
-    raw = re.sub(r'最終更新：\d{4}-\d{2}-\d{2}', f'最終更新：{TODAY}', raw)
+    raw = re.sub(r'(最終更新日?)：\d{4}-\d{2}-\d{2}', rf'\g<1>：{TODAY}', raw)
     return raw
 
 
