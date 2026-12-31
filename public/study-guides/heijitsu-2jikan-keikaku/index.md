@@ -124,3 +124,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ### Q. 自分専用の週間計画を一緒に作ってもらえますか？
 
 はい。面談のみ（月額20,000円・税込）でも週1回30分の1対1面談で計画を伴走します。
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [全統模試の復習](https://kurodaschool.jp/study-guides/zentou-moshi-review/)（計画）
+- [予習シリーズの対策と受けた後の進め方](https://kurodaschool.jp/study-guides/yoshu-series/)（計画）
+- [横国二次試験の残り1か月戦略](https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/)（計画）
+- [高1の冬休みの勉強法](https://kurodaschool.jp/study-guides/winter-kou1/)（計画）

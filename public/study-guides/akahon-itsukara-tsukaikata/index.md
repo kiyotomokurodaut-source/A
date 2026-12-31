@@ -120,3 +120,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 無料の診断と教材
 
 [無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。
+
+## あわせて読みたい学習ガイド
+
+この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
+
+- [横国二次試験の残り1か月戦略](https://kurodaschool.jp/study-guides/yokokoku-niji-1kagetsu/)（過去問）
+- [筑波大二次試験の残り1か月戦略](https://kurodaschool.jp/study-guides/tsukuba-niji-1kagetsu/)（過去問）
+- [東北大二次試験の残り1か月戦略](https://kurodaschool.jp/study-guides/tohoku-niji-1kagetsu/)（過去問）
+- [東大二次試験の残り1か月戦略](https://kurodaschool.jp/study-guides/todai-niji-1kagetsu/)（過去問）

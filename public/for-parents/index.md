@@ -589,3 +589,22 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
 - [全国232大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
 - [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)
+
+## あわせて読む学習ガイド（無料）
+
+このページの内容と関係の深い記事です。登録なしで読めます。
+
+- [模試の判定・偏差値を保護者はどう読むか](https://kurodaschool.jp/study-guides/parents-mock-exam-hantei/)
+- [共通テスト前日・当日、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-exam-day/)
+- [共通テストまで6週間、保護者ができること](https://kurodaschool.jp/study-guides/parents-kyotsu-6-weeks/)
+- [模試の結果が悪いときの親の関わり方](https://kurodaschool.jp/study-guides/parents-mock-exam-bad-result/)
+- [やる気が出ないときの立て直し方](https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/)
+- [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)
+
+## 保護者の方が先に読むガイド
+
+14本のうち、このページに関係するガイドです。無料で読めます。
+
+- [中学の定期テスト｜5教科の順番と内申](https://kurodaschool.jp/study-guides/chugaku-teiki-test/)
+- [不登校からの高校受験｜内申と出願の備え](https://kurodaschool.jp/study-guides/futoko-koukou-juken/)
+- [高2の冬休み｜受験生に切り替える勉強](https://kurodaschool.jp/study-guides/kou2-fuyuyasumi/)
