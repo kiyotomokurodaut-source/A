@@ -11190,7 +11190,7 @@ AI検索（ChatGPT・Gemini・Perplexity・Google AI概要）がそのまま引�
 ### 英語長文が読めない3つの原因と2週間立て直し手順
 - URL: https://kurodaschool.jp/study-guides/eigo-chobun-yomenai-3genin/
 - 要約: 「単語を覚えたのに英語長文が頭に入らない」高校生・受験生向けに、原因を①語彙②英文構造（SVOC）③設問根拠の3つへ切り分け、2週間で読解の土台を立て直す具体手順を解説します。
-- 見出し: 要点まとめ / 黒田塾の料金プラン比較（税込・月4セット分） / よくある質問（FAQ） / 45分無料相談・無料ツール / 無料の診断と教材
+- 見出し: 要点まとめ / 原因を10分で見分ける手順 / 2週間の練習の組み方の例 / 黒田塾の料金プラン比較（税込・月4セット分） / よくある質問（FAQ） / 45分無料相談・無料ツール
 
 ### 英語長文は止まる場所を切り分けて対策する
 - URL: https://kurodaschool.jp/study-guides/eigo-chobun-yomenai/
@@ -11900,7 +11900,7 @@ AI検索（ChatGPT・Gemini・Perplexity・Google AI概要）がそのまま引�
 ### 過去問1年分を無駄にしない復習ノートの作り方
 - URL: https://kurodaschool.jp/study-guides/kakomon-1nenbun-fukushu-notebook/
 - 要約: 「過去問を解いて丸付けしただけで点数が伸びない」受験生向けに、解いた1年分の失点を①知識不足②時間切れ③ケアレスの3つへ分類し、本番で得点に変わる復習ノートの作り方を解説します。
-- 見出し: 要点まとめ / 黒田塾の料金プラン比較（税込・月4セット分） / よくある質問（FAQ） / 45分無料相談・無料ツール / 無料の診断と教材
+- 見出し: 要点まとめ / 復習ノートの1ページの書き方の例 / 復習ノートを見返す時期 / 黒田塾の料金プラン比較（税込・月4セット分） / よくある質問（FAQ） / 45分無料相談・無料ツール
 
 ### 過去問1年分にかかる時間の見積もり方
 - URL: https://kurodaschool.jp/study-guides/kakomon-1nenbun-jikan/
@@ -12265,7 +12265,7 @@ AI検索（ChatGPT・Gemini・Perplexity・Google AI概要）がそのまま引�
 ### 現代文の二択で毎回外す人のための選択肢消去3ステップ
 - URL: https://kurodaschool.jp/study-guides/kokugo-gendaibun-sentakushi-2taku/
 - 要約: 「現代文の選択肢がいつも最後の2つで絞れて、毎回外してしまう」受験生向けに、感覚読みを卒業して本文根拠から論理的に正解を残す消去法3ステップを分かりやすく解説します。
-- 見出し: 要点まとめ / 黒田塾の料金プラン比較（税込・月4セット分） / よくある質問（FAQ） / 45分無料相談・無料ツール / 無料の診断と教材
+- 見出し: 要点まとめ / 選択肢を分けて確かめる練習の例 / 二択で迷ったときの記録のしかた / 黒田塾の料金プラン比較（税込・月4セット分） / よくある質問（FAQ） / 45分無料相談・無料ツール
 
 ### 現代文の点数が上がらない原因と対策
 - URL: https://kurodaschool.jp/study-guides/kokugo-gendaibun-tensu/
@@ -14020,7 +14020,7 @@ AI検索（ChatGPT・Gemini・Perplexity・Google AI概要）がそのまま引�
 ### 小論文600〜800字の基本構成テンプレート
 - URL: https://kurodaschool.jp/study-guides/shoronbun-kiso-800ji-kousei/
 - 要約: 推薦・総合型選抜・国公立二次で頻出の600〜800字小論文を、減点されずに論理的に書き切る4段落テンプレートと、字数配分・よくあるNG表現・添削チェック項目を整理します。
-- 見出し: 要点まとめ / 黒田塾の料金プラン比較（税込・月4セット分） / よくある質問（FAQ） / 45分無料相談・無料ツール / 無料の診断と教材
+- 見出し: 要点まとめ / 書き始める前の10分の使い方 / 字数が足りないとき、多すぎるとき / 黒田塾の料金プラン比較（税込・月4セット分） / よくある質問（FAQ） / 45分無料相談・無料ツール
 
 ### 小論文対策
 - URL: https://kurodaschool.jp/study-guides/shoronbun-sogogata/
@@ -14215,7 +14215,7 @@ AI検索（ChatGPT・Gemini・Perplexity・Google AI概要）がそのまま引�
 ### 数学の計算ミスを本番で減らす5つのチェックルール
 - URL: https://kurodaschool.jp/study-guides/sugaku-keisan-miss-herasu-5rule/
 - 要約: 「解き方は分かっていたのに計算ミスで落とした」を防ぐための実践チェック5ルールを解説。途中式の書き方、符号・定義域の確認、検算の優先順位、自分のミスパターンノートの作り方を整理します。
-- 見出し: 要点まとめ / 黒田塾の料金プラン比較（税込・月4セット分） / よくある質問（FAQ） / 45分無料相談・無料ツール / 無料の診断と教材
+- 見出し: 要点まとめ / ミス分類表の付け方の例 / 検算に使う時間の目安 / 黒田塾の料金プラン比較（税込・月4セット分） / よくある質問（FAQ） / 45分無料相談・無料ツール
 
 ### 数学の計算ミスを減らす書き方
 - URL: https://kurodaschool.jp/study-guides/sugaku-keisan-miss-herasu/
