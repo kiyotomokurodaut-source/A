@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""d165（2027-01-01）: 東京・神奈川・千葉・埼玉・愛知の地域ページに、その都県の公立中高一貫校の
+2027年度の検査日と発表日を一文で添える（各教育委員会の発表で2027年1月1日に確認。日付は
+d131 の適性検査ページの表と同じ）。d162 の段落の直後に置く。冪等・--check対応。"""
+from __future__ import annotations
+import argparse, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from d131_guides_enrich import bump
+
+PUB = Path(__file__).resolve().parent.parent / "public"
+A, B = "<!-- d165:ikkan -->", "<!-- /d165:ikkan -->"
+AFTER = "<!-- /d162:univ -->"
+LINK = '<a href="/chugaku-juken/tekisei-kensa/">公立中高一貫校の適性検査のページ</a>'
+TEXT = {
+    "tokyo": "都立中高一貫校（都立中学校・中等教育学校）の一般枠募集は、適性検査が2月3日（水）、合格発表が2月9日（火）です",
+    "kanagawa": "神奈川県立中等教育学校は、検査が2月3日（水）、合格者の発表が2月10日（水）です",
+    "chiba": "千葉県立中学校は、二次検査が1月24日（日）、二次検査結果の発表が2月1日（月）です（一次検査は2026年12月5日に実施済み）",
+    "saitama": "埼玉県立伊奈学園中学校は、第1次選考（作文）が1月16日（土）、第2次選考（面接）が1月23日（土）、第2次選考の結果発表が1月28日（木）です",
+    "aichi": "愛知県立附属中学校は、1次選抜（適性検査）が1月9日（土）、2次選抜（面接）が1月16日（土）、合格発表が1月22日（金）です",
+}
+PAGES = {
+    "tokyo": ["tokyo-tama", "bunkyo", "setagaya", "shibuya", "nerima", "hachioji", "machida", "tokyo-taimen"],
+    "kanagawa": ["yokohama-kawasaki", "fujisawa", "sagamihara"],
+    "chiba": ["chiba", "funabashi", "ichikawa", "kashiwa", "matsudo"],
+    "saitama": ["saitama-omiya", "kawagoe", "kawaguchi"],
+    "aichi": ["nagoya", "okazaki", "toyohashi", "toyota"],
+}
+
+
+def para(pref: str) -> str:
+    return (f"{A}<p>2027年度（令和9年度）入学の公立中高一貫校のうち、{TEXT[pref]}（教育委員会の発表で2027年1月1日に確認）。"
+            f"ほかの都県の日程は{LINK}にまとめています。</p>{B}")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
+    n = 0; miss = []
+    for pref, slugs in PAGES.items():
+        for s in slugs:
+            p = PUB / "area" / s / "index.html"
+            if not p.exists():
+                miss.append(s); continue
+            raw = p.read_text(encoding="utf-8")
+            blk = para(pref)
+            if A in raw:
+                i = raw.find(A); j = raw.find(B, i) + len(B)
+                if raw[i:j] == blk:
+                    continue
+                new = raw[:i] + blk + raw[j:]
+            else:
+                k = raw.find(AFTER)
+                if k < 0:
+                    miss.append(s); continue
+                k += len(AFTER)
+                new = raw[:k] + blk + raw[k:]
+            n += 1
+            if not a.check:
+                p.write_text(bump(new), encoding="utf-8")
+    print(f"d165 area_ikkan_sched: {'未適用' if a.check else '更新'} {n}ページ" + (f" 位置なし{miss}" if miss else ""))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
