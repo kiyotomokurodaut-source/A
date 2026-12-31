@@ -5955,3 +5955,121 @@ _ADD37 = {
 for _k, _v in _ADD37.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD38 = {
+"/kyotsu/shiboukou-henkou-handan/": _after_kyotsu_table() + """
+<section><h2>4つの軸を表にして比べる</h2>
+<div class="table-scroll"><table class="guide-table"><caption>志望校を変えるかを比べる表の一例</caption><thead><tr><th scope="col">軸</th><th scope="col">書き込むこと</th></tr></thead><tbody>
+<tr><th scope="row">足切り</th><td>前年度の第1段階選抜の実施状況と、自分の得点との差</td></tr>
+<tr><th scope="row">二次の配点</th><td>二次試験の配点の割合と、二次で取り返せる点数の目安</td></tr>
+<tr><th scope="row">浪人</th><td>不合格だった場合に浪人できるかどうか、家族の考え</td></tr>
+<tr><th scope="row">学びたいこと</th><td>候補の大学それぞれで学びたいことがあるか</td></tr>
+</tbody></table></div>
+<p>候補の大学ごとに表を埋め、家族と並べて見ると、話し合いがしやすくなります。</p>
+</section>
+""",
+"/kyotsu/kokugo-daimon-junban/": """
+<section><h2>順番を決めるための演習の記録</h2>
+<p>解く順番は、模試や過去問を2〜3回、違う順番で解いて決めます。毎回、大問ごとにかかった時間と得点を記録し、合計点が安定した順番を本番の順番にします。決めた順番は、問題冊子の表紙に書く練習もしておくと、本番で迷いません。</p>
+<div class="table-scroll"><table class="guide-table"><caption>国語の大問ごとの記録表の一例</caption><thead><tr><th scope="col">大問</th><th scope="col">かかった時間</th><th scope="col">得点</th></tr></thead><tbody>
+<tr><th scope="row">古文・漢文</th><td>分</td><td>点</td></tr>
+<tr><th scope="row">実用的な文章</th><td>分</td><td>点</td></tr>
+<tr><th scope="row">評論・小説</th><td>分</td><td>点</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/kyotsu/jiko-saiten-miss-boushi/": """
+<section><h2>2027年の共通テストの日程と自己採点の時期</h2>
+<p>大学入試センターの発表（2026年12月31日に確認）では、2027年の共通テストの本試験は1月16日（土）・17日（日）、追試験・再試験は1月23日（土）・24日（日）です。2日目の試験が終わった夜か翌朝に、正解が発表されてから自己採点をします。自己採点は、2日分をまとめて行うより、1日目の科目は1日目の夜に問題冊子の写しを確かめておくと、2日目の朝に気持ちを切り替えやすくなります。</p>
+</section>
+<section><h2>自己採点のときの確かめ方</h2>
+<ol>
+<li><strong>受けた科目を確かめる</strong>：選択した科目と、解答した科目が合っているかを確かめます。</li>
+<li><strong>一人で採点し、もう一度採点する</strong>：一度採点したら、時間をおいてもう一度採点し、合計が同じかを確かめます。</li>
+<li><strong>判定サービスに入力する</strong>：入力したあとに、入力した点数と自分の採点が合っているかを確かめます。</li>
+</ol>
+</section>
+""",
+"/kyotsu/kyotsu-riyo-neraime-shiritsu/": """
+<section><h2>出願先を一覧にするときの項目</h2>
+<div class="table-scroll"><table class="guide-table"><caption>共通テスト利用の出願先の一覧の項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">書き込むこと</th></tr></thead><tbody>
+<tr><th scope="row">大学・学部・方式</th><td>前期・後期、科目数の型</td></tr>
+<tr><th scope="row">使う科目と配点</th><td>自分が受けた科目で出願できるか</td></tr>
+<tr><th scope="row">出願の締切</th><td>共通テストの前か後か</td></tr>
+<tr><th scope="row">合格発表と手続き</th><td>ほかの大学の発表や手続きの期限と重ならないか</td></tr>
+</tbody></table></div>
+<p>条件は大学・年度ごとに違うため、受ける年度の入試要項で確かめてください。</p>
+</section>
+""",
+"/kyotsu/shakai-kako-mon-fukushu/": """
+<section><h2>1回分の過去問の復習の流れ</h2>
+<ol>
+<li><strong>本番と同じ時間で解く</strong>：時間を計って1回分を解き、迷った問題に印を付けます。</li>
+<li><strong>採点して3種類に分ける</strong>：間違えた問題と迷った問題を、知識不足、時代や地域の混同、資料の読み落としに分けます。</li>
+<li><strong>教科書に書き戻す</strong>：間違えた選択肢のどこが誤りかを、教科書や用語集の該当ページに書き込みます。</li>
+<li><strong>1週間後に解き直す</strong>：印の付いた問題だけを解き直し、同じ間違いをしないかを確かめます。</li>
+</ol>
+</section>
+""",
+"/kyotsu/suugaku2bc-sentaku-senryaku/": """
+<section><h2>選択問題を決めるための記録の付け方</h2>
+<p>選択問題は、模試や過去問で、分野ごとの得点と時間を記録してから決めます。</p>
+<div class="table-scroll"><table class="guide-table"><caption>数学ⅡBCの選択問題の記録表の一例</caption><thead><tr><th scope="col">分野</th><th scope="col">1回目</th><th scope="col">2回目</th><th scope="col">3回目</th></tr></thead><tbody>
+<tr><th scope="row">数列</th><td>点・分</td><td>点・分</td><td>点・分</td></tr>
+<tr><th scope="row">統計的な推測</th><td>点・分</td><td>点・分</td><td>点・分</td></tr>
+<tr><th scope="row">ベクトル</th><td>点・分</td><td>点・分</td><td>点・分</td></tr>
+<tr><th scope="row">平面上の曲線と複素数平面</th><td>点・分</td><td>点・分</td><td>点・分</td></tr>
+</tbody></table></div>
+<p>得点のばらつきが小さく、時間内に解き終えられる分野を選びます。出題の分野と選択の方法は、大学入試センターの発表で確かめてください。</p>
+</section>
+""",
+"/kyotsu/research-kakunin-check/": _after_kyotsu_table() + """
+<section><h2>結果を見たあとに家族と話すこと</h2>
+<p>リサーチの結果が出たら、判定の文字だけでなく、志望校の配点で計算した自分の得点と、ボーダーとの差を家族に伝えます。そのうえで、出願を変えるかどうか、変える場合はどの大学にするかを、出願の締切（国公立は2月3日まで）より前に決めます。</p>
+</section>
+""",
+"/kyotsu/koki-chuki-kouryaku/": _after_kyotsu_table() + """
+<section><h2>前期の試験のあとの後期の準備</h2>
+<p>前期の試験が終わった翌日から、後期の試験（3月12日以降）に向けた準備に切り替えます。前期の合格発表（3月6日〜10日）を待つ間も手を止めず、後期の過去問や小論文の練習を進めます。中期日程を実施する大学の日程は、各大学の募集要項で確かめてください。</p>
+</section>
+""",
+"/kyotsu/eigo-listening-kotsu/": """
+<section><h2>本番の前の週の過ごし方</h2>
+<p>共通テストの本試験は2027年1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。本番の前の週は、新しい問題集に手を広げず、これまでに解いた問題の音声を毎日15〜20分聞き直します。聞き取れなかった箇所のスクリプトを見て、音のつながりを確かめておきます。本番と同じ時間帯に、通しで1回分を解いておくと、当日の集中の配分をつかめます。</p>
+</section>
+""",
+"/kyotsu/joho1-chokuzen-taisaku/": """
+<section><h2>トレース表の書き方の例</h2>
+<pre><code>kazu = [3, 8, 5]
+saidai = kazu[0]
+i を 1 から 2 まで 1 ずつ増やしながら繰り返す:
+    もし kazu[i] > saidai ならば:
+        saidai = kazu[i]
+表示する(saidai)</code></pre>
+<div class="table-scroll"><table class="guide-table"><caption>上のプログラムのトレース表</caption><thead><tr><th scope="col">場面</th><th scope="col">i</th><th scope="col">kazu[i]</th><th scope="col">saidai（更新後）</th></tr></thead><tbody>
+<tr><th scope="row">始める前</th><td>なし</td><td>なし</td><td>3</td></tr>
+<tr><th scope="row">1回目</th><td>1</td><td>8</td><td>8</td></tr>
+<tr><th scope="row">2回目</th><td>2</td><td>5</td><td>8</td></tr>
+</tbody></table></div>
+<p>表示されるのは8です。配列の添字が0から始まるか1から始まるかは、問題文の説明で必ず確かめます。</p>
+</section>
+""",
+"/kyotsu/suugaku1a-jikan-haibun/": """
+<section><h2>本番の数日前に決めておくこと</h2>
+<ul>
+<li><strong>大問ごとの上限の時間</strong>：問題冊子の表紙に書く時刻を決めておきます。</li>
+<li><strong>飛ばす基準</strong>：何分手が止まったら次に進むかを決めておきます。</li>
+<li><strong>戻る順番</strong>：飛ばした問題に戻るとき、どの大問から戻るかを決めておきます。</li>
+</ul>
+<p>共通テストの本試験は2027年1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。数学の試験時間と時間割は、受験票と一緒に案内される資料で確かめてください。</p>
+</section>
+""",
+"/kyotsu/shiritsu-koki-riyo/": """
+<section><h2>後期の出願までの日程の確かめ方</h2>
+<p>共通テスト利用の後期は、国公立の前期の試験（2027年度は2月25日から）や、私立の一般選抜の合格発表と時期が重なることがあります。出願を考えている大学ごとに、出願の締切、合格発表日、入学手続きの期限を、国公立の前期の合格発表（3月6日〜10日）や入学手続きの締切（3月15日）と同じ表に並べて確かめます（国公立の日程は国立大学協会の入試日程で2026年12月31日に確認）。</p>
+</section>
+""",
+}
+for _k, _v in _ADD38.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
