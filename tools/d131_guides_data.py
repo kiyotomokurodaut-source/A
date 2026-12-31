@@ -5757,3 +5757,97 @@ _ADD35 = {
 for _k, _v in _ADD35.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD36 = {
+"/koukou-juken/kouritsu-shiritsu-heigan/": """
+<section><h2>併願優遇の基準を確かめる手順</h2>
+<ol>
+<li><strong>候補の私立高校を書き出す</strong>：通える範囲で、実際に進学してもよいと思える高校を選びます。</li>
+<li><strong>基準を確かめる</strong>：各高校の募集要項や説明会で、併願優遇の基準（内申の目安、資格の加点など）を確かめます。</li>
+<li><strong>中学校の先生に相談する</strong>：基準を満たしているかどうか、出願の手続きを、中学校の先生に相談します。</li>
+<li><strong>日程を並べる</strong>：私立の試験日と、公立の学力検査の日を一つの表に並べます。</li>
+</ol>
+<p>基準や制度の名前は都道府県や学校によって違うため、各高校の案内で確かめてください。各都道府県の公立高校入試の日程は<a href="/koukou-juken/#kouritsu-nittei-2027">公立高校入試の日程一覧</a>にまとめています。</p>
+</section>
+""",
+"/koukou-juken/nankan-shiritsu-koukou/": """
+<section><h2>難関私立と公立の過去問を並行する1週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>難関私立と公立の過去問を並行する1週間の一例</caption><thead><tr><th scope="col">曜日</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">月・水・金</th><td>難関私立の過去問を1科目ずつ解き、解き直す</td></tr>
+<tr><th scope="row">火・木</th><td>公立の過去問を1科目ずつ、時間を計って解く</td></tr>
+<tr><th scope="row">土</th><td>1週間で間違えた問題の解き直しと、理科・社会の確かめ</td></tr>
+<tr><th scope="row">日</th><td>休み。翌週の計画を立てる</td></tr>
+</tbody></table></div>
+<p>難関私立の試験が終わったら、公立の過去問と、内申に関わる定期テストの勉強に切り替えます。</p>
+</section>
+""",
+"/online-juku/shin-chu1-junbi/": """
+<section><h2>小6の2〜3月にやることの例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>中学入学前の準備の一例</caption><thead><tr><th scope="col">科目</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">英語</th><td>アルファベットを正しく書けるか確かめ、身の回りの単語を音と一緒に覚える</td></tr>
+<tr><th scope="row">数学</th><td>分数・小数の計算を確かめ、正負の数の考え方を先に少し見ておく</td></tr>
+<tr><th scope="row">生活</th><td>中学校の始業時刻に合わせて、起きる時刻をそろえる</td></tr>
+</tbody></table></div>
+<p>先取りは少しで十分です。小学校の算数で不安な単元があれば、そちらを先に確かめます。</p>
+</section>
+""",
+"/koukou-juken/teiki-test-80ten/": """
+<section><h2>ワークの2周目・3周目の進め方</h2>
+<ol>
+<li><strong>1周目</strong>：テストの範囲が出たら、ワークを最初から解き、間違えた問題に印を付けます。</li>
+<li><strong>2周目</strong>：印の付いた問題だけを解きます。解けたら印を一つ消し、解けなければ印を足します。</li>
+<li><strong>3周目</strong>：印が残っている問題だけを、テストの前日までに解きます。</li>
+</ol>
+<p>印を付けた問題は、答えを書き込まずにノートに解くと、何度でも解き直せます。</p>
+</section>
+""",
+"/online-juku/tablet-pc-wifi-setup/": """
+<section><h2>授業の前に確かめる項目</h2>
+<ul>
+<li><strong>機器の充電</strong>：授業の時間中に電池が切れないよう、充電しておくか電源につなぎます。</li>
+<li><strong>通話のアプリ</strong>：使うアプリが最新の状態か、マイクとカメラが使えるかを確かめます。</li>
+<li><strong>音</strong>：イヤホンやヘッドセットを使うと、講師の声が聞き取りやすく、家族の声も入りにくくなります。</li>
+<li><strong>写真の送り方</strong>：ノートや答案の写真を送る方法を、授業の前に一度試しておきます。</li>
+</ul>
+</section>
+""",
+"/online-juku/kisetsu-koshu-iranai/": """
+<section><h2>長期休みの学習計画の立て方</h2>
+<ol>
+<li><strong>復習する範囲を決める</strong>：これまでの模試や定期テストで点を落とした単元を書き出します。</li>
+<li><strong>使う教材を決める</strong>：新しい教材を増やさず、これまで使ってきた問題集と過去問から選びます。</li>
+<li><strong>日ごとに割り振る</strong>：休みの日数で範囲を割り、1日の量を決めます。予備の日を数日残しておきます。</li>
+<li><strong>週ごとに確かめる</strong>：週の終わりに進み具合を確かめ、遅れた分を予備の日に回します。</li>
+</ol>
+</section>
+""",
+"/online-juku/gyakuten-goukaku/": """
+<section><h2>最初の1か月の基礎の確かめ方</h2>
+<div class="table-scroll"><table class="guide-table"><caption>逆転を目指す最初の1か月の確かめ方の一例</caption><thead><tr><th scope="col">科目</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">英語</th><td>基本の単語帳の範囲がどれくらい言えるか、中学・高1の文法の問題が解けるか</td></tr>
+<tr><th scope="row">数学</th><td>中学の計算、高校の数と式・2次関数の基本問題が解けるか</td></tr>
+<tr><th scope="row">国語</th><td>古文単語と助動詞の基本、現代文の本文の根拠に線を引けるか</td></tr>
+</tbody></table></div>
+<p>できなかった項目から、薄い参考書で一つずつ戻ります。</p>
+</section>
+""",
+"/online-juku/chugaku-juken-chokuzen/": """
+<section><h2>東京都の中学入試の日程（2027年）</h2>
+<p>東京都の令和9年度都内私立中学校入学者選抜実施要項では、願書の受付は2027年1月10日（日）以降、入学試験は2月1日（月）以降に始まります。都立中学校（一般枠募集）の検査は2月3日（水）、合格発表は2月9日（火）です（2026年12月29日に確認）。学校ごとの試験日と出願の締切は、各学校の募集要項で確かめてください。</p>
+<p>受ける学校の試験開始の時刻に合わせて、起きる時刻と朝の過ごし方を、試験の2週間前から本番と同じにしておきます。</p>
+</section>
+""",
+"/online-juku/shin-ko1-shinkaigyo/": """
+<section><h2>高校入学前の春休みの先取りの範囲</h2>
+<div class="table-scroll"><table class="guide-table"><caption>高校入学前の先取りの一例</caption><thead><tr><th scope="col">科目</th><th scope="col">先取りする範囲</th></tr></thead><tbody>
+<tr><th scope="row">英語</th><td>中学の文法の確かめ直しと、5文型・時制の基本</td></tr>
+<tr><th scope="row">数学</th><td>数学Ⅰの数と式（展開・因数分解）と、2次関数の基本</td></tr>
+<tr><th scope="row">国語</th><td>古文の読み方（歴史的仮名遣い）と、基本の古文単語</td></tr>
+</tbody></table></div>
+<p>学校から出された課題がある場合は、そちらを先に終わらせ、間違えた問題を解き直してから先取りに進みます。</p>
+</section>
+""",
+}
+for _k, _v in _ADD36.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
