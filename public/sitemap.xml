@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://kurodaschool.jp/study-guides/kyotsu-2028-sugaku/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyotsu-2028-shakai/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyotsu-2028-rikakiso/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyotsu-2028-kokugo/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/study-guides/kyotsu-2028-joho/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/tsuishi-jouken-tetsuzuki/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/kyotsu/suugaku1a-jikan-haibun/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
@@ -10,6 +34,18 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/kyotsu/kokugo-daimon-junban/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/2027-nenmatsu-nenshi-plan/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/2027-chokuzen-3days-check/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
@@ -321,27 +357,7 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/kyotsu-2028-sugaku/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/kyotsu-2028-start/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/kyotsu-2028-shakai/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/kyotsu-2028-rikakiso/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/kyotsu-2028-kokugo/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/study-guides/kyotsu-2028-joho/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -1549,10 +1565,6 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/kyotsu/tsuishi-jouken-tetsuzuki/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/kyotsu/suugaku2bc-sentaku-senryaku/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -1617,19 +1629,7 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/kyotsu/2027-tojitsu-jikanwari-shuchu/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/2027-nenmatsu-nenshi-plan/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/2027-chokuzen-3days-check/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
