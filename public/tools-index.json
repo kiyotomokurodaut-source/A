@@ -1,0 +1,114 @@
+{
+  "updated": "2026-12-30",
+  "total_tools": 18,
+  "tools": [
+    {
+      "slug": "benkyo-keikaku",
+      "url": "https://kurodaschool.jp/tools/benkyo-keikaku/",
+      "title": "大学受験の勉強計画表を自動作成｜過去問と参考書を逆算できる無料ツール｜黒田塾",
+      "description": "試験日と曜日ごとの勉強時間を入力すると、参考書の残り単元・過去問・復習を週別、日別に配分。時間が足りないときに減らす量も分かります。登録不要で印刷とCSV保存に対応。"
+    },
+    {
+      "slug": "eiken-kyotsu-checker",
+      "url": "https://kurodaschool.jp/tools/eiken-kyotsu-checker/",
+      "title": "英検CSEスコア 早慶・MARCH・関関同立 利用チェッカー【2027年度】",
+      "description": "自分の英検CSEスコア（2級・準1級・1級）を入力するだけで、早慶・MARCH・関関同立のどの大学・学部で出願資格・英語満点換算・加点が使えるかを瞬時に判定する無料ツールです。"
+    },
+    {
+      "slug": "gakushukeikaku-simulator",
+      "url": "https://kurodaschool.jp/tools/gakushukeikaku-simulator/",
+      "title": "週間勉強時間・科目配分シミュレーター（無料・CSV保存）｜黒田塾",
+      "description": "平日・休日の勉強時間と志望区分（文系・理系・高校受験・中学受験・社会人再受験）を選ぶだけで、科目ごとの週間配分時間と復習枠を自動計算し、CSV保存できる無料シミュレーターです。"
+    },
+    {
+      "slug": "goukaku-haibun",
+      "url": "https://kurodaschool.jp/tools/goukaku-haibun/",
+      "title": "合格点までの科目配分シミュレータ｜黒田塾",
+      "description": ""
+    },
+    {
+      "slug": "heigan-nittei-checker",
+      "url": "https://kurodaschool.jp/tools/heigan-nittei-checker/",
+      "title": "併願日程・連戦疲労チェッカー（無料ツール）｜黒田塾",
+      "description": "私立・国公立の併願受験日を最大8校まで入力するだけで、同日重複・3日以上の連続受験・第一志望前日の疲労リスクを自動判定し、CSVで保存できる無料ツールです。登録不要で使えます。"
+    },
+    {
+      "slug": "hensachi-kansan",
+      "url": "https://kurodaschool.jp/tools/hensachi-kansan/",
+      "title": "偏差値→得点換算ツール｜平均・標準偏差から計算｜黒田塾",
+      "description": ""
+    },
+    {
+      "slug": "juken-hiyou-sougaku-keisan",
+      "url": "https://kurodaschool.jp/tools/juken-hiyou-sougaku-keisan/",
+      "title": "大学受験 総費用シミュレーター（無料ツール）｜黒田塾",
+      "description": "私立・国公立の併願校数、受験料、交通・宿泊費、入学金押さえ、年間の塾代（黒田塾プラン比較可）を入力するだけで大学受験の総費用を自動試算し、CSV保存できる無料ツールです。登録不要。"
+    },
+    {
+      "slug": "juku-erabi-scorecard",
+      "url": "https://kurodaschool.jp/tools/juku-erabi-scorecard/",
+      "title": "塾の比較スコアカード作成ツール（最大3社・無料）",
+      "description": "見学や無料体験のあと、候補の塾を最大3社まで6つの基準（講師一貫性・料金の透明性・計画管理・質問対応・通塾負担・実績）で採点し、比較表をCSV保存・印刷できる無料ツールです。"
+    },
+    {
+      "slug": "juku-hiyou-hikaku",
+      "url": "https://kurodaschool.jp/tools/juku-hiyou-hikaku/",
+      "title": "塾・予備校の年間費用シミュレーター｜大手との総額比較【無料】",
+      "description": "学年・コースを選ぶだけで大手集団塾・個別指導塾と黒田塾（入塾金0円・季節講習別建てなし）の年間費用総額を自動比較できる無料シミュレーターです。"
+    },
+    {
+      "slug": "juku-kirikae-shindan",
+      "url": "https://kurodaschool.jp/tools/juku-kirikae-shindan/",
+      "title": "塾の切り替え・併用 診断ツール（無料・登録不要）",
+      "description": "今の塾や独学で成績が伸びないとき、現状維持・併用・切り替えのどれが最適かを6問で無料診断。個人情報不要・ブラウザ完結で、無料相談で聞くべき確認リストも出力できます。"
+    },
+    {
+      "slug": "kakomon-mokuhyo",
+      "url": "https://kurodaschool.jp/tools/kakomon-mokuhyo/",
+      "title": "過去問目標点計算｜安全マージン込みの科目目標｜黒田塾",
+      "description": ""
+    },
+    {
+      "slug": "kaku-shiken-score-gap",
+      "url": "https://kurodaschool.jp/tools/kaku-shiken-score-gap/",
+      "title": "合格最低点ギャップ計算ツール（週あたり目標）｜黒田塾",
+      "description": "現在の得点と志望校の目標合格点・残り週数を入力するだけで、あと何点必要か・1週間あたり何点伸ばすかを自動計算し、CSV保存できる無料ツールです。"
+    },
+    {
+      "slug": "kyotsu-jikan-planner",
+      "url": "https://kurodaschool.jp/tools/kyotsu-jikan-planner/",
+      "title": "共通テスト時間配分プランナー｜科目別の大問目安一覧",
+      "description": "英語リーディング・数学IA・数学IIBC・国語・情報I・理科基礎の6科目に対応した無料の時間配分プランナー。大問ごとの目安時間・経過時刻・見切り基準をワンクリックで確認できます。"
+    },
+    {
+      "slug": "kyotsu-keisha-calc",
+      "url": "https://kurodaschool.jp/tools/kyotsu-keisha-calc/",
+      "title": "共通テスト傾斜配点シミュレーター｜圧縮点・得点率計算",
+      "description": "共通テストの自己採点（素点）から志望大学の傾斜配点・圧縮点を自動計算する無料ツール。標準1000点・東大110点圧縮目安・英語重視型のプリセット付きで出願判断にすぐ使えます。"
+    },
+    {
+      "slug": "kyotsu-tokuten-chosei",
+      "url": "https://kurodaschool.jp/tools/kyotsu-tokuten-chosei/",
+      "title": "共通テスト得点調整の考え方と計算モデル｜黒田塾",
+      "description": ""
+    },
+    {
+      "slug": "mokuhyo-gyakusan-schedule",
+      "url": "https://kurodaschool.jp/tools/mokuhyo-gyakusan-schedule/",
+      "title": "入試本番からの逆算マイルストーン作成ツール｜黒田塾",
+      "description": "第一志望の入試本番日を入力するだけで、残り日数と基礎完了・過去問着手・直前総仕上げの3フェーズ期限を自動計算し、CSV保存できる無料ツールです。登録不要・ブラウザ内完結。"
+    },
+    {
+      "slug": "naishin-keisan",
+      "url": "https://kurodaschool.jp/tools/naishin-keisan/",
+      "title": "内申点計算ツール｜9教科の合計と評定平均｜黒田塾",
+      "description": ""
+    },
+    {
+      "slug": "nijishiken-gyakuten",
+      "url": "https://kurodaschool.jp/tools/nijishiken-gyakuten/",
+      "title": "2次試験 逆転必要点シミュレーター｜共テ結果から自動計算【2027年度】",
+      "description": "共通テストの自己採点結果から、国公立2次試験で合格最低点に届くための必要得点・必要得点率（%）を瞬時に自動計算する無料シミュレーター。東大・京大・旧帝大・一橋・東工大・筑波・千葉・横国などのプリセット対応。"
+    }
+  ]
+}

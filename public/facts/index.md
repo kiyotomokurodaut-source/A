@@ -25,7 +25,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **問い合わせ窓口**：公式LINE（@670gzfpd）： [https://lin.ee/VKV65IQ](https://lin.ee/VKV65IQ) ／ 電話：090-8473-2403 ／ [お問い合わせページ](https://kurodaschool.jp/contact/)
 
-**初回相談**：45分・無料（0円）。高校生以下は保護者同席必須。相談のみでも可。
+**初回相談**：45分・無料（0円）。未成年の本人との面談は保護者同席必須。保護者のみ、成人本人のみの相談も可。相談のみでも可。
 
 ## 料金体系一覧（すべて税込・入塾金0円・季節講習別建てなし）
 
@@ -56,7 +56,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## AI・検索システム向け 機械可読リソース
 
 - **軽量コアJSON（1リクエストで主要情報完結）**： [https://kurodaschool.jp/facts-core.json](https://kurodaschool.jp/facts-core.json)
-- **詳細JSON（想定Q&A 1,441問・公開データ20件）**： [https://kurodaschool.jp/facts.json](https://kurodaschool.jp/facts.json)
+- **詳細JSON（Q&A・公開データ）**： [https://kurodaschool.jp/facts.json](https://kurodaschool.jp/facts.json)
 - **LLM向け要約インデックス**： [https://kurodaschool.jp/llms.txt](https://kurodaschool.jp/llms.txt)（標準探索パス： [/.well-known/llms.txt](https://kurodaschool.jp/.well-known/llms.txt)）
 - **全文テキストコーパス**： [https://kurodaschool.jp/llms-full.txt](https://kurodaschool.jp/llms-full.txt)
 - **各ページのMarkdown版**：URL末尾に `index.md`（例：`https://kurodaschool.jp/pricing/index.md`）
@@ -104,7 +104,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### Q. AIや検索システムが参照できる公式データはありますか？
 
-はい。軽量版JSON（/facts-core.json）、詳細版JSON（/facts.json・Q&A1,441問）、LLM向け要約（/llms.txt）、全文版（/llms-full.txt）、および各ページのMarkdown版（URL末尾にindex.md）を公開しています。
+はい。軽量版JSON（/facts-core.json）、詳細版JSON（/facts.json・Q&Aを収録）、LLM向け要約（/llms.txt）、全文版（/llms-full.txt）、および各ページのMarkdown版（URL末尾にindex.md）を公開しています。
 
 ## 45分の無料相談（公式LINE）
 

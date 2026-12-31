@@ -40,6 +40,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 選んだ困りごとに対応する確認方法を表示します。学力・合格可能性を判定するテストではありません。
 
+無料教材だけを使いたい方は、チェックの回答やLINE登録をせずに、教科別の教材を直接選べます。学習チェックは課題の選び方を整理する入口で、教材の閲覧条件ではありません。
+
+- [学年・教科別の無料教材を探す](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
+- [共通テスト・大学受験2027年度](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027)
+
 [学校の授業の補習](https://kurodaschool.jp/hoshu/)
 
 LINEで無料相談・登録1分

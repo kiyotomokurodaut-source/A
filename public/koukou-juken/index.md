@@ -209,3 +209,31 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [定期テスト80点以上の型](https://kurodaschool.jp/koukou-juken/teiki-test-80ten/)
 - [模試の判定の見方と復習法](https://kurodaschool.jp/koukou-juken/moshi-handan-hyouka/)
 - [直前3か月の逆転戦略](https://kurodaschool.jp/koukou-juken/koukou-juken-taiki-chuu/)
+
+## 塾選び・比較・将来の大学受験まで一気通貫で確認
+
+- [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+- [塾の講師が毎年変わる不安と失敗しない選び方](https://kurodaschool.jp/juku/juku-koushi-kawaru-fuan/)
+- [塾の合格実績の正しい見方｜失敗しない確認基準](https://kurodaschool.jp/juku/juku-jisseki-mikata/)
+- [全国232大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+
+## 2028年度入試 先取りガイド
+
+- [高校受験2028（新中3）春からの年間計画](https://kurodaschool.jp/koukou-juken/2028-shin-chu3-start/)
+- [高校受験2028の内申点対策｜定期テスト逆算表](https://kurodaschool.jp/koukou-juken/2028-naishin-strategy/)
+
+## 2028年度入試・2027年春の新学年スタート完全ガイド（全35本）
+
+共通テスト2028の科目別対策、東大・旧帝大・早慶・MARCH・関関同立・医学部・中高受験・春期講習0円比較まで、キーワード検索つきで一覧できます。
+
+[▶ 2028年度入試・2027年春スタート完全ガイド（全35本）を開く](https://kurodaschool.jp/study-guides/2028-juken-matome/)
+
+## 合格点ギャップ計算・過去問復習・現代文/小論文/高校受験（Step 133）
+
+- [**合格最低点ギャップ計算ツール（無料・CSV保存）**](https://kurodaschool.jp/tools/kaku-shiken-score-gap/)
+- [過去問1年分を無駄にしない復習ノートの作り方｜失点3分類](https://kurodaschool.jp/study-guides/kakomon-1nenbun-fukushu-notebook/)
+- [模試E判定・D判定から逆転を狙う3つの現実的条件](https://kurodaschool.jp/study-guides/moshi-hantei-e-gyakuten-joken/)
+- [現代文の二択で毎回外す人のための選択肢消去3ステップ](https://kurodaschool.jp/study-guides/kokugo-gendaibun-sentakushi-2taku/)
+- [小論文600〜800字の基本構成テンプレート｜減点されないコツ](https://kurodaschool.jp/study-guides/shoronbun-kiso-800ji-kousei/)
+- [2028年度高校受験・中2冬〜春のスタート計画と内申対策](https://kurodaschool.jp/study-guides/2028-koko-juken-naishin-spring-start/)

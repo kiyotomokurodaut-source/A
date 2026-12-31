@@ -68,3 +68,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東京電機大学対策・合格戦略](https://kurodaschool.jp/specialty/tokyo-denki-taisaku/)
 - [東京外国語大学の英語対策](https://kurodaschool.jp/specialty/tokyo-gaigo-eigo/)
 - [東京農業大学対策・合格戦略](https://kurodaschool.jp/specialty/tokyo-nogyo-daigaku/)
+
+## 学部別の受験対策ガイド
+
+- [東京都市大学 都市生活学部の受験対策・学習計画](https://kurodaschool.jp/specialty/tokyo-toshi-toshiseikatsu/)
+- [東京都市大学 人間科学部の受験対策・学習計画](https://kurodaschool.jp/specialty/tokyo-toshi-ningenkagaku/)

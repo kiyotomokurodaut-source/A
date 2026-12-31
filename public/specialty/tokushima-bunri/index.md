@@ -239,3 +239,8 @@ LINEで無料相談・登録1分
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%BE%B3%E5%B3%B6%E6%96%87%E7%90%86%E5%A4%A7%E5%AD%A6%E5%AF%BE%E7%AD%96%E3%80%82%E5%BE%B3%E5%B3%B6%E5%B8%82%E3%81%A8%E9%AB%98%E6%9D%BE%E5%B8%82%E3%81%AB%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9%E3%82%92%E6%8C%81%E3%81%A1%E3%80%81%E8%96%AC%E5%AD%A6%E9%83%A8%E3%83%BB%E9%A6%99%E5%B7%9D%E8%96%AC%E5%AD%A6%E9%83%A8%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E4%BA%BA%E9%96%93%E7%94%9F%E6%B4%BB%E5%AD%A6%E9%83%A8%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 学部別の受験対策ガイド
+
+- [徳島文理大学 総合政策学部の受験対策・学習計画](https://kurodaschool.jp/specialty/tokushima-bunri-sogoseisaku/)
+- [徳島文理大学 文学部の受験対策・学習計画](https://kurodaschool.jp/specialty/tokushima-bunri-bungaku/)

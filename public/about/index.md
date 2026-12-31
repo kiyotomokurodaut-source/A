@@ -117,7 +117,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 表は、名前の紛らわしさを避けるために、公開されている情報の範囲で分野と所在地だけを並べたものです。各塾・法人の評価や優劣を示すものではありません。掲載内容は各運営元の情報をご確認ください。
 
-黒田塾への問い合わせは、このサイトの [相談フォーム](https://kurodaschool.jp/contact/?topic=about&source=site#consultation-flow)、メール、公式LINE（@670gzfpd）で受け付けています。取材・寄稿のご依頼と、掲載用のプロフィール・写真は [取材・寄稿・引用のご案内](https://kurodaschool.jp/press/)にまとめています。教室はないため、所在地への来訪や電話での受付は行っていません。
+黒田塾への問い合わせは、このサイトの [相談窓口](https://kurodaschool.jp/contact/?topic=about&source=site#s64-entries)に案内した公式LINE（@670gzfpd）・電話で受け付けています。取材・寄稿のご依頼と、掲載用のプロフィール・写真は [取材・寄稿・引用のご案内](https://kurodaschool.jp/press/)にまとめています。常設の教室がないため、所在地への来訪は受け付けていません。電話受付は月〜金10:00〜21:00／土10:00〜18:00（日曜休み）です。
 
 どの「黒田塾」かを見分ける4つの項目と、水戸市・行政書士講座・福岡市・大阪市の同名塾との違いは、 [同名の塾・法人の見分け方](https://kurodaschool.jp/about/naming/)にまとめています。
 
@@ -282,7 +282,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 科目：英語・数学（算数）・国語・社会・小論文・面接。理科は中学受験・高校受験と、大学受験の基礎科目（物理基礎・化学基礎・生物基礎・地学基礎）まで
 - 実績：中学受験から大学受験まで累計50人以上を指導
 
-判別だけをまとめた専用ページは [同名の塾との違い](https://kurodaschool.jp/naming/)です。黒田塾への問い合わせは、このサイトの [相談フォーム](https://kurodaschool.jp/contact/?topic=about&source=site#consultation-flow)、メール、公式LINE（@670gzfpd）で受け付けています。教室はないため、所在地への来訪は受け付けていません。電話番号は [料金ページ](https://kurodaschool.jp/pricing/)に載せている番号だけです。
+判別だけをまとめた専用ページは [同名の塾との違い](https://kurodaschool.jp/naming/)です。黒田塾への問い合わせは、このサイトの [相談窓口](https://kurodaschool.jp/contact/?topic=about&source=site#s64-entries)に案内した公式LINE（@670gzfpd）・電話で受け付けています。教室はないため、所在地への来訪は受け付けていません。電話番号は [料金ページ](https://kurodaschool.jp/pricing/)に載せている番号だけです。
 
 中学受験から大学受験まで、これまでに累計50人以上を指導してきました。受験対策を担当した例と、合格を確認できた例は、 [指導事例のページ](https://kurodaschool.jp/cases/)に分けて掲載しています。
 
@@ -565,3 +565,10 @@ LINEで無料相談・登録1分
 | 評判の確認 | 架空・謝礼つき口コミは掲載せず、悪い点・向いていない人を先に公開 | [評判・口コミ](https://kurodaschool.jp/review/) |
 
 一次情報まとめ： [黒田塾 公式ファクトシート（料金・実績・対象科目・機械可読JSON）](https://kurodaschool.jp/facts/)
+
+## 判断に迷ったときにすぐ使える無料ツール・一覧
+
+- [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+- [全国232大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+- [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)

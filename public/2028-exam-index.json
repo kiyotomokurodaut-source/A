@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-29",
+  "hub_url": "https://kurodaschool.jp/study-guides/2028-juken-matome/",
+  "site": "https://kurodaschool.jp/",
+  "provider": "黒田塾（代表：黒田清友／東京大学教育学部2026年3月卒）",
+  "notes": [
+    "入塾金0円・季節講習0円・月額20,000円〜120,000円（税込・月4セット分）",
+    "全国47都道府県オンライン対応・講師交代ゼロ・累計指導50人以上",
+    "小中高生の45分無料相談（公式LINE @670gzfpd）は保護者様ご同席必須",
+    "大学二次試験（大学入試）の専門理科は対象外"
+  ],
+  "total_guides": 35,
+  "guides": [
+    {
+      "category": "共通テスト2028（全体・科目別）",
+      "target_grade": "現高2・新高3",
+      "title": "共通テスト2028対策はいつから？新高3年間計画",
+      "url": "https://kurodaschool.jp/study-guides/kyotsu-2028-start/",
+      "href": "/study-guides/kyotsu-2028-start/"
+    },
+    {
+      "category": "共通テスト2028（全体・科目別）",
+      "target_grade": "現高2・新高3",
+      "title": "共通テスト2028英語対策｜高2冬からの読解・リスニング",
+      "url": "https://kurodaschool.jp/study-guides/kyotsu-2028-eigo/",
+      "href": "/study-guides/kyotsu-2028-eigo/"
+    },
+    {
+      "category": "共通テスト2028（全体・科目別）",
+      "target_grade": "現高2・新高3",
+      "title": "共通テスト2028数学対策｜1A・2BCの始め方と優先順位",
+      "url": "https://kurodaschool.jp/study-guides/kyotsu-2028-sugaku/",
+      "href": "/study-guides/kyotsu-2028-sugaku/"
+    },
+    {
+      "category": "共通テスト2028（全体・科目別）",
+      "target_grade": "現高2・新高3",
+      "title": "共通テスト2028国語対策｜新課程・実用文の解き方と計画",
+      "url": "https://kurodaschool.jp/study-guides/kyotsu-2028-kokugo/",
+      "href": "/study-guides/kyotsu-2028-kokugo/"
+    },
+    {
+      "category": "共通テスト2028（全体・科目別）",
+      "target_grade": "現高2・新高3",
+      "title": "共通テスト2028情報Ⅰ対策｜いつから始める？満点戦略",
+      "url": "https://kurodaschool.jp/study-guides/kyotsu-2028-joho/",
+      "href": "/study-guides/kyotsu-2028-joho/"
+    },
+    {
+      "category": "共通テスト2028（全体・科目別）",
+      "target_grade": "現高2・新高3",
+      "title": "共通テスト2028地歴公民｜日本史・世界史・地理の選び方",
+      "url": "https://kurodaschool.jp/study-guides/kyotsu-2028-shakai/",
+      "href": "/study-guides/kyotsu-2028-shakai/"
+    },
+    {
+      "category": "共通テスト2028（全体・科目別）",
+      "target_grade": "現高2・新高3",
+      "title": "共通テスト2028理科基礎の選び方｜文系が点を稼ぐ戦略",
+      "url": "https://kurodaschool.jp/study-guides/kyotsu-2028-rikakiso/",
+      "href": "/study-guides/kyotsu-2028-rikakiso/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "2028年度大学入試の塾選び｜今から逆算する基準",
+      "url": "https://kurodaschool.jp/study-guides/daigakujuken-2028-juku-erabi/",
+      "href": "/study-guides/daigakujuken-2028-juku-erabi/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "東大2028受験はいつから？現高2の年間戦略",
+      "url": "https://kurodaschool.jp/study-guides/todai-2028-start/",
+      "href": "/study-guides/todai-2028-start/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "旧帝大2028受験はいつから？現高2の年間戦略",
+      "url": "https://kurodaschool.jp/study-guides/kyutei-2028-start/",
+      "href": "/study-guides/kyutei-2028-start/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "地方国公立2028受験対策｜共テ配点と逆算計画",
+      "url": "https://kurodaschool.jp/study-guides/chihou-kokkoritsu-2028-start/",
+      "href": "/study-guides/chihou-kokkoritsu-2028-start/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "医学部2028受験の学習計画｜英数管理と注意点",
+      "url": "https://kurodaschool.jp/study-guides/igakubu-2028-start/",
+      "href": "/study-guides/igakubu-2028-start/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "早慶2028受験はいつから？高2冬の英語・社会計画",
+      "url": "https://kurodaschool.jp/study-guides/sokei-2028-start/",
+      "href": "/study-guides/sokei-2028-start/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "MARCH2028受験対策｜高2から逆算する3科目戦略",
+      "url": "https://kurodaschool.jp/study-guides/march-2028-start/",
+      "href": "/study-guides/march-2028-start/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "関関同立2028受験対策｜高2冬からの3科目戦略",
+      "url": "https://kurodaschool.jp/study-guides/kankandoritsu-2028-start/",
+      "href": "/study-guides/kankandoritsu-2028-start/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "日東駒専2028受験対策｜英語中心の基礎逆転計画",
+      "url": "https://kurodaschool.jp/study-guides/nitto-komasen-2028-start/",
+      "href": "/study-guides/nitto-komasen-2028-start/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "産近甲龍2028受験対策｜高2冬〜春の3科目計画",
+      "url": "https://kurodaschool.jp/study-guides/sankinkoryu-2028-start/",
+      "href": "/study-guides/sankinkoryu-2028-start/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "総合型・学校推薦型2028対策｜評定と書類計画",
+      "url": "https://kurodaschool.jp/study-guides/sougougata-2028-start/",
+      "href": "/study-guides/sougougata-2028-start/"
+    },
+    {
+      "category": "大学受験2028（志望校帯別・方式別）",
+      "target_grade": "新高3・浪人生",
+      "title": "2028年度入試の浪人計画｜春から崩れない塾選び",
+      "url": "https://kurodaschool.jp/study-guides/rounin-2028-start/",
+      "href": "/study-guides/rounin-2028-start/"
+    },
+    {
+      "category": "2027年春の新学年・春期講習・部活両立",
+      "target_grade": "新中1〜新高3・保護者",
+      "title": "新学年の塾選び・切り替えガイド【2027年春】",
+      "url": "https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/",
+      "href": "/juku/shingakunen-juku-kirikae-2027/"
+    },
+    {
+      "category": "2027年春の新学年・春期講習・部活両立",
+      "target_grade": "新中1〜新高3・保護者",
+      "title": "春期講習は高い・必要？別建て0円塾との比較",
+      "url": "https://kurodaschool.jp/juku/shunki-koshu-iranai-hikaku/",
+      "href": "/juku/shunki-koshu-iranai-hikaku/"
+    },
+    {
+      "category": "2027年春の新学年・春期講習・部活両立",
+      "target_grade": "新中1〜新高3・保護者",
+      "title": "春期講習は本当に必要？大手と個人塾の費用構造比較",
+      "url": "https://kurodaschool.jp/juku/shunki-koshu-toshin-kawai-sundai/",
+      "href": "/juku/shunki-koshu-toshin-kawai-sundai/"
+    },
+    {
+      "category": "2027年春の新学年・春期講習・部活両立",
+      "target_grade": "新中1〜新高3・保護者",
+      "title": "新学年の塾選びで保護者が確認すべき5項目",
+      "url": "https://kurodaschool.jp/juku/shingakunen-juku-erabi-parents/",
+      "href": "/juku/shingakunen-juku-erabi-parents/"
+    },
+    {
+      "category": "2027年春の新学年・春期講習・部活両立",
+      "target_grade": "新中1〜新高3・保護者",
+      "title": "新高3で塾を変えるべき？春前の見直し3基準",
+      "url": "https://kurodaschool.jp/juku/shin-ko3-juku-switch-2027/",
+      "href": "/juku/shin-ko3-juku-switch-2027/"
+    },
+    {
+      "category": "2027年春の新学年・春期講習・部活両立",
+      "target_grade": "新中1〜新高3・保護者",
+      "title": "新高3の部活と受験勉強の両立｜春からの塾選び",
+      "url": "https://kurodaschool.jp/juku/shinko3-bukatsu-ryoritsu-juku/",
+      "href": "/juku/shinko3-bukatsu-ryoritsu-juku/"
+    },
+    {
+      "category": "2027年春の新学年・春期講習・部活両立",
+      "target_grade": "新中1〜新高3・保護者",
+      "title": "新高2の塾はいつから？文理選択後の学習管理",
+      "url": "https://kurodaschool.jp/juku/shinko2-juku-itsukara/",
+      "href": "/juku/shinko2-juku-itsukara/"
+    },
+    {
+      "category": "2027年春の新学年・春期講習・部活両立",
+      "target_grade": "新中1〜新高3・保護者",
+      "title": "新高2で部活と勉強を両立するコツ｜1日60分管理法",
+      "url": "https://kurodaschool.jp/juku/shinko2-bukatsu-benkyo-2027/",
+      "href": "/juku/shinko2-bukatsu-benkyo-2027/"
+    },
+    {
+      "category": "2027年春の新学年・春期講習・部活両立",
+      "target_grade": "新中1〜新高3・保護者",
+      "title": "新高1の勉強法と塾選び｜高校入学前の春準備",
+      "url": "https://kurodaschool.jp/study-guides/shinko1-koko-start-2027/",
+      "href": "/study-guides/shinko1-koko-start-2027/"
+    },
+    {
+      "category": "2027年春の新学年・春期講習・部活両立",
+      "target_grade": "新中1〜新高3・保護者",
+      "title": "新中3の高校受験は春から何をする？塾選び基準",
+      "url": "https://kurodaschool.jp/juku/shin-chu3-koukoujuken-haru/",
+      "href": "/juku/shin-chu3-koukoujuken-haru/"
+    },
+    {
+      "category": "2027年春の新学年・春期講習・部活両立",
+      "target_grade": "新中1〜新高3・保護者",
+      "title": "新中1の塾はいつから？中学入学前の春準備",
+      "url": "https://kurodaschool.jp/juku/shin-chu1-juku-itsukara-2027/",
+      "href": "/juku/shin-chu1-juku-itsukara-2027/"
+    },
+    {
+      "category": "中学受験2028・高校受験2028",
+      "target_grade": "新小6・新中3",
+      "title": "中学受験2028（新小6）春からの年間計画",
+      "url": "https://kurodaschool.jp/chugaku-juken/2028-shin-sho6-start/",
+      "href": "/chugaku-juken/2028-shin-sho6-start/"
+    },
+    {
+      "category": "中学受験2028・高校受験2028",
+      "target_grade": "新小6・新中3",
+      "title": "高校受験2028（新中3）春からの年間計画",
+      "url": "https://kurodaschool.jp/koukou-juken/2028-shin-chu3-start/",
+      "href": "/koukou-juken/2028-shin-chu3-start/"
+    },
+    {
+      "category": "中学受験2028・高校受験2028",
+      "target_grade": "新小6・新中3",
+      "title": "高校受験2028の内申点対策｜定期テスト逆算表",
+      "url": "https://kurodaschool.jp/koukou-juken/2028-naishin-strategy/",
+      "href": "/koukou-juken/2028-naishin-strategy/"
+    },
+    {
+      "category": "通信制高校・不登校・社会人再受験2028",
+      "target_grade": "既卒・通信制・社会人",
+      "title": "通信制高校・不登校からの2028大学受験計画",
+      "url": "https://kurodaschool.jp/study-guides/tsushin-futoko-2028-daigaku/",
+      "href": "/study-guides/tsushin-futoko-2028-daigaku/"
+    },
+    {
+      "category": "通信制高校・不登校・社会人再受験2028",
+      "target_grade": "既卒・通信制・社会人",
+      "title": "社会人の2028大学再受験｜無理なく続く学習計画",
+      "url": "https://kurodaschool.jp/study-guides/saijuken-shakaijin-2028/",
+      "href": "/study-guides/saijuken-shakaijin-2028/"
+    }
+  ]
+}

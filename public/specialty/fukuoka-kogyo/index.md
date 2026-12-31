@@ -248,3 +248,8 @@ LINEで無料相談・登録1分
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E7%A6%8F%E5%B2%A1%E5%B7%A5%E6%A5%AD%E5%A4%A7%E5%AD%A6%E5%AF%BE%E7%AD%96%E3%80%82%E7%A6%8F%E5%B2%A1%E5%B8%82%E6%9D%B1%E5%8C%BA%E3%81%AB%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9%E3%82%92%E7%BD%AE%E3%81%8F%E7%A7%81%E7%AB%8B%E3%81%AE%E5%B7%A5%E6%A5%AD%E5%A4%A7%E5%AD%A6%E3%81%A7%E3%80%81%E5%B7%A5%E5%AD%A6%E9%83%A8%E3%83%BB%E6%83%85%E5%A0%B1%E5%B7%A5%E5%AD%A6%E9%83%A8%E3%83%BB%E7%A4%BE%E4%BC%9A%E7%92%B0%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 学部別の受験対策ガイド
+
+- [福岡工業大学 社会環境学部の受験対策・学習計画](https://kurodaschool.jp/specialty/fukuoka-kogyo-shakaikankyo/)
+- [福岡工業大学 情報工学部の受験対策・学習計画](https://kurodaschool.jp/specialty/fukuoka-kogyo-johoko/)

@@ -1,7 +1,7 @@
 ---
 title: "共通テスト科目別対策｜全28ページの配点・時間配分と攻略法【2027年度】｜黒田塾"
 url: "https://kurodaschool.jp/kyotsu/"
-description: "共通テストの12科目（現代文・古文・漢文・日本史・世界史・地理・倫理・政経・数学・理科・英語・情報）の対策を科目別にまとめました。配点と時間配分の目安、演習の順番、直前期の確認までを黒田塾が整理します。"
+description: "共通テストの科目・分野（国語・地歴公民・数学・理科・英語・情報）の対策を科目別にまとめました。配点と時間配分の目安、演習の順番、直前期の確認までを黒田塾が整理します。"
 updated: "2026-12-29"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -9,13 +9,24 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月29日
 
-共通テストは年度によって出題の内容や配点が変わります。このページでは、12科目のそれぞれについて、配点と時間配分の目安、演習の順番、直前期の確認事項をまとめています。まずは自分が受ける科目から、1つずつ確認してください。
+共通テストは年度によって出題の内容や配点が変わります。このページでは、科目・分野それぞれについて、配点と時間配分の目安、演習の順番、直前期の確認事項をまとめています。まずは自分が受ける科目から、1つずつ確認してください。
 
 ## 共通テスト対策は、時間を測って1科目から
 
 制限時間が来たら答案に印をつけます。そのまま続けて正解できた問題は時間の使い方を、解き方が浮かばなかった問題は知識や解法を見直します。次に解く年度は手をつけず、練習後の確認用に残しましょう。
 
 [2027年度の日程・難易度予想](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/) [共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/) [共通テストの過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
+
+## 共通テストの教科別無料PDF教材
+
+試験時間を確認したら、該当科目の黒田塾の公開教材で演習してください。教材自体は無料で閲覧でき、問題は独自作成です。受験する科目・範囲は最新の募集要項で確認してください。
+
+- [数学ⅠA・ⅡBC](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-math.html)
+- [英語リーディング](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-english.html)
+- [国語（現代文・古文）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-japanese.html)
+- [地理歴史・公民](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-social.html)
+- [理科・理科基礎](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-science.html)
+- [情報Ⅰ](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/common-test-information.html)
 
 ## 共通テストの科目別対策は、何から始める？
 
@@ -25,30 +36,30 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 配点が大きい科目・大問から手をつけると、限られた時間でも得点が伸びやすくなります。このページの科目別記事では、それぞれの配点と時間配分の目安をまとめています。
 
-## 共通テストの12科目を、配点と時間配分で見る
+## 共通テストの科目・分野を、配点と時間配分で見る
 
-共通テストの12科目それぞれについて、配点と時間配分、最初にやることを1ページにまとめました。
+共通テストの科目・分野それぞれについて、配点と時間配分、最初にやることを1ページにまとめました。
 
-国語は90分・200点（現代文・古文・漢文）、地歴公民は各60分・100点、数学はⅠA・ⅡBCが各70分・100点、理科は専門2科目で130分、英語はリーディング80分とリスニング、情報は60分・100点です。
+国語は90分・200点、地歴公民は各60分・100点、数学ⅠA・ⅡBCは各70分・100点。理科は1科目60分・100点（基礎4範囲から2範囲を選ぶ場合は計60分・100点）、2科目130分（解答120分と休憩10分）。英語はリーディング80分・100点、リスニング60分・100点（解答時間30分）。情報Ⅰは60分・100点です。
 
-科目ごとの詳しい対策は、次のリンクから確認してください。
+2027年度の科目・試験時間・配点は大学入試センターの公表資料に基づきます。2026年度の個々の大問配点・構成は実績であり、2027年度の予告ではありません。 [2027年度受験案内](https://www.dnc.ac.jp/kyotsu/shiken_jouhou/r9/r9_jukenannai.html)・ [2026年度正解・配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)。科目ごとの詳しい対策は、次のリンクから確認してください。
 
-*共通テスト12科目の対策ページ（配点・時間の目安）*
+*共通テスト科目別の対策ページ（配点・時間の目安）*
 
 | 科目 | 配点・時間の目安 | 最初にやること |
 | --- | --- | --- |
-| 現代文 | 評論45点・小説45点（国語90分の一部） | 設問から読む順番と選択肢の切り方 |
+| 現代文 | 近代以降の文章110点（2026年度実績：45・45・20点） | 設問から読む順番と選択肢の切り方 |
 | 古文 | 45点・目安18分 | 助動詞・敬語・主語・和歌の4点 |
 | 漢文 | 45点・目安17分 | 句形5つと書き下し |
-| 日本史 | 60分100点・6大問（歴史総合25点） | 歴史総合と資料問題 |
-| 世界史 | 60分100点・5大問（歴史総合25点） | 資料問題（地図・統計・図版） |
-| 地理 | 60分100点・6大問30問 | 統計と地図の読み取り |
-| 倫理 | 60分100点（公共25点・倫理75点） | 源流思想と日本思想 |
-| 政経 | 60分100点（公共25点・政経75点） | 計算問題とグラフ |
+| 日本史 | 60分100点（2026年度実績：6大問・歴史総合25点） | 歴史総合と資料問題 |
+| 世界史 | 60分100点（2026年度実績：5大問・歴史総合25点） | 資料問題（地図・統計・図版） |
+| 地理 | 60分100点（大問・設問数は年度で変動） | 統計と地図の読み取り |
+| 倫理 | 60分100点（2026年度実績：公共25点・倫理75点） | 源流思想と日本思想 |
+| 政経 | 60分100点（2026年度実績：公共25点・政経75点） | 計算問題とグラフ |
 | 数学 | ⅠA・ⅡBC 各70分100点 | 時間配分と撤退ライン |
-| 理科 | 専門2科目130分／理科基礎各60分 | 科目選択と時間配分 |
-| 英語 | リーディング80分・リスニング | 時間配分と先読み |
-| 情報 | 60分100点（第3問・第4問が各25点） | 疑似言語とデータ分析 |
+| 理科 | 1科目60分100点／基礎2範囲計60分100点／2科目130分 | 科目選択と時間配分 |
+| 英語 | リーディング80分100点・リスニング60分100点（解答30分） | 時間配分と先読み |
+| 情報 | 60分100点（2026年度実績：第3問・第4問各25点） | 疑似言語とデータ分析 |
 
 [共通テスト現代文の対策](https://kurodaschool.jp/kyotsu/gendaibun/)
 
@@ -157,12 +168,12 @@ LINEで無料相談・登録1分
 
 | 項目 | 内容 |
 | --- | --- |
-| 向いている受験生 | 共通テストの12科目のうち、優先する科目と時間配分を決めたい高校生・浪人 |
+| 向いている受験生 | 共通テストの科目・分野のうち、優先する科目と時間配分を決めたい高校生・浪人 |
 | 対象・指導科目 | 共通テストの現代文・古文・漢文・日本史・世界史・地理・倫理・政治経済・数学・理科・英語・情報 |
 | 指導形式 | オンライン個別指導が標準（全国47都道府県・同じ料金）。オンライン集団授業と東京都内での対面授業・出講は応相談。ビデオ通話またはテキストで受講でき、通話が難しい時期はテキスト中心でも進められる |
 | 指導担当 | 東京大学文科二類に入学し、2026年3月に東京大学教育学部を卒業した黒田清友が全回を一人で担当。指導実績は累計50人以上 |
 | 料金 | 月額20,000円（面談のみ）／40,000円（授業のみ・週1回）／55,000円・90,000円・120,000円（面談＋授業・週1〜3回）。税込・月4セット・入塾金なし。単発の答案添削1答案3,000円、スポット相談60分12,000円。45分の無料相談あり |
-| 他塾との違い | 12科目それぞれの配点・時間配分の目安・対策の要点を1ページにまとめ、同じ塾長が解き直しを見る |
+| 他塾との違い | 科目・分野それぞれの配点・時間配分の目安・対策の要点を1ページにまとめ、同じ塾長が解き直しを見る |
 | 向かない人 | 大人数の講義で全体像をつかみたい人 |
 
 ### 塾の型との比較：共通テスト 塾（科目別の対策）
@@ -304,7 +315,7 @@ LINEで無料相談・登録1分
 
 英語・数学・国語・地歴公民・共通テスト理科基礎まで、志望校の配点から逆算して1対1で対策します（大学二次試験の理科は対象外）。
 
-他教科の共通テスト対策： [共通テスト12科目一覧](https://kurodaschool.jp/kyotsu/) ／ [英語](https://kurodaschool.jp/kyotsu/eigo/) ／ [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) ／ [現代文](https://kurodaschool.jp/kyotsu/gendaibun/) ／ [古文](https://kurodaschool.jp/kyotsu/kobun/) ／ [漢文](https://kurodaschool.jp/kyotsu/kanbun/) ／ [日本史](https://kurodaschool.jp/kyotsu/nihonshi/) ／ [世界史](https://kurodaschool.jp/kyotsu/sekaishi/) ／ [地理](https://kurodaschool.jp/kyotsu/chiri/) ／ [公共・倫理](https://kurodaschool.jp/kyotsu/rinri/) ／ [公共・政治経済](https://kurodaschool.jp/kyotsu/seikei/) ／ [理科](https://kurodaschool.jp/kyotsu/rika/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [情報Ⅰ](https://kurodaschool.jp/kyotsu/joho/)
+他教科の共通テスト対策： [共通テスト科目別一覧](https://kurodaschool.jp/kyotsu/) ／ [英語](https://kurodaschool.jp/kyotsu/eigo/) ／ [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) ／ [現代文](https://kurodaschool.jp/kyotsu/gendaibun/) ／ [古文](https://kurodaschool.jp/kyotsu/kobun/) ／ [漢文](https://kurodaschool.jp/kyotsu/kanbun/) ／ [日本史](https://kurodaschool.jp/kyotsu/nihonshi/) ／ [世界史](https://kurodaschool.jp/kyotsu/sekaishi/) ／ [地理](https://kurodaschool.jp/kyotsu/chiri/) ／ [公共・倫理](https://kurodaschool.jp/kyotsu/rinri/) ／ [公共・政治経済](https://kurodaschool.jp/kyotsu/seikei/) ／ [理科](https://kurodaschool.jp/kyotsu/rika/) ／ [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) ／ [情報Ⅰ](https://kurodaschool.jp/kyotsu/joho/)
 
 - [共通テスト平均点 2026・2025年度の科目別比較（CSV/JSON対応）](https://kurodaschool.jp/data/kyotsu-heikinten/)：目標点と配点バランスを確認
 - [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：本番日から週別・日別配分を逆算

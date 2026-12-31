@@ -151,3 +151,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [共通テスト12科目一覧](https://kurodaschool.jp/kyotsu/) [英語](https://kurodaschool.jp/kyotsu/eigo/) [数学（ⅠA・ⅡBC）](https://kurodaschool.jp/kyotsu/suugaku/) [現代文](https://kurodaschool.jp/kyotsu/gendaibun/) [古文](https://kurodaschool.jp/kyotsu/kobun/) [漢文](https://kurodaschool.jp/kyotsu/kanbun/) [日本史](https://kurodaschool.jp/kyotsu/nihonshi/) [世界史](https://kurodaschool.jp/kyotsu/sekaishi/) [地理](https://kurodaschool.jp/kyotsu/chiri/) [公共・倫理](https://kurodaschool.jp/kyotsu/rinri/) [公共・政治経済](https://kurodaschool.jp/kyotsu/seikei/) [理科](https://kurodaschool.jp/kyotsu/rika/) [理科基礎](https://kurodaschool.jp/study-guides/kyotsu-rika-kiso/) [情報Ⅰ](https://kurodaschool.jp/kyotsu/joho/) [共テ科目別対策](https://kurodaschool.jp/kyotsu-taisaku/) [共テ大問別攻略](https://kurodaschool.jp/kyotsu-daimon/) [国公立二次試験攻略](https://kurodaschool.jp/kokuritsu-koryaku/)
 
 学習の進め方に迷ったら、黒田塾の [公式LINEで無料相談（45分・オンライン）](https://lin.ee/VKV65IQ)ができます。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。
+
+## よくある質問（FAQ）
+
+### Q. 平均点は毎年の難易度でどれくらい変わりますか？
+
+科目によって大きく変動します。点数そのものより得点調整やボーダー・志望校の傾斜配点とあわせて判断するのが安全です。
+
+### Q. 最新の公式データはどこで確認できますか？
+
+大学入試センターおよび各大学の最新公表資料を必ずご確認ください。

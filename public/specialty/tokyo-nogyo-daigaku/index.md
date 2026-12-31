@@ -68,3 +68,8 @@ A日程・B日程・共通テスト利用入試で英語・数学・国語・小
 - [東京都市大学対策・合格戦略](https://kurodaschool.jp/specialty/tokyo-toshi-taisaku/)
 - [東京電機大学対策・合格戦略](https://kurodaschool.jp/specialty/tokyo-denki-taisaku/)
 - [東京医科大学の入試対策](https://kurodaschool.jp/specialty/tokyo-ika-igaku-taisaku/)
+
+## 学部別の受験対策ガイド
+
+- [東京農業大学 国際食料情報学部の受験対策・学習計画](https://kurodaschool.jp/specialty/tokyo-nogyo-kokusaishokuryo/)
+- [東京農業大学 地域環境科学部の受験対策・学習計画](https://kurodaschool.jp/specialty/tokyo-nogyo-chiikikankyo/)

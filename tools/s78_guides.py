@@ -689,7 +689,9 @@ def decorate() -> list[str]:
     raw_cta = _block(donor, "<!-- r28:table-cta:start -->", "<!-- r28:table-cta:end -->")
 
     def swap(text: str, art: dict) -> str:
-        return (text.replace(DONOR_TITLE, art["title"])
+        return (text.replace(quote(DONOR_TITLE, safe=""), quote(art["title"], safe=""))
+                    .replace(quote(DONOR_SHORT, safe=""), quote(art["short"], safe=""))
+                    .replace(DONOR_TITLE, art["title"])
                     .replace(DONOR_SLUG, art["slug"])
                     .replace(DONOR_SHORT, art["short"]))
 

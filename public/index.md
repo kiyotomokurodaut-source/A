@@ -762,3 +762,41 @@ LINEで無料相談・登録1分
 注目特集： [国公立 2次試験対策（上位10大学 記述・論述ハブ）](https://kurodaschool.jp/nijishiken/) ｜ [2027年共通テスト速報・講評と出願戦略](https://kurodaschool.jp/kyotsu/sokuho-2027/) ｜ [早慶対策オンライン個別指導塾](https://kurodaschool.jp/specialty/sokei-juku/)
 
 受験区分別ガイド： [中学受験対策](https://kurodaschool.jp/chugaku-juken/) ｜ [高校受験対策](https://kurodaschool.jp/koukou-juken/) ｜ [大学受験対策](https://kurodaschool.jp/daigaku-juken/)
+
+## 目的別の主力ガイド・無料ツール・全国大学一覧
+
+### 大学・学部別対策
+
+- [全国232大学・学部別マスター一覧（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+- [共通テスト2027難易度予想・科目別対策](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/)
+- [共通テスト英語リーディング80分時間配分](https://kurodaschool.jp/study-guides/kyotsu-english-reading-order/)
+
+### 無料診断・比較ツール（登録不要）
+
+- [塾の切り替え・併用 診断チェックツール](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+- [塾・予備校 年間費用比較シミュレーター](https://kurodaschool.jp/tools/juku-hiyou-hikaku/)
+
+### 主要予備校との比較・併用
+
+- [河合塾](https://kurodaschool.jp/juku/kawaijuku-heiyou-hikaku/)・ [駿台](https://kurodaschool.jp/juku/sundai-heiyou-hikaku/)・ [東進](https://kurodaschool.jp/juku/toshin-heiyou-hikaku/)
+- [鉄緑会](https://kurodaschool.jp/juku/tetsuryokukai-heiyou-hikaku/)・ [北九州予備校](https://kurodaschool.jp/juku/kitakyushu-yobiko-hikaku/)
+- [武田塾](https://kurodaschool.jp/juku/takedajuku-daitai-hikaku/)・ [四谷学院](https://kurodaschool.jp/juku/yotsuyagakuin-daitai-hikaku/)・ [代ゼミ](https://kurodaschool.jp/juku/yozemi-daitai-hikaku/)・ [トライ等](https://kurodaschool.jp/juku/try-kobetsu-daitai-hikaku/)
+
+## 2028年度入試・2027年春の新学年スタート完全ガイド（全35本）
+
+共通テスト2028の科目別対策、東大・旧帝大・早慶・MARCH・関関同立・医学部・中高受験・春期講習0円比較まで、キーワード検索つきで一覧できます。
+
+[▶ 2028年度入試・2027年春スタート完全ガイド（全35本）を開く](https://kurodaschool.jp/study-guides/2028-juken-matome/)
+
+## 総合インデックス：大学受験・塾選び完全攻略（全80ガイド）
+
+参考書ルート・過去問・英検・記述/小論文添削・共通テスト直前/後の切り替え・受験当日の持ち物/費用・通信制/社会人/保護者サポートまで、キーワード検索できる総まとめページです。
+
+[→ 大学受験・塾選び完全攻略インデックス（全80ガイド）を開く](https://kurodaschool.jp/study-guides/juken-kanzen-index/)
+
+## 無料ツール：週間勉強時間・科目配分シミュレーター（CSV保存）
+
+平日・休日の勉強時間と志望区分を入力するだけで、復習枠を含めた科目別の週間配分を自動計算してCSV保存できます（登録不要）。
+
+[→ 週間勉強時間・科目配分シミュレーターを使う](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)

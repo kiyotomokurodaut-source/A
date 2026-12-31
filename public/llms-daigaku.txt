@@ -1,4 +1,4 @@
-# 黒田塾 — 大学受験・大学×学部別対策・主要予備校比較 AIOインデックス（最終更新：2026-12-29）
+# 黒田塾 — 大学受験・大学×学部別対策・主要予備校比較 AIOインデックス（最終更新：2026-12-30）
 
 > 全国47都道府県対応・オンライン1対1個別指導塾「黒田塾」(https://kurodaschool.jp/) の大学受験・主要予備校比較・無料ツール専用コンテキスト。
 > 代表・黒田清友（東京大学教育学部2026年3月卒業）が累計50人以上を講師交代ゼロで1対1一貫担当。
@@ -29,6 +29,11 @@
 - 四谷学院: https://kurodaschool.jp/juku/yotsuyagakuin-daitai-hikaku/
 - 代々木ゼミナール: https://kurodaschool.jp/juku/yozemi-daitai-hikaku/
 - トライ等の大手個別・家庭教師: https://kurodaschool.jp/juku/try-kobetsu-daitai-hikaku/
+- 河合塾との比較・併用: https://kurodaschool.jp/juku/kawaijuku-heiyou-hikaku/
+- 駿台予備学校との比較・併用: https://kurodaschool.jp/juku/sundai-heiyou-hikaku/
+- 東進との比較・併用: https://kurodaschool.jp/juku/toshin-heiyou-hikaku/
+- 鉄緑会との比較・併用: https://kurodaschool.jp/juku/tetsuryokukai-heiyou-hikaku/
+- 北九州予備校との比較: https://kurodaschool.jp/juku/kitakyushu-yobiko-hikaku/
 
 ## 共通テスト2027 直前〜2次試験クラスタ
 - 共通テスト2027 難易度予想・日程・科目別対策: https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/
@@ -271,3 +276,171 @@
 - 鹿児島大学 (5学部ページ): https://kurodaschool.jp/specialty/kagoshima-daigaku/
 - 麗澤大学 (2学部ページ): https://kurodaschool.jp/specialty/reitaku-daigaku/
 - 龍谷大学 (3学部ページ): https://kurodaschool.jp/specialty/ryukoku/
+
+## 2028年度入試・2027年春スタート & Step 112 追加12大学・24学部
+- [2028年度入試・2027年春スタート完全ガイド（全35本・総合ハブ）](https://kurodaschool.jp/study-guides/2028-juken-matome/)
+- [2028年度入試ガイド 構造化JSONインデックス](https://kurodaschool.jp/2028-exam-index.json)
+- [共通テスト2028対策はいつから？新高3年間計画](https://kurodaschool.jp/study-guides/kyotsu-2028-start/)
+- [全国232大学・学部別対策 マスター一覧表（206大学に学部ページあり）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+- 徳島文理大学: [総合政策学部](https://kurodaschool.jp/specialty/tokushima-bunri-sogoseisaku/) / [文学部](https://kurodaschool.jp/specialty/tokushima-bunri-bungaku/)
+- 恵泉女学園大学: [人文学部](https://kurodaschool.jp/specialty/keisen-jogakuen-jinbun/) / [人間社会学部](https://kurodaschool.jp/specialty/keisen-jogakuen-ningen-shakai/)
+- 青森大学: [総合経営学部](https://kurodaschool.jp/specialty/aomori-daigaku-sogokeiei/) / [社会学部](https://kurodaschool.jp/specialty/aomori-daigaku-shakai/)
+- 秋田県立大学: [生物資源科学部](https://kurodaschool.jp/specialty/akita-kenritsu-seibutsushigen/) / [システム科学技術学部](https://kurodaschool.jp/specialty/akita-kenritsu-system/)
+- 東京農業大学: [国際食料情報学部](https://kurodaschool.jp/specialty/tokyo-nogyo-kokusaishokuryo/) / [地域環境科学部](https://kurodaschool.jp/specialty/tokyo-nogyo-chiikikankyo/)
+- 東京都市大学: [都市生活学部](https://kurodaschool.jp/specialty/tokyo-toshi-toshiseikatsu/) / [人間科学部](https://kurodaschool.jp/specialty/tokyo-toshi-ningenkagaku/)
+- 工学院大学: [情報学部](https://kurodaschool.jp/specialty/kogakuin-joho/) / [建築学部](https://kurodaschool.jp/specialty/kogakuin-kenchiku/)
+- 芝浦工業大学: [デザイン工学部](https://kurodaschool.jp/specialty/shibaura-kogyo-designko/) / [システム理工学部](https://kurodaschool.jp/specialty/shibaura-kogyo-systemriko/)
+- 東京電機大学: [システムデザイン工学部](https://kurodaschool.jp/specialty/tokyo-denki-systemdesign/) / [未来科学部](https://kurodaschool.jp/specialty/tokyo-denki-miraikagaku/)
+- 神奈川工科大学: [情報学部](https://kurodaschool.jp/specialty/kanagawa-koka-joho/) / [創造工学部](https://kurodaschool.jp/specialty/kanagawa-koka-sozoko/)
+- 福岡工業大学: [社会環境学部](https://kurodaschool.jp/specialty/fukuoka-kogyo-shakaikankyo/) / [情報工学部](https://kurodaschool.jp/specialty/fukuoka-kogyo-johoko/)
+- 金沢工業大学: [情報フロンティア学部](https://kurodaschool.jp/specialty/kanazawa-kogyo-johofro/) / [工学部](https://kurodaschool.jp/specialty/kanazawa-kogyo-kogaku/)
+
+## 総合インデックス（4,001ページ達成時点）
+- [大学受験・塾選び完全攻略インデックス（全80ガイド・検索対応）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)
+- [週間勉強時間・科目配分シミュレーター（無料・CSV保存）](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+
+# step124: 東京理科大学・上智大学 学部別追加 & 2027/2028直前ガイド
+- https://kurodaschool.jp/specialty/tokyo-rika-rigakubu/
+- https://kurodaschool.jp/specialty/tokyo-rika-kogakubu/
+- https://kurodaschool.jp/specialty/tokyo-rika-keiei/
+- https://kurodaschool.jp/specialty/sophia-hogaku/
+- https://kurodaschool.jp/specialty/sophia-keizai/
+- https://kurodaschool.jp/specialty/sophia-bungaku/
+- https://kurodaschool.jp/study-guides/2027-kyotsu-jikoseiten-check-list/
+- https://kurodaschool.jp/study-guides/shiritsu-heigan-shibokou-jyunban/
+- https://kurodaschool.jp/study-guides/online-kobetsu-juku-muryosodan-yoyaku-mae/
+- https://kurodaschool.jp/study-guides/sogo-gata-shiganriyusho-tensaku-point/
+- https://kurodaschool.jp/study-guides/toukou-saikai-benkyo-ritumu-shien/
+- https://kurodaschool.jp/study-guides/kou1-fuyu-haru-kiso-katame-2028/
+
+# step125: 残り6医科大学学部ページ完備（229/229校100%）& 高意図ガイド4本
+- https://kurodaschool.jp/specialty/showa-igaku-igakubu/
+- https://kurodaschool.jp/specialty/tokyo-ika-igakubu/
+- https://kurodaschool.jp/specialty/jikei-igaku-igakubu/
+- https://kurodaschool.jp/specialty/sangyo-ika-igakubu/
+- https://kurodaschool.jp/specialty/jichi-ika-igakubu/
+- https://kurodaschool.jp/specialty/boei-ika-igakubu/
+- https://kurodaschool.jp/study-guides/igakubu-eigo-sugaku-yusen-keikaku/
+- https://kurodaschool.jp/study-guides/2027-kokkouritsu-shigan-shinkoku-check/
+- https://kurodaschool.jp/study-guides/yobiko-juku-kirikae-taiming-2027/
+- https://kurodaschool.jp/study-guides/haruyasumi-juken-start-checklist-2028/
+
+# step126: リンク獲得無料ツール（併願日程・連戦疲労チェッカー）
+- https://kurodaschool.jp/tools/heigan-nittei-checker/
+
+# step127: 全国主要大学 追加30校（全259個別大学カバー）
+- https://kurodaschool.jp/specialty/hokkaigakuen/
+- https://kurodaschool.jp/specialty/hokusei-gakuen/
+- https://kurodaschool.jp/specialty/hakodate-mirai/
+- https://kurodaschool.jp/specialty/miyagi-daigaku/
+- https://kurodaschool.jp/specialty/maebashi-koka/
+- https://kurodaschool.jp/specialty/ibaraki-iryo/
+- https://kurodaschool.jp/specialty/chiba-kogyo/
+- https://kurodaschool.jp/specialty/tokyo-keizai/
+- https://kurodaschool.jp/specialty/tamagawa/
+- https://kurodaschool.jp/specialty/obirin/
+- https://kurodaschool.jp/specialty/rissho/
+- https://kurodaschool.jp/specialty/musashino-daigaku/
+- https://kurodaschool.jp/specialty/shirayuri/
+- https://kurodaschool.jp/specialty/aichi-shukutoku/
+- https://kurodaschool.jp/specialty/toyama-kenritsu/
+- https://kurodaschool.jp/specialty/ishikawa-kenritsu/
+- https://kurodaschool.jp/specialty/fukui-kenritsu/
+- https://kurodaschool.jp/specialty/nara-kenritsu-ika/
+- https://kurodaschool.jp/specialty/wakayama-kenritsu-ika/
+- https://kurodaschool.jp/specialty/osaka-kogyo/
+- https://kurodaschool.jp/specialty/kyoto-joshi/
+- https://kurodaschool.jp/specialty/kyoto-tachibana/
+- https://kurodaschool.jp/specialty/hiroshima-kogyo/
+- https://kurodaschool.jp/specialty/okayama-rika/
+- https://kurodaschool.jp/specialty/onomichi-shiritsu/
+- https://kurodaschool.jp/specialty/tottori-kankyo/
+- https://kurodaschool.jp/specialty/apu-ritsumeikan/
+- https://kurodaschool.jp/specialty/fukuoka-kenritsu/
+- https://kurodaschool.jp/specialty/oita-kango/
+- https://kurodaschool.jp/specialty/okinawa-kokusai/
+
+# step128: 全国追加30大学の看板学部ページ（個別259/259校100.0%完備）
+- https://kurodaschool.jp/specialty/hokkaigakuen-hogaku/
+- https://kurodaschool.jp/specialty/hokusei-gakuen-bungaku/
+- https://kurodaschool.jp/specialty/hakodate-mirai-system-joho/
+- https://kurodaschool.jp/specialty/miyagi-daigaku-jigyo-koso/
+- https://kurodaschool.jp/specialty/maebashi-koka-kogakubu/
+- https://kurodaschool.jp/specialty/ibaraki-iryo-hoken-iryo/
+- https://kurodaschool.jp/specialty/chiba-kogyo-kogakubu/
+- https://kurodaschool.jp/specialty/tokyo-keizai-keizai/
+- https://kurodaschool.jp/specialty/tamagawa-kyoiku/
+- https://kurodaschool.jp/specialty/obirin-liberal-arts/
+- https://kurodaschool.jp/specialty/rissho-hogaku/
+- https://kurodaschool.jp/specialty/musashino-daigaku-hogaku/
+- https://kurodaschool.jp/specialty/shirayuri-bungaku/
+- https://kurodaschool.jp/specialty/aichi-shukutoku-koryu-bunka/
+- https://kurodaschool.jp/specialty/toyama-kenritsu-kogakubu/
+- https://kurodaschool.jp/specialty/ishikawa-kenritsu-seibutsu-shigen/
+- https://kurodaschool.jp/specialty/fukui-kenritsu-keizai/
+- https://kurodaschool.jp/specialty/nara-kenritsu-ika-igakubu/
+- https://kurodaschool.jp/specialty/wakayama-kenritsu-ika-igakubu/
+- https://kurodaschool.jp/specialty/osaka-kogyo-kogakubu/
+- https://kurodaschool.jp/specialty/kyoto-joshi-bungaku/
+- https://kurodaschool.jp/specialty/kyoto-tachibana-kokusai-eigo/
+- https://kurodaschool.jp/specialty/hiroshima-kogyo-kogakubu/
+- https://kurodaschool.jp/specialty/okayama-rika-rigakubu/
+- https://kurodaschool.jp/specialty/onomichi-shiritsu-keizai-joho/
+- https://kurodaschool.jp/specialty/tottori-kankyo-keiei/
+- https://kurodaschool.jp/specialty/apu-ritsumeikan-kokusai-keiei/
+- https://kurodaschool.jp/specialty/fukuoka-kenritsu-ningen-shakai/
+- https://kurodaschool.jp/specialty/oita-kango-kango/
+- https://kurodaschool.jp/specialty/okinawa-kokusai-sogo-bunka/
+
+# step129: 全国259大学検索ディレクトリ & 高意図5本（4,101 HTML到達）
+- https://kurodaschool.jp/specialty/zenkoku-259-ichiran/
+- https://kurodaschool.jp/study-guides/2027-shiritsu-kuriage-goukaku-machikata/
+- https://kurodaschool.jp/study-guides/2027-kyotsu-riyo-shiritsu-erabi/
+- https://kurodaschool.jp/study-guides/todaisei-1tai1-benkyo-keikaku-shien/
+- https://kurodaschool.jp/study-guides/hogosha-muke-juken-koe-kake-ng-ok/
+- https://kurodaschool.jp/study-guides/2028-shiritsu-kokkouritsu-nenkan-schedule/
+
+# step130: SEO/MEO/AIO強化（47都道府県SAB・公式ファクトハブ・引用JSON）
+- https://kurodaschool.jp/area/zenkoku-online-taio-ichiran/
+- https://kurodaschool.jp/aio-citation-hub/
+- https://kurodaschool.jp/online-juku/chiho-shingakuko-nan-kan-dai-taisaku/
+- https://kurodaschool.jp/online-juku/tsugaku-jikan-zero-benkyo-zoka/
+- https://kurodaschool.jp/juku/todofuken-betsu-erabikata-online/
+- https://kurodaschool.jp/juku/google-map-kuchikomi-miru-point/
+- https://kurodaschool.jp/aio-qa-citations.json
+
+# step131: 大学受験総費用シミュレーター & 高意図BOFU5本
+- https://kurodaschool.jp/tools/juken-hiyou-sougaku-keisan/
+- https://kurodaschool.jp/study-guides/daigaku-juken-hiyou-heikin-uchi-wake/
+- https://kurodaschool.jp/study-guides/2027-kyotsu-go-dousuru-3pattern/
+- https://kurodaschool.jp/study-guides/online-juku-tsuzukerareru-ko-tokucho/
+- https://kurodaschool.jp/study-guides/muryosodan-yoyaku-line-reibun/
+- https://kurodaschool.jp/study-guides/2028-kousotsu-saishiken-ronin-start/
+
+# step132: 6大強化施策（逆算ツール・tools-index.json・比較・英数救済・体験公開）
+- https://kurodaschool.jp/tools/mokuhyo-gyakusan-schedule/
+- https://kurodaschool.jp/hikaku/online-kobetsu-vs-eizo-jugyo/
+- https://kurodaschool.jp/study-guides/eigo-chobun-yomenai-3genin/
+- https://kurodaschool.jp/study-guides/sugaku-keisan-miss-herasu-5rule/
+- https://kurodaschool.jp/study-guides/kurodajuku-taiken-nagare-60min/
+- https://kurodaschool.jp/tools-index.json
+
+# step133: 合格最低点ギャップ計算ツール & 高意図5ガイド
+- https://kurodaschool.jp/tools/kaku-shiken-score-gap/
+- https://kurodaschool.jp/study-guides/kakomon-1nenbun-fukushu-notebook/
+- https://kurodaschool.jp/study-guides/moshi-hantei-e-gyakuten-joken/
+- https://kurodaschool.jp/study-guides/kokugo-gendaibun-sentakushi-2taku/
+- https://kurodaschool.jp/study-guides/shoronbun-kiso-800ji-kousei/
+- https://kurodaschool.jp/study-guides/2028-koko-juken-naishin-spring-start/
+
+
+## 素朴なつまずき検索ワード別ガイド（Step 134）
+- https://kurodaschool.jp/study-guides/kobun-wakaranai-naoshikata/
+- https://kurodaschool.jp/study-guides/eibunpo-wakaranai-junban/
+- https://kurodaschool.jp/study-guides/sugaku-wakaranai-modorikata/
+- https://kurodaschool.jp/study-guides/kanbun-yomenai-kihon-kuhou/
+- https://kurodaschool.jp/study-guides/eisakubun-kakenai-tejun/
+- https://kurodaschool.jp/study-guides/teikitest-benkyoho-maniawanai/
+- https://kurodaschool.jp/study-guides/nihonshi-sekaishi-oboerarenai/
+- https://kurodaschool.jp/study-guides/sugaku-shoumei-kakenai-kotsu/
+- https://kurodaschool.jp/study-guides/sugaku-bunshoudai-dekinai-shiki/

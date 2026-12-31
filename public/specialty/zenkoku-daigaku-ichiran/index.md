@@ -281,3 +281,30 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 このページの内容とあわせて読むと、勉強の進め方を具体的にできるガイドです。
 
 - [大学の学部・学科の選び方｜後悔しない調べ方と逆算](https://kurodaschool.jp/study-guides/daigaku-gakubu-erabikata/)
+
+## 追加拡充：12大学・24学部別対策ページ（Step 112）
+
+- [徳島文理大学 総合政策学部対策](https://kurodaschool.jp/specialty/tokushima-bunri-sogoseisaku/)
+- [徳島文理大学 文学部対策](https://kurodaschool.jp/specialty/tokushima-bunri-bungaku/)
+- [恵泉女学園大学 人文学部対策](https://kurodaschool.jp/specialty/keisen-jogakuen-jinbun/)
+- [恵泉女学園大学 人間社会学部対策](https://kurodaschool.jp/specialty/keisen-jogakuen-ningen-shakai/)
+- [青森大学 総合経営学部対策](https://kurodaschool.jp/specialty/aomori-daigaku-sogokeiei/)
+- [青森大学 社会学部対策](https://kurodaschool.jp/specialty/aomori-daigaku-shakai/)
+- [秋田県立大学 生物資源科学部対策](https://kurodaschool.jp/specialty/akita-kenritsu-seibutsushigen/)
+- [秋田県立大学 システム科学技術学部対策](https://kurodaschool.jp/specialty/akita-kenritsu-system/)
+- [東京農業大学 国際食料情報学部対策](https://kurodaschool.jp/specialty/tokyo-nogyo-kokusaishokuryo/)
+- [東京農業大学 地域環境科学部対策](https://kurodaschool.jp/specialty/tokyo-nogyo-chiikikankyo/)
+- [東京都市大学 都市生活学部対策](https://kurodaschool.jp/specialty/tokyo-toshi-toshiseikatsu/)
+- [東京都市大学 人間科学部対策](https://kurodaschool.jp/specialty/tokyo-toshi-ningenkagaku/)
+- [工学院大学 情報学部対策](https://kurodaschool.jp/specialty/kogakuin-joho/)
+- [工学院大学 建築学部対策](https://kurodaschool.jp/specialty/kogakuin-kenchiku/)
+- [芝浦工業大学 デザイン工学部対策](https://kurodaschool.jp/specialty/shibaura-kogyo-designko/)
+- [芝浦工業大学 システム理工学部対策](https://kurodaschool.jp/specialty/shibaura-kogyo-systemriko/)
+- [東京電機大学 システムデザイン工学部対策](https://kurodaschool.jp/specialty/tokyo-denki-systemdesign/)
+- [東京電機大学 未来科学部対策](https://kurodaschool.jp/specialty/tokyo-denki-miraikagaku/)
+- [神奈川工科大学 情報学部対策](https://kurodaschool.jp/specialty/kanagawa-koka-joho/)
+- [神奈川工科大学 創造工学部対策](https://kurodaschool.jp/specialty/kanagawa-koka-sozoko/)
+- [福岡工業大学 社会環境学部対策](https://kurodaschool.jp/specialty/fukuoka-kogyo-shakaikankyo/)
+- [福岡工業大学 情報工学部対策](https://kurodaschool.jp/specialty/fukuoka-kogyo-johoko/)
+- [金沢工業大学 情報フロンティア学部対策](https://kurodaschool.jp/specialty/kanazawa-kogyo-johofro/)
+- [金沢工業大学 工学部対策](https://kurodaschool.jp/specialty/kanazawa-kogyo-kogaku/)
