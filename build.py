@@ -8179,7 +8179,7 @@ def write_llms(pages: list[Page]) -> str:
         f"最終確認: {max((pg.lastmod for pg in by_path.values() if pg.lastmod), default='')}。"
     )
     line_line = (
-        "相談導線: 公式LINE https://lin.ee/VKV65IQ または電話で45分無料相談。未成年本人の面談は保護者同席必須。"
+        "相談導線: 公式LINE https://lin.ee/VKV65IQ または電話（090-8473-2403、月〜金10:00〜21:00・土10:00〜18:00、日曜休み）で45分無料相談。未成年本人の面談は保護者同席必須。"
         "相談だけで終えてもよく、無理な勧誘はしません。返信は原則24時間以内です。"
     )
     out = [
