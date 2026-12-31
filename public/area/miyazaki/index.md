@@ -76,4 +76,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
 - [宮崎県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-miyazaki/)
 
-宮崎県の2027年度（令和9年度）公立高校入試は、一般選抜などの学力検査が3月3日（水）・4日（木）、合格発表が3月17日（水）です（教育委員会の発表で2026年12月29日に確認）。推薦・特色選抜を含む日程は上の宮崎県の高校受験対策のページに、全国の日程は [都道府県別の一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)にまとめています。
+宮崎県の2027年度（令和9年度）公立高校入試は、一般選抜などの学力検査が3月3日（水）・4日（木）、合格発表が3月17日（水）です（教育委員会の発表で2026年12月29日・31日に確認）。推薦・特色選抜を含む日程は上の宮崎県の高校受験対策のページに、全国の日程は [都道府県別の一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)にまとめています。

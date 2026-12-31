@@ -19,7 +19,7 @@ BY_NAME = {name: (slug, test, ann) for slug, name, test, ann in ROWS}
 def para(name: str) -> str:
     _slug, test, ann = BY_NAME[name]
     return (MS + f'<p>{name}の2027年度（令和9年度）公立高校入試は、一般選抜などの学力検査が{test}、合格発表が{ann}です'
-            f'（教育委員会の発表で2026年12月29日に確認）。推薦・特色選抜を含む日程は上の{name}の高校受験対策のページに、全国の日程は'
+            f'（教育委員会の発表で2026年12月29日・31日に確認）。推薦・特色選抜を含む日程は上の{name}の高校受験対策のページに、全国の日程は'
             f'<a href="/koukou-juken/#kouritsu-nittei-2027">都道府県別の一覧</a>にまとめています。</p>' + ME)
 
 

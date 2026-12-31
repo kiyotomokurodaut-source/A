@@ -1524,11 +1524,11 @@ PAGES["juku/juku-nashi-vs-online-juku"] = """
 """
 
 # --- 第8便：都府県の公立高校入試 2027年度の日程（各教育委員会の公式発表で確認、2026-12-29） ---
-def _pref_sched(pref: str, rows: list[tuple[str, str]], src: str, src_name: str, tip: str) -> str:
+def _pref_sched(pref: str, rows: list[tuple[str, str]], src: str, src_name: str, tip: str, checked: str = "2026年12月29日") -> str:
     trs = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
     return f"""
 <section><h2>{pref}の2027年度（令和9年度）公立高校入試の主な日程</h2>
-<p>{src_name}の公式発表（2026年12月29日に確認）による、主な日程です。</p>
+<p>{src_name}の公式発表（{checked}に確認）による、主な日程です。</p>
 <div class="table-scroll"><table class="guide-table"><caption>{pref}の令和9年度 公立高校入試の主な日程</caption><thead><tr><th scope="col">項目</th><th scope="col">日程</th></tr></thead><tbody>{trs}</tbody></table></div>
 <p>{tip}日程は変更されることがあるため、出願の前に<a href="{src}" rel="noopener" target="_blank">{src_name}の発表</a>と、志望校の案内で確かめてください。ほかの都道府県の学力検査日と合格発表日は、<a href="/koukou-juken/#kouritsu-nittei-2027">都道府県別の日程一覧</a>で比べられます。</p>
 </section>
@@ -1807,3 +1807,10 @@ PAGES["koukou-juken/pref-iwate"] = _pref_sched("岩手県", [
     ("合格者発表", "3月15日（月）"),
 ], "https://www.pref.iwate.jp/kyouikubunka/kyouiku/gakkou/senbatsu/1086539.html", "岩手県教育委員会",
    "本検査は3月上旬の2日間です。私立高校の入試が終わったあとの時期を、県立の過去問を2日続けて解く練習に使えます。")
+
+PAGES["koukou-juken/pref-kyoto"] = _pref_sched("京都府", [
+    ("前期選抜の統一学力検査", "2月18日（木）（学校個別検査は原則2月19日（金））"),
+    ("前期選抜の合格発表", "3月5日（金）午後2時"),
+    ("後期選抜の検査", "3月16日（火）（合格発表は3月18日（木）午後2時）"),
+], "https://www.kyoto-be.ne.jp/koukyou/cms/wp-content/uploads/2026/08/03-%E9%81%B8%E6%8A%9C%E8%A6%81%E9%A0%85%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf", "京都府教育委員会",
+   "前期選抜は2日続けて検査がある学校が多いため、統一学力検査の翌日に学校個別検査を受ける流れで練習しておきます。", checked="2026年12月31日")
