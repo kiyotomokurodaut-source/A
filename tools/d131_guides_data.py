@@ -5616,13 +5616,14 @@ _ADD34 = {
 </section>
 """,
 "/online-juku/bukatsu-ryoritsu/": """
-<section><h2>部活の時期ごとの勉強の量の例</h2>
-<div class="table-scroll"><table class="guide-table"><caption>部活の時期ごとの勉強の量の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">平日</th><th scope="col">休日</th></tr></thead><tbody>
-<tr><th scope="row">大会や試合の前</th><td>単語と前の日の解き直しだけ（30分ほど）</td><td>1週間分の復習（2時間ほど）</td></tr>
-<tr><th scope="row">ふだんの練習期間</th><td>単語と演習（60〜90分）</td><td>授業と長文・模試の復習（3〜4時間）</td></tr>
-<tr><th scope="row">引退後</th><td>過去問と苦手分野の演習を増やす</td><td>過去問を本番の時間で解く</td></tr>
-</tbody></table></div>
-<p>忙しい時期は量を減らしてでも、毎日机に向かう習慣を切らさないことを優先します。</p>
+<section><h2>部活の日の夜の30分の使い方</h2>
+<p>部活で帰りが遅い日は、長い時間を取ろうとせず、30分で終わる内容に決めておきます。</p>
+<ol>
+<li><strong>最初の10分</strong>：前の日に間違えた問題を1〜2問解き直します。</li>
+<li><strong>次の15分</strong>：英単語や用語など、短く区切れる暗記を進めます。</li>
+<li><strong>最後の5分</strong>：翌日の朝や休み時間にやる内容をメモします。</li>
+</ol>
+<p>疲れている日でも同じ手順で始められるように、使う教材を机の上に出しておくと続けやすくなります。</p>
 </section>
 """,
 "/online-juku/ko1-ko2-todai-start/": """
@@ -8505,5 +8506,106 @@ _ADD61 = {
 """,
 }
 for _k, _v in _ADD61.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD62 = {
+"/kyotsu/jiko-saiten-miss-boushi/": """
+<section><h2>自己採点のあとにやること</h2>
+<ol>
+<li>科目ごとの点数と合計を、2回計算して確かめます。</li>
+<li>大学入試センターが公表する平均点や、予備校などのデータと見比べ、出願先を考える材料にします。</li>
+<li>2次試験の科目の勉強に、その日のうちに戻ります。</li>
+</ol>
+</section>
+""",
+"/juku/jukensei-suimin-jikan-shuchu/": """
+<section><h2>眠りを整えるために避けたいこと</h2>
+<ul>
+<li>寝る直前まで、スマホやパソコンの画面を見続けること。</li>
+<li>夜遅くに、カフェインの多い飲み物を飲むこと。</li>
+<li>休日に昼近くまで寝て、生活のリズムを崩すこと。</li>
+</ul>
+<p>眠れない日が続く場合は、一人で抱えずに家族や学校の先生、医療機関に相談してください。</p>
+</section>
+""",
+"/online-juku/ote-yobiko-tsuiteikenai/": """
+<section><h2>保護者の方が気付きやすいサイン</h2>
+<ul>
+<li>予備校から帰ってきても、テキストを開かない日が続いている。</li>
+<li>模試の結果を見せたがらなくなった。</li>
+<li>講座の数が多く、睡眠の時間が減っている。</li>
+</ul>
+<p>当てはまる場合は、責めずに、今どの講座で困っているかを本人に聞くところから始めます。</p>
+</section>
+""",
+"/juku/hitsuyou-ka-mayou-juku/": """
+<section><h2>塾を使うと決めたときの最初の一歩</h2>
+<p>塾を使うと決めたら、2〜3か所の体験授業や無料相談を受け、説明の分かりやすさ、質問のしやすさ、年間の費用を比べます。最初は回数を少なめにして始め、1か月ほどで続けられるかを確かめてから、回数や科目を増やすかを決めます。</p>
+</section>
+""",
+"/online-juku/shitsumon-line-katsuyo/": """
+<section><h2>質問を送るタイミングの工夫</h2>
+<ul>
+<li>分からない問題は、その日のうちに送ります。翌日の勉強の前に答えが届きやすくなります。</li>
+<li>テストの前日など急ぐ質問は、いつまでに答えが必要かを書き添えます。</li>
+<li>授業の前に送っておけば、授業の最初に扱ってもらえることがあります。</li>
+</ul>
+</section>
+""",
+"/online-juku/jishushitsu-shuchu/": """
+<section><h2>自習の記録の付け方</h2>
+<p>自習を終えたら、日付、やった教材とページ、かかった時間、解けなかった問題の番号を1行で書きます。1週間分を並べると、どの曜日に集中できているか、どの教材で止まっているかが分かります。記録を塾の講師に見せると、次の週の計画を立てる材料になります。</p>
+</section>
+""",
+"/juku/kateikyoshi-vs-online-juku/": """
+<section><h2>決める前に家庭で話し合うこと</h2>
+<ul>
+<li>先生に来てもらうことに、家族が抵抗を感じないか。</li>
+<li>家にパソコンやタブレット、通信の環境があるか。</li>
+<li>授業の曜日と時間を、毎週同じに保てるか。</li>
+</ul>
+</section>
+""",
+"/juku/muryou-taiken-juku-tsukaikata/": """
+<section><h2>体験のあとに断るときの伝え方</h2>
+<p>体験を受けたあとに申し込まない場合は、「今回はほかの塾に決めました」など、短く伝えれば十分です。理由を細かく説明する必要はありません。メッセージやメールで伝えると、言いにくさも少なくなります。</p>
+</section>
+""",
+"/juku/juku-hajimete-kokosei/": """
+<section><h2>高校生が塾を使うときの費用の確かめ方</h2>
+<ul>
+<li>月額のほか、講習や教材の費用が別にかかるか。</li>
+<li>高3になると、授業の回数や費用が増えるか。</li>
+<li>途中で科目を増やしたり減らしたりできるか。</li>
+</ul>
+<p>高1・高2から始める場合は、高3までの3年間の総額で比べます。</p>
+</section>
+""",
+"/online-juku/ko1-ko2-todai-start/": """
+<section><h2>保護者の方ができる支え方</h2>
+<p>高1・高2から東大を目指す場合、受験まで時間があるぶん、途中で気持ちが揺れることもあります。保護者の方は、模試の判定より、毎週の勉強が続いているかを見守ります。学校の行事や部活を楽しむことも、長い受験の準備を続ける力になります。</p>
+</section>
+""",
+"/online-juku/shin-chu2-benkyo/": """
+<section><h2>中2の定期テストの勉強の型</h2>
+<ol>
+<li>テストの2週間前に範囲を確かめ、ワークを1周解きます。</li>
+<li>間違えた問題に印を付け、1週間前から印の付いた問題だけを解き直します。</li>
+<li>前日は、暗記の確認と、まだ解けない問題だけにします。</li>
+</ol>
+</section>
+""",
+"/juku/ko2-fuyu-koko-goukaku-check/": """
+<section><h2>高2の冬から高3の春までの進め方の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>高2の冬から高3の春までの一例</caption><thead><tr><th scope="col">時期</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">12〜1月</th><td>英単語・文法と、数学の典型問題の抜けを埋める</td></tr>
+<tr><th scope="row">2〜3月</th><td>高1・高2の範囲の総復習と、志望校の過去問を1年分見る</td></tr>
+<tr><th scope="row">4月</th><td>高3の1年の計画を立て、模試の日程を書き込む</td></tr>
+</tbody></table></div>
+</section>
+""",
+}
+for _k, _v in _ADD62.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
