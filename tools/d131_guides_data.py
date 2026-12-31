@@ -5851,3 +5851,107 @@ _ADD36 = {
 for _k, _v in _ADD36.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD37 = {
+"/daigaku-juken/nenkan-schedule-2027/": _after_kyotsu_table() + """
+<section><h2>1月から3月の動き方の例</h2>
+<ol>
+<li><strong>共通テストの翌日</strong>：自己採点を済ませ、予備校の判定サービスに入力します。</li>
+<li><strong>国公立の出願期間（1月25日〜2月3日）まで</strong>：志望校の配点で得点を計算し直し、出願先を家族と決めます。</li>
+<li><strong>2月の私立の試験期間</strong>：試験が終わった日の夜は、翌日の試験か二次試験の準備に切り替えます。</li>
+<li><strong>前期の試験（2月25日から）のあと</strong>：結果を待つ間も、後期の試験に向けた勉強を続けます。</li>
+</ol>
+</section>
+""",
+"/online-juku/takuro-kanri/": """
+<section><h2>週1回の面談で確かめること</h2>
+<div class="table-scroll"><table class="guide-table"><caption>宅浪の週1回の面談で確かめる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">生活のリズム</th><td>起きた時刻と、勉強を始めた時刻の1週間の記録</td></tr>
+<tr><th scope="row">計画の進み具合</th><td>科目ごとに、予定した範囲のうち何割を終えたか</td></tr>
+<tr><th scope="row">答案</th><td>その週に書いた記述答案や英作文の添削</td></tr>
+<tr><th scope="row">次の週</th><td>遅れた分の割り振り直しと、次の週の重点</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/koukou-juken/2028-naishin-strategy/": """
+<section><h2>副教科のペーパーテストの対策の例</h2>
+<ul>
+<li><strong>授業のプリントを集める</strong>：保健体育・技術家庭・美術・音楽の授業で配られたプリントを、テストの範囲ごとにまとめます。</li>
+<li><strong>先生が強調したところに印を付ける</strong>：授業で繰り返し説明されたところや、板書で囲まれたところを確かめます。</li>
+<li><strong>用語を説明できるようにする</strong>：用語を見て、意味を一言で言えるかを確かめます。</li>
+<li><strong>主要教科と同じ日程で進める</strong>：テストの2週間前から、主要教科と一緒に計画に入れます。</li>
+</ul>
+<p>内申点の付け方や、副教科の比重は都道府県によって違うため、住んでいる都道府県の入学者選抜の資料で確かめてください。</p>
+</section>
+""",
+"/koukou-juken/2028-shin-chu3-start/": """
+<section><h2>中3の春に確かめる入試の情報</h2>
+<ol>
+<li><strong>住んでいる都道府県の入試の仕組み</strong>：学力検査と調査書の比率、調査書に入る学年と教科を、教育委員会の資料で確かめます。</li>
+<li><strong>志望校の候補</strong>：通える範囲の高校を3〜5校書き出し、学校説明会の日程を確かめます。</li>
+<li><strong>私立の併願の制度</strong>：併願優遇などの制度があるか、基準は何かを、各高校の案内で確かめます。</li>
+</ol>
+<p>2027年度の各都道府県の公立高校入試の日程は<a href="/koukou-juken/#kouritsu-nittei-2027">公立高校入試の日程一覧</a>にまとめています。2028年度の日程は、各教育委員会の発表を待って確かめてください。</p>
+</section>
+""",
+"/online-juku/kobetsu-iminai/": """
+<section><h2>個別指導の1週間の使い方の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>個別指導の授業と自習の1週間の一例</caption><thead><tr><th scope="col">場面</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">授業</th><td>前の週の宿題で解けなかった問題を中心に扱い、次の週の宿題を決める</td></tr>
+<tr><th scope="row">授業の翌日</th><td>授業で扱った問題を、解説を見ずに解き直す</td></tr>
+<tr><th scope="row">平日</th><td>決めた宿題を、1日の量に分けて進める</td></tr>
+<tr><th scope="row">授業の前日</th><td>解けなかった問題に印を付け、授業で聞くことをまとめる</td></tr>
+</tbody></table></div>
+<p>授業の時間よりも、授業のない6日間の自習がどれだけ進んだかで、成績の伸びが決まります。</p>
+</section>
+""",
+"/online-juku/kizai-junbi/": """
+<section><h2>初回の授業までの準備の手順</h2>
+<ol>
+<li><strong>使う機器を決める</strong>：パソコン、タブレット、スマートフォンのどれで受けるかを決めます。</li>
+<li><strong>通話を試す</strong>：家族や友だちと、使うアプリで通話を試し、声と画面が届くかを確かめます。</li>
+<li><strong>ノートの写真を送る練習をする</strong>：ノートを撮って送り、文字が読めるかを確かめます。</li>
+<li><strong>受ける場所を決める</strong>：毎回同じ机で受けられるよう、場所を決めておきます。</li>
+</ol>
+</section>
+""",
+"/online-juku/iminai-erabikata/": """
+<section><h2>合う形態を選ぶための比べ方</h2>
+<div class="table-scroll"><table class="guide-table"><caption>つまずきの種類と合いやすい指導形態の一例</caption><thead><tr><th scope="col">つまずき</th><th scope="col">合いやすい形</th></tr></thead><tbody>
+<tr><th scope="row">分からない問題を質問できない</th><td>質問しやすい1対1の授業や、質問の受け付けがある形</td></tr>
+<tr><th scope="row">計画を立てても続かない</th><td>毎週、計画と進み具合を確かめる面談がある形</td></tr>
+<tr><th scope="row">説明を聞くと分かるが解けない</th><td>授業のあとに解き直しを確かめてもらえる形</td></tr>
+<tr><th scope="row">自分のペースで進めたい</th><td>録画の授業と、問題集での演習を組み合わせる形</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/koukou-juken/futoko-koukou-juken/": """
+<section><h2>出席日数や調査書の扱いを確かめる方法</h2>
+<p>不登校の経験がある生徒の受け入れ方や、調査書の扱いは、都道府県や学校によって違います。次の順に確かめます。</p>
+<ol>
+<li><strong>中学校の先生に相談する</strong>：調査書の内容や、受けられる選抜の種類を聞きます。</li>
+<li><strong>都道府県の資料を読む</strong>：教育委員会の入学者選抜の資料で、特別な選抜や配慮の制度があるかを確かめます。</li>
+<li><strong>高校の説明会に行く</strong>：気になる高校の説明会や個別相談で、入学後の通い方も含めて聞きます。</li>
+</ol>
+<p>体調や気持ちの面で心配なことがある場合は、学校や医療機関、専門の相談窓口にもご相談ください。</p>
+</section>
+""",
+"/online-juku/shingaku-mayou-soudan/": """
+<section><h2>決めるまでの日程の確かめ方</h2>
+<p>進学か浪人かを考えるときは、まず合格した大学の入学手続きの締切を確かめます。2027年度の国公立大学の入学手続きの締切は、前期が3月15日（月）、後期の第1次が3月27日（土）です（国立大学協会の入試日程で2026年12月31日に確認）。私立大学の締切は大学ごとに違うため、各大学の案内で確かめてください。締切の前に家族と話し合う日を決め、その日までに書き出した項目をそろえておきます。</p>
+</section>
+""",
+"/online-juku/shin-chu3-juken/": """
+<section><h2>中3の4月の1週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>中3の4月の1週間の一例</caption><thead><tr><th scope="col">曜日</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">月〜金</th><td>英語と数学の中1・中2の苦手な単元を1つずつ、20〜30分</td></tr>
+<tr><th scope="row">土</th><td>1週間で間違えた問題の解き直しと、理科・社会の確かめ</td></tr>
+<tr><th scope="row">日</th><td>休み。翌週の計画と、学校の課題の確かめ</td></tr>
+</tbody></table></div>
+<p>部活のある日は量を減らし、毎日机に向かう習慣を優先します。</p>
+</section>
+""",
+}
+for _k, _v in _ADD37.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
