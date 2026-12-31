@@ -5573,3 +5573,96 @@ _ADD33 = {
 for _k, _v in _ADD33.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD34 = {
+"/online-juku/shin-chu2-benkyo/": """
+<section><h2>中2のつまずき単元を確かめる手順</h2>
+<ol>
+<li><strong>中1の土台を確かめる</strong>：数学は比例・反比例と文字式、英語はbe動詞と一般動詞、三人称単数の問題を解きます。</li>
+<li><strong>中2の単元の基本問題を解く</strong>：一次関数、連立方程式、図形の証明、不定詞・動名詞、比較の基本問題を解きます。</li>
+<li><strong>解けなかった単元から戻る</strong>：中2の単元で解けない場合は、つながりのある中1の単元に戻ってから、もう一度解きます。</li>
+</ol>
+<p>内申点の付け方や調査書に入る学年は都道府県によって違うため、住んでいる都道府県の入学者選抜の資料で確かめてください。</p>
+</section>
+""",
+"/online-juku/ote-yobiko-tsuiteikenai/": """
+<section><h2>予習・授業・復習の時間の見直し方</h2>
+<div class="table-scroll"><table class="guide-table"><caption>予備校の授業の前後の時間の見直しの一例</caption><thead><tr><th scope="col">場面</th><th scope="col">見直すこと</th></tr></thead><tbody>
+<tr><th scope="row">予習</th><td>全部を解こうとせず、分からない問題に印を付けるところまでにする</td></tr>
+<tr><th scope="row">授業</th><td>印を付けた問題の解説を中心に聞き、自分の間違いをメモする</td></tr>
+<tr><th scope="row">復習</th><td>授業の翌日までに、印を付けた問題を解説を見ずに解き直す</td></tr>
+</tbody></table></div>
+<p>復習の時間が取れない講座は、受講を続けるかどうかを見直す対象になります。</p>
+</section>
+""",
+"/online-juku/eizo-jugyo-nobinai/": """
+<section><h2>視聴と演習の比率を決める</h2>
+<p>映像授業は、1コマ見たら、同じ単元の問題を自分で解く時間を必ず取ります。目安として、視聴した時間と同じくらいか、それ以上の時間を演習にあてます。倍速で見て浮いた時間も、演習に回します。1週間で見る講座の数は、演習の時間を確保できる範囲に絞ります。</p>
+</section>
+<section><h2>視聴の記録の付け方</h2>
+<p>見た講座ごとに、見た日、解いた問題の数、解けなかった問題の番号を記録します。解けなかった問題は、翌週にもう一度解き、解けたら印を付けます。記録を週に一度見返すと、見ただけで演習が追いついていない講座が分かります。</p>
+</section>
+""",
+"/online-juku/jishushitsu-shuchu/": """
+<section><h2>勉強を始めるまでの5分の決まりの例</h2>
+<ol>
+<li><strong>スマートフォンを別の部屋に置く</strong>：通知の届かない場所に置いてから机に座ります。</li>
+<li><strong>机の上をその日の教材だけにする</strong>：使わない教材やノートは、引き出しや棚にしまいます。</li>
+<li><strong>最初の1問を決めておく</strong>：前の日の終わりに、翌日最初に解く問題に付箋を貼っておきます。</li>
+<li><strong>タイマーを使う</strong>：25分などの区切りを決め、時間が来たら短い休憩を取ります。</li>
+</ol>
+</section>
+""",
+"/online-juku/shitsumon-line-katsuyo/": """
+<section><h2>質問の履歴を復習に使う方法</h2>
+<p>LINEで送った質問と答えは、そのまま復習の材料になります。週末に1週間分の質問を見返し、同じ単元の質問が続いていないかを確かめます。答えを読んで分かった問題も、数日後に解説を見ずに解き直し、本当に解けるようになったかを確かめます。試験の前には、質問した問題だけを集めて解き直すと、短い時間で弱点を見直せます。</p>
+</section>
+""",
+"/online-juku/bukatsu-ryoritsu/": """
+<section><h2>部活の時期ごとの勉強の量の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>部活の時期ごとの勉強の量の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">平日</th><th scope="col">休日</th></tr></thead><tbody>
+<tr><th scope="row">大会や試合の前</th><td>単語と前の日の解き直しだけ（30分ほど）</td><td>1週間分の復習（2時間ほど）</td></tr>
+<tr><th scope="row">ふだんの練習期間</th><td>単語と演習（60〜90分）</td><td>授業と長文・模試の復習（3〜4時間）</td></tr>
+<tr><th scope="row">引退後</th><td>過去問と苦手分野の演習を増やす</td><td>過去問を本番の時間で解く</td></tr>
+</tbody></table></div>
+<p>忙しい時期は量を減らしてでも、毎日机に向かう習慣を切らさないことを優先します。</p>
+</section>
+""",
+"/online-juku/ko1-ko2-todai-start/": """
+<section><h2>高1・高2で過去問を見ておく理由と時期</h2>
+<p>高1・高2のうちに、東大の過去問を1年分だけ見ておくと、どんな力が求められるかが具体的に分かります。解けなくても構いません。英語なら長文の量と英作文の形式、数学なら記述の答案で何を書くのか、国語なら記述の字数を確かめます。見ておくのは高1の終わりか高2の初めが目安です。見たあとで、ふだんの勉強で何を優先するかを決めると、目標がはっきりします。</p>
+</section>
+""",
+"/online-juku/camera-off-soudan/": """
+<section><h2>カメラなしで授業を受けるときの工夫</h2>
+<ul>
+<li><strong>手元だけを映す</strong>：顔を映さずに、ノートや問題だけを映す方法があります。</li>
+<li><strong>写真で答案を送る</strong>：解いた問題を写真に撮って送り、講師が画面に映して一緒に確かめます。</li>
+<li><strong>チャットを使う</strong>：声を出すのがつらいときは、チャットで質問や答えを書く方法もあります。</li>
+</ul>
+<p>受け方は、慣れてきたら少しずつ変えても構いません。無料相談のときに、希望する受け方をお伝えください。</p>
+</section>
+""",
+"/online-juku/shin-ko2-juken/": """
+<section><h2>高2の1年を3つに分けた目標の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>高2の1年の目標の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">英語</th><th scope="col">数学</th></tr></thead><tbody>
+<tr><th scope="row">4〜7月</th><td>単語帳の基本の範囲と、文法の参考書を1周</td><td>数学ⅠAの典型問題を、例題から解き直す</td></tr>
+<tr><th scope="row">8〜11月</th><td>構文の解釈と、短い長文の精読</td><td>数学ⅡBの典型問題を、授業に合わせて固める</td></tr>
+<tr><th scope="row">12〜3月</th><td>標準の長文を時間内に読む練習</td><td>数学ⅠAⅡBの抜けを埋め、志望校の過去問を1年分見る</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/online-juku/sogogata-shoronbun/": """
+<section><h2>添削を受けた答案の直し方</h2>
+<ol>
+<li><strong>指摘の理由を確かめる</strong>：直された箇所ごとに、なぜ直す必要があるのかを講師に確かめます。</li>
+<li><strong>同じ題で書き直す</strong>：指摘を反映して、同じ題でもう一度書きます。</li>
+<li><strong>別の題で書く</strong>：書き直しができたら、別の題で書き、同じ指摘を受けないかを確かめます。</li>
+</ol>
+<p>指摘された内容は、種類ごとにノートにまとめ、次に書くときに最初に見返します。</p>
+</section>
+""",
+}
+for _k, _v in _ADD34.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
