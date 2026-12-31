@@ -9423,3 +9423,104 @@ _ADD71 = {
 for _k, _v in _ADD71.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD72 = {
+"/juku/online-kateikyoshi-souba/": """
+<section><h2>料金のほかに確かめたい条件</h2>
+<ul>
+<li>授業の振替ができるか、その期限。</li>
+<li>担当の講師が途中で変わることがあるか。</li>
+<li>授業の外で質問を受け付けているか。</li>
+<li>やめるときに、いつまでに伝えればよいか。</li>
+</ul>
+<p>同じ月額でも、これらの条件によって実際に受けられる指導の量が変わります。</p>
+</section>
+""",
+"/juku/shin-ko3-juku-switch-2027/": """
+<section><h2>切り替えで保護者の方が確かめること</h2>
+<ul>
+<li>前の塾をやめる手続きの期限と、返金の扱い。</li>
+<li>新しい塾の年間の総額と、高3の講習の費用。</li>
+<li>本人が新しい塾の説明を分かりやすいと感じているか。</li>
+</ul>
+</section>
+""",
+"/juku/shin-chu3-koukoujuken-haru/": """
+<section><h2>中3の春に家族で話しておくこと</h2>
+<ul>
+<li>志望校の候補と、公立・私立の受け方。</li>
+<li>部活を引退する時期と、そのあとの勉強の時間。</li>
+<li>塾や模試にかける1年の費用。</li>
+</ul>
+</section>
+""",
+"/juku/kateikyoshi-vs-online-kobetsu/": """
+<section><h2>どちらでも確かめたい講師との相性</h2>
+<p>家庭教師でもオンライン個別でも、成果は講師との相性に左右されます。体験の授業では、説明が分かりやすいか、質問しやすい雰囲気か、宿題の量が合っているかを確かめます。本人が「この先生なら続けられる」と感じるかどうかを、決めるときの大事な材料にします。</p>
+</section>
+""",
+"/juku/kobetsu-juku-shudan-chigai-erabi/": """
+<section><h2>学年ごとの選び方の目安</h2>
+<div class="table-scroll"><table class="guide-table"><caption>学年ごとの選び方の一例</caption><thead><tr><th scope="col">学年</th><th scope="col">考え方</th></tr></thead><tbody>
+<tr><th scope="row">中1・中2</th><td>学校の授業の補習が中心なら、苦手な科目だけ個別指導にする方法もある</td></tr>
+<tr><th scope="row">中3・高3</th><td>志望校の対策が必要になるため、過去問や答案を見てもらえる形を選ぶ</td></tr>
+<tr><th scope="row">高1・高2</th><td>部活との両立を考え、回数と時間を調整しやすい形を選ぶ</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/online-juku-camera-off-soudan/": """
+<section><h2>カメラの使い方を変えていく例</h2>
+<ol>
+<li>最初は音声だけで授業を受け、手元のノートを写真で送ります。</li>
+<li>慣れてきたら、手元だけを映すカメラを使います。</li>
+<li>本人がよければ、顔を映して受けます。</li>
+</ol>
+<p>どの段階で進めるかは、本人のペースに合わせて決めます。</p>
+</section>
+""",
+"/juku/online-juku-pc-tablet-junbi/": """
+<section><h2>授業の前日に確かめること</h2>
+<ul>
+<li>機器の充電と、ソフトやアプリの更新。</li>
+<li>授業で使う教材とノート、筆記用具。</li>
+<li>授業を受ける部屋と時間を、家族に伝えておく。</li>
+</ul>
+</section>
+""",
+"/juku/tomobataraki-katei-online-juku/": """
+<section><h2>講師との連絡の取り方の工夫</h2>
+<p>共働きの家庭では、講師と話す時間を取りにくいことがあります。連絡はメッセージでまとめて送り、月に一度など決まった時間に短く話す機会を作ると、無理なく様子を共有できます。急ぎでないことは、週末にまとめて確かめます。</p>
+</section>
+""",
+"/juku/juku-yasumu-renraku-kotsu/": """
+<section><h2>休んだあとの授業の受け方</h2>
+<ul>
+<li>休んだ回に扱う予定だった範囲を、講師に確かめます。</li>
+<li>振替の授業がある場合は、早めに日程を決めます。</li>
+<li>休んだ間の宿題を、次の授業の前に終わらせます。</li>
+</ul>
+</section>
+""",
+"/juku/juku-chuzoku-shinrai-koushi-kotei/": """
+<section><h2>担当の講師と信頼関係を作る工夫</h2>
+<ul>
+<li>分からないところは、遠慮せずにその場で伝えます。</li>
+<li>宿題ができなかったときは、理由を正直に伝えます。</li>
+<li>テストや模試の結果を、良くても悪くても見せます。</li>
+</ul>
+</section>
+""",
+"/juku/sotsugyomae-daigaku-eigo-junbi/": """
+<section><h2>入学後の英語の授業に備える</h2>
+<p>大学の英語の授業では、英文を読んで意見を書いたり、話したりする機会が増えることがあります。入学前に、短い英文を読んで自分の考えを英語で数行書く練習をしておくと、授業に入りやすくなります。授業の形式は大学や学部によって違うため、入学後の案内で確かめてください。</p>
+</section>
+""",
+"/juku/benkyo-shukan-tsukuranai-taiou/": """
+<section><h2>習慣が途切れたときの立て直し方</h2>
+<p>数日続けて勉強できなかった場合も、責めずに、元の15分から始め直します。続かなかった理由（時間帯が合わない、量が多すぎるなど）を本人と一緒に考え、時間や量を変えて試します。</p>
+</section>
+""",
+}
+for _k, _v in _ADD72.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
