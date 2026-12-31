@@ -8142,3 +8142,127 @@ _ADD58 = {
 for _k, _v in _ADD58.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD59 = {
+"/kyotsu/kyotsu-riyo-neraime-shiritsu/": """
+<section><h2>共通テスト利用でよくある失敗</h2>
+<ul>
+<li><strong>使う科目を確かめずに出願する</strong>：受けた科目で出願できるかを、出願の前に必ず確かめます。</li>
+<li><strong>締切を見落とす</strong>：共通テストの前に締め切る方式があるため、一覧表に締切を書きます。</li>
+<li><strong>合格発表と手続きが重なる</strong>：ほかの大学の手続きの期限と同じ表で確かめます。</li>
+</ul>
+</section>
+""",
+"/juku/kateikyoshi-vs-online-kobetsu/": """
+<section><h2>決めたあとに確かめること</h2>
+<p>家庭教師でもオンライン個別でも、始めて1か月たったら、宿題が終わっているか、授業で分からなかったところが解決しているか、成績や小テストに変化があるかを確かめます。変化がない場合は、授業の回数や内容を相談して見直します。</p>
+</section>
+""",
+"/juku/itsukara-kayoihajimeru/": """
+<section><h2>学年ごとの始める時期の目安</h2>
+<div class="table-scroll"><table class="guide-table"><caption>塾を始める時期の目安の一例</caption><thead><tr><th scope="col">目的</th><th scope="col">目安</th></tr></thead><tbody>
+<tr><th scope="row">高校受験</th><td>中2の後半から中3の春</td></tr>
+<tr><th scope="row">大学受験</th><td>高2の冬から高3の春</td></tr>
+<tr><th scope="row">定期テストの立て直し</th><td>点数が2回続けて下がったとき</td></tr>
+</tbody></table></div>
+<p>目安より遅くても、今の学力と残りの期間に合わせた計画を立てれば始められます。</p>
+</section>
+""",
+"/juku/kobetsu-juku-shudan-chigai-erabi/": """
+<section><h2>両方を組み合わせる使い方</h2>
+<p>集団塾に通いながら、苦手な科目だけ個別指導で補う使い方もあります。この場合は、集団塾の宿題の量と、個別指導で扱う範囲が重ならないように、どちらの先生にも状況を伝えます。費用は、両方の年間の総額を合わせて確かめます。</p>
+</section>
+""",
+"/juku/juku-nani-suru/": """
+<section><h2>塾に通い始めてすぐにやること</h2>
+<ol>
+<li>学校の教科書と、使っている問題集を塾の先生に見せます。</li>
+<li>次の定期テストの日程と範囲を伝えます。</li>
+<li>分からない単元を、思いつく限り書き出して伝えます。</li>
+</ol>
+</section>
+""",
+"/juku/juku-kayu-imi-aru/": """
+<section><h2>塾に通っても伸びないときの見直し</h2>
+<ul>
+<li>授業を聞くだけで、自分で解く時間が少なくなっていないか。</li>
+<li>宿題の解き直しをしているか。</li>
+<li>分からないところを質問できているか。</li>
+</ul>
+<p>当てはまる項目があれば、塾の使い方を先生と相談して変えます。</p>
+</section>
+""",
+"/juku/juku-jisseki-mikata/": """
+<section><h2>実績のほかに確かめること</h2>
+<p>合格実績は塾の力の目安の一つですが、自分に合うかどうかは別です。体験授業で、説明が分かりやすいか、質問しやすいか、自分の今の成績から志望校までの計画を具体的に示してもらえるかを確かめます。</p>
+</section>
+""",
+"/juku/oote-yobiko-kojin-hikaku/": """
+<section><h2>選ぶ前に1週間の生活を書き出す</h2>
+<p>通学、部活、学校の課題、睡眠の時間を1週間分書き出し、勉強に使える時間を確かめます。大手予備校の講座を取る場合は、授業と予習・復習の時間がそこに収まるかを考えます。収まらない場合は、講座の数を減らすか、個人塾の学習管理で計画を絞る使い方を考えます。</p>
+</section>
+""",
+"/juku/chukoikkan-daigakujuken-juku/": """
+<section><h2>中高一貫校生の塾の使い方の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>中高一貫校生の学年ごとの塾の使い方の一例</caption><thead><tr><th scope="col">学年</th><th scope="col">使い方</th></tr></thead><tbody>
+<tr><th scope="row">中3〜高1</th><td>学校の先取りについていけない科目だけ補う</td></tr>
+<tr><th scope="row">高2</th><td>志望校を決め、英語・数学の受験の基礎を固める</td></tr>
+<tr><th scope="row">高3</th><td>過去問と記述の添削、学習計画の管理</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/juku-koushi-kawaru-fuan/": """
+<section><h2>講師が変わったあとに家庭で確かめること</h2>
+<ul>
+<li>新しい講師が、これまでの宿題や苦手な単元を把握しているか。</li>
+<li>授業の進め方が変わったか、本人が戸惑っていないか。</li>
+<li>次の定期テストや模試までの計画が引き継がれているか。</li>
+</ul>
+</section>
+""",
+"/juku/online-juku-camera-off-soudan/": """
+<section><h2>保護者の方が見守るときの工夫</h2>
+<p>カメラをオフにして受ける場合も、授業のあとに、その日にやった問題のノートを見せてもらうと、授業の様子が分かります。宿題が進んでいるかを週に一度確かめ、心配なことがあれば講師に相談します。</p>
+</section>
+""",
+"/juku/doko-ga-ii-mayou/": """
+<section><h2>決めたあとに後悔しないために</h2>
+<ul>
+<li>契約の前に、年間の総額と解約の決まりを書面で確かめます。</li>
+<li>最初の1か月で、続けられるかを確かめる期間を決めておきます。</li>
+<li>合わなかった場合に、何を基準に見直すかを家族で決めておきます。</li>
+</ul>
+</section>
+""",
+"/juku/seiseki-futsu-juku/": """
+<section><h2>塾に入って最初の3か月の目標の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>成績が平均前後の生徒の最初の3か月の一例</caption><thead><tr><th scope="col">月</th><th scope="col">目標</th></tr></thead><tbody>
+<tr><th scope="row">1か月目</th><td>学校のワークの基本問題を、解説を見ずに解ける</td></tr>
+<tr><th scope="row">2か月目</th><td>定期テストで、基本問題の失点をなくす</td></tr>
+<tr><th scope="row">3か月目</th><td>標準問題に進み、テストの後半の問題に時間を使える</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/online-juku-pc-tablet-junbi/": """
+<section><h2>授業中によくあるトラブルと対応</h2>
+<ul>
+<li><strong>音が聞こえない</strong>：イヤホンの接続と、アプリの音量の設定を確かめます。</li>
+<li><strong>画面が止まる</strong>：ほかのアプリを閉じ、通信の状態を確かめます。</li>
+<li><strong>接続が切れる</strong>：決めておいた方法（電話やLINE）で連絡し、つなぎ直します。</li>
+</ul>
+</section>
+""",
+"/kyotsu/shakai-kako-mon-fukushu/": """
+<section><h2>本番前の2週間の使い方</h2>
+<p>2027年の共通テストの本試験は1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。本番前の2週間は、新しい問題集に手を広げず、過去問と予想問題の解き直しと、復習ノートに書き込んだ誤りの確かめに時間を使います。資料やグラフの問題は、読み取りの手順を声に出して確かめながら解きます。</p>
+</section>
+""",
+"/juku/tomobataraki-katei-online-juku/": """
+<section><h2>平日の夜の過ごし方の例</h2>
+<p>授業のある日は、保護者の方が帰宅する前に授業が終わるように時間を決めると、夕食の時間に授業の内容を話題にできます。授業のない日は、宿題の進み具合を一言聞くだけにして、細かい確認は週に一度にまとめます。</p>
+</section>
+""",
+}
+for _k, _v in _ADD59.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
