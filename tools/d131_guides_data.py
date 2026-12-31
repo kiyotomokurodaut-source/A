@@ -1259,13 +1259,12 @@ GUIDES["eiken-jun1-daigaku-riyo"] = """
 </ul>
 <p>同じ大学でも、学部や方式によって扱いが違うことがあります。受ける学部・方式ごとに確かめてください。</p>
 </section>
-<section><h2>英検の準備と一般入試の英語を両立させる</h2>
-<ol>
-<li>英検の受験日と、志望校の出願の締め切りを並べ、どの回の結果を使うかを決めます。</li>
-<li>単語・文法・長文読解は、英検と一般入試の両方に役立つため、共通の土台として進めます。</li>
-<li>英検に特有の部分（ライティングの形式、面接など）は、受験日の前に集中して練習します。</li>
-</ol>
-<p>英検の結果を使える場合でも、大学によっては一般入試の英語の得点と比べて高い方を使う仕組みになっていることがあります。どちらの準備にどれだけ時間をかけるかは、志望校の扱い方を確かめてから決めます。</p>
+<section><h2>英検の準備を続ける1週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>英検準1級の準備と受験勉強を両立する1週間の一例</caption><thead><tr><th scope="col">曜日</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">月・水・金</th><td>単語と長文読解（一般入試と共通の土台）</td></tr>
+<tr><th scope="row">火・木</th><td>リスニングと、ライティングの答案を1本書く</td></tr>
+<tr><th scope="row">土・日</th><td>英検の過去問を時間を計って解き、復習する</td></tr>
+</tbody></table></div>
 </section>
 """
 
@@ -2014,15 +2013,14 @@ EXTRA["todai-chihou-kouritsu"] = """
 """
 
 EXTRA["naishinten-agekata-teikitest"] = """
-<section><h2>テスト2週間前からの進め方</h2>
-<p>定期テストの点を安定させるには、2週間前から計画的に進めると取り組みやすくなります。</p>
-<div class="table-scroll"><table class="guide-table"><caption>テストまでの進め方の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">やること</th></tr></thead><tbody>
-<tr><th scope="row">2週間前</th><td>テスト範囲を確かめ、科目ごとにやる教材と日程を決める</td></tr>
-<tr><th scope="row">1週間前まで</th><td>教科書とワークを一通り解き、間違えた問題に印を付ける</td></tr>
-<tr><th scope="row">テスト前の数日</th><td>印の付いた問題だけを解き直し、提出物を仕上げる</td></tr>
-<tr><th scope="row">前日</th><td>用語や公式の見直しと、間違えやすい問題の確認</td></tr>
-</tbody></table></div>
-<p>提出物の期限はテストの日と重なることがあります。2週間前の時点で、提出物の内容と期限も一緒に確かめておきます。</p>
+<section><h2>実技教科の評価で気を付けること</h2>
+<p>内申点は、主要教科だけでなく、音楽・美術・保健体育・技術家庭などの実技教科にも付きます。実技教科は、筆記のテストのほかに、作品や実技、授業への取り組み、提出物で評価されることが多くあります。</p>
+<ul>
+<li>作品や課題は、期限までに仕上げて提出します。</li>
+<li>筆記のテストは、授業のプリントと教科書の太字を中心に覚えます。</li>
+<li>授業で分からなかったことは、その場で先生に聞きます。</li>
+</ul>
+<p>評価の付け方は学校や都道府県によって違うため、学校の説明や通知表の観点で確かめてください。</p>
 </section>
 """
 
@@ -2845,14 +2843,12 @@ EXTRA2["kobetsu-shido-hikaku-check"] = """
 """
 
 EXTRA2["naishinten-agekata-teikitest"] = """
-<section><h2>テストが返ってきたあとにやること</h2>
-<p>定期テストは、返ってきたあとの扱いで次の点数が変わります。答案が返ってきた週のうちに、次のことを済ませます。</p>
-<ol>
-<li><strong>間違えた問題を種類ごとに分ける</strong>：知らなかった、時間が足りなかった、計算や書き間違い、の3つに分けます。</li>
-<li><strong>知らなかった問題を解き直す</strong>：教科書とワークの該当ページに戻り、同じ形の問題をもう一度解きます。</li>
-<li><strong>次のテストで気を付けることを1行で書く</strong>：「途中式を省かない」など、次のテストの前に読み返せる形にします。</li>
-</ol>
-<p>提出物の評価や授業中の取り組みも内申点に入ることが多いため、返却のあとの授業でも、分からなかった問題を先生に質問しておくと評価につながります。</p>
+<section><h2>テスト前の休日の時間割の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>定期テスト前の休日の一例</caption><thead><tr><th scope="col">時間帯</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">午前</th><td>数学や英語など、考える時間が必要な科目のワーク</td></tr>
+<tr><th scope="row">午後</th><td>理科・社会の暗記と、間違えた問題の解き直し</td></tr>
+<tr><th scope="row">夜</th><td>その日に覚えたことの確認と、翌日の予定の確認</td></tr>
+</tbody></table></div>
 </section>
 """
 
@@ -6229,13 +6225,8 @@ _ADD40 = {
 </section>
 """,
 "/juku/juku-nashi-todai-goukaku/": """
-<section><h2>独学で月に1回確かめる項目の例</h2>
-<div class="table-scroll"><table class="guide-table"><caption>独学で月に1回確かめる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめること</th></tr></thead><tbody>
-<tr><th scope="row">計画</th><td>1か月の計画のうち、何割を終えたか</td></tr>
-<tr><th scope="row">模試・過去問</th><td>前の月と比べて、科目ごとの得点がどう変わったか</td></tr>
-<tr><th scope="row">記述答案</th><td>書いた答案を、誰かに見てもらったか</td></tr>
-<tr><th scope="row">生活</th><td>起きる時刻と寝る時刻が崩れていないか</td></tr>
-</tbody></table></div>
+<section><h2>独学で使う教材を絞る考え方</h2>
+<p>独学では、教材を増やしすぎると、どれも途中で終わりやすくなります。科目ごとに、基礎を固める1冊と、過去問の2つに絞り、基礎の1冊を何周もして解けない問題をなくすことを優先します。新しい教材を足すのは、今の教材の問題をほぼ解けるようになってからにします。</p>
 </section>
 """,
 "/juku/tsugaku-jikan-muda-online/": """
