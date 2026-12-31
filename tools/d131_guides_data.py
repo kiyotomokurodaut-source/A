@@ -5150,3 +5150,119 @@ i を 1 から 4 まで 1 ずつ増やしながら繰り返す:
 for _k, _v in _ADD29.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD30 = {
+"joshidai-gosanke-taisaku-2028": """
+<section><h2>過去問で出題の形式を確かめる手順</h2>
+<ol>
+<li><strong>受ける学部と方式を決める</strong>：大学によって、学部ごとに試験の科目や問題の形式が違うことがあります。</li>
+<li><strong>過去問の形式を表にまとめる</strong>：大問ごとに、和訳、内容説明、英作文、選択問題などの形式と、配点が分かれば配点を書き出します。</li>
+<li><strong>記述の問題を添削してもらう</strong>：和訳や英作文などの記述は、学校の先生や塾の講師に見てもらい、減点されやすい書き方を確かめます。</li>
+<li><strong>時間配分を決める</strong>：大問ごとに目標の時間を決め、時間を計って解く練習をします。</li>
+</ol>
+<p>試験の形式は年度で変わることがあるため、受ける年度の募集要項と、直近の過去問で確かめてください。</p>
+</section>
+""",
+"eiken-jun1kyu-daigakujuken-2028": """
+<section><h2>準1級の準備で確かめること</h2>
+<ul>
+<li><strong>志望校で使えるか</strong>：英検のスコアや級を、出願の条件や得点の換算に使える方式があるかを、各大学の募集要項で確かめます。</li>
+<li><strong>受ける回と結果が出る時期</strong>：出願の締切に間に合う回を、英検の公式サイトで確かめます。</li>
+<li><strong>試験の形式</strong>：筆記、リスニング、二次試験の面接の形式を、英検の公式サイトで確かめます。</li>
+</ul>
+</section>
+<section><h2>語彙とライティングを並行する1週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>英検準1級の語彙とライティングを並行する1週間の一例</caption><thead><tr><th scope="col">曜日</th><th scope="col">語彙</th><th scope="col">ライティング</th></tr></thead><tbody>
+<tr><th scope="row">月〜金</th><td>単語帳の範囲を毎日確かめ、言えない語に印を付ける</td><td>過去問の題材で、意見の理由を2つ英語でメモする</td></tr>
+<tr><th scope="row">土</th><td>1週間の印つきの語をテストする</td><td>1本を時間を計って書き、添削を受ける</td></tr>
+<tr><th scope="row">日</th><td>休み</td><td>添削で直された表現をノートに写す</td></tr>
+</tbody></table></div>
+</section>
+""",
+"chiri-tokei-yomitori-2028": """
+<section><h2>統計の問題を解く手順</h2>
+<ol>
+<li><strong>表やグラフの項目を確かめる</strong>：何の数値か、単位は何か、いつの統計かを最初に確かめます。</li>
+<li><strong>いちばん目立つ数値を探す</strong>：極端に大きい値や小さい値、増え方が急な項目に印を付けます。</li>
+<li><strong>原則に当てはめる</strong>：気候、地形、人口、産業の発展の段階など、習った原則から、その数値になりそうな国や地域を考えます。</li>
+<li><strong>確実なものから決める</strong>：自信を持って決められる項目から当てはめ、残りを消去法で決めます。</li>
+</ol>
+<p>間違えた問題は、どの原則を当てはめれば解けたかを、問題の横に一行で書いておきます。</p>
+</section>
+""",
+"march-vs-kankandoritsu-hikaku": """
+<section><h2>両方を受ける場合の日程の確かめ方</h2>
+<p>関東と関西の大学を両方受ける場合は、試験日と移動の日程を早めに確かめます。</p>
+<ul>
+<li><strong>試験日が重ならないか</strong>：各大学の入試日程で、受けたい学部の試験日を確かめます。</li>
+<li><strong>地方試験の会場があるか</strong>：大学によっては、本部のキャンパス以外の都市に試験会場を設けることがあります。各大学の募集要項で確かめます。</li>
+<li><strong>移動と宿泊</strong>：遠方で受ける場合は、前日の移動と宿泊を計画に入れます。</li>
+</ul>
+<p>日程や会場は年度で変わることがあるため、受ける年度の案内で確かめてください。</p>
+</section>
+""",
+"kakomon-10nen-yarikata-2027": """
+<section><h2>過去問の記録表の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>過去問の記録表の項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">書くこと</th></tr></thead><tbody>
+<tr><th scope="row">年度と解いた日</th><td>何年度の問題を、いつ解いたか</td></tr>
+<tr><th scope="row">得点と時間</th><td>大問ごとの得点と、かかった時間</td></tr>
+<tr><th scope="row">失点の理由</th><td>知識の不足、時間切れ、ケアレスのどれか</td></tr>
+<tr><th scope="row">次の1週間でやること</th><td>失点の理由に合わせて、問題集や単語帳の範囲を決める</td></tr>
+</tbody></table></div>
+<p>年度ごとの記録を並べると、毎年同じ大問で点を落としているか、時間配分が改善しているかが分かります。</p>
+</section>
+""",
+"chugaku-naishin-eigo-sugaku-2028": """
+<section><h2>提出物とテスト直しの進め方</h2>
+<ul>
+<li><strong>ワークは授業の進みに合わせて進める</strong>：授業で習った範囲のワークを、その週のうちに解きます。テスト前にまとめて解くより、間違えた問題を直す時間が残ります。</li>
+<li><strong>丸付けと直しを分けて書く</strong>：赤で丸付けをし、間違えた問題は青など別の色で直します。どこを直したかが先生にも自分にも分かります。</li>
+<li><strong>テスト直しは理由を書く</strong>：テストで間違えた問題は、正しい答えだけでなく、なぜ間違えたかを一行で書きます。</li>
+</ul>
+<p>内申点の付け方は学校や都道府県によって違うため、学校の説明や、都道府県の教育委員会の資料で確かめてください。</p>
+</section>
+""",
+"listening-shadowing-30days-2028": """
+<section><h2>30日間の進め方の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>シャドーイングを30日間続ける一例</caption><thead><tr><th scope="col">期間</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">1〜10日目</th><td>スクリプトを見ながら音声を聞き、音声と同時に読む練習をする</td></tr>
+<tr><th scope="row">11〜20日目</th><td>スクリプトを見ずに、音声の少し後を追って声に出す</td></tr>
+<tr><th scope="row">21〜30日目</th><td>新しい音声で、最初からスクリプトを見ずに追いかける。うまく言えなかったところだけスクリプトで確かめる</td></tr>
+</tbody></table></div>
+<p>1回の練習は15分ほどにし、自分の声を録音して、音声と比べると、聞き取れていない音に気づけます。</p>
+</section>
+""",
+"kakomon-ten-todokanai-taisaku": """
+<section><h2>3つの失点ごとの練習の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>過去問の失点の種類ごとの練習の一例</caption><thead><tr><th scope="col">失点の種類</th><th scope="col">練習</th></tr></thead><tbody>
+<tr><th scope="row">取れたはずのミス</th><td>自分のミスの型を書き出し、答案を出す前に確かめる項目にする</td></tr>
+<tr><th scope="row">時間が足りなかった問題</th><td>大問ごとの目標の時間を決め、時間を計って同じ形式の問題を解く</td></tr>
+<tr><th scope="row">難しすぎた問題</th><td>合格の目安の点数を確かめ、捨てても届くかを計算する。届かない場合だけ、その分野の問題集に戻る</td></tr>
+</tbody></table></div>
+</section>
+""",
+"kokugo-gendaibun-sentakushi-2028": """
+<section><h2>迷った選択肢の記録のしかた</h2>
+<p>選択肢で迷った問題は、正解したかどうかにかかわらず、次の3つを問題の横に書いておきます。</p>
+<ol>
+<li><strong>迷った2つの選択肢の番号</strong></li>
+<li><strong>2つの違う部分</strong>：選択肢の中で、言い方が違うところに線を引きます。</li>
+<li><strong>本文の根拠</strong>：その違う部分について、本文のどこに何が書いてあるかを書きます。</li>
+</ol>
+<p>記録がたまったら、違う部分の種類（言いすぎ、因果の逆、本文にない内容など）ごとに数え、多い種類から、選択肢を読むときに先に確かめる項目にします。</p>
+</section>
+""",
+"teikitest-benkyoho-maniawanai": """
+<section><h2>残り日数ごとの優先順位</h2>
+<div class="table-scroll"><table class="guide-table"><caption>定期テストまでの残り日数ごとの優先順位の一例</caption><thead><tr><th scope="col">残り日数</th><th scope="col">優先すること</th></tr></thead><tbody>
+<tr><th scope="row">7日以上</th><td>提出するワークを1周終え、間違えた問題に印を付ける</td></tr>
+<tr><th scope="row">3〜6日</th><td>印の付いた問題と、授業で先生が強調したところを解き直す</td></tr>
+<tr><th scope="row">1〜2日</th><td>教科書の太字とワークの基本問題に絞る。新しい問題集には手を広げない</td></tr>
+</tbody></table></div>
+<p>時間が足りないときは、配点の大きい基本問題を落とさないことを優先します。</p>
+</section>
+""",
+}
+for _k, _v in _ADD30.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
