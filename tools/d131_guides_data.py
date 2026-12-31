@@ -9115,3 +9115,96 @@ _ADD67 = {
 for _k, _v in _ADD67.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD68 = {
+"/for-parents/juken-support-checklist/": """
+<section><h2>受験の当日の朝に家庭でできること</h2>
+<ul>
+<li>いつもと同じ時刻に起き、食べ慣れた朝食を用意します。</li>
+<li>受験票、筆記用具、時計、昼食など、持ち物を一緒に確かめます。</li>
+<li>交通機関の遅れに備え、家を出る時刻に余裕を持たせます。</li>
+<li>試験について細かく聞かず、「いってらっしゃい」と送り出します。</li>
+</ul>
+</section>
+<section><h2>試験が終わった日の声かけ</h2>
+<p>試験が終わった日は、出来を問いただすより、まず「お疲れさま」と伝えます。本人が話したいことがあれば聞き、次の試験がある場合は、早めに休めるように夕食や入浴の時間を整えます。自己採点や結果の確認は、本人のペースに任せます。</p>
+</section>
+""",
+"/hikaku/online-kobetsu-vs-eizo-jugyo/": """
+<section><h2>映像授業が向いている人・個別指導が向いている人</h2>
+<div class="table-scroll"><table class="guide-table"><caption>向いている人の目安の一例</caption><thead><tr><th scope="col">形</th><th scope="col">向いている人</th></tr></thead><tbody>
+<tr><th scope="row">映像授業</th><td>自分で計画を立てて進められ、分からないところを自分で調べて解決できる人</td></tr>
+<tr><th scope="row">オンライン個別指導</th><td>分からないところで止まりやすい人、計画や答案を誰かに見てほしい人</td></tr>
+</tbody></table></div>
+</section>
+<section><h2>映像授業と個別指導を組み合わせる使い方</h2>
+<p>映像授業で単元の説明を受け、分からなかったところや演習の答案を個別指導で見てもらう使い方もあります。この場合は、映像授業で進めた範囲と、個別指導で扱う内容を講師に伝え、同じ説明を二度受けないようにします。費用は両方の年間の総額で確かめます。</p>
+</section>
+""",
+"/juku/chugakusei-juku-hiyou/": """
+<section><h2>中学生の塾代を家族で決めるときの手順</h2>
+<ol>
+<li>中1から中3までの3年間で、受験の年にどれくらい費用が増えるかを確かめます。</li>
+<li>月額のほか、講習・教材・模試の費用を含めた年間の総額を出します。</li>
+<li>家庭の予算の上限を決め、その範囲で回数や科目を選びます。</li>
+</ol>
+<p>金額は塾ごとに違うため、候補の塾の料金表や見積もりで確かめてください。</p>
+</section>
+""",
+"/juku/kokosei-juku-hiyou/": """
+<section><h2>高校生の塾代を見積もるときの確かめ方</h2>
+<ul>
+<li>高3になると、授業の回数や講習が増えて費用が上がるか。</li>
+<li>大学受験の受験料や交通費など、塾以外にかかる費用。</li>
+<li>途中で科目を増やしたり減らしたりできるか。</li>
+</ul>
+<p>金額は塾や予備校ごとに違うため、候補の料金表や見積もりで、入試までの総額を確かめてください。</p>
+</section>
+""",
+"/juku/chugaku-juken-osusume/": """
+<section><h2>個別指導を足すか決める前に家庭で確かめること</h2>
+<ul>
+<li>大手塾の宿題が、毎週どれくらい終わっているか。</li>
+<li>テストの間違いのうち、解き直せば解けるものと、説明を聞かないと分からないものの割合。</li>
+<li>個別指導を足しても、睡眠や休みの時間を確保できるか。</li>
+</ul>
+</section>
+""",
+"/juku/taiken-jugyo-checklist/": """
+<section><h2>体験授業を比べるときの表の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>体験授業を比べる表の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">説明</th><td>分かりやすかったか、質問しやすかったか</td></tr>
+<tr><th scope="row">計画</th><td>今の成績から目標までの計画を示してもらえたか</td></tr>
+<tr><th scope="row">費用</th><td>年間の総額と、やめるときの手続き</td></tr>
+<tr><th scope="row">本人の感想</th><td>続けられそうか</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/muryo-soudan-shitumon-list/": """
+<section><h2>質問の答えを記録するメモの作り方</h2>
+<p>無料相談では、聞いた質問と答えを、その場で短くメモします。料金、授業の回数、講師、宿題の量、やめるときの手続きなど、項目ごとに1行ずつ書くと、あとでほかの塾と比べやすくなります。メモは相談のその日のうちに読み返し、聞き漏らしたことがあれば、メッセージで確かめます。</p>
+</section>
+""",
+"/juku/shin-chu1-juku-itsukara-2027/": """
+<section><h2>中学校に入ってすぐの1か月で確かめること</h2>
+<ul>
+<li>英語と数学の授業の進み方に、ついていけているか。</li>
+<li>部活と宿題を、無理なく両立できているか。</li>
+<li>最初の定期テストの日程と範囲を把握しているか。</li>
+</ul>
+<p>最初の定期テストの結果を見てから、塾を始めるかを決める方法もあります。</p>
+</section>
+""",
+"/juku/shingakunen-juku-erabi-parents/": """
+<section><h2>面談のあとに家族で決める順番</h2>
+<ol>
+<li>本人が続けられそうか、本人の感想を先に聞きます。</li>
+<li>面談で確かめた5項目を、候補ごとに並べて比べます。</li>
+<li>年間の費用が家庭の予算に収まるかを確かめて決めます。</li>
+</ol>
+</section>
+""",
+}
+for _k, _v in _ADD68.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
