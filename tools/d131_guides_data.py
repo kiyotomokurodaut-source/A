@@ -6073,3 +6073,71 @@ i を 1 から 2 まで 1 ずつ増やしながら繰り返す:
 for _k, _v in _ADD38.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+def _niji_sched(name: str) -> str:
+    return f"""
+<section><h2>{name}の前期試験までの2027年度の日程</h2>
+<p>{_JANU}（2026年12月31日に確認）では、2027年度の国公立大学の出願期間は1月25日（月）から2月3日（水）、前期日程の試験は2月25日（木）から、前期の合格発表は3月6日（土）から10日（水）です。{name}の試験日、試験時間、科目は、{name}の学生募集要項で確かめてください。</p>
+<ul>
+<li><strong>共通テスト（1月16日・17日）から出願まで</strong>：自己採点のあと、{name}の配点で得点を計算し直し、出願を決めます。</li>
+<li><strong>出願から試験まで</strong>：{name}の過去問を本番と同じ時間で解き、答案の添削を受けて、減点される書き方を直します。</li>
+<li><strong>試験の前の週</strong>：新しい年度の過去問は解かず、これまでの答案の直しを見返します。</li>
+</ul>
+</section>
+"""
+
+
+_ADD39 = {
+"/nijishiken/koki-chuki-senryaku/": _after_kyotsu_table() + """
+<section><h2>後期・中期の出願先を決める手順</h2>
+<ol>
+<li><strong>候補の募集要項を確かめる</strong>：後期・中期の試験科目（小論文、面接、英語、数学など）と配点を書き出します。</li>
+<li><strong>共通テストの配点で計算する</strong>：自分の得点を、候補ごとの配点で計算し直します。</li>
+<li><strong>前期との組み合わせを確かめる</strong>：前期で合格した場合に後期の受験がどう扱われるかを、募集要項で確かめます。</li>
+<li><strong>準備の時間を見積もる</strong>：前期の試験から後期の試験までの間に、後期の科目の準備が間に合うかを考えます。</li>
+</ol>
+</section>
+""",
+"/nijishiken/kyotsu-shippai-gyakuten/": _after_kyotsu_table() + """
+<section><h2>逆転を狙うかを決めるための計算</h2>
+<ol>
+<li><strong>共通テストの得点を換算する</strong>：志望校の共通テストの配点で、自分の得点と、合格者の目安の得点を計算します。</li>
+<li><strong>差を二次の満点と比べる</strong>：換算した差が、二次試験の満点に対してどれくらいの割合かを計算します。</li>
+<li><strong>過去問の得点と比べる</strong>：二次試験の過去問を解いた得点が、その差を取り返せる水準かを確かめます。</li>
+</ol>
+<p>第1段階選抜（足切り）の有無と基準は、大学・年度ごとに違うため、志望校の募集要項と大学の発表で確かめてください。</p>
+</section>
+""",
+"/kyotsu/tsuishi-jouken-tetsuzuki/": """
+<section><h2>本番の前にメモしておくこと</h2>
+<ul>
+<li><strong>受験票の問合せ大学の連絡先</strong>：受験票に書かれた問合せ大学の電話番号を、スマートフォンと紙の両方に控えます。</li>
+<li><strong>試験場</strong>：試験場の名前と住所、自宅からの道順を控えます。</li>
+<li><strong>家族の連絡先</strong>：当日に連絡がつく家族の電話番号を控えます。</li>
+</ul>
+<p>2027年の共通テストの本試験は1月16日（土）・17日（日）、追試験は1月23日（土）・24日（日）です（大学入試センターの発表で2026年12月31日に確認）。追試験の対象と申請の方法は、大学入試センターの受験案内で確かめてください。</p>
+</section>
+""",
+"/kyotsu/2027-nenmatsu-nenshi-plan/": """
+<section><h2>1月1日から本番までの2週間の割り振り</h2>
+<div class="table-scroll"><table class="guide-table"><caption>1月1日から共通テストまでの割り振りの一例</caption><thead><tr><th scope="col">時期</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">1月1日〜7日</th><td>予想問題や過去問を、本番と同じ時間割で1回分ずつ解き、間違えた問題を解き直す</td></tr>
+<tr><th scope="row">1月8日〜13日</th><td>新しい問題を減らし、これまでに間違えた問題と暗記科目の確かめ直しに絞る</td></tr>
+<tr><th scope="row">1月14日・15日</th><td>持ち物と受験票、試験場までの道順を確かめ、本番と同じ時刻に起きて寝る</td></tr>
+</tbody></table></div>
+<p>共通テストの本試験は2027年1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。</p>
+</section>
+""",
+"/kyotsu/2027-jiko-saiten-after-niji/": _after_kyotsu_table(),
+"/nijishiken/tokyo-kagaku/": _niji_sched("東京科学大学"),
+"/nijishiken/kyushu/": _niji_sched("九州大学"),
+"/nijishiken/tohoku/": _niji_sched("東北大学"),
+"/nijishiken/hitotsubashi/": _niji_sched("一橋大学"),
+"/nijishiken/hokudai/": _niji_sched("北海道大学"),
+"/nijishiken/kobe/": _niji_sched("神戸大学"),
+"/nijishiken/nagoya/": _niji_sched("名古屋大学"),
+"/nijishiken/osaka/": _niji_sched("大阪大学"),
+}
+for _k, _v in _ADD39.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
