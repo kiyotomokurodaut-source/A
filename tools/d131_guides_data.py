@@ -5375,3 +5375,124 @@ _ADD31 = {
 for _k, _v in _ADD31.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD32 = {
+"kyotsu-2028-joho": """
+<section><h2>情報Ⅰの分野ごとの練習のしかた</h2>
+<div class="table-scroll"><table class="guide-table"><caption>情報Ⅰの分野ごとの練習の一例</caption><thead><tr><th scope="col">分野</th><th scope="col">練習のしかた</th></tr></thead><tbody>
+<tr><th scope="row">情報社会・情報デザイン</th><td>教科書の用語を、身近な例と結び付けて説明できるようにする</td></tr>
+<tr><th scope="row">ネットワーク・セキュリティ</th><td>通信の仕組みを図に書き、用語の関係を確かめる</td></tr>
+<tr><th scope="row">プログラミング</th><td>短いプログラムの変数の値を、トレース表に書いて追う</td></tr>
+<tr><th scope="row">データの活用</th><td>表やグラフを読み、平均や散らばりから言えることを確かめる</td></tr>
+</tbody></table></div>
+<p>プログラミングの問題は、読み慣れるまで時間がかかるため、高3の夏から少しずつ練習を始めます。</p>
+</section>
+""",
+"rounin-2028-start": """
+<section><h2>春の最初の2週間でやること</h2>
+<ol>
+<li><strong>前の年の試験を振り返る</strong>：受けた大学ごとに、科目別の手ごたえや、開示された得点があればその点数を書き出し、届かなかった科目を確かめます。</li>
+<li><strong>届かなかった原因を分ける</strong>：知識が足りなかったのか、演習が足りなかったのか、計画どおりに進められなかったのかに分けます。</li>
+<li><strong>学び方を決める</strong>：原因に合わせて、予備校、宅浪、個別指導などの学び方を選びます。</li>
+<li><strong>1日の時間割を決める</strong>：起きる時刻、勉強を始める時刻、寝る時刻を決め、2週間続けてみます。</li>
+</ol>
+</section>
+""",
+"kyotsu-2028-sugaku": """
+<section><h2>時間を計った演習の始め方</h2>
+<p>共通テストの数学は、問題文の誘導を読みながら解く形式のため、計算の速さと読む速さの両方が必要です。次の順で練習します。</p>
+<ol>
+<li><strong>大問1つを時間を計らずに解く</strong>：誘導の流れに沿って、最後まで解けるかを確かめます。</li>
+<li><strong>大問1つを目標の時間で解く</strong>：大問ごとの目標の時間を決めて解き、どこで時間がかかったかを記録します。</li>
+<li><strong>1回分を本番と同じ時間で解く</strong>：大問の順番や、飛ばす問題の判断も含めて練習します。</li>
+</ol>
+<p>試験時間と出題の範囲は、大学入試センターの発表で確かめてください。</p>
+</section>
+""",
+"kyotsu-2028-kokugo": """
+<section><h2>大問ごとの練習の順番</h2>
+<ol>
+<li><strong>古文・漢文</strong>：単語、助動詞、句法を先に固め、短い文章で読む練習をします。知識で点が取れる部分が多いため、早めに始めるほど安定します。</li>
+<li><strong>現代文（評論・小説）</strong>：本文の根拠に線を引いてから選択肢を選ぶ練習をします。</li>
+<li><strong>実用的な文章</strong>：資料と設問を照らし合わせて、必要な情報を探す練習をします。</li>
+</ol>
+<p>高3の夏からは、1回分を本番と同じ時間で解き、大問ごとの時間配分を決めます。</p>
+</section>
+""",
+"kyotsu-2028-shakai": """
+<section><h2>科目を決めるための確かめ方</h2>
+<ol>
+<li><strong>志望校の科目を書き出す</strong>：国公立は共通テストと二次試験、私立は一般選抜で使える科目を、各大学の入試の案内で確かめます。</li>
+<li><strong>使える科目が多いものを選ぶ</strong>：複数の志望校で共通して使える科目を選ぶと、勉強の時間をまとめられます。</li>
+<li><strong>学校の授業と合わせる</strong>：学校で履修する科目を選ぶと、定期テストの勉強と受験の勉強を重ねられます。</li>
+</ol>
+<p>選んだ科目は高2の冬のうちに決め、教科書の通読から始めます。</p>
+</section>
+""",
+"igakubu-2028-start": """
+<section><h2>高2の冬から高3の夏までの英語・数学の目標</h2>
+<div class="table-scroll"><table class="guide-table"><caption>医学部志望の英語・数学の目標の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">英語</th><th scope="col">数学</th></tr></thead><tbody>
+<tr><th scope="row">高2の冬</th><td>基本の単語と文法を終え、構文の解釈を始める</td><td>数学ⅠA・ⅡBの典型問題の抜けを埋める</td></tr>
+<tr><th scope="row">高3の春</th><td>標準の長文を時間内に読む練習</td><td>数学Ⅲの基本を固め、標準問題を解く</td></tr>
+<tr><th scope="row">高3の夏</th><td>志望校の過去問を1年分解き、英作文や和訳の添削を受ける</td><td>志望校の過去問を1年分解き、記述答案の添削を受ける</td></tr>
+</tbody></table></div>
+<p>黒田塾の大学入試の理科の指導は基礎科目までで、医学部の二次試験の専門の理科は対象外です。専門の理科は、学校や理科を専門に教える講座と組み合わせてください。</p>
+</section>
+""",
+"sokei-2028-start": """
+<section><h2>英語の処理力を上げる1週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>早慶志望の英語の1週間の一例</caption><thead><tr><th scope="col">曜日</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">月・水・金</th><td>長文1題を精読し、分からなかった文の構文を確かめる</td></tr>
+<tr><th scope="row">火・木</th><td>前の日に精読した長文を音読し、時間を計ってもう一度読む</td></tr>
+<tr><th scope="row">土</th><td>新しい長文を時間を計って解き、読む速さを記録する</td></tr>
+<tr><th scope="row">毎日</th><td>単語帳の範囲を確かめ、言えない語に印を付ける</td></tr>
+</tbody></table></div>
+</section>
+""",
+"march-2028-start": """
+<section><h2>入試方式を比べるときの観点</h2>
+<ul>
+<li><strong>試験の科目と配点</strong>：方式ごとに、英語の配点が大きいか、得意な科目を使えるかを確かめます。</li>
+<li><strong>英語の外部試験の扱い</strong>：英検などのスコアを出願の条件や得点の換算に使える方式があるかを確かめます。</li>
+<li><strong>試験日</strong>：同じ大学の複数の方式を受けられるか、ほかの大学と試験日が重ならないかを確かめます。</li>
+</ul>
+<p>方式の内容は大学・学部・年度ごとに違うため、受ける年度の入試の案内で確かめてください。</p>
+</section>
+""",
+"todai-2028-start": """
+<section><h2>高2の冬に始める答案の練習</h2>
+<p>東大の入試は、ほとんどの科目で記述の答案を書きます。高2の冬から、次のような短い練習を始めると、高3で過去問に入ったときに戸惑いにくくなります。</p>
+<ul>
+<li><strong>英語</strong>：教科書や問題集の長文から1文を選び、和訳を書いて、主語と動詞の取り方を確かめます。</li>
+<li><strong>数学</strong>：典型問題を、答えだけでなく、途中の説明を文で書きながら解きます。</li>
+<li><strong>国語</strong>：現代文の傍線部を、本文の言葉を使って言い換える練習をします。</li>
+</ul>
+<p>書いた答案は、学校の先生や塾の講師に見てもらい、どこで減点されるかを確かめます。</p>
+</section>
+""",
+"kyotsu-2028-eigo": """
+<section><h2>リスニングを毎日続ける方法</h2>
+<ol>
+<li><strong>音声を1回聞いて問題を解く</strong>：本番と同じように、1回か2回で答えを選びます。</li>
+<li><strong>スクリプトで確かめる</strong>：聞き取れなかったところに線を引き、単語や音のつながりを確かめます。</li>
+<li><strong>音声に合わせて読む</strong>：スクリプトを見ながら、音声と同時に声に出して読みます。</li>
+<li><strong>もう一度聞く</strong>：スクリプトを見ずに聞き、聞き取れるようになったかを確かめます。</li>
+</ol>
+<p>1日15分ほどでも、毎日続けると、音のつながりに慣れていきます。</p>
+</section>
+""",
+"juken-hiyou-nenkan-model": """
+<section><h2>年間の費用を比べる表の作り方</h2>
+<div class="table-scroll"><table class="guide-table"><caption>塾・予備校の年間費用を比べる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">入塾金</th><td>入会のときにかかる費用</td></tr>
+<tr><th scope="row">月謝</th><td>月ごとの授業料を12か月分合計した額</td></tr>
+<tr><th scope="row">季節講習</th><td>春期・夏期・冬期講習の費用と、受講が必須かどうか</td></tr>
+<tr><th scope="row">教材費・その他</th><td>教材費、模試代、施設費など</td></tr>
+</tbody></table></div>
+<p>候補の塾ごとにこの表を埋め、合計で比べます。料金は各塾の公式の案内で確かめてください。黒田塾は入塾金と季節講習の費用がかかりません。</p>
+</section>
+""",
+}
+for _k, _v in _ADD32.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
