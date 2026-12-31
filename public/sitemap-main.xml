@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://kurodaschool.jp/kyotsu/suugaku1a-jikan-haibun/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/shiritsu-koki-riyo/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/kyotsu/kokugo-daimon-junban/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/koukou-juken/saitama-gakkou-sentaku/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/koukou-juken/pref-tottori/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
@@ -14,6 +30,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/koukou-juken/pref-ehime/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/koukou-juken/aichi-marksheet-strategy/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
@@ -329,14 +349,6 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/kyotsu/suugaku1a-jikan-haibun/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/shiritsu-koki-riyo/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/kyotsu/shiboukou-henkou-handan/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -362,10 +374,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/kyotsu/kyotsu-riyo-neraime-shiritsu/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/kyotsu/kokugo-daimon-junban/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -425,10 +433,6 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/koukou-juken/saitama-gakkou-sentaku/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/koukou-juken/ritou-hekichi-online/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -470,10 +474,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/koukou-juken/futoko-koukou-juken/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/koukou-juken/aichi-marksheet-strategy/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
