@@ -6562,3 +6562,123 @@ _ADD42 = {
 for _k, _v in _ADD42.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD43 = {
+"/juku/haruyasumi-dake-benkyo-keikaku-2027/": """
+<section><h2>2テーマを決める手順</h2>
+<ol>
+<li><strong>前の学年の成績を並べる</strong>：定期テストや模試の点数を科目ごとに並べます。</li>
+<li><strong>点を落としている単元を3つ書き出す</strong>：配点が大きく、次の学年でも使う単元を優先します。</li>
+<li><strong>2つに絞る</strong>：春休みの日数で終わる量かを考え、2つに絞ります。</li>
+<li><strong>最後の2日で確かめる</strong>：春休みの最後の2日で、選んだ単元の問題を解き直し、解けるようになったかを確かめます。</li>
+</ol>
+</section>
+""",
+"/juku/moshi-hantei-e-karano-gyakuten/": """
+<section><h2>成績表から拾い出すことの例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>模試の成績表から拾い出す項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">見るところ</th></tr></thead><tbody>
+<tr><th scope="row">目標点との差</th><td>志望校の配点で計算した自分の得点と、合格の目安との差</td></tr>
+<tr><th scope="row">落とした基本問題</th><td>正答率が高い問題で、自分が落とした問題</td></tr>
+<tr><th scope="row">未習の範囲</th><td>まだ授業で習っていない範囲での失点</td></tr>
+</tbody></table></div>
+<p>落とした基本問題の分野から、次の模試までの練習を始めます。</p>
+</section>
+""",
+"/juku/goukaku-happyo-ochita-kirikae/": """
+<section><h2>翌日からの過ごし方の例</h2>
+<ol>
+<li><strong>翌朝</strong>：いつもの時刻に起き、ふだん使っている単語帳や計算問題など、慣れた教材を少しだけ進めます。</li>
+<li><strong>午後</strong>：残っている試験の日程と、出願の締切を確かめます。</li>
+<li><strong>夜</strong>：次の試験の過去問を1つの大問だけ解き、手を動かす感覚を戻します。</li>
+</ol>
+<p>落ち込みが長く続く場合は、一人で抱えずに家族や学校の先生に話してください。</p>
+</section>
+""",
+"/juku/chiho-shingakko-online-juku-erabi/": """
+<section><h2>オンライン塾を比べるときの質問</h2>
+<ul>
+<li>学校の課題や進度を聞いたうえで、計画を立ててくれるか。</li>
+<li>記述答案の添削は、誰が、どのくらいの頻度で見るか。</li>
+<li>授業の日時を、学校の行事や部活に合わせて変えられるか。</li>
+<li>年間の総額はいくらか（入塾金、季節講習、教材費を含めて）。</li>
+</ul>
+</section>
+""",
+"/juku/yametai-juku-norikae/": """
+<section><h2>退会の前に確かめる手続き</h2>
+<ul>
+<li><strong>退会の申し出の締切</strong>：何日前までに申し出る必要があるか。</li>
+<li><strong>払った費用の扱い</strong>：すでに払った授業料や講習費が戻るか。</li>
+<li><strong>教材</strong>：返す必要がある教材があるか。</li>
+</ul>
+<p>手続きは塾ごとに違うため、契約書や塾の案内で確かめてください。</p>
+</section>
+""",
+"/juku/seiseki-agaranai-3genin-check/": """
+<section><h2>1週間の時間の使い方を記録する</h2>
+<div class="table-scroll"><table class="guide-table"><caption>勉強の時間の内訳を記録する一例</caption><thead><tr><th scope="col">時間の種類</th><th scope="col">記録すること</th></tr></thead><tbody>
+<tr><th scope="row">授業を聞く時間</th><td>学校と塾の授業の時間</td></tr>
+<tr><th scope="row">自分で解く時間</th><td>問題集や宿題を解いた時間</td></tr>
+<tr><th scope="row">直す時間</th><td>間違えた問題を解き直した時間</td></tr>
+</tbody></table></div>
+<p>直す時間が少ない場合は、新しい問題を減らしてでも、解き直しの時間を先に確保します。</p>
+</section>
+""",
+"/juku/dousureba-wakaranai/": """
+<section><h2>困りごとを1行で書く例</h2>
+<ul>
+<li>「数学の定期テストが50点台から上がらない」</li>
+<li>「志望校は決まったが、何から始めればいいか分からない」</li>
+<li>「塾の宿題が多くて、学校の課題が終わらない」</li>
+</ul>
+<p>1行で書けると、塾の無料相談でも、何を相談したいかが伝わりやすくなります。</p>
+</section>
+""",
+"/juku/sumaho-seigen-jukensei-rule/": """
+<section><h2>家族で決めるルールの例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>受験生のスマートフォンのルールの一例</caption><thead><tr><th scope="col">場面</th><th scope="col">ルール</th></tr></thead><tbody>
+<tr><th scope="row">勉強中</th><td>別の部屋に置く、通知を切る</td></tr>
+<tr><th scope="row">休憩中</th><td>時間を決めて使う</td></tr>
+<tr><th scope="row">寝る前</th><td>寝る30分前には使うのをやめる</td></tr>
+</tbody></table></div>
+<p>ルールは本人と一緒に決め、1週間試してから見直します。</p>
+</section>
+""",
+"/juku/jukensei-suimin-jikan-shuchu/": """
+<section><h2>試験の時刻に生活を合わせる手順</h2>
+<ol>
+<li><strong>試験の開始時刻を確かめる</strong>：受験票や試験の案内で、試験が始まる時刻を確かめます。</li>
+<li><strong>起きる時刻を決める</strong>：試験の開始の数時間前に起きる時刻を決めます。</li>
+<li><strong>2週間前から合わせる</strong>：試験の2週間前から、毎日その時刻に起き、寝る時刻もそろえます。</li>
+</ol>
+<p>眠れない日が続く場合は、保護者の方や学校の先生、医療機関に相談してください。</p>
+</section>
+""",
+"/juku/juku-toiawase-kowai/": """
+<section><h2>問い合わせのあとの流れ</h2>
+<p>黒田塾では、公式LINEでメッセージを送っていただくと、原則24時間以内に代表の黒田清友が返信します。相談の日時を決めたら、45分の無料相談で、今の課題と学習計画を整理します。小学生・中学生・高校生の相談には保護者の方の同席をお願いしています。相談のあとは、ご家庭でゆっくりご検討ください。</p>
+</section>
+""",
+"/juku/juku-hajimete-chugakusei/": """
+<section><h2>最初の1か月で確かめること</h2>
+<ul>
+<li>週1回の授業と宿題が、部活や学校の課題と両立できているか。</li>
+<li>授業で分からなかったところを、質問できているか。</li>
+<li>定期テストの前に、学校のワークを終わらせられたか。</li>
+</ul>
+<p>1か月たったら、回数を増やすか、今のままにするかを、塾と相談して決めます。</p>
+</section>
+""",
+"/juku/hitsuyou-ka-mayou-juku/": """
+<section><h2>迷ったときの2週間の試し方</h2>
+<ol>
+<li><strong>家庭学習の計画を立てる</strong>：2週間分の計画を、科目ごとに立てます。</li>
+<li><strong>毎日記録する</strong>：予定どおりに進んだか、分からない問題で止まったかを記録します。</li>
+<li><strong>2週間後に振り返る</strong>：計画の多くが進み、分からない問題も自分で解決できていれば、今のやり方を続けます。進まなかった場合は、塾の無料相談を受けてみます。</li>
+</ol>
+</section>
+""",
+}
+for _k, _v in _ADD43.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
