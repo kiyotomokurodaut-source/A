@@ -10145,3 +10145,83 @@ _ADD82 = {
 for _k, _v in _ADD82.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD83 = {
+"/juku/sougougata-senbatsu-juku-erabi/": """
+<section><h2>総合型選抜の準備を始める時期の目安</h2>
+<p>総合型選抜の出願は、一般選抜より早い時期に始まることが多いため、高2の冬から高3の春には、志望校の募集要項で出願の時期と書類を確かめます。志望理由書や活動の記録は、書き直しを重ねるため、出願の数か月前から準備を始めると余裕を持てます。出願の時期と選考の方法は大学ごとに違うため、その年度の募集要項で確かめてください。</p>
+</section>
+""",
+"/juku/juku-rank-juni-tsurai/": """
+<section><h2>順位が気になるときの塾との相談</h2>
+<p>クラス分けや順位の発表がつらいと感じる場合は、塾の先生に相談します。順位の見方や、目標の立て方を一緒に考えてもらえることがあります。それでも負担が大きい場合は、順位を出さない形の塾や、個別指導に切り替えることも選択肢の一つです。</p>
+</section>
+""",
+"/juku/online-juku-taiken-check-10/": """
+<section><h2>体験の前に用意しておくもの</h2>
+<ul>
+<li>最近のテストや模試の答案。</li>
+<li>今使っている教材と、分からなかった問題。</li>
+<li>聞きたいことを書いたメモ。</li>
+</ul>
+</section>
+""",
+"/online-juku/bukatsu-ryoritsu/": """
+<section><h2>部活と両立するために家族ができること</h2>
+<ul>
+<li>帰宅後すぐに食事と入浴ができるように、時間を合わせます。</li>
+<li>大会や試合の前の週は、勉強の量が減ってもよいことを本人と確かめます。</li>
+<li>週末に、1週間の勉強の進み具合を一緒に確かめます。</li>
+</ul>
+</section>
+""",
+"/juku/chiho-shingakko-online-juku-erabi/": """
+<section><h2>オンライン塾を始めたあとの1か月で確かめること</h2>
+<ul>
+<li>学校の課題とオンライン塾の宿題が、両方とも終わっているか。</li>
+<li>記述の答案を添削してもらい、直しまでできているか。</li>
+<li>通信や機器の問題で、授業が止まることがないか。</li>
+</ul>
+</section>
+""",
+"/juku/jukensei-oya-seishikata-kotsu/": """
+<section><h2>受験期の家庭の1日の流れの例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>受験期の家庭の1日の一例</caption><thead><tr><th scope="col">時間帯</th><th scope="col">保護者の方ができること</th></tr></thead><tbody>
+<tr><th scope="row">朝</th><td>決まった時刻に起こし、朝食を用意する</td></tr>
+<tr><th scope="row">夕方</th><td>帰宅後に軽食を用意し、勉強を始めやすくする</td></tr>
+<tr><th scope="row">夜</th><td>寝る時刻を声かけし、睡眠の時間を守る</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/sumaho-seigen-jukensei-rule/": """
+<section><h2>スマホを勉強に使うときの決まり</h2>
+<ul>
+<li>勉強に使うアプリ（単語、辞書、タイマーなど）を決めておきます。</li>
+<li>勉強中は通知を切ります。</li>
+<li>調べものが終わったら、スマホを机から離します。</li>
+</ul>
+</section>
+""",
+"/juku/juken-fuan-nemurenai-yoru-taisho/": """
+<section><h2>眠れなかった翌日の過ごし方</h2>
+<p>眠れなかった翌日は、新しい範囲には手を出さず、解き直しや暗記の確認など負担の軽い勉強にします。昼間に短い仮眠をとる場合は、夜の眠りに響かないように短めにします。その日の夜は、いつもより早めに寝る準備を始めます。</p>
+</section>
+""",
+"/juku/shinro-shiboko-kimaranai-kotsu/": """
+<section><h2>志望校が決まらないまま勉強を進める方法</h2>
+<p>志望校が決まっていなくても、英語と数学（文系なら国語も）は、どの大学を受ける場合にも必要になることが多いため、先に基礎を固めておきます。志望校の候補が絞れてきたら、候補の入試科目と配点を比べ、必要な科目の勉強を足していきます。</p>
+</section>
+""",
+"/juku/dousureba-wakaranai/": """
+<section><h2>家族で話し合うときの順番</h2>
+<ol>
+<li>本人が困っていることを、先に聞きます。</li>
+<li>保護者の方が気になっていることを伝えます。</li>
+<li>次の1週間で試すことを、1つだけ決めます。</li>
+</ol>
+</section>
+""",
+}
+for _k, _v in _ADD83.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
