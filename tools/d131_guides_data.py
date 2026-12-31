@@ -7676,3 +7676,105 @@ _ADD54 = {
 for _k, _v in _ADD54.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD55 = {
+"sankinkoryu-heigan-strategy-2028": """
+<section><h2>関関同立と両立するときの過去問の順番</h2>
+<ol>
+<li>夏の終わりに、産近甲龍の過去問を1年分解き、形式と時間を確かめます。</li>
+<li>秋は、公募推薦を受ける大学の過去問を中心に解きます。</li>
+<li>公募推薦のあとは、関関同立の過去問に時間を移し、産近甲龍の一般選抜の過去問は試験の前に数年分で仕上げます。</li>
+</ol>
+</section>
+""",
+"shukatsu-ao-mensetsu-jiko-pr": """
+<section><h2>面接の練習の段階</h2>
+<div class="table-scroll"><table class="guide-table"><caption>総合型選抜の面接の練習の一例</caption><thead><tr><th scope="col">段階</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">1</th><td>よく聞かれる質問ごとに、結論と根拠のメモを作る</td></tr>
+<tr><th scope="row">2</th><td>メモを見ずに、1つの質問に1分で答える練習</td></tr>
+<tr><th scope="row">3</th><td>家族や先生に面接官の役をしてもらい、続けて質問してもらう</td></tr>
+<tr><th scope="row">4</th><td>オンラインの面接がある場合は、カメラの前で話す練習</td></tr>
+</tbody></table></div>
+</section>
+""",
+"kamen-ronin-kyugaku-handan-2028": """
+<section><h2>家族と話すときに用意すること</h2>
+<ul>
+<li>今の学力と志望校との差（模試や過去問の得点）。</li>
+<li>休学する場合と、しない場合の1年の費用。</li>
+<li>不合格だった場合に、今の大学に戻るかどうかの考え。</li>
+<li>1週間の勉強の時間割の案。</li>
+</ul>
+</section>
+""",
+"kousotsu-nintei-daigakujuken-2028": """
+<section><h2>高卒認定と大学受験で重なる科目の使い方</h2>
+<p>高卒認定の科目のうち、英語・数学・国語は、大学受験の基礎と重なります。高卒認定の対策で使う教材を、大学受験の基礎の教材と同じレベルのものにすると、勉強をまとめられます。高卒認定の試験科目と出題の範囲は、文部科学省の案内で確かめてください。</p>
+</section>
+""",
+"online-kobetsu-juku-muryosodan-yoyaku-mae": """
+<section><h2>相談の前日に確かめること</h2>
+<ol>
+<li>相談の日時と、使う通話の方法。</li>
+<li>手元に用意する成績や教材。</li>
+<li>聞きたいことのメモ（優先したい順に）。</li>
+<li>小学生・中学生・高校生の場合は、保護者の方が同席できるか。</li>
+</ol>
+</section>
+""",
+"seiseimeigaku-taisaku-2028": """
+<section><h2>英語の目標の得点に届くまでの練習</h2>
+<ol>
+<li>標準の単語帳と文法の問題集を、1冊ずつ仕上げます。</li>
+<li>標準の長文を、時間を計って読み、間違えた設問の根拠を本文で確かめます。</li>
+<li>志望学部の過去問で、大問ごとの得点を記録し、低い大問の形式を練習します。</li>
+</ol>
+</section>
+""",
+"igakubu-eigo-sugaku-yusen-keikaku": """
+<section><h2>英語と数学の過去問の始め方</h2>
+<p>医学部の英語と数学の過去問は、標準問題がひととおり解けるようになってから始めます。最初は時間を計らずに1年分解き、出題の形式と、自分が解けない分野を確かめます。秋からは時間を計って解き、記述の答案は添削を受けて、減点される書き方を直します。</p>
+</section>
+""",
+"shakaijin-kango-fukushi-juken": """
+<section><h2>小論文と面接の準備の進め方</h2>
+<ol>
+<li>医療・福祉に関するニュースや本を読み、考えたことを短く書き留めます。</li>
+<li>過去の小論文の題で、構成メモを作る練習をします。</li>
+<li>時間を計って全文を書き、添削を受けます。</li>
+<li>面接で聞かれそうな質問（志望の理由、仕事の経験など）に、1分で答える練習をします。</li>
+</ol>
+</section>
+""",
+"kobun-tango-bunpo-30days": """
+<section><h2>30日間でよくあるつまずき</h2>
+<ul>
+<li><strong>単語の意味を1つしか覚えない</strong>：よく出る意味を2つまで覚え、例文で確かめます。</li>
+<li><strong>助動詞の接続を飛ばす</strong>：意味と一緒に、前に来る語の形も声に出して確かめます。</li>
+<li><strong>読解を後回しにする</strong>：21日目からは、短い文章で覚えたことを使います。</li>
+</ul>
+</section>
+""",
+"nitto-komasen-eigo-kotsu-2028": """
+<section><h2>文法問題の練習の進め方</h2>
+<p>日東駒専の英語では、文法や語法の問題も出ることがあります。文法の問題集を1冊選び、正解の理由を一行で言えるようになるまで繰り返します。間違えた問題は、参考書の該当ページに戻って確かめます。志望学部の過去問で、文法の問題がどのくらい出るかを確かめ、練習の量を決めます。</p>
+</section>
+""",
+"sugaku-wakaranai-modorikata": """
+<section><h2>戻ったときの1日の練習の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>数学の戻り学習の1日の一例</caption><thead><tr><th scope="col">時間</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">10分</th><td>前の日に間違えた問題を解き直す</td></tr>
+<tr><th scope="row">20分</th><td>戻った単元の例題を読み、解説を見ずに解く</td></tr>
+<tr><th scope="row">10分</th><td>同じ型の問題を2〜3問解く</td></tr>
+</tbody></table></div>
+</section>
+""",
+"toukou-saikai-benkyo-ritumu-shien": """
+<section><h2>学習を再開したあとの目標の決め方</h2>
+<p>4週間ほど学習のリズムが続いたら、次の目標を決めます。目標は、高卒認定、通信制高校のレポート、高校受験、大学受験など、ご本人の希望に合わせて選びます。目標が決まったら、必要な科目と期限を確かめ、1か月ごとの計画を立てます。急いで量を増やさず、続けられる範囲で少しずつ広げます。</p>
+</section>
+""",
+}
+for _k, _v in _ADD55.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
