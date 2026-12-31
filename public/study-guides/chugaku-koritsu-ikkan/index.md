@@ -185,12 +185,13 @@ LINEで無料相談・登録1分
 
 ## 2027年度 各府県の公立中高一貫校の日程
 
-[群馬県教育委員会の日程](https://www.pref.gunma.jp/site/kyouiku/742234.html)、 [滋賀県教育委員会の日程](https://www.pref.shiga.lg.jp/documents/16984/5611749.pdf)、 [長崎県教育委員会の募集要項](https://www.pref.nagasaki.jp/doc/53343.html)、 [佐賀県教育委員会の募集要項](https://www.pref.saga.lg.jp/kyouiku/kiji00381979/index.html)、 [愛媛県教育委員会の発表](https://ehime-kyoiku.esnet.ed.jp/file/2936)、 [宮崎県教育委員会の発表](https://www.pref.miyazaki.lg.jp/gimukyoiku/press/2026/12/20261124183210.html)、 [茨城県教育委員会の日程](https://kyoiku.pref.ibaraki.jp/gakko/nyushi/junior-high-school/page-36340/)、 [栃木県教育委員会の日程](https://www.pref.tochigi.lg.jp/m04/education/gakkoukyouiku/shouchuu/documents/r9kenritsucyuugatukoucyuutoukyouikugaxtukousennkousyonixtutei.pdf)、 [静岡県教育委員会の実施日程](https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/031/858/r9tyutobusenbatu.pdf)、 [京都市教育委員会の広報資料](https://www.city.kyoto.lg.jp/kyoiku/cmsfiles/contents/0000357/357842/kouhou_boshu.pdf)、 [大阪府教育委員会の実施要項](https://www.pref.osaka.lg.jp/documents/132518/00_jissiyokou.pdf)、 [岡山県教育委員会の実施大要](https://www.pref.okayama.lg.jp/uploaded/life/1054574_10218769_misc.pdf)、 [広島県教育委員会の実施要項](https://www.pref.hiroshima.lg.jp/uploaded/attachment/666919.pdf)と [福岡県教育委員会の日程](https://www.pref.fukuoka.lg.jp/uploaded/attachment/284850.pdf)で確かめた、2027年度（令和9年度）入学の主な日程です（2027年1月1日に確認）。
+[福島県教育委員会の実施要綱](https://www.pref.fukushima.lg.jp/uploaded/attachment/764020.pdf)、 [群馬県教育委員会の日程](https://www.pref.gunma.jp/site/kyouiku/742234.html)、 [滋賀県教育委員会の日程](https://www.pref.shiga.lg.jp/documents/16984/5611749.pdf)、 [長崎県教育委員会の募集要項](https://www.pref.nagasaki.jp/doc/53343.html)、 [佐賀県教育委員会の募集要項](https://www.pref.saga.lg.jp/kyouiku/kiji00381979/index.html)、 [愛媛県教育委員会の発表](https://ehime-kyoiku.esnet.ed.jp/file/2936)、 [宮崎県教育委員会の発表](https://www.pref.miyazaki.lg.jp/gimukyoiku/press/2026/12/20261124183210.html)、 [茨城県教育委員会の日程](https://kyoiku.pref.ibaraki.jp/gakko/nyushi/junior-high-school/page-36340/)、 [栃木県教育委員会の日程](https://www.pref.tochigi.lg.jp/m04/education/gakkoukyouiku/shouchuu/documents/r9kenritsucyuugatukoucyuutoukyouikugaxtukousennkousyonixtutei.pdf)、 [静岡県教育委員会の実施日程](https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/031/858/r9tyutobusenbatu.pdf)、 [京都市教育委員会の広報資料](https://www.city.kyoto.lg.jp/kyoiku/cmsfiles/contents/0000357/357842/kouhou_boshu.pdf)、 [大阪府教育委員会の実施要項](https://www.pref.osaka.lg.jp/documents/132518/00_jissiyokou.pdf)、 [岡山県教育委員会の実施大要](https://www.pref.okayama.lg.jp/uploaded/life/1054574_10218769_misc.pdf)、 [広島県教育委員会の実施要項](https://www.pref.hiroshima.lg.jp/uploaded/attachment/666919.pdf)と [福岡県教育委員会の日程](https://www.pref.fukuoka.lg.jp/uploaded/attachment/284850.pdf)で確かめた、2027年度（令和9年度）入学の主な日程です（2027年1月1日に確認）。
 
-*2027年度 各府県の公立中高一貫校の主な日程（茨城・栃木・群馬・静岡・滋賀・京都・大阪・岡山・広島・愛媛・福岡・佐賀・長崎・宮崎）*
+*2027年度 各府県の公立中高一貫校の主な日程（福島・茨城・栃木・群馬・静岡・滋賀・京都・大阪・岡山・広島・愛媛・福岡・佐賀・長崎・宮崎）*
 
 | 学校 | 検査日 | 発表 |
 | --- | --- | --- |
+| 福島県立中学校（安積・会津学鳳・ふたば未来学園） | 適性検査・面接 1月9日（土） | 1月19日（火）午後4時から |
 | 茨城県立中学校・中等教育学校 | 選抜検査 1月9日（土） | 1月21日（木） |
 | 栃木県立中学校・中等教育学校 | 検査 1月9日（土） | 1月14日（木） |
 | 群馬県立中等教育学校 | 本検査 1月23日（土） | 2月3日（水） |
