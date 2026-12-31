@@ -87,3 +87,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/) [45分の無料相談の流れ](https://kurodaschool.jp/contact/)
 
 学習の進め方に迷ったら、黒田塾の [公式LINEで無料相談（45分・オンライン）](https://lin.ee/VKV65IQ)ができます。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。
+
+## よくある質問（FAQ）
+
+### Q. 平日2時間しか取れない場合でも受験勉強は間に合いますか？
+
+はい。科目を絞って基礎反復と復習に集中し、週末にまとまった演習時間を確保する設計にすれば十分戦えます。
+
+### Q. 自分専用の週間計画を一緒に作ってもらえますか？
+
+はい。面談のみ（月額20,000円・税込）でも週1回30分の1対1面談で計画を伴走します。

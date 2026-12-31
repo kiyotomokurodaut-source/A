@@ -543,3 +543,19 @@ LINEで無料相談・登録1分
 - [トライ・家庭教師の代替・比較｜オンライン指導](https://kurodaschool.jp/juku/try-kobetsu-daitai-hikaku/)
 - [塾なし独学の限界とオンライン塾切り替え基準](https://kurodaschool.jp/juku/juku-nashi-vs-online-juku/)
 - [塾代が高すぎる・季節講習が重い時の見直し法](https://kurodaschool.jp/juku/juku-heiyou-okane-kakarusugi/)
+
+## 主要予備校・進学塾との比較・併用ガイド
+
+河合塾・駿台・東進・鉄緑会・北九州予備校などの強みを踏まえ、オンライン1対1個別指導との併用・切り替えの判断基準を中立的に整理しています。
+
+- [河合塾と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/kawaijuku-heiyou-hikaku/)
+- [駿台予備学校と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/sundai-heiyou-hikaku/)
+- [東進と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/toshin-heiyou-hikaku/)
+- [鉄緑会と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/tetsuryokukai-heiyou-hikaku/)
+- [北九州予備校と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/kitakyushu-yobiko-hikaku/)
+
+## 受講前の不安解消（機材・質問・カメラ）
+
+- [オンライン塾に必要な機材・タブレット・Wi-Fi環境](https://kurodaschool.jp/online-juku/tablet-pc-wifi-setup/)
+- [オンライン塾の質問対応は使いやすい？活用コツと注意点](https://kurodaschool.jp/online-juku/shitsumon-line-katsuyo/)
+- [カメラオフでも受講できる？オンライン個別指導の始め方](https://kurodaschool.jp/online-juku/camera-off-soudan/)

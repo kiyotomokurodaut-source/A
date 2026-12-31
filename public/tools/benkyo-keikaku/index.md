@@ -65,3 +65,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 [東大合格コース](https://kurodaschool.jp/online-juku/todai/) [東大入試対策](https://kurodaschool.jp/specialty/todai/) [京大合格コース](https://kurodaschool.jp/online-juku/kyodai/) [京大入試対策](https://kurodaschool.jp/specialty/kyodai/) [一橋・東京科学大合格コース](https://kurodaschool.jp/online-juku/ichibashi-titech/) [一橋大入試対策](https://kurodaschool.jp/specialty/hitotsubashi/) [東京科学大入試対策](https://kurodaschool.jp/specialty/tokyo-kagaku/) [医学部合格コース（二次理科除く）](https://kurodaschool.jp/online-juku/igakubu/) [医学部完全対策](https://kurodaschool.jp/specialty/igakubu-juku/) [とりあえず塾を探している人へ](https://kurodaschool.jp/juku/toriaezu-juku/) [早慶合格コース](https://kurodaschool.jp/online-juku/sokei/) [早慶完全対策](https://kurodaschool.jp/specialty/sokei/) [MARCH合格コース](https://kurodaschool.jp/online-juku/march/) [MARCH完全対策](https://kurodaschool.jp/specialty/march/) [関関同立合格コース](https://kurodaschool.jp/online-juku/kankandoritsu/) [成成明学合格コース](https://kurodaschool.jp/online-juku/seiseimeigaku/) [全国47都道府県・地域別ガイド](https://kurodaschool.jp/area/)
 
 学習の進め方に迷ったら、黒田塾の [公式LINEで無料相談（45分・オンライン）](https://lin.ee/VKV65IQ)ができます。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。
+
+## よくある質問（FAQ）
+
+### Q. この計画ツールは無料で使えますか？
+
+はい。登録不要・ブラウザ完結で、どなたでも無料でご利用いただけます。
+
+### Q. 入力したデータが外部に送信されることはありますか？
+
+いいえ。すべての計算はお使いの端末のブラウザ内で処理されます。

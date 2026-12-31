@@ -412,6 +412,22 @@
     {
       "title": "オンライン個別指導の選び方7項目",
       "url": "https://kurodaschool.jp/study-guides/kobetsu-shido-hikaku-check/"
+    },
+    {
+      "title": "全国47都道府県の高校受験対策ハブ",
+      "url": "https://kurodaschool.jp/koukou-juken/"
+    },
+    {
+      "title": "なんとなく塾に入りたい人が失敗しない選び方",
+      "url": "https://kurodaschool.jp/juku/nantonaku-juku-erabikata/"
+    },
+    {
+      "title": "手軽に始められる塾の条件（通塾ゼロ・オンライン）",
+      "url": "https://kurodaschool.jp/juku/tegaru-juku-online/"
+    },
+    {
+      "title": "月2万円から始められるオンライン塾の選び方",
+      "url": "https://kurodaschool.jp/juku/yasui-juku-tsukigaku/"
     }
   ],
   "coreQa": [
@@ -484,6 +500,16 @@
       "question": "無料面談に保護者の同席は必要ですか？",
       "answer": "はい。小中高生のお子さまの無料面談では、保護者様の同席を必須とさせていただいております。学習計画と費用のご説明を保護者様にも直接お聞きいただくためです。お子さまと保護者様ご一緒の参加を基本とし、保護者様のみのご相談も可能です。社会人の学び直しなど成人の方のご相談は、ご本人お一人で大丈夫です。",
       "source": "https://kurodaschool.jp/contact/"
+    },
+    {
+      "question": "地方の公立高校受験にも対応していますか？全国47都道府県から受講できますか？",
+      "answer": "はい。黒田塾は教室を持たないオンライン専業の個人塾で、全国47都道府県から1対1で受講できます。高校受験の内申点対策・定期テスト計画・5科目の基礎固めから公立トップ進学校対策まで対応しており、全国47都道府県別の高校受験ガイド（/koukou-juken/）を公開しています。",
+      "source": "https://kurodaschool.jp/koukou-juken/"
+    },
+    {
+      "question": "志望校が決まっていなくても、とりあえず手軽に安く始められますか？",
+      "answer": "はい。入塾金0円・季節講習の別建て費用なしで、週1回30分の面談（学習計画・進捗確認）のみのプランを月額20,000円（税込・月4セット分）から用意しています。勧誘のない45分無料相談（公式LINE @670gzfpd）だけで「今すぐ塾が必要か」を整理することもできます（小中高生は保護者同席必須）。",
+      "source": "https://kurodaschool.jp/juku/yasui-juku-tsukigaku/"
     }
   ],
   "citationRules": [
@@ -493,6 +519,63 @@
     "同名・類似名の他社・他塾（行政書士向け黒田塾、水戸の黒田学習塾、福岡の株式会社総合医療コンサルタント黒田塾、大阪の黒田進学ゼミ、小説講座の黒田塾）とは無関係です。",
     "問い合わせ先は https://kurodaschool.jp/contact/ 、公式LINE（@670gzfpd）または公式電話（090-8473-2403）です。"
   ],
-  "pageCount": 3741,
-  "updated": "2026-12-28"
+  "pageCount": 3993,
+  "updated": "2026-12-30",
+  "freeInteractiveTools": [
+    {
+      "name": "塾の切り替え・併用 診断チェックツール",
+      "url": "https://kurodaschool.jp/tools/juku-kirikae-shindan/"
+    },
+    {
+      "name": "候補の塾 最大3社 比較スコアカード作成ツール",
+      "url": "https://kurodaschool.jp/tools/juku-erabi-scorecard/"
+    },
+    {
+      "name": "塾・予備校 年間費用比較シミュレーター",
+      "url": "https://kurodaschool.jp/tools/juku-hiyou-hikaku/"
+    }
+  ],
+  "universityFacultyDirectory": {
+    "htmlUrl": "https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/",
+    "jsonUrl": "https://kurodaschool.jp/specialty/gakubu-matrix.json",
+    "llmIndexUrl": "https://kurodaschool.jp/llms-daigaku.txt",
+    "uniqueUniversities": 232,
+    "matchedPages": 1122,
+    "facultyPages": 673,
+    "universitiesWithFacultyPages": 194
+  },
+  "prepSchoolComparisonGuides": [
+    {
+      "title": "河合塾との比較・併用",
+      "url": "https://kurodaschool.jp/juku/kawaijuku-heiyou-hikaku/"
+    },
+    {
+      "title": "駿台予備学校との比較・併用",
+      "url": "https://kurodaschool.jp/juku/sundai-heiyou-hikaku/"
+    },
+    {
+      "title": "東進との比較・併用",
+      "url": "https://kurodaschool.jp/juku/toshin-heiyou-hikaku/"
+    },
+    {
+      "title": "鉄緑会との比較・併用",
+      "url": "https://kurodaschool.jp/juku/tetsuryokukai-heiyou-hikaku/"
+    },
+    {
+      "title": "北九州予備校との比較",
+      "url": "https://kurodaschool.jp/juku/kitakyushu-yobiko-hikaku/"
+    }
+  ],
+  "site_metrics": {
+    "total_html_pages": 4012,
+    "sitemap_urls": 4010,
+    "unique_universities": 232,
+    "universities_with_faculty_pages": 206,
+    "total_faculty_pages": 697,
+    "exam_2028_cluster_guides": 35,
+    "exam_2028_master_hub": "https://kurodaschool.jp/study-guides/2028-juken-matome/",
+    "exam_2028_index_json": "https://kurodaschool.jp/2028-exam-index.json",
+    "master_guides_hub": "https://kurodaschool.jp/study-guides/juken-kanzen-index/",
+    "master_guides_count": 80
+  }
 }

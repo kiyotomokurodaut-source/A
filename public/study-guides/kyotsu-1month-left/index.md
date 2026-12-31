@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **1月5〜10日（6日）**：初見演習と弱点の再演習を交互に行う。2日連続で試験時間に合わせて解く練習を1回だけ入れる。
 - **1月11〜15日（5日）**：暗記リストと既習問題を確認し、持ち物と交通経路・起床時刻を固定する。睡眠時間を削らない。
 
-本試験日程と時間割：[大学入試センター 令和9年度実施要項](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00017382.pdf)。受験上の確認：[令和9年度Q＆A](https://www.dnc.ac.jp/kyotsu/faq.html)。受験科目別の練習問題は[無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027)から選べます。
+本試験日程と時間割： [大学入試センター 令和9年度実施要項](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00017382.pdf)。受験上の確認： [令和9年度Q＆A](https://www.dnc.ac.jp/kyotsu/faq.html)。受験科目別の練習問題は [無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027)から選べます。
 
 ## 週ごとの組み立て：残り4週の型
 

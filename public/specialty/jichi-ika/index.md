@@ -358,3 +358,7 @@ LINEで無料相談・登録1分
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E8%87%AA%E6%B2%BB%E5%8C%BB%E7%A7%91%E5%A4%A7%E5%AD%A6%E5%8C%BB%E5%AD%A6%E9%83%A8%E3%81%AE%E5%AF%BE%E7%AD%96%E3%81%AF%E3%80%81%E9%85%8D%E7%82%B9%E3%81%A8%E9%9D%A2%E6%8E%A5%E3%81%BE%E3%81%A7%E3%82%92%E4%B8%80%E4%BA%BA%E3%81%AE%E6%8B%85%E5%BD%93%E3%81%A7%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+
+## 医学部 個別対策ガイド（新規追加）
+
+- [自治医科大学 医学部の入試対策｜英語・数学の得点設計](https://kurodaschool.jp/specialty/jichi-ika-igakubu/)

@@ -110,7 +110,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 黒田塾の独自・非公式の分野別演習です。世界史選択者向けで、地理・日本史の対策は別に必要です。本番通し模試ではなく、難度・得点の実測や合格保証はありません。
 
 - [世界史論述・400字6題＋60字復習6題（13頁）](https://drive.google.com/file/d/1SIZVmeyFNfwjRmDY5COLzyqnbOlkpWa6/view)
-
 - [無料教材の詳細・一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#hitotsubashi)
 - [無料45分相談の案内](https://kurodaschool.jp/contact/?source=site&topic=free-materials)
 

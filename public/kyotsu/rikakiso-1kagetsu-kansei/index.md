@@ -31,7 +31,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 練習問題：2.00 mol/Lの塩酸20.0 mLを水で薄めて全体を100.0 mLにした。濃度は何mol/Lか。答え：0.400 mol/L。溶質の物質量は2.00×0.0200＝0.0400 molで一定なので、0.0400÷0.1000＝0.400 mol/L。水だけを加える限り、体積は変わっても溶質の物質量は変わりません。
 
-試験制度の根拠：[大学入試センター・令和9年度試験（出題方法等）](https://www.dnc.ac.jp/kyotsu/shiken_jouhou/r9/index.html)／[令和9年度Q＆A（出願時の科目数登録Q9・Q10・Q13）](https://www.dnc.ac.jp/kyotsu/faq.html)。
+試験制度の根拠： [大学入試センター・令和9年度試験（出題方法等）](https://www.dnc.ac.jp/kyotsu/shiken_jouhou/r9/index.html)／ [令和9年度Q＆A（出願時の科目数登録Q9・Q10・Q13）](https://www.dnc.ac.jp/kyotsu/faq.html)。
 
 ## 無料PDFで選択2範囲を練習
 
@@ -75,6 +75,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト生物基礎対策](https://kurodaschool.jp/kyotsu/seibutsu-kiso/)
 - [共通テスト物理基礎対策](https://kurodaschool.jp/kyotsu/butsuri-kiso/)
 - [共通テスト地学基礎対策](https://kurodaschool.jp/kyotsu/chigaku-kiso/)
+
 ## 共通テスト直前期にあわせて読むページ
 
 - [共通テスト2027 年末年始の過ごし方と直前計画](https://kurodaschool.jp/kyotsu/2027-nenmatsu-nenshi-plan/)
@@ -84,4 +85,3 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト2027 自己採点後から2次試験の挽回法](https://kurodaschool.jp/kyotsu/2027-jiko-saiten-after-niji/)
 - [共通テスト情報Ⅰの直前対策](https://kurodaschool.jp/kyotsu/joho1-chokuzen-taisaku/)
 - [共通テスト時間配分プランナー（無料）](https://kurodaschool.jp/tools/kyotsu-jikan-planner/)
-

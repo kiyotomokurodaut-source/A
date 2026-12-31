@@ -17,8 +17,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [2027年度の日程・難易度予想](https://kurodaschool.jp/study-guides/kyotsu-2027-yoso/) [共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/) [共通テストの過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
-
-
 ## 共通テストの教科別無料PDF教材
 
 試験時間を確認したら、該当科目の黒田塾の公開教材で演習してください。教材自体は無料で閲覧でき、問題は独自作成です。受験する科目・範囲は最新の募集要項で確認してください。
@@ -44,9 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 国語は90分・200点、地歴公民は各60分・100点、数学ⅠA・ⅡBCは各70分・100点。理科は1科目60分・100点（基礎4範囲から2範囲を選ぶ場合は計60分・100点）、2科目130分（解答120分と休憩10分）。英語はリーディング80分・100点、リスニング60分・100点（解答時間30分）。情報Ⅰは60分・100点です。
 
-2027年度の科目・試験時間・配点は大学入試センターの公表資料に基づきます。2026年度の個々の大問配点・構成は実績であり、2027年度の予告ではありません。 [2027年度受験案内](https://www.dnc.ac.jp/kyotsu/shiken_jouhou/r9/r9_jukenannai.html)・[2026年度正解・配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)。
-
-科目ごとの詳しい対策は、次のリンクから確認してください。
+2027年度の科目・試験時間・配点は大学入試センターの公表資料に基づきます。2026年度の個々の大問配点・構成は実績であり、2027年度の予告ではありません。 [2027年度受験案内](https://www.dnc.ac.jp/kyotsu/shiken_jouhou/r9/r9_jukenannai.html)・ [2026年度正解・配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)。科目ごとの詳しい対策は、次のリンクから確認してください。
 
 *共通テスト科目別の対策ページ（配点・時間の目安）*
 

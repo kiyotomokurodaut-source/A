@@ -13,7 +13,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 本試験は**2027年1月16日（土）・17日（日）**です。難易度は事前には決まりません。情報Ⅰの平均点は2025年度69.26点、2026年度56.59点でした。この差だけで翌年の易化を前提にすると、読解量が多い問題に時間を残せなくなります。まず過去2年度を同じ時間で解き、読み終わらなかった設問を比べてください。
 
-**難化・易化を問わず、まず無料教材で練習：**[2027年度共通テスト・大学別無料PDF教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027)から数学・国語・地歴公民・英語R・理科・情報Ⅰを選べます。登録・相談は不要です。試験形式を練習する教材と、苦手単元を確認する教材を使い分けてください。
+**難化・易化を問わず、まず無料教材で練習：** [2027年度共通テスト・大学別無料PDF教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027)から数学・国語・地歴公民・英語R・理科・情報Ⅰを選べます。登録・相談は不要です。試験形式を練習する教材と、苦手単元を確認する教材を使い分けてください。
 
 [共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/) [2027年度の試験時間と配点](https://kurodaschool.jp/data/kyotsu-test-2027/) [共通テストの過去問の使い方](https://kurodaschool.jp/study-guides/kyotsu-kakomon/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
@@ -64,13 +64,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 難化・易化に備える：同じ試験時間で、何を変える？
 
+*直前期に練習したい3つの状況（黒田塾の演習例）*
+
 | 状況 | 取る行動 |
 | --- | --- |
 | 文章・資料が増えた | 先に設問の条件と資料名を確認し、必要箇所と全体の論旨を区別する。 |
 | 見慣れない設定が出た | 教科書の定義と与えられた条件に戻る。立式・根拠が浮かばなければ保留し、他の問題へ。 |
 | 解きやすく感じる | 時間に余裕があれば、条件落ち・単位・マークずれを優先点検する。 |
 
-これは出題予告ではありません。どの状況でも点を落としにくい行動を、[無料の独自実戦演習](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027)で時間を測って確認しましょう。
+これは出題予告ではありません。どの状況でも点を落としにくい行動を、 [無料の独自実戦演習](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027)で時間を測って確認しましょう。
 
 ## 2026年度の平均点から読む、科目別の難易度
 
@@ -119,7 +121,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 参考（公的な一次情報）
 
-[令和9年度実施要項（科目・試験時間・選択条件）](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00017382.pdf&n=youkou.pdf)・[大学入試センターの平均点推移](https://www.dnc.ac.jp/kyotsu/suii/R3_.html)（令和7・8年度）。
+[令和9年度実施要項（科目・試験時間・選択条件）](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00017382.pdf&n=youkou.pdf)・ [大学入試センターの平均点推移](https://www.dnc.ac.jp/kyotsu/suii/R3_.html)（令和7・8年度）。
 
 数値と日程は、次の公表資料で確認できます。本文と設問の転載は行わず、参照先を示します。
 
@@ -278,4 +280,3 @@ LINEで無料相談・登録1分
 相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
-

@@ -1,5 +1,5 @@
 ---
-title: "MARCH合格最低点の公表資料の読み方｜学部・方式別の確認"
+title: "MARCH合格最低点の公表資料の読み方｜学部・方式別の確認｜黒田塾"
 url: "https://kurodaschool.jp/specialty/march-gokakusaiteiten/"
 description: "MARCH（明治・青山学院・立教・中央・法政）の合格最低点を、どこで確認し、どう目標点に変えるかを整理します。方式ごとの違い、得点調整と補欠、過去問との突き合わせ、学部別の使い方までまとめました。"
 updated: "2026-12-20"

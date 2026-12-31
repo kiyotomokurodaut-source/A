@@ -39,7 +39,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 受講形態 | 録画・ライブ等 | オンライン面談等 | 全国47都道府県からオンライン個別指導。オンライン集団授業・東京都内での対面・出講は応相談 | オンライン1対1 |
 | 相談の入口 | 資料請求・体験の有無を確認 | 相談内容・担当を確認 | 45分の無料相談（オンライン・テキストのみ可）。未成年は保護者同席、保護者のみでも可。体験授業は有料 | 講師の空き状況・体験条件を確認 |
 
-比較に使用した実在サービスの公式案内（料金条件は各社で確認）：[トライのオンライン個別指導塾](https://www.try-online.jp/kobetsu/price/)、[MeTULAB](https://top.metulab.co.jp/high-school-student.html)、[オンライン東大家庭教師友の会](https://www.tomonokai.net/online/)。この表は一律の順位付けや料金の優劣を主張するものではありません。
+比較に使用した実在サービスの公式案内（料金条件は各社で確認）： [トライのオンライン個別指導塾](https://www.try-online.jp/kobetsu/price/)、 [MeTULAB](https://top.metulab.co.jp/high-school-student.html)、 [オンライン東大家庭教師友の会](https://www.tomonokai.net/online/)。この表は一律の順位付けや料金の優劣を主張するものではありません。
 
 **この比較表の一次データ：** [黒田塾の公開料金データ（月額5プラン・単発・年間一括）](https://kurodaschool.jp/data/kuroda-pricing/)を料金の正本として [料金・プラン](https://kurodaschool.jp/pricing/)と一致させています。受験科目や年度の配点は [令和9年度 共通テストの科目・時間・配点](https://kurodaschool.jp/data/kyotsu-test-2027/)、 [東京大学 令和9年度 配点・時間割](https://kurodaschool.jp/data/todai-2027/)、 [早稲田大学 2027年度 配点・日程](https://kurodaschool.jp/data/waseda-2027/)、 [慶應義塾大学 2027年度 配点・科目](https://kurodaschool.jp/data/keio-2027/)、 [公開データ一覧（全30本）](https://kurodaschool.jp/data/)で確認できます。
 

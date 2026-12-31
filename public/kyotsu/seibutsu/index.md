@@ -64,7 +64,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 分野別の練習時間例（合計60分）
 
-2026年度の実績：第1〜5問は各20点。2027年度の大問別配点・分野は未確定。以下は演習時の目安で、公式予想ではありません。 [大学入試センター正解・配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)。
+2026年度の実績：第1〜5問は各20点。2027年度の大問別配点・分野は未確定。以下は演習時の目安で、公式予想ではありません。 [大学入試センター正解・配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)
 
 | 分野 | 目安時間 | 頻出考察テーマ |
 | --- | --- | --- |

@@ -102,13 +102,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 奈良県立医科大学の令和9年度一般前期は、共通テスト900点、小論文100点、合計1000点に加え、点数化しない面接で人物面を評価します。小論文は2月25日（木）9時30分から11時30分までの120分、面接は翌26日です。第1段階選抜には共通テスト換算で概ね730点以上という基準があり、合格基準を満たす者が330人を超える場合は得点上位330人が対象です。これは最終合格最低点ではありません。
 
-前期と異なり、後期は最終判定で共通テスト300点換算、学科試験900点（数学225点、英語225点、理科450点）と面接です。前期用の小論文教材だけで後期対策を済ませないようにしましょう。両日程の科目・換算・面接の注意点は[医学科一般選抜の公式募集要項（9・16〜17頁）](https://www.naramed-u.ac.jp/university/nyushijoho/igakuka/documents/r9igakukaippannboshuuyoukou.pdf)で確認できます。
+前期と異なり、後期は最終判定で共通テスト300点換算、学科試験900点（数学225点、英語225点、理科450点）と面接です。前期用の小論文教材だけで後期対策を済ませないようにしましょう。両日程の科目・換算・面接の注意点は [医学科一般選抜の公式募集要項（9・16〜17頁）](https://www.naramed-u.ac.jp/university/nyushijoho/igakuka/documents/r9igakukaippannboshuuyoukou.pdf)で確認できます。
 
 [奈良県立医科大学志望者向け 医系小論文演習（無料PDF・全8頁）](https://drive.google.com/file/d/1RkBhEAwPwSkAQKsq3K3yQo1PFqdZ3X9X/view)は、患者への説明と理解、地域別の相談予約率の資料を使った独自課題2題と再試1題です。問題・答案欄・解答・採点例を収録。2題75分、各50点は学習用の独自設定であり、大学公式の120分通し模試ではありません。難易度・時間の受験者実測もしていません。
 
 第1問は、説明する側の都合と理解する側の負担を分け、利点・限界・具体案を短い答案の中に置く練習です。第2問は、中心部と周辺部の予約率がともに上がる一方、全体率が下がる理由を人数構成から読み解きます。割合の分母を確認し、未回答者や年度ごとに対象者が違うことを踏まえ、数値だけでは因果関係を断定できないと説明するのがポイントです。
 
-[大学公式の小論文過去問・出題意図](https://www.naramed-u.ac.jp/university/nyushijoho/igakuka/shutudaiito.html)／[無料教材一覧（奈良県立医大）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#nara)／[志望方式と答案の45分無料相談](https://kurodaschool.jp/contact/?topic=nara-ika-shoronbun&source=free-materials#consultation-flow)。無料PDFは登録・入塾不要。個別の小論文添削・指導は別途有料です。大学二次試験の理科は黒田塾の指導対象外です。
+[大学公式の小論文過去問・出題意図](https://www.naramed-u.ac.jp/university/nyushijoho/igakuka/shutudaiito.html)／ [無料教材一覧（奈良県立医大）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#nara)／ [志望方式と答案の45分無料相談](https://kurodaschool.jp/contact/?topic=nara-ika-shoronbun&source=free-materials#consultation-flow)。無料PDFは登録・入塾不要。個別の小論文添削・指導は別途有料です。大学二次試験の理科は黒田塾の指導対象外です。
 
 ## 奈良県で黒田塾が行う対策
 
@@ -247,4 +247,4 @@ LINEで無料相談・登録1分
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
-[公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%A5%88%E8%89%AF%E7%9C%8C%E3%81%AE%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%80%82%E5%A4%A7%E9%98%AA%E3%83%BB%E4%BA%AC%E9%83%BD%E3%81%B8%E5%87%BA%E3%82%8B%E5%89%8D%E3%81%AB%E3%80%81%E9%A0%86%E7%95%AA%E3%82%92%E6%B1%BA%E3%82%81%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
+[公式LINEで45分無料相談を予約する](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%A5%88%E8%89%AF%E7%9C%8C%E3%81%AE%E5%A4%A7%E5%AD%A6%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%80%82%E5%A4%A7%E9%98%AA%E3%83%BB%E4%BA%AC%E9%83%BD%E3%81%B8%E5%87%BA%E3%82%8B%E5%89%8D%E3%81%AB%E3%80%81%E9%A0%86%E7%95%AA%E3%82%92%E6%B1%BA%E3%82%81%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E5%AF%BE%E7%AD%96%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

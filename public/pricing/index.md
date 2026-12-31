@@ -472,3 +472,10 @@ LINEで無料相談・登録1分
 保護者向け： [受験サポートチェックリスト（費用と期限の確認）](https://kurodaschool.jp/for-parents/juken-support-checklist/)
 
 比較・相場： [学習管理型塾の選び方](https://kurodaschool.jp/juku/gakushu-kanri-juku-hikaku/) ｜ [オンライン家庭教師の料金相場](https://kurodaschool.jp/juku/online-kateikyoshi-souba/) ｜ [記述添削サービスの選び方](https://kurodaschool.jp/juku/kijutsu-tensaku-hikaku/) ｜ [塾なし東大合格の条件と限界](https://kurodaschool.jp/juku/juku-nashi-todai-goukaku/)
+
+## 判断に迷ったときにすぐ使える無料ツール・一覧
+
+- [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)
+- [候補の塾 最大3社 比較スコアカード作成ツール（無料・CSV保存）](https://kurodaschool.jp/tools/juku-erabi-scorecard/)
+- [全国232大学・学部別対策 マスター一覧表（検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
+- [新学年の塾選び・切り替えガイド【2027年春】](https://kurodaschool.jp/juku/shingakunen-juku-kirikae-2027/)
