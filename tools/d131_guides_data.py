@@ -9707,3 +9707,10 @@ _ADD74 = {
 for _k, _v in _ADD74.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD75 = {
+"/nijishiken/": _after_kyotsu_table(),
+}
+for _k, _v in _ADD75.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
