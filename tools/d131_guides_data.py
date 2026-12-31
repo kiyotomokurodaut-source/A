@@ -10505,3 +10505,23 @@ _ADD88 = {
 for _k, _v in _ADD88.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_SHUTOKEN_KENRITSU_IKKAN = """
+<section><h2>2027年度 神奈川・千葉・埼玉の県立中高一貫校の日程</h2>
+<p>各県の教育委員会の発表で確かめた、2027年度（令和9年度）入学の主な日程です（2027年1月1日に確認）。市立の中高一貫校の日程は、それぞれの市の教育委員会の発表で確かめてください。</p>
+<div class="table-scroll"><table class="guide-table"><caption>2027年度 首都圏の県立中高一貫校の主な日程</caption><thead><tr><th scope="col">県</th><th scope="col">検査</th><th scope="col">結果の発表</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://www.pref.kanagawa.jp/docs/dc4/chuutou/youkou.html" rel="noopener" target="_blank">神奈川県立中等教育学校</a></th><td>2月3日（水）</td><td>2月10日（水）</td></tr>
+<tr><th scope="row"><a href="https://www.pref.chiba.lg.jp/kyouiku/shidou/nyuushi/kenchu/r9/2026kenchunittei.html" rel="noopener" target="_blank">千葉県立中学校</a></th><td>一次検査 2026年12月5日（土）、二次検査 1月24日（日）</td><td>一次 12月16日（水）、二次 2月1日（月）</td></tr>
+<tr><th scope="row"><a href="https://www.pref.saitama.lg.jp/f2208/news/page/news2026061601.html" rel="noopener" target="_blank">埼玉県立伊奈学園中学校</a></th><td>第1次選考（作文）1月16日（土）、第2次選考（面接）1月23日（土）</td><td>第1次 1月21日（木）、第2次 1月28日（木）</td></tr>
+</tbody></table></div>
+<p>神奈川県立中等教育学校の検査日は、都立中高一貫校の適性検査と同じ2月3日です。両方を同時に受けることはできないため、どちらを受けるかを出願の前に決めます。</p>
+</section>
+"""
+
+_ADD89 = {
+"/chugaku-juken/tekisei-kensa/": _SHUTOKEN_KENRITSU_IKKAN,
+"chugaku-koritsu-ikkan": _SHUTOKEN_KENRITSU_IKKAN,
+}
+for _k, _v in _ADD89.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
