@@ -7467,3 +7467,111 @@ _ADD52 = {
 for _k, _v in _ADD52.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD53 = {
+"kokugo-gendaibun-sentakushi-2028": """
+<section><h2>本番前の2週間の練習の例</h2>
+<ol>
+<li>過去問や予想問題の現代文を、1日1題、時間を計って解きます。</li>
+<li>迷った選択肢の違う部分と本文の根拠を、問題の横に書きます。</li>
+<li>週末に1週間分の記録を見て、引っかかった型の多い順に、確かめる項目を決めます。</li>
+</ol>
+<p>2027年の共通テストの本試験は1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。</p>
+</section>
+""",
+"march-vs-kankandoritsu-hikaku": """
+<section><h2>どちらを中心に受けるかの決め方</h2>
+<ol>
+<li>通いたい地域と、自宅から通えるかを家族と確かめます。</li>
+<li>学びたい学部が、それぞれの大学群にあるかを調べます。</li>
+<li>過去問を1年分ずつ解き、形式との相性を確かめます。</li>
+<li>試験日と移動の負担を考えて、受ける大学を決めます。</li>
+</ol>
+</section>
+""",
+"5s-chihou-kokkoritsu-guide-2028": """
+<section><h2>共通テストで大崩れしないための練習</h2>
+<p>共通テストの比重が大きい大学では、苦手な科目の失点が合否に響きます。高3の夏までに、すべての受験科目を本番と同じ時間で1回ずつ解き、得点が低い科目を確かめます。秋からは、得点が低い科目の基本問題を毎週練習し、模試ごとに得点が上がっているかを確かめます。</p>
+</section>
+""",
+"kou1-fuyu-haru-kiso-katame-2028": """
+<section><h2>部活と両立するときの平日の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>部活のある高1の平日の勉強の一例</caption><thead><tr><th scope="col">時間</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">通学の時間</th><td>英単語の確かめ</td></tr>
+<tr><th scope="row">帰宅後30分</th><td>その日の数学の授業の例題を解き直す</td></tr>
+<tr><th scope="row">寝る前15分</th><td>英語の文法の問題を数問</td></tr>
+</tbody></table></div>
+</section>
+""",
+"gendaibun-kijutsu-ten-torikata": """
+<section><h2>書いた答えの見直しの観点</h2>
+<ul>
+<li>設問の文末（「〜から」「〜こと」など）に合っているか。</li>
+<li>傍線部の言い換えに必要な要素が、すべて入っているか。</li>
+<li>本文にない言葉や、自分の意見が入っていないか。</li>
+<li>指定の字数に収まっているか。</li>
+</ul>
+</section>
+""",
+"eisakubun-kakenai-tejun": """
+<section><h2>書き換えの例</h2>
+<p>たとえば「彼は昨日、駅で友だちに会ったそうだ」という文は、主語を「彼は」、動詞を「会った」と決め、「〜そうだ」は「I heard that」で表します。やさしい語で書くと、I heard that he met his friend at the station yesterday. となります。時制は、聞いたのが過去で、会ったのも過去なので、どちらも過去形にそろえます。</p>
+</section>
+""",
+"muryosodan-yoyaku-line-reibun": """
+<section><h2>保護者の方から送る場合の例文</h2>
+<p>はじめまして。高校2年生の子どもについて、45分の無料相談を希望します。<br>・学年：高校2年生<br>・同席：本人と保護者が同席できます<br>・希望日時：①○月○日（○）○時ごろ　②○月○日（○）○時ごろ<br>・相談したいこと：志望校の決め方と、春からの学習計画</p>
+<p>○の部分を書き換えてお使いください。</p>
+</section>
+""",
+"takuro-seikatsu-schedule-2028": """
+<section><h2>宅浪の1日の時間割の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>宅浪の1日の時間割の一例</caption><thead><tr><th scope="col">時間帯</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">朝</th><td>決まった時刻に起き、英語か数学の演習から始める</td></tr>
+<tr><th scope="row">昼</th><td>昼食のあとに、国語や社会・理科の講義系の教材と演習</td></tr>
+<tr><th scope="row">夕方</th><td>散歩などで体を動かす時間を取る</td></tr>
+<tr><th scope="row">夜</th><td>その日に間違えた問題の解き直しと、翌日の準備</td></tr>
+</tbody></table></div>
+</section>
+""",
+"joshidai-gosanke-taisaku-2028": """
+<section><h2>和訳と英作文の練習の進め方</h2>
+<ol>
+<li>教科書や問題集の長文から、構造の複雑な文を選んで和訳を書きます。</li>
+<li>解答例と比べ、主語と動詞の取り方、修飾の範囲を確かめます。</li>
+<li>英作文は、やさしい語で書ける表現から練習し、添削を受けます。</li>
+</ol>
+</section>
+""",
+"kobun-wakaranai-naoshikata": """
+<section><h2>1日20分の古文の練習の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>古文の1日20分の練習の一例</caption><thead><tr><th scope="col">時間</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">5分</th><td>古文単語を確かめる</td></tr>
+<tr><th scope="row">5分</th><td>助動詞か敬語を1つ確かめる</td></tr>
+<tr><th scope="row">10分</th><td>短い文章を読み、人物と敬語に印を付ける</td></tr>
+</tbody></table></div>
+</section>
+""",
+"kouki-nittei-chuki-heigan-kotsu": """
+<section><h2>後期・中期を受けるかの判断の材料</h2>
+<ul>
+<li>後期・中期の試験科目（小論文・面接など）の準備が間に合うか。</li>
+<li>前期で合格した場合に、後期・中期の受験をどうするか。</li>
+<li>前期の試験から後期の試験（3月12日以降）までの期間に、移動や体調の負担がないか。</li>
+</ul>
+<p>中期日程を実施する大学と日程は、各大学の募集要項で確かめてください。</p>
+</section>
+""",
+"haruyasumi-juken-start-checklist-2028": """
+<section><h2>春休みによくある失敗</h2>
+<ul>
+<li><strong>新しい問題集を何冊も始める</strong>：手元の教材の間違えた問題を先に直します。</li>
+<li><strong>生活のリズムが崩れる</strong>：学校がある日と同じ時刻に起きます。</li>
+<li><strong>計画を立てて終わる</strong>：最初の3日間で、計画どおりに進むかを試します。</li>
+</ul>
+</section>
+""",
+}
+for _k, _v in _ADD53.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
