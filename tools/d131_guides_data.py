@@ -7575,3 +7575,104 @@ _ADD53 = {
 for _k, _v in _ADD53.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD54 = {
+"2027-kyotsu-riyo-shiritsu-erabi": """
+<section><h2>自己採点のあとに出願を決める手順</h2>
+<ol>
+<li>共通テストのあとに出願できる方式を一覧にします。</li>
+<li>各方式の配点で、自分の得点を計算し直します。</li>
+<li>予備校の資料などで、各方式の目安の得点と比べます。</li>
+<li>出願の締切と合格発表日、入学手続きの期限を確かめ、出願先を決めます。</li>
+</ol>
+<p>2027年の共通テストの本試験は1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。</p>
+</section>
+""",
+"chugaku-naishin-eigo-sugaku-2028": """
+<section><h2>英語と数学の授業の受け方</h2>
+<ul>
+<li><strong>英語</strong>：授業の前に新しい単語の意味を確かめ、授業のあとに教科書の本文を音読します。</li>
+<li><strong>数学</strong>：授業の例題を、その日のうちに解説を見ずに解き直します。</li>
+<li><strong>両方</strong>：分からなかったところは、その週のうちに先生に質問します。</li>
+</ul>
+</section>
+""",
+"futoukou-chu1-3-kiso-modoshi": """
+<section><h2>学習の記録の付け方</h2>
+<p>1日の終わりに、解いた問題の数と、丸の付いた数を、カレンダーやノートに書きます。数が少ない日があっても構いません。1週間ごとに記録を見返し、できるようになった単元に印を付けると、続けてきたことが目に見えます。体調や気持ちの面で心配なことがある場合は、学校や医療機関、専門の相談窓口にもご相談ください。</p>
+</section>
+""",
+"kyotsu-2028-start": """
+<section><h2>高3の1年の大まかな流れ</h2>
+<div class="table-scroll"><table class="guide-table"><caption>2028年1月の共通テストに向けた高3の1年の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">4〜7月</th><td>英語・数学の標準問題と、理科・社会の教科書の通読</td></tr>
+<tr><th scope="row">8〜9月</th><td>共通テスト形式の問題を時間を計って解き、苦手を確かめる</td></tr>
+<tr><th scope="row">10〜12月</th><td>過去問と予想問題で、時間配分を決めて練習する</td></tr>
+</tbody></table></div>
+<p>出願の時期と試験日は、大学入試センターの発表で確かめてください。</p>
+</section>
+""",
+"chugaku-juken-sansu-fukushu-kotsu": """
+<section><h2>解き直しの予定の立て方</h2>
+<div class="table-scroll"><table class="guide-table"><caption>算数の解き直しの予定の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">解き直す問題</th></tr></thead><tbody>
+<tr><th scope="row">翌日</th><td>前の日に間違えた問題</td></tr>
+<tr><th scope="row">3日後</th><td>翌日の解き直しで解けなかった問題</td></tr>
+<tr><th scope="row">1週間後</th><td>その週に間違えた問題すべて</td></tr>
+</tbody></table></div>
+</section>
+""",
+"kou1-spring-start-eigo-sugaku": """
+<section><h2>最初の定期テストの前の2週間</h2>
+<ol>
+<li>テストの範囲が分かったら、英語と数学のワークを1周します。</li>
+<li>間違えた問題に印を付け、テストの1週間前から解き直します。</li>
+<li>英語は教科書の本文を音読し、新しい単語と文法を確かめます。</li>
+<li>テストの前日は、印の付いた問題だけを見直して早めに休みます。</li>
+</ol>
+</section>
+""",
+"shakai-ronjutsu-kotsu-2028": """
+<section><h2>論述の練習を始める時期と進め方</h2>
+<p>論述の練習は、通史をひととおり終えてから始めます。最初は短い字数の問題から書き、解答例と比べて、使うべき用語が入っているかを確かめます。慣れてきたら、志望校の過去問の字数で書き、学校の先生や塾の講師に添削を受けます。</p>
+</section>
+""",
+"shiteiko-vs-ippan-handan": """
+<section><h2>校内選考の時期の確かめ方</h2>
+<p>指定校推薦の校内選考の時期と、出願できる大学・学部の一覧は、学校によって違います。高3の春から夏に、学校の進路指導の先生に、校内選考の時期と、評定平均の基準を確かめます。その時期までに、一般選抜で目指す大学との比較を家族と済ませておきます。</p>
+</section>
+""",
+"jiyu-eisakubun-kotsu-2028": """
+<section><h2>使える表現をためる方法</h2>
+<p>添削で直された表現や、解答例で使えると思った表現は、ノートに例文ごと書き写します。「理由を述べる」「例を挙げる」「結論を述べる」など、使う場面ごとに分けて書いておくと、本番で思い出しやすくなります。新しい表現を覚えるより、確実に書ける表現を増やすことを優先します。</p>
+</section>
+""",
+"sogo-gata-shiganriyusho-tensaku-point": """
+<section><h2>提出までのスケジュールの例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>志望理由書の提出までの一例</caption><thead><tr><th scope="col">時期</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">出願の2か月前</th><td>経験と学びたいことを書き出し、下書きを書く</td></tr>
+<tr><th scope="row">出願の1か月前</th><td>添削を受けて、2〜3回書き直す</td></tr>
+<tr><th scope="row">出願の2週間前</th><td>清書し、字数と書式を確かめる</td></tr>
+</tbody></table></div>
+<p>出願の時期は大学ごとに違うため、受ける年度の募集要項で確かめてください。</p>
+</section>
+""",
+"kyuteidai-bunkei-suugaku-2028": """
+<section><h2>頻出分野の典型問題を確かめる表</h2>
+<div class="table-scroll"><table class="guide-table"><caption>文系数学の分野ごとの確かめの一例</caption><thead><tr><th scope="col">分野</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">微分・積分</th><td>接線、最大・最小、面積の典型問題を解説なしで解けるか</td></tr>
+<tr><th scope="row">確率</th><td>場合分けと、余事象の使い方</td></tr>
+<tr><th scope="row">数列</th><td>漸化式の基本の形と、和の計算</td></tr>
+<tr><th scope="row">ベクトル・図形と方程式</th><td>図をかいて、条件を式にできるか</td></tr>
+</tbody></table></div>
+<p>出題の分野は大学ごとに違うため、志望校の過去問で確かめてください。</p>
+</section>
+""",
+"eiken-jun1kyu-daigakujuken-2028": """
+<section><h2>準1級の語彙を覚えるときのこつ</h2>
+<p>準1級の語彙は、意味だけでなく、長文の中でどう使われるかを確かめると覚えやすくなります。単語帳の例文を音読し、過去問の長文で出てきた語に印を付けます。1日に新しく覚える数を決め、前の日までの語を毎日確かめ直します。</p>
+</section>
+""",
+}
+for _k, _v in _ADD54.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
