@@ -108,7 +108,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 2026年度の結果から見えること
 
-出典：[令和8年度本試験正解と配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)、[令和9年度出題方法](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00005360.pdf)。配分は2026年度を基にした練習例です。
+出典： [大学入試センター・令和8年度本試験正解と配点](https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_honsiken_seikai.html)、 [令和9年度出題方法](https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00005360.pdf)。上記の配分は2026年度を基にした練習例です。
 
 2026年度の平均点は54.52点で、前年より2.96点上がりました。数学Ⅰ・Aが6.31点下がったのと逆の動きで、科目によって難易度の向きが違う年度でした。
 
