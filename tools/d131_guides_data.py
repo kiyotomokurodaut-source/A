@@ -7891,3 +7891,140 @@ _ADD56 = {
 for _k, _v in _ADD56.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD57 = {
+"/tools/kaku-shiken-score-gap/": """
+<section><h2>差を埋める計画の立て方</h2>
+<ol>
+<li>過去問の大問ごとの得点を並べ、満点との差が大きい大問を選びます。</li>
+<li>その大問で取れるはずの問題（基本・標準）を、問題集で練習します。</li>
+<li>2週間ごとに過去問を1年分解き、計算した1週間あたりの伸びに届いているかを確かめます。</li>
+</ol>
+</section>
+""",
+"/tools/mokuhyo-gyakusan-schedule/": """
+<section><h2>結果をカレンダーに写すときのこつ</h2>
+<p>計算された3つの目標日を、家族も見られるカレンダーに書き込みます。各期間の最後の数日は、予定どおりに進まなかった分を取り戻す予備の日にしておきます。模試の日程や学校の行事も同じカレンダーに書き、勉強できない日を先に確かめます。</p>
+</section>
+""",
+"/tools/heigan-nittei-checker/": """
+<section><h2>結果を見て日程を直すときの順番</h2>
+<ol>
+<li>同じ日に重なっている試験がないかを確かめ、重なっていればどちらかを別の方式に変えます。</li>
+<li>3日以上続く試験があれば、優先度の低い大学を外せないかを考えます。</li>
+<li>第一志望の前日に試験がある場合は、その試験を外すか、日程の違う方式に変えます。</li>
+</ol>
+</section>
+""",
+"/juku/shingakunen-juku-kirikae-2027/": """
+<section><h2>学年ごとに優先して確かめること</h2>
+<div class="table-scroll"><table class="guide-table"><caption>新学年の塾の見直しで学年ごとに確かめることの一例</caption><thead><tr><th scope="col">学年</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">新高3</th><td>志望校の過去問に向けた1年の計画と、記述の添削があるか</td></tr>
+<tr><th scope="row">新高2</th><td>英語・数学の基礎の抜けを埋める計画があるか</td></tr>
+<tr><th scope="row">新中3</th><td>内申と高校入試の対策を両方見てもらえるか</td></tr>
+<tr><th scope="row">新小6</th><td>集団塾の宿題の仕分けと、志望校の過去問の進め方</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/tools/kyotsu-jikan-planner/": """
+<section><h2>目安から外れたときの直し方</h2>
+<p>演習で、ある大問に目安より大きく時間がかかった場合は、その大問の形式の問題を集めて練習します。時間がかかる原因が、読む速さなのか、計算なのか、迷いなのかを分けて記録し、原因ごとに練習を変えます。</p>
+</section>
+""",
+"/tools/juku-erabi-scorecard/": """
+<section><h2>採点の前に家族で決めておくこと</h2>
+<ul>
+<li>6つの項目のうち、家庭として譲れない項目はどれか。</li>
+<li>本人と保護者のどちらの点を優先するか、または平均を取るか。</li>
+<li>合計点が近いときに、何で決めるか。</li>
+</ul>
+</section>
+""",
+"/tools/kyotsu-keisha-calc/": """
+<section><h2>換算点を出したあとにやること</h2>
+<ol>
+<li>候補の学部ごとに換算点を出し、表に並べます。</li>
+<li>予備校の資料などで、各学部の目安の得点と比べます。</li>
+<li>二次試験の配点の割合も一緒に見て、出願先を家族と決めます。</li>
+</ol>
+<p>2027年度の国公立大学の出願期間は1月25日（月）〜2月3日（水）です（国立大学協会の入試日程で2026年12月31日に確認）。</p>
+</section>
+""",
+"/juku/online-kateikyoshi-souba/": """
+<section><h2>体験のときに確かめること</h2>
+<ul>
+<li>授業中に、ノートや問題のやりとりがしやすいか。</li>
+<li>授業のあとに、宿題と次回の内容がはっきり決まるか。</li>
+<li>質問を授業の外でも受け付けているか。</li>
+</ul>
+</section>
+""",
+"/chugaku-juken/kakomon-hajimekata/": """
+<section><h2>保護者の方の役割の例</h2>
+<ul>
+<li>時間を計り、本番と同じ環境で解けるように準備します。</li>
+<li>採点と記録表の記入を手伝います。</li>
+<li>点数について責めず、解き直しの予定を一緒に決めます。</li>
+</ul>
+<p>解き方の説明は、塾の先生や講師に任せると、家庭の会話を穏やかに保てます。</p>
+</section>
+""",
+"/online-juku/saijuken-shakaijin-plan/": """
+<section><h2>最初の1か月の進め方の例</h2>
+<ol>
+<li>志望校の候補と入試方式を書き出し、募集要項で科目を確かめます。</li>
+<li>英語と国語（または数学）の基礎の問題を解き、どこから戻るかを決めます。</li>
+<li>平日と休日の勉強の時間を決め、2週間試して続けられるかを確かめます。</li>
+</ol>
+</section>
+""",
+"/online-juku/tsugaku-jikan-zero-benkyo-zoka/": """
+<section><h2>オンラインで続けるための家庭の工夫</h2>
+<p>授業の時間を家族の予定表に書き、その時間はテレビの音を小さくするなど、静かに受けられるようにします。授業の前後に、保護者の方が一声かけて、授業で何をしたかを一言聞くと、本人も振り返りやすくなります。</p>
+</section>
+""",
+"/chugaku-juken/sansu-nigate-kokufuku/": """
+<section><h2>線分図と面積図の使い分け</h2>
+<ul>
+<li><strong>線分図</strong>：割合や比、和と差の問題で、量の関係を長さで表します。</li>
+<li><strong>面積図</strong>：つるかめ算や平均の問題で、「1つあたりの量×個数」を面積で表します。</li>
+</ul>
+<p>どちらの図を使うかは、問題文に出てくる量の関係で決めます。解説の図を見たら、自分でも同じ図を書き写して確かめます。</p>
+</section>
+""",
+"/chugaku-juken/kokugo-dokkai-kotsu/": """
+<section><h2>物語文と説明文の読み方の違い</h2>
+<div class="table-scroll"><table class="guide-table"><caption>中学受験の国語の読み方の一例</caption><thead><tr><th scope="col">文章</th><th scope="col">線を引くところ</th></tr></thead><tbody>
+<tr><th scope="row">物語文</th><td>人物の気持ちを表す言葉、気持ちが変わるきっかけの出来事</td></tr>
+<tr><th scope="row">説明文</th><td>接続語、筆者の主張、段落のまとめの文</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/tools/juku-kirikae-shindan/": """
+<section><h2>診断のあとに確かめる3つのこと</h2>
+<ol>
+<li>今の塾の宿題と復習が、1週間でどれくらい回っているか。</li>
+<li>分からない問題を、その週のうちに質問できているか。</li>
+<li>年間の費用が、家庭の予算に合っているか。</li>
+</ol>
+</section>
+""",
+"/juku/todofuken-betsu-erabikata-online/": """
+<section><h2>オンライン塾を選ぶときの確認項目</h2>
+<ul>
+<li>担当の講師が途中で変わらないか。</li>
+<li>住んでいる都道府県の入試の仕組みを踏まえて計画を立ててくれるか。</li>
+<li>記述答案の添削があるか。</li>
+<li>年間の総額（入塾金、季節講習、教材費を含めて）。</li>
+</ul>
+</section>
+""",
+"/online-juku/chiho-shingakuko-nan-kan-dai-taisaku/": """
+<section><h2>学校の模試と外部の模試の使い分け</h2>
+<p>学校で受ける模試に加えて、志望校の形式に近い外部の模試を年に数回受けると、全国の受験生の中での位置が分かります。模試の結果は、判定だけでなく、大問ごとの得点を見て、次の1か月の練習に反映します。</p>
+</section>
+""",
+}
+for _k, _v in _ADD57.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
