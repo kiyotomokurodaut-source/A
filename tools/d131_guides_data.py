@@ -6268,3 +6268,147 @@ _ADD40 = {
 for _k, _v in _ADD40.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD41 = {
+"/juku/seiseki-futsu-juku/": """
+<section><h2>基本問題の抜けを見つける方法</h2>
+<ol>
+<li><strong>学校のワークの基本問題を解き直す</strong>：前のテストの範囲のワークから、基本問題だけを選んで解きます。</li>
+<li><strong>時間を計る</strong>：1問にかかった時間を記録し、時間がかかる問題に印を付けます。</li>
+<li><strong>間違えた問題と時間がかかった問題を集める</strong>：この2つが、点数を上げるために先に直す問題です。</li>
+</ol>
+<p>基本問題を速く正確に解けるようになると、テストの後半の問題に使える時間が増えます。</p>
+</section>
+""",
+"/juku/kobetsu-juku-shudan-chigai-erabi/": """
+<section><h2>体験授業で確かめること</h2>
+<div class="table-scroll"><table class="guide-table"><caption>集団塾と個別指導の体験授業で確かめる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">集団塾</th><th scope="col">個別指導</th></tr></thead><tbody>
+<tr><th scope="row">授業の速さ</th><td>授業の進みについていけたか</td><td>自分の理解に合わせて進めてくれたか</td></tr>
+<tr><th scope="row">質問</th><td>授業のあとに質問できる時間があるか</td><td>授業中に質問しやすかったか</td></tr>
+<tr><th scope="row">宿題</th><td>量と、提出のしかた</td><td>量と、次の授業での確かめ方</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/doko-ga-ii-mayou/": """
+<section><h2>候補を比べる表の作り方</h2>
+<div class="table-scroll"><table class="guide-table"><caption>塾の候補を比べる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">指導の形</th><td>集団、個別、オンライン、映像のどれか</td></tr>
+<tr><th scope="row">講師</th><td>誰が教えるか、途中で変わることがあるか</td></tr>
+<tr><th scope="row">年間の費用</th><td>入塾金、月謝、季節講習、教材費の合計</td></tr>
+<tr><th scope="row">通いやすさ</th><td>通塾の時間、または自宅で受ける準備</td></tr>
+</tbody></table></div>
+<p>本人と保護者の方が、項目ごとに点を付けて比べると、話し合いがしやすくなります。</p>
+</section>
+""",
+"/juku/chukoikkan-daigakujuken-juku/": """
+<section><h2>学校の進度と受験勉強を合わせる方法</h2>
+<ol>
+<li><strong>学校の年間の進度を確かめる</strong>：先取りの範囲と、各学年で終わる単元を確かめます。</li>
+<li><strong>定期テストの結果で抜けを確かめる</strong>：点数の低い単元を書き出し、学校の進度が速すぎて抜けたところを確かめます。</li>
+<li><strong>志望校の科目と照らし合わせる</strong>：志望校の入試で使う科目と、学校の授業で学ぶ科目を比べます。</li>
+</ol>
+</section>
+""",
+"/juku/juku-kayu-imi-aru/": """
+<section><h2>2週間の記録で確かめる方法</h2>
+<div class="table-scroll"><table class="guide-table"><caption>塾が必要かを確かめる記録の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">記録すること</th></tr></thead><tbody>
+<tr><th scope="row">計画</th><td>毎日、予定した勉強を何割できたか</td></tr>
+<tr><th scope="row">迷った時間</th><td>何をやるか迷った時間</td></tr>
+<tr><th scope="row">分からなかった問題</th><td>解けずに止まった問題の数と、解決できたか</td></tr>
+</tbody></table></div>
+<p>計画どおりに進み、分からない問題も自分で解決できているなら、今のやり方を続けて構いません。</p>
+</section>
+""",
+"/juku/kateikyoshi-vs-online-kobetsu/": """
+<section><h2>比べるときに確かめる項目</h2>
+<ul>
+<li><strong>費用</strong>：授業料のほか、交通費や管理費がかかるか。</li>
+<li><strong>講師</strong>：誰が教えるか、途中で変わることがあるか。</li>
+<li><strong>手元の見え方</strong>：オンラインの場合、ノートを映す方法や答案を送る方法があるか。</li>
+<li><strong>日程の変更</strong>：授業の日時を変えたいときの決まり。</li>
+</ul>
+</section>
+""",
+"/juku/itsukara-kayoihajimeru/": """
+<section><h2>始める前の1か月にやること</h2>
+<ol>
+<li><strong>今の成績を整理する</strong>：定期テストや模試の成績を、科目ごとに並べます。</li>
+<li><strong>目標を決める</strong>：志望校や、次のテストの目標点を決めます。</li>
+<li><strong>無料相談を受ける</strong>：候補の塾の無料相談で、成績と目標から、どんな計画になるかを聞きます。</li>
+</ol>
+</section>
+""",
+"/juku/sougougata-senbatsu-juku-erabi/": """
+<section><h2>総合型と一般選抜を並行する計画の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>総合型選抜と一般選抜を並行する一例</caption><thead><tr><th scope="col">時期</th><th scope="col">総合型</th><th scope="col">一般選抜</th></tr></thead><tbody>
+<tr><th scope="row">高3の春</th><td>志望校の求める学生像と出願の条件を確かめる</td><td>英語・国語の基礎を固める</td></tr>
+<tr><th scope="row">高3の夏</th><td>志望理由書の下書きと添削、面接の練習</td><td>標準問題の演習を続ける</td></tr>
+<tr><th scope="row">出願から結果まで</th><td>書類の提出と試験</td><td>過去問を始める</td></tr>
+</tbody></table></div>
+<p>出願の時期は大学ごとに違うため、受ける年度の募集要項で確かめてください。</p>
+</section>
+""",
+"/juku/juku-jisseki-mikata/": """
+<section><h2>実績について質問するときの例</h2>
+<ul>
+<li>合格者の数は、どの校舎やどの期間の数か。</li>
+<li>合格者のうち、どれくらいの期間通っていた生徒か。</li>
+<li>自分と同じくらいの成績から合格した例があるか。</li>
+</ul>
+<p>黒田塾の合格実績は、代表の黒田清友が担当した生徒のもので、大学名を<a href="/about/">黒田塾について</a>のページに載せています。</p>
+</section>
+""",
+"/juku/online-juku-camera-off-soudan/": """
+<section><h2>最初の授業までに決めておくこと</h2>
+<ol>
+<li><strong>映すもの</strong>：顔、手元、画面共有のどれを使うかを決めます。</li>
+<li><strong>答案の送り方</strong>：写真で送るか、手元を映すかを決めます。</li>
+<li><strong>話し方</strong>：声で話すか、チャットも使うかを決めます。</li>
+</ol>
+<p>決めた方法は、慣れてきたら変えても構いません。無料相談のときに希望をお伝えください。</p>
+</section>
+""",
+"/juken-fuan-nemurenai-yoru-taisho/": "",
+"/juku/juku-nani-suru/": """
+<section><h2>授業の前後にやることの例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>塾の授業の前後にやることの一例</caption><thead><tr><th scope="col">場面</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">授業の前</th><td>宿題で解けなかった問題に印を付け、質問をまとめる</td></tr>
+<tr><th scope="row">授業の直後</th><td>授業で扱った問題を、もう一度解く</td></tr>
+<tr><th scope="row">次の授業まで</th><td>決めた宿題を、1日の量に分けて進める</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/oote-yobiko-kojin-hikaku/": """
+<section><h2>併用するときの1週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>大手予備校と個人塾の面談を併用する1週間の一例</caption><thead><tr><th scope="col">場面</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">予備校の授業</th><td>受けている講座の授業と、その予習・復習</td></tr>
+<tr><th scope="row">面談</th><td>予備校の復習が回っているか、講座以外の科目の計画、答案の添削</td></tr>
+<tr><th scope="row">自習</th><td>面談で決めた計画に沿って進める</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/juku-koushi-kawaru-fuan/": """
+<section><h2>講師が変わったときに引き継いでもらうこと</h2>
+<ul>
+<li>これまでに扱った単元と、使った教材の範囲。</li>
+<li>苦手な単元と、よくする間違いの型。</li>
+<li>志望校と、受験までの計画。</li>
+</ul>
+<p>黒田塾では、代表の黒田清友が学習計画から授業まで一人で担当するため、講師の交代はありません。</p>
+</section>
+""",
+}
+_ADD41.pop("/juken-fuan-nemurenai-yoru-taisho/")
+_ADD41["/juku/juken-fuan-nemurenai-yoru-taisho/"] = """
+<section><h2>眠れない夜に試せること</h2>
+<ul>
+<li><strong>書き出す</strong>：気になっていることを紙に書き出し、明日やることを1つだけ決めて、紙を閉じます。</li>
+<li><strong>画面を見ない</strong>：寝る前の30分ほどは、スマートフォンや勉強の画面から離れます。</li>
+<li><strong>起きる時刻をそろえる</strong>：眠れなかった日も、翌朝は決めた時刻に起きて、生活のリズムを保ちます。</li>
+</ul>
+<p>眠れない日が続く、気持ちの落ち込みが長く続くといった場合は、一人で抱えずに、保護者の方や学校の先生、医療機関や専門の相談窓口に相談してください。</p>
+</section>
+"""
+for _k, _v in _ADD41.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
