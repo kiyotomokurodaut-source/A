@@ -2,7 +2,7 @@
 title: "香川県のオンライン塾・個別指導｜東大卒代表が一貫担当【2027年度】"
 url: "https://kurodaschool.jp/area/kagawa/"
 description: "香川県（高松・丸亀ほか全域）対応のオンライン個別指導「黒田塾」。定期テスト・高校受験・中学受験・香川大学・岡山大学・大阪大学・関関同立対策まで東大教育学部卒の代表が一貫担当。入塾金0円・45分無料相談あり。"
-updated: "2026-12-27"
+updated: "2026-12-31"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 香川県のオンライン塾・個別指導｜東大卒代表が一貫担当【2027年度】
@@ -49,7 +49,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校生の定期テスト・評定対策塾](https://kurodaschool.jp/online-juku/teiki-test-koko/)
 - [黒田塾の料金・コース一覧（入塾金0円）](https://kurodaschool.jp/pricing/)
 
-運営・指導：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
+運営・指導：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-31｜ [代表プロフィール](https://kurodaschool.jp/about/)
 
 ## 中国・四国エリアのオンライン塾・地域別対策
 
@@ -75,3 +75,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [香川大学の対策](https://kurodaschool.jp/specialty/kagawa-daigaku/)
 - [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
 - [香川県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-kagawa/)
+
+このページで挙げた国公立大学（岡山大学・大阪大学・香川大学・東京大学）を含む2027年度の国公立大学の一般選抜は、出願期間が1月25日（月）〜2月3日（水）、前期日程の試験が2月25日（木）から、後期日程の試験が3月12日（金）以降です（[国立大学協会の入試日程](https://www.janu.jp/exam/)で2026年12月31日に確認）。大学ごとの試験日・科目・中期日程の有無は、各大学の学生募集要項で確かめてください。
