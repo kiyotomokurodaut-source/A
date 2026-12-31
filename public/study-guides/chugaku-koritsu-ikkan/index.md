@@ -183,22 +183,25 @@ LINEで無料相談・登録1分
 
 1次選抜から2次選抜の面接まで1週間ほどしかないため、面接で話す内容は1次選抜の前から準備しておきます。
 
-## 2027年度 各府県の公立中高一貫校の日程（茨城・栃木・静岡・京都・大阪・岡山・広島・福岡）
+## 2027年度 各府県の公立中高一貫校の日程
 
-[茨城県教育委員会の日程](https://kyoiku.pref.ibaraki.jp/gakko/nyushi/junior-high-school/page-36340/)、 [栃木県教育委員会の日程](https://www.pref.tochigi.lg.jp/m04/education/gakkoukyouiku/shouchuu/documents/r9kenritsucyuugatukoucyuutoukyouikugaxtukousennkousyonixtutei.pdf)、 [静岡県教育委員会の実施日程](https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/031/858/r9tyutobusenbatu.pdf)、 [京都市教育委員会の広報資料](https://www.city.kyoto.lg.jp/kyoiku/cmsfiles/contents/0000357/357842/kouhou_boshu.pdf)、 [大阪府教育委員会の実施要項](https://www.pref.osaka.lg.jp/documents/132518/00_jissiyokou.pdf)、 [岡山県教育委員会の実施大要](https://www.pref.okayama.lg.jp/uploaded/life/1054574_10218769_misc.pdf)、 [広島県教育委員会の実施要項](https://www.pref.hiroshima.lg.jp/uploaded/attachment/666919.pdf)と [福岡県教育委員会の日程](https://www.pref.fukuoka.lg.jp/uploaded/attachment/284850.pdf)で確かめた、2027年度（令和9年度）入学の主な日程です（2027年1月1日に確認）。
+[群馬県教育委員会の日程](https://www.pref.gunma.jp/site/kyouiku/742234.html)、 [滋賀県教育委員会の日程](https://www.pref.shiga.lg.jp/documents/16984/5611749.pdf)、 [長崎県教育委員会の募集要項](https://www.pref.nagasaki.jp/doc/53343.html)、 [茨城県教育委員会の日程](https://kyoiku.pref.ibaraki.jp/gakko/nyushi/junior-high-school/page-36340/)、 [栃木県教育委員会の日程](https://www.pref.tochigi.lg.jp/m04/education/gakkoukyouiku/shouchuu/documents/r9kenritsucyuugatukoucyuutoukyouikugaxtukousennkousyonixtutei.pdf)、 [静岡県教育委員会の実施日程](https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/031/858/r9tyutobusenbatu.pdf)、 [京都市教育委員会の広報資料](https://www.city.kyoto.lg.jp/kyoiku/cmsfiles/contents/0000357/357842/kouhou_boshu.pdf)、 [大阪府教育委員会の実施要項](https://www.pref.osaka.lg.jp/documents/132518/00_jissiyokou.pdf)、 [岡山県教育委員会の実施大要](https://www.pref.okayama.lg.jp/uploaded/life/1054574_10218769_misc.pdf)、 [広島県教育委員会の実施要項](https://www.pref.hiroshima.lg.jp/uploaded/attachment/666919.pdf)と [福岡県教育委員会の日程](https://www.pref.fukuoka.lg.jp/uploaded/attachment/284850.pdf)で確かめた、2027年度（令和9年度）入学の主な日程です（2027年1月1日に確認）。
 
-*2027年度 各府県の公立中高一貫校の主な日程*
+*2027年度 各府県の公立中高一貫校の主な日程（茨城・栃木・群馬・静岡・滋賀・京都・大阪・岡山・広島・福岡・長崎）*
 
 | 学校 | 検査日 | 発表 |
 | --- | --- | --- |
 | 茨城県立中学校・中等教育学校 | 選抜検査 1月9日（土） | 1月21日（木） |
 | 栃木県立中学校・中等教育学校 | 検査 1月9日（土） | 1月14日（木） |
+| 群馬県立中等教育学校 | 本検査 1月23日（土） | 2月3日（水） |
 | 静岡県立高等学校中等部 | 総合適性検査・作文 1月9日（土）、面接 1月10日（日） | 1月20日（水）正午以降 |
+| 滋賀県立中学校（河瀬・守山・水口東） | 検査 1月9日（土） | 1月20日（水）午後3時 |
 | 京都市立西京高等学校附属中学校 | 適性をみる検査・面接 1月16日（土） | 1月20日（水） |
 | 大阪府立中学校（咲くやこの花・水都国際・富田林） | 適性検査等 1月23日（土） | 1月31日（日） |
 | 岡山県立中学校・中等教育学校（岡山操山・倉敷天城・津山・岡山大安寺） | 適性検査・面接 1月9日（土） | 1月22日（金）までに通知 |
 | 広島県立広島中学校・三次中学校 | 適性検査 1月17日（日） | 1月21日（木） |
 | 福岡県立中学校・中等教育学校 | 面接・適性検査・作文 1月10日（日） | 1月19日（火） |
+| 長崎県立中学校（長崎東・佐世保北・諫早高校附属） | 適性検査・作文・面接 1月10日（日） | 1月18日（月）までに通知 |
 
 出願の締め切りは、大阪がWebでの申込みを1月8日（金）午後2時まで、広島が1月7日（木）消印有効、福岡が2026年12月10日（木）までです。福岡は検査が面接・適性検査・作文の3つなので、作文と面接で話す内容をつなげて準備しておくと、当日に迷いません。
 

@@ -201,11 +201,19 @@
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/area/takasaki/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/area/suita/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://kurodaschool.jp/area/shizuoka/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/shiga/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
@@ -250,6 +258,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/area/nagoya/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/nagasaki/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
@@ -306,6 +318,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/area/hachioji/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/area/gunma/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
@@ -2273,15 +2289,7 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/area/takasaki/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/area/shimane/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/shiga/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -2314,10 +2322,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/area/naha/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/nagasaki/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -2378,10 +2382,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/area/himeji/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/area/gunma/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
