@@ -9208,3 +9208,26 @@ _ADD68 = {
 for _k, _v in _ADD68.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD69 = {
+"/nijishiken/chiba/": _niji_sched("千葉大学"),
+"/nijishiken/hiroshima/": _niji_sched("広島大学"),
+"/nijishiken/kanazawa/": _niji_sched("金沢大学"),
+"/nijishiken/kumamoto/": _niji_sched("熊本大学"),
+"/nijishiken/kyodai/": _niji_sched("京都大学"),
+"/nijishiken/niigata/": _niji_sched("新潟大学"),
+"/nijishiken/ochanomizu/": _niji_sched("お茶の水女子大学"),
+"/nijishiken/okayama/": _niji_sched("岡山大学"),
+"/nijishiken/osaka-koritsu/": _niji_sched("大阪公立大学"),
+"/nijishiken/shinshu/": _niji_sched("信州大学"),
+"/nijishiken/todai/": _niji_sched("東京大学"),
+"/nijishiken/tokyo-toritsu/": _niji_sched("東京都立大学"),
+"/nijishiken/tsukuba/": _niji_sched("筑波大学"),
+"/nijishiken/tuat/": _niji_sched("東京農工大学"),
+"/nijishiken/tufs/": _niji_sched("東京外国語大学"),
+"/nijishiken/uec/": _niji_sched("電気通信大学"),
+"/nijishiken/yokohama-kokuritsu/": _niji_sched("横浜国立大学"),
+}
+for _k, _v in _ADD69.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
