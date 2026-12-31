@@ -6892,3 +6892,13 @@ _ADD45 = {
 for _k, _v in _ADD45.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD46 = {
+"okayama-daigaku-niji-1kagetsu": _niji_sched("岡山大学"),
+"hiroshima-daigaku-niji-1kagetsu": _niji_sched("広島大学"),
+"kanazawa-daigaku-niji-1kagetsu": _niji_sched("金沢大学"),
+"tsukuba-niji-1kagetsu": _niji_sched("筑波大学"),
+}
+for _k, _v in _ADD46.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
