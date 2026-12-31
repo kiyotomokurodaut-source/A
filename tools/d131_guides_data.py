@@ -10484,3 +10484,24 @@ _ADD87 = {
 for _k, _v in _ADD87.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_TOKYO_KOURITSU_IKKAN = """
+<section><h2>2027年度 都立中高一貫校（都立中学校・中等教育学校）の日程</h2>
+<p><a href="https://www.kyoiku.metro.tokyo.lg.jp/information/press/2026/06/2026061102" rel="noopener" target="_blank">東京都教育委員会の実施要綱</a>で確かめた、2027年度（令和9年度）の主な日程です（2027年1月1日に確認）。都立以外の公立中高一貫校の日程は、各都道府県・市の教育委員会の発表で確かめてください。</p>
+<div class="table-scroll"><table class="guide-table"><caption>2027年度 都立中高一貫校の主な日程</caption><thead><tr><th scope="col">項目</th><th scope="col">一般枠募集</th></tr></thead><tbody>
+<tr><th scope="row">願書受付（インターネット入力）</th><td>2026年12月17日（木）〜2027年1月18日（月）午後5時</td></tr>
+<tr><th scope="row">書類の提出（郵送）</th><td>1月8日（金）〜1月18日（月）</td></tr>
+<tr><th scope="row">適性検査</th><td>2月3日（水）</td></tr>
+<tr><th scope="row">合格発表</th><td>2月9日（火）</td></tr>
+</tbody></table></div>
+<p>特別枠募集を行う学校の検査は2月1日（月）、合格発表は2月2日（火）です。私立中学校の入試が2月1日から始まるため、併願する場合は、2月1日と2日の受験校と、2月3日の適性検査の前日の過ごし方を先に決めておきます。</p>
+</section>
+"""
+
+_ADD88 = {
+"/chugaku-juken/tekisei-kensa/": _TOKYO_KOURITSU_IKKAN,
+"chugaku-koritsu-ikkan": _TOKYO_KOURITSU_IKKAN,
+}
+for _k, _v in _ADD88.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v

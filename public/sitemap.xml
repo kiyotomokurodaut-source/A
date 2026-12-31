@@ -57,6 +57,14 @@
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
+    <loc>https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
+      <image:title>黒田清友（黒田塾代表）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kurodaschool.jp/study-guides/2028-kousotsu-saishiken-ronin-start/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
@@ -154,6 +162,10 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/data/keio-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://kurodaschool.jp/chugaku-juken/tekisei-kensa/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
@@ -21997,14 +22009,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <image:image>
-      <image:loc>https://kurodaschool.jp/profile-160.webp</image:loc>
-      <image:title>黒田清友（黒田塾代表）</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://kurodaschool.jp/study-guides/chugaku-kobetsu-hitsuyo/</loc>
     <lastmod>2026-12-17</lastmod>
     <image:image>
@@ -22522,10 +22526,6 @@
   </url>
   <url>
     <loc>https://kurodaschool.jp/chugaku-juken/tsuiteikenai/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://kurodaschool.jp/chugaku-juken/tekisei-kensa/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
