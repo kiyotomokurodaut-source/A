@@ -5266,3 +5266,112 @@ _ADD30 = {
 for _k, _v in _ADD30.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD31 = {
+"saijuken-shakaijin-2028": """
+<section><h2>平日と休日の勉強の中身を分ける例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>社会人の再受験で平日と休日の勉強を分ける一例</caption><thead><tr><th scope="col">時間</th><th scope="col">向いている勉強</th></tr></thead><tbody>
+<tr><th scope="row">通勤・昼休み（10〜20分）</th><td>英単語、古文単語、社会の用語など、短い時間で区切れる暗記</td></tr>
+<tr><th scope="row">平日の夜（60〜90分）</th><td>英語の長文1題、数学の問題数問など、集中が必要な演習</td></tr>
+<tr><th scope="row">休日（3〜5時間）</th><td>過去問を時間を計って解く、小論文を1本書く、1週間の復習</td></tr>
+</tbody></table></div>
+<p>仕事が忙しい週は、平日の夜の演習を休み、通勤の暗記だけを続けると、勉強の習慣を切らさずに済みます。</p>
+</section>
+""",
+"nitto-komasen-2028-start": """
+<section><h2>高2の冬に確かめる英語の基礎の項目</h2>
+<ul>
+<li><strong>中学の文法</strong>：be動詞と一般動詞、時制、助動詞、比較、受動態を確かめます。</li>
+<li><strong>高1の文法</strong>：不定詞、動名詞、分詞、関係詞を、例文で意味が取れるかを確かめます。</li>
+<li><strong>基本の単語</strong>：基礎の単語帳の範囲を見て、1秒ほどで意味が言えるかを確かめます。</li>
+</ul>
+<p>確かめて抜けていた項目から、1日1単元ずつ戻って練習します。</p>
+</section>
+<section><h2>国語と選択科目の始め方</h2>
+<p>英語の基礎を固めながら、国語は古文単語と助動詞を少しずつ覚え始めます。選択科目は、高3の春までは学校の授業の復習を中心にし、夏から問題集で演習を増やします。</p>
+</section>
+""",
+"tsushin-futoko-2028-daigaku": """
+<section><h2>学習時間を広げていく目安</h2>
+<div class="table-scroll"><table class="guide-table"><caption>学習時間を段階的に広げる一例</caption><thead><tr><th scope="col">段階</th><th scope="col">1日の時間</th><th scope="col">次の段階に進む目安</th></tr></thead><tbody>
+<tr><th scope="row">始めたばかり</th><td>30分</td><td>決めた日に2週間続けられた</td></tr>
+<tr><th scope="row">慣れてきた</th><td>60分</td><td>英語と数学を同じ日に進められるようになった</td></tr>
+<tr><th scope="row">受験に向けて</th><td>90分〜</td><td>志望校の科目が決まり、過去問を始められる</td></tr>
+</tbody></table></div>
+<p>体調や気持ちによって前の段階に戻ることがあっても、そこからまた進めれば大丈夫です。</p>
+</section>
+""",
+"chihou-kokkoritsu-2028-start": """
+<section><h2>配点の割合で時間配分を決める手順</h2>
+<ol>
+<li><strong>志望校の募集要項で配点を確かめる</strong>：共通テストと二次試験の科目ごとの配点を書き出します。</li>
+<li><strong>共通テストの割合を計算する</strong>：合計点のうち、共通テストが何割かを計算します。</li>
+<li><strong>科目ごとの時間を決める</strong>：配点の大きい科目と、いまの得点が低い科目に、勉強の時間を多めに割り当てます。</li>
+</ol>
+<p>配点の割合は大学・学部ごとに違い、年度で変わることもあるため、受ける年度の募集要項で確かめてください。</p>
+</section>
+""",
+"sankinkoryu-2028-start": """
+<section><h2>公募推薦までの準備の流れ</h2>
+<ol>
+<li><strong>高2の冬から春</strong>：英語の基本の単語と文法を固め、国語は古文単語を始めます。</li>
+<li><strong>高3の夏まで</strong>：受けたい大学の公募推薦の出願条件と試験の形式を、各大学の募集要項で確かめます。過去問を1年分解き、形式に慣れます。</li>
+<li><strong>高3の秋</strong>：公募推薦の過去問を時間を計って解き、時間配分を決めます。</li>
+<li><strong>公募推薦のあと</strong>：結果を待つ間も、一般選抜の過去問を進めます。</li>
+</ol>
+</section>
+""",
+"kyutei-2028-start": """
+<section><h2>記述答案の練習を始める手順</h2>
+<ol>
+<li><strong>志望校の過去問を1年分見る</strong>：高3の春に、どんな記述の問題が出るかを確かめます。時間を計らずに、問題の形式を見るだけでも構いません。</li>
+<li><strong>短い記述から練習する</strong>：英語の和訳1文、数学の小問1つなど、短い記述から答案を書きます。</li>
+<li><strong>添削を受ける</strong>：書いた答案を学校の先生や塾の講師に見てもらい、減点される書き方を確かめます。</li>
+<li><strong>夏から大問1つ分を書く</strong>：大問1つ分の答案を、時間を計って書く練習に進みます。</li>
+</ol>
+</section>
+""",
+"kankandoritsu-2028-start": """
+<section><h2>大学ごとの出題の形式を確かめる手順</h2>
+<ol>
+<li><strong>受けたい大学と学部を書き出す</strong>：同じ大学でも、学部や方式ごとに問題の形式が違うことがあります。</li>
+<li><strong>過去問の形式を表にする</strong>：大問ごとに、長文、文法、会話文、英作文、和訳などの形式を書き出します。</li>
+<li><strong>共通する形式と違う形式を分ける</strong>：どの大学にも出る形式は早めに練習し、一つの大学にしか出ない形式は秋から練習します。</li>
+</ol>
+</section>
+""",
+"kyotsu-2028-rikakiso": """
+<section><h2>科目を決める前に確かめること</h2>
+<ul>
+<li><strong>志望校が求める科目</strong>：理科基礎を2科目受ける必要があるか、指定の科目があるかを、各大学の入試の案内で確かめます。</li>
+<li><strong>学校で履修する科目</strong>：学校の授業で学ぶ科目を選ぶと、定期テストの勉強と共通テストの対策を重ねられます。</li>
+<li><strong>得意な勉強のしかた</strong>：計算の多い科目が向いているか、用語や仕組みを覚える科目が向いているかを考えます。</li>
+</ul>
+<p>黒田塾では、大学入試の理科は、物理基礎・化学基礎・生物基礎・地学基礎の4科目すべてを指導しています。</p>
+</section>
+""",
+"shinko1-koko-start-2027": """
+<section><h2>1学期の中間テストまでの過ごし方</h2>
+<ol>
+<li><strong>授業の前日</strong>：英語は教科書の新しい単語の意味を調べ、数学は教科書の例題を読んでおきます。</li>
+<li><strong>授業の日</strong>：その日の授業で分からなかったところに印を付け、その日のうちに先生に質問するか、教科書で確かめます。</li>
+<li><strong>週末</strong>：1週間分の授業の例題を、解説を見ずに解き直します。</li>
+<li><strong>テストの2週間前</strong>：テストの範囲が分かったら、ワークを1周し、間違えた問題に印を付けます。</li>
+</ol>
+</section>
+""",
+"sougougata-2028-start": """
+<section><h2>高2の冬から始める準備の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>総合型・学校推薦型選抜の準備の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">準備すること</th></tr></thead><tbody>
+<tr><th scope="row">高2の冬</th><td>興味のあるテーマを書き出し、関係する本や記事を読む。活動の記録を残し始める</td></tr>
+<tr><th scope="row">高3の春</th><td>志望校の求める学生像と、出願の条件（評定平均や資格など）を募集要項で確かめる</td></tr>
+<tr><th scope="row">高3の夏</th><td>志望理由書の下書きを書き、添削を受ける。面接の練習を始める</td></tr>
+<tr><th scope="row">出願の前</th><td>書類を見直し、提出の方法と締切を確かめる</td></tr>
+</tbody></table></div>
+<p>出願の時期や選考の方法は大学ごとに違うため、受ける年度の募集要項で確かめてください。</p>
+</section>
+""",
+}
+for _k, _v in _ADD31.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
