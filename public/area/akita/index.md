@@ -75,3 +75,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [秋田大学の対策](https://kurodaschool.jp/specialty/akita-daigaku/)
 - [東京大学の対策](https://kurodaschool.jp/specialty/todai/)
 - [秋田県の高校受験対策](https://kurodaschool.jp/koukou-juken/pref-akita/)
+
+秋田県の2027年度（令和9年度）公立高校入試は、一般選抜などの学力検査が3月4日（木）、合格発表が3月12日（金）です（教育委員会の発表で2026年12月29日に確認）。推薦・特色選抜を含む日程は上の秋田県の高校受験対策のページに、全国の日程は [都道府県別の一覧](https://kurodaschool.jp/koukou-juken/#kouritsu-nittei-2027)にまとめています。
