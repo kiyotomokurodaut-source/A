@@ -5026,3 +5026,127 @@ _ADD28 = {
 for _k, _v in _ADD28.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD29 = {
+"gendaibun-kijutsu-ten-torikata": """
+<section><h2>記述の答えを組み立てる手順</h2>
+<ol>
+<li><strong>設問の形を確かめる</strong>：「どういうことか」は言い換え、「なぜか」は理由を求めています。答えの文末を先に決めます。</li>
+<li><strong>傍線部を分ける</strong>：傍線部を主語・述語・修飾語に分け、それぞれを本文のどの言葉で言い換えられるかを探します。</li>
+<li><strong>本文から要素を拾う</strong>：指示語の指す内容、対比されている内容、同じことを言い換えている箇所に印を付けます。</li>
+<li><strong>字数に合わせてつなぐ</strong>：拾った要素を、設問の文末に合わせてつなぎ、指定字数に収めます。</li>
+</ol>
+<p>書き終えたら、答えの中に本文にない自分の意見が入っていないかを確かめます。</p>
+</section>
+""",
+"kobun-wakaranai-naoshikata": """
+<section><h2>本文を読むときの印の付け方</h2>
+<p>古文が読めないときは、本文に次の印を付けながら読むと、話の流れを追いやすくなります。</p>
+<ul>
+<li><strong>人物</strong>：登場人物が出てきたら丸で囲み、呼び方が変わっても同じ人物なら同じ印を付けます。</li>
+<li><strong>敬語</strong>：尊敬語・謙譲語・丁寧語に印を付け、誰から誰への敬意かを書き添えます。</li>
+<li><strong>接続助詞</strong>：「て」「ば」「ど」「を」「に」などに印を付け、主語が変わりそうなところを確かめます。</li>
+<li><strong>会話の始まりと終わり</strong>：「と」「など」の前までを括弧でくくり、誰の言葉かを書き添えます。</li>
+</ul>
+<p>印を付けたら、段落ごとに「誰が、何をしたか」を一行で書き出します。</p>
+</section>
+""",
+"kanbun-kuho-14days-plan": """
+<section><h2>14日間の割り振りの例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>漢文の句法を14日間で仕上げる割り振りの一例</caption><thead><tr><th scope="col">日</th><th scope="col">扱う句法</th></tr></thead><tbody>
+<tr><th scope="row">1〜2日目</th><td>返り点と書き下し文の決まり</td></tr>
+<tr><th scope="row">3〜4日目</th><td>再読文字</td></tr>
+<tr><th scope="row">5〜6日目</th><td>否定（部分否定・二重否定を含む）</td></tr>
+<tr><th scope="row">7〜8日目</th><td>疑問・反語</td></tr>
+<tr><th scope="row">9〜10日目</th><td>使役・受身</td></tr>
+<tr><th scope="row">11〜12日目</th><td>比較・限定・抑揚・仮定・願望</td></tr>
+<tr><th scope="row">13〜14日目</th><td>14日間の句法の確かめ直しと、短い文章の読解</td></tr>
+</tbody></table></div>
+<p>毎日、前の日までの句法を含む例文を数個、声に出して読んでから、その日の句法に進みます。</p>
+</section>
+""",
+"shoronbun-katachi-600ji-2028": """
+<section><h2>課題文型と図表型での違い</h2>
+<p>小論文には、文章を読んで答える課題文型と、表やグラフを読み取って答える図表型があります。どちらでも4段落の型は使えますが、最初の段落の書き方が変わります。</p>
+<ul>
+<li><strong>課題文型</strong>：最初に、課題文の筆者の主張を短くまとめ、それに対する自分の立場を書きます。</li>
+<li><strong>図表型</strong>：最初に、図表から読み取れる特徴を一つか二つ、数字を使って書き、そこから考えたことを書きます。</li>
+</ul>
+<p>志望校の過去の出題がどちらの形式かを確かめ、その形式で練習します。</p>
+</section>
+""",
+"bunkei-vs-rikei-sentaku-ko1": """
+<section><h2>文理選択の前に確かめること</h2>
+<ul>
+<li><strong>興味のある学部が求める科目</strong>：興味のある学部の入試で、数学や理科がどこまで必要かを、各大学の入試の案内で確かめます。</li>
+<li><strong>いまの成績</strong>：数学と理科の定期テストや模試の成績を見て、続けて学べそうかを考えます。</li>
+<li><strong>学校のカリキュラム</strong>：文系と理系で、2年生以降に学ぶ科目と、途中で変更できるかを、学校で確かめます。</li>
+<li><strong>将来の仕事</strong>：なりたい仕事があれば、その仕事に就くために必要な学部や資格を調べます。</li>
+</ul>
+<p>確かめた結果を家族や担任の先生と共有して決めます。</p>
+</section>
+""",
+"sugaku-shoumei-kakenai-kotsu": """
+<section><h2>証明を書く前のメモの作り方</h2>
+<ol>
+<li><strong>仮定と結論を書き出す</strong>：問題文から、分かっていることと、示したいことを分けて書きます。</li>
+<li><strong>結論から逆にたどる</strong>：示したいことを言うためには、何が分かればよいかを考え、矢印で書き出します。</li>
+<li><strong>仮定とつなげる</strong>：逆にたどった先が、仮定や習った定理とつながるかを確かめます。</li>
+<li><strong>順番に書き直す</strong>：つながったら、仮定から結論への順に、根拠を添えて答案を書きます。</li>
+</ol>
+<p>答案の各行に「〜より」と根拠を書く習慣を付けると、論理の飛びに自分で気づけます。</p>
+</section>
+""",
+"kokyomi-suisen-hyotei-kankei": """
+<section><h2>出願までに確かめる募集要項の項目</h2>
+<div class="table-scroll"><table class="guide-table"><caption>国公立大学の推薦・総合型で確かめる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">出願の条件</th><td>評定平均の基準、学校長の推薦が必要か、現役生に限るか</td></tr>
+<tr><th scope="row">共通テストの扱い</th><td>共通テストを課すか、課す場合の科目と基準</td></tr>
+<tr><th scope="row">選考の方法</th><td>書類、小論文、面接、口頭試問のどれを行うか</td></tr>
+<tr><th scope="row">日程</th><td>出願期間、試験日、合格発表日、入学手続きの期限</td></tr>
+</tbody></table></div>
+<p>条件は大学・学部ごと、年度ごとに違うため、受ける年度の募集要項で確かめてください。</p>
+</section>
+""",
+"joho1-gijigengo-trace-kotsu": """
+<section><h2>トレース表の書き方の例</h2>
+<p>次のような短いプログラムで、トレース表の書き方を確かめます。</p>
+<pre><code>goukei = 0
+i を 1 から 4 まで 1 ずつ増やしながら繰り返す:
+    goukei = goukei + i
+表示する(goukei)</code></pre>
+<div class="table-scroll"><table class="guide-table"><caption>上のプログラムのトレース表</caption><thead><tr><th scope="col">繰り返しの回</th><th scope="col">i</th><th scope="col">goukei（更新後）</th></tr></thead><tbody>
+<tr><th scope="row">始める前</th><td>なし</td><td>0</td></tr>
+<tr><th scope="row">1回目</th><td>1</td><td>1</td></tr>
+<tr><th scope="row">2回目</th><td>2</td><td>3</td></tr>
+<tr><th scope="row">3回目</th><td>3</td><td>6</td></tr>
+<tr><th scope="row">4回目</th><td>4</td><td>10</td></tr>
+</tbody></table></div>
+<p>表示されるのは10です。変数ごとに列を作り、1行ずつ値を書き換えていくと、繰り返しや条件分岐が入っても値を見失いません。</p>
+</section>
+""",
+"sugaku-bunshoudai-dekinai-shiki": """
+<section><h2>文章題を式にする手順</h2>
+<ol>
+<li><strong>求めるものに線を引く</strong>：問題文の最後の「〜を求めよ」の部分に線を引きます。</li>
+<li><strong>分からない数を文字で置く</strong>：求めるもの、または求めるものにつながる数を x などの文字で置き、何を表すかを書きます。</li>
+<li><strong>等しい関係を探す</strong>：問題文の中から「合計が〜」「〜と等しい」など、二つの量が等しくなる関係を探します。</li>
+<li><strong>図や表にする</strong>：関係が見つけにくいときは、線分図や表に数を書き込んで整理します。</li>
+<li><strong>答えを確かめる</strong>：求めた答えを問題文に当てはめ、条件に合うかを確かめます。</li>
+</ol>
+</section>
+""",
+"sokei-vs-march-sa-umetaka": """
+<section><h2>過去問で差を測る手順</h2>
+<ol>
+<li><strong>MARCHの過去問で得点を確かめる</strong>：志望学部の過去問を時間を計って解き、得点と大問ごとの時間を記録します。</li>
+<li><strong>早慶の過去問を同じように解く</strong>：志望学部の過去問を1年分解き、どの大問で点を落としたかを確かめます。</li>
+<li><strong>差の原因を分ける</strong>：単語が分からなかったのか、時間が足りなかったのか、設問の形式に慣れていなかったのかに分けます。</li>
+<li><strong>原因ごとに練習を決める</strong>：単語なら単語帳の範囲を広げ、時間なら速読の練習、形式なら同じ学部の過去問を増やします。</li>
+</ol>
+</section>
+""",
+}
+for _k, _v in _ADD29.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
