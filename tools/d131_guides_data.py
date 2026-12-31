@@ -8028,3 +8028,117 @@ _ADD57 = {
 for _k, _v in _ADD57.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD58 = {
+"/online-juku/tsushin-koukou-kokuritsu/": """
+<section><h2>レポートと受験勉強が重なる時期の工夫</h2>
+<p>レポートの締切やスクーリングが重なる週は、受験勉強の量を減らし、英単語と前の日の解き直しだけは続けます。締切のない週に、減らした分を少しずつ取り戻します。年間の予定表で、重なる週を先に確かめておくと、計画を立てやすくなります。</p>
+</section>
+""",
+"/juku/gakushu-kanri-juku-hikaku/": """
+<section><h2>学習管理だけで足りるかの見分け方</h2>
+<ul>
+<li>参考書を自分で読み進め、例題を解けるなら、学習管理だけでも進められます。</li>
+<li>解説を読んでも分からない問題で止まることが多いなら、授業も組み合わせるほうが進みます。</li>
+<li>記述の答案がある志望校なら、添削を受けられるかも確かめます。</li>
+</ul>
+</section>
+""",
+"/online-juku/kousotsu-nintei-daigaku/": """
+<section><h2>高認の勉強と並行する1週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>高卒認定と大学受験を並行する1週間の一例</caption><thead><tr><th scope="col">曜日</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">月・水・金</th><td>英語・数学・国語の基礎（高認と大学受験の両方に使う）</td></tr>
+<tr><th scope="row">火・木</th><td>高認だけで必要な科目の過去問</td></tr>
+<tr><th scope="row">土</th><td>1週間の間違いの解き直し</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/kijutsu-tensaku-hikaku/": """
+<section><h2>添削の記録の付け方</h2>
+<p>添削を受けた答案は、日付ごとに1つのファイルやノートにまとめ、指摘された内容を種類ごとに数えます。「設問に答えていない」「要素が足りない」「字数が合わない」など、多い種類から直していくと、短い期間で点が上がりやすくなります。</p>
+</section>
+""",
+"/juku/shukudai-sukunai-juku/": """
+<section><h2>宿題が少ない時期にやること</h2>
+<p>部活の大会前などで宿題を減らしてもらった週は、英単語と、前の授業で扱った問題の解き直しだけを続けます。大会が終わったら、元の量に戻す時期を講師と決めておきます。</p>
+</section>
+""",
+"/juku/juku-nashi-todai-goukaku/": """
+<section><h2>独学で記述答案を見てもらう方法</h2>
+<ul>
+<li>学校の先生に、過去問の答案を見てもらえるか相談します。</li>
+<li>単発の添削を使い、配点の大きい科目の答案だけを見てもらいます。</li>
+<li>解答例と自分の答案を並べ、書けていない要素に印を付ける習慣を付けます。</li>
+</ul>
+</section>
+""",
+"/kyotsu/kokugo-daimon-junban/": """
+<section><h2>本番で順番を変えるときの注意</h2>
+<ul>
+<li>解答欄の番号を、大問ごとに必ず確かめてからマークします。</li>
+<li>先に解いた大問の残り時間を、問題冊子の表紙に書いておきます。</li>
+<li>本番で初めての順番を試さず、演習で決めた順番で解きます。</li>
+</ul>
+<p>2027年の共通テストの本試験は1月16日（土）・17日（日）です（大学入試センターの発表で2026年12月31日に確認）。</p>
+</section>
+""",
+"/juku/shin-ko3-juku-switch-2027/": """
+<section><h2>切り替えたあとの最初の1か月</h2>
+<ol>
+<li>新しい塾で、前の塾で使っていた教材と進んだ範囲を伝えます。</li>
+<li>高3の1年の計画を一緒に立て、最初の1か月の量を決めます。</li>
+<li>1か月たったら、計画どおりに進んだかを振り返り、量を調整します。</li>
+</ol>
+</section>
+""",
+"/juku/shin-chu3-koukoujuken-haru/": """
+<section><h2>中3の1年の大まかな流れ</h2>
+<div class="table-scroll"><table class="guide-table"><caption>高校受験の中3の1年の一例</caption><thead><tr><th scope="col">時期</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">4〜7月</th><td>定期テストと内申、中1・中2の英語・数学の抜けを埋める</td></tr>
+<tr><th scope="row">8月</th><td>中1・中2の全範囲の総復習</td></tr>
+<tr><th scope="row">9〜12月</th><td>志望校の過去問と、2学期の定期テスト</td></tr>
+<tr><th scope="row">1月〜入試</th><td>過去問を時間を計って解き、苦手な分野を仕上げる</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/google-map-kuchikomi-miru-point/": """
+<section><h2>口コミと公式の情報を合わせて見る</h2>
+<p>口コミで気になった点（宿題の量、講師の対応、料金など）は、塾の公式サイトの説明と照らし合わせます。公式サイトに書かれていないことは、無料相談で直接聞きます。口コミの内容と、実際に聞いた説明が違う場合は、説明を書面やメッセージで残してもらうと安心です。</p>
+</section>
+""",
+"/online-juku/kuhaku-kikan-saikai/": """
+<section><h2>3か月目の計画の立て方</h2>
+<ol>
+<li>目標（高卒認定、大学受験、資格など）と、その期限を決めます。</li>
+<li>2か月目に確かめた、戻る必要のある単元を一覧にします。</li>
+<li>期限までの月数で単元を割り振り、1か月ごとの計画にします。</li>
+</ol>
+</section>
+""",
+"/tools/gakushukeikaku-simulator/": """
+<section><h2>配分を実際の1週間に落とし込む方法</h2>
+<p>計算された科目ごとの時間を、曜日ごとの時間割に割り振ります。集中が必要な科目（数学、英語の長文など）はまとまった時間が取れる日に、暗記の科目は短い時間でも進められる日に入れます。1週間試したら、予定どおりに進んだかを確かめ、配分を調整します。</p>
+</section>
+""",
+"/juku/shunki-koshu-iranai-hikaku/": """
+<section><h2>春期講習を受けるか迷ったときの確かめ方</h2>
+<ul>
+<li>講習の内容が、自分の弱点の単元と合っているか。</li>
+<li>講習のテキストを、春休みの間に復習まで終えられるか。</li>
+<li>講習の費用と、年間の予算。</li>
+</ul>
+</section>
+""",
+"/juku/tsugaku-jikan-muda-online/": """
+<section><h2>オンラインで受けるときに保護者の方が確かめること</h2>
+<ul>
+<li>授業の時間に、静かに受けられる場所があるか。</li>
+<li>授業のあとに、宿題と次の授業の内容が決まっているか。</li>
+<li>月に一度など、講師と保護者の方が話せる機会があるか。</li>
+</ul>
+</section>
+""",
+}
+for _k, _v in _ADD58.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
