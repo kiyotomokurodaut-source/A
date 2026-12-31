@@ -6141,3 +6141,130 @@ _ADD39 = {
 for _k, _v in _ADD39.items():
     GUIDES.setdefault(_k, "")
     EXTRA2[_k] = EXTRA2.get(_k, "") + _v
+
+_ADD40 = {
+"/juku/todofuken-betsu-erabikata-online/": """
+<section><h2>住んでいる都道府県の入試情報の確かめ方</h2>
+<ol>
+<li><strong>高校受験</strong>：都道府県の教育委員会が出す入学者選抜の資料で、学力検査と調査書の比率、日程を確かめます。2027年度の各都道府県の日程は<a href="/koukou-juken/#kouritsu-nittei-2027">公立高校入試の日程一覧</a>にまとめています。</li>
+<li><strong>大学受験</strong>：地元の国公立大学の募集要項で、共通テストと二次試験の配点を確かめます。</li>
+<li><strong>塾の選び方</strong>：近くに通える塾があるか、通塾にかかる時間、オンラインで受けられる塾の指導内容を並べて比べます。</li>
+</ol>
+</section>
+<section><h2>オンライン塾が向いている地域の条件</h2>
+<p>近くに志望校の対策ができる塾がない、通塾に片道30分以上かかる、送迎の負担が大きい、といった条件がある地域では、オンラインの個別指導が選択肢になります。都道府県ごとの案内は<a href="/area/">地域別のページ</a>にまとめています。</p>
+</section>
+""",
+"/juku/shingakunen-juku-kirikae-2027/": """
+<section><h2>1月から3月の見直しの手順</h2>
+<ol>
+<li><strong>1月</strong>：今の塾の1年間の成績と、宿題が回っていたかを振り返ります。春期講習の案内と申し込みの締切を確かめます。</li>
+<li><strong>2月</strong>：候補の塾の無料相談や体験授業を受け、年間の費用と指導の形を比べます。今の塾の退会の締切を確かめます。</li>
+<li><strong>3月</strong>：切り替える場合は、今の塾の最後の授業と新しい塾の最初の授業の間があかないように日程を決めます。</li>
+</ol>
+</section>
+""",
+"/juku/online-kateikyoshi-souba/": """
+<section><h2>料金を比べる表の作り方</h2>
+<div class="table-scroll"><table class="guide-table"><caption>オンライン家庭教師の料金を比べる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">入会金</th><td>入会のときにかかる費用</td></tr>
+<tr><th scope="row">授業料</th><td>1回あたりの時間と料金、月の回数</td></tr>
+<tr><th scope="row">管理費・教材費</th><td>授業料のほかに毎月かかる費用</td></tr>
+<tr><th scope="row">講師</th><td>講師が途中で変わることがあるか</td></tr>
+<tr><th scope="row">解約</th><td>解約の手続きと、払った費用の扱い</td></tr>
+</tbody></table></div>
+<p>料金は各社の公式の案内で確かめ、12か月分の合計で比べます。黒田塾は入塾金と季節講習の費用がかかりません。</p>
+</section>
+""",
+"/juku/google-map-kuchikomi-miru-point/": """
+<section><h2>口コミを読むときに確かめること</h2>
+<ul>
+<li><strong>いつの口コミか</strong>：講師や料金が変わっていることがあるため、投稿の時期を確かめます。</li>
+<li><strong>具体的な内容があるか</strong>：「よかった」だけでなく、授業の進め方や宿題の量など、具体的なことが書かれている口コミを参考にします。</li>
+<li><strong>自分と似た状況か</strong>：学年、志望校、苦手な科目が自分と近い人の口コミを中心に読みます。</li>
+<li><strong>塾の返信</strong>：塾が口コミに返信している場合は、その内容から対応のしかたが分かります。</li>
+</ul>
+<p>口コミは一人ひとりの感想なので、最後は無料相談や体験授業で、自分に合うかを確かめてください。</p>
+</section>
+<section><h2>オンライン塾の情報の確かめ方</h2>
+<p>教室を持たないオンライン専業の塾は、地図の口コミが少ないことがあります。その場合は、塾の公式サイトで、講師が誰か、料金、指導の範囲が明記されているかを確かめ、無料相談で直接質問します。</p>
+</section>
+""",
+"/juku/gakushu-kanri-juku-hikaku/": """
+<section><h2>面談で確かめてもらう項目の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>学習管理の面談で確かめる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">中身</th></tr></thead><tbody>
+<tr><th scope="row">先週の計画</th><td>予定した範囲のうち、どこまで終わったか</td></tr>
+<tr><th scope="row">理解の確かめ</th><td>終わった範囲の問題を、その場で解けるか</td></tr>
+<tr><th scope="row">遅れの理由</th><td>量が多かったのか、内容が難しかったのか</td></tr>
+<tr><th scope="row">次の週の計画</th><td>遅れた分の割り振りと、次の週の重点</td></tr>
+</tbody></table></div>
+<p>面談で問題を解いて確かめる時間があるかどうかで、計画の直し方の正確さが変わります。</p>
+</section>
+""",
+"/juku/kijutsu-tensaku-hikaku/": """
+<section><h2>添削に出す前に自分でやること</h2>
+<ol>
+<li><strong>時間を計って書く</strong>：本番と同じ時間で答案を書きます。</li>
+<li><strong>解答例と比べる</strong>：解答例と自分の答案を並べ、書けていない要素に印を付けます。</li>
+<li><strong>質問したいことを書く</strong>：迷ったところや、なぜ減点されるか分からないところを書き添えて出します。</li>
+</ol>
+<p>自分で比べたあとに添削を受けると、指摘の意味が分かりやすくなり、同じ間違いを繰り返しにくくなります。</p>
+</section>
+""",
+"/juku/shukudai-sukunai-juku/": """
+<section><h2>宿題の量を相談するときの伝え方</h2>
+<ul>
+<li><strong>1週間の予定</strong>：部活、学校の課題、ほかの習い事の時間を伝えます。</li>
+<li><strong>宿題にかかった時間</strong>：前の週の宿題に、科目ごとに何分かかったかを記録して伝えます。</li>
+<li><strong>終わらなかった理由</strong>：量が多かったのか、分からない問題で止まったのかを伝えます。</li>
+</ul>
+<p>この3つが分かると、講師は宿題の量だけでなく、中身も調整しやすくなります。</p>
+</section>
+""",
+"/juku/shin-chu3-koukoujuken-haru/": """
+<section><h2>中3の春休みの2週間の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>中3になる前の春休みの一例</caption><thead><tr><th scope="col">期間</th><th scope="col">やること</th></tr></thead><tbody>
+<tr><th scope="row">1週目</th><td>中1・中2の英語・数学で苦手な単元を2〜3個選び、基本問題を解き直す</td></tr>
+<tr><th scope="row">2週目</th><td>理科・社会の中1・中2の用語を確かめ、学校の課題を終わらせる</td></tr>
+</tbody></table></div>
+<p>2027年度の各都道府県の公立高校入試の日程は<a href="/koukou-juken/#kouritsu-nittei-2027">公立高校入試の日程一覧</a>にまとめています。翌年度の日程は、各教育委員会の発表で確かめてください。</p>
+</section>
+""",
+"/juku/juku-nashi-todai-goukaku/": """
+<section><h2>独学で月に1回確かめる項目の例</h2>
+<div class="table-scroll"><table class="guide-table"><caption>独学で月に1回確かめる項目の一例</caption><thead><tr><th scope="col">項目</th><th scope="col">確かめること</th></tr></thead><tbody>
+<tr><th scope="row">計画</th><td>1か月の計画のうち、何割を終えたか</td></tr>
+<tr><th scope="row">模試・過去問</th><td>前の月と比べて、科目ごとの得点がどう変わったか</td></tr>
+<tr><th scope="row">記述答案</th><td>書いた答案を、誰かに見てもらったか</td></tr>
+<tr><th scope="row">生活</th><td>起きる時刻と寝る時刻が崩れていないか</td></tr>
+</tbody></table></div>
+</section>
+""",
+"/juku/tsugaku-jikan-muda-online/": """
+<section><h2>通塾とオンラインの時間を比べる方法</h2>
+<p>通塾にかかる時間は、片道の時間に2をかけ、週の回数と、1年の週の数をかけると計算できます。たとえば片道25分で週2回なら、1週間で100分、1か月（4週）でおよそ6時間40分です。この時間を、復習や睡眠にあてられるかを考えます。オンラインの授業でも、授業の前後の準備と片付けの時間は必要なので、その分も含めて比べます。</p>
+</section>
+""",
+"/juku/shunki-koshu-iranai-hikaku/": """
+<section><h2>春休みの目標の決め方</h2>
+<ol>
+<li><strong>弱点を一つ選ぶ</strong>：前の学年の成績から、いちばん点を落としている単元を一つ選びます。</li>
+<li><strong>到達の目安を決める</strong>：その単元の基本問題が、解説を見ずに解けることを目標にします。</li>
+<li><strong>使う教材を決める</strong>：新しい講習のテキストを増やさず、手元の問題集から選びます。</li>
+<li><strong>春休みの終わりに確かめる</strong>：同じ単元の問題を解き、目標に届いたかを確かめます。</li>
+</ol>
+</section>
+""",
+"/juku/shin-ko3-juku-switch-2027/": """
+<section><h2>切り替えを決めるまでの3週間の例</h2>
+<ol>
+<li><strong>1週目</strong>：今の塾の宿題と復習がどれくらい回っているか、1週間記録します。</li>
+<li><strong>2週目</strong>：候補の塾の無料相談を受け、今の成績と志望校から、どんな計画になるかを聞きます。</li>
+<li><strong>3週目</strong>：今の塾の退会の締切と、春期講習の申し込みの締切を確かめ、家族と決めます。</li>
+</ol>
+</section>
+""",
+}
+for _k, _v in _ADD40.items():
+    GUIDES.setdefault(_k, "")
+    EXTRA2[_k] = EXTRA2.get(_k, "") + _v
