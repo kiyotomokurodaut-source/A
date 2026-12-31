@@ -3884,3 +3884,27 @@ for _k, _v in _ADD16D.items():
     EXTRA2[_k] = EXTRA2[_k].rstrip()
     if EXTRA2[_k].endswith("</section>"):
         EXTRA2[_k] = EXTRA2[_k][:-len("</section>")] + _v + "\n</section>\n"
+
+_ADD16E = {
+"kankandoritsu-heigan-senryaku": "<p>見直しの結果は、家族とも共有しておきます。</p>",
+"nittokomasen-goukaku-strategy": "<p>解いた年度と点数は、表にまとめておきます。</p>",
+"jochi-march-hikaku": "<p>変更があれば、すぐに計画にも反映します。</p>",
+"sankinkoryu-goukaku-strategy": "<p>覚え直した用語は、翌週にもう一度確かめます。</p>",
+"kokkouritsu-chihou-erabikata": "<p>手に入る年数に合わせて、過去問を解く計画を立てます。古い年度から順に解き、最近の数年分は本番前の仕上げに残しておく方法もあります。</p>",
+}
+for _k, _v in _ADD16E.items():
+    EXTRA2[_k] = EXTRA2[_k].rstrip()
+    if EXTRA2[_k].endswith("</section>"):
+        EXTRA2[_k] = EXTRA2[_k][:-len("</section>")] + _v + "\n</section>\n"
+
+_ADD16F = {
+"kankandoritsu-heigan-senryaku": "<p>迷ったときは、学校や塾の先生にも相談します。</p>",
+"nittokomasen-goukaku-strategy": "<p>表は、直前期の見直しにも使えます。</p>",
+"jochi-march-hikaku": "<p>出願の前にも、もう一度確かめます。</p>",
+"sankinkoryu-goukaku-strategy": "<p>直前期は、間違えた用語の一覧を見直します。</p>",
+"kokkouritsu-chihou-erabikata": "<p>解いた年度は記録しておきます。</p>",
+}
+for _k, _v in _ADD16F.items():
+    EXTRA2[_k] = EXTRA2[_k].rstrip()
+    if EXTRA2[_k].endswith("</section>"):
+        EXTRA2[_k] = EXTRA2[_k][:-len("</section>")] + _v + "\n</section>\n"
