@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 全国大学の学部別対策一覧。大学×学部から、志望学部の入試科目と配点を探す。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+運営責任者： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
 
 ## 大学×学部ページの使い方：大学名ではなく、志望学部の科目と配点から探す
 
@@ -47,7 +47,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 3. 料金は [料金・プラン（/pricing/）](https://kurodaschool.jp/pricing/)で確認する
 4. 不明点は [公式LINE](https://lin.ee/VKV65IQ)の無料面談で、現在の答案と志望校をもとに確認する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部など（明治大学・法政大学は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+運営責任者： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部など（明治大学・法政大学は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
 **この記事の要点**
 
@@ -642,7 +642,7 @@ GMARCHに含まれる大学の学部別ページです。志望校・志望学�
 
 中国地方の国公立大学を中心にした学部別ページです。
 
-- [下関市立大学国際商学部](https://kurodaschool.jp/specialty/shimonoseki-shiritsu-kokusai-sho/)
+- [下関市立大学 経済学部国際商学科](https://kurodaschool.jp/specialty/shimonoseki-shiritsu-kokusai-sho/)
 - [下関市立大学経済学部](https://kurodaschool.jp/specialty/shimonoseki-shiritsu-keizai/)
 - [山口大学人文学部](https://kurodaschool.jp/specialty/yamaguchi-daigaku-jinbun/)
 - [山口大学医学部](https://kurodaschool.jp/specialty/yamaguchi-daigaku-igaku/)

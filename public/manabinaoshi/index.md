@@ -2,12 +2,20 @@
 title: "大人の学び直し・社会人再受験・高卒認定の個別指導ハブ｜黒田塾"
 url: "https://kurodaschool.jp/manabinaoshi/"
 description: "中学英語・数学のやり直しから高卒認定・社会人入試・大学再受験まで、東大教育学部卒の代表・黒田清友が1対1で学習計画と指導を行うオンライン個別指導ガイドです。"
-updated: "2026-12-27"
+updated: "2026-12-31"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 大人の学び直し・社会人再受験・高卒認定 総合ガイド
 
 「何から手をつければいいかわからない」「仕事や家事と両立しながら基礎からやり直したい」という社会人・再受験生・学び直し希望者向けに、科目別の手順と関連ガイドをまとめました。
+
+## 何をやり直すか、一問で確かめる
+
+- 割合や単価で手が止まる：[生活・仕事の数学](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/adult-learning#math)。値引き後の価格を求めるとき、何を100％としたかを書いてから計算する。
+- 文章を読んでも条件を見落とす：[読む・伝える国語](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/adult-learning#japanese)。案内文から「誰が・いつまでに・何をするか」を抜き出し、解答例と比べる。
+- 英語を読み直したい：[英検3級 読む・書く](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/adult-learning#eiken)。中学英語から始めるなら英検3級の読解・作文へ。どの文が答えの根拠になるか線を引く。
+
+公開PDFは無料で、相談や入塾を申し込まなくても使えます。教材を試してから、独学で進めるか、個別指導を利用するかを決めてください。 [大人の無料教材一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/adult-learning) ／ [再受験・共通テストの教材を探す](https://kurodaschool.jp/materials/roadmap/)
 
 ## 目的別：学び直し・社会人・再受験・高卒認定ガイド
 

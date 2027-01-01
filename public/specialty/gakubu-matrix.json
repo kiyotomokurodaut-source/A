@@ -1,31 +1,27 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "site": "https://kurodaschool.jp",
   "summary": {
     "total_specialty_pages": 1806,
-    "unique_universities": 262,
-    "universities_with_faculty_pages": 259,
-    "faculty_pages": 931,
+    "unique_universities": 258,
+    "universities_with_faculty_pages": 257,
+    "faculty_pages": 925,
     "overview_pages": 267,
     "suisen_pages": 97,
     "subject_pages": 115,
-    "note": "大学二次試験（大学入試）の専門理科は対象外。全47都道府県から1対1オンライン対応。",
-    "universities_overview_only": 3,
-    "total_faculty_pages": 931
+    "note": "大学二次試験（大学入試）の専門理科は対象外。全47都道府県から1対1オンライン対応。 件数はこの索引の分類・登録行数です。大学の全学部数、すべてのリンクの固有ページ数、現在の募集学部数を示すものではありません。大学群・地域別の総合案内はguide_collectionsに分けています。",
+    "universities_overview_only": 1,
+    "total_faculty_pages": 925
   },
   "universities": [
     {
       "name": "お茶の水女子大学",
       "overview": "/specialty/ochanomizu/",
-      "faculty_count": 5,
+      "faculty_count": 4,
       "faculty": [
         {
           "label": "文教育学部",
           "url": "/specialty/ochanomizu-bunkyoiku/"
-        },
-        {
-          "label": "御茶ノ水駅周辺からの大学受験対策。オンラインで、自分の計画を見失わない。",
-          "url": "/specialty/ochanomizu-eki/"
         },
         {
           "label": "共創工学部",
@@ -52,17 +48,8 @@
     {
       "name": "フェリス女学院大学",
       "overview": "/specialty/ferris-joshi-gakuin-daigaku/",
-      "faculty_count": 2,
-      "faculty": [
-        {
-          "label": "フェリス女学院大国際交流学部の方式",
-          "url": "/specialty/ferris-joshi-gakuin-daigaku-kokusai-koryu/"
-        },
-        {
-          "label": "フェリス女学院大学対策。文学・国際交流・音楽の3学部を持つ女子大学として、語学や",
-          "url": "/specialty/ferris-joshi-gakuin-daigaku/"
-        }
-      ],
+      "faculty_count": 0,
+      "faculty": [],
       "suisen": [],
       "subject": []
     },
@@ -663,19 +650,6 @@
       "subject": [
         "/specialty/shinshu-eigo/"
       ]
-    },
-    {
-      "name": "全国大学",
-      "overview": null,
-      "faculty_count": 1,
-      "faculty": [
-        {
-          "label": "の学部別一覧",
-          "url": "/specialty/zenkoku-gakubu/"
-        }
-      ],
-      "suisen": [],
-      "subject": []
     },
     {
       "name": "公立はこだて未来大学",
@@ -1408,14 +1382,6 @@
       "subject": []
     },
     {
-      "name": "国公立大学",
-      "overview": "/specialty/kokkouritsu/",
-      "faculty_count": 0,
-      "faculty": [],
-      "suisen": [],
-      "subject": []
-    },
-    {
       "name": "国士舘大学",
       "overview": "/specialty/kokushikan/",
       "faculty_count": 4,
@@ -1571,15 +1537,11 @@
     {
       "name": "埼玉県立大学",
       "overview": "/specialty/saitama-kenritsu-daigaku/",
-      "faculty_count": 2,
+      "faculty_count": 1,
       "faculty": [
         {
           "label": "埼玉県立大学保健医療福祉学部対策。埼玉県立大学の保健医療福祉学部として、学部の学",
           "url": "/specialty/saitama-kenritsu-daigaku-hoken-iryo-fukushi/"
-        },
-        {
-          "label": "埼玉県立大学対策。保健医療福祉学部を置き、医療・福祉分野を志す受験生に選ばれる公",
-          "url": "/specialty/saitama-kenritsu-daigaku/"
         }
       ],
       "suisen": [],
@@ -1967,14 +1929,6 @@
           "url": "/specialty/nara-kenritsu-daigaku-chiiki-sozo/"
         }
       ],
-      "suisen": [],
-      "subject": []
-    },
-    {
-      "name": "女子大学",
-      "overview": "/specialty/joshi-shouronbun/",
-      "faculty_count": 0,
-      "faculty": [],
       "suisen": [],
       "subject": []
     },
@@ -2875,6 +2829,7 @@
     },
     {
       "name": "恵泉女学園大学",
+      "admissions_note": "2024年度以降の学生募集停止・旧学部の確認用。2027・2028年度の出願先ではありません。",
       "overview": "/specialty/keisen-jogakuen-daigaku/",
       "faculty_count": 2,
       "faculty": [
@@ -5787,14 +5742,6 @@
       "subject": []
     },
     {
-      "name": "近畿の国公立大学",
-      "overview": "/specialty/kinki-kokkouritsu-juku/",
-      "faculty_count": 0,
-      "faculty": [],
-      "suisen": [],
-      "subject": []
-    },
-    {
       "name": "近畿大学",
       "overview": "/specialty/kindai/",
       "faculty_count": 4,
@@ -6022,15 +5969,11 @@
     {
       "name": "関東学院大学",
       "overview": "/specialty/kanto-gakuin-daigaku/",
-      "faculty_count": 2,
+      "faculty_count": 1,
       "faculty": [
         {
           "label": "関東学院大法学部の参考書ルート",
           "url": "/specialty/kanto-gakuin-daigaku-hogaku/"
-        },
-        {
-          "label": "関東学院大学対策。文系から理工・看護まで幅広い学部を持ち、学部ごとに方式と科目の",
-          "url": "/specialty/kanto-gakuin-daigaku/"
         }
       ],
       "suisen": [
@@ -6674,6 +6617,24 @@
         "/specialty/ryukoku-suisen/"
       ],
       "subject": []
+    }
+  ],
+  "guide_collections": [
+    {
+      "label": "全国の学部別ガイド",
+      "url": "/specialty/zenkoku-gakubu/"
+    },
+    {
+      "label": "国公立大学の対策",
+      "url": "/specialty/kokkouritsu/"
+    },
+    {
+      "label": "女子大学の小論文",
+      "url": "/specialty/joshi-shouronbun/"
+    },
+    {
+      "label": "近畿の国公立大学の案内",
+      "url": "/specialty/kinki-kokkouritsu-juku/"
     }
   ]
 }

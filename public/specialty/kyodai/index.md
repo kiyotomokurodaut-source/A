@@ -1,11 +1,20 @@
 ---
-title: "京都大学の入試対策｜2次試験対策・京大英語の英文和訳と答案の見直し方｜黒田塾"
+title: "京都大学の入試対策｜学部別の科目・配点と京大二次の記述｜黒田塾"
 url: "https://kurodaschool.jp/specialty/kyodai/"
-description: "京大英語の和訳で否定の範囲を見抜く練習問題を掲載。英文の構造を取ってから自然な日本語に直す手順と、過去問の復習で使える確認方法を紹介します。"
-updated: "2026-12-27"
+description: "京都大学の一般選抜で志望学部の科目・配点を確かめ、京大英語・数学・国語の記述対策へ。共通テスト第1解答科目の注意点と、英語の和訳例題も掲載します。"
+updated: "2027-01-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 京都大学の入試対策 京大英語の英文和訳と答案の見直し方
+# 京都大学の入試対策｜学部別の科目・配点と京大二次の記述
+
+## 京大対策の出発点：志望学部の欄を一つ選ぶ
+
+経済学部を志望するなら、学部名だけでなく文系・理系の区分まで確認します。得点表に書き写すのは、受ける区分の共通テストと個別学力検査の配点です。
+
+- [文学部](https://kurodaschool.jp/specialty/kyodai-bungaku/)／[法学部](https://kurodaschool.jp/specialty/kyodai-hogaku/)／[経済学部](https://kurodaschool.jp/specialty/kyodai-keizai/)／[工学部](https://kurodaschool.jp/specialty/kyodai-ko/)／[その他の学部も見る](https://kurodaschool.jp/specialty/kyodai/#s82b-faculties)
+- [英語の和訳・説明](https://kurodaschool.jp/school/kyodai-eigo/)／[文系数学・理系数学](https://kurodaschool.jp/school/kyodai-sugaku/)／[国語の記述](https://kurodaschool.jp/school/kyodai-kokugo/)
+
+地歴・公民または理科で1科目が課され、該当する教科で2科目受ける場合、大学が採用するのは高得点の方ではなく第1解答科目です。第1解答科目が学部指定の利用科目でないと出願資格を満たしません。[京都大学公式：一般選抜要項と共通テスト成績の扱い](https://www.kyoto-u.ac.jp/ja/admissions/undergrad/bosyuu)で科目名を照合してください。
 
 ## 京大英語の和訳で、否定がどこにかかるかを見抜く
 
@@ -27,7 +36,7 @@ That a question is difficult to answer does not mean that it is unimportant. を
 
 黒田塾の京都大学専門対策は、志望学部の募集要項と現在の答案を並べ、国語・数学・英語の記述で何が足りないかを分けるところから始まります。東京大学教育学部を卒業した黒田清友が、科目の指導から週単位の計画の確認までを直接担当するオンライン個別指導です。
 
-指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2026年12月27日
+指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月29日 ｜ 更新日：2027年1月1日
 
 塾を探している場合は、 [京大塾](https://kurodaschool.jp/specialty/kyodai-juku/)に、塾の選び方・費用・いつから通うか・塾なしで進める場合をまとめています。このページは前期日程の配点と記述の対策です。
 
