@@ -243,8 +243,8 @@ LINKS: list[tuple[str, str, str, str]] = [
         "keio-keizai-1",
         "/specialty/keio-keizai/",
         "/study-guides/keio-keizai-a/",
-        "A方式とB方式のどちらで出るかで、英語・数学・小論文の配分が変わります。"
-        "3科目の配分の決め方は"
+        "A方式とB方式のどちらで出るかで、英語と選択科目の対策が変わります。"
+        "2科目の配分の決め方は"
         '<a href="/study-guides/keio-keizai-a/">慶應経済A方式の対策</a>'
         "で扱っています。",
     ),
@@ -252,7 +252,7 @@ LINKS: list[tuple[str, str, str, str]] = [
         "keio-keizai-2",
         "/specialty/keio-shoronbun/",
         "/study-guides/keio-keizai-a/",
-        "小論文は配分を決めてから書き始めると安定します。慶應経済A方式での小論文の位置づけは"
+        "2027年度から慶應経済の小論文は休止となります。現行の英語・数学の配点は"
         '<a href="/study-guides/keio-keizai-a/">慶應経済A方式の対策</a>'
         "で確認できます。",
     ),

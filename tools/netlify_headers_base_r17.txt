@@ -45,16 +45,19 @@
 /llms.txt
   Cache-Control: public, max-age=0, must-revalidate
   Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
 
 /llms-full.txt
   Cache-Control: public, max-age=0, must-revalidate
   Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
 
 # AIエージェント向けの一次情報。拡張子だけで判定されると octet-stream に
 # なることがあるため、Content-Type を明示する（r32）。
 /facts.json
   Cache-Control: public, max-age=3600
   Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
 
 /*.md
   Cache-Control: public, max-age=3600
@@ -63,3 +66,35 @@
 /robots.txt
   Cache-Control: public, max-age=0, must-revalidate
 
+/facts-core.json
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/llms.txt
+  Cache-Control: public, max-age=0, must-revalidate
+  Content-Type: text/plain; charset=utf-8
+
+/llms-koukou.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/llms-daigaku.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/aio-guides-index.json
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/specialty/gakubu-matrix.json
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/sitemap-aio.xml
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/xml; charset=utf-8

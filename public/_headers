@@ -45,16 +45,19 @@
 /llms.txt
   Cache-Control: public, max-age=0, must-revalidate
   Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
 
 /llms-full.txt
   Cache-Control: public, max-age=0, must-revalidate
   Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
 
 # AIエージェント向けの一次情報。拡張子だけで判定されると octet-stream に
 # なることがあるため、Content-Type を明示する（r32）。
 /facts.json
   Cache-Control: public, max-age=3600
   Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
 
 /*.md
   Cache-Control: public, max-age=3600
@@ -63,13 +66,40 @@
 /robots.txt
   Cache-Control: public, max-age=0, must-revalidate
 
+/facts-core.json
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/llms.txt
+  Cache-Control: public, max-age=0, must-revalidate
+  Content-Type: text/plain; charset=utf-8
+
+/llms-koukou.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/llms-daigaku.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/aio-guides-index.json
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/specialty/gakubu-matrix.json
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/sitemap-aio.xml
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/xml; charset=utf-8
+
 # One exact asset rule per URL; no conflicting wildcard cache rules.
-/assets/study-room-6575e3a5ad49.css
-  Cache-Control: public, max-age=31536000, immutable
-
-/assets/study-room-d4aeea929af6.js
-  Cache-Control: public, max-age=31536000, immutable
-
 /assets/acquisition-context-r22-bafa9a64e65c.js
   Cache-Control: public, max-age=31536000, immutable
 
@@ -334,6 +364,12 @@
 /assets/study-plan-bdf4f9a34af9.js
   Cache-Control: public, max-age=31536000, immutable
 
+/assets/study-room-6575e3a5ad49.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/study-room-d4aeea929af6.js
+  Cache-Control: public, max-age=31536000, immutable
+
 /assets/todai-math-2026-3-diagram-a5f41a713f84.png
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -351,35 +387,3 @@
 
 /assets/weekly-planner-cf-baa4acf483b9.js
   Cache-Control: public, max-age=0, must-revalidate
-
-/facts-core.json
-  Cache-Control: public, max-age=3600
-  Content-Type: application/json; charset=utf-8
-
-/.well-known/llms.txt
-  Cache-Control: public, max-age=0, must-revalidate
-  Content-Type: text/plain; charset=utf-8
-
-/aio-guides-index.json
-  Cache-Control: public, max-age=3600
-  Content-Type: application/json; charset=utf-8
-
-# gemini-step107-aio-headers
-/llms*.txt
-  Cache-Control: public, max-age=3600, must-revalidate
-  Access-Control-Allow-Origin: *
-
-/facts*.json
-  Cache-Control: public, max-age=3600, must-revalidate
-  Access-Control-Allow-Origin: *
-
-/aio-guides-index.json
-  Cache-Control: public, max-age=3600, must-revalidate
-  Access-Control-Allow-Origin: *
-
-/specialty/gakubu-matrix.json
-  Cache-Control: public, max-age=3600, must-revalidate
-  Access-Control-Allow-Origin: *
-
-/sitemap-aio.xml
-  Cache-Control: public, max-age=3600, must-revalidate
