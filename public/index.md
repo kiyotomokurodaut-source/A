@@ -2,7 +2,7 @@
 title: "黒田塾｜東大卒の黒田清友が全授業を担当する大学受験のオンライン個別指導塾"
 url: "https://kurodaschool.jp/"
 description: "黒田塾は東京大学教育学部卒の黒田清友が担当する全国オンライン個別指導塾。共通テスト・大学別の無料教材、参考書ルート、料金と45分の無料初回相談の流れを確認できます。"
-updated: "2026-12-27"
+updated: "2027-01-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 大学受験専門のオンライン個別指導 · 全国47都道府県対応（中学受験にも対応）
@@ -21,11 +21,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 **無理な勧誘はしません。相談だけで終えてもかまいません。**
 返信は原則24時間以内。通話が苦手なら、テキストだけで相談できます。
 まだ相談は早い方は [2分の簡易診断（登録不要）](https://kurodaschool.jp/shindan/)から。回答はブラウザの中だけで処理されます。
-[共通テスト・大学別の無料教材一覧](https://kurodaschool.jp/materials/roadmap/)からも始められます。
+[無料教材を直接探す（登録不要）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)からも始められます。
 
 （画像: 黒田塾 代表 黒田清友（東京大学の卒業式にて））**黒田清友**黒田塾 代表・プロ講師／東京大学教育学部卒写真は東京大学の卒業式にて
 
-大手より、親身に寄り添う**個人塾****1**人の代表が全員を直接担当累計指導人数**50**人以上合格実績は東大・早稲田・慶應・明治・法政・南山中学・医学部など無理な勧誘なし・相談だけでも歓迎オンライン専業・全国47都道府県対応東京大学教育学部卒の代表が全回担当
+大手より、親身に寄り添う**個人塾****1**人の代表が全員を直接担当累計指導人数**50**人以上合格実績は東大・早稲田・慶應・明治・法政・南山中学・医学部など無理な勧誘なし・相談だけでも歓迎オンライン中心・全国47都道府県対応東京大学教育学部卒の代表が全回担当
 
 [継続受講（月額）面談＋授業 **55,000円〜**／面談のみ **20,000円〜**いずれも税込・月4セット分。5プランの料金表はこのページの下部と料金ページで確認できます。](https://kurodaschool.jp/pricing/)
 
@@ -33,7 +33,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 志望校は決まったけれど、最初の一冊が選べない。過去問を解いたら時間が足りなかった。そんなときは、今の悩みから始めてください。無料で使える教材と計画表を用意しています。
 
-[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [共通テスト・大学別の無料教材を探す](https://kurodaschool.jp/materials/roadmap/) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/) [共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/) [志望大学の対策と例題](https://kurodaschool.jp/specialty/) [月額料金と単発メニュー](https://kurodaschool.jp/pricing/) [45分の無料相談の流れ](https://kurodaschool.jp/contact/)
+[志望校別の参考書ルートを見る](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/) [共通テストの無料教材を探す](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027) [勉強計画表を無料で作る](https://kurodaschool.jp/tools/benkyo-keikaku/) [共通テストの科目別平均点を比較](https://kurodaschool.jp/data/kyotsu-heikinten/) [志望大学の対策と例題](https://kurodaschool.jp/specialty/) [月額料金と単発メニュー](https://kurodaschool.jp/pricing/) [45分の無料相談の流れ](https://kurodaschool.jp/contact/)
 
 ## 黒田塾とは何か（要点の整理）
 
@@ -376,6 +376,13 @@ CONTINUING SUPPORT
 
 [共通テストの無料教材・独自模試（教科別）](https://kurodaschool.jp/materials/roadmap/#common-test-2027) ／ [旧帝大・東京科学大学の無料教材（大学別）](https://kurodaschool.jp/materials/roadmap/#university-2027)
 
+### 無料教材を目的別に選ぶ
+
+- [小・中・高校の学び直し](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
+- [共通テスト対策（全教科の入口）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/exam-2027)
+- [大学別入試演習](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027)
+- [社会人の学び直し・資格](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/adult-learning)
+
 授業や添削、個別の学習管理、オーダーメイド教材の作成を希望する場合は別途有料でご案内します。無料PDFだけでも利用できます。指導の対象科目・費用は各案内でご確認ください。
 
 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）を見る ↗](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
@@ -410,9 +417,9 @@ PDF・763ページ約37.5MB基本語は1日20語・60日が目安
 
 [LINEで「英単語帳」と送る ↗](https://lin.ee/VKV65IQ)
 
-**全19科目の教材が完成・購入受付中**
+**無料公開教材とは別の有料教材プラン（購入は任意）**
 
-「完全対策講座」は全19科目の教材が完成し、購入を受け付けています。LINEで希望科目を伺い、目次・サンプル・総額・納品日・購入条件を確認してからお申し込みいただけます。
+一般公開の無料PDFは購入不要です。別商品「完全対策講座」は、LINEで希望科目を伺い、目次・サンプル・総額・納品日・購入条件を確認してからお申し込みいただけます。
 
 [購入条件を確認する →](https://kurodaschool.jp/materials/terms/)
 
@@ -557,7 +564,7 @@ STUDY GUIDES
 
 ## 不登校・発達障害のある生徒の学習支援にも対応しています
 
-黒田塾は、不登校の生徒や発達障害のある生徒の学習支援にも対応しています。オンライン専業で通塾の移動がなく、特性や体調に合わせて課題の量とペースを設計する個別指導です。
+黒田塾は、不登校の生徒や発達障害のある生徒の学習支援にも対応しています。自宅で受講でき、特性や体調に合わせて課題の量とペースを設計する個別指導です。
 
 支援の内容は学習の範囲です。現在の学習位置から計画を組み、授業と答案の添削、保護者との面談での状況共有までを同じ担当が行います。診断や療育は行いません。進め方の詳細は [不登校・通信制からの大学受験](https://kurodaschool.jp/specialty/futoukou-tsushin/)と [通信制高校からの大学受験](https://kurodaschool.jp/specialty/tsushin-kou/)のページにまとめています。
 
@@ -576,7 +583,7 @@ START HERE
 
 相談してから授業が始まり、毎週計画を見直すまでの流れは [黒田塾の進め方](https://kurodaschool.jp/nagare/)にまとめています。
 
-黒田塾は、東京大学教育学部卒の黒田清友が授業・計画・添削の全回を担当する、オンライン専業の中学受験・大学受験個別指導塾です。
+黒田塾は、東京大学教育学部卒の黒田清友が授業・計画・添削の全回を担当する、オンライン中心の中学受験・大学受験個別指導塾です。
 
 東大文科一類・医学部の受験対策や、不登校から大学合格につながった取り組みを、 [実際の指導事例](https://kurodaschool.jp/cases/)で紹介しています。指導経験と合格を確認できた事例は分けて掲載しています。
 

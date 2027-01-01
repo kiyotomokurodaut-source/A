@@ -57,6 +57,26 @@ A. 公式LINE（@670gzfpd）からご予約いただけます（小中高生は�
 
 関連： [石川県立大学 全体ガイド](https://kurodaschool.jp/specialty/ishikawa-kenritsu/)｜ [併願日程・連戦疲労チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
 
-## 無料の診断と教材
+## 石川県立大学の生物資源環境対策とあわせて、秋田県立大学の生物資源科学対策も確認しておく
+
+関連するテーマも、全体の計画の中に位置づけておくことが大切です。秋田県立大学 生物資源科学部対策｜受験戦略と塾選び｜黒田塾をまとめました。
+
+- [秋田県立大学 生物資源科学部対策｜受験戦略と塾選び｜黒田塾](https://kurodaschool.jp/specialty/akita-kenritsu-seibutsushigen/)｜秋田県立大学生物資源科学部の傾向と優先範囲・学習計画を確認する
+
+受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 石川県立大学の生物資源環境学部対策とあわせて、東京農業大学の地域環境科学部対策も確認しておく
+
+関連するテーマも、全体の計画の中に位置づけておくことが大切です。東京農業大学 地域環境科学部対策｜受験戦略と塾選び｜黒田塾をまとめました。
+
+- [東京農業大学 地域環境科学部対策｜受験戦略と塾選び｜黒田塾](https://kurodaschool.jp/specialty/tokyo-nogyo-chiikikankyo/)｜東京農業大学地域環境科学部の傾向と優先範囲・学習計画を確認する
+
+一人で抱え込まず、まずは状況を聞かせてください。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+
+## 関連ページ
+
+同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。
+
+- [東京大学 文科 文科国語 現代文（随筆・表現）の記述の対策](https://kurodaschool.jp/kakomon-db/todai-kokugo-gendaibun4/)
 
 [無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

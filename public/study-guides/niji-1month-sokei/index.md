@@ -2,12 +2,12 @@
 title: "早慶 直前1か月｜学部別の過去問と英作文｜黒田塾"
 url: "https://kurodaschool.jp/study-guides/niji-1month-sokei/"
 description: "早慶の直前1か月に何をするかを、学部別の過去問と英語・小論文の答案添削の観点から整理します。残り1か月の予定の組み方を東大卒の塾長がまとめました。"
-updated: "2026-12-20"
+updated: "2026-12-31"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 早慶の直前1か月は、志望学部の過去問を年度ごとに解き、英語の英作文と小論文を毎週添削してもらう。
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月20日
+運営責任者： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月31日
 
 早慶は同じ大学でも学部ごとに科目・配点・方式が違います。直前1か月は、志望学部の過去問を年度ごとに解き直し、英語の英作文・要約と小論文の答案を添削してもらいます。
 
@@ -33,7 +33,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 3. 料金は [料金・プラン（/pricing/）](https://kurodaschool.jp/pricing/)で確認する
 4. 不明点は [公式LINE](https://lin.ee/VKV65IQ)の無料面談で、現在の答案と志望校をもとに確認する
 
-執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
+運営責任者： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
 **この記事の要点**
 
@@ -211,7 +211,7 @@ LINEで無料相談・登録1分
 
 - [社会人の大学院受験](https://kurodaschool.jp/study-guides/shakaijin-daigakuin-juken/)（英語・小論文）
 - [慶應法学部の入試対策](https://kurodaschool.jp/study-guides/keio-law/)（英語・小論文）
-- [慶應経済A方式とは](https://kurodaschool.jp/study-guides/keio-keizai-a/)（英語・小論文）
+- [慶應経済A方式とは](https://kurodaschool.jp/study-guides/keio-keizai-a/)（英語・数学）
 - [二次直前の英語](https://kurodaschool.jp/study-guides/niji-1month-english/)（英語・過去問）
 
 ## この記事の著者

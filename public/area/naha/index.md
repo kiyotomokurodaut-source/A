@@ -2,7 +2,7 @@
 title: "那覇市のオンライン塾・個別指導｜黒田塾（沖縄県）"
 url: "https://kurodaschool.jp/area/naha/"
 description: "那覇市（沖縄県）から受講できる東大卒代表の1対1オンライン塾・黒田塾。定期テスト・中学/高校受験・偏差値45+〜難関大対策まで入塾金0円で対応します。"
-updated: "2026-12-31"
+updated: "2027-01-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 那覇市のオンライン塾・個別指導なら黒田塾｜沖縄県全域から東大卒代表が1対1伴走
@@ -59,7 +59,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校生の定期テスト・評定対策](https://kurodaschool.jp/online-juku/teiki-test-koko/)
 - [塾・予備校の年間費用シミュレーター（無料）](https://kurodaschool.jp/tools/juku-hiyou-hikaku/)
 
-執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-31｜ [代表プロフィール](https://kurodaschool.jp/about/)
+運営責任者：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2027-01-01｜ [代表プロフィール](https://kurodaschool.jp/about/)
 
 ## 主要都市別のオンライン塾ガイド
 

@@ -59,7 +59,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [高校生の定期テスト・評定対策](https://kurodaschool.jp/online-juku/teiki-test-koko/)
 - [塾・予備校の年間費用シミュレーター（無料）](https://kurodaschool.jp/tools/juku-hiyou-hikaku/)
 
-執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2027-01-01｜ [代表プロフィール](https://kurodaschool.jp/about/)
+運営責任者：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2027-01-01｜ [代表プロフィール](https://kurodaschool.jp/about/)
 
 ## 主要都市別のオンライン塾ガイド
 

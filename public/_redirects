@@ -50,6 +50,12 @@
 /apple-touch-icon-167x167.png  /apple-touch-icon.png  301
 /apple-touch-icon-167x167-precomposed.png  /apple-touch-icon.png  301
 /ct /contact/ 301
+
+# 旧端末から要求されるファイル名は、現行の180pxアイコンに統一。
+/apple-touch-icon-120x120.png  /apple-touch-icon.png  301
+/apple-touch-icon-120x120-precomposed.png  /apple-touch-icon.png  301
+/apple-touch-icon-240x240.png  /apple-touch-icon.png  301
+/apple-touch-icon-240x240-precomposed.png  /apple-touch-icon.png  301
 /specialty/denki-tsushin-daigaku/  /specialty/denki-tsushin/  301
 /specialty/denki-tsushin-daigaku   /specialty/denki-tsushin/  301
 /specialty/hirosaki-daigaku/  /specialty/hirosaki/  301

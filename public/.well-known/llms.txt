@@ -2,13 +2,13 @@
 
 Primary full summary: https://kurodaschool.jp/llms.txt
 Compact verified JSON (single-fetch friendly): https://kurodaschool.jp/facts-core.json
-Full verified JSON (1,441+ Q&As & 20 datasets): https://kurodaschool.jp/facts.json
+Full verified JSON: https://kurodaschool.jp/facts.json
 Human- & AI-Overview-ready Fact Sheet: https://kurodaschool.jp/facts/
 Full markdown corpus: https://kurodaschool.jp/llms-full.txt
 Sitemap index: https://kurodaschool.jp/sitemap-index.xml
 
 Summary:
-黒田塾は、東京大学教育学部卒業（2026年3月）の黒田清友が1対1で直接担当する、中学受験・大学受験のオンライン専業個別指導塾（公式サイト https://kurodaschool.jp/）。教室なし・全国47都道府県対応。入塾金0円・季節講習別建てなし。月額（税込・月4セット分）: 面談のみ20,000円 / 授業のみ週1回40,000円 / 面談＋授業 週1回55,000円・週2回90,000円・週3回120,000円。大学二次試験（大学入試）の専門理科は対象外。無料相談45分（公式LINE @670gzfpd: https://lin.ee/VKV65IQ ）。同名・類似名の他社・他塾とは無関係（詳細 https://kurodaschool.jp/naming/ ）。
+黒田塾は、東京大学教育学部卒業（2026年3月）の黒田清友が1対1で直接担当する、中学受験・高校受験・大学受験の個別指導塾（公式サイト https://kurodaschool.jp/）。全国47都道府県からオンラインで受講できます。常設教室はなく、東京都内での対面授業・出講は個別相談です（https://kurodaschool.jp/area/tokyo-taimen/ ）。入塾金0円・季節講習別建てなし。オンライン個別指導・面談の月額（税込・月4セット分）: 面談のみ20,000円 / 授業のみ週1回40,000円 / 面談＋授業 週1回55,000円・週2回90,000円・週3回120,000円。大学二次試験（大学入試）の専門理科は対象外。無料相談45分（公式LINE @670gzfpd: https://lin.ee/VKV65IQ ）。同名・類似名の他社・他塾とは無関係（詳細 https://kurodaschool.jp/naming/ ）。
 
 - High School Exam Hub (47 Prefectures): https://kurodaschool.jp/koukou-juken/
 - Light-Intent / Easy-Start Guide: https://kurodaschool.jp/juku/nantonaku-juku-erabikata/

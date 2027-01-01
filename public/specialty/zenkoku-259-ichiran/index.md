@@ -1,20 +1,22 @@
 ---
-title: "全国259大学の入試対策一覧｜検索付きディレクトリ｜黒田塾"
+title: "大学名から探す入試対策ガイド｜検索付きディレクトリ｜黒田塾"
 url: "https://kurodaschool.jp/specialty/zenkoku-259-ichiran/"
-description: "北海道から沖縄まで全国259大学の入試対策・学部別ガイドを一覧検索できるディレクトリ。各大学の優先科目・併願計画・学部ページへすぐ移動できます（全国オンライン1対1対応）。"
-updated: "2026-12-29"
+description: "志望大学の名前から黒田塾の入試対策記事を検索できます。各校のガイドは大学全体・科目別・学部別で範囲が異なります。出願学部と入試方式は大学公式の最新募集要項で確認してください。"
+updated: "2027-01-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 全国259大学の入試対策一覧｜学部別ガイド検索
+# 大学名から探す入試対策ガイド｜学部別ガイド検索
 
-最終更新：2026-12-29｜個別259大学すべて学部別ガイド完備（計931学部ページ）
+最終更新：2027-01-01｜大学名で対策記事を検索
 
-北海道から沖縄まで**全国259大学・931学部ページ**をキーワードですぐ検索できます。志望校名を入力するとリアルタイムで絞り込めます（※大学二次試験の専門理科は指導対象外）。
+志望校名を入力してガイドを選び、記事の対象が大学全体か、学部・科目別かを確かめてください。掲載本数はサイト内の記事の分類で、大学の学部数ではありません。
 
-表示中：259校
+大学を横断して探す場合は [学部別の総合案内](https://kurodaschool.jp/specialty/zenkoku-gakubu/)へ。フェリス女学院大学の国際交流学部は2025年度から募集停止です。現在の学部・学科は [大学公式の2027年度入学者選抜案内](https://www.ferris.ac.jp/admission/2027-exam/)で確認してください。
 
-- [お茶の水女子大学](https://kurodaschool.jp/specialty/ochanomizu/) (学部5本)
-- [フェリス女学院大学](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/) (学部2本)
+表示中：258校
+
+- [お茶の水女子大学](https://kurodaschool.jp/specialty/ochanomizu/) (学部4本)
+- [フェリス女学院大学](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/) (大学案内)
 - [一橋大学](https://kurodaschool.jp/specialty/hitotsubashi/) (学部4本)
 - [三重大学](https://kurodaschool.jp/specialty/mie-daigaku/) (学部5本)
 - [上智大学](https://kurodaschool.jp/specialty/sophia/) (学部5本)
@@ -37,7 +39,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [会津大学](https://kurodaschool.jp/specialty/aizu-daigaku/) (学部1本)
 - [佐賀大学](https://kurodaschool.jp/specialty/saga-daigaku/) (学部5本)
 - [信州大学](https://kurodaschool.jp/specialty/shinshu/) (学部5本)
-- [全国大学](https://kurodaschool.jp/specialty/zenkoku-gakubu/) (学部1本)
 - [公立はこだて未来大学](https://kurodaschool.jp/specialty/hakodate-mirai/) (学部1本)
 - [共立女子大学](https://kurodaschool.jp/specialty/kyoritsu-joshi/) (学部1本)
 - [兵庫医科大学](https://kurodaschool.jp/specialty/hyogo-ika/) (学部1本)
@@ -71,7 +72,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [城西大学](https://kurodaschool.jp/specialty/josai-daigaku/) (学部2本)
 - [埼玉医科大学](https://kurodaschool.jp/specialty/saitama-ika/) (学部1本)
 - [埼玉大学](https://kurodaschool.jp/specialty/saitama/) (学部9本)
-- [埼玉県立大学](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku/) (学部2本)
+- [埼玉県立大学](https://kurodaschool.jp/specialty/saitama-kenritsu-daigaku/) (学部1本)
 - [大分大学](https://kurodaschool.jp/specialty/oita-daigaku/) (学部5本)
 - [大分県立看護科学大学](https://kurodaschool.jp/specialty/oita-kango/) (学部1本)
 - [大妻女子大学](https://kurodaschool.jp/specialty/otsuma-joshi/) (学部1本)
@@ -124,7 +125,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [弘前大学](https://kurodaschool.jp/specialty/hirosaki/) (学部5本)
 - [徳島大学](https://kurodaschool.jp/specialty/tokushima-daigaku/) (学部5本)
 - [徳島文理大学](https://kurodaschool.jp/specialty/tokushima-bunri/) (学部2本)
-- [恵泉女学園大学](https://kurodaschool.jp/specialty/keisen-jogakuen-daigaku/) (学部2本)
+- [恵泉女学園大学](https://kurodaschool.jp/specialty/keisen-jogakuen-daigaku/) （2024年度以降募集停止・旧学部の確認用）
 - [愛媛大学](https://kurodaschool.jp/specialty/ehime-daigaku/) (学部5本)
 - [愛知医科大学](https://kurodaschool.jp/specialty/aichi-ika/) (学部1本)
 - [愛知大学](https://kurodaschool.jp/specialty/aichi-daigaku/) (学部3本)
@@ -249,7 +250,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [長崎県立大学](https://kurodaschool.jp/specialty/nagasaki-kenritsu-daigaku/) (学部1本)
 - [長野大学](https://kurodaschool.jp/specialty/nagano-daigaku/) (学部3本)
 - [長野県立大学](https://kurodaschool.jp/specialty/nagano-kenritsu-daigaku/) (学部1本)
-- [関東学院大学](https://kurodaschool.jp/specialty/kanto-gakuin-daigaku/) (学部2本)
+- [関東学院大学](https://kurodaschool.jp/specialty/kanto-gakuin-daigaku/) (学部1本)
 - [関西医科大学](https://kurodaschool.jp/specialty/kansai-ika-igaku/) (学部1本)
 - [関西大学](https://kurodaschool.jp/specialty/kansai/) (学部16本)
 - [関西学院大学](https://kurodaschool.jp/specialty/kwansei-gakuin/) (学部14本)
@@ -295,6 +296,10 @@ A. 公式LINE（@670gzfpd）からご予約いただけます（小中高生は�
 
 関連： [併願日程・連戦疲労チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)
 
-## 無料の診断と教材
+## 関連ページ
+
+同じ大学・同じ科目の過去問の型を並べて確認すると、失点の出方が見えやすくなります。あわせて次のページも確認してください。
+
+- [東京大学 文科 文科国語 現代文（随筆・表現）の記述の対策](https://kurodaschool.jp/kakomon-db/todai-kokugo-gendaibun4/)
 
 [無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

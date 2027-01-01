@@ -1,15 +1,15 @@
 ---
 title: "全国大学・学部別対策 一覧表（検索対応）｜黒田塾"
 url: "https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/"
-description: "黒田塾が対策窓口を公開している全国232大学・計1122ページ（学部・学科別673ページ含む）を大学名・学部名で即検索できる一覧表。全国47都道府県から1対1オンライン対応。"
-updated: "2026-12-27"
+description: "大学名や学部名から黒田塾の入試対策ガイドと募集停止の案内を探せます。大学別・分野別の232項目を収録。出願前には志望年度の大学公式の募集要項を確認してください。"
+updated: "2027-01-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 全国大学・学部別対策 マスター一覧表（232大学・検索対応）
+# 全国大学・学部別対策 マスター一覧表（232項目・検索対応）
 
-最終更新：2026-12-27 ｜ 監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒業・黒田塾代表）
+最終更新：2027-01-01 ｜ 運営責任者： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒業・黒田塾代表）
 
-**結論：**黒田塾では現在、全国**232大学**・計**1122ページ**（学部・学科別**673ページ**・推薦/総合型**97ページ**・科目別**115ページ**）の対策窓口を公開しています。代表・黒田清友が累計50人以上を1対1で一貫担当し、一覧に未掲載の大学・学部でも募集要項から個別対応できます（大学二次試験の専門理科は対象外）。
+**結論：**大学別・分野別の232項目から、入試対策ガイドを探せます。この一覧は現在の募集校リストではありません。募集停止や学部再編の案内も含みます。代表・黒田清友が累計50人以上を1対1で一貫担当し、未掲載の大学・学部についても、募集の有無と受験科目を確認したうえでご相談いただけます（大学二次試験の専門理科は対象外）。
 
 - 入塾金0円・季節講習の別建て費用0円・月額20,000円〜120,000円（税込・月4セット分）
 - 全国47都道府県から自宅オンライン受講（通塾・送迎ゼロ）
@@ -19,16 +19,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 例：「都留文科」「文学部」「看護」「教育」「明治」「九州」
 
-全 232 大学を表示中
+全232件を表示中
 
 | 大学名（総合対策） | ページ数 | 学部・学科別／推薦・総合型／科目別の対策窓口 |
 | --- | --- | --- |
 | [お茶の水女子大学](https://kurodaschool.jp/specialty/ochanomizu/) | 8 | [文教育学部](https://kurodaschool.jp/specialty/ochanomizu-bunkyoiku/) / [共創工学部](https://kurodaschool.jp/specialty/ochanomizu-kyoso-ko/) / [理学部](https://kurodaschool.jp/specialty/ochanomizu-rigaku/) / [生活科学部](https://kurodaschool.jp/specialty/ochanomizu-seikatsu-kagaku/) ｜ [推薦・総合型](https://kurodaschool.jp/specialty/ochanomizu-suisen/)・[科目別(2)](https://kurodaschool.jp/specialty/ochanomizu-kokugo/) |
-| [フェリス女学院大学](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/) | 1 | 総合対策窓口あり（学部別の個別相談可） |
+| [フェリス女学院大学](https://kurodaschool.jp/specialty/ferris-joshi-gakuin-daigaku/) | 1 | グローバル教養学部（国際社会・心理コミュニケーション・文化表現の3学科）。[大学の学部情報](https://www.ferris.ac.jp/about/basic-information/) |
 | [一橋大学](https://kurodaschool.jp/specialty/hitotsubashi/) | 2 | 総合対策窓口あり（学部別の個別相談可） ｜ [推薦・総合型](https://kurodaschool.jp/specialty/hitotsubashi-suisen/) |
 | [三重大学](https://kurodaschool.jp/specialty/mie-daigaku/) | 8 | [医学部](https://kurodaschool.jp/specialty/mie-daigaku-igaku/) / [人文学部](https://kurodaschool.jp/specialty/mie-daigaku-jinbun/) / [工学部](https://kurodaschool.jp/specialty/mie-daigaku-ko/) / [教育学部](https://kurodaschool.jp/specialty/mie-daigaku-kyoiku/) / [生物資源学部](https://kurodaschool.jp/specialty/mie-daigaku-seibutsu-shigen/) ｜ [推薦・総合型](https://kurodaschool.jp/specialty/mie-suisen/)・[科目別(1)](https://kurodaschool.jp/specialty/mie-eigo/) |
 | [上智大学](https://kurodaschool.jp/specialty/sophia/) | 3 | 総合対策窓口あり（学部別の個別相談可） ｜ [推薦・総合型](https://kurodaschool.jp/specialty/sophia-shoronbun/)・[科目別(1)](https://kurodaschool.jp/specialty/sophia-eigo/) |
-| [下関市立大学](https://kurodaschool.jp/specialty/shimonoseki-shiritsu/) | 3 | [経済学部](https://kurodaschool.jp/specialty/shimonoseki-shiritsu-keizai/) / [国際商学部（しものせきしりつ・会計）](https://kurodaschool.jp/specialty/shimonoseki-shiritsu-kokusai-sho/) |
+| [下関市立大学](https://kurodaschool.jp/specialty/shimonoseki-shiritsu/) | 3 | [経済学部](https://kurodaschool.jp/specialty/shimonoseki-shiritsu-keizai/) / [経済学部 国際商学科](https://kurodaschool.jp/specialty/shimonoseki-shiritsu-kokusai-sho/) |
 | [中京大学](https://kurodaschool.jp/specialty/chukyo/) | 5 | [文学部（ちゅうきょうだい・読解）](https://kurodaschool.jp/specialty/chukyo-bungaku/) / [法学部（ちゅうきょうだい・法律）](https://kurodaschool.jp/specialty/chukyo-hogaku/) / [経営学部](https://kurodaschool.jp/specialty/chukyo-keiei/) ｜ [推薦・総合型](https://kurodaschool.jp/specialty/chukyo-suisen/) |
 | [中央大学](https://kurodaschool.jp/specialty/chuo-seikei/) | 11 | [中央大学の入試対策｜法学部の英語で条件文](https://kurodaschool.jp/specialty/chuo/) / [文学部](https://kurodaschool.jp/specialty/chuo-bungaku/) / [国際情報学部](https://kurodaschool.jp/specialty/chuo-kokusai-joho/) / [国際経営学部](https://kurodaschool.jp/specialty/chuo-kokusai-keiei/) / [理工学部](https://kurodaschool.jp/specialty/chuo-riko/) / [商学部](https://kurodaschool.jp/specialty/chuo-shogaku/) / [総合政策学部](https://kurodaschool.jp/specialty/chuo-sogo-seisaku/) ｜ [科目別(3)](https://kurodaschool.jp/specialty/chuo-kokugo/) |
 | [久留米大学](https://kurodaschool.jp/specialty/kurume/) | 4 | [文学部](https://kurodaschool.jp/specialty/kurume-bungaku/) / [法学部](https://kurodaschool.jp/specialty/kurume-hougaku/) / [経済学部](https://kurodaschool.jp/specialty/kurume-keizai/) |
@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 全国大学 | 1 | [の学部別一覧](https://kurodaschool.jp/specialty/zenkoku-gakubu/) |
 | [共立女子大学](https://kurodaschool.jp/specialty/kyoritsu-joshi/) | 3 | [文芸学部](https://kurodaschool.jp/specialty/kyoritsu-joshi-bungei/) ｜ [推薦・総合型](https://kurodaschool.jp/specialty/kyoritsu-joshi-suisen/) |
 | 兵庫医科大学 | 1 | [医学部なら黒田塾](https://kurodaschool.jp/specialty/hyogo-ika/) |
-| [兵庫教育大学](https://kurodaschool.jp/specialty/hyogo-kyoiku/) | 2 | [校教育学部の方式](https://kurodaschool.jp/specialty/hyogo-kyoiku-gakko-kyoiku/) |
+| [兵庫教育大学](https://kurodaschool.jp/specialty/hyogo-kyoiku/) | 2 | [学校教育学部](https://kurodaschool.jp/specialty/hyogo-kyoiku-gakko-kyoiku/) |
 | [兵庫県立大学](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku/) | 8 | [看護学部](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-kango/) / [工学部](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-ko/) / [国際商経学部](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-kokusai-shokei/) / [理学部](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-rigaku/) / [社会情報科学部](https://kurodaschool.jp/specialty/hyogo-kenritsu-daigaku-shakai-joho/) ｜ [推薦・総合型](https://kurodaschool.jp/specialty/hyogo-kenritsu-suisen/)・[科目別(1)](https://kurodaschool.jp/specialty/hyogo-kenritsu-eigo/) |
 | [北九州市立大学](https://kurodaschool.jp/specialty/kitakyushu-shiritsu/) | 5 | [文学部](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-bungaku/) / [地域創生学群](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-chiiki-sosei/) / [外国語学部](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-gaikokugo/) / [国際環境工学部](https://kurodaschool.jp/specialty/kitakyushu-shiritsu-daigaku-kokusai-kankyo-ko/) |
 | [北海道大学](https://kurodaschool.jp/specialty/hokudai-chiri/) | 14 | [北海道大学の入試対策｜2次試験対策・北大](https://kurodaschool.jp/specialty/hokudai/) / [医学部（ほっかいどうだい・面接）](https://kurodaschool.jp/specialty/hokudai-igaku/) / [獣医学部（ほっかいどうだい・動物）](https://kurodaschool.jp/specialty/hokudai-jui/) / [教育学部（ほっかいどうだい・小論）](https://kurodaschool.jp/specialty/hokudai-kyoiku/) / [農学部](https://kurodaschool.jp/specialty/hokudai-nogaku/) / [理学部](https://kurodaschool.jp/specialty/hokudai-rigaku/) / [歯学部](https://kurodaschool.jp/specialty/hokudai-shika/) / [水産学部](https://kurodaschool.jp/specialty/hokudai-suisan/) / [薬学部](https://kurodaschool.jp/specialty/hokudai-yakugaku/) ｜ [推薦・総合型](https://kurodaschool.jp/specialty/hokudai-suisen/)・[科目別(3)](https://kurodaschool.jp/specialty/hokudai-kokugo/) |
@@ -120,7 +120,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | [弘前大学](https://kurodaschool.jp/specialty/hirosaki/) | 7 | [医学部](https://kurodaschool.jp/specialty/hirosaki-daigaku-igaku/) / [人文社会科学部（ひろさきだい・読解）](https://kurodaschool.jp/specialty/hirosaki-daigaku-jinbun-shakai-kagaku/) / [教育学部](https://kurodaschool.jp/specialty/hirosaki-daigaku-kyoiku/) / [農学生命科学部](https://kurodaschool.jp/specialty/hirosaki-daigaku-nogaku-seimei/) / [理工学部](https://kurodaschool.jp/specialty/hirosaki-daigaku-riko/) ｜ [推薦・総合型](https://kurodaschool.jp/specialty/hirosaki-suisen/) |
 | [徳島大学](https://kurodaschool.jp/specialty/tokushima-daigaku/) | 8 | [医学部（とくしまだい・面接）](https://kurodaschool.jp/specialty/tokushima-daigaku-igaku/) / [教育学部（とくしまだい・小論）](https://kurodaschool.jp/specialty/tokushima-daigaku-kyoiku/) / [理工学部](https://kurodaschool.jp/specialty/tokushima-daigaku-riko/) / [生物資源産業学部](https://kurodaschool.jp/specialty/tokushima-daigaku-seibutsu-shigen-sangyo/) / [歯学部](https://kurodaschool.jp/specialty/tokushima-daigaku-shika/) ｜ [推薦・総合型](https://kurodaschool.jp/specialty/tokushima-suisen/)・[科目別(1)](https://kurodaschool.jp/specialty/tokushima-eigo/) |
 | [徳島文理大学](https://kurodaschool.jp/specialty/tokushima-bunri/) | 1 | 総合対策窓口あり（学部別の個別相談可） |
-| [恵泉女学園大学](https://kurodaschool.jp/specialty/keisen-jogakuen-daigaku/) | 1 | 総合対策窓口あり（学部別の個別相談可） |
+| [恵泉女学園大学](https://kurodaschool.jp/specialty/keisen-jogakuen-daigaku/) | 1 | 2024年度以降は学生募集停止。[大学の発表](https://www.keisen.ac.jp/for_admission/) |
 | [愛媛大学](https://kurodaschool.jp/specialty/ehime-daigaku/) | 8 | [法文学部](https://kurodaschool.jp/specialty/ehime-daigaku-houbun/) / [医学部](https://kurodaschool.jp/specialty/ehime-daigaku-igaku/) / [工学部](https://kurodaschool.jp/specialty/ehime-daigaku-ko/) / [教育学部](https://kurodaschool.jp/specialty/ehime-daigaku-kyoiku/) / [農学部](https://kurodaschool.jp/specialty/ehime-daigaku-nogaku/) ｜ [推薦・総合型](https://kurodaschool.jp/specialty/ehime-suisen/)・[科目別(1)](https://kurodaschool.jp/specialty/ehime-eigo/) |
 | 愛知医科大学 | 1 | [医学部なら黒田塾](https://kurodaschool.jp/specialty/aichi-ika/) |
 | [愛知大学](https://kurodaschool.jp/specialty/aichi-daigaku/) | 5 | [文学部](https://kurodaschool.jp/specialty/aichi-daigaku-bungaku/) / [法学部](https://kurodaschool.jp/specialty/aichi-daigaku-hougaku/) / [経済学部](https://kurodaschool.jp/specialty/aichi-daigaku-keizai/) ｜ [推薦・総合型](https://kurodaschool.jp/specialty/aichi-suisen/) |
@@ -266,7 +266,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### Q. この一覧に載っていない大学や学部も対策できますか？
 
-はい。大学名・学部名が未掲載であっても、赤本・募集要項・共通テスト配点をもとに1対1で対策計画と添削を行います。ただし大学二次試験（大学入試）の専門理科は対象外です。
+未掲載の場合も、志望年度の募集要項をもとに、対応できる科目と指導内容をご案内します。ただし大学二次試験（大学入試）の専門理科は対象外です。
 
 ### Q. 地方の国公立大学や中堅私立大学でも対応していますか？
 
@@ -286,8 +286,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [徳島文理大学 総合政策学部対策](https://kurodaschool.jp/specialty/tokushima-bunri-sogoseisaku/)
 - [徳島文理大学 文学部対策](https://kurodaschool.jp/specialty/tokushima-bunri-bungaku/)
-- [恵泉女学園大学 人文学部対策](https://kurodaschool.jp/specialty/keisen-jogakuen-jinbun/)
-- [恵泉女学園大学 人間社会学部対策](https://kurodaschool.jp/specialty/keisen-jogakuen-ningen-shakai/)
+- [恵泉女学園大学 人文学部（学生募集停止）](https://kurodaschool.jp/specialty/keisen-jogakuen-jinbun/)
+- [恵泉女学園大学 人間社会学部（学生募集停止）](https://kurodaschool.jp/specialty/keisen-jogakuen-ningen-shakai/)
 - [青森大学 総合経営学部対策](https://kurodaschool.jp/specialty/aomori-daigaku-sogokeiei/)
 - [青森大学 社会学部対策](https://kurodaschool.jp/specialty/aomori-daigaku-shakai/)
 - [秋田県立大学 生物資源科学部対策](https://kurodaschool.jp/specialty/akita-kenritsu-seibutsushigen/)
