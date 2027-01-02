@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
-結論として、不登校の高校生の勉強は「卒業に必要な単位をどう確保するか」と「大学受験の科目をどう進めるか」を分けて設計することが先です。単位・出席の条件は在籍校が決めるため、確認先を先に固定し、受験科目は現在地から絞って進めます。黒田塾の支援は学習支援の範囲です。
+結論として、不登校の高校生の勉強は「卒業に必要な単位をどう確保するか」と「大学受験の科目をどう進めるか」を分けて設計することが先です。単位・出席の条件は在籍校が決めるので、まず問い合わせ先をはっきりさせ、受験科目は今の学力から絞って進めます。黒田塾の支援は学習支援の範囲です。
 
 **この記事の要点**
 
@@ -52,7 +52,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 大学受験の科目は方式から絞る
 
-一般選抜・総合型選抜・学校推薦型選抜で、必要な科目と書類が変わります。志望校の募集要項で出願資格と選考要素を確認し、英語を軸に科目数を絞ると、使える時間が限られていても計画が立ちます。調査書の扱いも方式で異なるため、要項で確認してください。
+一般選抜・総合型選抜・学校推薦型選抜で、必要な科目と書類が変わります。志望校の募集要項で出願資格と選考要素を確認し、英語を中心に科目数を絞ると、使える時間が限られていても計画が立ちます。調査書の扱いも方式で異なるため、要項で確認してください。
 
 ## 関連ガイド
 
@@ -69,7 +69,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 不登校の高校生の場合、相談で先に分けるのは「在籍校の単位・卒業の見通し」と「大学受験の科目準備」です。単位の条件は在籍校が決めるため塾では判断できませんが、確認した条件をもとに、受験科目に使える時間を逆算して学習計画と答案添削を組み立てます。担当は東大教育学部卒の塾長一人です。
 
-中学生の進め方は [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)、学習支援全体の入口は [不登校の子のオンライン塾](https://kurodaschool.jp/futoko/)にまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
+中学生の進め方は [不登校の中学生の勉強](https://kurodaschool.jp/study-guides/futoko-chugakusei-benkyo/)、学習支援全体の案内は [不登校の子のオンライン塾](https://kurodaschool.jp/futoko/)にまとめています。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
 
 ## 単位の確保と大学受験を分けて計画する
 
@@ -77,7 +77,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 まずは在籍校の規定で卒業要件と現在の修得状況を確認し、そのうえで受験科目の学習を小さな枠から始めてください。支援の範囲は [不登校の子の学習支援](https://kurodaschool.jp/futoko/)で確認できます。医療・診断・療育の専門性は扱いません。
 
-## 無理のない入口としての無料教材
+## まずは無理なく始められる無料教材
 
 「不登校の高校生の勉強」の準備で教材に迷ったら、 [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)から始めてください。解ける・止まるの境目が分かるだけでも、次の一歩は決めやすくなります。
 
@@ -117,7 +117,7 @@ LINEで無料相談・登録1分
 
 受験勉強は何科目から始めればよいですか？
 
-志望校の入試方式で必要な科目を確認し、英語など軸になる科目から絞って始めてください。科目数は方式が決まると定まります。
+志望校の入試方式で必要な科目を確認し、英語など中心になる科目から絞って始めてください。科目数は方式が決まると定まります。
 
 料金と相談の方法を教えてください。
 
@@ -129,7 +129,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=study-guides-futoko-koukosei-benkyo)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-koukosei-benkyo&source=site#consultation-flow)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=study-guides-futoko-koukosei-benkyo)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-koukosei-benkyo&source=site#consultation-flow)
 
 ## あわせて読みたい学習ガイド
 
@@ -159,4 +159,4 @@ LINEで無料相談・登録1分
 
 ※医療・診断・療育ではなく、学習支援と個別指導の範囲でのサポートです。小中高生の無料面談は保護者同席をお願いしています。
 
-関連ページ： [不登校からの学習支援・受験再開ガイド（総合一覧）](https://kurodaschool.jp/futoko/) ｜ [高卒認定試験対策ハブ](https://kurodaschool.jp/kousotsu-nintei/) ｜ [学び直し・再受験総合ハブ](https://kurodaschool.jp/manabinaoshi/)
+関連ページ： [不登校からの学習支援・受験再開ガイド（総合一覧）](https://kurodaschool.jp/futoko/) ｜ [高卒認定試験対策のまとめ](https://kurodaschool.jp/kousotsu-nintei/) ｜ [学び直し・再受験のまとめ](https://kurodaschool.jp/manabinaoshi/)

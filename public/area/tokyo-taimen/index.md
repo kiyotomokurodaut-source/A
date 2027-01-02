@@ -206,7 +206,7 @@ LINEで無料相談・登録1分
 
 [45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=area-tokyo-taimen)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=area-tokyo-taimen)
 
 ## この記事の著者
 

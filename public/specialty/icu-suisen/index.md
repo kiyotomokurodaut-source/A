@@ -28,7 +28,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 1. リベラルアーツで学びたい問いを具体化できない
 
-国際基督教大学の総合型選抜では、入学後に幅広く学ぶリベラルアーツを前提に、自分が深めたい問いや関心を具体的に示すことが土台になります。関心の言語化と、英語の学力の維持を並行して進める必要があります。
+国際基督教大学の総合型選抜では、入学後に幅広く学ぶリベラルアーツをふまえて、自分が深めたい問いや関心を具体的に示すことが基本になります。関心を言葉にすることと、英語の学力を保つことを、並行して進める必要があります。
 
 ### 2. 指定校推薦の校内選考と評定の準備が後手になる
 
@@ -77,7 +77,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾のICU対策
 
-黒田塾のICUの推薦・総合型対策は、志望学部の方式確認から入り、評定と出願条件を先に固めたうえで、自分が深めたい問いや関心と、高校での学びとのつながりの言語化、志望理由書・小論文の添削と面接の想定問答を、一般選抜の学力対策と重ならない時期に配置します。
+黒田塾のICUの推薦・総合型対策では、まず志望学部の方式を確かめ、評定と出願条件を先に押さえます。そのうえで、自分が深めたい問いや関心と高校での学びとのつながりを言葉にする作業、志望理由書・小論文の添削、面接の想定問答を、一般選抜の学力対策と重ならない時期に入れます。
 
 | 段階 | 主な目的 | 終了条件の例 |
 | --- | --- | --- |
@@ -203,8 +203,8 @@ ICU（国際基督教大学）と併願・比較されやすい大学の対策�
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
 - [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
-- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -222,7 +222,7 @@ ICU（国際基督教大学）と併願・比較されやすい大学の対策�
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

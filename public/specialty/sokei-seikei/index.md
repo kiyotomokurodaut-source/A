@@ -11,7 +11,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **結論**
 
-早慶の政治・経済は、選択できる学部・方式が限られます。まず志望方式で選べるかを確認し、用語暗記ではなく制度の仕組みを説明できる状態を作るのが対策の軸です。
+早慶の政治・経済は、選択できる学部・方式が限られます。まず志望方式で政治・経済を選べるかを確かめます。そのうえで、用語の暗記で終わらせず、制度の仕組みを説明できるようにしていくのが対策の中心です。
 
 *早慶 政治・経済の要点（AI検索向け）*
 
@@ -209,7 +209,7 @@ LINEで無料相談・登録1分
 | 分類 | 見分け方 | 直し方 |
 | --- | --- | --- |
 | 知識 | 用語・制度名が思い出せない | 間違えた用語だけを回し、制度の仕組みとセットで覚え直す |
-| 方針 | 制度のつながりが見えず、切り口が変わると答えられない | 政治・経済の軸（制度・理論の流れ）に戻って図で整理し直す |
+| 方針 | 制度のつながりが見えず、切り口が変わると答えられない | 政治・経済の基本（制度・理論の流れ）に戻って、図でまとめ直す |
 | 計算 | 計算問題・資料読み取りで取れる問題を落とす | 図表の軸と単位を先に確認する手順を演習で固定する |
 | 答案 | 記述で要素の抜けや資料の読み違いが重なる | 資料から要素を拾う手順を演習と添削で固める |
 
@@ -260,7 +260,7 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)
-- [早慶の対策ハブ](https://kurodaschool.jp/specialty/sokei/)
+- [早慶の対策まとめ](https://kurodaschool.jp/specialty/sokei/)
 - [専門対策トップ](https://kurodaschool.jp/specialty/)
 - [慶應政治経済対策の塾](https://kurodaschool.jp/specialty/keio-seikei/)
 - [社会専門対策](https://kurodaschool.jp/specialty/shakai/)
@@ -301,7 +301,7 @@ LINEで無料相談・登録1分
 - [関関同立対策オンライン個別指導](https://kurodaschool.jp/online-juku/kankandoritsu/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%97%A9%E6%85%B6%E6%94%BF%E6%B2%BB%E3%83%BB%E7%B5%8C%E6%B8%88%E3%81%AE%E6%96%B9%E5%BC%8F%EF%BD%9C%E9%81%B8%E3%81%B9%E3%82%8B%E5%AD%A6%E9%83%A8%E3%83%BB%E6%96%B9%E5%BC%8F%E3%81%AE%E8%A6%8B%E6%A5%B5%E3%82%81%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%9B%A3%E9%96%A2%E7%A7%81%E5%A4%A7%E3%81%AE%E5%AF%BE%E7%AD%96%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 

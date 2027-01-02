@@ -137,11 +137,11 @@ It seemed unlikely that the rain would stop, so we decided not to go for the wal
 
 ### 1日3科目の時間設計
 
-2月25日の時間割を前提に、過去問を同じ順番・同じ時刻で解く練習を組みます。科目間の切り替えで落とす点を減らします。
+2月25日の時間割に合わせて、過去問を同じ順番・同じ時刻で解く練習をします。科目間の切り替えで落とす点を減らします。
 
-担当科目は英語・数学・国語・社会・小論文・面接です。大阪大学の文系科目は黒田塾の指導範囲と重なりますが、志望学部と現在の学力によって優先順位は変わります。診断で科目ごとの現在地を確認したうえで比重を決めます。
+担当科目は英語・数学・国語・社会・小論文・面接です。大阪大学の文系科目は黒田塾の指導範囲と重なりますが、志望学部と現在の学力によって優先順位は変わります。診断で科目ごとの今の実力を確かめたうえで、比重を決めます。
 
-大阪大学対策は、難関大学向けの勉強を量でこなすことではありません。配点と答案から「どの科目の、どの失点を先に直すか」を言語化できれば、週ごとの計画は具体的に決まります。面談ではこの優先順位を定期的に見直します。二次試験全体の考え方は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)、国公立の共通テストと二次の両立は [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)もあわせてご覧ください。
+大阪大学対策は、難関大学向けの勉強を量でこなすことではありません。配点と答案から「どの科目の、どの失点を先に直すか」を言葉にできれば、週ごとの計画は具体的に決まります。面談ではこの優先順位を定期的に見直します。二次試験全体の考え方は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)、国公立の共通テストと二次の両立は [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)もあわせてご覧ください。
 
 ## 個別テストの記述で、どこを見るか
 
@@ -205,7 +205,7 @@ It seemed unlikely that the rain would stop, so we decided not to go for the wal
 
 ### 配点構造の読み方：経済学部のA・B・C配点
 
-大阪大学の一般選抜は前期日程のみで、個別テストは原則2月25日の1日で終わります。文系5学部の配点差はこのページの表のとおりですが、特に読み方を間違えやすいのが経済学部です。経済学部は共通テスト540点・個別60点のA配点、共通テスト60点・個別540点のB配点、共通テスト300点・個別300点のC配点という3つの判定区分があり、受験者が選ぶのではなく、A・Bそれぞれの上位者を先に合格とし、残りをC配点で判定する仕組みです（2027年度要項）。つまり「共通テスト型」でも「二次型」でも合格の道があり、どちらか一方に全振りするより、国語・数学・英語の3教科に苦手を残さないことが効きます。河合塾Kei-Netの2027年度方式別ランク（合格可能性50%の予想、単一出典のため目安）では、阪大のボーダー偏差値は55.0〜70.0、共通テスト得点率は70〜87%と学部・学科で幅があります。
+大阪大学の一般選抜は前期日程のみで、個別テストは原則2月25日の1日で終わります。文系5学部の配点差はこのページの表のとおりですが、特に読み方を間違えやすいのが経済学部です。経済学部は共通テスト540点・個別60点のA配点、共通テスト60点・個別540点のB配点、共通テスト300点・個別300点のC配点という3つの判定区分があり、受験者が選ぶのではなく、A・Bそれぞれの上位者を先に合格とし、残りをC配点で判定する仕組みです（2027年度要項）。つまり「共通テスト型」でも「二次型」でも合格の道があり、どちらか一方に全振りするより、国語・数学・英語の3教科に苦手を残さないことが効きます。河合塾Kei-Netの2027年度方式別ランク（合格可能性50%の予想で、一つの資料だけをもとにした目安）では、阪大のボーダー偏差値は55.0〜70.0、共通テスト得点率は70〜87%と学部・学科で幅があります。
 
 ### 学部選びの注意点：キャンパスと専攻の決まり方
 
@@ -267,7 +267,7 @@ It seemed unlikely that the rain would stop, so we decided not to go for the wal
 
 [料金とプランの詳細を見る](https://kurodaschool.jp/pricing/)
 
-同じ旧帝大の中での併願や、共通テストの足切りの考え方は [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)で7大学を並べて整理しています。あわせて、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もご覧ください。
+同じ旧帝大の中での併願や、共通テストの足切りの考え方は、 [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)で7大学を並べて説明しています。あわせて、 [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)もご覧ください。
 
 大阪大学の塾を選ぶときの5つの比較基準は、 [大阪大学の塾](https://kurodaschool.jp/specialty/kyutei-juku/#osaka-juku)にまとめています。志望学部の方式を1つに決めてから、同じ表に当てはめてください。
 
@@ -372,7 +372,7 @@ It seemed unlikely that the rain would stop, so we decided not to go for the wal
 
 阪大の共通テストは何割くらい必要ですか？
 
-学部・学科で幅があります。河合塾Kei-Netの2027年度方式別ランク（合格可能性50%の予想、単一出典）では共通テスト得点率70〜87%の帯が示されています。文学部や外国語学部は共通テスト比率が低く二次で差がつき、人間科学部や法学部は共通テストの比重も大きいため、志望学部の配点表で読み分けてください。
+学部・学科で幅があります。河合塾Kei-Netの2027年度方式別ランク（合格可能性50%の予想で、一つの資料だけをもとにした数字）では、共通テスト得点率70〜87%の帯が示されています。文学部や外国語学部は共通テスト比率が低く二次で差がつき、人間科学部や法学部は共通テストの比重も大きいため、志望学部の配点表で読み分けてください。
 
 阪大志望ですが、後期や私立の併願はどう組めばいいですか？
 
@@ -397,7 +397,7 @@ It seemed unlikely that the rain would stop, so we decided not to go for the wal
 
 国語・数学・英語・地歴の記述は、それぞれの添削ガイドで詳しく扱っています。 [国語の記述答案の添削](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)。大学・科目の受け皿は [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)・ [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)・ [社会の専門対策](https://kurodaschool.jp/specialty/shakai/)・ [神戸大学専門対策](https://kurodaschool.jp/specialty/kobe/)・ [大阪公立大学専門対策](https://kurodaschool.jp/specialty/osaka-kouritsu/)・ [京都大学専門対策](https://kurodaschool.jp/specialty/kyodai/)・ [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)です。 共通テストのボーダーは [大阪大学の共通テストボーダー](https://kurodaschool.jp/study-guides/handai-border/)にまとめています。
 
-黒田塾では、合格した大学名と人数の一覧は掲載していません。公開できる指導内容は [指導事例](https://kurodaschool.jp/cases/)で紹介しており、大阪大学への合格実績を個別にうたうことはしていません。対策は、現在の答案と志望学部の配点から設計します。掲載事例から合格率を計算したり、同じ結果を保証したりすることはできません。
+黒田塾では、合格した大学名と人数の一覧は掲載していません。公開できる指導内容は [指導事例](https://kurodaschool.jp/cases/)で紹介しており、大阪大学への合格実績を個別にうたうことはしていません。対策は現在の答案と志望学部の配点から設計します。掲載事例から合格率を計算したり、同じ結果を保証したりすることはできません。
 
 - [京都府の大学受験の塾](https://kurodaschool.jp/specialty/kyoto/)
 - [大阪府の大学受験の塾](https://kurodaschool.jp/specialty/osaka-fu/)
@@ -406,7 +406,7 @@ It seemed unlikely that the rain would stop, so we decided not to go for the wal
 
 ## 大学群別の対策塾（東大・京大・早慶・MARCH・GMARCH・関関同立・旧帝大・医学部）
 
-黒田塾は、志望する大学群ごとに「塾の選び方・費用・いつから通うか・塾なしで進める場合」をまとめた塾ページを用意しています。出題傾向と対策は専門対策ページに分け、どのページも東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
+黒田塾は志望する大学群ごとに「塾の選び方・費用・いつから通うか・塾なしで進める場合」をまとめた塾ページを用意しています。出題傾向と対策は専門対策ページに分け、どのページも東京大学教育学部卒の代表・黒田清友が最初から最後まで担当します。
 
 - [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)：東大卒の代表が、過去問の添削と週ごとの計画を同じ担当で見ます。
 - [京大の塾](https://kurodaschool.jp/specialty/kyodai-juku/)：前期日程のみ・記述中心の二次試験に合わせ、学部別の配点から設計します。出題傾向と対策は [京大専門対策](https://kurodaschool.jp/specialty/kyodai/)に分けています。

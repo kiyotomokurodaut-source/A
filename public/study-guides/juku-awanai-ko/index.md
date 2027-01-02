@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 運営責任者： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月31日
 
-**この記事の結論**：「うちの子は塾に合わない」は、①大人数が苦手②競争が苦手③マイペース④質問できない⑤先生と合わない、の5つに分かれます。タイプによって調整の仕方が違います。席・頻度・科目数・形態のどれかを変えれば合うことも多く、変えても合わない場合は、オンライン個別・家庭教師・自学＋添削のどれかに切り替えます。サインの見極めは、既存の記事で扱っています。
+**この記事のまとめ**：「うちの子は塾に合わない」は、①大人数が苦手②競争が苦手③マイペース④質問できない⑤先生と合わない、の5つに分かれます。タイプによって調整の仕方が違います。席・頻度・科目数・形態のどれかを変えれば合うことも多く、変えても合わない場合は、オンライン個別・家庭教師・自学＋添削のどれかに切り替えます。サインの見極めは、既存の記事で扱っています。
 
 「塾に合わない」と言っても、合っていない対象は違います。教室の人数なのか、競争の雰囲気なのか、講師との相性なのかで、取るべき手が変わります。対象を確かめずに転塾すると、次の塾でも同じことが起きます。
 
@@ -47,13 +47,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - タイプは5つ。大人数・競争・マイペース・質問・先生の相性
 - まず塾の中で調整する（席・頻度・科目数）。すぐ転塾しない
 - 調整しても合わないときは、形態を変える。オンライン個別・家庭教師・添削
-- 見極めは1か月。3か月続くなら、次の一手を決める
+- 見極めは1か月。3か月続くなら、次にどうするかを決める
 
 **この記事を書いた黒田塾について**
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学などです。
-- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## まず「合わない」を3つに分ける
 
@@ -114,7 +114,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 家庭教師 | 先生との相性が合わない | 時給型なので、回数で調整する |
 | 自学＋答案添削 | マイペース・競争が苦手 | 計画と記録を自分で回す必要がある |
 
-3つ目は、費用を最も抑えられますが、計画を自分で持つ必要があります。家庭教師と塾の費用の違いは [家庭教師と塾の比較](https://kurodaschool.jp/hikaku/kateikyoshi-juku/)、通えない事情がある場合は [塾に行けないときのオンライン](https://kurodaschool.jp/study-guides/juku-ikenai-online/)を参照してください。
+3つ目は費用を最も抑えられますが、計画を自分で持つ必要があります。家庭教師と塾の費用の違いは [家庭教師と塾の比較](https://kurodaschool.jp/hikaku/kateikyoshi-juku/)、通えない事情がある場合は [塾に行けないときのオンライン](https://kurodaschool.jp/study-guides/juku-ikenai-online/)を参照してください。
 
 ## 親の言い方（3つの言い換え）
 
@@ -154,7 +154,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 子どもの「辞めたい」だけで決め、親の希望で決めない
 - 調整を頼まずに、我慢を続けさせる
 
-1つ目は、理由を3層に分けてから移れば避けられます。2つ目は、決定を子どもに任せきりにせず、条件を一緒に確かめれば済みます。3つ目は、塾に相談するだけで変わることがあります。合格を保証するものではありません。文部科学省の学習費の調査は [子供の学習費調査](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00003.html)で確認できます。
+1つ目は理由を3層に分けてから移れば避けられます。2つ目は決定を子どもに任せきりにせず、条件を一緒に確かめれば済みます。3つ目は塾に相談するだけで変わることがあります。合格を保証するものではありません。文部科学省の学習費の調査は [子供の学習費調査](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00003.html)で確認できます。
 
 このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=study-guides-juku-awanai-ko&source=site#consultation-flow)。
 
@@ -174,9 +174,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 転塾と塾をやめる判断は、理由・時期・次の選択肢を分けて決める
 
-子どもに塾が合わない場合は、保護者側で理由を整理し、やめる時期と次の選択肢を先に用意すると話し合いが進みます。 退塾の手続きや期限は塾ごとに異なるため、契約書と規約での確認が前提です。
+子どもに塾が合わない場合は、保護者側で理由を整理し、やめる時期と次の選択肢を先に用意すると話し合いが進みます。 退塾の手続きや期限は塾ごとに違うので、契約書と規約で確かめてください。
 
-関連する論点は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する話は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれまとめています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 黒田塾で相談した場合の進め方
 
@@ -246,7 +246,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、教育学部を卒業。授業・学習計画・答案添削を一人で担当し、累計50人以上を指導してきました。教室を持たないオンライン専業の個別指導として、全国47都道府県から相談を受けています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
-## タイプを確かめて、次の一手を決める
+## タイプを確かめて、次にどうするかを決める
 
 学年・志望校・今の答案のどれか1つを送ってもらえれば、次に何を優先すればいいかをお返しします。返信は黒田清友（東京大学教育学部卒）が直接、原則24時間以内に行います。
 
@@ -280,8 +280,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

@@ -62,13 +62,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 3. 名古屋大学や県内国立と、首都圏・関西の私大をどう併願するか
 
-地元の国公立を軸にしながら、首都圏や関西の私立大学を併願する組み合わせもあります。東西どちらの私大を受けるかで日程と形式が変わるため、早めに併願の方針を決めます。
+地元の国公立を中心に考えながら、首都圏や関西の私立大学を併願する組み合わせもあります。東西どちらの私大を受けるかで日程と形式が変わるため、早めに併願の方針を決めます。
 
 ## 中部地方の県別ページと志望校の確かめ方
 
-県ごとの大学受験の事情は、県別のページで詳しく整理しています： [新潟県](https://kurodaschool.jp/specialty/niigata/)、 [富山県](https://kurodaschool.jp/specialty/toyama/)、 [石川県](https://kurodaschool.jp/specialty/ishikawa/)、 [福井県](https://kurodaschool.jp/specialty/fukui/)、 [山梨県](https://kurodaschool.jp/specialty/yamanashi/)、 [長野県](https://kurodaschool.jp/specialty/nagano/)、 [岐阜県](https://kurodaschool.jp/specialty/gifu/)、 [静岡県](https://kurodaschool.jp/specialty/shizuoka/)、 [愛知県](https://kurodaschool.jp/specialty/aichi/)。
+県ごとの大学受験の事情は、次の県別ページで詳しく書いています： [新潟県](https://kurodaschool.jp/specialty/niigata/)、 [富山県](https://kurodaschool.jp/specialty/toyama/)、 [石川県](https://kurodaschool.jp/specialty/ishikawa/)、 [福井県](https://kurodaschool.jp/specialty/fukui/)、 [山梨県](https://kurodaschool.jp/specialty/yamanashi/)、 [長野県](https://kurodaschool.jp/specialty/nagano/)、 [岐阜県](https://kurodaschool.jp/specialty/gifu/)、 [静岡県](https://kurodaschool.jp/specialty/shizuoka/)、 [愛知県](https://kurodaschool.jp/specialty/aichi/)。
 
-志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [名古屋大学対策の塾](https://kurodaschool.jp/specialty/nagoya/)、 [旧帝大対策](https://kurodaschool.jp/specialty/kyutei/)、 [MARCH塾](https://kurodaschool.jp/online-juku/march/)、 [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)のページにまとめています。
+志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項で確かめてください。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [名古屋大学対策の塾](https://kurodaschool.jp/specialty/nagoya/)、 [旧帝大対策](https://kurodaschool.jp/specialty/kyutei/)、 [MARCH塾](https://kurodaschool.jp/online-juku/march/)、 [関関同立の塾](https://kurodaschool.jp/specialty/kankandoritsu-juku/)のページにまとめています。
 
 *中部地方の県別ページと、県内の主な国立大学の例*
 
@@ -110,7 +110,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の中部地方対策
 
-黒田塾の対策は、中部地方のどこにお住まいでも同じです。志望校の要項から科目と配点を確かめ、模試と答案から科目ごとの現在地を測り、週単位の計画を作ります。授業と答案の添削、面談での計画の見直しまでを代表が一人で担当します。学校や他の塾と併用し、計画と添削だけを任せる使い方もできます。
+黒田塾の対策は、中部地方のどこにお住まいでも同じです。志望校の要項で科目と配点を確かめ、模試と答案から科目ごとの今の実力をつかんで、週ごとの計画を作ります。授業と答案の添削、面談での計画の見直しまでを代表が一人で担当します。学校や他の塾と併用し、計画と添削だけを任せる使い方もできます。
 
 | 段階 | 主な目的 | 終了条件の例 |
 | --- | --- | --- |
@@ -127,7 +127,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 確認しておきたいこと
 
-- このページは地方別の入口です。県ごとの詳しい内容は、上の県別ページをご覧ください。
+- このページは地方ごとの案内ページです。県ごとの詳しい内容は、上の県別ページをご覧ください。
 - 対応科目は英語・数学・国語・社会・小論文・面接です。大学二次試験レベルの理科は指導対象外です。
 - 試験科目・配点・日程は年度ごとに変わります。志望校の募集要項で確認してください。
 
@@ -167,7 +167,7 @@ LINEで無料相談・登録1分
 
 ## 北陸・東海の国公立 塾｜科目別・地域別の受け皿
 
-このページは地域全体の大学受験の受け皿です。国公立大学に絞った配点設計と併願の組み方は、地域別国公立ハブで扱います。
+このページは地域全体の大学受験の受け皿です。国公立大学に絞った配点の考え方と併願の組み方は、地域別の国公立まとめページで扱っています。
 
 - [北陸・東海の国公立 塾](https://kurodaschool.jp/specialty/hokuriku-tokai-kokkouritsu-juku/)
 - [地方国公立 塾（全体）](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)
@@ -180,7 +180,7 @@ LINEで無料相談・登録1分
 
 中部地方から関東と関西のどちらの私大を受けるか迷っています。
 
-志望学部の形式と試験日程を並べて比べるのが近道です。無料相談で、併願の候補を形式と日程から一緒に絞ります。
+志望学部の形式と試験日程を並べて比べると、併願先を選びやすくなります。無料相談で、併願の候補を形式と日程から一緒に絞ります。
 
 中部地方に住んでいても、オンラインで同じ指導を受けられますか？
 
@@ -228,7 +228,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

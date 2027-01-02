@@ -39,7 +39,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **字数を見積もる**：メモの事項の数から、各事項にどれだけ字数を使えるかを決めます。
 - **書き終えたら、矢印の流れが答案に残っているかを確かめる**：途中で順序が入れ替わっていないかを読み返します。
 
-地域ごとのタテの流れを先に固め、そのうえで同じ時代のヨコのつながりを整理すると、論述で使える事項が増えます。
+地域ごとのタテの流れを先に固め、そのうえで同じ時代のヨコのつながりを押さえると、論述で使える事項が増えます。
 
 ## 4. 2027年度 九州大学 世界史 本番講評・速報枠
 
@@ -63,7 +63,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [九州大学の総合・2次試験対策ハブ](https://kurodaschool.jp/nijishiken/kyushu/)
+- [九州大学の総合・2次試験対策まとめ](https://kurodaschool.jp/nijishiken/kyushu/)
 - [九州大学 2027年度 合格最低点・配点データ](https://kurodaschool.jp/data/kyushu-2027/)
 - [2次試験 逆転必要点シミュレーター（無料）](https://kurodaschool.jp/tools/nijishiken-gyakuten/)
 - [勉強計画自動生成ツール（無料）](https://kurodaschool.jp/tools/benkyo-keikaku/)

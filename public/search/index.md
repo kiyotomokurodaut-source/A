@@ -84,8 +84,8 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

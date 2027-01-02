@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 この記事の結論（要点まとめ）
 
 - 数学の記述答案は『自分用の計算メモ』ではなく『採点者に論理の正しさを説得する文章』です。答えが合っていても文字の定義・場合分け・必要十分性の確認が抜けると大幅に減点されます。
-- 逆に最後まで完答できなくても、方針・立式・途中までの正しい議論を整理して書いておけば、配点の3〜6割の部分点を回収できるケースが多々あります。
+- 逆に最後まで解き切れなくても、方針・立式・途中までの正しい議論をまとめて書いておけば、配点の3〜6割の部分点を取れることがよくあります。
 - 記述力は自分1人の丸付けでは伸びにくいため、過去問や模試の答案を『採点者視点の1対1添削』で見てもらうのが最も早い改善方法です。
 
 ## 減点されない記述答案の5つの鉄則
@@ -107,7 +107,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [数学のケアレスミスをなくす方法](https://kurodaschool.jp/study-guides/sugaku-careless-miss/)
 - [数学で部分点を狙う戦略](https://kurodaschool.jp/study-guides/sugaku-bubunten-nerai/)
-- [国公立2次試験対策ハブ（全国主要25大学）](https://kurodaschool.jp/nijishiken/)
+- [国公立2次試験対策まとめ（全国主要25大学）](https://kurodaschool.jp/nijishiken/)
 - [過去問のやり方・復習法](https://kurodaschool.jp/study-guides/kakomon-yarikata-fukushuu/)
 
 執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-29｜ [代表プロフィール](https://kurodaschool.jp/about/)

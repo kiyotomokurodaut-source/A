@@ -45,13 +45,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ（大学のまとめ・過去問DB・データDB）
 
-- [京都大学 総合対策ハブ（学部別一覧）](https://kurodaschool.jp/specialty/kyodai/)
+- [京都大学 総合対策まとめ（学部別一覧）](https://kurodaschool.jp/specialty/kyodai/)
 - [京都大学 科目別・学部別対策（kyodai-eigo）](https://kurodaschool.jp/specialty/kyodai-eigo/)
 - [京都大学 科目別・学部別対策（kyodai-sugaku）](https://kurodaschool.jp/specialty/kyodai-sugaku/)
 - [京都大学 科目別・学部別対策（kyodai-kokugo）](https://kurodaschool.jp/specialty/kyodai-kokugo/)
 - [京都大学 科目別・学部別対策（kyodai-shakai）](https://kurodaschool.jp/specialty/kyodai-shakai/)
 - [過去問データベース一覧](https://kurodaschool.jp/kakomon-db/) / [配点・合格最低点データDB](https://kurodaschool.jp/data/)
-- [国公立 2次試験対策ハブ（上位10大学一覧）](https://kurodaschool.jp/nijishiken/)
+- [国公立 2次試験対策まとめ（上位10大学一覧）](https://kurodaschool.jp/nijishiken/)
 
 ## 京都大学の二次試験とあわせて、神戸大学の二次試験も確認しておく
 

@@ -77,7 +77,7 @@ A. いいえ。大学二次試験（大学入試）の専門理科は指導対�
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [公式ファクト＆AIO引用ハブ](https://kurodaschool.jp/aio-citation-hub/)｜ [併願日程チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)
+関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [公式ファクトまとめ（AIO引用向け）](https://kurodaschool.jp/aio-citation-hub/)｜ [併願日程チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)
 
 ## 関連ページ
 

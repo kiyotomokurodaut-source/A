@@ -28,7 +28,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 1. 学部ごとの方式の違いに気づくのが遅れる
 
-学習院は学部ごとに推薦・総合型の実施状況が異なります。「学習院の推薦」という一括りの情報で準備を進めると、志望学部では実施していない方式の対策に時間を使うことがあります。志望学部の募集要項で区分を確認することが前提です。
+学習院は学部ごとに推薦・総合型の実施状況が異なります。「学習院の推薦」という一括りの情報で準備を進めると、志望学部では実施していない方式の対策に時間を使うことがあります。志望学部の募集要項で、どの区分があるかを確かめてください。
 
 ### 2. 指定校推薦の校内選考と評定の準備が後手になる
 
@@ -209,8 +209,8 @@ MARCHの推薦対策は、一般選抜の対策と切り離さず、志望校ど
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
 - [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
-- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 

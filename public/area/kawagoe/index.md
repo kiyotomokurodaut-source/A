@@ -51,7 +51,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [全国47都道府県・エリア別案内一覧](https://kurodaschool.jp/area/)
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
-- [黒田塾 公式ファクトシート（一次情報まとめ）](https://kurodaschool.jp/facts/)
+- [黒田塾 公式ファクトシート（基本情報のまとめ）](https://kurodaschool.jp/facts/)
 - [塾・予備校の年間費用シミュレーター（無料）](https://kurodaschool.jp/tools/juku-hiyou-hikaku/)
 
 ## このページで挙げた大学の対策と、埼玉県の高校入試

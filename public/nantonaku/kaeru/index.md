@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月10日
 
-**この記事の結論**：塾を変えるべきなのは、担当・進度・目的のどれかが合っていないときです。ただし、変える対象は塾とは限りません。曜日、コマ数、クラス、教材を変えるだけで解決する場合があります。順番は減らす→変える→辞める。いきなり転塾すると、費用と進度の両方で損をします。
+**この記事のまとめ**：塾を変えるべきなのは、担当・進度・目的のどれかが合っていないときです。ただし、変える対象は塾とは限りません。曜日、コマ数、クラス、教材を変えるだけで解決する場合があります。順番は減らす→変える→辞める。いきなり転塾すると、費用と進度の両方で損をします。
 
 塾が合わないと感じたとき、最初に思いつくのは転塾です。ですが、合わない原因は塾そのものではなく、曜日・コマ数・クラス・教材にあることが少なくありません。
 
@@ -39,7 +39,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
-このページでは、変えるべきタイミングを3点で見極め、塾以外に変えられるものを整理します。転塾を決める前に、一度確認してください。
+このページでは変えるべきタイミングを3点で見極め、塾以外に変えられるものをまとめます。転塾を決める前に、一度確認してください。
 
 **このページの要点**
 
@@ -117,7 +117,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 変えた後は、1か月後に3つを確認します。授業でできるようになったこと、家での演習時間、答案の返却。この3つが動いていれば、変更は成功です。動いていない場合は、もう1段階変えます。
 
-黒田塾は、授業・学習計画・答案添削を代表が一人で担当するオンライン専業の個別指導です。転塾先を探す前に、今の塾で変えられるものを確認する相談だけでも構いません。料金は [料金とプラン](https://kurodaschool.jp/pricing/)に公開しています。
+黒田塾は授業・学習計画・答案添削を代表が一人で担当するオンライン専業の個別指導です。転塾先を探す前に、今の塾で変えられるものを確認する相談だけでも構いません。料金は [料金とプラン](https://kurodaschool.jp/pricing/)に公開しています。
 
 このページとあわせて読みたい： [塾を辞めたいときのタイミング](https://kurodaschool.jp/nantonaku/yameru-timing/)・ [オンラインと対面の比較](https://kurodaschool.jp/study-guides/online-vs-taimen/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-kaeru&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
@@ -201,8 +201,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

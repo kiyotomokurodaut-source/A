@@ -26,9 +26,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 龍谷の対策で、つまずきやすい点
 
-### 1. 学部の学びと自分の関心の接続を言語化できない
+### 1. 学部の学びと自分の関心のつながりを言葉にできない
 
-龍谷大学の書類と面接では、志望学部で学びたい分野を、自分の関心や高校での学びと結び付けて説明できるかが土台になります。学部の学びの調べ方と、関心の言語化を早い時期から進める必要があります。
+龍谷大学の書類と面接では、志望学部で学びたい分野を、自分の関心や高校での学びと結び付けて説明できるかが基本になります。学部で何を学ぶのかを調べることと、自分の関心を言葉にすることを、早い時期から進めておく必要があります。
 
 ### 2. 指定校推薦の校内選考と評定の準備が後手になる
 
@@ -77,7 +77,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の龍谷対策
 
-黒田塾の龍谷の推薦・総合型対策は、志望学部の方式確認から入り、評定と出願条件を先に固めたうえで、志望学部で学びたい分野と、高校での学びや活動とのつながりの言語化、志望理由書・小論文の添削と面接の想定問答を、一般選抜の学力対策と重ならない時期に配置します。
+黒田塾の龍谷大学の推薦・総合型対策では、まず志望学部の方式を確かめ、評定と出願条件を先に固めます。そのうえで、志望学部で学びたい分野と高校での学びや活動のつながりを言葉にすること、志望理由書・小論文の添削、面接の想定問答を、一般選抜の学力対策と重ならない時期に入れていきます。
 
 | 段階 | 主な目的 | 終了条件の例 |
 | --- | --- | --- |
@@ -209,8 +209,8 @@ LINEで無料相談・登録1分
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
 - [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
-- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -226,10 +226,10 @@ LINEで無料相談・登録1分
 
 公募推薦・一般選抜・共通テスト利用の配分と、参考書ルートを一緒に決められます。
 
-- [産近甲龍対策ハブ](https://kurodaschool.jp/sankinkoryu-taisaku/)
+- [産近甲龍対策まとめ](https://kurodaschool.jp/sankinkoryu-taisaku/)
 - [関関同立対策オンライン個別指導](https://kurodaschool.jp/online-juku/kankandoritsu/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E9%BE%8D%E8%B0%B7%E3%81%AE%E6%8E%A8%E8%96%A6%E3%83%BB%E7%B7%8F%E5%90%88%E5%9E%8B%E5%AF%BE%E7%AD%96%E3%81%AF%E3%80%81%E5%AD%A6%E9%83%A8%E3%81%AE%E6%96%B9%E5%BC%8F%E7%A2%BA%E8%AA%8D%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%96%A2%E8%A5%BF%E7%A7%81%E5%A4%A7%E3%81%AE%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

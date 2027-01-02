@@ -10,7 +10,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日 ｜ 更新日：2026年12月17日
 
-**この記事の結論**：塾が合わないサインは、行く前に嫌がる・授業の話をしない・答案が返らない・目的を言えないの4つです。1〜2個なら条件の変更で改善し、3〜4個が1か月続くなら転塾や辞める判断に進みます。見極めの期間は、条件変更から2〜4週間が目安です。
+**この記事のまとめ**：塾が合わないサインは、行く前に嫌がる・授業の話をしない・答案が返らない・目的を言えないの4つです。1〜2個なら条件の変更で改善し、3〜4個が1か月続くなら転塾や辞める判断に進みます。見極めの期間は、条件変更から2〜4週間が目安です。
 
 塾が合わないとき、最初に現れるのは成績の変化ではありません。行く前の様子、授業の話、答案の返り方、目的の有無。この4つは、点数より早く、はっきりと変化します。
 
@@ -40,7 +40,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
-この記事では、合わないサインを4つに整理し、学年別の現れ方、相性の層、親がやりがちな逆効果、見極めの期間を示します。「合わない」は子の問題ではなく、相性と設計の問題として扱ってください。
+この記事では、合わないサインを4つに整理し、学年別の現れ方、相性の層、親がやりがちな逆効果、見極めの期間を示します。「合わない」は子どもの問題ではなく、相性と通い方の問題として考えてください。
 
 **このページの要点**
 
@@ -50,7 +50,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 親の励ましや説教は、逆効果になりやすい
 - 条件変更から2〜4週間で見極める。それでも変わらなければ選択肢を広げる
 
-**45分の無料「相性と設計の切り分け」**
+**45分の無料「相性か計画かの見きわめ」**
 
 サインが相性から来ているのか、学習の設計から来ているのかを、答案と週の予定から分けます。辞める前提ではありません。
 
@@ -60,7 +60,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学などです。
-- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## 塾が合わないサインは、どこに出る？
 
@@ -128,7 +128,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | --- | --- | --- |
 | 1週目 | 教室長に事実を伝え、条件変更を相談 | 変更できるか |
 | 2〜4週目 | 変更後の様子を見る（行く前・話すか・答案） | 変化の有無 |
-| 5週目以降 | 転塾・辞める・独学を並べる | 次の一手 |
+| 5週目以降 | 転塾・辞める・独学を並べる | 次にやること |
 
 学期や年度の区切りまで待つ必要はありません。ただし、定期テストの直前と入試直前期は、環境を変えると負担が増えます。辞める時期の考え方は [塾を辞めるタイミング](https://kurodaschool.jp/study-guides/juku-yameru-timing/)にまとめています。
 
@@ -145,7 +145,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 転塾 | 原因が環境にある | 費用の重なりと開始日 |
 | 独学＋添削 | 教材は決まっている | 週の計画を誰が更新するか |
 
-転塾を選ぶ場合は、原因を切り分けてから動いてください。同じ理由で同じ結果になるのを防げます。 [転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)もあわせてご覧ください。
+転塾を選ぶ場合は、原因をはっきりさせてから動いてください。同じ理由で同じ結果になるのを防げます。 [転塾のデメリット](https://kurodaschool.jp/study-guides/tenjuku-demerit/)もあわせてご覧ください。
 
 ## 塾に伝えること
 
@@ -162,7 +162,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 合わないかどうかの判断は、家庭と本人のものです。塾が代わりに決めることはありません。
 - コース・講師の変更の条件と時期は、契約書面と教室の案内で確認してください。
 - 成績が下がった原因が、塾ではなく家庭学習の順序にあることもあります。
-- 黒田塾は成績・合格を保証しません。原因の切り分けと計画・答案の確認までを担当します。
+- 黒田塾は成績・合格を保証しません。原因を見きわめることと、計画・答案の確認までを担当します。
 
 このページとあわせて読みたい： [塾を辞めたいと考えたときの判断](https://kurodaschool.jp/study-guides/juku-yametai/)・ [オンラインと対面の比較](https://kurodaschool.jp/study-guides/online-vs-taimen/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)。
 
@@ -194,7 +194,7 @@ LINEで無料相談・登録1分
 
 無料・45分／オンライン（通話が苦手ならテキストのみでも可）／継続受講は月額20,000円〜（税込・月4セット）
 
-合わないと感じたときに、塾を辞める前に変えられるものは [塾を変えるべきタイミング](https://kurodaschool.jp/nantonaku/kaeru/)に整理しています。
+合わないと感じたときに、塾を辞める前に変えられるものは [塾を変えるべきタイミング](https://kurodaschool.jp/nantonaku/kaeru/)にまとめています。
 
 サインが2つ以上続いたときに、いつ移るかの判断は [転塾のタイミング](https://kurodaschool.jp/study-guides/tenjuku-timing/)で扱っています。
 
@@ -202,9 +202,9 @@ LINEで無料相談・登録1分
 
 ## 転塾と塾をやめる判断は、理由・時期・次の選択肢を分けて決める
 
-塾が合わないサインが見えたら、やめる判断の前に、時期・伝え方・次の塾の選び方まで一続きで確認してください。 退塾の手続きや期限は塾ごとに異なるため、契約書と規約での確認が前提です。
+塾が合わないサインが見えたら、やめる判断の前に、時期・伝え方・次の塾の選び方まで一続きで確認してください。 退塾の手続きや期限は塾ごとに違うので、契約書と規約で確かめてください。
 
-関連する論点は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する話は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれまとめています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 合わないサインを見つけたら、次は続けるか辞めるかを決める番です。判断の材料は [なんとなく通っている塾の点検](https://kurodaschool.jp/study-guides/juku-nantonaku/)にまとめています。
 
@@ -265,9 +265,9 @@ LINEで無料相談・登録1分
 - [学習計画表の作り方](https://kurodaschool.jp/study-guides/weekly-study-plan/)（塾選び）
 - [大学受験の勉強計画](https://kurodaschool.jp/study-guides/university-study-plan/)（塾選び）
 
-## 合わない原因を、相性と設計に分ける。
+## 合わない原因を、相性と通い方に分けて考えましょう。
 
-答案と週の予定から、講師・進度・集団のどこが合っていないかを整理します。45分の無料相談です。
+答案と週の予定を見て、講師・進度・集団のどこが合っていないかを一緒に確かめます。45分の無料相談です。
 
 [無料相談へ](https://kurodaschool.jp/contact/?topic=guide-juku-awanai-sign&source=site#consultation-flow)
 
@@ -291,8 +291,8 @@ LINEで無料相談（登録1分・トークだけで完結）／ [2分のAI診�
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

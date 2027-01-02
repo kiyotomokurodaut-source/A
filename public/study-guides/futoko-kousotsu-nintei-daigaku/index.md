@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
-結論として、高卒認定から大学受験を目指す場合は、認定試験の科目・免除の条件と、志望大学の出願資格の扱いを先に確認することが順序です。認定試験の勉強と大学受験の科目は重なる部分があるため、英語など共通する科目から進めると時間を二重に使わずに済みます。制度の詳細は文部科学省と各大学の募集要項が正本です。
+結論として、高卒認定から大学受験を目指す場合は、認定試験の科目・免除の条件と、志望大学の出願資格の扱いを先に確認することが順序です。認定試験の勉強と大学受験の科目は重なる部分があるため、英語など共通する科目から進めると時間を二重に使わずに済みます。制度の詳細は文部科学省と各大学の募集要項で確かめてください。
 
 **この記事の要点**
 
@@ -52,7 +52,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 出願資格と書類を大学ごとに確認する
 
-高卒認定合格者の出願資格の扱い、必要な証明書、調査書に代わる書類の要否は大学ごとに異なります。志望大学の募集要項で確認し、不明点は大学の入試窓口に問い合わせてください。総合型選抜では、これまでの取り組みを説明する書類が求められる場合があります。
+高卒認定合格者の出願資格の扱い、必要な証明書、調査書に代わる書類の要否は大学ごとに異なります。志望大学の募集要項で確認し、不明点は大学の入試窓口に問い合わせてください。総合型選抜ではこれまでの取り組みを説明する書類の提出が必要な場合があります。
 
 ## 関連ガイド
 
@@ -67,7 +67,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の進め方と料金
 
-黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。教室・校舎を持たないオンライン専業で、全国47都道府県から受講できます（東京都内での対面授業・出講は応相談）。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
+黒田塾は大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。教室・校舎を持たないオンライン専業で、全国47都道府県から受講できます（東京都内での対面授業・出講は応相談）。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
 
 ## 高卒認定から大学受験へ：出願資格の確認を最初に行う
 
@@ -137,7 +137,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=study-guides-futoko-kousotsu-nintei-daigaku)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-kousotsu-nintei-daigaku&source=site#consultation-flow)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=study-guides-futoko-kousotsu-nintei-daigaku)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-futoko-kousotsu-nintei-daigaku&source=site#consultation-flow)
 
 ## あわせて読みたい学習ガイド
 
@@ -186,6 +186,6 @@ LINEで無料相談・登録1分
 
 ※医療・診断・療育ではなく、学習支援と個別指導の範囲でのサポートです。小中高生の無料面談は保護者同席をお願いしています。
 
-関連ページ： [不登校からの学習支援・受験再開ガイド（総合一覧）](https://kurodaschool.jp/futoko/) ｜ [高卒認定試験対策ハブ](https://kurodaschool.jp/kousotsu-nintei/) ｜ [学び直し・再受験総合ハブ](https://kurodaschool.jp/manabinaoshi/)
+関連ページ： [不登校からの学習支援・受験再開ガイド（総合一覧）](https://kurodaschool.jp/futoko/) ｜ [高卒認定試験対策のまとめ](https://kurodaschool.jp/kousotsu-nintei/) ｜ [学び直し・再受験のまとめ](https://kurodaschool.jp/manabinaoshi/)
 
-関連ページ： [大人の学び直し・社会人再受験・高卒認定 総合ハブ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)
+関連ページ： [大人の学び直し・社会人再受験・高卒認定 まとめページ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)

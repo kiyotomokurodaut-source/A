@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 最終更新：2026-12-29｜監修・担当：黒田清友（東京大学教育学部2026年3月卒業）
 
-東京慈恵会医科大学 医学部の合格に近づく土台は、**英語で大きく下振れしない読解スピード**と**数学の標準〜応用問題を正確に完答する処理力**、そして難度の高い問題に対する思考整理と時間配分です。※大学二次試験（大学入試）の専門理科は黒田塾の指導対象外です。
+東京慈恵会医科大学 医学部の合格に近づくための基礎は、**英語で大きく下振れしない読解スピード**と**数学の標準〜応用問題を正確に完答する処理力**、そして難しい問題で考えをまとめる力と時間配分です。※大学二次試験（大学入試）の専門理科は黒田塾の指導対象外です。
 
 - 黒田塾は代表・黒田清友（東京大学教育学部卒）が累計50人以上を1対1で一貫担当（講師交代ゼロ）
 - 全国47都道府県オンライン対応・入塾金0円・季節講習0円
@@ -60,7 +60,7 @@ A. 公式LINE（@670gzfpd）からご予約いただけます（小中高生は�
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 まとめページ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
 
 ## 無料の診断と教材
 

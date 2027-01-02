@@ -52,8 +52,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 関連ページ
 
 - [全国47都道府県・エリア別案内一覧](https://kurodaschool.jp/area/)
-- [高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
-- [中学受験対策ハブ](https://kurodaschool.jp/chugaku-juken/)
+- [高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
+- [中学受験対策まとめ](https://kurodaschool.jp/chugaku-juken/)
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
 
 ## このページで挙げた大学の対策と、岩手県の高校入試

@@ -65,7 +65,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### Q. 高1・高2で志望校がまだ決まっていなくても通えますか？
 
-はい。まずは英語・数学の基礎固めと定期テストの安定を軸に進めながら、進路の方向性を一緒に整理できます。
+はい。まずは英語・数学の基礎固めと定期テストの安定を中心に進めながら、進路の方向性も一緒に考えていけます。
 
 ### Q. 大学入試の物理や化学（専門理科）も対応していますか？
 
@@ -80,7 +80,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 関連ページ
 
 - [塾を探している方へ（総合一覧）](https://kurodaschool.jp/juku/)
-- [高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [オンライン塾ガイド](https://kurodaschool.jp/online-juku/)
 - [とりあえず塾に入りたい人へ](https://kurodaschool.jp/juku/toriaezu-juku/)
 - [料金・プラン一覧（入塾金0円）](https://kurodaschool.jp/pricing/)

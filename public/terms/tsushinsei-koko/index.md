@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の見解
 
-黒田塾では、通信制は「学ぶ場所が変わるだけで、受験の土俵は同じ」だと伝えています。むしろ時間の使い方が自由な分、受験科目に集中する設計が可能です。面談では、学校の単位修得のスケジュールと受験勉強の計画を一つの表にまとめ、どちらも落とさない進め方を作ります。
+黒田塾では、通信制は「学ぶ場所が変わるだけで、受験の土俵は同じ」だと伝えています。むしろ時間の使い方が自由な分、受験科目に集中する設計が可能です。面談では学校の単位修得のスケジュールと受験勉強の計画を一つの表にまとめ、どちらも落とさない進め方を作ります。
 
 LINEで無料相談・登録1分
 
@@ -76,7 +76,7 @@ LINEで無料相談・登録1分
 
 ### 通信制高校はどうやって選びますか？
 
-スクーリングの頻度や場所、レポートの進め方、進学サポートの有無などで学校ごとに性格が異なります。自分の生活リズムと進学の目標に合うかを軸に、複数校を比較することが大切です。
+スクーリングの頻度や場所、レポートの進め方、進学サポートの有無などで学校ごとに性格が異なります。自分の生活リズムと進学の目標に合うかどうかを基準に、複数校を比べてください。
 
 ## この用語を、自分の受験計画に当てはめる
 
@@ -126,7 +126,7 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=terms-tsushinsei-koko)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=terms-tsushinsei-koko)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
 
 ## 気軽に始められるように、無料プリントから
 
@@ -138,8 +138,8 @@ LINEで無料相談・登録1分
 
 用語や制度のしくみが分かったら、共通テスト・二次試験の対策ページと無料ツールを使って、具体的な計画にしていきましょう。
 
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

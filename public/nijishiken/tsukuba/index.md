@@ -69,7 +69,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [国公立2次試験対策ハブ（全国主要25大学一覧）](https://kurodaschool.jp/nijishiken/)
+- [国公立2次試験対策まとめ（全国主要25大学一覧）](https://kurodaschool.jp/nijishiken/)
 - [2次試験 逆転必要点シミュレーター（無料）](https://kurodaschool.jp/tools/nijishiken-gyakuten/)
 - [筑波大学の学部別・総合入試対策ページ](https://kurodaschool.jp/specialty/tsukuba/)
 - [2027年度 共通テスト速報・出願戦略まとめ](https://kurodaschool.jp/kyotsu/sokuho-2027/)

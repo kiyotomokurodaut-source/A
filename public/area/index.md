@@ -37,11 +37,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 週単位の計画と面談
 
-学校・部活・通学の予定を前提に週の計画を作り、30分の面談で進み具合を確認します。模試の結果は計画の微調整に使います。
+学校・部活・通学の予定に合わせて週の計画を作り、30分の面談で進み具合を確認します。模試の結果は計画の微調整に使います。
 
 通塾の移動がないぶん、その時間を演習と復習に回せます。進め方の詳細は [オンライン個別指導のページ](https://kurodaschool.jp/online-tutoring/)にまとめました。
 
-答案の添削は、住んでいる地域にかかわらず同じ内容です。科目ごとの直し方は [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削（日本史・世界史）](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)に、設問の条件分解から書き直しの単位まで整理しています。答案は撮影して送れるため、通話が難しい日も進められます。
+答案の添削は、住んでいる地域にかかわらず同じ内容です。科目ごとの直し方は [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)・ [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)・ [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)・ [地歴論述の添削（日本史・世界史）](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)に、設問の条件の分け方から書き直しの単位までまとめています。答案は撮影して送れるため、通話が難しい日も進められます。
 
 地方から東大・京大・早慶を目指す場合に、都市部との差が出やすい受験情報・答案添削の機会・過去問演習のペース管理をどう埋めるかは、「 [地方から東大・京大・早慶を目指すオンライン学習戦略](https://kurodaschool.jp/study-guides/chihou-online-strategy/)」にまとめました。
 
@@ -71,7 +71,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 地方別に塾を探す
 
-住んでいる地方の入口から、県別のページと志望校の対策ページへ進めます。どの地方からでも、オンラインで同じ授業と添削を受けられます。
+住んでいる地方のページから、県別のページと志望校の対策ページへ進めます。どの地方からでも、オンラインで同じ授業と添削を受けられます。
 
 [近くに塾がない方へ](https://kurodaschool.jp/chiho-juku/)
 
@@ -374,4 +374,4 @@ LINEで無料相談・登録1分
 - [地方の進学校から難関大を目指すオンライン1対1戦略](https://kurodaschool.jp/online-juku/chiho-shingakuko-nan-kan-dai-taisaku/)
 - [通塾時間ゼロで勉強時間を増やすオンライン塾活用法](https://kurodaschool.jp/online-juku/tsugaku-jikan-zero-benkyo-zoka/)
 - [近くに個別塾がない地域のオンライン塾の選び方](https://kurodaschool.jp/juku/todofuken-betsu-erabikata-online/)
-- [塾選びでGoogleマップの口コミを見る5つの確認軸](https://kurodaschool.jp/juku/google-map-kuchikomi-miru-point/)
+- [塾選びでGoogleマップの口コミを見る5つの確かめるポイント](https://kurodaschool.jp/juku/google-map-kuchikomi-miru-point/)

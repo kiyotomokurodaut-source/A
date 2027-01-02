@@ -21,7 +21,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 2. お茶の水女子大学 2次試験の記述攻略と部分点の積み上げ方
 
-問題数に対してじっくり考えさせる良問が多く、表面的なキーワード羅列では点が伸びません。設問の意図に沿って根拠を言語化する答案添削が大きな差を生みます。
+問題数に対してじっくり考えさせる良問が多く、表面的なキーワード羅列では点が伸びません。設問の意図に沿って根拠を言葉にできるよう答案を添削することで、大きな差がつきます。
 
 共通テスト自己採点の結果から「2次試験で何点（何％）取れば合格圏に届くか」をすぐ試算したい場合は、無料の [2次試験 逆転必要点シミュレーター](https://kurodaschool.jp/tools/nijishiken-gyakuten/)もあわせてご活用ください。
 
@@ -68,7 +68,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [国公立2次試験対策ハブ（全国主要25大学一覧）](https://kurodaschool.jp/nijishiken/)
+- [国公立2次試験対策まとめ（全国主要25大学一覧）](https://kurodaschool.jp/nijishiken/)
 - [2次試験 逆転必要点シミュレーター（無料）](https://kurodaschool.jp/tools/nijishiken-gyakuten/)
 - [お茶の水女子大学の学部別・総合入試対策ページ](https://kurodaschool.jp/specialty/ochanomizu/)
 - [2027年度 共通テスト速報・出願戦略まとめ](https://kurodaschool.jp/kyotsu/sokuho-2027/)

@@ -115,4 +115,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [古文単語・文法の覚え方](https://kurodaschool.jp/study-guides/kobun-tango-bunpo/)（古文・復習）
 - [東大 二次直前1か月](https://kurodaschool.jp/study-guides/niji-1month-todai/)（復習）
 - [共通テスト国語の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kokugo-chokuzen/)（古文）
-- [共通テスト古文 単語・文法の土台と年間計画](https://kurodaschool.jp/study-guides/kyotsu-kobun/)（古文）
+- [共通テスト古文 単語・文法の基礎と年間計画](https://kurodaschool.jp/study-guides/kyotsu-kobun/)（古文）

@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **45分の無料「受験戦略診断」**
 
-山口県の志望校と模試の結果を持ち寄り、優先順位を整理します（45分・無料）。
+山口県の志望校と模試の結果をもとに、何を優先するかを一緒に決めます（45分・無料）。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-yamaguchi-strategy&source=site#consultation-flow)
 
@@ -62,7 +62,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 山口県の受験環境
 
-県内には山口大学などの国立、山口県立大学・山口東京理科大学・周南公立大学などの公立があります。国公立志望が中心で、共通テストの配点設計が計画の軸になります。
+県内には山口大学などの国立、山口県立大学・山口東京理科大学・周南公立大学などの公立があります。国公立志望が中心なので、計画は共通テストの配点をもとに立てます。
 
 ここに挙げた4校は国立1校・公立3校。山口市に大学が偏る地域でも、自宅から受けられる演習と添削の順番を先に決めておけば計画は崩れません。
 
@@ -110,7 +110,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 受講に必要なのは、画面越しに話せる端末と答案を撮影できる環境です。{name}の学校行事や部活に合わせて、週の学習枠を決めます。
 
-受講の入口は [無料相談](https://kurodaschool.jp/contact/)です。料金は [料金](https://kurodaschool.jp/pricing/)、指導の内容は [オンライン個別指導](https://kurodaschool.jp/online-tutoring/)にあります。
+受講はまず [無料相談](https://kurodaschool.jp/contact/)から始まります。料金は [料金](https://kurodaschool.jp/pricing/)、指導の内容は [オンライン個別指導](https://kurodaschool.jp/online-tutoring/)にあります。
 
 山口県から受講する場合の授業・面談・料金は、 [オンライン塾の受講案内（全国47都道府県対応）](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
@@ -183,7 +183,7 @@ LINEで無料相談・登録1分
 
 公式LINE追加後は「山口県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 
-45分の無料相談で、現在地・科目配分・次の7日を整理します。山口県の自宅から参加できます。
+45分の無料相談で、今の実力と科目配分を確かめ、この1週間でやることを一緒に決めます。山口県の自宅から参加できます。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-yamaguchi-strategy&source=site#consultation-flow)
 
@@ -225,7 +225,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

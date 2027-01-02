@@ -17,7 +17,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 科目別の優先順位と時間配分
 
-- **英語**：長文量が非常に多く、処理速度が求められます。英検活用を検討する場合は中2〜中3早めの計画が有利です。
+- **英語**：長文の量がとても多く、速く読んで解く力が必要です。英検活用を検討する場合は中2〜中3早めの計画が有利です。
 - **数学**：難問に固執して時間を失うのが最大の失点源。前半の計算・小問と取れる記述問題を確実に拾い切ります。
 - **国語**：現代文の記述と古文・漢文の基礎を安定させ、問題文の根拠を的確に抜き出す訓練を積みます。
 
@@ -74,7 +74,7 @@ C問題で時間が足りない場合は、過去問を解くときに、大問�
 
 ## 関連ページ
 
-- [全国47都道府県の高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [全国47都道府県の高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [高校受験の内申点の上げ方](https://kurodaschool.jp/koukou-juken/naishin-agekata/)
 - [公立・私立の併願戦略](https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/)
 - [手軽に始められるオンライン塾の条件](https://kurodaschool.jp/juku/tegaru-juku-online/)

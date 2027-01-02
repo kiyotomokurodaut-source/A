@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 琉球大学の英語対策｜標準長文の精読と英作文添削で合格点を取る手順
 
-琉球大学の二次英語は、基本構文と語彙を確実に押さえ、長文読解と英作文で取りこぼしを防ぐことが合格への近道です。
+琉球大学の二次英語では、基本構文と語彙を確実に押さえ、長文読解と英作文で取りこぼしを防ぐことが合格につながります。
 
 ## 琉球大学合格に向けた3つの重点ポイント
 
@@ -25,9 +25,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ガイド・無料ツール
 
-- [琉球大学の受験対策ハブに戻る](https://kurodaschool.jp/specialty/ryukyu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [琉球大学の受験対策まとめに戻る](https://kurodaschool.jp/specialty/ryukyu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

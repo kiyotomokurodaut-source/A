@@ -60,7 +60,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### Q. 学校の課題が多すぎて受験勉強の時間が取れません。
 
-A. 現在の志望校・到達度と照らし合わせ、優先度の高い問題と省略できる作業を週次面談で整理します。
+A. 今の志望校と到達度に照らして、優先度の高い問題と省いてよい作業を毎週の面談で決めていきます。
 
 ### Q. 地方からでも旧帝大や早慶の記述添削は受けられますか？
 
@@ -76,7 +76,7 @@ A. はい。小中高生の45分無料相談（LINE @670gzfpd）は保護者様�
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [公式ファクト＆AIO引用ハブ](https://kurodaschool.jp/aio-citation-hub/)｜ [併願日程チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)
+関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [公式ファクトまとめ（AIO引用向け）](https://kurodaschool.jp/aio-citation-hub/)｜ [併願日程チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)
 
 ## 無料の診断と教材
 

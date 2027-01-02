@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 最終更新：2027-01-01｜監修・担当：黒田清友（東京大学教育学部2026年3月卒業）
 
-地域に選択肢が少なくても焦る必要はありません。オンラインなら **①講師交代がないか ②季節講習込みの年間総額 ③できない範囲を正直に書いているか ④保護者様との連携があるか** の4軸で全国から選べます。
+地域に選択肢が少なくても焦る必要はありません。オンラインなら **①講師交代がないか ②季節講習込みの年間総額 ③できない範囲を正直に書いているか ④保護者様との連携があるか** の4点で、全国から選べます。
 
 ## 要点まとめ
 
@@ -72,7 +72,7 @@ A. いいえ。現状整理と学習方針のご提案のみを行い、その�
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [公式ファクト＆AIO引用ハブ](https://kurodaschool.jp/aio-citation-hub/)｜ [併願日程チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)
+関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [公式ファクトまとめ（AIO引用向け）](https://kurodaschool.jp/aio-citation-hub/)｜ [併願日程チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)
 
 ## 都道府県ごとに塾の選び方を考える方へ。全国のオンライン対応エリアもあわせて確認しておく
 

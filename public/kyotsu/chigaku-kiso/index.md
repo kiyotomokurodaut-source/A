@@ -43,7 +43,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾のオリジナル例題です。 [文部科学省の学習指導要領解説（理科編）](https://www.mext.go.jp/content/20250311-mxt_kyoiku02-100002620_05.pdf)で学習範囲を、 [大学入試センターの令和8年度本試験問題](https://www.dnc.ac.jp/kyotsu/kakomondai/r8/r8_honshiken_mondai.html)で出題形式を確認できます。
 
-上の無料PDFを使い、間違えた設問では原因を一言書き出しましょう。得点と残りの時間に応じた学習順は、 [45分無料相談](https://kurodaschool.jp/contact/)でも整理できます。
+上の無料PDFを使い、間違えた設問では原因を一言書き出しましょう。得点と残りの時間に応じた学習順は、 [45分無料相談](https://kurodaschool.jp/contact/)で一緒に決めることもできます。
 
 ## 共通テスト全科目対策ガイド・無料ツール
 

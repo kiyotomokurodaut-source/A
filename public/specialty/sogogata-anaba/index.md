@@ -89,7 +89,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 総合型・推薦の選考は、書類（志望理由書・活動報告）、小論文、面接が中心です。学科試験の代わりに、「なぜこの学部か」を高校時代の活動と結びつけて書く・話す準備が要ります。出願資格（評定・英語資格）は高校1〜2年の積み上げで決まるため、方式の確定は早いほど有利です。
 
-黒田塾では、小論文・面接・書類の指導を行っています。志望大学の方式と出願資格を最初に確定し、書類の材料集めから面接の練習まで、塾長が一人で担当します。
+黒田塾では小論文・面接・書類の指導を行っています。志望大学の方式と出願資格を最初に確定し、書類の材料集めから面接の練習まで、塾長が一人で担当します。
 
 ## 関連ページ
 
@@ -104,7 +104,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の進め方と料金
 
-黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。
+黒田塾は大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。
 
 黒田塾の料金は、面談のみ月額20,000円、授業のみ（週1回）月額40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも税込・月4セット、入塾金なし、面談1回30分・授業1回60分）です。最新の内訳は [料金・プランのページ](https://kurodaschool.jp/pricing/)で確かめてください。
 
@@ -132,7 +132,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=sogogata-anaba)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=specialty-sogogata-anaba&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=sogogata-anaba)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=specialty-sogogata-anaba&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
 
 ## この記事の著者
 
@@ -158,7 +158,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

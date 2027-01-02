@@ -54,7 +54,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 2. 私立の併願が多く、形式別の対策が要る
 
-岡山理科大学・就実大学など、学部ごとに形式が違います。共通する科目を軸に演習を足す順番を決める必要があります。
+岡山理科大学・就実大学など、学部ごとに形式が違います。共通する科目を中心に、演習を足していく順番を決める必要があります。
 
 ### 3. 県北部・西部から岡山市への通学が負担になる
 
@@ -112,7 +112,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 用意するのはカメラ付きの端末と答案を撮る環境だけです。通話が難しければテキスト中心に切り替え、岡山県の学校・部活に合わせて週の枠を決めます。
 
-受講の入口は [無料相談](https://kurodaschool.jp/contact/)です。料金は [料金](https://kurodaschool.jp/pricing/)、指導の内容は [オンライン個別指導](https://kurodaschool.jp/online-tutoring/)にあります。
+受講はまず [無料相談](https://kurodaschool.jp/contact/)から始まります。料金は [料金](https://kurodaschool.jp/pricing/)、指導の内容は [オンライン個別指導](https://kurodaschool.jp/online-tutoring/)にあります。
 
 岡山県から受講する場合の授業・面談・料金は、 [オンライン塾の受講案内（全国47都道府県対応）](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
@@ -183,7 +183,7 @@ LINEで無料相談・登録1分
 
 - [岡山県立大学対策](https://kurodaschool.jp/specialty/okayama-kenritsu-daigaku/)
 
-## 岡山県の受験を、次の一手から動かす。
+## 岡山県の受験も次にやることを決めるところから。
 
 公式LINE追加後は「岡山県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 

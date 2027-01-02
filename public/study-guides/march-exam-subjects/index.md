@@ -43,7 +43,7 @@ MARCHに共通の「文系3科目」はありません。たとえば立教の�
 
 ## 科目が確定したら
 
-方式同士をどう組み合わせるかは [MARCHの併願日程の組み方](https://kurodaschool.jp/study-guides/march-exam-guide/)で整理できます。
+方式同士の組み合わせ方は [MARCHの併願日程の組み方](https://kurodaschool.jp/study-guides/march-exam-guide/)にまとめています。
 
 手を動かして確認するなら [黒田塾の無料教材一覧](https://kurodaschool.jp/materials/)へ。方式選びで迷う場合は、候補の学部・方式と今の科目をメモして [無料相談](https://kurodaschool.jp/contact/#consultation-form)でお知らせください。
 

@@ -73,7 +73,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### Q. 繰り上げ合格は必ず来ますか？
 
-A. いいえ。その年の歩留まり（辞退者数）で大きく変動するため、確実に進学できる押さえ校や国公立二次・後期の準備を前提に動くのが安全です。
+A. いいえ。その年の歩留まり（辞退者数）で大きく変わるので、確実に進学できる押さえ校や、国公立の二次・後期の準備を進めておくのが安全です。
 
 ### Q. 他大学の入学金を払ってから第一志望が繰り上がったら？
 
@@ -81,7 +81,7 @@ A. 入学金は原則返金されないことが多い一方、授業料等は�
 
 ### Q. 進路判断に迷ったら相談できますか？
 
-A. はい。公式LINE（@670gzfpd）の45分無料相談またはスポット相談（60分 12,000円・税込）でご状況を整理できます。
+A. はい。公式LINE（@670gzfpd）の45分無料相談かスポット相談（60分 12,000円・税込）で、今のご状況をうかがって一緒に考えられます。
 
 ## 45分の無料相談・関連ページ
 
@@ -89,7 +89,7 @@ A. はい。公式LINE（@670gzfpd）の45分無料相談またはスポット�
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [併願日程・連戦疲労チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)
+関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [併願日程・連戦疲労チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)｜ [2028年度入試 まとめページ](https://kurodaschool.jp/study-guides/2028-juken-matome/)
 
 ## 無料の診断と教材
 

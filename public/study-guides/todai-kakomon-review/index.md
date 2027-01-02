@@ -179,7 +179,7 @@ LINEで無料相談・登録1分
 
 ### 自己採点で、部分点を断定してよいですか？
 
-大学が公表していない配点や部分点は、自己採点で断定しないでください。「答えは一致」「論拠の確認が必要」「採点保留」のように分けて残します。模範解答と書き方が違うだけで誤りになるわけではありませんが、自分の答案が論理的に成立しているかの検証は別に必要です。答案の確認に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-kakomon-review&source=site#consultation-flow)（オンライン・45分程度）で答案を見ながら整理できます。
+大学が公表していない配点や部分点は、自己採点で断定しないでください。「答えは一致」「論拠の確認が必要」「採点保留」のように分けて残します。模範解答と書き方が違うだけで誤りになるわけではありませんが、自分の答案が論理的に成立しているかの検証は別に必要です。答案の確認に迷う場合は、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-todai-kakomon-review&source=site#consultation-flow)（オンライン・45分程度）で、答案を見ながら一緒に考えられます。
 
 ## あわせて読みたい学習ガイド
 
@@ -192,7 +192,7 @@ LINEで無料相談・登録1分
 
 ## 関連する専門対策ページ
 
-この記事の内容とあわせて、志望校や科目に合わせた進め方を [東大文系の専門対策](https://kurodaschool.jp/specialty/todai-bunkei/)・ [二次試験・記述対策](https://kurodaschool.jp/specialty/nijishiken/) で整理しています。自分の状況に近いページからご覧ください。
+この記事の内容とあわせて、志望校や科目に合わせた進め方を [東大文系の専門対策](https://kurodaschool.jp/specialty/todai-bunkei/)・ [二次試験・記述対策](https://kurodaschool.jp/specialty/nijishiken/)でまとめています。自分の状況に近いページからご覧ください。
 
 ## この記事の著者
 
@@ -200,7 +200,7 @@ LINEで無料相談・登録1分
 
 **参考にした資料:** [東京大学 入学案内（公式）](https://www.u-tokyo.ac.jp/ja/admissions/)：東大の入試科目・配点・募集要項は、公式の入学案内で確かめてください。
 
-## 過去問を見せながら、次の一手を相談できます
+## 過去問を見せながら、次にやることを相談できます
 
 無料受験戦略診断では、答案があれば失点原因を一緒に分類します。答案がなくても相談できます。
 
@@ -222,10 +222,10 @@ LINEで無料相談・登録1分
 
 二次試験は、過去問の添削と、点を落としているパターンを直していくことが大事です。計画作成とあわせて活用してください。
 
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [記述・論述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
-- [東大受験対策ハブ](https://kurodaschool.jp/specialty/todai/)
-- [京大受験対策ハブ](https://kurodaschool.jp/specialty/kyodai/)
+- [東大受験対策まとめ](https://kurodaschool.jp/specialty/todai/)
+- [京大受験対策まとめ](https://kurodaschool.jp/specialty/kyodai/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 

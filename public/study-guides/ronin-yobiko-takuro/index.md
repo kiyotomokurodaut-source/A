@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
-浪人を決めた次に来るのが、「予備校に通うか、宅浪にするか」です。どちらが良いかは、学力よりも生活リズムと受け皿で決まります。予備校は管理を外から与えられ、宅浪は管理を自分で作ります。このページでは、2つの形の違いと、向く条件を整理します。
+浪人を決めた次に来るのが、「予備校に通うか、宅浪にするか」です。どちらが良いかは、学力よりも生活リズムと受け皿で決まります。予備校は管理を外から与えられ、宅浪は管理を自分で作ります。このページでは、2つの形の違いと、向いている条件をまとめます。
 
 **この記事の要点**
 
@@ -43,7 +43,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 費用と受け皿の比べ方
 
-費用は、予備校の学費と通学費、宅浪の教材費と模試・添削サービスの合計で比べます。金額だけでなく、「添削と質問の受け皿が週に何回あるか」を並べると、形の違いが見えます。記述科目がある受験では、添削の受け皿の有無が得点に直結します。
+費用は予備校の学費と通学費、宅浪の教材費と模試・添削サービスの合計で比べます。金額だけでなく、「添削と質問の受け皿が週に何回あるか」を並べると、形の違いが見えます。記述科目がある受験では、添削の受け皿の有無が得点に直結します。
 
 黒田塾のようなオンライン個別指導を、宅浪の受け皿として組み合わせる形もあります。管理は自分、添削と計画の確認は外部、という分担です。
 
@@ -87,7 +87,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の進め方と料金
 
-黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。
+黒田塾は大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。
 
 黒田塾の料金は、面談のみ月額20,000円、授業のみ（週1回）月額40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも税込・月4セット、入塾金なし、面談1回30分・授業1回60分）です。最新の内訳は [料金・プランのページ](https://kurodaschool.jp/pricing/)で確かめてください。
 
@@ -115,7 +115,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=ronin-yobiko-takuro)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-ronin-yobiko-takuro&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=ronin-yobiko-takuro)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-ronin-yobiko-takuro&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
 
 ## あわせて読みたい学習ガイド
 
@@ -138,8 +138,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

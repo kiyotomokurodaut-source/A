@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 私立医学部の入試は大学ごとの出題形式の差が極めて大きく、**「重厚記述型」**か**「高速マーク処理型」**かによって求められる対策が変わります。難関12校＋慶應医学部の個別攻略ページを一覧化しました。
 
-## 1. 私立医学部の2大出題タイプと対策の軸
+## 1. 私立医学部の2大出題タイプと対策の中心
 
 | 出題タイプ | 代表校 | 合格の決め手 |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 関連ページ
 
 - [医学部受験の個別指導・対策ガイド](https://kurodaschool.jp/specialty/igakubu-juku/)
-- [地方国立大学医学部 全33校の入試対策ハブ](https://kurodaschool.jp/specialty/chiho-kokuritsu-igakubu/)
+- [地方国立大学医学部 全33校の入試対策まとめ](https://kurodaschool.jp/specialty/chiho-kokuritsu-igakubu/)
 
 執筆・監修：黒田清友（東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
 

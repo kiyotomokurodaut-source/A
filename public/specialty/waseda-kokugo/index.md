@@ -272,7 +272,7 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)
-- [早慶の対策ハブ](https://kurodaschool.jp/specialty/sokei/)
+- [早慶の対策まとめ](https://kurodaschool.jp/specialty/sokei/)
 - [専門対策トップ](https://kurodaschool.jp/specialty/)
 - [早稲田大学専門対策](https://kurodaschool.jp/specialty/waseda/)
 - [早慶国語対策の塾](https://kurodaschool.jp/specialty/sokei-kokugo/)

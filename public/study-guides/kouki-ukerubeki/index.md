@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
-国公立の後期日程は、前期の出願と同時期に出願を決める必要がある一方で、実際に受けるかどうかは前期の手応えが出てから判断する、という二段構えの仕組みです。募集人員が少なく、倍率の数字も大きく出るため、数字の読み方を誤ると判断を誤ります。このページでは、後期を受けるかの判断の3点と、出願から前期の結果までの過ごし方を整理します。
+国公立の後期日程は、前期の出願と同時期に出願を決める必要がある一方で、実際に受けるかどうかは前期の手応えが出てから判断する、という二段構えの仕組みです。募集人員が少なく、倍率の数字も大きく出るため、数字の読み方を誤ると判断を誤ります。このページでは、後期を受けるかどうかを決める3つのポイントと、出願から前期の結果が出るまでの過ごし方をまとめます。
 
 **この記事の要点**
 
@@ -68,17 +68,17 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の進め方と料金
 
-黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。
+黒田塾は大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。
 
 黒田塾の料金は、面談のみ月額20,000円、授業のみ（週1回）月額40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも税込・月4セット、入塾金なし、面談1回30分・授業1回60分）です。最新の内訳は [料金・プランのページ](https://kurodaschool.jp/pricing/)で確かめてください。
 
-## 後期を受ける前に、全落ちを防ぐ併願の組み直しも確認しましたか
+## 後期を受ける前に、全落ちを防ぐための併願の見直しも確かめましたか
 
 後期日程は最後の受け皿ですが、その前に併願全体の安全圏の置き方を点検すると、リスクの見積もりが変わります。
 
 - [併願の全落ちを防ぐ組み方](https://kurodaschool.jp/study-guides/heigan-zenochi/)｜安全圏の置き方と日程の設計
 
-出願の組み直しで迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+出願の見直しで迷っている方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 ## よくある質問
 
@@ -104,14 +104,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kouki-ukerubeki)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kouki-ukerubeki&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=kouki-ukerubeki)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kouki-ukerubeki&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
 
 ## あわせて読みたい学習ガイド
 
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [私立高校の学費と就学支援金](https://kurodaschool.jp/study-guides/koukou-gakuhi-shienkin/)
-- [高3の春は夏の演習の土台を最終確認する](https://kurodaschool.jp/study-guides/kou3-haru-benkyo/)
+- [高3の春は夏の演習の基礎を最終確認する](https://kurodaschool.jp/study-guides/kou3-haru-benkyo/)
 - [中3から高校受験は間に合うか](https://kurodaschool.jp/study-guides/koukou-maniawanai/)
 - [高3の秋から推薦・総合型の準備は間に合うか](https://kurodaschool.jp/study-guides/kou3-aki-suisen-junbi/)
 
@@ -127,8 +127,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 鹿児島大学の英語対策｜長文精読と英作文添削で安定得点する手順
 
-鹿児島大学の二次英語は、基礎〜標準レベルの英語力を丁寧に記述答案へ落とし込む力が問われます。黒田塾では鹿児島・九州エリアから移動ゼロで1対1指導を受けられます。
+鹿児島大学の二次英語では、基礎〜標準レベルの英語力を、記述の答案にていねいに書き表す力が問われます。黒田塾では鹿児島・九州エリアから移動ゼロで1対1指導を受けられます。
 
 ## 鹿児島大学合格に向けた3つの重点ポイント
 
@@ -21,13 +21,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 医学部・法文学部など学部別の共テ＋二次設計
 
-共通テストの得点率目標と二次英語の必要点数を整理し、週次計画で伴走します（大学二次試験の理科は対象外）。
+共通テストの目標得点率と二次英語で必要な点数をはっきりさせ、週ごとの計画で最後まで一緒に進めます（大学二次試験の理科は対象外）。
 
 ## 関連ガイド・無料ツール
 
-- [鹿児島大学の受験対策ハブに戻る](https://kurodaschool.jp/specialty/kagoshima-daigaku/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [鹿児島大学の受験対策まとめに戻る](https://kurodaschool.jp/specialty/kagoshima-daigaku/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

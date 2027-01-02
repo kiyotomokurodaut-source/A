@@ -17,7 +17,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | --- | --- | --- |
 | 現代文（評論文・随筆） | 約50〜60分 | 傍線部の言い換え・因果関係を本文根拠から過不足なく記述 |
 | 古文 | 約30〜40分 | 主語補完・和歌修辞・文脈を踏まえた現代語訳と説明 |
-| 漢文（出題学部） | 約20〜30分 | 句法・返り点の正確な処理と要旨の言語化 |
+| 漢文（出題学部） | 約20〜30分 | 句法・返り点を正確に読み、要旨を言葉にする |
 
 ## 2. 九大の国語で多い失点パターンと処方箋
 
@@ -63,7 +63,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [九州大学の総合・2次試験対策ハブ](https://kurodaschool.jp/nijishiken/kyushu/)
+- [九州大学の総合・2次試験対策まとめ](https://kurodaschool.jp/nijishiken/kyushu/)
 - [九州大学 2027年度 合格最低点・配点データ](https://kurodaschool.jp/data/kyushu-2027/)
 - [2次試験 逆転必要点シミュレーター（無料）](https://kurodaschool.jp/tools/nijishiken-gyakuten/)
 - [勉強計画自動生成ツール（無料）](https://kurodaschool.jp/tools/benkyo-keikaku/)

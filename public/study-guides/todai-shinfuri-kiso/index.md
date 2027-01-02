@@ -19,7 +19,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 1年Sセメスター〜2年Sセメスターの成績から算出される『基本平均点（100点満点）』の高い順に、希望する学部・学科の定員枠へ振り分けられます。その年度に内定した最低点を俗に『底点』と呼びます。
 
-人気学科（法学部・経済学部の一部、教養学部国際関係論、工学部計数・電子情報、理学部情報科学など）は高い平均点が求められますが、多くの学科は真面目に履修すれば指定科類枠から十分に内定できます。
+人気学科（法学部・経済学部の一部、教養学部国際関係論、工学部計数・電子情報、理学部情報科学など）は高い平均点が必要ですが、多くの学科は真面目に履修すれば指定科類枠から十分に内定できます。
 
 ## 文二入学→教育学部卒業の代表が語る『科類選び』の本音
 
@@ -73,7 +73,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東大文科一類（文一）対策](https://kurodaschool.jp/specialty/todai-bun1-taisaku/)
 - [東大文科二類（文二）対策](https://kurodaschool.jp/specialty/todai-bun2-taisaku/)
 - [東大文科三類（文三）対策](https://kurodaschool.jp/specialty/todai-bun3-taisaku/)
-- [東京大学 2次試験対策ハブ](https://kurodaschool.jp/nijishiken/todai/)
+- [東京大学 2次試験対策まとめ](https://kurodaschool.jp/nijishiken/todai/)
 
 執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-29｜ [代表プロフィール](https://kurodaschool.jp/about/)
 

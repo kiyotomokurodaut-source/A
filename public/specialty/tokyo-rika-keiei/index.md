@@ -19,7 +19,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 | 科目 | 目標イメージ | 具体アクション |
 | --- | --- | --- |
-| 英語 | 長文を安定処理し得点源に | 毎日1長文＋語彙・設問根拠の言語化 |
+| 英語 | 長文を安定処理し得点源に | 毎日1長文＋語彙・設問の根拠を言葉にする練習 |
 | 数学 | 標準〜やや難の取りこぼしゼロ | 典型問題の解法を「3分以内に方針決定」まで反復 |
 | 国語/共通テスト | 方式ごとの科目要否を確認 | 不要な科目に時間を分散させず重点科目へ集中 |
 
@@ -60,7 +60,7 @@ A. はい。60分体験授業（3,000円・税込）や45分無料相談をご�
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 まとめページ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
 
 ## 無料の診断と教材
 

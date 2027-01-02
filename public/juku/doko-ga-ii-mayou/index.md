@@ -82,7 +82,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 45分の無料相談（公式LINE）で無理のない始め方を整理
 
-今の学年・定期テスト・迷っていることをうかがい、黒田清友（代表・1対1）が優先すべき教材と学習ペースを整理します。入塾金0円・季節講習別建てなし。 [料金一覧（月額20,000円〜・税込）](https://kurodaschool.jp/pricing/)／小中高生の無料相談は保護者様ご同席必須です。
+今の学年・定期テスト・迷っていることをうかがって、黒田清友（代表・1対1）が優先する教材と学習ペースを一緒に決めます。入塾金0円・季節講習別建てなし。 [料金一覧（月額20,000円〜・税込）](https://kurodaschool.jp/pricing/)／小中高生の無料相談は保護者様ご同席必須です。
 
 [公式LINE（@670gzfpd）で無料相談を予約する](https://lin.ee/VKV65IQ)
 
@@ -91,7 +91,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [【無料配布】塾選び・年間総額＆相性 比較チェックシート](https://kurodaschool.jp/juku/juku-erabi-free-sheet/)
 - [とりあえず塾に入りたい人へ](https://kurodaschool.jp/juku/toriaezu-juku/)
 - [地方・近くに塾がない場合の選び方](https://kurodaschool.jp/juku/chiho-juku-nai/)
-- [全国47都道府県の高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [全国47都道府県の高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [料金・プラン一覧（入塾金0円）](https://kurodaschool.jp/pricing/)
 
 ## 無料の診断と教材

@@ -126,6 +126,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [共通テスト国語の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kokugo-chokuzen/)（古文）
-- [共通テスト古文 単語・文法の土台と年間計画](https://kurodaschool.jp/study-guides/kyotsu-kobun/)（古文）
+- [共通テスト古文 単語・文法の基礎と年間計画](https://kurodaschool.jp/study-guides/kyotsu-kobun/)（古文）
 - [共通テスト古文の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kobun-chokuzen/)（古文）
 - [大学受験 国語 参考書ルート](https://kurodaschool.jp/study-guides/kokugo-route-juken/)（古文）

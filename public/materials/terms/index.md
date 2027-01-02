@@ -115,7 +115,7 @@ LINEで無料相談・登録1分
 
 ## 教材の購入条件の要点
 
-結論：黒田塾の科目別PDF教材プランについて、支払い方法、納品の形と時期、キャンセルの扱い、改訂版の提供、友だち割の適用条件、購入後のサポート範囲を定めた購入条件のページです。
+このページは黒田塾の科目別PDF教材プランの購入条件です。支払い方法、納品の形と時期、キャンセルの扱い、改訂版の提供、友だち割の適用条件、購入後のサポート範囲を定めています。
 
 *基本情報のまとめ（黒田塾）*
 
@@ -146,8 +146,8 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%95%99%E6%9D%90%E3%81%AE%E8%B3%BC%E5%85%A5%E6%9D%A1%E4%BB%B6%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

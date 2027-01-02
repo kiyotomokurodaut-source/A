@@ -60,7 +60,7 @@ A. はい。小中高生の45分無料相談（LINE @670gzfpd）は保護者様�
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 まとめページ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
 
 ## 無料の診断と教材
 

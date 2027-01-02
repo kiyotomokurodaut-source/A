@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月20日 ｜ 更新日：2026年12月21日
 
-結論として、スマホの時間を減らす方法は「使わないと決める」ことではなく、勉強中は手の届かない場所に置き、確認する時刻を先に決めるルール化です。禁止だけでは反動で確認回数が増えやすくなります。勉強の枠と確認の枠を分けることが、時間を減らす現実的な方法です。
+スマホの時間を減らすには、「使わないと決める」のではなく、勉強中は手の届かない場所に置き、確認する時刻を先に決めてルールにします。禁止だけでは反動で確認回数が増えやすくなります。勉強の枠と確認の枠を分けることが、時間を減らす現実的な方法です。
 
 **この記事の要点**
 
@@ -31,7 +31,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 時間を減らせない仕組み
 
-スマホの確認は、勉強の区切りではなく通知や退屈をきっかけに起きます。勉強中に手元にあると、確認のたびに集中が切れ、戻るまでに時間がかかります。意志で我慢するのではなく、確認できない環境を先に作ることが対策です。
+スマホの確認は、勉強の区切りではなく通知や退屈をきっかけに起きます。勉強中に手元にあると、確認のたびに集中が切れ、戻るまでに時間がかかります。意志で我慢するより、確認できない環境を先に作ってください。
 
 ## 使い方ルールの作り方（黒田塾の整理）
 
@@ -63,7 +63,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の進め方と料金
 
-黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
+黒田塾は大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
 
 ## 1週間だけ試す確認手順：記録は回数から見る
 
@@ -117,7 +117,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=sumaho-jikan-herasu)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-sumaho-jikan-herasu&source=site#consultation-flow)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=sumaho-jikan-herasu)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-sumaho-jikan-herasu&source=site#consultation-flow)
 
 ## あわせて読みたい学習ガイド
 
@@ -140,8 +140,8 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

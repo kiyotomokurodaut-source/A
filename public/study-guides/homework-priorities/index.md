@@ -51,7 +51,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学などです。
-- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## 「終わらない」を四つに分ける
 
@@ -106,7 +106,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 宿題と解き直しに優先順位をつける
 
-まず、提出期限と必須範囲を確認します。次に、先生と相談しながら、今の理解に必要な基本問題、間違えた重要問題の解き直し、追加演習を整理します。
+まず、提出期限と必須範囲を確認します。次に、先生と相談しながら、今の理解に必要な基本問題、間違えた重要問題の解き直し、追加演習に分けます。
 
 すでに自力で説明できる問題を長時間繰り返す一方で、毎回間違える問題が放置されていないかを見ます。ただし、必須課題を勝手に省くことを勧めているわけではありません。記録を示して、何を優先すべきか確認してください。
 
@@ -211,7 +211,7 @@ LINEで無料相談・登録1分
 
 ### 宿題の進め方を相談できますか？
 
-記録した1週間分の予定と実際をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-homework-priorities&source=site#consultation-flow)で相談できます。塾の宿題との付き合い方と、家庭で見る範囲を一緒に整理します。
+記録した1週間分の予定と実際をもとに、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-homework-priorities&source=site#consultation-flow)で相談できます。塾の宿題とどう付き合うか、家庭でどこまで見るかを一緒に考えます。
 
 ## あわせて読みたい学習ガイド
 
@@ -224,7 +224,7 @@ LINEで無料相談・登録1分
 
 ## 関連する専門対策ページ
 
-この記事の内容とあわせて、志望校や科目に合わせた進め方を [高1・高2の対策](https://kurodaschool.jp/specialty/kou1-kou2/)・ [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/) で整理しています。自分の状況に近いページからご覧ください。
+この記事の内容とあわせて、志望校や科目に合わせた進め方を [高1・高2の対策](https://kurodaschool.jp/specialty/kou1-kou2/)・ [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/) にまとめています。自分の状況に近いページからご覧ください。
 
 ## この記事の著者
 
@@ -254,13 +254,13 @@ LINEで無料相談・登録1分
 
 ## 自分の場合、何から直せばよいか迷ったら。
 
-45分の無料相談で、今の教材・学習状況・困っている場面を一緒に整理します。塾との併用、保護者の方だけの相談も可能です。
+45分の無料相談で、今の教材や勉強の状況、困っている場面をうかがって、一緒に考えます。塾との併用、保護者の方だけの相談も可能です。
 
 [無料相談の申し込み方を見る](https://kurodaschool.jp/contact/?topic=homework&src=material#quick-start)
 
 ## 中学受験の宿題が毎週残るご家庭へ
 
-今の塾の課題を確認し、優先順位と復習の進め方を整理します。保護者の方から「宿題相談」と送っていただけます。
+今の塾の課題を確認して、どれを優先するかと復習の進め方を一緒に決めます。保護者の方から「宿題相談」と送っていただけます。
 
 [無料相談を申し込む](https://line.me/R/oaMessage/%40670gzfpd/?%E5%AE%BF%E9%A1%8C%E7%9B%B8%E8%AB%87)
 
@@ -292,8 +292,8 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

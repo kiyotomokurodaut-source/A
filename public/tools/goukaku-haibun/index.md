@@ -52,7 +52,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 注意点：配分をそのまま勉強時間にしない
 
-- 配分された点数が大きい科目が、必ずしも勉強時間を最も割くべき科目とは限りません。1点あたりの学習コストは科目と現在地で違います。
+- 配分された点数が大きい科目が、必ずしも勉強時間を最も割くべき科目とは限りません。1点あたりにかかる勉強の手間は科目と今の成績によって違います。
 - 傾斜配点のある大学では、素点ではなく換算後の点数で入力してください。用語の意味は [傾斜配点](https://kurodaschool.jp/terms/keisha-haiten/)と [換算点](https://kurodaschool.jp/terms/kansanten/)で確認できます。
 - 共通テストと二次試験の両方がある場合は、合計を分けて2回計算すると見通しが立ちます。
 
@@ -60,7 +60,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 結果の次にやること
 
-科目目標が出たら、 [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)で過去問演習の目標に落とし込み、 [簡易AI診断](https://kurodaschool.jp/shindan/)で現在地の課題を整理してください。志望校別の対策は [東大](https://kurodaschool.jp/online-juku/todai/)・ [早慶](https://kurodaschool.jp/online-juku/sokei/)・ [MARCH](https://kurodaschool.jp/online-juku/march/)の各ページから確認できます。
+科目目標が出たら、 [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)で過去問演習の目標に直し、 [簡易AI診断](https://kurodaschool.jp/shindan/)で今の課題をはっきりさせてください。志望校別の対策は [東大](https://kurodaschool.jp/online-juku/todai/)・ [早慶](https://kurodaschool.jp/online-juku/sokei/)・ [MARCH](https://kurodaschool.jp/online-juku/march/)の各ページから確認できます。
 
 LINEで無料相談・登録1分
 
@@ -78,7 +78,7 @@ LINEで無料相談・登録1分
 
 ## 合格点までの科目配分シミュレータの結果を、志望校データで確かめる
 
-合格配分の計算は、志望校の配点データがあって初めて意味を持ちます。まず志望校の配点ページで科目ごとの満点と換算を確認し、そのうえで配分を置き、過去問目標点計算で演習の目標に落とし込んでください。
+合格配分の計算は、志望校の配点データがあって初めて意味を持ちます。まず志望校の配点ページで科目ごとの満点と換算を確認し、そのうえで配分を置き、過去問目標点計算で演習の目標に置き換えてください。
 
 - [東京大学 令和9年度 一般選抜 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/)
 - [慶應義塾大学 令和9年度 一般選抜 配点・科目データ](https://kurodaschool.jp/data/keio-2027/)

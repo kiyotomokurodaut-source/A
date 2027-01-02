@@ -66,9 +66,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関東地方の県別ページと志望校の確かめ方
 
-県ごとの大学受験の事情は、県別のページで詳しく整理しています： [茨城県](https://kurodaschool.jp/specialty/ibaraki/)、 [栃木県](https://kurodaschool.jp/specialty/tochigi/)、 [群馬県](https://kurodaschool.jp/specialty/gunma/)、 [埼玉県](https://kurodaschool.jp/specialty/saitama-ken/)、 [千葉県](https://kurodaschool.jp/specialty/chiba-ken/)、 [東京都](https://kurodaschool.jp/specialty/tokyo/)、 [神奈川県](https://kurodaschool.jp/specialty/kanagawa/)。
+県ごとの大学受験の事情は、県別のページで詳しくまとめています： [茨城県](https://kurodaschool.jp/specialty/ibaraki/)、 [栃木県](https://kurodaschool.jp/specialty/tochigi/)、 [群馬県](https://kurodaschool.jp/specialty/gunma/)、 [埼玉県](https://kurodaschool.jp/specialty/saitama-ken/)、 [千葉県](https://kurodaschool.jp/specialty/chiba-ken/)、 [東京都](https://kurodaschool.jp/specialty/tokyo/)、 [神奈川県](https://kurodaschool.jp/specialty/kanagawa/)。
 
-志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項が正本です。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)、 [一橋大学対策の塾](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京科学大学対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)、 [早慶対策の塾](https://kurodaschool.jp/online-juku/sokei/)、 [上智大学対策の塾](https://kurodaschool.jp/specialty/sophia/)、 [MARCH塾](https://kurodaschool.jp/online-juku/march/)、 [成成明学対策の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)のページにまとめています。
+志望校の試験科目・配点・日程は、大学の公式サイトで公表される募集要項で確かめてください。まず志望校の方式と配点を確かめ、共通テストと個別試験・私大対策の配分を決めます。大学群ごとの対策は、 [東大対策の塾](https://kurodaschool.jp/online-juku/todai/)、 [一橋大学対策の塾](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京科学大学対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)、 [早慶対策の塾](https://kurodaschool.jp/online-juku/sokei/)、 [上智大学対策の塾](https://kurodaschool.jp/specialty/sophia/)、 [MARCH塾](https://kurodaschool.jp/online-juku/march/)、 [成成明学対策の塾](https://kurodaschool.jp/specialty/seisei-meigaku/)のページにまとめています。
 
 *関東地方の県別ページと、県内の主な国立大学の例*
 
@@ -108,7 +108,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の関東地方対策
 
-黒田塾の対策は、関東地方のどこにお住まいでも同じです。志望校の要項から科目と配点を確かめ、模試と答案から科目ごとの現在地を測り、週単位の計画を作ります。授業と答案の添削、面談での計画の見直しまでを代表が一人で担当します。学校や他の塾と併用し、計画と添削だけを任せる使い方もできます。
+黒田塾の対策は、関東地方のどこにお住まいでも同じです。志望校の要項で科目と配点を確かめ、模試と答案から科目ごとの今の実力をつかんで、週ごとの計画を作ります。授業と答案の添削、面談での計画の見直しまでを代表が一人で担当します。学校や他の塾と併用し、計画と添削だけを任せる使い方もできます。
 
 | 段階 | 主な目的 | 終了条件の例 |
 | --- | --- | --- |
@@ -125,7 +125,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 確認しておきたいこと
 
-- このページは地方別の入口です。県ごとの詳しい内容は、上の県別ページをご覧ください。
+- このページは地方ごとの案内ページです。県ごとの詳しい内容は、上の県別ページをご覧ください。
 - 対応科目は英語・数学・国語・社会・小論文・面接です。大学二次試験レベルの理科は指導対象外です。
 - 試験科目・配点・日程は年度ごとに変わります。志望校の募集要項で確認してください。
 
@@ -168,7 +168,7 @@ LINEで無料相談・登録1分
 
 ## 関東・甲信越の国公立 塾｜科目別・地域別の受け皿
 
-このページは地域全体の大学受験の受け皿です。国公立大学に絞った配点設計と併願の組み方は、地域別国公立ハブで扱います。
+このページは地域全体の大学受験の受け皿です。国公立大学に絞った配点の考え方と併願の組み方は、地域別の国公立まとめページで扱っています。
 
 - [関東・甲信越の国公立 塾](https://kurodaschool.jp/specialty/kanto-koshinetsu-kokkouritsu-juku/)
 - [地方国公立 塾（全体）](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)
@@ -229,7 +229,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

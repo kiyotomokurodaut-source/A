@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月3日｜更新日：2026年12月20日
 
-埼玉大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理学部・工学部では分担を前提に案内します。
+埼玉大学の推薦・総合型選抜は、学部ごとに実施の有無と選考方法が異なります。最初に志望学部の区分を確定させないと、書類と学力の配分が決まりません。黒田塾はオンライン専業の個別指導で、方式の確認から書類と答案の添削までを代表が一人で担当します。物理・化学・生物・地学は指導対象外のため、理学部・工学部では他との分担をお願いする形でご案内します。
 
 **このページの要点**
 
@@ -135,7 +135,7 @@ LINEで無料相談・登録1分
 
 埼玉大の学校推薦型選抜と総合型選抜はどう違いますか？
 
-学校推薦型選抜は学校長の推薦を前提に学部ごとに選考する区分です。総合型選抜は学部ごとに実施の有無と方式が異なり、書類と学部独自の選考で評価されます。志望学部の要項で確認することから始めてください。
+学校推薦型選抜は学校長の推薦を受けたうえで学部ごとに選考する区分です。総合型選抜は学部ごとに実施の有無と方式が異なり、書類と学部独自の選考で評価されます。志望学部の要項で確認することから始めてください。
 
 評定平均はどのくらい必要ですか？
 
@@ -205,8 +205,8 @@ LINEで無料相談・登録1分
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
 - [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
-- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -222,8 +222,8 @@ LINEで無料相談・登録1分
 
 共通テストの得点率確保と二次記述の添削をバランスよく進めるためのガイドと無料ツールです。
 
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [共通テスト平均点・ボーダーデータ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [記述・論述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)

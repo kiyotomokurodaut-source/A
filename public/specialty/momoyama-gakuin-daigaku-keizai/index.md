@@ -47,7 +47,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 関連するテーマも、全体の計画の中に位置づけておくことが大切です。桃山学院大学社会学部対策｜傾向・過去問・勉強法をまとめました。
 
-- [桃山学院大学社会学部対策｜傾向・過去問・勉強法](https://kurodaschool.jp/specialty/momoyama-gakuin-daigaku-shakai/)｜社会学部の傾向と、社会科を軸にした勉強法を確認する
+- [桃山学院大学社会学部対策｜傾向・過去問・勉強法](https://kurodaschool.jp/specialty/momoyama-gakuin-daigaku-shakai/)｜社会学部の傾向と、社会科を中心にした勉強法を確認する
 
 受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 

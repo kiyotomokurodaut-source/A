@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月23日 ｜ 更新日：2026年12月29日
 
-滑り止めに合格したのに第一志望に届かなかったとき、「進学するか、浪人するか」は合格発表の直後に迫られます。しかも入学金の納入期限が先に来るため、考える時間は限られます。このページでは、期限の内側で、進学の側と浪人の側に残るものを並べて判断する順番を整理します。
+滑り止めに合格したのに第一志望に届かなかったとき、「進学するか、浪人するか」は合格発表の直後に迫られます。しかも入学金の納入期限が先に来るため、考える時間は限られます。このページでは期限までに、進学した場合と浪人した場合に残るものを並べて判断する順番を説明します。
 
 **この記事の要点**
 
@@ -85,15 +85,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の進め方と料金
 
-黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。
+黒田塾は大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。
 
 黒田塾の料金は、面談のみ月額20,000円、授業のみ（週1回）月額40,000円、面談＋授業は週1回55,000円・週2回90,000円・週3回120,000円（いずれも税込・月4セット、入塾金なし、面談1回30分・授業1回60分）です。最新の内訳は [料金・プランのページ](https://kurodaschool.jp/pricing/)で確かめてください。
 
 ## 合格がある状態で浪人を考える保護者の方へ：まず声かけと期限の整理から
 
-進学先がある中での浪人の判断は、家庭内の声かけの整え方が結果を左右します。不合格発表後の対応と次の一手の整理もあわせて確認してください。
+進学先がある中での浪人の判断は、家庭内の声かけの整え方が結果を左右します。不合格発表後の対応と、次にやることのまとめもあわせて見てください。
 
-- [不合格発表のあと、保護者ができること](https://kurodaschool.jp/study-guides/parents-fugokaku-taio/)｜声かけと次の一手の期限順の整理
+- [不合格発表のあと、保護者ができること](https://kurodaschool.jp/study-guides/parents-fugokaku-taio/)｜声かけと、次にやることの期限順のまとめ
 
 受験の進め方に迷う方へ。大手より、親身に寄り添う個人塾として、代表が直接相談を受けます。まずは [公式LINEの無料相談](https://lin.ee/VKV65IQ)へどうぞ。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
@@ -121,7 +121,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=gokaku-ari-ronin)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-gokaku-ari-ronin&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=gokaku-ari-ronin)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-gokaku-ari-ronin&source=site#consultation-flow)｜ [保護者向けの案内をまとめて読む](https://kurodaschool.jp/for-parents/)
 
 ## あわせて読みたい学習ガイド
 
@@ -144,8 +144,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

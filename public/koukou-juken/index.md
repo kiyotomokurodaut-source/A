@@ -137,7 +137,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [中学受験対策ハブ](https://kurodaschool.jp/chugaku-juken/)
+- [中学受験対策まとめ](https://kurodaschool.jp/chugaku-juken/)
 - [保護者向け受験サポートチェックリスト](https://kurodaschool.jp/for-parents/juken-support-checklist/)
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
 

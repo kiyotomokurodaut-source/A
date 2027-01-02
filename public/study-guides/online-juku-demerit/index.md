@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月4日 ｜ 更新日：2026年12月29日
 
-オンライン塾の主なデメリットは、手元のノートや答案が先生から見えにくいこと、授業の外でどれだけ勉強したかが見えにくいこと、自習室や周りの競争が少ないこと、通信と機材の準備が要ることの4つです。どれも、塾の進め方と家庭の環境しだいで小さくできます。この記事では、デメリットごとに起きやすいことと確かめること、向かない子の特徴、オンライン専業の黒田塾が実際にどうしているかを整理します。
+オンライン塾の主なデメリットは、手元のノートや答案が先生から見えにくいこと、授業の外でどれだけ勉強したかが見えにくいこと、自習室や周りの競争が少ないこと、通信と機材の準備が要ることの4つです。どれも、塾の進め方と家庭の環境しだいで小さくできます。この記事では、デメリットごとに起きやすいことと確かめること、向かない子の特徴、オンライン専業の黒田塾が実際にどうしているかをまとめます。
 
 **この記事の要点**
 
@@ -216,8 +216,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

@@ -5,7 +5,7 @@ description: "公募推薦の対策なら黒田塾。出願条件の確認、評
 updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 公募推薦対策は、出願条件の確認と一般選抜との両立が軸
+# 公募推薦対策は出願条件の確認と一般選抜との両立が中心
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月29日｜更新日：2026年12月21日
 
@@ -28,7 +28,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 1. 出願条件の確認が遅れて使える選抜を逃す
 
-公募推薦には、全体の学習成績の状況（評定平均）などの出願条件が置かれることが多く、条件を満たすかどうかは早い時期に決まります。評定の計算方法と自分の現在地を先に確認し、使える選抜と使えない選抜を分けておかないと、秋になってから計画が崩れます。
+公募推薦には、全体の学習成績の状況（評定平均）などの出願条件が置かれることが多く、条件を満たすかどうかは早い時期に決まります。評定の計算方法と自分の今の評定を先に確かめ、使える選抜と使えない選抜を分けておかないと、秋になってから計画が崩れます。
 
 ### 2. 学力試験の準備が一般選抜とずれる
 
@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 確かめるときは、各大学の募集要項（学校推薦型選抜）を見てください。①出願条件（評定・資格・学校長の推薦の要否）、②専願か併願可か、③選考方法（学力試験・小論文・面接・書類の配分）、④合格発表と入学手続きの時期、の順で確認します。特に専願の場合は、合格したら必ず入学する前提の出願になるため、一般選抜の計画との関係を先に決めてください。
 
-評定の計算と「足りない場合の選択肢」は学習ガイド「評定平均の計算方法と足りない時の対策」で、校内選考の仕組みは学習ガイド「校内選考の基準と通らない時の対策」で整理しています。
+評定の計算と「足りない場合の選択肢」は学習ガイド「評定平均の計算方法と足りない時の対策」に、校内選考の仕組みは学習ガイド「校内選考の基準と通らない時の対策」にまとめています。
 
 *公募推薦で先に確認すること*
 
@@ -96,7 +96,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 確認しておきたいこと
 
-- 出願条件・選考方法は大学と年度で変わります。各大学の募集要項が正本です。
+- 出願条件・選考方法は大学と年度で変わります。各大学の募集要項で確かめてください。
 - 専願の推薦に合格した場合は入学が前提になります。一般選抜だけを希望する場合は、その旨を相談のときに伝えてください。
 - 評定は学校の成績で決まります。評定そのものを塾が変えることはできません。計算方法と選択肢の整理を担当します。
 
@@ -121,7 +121,7 @@ LINEで無料相談・登録1分
 - [早稲田の推薦・総合型対策](https://kurodaschool.jp/specialty/waseda-suisen/)：指定校推薦と学部ごとの総合型選抜。方式の確認手順から書類・面接まで。
 - [慶應の推薦・総合型対策](https://kurodaschool.jp/specialty/keio-suisen/)：FIT入試・SFCのAO入試など学部で異なる方式の確認と書類・論述の準備。
 - [上智の推薦・総合型対策](https://kurodaschool.jp/specialty/sophia-suisen/)：公募制推薦入試の評定・外国語検定の基準確認と学科試問の準備。
-- [明治の推薦・総合型対策](https://kurodaschool.jp/specialty/meiji-suisen/)：自己推薦特別入試など学部ごとの方式確認と活動材料の言語化。
+- [明治の推薦・総合型対策](https://kurodaschool.jp/specialty/meiji-suisen/)：自己推薦特別入試など学部ごとの方式の確認と、活動の材料を言葉にすること。
 - [青山学院の推薦・総合型対策](https://kurodaschool.jp/specialty/aoyama-gakuin-suisen/)：学科ごとの自己推薦入試の条件確認と検定計画。
 - [立教の推薦・総合型対策](https://kurodaschool.jp/specialty/rikkyo-suisen/)：自由選抜入試の資格・活動の条件確認と書類の準備。
 - [中央の推薦・総合型対策](https://kurodaschool.jp/specialty/chuo-suisen/)：英語運用能力の特別入試など学部で多様な方式の確認手順。
@@ -136,12 +136,12 @@ LINEで無料相談・登録1分
 志望大学が決まっている場合は、大学別のページで区分と条件の確認手順を確認してください。方式は学部ごとに異なるため、大学単位のページから志望学部の要項へ進む形にしています。
 
 - [千葉大の推薦・総合型対策](https://kurodaschool.jp/specialty/chiba-suisen/)：学部ごとの学校推薦型・総合型の確認手順と共通テストの要否。
-- [筑波大の推薦・総合型対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)：学群・学類ごとの方式確認と活動材料の言語化。
+- [筑波大の推薦・総合型対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)：学群・学類ごとの方式の確認と、活動の材料を言葉にすること。
 - [横国大の推薦・総合型対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)：学部ごとの方式確認と共通テストの要否で変わる学力配分。
 - [都立大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)：学部ごとの方式確認と出願資格の範囲の確認手順。
 - [埼玉大の推薦・総合型対策](https://kurodaschool.jp/specialty/saitama-suisen/)：学部ごとの方式確認と一般選抜との両立配分。
-- [一橋大の推薦・総合型対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)：学校推薦型選抜の確認手順と社会科学を学ぶ理由の言語化。
-- [東京外大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/)：方式確認と専攻言語・地域への関心の言語化。
+- [一橋大の推薦・総合型対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)：学校推薦型選抜の確認の手順と、社会科学を学ぶ理由を言葉にすること。
+- [東京外大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/)：方式の確認と、専攻言語・地域への関心を言葉にすること。
 - [学習院の推薦・総合型対策](https://kurodaschool.jp/specialty/gakushuin-suisen/)：指定校推薦の校内選考と学部ごとの総合型の確認手順。
 
 ## 大学別の推薦・総合型対策（日東駒専・成成明学・女子大）
@@ -149,13 +149,13 @@ LINEで無料相談・登録1分
 志望大学が決まっている場合は、大学別のページで区分と条件の確認手順を確認してください。方式は学部ごとに異なるため、大学単位のページから志望学部の要項へ進む形にしています。
 
 - [日本大の推薦・総合型対策](https://kurodaschool.jp/specialty/nihon-suisen/)：学部・学科ごとの方式確認と校内選考の準備。
-- [東洋大の推薦・総合型対策](https://kurodaschool.jp/specialty/toyo-suisen/)：社会課題と学部の学びの接続の言語化。
-- [駒澤大の推薦・総合型対策](https://kurodaschool.jp/specialty/komazawa-suisen/)：学部の学びと自分の関心の接続の言語化。
-- [専修大の推薦・総合型対策](https://kurodaschool.jp/specialty/senshu-suisen/)：実社会の出来事と学部の学びの接続の言語化。
+- [東洋大の推薦・総合型対策](https://kurodaschool.jp/specialty/toyo-suisen/)：社会課題と学部の学びのつながりを言葉にすること。
+- [駒澤大の推薦・総合型対策](https://kurodaschool.jp/specialty/komazawa-suisen/)：学部の学びと自分の関心のつながりを言葉にすること。
+- [専修大の推薦・総合型対策](https://kurodaschool.jp/specialty/senshu-suisen/)：実社会の出来事と学部の学びのつながりを言葉にすること。
 - [成蹊大の推薦・総合型対策](https://kurodaschool.jp/specialty/seikei-suisen/)：学部ごとの方式確認と校内選考の準備。
-- [成城大の推薦・総合型対策](https://kurodaschool.jp/specialty/seijo-suisen/)：文系学部の学びのテーマの言語化。
-- [明治学院大の推薦・総合型対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/)：学びたい分野と社会への関わり方の言語化。
-- [津田塾大の推薦・総合型対策](https://kurodaschool.jp/specialty/tsuda-suisen/)：英語と国際的な学びへの関心の言語化。
+- [成城大の推薦・総合型対策](https://kurodaschool.jp/specialty/seijo-suisen/)：文系学部で学びたいテーマを言葉にすること。
+- [明治学院大の推薦・総合型対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/)：学びたい分野と、社会にどう関わりたいかを言葉にすること。
+- [津田塾大の推薦・総合型対策](https://kurodaschool.jp/specialty/tsuda-suisen/)：英語と国際的な学びへの関心を言葉にすること。
 - [東京女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-joshi-suisen/)：文系の学びのテーマの絞り込み。
 - [日本女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/)：学科ごとの学びと自分の関心の接続。
 
@@ -166,15 +166,15 @@ LINEで無料相談・登録1分
 - [東北大の推薦・総合型対策](https://kurodaschool.jp/specialty/tohoku-suisen/)：AO入試の段階選考と共通テストの配分設計。
 - [北大の推薦・総合型対策](https://kurodaschool.jp/specialty/hokudai-suisen/)：フロンティア入試と学校推薦型の使い分け。
 - [神戸大の推薦・総合型対策](https://kurodaschool.jp/specialty/kobe-suisen/)：「志」特別選抜の書類と学力の配分設計。
-- [お茶の水女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/ochanomizu-suisen/)：新フンボルト入試の探究の言語化。
+- [お茶の水女子大の推薦・総合型対策](https://kurodaschool.jp/specialty/ochanomizu-suisen/)：新フンボルト入試で求められる探究を言葉にすること。
 - [東京学芸大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-gakugei-suisen/)：教員志望の理由と専攻の学びの接続。
 - [東京理科大の推薦・総合型対策](https://kurodaschool.jp/specialty/tokyo-rika-suisen/)：学力試験と書類の配分設計。
-- [ICUの推薦・総合型対策](https://kurodaschool.jp/specialty/icu-suisen/)：リベラルアーツで深める問いの言語化。
-- [獨協大の推薦・総合型対策](https://kurodaschool.jp/specialty/dokkyo-suisen/)：語学の学びへの関心の言語化。
+- [ICUの推薦・総合型対策](https://kurodaschool.jp/specialty/icu-suisen/)：リベラルアーツで深めたい問いを言葉にすること。
+- [獨協大の推薦・総合型対策](https://kurodaschool.jp/specialty/dokkyo-suisen/)：語学を学ぶことへの関心を言葉にすること。
 - [京都産業大の推薦・総合型対策](https://kurodaschool.jp/specialty/kyoto-sangyo-suisen/)：学部ごとの方式確認と校内選考の準備。
 - [近畿大の推薦・総合型対策](https://kurodaschool.jp/specialty/kindai-suisen/)：学部ごとの方式確認と校内選考の準備。
-- [甲南大の推薦・総合型対策](https://kurodaschool.jp/specialty/konan-suisen/)：学部の学びと自分の関心の接続の言語化。
-- [龍谷大の推薦・総合型対策](https://kurodaschool.jp/specialty/ryukoku-suisen/)：学部の学びと自分の関心の接続の言語化。
+- [甲南大の推薦・総合型対策](https://kurodaschool.jp/specialty/konan-suisen/)：学部の学びと自分の関心のつながりを言葉にすること。
+- [龍谷大の推薦・総合型対策](https://kurodaschool.jp/specialty/ryukoku-suisen/)：学部の学びと自分の関心のつながりを言葉にすること。
 
 ## 推薦・総合型の確認要点
 
@@ -182,7 +182,7 @@ LINEで無料相談・登録1分
 
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |
-| 対象 | 公募推薦対策は、出願条件の確認と一般選抜との両立が軸 | 志望する募集単位の学生募集要項 |
+| 対象 | 公募推薦対策は出願条件の確認と一般選抜との両立が中心 | 志望する募集単位の学生募集要項 |
 | 最初に確認すること | 実施方式・出願条件（評定・推薦の要否）・選考方法・共通テストの要否 | 受験年度の公式要項 |
 | 準備の中心 | 志望理由書・小論文・面接と、共通テストを課す方式では学力 | 要項の選抜方法 |
 | 料金 | 志望校によって変わりません。料金は料金・プランのページにまとめています | [料金・プラン](https://kurodaschool.jp/pricing/) |
@@ -197,7 +197,7 @@ LINEで無料相談・登録1分
 
 公募推薦と指定校推薦は何が違いますか？
 
-指定校推薦は大学が高校ごとに枠を指定し、校内選考を経て出願する方式で、合格すれば入学が前提です。公募推薦は条件を満たせばどの高校からでも出願でき、学力試験などの選考があります。仕組みの違いは学習ガイドでも整理しています。
+指定校推薦は大学が高校ごとに枠を指定し、校内選考を経て出願する方式で、合格すれば入学することになります。公募推薦は条件を満たせばどの高校からでも出願でき、学力試験などの選考があります。仕組みの違いは学習ガイドでもまとめています。
 
 評定が条件に少し足りません。公募推薦は使えませんか？
 
@@ -227,15 +227,15 @@ LINEで無料相談・登録1分
 
 ## 公募推薦の小論文は、方式の確認と答案の型から始める
 
-公募推薦で小論文が出る場合、まず確認するのは方式そのものです。小論文の有無、字数や時間、課題文型かテーマ型か、他の教科や面接との組み合わせは、大学・学部ごとに異なります。具体的な条件は募集要項が正本であり、過去問が公開されている場合は、その形式で書く練習が対策の中心になります。
+公募推薦で小論文が出る場合、まず確認するのは方式そのものです。小論文の有無、字数や時間、課題文型かテーマ型か、他の教科や面接との組み合わせは、大学・学部ごとに異なります。具体的な条件は募集要項で確かめてください。過去問が公開されている場合は、その形式で書く練習が対策の中心になります。
 
-答案の型は、課題の問いに対して自分の立場を早めに示し、根拠を本文や資料と自分の経験・知識の両方から置き、反対側の見方に触れてから結論に戻る、という骨格が基本です。公募推薦の小論文では、志望分野への関心と結びついた書き方が求められる場合もあるため、志望理由書で書いた学びの方向と矛盾しない内容にそろえます。
+答案の型は、課題の問いに対して自分の立場を早めに示し、根拠を本文や資料と自分の経験・知識の両方から置き、反対側の見方に触れてから結論に戻る、という骨格が基本です。公募推薦の小論文では志望分野への関心と結びついた書き方が必要になる場合もあるため、志望理由書で書いた学びの方向と矛盾しない内容にそろえます。
 
 練習は、書いて終わりにせず、問いに答えているか、根拠が本文に戻れるか、段落の役割が分かれているか、の3点で見直すサイクルにします。添削を受ける場合は、直された答案を自分の型として書き直すところまで行うと、次の答案に残ります。
 
 ## 大学別 推薦・総合型対策（旧帝大・主要国公立）
 
-志望する募集単位が実施している方式、出願条件、共通テストの要否は大学・学部ごとに異なります。各ページで公式学生募集要項の確認手順、評定の見方、志望理由書・小論文・面接の準備を整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
+志望する募集単位が実施している方式、出願条件、共通テストの要否は大学・学部ごとに異なります。各ページで公式学生募集要項の確認手順、評定の見方、志望理由書・小論文・面接の準備をまとめています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
 
 - [東京大学の推薦・総合型対策](https://kurodaschool.jp/specialty/todai-suisen/)
 - [京都大学の推薦・総合型対策](https://kurodaschool.jp/specialty/kyoto-suisen/)
@@ -262,7 +262,7 @@ LINEで無料相談・登録1分
 
 ## 大学別 推薦・総合型対策（地方国公立）
 
-地方国公立大学の推薦・総合型は、地域枠の有無、共通テストの要否、評定などの出願条件が募集単位ごとに異なります。各ページで公式学生募集要項の確認手順、志望理由書・小論文・面接の準備を整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
+地方国公立大学の推薦・総合型は、地域枠の有無、共通テストの要否、評定などの出願条件が募集単位ごとに異なります。各ページで公式学生募集要項の確認手順、志望理由書・小論文・面接の準備をまとめています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
 
 - [秋田大学の推薦・総合型対策](https://kurodaschool.jp/specialty/akita-suisen/)
 - [岩手大学の推薦・総合型対策](https://kurodaschool.jp/specialty/iwate-suisen/)
@@ -291,7 +291,7 @@ LINEで無料相談・登録1分
 
 ## 大学別 推薦・総合型対策（私立・女子大）
 
-私立大学の推薦・総合型は、公募制推薦か総合型か、専願か併願か、評定などの出願条件が募集単位ごとに異なります。各ページで公式学生募集要項の確認手順、志望理由書・小論文・面接の準備を整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
+私立大学の推薦・総合型は、公募制推薦か総合型か、専願か併願か、評定などの出願条件が募集単位ごとに異なります。各ページで公式学生募集要項の確認手順、志望理由書・小論文・面接の準備をまとめています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
 
 - [中京大学の推薦・総合型対策](https://kurodaschool.jp/specialty/chukyo-suisen/)
 - [名城大学の推薦・総合型対策](https://kurodaschool.jp/specialty/meijo-suisen/)
@@ -326,14 +326,14 @@ LINEで無料相談・登録1分
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
 - [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
-- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## 大学別 推薦・総合型対策（公立・私立）
 
-私立大学の推薦・総合型は、公募制推薦か総合型か、専願か併願か、評定などの出願条件が募集単位ごとに異なります。各ページで公式学生募集要項の確認手順、志望理由書・小論文・面接の準備を整理しています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
+私立大学の推薦・総合型は、公募制推薦か総合型か、専願か併願か、評定などの出願条件が募集単位ごとに異なります。各ページで公式学生募集要項の確認手順、志望理由書・小論文・面接の準備をまとめています。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
 
 - [國學院大學の推薦・総合型対策](https://kurodaschool.jp/specialty/kokugakuin-suisen/)
 - [武蔵大学の推薦・総合型対策](https://kurodaschool.jp/specialty/musashi-suisen/)
@@ -349,7 +349,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-## 出願方式と準備の優先順位を整理する
+## 出願方式を確かめ、準備の優先順位を決める
 
 公募推薦 出願の判断では、評定・書類・面接・学力試験のどれを先に固めるかで準備の順番が変わります。 [簡易AI診断で次にやることを見る（無料・登録不要）](https://kurodaschool.jp/shindan/)と、困っている教科と次に優先することが分かるので、それから相談することもできます。公式LINEでの無料相談は相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。 [公式LINEで無料相談する](https://lin.ee/VKV65IQ)／料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
 
@@ -359,7 +359,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

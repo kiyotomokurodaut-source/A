@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
 
-黒田塾は、学び直し・高校基礎・共通テスト・旧帝大・東京科学大のオリジナル教材を順次無料公開しています。まず最新版の無料教材をご覧ください。下記の販売教材情報は従来のBOOTHカタログの記録で、最新版の無料公開範囲とは異なります。
+黒田塾は学び直し・高校基礎・共通テスト・旧帝大・東京科学大のオリジナル教材を順次無料公開しています。まず最新版の無料教材をご覧ください。下記の販売教材情報は従来のBOOTHカタログの記録で、最新版の無料公開範囲とは異なります。
 
 ## 現在公開中の無料教材
 
@@ -61,7 +61,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学などです。
-- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## 完全対策講座（科目別）
 
@@ -69,25 +69,25 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 3科目57,000円・5科目92,500円・10科目180,000円・19科目297,000円のセット価格と友だち割（10％引き）については、 [教材プランのページ](https://kurodaschool.jp/materials/)でご案内しています。従来のBOOTH掲載情報です。最新版無料教材とは別の版・商品を含みます。
 
-- 完全対策講座 数学 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213137) ― [試し読み](https://kurodaschool.jp/samples/k01-math.pdf)
-- 完全対策講座 英語 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213150) ― [試し読み](https://kurodaschool.jp/samples/k02-english.pdf)
-- 完全対策講座 現代文 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213167) ― [試し読み](https://kurodaschool.jp/samples/k03-gendaibun.pdf)
-- 完全対策講座 古文 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213179) ― [試し読み](https://kurodaschool.jp/samples/k04-kobun.pdf)
-- 完全対策講座 漢文 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213189) ― [試し読み](https://kurodaschool.jp/samples/k05-kanbun.pdf)
-- 完全対策講座 日本史 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213198) ― [試し読み](https://kurodaschool.jp/samples/k06-nihonshi.pdf)
-- 完全対策講座 世界史 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213203) ― [試し読み](https://kurodaschool.jp/samples/k07-sekaishi.pdf)
-- 完全対策講座 地理 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213209) ― [試し読み](https://kurodaschool.jp/samples/k08-chiri.pdf)
-- 完全対策講座 公共・政治経済 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213221) ― [試し読み](https://kurodaschool.jp/samples/k09-seikei.pdf)
-- 完全対策講座 倫理 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213228) ― [試し読み](https://kurodaschool.jp/samples/k10-rinri.pdf)
-- 完全対策講座 物理基礎 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213236) ― [試し読み](https://kurodaschool.jp/samples/k11-physics-basic.pdf)
-- 完全対策講座 化学基礎 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213245) ― [試し読み](https://kurodaschool.jp/samples/k12-chemistry-basic.pdf)
-- 完全対策講座 生物基礎 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213248) ― [試し読み](https://kurodaschool.jp/samples/k13-biology-basic.pdf)
-- 完全対策講座 地学基礎 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213259) ― [試し読み](https://kurodaschool.jp/samples/k14-earth-basic.pdf)
-- 完全対策講座 物理 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213264) ― [試し読み](https://kurodaschool.jp/samples/k15-physics.pdf)
-- 完全対策講座 化学 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213270) ― [試し読み](https://kurodaschool.jp/samples/k16-chemistry.pdf)
-- 完全対策講座 生物 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213276) ― [試し読み](https://kurodaschool.jp/samples/k17-biology.pdf)
-- 完全対策講座 地学 ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213286) ― [試し読み](https://kurodaschool.jp/samples/k18-earth.pdf)
-- 完全対策講座 情報Ⅰ ― 20,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213298) ― [試し読み](https://kurodaschool.jp/samples/k19-joho.pdf)
+- 完全対策講座 数学：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213137)／ [試し読み](https://kurodaschool.jp/samples/k01-math.pdf)）
+- 完全対策講座 英語：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213150)／ [試し読み](https://kurodaschool.jp/samples/k02-english.pdf)）
+- 完全対策講座 現代文：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213167)／ [試し読み](https://kurodaschool.jp/samples/k03-gendaibun.pdf)）
+- 完全対策講座 古文：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213179)／ [試し読み](https://kurodaschool.jp/samples/k04-kobun.pdf)）
+- 完全対策講座 漢文：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213189)／ [試し読み](https://kurodaschool.jp/samples/k05-kanbun.pdf)）
+- 完全対策講座 日本史：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213198)／ [試し読み](https://kurodaschool.jp/samples/k06-nihonshi.pdf)）
+- 完全対策講座 世界史：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213203)／ [試し読み](https://kurodaschool.jp/samples/k07-sekaishi.pdf)）
+- 完全対策講座 地理：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213209)／ [試し読み](https://kurodaschool.jp/samples/k08-chiri.pdf)）
+- 完全対策講座 公共・政治経済：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213221)／ [試し読み](https://kurodaschool.jp/samples/k09-seikei.pdf)）
+- 完全対策講座 倫理：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213228)／ [試し読み](https://kurodaschool.jp/samples/k10-rinri.pdf)）
+- 完全対策講座 物理基礎：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213236)／ [試し読み](https://kurodaschool.jp/samples/k11-physics-basic.pdf)）
+- 完全対策講座 化学基礎：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213245)／ [試し読み](https://kurodaschool.jp/samples/k12-chemistry-basic.pdf)）
+- 完全対策講座 生物基礎：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213248)／ [試し読み](https://kurodaschool.jp/samples/k13-biology-basic.pdf)）
+- 完全対策講座 地学基礎：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213259)／ [試し読み](https://kurodaschool.jp/samples/k14-earth-basic.pdf)）
+- 完全対策講座 物理：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213264)／ [試し読み](https://kurodaschool.jp/samples/k15-physics.pdf)）
+- 完全対策講座 化学：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213270)／ [試し読み](https://kurodaschool.jp/samples/k16-chemistry.pdf)）
+- 完全対策講座 生物：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213276)／ [試し読み](https://kurodaschool.jp/samples/k17-biology.pdf)）
+- 完全対策講座 地学：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213286)／ [試し読み](https://kurodaschool.jp/samples/k18-earth.pdf)）
+- 完全対策講座 情報Ⅰ：20,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213298)／ [試し読み](https://kurodaschool.jp/samples/k19-joho.pdf)）
 
 各商品の「試し読み」は、製品版の冒頭5ページを抜粋したPDFサンプルです。目次と本文の書き方を確認してから購入できます。
 
@@ -95,88 +95,88 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 文系数学の教材4点は、以前BOOTHショップで案内していた商品です。現在の出品状況は各商品ページで確認してください。
 
-- MARCH文系数学 最短突破 ― 3,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9212636) ― [試し読み](https://kurodaschool.jp/samples/bunkei-march.pdf)
-- 早慶文系数学 最短突破 ― 4,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9212679) ― [試し読み](https://kurodaschool.jp/samples/bunkei-sokei.pdf)
-- 東大文系数学 最短突破 ― 9,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9212696) ― [試し読み](https://kurodaschool.jp/samples/bunkei-todai.pdf)
-- 高校文系数学 最短習得 ― 14,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9212713)
-- 高校英文法 最速音読習得パック ― 990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213016)
+- MARCH文系数学 最短突破：3,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9212636)／ [試し読み](https://kurodaschool.jp/samples/bunkei-march.pdf)）
+- 早慶文系数学 最短突破：4,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9212679)／ [試し読み](https://kurodaschool.jp/samples/bunkei-sokei.pdf)）
+- 東大文系数学 最短突破：9,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9212696)／ [試し読み](https://kurodaschool.jp/samples/bunkei-todai.pdf)）
+- 高校文系数学 最短習得：14,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9212713)）
+- 高校英文法 最速音読習得パック：990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213016)）
 
 ## 大学別・国公立二次対策
 
 志望大学・学部に絞った対策パックと単科教材です。各商品ページから直接購入できます。
 
-- 早慶文系対策パック（8科目） ― 24,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213311)
-- MARCH文系対策パック（8科目） ― 19,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213328)
-- 国公立二次試験記述対策（13科目） ― 14,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213339)
-- 旧帝大・一橋 文系MASTER KEY（8冊） ― 5,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213026)
-- 医学部・医学部学士編入（7冊） ― 6,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213035)
-- 大学別・小論文・都立対策まとめ ― 2,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213353)
-- 東京科学大4科パック ― 2,490円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213369)
-- 大学別単科 ― 各1,990円 ― [立教大学文系数学](https://kurodajuku.booth.pm/items/9213377)／ [早稲田大学英語](https://kurodajuku.booth.pm/items/9213383)／ [慶應文系数学](https://kurodajuku.booth.pm/items/9213387)／ [中央大学文系数学](https://kurodajuku.booth.pm/items/9213397)／ [明治大学日本史](https://kurodajuku.booth.pm/items/9213406)／ [国公立医学部英語への橋渡し](https://kurodajuku.booth.pm/items/9213429)
-- 早慶文系対策 単科 ― 各3,990円 ― [現代文](https://kurodajuku.booth.pm/items/9213434)／ [世界史](https://kurodajuku.booth.pm/items/9213437)／ [日本史](https://kurodajuku.booth.pm/items/9213446)／ [数学](https://kurodajuku.booth.pm/items/9213452)／ [地理](https://kurodajuku.booth.pm/items/9213456)／ [英語](https://kurodajuku.booth.pm/items/9213467)／ [古文](https://kurodajuku.booth.pm/items/9213471)／ [漢文](https://kurodajuku.booth.pm/items/9213477)
-- MARCH文系対策 単科 ― 各2,990円 ― [日本史](https://kurodajuku.booth.pm/items/9213480)／ [現代文](https://kurodajuku.booth.pm/items/9213486)／ [地理](https://kurodajuku.booth.pm/items/9213493)／ [数学](https://kurodajuku.booth.pm/items/9213506)／ [世界史](https://kurodajuku.booth.pm/items/9213514)／ [古文](https://kurodajuku.booth.pm/items/9213520)／ [英語](https://kurodajuku.booth.pm/items/9213525)／ [漢文](https://kurodajuku.booth.pm/items/9213529)
-- 大学受験 COMPLETE 数学36冊 ― 9,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9214049)
-- 国公立二次試験 記述対策 数学 ― 3,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9214062)
-- MARCH文系対策 数学450頁 ― 3,999円
-- 早慶文系対策 数学404頁 ― 4,999円
+- 早慶文系対策パック（8科目）：24,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213311)）
+- MARCH文系対策パック（8科目）：19,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213328)）
+- 国公立二次試験記述対策（13科目）：14,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213339)）
+- 旧帝大・一橋 文系MASTER KEY（8冊）：5,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213026)）
+- 医学部・医学部学士編入（7冊）：6,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213035)）
+- 大学別・小論文・都立対策まとめ：2,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213353)）
+- 東京科学大4科パック：2,490円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213369)）
+- 大学別単科：各1,990円（[立教大学文系数学](https://kurodajuku.booth.pm/items/9213377)／ [早稲田大学英語](https://kurodajuku.booth.pm/items/9213383)／ [慶應文系数学](https://kurodajuku.booth.pm/items/9213387)／ [中央大学文系数学](https://kurodajuku.booth.pm/items/9213397)／ [明治大学日本史](https://kurodajuku.booth.pm/items/9213406)／ [国公立医学部英語への橋渡し](https://kurodajuku.booth.pm/items/9213429)）
+- 早慶文系対策 単科：各3,990円（[現代文](https://kurodajuku.booth.pm/items/9213434)／ [世界史](https://kurodajuku.booth.pm/items/9213437)／ [日本史](https://kurodajuku.booth.pm/items/9213446)／ [数学](https://kurodajuku.booth.pm/items/9213452)／ [地理](https://kurodajuku.booth.pm/items/9213456)／ [英語](https://kurodajuku.booth.pm/items/9213467)／ [古文](https://kurodajuku.booth.pm/items/9213471)／ [漢文](https://kurodajuku.booth.pm/items/9213477)）
+- MARCH文系対策 単科：各2,990円（[日本史](https://kurodajuku.booth.pm/items/9213480)／ [現代文](https://kurodajuku.booth.pm/items/9213486)／ [地理](https://kurodajuku.booth.pm/items/9213493)／ [数学](https://kurodajuku.booth.pm/items/9213506)／ [世界史](https://kurodajuku.booth.pm/items/9213514)／ [古文](https://kurodajuku.booth.pm/items/9213520)／ [英語](https://kurodajuku.booth.pm/items/9213525)／ [漢文](https://kurodajuku.booth.pm/items/9213529)）
+- 大学受験 COMPLETE 数学36冊：9,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9214049)）
+- 国公立二次試験 記述対策 数学：3,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9214062)）
+- MARCH文系対策 数学450頁：3,999円
+- 早慶文系対策 数学404頁：4,999円
 
 ## 共通テスト対策
 
 共通テストに向けたパック教材・模試・単科教材です。各商品ページから直接購入できます。
 
-- 共通テスト2027 完全攻略パック ― 39,999円
-- 共通テスト全部入り＋二次記述S1〜S10 ― 24,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9214144)
-- 共通テスト満点パック ― 14,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9214098)
-- 共通テスト補強パック（SP01〜20） ― 9,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213612)
-- 共通テストスピード攻略パック ― 9,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213629)
-- ゼロから満点 COMPLETE ― 9,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213951)
-- 共通テスト模試パック（第1・第2回／36PDF） ― 4,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213069)
-- 現代文「要素分解法」7点セット ― 4,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213092)
-- 情報Ⅰ プログラミング100題＋初見資料100題 ― 2,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213084)
-- ゼロから共通テスト8割 ― 2,490円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213927)
-- 共通テスト直前30日PACK ― 1,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213991)
-- 2027共通テスト予想模試 第2回 18科目 ― 1,499円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213973)
-- 共通テスト単科攻略 ― 各1,990円 ― [英語R](https://kurodajuku.booth.pm/items/9213541)／ [数学](https://kurodajuku.booth.pm/items/9213554)／ [化学](https://kurodajuku.booth.pm/items/9213563)／ [情報Ⅰ](https://kurodajuku.booth.pm/items/9213572)／ [現代文](https://kurodajuku.booth.pm/items/9213579)／ [世界史](https://kurodajuku.booth.pm/items/9213587)
+- 共通テスト2027 完全攻略パック：39,999円
+- 共通テスト全部入り＋二次記述S1〜S10：24,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9214144)）
+- 共通テスト満点パック：14,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9214098)）
+- 共通テスト補強パック（SP01〜20）：9,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213612)）
+- 共通テストスピード攻略パック：9,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213629)）
+- ゼロから満点 COMPLETE：9,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213951)）
+- 共通テスト模試パック（第1・第2回／36PDF）：4,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213069)）
+- 現代文「要素分解法」7点セット：4,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213092)）
+- 情報Ⅰ プログラミング100題＋初見資料100題：2,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213084)）
+- ゼロから共通テスト8割：2,490円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213927)）
+- 共通テスト直前30日PACK：1,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213991)）
+- 2027共通テスト予想模試 第2回 18科目：1,499円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213973)）
+- 共通テスト単科攻略：各1,990円（[英語R](https://kurodajuku.booth.pm/items/9213541)／ [数学](https://kurodajuku.booth.pm/items/9213554)／ [化学](https://kurodajuku.booth.pm/items/9213563)／ [情報Ⅰ](https://kurodajuku.booth.pm/items/9213572)／ [現代文](https://kurodajuku.booth.pm/items/9213579)／ [世界史](https://kurodajuku.booth.pm/items/9213587)）
 
 ## 推薦・小論文対策
 
 総合型選抜・学校推薦型選抜と小論文の対策教材です。各商品ページから直接購入できます。
 
-- 早慶上智 推薦・総合型選抜対策4冊 ― 4,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213593)
-- 総合型・学校推薦型選抜対策セット ― 2,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213106)
-- 学部別小論文6分野セット ― 2,490円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213598)
-- 慶應SFC小論文 ― 1,490円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213117)
+- 早慶上智 推薦・総合型選抜対策4冊：4,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213593)）
+- 総合型・学校推薦型選抜対策セット：2,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213106)）
+- 学部別小論文6分野セット：2,490円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213598)）
+- 慶應SFC小論文：1,490円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213117)）
 
 ## 教科別セット
 
 教科・シリーズごとにまとめたセット教材です。各商品ページから直接購入できます。
 
-- 大学受験 COMPLETE73冊 ― 9,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213674)
-- 高校3科 RESTART56冊 ― 9,000円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213724)
-- 英語 基礎から大学受験34冊 ― 6,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213686)
-- 数学 基礎から大学受験41冊 ― 6,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213697)
-- 大学受験英語 COMPLETE15冊 ― 4,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213645)
-- 大学受験数学 COMPLETE20冊 ― 4,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213650)
-- 大学別攻略 BRIDGE20冊 ― 4,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213656)
-- ゼロから難関大英語5冊 ― 4,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213906)
-- 苦手分野集中 WK18冊 ― 3,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213668)
-- 高校国語 RESTART16冊 ― 3,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213714)
-- 高校理科 最速マスター4冊 ― 3,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213877)
-- 地歴公民 最速マスター5冊 ― 3,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213885)
-- 医学部受験 BRIDGE4冊 ― 2,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213743)
-- 旧帝大英語 BRIDGE7冊 ― 2,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213750)
-- 英作文・記述英語4冊 ― 2,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213771)
-- 大学受験数学 頻出単元10冊 ― 2,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213777)
-- 難関大学二次試験志望 特別7冊セット ― 2,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213997)
-- 英語・数学・社会・情報の詳解12教材＋無料S23 ― 2,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9214009)
-- 高校英語 RESTART19冊 ― 2,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213794)
-- 高校数学 RESTART21冊 ― 2,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213811)
-- 高校英語 最速マスター3冊 ― 2,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213863)
-- 高校数学 最速マスター3冊（ⅠA・ⅡBC・Ⅲ） ― 2,990円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213868)
-- 早慶MARCH英語 BRIDGE3冊 ― 1,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213760)
-- 高校入試数学 思考力特訓4冊 ― 1,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213829)
-- 中学受験算数 特殊算5冊 ― 1,999円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213836)
-- 高校国語 最速マスター ― 1,490円 ― [BOOTHで見る](https://kurodajuku.booth.pm/items/9213896)
+- 大学受験 COMPLETE73冊：9,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213674)）
+- 高校3科 RESTART56冊：9,000円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213724)）
+- 英語 基礎から大学受験34冊：6,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213686)）
+- 数学 基礎から大学受験41冊：6,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213697)）
+- 大学受験英語 COMPLETE15冊：4,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213645)）
+- 大学受験数学 COMPLETE20冊：4,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213650)）
+- 大学別攻略 BRIDGE20冊：4,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213656)）
+- ゼロから難関大英語5冊：4,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213906)）
+- 苦手分野集中 WK18冊：3,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213668)）
+- 高校国語 RESTART16冊：3,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213714)）
+- 高校理科 最速マスター4冊：3,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213877)）
+- 地歴公民 最速マスター5冊：3,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213885)）
+- 医学部受験 BRIDGE4冊：2,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213743)）
+- 旧帝大英語 BRIDGE7冊：2,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213750)）
+- 英作文・記述英語4冊：2,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213771)）
+- 大学受験数学 頻出単元10冊：2,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213777)）
+- 難関大学二次試験志望 特別7冊セット：2,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213997)）
+- 英語・数学・社会・情報の詳解12教材＋無料S23：2,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9214009)）
+- 高校英語 RESTART19冊：2,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213794)）
+- 高校数学 RESTART21冊：2,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213811)）
+- 高校英語 最速マスター3冊：2,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213863)）
+- 高校数学 最速マスター3冊（ⅠA・ⅡBC・Ⅲ）：2,990円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213868)）
+- 早慶MARCH英語 BRIDGE3冊：1,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213760)）
+- 高校入試数学 思考力特訓4冊：1,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213829)）
+- 中学受験算数 特殊算5冊：1,999円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213836)）
+- 高校国語 最速マスター：1,490円（[BOOTHで見る](https://kurodajuku.booth.pm/items/9213896)）
 
 ## 購入方法とご注意
 
@@ -197,7 +197,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 | カテゴリ | 販売の単位 | 向いている目的 | 確認する場所 |
 | --- | --- | --- | --- |
-| 完全対策講座（科目別） | 1科目ごと、および複数科目のセット | 科目の土台から演習までを一式で揃えたい | 教材プランのページとBOOTHの商品ページ |
+| 完全対策講座（科目別） | 1科目ごと、および複数科目のセット | 科目の基礎から演習までを一式で揃えたい | 教材プランのページとBOOTHの商品ページ |
 | 文系数学・英文法 | 単科（販売中） | 数学・英文法の特定分野を短期間で固めたい | BOOTHの商品ページ |
 | 大学別・国公立二次対策 | 大学別パック、単科 | 志望校の出題に合わせた対策をしたい | 各商品ページ（対象科目・収録数を確認） |
 | 共通テスト対策 | パック、模試、単科 | 本番形式の演習量を確保したい | 各商品ページ（年度・回数を確認） |
@@ -259,7 +259,7 @@ LINEで無料相談・登録1分
 
 ### どの科目から買えばよいか迷っています。
 
-志望校と現在の困りごとから優先する科目を、黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-materials-catalog&source=site#consultation-flow)で整理できます。科目を絞ってから購入すると、使わない教材を買わずに済みます。
+志望校と今困っていることから、どの科目を優先するかを黒田塾の [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-materials-catalog&source=site#consultation-flow)で一緒に考えられます。科目を絞ってから購入すると、使わない教材を買わずに済みます。
 
 ## あわせて読みたい学習ガイド
 
@@ -271,7 +271,7 @@ LINEで無料相談・登録1分
 
 ## 関連する専門対策ページ
 
-この記事の内容とあわせて、志望校や科目に合わせた進め方を [英語の科目別対策](https://kurodaschool.jp/specialty/eigo/)・ [数学の科目別対策](https://kurodaschool.jp/specialty/sugaku/) で整理しています。自分の状況に近いページからご覧ください。
+志望校や科目に合わせた進め方は、 [英語の科目別対策](https://kurodaschool.jp/specialty/eigo/)・ [数学の科目別対策](https://kurodaschool.jp/specialty/sugaku/) でも紹介しています。自分の状況に近いページからご覧ください。
 
 ## この記事の著者
 
@@ -279,7 +279,7 @@ LINEで無料相談・登録1分
 
 ## 無料受験戦略診断のご案内
 
-「どの教材から始めればよいか分からない」「教材だけでなく学習計画も見てほしい」という場合は、無料の受験戦略診断（45分・オンライン）を行っています。現在の学習状況をもとに、取り組むべき科目と進め方を一緒に整理します。公式LINEからお申し込みください。無理な勧誘はいたしません。
+「どの教材から始めればよいか分からない」「教材だけでなく学習計画も見てほしい」という場合は、無料の受験戦略診断（45分・オンライン）を行っています。今の勉強の状況をもとに、取り組む科目と進め方を一緒に考えます。公式LINEからお申し込みください。無理な勧誘はいたしません。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -303,8 +303,8 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

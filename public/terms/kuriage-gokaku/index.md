@@ -62,7 +62,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の見解
 
-黒田塾では、補欠の通知を受けたら「期待しすぎず、備えは万全に」を原則にします。連絡が来たときに即断できるよう、進学先の優先順位と費用の扱いを家族で先に決めておくことが大切です。繰り上げを待つ間も、入学予定の大学への準備は止めないことが、どちらの結果にも対応できる構えになります。
+黒田塾では補欠の通知を受けたら「期待しすぎず、備えは万全に」を原則にします。連絡が来たときに即断できるよう、進学先の優先順位と費用の扱いを家族で先に決めておくことが大切です。繰り上げを待つ間も、入学予定の大学への準備は止めないことが、どちらの結果にも対応できる構えになります。
 
 LINEで無料相談・登録1分
 
@@ -158,8 +158,8 @@ LINEで無料相談・登録1分
 
 用語や制度のしくみが分かったら、共通テスト・二次試験の対策ページと無料ツールを使って、具体的な計画にしていきましょう。
 
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月8日
 
-**この記事の結論**：受験の計画表は、1枚に全部を書こうとすると続きません。①年間カレンダー（締切だけ）②週間表（曜日ごとの時間と課題）③当日3行（やったこと・できなかったこと・次にやること）の3枚に分けてください。作る順番は、時間→締切→やることです。やることから書くと、入らない予定が並びます。
+**この記事のまとめ**：受験の計画表は、1枚に全部を書こうとすると続きません。①年間カレンダー（締切だけ）②週間表（曜日ごとの時間と課題）③当日3行（やったこと・できなかったこと・次にやること）の3枚に分けてください。作る順番は、時間→締切→やることです。やることから書くと、入らない予定が並びます。
 
 計画表は、書式より順番で決まります。市販の手帳でもExcelでもアプリでも、「使える時間」を先に書くかどうかで、続くかどうかが変わります。このページは、計画表そのものの作り方を扱います。1週間の型の中身は学年別の記事で扱うため、ここでは3枚の役割と記入の順番に絞ります。
 
@@ -150,7 +150,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 1日の項目を5つ以上書いて、どれも終わらない
 - 模試や定期テストの週も、平常と同じ計画で組む
 
-1つ目は、計画表を作ることが目的になってしまう形です。2つ目は、時間ではなく希望で書いている状態です。3つ目は、テスト前の2週間だけ課題を入れ替えれば済みます。テスト前の組み替えは [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)で扱っています。合格を保証するものではありません。
+1つ目は計画表を作ることが目的になってしまう形です。2つ目は、時間ではなく希望で書いている状態です。3つ目はテスト前の2週間だけ課題を入れ替えれば済みます。テスト前の組み替えは [定期テストと受験勉強の両立](https://kurodaschool.jp/study-guides/teiki-test-juken-ryoritsu/)で扱っています。合格を保証するものではありません。
 
 このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=plan-keikakuhyou&source=site#consultation-flow)。
 
@@ -236,8 +236,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

@@ -70,13 +70,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 国公立 前期後期 私立併願で迷ったら、東大卒塾長一人が最初から最後まで直接指導する黒田塾へ
 
-黒田塾は、東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業した黒田清友が一人で運営するオンライン個別指導塾です。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります（合格を保証するものではありません）。
+黒田塾は東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業した黒田清友が一人で運営するオンライン個別指導塾です。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります（合格を保証するものではありません）。
 
 料金は [料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています。無料相談（オンライン）で、志望校名と今の成績・答案をうかがって、この1週間でやることを一緒に決めます。
 
 公式LINEで「国公立 前期後期 私立併願を相談したいです」と送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
-[LINEで無料相談する（国公立 前期後期 私立併願）](https://lin.ee/VKV65IQ) [簡易診断で現在地を確認する（国公立 前期後期 私立併願）](https://kurodaschool.jp/shindan/?target=kokuritsu-zenki-koki-shiritsu-heigan)
+[LINEで無料相談する（国公立 前期後期 私立併願）](https://lin.ee/VKV65IQ) [簡易診断で今の状況を確かめる（国公立 前期後期 私立併願）](https://kurodaschool.jp/shindan/?target=kokuritsu-zenki-koki-shiritsu-heigan)
 
 ## 関連ページ
 
@@ -162,10 +162,10 @@ LINEで無料相談・登録1分
 
 二次試験は、過去問の添削と、点を落としているパターンを直していくことが大事です。計画作成とあわせて活用してください。
 
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [記述・論述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
-- [東大受験対策ハブ](https://kurodaschool.jp/specialty/todai/)
-- [京大受験対策ハブ](https://kurodaschool.jp/specialty/kyodai/)
+- [東大受験対策まとめ](https://kurodaschool.jp/specialty/todai/)
+- [京大受験対策まとめ](https://kurodaschool.jp/specialty/kyodai/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 

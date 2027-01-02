@@ -15,7 +15,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [大阪公立大学・英語 和文英訳演習（無料PDF）](https://drive.google.com/file/d/1vWBs-RcrcTYJMky6dKsDmzWusPgJxcs8/view)
 
-黒田塾の独自・非公式の校訂試読版です。本番問題の転載ではなく、通し模試や得点の保証ではありません。 [教材の詳細・無料一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#omu)。PDF閲覧に相談やLINE登録は不要です。
+黒田塾の独自・非公式の校訂試読版です。本番の問題を転載したものではなく、通しの模試でも、得点を保証するものでもありません。 [教材の詳細・無料一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#omu)。PDF閲覧に相談やLINE登録は不要です。
 
 ## 大阪公立大学合格に向けた3つの重点ポイント
 
@@ -33,9 +33,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ガイド・無料ツール
 
-- [大阪公立大学の受験対策ハブに戻る](https://kurodaschool.jp/specialty/osaka-kouritsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [大阪公立大学の受験対策まとめに戻る](https://kurodaschool.jp/specialty/osaka-kouritsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

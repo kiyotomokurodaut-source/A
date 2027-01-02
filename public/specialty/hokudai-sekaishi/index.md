@@ -39,7 +39,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **用語を覚えるときに、一文の説明を添える**：その用語が何に関係し、どんな意味を持つのかを一文で書いておくと、論述でそのまま使えます。
 - **過去問の論述は添削を受けて書き直す**：設問の要求とのずれを直します。
 
-用語の説明を一文で書く習慣は、記述と論述の両方の土台になります。
+用語の説明を一文で書く習慣は、記述と論述の両方の基礎になります。
 
 ## 4. 2027年度 北海道大学 世界史 本番講評・速報枠
 
@@ -63,7 +63,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [北海道大学の総合・2次試験対策ハブ](https://kurodaschool.jp/nijishiken/hokudai/)
+- [北海道大学の総合・2次試験対策まとめ](https://kurodaschool.jp/nijishiken/hokudai/)
 - [北海道大学 2027年度 合格最低点・配点データ](https://kurodaschool.jp/data/hokudai-2027/)
 - [2次試験 逆転必要点シミュレーター（無料）](https://kurodaschool.jp/tools/nijishiken-gyakuten/)
 - [勉強計画自動生成ツール（無料）](https://kurodaschool.jp/tools/benkyo-keikaku/)

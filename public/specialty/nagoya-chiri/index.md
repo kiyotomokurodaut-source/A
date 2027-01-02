@@ -33,7 +33,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 名古屋大学の地理：90分の論述で考えを組み立てる
 
-名大の地理歴史は90分の試験で、論述では身につけた知識を踏まえて設問への考えを論理的に述べることが求められます（[名古屋大学の入試対策](https://kurodaschool.jp/specialty/nagoya/)のページを参照）。地理では、資料と知識をつなぐ練習をします。
+名大の地理歴史は90分の試験で、論述では身につけた知識を踏まえて設問への考えを論理的に述べる必要があります（[名古屋大学の入試対策](https://kurodaschool.jp/specialty/nagoya/)のページを参照）。地理では、資料と知識をつなぐ練習をします。
 
 1. **資料から言えることを一つに絞る**：統計や地図から、設問に関係する特徴を一つ選びます。
 2. **その特徴を説明する知識を選ぶ**：系統地理の原則や、その地域の事情から、理由になるものを選びます。
@@ -63,7 +63,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [名古屋大学の総合・2次試験対策ハブ](https://kurodaschool.jp/nijishiken/nagoya/)
+- [名古屋大学の総合・2次試験対策まとめ](https://kurodaschool.jp/nijishiken/nagoya/)
 - [名古屋大学 2027年度 合格最低点・配点データ](https://kurodaschool.jp/data/nagoya-2027/)
 - [2次試験 逆転必要点シミュレーター（無料）](https://kurodaschool.jp/tools/nijishiken-gyakuten/)
 - [勉強計画自動生成ツール（無料）](https://kurodaschool.jp/tools/benkyo-keikaku/)

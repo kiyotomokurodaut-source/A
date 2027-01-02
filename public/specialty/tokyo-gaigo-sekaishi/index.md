@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 東京外国語大学の世界史対策｜大論述・中論述の構成力と根拠整理
 
-東京外国語大学の世界史は、地域横断的な視点と因果関係を問う本格的な論述問題が特徴です。黒田塾では知識の整理から論述の構成・添削まで1対1で伴走します。
+東京外国語大学の世界史は、地域横断的な視点と因果関係を問う本格的な論述問題が特徴です。黒田塾では知識をまとめるところから論述の構成・添削まで、1対1で一緒に進めます。
 
 ## 東京外国語大学合格に向けた3つの重点ポイント
 
@@ -36,9 +36,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ガイド・無料ツール
 
-- [東京外国語大学の受験対策ハブに戻る](https://kurodaschool.jp/specialty/tokyo-gaigo/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [東京外国語大学の受験対策まとめに戻る](https://kurodaschool.jp/specialty/tokyo-gaigo/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

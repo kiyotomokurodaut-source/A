@@ -72,7 +72,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [高校受験の公立・私立併願戦略](https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/)
 - [高校受験の数学・英語の直前対策](https://kurodaschool.jp/koukou-juken/suugaku-eigo-chokuzen/)
 

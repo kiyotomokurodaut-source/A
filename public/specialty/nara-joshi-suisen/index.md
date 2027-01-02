@@ -74,20 +74,20 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 奈良女子大学（奈良市の国立女子大学）は文・理学・生活環境・工学の4学部からなります。国立の女子大学として、生活環境学部と工学部を持つ点が個性ため、同じ大学の中でも学部が変われば書類で示すべき関心も、面接で問われる視点も変わります。募集単位を確定させてから準備を始めてください。
 
-- **書類で示すこと。**生活環境系なら食・住・環境と暮らし、工学系ならものづくりや情報技術、文学系なら歴史や文化財の探究を題材に、高校での取り組みと入学後の学びを接続します。実績の誇張ではなく、関心の深まりの過程を示すことが重要です。
+- **書類で示すこと。**生活環境系なら食・住・環境と暮らし、工学系ならものづくりや情報技術、文学系なら歴史や文化財の探究を題材に、高校での取り組みと入学後の学びを接続します。実績を大きく見せるより、関心がどう深まってきたかを示すことが大切です。
 - **問われやすい視点。**歴史文化、生活環境、科学技術と女性の進路など、奈良という古都の文脈を持つ題材を中心に、自分の考えを根拠とともに述べられる状態を作ります。形式の詳細は募集要項で確認してください。
 - **併願設計。**国立女子大学という希少な選択肢として、共学の国立大学と並べる際の環境の違いが判断材料になる。共通テストの要否と専願・併願の条件によって、一般選抜との両立の組み方が変わります。
 
-評定要件・募集人員・倍率などの数値は年度と募集単位で変わるため、受験年度の募集要項で確認することが正本です。
+評定要件・募集人員・倍率などの数値は年度と募集単位で変わるため、受験する年度の募集要項で確かめてください。
 
 ## 黒田塾の進め方と料金
 
-黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績です。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめていて、志望校によって変わることはありません。
+黒田塾は大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績です。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめていて、志望校によって変わることはありません。
 
 ## 関連ページ
 
-- [学校推薦型選抜の対策（専門対策ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（専門対策ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 - [公募推薦の対策](https://kurodaschool.jp/specialty/kobo-suisen/)
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)
 - [総合型選抜の小論文対策](https://kurodaschool.jp/study-guides/shoronbun-sogogata/)
@@ -131,7 +131,7 @@ LINEで無料相談・登録1分
 
 奈良女子大の志望理由書・小論文・面接はどう準備しますか？
 
-志望理由書は、志望学部で学びたい分野と、高校での勉強や活動とのつながりを、具体的に言葉にするところから始めます。小論文は要項で形式を確認したうえで、根拠を示して書く練習を添削とセットで行い、面接は書類の内容と矛盾しない想定問答を用意します。
+志望理由書は志望学部で学びたい分野と、高校での勉強や活動とのつながりを、具体的に言葉にするところから始めます。小論文は要項で形式を確認したうえで、根拠を示して書く練習を添削とセットで行い、面接は書類の内容と矛盾しない想定問答を用意します。
 
 料金と相談の方法を教えてください。
 
@@ -143,7 +143,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=nara-joshi-suisen)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=nara-joshi-suisen)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
 
 ## このページの著者
 
@@ -161,8 +161,8 @@ LINEで無料相談・登録1分
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
 - [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
-- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -170,8 +170,8 @@ LINEで無料相談・登録1分
 
 共通テストの得点率確保と二次記述の添削をバランスよく進めるためのガイドと無料ツールです。
 
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [共通テスト平均点・ボーダーデータ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [記述・論述添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)

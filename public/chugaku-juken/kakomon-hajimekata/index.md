@@ -75,7 +75,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [中学受験対策ハブ](https://kurodaschool.jp/chugaku-juken/)
+- [中学受験対策まとめ](https://kurodaschool.jp/chugaku-juken/)
 - [中学受験の直前1か月対策](https://kurodaschool.jp/online-juku/chugaku-juken-chokuzen/)
 - [保護者向け受験サポートチェックリスト](https://kurodaschool.jp/for-parents/juken-support-checklist/)
 

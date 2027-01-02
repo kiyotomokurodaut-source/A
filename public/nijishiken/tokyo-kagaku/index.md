@@ -45,12 +45,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ（大学のまとめ・過去問DB・データDB）
 
-- [東京科学大学 総合対策ハブ（学部別一覧）](https://kurodaschool.jp/specialty/tokyo-kagaku/)
+- [東京科学大学 総合対策まとめ（学部別一覧）](https://kurodaschool.jp/specialty/tokyo-kagaku/)
 - [東京科学大学 科目別・学部別対策（tokyo-kagaku-rigakuin）](https://kurodaschool.jp/specialty/tokyo-kagaku-rigakuin/)
 - [東京科学大学 科目別・学部別対策（tokyo-kagaku-kogakuin）](https://kurodaschool.jp/specialty/tokyo-kagaku-kogakuin/)
 - [東京科学大学 科目別・学部別対策（tokyo-kagaku-igaku）](https://kurodaschool.jp/specialty/tokyo-kagaku-igaku/)
 - [過去問データベース一覧](https://kurodaschool.jp/kakomon-db/) / [配点・合格最低点データDB](https://kurodaschool.jp/data/)
-- [国公立 2次試験対策ハブ（上位10大学一覧）](https://kurodaschool.jp/nijishiken/)
+- [国公立 2次試験対策まとめ（上位10大学一覧）](https://kurodaschool.jp/nijishiken/)
 
 ## よくある質問
 

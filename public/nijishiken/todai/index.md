@@ -7,7 +7,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ---
 # 東京大学の2次試験対策｜配点比率・設問構成と部分点が来る答案の型
 
-文理とも2次比率80%と圧倒的。英語の要約・自由英作文、数学の途中論証、国語・地歴の限られた解答欄に要素を凝縮する部分点設計が合否を分けます。
+文理とも2次の比率が80%と、とても高い。英語の要約・自由英作文、数学の途中論証、国語・地歴の限られた解答欄に要素を凝縮する部分点設計が合否を分けます。
 
 ## 2次：共通テスト配点比率と試験構成
 
@@ -45,13 +45,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ（大学のまとめ・過去問DB・データDB）
 
-- [東京大学 総合対策ハブ（学部別一覧）](https://kurodaschool.jp/specialty/todai/)
+- [東京大学 総合対策まとめ（学部別一覧）](https://kurodaschool.jp/specialty/todai/)
 - [東京大学 科目別・学部別対策（todai-eigo）](https://kurodaschool.jp/specialty/todai-eigo/)
 - [東京大学 科目別・学部別対策（todai-sugaku）](https://kurodaschool.jp/specialty/todai-sugaku/)
 - [東京大学 科目別・学部別対策（todai-kokugo）](https://kurodaschool.jp/specialty/todai-kokugo/)
 - [東京大学 科目別・学部別対策（todai-shakai）](https://kurodaschool.jp/specialty/todai-shakai/)
 - [過去問データベース一覧](https://kurodaschool.jp/kakomon-db/) / [配点・合格最低点データDB](https://kurodaschool.jp/data/)
-- [国公立 2次試験対策ハブ（上位10大学一覧）](https://kurodaschool.jp/nijishiken/)
+- [国公立 2次試験対策まとめ（上位10大学一覧）](https://kurodaschool.jp/nijishiken/)
 
 ## よくある質問
 

@@ -69,7 +69,7 @@ LINEで無料相談・登録1分
 - [数学型で受験できる文系学部](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/)
 - [東京大学対策の全体像](https://kurodaschool.jp/specialty/todai/)
 - [早稲田大学対策の全体像](https://kurodaschool.jp/specialty/waseda/)
-- [料金・プラン（正本）](https://kurodaschool.jp/pricing/)
+- [料金・プラン](https://kurodaschool.jp/pricing/)
 - [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
 
 集計の範囲と出典は各データページの注記で確認してください。一つの資料だけをもとにした数字なので、注記もあわせて読んでください。出願するかどうかは、最新の学生募集要項など大学の公式発表を見て決めてください。

@@ -51,13 +51,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 短大 併願 大学で迷ったら、東大卒塾長一人が最初から最後まで直接指導する黒田塾へ
 
-黒田塾は、東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業した黒田清友が一人で運営するオンライン個別指導塾です。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります（合格を保証するものではありません）。
+黒田塾は東京大学文科二類に現役合格し、2026年3月に東京大学教育学部を卒業した黒田清友が一人で運営するオンライン個別指導塾です。指導実績は累計50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります（合格を保証するものではありません）。
 
 料金は [料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています。無料相談（オンライン）で、志望校名と今の成績・答案をうかがって、この1週間でやることを一緒に決めます。
 
 公式LINEで「短大 併願 大学を相談したいです」と送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
-[LINEで無料相談する（短大 併願 大学）](https://lin.ee/VKV65IQ) [簡易診断で現在地を確認する（短大 併願 大学）](https://kurodaschool.jp/shindan/?target=tanki-daigaku-heigan-sekkei)
+[LINEで無料相談する（短大 併願 大学）](https://lin.ee/VKV65IQ) [簡易診断で今の状況を確かめる（短大 併願 大学）](https://kurodaschool.jp/shindan/?target=tanki-daigaku-heigan-sekkei)
 
 ## 関連ページ
 
@@ -77,7 +77,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 項目 | 結論 | 確認先 |
 | --- | --- | --- |
 | 対象 | 短大 併願 大学 | 最新の募集要項と模試・過去問の記録 |
-| 判断軸 | 公式情報と記録に基づき、未確認数値では判断しない | 募集要項・公式発表 |
+| 決め手 | 公式情報と記録に基づき、未確認数値では判断しない | 募集要項・公式発表 |
 | 料金 | 志望校によって変わりません。料金は料金・プランのページにまとめています | [料金・プラン](https://kurodaschool.jp/pricing/) |
 
 LINEで無料相談・登録1分
@@ -149,8 +149,8 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

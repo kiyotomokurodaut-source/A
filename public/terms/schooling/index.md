@@ -62,7 +62,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の見解
 
-黒田塾では、通信制の生徒の計画はスクーリングの日程を軸に組みます。対面の日は学校の学習、平日は受験勉強という切り分けができると、両方の進捗が安定します。スクーリングへの出席が負担に感じる場合は、形式の異なる学校への転入学も含めて、続けられる設計を選ぶことが大切です。
+黒田塾では、通信制の生徒の計画はスクーリングの日程を中心に組みます。対面の日は学校の学習、平日は受験勉強と分けられると、両方が安定して進みます。スクーリングへの出席が負担に感じる場合は、形式の異なる学校への転入学も含めて、続けられる設計を選ぶことが大切です。
 
 LINEで無料相談・登録1分
 
@@ -158,8 +158,8 @@ LINEで無料相談・登録1分
 
 用語や制度のしくみが分かったら、共通テスト・二次試験の対策ページと無料ツールを使って、具体的な計画にしていきましょう。
 
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

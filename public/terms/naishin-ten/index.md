@@ -62,7 +62,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の見解
 
-黒田塾では、面談で「内申」という言葉が出たら、まず評定平均の話に置き換えて確認します。言葉の取り違えは、対策の取り違えにつながるからです。保護者の方の経験した高校受験の仕組みと、大学受験の仕組みは別物として整理すると、家庭での話し合いも正確になります。
+黒田塾では面談で「内申」という言葉が出たら、まず評定平均の話に置き換えて確認します。言葉の取り違えは、対策の取り違えにつながるからです。保護者の方が経験した高校受験の仕組みと、大学受験の仕組みは別のものと考えておくと、家庭での話し合いもかみ合いやすくなります。
 
 ## 内申と評定平均の具体例：同じ「4」でも意味が違う
 
@@ -164,8 +164,8 @@ LINEで無料相談・登録1分
 
 用語や制度のしくみが分かったら、共通テスト・二次試験の対策ページと無料ツールを使って、具体的な計画にしていきましょう。
 
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

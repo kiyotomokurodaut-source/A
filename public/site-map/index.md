@@ -252,7 +252,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 志望校×科目の対策（通しの時間配分・捨てる問題・過去問10年）
 
-- [志望校×科目の記事一覧（ハブ）](https://kurodaschool.jp/school/)
+- [志望校×科目の記事一覧（まとめ）](https://kurodaschool.jp/school/)
 - [東大文系数学（50年・200問の出題分野から）](https://kurodaschool.jp/school/todai-bunkei-sugaku/)
 - [早稲田の文系数学（学部ごとの方式差から）](https://kurodaschool.jp/school/waseda-bunkei-sugaku/)
 - [MARCHの文系数学（併願の設計から）](https://kurodaschool.jp/school/march-bunkei-sugaku/)
@@ -414,12 +414,12 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 東大対策・受験計画の追加ガイド
 
-- [東大英語対策を、設問別ではなく失点原因から組み直す](https://kurodaschool.jp/study-guides/todai-english-strategy/)
+- [東大英語対策を、設問別ではなく失点原因から見直す](https://kurodaschool.jp/study-guides/todai-english-strategy/)
 - [東大英語120分の時間配分｜リスニングと見直しを先に確保する](https://kurodaschool.jp/study-guides/todai-english-time-allocation/)
 - [東大英語の要約を、指定字数の日本語でまとめる手順](https://kurodaschool.jp/study-guides/todai-english-summary/)
 - [東大英作文は、難しい表現より「崩れない論理」を先に作る](https://kurodaschool.jp/study-guides/todai-english-writing/)
 - [東大リスニングは「聞こえない」を4種類に分けて復習する](https://kurodaschool.jp/study-guides/todai-listening/)
-- [東大文系数学は、完答数より「方針を言語化できる問題」を増やす](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)
+- [東大文系数学は、完答数より「方針を言葉にできる問題」を増やす](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)
 - [受験コーチングと個別指導は、困っている場所で使い分ける](https://kurodaschool.jp/study-guides/coaching-vs-private-tutoring/)
 - [浪人生の勉強計画は、長い勉強時間より「判定できる週」を作る](https://kurodaschool.jp/study-guides/gap-year-study-plan/)
 - [大学受験の保護者支援は、毎日の監視より「相談できる条件」を整える](https://kurodaschool.jp/study-guides/parents-university-exam/)
@@ -495,7 +495,7 @@ LINEで無料相談・登録1分
 
 ## 大学別の推薦・総合型対策（10大学の方式と出願時期）
 
-- [大学別の推薦・総合型対策（ハブ）](https://kurodaschool.jp/suisen/)
+- [大学別の推薦・総合型対策（まとめ）](https://kurodaschool.jp/suisen/)
 - [早稲田大学の推薦・総合型対策](https://kurodaschool.jp/suisen/waseda/)
 - [慶應義塾大学の推薦・総合型対策](https://kurodaschool.jp/suisen/keio/)
 - [上智大学の推薦・総合型対策](https://kurodaschool.jp/suisen/sophia/)
@@ -527,7 +527,7 @@ LINEで無料相談・登録1分
 
 ## カテゴリ別の全ページ一覧
 
-全URLは [sitemap.xml](https://kurodaschool.jp/sitemap.xml)に掲載しています。主要カテゴリの入口は、 [大学・学部別の対策ページ](https://kurodaschool.jp/specialty/)、 [学習ガイド一覧](https://kurodaschool.jp/study-guides/)、 [塾の案内](https://kurodaschool.jp/juku/)、 [受験用語辞典](https://kurodaschool.jp/terms/)からたどれます。
+全URLは [sitemap.xml](https://kurodaschool.jp/sitemap.xml)に掲載しています。主なカテゴリへは、 [大学・学部別の対策ページ](https://kurodaschool.jp/specialty/)、 [学習ガイド一覧](https://kurodaschool.jp/study-guides/)、 [塾の案内](https://kurodaschool.jp/juku/)、 [受験用語辞典](https://kurodaschool.jp/terms/)からたどれます。
 
 ## 共通テスト後・二次直前1か月・参考書ルート
 
@@ -1054,7 +1054,7 @@ LINEで無料相談・登録1分
 - [富井の古典文法をはじめからていねいにの使い方](https://kurodaschool.jp/sankosho-db/tomii-koten-bunpo/)
 - [やさしい理系数学の使い方](https://kurodaschool.jp/sankosho-db/yasashii-rikei/)
 - [適性検査と私立入試の違い](https://kurodaschool.jp/study-guides/chugaku-koritsu-ikkan/)
-- [英語長文は止まる場所を切り分けて対策する](https://kurodaschool.jp/study-guides/eigo-chobun-yomenai/)
+- [英語長文は止まる場所を見分けて対策する](https://kurodaschool.jp/study-guides/eigo-chobun-yomenai/)
 - [自由英作文の書き方と型](https://kurodaschool.jp/study-guides/eigo-jiyu-eisakubun/)
 - [英語リスニング対策の進め方](https://kurodaschool.jp/study-guides/eigo-listening-taisaku/)
 - [併願の要は対策科目の総数](https://kurodaschool.jp/study-guides/heigan-kamoku-kyotsu-sekkei/)
@@ -1083,14 +1083,14 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E3%83%9A%E3%83%BC%E3%82%B8%E4%B8%80%E8%A6%A7%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
-## 最新主力ハブ・無料ツール・主要予備校比較
+## 最新の主なまとめページ・無料ツール・主要予備校比較
 
 - [全国大学・学部別対策 マスター一覧表（232大学・検索対応）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
 - [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)

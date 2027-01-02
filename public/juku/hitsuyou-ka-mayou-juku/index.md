@@ -1,5 +1,5 @@
 ---
-title: "塾が必要か迷うときの判断基準｜家庭学習との切り分け方"
+title: "塾が必要か迷うときの判断基準｜家庭学習で足りるかの見分け方"
 url: "https://kurodaschool.jp/juku/hitsuyou-ka-mayou-juku/"
 description: "「本当に塾に通う必要がある？」「自宅学習だけでも大丈夫？」と迷う保護者・中高生向けに、塾が向いているケースと今はまだ家庭学習で十分なケースの判断基準を正直に解説します。"
 updated: "2027-01-01"
@@ -12,7 +12,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 **ポイント：**「何からやればいいか迷って手が止まっている」「質問できる相手がいない」なら塾を使う価値があります。逆に、計画通りに自分で進んで結果が出ているなら無理に入る必要はありません。
 
 - 迷うときは「計画・質問・継続」のどこでつまずいているかを見る
-- 全部を塾に任せるのではなく、計画だけ・苦手科目だけ使う方法もある
+- 全部を塾に任せず、計画だけ・苦手科目だけ使う方法もある
 - 黒田塾の無料相談では「今はまだ家庭学習で様子を見てOK」とも正直にお伝えする
 
 ## 塾を使った方がいい3つのサイン
@@ -78,7 +78,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 関連ページ
 
 - [塾を探している方へ（総合一覧）](https://kurodaschool.jp/juku/)
-- [高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [オンライン塾ガイド](https://kurodaschool.jp/online-juku/)
 - [とりあえず塾に入りたい人へ](https://kurodaschool.jp/juku/toriaezu-juku/)
 - [料金・プラン一覧（入塾金0円）](https://kurodaschool.jp/pricing/)

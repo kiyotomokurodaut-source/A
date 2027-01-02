@@ -59,7 +59,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 3. 科目数が多く、計画が総花式になりがち
 
-共通テストでは多くの科目を使うため、対策が全科目に薄く広がりがちです。配点の高い科目と低い科目で力の入れ方を変えなければ、合計点は伸びません。科目ごとの「目標点」と「割く時間」を先に決めることが、国公立対策の土台になります。
+共通テストでは多くの科目を使うため、対策が全科目に薄く広がりがちです。配点の高い科目と低い科目で力の入れ方を変えなければ、合計点は伸びません。科目ごとの「目標点」と「割く時間」を先に決めることが、国公立対策の基本です。
 
 ## 黒田塾の国公立対策は、配点表から組み立てる
 
@@ -73,13 +73,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 共通テストの得点設計
 
-科目ごとの目標点と、形式に慣れるための演習量を決めます。配点の低い科目は「落とさない」設計にし、高い科目に時間を寄せます。
+科目ごとの目標点と、形式に慣れるための演習量を決めます。配点の低い科目は「落とさない」ことを目標にして、配点の高い科目に時間を回します。
 
-担当科目は英語・数学・国語・社会・小論文・面接です。大学二次試験レベルの物理・化学・生物・地学は指導対象外のため、理系志望の方は、英語・数学・国語と学習計画の設計など、対象範囲を切り分けての併用をご相談ください。文系学部を志望する場合は、地歴の論述や数学の記述まで含めて対応します。
+担当科目は英語・数学・国語・社会・小論文・面接です。大学二次試験レベルの物理・化学・生物・地学は指導対象外のため、理系志望の方は、英語・数学・国語と学習計画づくりなど、担当する範囲を分けた形での併用をご相談ください。文系学部を志望する場合は、地歴の論述や数学の記述まで含めて対応します。
 
-千葉大学・横浜国立大学・東京都立大学・埼玉大学・筑波大学など、志望校が複数ある場合は、配点と二次の科目構成が近い大学同士を組み合わせ、過去問演習の配分を設計します。出願校の決定そのものも、対策の重要な一部として一緒に整理します。
+千葉大学・横浜国立大学・東京都立大学・埼玉大学・筑波大学など、志望校が複数ある場合は、配点と二次の科目構成が近い大学同士を組み合わせ、過去問演習の配分を設計します。どこに出願するかを決めることも対策の大事な一部なので、一緒に考えます。
 
-旧帝大の二次は、学部ごとに科目の重みが変わります。東北大学は文学部が共通テスト700点・個別1,300点で国語150分、 [東北大学専門対策](https://kurodaschool.jp/specialty/tohoku/)に募集人員・配点・試験時間をまとめています。九州大学は文学部が共通テスト275点・個別500点で、後期は小論文180分300点です。 [九州大学専門対策](https://kurodaschool.jp/specialty/kyushu/)で、前期と後期の科目を分けて整理しています。
+旧帝大の二次は、学部ごとに科目の重みが変わります。東北大学は文学部が共通テスト700点・個別1,300点で国語150分、 [東北大学専門対策](https://kurodaschool.jp/specialty/tohoku/)に募集人員・配点・試験時間をまとめています。九州大学は文学部が共通テスト275点・個別500点で、後期は小論文180分300点です。 [九州大学専門対策](https://kurodaschool.jp/specialty/kyushu/)で、前期と後期の科目を分けてまとめています。
 
 北海道大学は、総合入試と学部別入試で募集の単位が分かれます。前期日程は [北海道大学専門対策](https://kurodaschool.jp/specialty/hokudai/)に、総合入試（文系95人・理系1,034人）と学部別入試811人の募集人員、共通テスト315点・個別450点の配点、文系4学部の2次科目と試験時間、後期の小論文（180分・160〜340点）をまとめています。
 
@@ -97,9 +97,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 予備校・学校の勉強とどうつなぐか
 
-学校の授業や予備校の講座は、共通テストに必要な範囲の土台を作るには効率的です。ただし、志望校の配点に合わせた科目配分や、二次の記述答案の個別の修正までは、集団の授業では対応しきれません。配分の設計と答案の添削は、自分の演習で補う必要があります。
+学校の授業や予備校の講座は、共通テストに必要な範囲の基礎を作るには効率的です。ただし、志望校の配点に合わせた科目配分や、二次の記述答案の個別の修正までは、集団の授業では対応しきれません。配分の設計と答案の添削は、自分の演習で補う必要があります。
 
-黒田塾では、学校や予備校の教材を前提に、不足分だけを設計します。例えば、学校で理科・社会の授業が進んでいるなら、黒田塾では二次の英語・数学の答案確認と、共通テストの科目配分の調整に絞る、といった分担です。すでに足りている部分に重ねて授業を増やすのではなく、診断で「足りている部分」と「足りていない部分」を分けたうえで、必要な支援だけを組みます。
+黒田塾では学校や予備校で使っている教材をふまえて、足りない部分だけを計画します。例えば、学校で理科・社会の授業が進んでいるなら、黒田塾では二次の英語・数学の答案確認と、共通テストの科目配分の調整に絞る、といった分担です。すでに足りている部分に授業を重ねて増やすのではなく、診断で「足りている部分」と「足りていない部分」を分けて、必要なところだけを手伝います。
 
 国公立のなかでも一橋大学は、学部ごとに第2次試験の配点が700〜820点と分かれ、同じ4教科でも国語・地理歴史・数学・英語の重みが入れ替わります。志望学部の配点表と4教科の答案を並べた設計は [一橋大学専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)にまとめています。
 
@@ -122,19 +122,19 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 数学 | 使う条件と最初の方針を書いているか。場合分けの抜け、論証の飛躍、部分点になる途中過程 | 方針だけを3行で書き直し、そのあと答案を通す |
 | 地歴 | 問いの要求（原因・影響・比較）に沿って要素を選び、因果でつないでいるか。用語の羅列で終わっていないか | 要素を並べ替えてから、制限字数で書き直す |
 
-添削は、面談＋授業（週1回）で月4通まで、週2回・週3回は回数無制限です。1通だけ見たい場合は単発添削（1答案3,000円・税込）を使えます。記述の作り方そのものは [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)、地方からの対策の組み方は「 [地方から東大・京大・早慶を目指すオンライン学習戦略](https://kurodaschool.jp/study-guides/chihou-online-strategy/)」にまとめました。
+添削は面談＋授業（週1回）で月4通まで、週2回・週3回は回数無制限です。1通だけ見たい場合は単発添削（1答案3,000円・税込）を使えます。記述の作り方そのものは [記述問題が書けない原因と対策](https://kurodaschool.jp/study-guides/kijutsu-kakenai/)、地方からの対策の組み方は「 [地方から東大・京大・早慶を目指すオンライン学習戦略](https://kurodaschool.jp/study-guides/chihou-online-strategy/)」にまとめました。
 
-国公立二次の国語と数学の答案は、それぞれ [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)と [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)で、設問の条件分解と5段階の基準から整理しています。
+国公立二次の国語と数学の答案は、それぞれ [国語の記述答案の添削（現代文・古文・漢文）](https://kurodaschool.jp/study-guides/kokugo-kijutsu-tensaku/)と [数学の記述答案の書き方と添削](https://kurodaschool.jp/study-guides/math-kijutsu-tensaku/)で、設問の条件を分けて読む方法と5段階の基準をもとに解説しています。
 
-国公立二次の英語（自由英作文・和文英訳・英文和訳・要約）は [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)で、設問の型ごとに直す場所を整理しています。
+国公立二次の英語（自由英作文・和文英訳・英文和訳・要約）は [英語記述の添削（自由英作文・和文英訳・和訳・要約）](https://kurodaschool.jp/study-guides/eigo-kijutsu-tensaku/)で、設問の型ごとにどこを直すかをまとめています。
 
-国公立二次の地歴論述（日本史・世界史）は [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)で、読む・選ぶ・配るの3段階と、字数帯ごとの要素の絞り方から整理しています。
+国公立二次の地歴論述（日本史・世界史）は [地歴論述（日本史・世界史）の添削](https://kurodaschool.jp/study-guides/chireki-ronjutsu-tensaku/)で、読む・選ぶ・配るの3段階と、字数帯ごとの要素の絞り方をもとに解説しています。
 
 あわせて読みたい：「 [地方国公立の共通テストは何割必要か](https://kurodaschool.jp/study-guides/chihou-kokkouritsu-border/)」
 
 金沢・岡山・千葉・広島の4大学を目指す場合は、 [金岡千広対策の塾](https://kurodaschool.jp/specialty/kinoka-senko/)にまとめています。
 
-東京科学大学を目指す方は、 [東京科学大学対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)で分担の形を整理しています。
+東京科学大学を目指す方向けに、 [東京科学大学対策の塾](https://kurodaschool.jp/specialty/tokyo-kagaku/)のページで分担の形をまとめています。
 
 旧帝大の7大学の一覧と、入試の共通点・大学ごとに違う点は「 [旧帝大とは](https://kurodaschool.jp/study-guides/kyutei-towa/)」にまとめています。
 
@@ -160,7 +160,7 @@ LINEで無料相談・登録1分
 
 国公立大学の対策は、志望校ごとの配点と共通テスト・二次試験の比重を見てから組み立てることが結論です。大学ごとに必要な対策が違うため、まず全体像を押さえ、次に志望校別のページで具体策を確認してください。
 
-関連する対策ページは [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/) です。各大学の配点や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する対策ページは [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/) です。各大学の配点や出願条件は学部や年度で違うので、募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 国公立大学は、一般と推薦の対策を並べて比べる
 
@@ -178,7 +178,7 @@ LINEで無料相談・登録1分
 
 ## 国公立 塾｜科目別・地域別の受け皿
 
-国公立全体の考え方はこのページ、地方国公立に絞った配点設計は地方国公立ハブと地域別ハブで扱います。
+国公立全体の考え方はこのページで、地方国公立に絞った配点の考え方は地方国公立のまとめページと地域別のまとめページで扱います。
 
 - [地方国公立 塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)
 - [北海道・東北の国公立 塾](https://kurodaschool.jp/specialty/hokkaido-tohoku-kokkouritsu-juku/)
@@ -224,11 +224,11 @@ LINEで無料相談・登録1分
 
 理系志望でも相談できますか？
 
-はい。ただし、大学二次試験レベルの物理・化学・生物・地学は指導対象外です。英語・数学・国語の対策と、科目配分を含む学習計画の設計は対応できます。対象範囲を切り分けた併用の形をご相談ください。
+はい。ただし、大学二次試験レベルの物理・化学・生物・地学は指導対象外です。英語・数学・国語の対策と、科目配分を含む学習計画の設計は対応できます。担当する範囲を分けた併用の形をご相談ください。
 
 志望校がまだ決まっていません。相談できますか？
 
-はい。現在の成績と科目の得意・不得意から、配点の相性がよい大学の組み合わせを整理します。出願校の候補を絞ることも対策の一部として扱います。
+はい。今の成績と科目の得意・不得意から、配点の相性がよい大学の組み合わせを一緒に考えます。出願校の候補を絞ることも対策の一部として扱います。
 
 オンラインだけでも国公立対策はできますか？
 
@@ -266,7 +266,7 @@ LINEで無料相談・登録1分
 
 ## あわせて確認したい専門対策
 
-志望校のグループや科目が近いページもあわせてご覧ください。 [千葉大学専門対策。学部ごとの配分から、科目の優先順位を決める。](https://kurodaschool.jp/specialty/chiba/)・ [横浜国立大学専門対策。共通テストと二次を、配分どおりに両立させる。](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)・ [筑波大学専門対策。学群・学類ごとに違う配分を、先に読み解く。](https://kurodaschool.jp/specialty/tsukuba/)・ [東京都立大学専門対策。7学部の前期・後期の配点と、外部英語検定の使える学科を確認する。](https://kurodaschool.jp/specialty/tokyo-toritsu/)・ [埼玉大学専門対策。共通テストと二次の配分から、科目ごとの目標点を逆算する。](https://kurodaschool.jp/specialty/saitama/)・ [大阪公立大学専門対策。12学部・学域の配点と、中期日程の工学部を確認する。](https://kurodaschool.jp/specialty/osaka-kouritsu/)・ [広島大学専門対策。12学部の前期・後期配点と、光り輝き入試の募集人員を確認する。](https://kurodaschool.jp/specialty/hiroshima-daigaku/)・ [岡山大学専門対策。10学部の共通テスト満点と、医学科の足切りを確認する。](https://kurodaschool.jp/specialty/okayama-daigaku/)・ [金沢大学専門対策。4学域20学類の前期配点と、医学類の第1段階選抜を確認する。](https://kurodaschool.jp/specialty/kanazawa-daigaku/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+志望校のグループや科目が近いページもあわせてご覧ください。 [千葉大学専門対策。学部ごとの配分から、科目の優先順位を決める。](https://kurodaschool.jp/specialty/chiba/)・ [横浜国立大学専門対策。共通テストと二次を、配分どおりに両立させる。](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)・ [筑波大学専門対策。学群・学類ごとに違う配分を、先に読み解く。](https://kurodaschool.jp/specialty/tsukuba/)・ [東京都立大学専門対策。7学部の前期・後期の配点と、外部英語検定の使える学科を確認する。](https://kurodaschool.jp/specialty/tokyo-toritsu/)・ [埼玉大学専門対策。共通テストと二次の配分から、科目ごとの目標点を逆算する。](https://kurodaschool.jp/specialty/saitama/)・ [大阪公立大学専門対策。12学部・学域の配点と、中期日程の工学部を確認する。](https://kurodaschool.jp/specialty/osaka-kouritsu/)・ [広島大学専門対策。12学部の前期・後期配点と、光り輝き入試の募集人員を確認する。](https://kurodaschool.jp/specialty/hiroshima-daigaku/)・ [岡山大学専門対策。10学部の共通テスト満点と、医学科の足切りを確認する。](https://kurodaschool.jp/specialty/okayama-daigaku/)・ [金沢大学専門対策。4学域20学類の前期配点と、医学類の第1段階選抜を確認する。](https://kurodaschool.jp/specialty/kanazawa-daigaku/)・ [英語専門対策。基礎・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
 
 ## 関連する対策ページへ進む（大学・学部・科目のつながり）
 
@@ -305,7 +305,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

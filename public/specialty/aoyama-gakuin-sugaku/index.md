@@ -61,7 +61,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [青山学院大学の総合・2次試験対策ハブ](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+- [青山学院大学の総合・2次試験対策まとめ](https://kurodaschool.jp/specialty/aoyama-gakuin/)
 - [青山学院大学 2027年度 合格最低点・配点データ](https://kurodaschool.jp/data/aoyama-2027/)
 - [勉強計画自動生成ツール（無料）](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [黒田塾の料金・コース一覧（入塾金0円）](https://kurodaschool.jp/pricing/)

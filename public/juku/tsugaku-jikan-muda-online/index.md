@@ -65,7 +65,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 関連ページ
 
 - [塾を探している方へ（総合一覧）](https://kurodaschool.jp/juku/)
-- [高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [オンライン塾ガイド](https://kurodaschool.jp/online-juku/)
 - [とりあえず塾に入りたい人へ](https://kurodaschool.jp/juku/toriaezu-juku/)
 - [料金・プラン一覧（入塾金0円）](https://kurodaschool.jp/pricing/)

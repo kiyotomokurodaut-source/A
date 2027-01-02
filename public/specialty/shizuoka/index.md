@@ -6,7 +6,7 @@ updated: "2026-12-20"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
 # 静岡県の大学受験対策。
-東は東京、西は名古屋。二方向の併願を整理する。
+東は東京、西は名古屋。二方向の併願を一緒に考える。
 
 静岡県の受験生も、まずは志望校の形式に合わせて優先順位を決めます。静岡県は東西に長く、静岡市と浜松市の二つの都市圏に分かれます。東部は東京、西部は名古屋への通学圏に入り、併願先が二方向に広がるのが特徴です。
 
@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **45分の無料「受験戦略診断」**
 
-静岡県の受験生向けに、45分で現在地と次の7日の計画を整理する無料相談です。
+静岡県の受験生向けに、45分で今の実力を確かめて、この1週間の計画を一緒に立てる無料相談です。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-shizuoka-strategy&source=site#consultation-flow)
 
@@ -122,7 +122,7 @@ LINEで無料相談・登録1分
 
 - 無理な勧誘はしません（相談だけでも歓迎）
 - 東大卒の黒田が直接返信します（目安24時間以内）
-- 静岡県の受験の困りごとを送るだけで、次の一手を一緒に考えます
+- 静岡県の受験の困りごとを送るだけで、次にやることを一緒に考えます
 
 [LINEで無料相談する（登録1分）](https://line.me/R/oaMessage/%40670gzfpd/?%E9%9D%99%E5%B2%A1%E7%9C%8C%E3%81%8B%E3%82%89%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%8F%97%E8%AC%9B%E3%82%92%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%A8%A1%E6%93%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E9%80%81%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/shizuoka/%EF%BC%BD) [相談文を作ってLINEで送る（通話なし）](https://kurodaschool.jp/contact/?topic=specialty-shizuoka&source=r27#consultation-form)
 
@@ -195,7 +195,7 @@ LINEで無料相談・登録1分
 
 公式LINE追加後は「静岡県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 
-静岡県の志望校と答案から、45分で現在地・科目配分・次の7日を整理します。
+静岡県の志望校と答案をもとに、45分で今の実力、科目ごとの配分、この1週間にやることを一緒に決めます。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-shizuoka-strategy&source=site#consultation-flow)
 
@@ -227,7 +227,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
 
-## まず簡易AI診断で今の状況を確かめる（静岡県の大学受験対策。東は東京、西は名古屋。二方向の併願を整理する。）
+## まず簡易AI診断で今の状況を確かめる（静岡県の大学受験対策。東は東京、西は名古屋。二方向の併願を一緒に考える。）
 
 志望校と今のつまずきが分かれば、次にやることは絞れます。黒田塾の簡易AI診断は、学年・志望校のレベル・困っている教科・1日の勉強時間を入れると、今の進め方の弱いところと優先順位がその場で分かる無料の診断です。結果を見てから、必要なら公式LINEの無料相談で代表・黒田清友（東京大学教育学部卒）が答案と計画を直接確認します。
 
@@ -241,7 +241,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

@@ -11,7 +11,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **ポイント：**東大文系数学 最短突破（試し読みPDF）は、東大文科志望で文系数学の仕上げをしたい人向けの文系数学・東大水準の解法体系です。著者は黒田清友（東京大学教育学部卒・黒田塾代表）、更新日は2026年12月21日です。
 
-このページは東大文系数学 最短突破（試し読みPDF）の表紙ページです。書名・著者・更新日・URLを明示し、PDF本文へ案内します。無料教材サイトは入口、本家サイトのオーダーメイド教材が最上位という位置づけです。
+このページは東大文系数学 最短突破（試し読みPDF）の表紙ページです。書名・著者・更新日・URLを明示し、PDF本文へ案内します。無料教材サイトはまず最初に使うもので、本家サイトのオーダーメイド教材がいちばん上の位置づけです。
 
 **この記事の要点**
 
@@ -51,7 +51,7 @@ PDF本文は [こちら（bunkei-todai.pdf）](https://kurodaschool.jp/samples/b
 
 ## 使い方と位置づけ
 
-東大文科志望で文系数学の仕上げをしたい人は、まずこのサンプルで書き方と水準を確認し、自分の現在地に合うかを判断してください。合わない場合は、足りない段階の参考書を [参考書データベース](https://kurodaschool.jp/sankosho-db/)で探せます。全体の順番は [参考書ルートの組み方](https://kurodaschool.jp/daigaku-juken/sankosho-route/)を見ながら決められます。サンプル一覧は [教材サンプル一覧](https://kurodaschool.jp/materials/samples/)にまとめています。
+東大文科志望で文系数学の仕上げをしたい人は、まずこのサンプルで書き方と水準を確かめ、今の自分に合うかどうかを見てください。合わない場合は、足りない段階の参考書を [参考書データベース](https://kurodaschool.jp/sankosho-db/)で探せます。全体の順番は [参考書ルートの組み方](https://kurodaschool.jp/daigaku-juken/sankosho-route/)を見ながら決められます。サンプル一覧は [教材サンプル一覧](https://kurodaschool.jp/materials/samples/)にまとめています。
 
 東大文系数学 最短突破（試し読みPDF）は文系数学・東大水準の解法体系であり、東大文科志望で文系数学の仕上げをしたい人を想定しています。目次で全体の順番を確認し、再現できる範囲と初めての範囲を分けてください。再現できる範囲は速く進め、初めての範囲は解説の根拠を追いながら進める速度の使い分けが、独学で使い切る基本です。分からない箇所は印を付けて先へ進み、週の終わりにまとめて確認すると全体像を失わずに進められます。
 
@@ -98,7 +98,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)／ [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)／ [料金・プラン（正本）](https://kurodaschool.jp/pricing/)
+[45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)／ [簡易AI診断で今の状況を確かめる](https://kurodaschool.jp/shindan/)／ [料金・プラン](https://kurodaschool.jp/pricing/)
 
 ## この記事の著者
 
@@ -120,8 +120,8 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%9D%B1%E5%A4%A7%E6%96%87%E7%B3%BB%E6%95%B0%E5%AD%A6%20%E6%9C%80%E7%9F%AD%E7%AA%81%E7%A0%B4%EF%BC%88%E8%A9%A6%E3%81%97%E8%AA%AD%E3%81%BFPDF%EF%BC%89%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

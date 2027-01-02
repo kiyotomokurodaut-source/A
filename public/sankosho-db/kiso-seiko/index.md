@@ -27,11 +27,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 読みっぱなしにしない練習
 
-最初は答えを伏せて方針を一行書きます。解説と照合し、その方針を選ぶ条件に印を付け、演習問題は白紙から。翌日は、間違えた問題の条件と第一手だけでも思い出してから解き直してください。
+最初は答えを伏せて方針を一行書きます。解説と照合し、その方針を選ぶ条件に印を付け、演習問題は白紙から。翌日は、間違えた問題の条件と最初の一歩だけでも思い出してから解き直してください。
 
 ## 手元の教材で次の一問を
 
-無料教材の「数学」で該当単元を探し、条件を変えた問題で第一手を説明できるか確かめましょう。 [黒田塾の無料教材を開く](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/) ／ [大学受験数学の参考書ルート](https://kurodaschool.jp/study-guides/sugaku-route-juken/)
+無料教材の「数学」で該当単元を探し、条件を変えた問題でも最初に何をするかを説明できるか確かめましょう。 [黒田塾の無料教材を開く](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/) ／ [大学受験数学の参考書ルート](https://kurodaschool.jp/study-guides/sugaku-route-juken/)
 
 LINEで無料相談・登録1分
 
@@ -71,7 +71,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)／ [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)／ [料金・プラン（正本）](https://kurodaschool.jp/pricing/)
+[45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)／ [簡易AI診断で今の状況を確かめる](https://kurodaschool.jp/shindan/)／ [料金・プラン](https://kurodaschool.jp/pricing/)
 
 ## この記事の著者
 

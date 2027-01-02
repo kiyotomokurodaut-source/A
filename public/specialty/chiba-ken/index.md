@@ -109,7 +109,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 答案は写真に撮って送り、返ってきた指摘を次の演習に使います。面談はビデオ通話が基本ですが、文字だけでも計画の確認はできます。
 
-受講の入口は [無料相談](https://kurodaschool.jp/contact/)です。料金は [料金](https://kurodaschool.jp/pricing/)、指導の内容は [オンライン個別指導](https://kurodaschool.jp/online-tutoring/)にあります。
+受講はまず [無料相談](https://kurodaschool.jp/contact/)から始まります。料金は [料金](https://kurodaschool.jp/pricing/)、指導の内容は [オンライン個別指導](https://kurodaschool.jp/online-tutoring/)にあります。
 
 千葉県から受講する場合の授業・面談・料金は、 [オンライン塾の受講案内（全国47都道府県対応）](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
@@ -195,7 +195,7 @@ LINEで無料相談・登録1分
 
 公式LINE追加後は「千葉県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 
-千葉県の志望校と答案から、45分で現在地・科目配分・次の7日を整理します。
+千葉県の志望校と今の答案をもとに、45分で今の実力と科目ごとの時間配分を確かめ、この1週間でやることを一緒に決めます。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-chiba-ken-strategy&source=site#consultation-flow)
 

@@ -94,7 +94,7 @@ LINEで無料相談・登録1分
 
 ## この用語を、自分の受験計画に当てはめる
 
-併設・系列校への進学は、内部進学の要件を満たすことが前提です。成績の基準と、他大学を受ける場合の制限を、早い学年で確認しておくと、進路の選択肢を残せます。評定の計算は [評定平均の計算と上げ方](https://kurodaschool.jp/study-guides/hyotei-heikin/)で確認できます。
+併設・系列校へ進学するには、内部進学の要件を満たす必要があります。成績の基準と、他大学を受ける場合の制限を、早い学年で確認しておくと、進路の選択肢を残せます。評定の計算は [評定平均の計算と上げ方](https://kurodaschool.jp/study-guides/hyotei-heikin/)で確認できます。
 
 **確認しておくこと**
 
@@ -158,8 +158,8 @@ LINEで無料相談・登録1分
 
 用語や制度のしくみが分かったら、共通テスト・二次試験の対策ページと無料ツールを使って、具体的な計画にしていきましょう。
 
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

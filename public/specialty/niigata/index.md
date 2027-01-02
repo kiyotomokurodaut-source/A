@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **45分の無料「受験戦略診断」**
 
-新潟県の志望校・現在の答案・科目ごとの課題を並べ、次の一手を決めます。
+新潟県の志望校・今の答案・科目ごとの課題を並べ、次にやることを決めます。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-niigata-strategy&source=site#consultation-flow)
 
@@ -102,7 +102,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 1回60分・オンライン個別指導。毎週30分の面談で週の計画を点検し、答案は撮って送ってもらいます。集団授業・都内での対面はご相談ください。
 
-料金の軸は月額5プラン。面談のみ20,000円、授業のみ40,000円、面談＋授業55,000円〜120,000円で、地域や志望校による上乗せはありません。 [料金の詳細を見る](https://kurodaschool.jp/pricing/)
+料金は月額の5プランです。面談のみ20,000円、授業のみ40,000円、面談＋授業55,000円〜120,000円で、地域や志望校による上乗せはありません。 [料金の詳細を見る](https://kurodaschool.jp/pricing/)
 
 ## 新潟県から受講するときの流れ
 
@@ -188,7 +188,7 @@ LINEで無料相談・登録1分
 
 - [新潟県立大学対策](https://kurodaschool.jp/specialty/niigata-kenritsu-daigaku/)
 
-## 新潟県の受験生へ：次の一手を45分で決める。
+## 新潟県の受験生へ：次にやることを45分で決める。
 
 公式LINE追加後は「新潟県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 
@@ -232,7 +232,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

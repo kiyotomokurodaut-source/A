@@ -9,13 +9,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月2日 ｜ 更新日：2026年12月21日
 
-とりあえず塾に通っているものの、成績が思うように伸びない。そんなときに、すぐ塾を変えるのも、なんとなく塾を増やすのも、遠回りになることがあります。先に「今の塾で足りていないのは何か」を分けると、併用で足りるのか、乗り換えが必要なのかが見えてきます。この記事では、その判断の手順を順に整理します。
+とりあえず塾に通っているものの、成績が思うように伸びない。そんなときに、すぐ塾を変えるのも、なんとなく塾を増やすのも、遠回りになることがあります。先に「今の塾で足りていないのは何か」を分けると、併用で足りるのか、乗り換えが必要なのかが見えてきます。この記事ではその判断の手順を順に説明します。
 
 ## 今の塾に足りないものを見分けてから、併用か乗り換えかを決めるの要点
 
 **定義：**今の塾に足りないものを見分けてから、併用か乗り換えかを決めるとは、このページで扱う入試・学習テーマについて、大学・試験主催者が公開する公式情報（学生募集要項など）と黒田塾の指導の考え方を整理したものです。科目・配点・日程などの数値は年度と方式で変わるため、最終確認は各大学・各機関の公式発表で行ってください。
 
-**ポイント：**とりあえず塾に通っているものの、成績が思うように伸びない。そんなときに、すぐ塾を変えるのも、なんとなく塾を増やすのも、遠回りになることがあります。先に「今の塾で足りていないのは何か」を分けると、併用で足りるのか、乗り換えが必要なのかが見えてきます。この記事では、その判断の手順を順に整理します。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
+**ポイント：**とりあえず塾に通っているものの、成績が思うように伸びない。そんなときに、すぐ塾を変えるのも、なんとなく塾を増やすのも、遠回りになることがあります。先に「今の塾で足りていないのは何か」を分けると、併用で足りるのか、乗り換えが必要なのかが見えてきます。この記事ではその判断の手順を順に説明します。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
 *要点の整理（黒田塾）：今の塾に足りないものを見分けてから、併用か乗り換えかを決める*
 
@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学などです。
-- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## 1. 今の塾で足りないものを4つに分ける
 
@@ -106,9 +106,9 @@ LINEで無料相談・登録1分
 
 ## 転塾と塾をやめる判断は、理由・時期・次の選択肢を分けて決める
 
-併用と乗り換えは、今の塾が合わない理由を特定してから決めると、二重負担や空白を避けられます。 退塾の手続きや期限は塾ごとに異なるため、契約書と規約での確認が前提です。
+併用と乗り換えは、今の塾が合わない理由を特定してから決めると、二重負担や空白を避けられます。 退塾の手続きや期限は塾ごとに違うので、契約書と規約で確かめてください。
 
-関連する論点は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する話は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/)、 [塾の選び方](https://kurodaschool.jp/study-guides/choosing-a-juku/) にそれぞれまとめています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
@@ -157,9 +157,9 @@ LINEで無料相談・登録1分
 
 黒田清友（東京大学教育学部卒、黒田塾代表）。東京大学文科二類に現役合格し、プロ講師として累計50人以上の生徒を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学など多数です。教育メディア「 [みんなの学校新聞](https://np-schools.com/news/29554/)」で学習コラムを連載しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
-## 今の塾に足りないものを、45分で整理する
+## 今の塾に足りないものを、45分で一緒に確かめる
 
-黒田塾の無料相談（45分・オンライン）では、今の塾での学習と答案から、併用で足りるのか、何を任せるべきかを一緒に整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
+黒田塾の無料相談（45分・オンライン）では、今の塾での学習と答案から、併用で足りるのか、何を任せるべきかを一緒に考えます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -220,7 +220,7 @@ LINEで無料相談・登録1分
 
 - [C判定は、不足分を配点換算で分けて失点の型を潰す。](https://kurodaschool.jp/study-guides/c-hantei/)
 - [中学受験で塾と家庭教師を併用するなら、役割を分けないと負担だけが増える](https://kurodaschool.jp/study-guides/chugaku-heiyo/)
-- [英語長文は、止まる場所を切り分けてから対策する](https://kurodaschool.jp/study-guides/eigo-chobun-yomenai/)
+- [英語長文は、止まる場所を見分けてから対策する](https://kurodaschool.jp/study-guides/eigo-chobun-yomenai/)
 - [塾代が高いと感じたら、月額・年間・年数に分けて確かめる](https://kurodaschool.jp/study-guides/juku-dai-takai-tomobataraki/)
 - [「なんとなく通っている」は、点検すれば判断できる](https://kurodaschool.jp/study-guides/juku-nantonaku/)
 - [関関同立対策の塾は、4大学の形式の違いを扱うかで選ぶ](https://kurodaschool.jp/study-guides/kankandoritsu-juku-choosing/)
@@ -237,7 +237,7 @@ LINEで無料相談・登録1分
 - [中期日程は「前期と別の公立大学にも出願できる」制度。価値は形式の確認で決まります](https://kurodaschool.jp/study-guides/chuki-nittei-taisaku/)
 - [不登校の子の勉強は、保護者が量と記録を見る役に回ると続く](https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/)
 - [合不合判定テスト対策。志望校判定の材料になるテストを、家庭の学習計画に落とし込む。](https://kurodaschool.jp/study-guides/goufugou-test/)
-- [偏差値35からは、教科書レベルの土台を科目を絞って立て直す。](https://kurodaschool.jp/study-guides/hensachi-35/)
+- [偏差値35からは、教科書レベルの基礎を科目を絞って立て直す。](https://kurodaschool.jp/study-guides/hensachi-35/)
 - [受験直前の塾は、失点の型を潰す用途に絞れば意味がある。](https://kurodaschool.jp/study-guides/juken-chokuzen-juku/)
 - [高3 塾は、配点の大きい科目へ絞れば開始時期ごとに間に合う。](https://kurodaschool.jp/study-guides/kou3-juku/)
 - [保護者の塾費用は、月額だけでなく回数・入塾金・教材費を含めた年間の総額で見る。](https://kurodaschool.jp/study-guides/oya-juku-hiyou/)
@@ -250,8 +250,8 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

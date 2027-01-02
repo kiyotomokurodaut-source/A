@@ -28,7 +28,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **一般選抜：**個別試験や共通テストの必要科目・配点・受験資格を確認。
 - **総合型・学校推薦型選抜：**志望理由書、活動歴、面接、学力評価、学校長推薦、評定など応募条件と評価項目を確認。条件は大学・学部ごとに異なります。
 
-参考： [文部科学省 高卒認定試験の概要](https://www.mext.go.jp/a_menu/koutou/shiken/mext_01319.html)、 [大学受験等について](https://www.mext.go.jp/a_menu/koutou/shiken/mext_01777.html)、 [令和9年度大学入学者選抜実施要項](https://www.mext.go.jp/content/20260529-mxt_daigakuc02-100001251_1.pdf)。志望先の個別要件は大学の公式募集要項が正本です。
+参考： [文部科学省 高卒認定試験の概要](https://www.mext.go.jp/a_menu/koutou/shiken/mext_01319.html)、 [大学受験等について](https://www.mext.go.jp/a_menu/koutou/shiken/mext_01777.html)、 [令和9年度大学入学者選抜実施要項](https://www.mext.go.jp/content/20260529-mxt_daigakuc02-100001251_1.pdf)。志望先ごとの細かい条件は、大学の公式の募集要項で確かめてください。
 
 ### 最初の1週間の小さな計画例
 

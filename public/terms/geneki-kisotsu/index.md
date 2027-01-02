@@ -70,7 +70,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の見解
 
-黒田塾では、既卒生の受験は「使える方式の棚卸し」から始めます。現役時代と同じ方式が使えるとは限らないため、要項の出願資格を先に確認し、一般選抜を軸に、使える推薦・総合型を組み合わせる設計が基本です。卒業後の時間の使い方を説明できる形にしておくことも、書類と面接の備えになります。
+黒田塾では、既卒生の受験は「使える方式を全部書き出すこと」から始めます。現役時代と同じ方式が使えるとは限らないので、要項の出願資格を先に確認し、一般選抜を中心に、使える推薦・総合型を組み合わせるのが基本です。卒業後の時間の使い方を説明できる形にしておくことも、書類と面接の備えになります。
 
 LINEで無料相談・登録1分
 
@@ -166,8 +166,8 @@ LINEで無料相談・登録1分
 
 用語や制度のしくみが分かったら、共通テスト・二次試験の対策ページと無料ツールを使って、具体的な計画にしていきましょう。
 
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

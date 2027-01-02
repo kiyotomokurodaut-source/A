@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 最終更新：2027-01-01 ｜ 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒業・黒田塾代表）
 
-**ポイント：**初めての塾は「週1回（または面談中心）」から小さく始めるのがもっとも失敗しません。定期テスト前だけ焦るのではなく、普段の課題と提出物を回せるリズムづくりが最優先です。
+**ポイント：**初めての塾は「週1回（または面談中心）」から小さく始めるのがもっとも失敗しません。定期テスト前だけ慌てるより、ふだんの課題と提出物をこなせるリズムを作ることをいちばんに考えてください。
 
 - 開始時期は中1の定期テスト後〜中2の秋が負担なく定着しやすい
 - 中3からでも現在の点数に合わせて単元を絞れば十分に挽回可能
@@ -77,7 +77,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 関連ページ
 
 - [塾を探している方へ（総合一覧）](https://kurodaschool.jp/juku/)
-- [高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [オンライン塾ガイド](https://kurodaschool.jp/online-juku/)
 - [とりあえず塾に入りたい人へ](https://kurodaschool.jp/juku/toriaezu-juku/)
 - [料金・プラン一覧（入塾金0円）](https://kurodaschool.jp/pricing/)

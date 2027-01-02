@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 最終更新：2026-12-31 ｜ 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒業・黒田塾代表）
 
-**ポイント：**難関私立・国立高校の入試は中学範囲を超えた発想や深い読解を要求します。基礎を中2〜中3前半で早めに終え、英数国の演習量を確保しつつ、公立併願校の過去問対策と時期を切り分けるのが鍵です。
+**ポイント：**難関私立・国立高校の入試は中学範囲を超えた発想や深い読解を要求します。基礎は中2〜中3前半で早めに終わらせ、英数国の演習量をしっかり取りながら、公立併願校の過去問対策とは時期を分けて進めることが大切です。
 
 - 公立入試は「ミスなく満遍なく取る試験」、難関私立は「思考力・応用力で差がつく試験」
 - 特に英語（長文・文法・英作文）と数学（図形・整数・関数）の早期強化が必須
@@ -80,7 +80,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [全国47都道府県の高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [全国47都道府県の高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [高校受験の内申点の上げ方](https://kurodaschool.jp/koukou-juken/naishin-agekata/)
 - [公立・私立の併願戦略](https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/)
 - [手軽に始められるオンライン塾の条件](https://kurodaschool.jp/juku/tegaru-juku-online/)

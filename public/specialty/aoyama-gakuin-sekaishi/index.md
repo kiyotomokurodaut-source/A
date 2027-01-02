@@ -39,7 +39,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **共通テストの世界史を使う場合**：資料を読み比べる問題に慣れる練習を中心にします。
 - **論述や総合問題がある場合**：歴史の知識を使って自分の考えを書く練習を、添削を受けながら進めます。
 
-どの方式でも、教科書の通史という土台は共通です。土台を先に固め、方式ごとの練習を加えます。
+どの方式でも、教科書の通史という基礎は共通です。基礎を先に固め、方式ごとの練習を加えます。
 
 ## 4. 2027年度 青山学院大学 世界史 本番講評・速報枠
 
@@ -63,7 +63,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [青山学院大学の総合・2次試験対策ハブ](https://kurodaschool.jp/specialty/aoyama-gakuin/)
+- [青山学院大学の総合・2次試験対策まとめ](https://kurodaschool.jp/specialty/aoyama-gakuin/)
 - [青山学院大学 2027年度 合格最低点・配点データ](https://kurodaschool.jp/data/aoyama-2027/)
 - [勉強計画自動生成ツール（無料）](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [黒田塾の料金・コース一覧（入塾金0円）](https://kurodaschool.jp/pricing/)

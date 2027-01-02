@@ -203,7 +203,7 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)
-- [早慶の対策ハブ](https://kurodaschool.jp/specialty/sokei/)
+- [早慶の対策まとめ](https://kurodaschool.jp/specialty/sokei/)
 - [専門対策トップ](https://kurodaschool.jp/specialty/)
 - [早稲田大学専門対策](https://kurodaschool.jp/specialty/waseda/)
 - [早慶政治経済対策の塾](https://kurodaschool.jp/specialty/sokei-seikei/)
@@ -249,6 +249,6 @@ LINEで無料相談・登録1分
 | **1. 募集人員・配点・最低点推移** | [早稲田大学 2027年度データDB（配点・最低点・倍率）](https://kurodaschool.jp/data/waseda-2027/)（最新要項と照合） |
 | **2. 共通テスト利用・ボーダー** | [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/) ／ [共通テスト全科目対策](https://kurodaschool.jp/kyotsu/) |
 | **3. 記述・小論文・数学比率** | [記述比率逆引きDB](https://kurodaschool.jp/data/gyakubiki-kijutsu-hairitsu/) ／ [小論文配点DB](https://kurodaschool.jp/data/gyakubiki-shoronbun-haiten/) |
-| **4. 大学全体・2次／専門対策** | [早稲田大学総合ハブ](https://kurodaschool.jp/specialty/waseda/) ／ [早慶 塾 オンライン個別指導](https://kurodaschool.jp/specialty/sokei-juku/) |
+| **4. 大学全体・2次／専門対策** | [早稲田大学の対策まとめ](https://kurodaschool.jp/specialty/waseda/) ／ [早慶 塾 オンライン個別指導](https://kurodaschool.jp/specialty/sokei-juku/) |
 
 **2027年度入試（2027年2月中旬）当日講評・速報枠**：試験終了後、出題傾向・難易度変化と次年度受験生向けの逆算ポイントを本枠へ追記します。

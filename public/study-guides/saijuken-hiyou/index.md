@@ -82,7 +82,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 再受験の費用の学習は、「項目ごとに書き出す」を順番に固めるのが基本になります。無料相談は45分です。
 
-再受験の費用で結果を出すには、やることを増やすより、順番を決めて同じ内容を繰り返すほうが近道です。次の3つを週の計画に置いてください。
+再受験の費用で結果を出すには、やることを増やすより、順番を決めて同じ内容を繰り返すほうがうまくいきます。次の3つを週の計画に置いてください。
 
 ### 費用の項目を書き出す
 
@@ -109,7 +109,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田塾では再受験の費用向けに、「項目ごとに書き出す」を中心にした計画と答案添削を一人で担当します。
 
-黒田塾は、東京大学文科二類に入学し、2026年3月に東京大学教育学部を卒業した黒田清友が全回を一人で担当するオンライン個別指導塾です。指導実績は累計50人以上、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・外国語大学などがあります（合格を保証するものではありません）。
+黒田塾は東京大学文科二類に入学し、2026年3月に東京大学教育学部を卒業した黒田清友が全回を一人で担当するオンライン個別指導塾です。指導実績は累計50人以上、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・外国語大学などがあります（合格を保証するものではありません）。
 
 指導は、45分の無料相談 → 体験授業（60分3,000円）→ 継続受講の流れです。授業はビデオ通話で行い、答案は撮影して共有して添削します。通話が難しい時期はテキストでも進められます。
 
@@ -171,7 +171,7 @@ LINEで無料相談・登録1分
 
 [LINEで相談する（無料）](https://line.me/R/oaMessage/%40670gzfpd/?%E3%80%8C%E5%86%8D%E5%8F%97%E9%A8%93%20%E8%B2%BB%E7%94%A8%EF%BD%9C%E5%A1%BE%E3%83%BB%E4%BA%88%E5%82%99%E6%A0%A1%E3%81%AE%E7%B7%8F%E9%A1%8D%E3%81%AE%E8%A6%8B%E6%96%B9%EF%BD%9C%E9%BB%92%E7%94%B0%E5%A1%BE%E3%80%8D%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E3%81%84%E3%81%BE%E3%81%AE%E6%88%90%E7%B8%BE%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8B%E3%82%89%E6%89%8B%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/study-guides/saijuken-hiyou/%EF%BC%BD) [45分の無料相談を申し込む](https://kurodaschool.jp/contact/)
 
-## 再受験の費用を見る前に、既卒の塾で1年の進め方も整理しておく
+## 再受験の費用を見る前に、既卒の塾での1年の進め方も確かめておく
 
 費用の総額の確認と並行して、既卒の1年をどの学習リズムで回し、出願準備をいつ整えるかの設計も先に決めておくことが大切です。
 
@@ -242,11 +242,11 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%86%8D%E5%8F%97%E9%A8%93%E3%81%AE%E8%B2%BB%E7%94%A8%E3%81%AF%E3%80%81%E5%A1%BE%E3%83%BB%E6%95%99%E6%9D%90%E3%83%BB%E6%A8%A1%E8%A9%A6%E3%83%BB%E5%87%BA%E9%A1%98%E3%82%92%E5%88%86%E3%81%91%E3%81%A6%E3%80%81%E5%B9%B4%E9%96%93%E3%81%AE%E7%B7%8F%E9%A1%8D%E3%81%A7%E6%AF%94%E3%81%B9%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%8B%89%E5%BC%B7%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
-関連ページ： [大人の学び直し・社会人再受験・高卒認定 総合ハブ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)
+関連ページ： [大人の学び直し・社会人再受験・高卒認定 まとめページ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)

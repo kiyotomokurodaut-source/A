@@ -61,7 +61,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 早慶古文の扱いは学部・方式で分かれます。最新の募集要項と過去問で形式を確認してから計画を立てます。
 
-古文は早慶で扱いがはっきり分かれる科目です。早稲田では文学部・文化構想学部・教育学部などを中心に国語の中で古文が課され、主語の把握、敬語、和歌の読み取り、文学史まで幅広く問われます。慶應の一般選抜に古文はないため、慶應単願であれば古文に時間を使う必要はありません。併願する場合は、早稲田の古文対策を「早稲田専用の積み上げ」として計画に切り分けることが大切です。
+古文は早慶で扱いがはっきり分かれる科目です。早稲田では文学部・文化構想学部・教育学部などを中心に国語の中で古文が課され、主語の把握、敬語、和歌の読み取り、文学史まで幅広く問われます。慶應の一般選抜に古文はないため、慶應単願であれば古文に時間を使う必要はありません。併願する場合は、早稲田の古文対策を「早稲田専用の積み上げ」として、計画の中で分けておくことが大切です。
 
 *早慶古文の扱い（学部・方式ごとの確認点）*
 
@@ -266,7 +266,7 @@ LINEで無料相談・登録1分
 この記事と近いテーマの記事です。読み終えたら、次に必要な1本だけ選んでください。
 
 - [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)
-- [早慶の対策ハブ](https://kurodaschool.jp/specialty/sokei/)
+- [早慶の対策まとめ](https://kurodaschool.jp/specialty/sokei/)
 - [専門対策トップ](https://kurodaschool.jp/specialty/)
 - [国語専門対策](https://kurodaschool.jp/specialty/kokugo/)
 - [早稲田大学文学部対策の塾](https://kurodaschool.jp/specialty/waseda-bungaku/)
@@ -294,7 +294,7 @@ LINEで無料相談・登録1分
 - [関関同立対策オンライン個別指導](https://kurodaschool.jp/online-juku/kankandoritsu/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%97%A9%E6%85%B6%E5%8F%A4%E6%96%87%E3%81%AE%E9%81%8E%E5%8E%BB%E5%95%8F%E5%AF%BE%E7%AD%96%EF%BD%9C%E4%B8%BB%E8%AA%9E%E6%8A%8A%E6%8F%A1%E3%81%A8%E6%95%AC%E8%AA%9E%E3%81%AE%E8%AA%AD%E3%81%BF%E6%96%B9%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E9%9B%A3%E9%96%A2%E7%A7%81%E5%A4%A7%E3%81%AE%E5%AF%BE%E7%AD%96%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 

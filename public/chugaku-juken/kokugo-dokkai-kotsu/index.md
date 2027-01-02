@@ -75,7 +75,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [中学受験対策ハブ](https://kurodaschool.jp/chugaku-juken/)
+- [中学受験対策まとめ](https://kurodaschool.jp/chugaku-juken/)
 - [中学受験の算数が苦手な子の克服法](https://kurodaschool.jp/chugaku-juken/sansu-nigate-kokufuku/)
 - [中学受験の過去問はいつから始める？](https://kurodaschool.jp/chugaku-juken/kakomon-hajimekata/)
 

@@ -13,7 +13,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **この記事の要点**
 
-- 塾は「有名かどうか」ではなく、今の勉強のどこで止まっているかを解決できる仕組みで選ぶ
+- 塾は「有名かどうか」より、今の勉強で止まっているところを解決できるかで選ぶ
 - 集団・個別・家庭教師・学習管理は、進度・質問・計画のどれを任せるかで比べる
 - 体験授業と面談では、答案の見方と計画の調整方法を具体的に質問する
 
@@ -21,14 +21,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 塾の種類を比較は、志望先の条件と現在の学力を並べ、優先順位と学習の順番を決める考え方です。
 
-**ポイント：**塾は「有名かどうか」ではなく、今の勉強のどこで止まっているかを解決できる仕組みで選ぶ。集団・個別・家庭教師・学習管理は、進度・質問・計画のどれを任せるかで比べる。体験授業と面談では、答案の見方と計画の調整方法を具体的に質問する、という順で判断するのが基本です。
+**ポイント：**塾は「有名かどうか」ではなく、今の勉強で止まっているところを解決してくれるかで選びます。集団・個別・家庭教師・学習管理は、進度・質問・計画のどれを任せるかで比べる。体験授業と面談では、答案の見方と計画の調整方法を具体的に質問する、という順で判断するのが基本です。
 
 *塾の種類を比較で確認する項目*
 
 | 項目 | 内容 | 確認先・根拠 |
 | --- | --- | --- |
 | 条件確認 | 科目・配点・出願条件は志望先・方式で異なる | 募集要項・公表情報 |
-| 現在地 | 模試・答案から失点の型を分ける | 自分の答案・記録 |
+| 今の状況 | 模試・答案から失点の型を分ける | 自分の答案・記録 |
 | 配分 | 残り期間から科目配分と演習量を決める | 学習計画 |
 | 料金 | 料金・プランは料金ページにまとめています（入塾金はありません） | [料金・プラン](https://kurodaschool.jp/pricing/) |
 
@@ -53,7 +53,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学などです。
-- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## 塾を選ぶ前に、まず何を具体的にすべきですか？
 
@@ -84,7 +84,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 「個別指導」と書かれていても、常に一対一とは限りません。また、学習管理のサービスに教科の授業が含まれるとも限りません。実際の一回の流れを説明してもらうと、認識のずれを減らせます。
 
-## 費用は、月額以外に何を含めて見ればよいですか？
+## 費用は月額以外に何を含めて見ればよいですか？
 
 比較表には、授業料に加えて、入会金、教材費、管理費、模試代、講習費、対面指導の交通費など、発生する項目を書き出します。すべての塾で同じ費用が発生するわけではありません。
 
@@ -111,7 +111,7 @@ Aは月額40,000円と教材費3,000円、Bは月額35,000円で教材費込み�
 
 「塾に行っている安心感」と「課題を解決する仕組みが動いていること」は別です。本人が一週間に何をするか分かっているか、同じ失点を繰り返す理由を説明できるかを、担当者と確認してください。
 
-## 黒田塾では、どんな支援を受けられますか？
+## 黒田塾ではどんな支援を受けられますか？
 
 黒田塾は、東大卒の黒田清友が直接担当する個別指導と学習管理のサービスです。オンラインで全国47都道府県に対応し、面談のみ・授業のみ・面談＋授業のプランを設けています。
 
@@ -151,11 +151,11 @@ LINEで無料相談・登録1分
 
 始める時期は [大学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/juku-itsukara/)・ [中学受験の塾はいつから始めるか](https://kurodaschool.jp/study-guides/chugaku-juku-itsukara/)、費用は [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)・ [中学受験の塾の費用](https://kurodaschool.jp/study-guides/chugaku-juku-hiyo/)・ [高校受験の塾の費用](https://kurodaschool.jp/study-guides/koukou-juku-hiyo/)にまとめています。
 
-大学受験で塾を探す場合の、頼む範囲と費用は [MARCH受験の塾](https://kurodaschool.jp/online-juku/march/)・ [早慶の塾](https://kurodaschool.jp/online-juku/sokei/)・ [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)に、志望校別の考え方として整理しています。国公立は [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)・ [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)をご覧ください。
+大学受験で塾を探すとき、どこまで頼むかと費用については [MARCH受験の塾](https://kurodaschool.jp/online-juku/march/)・ [早慶の塾](https://kurodaschool.jp/online-juku/sokei/)・ [医学部の塾](https://kurodaschool.jp/specialty/igakubu-juku/)に志望校別にまとめています。国公立は [地方国公立大学の専門対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)・ [旧帝大の専門対策](https://kurodaschool.jp/specialty/kyutei-juku/)をご覧ください。
 
 通う形式で迷う場合は [オンラインと対面の比較](https://kurodaschool.jp/study-guides/online-vs-taimen/)、合うかどうかの見極めは [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)をあわせてご覧ください。
 
-学費まで含めて比べる場合は [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)で、国公立と私立の総額、奨学金と減免を整理しています。あわせて [塾は意味ないと言われる理由](https://kurodaschool.jp/study-guides/juku-iminashi/)で、通う意味の確かめ方もご覧ください。
+学費まで含めて比べる場合は、 [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)のページで、国公立と私立の総額、奨学金と減免についてまとめています。あわせて [塾は意味ないと言われる理由](https://kurodaschool.jp/study-guides/juku-iminashi/)で、通う意味の確かめ方もご覧ください。
 
 個別指導で上がらないときの点検は [個別指導で成績が上がらないとき](https://kurodaschool.jp/study-guides/kobetsu-seiseki-agaranai/)にまとめています。
 
@@ -163,13 +163,13 @@ LINEで無料相談・登録1分
 
 ## 転塾と塾をやめる判断は、理由・時期・次の選択肢を分けて決める
 
-塾選びは、転塾を考えている場合も同じで、合わない理由を基準に変えて比べると選び直しが具体的になります。 退塾の手続きや期限は塾ごとに異なるため、契約書と規約での確認が前提です。
+塾選びは、転塾を考えている場合も同じで、合わない理由を基準に変えて比べると選び直しが具体的になります。 退塾の手続きや期限は塾ごとに違うので、契約書と規約で確かめてください。
 
-関連する論点は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/) にそれぞれ整理しています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する話は [転塾](https://kurodaschool.jp/specialty/tenjuku/)、 [塾をやめたいとき](https://kurodaschool.jp/study-guides/juku-yametai/)、 [塾をやめる時期](https://kurodaschool.jp/study-guides/juku-yameru-timing/)、 [やめたい気持ちの伝え方](https://kurodaschool.jp/study-guides/juku-yametai-tsutaekata/)、 [塾の併用と乗り換え](https://kurodaschool.jp/study-guides/juku-heiyou-norikae/)、 [塾が合わないサイン](https://kurodaschool.jp/study-guides/juku-awanai-sign/)、 [塾が合わない子への対応](https://kurodaschool.jp/study-guides/juku-awanai-ko/) のページにそれぞれ書いています。 進め方に迷う場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## まだ「とりあえず」の段階なら、探し始めの整理から
 
-塾の選び方を比べる前に、探し始めの段階で決めることを整理しておくと、候補の比較がぶれません。塾探しを始めたばかりの段階では、志望校や科目を全部決める必要はなく、目的・科目・予算の3つを置くところから始められます。探し始めの順番と、相談や体験で確認する項目は「 [「とりあえず塾」を探し始めたら](https://kurodaschool.jp/study-guides/juku-toriaezu/)」にまとめています。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+塾を比べる前に、探し始めの段階で決めることを書き出しておくと、候補を比べるときに迷いません。塾探しを始めたばかりの段階では、志望校や科目を全部決める必要はなく、目的・科目・予算の3つを置くところから始められます。探し始めの順番と、相談や体験で確認する項目は「 [「とりあえず塾」を探し始めたら](https://kurodaschool.jp/study-guides/juku-toriaezu/)」にまとめています。進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 公的な情報源： [文部科学省 大学入学者選抜実施要項（公式）](https://www.mext.go.jp/a_menu/koutou/senbatsu/1346785.htm)・ [文部科学省 学習指導要領（公式）](https://www.mext.go.jp/a_menu/shotou/new-cs/)（制度・日程・配点は、必ず最新の公表資料で確認してください）
 
@@ -187,7 +187,7 @@ LINEで無料相談・登録1分
 
 ### 塾選びで、最初に確認すべきことは何ですか？
 
-授業の分かりやすさの前に、理解・演習・復習・計画のどこで止まっているかを整理することです。「授業では分かるが復習が残る」状態なら、授業時間を増やすのではなく、解き直しと理解確認の仕組みがあるかを見ます。最近の答案と一週間の勉強の記録をもとに比べると、必要な支援が見えてきます。
+授業の分かりやすさを見る前に、理解・演習・復習・計画のどこで止まっているかをはっきりさせることです。「授業では分かるが復習が残る」状態なら、授業時間を増やすのではなく、解き直しと理解確認の仕組みがあるかを見ます。最近の答案と一週間の勉強の記録をもとに比べると、必要な支援が見えてきます。
 
 ### 塾の費用は、月額以外に何を確認すればよいですか？
 
@@ -199,7 +199,7 @@ LINEで無料相談・登録1分
 
 ### 自分に合う塾の形式が分からないときは、どうすればよいですか？
 
-答案や勉強の記録をもとに、今どこで止まっているかを第三者と整理すると、必要な形式が見えてきます。黒田塾では [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-choosing-a-juku&source=site#consultation-flow)（オンライン・45分程度）で、現在の状況から必要な支援を一緒に整理しています。相談だけでも歓迎で、無理な勧誘はしません。
+答案や勉強の記録をもとに、今どこで止まっているかを第三者と一緒に確かめると、どんな形の指導が必要かが見えてきます。黒田塾では [無料相談](https://kurodaschool.jp/contact/?topic=study-guides-choosing-a-juku&source=site#consultation-flow)（オンライン・45分程度）で、今の状況をうかがって、どんなサポートが必要かを一緒に考えています。相談だけでも歓迎で、無理な勧誘はしません。
 
 ## あわせて読みたい学習ガイド
 
@@ -212,11 +212,11 @@ LINEで無料相談・登録1分
 
 ## 関連する専門対策ページ
 
-この記事の内容とあわせて、志望校や科目に合わせた進め方を [転塾の相談](https://kurodaschool.jp/specialty/tenjuku/)・ [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/) で整理しています。自分の状況に近いページからご覧ください。
+この記事の内容とあわせて、志望校や科目に合わせた進め方を [転塾の相談](https://kurodaschool.jp/specialty/tenjuku/)・ [大学受験の専門対策一覧](https://kurodaschool.jp/specialty/) にまとめています。自分の状況に近いページからご覧ください。
 
 ## 冬に向けてあわせて読みたいガイド
 
-時期に合わせた選び方は、 [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)と [冬期講習の選び方](https://kurodaschool.jp/study-guides/touki-koshu-erabikata/)でも具体的に整理しています。新年度や冬期講習のタイミングで検討している方はあわせてご覧ください。
+時期に合わせた選び方は [新年度・新学期の塾選び](https://kurodaschool.jp/study-guides/shinnendo-juku-erabi/)と [冬期講習の選び方](https://kurodaschool.jp/study-guides/touki-koshu-erabikata/)でも具体的に書いています。新年度や冬期講習のタイミングで検討している方はあわせてご覧ください。
 
 ## この記事の著者
 
@@ -242,11 +242,11 @@ LINEで無料相談・登録1分
 
 黒田塾の授業・学習管理・答案添削をまとめた案内は「 [個別指導塾を探している方へ](https://kurodaschool.jp/juku/)」に整理しました。東大志望の場合は「 [東大対策の個別指導塾](https://kurodaschool.jp/online-juku/todai/)」も確認できます。
 
-高校受験でオンライン塾を比べる場合の確認項目は [高校受験のオンライン塾の選び方](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)にまとめています。苦手な1科目だけ頼むときの設計と、料金・契約の見方から整理しています。
+高校受験でオンライン塾を比べる場合の確認項目は [高校受験のオンライン塾の選び方](https://kurodaschool.jp/study-guides/koukou-juken-online-juku/)にまとめています。苦手な1科目だけ頼むときの組み方と、料金・契約の見方から説明しています。
 
 ## 塾の選び方。塾の種類を比較して、自分に合う形を決めるの要点
 
-結論：塾の選び方。塾の種類を比較して、自分に合う形を決める
+塾の選び方のまとめ塾の種類を比較して、自分に合う形を決める
 
 *基本情報のまとめ（黒田塾）*
 
@@ -269,8 +269,8 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

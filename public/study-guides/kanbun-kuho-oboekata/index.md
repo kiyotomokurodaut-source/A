@@ -49,7 +49,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 漢文の1週間の練習の組み方
 
-漢文は、句法の暗記と、本文を読む練習を交互に進めると定着しやすくなります。1週間の練習を、次のように組みます。
+漢文は句法の暗記と、本文を読む練習を交互に進めると定着しやすくなります。1週間の練習を、次のように組みます。
 
 *1週間の組み方の一例*
 
@@ -134,5 +134,5 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [共通テスト漢文 句形と書き下しの年間計画](https://kurodaschool.jp/study-guides/kyotsu-kanbun/)（漢文・計画）
 - [共通テスト国語の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kokugo-chokuzen/)（漢文）
-- [共通テスト古文 単語・文法の土台と年間計画](https://kurodaschool.jp/study-guides/kyotsu-kobun/)（計画）
+- [共通テスト古文 単語・文法の基礎と年間計画](https://kurodaschool.jp/study-guides/kyotsu-kobun/)（計画）
 - [共通テスト漢文の直前対策](https://kurodaschool.jp/study-guides/kyotsu-kanbun-chokuzen/)（漢文）

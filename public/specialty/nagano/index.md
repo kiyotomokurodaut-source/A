@@ -94,7 +94,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 公立諏訪東京理科大学（茅野市・公立）は工学部に情報応用工学科（情報システム・知能情報通信の2コース）と機械電気工学科を置きます。2027年度の前期は2月26日、中期は3月9日。中期の個別試験は全コース・学科で数学120分600点です。共通テストの換算配点は情報システム300点、知能情報通信400点、機械電気400点で、国語・理科・情報の選択条件が異なります。数学Ｂは数列・統計的な推測、数学Ｃはベクトルと平面上の曲線・複素数平面を含みます。前期との科目の違いを確認してください。
 
-無料の中期数学・独自実戦演習は絶対値関数、数列、微積分、確率の4大問16小問、解答・採点基準込み8頁。120分目安で解いて条件の分岐と記述を採点し、公式過去問で未収録分野も補いましょう。大学公式問題ではなく、難度・所要時間の実測はありません。
+無料の中期数学・独自実戦演習は絶対値関数、数列、微積分、確率の4大問16小問、解答・採点基準込み8頁。120分目安で解いて条件の分岐と記述を採点し、公式過去問で未収録分野も補いましょう。大学の公式問題ではないので、難度や所要時間を実際に測ったデータはありません。
 
 [問題・解答解説PDF（無料）](https://drive.google.com/file/d/17udA5y9wHRv7-zUSBw43e-fCCZjTHH4o/view) ／ [教材紹介](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#suwa-math) ／ [2027年度一般選抜募集要項（4〜7頁）](https://www.sus.ac.jp/wp-content/uploads/2026/11/2027_ippan_youkou_all.pdf) ／ [公式過去問・解答例](https://www.sus.ac.jp/admissions/under_graduate/ippan_a/)
 
@@ -197,7 +197,7 @@ LINEで無料相談・登録1分
 
 公式LINE追加後は「長野県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 
-長野県の志望校と答案から、45分で現在地・科目配分・次の7日を整理します。
+長野県の志望校と答案をもとに、45分で今の実力、科目ごとの配分、この1週間にやることを一緒に決めます。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-nagano-strategy&source=site#consultation-flow)
 
@@ -235,7 +235,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

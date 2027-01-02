@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 運営責任者： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月31日
 
-**この記事の結論**：塾代が高いと感じたときは、①月額②年間の総額③在籍する年数、の3つに分けて確かめます。月額が高くても年数が短ければ総額は小さく、月額が安くても6年間続けば総額は大きくなります。共働きの場合、費用に加えて送迎の時間もコストです。週2回・往復60分なら月8時間、年96時間になります。この時間を減らす形（オンライン）に変えると、費用と時間の両方が下がります。
+**この記事のまとめ**：塾代が高いと感じたときは、①月額②年間の総額③在籍する年数、の3つに分けて確かめます。月額が高くても年数が短ければ総額は小さく、月額が安くても6年間続けば総額は大きくなります。共働きの場合、費用に加えて送迎の時間もコストです。週2回・往復60分なら月8時間、年96時間になります。この時間を減らす形（オンライン）に変えると、費用と時間の両方が下がります。
 
 共働きの家庭から「塾代が高くて」と相談されます。話を聞くと、高いと感じている対象が3つに分かれます。毎月の請求、年間の総額、そして送迎にかかる時間です。
 
@@ -53,7 +53,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 担当は東京大学教育学部卒の黒田清友です。相談・授業・学習計画・答案の添削まで、全回を本人が担当します。
 - 中学受験から大学受験まで累計50人以上を指導してきました。合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・医学部・南山中学・難関中学・外国語大学などです。
-- 進め方は、無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
+- 進め方は無料相談（45分）→ 体験授業（60分3,000円）→ 必要な分だけのプラン → 毎週の授業と面談 → 計画の見直し、の順です。 [進め方を詳しく見る](https://kurodaschool.jp/nagare/)・ [指導事例を見る](https://kurodaschool.jp/cases/)
 
 ## 「高い」の3つの意味
 
@@ -166,7 +166,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 送迎の時間を数えず、安い塾に変えて疲弊する
 - 夫婦で上限を決めず、請求を見てから話し合う
 
-1つ目は5項目で書き出せば避けられます。2つ目は時間を金額に換算すれば見えます。3つ目は、先に上限を決めておけば揉めません。合格を保証するものではありません。文部科学省の調査は [子供の学習費調査](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00003.html)で確認できます。
+1つ目は5項目で書き出せば避けられます。2つ目は時間を金額に換算すれば見えます。3つ目は先に上限を決めておけば揉めません。合格を保証するものではありません。文部科学省の調査は [子供の学習費調査](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00003.html)で確認できます。
 
 このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=study-guides-juku-dai-takai-tomobataraki&source=site#consultation-flow)。
 
@@ -275,8 +275,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

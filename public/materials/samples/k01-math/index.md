@@ -57,9 +57,9 @@ PDF本文は [こちら（k01-math.pdf）](https://kurodaschool.jp/samples/k01-m
 
 ## 使い方と位置づけ
 
-数学の基礎から入試水準までを一式で学びたい人は、まずこのサンプルで書き方と水準を確認し、自分の現在地に合うかを判断してください。合わない場合は、足りない段階の参考書を [参考書データベース](https://kurodaschool.jp/sankosho-db/)で探せます。全体の順番は [参考書ルートの組み方](https://kurodaschool.jp/daigaku-juken/sankosho-route/)を見ながら決められます。サンプル一覧は [教材サンプル一覧](https://kurodaschool.jp/materials/samples/)にまとめています。
+数学の基礎から入試水準までをまとめて学びたい人は、まずこのサンプルで書き方と水準を確かめて、今の自分に合うかを見てください。合わない場合は、足りない段階の参考書を [参考書データベース](https://kurodaschool.jp/sankosho-db/)で探せます。全体の順番は [参考書ルートの組み方](https://kurodaschool.jp/daigaku-juken/sankosho-route/)を見ながら決められます。サンプル一覧は [教材サンプル一覧](https://kurodaschool.jp/materials/samples/)にまとめています。
 
-このサンプルは数学の完全対策講座サンプルの冒頭部分です。数学の基礎から入試水準までを一式で学びたい人は、まず目次と最初の解説を読み、定義・手順・根拠の示し方が自分の学習スタイルに合うか確認してください。合う場合は教材プランで全体構成を確認し、合わない場合は無料相談で現在地に合う段階を整理する方が、遠回りを避けられます。
+このサンプルは数学の完全対策講座サンプルの冒頭部分です。数学の基礎から入試水準までを一式で学びたい人は、まず目次と最初の解説を読み、定義・手順・根拠の示し方が自分の学習スタイルに合うか確認してください。合う場合は教材プランで全体の構成を確かめ、合わない場合は無料相談で今の自分に合う段階を一緒に探したほうが、遠回りせずに済みます。
 
 数学は分野ごとの解法の在庫と、計算処理の速度の両方が必要です。例題の再現から始めてください。
 
@@ -104,7 +104,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)／ [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)／ [料金・プラン（正本）](https://kurodaschool.jp/pricing/)
+[45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)／ [簡易AI診断で今の状況を確かめる](https://kurodaschool.jp/shindan/)／ [料金・プラン](https://kurodaschool.jp/pricing/)
 
 ## この記事の著者
 
@@ -126,15 +126,15 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E9%BB%92%E7%94%B0%E5%A1%BE%20%E6%95%B0%E5%AD%A6%20%E6%95%99%E6%9D%90%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%EF%BC%88K01%EF%BC%89%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
 ## 数学サンプルで見る「解法の選択理由」
 
-数学の教材の質は、解法が並んでいることではなく、なぜその解法を選ぶかが書かれているかで分かれます。サンプルでは、問題文のどの条件が解法の合図になっているか、説明があるかを確認してください。合図を言語化できると初見問題に対応できます。
+数学の教材の質は、解法が並んでいることではなく、なぜその解法を選ぶかが書かれているかで分かれます。サンプルでは、問題文のどの条件が解法の合図になっているか、説明があるかを確認してください。この合図を言葉にできると、初めて見る問題にも対応できます。
 
 | 場面 | やること | 確かめる点 |
 | --- | --- | --- |

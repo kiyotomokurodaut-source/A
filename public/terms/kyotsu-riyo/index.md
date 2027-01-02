@@ -101,7 +101,7 @@ LINEで無料相談・登録1分
 
 ### 何校まで出願できますか？
 
-制度上の上限は大学ごとに出願できる形が基本ですが、費用と日程管理の観点から、計画的に選ぶことが大切です。
+制度上は大学ごとに出願できるのが基本ですが、費用と日程の管理を考えて、計画的に選んでください。
 
 ## この用語を、自分の受験計画に当てはめる
 
@@ -161,8 +161,8 @@ LINEで無料相談・登録1分
 
 用語や制度のしくみが分かったら、共通テスト・二次試験の対策ページと無料ツールを使って、具体的な計画にしていきましょう。
 
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

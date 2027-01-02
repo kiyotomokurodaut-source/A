@@ -63,8 +63,8 @@ KURODA SCHOOL / BOOK
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
@@ -78,4 +78,4 @@ KURODA SCHOOL / BOOK
 
 ### Q. 黒田塾の無料相談で教材の選び方も相談できますか？
 
-はい。公式LINE（@670gzfpd）の45分無料相談で、今お使いの教材の活かし方を含めて整理できます（小中高生は保護者様ご同席必須）。
+はい。公式LINE（@670gzfpd）の45分無料相談で、今お使いの教材の活かし方も含めて一緒に考えられます（小中高生は保護者様ご同席必須）。

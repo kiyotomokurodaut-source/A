@@ -58,7 +58,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 過去問を解いた後の初回無料相談
 
-文科・理科の別と、時間内に書いた答案を一問だけ用意してください。どこを読み直すかを一緒に整理します。 [黒田塾の相談窓口](https://kurodaschool.jp/contact/) ／ [無料教材一覧](https://kurodaschool.jp/materials/)
+文科・理科の別と、時間内に書いた答案を一問だけ用意してください。どこを読み直すかを一緒に考えます。 [黒田塾の相談窓口](https://kurodaschool.jp/contact/) ／ [無料教材一覧](https://kurodaschool.jp/materials/)
 
 相談する際は氏名や受験番号などを隠した答案で構いません。
 

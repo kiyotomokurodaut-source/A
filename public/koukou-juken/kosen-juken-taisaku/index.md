@@ -19,7 +19,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - **1. 数学の計算力と関数・図形の徹底**：高専入試の数学はスピードと正確さが重要です。基礎問題集を2〜3周して反射的に解ける状態にします。
 - **2. 英語の長文・基本文法の取りこぼし防止**：苦手な受験生が多い英語で安定して得点できると大きなアドバンテージになります。
-- **3. 推薦選抜の面接・志望理由書の準備**：「なぜ高校ではなく高専で学びたいか」を具体的なエピソードで語れるよう早めに言語化します。
+- **3. 推薦選抜の面接・志望理由書の準備**：「なぜ高校ではなく高専で学びたいか」を具体的なエピソードで話せるように、早めに言葉にしておきます。
 
 ## 公立高校との併願で気をつけること
 
@@ -74,7 +74,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [全国47都道府県の高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [全国47都道府県の高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [高校受験の内申点の上げ方](https://kurodaschool.jp/koukou-juken/naishin-agekata/)
 - [公立・私立の併願戦略](https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/)
 - [手軽に始められるオンライン塾の条件](https://kurodaschool.jp/juku/tegaru-juku-online/)

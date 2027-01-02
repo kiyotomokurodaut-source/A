@@ -34,7 +34,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 関連ガイド・無料ツール
 
 - [世界史通史の進め方｜タテ×ヨコ整理で伸びる勉強法](https://kurodaschool.jp/study-guides/sekaishi-tsushi-route-2027/)
-- [国公立と私立どちらを選ぶ？学費・科目・併願の判断軸](https://kurodaschool.jp/study-guides/kokkoritsu-vs-shiritsu-erabikata/)
+- [国公立と私立どちらを選ぶ？学費・科目・併願の決め手](https://kurodaschool.jp/study-guides/kokkoritsu-vs-shiritsu-erabikata/)
 - [早慶とMARCHの決定的な差｜高3夏までに埋めるべき壁](https://kurodaschool.jp/study-guides/sokei-vs-march-sa-umetaka/)
 - [2028年度入試・2027年春スタート完全ガイド（全35本）](https://kurodaschool.jp/study-guides/2028-juken-matome/)
 - [塾の切り替え・併用 診断チェックツール（無料・登録不要）](https://kurodaschool.jp/tools/juku-kirikae-shindan/)

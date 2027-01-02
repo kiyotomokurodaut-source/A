@@ -60,7 +60,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [**出願要件**](https://kurodaschool.jp/terms/shutsugan-yoken/)：出願要件とは、入試方式ごとに出願の前提として定められた条件で、満たしていない場合は出願自体ができない決まりのことです。
 
-[**専願**](https://kurodaschool.jp/terms/sengan/)：専願とは、合格した場合はその大学に入学することを前提に出願する方式で、他大学への進学を前提とした辞退は認められません。
+[**専願**](https://kurodaschool.jp/terms/sengan/)：専願とは、合格したらその大学に入学することを条件に出願する方式で、他大学に進学するための辞退は認められません。
 
 [**併願**](https://kurodaschool.jp/terms/heigan/)：併願とは、複数の大学や入試方式に同時期に出願し、合格した中から進学先を選べるようにする受験の進め方です。
 
@@ -78,7 +78,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [**学校長推薦書**](https://kurodaschool.jp/terms/gakkocho-suisen-sho/)：学校長推薦書とは、学校推薦型選抜などで、在籍する学校の学校長が生徒を大学へ推薦するために作成する書類です。
 
-[**単願**](https://kurodaschool.jp/terms/tangan/)：単願とは、志望する学校を第一志望とし、合格したら入学することを前提に受験する形です。
+[**単願**](https://kurodaschool.jp/terms/tangan/)：単願とは、志望する学校を第一志望とし、合格したら入学することを条件に受験する形です。
 
 [**書類選考**](https://kurodaschool.jp/terms/shorui-senko/)：書類選考とは、志望理由書・調査書・活動実績などの提出書類をもとに、大学が合否や次段階への進出を判断する選考方法です。
 
@@ -218,7 +218,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 用語の意味が分かっても、進め方に迷うときは
 
-黒田塾の無料相談では、志望校の募集要項に出てくる条件の読み方から、評定や書類の準備の順番まで一緒に整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
+黒田塾の無料相談では志望校の募集要項に出てくる条件の読み方から、評定や書類の準備の順番まで一緒に確認します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -262,8 +262,8 @@ LINEで無料相談・登録1分
 
 用語や制度のしくみが分かったら、共通テスト・二次試験の対策ページと無料ツールを使って、具体的な計画にしていきましょう。
 
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月1日
 
-**この記事の結論**：塾のやめどきは、学年が変わる2〜3月、夏期講習前の7月、冬期講習前の12月、入試直前の1〜2月が区切りです。どの時期でも、退塾の申し出期限と未消化分の扱いを先に確認してください。期限を過ぎると1か月分余分にかかることがあります。
+**この記事のまとめ**：塾のやめどきは、学年が変わる2〜3月、夏期講習前の7月、冬期講習前の12月、入試直前の1〜2月が区切りです。どの時期でも、退塾の申し出期限と未消化分の扱いを先に確認してください。期限を過ぎると1か月分余分にかかることがあります。
 
 塾を辞める決心がついても、いつ辞めるかで費用と学習の区切り方が変わります。塾には学年更新や講習の区切りがあり、その前に申し出ると、余分な費用を抑えられます。
 
@@ -96,7 +96,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 教材費は、月謝とは別の扱いです。買い切りの教材は返却できません。一方、塾が貸与している教材は返却が必要です。辞める前に、どの教材がどちらかを分けてください。
 
-費用の全体は [塾の費用対効果の計算](https://kurodaschool.jp/nantonaku/hiyoutaikouka/)で整理できます。
+費用の全体は [塾の費用対効果の計算](https://kurodaschool.jp/nantonaku/hiyoutaikouka/)でまとめて出せます。
 
 ## 区切りを逃したときの対処
 
@@ -108,7 +108,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 辞める日が決まったら、それまでの授業は「終わりの確認」に使います。苦手な単元を1つ選び、最後の授業で質問する。返却された答案の直しを終わらせる。この2つをやっておくと、辞めた後の独学が始めやすくなります。
 
-黒田塾では、辞める前の相談だけでも受けています。今の塾の区切りと、辞めた後の学習計画を一緒に整理できます。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、面談の申し込みは [相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-yamedoki&source=site#consultation-flow)からどうぞ。
+黒田塾では辞める前の相談だけでも受けています。今の塾をどこで区切るかと、辞めたあとの学習計画を一緒に考えられます。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、面談の申し込みは [相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-yamedoki&source=site#consultation-flow)からどうぞ。
 
 伝え方に迷う場合は [塾を辞める伝え方](https://kurodaschool.jp/nantonaku/tsutaekata/)を参照してください。
 
@@ -200,8 +200,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

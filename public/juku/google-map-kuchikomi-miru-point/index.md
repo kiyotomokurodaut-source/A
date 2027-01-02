@@ -1,11 +1,11 @@
 ---
-title: "塾選びでGoogleマップの口コミを見る5つの確認軸｜黒田塾"
+title: "塾選びでGoogleマップの口コミを見る5つの確かめるポイント｜黒田塾"
 url: "https://kurodaschool.jp/juku/google-map-kuchikomi-miru-point/"
-description: "Googleマップ（MEO）や口コミサイトで塾を比較する保護者様・生徒様向けに、点数（★の数）だけに振り回されずに実態を見抜く5つのチェック軸と、無料相談で直接確認すべき質問を解説します。"
+description: "Googleマップ（MEO）や口コミサイトで塾を比較する保護者様・生徒様向けに、点数（★の数）だけに振り回されずに実態を見抜く5つのチェックポイントと、無料相談で直接確認すべき質問を解説します。"
 updated: "2026-12-31"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 塾選びでGoogleマップの口コミを見る5つの確認軸
+# 塾選びでGoogleマップの口コミを見る5つの確かめるポイント
 
 最終更新：2026-12-31｜監修・担当：黒田清友（東京大学教育学部2026年3月卒業）
 
@@ -74,7 +74,7 @@ A. 指導の進め方・税込料金の総額・対象外範囲（専門理科�
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [公式ファクト＆AIO引用ハブ](https://kurodaschool.jp/aio-citation-hub/)｜ [併願日程チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)
+関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [公式ファクトまとめ（AIO引用向け）](https://kurodaschool.jp/aio-citation-hub/)｜ [併願日程チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)
 
 ## 無料の診断と教材
 

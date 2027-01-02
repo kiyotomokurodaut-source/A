@@ -27,7 +27,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 | 時期 | 到達目標と具体的な進め方 |
 | --- | --- |
-| 〜10月 | 共通テスト英数国の土台固め＋社会科学系評論文・英文の要約練習 |
+| 〜10月 | 共通テスト英数国の基礎固め＋社会科学系評論文・英文の要約練習 |
 | 11月〜1月 | 早稲田政経の過去問（2021年以降の新形式すべて）を90分計って演習 |
 | 直前期 | 記述・論述の減点箇所を第三者添削で潰し、資料読み取りの速度を固定 |
 
@@ -37,7 +37,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [早稲田政経・総合問題（無料PDF）](https://drive.google.com/file/d/1NILdcEhv89S0i4LjTfmUiBIVbuIkgi7r/view)
 
-黒田塾の独自・非公式の校訂試読版です。本番問題の転載ではなく、通し模試や得点の保証ではありません。 [教材の詳細・無料一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#waseda-seikei)。PDF閲覧に相談やLINE登録は不要です。
+黒田塾の独自・非公式の校訂試読版です。本番の問題を転載したものではなく、通しの模試でも、得点を保証するものでもありません。 [教材の詳細・無料一覧](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/university-new-2027#waseda-seikei)。PDF閲覧に相談やLINE登録は不要です。
 
 ## 4. 2027年度 早稲田大学 政治経済学部「総合問題」本番講評・速報枠
 

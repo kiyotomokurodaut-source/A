@@ -37,7 +37,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 家庭でできる環境づくり
 
-直前期は、勉強の中身に口を出すより、生活の土台を整えるほうが、受験生の力になります。起きる時刻と寝る時刻をそろえる、試験の時間に合わせて朝食をとる、静かに勉強できる時間と場所を家族で決める、といったことです。勉強の進み具合が気になるときは、本人に直接問いただすより、塾や学校の先生に様子を聞くほうが、家庭の会話を穏やかに保てます。
+直前期は勉強の中身に口を出すより、生活の基本を整えるほうが受験生の力になります。起きる時刻と寝る時刻をそろえる、試験の時間に合わせて朝食をとる、静かに勉強できる時間と場所を家族で決める、といったことです。勉強の進み具合が気になるときは、本人に直接問いただすより、塾や学校の先生に様子を聞くほうが、家庭の会話を穏やかに保てます。
 
 ## 声をかけるタイミングの目安
 
@@ -86,7 +86,7 @@ A. はい。小中高生の45分無料相談は保護者様ご同席必須とな
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [併願日程・連戦疲労チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)
+関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [併願日程・連戦疲労チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)｜ [2028年度入試 まとめページ](https://kurodaschool.jp/study-guides/2028-juken-matome/)
 
 ## 無料の診断と教材
 

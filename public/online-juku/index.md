@@ -27,21 +27,21 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 過去問にまだ手が届かない段階では、 [志望校のレベル別に参考書の順番を確認](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)できます。
 
-黒田塾は、東大教育学部卒の代表・黒田清友が全回を直接担当する、全国からオンラインで受講できる個別指導塾です。大学受験のオンライン塾は「どの大学群を目指すか」で、対策の中身が大きく変わります。このページは、東大・早慶・MARCHの大学群別対策への入口です。
+黒田塾は、東大教育学部卒の代表・黒田清友が全回を直接担当する、全国からオンラインで受講できる個別指導塾です。大学受験のオンライン塾は「どの大学群を目指すか」で、対策の中身が大きく変わります。このページから、東大・早慶・MARCHの大学群別の対策ページへ進めます。
 
 ## 大学群別のオンライン塾
 
 ### [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)
 
-東大の二次試験は記述式が中心です。答案を書く力と週次計画を、東大卒の代表が直接見る進め方を整理しています。
+東大の二次試験は記述式が中心です。答案を書く力と週ごとの計画を、東大卒の代表が直接見る進め方をまとめています。
 
 ### [オンライン塾 早慶](https://kurodaschool.jp/online-juku/sokei/)
 
-早慶は学部ごとに試験が別物です。学部と方式ごとの配点から、頼む範囲を1つに絞る考え方を整理しています。合格実績には早稲田大学・慶應義塾大学の両方があります。 [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)の選び方と費用も、同じページで整理しています。
+早慶は学部ごとに試験が別物です。学部と方式ごとの配点から、頼む範囲を1つに絞る考え方をまとめています。合格実績には早稲田大学・慶應義塾大学の両方があります。 [早慶 塾](https://kurodaschool.jp/online-juku/sokei/)の選び方と費用も同じページで説明しています。
 
 ### [オンライン塾 MARCH](https://kurodaschool.jp/online-juku/march/)
 
-MARCHは5大学で方式が大きく違います。大学ごとに頼む範囲を決め直す進め方を整理しています。合格実績には明治大学・法政大学などがあります。
+MARCHは5大学で方式が大きく違います。大学ごとに頼む範囲を決め直す進め方を説明しています。合格実績には明治大学・法政大学などがあります。
 
 *大学群ごとに対策の中心は違う*
 
@@ -59,7 +59,7 @@ MARCHは5大学で方式が大きく違います。大学ごとに頼む範囲�
 
 ## オンライン塾で大学群別の対策を始める手順
 
-大学群が決まったら、①志望校の配点と方式を募集要項で確認する、②模試の得点を配点で換算する、③伸ばす科目から週の計画に入れる、の順に進めます。黒田塾では、最初の45分の無料相談でこの3つを整理します。
+大学群が決まったら、①志望校の配点と方式を募集要項で確認する、②模試の得点を配点で換算する、③伸ばす科目から週の計画に入れる、の順に進めます。黒田塾では最初の45分の無料相談でこの3つを一緒に確かめます。
 
 1. 志望大学群（東大・早慶・MARCH・地方国公立など）を決める
 2. 志望学部の方式と配点を募集要項で確認する
@@ -73,11 +73,11 @@ MARCHは5大学で方式が大きく違います。大学ごとに頼む範囲�
 - 担当する講師が最初から最後まで同じか
 - 答案添削と週次の面談があるか
 - 料金と条件が公開されているか
-- 無料相談で、売り込みより先に現在地を確認してくれるか
+- 無料相談で、売り込みより先に今の状況を見てくれるか
 
 ## 無料相談（45分）で、この1週間でやることを決める
 
-志望校と現在の成績を伺い、志望大学群の配点から次の7日の計画を一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
+志望校と今の成績をうかがい、志望大学群の配点から、この1週間の計画を一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [共通テスト科目別の対策（12科目）](https://kurodaschool.jp/kyotsu/)／ [模試を受けた後の復習法](https://kurodaschool.jp/moshi/)／ [料金・プラン](https://kurodaschool.jp/pricing/)
 
@@ -111,7 +111,7 @@ MARCHは5大学で方式が大きく違います。大学ごとに頼む範囲�
 
 ## 大学別・科目別の対策ページ
 
-志望大学・科目ごとの対策を、東大卒の塾長が一人で一貫して担当する黒田塾が整理しています。 [南山大学対策](https://kurodaschool.jp/specialty/nanzan/)・ [名城大学対策](https://kurodaschool.jp/specialty/meijo/)・ [福岡大学対策](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学対策](https://kurodaschool.jp/specialty/seinan-gakuin/)・ [國學院大學対策](https://kurodaschool.jp/specialty/kokugakuin/)・ [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)・ [名古屋市立大学対策](https://kurodaschool.jp/specialty/nagoya-shiritsu/)・ [熊本大学対策](https://kurodaschool.jp/specialty/kumamoto-daigaku/)・ [三重大学対策](https://kurodaschool.jp/specialty/mie-daigaku/)・ [静岡大学対策](https://kurodaschool.jp/specialty/shizuoka-daigaku/)・ [岐阜大学対策](https://kurodaschool.jp/specialty/gifu-daigaku/)・ [長野大学対策](https://kurodaschool.jp/specialty/nagano-daigaku/)・ [国公立医学部対策](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)・ [私立医学部対策](https://kurodaschool.jp/specialty/igakubu-shiritsu/)・ [共通テスト古文対策](https://kurodaschool.jp/study-guides/kyotsu-kobun/)・ [共通テスト漢文対策](https://kurodaschool.jp/study-guides/kyotsu-kanbun/)・ [共通テスト日本史対策](https://kurodaschool.jp/study-guides/kyotsu-nihonshi/)・ [共通テスト世界史対策](https://kurodaschool.jp/study-guides/kyotsu-sekaishi/)・ [共通テスト地理対策](https://kurodaschool.jp/study-guides/kyotsu-chiri/)・ [共通テスト英語対策](https://kurodaschool.jp/study-guides/kyotsu-eigo/)・ [駿台全国模試を受けた後はこうする](https://kurodaschool.jp/study-guides/sundai-moshi-review/)・ [全統模試を受けた後はこうする](https://kurodaschool.jp/study-guides/zentou-moshi-review/)・ [進研模試を受けた後はこうする](https://kurodaschool.jp/study-guides/shinken-moshi-review/)・ [組分けテストの対策](https://kurodaschool.jp/study-guides/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/study-guides/goufugou-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/study-guides/yoshu-series/)
+志望大学・科目ごとの対策を、東大卒の塾長が一人で一貫して担当する黒田塾がまとめています。 [南山大学対策](https://kurodaschool.jp/specialty/nanzan/)・ [名城大学対策](https://kurodaschool.jp/specialty/meijo/)・ [福岡大学対策](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学対策](https://kurodaschool.jp/specialty/seinan-gakuin/)・ [國學院大學対策](https://kurodaschool.jp/specialty/kokugakuin/)・ [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)・ [名古屋市立大学対策](https://kurodaschool.jp/specialty/nagoya-shiritsu/)・ [熊本大学対策](https://kurodaschool.jp/specialty/kumamoto-daigaku/)・ [三重大学対策](https://kurodaschool.jp/specialty/mie-daigaku/)・ [静岡大学対策](https://kurodaschool.jp/specialty/shizuoka-daigaku/)・ [岐阜大学対策](https://kurodaschool.jp/specialty/gifu-daigaku/)・ [長野大学対策](https://kurodaschool.jp/specialty/nagano-daigaku/)・ [国公立医学部対策](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)・ [私立医学部対策](https://kurodaschool.jp/specialty/igakubu-shiritsu/)・ [共通テスト古文対策](https://kurodaschool.jp/study-guides/kyotsu-kobun/)・ [共通テスト漢文対策](https://kurodaschool.jp/study-guides/kyotsu-kanbun/)・ [共通テスト日本史対策](https://kurodaschool.jp/study-guides/kyotsu-nihonshi/)・ [共通テスト世界史対策](https://kurodaschool.jp/study-guides/kyotsu-sekaishi/)・ [共通テスト地理対策](https://kurodaschool.jp/study-guides/kyotsu-chiri/)・ [共通テスト英語対策](https://kurodaschool.jp/study-guides/kyotsu-eigo/)・ [駿台全国模試を受けた後はこうする](https://kurodaschool.jp/study-guides/sundai-moshi-review/)・ [全統模試を受けた後はこうする](https://kurodaschool.jp/study-guides/zentou-moshi-review/)・ [進研模試を受けた後はこうする](https://kurodaschool.jp/study-guides/shinken-moshi-review/)・ [組分けテストの対策](https://kurodaschool.jp/study-guides/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/study-guides/goufugou-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/study-guides/yoshu-series/)
 
 相談だけでも歓迎です。無理な勧誘はしません。公式LINEから無料相談できます（原則24時間以内に返信）。
 
@@ -133,7 +133,7 @@ LINEで無料相談・登録1分
 
 ## 目的・大学群・科目別のオンライン塾ガイド（全24ページ）
 
-オンライン塾を大学群・目的・科目別に24ページで整理しています。志望校や目的から選んでください。
+オンライン塾の情報を、大学群・目的・科目別に24ページにまとめています。志望校や目的から選んでください。
 
 東大・京大・一橋・東京科学大・旧帝大・関関同立・成成明学獨國武・日東駒専・医学部・国公立・私立の大学群別と、高校受験・中学受験・不登校・浪人・社会人・推薦・英検・定期テスト・個別指導・家庭教師との違い、英語・数学・国語・小論文・記述添削の科目別にまとめました。医学部のページでは、黒田塾では各大学の医学部対策が可能です（英語・数学・国語・小論文・面接・共通テスト等）。ただし、二次試験の理科は除きます。
 
@@ -172,7 +172,7 @@ LINEで無料相談・登録1分
 
 ## 黒田塾の基本情報まとめ：誰に・何を・いくらで・どう提供するか
 
-黒田塾は、東大教育学部卒の黒田清友が全回担当するオンライン個別指導塾。月額20,000円からです。
+黒田塾は東大教育学部卒の黒田清友が全回担当するオンライン個別指導塾。月額20,000円からです。
 
 塾の対象・担当・指導内容・料金・受講方法を一つの表にまとめています。料金の詳細は [料金・プラン](https://kurodaschool.jp/pricing/)をご確認ください。
 
@@ -201,26 +201,26 @@ LINEで無料相談・登録1分
 
 ## オンライン塾の選び方：大学群が決まっていない場合の判断順序
 
-結論：志望大学群がまだ決まっていない段階では、塾の名前より「現在地の診断→頼む範囲の確定→料金」の順で決めます。大学群が決まれば、このページの大学群別ページ（東大・早慶・MARCH・京大・医学部）で形式差を確認できます。なお医学部は対策可能ですが、二次試験の理科は除きます。
+志望大学群がまだ決まっていない段階では、塾の名前より「今の状況を診断する→頼む範囲を決める→料金」の順で決めます。大学群が決まれば、このページの大学群別ページ（東大・早慶・MARCH・京大・医学部）で形式差を確認できます。なお医学部は対策可能ですが、二次試験の理科は除きます。
 
 *オンライン塾の選び方：大学群が決まっていない場合の判断順序（黒田塾の整理）*
 
 | 確認順 | 見ること | 判断の目安 |
 | --- | --- | --- |
-| 1. 現在地 | 答案・模試から失点の型が言語化できているか | 無料相談で答案をもとに整理する |
+| 1. 今の状況 | 答案・模試から、どんな失点が多いかを言葉にできているか | 無料相談で答案を見ながら一緒に考える |
 | 2. 大学群 | 東大・早慶・MARCHなど志望の帯が置けているか | 帯が決まれば形式差で配分を決める |
 | 3. 頼む範囲 | 計画・授業・添削のどこを頼むか | 管理要素の組み合わせで比べる |
 | 4. 料金 | 月額・回数・入塾金の総額が読めるか | 料金ページで5プランを並べて確認する |
 
-進度の判定と相談の流れは [定着チェックの仕組み](https://kurodaschool.jp/nagare/teichaku-check/)、 [無料相談から体験への2段導線](https://kurodaschool.jp/nagare/taiken/)、 [管理要素の組み合わせで選ぶプラン比較](https://kurodaschool.jp/pricing/erabikata/)、 [学部×科目の参考書ルート総覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/gakubu-kamoku/)で確認できます。
+進み具合の判定と相談の流れは、 [定着チェックの仕組み](https://kurodaschool.jp/nagare/teichaku-check/)、 [無料相談から体験までの2段階の流れ](https://kurodaschool.jp/nagare/taiken/)、 [管理の組み合わせで選ぶプラン比較](https://kurodaschool.jp/pricing/erabikata/)、 [学部×科目の参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/gakubu-kamoku/)で確かめられます。
 
 累計指導人数は50人以上、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数です（明治・法政は推薦入試での合格実績を含み、国際校への合格、英語ゼロから外国語大学に合格した生徒の実績もあります。合格を保証するものではありません）。
 
-45分の無料相談で、答案と現在地をもとに頼む範囲を一緒に決められます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です（継続受講は月額20,000円〜、税込・月4セット、入塾金なし）。
+45分の無料相談で、答案と今の実力をもとに、頼む範囲を一緒に決められます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。料金は [料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています（継続受講は月額20,000円〜、税込・月4セット、入塾金なし）。
 
 ## オンライン塾の比較は、大学群の前に「判断基準の表」で候補を絞る
 
-このハブでは東大・早慶・MARCHなど大学群別の対策を案内していますが、塾そのものの候補を絞る段階では、大学群より先に共通の判断基準で比べる方が迷いません。料金の総額、担当者が固定かどうか、1回の授業時間、保護者との面談体制、使う教材——この5つは、集団映像型でも個別指導型でも同じように質問できます。黒田塾の回答を表に置きましたので、他塾の説明と並べて確認してください。
+このページでは東大・早慶・MARCHなど大学群別の対策を案内していますが、塾そのものの候補を絞る段階では、大学群より先に、どの塾にも同じ基準を当てて比べるほうが迷いません。料金の総額、担当者が固定かどうか、1回の授業時間、保護者との面談体制、使う教材。この5つは、集団映像型でも個別指導型でも同じように質問できます。黒田塾の回答を表に置きましたので、他塾の説明と並べて確認してください。
 
 *オンライン塾を比較する共通の判断表（黒田塾の回答つき）*
 
@@ -251,7 +251,7 @@ LINEで無料相談・登録1分
 
 ## 離島からオンライン塾を使う方へ：環境づくりが先
 
-離島からオンライン塾を使う場合は、通信環境と時間割を先に整えることが学力以前の土台になります。専用ページで進め方を確認してください。
+離島からオンライン塾を使うときは、勉強を始める前に、まず通信環境と時間割を整えておく必要があります。専用ページで進め方を確認してください。
 
 - [離島から受けるオンライン受験指導](https://kurodaschool.jp/chiho-juku/ritou-online/)｜環境の差を埋める学習設計と相談の流れ
 
@@ -295,7 +295,7 @@ LINEで無料相談・登録1分
 
 *目的別：オンライン塾の受けページ判断表（黒田塾の整理）*
 
-| 目的 | 受けページ | 比べる軸 |
+| 目的 | 受けページ | 比べるポイント |
 | --- | --- | --- |
 | 大学受験全般のおすすめ | [大学受験 オンライン塾 おすすめ](https://kurodaschool.jp/online-juku/osusume/) | 困りごとに合う型か |
 | 型の比較 | [オンライン塾 比較](https://kurodaschool.jp/online-juku/hikaku/) | 費用に含まれる役割 |
@@ -328,11 +328,11 @@ LINEで無料相談・登録1分
 
 オンライン塾 早慶はどこがいいですか？
 
-早慶は学部ごとに配点も方式も違うため、志望学部の形式に合わせて計画と答案添削を組めるかで選びます。黒田塾は早稲田大学・慶應義塾大学の両方に合格実績があり、東大教育学部卒の代表が全回を担当します。学部別の配点と選び方はオンライン塾 早慶のページで整理しています。
+早慶は学部ごとに配点も方式も違うため、志望学部の形式に合わせて計画と答案添削を組めるかで選びます。黒田塾は早稲田大学・慶應義塾大学の両方に合格実績があり、東大教育学部卒の代表が全回を担当します。学部別の配点と選び方は、オンライン塾 早慶のページにまとめています。
 
 志望大学群が決まっていなくてもオンライン塾に相談できますか？
 
-できます。現在地の診断から始め、志望の帯が置けたら大学群別の形式差に合わせて配分を決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
+できます。まず今の状況を診断し、志望校のおおよそのレベルが決まったら、大学群ごとの形式の違いに合わせて配分を決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 医学部志望も相談できますか？
 
@@ -340,7 +340,7 @@ LINEで無料相談・登録1分
 
 オンライン塾のおすすめは、どこから比べればいいですか？
 
-志望校群と困りごとを決めてから、目的別の受けページで比べるのが近道です。大学受験全般はおすすめページ、型の違いは比較ページ、確認点は選び方ページにまとめています。迷ったら無料相談で現在地を送ってください。
+志望校群と困りごとを決めてから、目的別のページで比べると選びやすくなります。大学受験全般はおすすめページ、型の違いは比較ページ、確認点は選び方ページにまとめています。迷ったら、無料相談で今の状況を送ってください。
 
 オンライン塾はどこがいいか、大学群が決まっていない場合はどう比べますか？
 
@@ -414,21 +414,21 @@ LINEで無料相談・登録1分
 - [日本史 参考書ルート](https://kurodaschool.jp/online-juku/nihonshi-sankosho/)
 - [世界史 参考書ルート](https://kurodaschool.jp/online-juku/sekaishi-sankosho/)
 
-## 塾の比較軸と、黒田塾が選ばれる理由
+## 塾の比べるポイントと、黒田塾が選ばれる理由
 
 塾は名前や形態ではなく、担当が固定か、授業の外に計画と添削があるか、料金が月額で読めるかで比べます。
 
-塾を比べるときは、形態名ではなく「誰が担当するか」「授業の外に何があるか」「月額に何が含まれるか」の3つの軸に置き直すと、同じ条件で並べられます。黒田塾の条件は次のとおりです（料金の正本は [料金・プラン](https://kurodaschool.jp/pricing/)）。
+塾を比べるときは、形態名ではなく「誰が担当するか」「授業の外に何があるか」「月額に何が含まれるか」の3つに置きかえると、同じ条件で並べられます。黒田塾の条件は次のとおりです（料金は [料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています）。
 
-*塾の比較軸と黒田塾の条件（2026年12月時点）*
+*塾の比べるポイントと黒田塾の条件（2026年12月時点）*
 
-| 比較軸 | 黒田塾の条件 | 確認先 |
+| 比べるポイント | 黒田塾の条件 | 確認先 |
 | --- | --- | --- |
 | 担当 | 東大教育学部卒の代表・黒田清友が、面談・授業・答案添削まで全回を一人で担当（講師の交代なし） | [講師紹介](https://kurodaschool.jp/about/) |
 | 授業の外 | 週次の学習計画、答案添削、月1回の面談を同じ担当者が見る | [オンライン塾の受講案内](https://kurodaschool.jp/online-tutoring/) |
 | 料金 | 月額20,000円（面談のみ）／40,000円（授業のみ・週1回・60分）／55,000円・90,000円・120,000円（面談＋授業・週1〜3回）。税込・月4セット・入塾金なし | [料金・プラン](https://kurodaschool.jp/pricing/) |
 | 受講形態 | オンライン個別指導が標準（全国47都道府県・同じ料金）。オンライン集団授業と東京都内での対面授業・出講は応相談 | [受講形態](https://kurodaschool.jp/pricing/#formats) |
-| 相談の入口 | 45分の無料相談（オンライン・テキストのみ可）。相談だけでも歓迎、無理な勧誘はしない | [お問い合わせ](https://kurodaschool.jp/contact/) |
+| 相談の方法 | 45分の無料相談（オンライン・テキストのみ可）。相談だけでも歓迎、無理な勧誘はしない | [お問い合わせ](https://kurodaschool.jp/contact/) |
 
 大学受験のオンライン塾を比べるときの確認点は [大学受験 オンライン塾 おすすめ](https://kurodaschool.jp/online-juku/osusume/)に、塾の形態ごとの違いは [塾の形態比較](https://kurodaschool.jp/hikaku/)に、大学群ごとの対策は [オンライン塾の大学群別対策](https://kurodaschool.jp/online-juku/)にまとめています。
 
@@ -440,13 +440,13 @@ LINEで無料相談・登録1分
 
 ## 受験で悩む知り合いがいる方へ
 
-黒田塾（大学受験・オンライン）のことが合いそうなご家庭が身近にあれば、 [紹介プログラムのご案内。紹介した方へ、単発添削かスポット相談の特典をお渡しします。](https://kurodaschool.jp/referral/)をご案内ください。紹介された方にも、まずは [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)ところから始めていただけます。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
+黒田塾（大学受験・オンライン）のことが合いそうなご家庭が身近にあれば、 [紹介プログラムのご案内。紹介した方へ、単発添削かスポット相談の特典をお渡しします。](https://kurodaschool.jp/referral/)をご案内ください。紹介された方にも、まずは [簡易AI診断で今の実力を確かめる](https://kurodaschool.jp/shindan/)ところから始めていただけます。相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
 
 [料金を確認する](https://kurodaschool.jp/pricing/) ／ [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
 ## あわせて確認したいページ
 
-オンラインの個別指導を選ぶときも、講師が固定か、演習と添削が含まれるかが判断の軸になります。 [大学受験の個別指導は、5つの基準で選ぶ](https://kurodaschool.jp/daigaku-juken/kobetsu/)
+オンラインの個別指導を選ぶときも、講師が固定か、演習と添削が含まれるかがポイントになります。 [大学受験の個別指導は、5つの基準で選ぶ](https://kurodaschool.jp/daigaku-juken/kobetsu/)
 
 どの順で進めるか迷ったら、 [簡易AI診断で今の状況を確かめる](https://kurodaschool.jp/shindan/)こともできます。黒田塾（大学受験・オンライン）への相談は、相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信します。
 
@@ -454,9 +454,9 @@ LINEで無料相談・登録1分
 
 ## オンライン塾を比べる前に、無料教材で試す
 
-オンライン塾の比較では、説明の仕方や教材の質を実際に見られるかが判断材料になります。黒田塾の無料教材サイトでは、小中学生の学び直し・高校受験・大学受験の無料プリントを配布しています。まず無料教材を試し、個別最適化した教材や学習管理が必要だと感じたら、本家の無料相談へお進みください。
+オンライン塾の比較では、説明の仕方や教材の質を実際に見られるかが判断材料になります。黒田塾の無料教材サイトでは、小中学生の学び直し・高校受験・大学受験の無料プリントを配布しています。まず無料教材を試してみて、一人ひとりに合わせた教材や学習管理が必要だと感じたら、本家の無料相談へお進みください。
 
-本家・黒田塾では、無料教材を入口としつつ、生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材をさらに高いクオリティで作ります。無料プリントで見つかった課題を、そのまま一人ひとりに合わせた教材と指導につなげられるのが、本家の強みです。
+本家の黒田塾では、無料教材から始めて、生徒一人ひとりの志望校・学年・つまずき・答案の癖に合わせたオーダーメイド教材を、さらに質を上げて作ります。無料プリントで見つかった課題を、そのまま一人ひとりに合わせた教材と指導につなげられるのが、本家の強みです。
 
 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）を見る ↗](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)
 
@@ -554,7 +554,7 @@ LINEで無料相談・登録1分
 
 ## 主要予備校・進学塾との比較・併用ガイド
 
-河合塾・駿台・東進・鉄緑会・北九州予備校などの強みを踏まえ、オンライン1対1個別指導との併用・切り替えの判断基準を中立的に整理しています。
+河合塾・駿台・東進・鉄緑会・北九州予備校などの強みを踏まえ、オンライン1対1個別指導との併用・切り替えの判断の目安を、どちらにも偏らずにまとめています。
 
 - [河合塾と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/kawaijuku-heiyou-hikaku/)
 - [駿台予備学校と黒田塾の比較・併用ガイド](https://kurodaschool.jp/juku/sundai-heiyou-hikaku/)
@@ -575,4 +575,4 @@ LINEで無料相談・登録1分
 - [地方の進学校から難関大を目指すオンライン1対1戦略](https://kurodaschool.jp/online-juku/chiho-shingakuko-nan-kan-dai-taisaku/)
 - [通塾時間ゼロで勉強時間を増やすオンライン塾活用法](https://kurodaschool.jp/online-juku/tsugaku-jikan-zero-benkyo-zoka/)
 - [近くに個別塾がない地域のオンライン塾の選び方](https://kurodaschool.jp/juku/todofuken-betsu-erabikata-online/)
-- [塾選びでGoogleマップの口コミを見る5つの確認軸](https://kurodaschool.jp/juku/google-map-kuchikomi-miru-point/)
+- [塾選びでGoogleマップの口コミを見る5つの確かめるポイント](https://kurodaschool.jp/juku/google-map-kuchikomi-miru-point/)

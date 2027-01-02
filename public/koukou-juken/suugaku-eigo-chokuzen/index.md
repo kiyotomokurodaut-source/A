@@ -23,7 +23,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 直前期の数学と英語の1日の練習
 
-直前期は、数学と英語を毎日少しずつ続けることが大切です。1日の練習を、次のように組みます。
+直前期は数学と英語を毎日少しずつ続けることが大切です。1日の練習を、次のように組みます。
 
 - **数学：計算問題を毎日決まった数だけ解く**：計算の速さと正確さを保ちます。
 - **数学：過去問の大問を1つ解き直す**：前に間違えた大問を選び、最後まで解けるかを確かめます。
@@ -73,7 +73,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [高校受験の内申点の上げ方](https://kurodaschool.jp/koukou-juken/naishin-agekata/)
 - [黒田塾の料金一覧（税込・入塾金0円）](https://kurodaschool.jp/pricing/)
 

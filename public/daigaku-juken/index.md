@@ -11,7 +11,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 運営責任者： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2027年1月1日
 
-**この記事の結論**：大学受験は、①入試方式と配点②科目と範囲③時間と演習の3層で決まります。同じ大学でも学部や入試方式によって科目と配点は異なります。候補の方式ごとに、配点と、自分の答案で今から取り戻せる点の両方を見ます。順番を逆にして「苦手を全部やる」から始めると、時間が足りなくなります。塾は集団・個別・オンライン・家庭教師の4形態で、大学受験では「授業」「計画」「添削」のどれを任せるかで選びます。
+**大学受験**は、①入試方式と配点②科目と範囲③時間と演習の3層で決まります。同じ大学でも学部や入試方式によって科目と配点は異なります。候補の方式ごとに、配点と、自分の答案で今から取り戻せる点の両方を見ます。順番を逆にして「苦手を全部やる」から始めると、時間が足りなくなります。塾は集団・個別・オンライン・家庭教師の4形態で、大学受験では「授業」「計画」「添削」のどれを任せるかで選びます。
 
 大学受験の相談で多いのは「どの塾がいいか」ですが、塾を選ぶ前に決めることがあります。志望校と入試方式、使う科目と配点、そこから逆算した1年の時間割です。
 
@@ -29,7 +29,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 英語の方が満点までの差は大きくても、英語を先に習うべきとは限りません。例えば、同じ勉強時間で模試の英語が4点伸びるなら換算後の増加は8点、数学が10点伸びるなら10点です。これは比較の例で、伸び幅の予測ではありません。そのうち単語の覚え忘れで落とした問題は自習でやり直せます。一方、数学で解説を読んでも式を立てる理由が分からないなら、先に数学を体験授業で試す価値があります。
 
-この換算は科目の比重を見るための試算です。志望校の得点調整や出題難度までは反映しません。最新の募集要項と実際の答案をそろえて、 [科目ごとの学習計画](https://kurodaschool.jp/daigaku-juken/keikaku/)に落とし込みましょう。
+この換算は科目の比重を見るための試算です。志望校の得点調整や出題難度までは反映しません。最新の募集要項と実際の答案をそろえて、 [科目ごとの学習計画](https://kurodaschool.jp/daigaku-juken/keikaku/)を立てましょう。
 
 ## 大学受験のオンライン塾は、どこがいいかを決める
 
@@ -74,7 +74,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 月額20,000円（面談のみ・税込・月4セット）から。入塾金なし、授業のみは40,000円
 - 答案は撮影して共有し、直す点を文章で残します（口頭だけで終わりません）
-- 45分の無料相談で、志望校・模試・教材を見て次の7日を決めます
+- 45分の無料相談で、志望校・模試・教材を見ながら、この1週間にやることを決めます
 
 [料金と5プラン](https://kurodaschool.jp/pricing/)・ [オンライン個別指導の内容](https://kurodaschool.jp/online-tutoring/)・ [45分の無料相談](https://kurodaschool.jp/contact/?topic=daigaku&source=s75#consultation-flow)
 
@@ -87,7 +87,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 層 | 内容 | 決める時期 | 決め方 |
 | --- | --- | --- | --- |
 | 方式 | 一般・推薦・総合型と、配点 | 高2の冬まで | 募集要項と入試結果 |
-| 科目 | 使う科目と、配点の比率 | 高2の冬〜高3の春 | 配点×現在地で優先順位 |
+| 科目 | 使う科目と、配点の比率 | 高2の冬〜高3の春 | 配点×今の実力で優先順位 |
 | 時間 | 1日・1週・1年の学習時間 | 高3の4月 | 科目ごとの必要時間を配分 |
 
 方式が変わると、科目と配点も変わります。推薦で受ける場合と一般で受ける場合では、対策の中心が違います。まず方式を決めてください。
@@ -102,8 +102,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 入試方式を決める（一般・推薦・総合型のどれで出すか）
 - 配点を書き出す（科目ごとの満点と比率）
-- 現在地を測る（直近の模試か、過去問1年分の得点）
-- 配点と現在地の差が大きい科目から、順番を決める
+- 今の実力を測る（直近の模試か、過去問1年分の得点）
+- 配点と今の実力の差が大きい科目から、順番を決める
 
 配点は大学・学部ごとに違います。同じ大学でも学部が変われば配点が変わるため、募集要項で確認してください。配点が分かると、勉強しない範囲も決まります。
 
@@ -117,7 +117,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 | 学年 | 主な目的 | 中心の科目 | 塾の位置づけ |
 | --- | --- | --- | --- |
-| 高1 | 英語と数学の土台。学校の評定 | 英語・数学 | つまずきの解消か、独学で足りる |
+| 高1 | 英語と数学の基礎。学校の評定 | 英語・数学 | つまずきの解消か、独学で足りる |
 | 高2 | 志望校と方式を決め、苦手を1つ潰す | 英語・数学＋1科目 | 科目を絞った授業 |
 | 高3 | 配点の高い科目の演習と過去問 | 配点順 | 演習量か、答案の添削 |
 | 浪人 | 不合格の原因を1つに絞って直す | 原因の科目 | 毎日の記録と月1の判定 |
@@ -132,7 +132,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 | 形態 | 任せられること | 注意点 |
 | --- | --- | --- |
-| 集団塾・予備校 | カリキュラムと模試、競争環境 | 授業の進度と自分の現在地がずれる |
+| 集団塾・予備校 | カリキュラムと模試、競争環境 | 授業の進度と自分の実力がずれる |
 | 個別指導 | 苦手科目の授業と、質問の機会 | 演習量が減りやすい |
 | オンライン | 授業・計画・添削を組み合わせる | 自宅の環境と記録の管理が要る |
 | 家庭教師 | 生活に合わせた1対1の指導 | 教材選びと志望校情報を自分で持つ |
@@ -143,7 +143,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 週の型と、1日の自習
 
-大学受験は、授業の外の時間が結果を決めます。週1回の授業を軸にした型は、次のようになります。
+大学受験は、授業の外の時間が結果を決めます。週1回の授業を中心にした型は、次のとおりです。
 
 *週の型（授業が週1回の場合）*
 
@@ -186,7 +186,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 教材を並行しすぎる：1冊が終わらないまま、次の教材に手を出す
 - 模試を受けて復習しない：判定だけを見て、失点の種類を記録しない
 
-1つ目は、配点を先に書き出せば防げます。2つ目は、1冊の修了判定を決めてから次を買うことで防げます。
+1つ目は配点を先に書き出せば防げます。2つ目は、1冊の修了判定を決めてから次を買うことで防げます。
 
 教材の順番は [参考書ルートの組み方](https://kurodaschool.jp/daigaku-juken/sankosho-route/)、塾の要否は [大学受験の塾が意味ないと言われるとき](https://kurodaschool.jp/daigaku-juken/iminasi/)で扱っています。
 
@@ -290,7 +290,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 「授業・計画・添削」のどれを任せたいかを先に決めます。3つのうち足りないものが分かれば、形態（集団・個別・オンライン・家庭教師）は自然に絞られます。
 
-黒田塾では、大学受験の理科も見てもらえますか？
+黒田塾では大学受験の理科も見てもらえますか？
 
 理科は共通テストのレベルまで対応しています。大学二次試験レベルの物理・化学・生物・地学を主科目にする場合は、他の塾や映像教材を併用してください。
 
@@ -375,7 +375,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## まとめ
 
-大学受験は、入試方式と配点、科目、時間の3層で決まります。志望校を決め、配点を書き出し、現在地との差が大きい科目から順番を決めてください。
+大学受験は、入試方式と配点、科目、時間の3層で決まります。志望校を決め、配点を書き出し、今の実力との差が大きい科目から順番を決めてください。
 
 塾は4形態で、「授業・計画・添削」のどれを任せるかで選びます。黒田塾はその3つを代表1人が担当し、月20,000円から受けています。
 
@@ -383,7 +383,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、教育学部を卒業。授業・学習計画・答案添削を一人で担当し、累計50人以上を指導してきました。教室を持たないオンライン専業の個別指導として、全国47都道府県から相談を受けています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
-## 配点と現在地を、1枚に書き出す
+## 配点と今の実力を、1枚に書き出す
 
 学年・志望校・今の答案のどれか1つを送ってもらえれば、次に何を優先すればいいかをお返しします。返信は黒田清友（東京大学教育学部卒）が直接、原則24時間以内に行います。
 
@@ -407,7 +407,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 大学別・科目別の対策ページ
 
-志望大学・科目ごとの対策を、東大卒の塾長が一人で一貫して担当する黒田塾が整理しています。 [南山大学対策](https://kurodaschool.jp/specialty/nanzan/)・ [名城大学対策](https://kurodaschool.jp/specialty/meijo/)・ [福岡大学対策](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学対策](https://kurodaschool.jp/specialty/seinan-gakuin/)・ [國學院大學対策](https://kurodaschool.jp/specialty/kokugakuin/)・ [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)・ [名古屋市立大学対策](https://kurodaschool.jp/specialty/nagoya-shiritsu/)・ [熊本大学対策](https://kurodaschool.jp/specialty/kumamoto-daigaku/)・ [三重大学対策](https://kurodaschool.jp/specialty/mie-daigaku/)・ [静岡大学対策](https://kurodaschool.jp/specialty/shizuoka-daigaku/)・ [岐阜大学対策](https://kurodaschool.jp/specialty/gifu-daigaku/)・ [長野大学対策](https://kurodaschool.jp/specialty/nagano-daigaku/)・ [国公立医学部対策](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)・ [私立医学部対策](https://kurodaschool.jp/specialty/igakubu-shiritsu/)・ [共通テスト古文対策](https://kurodaschool.jp/study-guides/kyotsu-kobun/)・ [共通テスト漢文対策](https://kurodaschool.jp/study-guides/kyotsu-kanbun/)・ [共通テスト日本史対策](https://kurodaschool.jp/study-guides/kyotsu-nihonshi/)・ [共通テスト世界史対策](https://kurodaschool.jp/study-guides/kyotsu-sekaishi/)・ [共通テスト地理対策](https://kurodaschool.jp/study-guides/kyotsu-chiri/)・ [共通テスト英語対策](https://kurodaschool.jp/study-guides/kyotsu-eigo/)・ [駿台全国模試を受けた後はこうする](https://kurodaschool.jp/study-guides/sundai-moshi-review/)・ [全統模試を受けた後はこうする](https://kurodaschool.jp/study-guides/zentou-moshi-review/)・ [進研模試を受けた後はこうする](https://kurodaschool.jp/study-guides/shinken-moshi-review/)・ [組分けテストの対策](https://kurodaschool.jp/study-guides/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/study-guides/goufugou-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/study-guides/yoshu-series/)
+志望大学・科目ごとの対策を、東大卒の塾長が一人で一貫して担当する黒田塾がまとめています。 [南山大学対策](https://kurodaschool.jp/specialty/nanzan/)・ [名城大学対策](https://kurodaschool.jp/specialty/meijo/)・ [福岡大学対策](https://kurodaschool.jp/specialty/fukuoka-daigaku/)・ [西南学院大学対策](https://kurodaschool.jp/specialty/seinan-gakuin/)・ [國學院大學対策](https://kurodaschool.jp/specialty/kokugakuin/)・ [武蔵大学対策](https://kurodaschool.jp/specialty/musashi/)・ [名古屋市立大学対策](https://kurodaschool.jp/specialty/nagoya-shiritsu/)・ [熊本大学対策](https://kurodaschool.jp/specialty/kumamoto-daigaku/)・ [三重大学対策](https://kurodaschool.jp/specialty/mie-daigaku/)・ [静岡大学対策](https://kurodaschool.jp/specialty/shizuoka-daigaku/)・ [岐阜大学対策](https://kurodaschool.jp/specialty/gifu-daigaku/)・ [長野大学対策](https://kurodaschool.jp/specialty/nagano-daigaku/)・ [国公立医学部対策](https://kurodaschool.jp/specialty/igakubu-kokkouritsu/)・ [私立医学部対策](https://kurodaschool.jp/specialty/igakubu-shiritsu/)・ [共通テスト古文対策](https://kurodaschool.jp/study-guides/kyotsu-kobun/)・ [共通テスト漢文対策](https://kurodaschool.jp/study-guides/kyotsu-kanbun/)・ [共通テスト日本史対策](https://kurodaschool.jp/study-guides/kyotsu-nihonshi/)・ [共通テスト世界史対策](https://kurodaschool.jp/study-guides/kyotsu-sekaishi/)・ [共通テスト地理対策](https://kurodaschool.jp/study-guides/kyotsu-chiri/)・ [共通テスト英語対策](https://kurodaschool.jp/study-guides/kyotsu-eigo/)・ [駿台全国模試を受けた後はこうする](https://kurodaschool.jp/study-guides/sundai-moshi-review/)・ [全統模試を受けた後はこうする](https://kurodaschool.jp/study-guides/zentou-moshi-review/)・ [進研模試を受けた後はこうする](https://kurodaschool.jp/study-guides/shinken-moshi-review/)・ [組分けテストの対策](https://kurodaschool.jp/study-guides/kumiwake-test/)・ [合不合判定テストの対策](https://kurodaschool.jp/study-guides/goufugou-test/)・ [予習シリーズの進め方](https://kurodaschool.jp/study-guides/yoshu-series/)
 
 相談だけでも歓迎です。無理な勧誘はしません。公式LINEから無料相談できます（原則24時間以内に返信）。
 
@@ -468,8 +468,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

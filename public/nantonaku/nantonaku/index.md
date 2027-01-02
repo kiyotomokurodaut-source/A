@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月20日
 
-**この記事の結論**：なんとなく通っていることは、悪いことではありません。ただ、月に1回だけ「今週できるようになったこと」「辞めたら空く時間に何をするか」「誰に相談するか」の3つを確かめてください。答えられない項目が、今の塾で足りていないものです。
+**この記事のまとめ**：なんとなく通っていることは、悪いことではありません。ただ、月に1回だけ「今週できるようになったこと」「辞めたら空く時間に何をするか」「誰に相談するか」の3つを確かめてください。答えられない項目が、今の塾で足りていないものです。
 
 塾に通っているけれど、なぜ通っているのか説明できない。授業は受けているけれど、できるようになった実感がない。そう感じている中学生・高校生は少なくありません。
 
@@ -104,7 +104,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 親にも先生にも話しづらい場合は、塾の先生以外の大人に話す方法もあります。学校のカウンセラー、習い事の先生、親戚。誰でも構いません。話す内容は、「塾のことで迷っている」だけで十分です。
 
-黒田塾では、塾を辞める前提でない相談も受けています。学年と、今困っていることを送るだけで構いません。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、相談は [フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-nantonaku&source=site#consultation-flow)からどうぞ。
+黒田塾では塾を辞める前提でない相談も受けています。学年と、今困っていることを送るだけで構いません。料金は [料金とプラン](https://kurodaschool.jp/pricing/)、相談は [フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-nantonaku&source=site#consultation-flow)からどうぞ。
 
 このページとあわせて読みたい： [塾に通う目的がないとき](https://kurodaschool.jp/nantonaku/mokuteki/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
@@ -198,8 +198,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

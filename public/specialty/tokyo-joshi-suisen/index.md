@@ -28,7 +28,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 1. 文系の学びのテーマを絞り込めない
 
-東京女子大学の書類と面接では、文系の幅広い学びの中から、自分が深めたいテーマを具体的に示せるかが土台になります。テーマの絞り込みと、高校での学びとの接続を早い時期から言語化しておく必要があります。
+東京女子大学の書類と面接では文系の幅広い学びの中から、自分が深めたいテーマを具体的に示せるかが基本になります。テーマの絞り込みと、高校での学びとのつながりを、早い時期から言葉にしておく必要があります。
 
 ### 2. 指定校推薦の校内選考と評定の準備が後手になる
 
@@ -77,7 +77,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の東京女子対策
 
-黒田塾の東京女子の推薦・総合型対策は、志望学部の方式確認から入り、評定と出願条件を先に固めたうえで、深めたい学びのテーマと、高校での学びとのつながりの言語化、志望理由書・小論文の添削と面接の想定問答を、一般選抜の学力対策と重ならない時期に配置します。
+黒田塾の東京女子の推薦・総合型対策では、まず志望学部の方式を確かめ、評定と出願条件を先に固めます。そのうえで、深めたい学びのテーマと高校での学びとのつながりを言葉にすること、志望理由書・小論文の添削、面接の想定問答を、一般選抜の学力対策と重ならない時期に入れていきます。
 
 | 段階 | 主な目的 | 終了条件の例 |
 | --- | --- | --- |
@@ -116,7 +116,7 @@ LINEで無料相談・登録1分
 
 女子大の推薦対策は、一般選抜の対策と切り離さず、志望校どうしの条件を並べて比べることが結論です。推薦の条件は大学・学部で異なるため、このページの大学だけでなく、他の女子大各大学の一般・推薦ページも併願設計の参考として確認してください。
 
-関連する対策ページは [女子大の専門対策ハブ](https://kurodaschool.jp/specialty/joshi/)、 [津田塾大学の専門対策](https://kurodaschool.jp/specialty/tsuda/)、 [東京女子大学の専門対策](https://kurodaschool.jp/specialty/tokyo-joshi/)、 [日本女子大学の専門対策](https://kurodaschool.jp/specialty/nihon-joshi/)、 [津田塾大学の推薦対策](https://kurodaschool.jp/specialty/tsuda-suisen/)、 [日本女子大学の推薦対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する対策ページは [女子大の専門対策まとめ](https://kurodaschool.jp/specialty/joshi/)、 [津田塾大学の専門対策](https://kurodaschool.jp/specialty/tsuda/)、 [東京女子大学の専門対策](https://kurodaschool.jp/specialty/tokyo-joshi/)、 [日本女子大学の専門対策](https://kurodaschool.jp/specialty/nihon-joshi/)、 [津田塾大学の推薦対策](https://kurodaschool.jp/specialty/tsuda-suisen/)、 [日本女子大学の推薦対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 推薦・総合型の確認要点
 
@@ -214,8 +214,8 @@ LINEで無料相談・登録1分
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
 - [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
-- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -233,7 +233,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

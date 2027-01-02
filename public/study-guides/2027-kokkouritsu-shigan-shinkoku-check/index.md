@@ -92,7 +92,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### Q. 判定がC〜Dでも第一志望に出願してよいですか？
 
-A. 傾斜配点後の差、二次試験の配点比率、過去問での目標点との距離、そして併願私立や浪人可否の方針を総合的に整理して決めるのが最善です。
+A. 傾斜配点をかけたあとの差、二次試験の配点の割合、過去問で目標点まであと何点か、それに併願する私立や浪人できるかどうかの方針をまとめて見て決めるのがいちばんです。
 
 ### Q. 出願先で迷ったときスポット相談できますか？
 
@@ -100,7 +100,7 @@ A. はい。単発のスポット相談（60分 12,000円・税込）や45分無
 
 ### Q. 出願後はどう勉強を切り替えればよいですか？
 
-A. 大学が決まったその日から過去問の頻出形式と記述対策へ一本化し、新しい参考書を増やさずに得点の再現性を高めましょう。
+A. 大学が決まったその日から、過去問によく出る形式と記述対策だけに絞り、新しい参考書は増やさずに、本番でも同じように点が取れるところまで仕上げましょう。
 
 ## 45分無料相談・関連ガイドのご案内
 
@@ -108,7 +108,7 @@ A. 大学が決まったその日から過去問の頻出形式と記述対策�
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 まとめページ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
 
 ## 無料ツール：併願日程・連戦疲労チェッカー
 

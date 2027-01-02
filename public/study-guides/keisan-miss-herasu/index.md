@@ -1,7 +1,7 @@
 ---
 title: "計算ミスを減らす方法｜大学受験の数学で失点を止める"
 url: "https://kurodaschool.jp/study-guides/keisan-miss-herasu/"
-description: "大学受験の数学で計算ミスを減らす方法を、ミスの分類と答案の書き方として整理します。符号・移項・条件の読み落としの止め方、見直しの手順を東大卒の塾長が解説します。"
+description: "大学受験の数学で計算ミスを減らす方法を、ミスの分類と答案の書き方に分けてまとめました。符号・移項・条件の読み落としの止め方、見直しの手順を東大卒の塾長が解説します。"
 updated: "2026-12-21"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
@@ -68,7 +68,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の進め方と料金
 
-黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
+黒田塾は大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
 
 ## 書き方だけを詰めたい場合は専用ページへ
 
@@ -90,7 +90,7 @@ LINEで無料相談・登録1分
 
 ## 計算ミスを減らす方法は、何から確認すればいいですか？
 
-計算ミスを減らす方法で迷ったときは、結論を先に決めず、公式の募集要項と自分の記録（模試・過去問・成績）を並べて確認します。大学受験の数学で計算ミスを減らす方法を、ミスの分類と答案の書き方として整理します。確認した日付と参照先を1枚のメモに残しておくと、あとで同じ点で迷いません。
+計算ミスを減らす方法で迷ったときは、結論を先に決めず、公式の募集要項と自分の記録（模試・過去問・成績）を並べて確認します。大学受験の数学で計算ミスを減らす方法を、ミスの分類と答案の書き方に分けてまとめました。確認した日付と参照先を1枚のメモに残しておくと、あとで同じ点で迷いません。
 
 進め方は3段階です。①計算ミスを減らす方法に関係する要項の項目（科目・配点・日程・出願条件）を書き出す。②模試や過去問の記録と見比べて、足りないところを見つける。③この1週間で変えることを1つ決める。この順番なら、情報を集めただけで終わらず、次の学習に移れます。
 
@@ -120,7 +120,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=keisan-miss-herasu)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-keisan-miss-herasu&source=site#consultation-flow)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=keisan-miss-herasu)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-keisan-miss-herasu&source=site#consultation-flow)
 
 ## あわせて読みたい学習ガイド
 
@@ -137,7 +137,7 @@ LINEで無料相談・登録1分
 
 ## 計算ミスの原因を答案の書き方で分ける
 
-計算ミスは、注意力の問題として片づけると減りません。原因を答案の書き方で分けると、対策が具体的になります。符号の書き落とし、途中式の省略、数字の写し間違い、分数や小数の処理の崩れなど、ミスの型は人によって偏ります。自分の答案を見直し、どの型が多いかを記録してください。対策は、途中式を省略しない、等号の位置を揃える、検算の方法を決めるなど、手順の固定です。時間を測る演習では、見直しの時間を配分の中に入れておくことも大切です。ミスの型が分かれば、短期間で失点を減らせます。
+計算ミスは、注意力の問題として片づけると減りません。原因を答案の書き方で分けると、対策が具体的になります。符号の書き落とし、途中式の省略、数字の写し間違い、分数や小数の処理の崩れなど、ミスの型は人によって偏ります。自分の答案を見直し、どの型が多いかを記録してください。対策は途中式を省略しない、等号の位置を揃える、検算の方法を決めるなど、手順の固定です。時間を測る演習では、見直しの時間を配分の中に入れておくことも大切です。ミスの型が分かれば、短期間で失点を減らせます。
 
 | 場面 | やること | 確かめる点 |
 | --- | --- | --- |
@@ -171,7 +171,7 @@ LINEで無料相談・登録1分
 
 - [C判定は、不足分を配点換算で分けて失点の型を潰す。](https://kurodaschool.jp/study-guides/c-hantei/)
 - [中学受験で塾と家庭教師を併用するなら、役割を分けないと負担だけが増える](https://kurodaschool.jp/study-guides/chugaku-heiyo/)
-- [英語長文は、止まる場所を切り分けてから対策する](https://kurodaschool.jp/study-guides/eigo-chobun-yomenai/)
+- [英語長文は、止まる場所を見分けてから対策する](https://kurodaschool.jp/study-guides/eigo-chobun-yomenai/)
 - [英検の使い方は、方式の種類を確認してから決める](https://kurodaschool.jp/study-guides/eiken-suisen-nyushi/)
 - [高卒認定から大学受験は、科目と出願資格の確認から始める](https://kurodaschool.jp/study-guides/futoko-kousotsu-nintei-daigaku/)
 - [大阪大学の共通テストボーダー：学部別70〜87%の読み方と出願判断](https://kurodaschool.jp/study-guides/handai-border/)
@@ -188,7 +188,7 @@ LINEで無料相談・登録1分
 - [中期日程は「前期と別の公立大学にも出願できる」制度。価値は形式の確認で決まります](https://kurodaschool.jp/study-guides/chuki-nittei-taisaku/)
 - [不登校の子の勉強は、保護者が量と記録を見る役に回ると続く](https://kurodaschool.jp/study-guides/futoko-oya-benkyo-kakawari/)
 - [合不合判定テスト対策。志望校判定の材料になるテストを、家庭の学習計画に落とし込む。](https://kurodaschool.jp/study-guides/goufugou-test/)
-- [偏差値35からは、教科書レベルの土台を科目を絞って立て直す。](https://kurodaschool.jp/study-guides/hensachi-35/)
+- [偏差値35からは、教科書レベルの基礎を科目を絞って立て直す。](https://kurodaschool.jp/study-guides/hensachi-35/)
 - [偏差値40からは、伸ばす科目と捨てる単元を決めることから。](https://kurodaschool.jp/study-guides/hensachi-40/)
 - [偏差値60からは、志望校形式の演習と答案の精度で詰める。](https://kurodaschool.jp/study-guides/hensachi-60/)
 - [受験直前の塾は、失点の型を潰す用途に絞れば意味がある。](https://kurodaschool.jp/study-guides/juken-chokuzen-juku/)
@@ -201,8 +201,8 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

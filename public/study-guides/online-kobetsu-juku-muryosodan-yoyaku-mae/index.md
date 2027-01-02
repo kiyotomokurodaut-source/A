@@ -28,7 +28,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 実践のコツと注意点
 
 - ※小中高生の45分無料相談は保護者様ご同席必須（安心・透明な進路共有のため）
-- しつこい勧誘や当日即決の強制はありません。持ち帰って比較ご検討ください
+- しつこい勧誘や当日即決の強制はありません。ご家庭で、ほかの塾と比べてから決めてもらって大丈夫です
 
 ## 相談で聞いておくとよい質問
 
@@ -39,7 +39,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - **宿題と確認の方法**：宿題の量はどれくらいか、終わったかどうかをどう確かめるか。
 - **対応していない範囲**：教えられない科目や単元があるか。
 
-黒田塾では、授業と学習計画を代表の黒田清友が担当し、入塾金はありません。大学入試の理科は、物理基礎・化学基礎・生物基礎・地学基礎までが指導の範囲で、二次試験の専門の理科は対象外です。
+黒田塾では授業と学習計画を代表の黒田清友が担当し、入塾金はありません。大学入試の理科は、物理基礎・化学基礎・生物基礎・地学基礎までが指導の範囲で、二次試験の専門の理科は対象外です。
 
 ## 相談のあとに比べるときの観点
 
@@ -92,7 +92,7 @@ A. 45分無料相談（無料）は学習計画・課題・方針の相談、体
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 まとめページ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
 
 ## 無料の診断と教材
 

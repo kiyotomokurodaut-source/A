@@ -62,7 +62,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 結果の次にやること
 
-素点と調整後の動きがつかめたら、 [共通テスト対策](https://kurodaschool.jp/kyotsu-taisaku/)と [科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)で、科目ごとの目標点に落とし込んでください。
+素点と調整後の動きがつかめたら、 [共通テスト対策](https://kurodaschool.jp/kyotsu-taisaku/)と [科目配分シミュレータ](https://kurodaschool.jp/tools/goukaku-haibun/)で、科目ごとの目標点を決めてください。
 
 LINEで無料相談・登録1分
 

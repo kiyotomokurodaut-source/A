@@ -52,7 +52,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 夏明け模試と秋へのつなげ方
 
-夏明けの模試は、夏の完了量が得点に変わっているかを確認する材料です。判定より失点の内訳を見て、秋に直す単元と過去問の年数の増やし方を決めてください。秋は志望校形式への適応が中心になるため、夏のうちに土台の穴を残さないことが前提です。
+夏明けの模試は、夏の完了量が得点に変わっているかを確認する材料です。判定より失点の内訳を見て、秋に直す単元と過去問の年数の増やし方を決めてください。秋は志望校の形式に慣れることが中心になるので、夏のうちに基礎の穴をなくしておいてください。
 
 ## 関連ガイド
 
@@ -67,7 +67,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の進め方と料金
 
-黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
+黒田塾は大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績、国際校への合格実績、英語ゼロから外国語大学に合格した生徒の実績もあります。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめています。
 
 ## 夏の終わりの点検：演習量ではなく復習の消化率を見る
 
@@ -109,7 +109,7 @@ LINEで無料相談・登録1分
 
 夏に成績が伸びている実感がない場合はどうしますか？
 
-解いた量ではなく、間違いを解き直せる状態になった量と失点分類の変化で確認してください。分類が変わっていない場合は、演習量より補強の配分を見直します。
+解いた量ではなく、間違えた問題を解き直せるようになった量と、失点の種類の変化で確かめてください。分類が変わっていない場合は、演習量より補強の配分を見直します。
 
 料金と相談の方法を教えてください。
 
@@ -121,7 +121,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=kou3-natsu-benkyo)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kou3-natsu-benkyo&source=site#consultation-flow)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=kou3-natsu-benkyo)｜ [無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/?topic=study-guides-kou3-natsu-benkyo&source=site#consultation-flow)
 
 ## あわせて読みたい学習ガイド
 
@@ -144,8 +144,8 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

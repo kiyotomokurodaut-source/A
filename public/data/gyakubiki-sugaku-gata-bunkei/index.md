@@ -10,7 +10,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月21日 ｜ 更新日：2026年12月21日
 
-文系学部でも、数学型・数学必須の方式を持つ学部があります。同じ大学内でも数学の使い方と追加で準備する科目が違うため、このページは方式名まで書き出して並べます。方式は年度で改定されるため、出願年度の要項確認が前提です。
+文系学部でも、数学型・数学必須の方式を持つ学部があります。同じ大学内でも数学の使い方と追加で準備する科目が違うため、このページは方式名まで書き出して並べます。方式は年度で変わるので、出願する年度の要項で確かめてください。
 
 **このページの要点**
 
@@ -79,7 +79,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## データのダウンロードと引用
 
-同じデータを [JSON](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/data.json)と [CSV](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/data.csv)で公開しています。各行に検証状態（要項で確認／複数出典で一致／単一出典）を明記しています。問題文は含みません。
+同じデータを [JSON](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/data.json)と [CSV](https://kurodaschool.jp/data/gyakubiki-sugaku-gata-bunkei/data.csv)で公開しています。各行に、どこまで確かめたか（要項で確認／複数の出典で一致／出典は一つだけ）を書いています。問題文は含みません。
 
 このデータは [クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)で公開しています。引用・再利用の際は「黒田塾『数学型で受験できる文系学部 逆引きデータ』」とURLを添えてください。数値は更新されることがあります。リンクは連絡なしで自由に張れます。ウェブページで紹介する場合は、次のHTMLをコピーして使えます。
 
@@ -136,7 +136,7 @@ LINEで無料相談・登録1分
 
 ## このページの作成者
 
-黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、教育学部を卒業。授業・学習計画・答案添削を一人で担当しています。データは、確認できた出典の範囲だけを集計し、単一出典の数値は注記して分ける方針で作成しています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
+黒田清友（東京大学教育学部卒・黒田塾代表）。東京大学文科二類に現役合格し、教育学部を卒業。授業・学習計画・答案添削を一人で担当しています。データは確かめられた出典の範囲だけを集計し、一つの資料にしか載っていない数値は注記して分ける方針で作っています。詳しい経歴は [講師紹介](https://kurodaschool.jp/about/)をご覧ください。
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
@@ -164,8 +164,8 @@ LINEで無料相談・登録1分
 
 - [共通テスト平均点・目標点データ一覧](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%95%B0%E5%AD%A6%E5%9E%8B%E3%81%A7%E5%8F%97%E9%A8%93%E3%81%A7%E3%81%8D%E3%82%8B%E6%96%87%E7%B3%BB%E5%AD%A6%E9%83%A8%E3%81%AE%E9%80%86%E5%BC%95%E3%81%8D%E3%80%82%E6%96%B9%E5%BC%8F%E5%90%8D%E3%81%BE%E3%81%A7%E6%9B%B8%E3%81%8D%E5%87%BA%E3%81%97%E3%81%A6%E6%AF%94%E3%81%B9%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

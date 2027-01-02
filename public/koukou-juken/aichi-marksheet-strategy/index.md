@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 最終更新：2027-01-01 ｜ 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒業・黒田塾代表）
 
-**ポイント：**愛知県のマークシート入試では「曖昧な理解による誤マーク・選び間違い」が致命傷になります。普段の演習から時間を測り、選択肢を消去する根拠まで言語化する習慣が当日点の安定につながります。
+**ポイント：**愛知県のマークシート入試では「曖昧な理解による誤マーク・選び間違い」が致命傷になります。普段の演習から時間を測り、選択肢を消す理由まで言葉にする習慣をつけておくと、当日点が安定します。
 
 - マークシート形式でも思考力・読解力・計算の正確さがそのまま問われる
 - 公立2校の併願（組み合わせ）を見据えた内申・当日点シミュレーションが重要
@@ -72,7 +72,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [全国47都道府県の高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [全国47都道府県の高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [高校受験の内申点の上げ方](https://kurodaschool.jp/koukou-juken/naishin-agekata/)
 - [公立・私立の併願戦略](https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/)
 - [手軽に始められるオンライン塾の条件](https://kurodaschool.jp/juku/tegaru-juku-online/)

@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **45分の無料「受験戦略診断」**
 
-奈良県の受験生向けに、45分で現在地と次の7日の計画を整理する無料相談です。
+奈良県の受験生向けに、45分で今の実力を確かめて、この1週間の計画を一緒に立てる無料相談です。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-nara-strategy&source=site#consultation-flow)
 
@@ -112,7 +112,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 奈良県で黒田塾が行う対策
 
-奈良県から受講する場合も、相談・授業・添削の担当は東京大学教育学部卒の黒田清友で固定です。まず45分の無料相談で論点を整理します。
+奈良県から受講する場合も、相談・授業・添削の担当は東京大学教育学部卒の黒田清友で固定です。まず45分の無料相談で、何から手をつけるかを一緒に考えます。
 
 1回60分・オンライン個別指導。毎週30分の面談で週の計画を点検し、答案は撮って送ってもらいます。集団授業・都内での対面はご相談ください。
 
@@ -124,7 +124,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 奈良県の自宅で、授業・面談・答案添削をすべてオンラインで受けられます。通信環境と答案の共有方法だけ、受講前に確認します。
 
-受講の入口は [無料相談](https://kurodaschool.jp/contact/)です。料金は [料金](https://kurodaschool.jp/pricing/)、指導の内容は [オンライン個別指導](https://kurodaschool.jp/online-tutoring/)にあります。
+受講はまず [無料相談](https://kurodaschool.jp/contact/)から始まります。料金は [料金](https://kurodaschool.jp/pricing/)、指導の内容は [オンライン個別指導](https://kurodaschool.jp/online-tutoring/)にあります。
 
 奈良県から受講する場合の授業・面談・料金は、 [オンライン塾の受講案内（全国47都道府県対応）](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
@@ -187,7 +187,7 @@ LINEで無料相談・登録1分
 
 - [奈良県立大学対策](https://kurodaschool.jp/specialty/nara-kenritsu-daigaku/)
 
-## 奈良県の受験を、次の一手から動かす。
+## 奈良県の受験も次にやることを決めるところから。
 
 公式LINE追加後は「奈良県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 
@@ -199,7 +199,7 @@ LINEで無料相談・登録1分
 
 ## 奈良県の進学事情と、併願の組み立て方（黒田塾の整理）
 
-奈良市の奈良女子大学・奈良県立大学を軸に、大阪・京都の大学へ通学できるのが奈良県の進学事情です。県内国公立と関西私立の併願は、共通テスト利用入試の有無と二次・個別試験の日程の重なりを見て組み立てるのが安全です。奈良女子大学は学部ごとに二次試験の科目構成が異なるため、募集要項で配点を確認してください。
+奈良市の奈良女子大学・奈良県立大学を中心に、大阪・京都の大学へも通学できるのが奈良県の進学事情です。県内国公立と関西私立の併願は、共通テスト利用入試の有無と二次・個別試験の日程の重なりを見て組み立てるのが安全です。奈良女子大学は学部ごとに二次試験の科目構成が異なるため、募集要項で配点を確認してください。
 
 - [奈良女子大学対策](https://kurodaschool.jp/specialty/nara-joshi/)
 - [大阪のオンライン塾](https://kurodaschool.jp/area/osaka/)
@@ -243,7 +243,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

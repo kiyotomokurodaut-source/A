@@ -28,7 +28,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 実践のコツと注意点
 
 - 試験終了後にSNSや解答速報を長時間見ない（翌日の集中力を削る）
-- 出願前にカレンダーへ「移動時間＋休息日」を可視化して無理を削る
+- 出願前にカレンダーへ「移動時間＋休息日」を書き込み、無理な日程を減らす
 
 ## 併願の日程表の例
 
@@ -80,7 +80,7 @@ A. 夜は重い演習をせず、翌日の試験で必ず取るべき形式（�
 
 ### Q. 併願校のスケジュール整理を手伝ってもらえますか？
 
-A. はい。45分無料相談（LINE @670gzfpd）で出願候補と残日数のバランスを一緒に整理できます。
+A. はい。45分無料相談（LINE @670gzfpd）で、出願候補と残り日数のバランスを一緒に考えられます。
 
 ## 45分無料相談・関連ガイドのご案内
 
@@ -88,7 +88,7 @@ A. はい。45分無料相談（LINE @670gzfpd）で出願候補と残日数の�
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 まとめページ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
 
 ## 無料ツール：併願日程・連戦疲労チェッカー
 

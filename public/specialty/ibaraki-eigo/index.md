@@ -25,9 +25,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ガイド・無料ツール
 
-- [茨城大学の受験対策ハブに戻る](https://kurodaschool.jp/specialty/ibaraki/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [茨城大学の受験対策まとめに戻る](https://kurodaschool.jp/specialty/ibaraki/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

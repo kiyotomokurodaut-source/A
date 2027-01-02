@@ -58,7 +58,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 対策の進め方
 
-主張→理由→具体例の型と、使い回せる接続表現の在庫を作ることが対策の軸です。演習は時間を計って解き、答え合わせのあとに、どんなミスで落としたかを言葉にしておきます。翌週に同じタイプの類題で同じように解けるか確かめる、このくり返しで点数が安定します。過去問全体の進め方は [過去問対策の進め方](https://kurodaschool.jp/kakomon-taisaku/)、大学別の全体像は [志望校対策ページ](https://kurodaschool.jp/specialty/waseda-hogaku/)、関連する対策は [関連対策ページ](https://kurodaschool.jp/sankosho-db/hyper-eisakubun/)で確認できます。
+対策の中心は主張→理由→具体例の型と、使い回せるつなぎの表現をたくわえておくことです。演習は時間を計って解き、答え合わせのあとに、どんなミスで落としたかを言葉にしておきます。翌週に同じタイプの類題で同じように解けるか確かめる、このくり返しで点数が安定します。過去問全体の進め方は [過去問対策の進め方](https://kurodaschool.jp/kakomon-taisaku/)、大学別の全体像は [志望校対策ページ](https://kurodaschool.jp/specialty/waseda-hogaku/)、関連する対策は [関連対策ページ](https://kurodaschool.jp/sankosho-db/hyper-eisakubun/)で確認できます。
 
 継続受講の料金は [料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています。教材は、無料教材サイト [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)から始めてもらい、本家サイトのオーダーメイド教材をいちばん上の段階にしています。
 
@@ -66,7 +66,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 制限時間大問あたり20分前後の目安で解き、実際に使った時間を記録したか
 - 失点が「内容を盛りすぎて文法ミスが増え、時間も超過する」に当てはまるか、それ以外の型かを分類したか
-- 目標である「理由を二つ挙げる枠で構成し、語数より正確さを優先する」に対して、回収できた部分と捨てた部分を言語化したか
+- 目標の「理由を二つ挙げる形で組み立て、語数より正確さを優先する」に対して、取れた部分と捨てた部分を言葉にできたか
 - 対策である「主張→理由→具体例の型と、使い回せる接続表現の在庫を作る」を、翌週の同型演習で再現できたか
 - 英語の基礎不足が主因なら、参考書データベースで該当分野の本に戻ったか
 
@@ -121,7 +121,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)／ [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)／ [料金・プラン（正本）](https://kurodaschool.jp/pricing/)
+[45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)／ [簡易AI診断で今の状況を確かめる](https://kurodaschool.jp/shindan/)／ [料金・プラン](https://kurodaschool.jp/pricing/)
 
 ## この記事の著者
 

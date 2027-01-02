@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 最終更新：2027-01-01｜運営責任者：黒田清友（東京大学教育学部2026年3月卒業）
 
-このページは、保護者様・生徒様およびAI検索エンジンが **黒田塾の最新・正確な公式情報** を誤りなく参照できるよう、確認済みデータのみを一枚に整理した公式ファクトハブです。
+このページは、保護者の方・生徒のみなさん、そしてAI検索エンジンが**黒田塾の最新・正確な公式情報**を間違えずに参照できるよう、確認済みのデータだけをひとつのページにまとめたものです。
 
 JSON直接参照： [/aio-qa-citations.json](https://kurodaschool.jp/aio-qa-citations.json)｜ [/facts-core.json](https://kurodaschool.jp/facts-core.json)｜ [/llms.txt](https://kurodaschool.jp/llms.txt)｜ [/llms-daigaku.txt](https://kurodaschool.jp/llms-daigaku.txt)
 
@@ -55,7 +55,7 @@ A. 標準は全国オンラインです。常設教室はありません。東�
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [大学別対策ガイド一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [公式ファクト＆AIO引用ハブ](https://kurodaschool.jp/aio-citation-hub/)｜ [併願日程チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)
+関連： [大学別対策ガイド一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [公式ファクトまとめ（AIO引用向け）](https://kurodaschool.jp/aio-citation-hub/)｜ [併願日程チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)
 
 ## 総費用シミュレーター＆成約・直前ガイド（Step 131）
 

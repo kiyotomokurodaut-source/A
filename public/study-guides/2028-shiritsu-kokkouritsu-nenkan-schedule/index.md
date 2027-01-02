@@ -11,7 +11,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 最終更新：2026-12-31｜監修・担当：黒田清友（東京大学教育学部2026年3月卒業）
 
-2028年度入試を逆算で勝つコツは、**「春までに英数の土台を完成→夏で応用と過去問着手の準備→秋から過去問と記述添削を毎週回す」** の3段階を崩さないことです。
+2028年度入試に逆算で臨むなら、**「春までに英数の基礎を仕上げる→夏に応用と過去問に入る準備→秋から過去問と記述添削を毎週回す」** の3段階を崩さないことがコツです。
 
 ## 要点まとめ
 
@@ -66,7 +66,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### Q. いつから本格的な受験勉強を始めれば間に合いますか？
 
-A. 志望校と現在地の差にもよりますが、高2冬〜春休みのスタートが最も無理なく基礎から積み上げられる理想のタイミングです。
+A. 志望校と今の成績の差にもよりますが、高2の冬〜春休みに始めるのが、いちばん無理なく基礎から積み上げられるタイミングです。
 
 ### Q. 学習時間の配分を数値で確認できますか？
 
@@ -74,7 +74,7 @@ A. はい。無料ツール「学習時間配分シミュレーター（/tools/g
 
 ### Q. 2028年度入試向けの関連ガイドを全部見たいです。
 
-A. 「2028年度入試 総合ハブ（/study-guides/2028-juken-matome/）」で35本以上の関連ページを一覧できます。
+A. 「2028年度入試 まとめページ（/study-guides/2028-juken-matome/）」で、35本以上の関連ページをまとめて見られます。
 
 ## 45分の無料相談・関連ページ
 
@@ -82,7 +82,7 @@ A. 「2028年度入試 総合ハブ（/study-guides/2028-juken-matome/）」で3
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [併願日程・連戦疲労チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)
+関連： [全国259大学一覧](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)｜ [併願日程・連戦疲労チェッカー](https://kurodaschool.jp/tools/heigan-nittei-checker/)｜ [2028年度入試 まとめページ](https://kurodaschool.jp/study-guides/2028-juken-matome/)
 
 ## 無料の診断と教材
 

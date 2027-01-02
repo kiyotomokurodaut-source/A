@@ -15,7 +15,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 | 学部・学群（前期目安） | 共テ：2次 配点目安 | 2次試験で差がつくポイント |
 | --- | --- | --- |
-| 情報理工学域 I類・II類・III類（前期） | 共テ 500 : 2次 700〜900 | 数学の圧倒的配点比率＋英語の堅実な得点 |
+| 情報理工学域 I類・II類・III類（前期） | 共テ 500 : 2次 700〜900 | 数学の配点比率がとても高い＋英語で堅実に得点 |
 
 ## 2. 電気通信大学 2次試験の記述攻略と部分点の積み上げ方
 
@@ -66,7 +66,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [国公立2次試験対策ハブ（全国主要25大学一覧）](https://kurodaschool.jp/nijishiken/)
+- [国公立2次試験対策まとめ（全国主要25大学一覧）](https://kurodaschool.jp/nijishiken/)
 - [2次試験 逆転必要点シミュレーター（無料）](https://kurodaschool.jp/tools/nijishiken-gyakuten/)
 - [2027年度 共通テスト速報・出願戦略まとめ](https://kurodaschool.jp/kyotsu/sokuho-2027/)
 - [黒田塾の料金・コース一覧（入塾金0円）](https://kurodaschool.jp/pricing/)

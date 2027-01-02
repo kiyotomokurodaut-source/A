@@ -132,7 +132,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト自己採点ミスを防ぐチェックリスト｜2027年入試](https://kurodaschool.jp/study-guides/2027-kyotsu-jikoseiten-check-list/)
 - [私立併願校の受験順と疲労管理｜連続受験で失点しない戦略](https://kurodaschool.jp/study-guides/shiritsu-heigan-shibokou-jyunban/)
 - [無料相談の前に準備する3点｜オンライン個別塾で後悔しない](https://kurodaschool.jp/study-guides/online-kobetsu-juku-muryosodan-yoyaku-mae/)
-- [総合型選抜の志望理由書｜添削で伸びる5つのチェック軸](https://kurodaschool.jp/study-guides/sogo-gata-shiganriyusho-tensaku-point/)
+- [総合型選抜の志望理由書｜添削で伸びる5つのチェックポイント](https://kurodaschool.jp/study-guides/sogo-gata-shiganriyusho-tensaku-point/)
 - [不登校・通信制からの学習リズム作り｜無理のない学習支援](https://kurodaschool.jp/study-guides/toukou-saikai-benkyo-ritumu-shien/)
 - [高1冬〜春の基礎固め｜2028年度入試へ向けた英数優先計画](https://kurodaschool.jp/study-guides/kou1-fuyu-haru-kiso-katame-2028/)
 
@@ -148,7 +148,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [**全国259大学の入試対策一覧｜リアルタイム検索ディレクトリ**](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)
 - [私立大学の補欠・繰り上げ合格待ちの過ごし方と切替](https://kurodaschool.jp/study-guides/2027-shiritsu-kuriage-goukaku-machikata/)
 - [共通テスト利用方式だけで狙う私立併願の落とし穴](https://kurodaschool.jp/study-guides/2027-kyotsu-riyo-shiritsu-erabi/)
-- [東大教育学部卒の代表が1対1で学習計画を伴走する理由](https://kurodaschool.jp/study-guides/todaisei-1tai1-benkyo-keikaku-shien/)
+- [東大教育学部卒の代表が1対1で学習計画を一緒に進める理由](https://kurodaschool.jp/study-guides/todaisei-1tai1-benkyo-keikaku-shien/)
 - [受験生への保護者様の声かけ｜直前期・新学年のOK/NG例](https://kurodaschool.jp/study-guides/hogosha-muke-juken-koe-kake-ng-ok/)
 - [2028年度入試の年間スケジュール総覧｜高2冬〜2028年3月](https://kurodaschool.jp/study-guides/2028-shiritsu-kokkouritsu-nenkan-schedule/)
 

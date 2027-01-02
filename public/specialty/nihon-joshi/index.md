@@ -40,7 +40,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 指導・執筆： [黒田清友](https://kurodaschool.jp/about/)｜東京大学教育学部卒｜公開日：2026年11月24日 ｜ 更新日：2026年12月27日
 
-**このページの役割：**日本女子大学の**大学全体の正本**です。目白キャンパスと7学部（家政学部・文学部・人間社会学部・理学部・国際文化学部・建築デザイン学部・食科学部）の構成をまとめています。文学部は [日本女子大学文学部対策](https://kurodaschool.jp/specialty/nihon-joshi-bungaku/)、人間社会学部は [日本女子大学人間社会学部対策](https://kurodaschool.jp/specialty/nihon-joshi-ningen-shakai/)、国語は [日本女子大学 国語の塾](https://kurodaschool.jp/specialty/nihon-joshi-kokugo/)、推薦・総合型は [日本女子大学 推薦・総合型](https://kurodaschool.jp/specialty/nihon-joshi-suisen/)をご覧ください。
+**このページについて：**日本女子大学の**大学全体のまとめページ**です。目白キャンパスと7学部（家政学部・文学部・人間社会学部・理学部・国際文化学部・建築デザイン学部・食科学部）の構成をまとめています。文学部は [日本女子大学文学部対策](https://kurodaschool.jp/specialty/nihon-joshi-bungaku/)、人間社会学部は [日本女子大学人間社会学部対策](https://kurodaschool.jp/specialty/nihon-joshi-ningen-shakai/)、国語は [日本女子大学 国語の塾](https://kurodaschool.jp/specialty/nihon-joshi-kokugo/)、推薦・総合型は [日本女子大学 推薦・総合型](https://kurodaschool.jp/specialty/nihon-joshi-suisen/)をご覧ください。
 
 **45分の無料「受験戦略診断」**
 
@@ -50,9 +50,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 日本女子大学を目指す受験生の課題
 
-### 1. 学部の幅広さに迷い、対策の軸が決まらない
+### 1. 学部の幅広さに迷い、対策の中心が決まらない
 
-日本女子大学は学部ごとに学ぶ内容も入試の形式も異なります。学部未定のままでは、科目配分も演習の選び方も決められません。学びたい内容と答案の傾向から学部選びの軸を整理し、第一志望を軸に置いて設計することが大切です。
+日本女子大学は学部ごとに学ぶ内容も入試の形式も異なります。学部未定のままでは、科目配分も演習の選び方も決められません。学びたい内容と答案の傾向から学部選びの基準を考え、第一志望を中心に計画を立てることが大切です。
 
 ### 2. 基礎の穴が残ったまま演習量だけが増える
 
@@ -78,16 +78,16 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 担当科目は英語・数学（文系）・国語・社会です。物理・化学・生物・地学は指導対象外のため、理学部や家政学部の理科が必要な学科・方式を志望する場合は、理科を外部で進める前提で、担当科目と計画の分担型として設計します。女子大学専門対策全体の考え方は「 [女子大学専門対策](https://kurodaschool.jp/specialty/joshi/)」もあわせてご覧ください。
 
-日本女子大学対策では、大学名ではなく、学部ごとの出題形式に合わせて勉強する順番を決めてください。面談では答案と計画を並べて、学部とのずれが起きていないかを定期的に確認します。
+日本女子大学対策では大学名ではなく、学部ごとの出題形式に合わせて勉強する順番を決めてください。面談では答案と計画を並べて、学部とのずれが起きていないかを定期的に確認します。
 
-対策は一度決めて終わりではありません。演習の記録と答案の変化を見ながら、面談ごとに「伸びた部分」と「まだ残っている課題」を分け、次の一週間の課題を更新します。模試や学校のテストで結果が上下したときも、計画を一から作り直すのではなく、優先順位を入れ替えて対応します。こうした小さな修正の積み重ねが、直前期に慌てない学習のリズムを作ります。
+対策は一度決めて終わりではありません。演習の記録と答案の変化を見ながら、面談ごとに「伸びた部分」と「まだ残っている課題」を分け、次の一週間の課題を更新します。模試や学校のテストの結果が上下したときも、計画を一から作り直さずに、優先順位を入れ替えて対応します。こうした小さな修正の積み重ねが、直前期に慌てない学習のリズムを作ります。
 
 ## 対策の進め方
 
 | 段階 | 主な目的 | 終了条件の例 |
 | --- | --- | --- |
 | 診断 | 志望学部の形式と現在の答案の差を特定 | 学部・方式を確定し、科目ごとの課題を説明できる |
-| 土台と演習 | 科目ごとの基礎づくりと、出題形式に合わせた演習のくり返し | 時間内に、根拠を持って解答できる |
+| 基礎と演習 | 科目ごとの基礎づくりと、出題形式に合わせた演習のくり返し | 時間内に、根拠を持って解答できる |
 | 形式への仕上げ | 志望学部の過去問での時間配分の調整 | 失点原因を分類し、次の演習を自分で決められる |
 
 この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/nihon-joshi/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
@@ -128,7 +128,7 @@ LINEで無料相談・登録1分
 
 女子大の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
 
-関連する対策ページは [女子大の専門対策ハブ](https://kurodaschool.jp/specialty/joshi/)、 [津田塾大学の専門対策](https://kurodaschool.jp/specialty/tsuda/)、 [東京女子大学の専門対策](https://kurodaschool.jp/specialty/tokyo-joshi/)、 [津田塾大学の推薦対策](https://kurodaschool.jp/specialty/tsuda-suisen/)、 [東京女子大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-joshi-suisen/)、 [日本女子大学の推薦対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する対策ページは [女子大の専門対策まとめ](https://kurodaschool.jp/specialty/joshi/)、 [津田塾大学の専門対策](https://kurodaschool.jp/specialty/tsuda/)、 [東京女子大学の専門対策](https://kurodaschool.jp/specialty/tokyo-joshi/)、 [津田塾大学の推薦対策](https://kurodaschool.jp/specialty/tsuda-suisen/)、 [東京女子大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-joshi-suisen/)、 [日本女子大学の推薦対策](https://kurodaschool.jp/specialty/nihon-joshi-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## あわせて読みたい学習ガイド（併願・配点）
 
@@ -162,7 +162,7 @@ LINEで無料相談・登録1分
 
 学部がまだ決まっていません。大丈夫ですか？
 
-はい。学部によって対策が大きく変わるため、まずは学びたい内容と答案の傾向から学部選びの軸を一緒に整理します。確定後は、その学部の形式に合わせて計画を作り直します。
+はい。学部によって対策が大きく変わるため、まずは学びたい内容と答案の傾向から、学部選びの基準を一緒に考えます。確定後は、その学部の形式に合わせて計画を作り直します。
 
 基礎が固まっていない状態からでも間に合いますか？
 
@@ -216,7 +216,7 @@ LINEで無料相談・登録1分
 
 ## あわせて確認したい専門対策
 
-志望校のグループや科目が近いページもあわせてご覧ください。 [女子大専門対策。大学ごとの個性に合わせ、形式から逆算する。](https://kurodaschool.jp/specialty/joshi/)・ [津田塾大学専門対策。小平の少人数教育に届く、英語を深める設計を。](https://kurodaschool.jp/specialty/tsuda/)・ [東京女子大学専門対策。リベラルアーツの学びに届く、幅と深さの設計を。](https://kurodaschool.jp/specialty/tokyo-joshi/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
+志望校のグループや科目が近いページもあわせてご覧ください。 [女子大専門対策。大学ごとの個性に合わせ、形式から逆算する。](https://kurodaschool.jp/specialty/joshi/)・ [津田塾大学専門対策。小平の少人数教育に届く、英語を深める設計を。](https://kurodaschool.jp/specialty/tsuda/)・ [東京女子大学専門対策。リベラルアーツの学びに届く、幅と深さの設計を。](https://kurodaschool.jp/specialty/tokyo-joshi/)・ [英語専門対策。基礎・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
 
 ## 関連する対策ページへ進む（大学・学部・科目のつながり）
 
@@ -254,9 +254,9 @@ LINEで無料相談・登録1分
 
 標準レベルの基礎を固めつつ、学部別の出題形式と共通テスト利用を組み合わせた戦略を確認できます。
 
-- [日東駒専対策ハブ](https://kurodaschool.jp/specialty/nitto-komasen/)
+- [日東駒専対策まとめ](https://kurodaschool.jp/specialty/nitto-komasen/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト利用・全科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト利用・全科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 

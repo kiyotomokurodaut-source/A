@@ -1,5 +1,5 @@
 ---
-title: "大人の学び直し・社会人再受験・高卒認定の個別指導ハブ｜黒田塾"
+title: "大人の学び直し・社会人再受験・高卒認定の個別指導｜黒田塾"
 url: "https://kurodaschool.jp/manabinaoshi/"
 description: "中学英語・数学のやり直しから高卒認定・社会人入試・大学再受験まで、東大教育学部卒の代表・黒田清友が1対1で学習計画と指導を行うオンライン個別指導ガイドです。"
 updated: "2027-01-01"
@@ -21,7 +21,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 目的別：学び直し・社会人・再受験・高卒認定ガイド
 
-ブランクの長さや目標（基礎のやり直し・高卒認定・大学再受験・資格や英語の土台づくり）に合わせて、今の自分に近いガイドから読み進められます。
+ブランクの長さや目標（基礎のやり直し・高卒認定・大学再受験・資格や英語の基礎づくり）に合わせて、今の自分に近いガイドから読み進められます。
 
 - [大人の学び直しの始め方（文系・基礎から）](https://kurodaschool.jp/study-guides/manabinaoshi-bunkei-hajimekata/)
 - [中学英語からの学び直しロードマップ](https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-eigo/)
@@ -37,8 +37,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 ## 社会人受験・大学再受験・高卒認定・不登校からの再開
 
 - [社会人向け個別指導塾ガイド](https://kurodaschool.jp/juku/shakaijin/) / [社会人向けオンライン塾](https://kurodaschool.jp/online-juku/shakaijin/)
-- [大学再受験対策ハブ](https://kurodaschool.jp/specialty/saijuken/) / [仕事・家事と両立する再受験スケジュール](https://kurodaschool.jp/saijuken-schedule/)
-- [高卒認定試験対策ハブ（科目免除・勉強法・大学受験）](https://kurodaschool.jp/kousotsu-nintei/)
+- [大学再受験対策まとめ](https://kurodaschool.jp/specialty/saijuken/) / [仕事・家事と両立する再受験スケジュール](https://kurodaschool.jp/saijuken-schedule/)
+- [高卒認定試験対策まとめ（科目免除・勉強法・大学受験）](https://kurodaschool.jp/kousotsu-nintei/)
 - [不登校からの学習支援・受験再開ガイド](https://kurodaschool.jp/futoko/)
 - [無料・勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/) / [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 
@@ -68,7 +68,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 週 | やること | あわせて読むページ |
 | --- | --- | --- |
 | 1週目 | 目的を一つに決め、使える時間を1週間分書き出す | [学び直しの目標設定](https://kurodaschool.jp/study-guides/manabinaoshi-mokuhyo-settei/) |
-| 2週目 | 1科目だけに絞り、中学の教科書レベルから現在地を確かめる | [中学英語から](https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-eigo/)・[中学数学から](https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-sugaku/) |
+| 2週目 | 1科目だけに絞り、中学の教科書レベルから今の実力を確かめる | [中学英語から](https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-eigo/)・[中学数学から](https://kurodaschool.jp/study-guides/manabinaoshi-chugaku-sugaku/) |
 | 3週目 | 毎日同じ時刻に、短い時間でも勉強する | [文系科目の学び直しの始め方](https://kurodaschool.jp/study-guides/manabinaoshi-bunkei-hajimekata/) |
 | 4週目 | 1か月の記録を見て、続ける量と2科目目を始めるかを決める | [学び直しに合う塾の選び方](https://kurodaschool.jp/study-guides/manabinaoshi-juku/) |
 

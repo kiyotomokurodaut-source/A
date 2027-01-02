@@ -13,7 +13,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 奨学金や学費減免と結びついた入試方式の総称
 - 判定方法は大学ごとに異なる
-- 金額や継続条件は要項が正本
+- 金額や継続条件は要項で確かめる
 
 ## スカラシップ入試の要点
 
@@ -52,7 +52,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の見解
 
-黒田塾では、費用面の支援制度を検討する場合も、まず志望校の公式情報で条件を確認し、通常の受験計画に無理なく組み込めるかを一緒に整理します。制度の金額や条件を推測で案内することはありません。
+黒田塾では費用面の支援制度を検討する場合も、まず志望校の公式情報で条件を確認し、通常の受験計画に無理なく組み込めるかを一緒に考えます。制度の金額や条件を推測で案内することはありません。
 
 LINEで無料相談・登録1分
 
@@ -159,8 +159,8 @@ LINEで無料相談・登録1分
 
 用語や制度のしくみが分かったら、共通テスト・二次試験の対策ページと無料ツールを使って、具体的な計画にしていきましょう。
 
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

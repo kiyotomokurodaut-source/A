@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 最終更新：2026-12-31 ｜ 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒業・黒田塾代表）
 
-**ポイント：**都立自校作成問題は「基本知識の速い処理」と「記述・初見問題への粘り強さ」が勝負です。中3夏までに共通問題の土台を固め、秋から自校作成の過去問演習と添削へ移るのが王道です。
+**ポイント：**都立自校作成問題は「基本知識の速い処理」と「記述・初見問題への粘り強さ」が勝負です。中3の夏までに共通問題の基礎を固めて、秋から自校作成の過去問演習と添削に移るのが基本の流れです。
 
 - 対象校の例：日比谷・西・国立・戸山・青山・立川・八王子東など（年度により変更あり）
 - 理社は都立共通問題のため、ここで9割前後を安定させる戦略が有効
@@ -86,7 +86,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [全国47都道府県の高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [全国47都道府県の高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [高校受験の内申点の上げ方](https://kurodaschool.jp/koukou-juken/naishin-agekata/)
 - [公立・私立の併願戦略](https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/)
 - [手軽に始められるオンライン塾の条件](https://kurodaschool.jp/juku/tegaru-juku-online/)

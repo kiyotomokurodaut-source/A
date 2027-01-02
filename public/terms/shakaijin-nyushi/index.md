@@ -15,7 +15,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - 社会人経験や年齢などの条件を満たす人が対象の入試方式
 - 実施大学は限られ、選考は小論文・面接・書類が中心のことが多い
-- 条件と選考方法は大学ごとに異なるため募集要項が正本
+- 条件と選考方法は大学ごとに違うので、募集要項で確かめる
 
 ## 社会人入試とはの要点
 
@@ -25,7 +25,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | --- | --- | --- |
 | 要点1 | 社会人経験や年齢などの条件を満たす人が対象の入試方式 | 詳細は本文とFAQで確認 |
 | 要点2 | 実施大学は限られ、選考は小論文・面接・書類が中心のことが多い | 詳細は本文とFAQで確認 |
-| 要点3 | 条件と選考方法は大学ごとに異なるため募集要項が正本 | 詳細は本文とFAQで確認 |
+| 要点3 | 条件と選考方法は大学ごとに違うので、募集要項で確かめる | 詳細は本文とFAQで確認 |
 
 ## 社会人入試とは（定義）
 
@@ -71,7 +71,7 @@ LINEで無料相談・登録1分
 
 社会人入試の制度を調べるときは、用語の確認だけでなく、学び直しや再受験の実際の進め方も並べて確認することが結論です。制度は大学・学部で異なるため、関連ページで学習面の進め方を押さえたうえで募集要項を確認してください。
 
-関連するページは [大人の英語学び直しガイド](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)、 [再受験・社会人の専門対策](https://kurodaschool.jp/specialty/saijuken/)、 [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)、 [浪人・再受験の勉強計画ガイド](https://kurodaschool.jp/study-guides/gap-year-study-plan/)、 [高卒認定から大学受験を目指すガイド](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/) です。各大学・制度の条件や日程は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連するページは [大人の英語学び直しガイド](https://kurodaschool.jp/study-guides/otona-eigo-manabinaoshi/)、 [再受験・社会人の専門対策](https://kurodaschool.jp/specialty/saijuken/)、 [浪人生の専門対策](https://kurodaschool.jp/specialty/ronin/)、 [浪人・再受験の勉強計画ガイド](https://kurodaschool.jp/study-guides/gap-year-study-plan/)、 [高卒認定から大学受験を目指すガイド](https://kurodaschool.jp/study-guides/kounin-daigaku-juken/) です。各大学・制度の条件や日程は学部・年度で異なるため、募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## よくある質問
 
@@ -135,18 +135,18 @@ LINEで無料相談・登録1分
 
 [教材の編集方針・誤りの連絡窓口](https://kurodaschool.jp/about/#editorial-policy)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=terms-shakaijin-nyushi)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=terms-shakaijin-nyushi)｜ [公式LINEで無料相談する](https://lin.ee/VKV65IQ)
 
 ## 受験用語を実践の学習計画につなげる関連ガイド
 
 用語や制度のしくみが分かったら、共通テスト・二次試験の対策ページと無料ツールを使って、具体的な計画にしていきましょう。
 
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E7%A4%BE%E4%BC%9A%E4%BA%BA%E5%85%A5%E8%A9%A6%E3%81%A8%E3%81%AF%EF%BC%9A%E7%A4%BE%E4%BC%9A%E4%BA%BA%E7%B5%8C%E9%A8%93%E3%82%92%E5%AF%BE%E8%B1%A1%E3%81%AB%E3%81%97%E3%81%9F%E5%85%A5%E8%A9%A6%E6%96%B9%E5%BC%8F%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
-関連ページ： [大人の学び直し・社会人再受験・高卒認定 総合ハブ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)
+関連ページ： [大人の学び直し・社会人再受験・高卒認定 まとめページ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)

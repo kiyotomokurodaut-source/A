@@ -24,7 +24,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 教材サンプルPDF22点の表紙ページ一覧
 - 著者は黒田清友、更新日は2026年12月21日
 - 無料教材は購入不要。科目別セットは有料
-- 料金は料金・プランページが正本
+- 料金は料金・プランのページにまとめています
 
 ## 教材サンプル一覧の要点
 
@@ -35,32 +35,32 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 要点1 | 教材サンプルPDF22点の表紙ページ一覧 | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています |
 | 要点2 | 著者は黒田清友（東京大学教育学部卒・黒田塾代表） | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています |
 | 要点3 | 更新日は2026年12月21日 | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています |
-| 要点4 | 教材全体の価格・構成は教材プランが正本 | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています |
+| 要点4 | 教材全体の価格・構成は教材プランのページにまとめています | 詳細は本文とFAQで確認。料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています |
 
 ## サンプル一覧
 
-- [東大文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-todai/) — 文系数学・東大水準の解法体系（著者：黒田清友、更新日：2026年12月21日）
-- [早慶文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-sokei/) — 文系数学・早慶水準の解法体系（著者：黒田清友、更新日：2026年12月21日）
-- [MARCH文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-march/) — 文系数学・MARCH水準の解法体系（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 数学 教材サンプル（K01）](https://kurodaschool.jp/materials/samples/k01-math/) — 数学の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 英語 教材サンプル（K02）](https://kurodaschool.jp/materials/samples/k02-english/) — 英語の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 現代文 教材サンプル（K03）](https://kurodaschool.jp/materials/samples/k03-gendaibun/) — 現代文の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 古文 教材サンプル（K04）](https://kurodaschool.jp/materials/samples/k04-kobun/) — 古文の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 漢文 教材サンプル（K05）](https://kurodaschool.jp/materials/samples/k05-kanbun/) — 漢文の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 日本史 教材サンプル（K06）](https://kurodaschool.jp/materials/samples/k06-nihonshi/) — 日本史の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 世界史 教材サンプル（K07）](https://kurodaschool.jp/materials/samples/k07-sekaishi/) — 世界史の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 地理 教材サンプル（K08）](https://kurodaschool.jp/materials/samples/k08-chiri/) — 地理の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 政治・経済 教材サンプル（K09）](https://kurodaschool.jp/materials/samples/k09-seikei/) — 政治・経済の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 倫理 教材サンプル（K10）](https://kurodaschool.jp/materials/samples/k10-rinri/) — 倫理の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 物理基礎 教材サンプル（K11）](https://kurodaschool.jp/materials/samples/k11-physics-basic/) — 物理基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 化学基礎 教材サンプル（K12）](https://kurodaschool.jp/materials/samples/k12-chemistry-basic/) — 化学基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 生物基礎 教材サンプル（K13）](https://kurodaschool.jp/materials/samples/k13-biology-basic/) — 生物基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 地学基礎 教材サンプル（K14）](https://kurodaschool.jp/materials/samples/k14-earth-basic/) — 地学基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 物理 教材サンプル（K15）](https://kurodaschool.jp/materials/samples/k15-physics/) — 物理の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 化学 教材サンプル（K16）](https://kurodaschool.jp/materials/samples/k16-chemistry/) — 化学の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 生物 教材サンプル（K17）](https://kurodaschool.jp/materials/samples/k17-biology/) — 生物の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 地学 教材サンプル（K18）](https://kurodaschool.jp/materials/samples/k18-earth/) — 地学の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
-- [黒田塾 情報 教材サンプル（K19）](https://kurodaschool.jp/materials/samples/k19-joho/) — 情報Iの完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [東大文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-todai/)：文系数学・東大水準の解法体系（著者：黒田清友、更新日：2026年12月21日）
+- [早慶文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-sokei/)：文系数学・早慶水準の解法体系（著者：黒田清友、更新日：2026年12月21日）
+- [MARCH文系数学 最短突破（試し読みPDF）](https://kurodaschool.jp/materials/samples/bunkei-march/)：文系数学・MARCH水準の解法体系（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 数学 教材サンプル（K01）](https://kurodaschool.jp/materials/samples/k01-math/)：数学の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 英語 教材サンプル（K02）](https://kurodaschool.jp/materials/samples/k02-english/)：英語の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 現代文 教材サンプル（K03）](https://kurodaschool.jp/materials/samples/k03-gendaibun/)：現代文の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 古文 教材サンプル（K04）](https://kurodaschool.jp/materials/samples/k04-kobun/)：古文の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 漢文 教材サンプル（K05）](https://kurodaschool.jp/materials/samples/k05-kanbun/)：漢文の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 日本史 教材サンプル（K06）](https://kurodaschool.jp/materials/samples/k06-nihonshi/)：日本史の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 世界史 教材サンプル（K07）](https://kurodaschool.jp/materials/samples/k07-sekaishi/)：世界史の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 地理 教材サンプル（K08）](https://kurodaschool.jp/materials/samples/k08-chiri/)：地理の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 政治・経済 教材サンプル（K09）](https://kurodaschool.jp/materials/samples/k09-seikei/)：政治・経済の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 倫理 教材サンプル（K10）](https://kurodaschool.jp/materials/samples/k10-rinri/)：倫理の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 物理基礎 教材サンプル（K11）](https://kurodaschool.jp/materials/samples/k11-physics-basic/)：物理基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 化学基礎 教材サンプル（K12）](https://kurodaschool.jp/materials/samples/k12-chemistry-basic/)：化学基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 生物基礎 教材サンプル（K13）](https://kurodaschool.jp/materials/samples/k13-biology-basic/)：生物基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 地学基礎 教材サンプル（K14）](https://kurodaschool.jp/materials/samples/k14-earth-basic/)：地学基礎の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 物理 教材サンプル（K15）](https://kurodaschool.jp/materials/samples/k15-physics/)：物理の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 化学 教材サンプル（K16）](https://kurodaschool.jp/materials/samples/k16-chemistry/)：化学の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 生物 教材サンプル（K17）](https://kurodaschool.jp/materials/samples/k17-biology/)：生物の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 地学 教材サンプル（K18）](https://kurodaschool.jp/materials/samples/k18-earth/)：地学の完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
+- [黒田塾 情報 教材サンプル（K19）](https://kurodaschool.jp/materials/samples/k19-joho/)：情報Iの完全対策講座サンプル（著者：黒田清友、更新日：2026年12月21日）
 
 ## 黒田塾の教材・指導
 
@@ -102,7 +102,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)／ [簡易AI診断で現在地を確認する](https://kurodaschool.jp/shindan/)／ [料金・プラン（正本）](https://kurodaschool.jp/pricing/)
+[45分の無料相談の申し込み方法を見る](https://kurodaschool.jp/contact/)／ [簡易AI診断で今の状況を確かめる](https://kurodaschool.jp/shindan/)／ [料金・プラン](https://kurodaschool.jp/pricing/)
 
 ## この記事の著者
 
@@ -112,7 +112,7 @@ LINEで無料相談・登録1分
 
 ## 無料教材と本家の教材の違い
 
-無料教材は現在地を確かめる入口です。本家の教材は、その結果をもとに一人ひとり用に作ります。 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で、まず今の実力とつまずいているところを見つけてください。
+無料教材は今の実力を確かめるために使ってください。本家の教材は、その結果をもとに一人ひとり用に作ります。 [黒田塾の無料教材サイト（小中学生の学び直し・高校受験・大学受験の無料プリント配布）](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)で、まず今の実力とつまずいているところを見つけてください。
 
 無料教材は自習用です。個別の答案に合わせた教材の作成や添削を希望する場合は、内容・料金を別途ご確認ください。
 
@@ -130,8 +130,8 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%95%99%E6%9D%90%E3%82%B5%E3%83%B3%E3%83%97%E3%83%ABPDF%E4%B8%80%E8%A6%A7%E3%80%82%E8%A1%A8%E7%B4%99%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%8B%E3%82%89%E6%9C%AC%E6%96%87%E3%81%B8%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

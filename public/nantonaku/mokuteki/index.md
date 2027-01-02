@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月20日
 
-**この記事の結論**：塾に通う目的は、「この塾で、〇〇を、〇月までに〇〇にする」の1行で書けるかで確かめます。書けないなら、目的はまだない状態です。目的は点数・順位・習慣の3種類に分かれ、それぞれ測り方が違います。まず1種類だけ決めて、1か月後に測ってください。
+**この記事のまとめ**：塾に通う目的は、「この塾で、〇〇を、〇月までに〇〇にする」の1行で書けるかで確かめます。書けないなら、目的はまだない状態です。目的は点数・順位・習慣の3種類に分かれ、それぞれ測り方が違います。まず1種類だけ決めて、1か月後に測ってください。
 
 塾に通う目的がない、と感じるとき、多くの人は「やる気がないからだ」と考えます。ですが、目的がないのは意志の問題ではなく、決める手順を踏んでいないだけのことが多いです。
 
@@ -114,7 +114,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 書き直すのは、区切りのときで十分です。学期末、講習の前、模試の後。そのときに1行を書き換え、測り方も見直します。
 
-黒田塾では、面談でこの1行を一緒に作っています。授業の前に目的を決めたい場合は、面談だけのプランから始められます。料金は [料金とプラン](https://kurodaschool.jp/pricing/)に公開しています。
+黒田塾では面談でこの1行を一緒に作っています。授業の前に目的を決めたい場合は、面談だけのプランから始められます。料金は [料金とプラン](https://kurodaschool.jp/pricing/)に公開しています。
 
 このページとあわせて読みたい： [とりあえず塾に入る前に](https://kurodaschool.jp/nantonaku/toriaezu/)・ [塾に行っているのに成績が上がらない](https://kurodaschool.jp/nantonaku/seiseki/)・ [学習管理・コーチング](https://kurodaschool.jp/study-coaching/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-mokuteki&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
@@ -198,7 +198,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 次に確かめること
 
-塾に通う目的を言語化した後の次の一手として、 [とりあえず塾の探し始め方](https://kurodaschool.jp/study-guides/juku-toriaezu/)と [オンライン塾 おすすめ 大学受験の判断表](https://kurodaschool.jp/online-juku/osusume/)で条件を並べ直してみてください。
+塾に通う目的を言葉にできたら、次は [とりあえず塾の探し始め方](https://kurodaschool.jp/study-guides/juku-toriaezu/)と [オンライン塾 おすすめ 大学受験の判断表](https://kurodaschool.jp/online-juku/osusume/)で条件を並べ直してみてください。
 
 （画像: 黒田清友（黒田塾代表））
 
@@ -223,8 +223,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

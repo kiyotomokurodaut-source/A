@@ -23,7 +23,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 要点1 | 沿岸部からでも受講できますか？ | 本文の該当節とFAQで確認 |
 | 要点2 | 国公立と私立の併願はどう設計しますか？ | 本文の該当節とFAQで確認 |
 | 要点3 | 黒田塾に岩手県の教室はありますか？ | 本文の該当節とFAQで確認 |
-| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本です（このページには最新の費用・教材費条件は料金ページで確認してください） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
+| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています（最新の費用・教材費の条件は料金ページで確かめてください） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
 | 合格実績 | 合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。 | 著者・塾の概要は[黒田清友について](https://kurodaschool.jp/about/)で確認 |
 | 相談 | 公式LINEから無料面談・相談を受け付けています（相談だけでも歓迎・無理な勧誘はしない・原則24時間以内に返信） | [公式LINE](https://lin.ee/VKV65IQ) |
 
@@ -42,7 +42,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **45分の無料「受験戦略診断」**
 
-岩手県の受験生向けに、45分で現在地と次の7日の計画を整理する無料相談です。
+岩手県の受験生向けの無料相談です。45分で今の成績を確かめ、この1週間の計画を一緒に立てます。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-iwate-strategy&source=site#consultation-flow)
 
@@ -173,7 +173,7 @@ LINEで無料相談・登録1分
 
 - [岩手県立大学対策](https://kurodaschool.jp/specialty/iwate-kenritsu-daigaku/)
 
-## 岩手県の受験生へ：次の一手を45分で決める。
+## 岩手県の受験生へ。次にやることを45分で一緒に決めます。
 
 公式LINE追加後は「岩手県の大学受験志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 
@@ -185,7 +185,7 @@ LINEで無料相談・登録1分
 
 ## 岩手県の進学事情と、併願の組み立て方（黒田塾の整理）
 
-盛岡市の岩手大学と滝沢市の岩手県立大学を軸に、仙台・首都圏への進学まで含めて考えるのが岩手県の進学事情です。岩手大学は学部ごとに二次試験の科目構成が異なるため、志望学部の募集要項を確認し、共通テストの科目選択と二次演習の配分をセットで決めることが手戻りを防ぎます。
+盛岡市の岩手大学と滝沢市の岩手県立大学を中心に、仙台・首都圏への進学まで含めて考えるのが、岩手県の進学の特徴です。岩手大学は学部ごとに二次試験の科目構成が異なるため、志望学部の募集要項を確認し、共通テストの科目選択と二次演習の配分をセットで決めることが手戻りを防ぎます。
 
 - [岩手大学対策](https://kurodaschool.jp/specialty/iwate-daigaku/)
 - [仙台のオンライン塾](https://kurodaschool.jp/area/sendai/)
@@ -230,7 +230,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

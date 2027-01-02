@@ -28,7 +28,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 1. 学部の学びの特徴と自分の関心の接続が曖昧なまま止まる
 
-駒澤大学の書類と面接では、志望学部で何を学びたいのかを、自分の関心や経験と結び付けて説明できるかが土台になります。学部の学びの調べ方と、関心の言語化を早い時期から進める必要があります。
+駒澤大学の書類と面接では、志望学部で何を学びたいのかを、自分の関心や経験と結び付けて説明できるかが基本になります。学部で何を学ぶのかを調べることと、自分の関心を言葉にすることを、早い時期から進めておく必要があります。
 
 ### 2. 指定校推薦の校内選考と評定の準備が後手になる
 
@@ -79,15 +79,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 東京都世田谷区の私立大学で、曹洞宗の系譜を持つの駒澤大学は仏教・文・経済・法・経営・医療健康科学・グローバル・メディア・スタディーズの7学部を置き、仏教学部を持つ数少ない大学で、禅の精神と現代社会の学びが同居する大学です。推薦・総合型の成否は、方式の条件確認と並んで、志望学部の学びへの関心をどれだけ具体化できるかで決まります。
 
-- **関心の言語化。**仏教系なら宗教や思想への関心、GMS系ならメディアやコンテンツ産業、医療健康科学系なら放射線や臨床検査といった医療技術を軸に、志望理由書の骨格を夏までに固めます。抽象的な「興味がある」で止めず、経験と問いをセットで書きます。
+- **関心を言葉にする。**仏教系なら宗教や思想への関心、GMS系ならメディアやコンテンツ産業、医療健康科学系なら放射線や臨床検査といった医療技術を中心に、志望理由書の骨格を夏までに固めます。抽象的な「興味がある」で止めず、経験と問いをセットで書きます。
 - **選考への備え。**思想と現代社会、メディアのあり方、法や経済の仕組みなど、学部ごとの色が濃い題材について、書面でも口頭でも説明できるよう準備します。小論文の形式は募集要項で確認し、時間内に書く練習を重ねます。
-- **全体設計。**日東駒専の一角として一般選抜の併願先にもなりやすく、推薦・総合型を本命に置くかどうかの判断が重要になる。学校推薦型は学校長の推薦と校内手続きが前提になるため、高校側のスケジュール確認も早めに行います。
+- **全体設計。**日東駒専の一つとして一般選抜の併願先にもなりやすいので、推薦・総合型を本命にするかどうかの判断が大事になります。学校推薦型は学校長の推薦と校内手続きが前提になるため、高校側のスケジュール確認も早めに行います。
 
 出願条件や選考方法の詳細、評定などの数値条件は、受験年度の学生募集要項で確認してください。このページでは未確認の数値を断定しません。なお医学部を目指す場合、黒田塾では対策可能ですが、二次試験の理科は除きます。
 
 ## 黒田塾の駒澤対策
 
-黒田塾の駒澤の推薦・総合型対策は、志望学部の方式確認から入り、評定と出願条件を先に固めたうえで、志望学部で学びたいことと、自分の関心や経験とのつながりの言語化、志望理由書・小論文の添削と面接の想定問答を、一般選抜の学力対策と重ならない時期に配置します。
+黒田塾の駒澤大学の推薦・総合型対策では志望学部の方式を確かめるところから始め、評定と出願条件を先に押さえます。そのうえで、志望学部で学びたいことと自分の関心や経験のつながりを言葉にする作業、志望理由書・小論文の添削、面接の想定問答を、一般選抜の学力対策と重ならない時期に入れていきます。
 
 | 段階 | 主な目的 | 終了条件の例 |
 | --- | --- | --- |
@@ -126,7 +126,7 @@ LINEで無料相談・登録1分
 
 日東駒専の推薦対策は、一般選抜の対策と切り離さず、志望校どうしの条件を並べて比べることが結論です。推薦の条件は大学・学部で異なるため、このページの大学だけでなく、他の日東駒専各大学の一般・推薦ページも併願設計の参考として確認してください。
 
-関連する対策ページは [日東駒専の専門対策ハブ](https://kurodaschool.jp/specialty/nitto-komasen/)、 [日本大学の専門対策](https://kurodaschool.jp/specialty/nihon/)、 [東洋大学の専門対策](https://kurodaschool.jp/specialty/toyo/)、 [駒澤大学の専門対策](https://kurodaschool.jp/specialty/komazawa/)、 [専修大学の専門対策](https://kurodaschool.jp/specialty/senshu/)、 [日本大学の推薦対策](https://kurodaschool.jp/specialty/nihon-suisen/)、 [東洋大学の推薦対策](https://kurodaschool.jp/specialty/toyo-suisen/)、 [専修大学の推薦対策](https://kurodaschool.jp/specialty/senshu-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する対策ページは [日東駒専の専門対策まとめ](https://kurodaschool.jp/specialty/nitto-komasen/)、 [日本大学の専門対策](https://kurodaschool.jp/specialty/nihon/)、 [東洋大学の専門対策](https://kurodaschool.jp/specialty/toyo/)、 [駒澤大学の専門対策](https://kurodaschool.jp/specialty/komazawa/)、 [専修大学の専門対策](https://kurodaschool.jp/specialty/senshu/)、 [日本大学の推薦対策](https://kurodaschool.jp/specialty/nihon-suisen/)、 [東洋大学の推薦対策](https://kurodaschool.jp/specialty/toyo-suisen/)、 [専修大学の推薦対策](https://kurodaschool.jp/specialty/senshu-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 推薦・総合型の確認要点
 
@@ -206,8 +206,8 @@ LINEで無料相談・登録1分
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
 - [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
-- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -223,9 +223,9 @@ LINEで無料相談・登録1分
 
 標準レベルの基礎を固めつつ、学部別の出題形式と共通テスト利用を組み合わせた戦略を確認できます。
 
-- [日東駒専対策ハブ](https://kurodaschool.jp/specialty/nitto-komasen/)
+- [日東駒専対策まとめ](https://kurodaschool.jp/specialty/nitto-komasen/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト利用・全科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト利用・全科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 

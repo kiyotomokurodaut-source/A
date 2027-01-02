@@ -64,7 +64,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [名古屋大学の総合・2次試験対策ハブ](https://kurodaschool.jp/nijishiken/nagoya/)
+- [名古屋大学の総合・2次試験対策まとめ](https://kurodaschool.jp/nijishiken/nagoya/)
 - [名古屋大学 2027年度 合格最低点・配点データ](https://kurodaschool.jp/data/nagoya-2027/)
 - [2次試験 逆転必要点シミュレーター（無料）](https://kurodaschool.jp/tools/nijishiken-gyakuten/)
 - [勉強計画自動生成ツール（無料）](https://kurodaschool.jp/tools/benkyo-keikaku/)

@@ -17,7 +17,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | --- | --- | --- |
 | [成蹊大学・E方式の科目表](https://www.seikei.ac.jp/university/s-net/admissions/general/form_e.html) | 2教科型全学部統一入試 | 経済数理学科は数学・外国語。数学Ⅲも含む。 |
 | [成城大学・2027年度一般選抜要項](https://admission.cms.seijo.ac.jp/application/files/2217/9392/4062/2027_ippan_boshuyoko.pdf#page=5) | 全学部統一選抜S方式・2教科型 | 国語・英語を使用。英語外部検定の換算可否は学部で違う。 |
-| [明治学院大学・入試制度と日程](https://www.meijigakuin.ac.jp/admission/information/) | 全学部日程／共通テスト利用前期 | 全学部日程内で最大4学科まで併願可能。共通テスト利用前期には大学の個別学力試験がない。 |
+| [明治学院大学・入試制度と日程](https://www.meijigakuin.ac.jp/admission/information/) | 全学部日程／共通テスト利用前期 | 全学部日程内で最大4学科まで併願可能。共通テスト利用前期は、大学の個別学力試験がありません。 |
 
 ## 「英語と国語だけで受けたい」場合
 
@@ -110,7 +110,7 @@ LINEで無料相談・登録1分
 
 ## 成成明学対策は、3大学の方式の違いから決める
 
-成蹊・成城・明治学院は、同じ大学群でも科目数も方式も異なります。黒田塾の無料相談（45分）では、志望大学と現在の成績をもとに、受ける方式と科目の優先順位を一緒に整理します。返信は原則24時間以内で、無理な勧誘はしません。
+成蹊・成城・明治学院は、同じ大学群でも科目数も方式も異なります。黒田塾の無料相談（45分）では、志望大学と今の成績をうかがって、どの方式で受けるか、どの科目を優先するかを一緒に決めます。返信は原則24時間以内で、無理な勧誘はしません。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -140,8 +140,8 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

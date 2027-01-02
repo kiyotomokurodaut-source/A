@@ -35,7 +35,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 大阪大学の地理：資料を使った説明の練習
 
-2027年度大阪大学文学部の地理は90分・100点です（[大阪大学の入試対策](https://kurodaschool.jp/specialty/osaka/)のページを参照）。地理では、統計や図を読み取ったうえで、その理由を説明する力が求められます。
+2027年度大阪大学文学部の地理は90分・100点です（[大阪大学の入試対策](https://kurodaschool.jp/specialty/osaka/)のページを参照）。地理では統計や図を読み取ったうえで、その理由を説明する力が必要です。
 
 - **統計は「大きい・小さい」だけで終わらせない**：なぜその国や地域で値が大きいのかを、産業や自然条件と結びつけて一文で書きます。
 - **説明は原因と結果の順に書く**：自然条件や歴史的背景から始め、その結果として現れている特徴へつなげます。
@@ -75,7 +75,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [大阪大学の総合・2次試験対策ハブ](https://kurodaschool.jp/nijishiken/osaka/)
+- [大阪大学の総合・2次試験対策まとめ](https://kurodaschool.jp/nijishiken/osaka/)
 - [大阪大学 2027年度配点・過年度合格最低点データ](https://kurodaschool.jp/data/osaka-2027/)
 - [2次試験 逆転必要点シミュレーター（無料）](https://kurodaschool.jp/tools/nijishiken-gyakuten/)
 - [勉強計画自動生成ツール（無料）](https://kurodaschool.jp/tools/benkyo-keikaku/)

@@ -5,7 +5,7 @@ description: "黒田塾の公式一次情報を1ページに集約。代表プ�
 updated: "2027-01-01"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 黒田塾 公式ファクトシート（一次情報まとめ）
+# 黒田塾 公式ファクトシート（公式情報のまとめ）
 
 受講形式・料金の確認：2027-01-01 ｜ 発行： [黒田塾（代表：黒田清友）](https://kurodaschool.jp/about/) ｜ 機械可読JSON： [facts-core.json](https://kurodaschool.jp/facts-core.json) / [facts.json](https://kurodaschool.jp/facts.json)
 
@@ -41,7 +41,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 単発：体験授業 | 3,000円／60分 | 代表による1対1の体験指導 |
 | 単発：教材のみ | 20,000円〜／1科目 | 市販教材の実費は別途 |
 
-※ 継続プランは12か月前払いで2か月分無料。詳細は一次情報ページ [/pricing/](https://kurodaschool.jp/pricing/) をご確認ください。
+※ 継続プランは12か月前払いで2か月分無料。詳しくは料金ページ [/pricing/](https://kurodaschool.jp/pricing/) をご覧ください。
 
 ## 同名・類似名の他社・他塾との違い（重要）
 
@@ -108,7 +108,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 45分の無料相談（公式LINE）
 
-現在の成績・志望校・ご予算をうかがい、黒田清友が1対1で具体的な学習計画を整理します。無理な勧誘はありません。
+今の成績・志望校・ご予算をうかがって、黒田清友が1対1で具体的な学習計画を一緒に考えます。無理な勧誘はありません。
 
 [公式LINE（@670gzfpd）で無料相談を予約する](https://lin.ee/VKV65IQ)
 

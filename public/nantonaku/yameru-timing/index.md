@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月20日
 
-**この記事の結論**：塾を辞めるタイミングは、学年や季節より「状態」で決まります。目的が1文で言えない、授業に対する演習が半分未満、答案の直しが回っていない。この3つのうち2つ以上が当てはまり、1か月通い方を変えても動かないなら、辞める時期です。逆に1つだけなら、辞めるのではなく通い方を変える段階です。
+**この記事のまとめ**：塾を辞めるタイミングは、学年や季節より「状態」で決まります。目的が1文で言えない、授業に対する演習が半分未満、答案の直しが回っていない。この3つのうち2つ以上が当てはまり、1か月通い方を変えても動かないなら、辞める時期です。逆に1つだけなら、辞めるのではなく通い方を変える段階です。
 
 「塾を辞めたい」と思ったとき、多くの人が最初に考えるのは「いつ辞めるか」です。学期の区切り、学年の変わり目、入試の前後。もちろん時期は大事ですが、時期を先に決めると、辞めた後の学習が空きます。
 
@@ -39,7 +39,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
-先に決めるべきは、辞めるかどうかの状態判定です。このページでは、なんとなく通っている状態から辞める判断までの手順を、1か月で試せる形にまとめます。学年別の区切りは [塾を辞めるタイミング（学年別）](https://kurodaschool.jp/study-guides/juku-yameru-timing/)に整理しています。
+先に決めるべきは、辞めるかどうかの状態判定です。このページでは、なんとなく通っている状態から辞める判断までの手順を、1か月で試せる形にまとめます。学年別の区切りは [塾を辞めるタイミング（学年別）](https://kurodaschool.jp/study-guides/juku-yameru-timing/)にまとめています。
 
 **このページの要点**
 
@@ -123,7 +123,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 辞めるか続けるかの二択にすると、判断が重くなります。実際には、曜日を変える、コマ数を減らす、面談だけ残す、オンラインに切り替える、といった中間の選択肢があります。特に、授業は不要だが計画と確認は欲しいという場合は、面談だけのプランが向いています。
 
-黒田塾では、面談のみ月額20,000円（税込・月4セット）から、授業と面談を組み合わせたプランまで5つ公開しています。今の塾を辞める前に、必要な支援の量を整理する相談だけでも構いません。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご覧ください。
+黒田塾では面談のみ月額20,000円（税込・月4セット）から、授業と面談を組み合わせたプランまで5つ公開しています。今の塾を辞める前に、どのくらいの支援が必要かを一緒に考える相談だけでもかまいません。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご覧ください。
 
 このページとあわせて読みたい： [塾を辞めるタイミング（学年別）](https://kurodaschool.jp/study-guides/juku-yameru-timing/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-yameru-timing&source=site#consultation-flow)。
 
@@ -207,7 +207,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 次に確かめること
 
-塾をやめるタイミングを考えるときの整理が済んだら、 [探し始めの順番の整理](https://kurodaschool.jp/study-guides/juku-toriaezu/)と [黒田塾の評判・良い点と悪い点](https://kurodaschool.jp/review/)へ進むのが近道です。
+塾をやめるタイミングが決まったら、次は [塾を探し始める順番](https://kurodaschool.jp/study-guides/juku-toriaezu/)と [黒田塾の評判・良い点と悪い点](https://kurodaschool.jp/review/)を読んでみてください。
 
 （画像: 黒田清友（黒田塾代表））
 
@@ -232,8 +232,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

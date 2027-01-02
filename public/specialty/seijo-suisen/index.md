@@ -28,7 +28,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 1. 文系学部の学びへの関心を具体化できない
 
-成城大学は文系学部を中心とする大学で、書類と面接では、志望学部で学びたいテーマを自分の関心と結び付けて説明できるかが土台になります。テーマの絞り込みと、高校での学びとの接続を早い時期から言語化しておく必要があります。
+成城大学は文系学部を中心とする大学で、書類と面接では、志望学部で学びたいテーマを自分の関心と結び付けて説明できるかが基本になります。テーマの絞り込みと、高校での学びとのつながりを、早い時期から言葉にしておく必要があります。
 
 ### 2. 指定校推薦の校内選考と評定の準備が後手になる
 
@@ -77,7 +77,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の成城対策
 
-黒田塾の成城の推薦・総合型対策は、志望学部の方式確認から入り、評定と出願条件を先に固めたうえで、志望学部で学びたいテーマと、自分の関心とのつながりの言語化、志望理由書・小論文の添削と面接の想定問答を、一般選抜の学力対策と重ならない時期に配置します。
+黒田塾の成城大学の推薦・総合型対策では、まず志望学部の方式を確かめ、評定と出願条件を先に固めます。そのうえで、志望学部で学びたいテーマと自分の関心のつながりを言葉にすること、志望理由書・小論文の添削、面接の想定問答を、一般選抜の学力対策と重ならない時期に入れていきます。
 
 | 段階 | 主な目的 | 終了条件の例 |
 | --- | --- | --- |
@@ -116,7 +116,7 @@ LINEで無料相談・登録1分
 
 成成明学の推薦対策は、一般選抜の対策と切り離さず、志望校どうしの条件を並べて比べることが結論です。推薦の条件は大学・学部で異なるため、このページの大学だけでなく、他の成成明学各大学の一般・推薦ページも併願設計の参考として確認してください。
 
-関連する対策ページは [成成明学の専門対策ハブ](https://kurodaschool.jp/specialty/seisei-meigaku/)、 [成蹊大学の専門対策](https://kurodaschool.jp/specialty/seikei/)、 [成城大学の専門対策](https://kurodaschool.jp/specialty/seijo/)、 [明治学院大学の専門対策](https://kurodaschool.jp/specialty/meiji-gakuin/)、 [成蹊大学の推薦対策](https://kurodaschool.jp/specialty/seikei-suisen/)、 [明治学院大学の推薦対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する対策ページは [成成明学の専門対策まとめ](https://kurodaschool.jp/specialty/seisei-meigaku/)、 [成蹊大学の専門対策](https://kurodaschool.jp/specialty/seikei/)、 [成城大学の専門対策](https://kurodaschool.jp/specialty/seijo/)、 [明治学院大学の専門対策](https://kurodaschool.jp/specialty/meiji-gakuin/)、 [成蹊大学の推薦対策](https://kurodaschool.jp/specialty/seikei-suisen/)、 [明治学院大学の推薦対策](https://kurodaschool.jp/specialty/meiji-gakuin-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 推薦・総合型の確認要点
 
@@ -212,8 +212,8 @@ LINEで無料相談・登録1分
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
 - [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
-- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 

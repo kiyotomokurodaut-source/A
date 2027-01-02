@@ -27,7 +27,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 | 時期 | 到達目標と具体的な進め方 |
 | --- | --- |
-| 講義系＋用語定着（〜9月） | 政治制度と経済メカニズムを講義系参考書で理解し、基本用語を整理する |
+| 講義系＋用語定着（〜9月） | 政治制度と経済メカニズムを講義系参考書で理解し、基本用語をまとめて覚える |
 | 計算・正誤演習（10月〜12月） | 経済計算（比較生産費説・信用創造・為替等）と私大標準問題集で穴を潰す |
 | 過去問・時事補強（1月〜本番） | 志望校の過去問5〜7年分で頻出分野を特定し、最新の時事テーマを上乗せする |
 
@@ -61,7 +61,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [同志社大学の総合・2次試験対策ハブ](https://kurodaschool.jp/specialty/doshisha/)
+- [同志社大学の総合・2次試験対策まとめ](https://kurodaschool.jp/specialty/doshisha/)
 - [同志社大学 2027年度 合格最低点・配点データ](https://kurodaschool.jp/data/doshisha-2027/)
 - [勉強計画自動生成ツール（無料）](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [黒田塾の料金・コース一覧（入塾金0円）](https://kurodaschool.jp/pricing/)

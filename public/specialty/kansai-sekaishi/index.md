@@ -33,7 +33,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関西大学の世界史：60分で取りこぼしを減らす
 
-関大の地歴は60分の試験です（配点と方式は [関西大学の入試対策](https://kurodaschool.jp/specialty/kansai/)のページと、その年の募集要項で確認してください）。60分という短い時間では、標準的な問題を落とさないことが合格点への近道です。
+関大の地歴は60分の試験です（配点と方式は [関西大学の入試対策](https://kurodaschool.jp/specialty/kansai/)のページと、その年の募集要項で確認してください）。60分という短い時間では、標準的な問題を落とさないことが合格点につながります。
 
 - **過去問の失点を地域別に数える**：どの地域・時代で落としているかを確かめ、手薄なところから復習します。
 - **正誤問題は、誤りの箇所を書き直して復習する**：どの語句が誤りかに線を引き、正しい語句を書きます。
@@ -64,7 +64,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [関西大学の総合・2次試験対策ハブ](https://kurodaschool.jp/specialty/kansai/)
+- [関西大学の総合・2次試験対策まとめ](https://kurodaschool.jp/specialty/kansai/)
 - [関西大学 2027年度 合格最低点・配点データ](https://kurodaschool.jp/data/kansai-2027/)
 - [勉強計画自動生成ツール（無料）](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [黒田塾の料金・コース一覧（入塾金0円）](https://kurodaschool.jp/pricing/)

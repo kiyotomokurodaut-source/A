@@ -65,7 +65,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 黒田塾の見解
 
-黒田塾では、推薦を目指す生徒に、校内選考までの逆算で評定と志望理由の準備を進めてもらいます。学校とのやり取りは生徒本人が行うものだからこそ、早めに相談できる状態を作ることが重要だと考えています。
+黒田塾では推薦を目指す生徒に、校内選考までの逆算で評定と志望理由の準備を進めてもらいます。学校とのやり取りは生徒本人が行うものだからこそ、早めに相談できる状態を作ることが重要だと考えています。
 
 LINEで無料相談・登録1分
 
@@ -161,8 +161,8 @@ LINEで無料相談・登録1分
 
 用語や制度のしくみが分かったら、共通テスト・二次試験の対策ページと無料ツールを使って、具体的な計画にしていきましょう。
 
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)

@@ -17,7 +17,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## ポイント比較・整理表
 
-| チェック軸 | 優先する対策 | よくある落とし穴 |
+| チェックポイント | 優先する対策 | よくある落とし穴 |
 | --- | --- | --- |
 | 数学の演習量 | 微積・ベクトル・数列・確率の反復 | 解説を読んで理解した気になる（自力完答不足） |
 | 英語の安定化 | 語彙・文法・長文の毎日継続 | 理系科目ばかりに時間を割き直前に焦る |
@@ -48,7 +48,7 @@ A. はい。全国47都道府県オンライン対応で、代表・黒田清友
 
 ### Q. 部活引退後からでも間に合いますか？
 
-A. 現在の英数の到達度と志望学科の配点によって優先単元は大きく変わります。45分無料相談で逆算計画を一緒に整理できます。
+A. 現在の英数の到達度と志望学科の配点によって優先単元は大きく変わります。45分の無料相談で、逆算した計画を一緒に立てられます。
 
 ### Q. 季節講習や入塾金はかかりますか？
 
@@ -60,7 +60,7 @@ A. いいえ。黒田塾は入塾金0円・季節講習0円・市販教材実費
 
 [公式LINE（@670gzfpd）で無料相談を予約](https://lin.ee/VKV65IQ)
 
-関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 総合ハブ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
+関連： [受験対策完全インデックス（80本横断）](https://kurodaschool.jp/study-guides/juken-kanzen-index/)｜ [2028年度入試 まとめページ](https://kurodaschool.jp/study-guides/2028-juken-matome/)｜ [学習時間配分シミュレーター](https://kurodaschool.jp/tools/gakushukeikaku-simulator/)
 
 ## 無料の診断と教材
 

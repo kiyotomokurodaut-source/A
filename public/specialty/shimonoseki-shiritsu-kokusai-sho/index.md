@@ -19,7 +19,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 前期日程 B方式 | 22人 | 2月25日 |
 | 公立大学中期日程 | 60人 | 3月8日 |
 
-いずれも募集人員です。実際の合格者数や合格最低点ではなく、人数だけで受かりやすさは比べられません。 [下関市立大学公式：入試日程・募集人員](https://www.shimonoseki-cu.ac.jp/nyushi/admiss/nyushi_guidelines)
+いずれも募集人員です。実際の合格者数や合格最低点ではないので、人数だけで受かりやすさは比べられません。 [下関市立大学公式：入試日程・募集人員](https://www.shimonoseki-cu.ac.jp/nyushi/admiss/nyushi_guidelines)
 
 ## 方式を比べてから勉強の配分を決める
 

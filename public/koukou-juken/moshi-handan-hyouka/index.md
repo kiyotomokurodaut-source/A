@@ -68,11 +68,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### Q. C判定・D判定から志望校を目指すことはできますか？
 
-時期と差のつき方によりますが、基礎の取りこぼしを埋めるだけで大きく伸びるケースは少なくありません。現実的な併願案も含めて整理します。
+時期と差のつき方によりますが、基礎の取りこぼしを埋めるだけで大きく伸びるケースは少なくありません。現実的な併願案もあわせて一緒に考えます。
 
 ### Q. 模試の成績表を無料相談で一緒に見てもらえますか？
 
-はい。公式LINEからお送りいただくか画面共有していただくことで、具体的な改善ポイントをその場で整理します。
+はい。公式LINEで送っていただくか、画面共有していただければ、どこを直せばよいかをその場でお伝えします。
 
 ## 45分の無料相談（公式LINE）で高校受験の優先順位を整理
 
@@ -82,7 +82,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [全国47都道府県の高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [全国47都道府県の高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [高校受験の内申点の上げ方](https://kurodaschool.jp/koukou-juken/naishin-agekata/)
 - [公立・私立の併願戦略](https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/)
 - [手軽に始められるオンライン塾の条件](https://kurodaschool.jp/juku/tegaru-juku-online/)

@@ -21,7 +21,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **国語（120点）・地歴（120点）**：文一志望は国語・地歴のレベルが高いため、現代文の2行記述の精度と地歴大論述の『設問条件の網羅＋因果の明快さ』で差をつけます。
 
-## 黒田塾の東大文一1対1伴走カリキュラム
+## 黒田塾の東大文一 1対1カリキュラム
 
 大手予備校の集団授業だけでは、自分の記述答案の『どの表現が減点されているか』まで毎回深掘りできません。黒田塾では過去問・東大模試の答案を1問ずつ添削し、次週の演習計画まで毎週チューニングします。
 
@@ -46,7 +46,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東大文科二類（文二）の対策・勉強法](https://kurodaschool.jp/specialty/todai-bun2-taisaku/)
 - [東大文科三類（文三）の対策・勉強法](https://kurodaschool.jp/specialty/todai-bun3-taisaku/)
 - [東大の合格最低点と目標点配分](https://kurodaschool.jp/study-guides/todai-goukaku-saiteiten/)
-- [東京大学 2次試験対策ハブ](https://kurodaschool.jp/nijishiken/todai/)
+- [東京大学 2次試験対策まとめ](https://kurodaschool.jp/nijishiken/todai/)
 
 執筆・監修：黒田清友（東京大学文科二類入学・東京大学教育学部2026年3月卒業／黒田塾代表）｜最終更新：2026-12-27｜ [代表プロフィール](https://kurodaschool.jp/about/)
 

@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 執筆・監修： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜公開日：2026年12月1日 ｜ 更新日：2026年12月20日
 
-**この記事の結論**：塾の費用対効果は、①月謝を指導時間で割った時間単価 ②目標までの総額 ③1回の添削あたりの単価、の3つで計算します。黒田塾なら時間単価は約8,571〜10,000円、単発添削は1答案3,000円です。数字を並べたうえで、単元テストの点差と答案の直しの数で成果を確認します。
+**この記事のまとめ**：塾の費用対効果は、①月謝を指導時間で割った時間単価 ②目標までの総額 ③1回の添削あたりの単価、の3つで計算します。黒田塾なら時間単価は約8,571〜10,000円、単発添削は1答案3,000円です。数字を並べたうえで、単元テストの点差と答案の直しの数で成果を確認します。
 
 塾の費用対効果を考えようとすると、月謝の高さばかりが話題になります。しかし、月謝は時間と成果で割ると比較できます。同じ月謝でも、指導時間が違えば単価は変わり、成果が動くかどうかで意味も変わります。
 
@@ -110,7 +110,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 模試の偏差値は、範囲が広く、効果が出るまで時間がかかります。月単位で見るなら、単元テストと答案の直しのほうが敏感です。
 
-成績が動かない原因の切り分けは [塾に行っているのに成績が上がらない理由](https://kurodaschool.jp/nantonaku/seiseki/)を参照してください。
+成績が動かない原因を見分けるには、 [塾に行っているのに成績が上がらない理由](https://kurodaschool.jp/nantonaku/seiseki/)を参考にしてください。
 
 ## 費用対効果が悪いときの3択
 
@@ -132,7 +132,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 他の塾と比べるときは、次の5列で表を作ります。塾名、月謝、月の指導時間、時間単価、答案の返却頻度です。この5列があれば、料金の安さだけで判断しなくなります。
 
-黒田塾は、授業・学習計画・答案添削を代表の黒田清友が一人で担当するオンライン専業の個別指導です。教室は持たず、全国47都道府県から同じ料金で受講できます。計算の前提は [料金とプラン](https://kurodaschool.jp/pricing/)に、指導の内容は [個別指導塾の案内](https://kurodaschool.jp/juku/)に公開しています。
+黒田塾は授業・学習計画・答案添削を代表の黒田清友が一人で担当するオンライン専業の個別指導です。教室は持たず、全国47都道府県から同じ料金で受講できます。計算の前提は [料金とプラン](https://kurodaschool.jp/pricing/)に、指導の内容は [個別指導塾の案内](https://kurodaschool.jp/juku/)に公開しています。
 
 このページとあわせて読みたい： [塾が週1で意味ないと言われる理由](https://kurodaschool.jp/nantonaku/shu1/)・ [塾の費用相場の読み方](https://kurodaschool.jp/study-guides/juku-hiyo-souba/)・ [大学受験の学費](https://kurodaschool.jp/study-guides/gakuhi/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=nantonaku-hiyoutaikouka&source=site#consultation-flow)。
 
@@ -246,8 +246,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

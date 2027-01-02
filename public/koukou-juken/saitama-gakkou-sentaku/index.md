@@ -55,7 +55,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### Q. 北辰テストの偏差値が伸び悩んでいるのですが相談できますか？
 
-はい。答案と結果をもとに、優先的に伸ばすべき単元と家庭学習のやり方を1対1で整理します。
+はい。答案と結果を見ながら、先に伸ばしたい単元と家庭学習のやり方を1対1で一緒に決めます。
 
 ### Q. 私立の確約相談とどう並行して勉強すればいいですか？
 
@@ -69,7 +69,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 関連ページ
 
-- [全国47都道府県の高校受験対策ハブ](https://kurodaschool.jp/koukou-juken/)
+- [全国47都道府県の高校受験対策まとめ](https://kurodaschool.jp/koukou-juken/)
 - [高校受験の内申点の上げ方](https://kurodaschool.jp/koukou-juken/naishin-agekata/)
 - [公立・私立の併願戦略](https://kurodaschool.jp/koukou-juken/kouritsu-shiritsu-heigan/)
 - [手軽に始められるオンライン塾の条件](https://kurodaschool.jp/juku/tegaru-juku-online/)

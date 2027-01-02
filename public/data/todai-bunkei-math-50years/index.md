@@ -28,7 +28,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **45分の無料「受験戦略診断」**
 
-このデータを見て、自分の志望校との差をどこから埋めるか決めたい場合は、現在の答案と模試の結果を持ち寄ってください。分野ごとの優先順位を一緒に整理します。
+このデータを見て、自分の志望校との差をどこから埋めるか決めたい場合は、現在の答案と模試の結果を持ち寄ってください。分野ごとの優先順位を一緒に決めます。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=data-todai-bunkei-math-50years&source=site#consultation-flow)
 
@@ -229,7 +229,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 第4問に確率が多いことは、後半に数え上げの山が来るという意味です。どの大問で時間を切り上げるかを、演習の前に決めておきます。
 
-分野別の解き方は「 [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)」、過去問を始める時期は「 [過去問はいつから解き始めるか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)」、志望校別の形式は「 [東大文系の専門対策](https://kurodaschool.jp/specialty/todai-bunkei/)」で整理しています。東大数学の復習の手順は「 [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)」にまとめました。
+分野別の解き方は「 [東大文系数学の対策](https://kurodaschool.jp/study-guides/todai-bunkei-math-strategy/)」、過去問を始める時期は「 [過去問はいつから解き始めるか](https://kurodaschool.jp/study-guides/kakomon-start-timing/)」、志望校別の形式は「 [東大文系の専門対策](https://kurodaschool.jp/specialty/todai-bunkei/)」にまとめています。東大数学の復習の手順は「 [東大数学の復習法](https://kurodaschool.jp/study-guides/todai-math-review/)」にまとめました。
 
 ## データのダウンロード
 
@@ -293,9 +293,9 @@ LINEで無料相談・登録1分
 
 問題文は転載していません。このデータベースは「いつ、どの大問で、何が出たか」の記録です。演習には市販の過去問集や、学校・予備校で配布された問題を使ってください。
 
-## データを見たうえで、次の一手を決める。
+## データを見たら、次にやることを決める。
 
-分野ごとの優先順位と、今の答案との差を45分で整理します。
+45分で、分野ごとの優先順位と今の答案との差を一緒に確かめます。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=data-todai-bunkei-math-50years&source=site#consultation-flow)
 
@@ -356,8 +356,8 @@ LINEで無料相談・登録1分
 
 - [共通テスト平均点・目標点データ一覧](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%9D%B1%E5%A4%A7%E6%96%87%E7%B3%BB%E6%95%B0%E5%AD%A6%2050%E5%B9%B4%E5%88%86%E3%81%AE%E5%87%BA%E9%A1%8C%E3%83%87%E3%83%BC%E3%82%BF%E3%80%821977%E3%80%9C2026%E5%B9%B4%E3%83%BB200%E5%95%8F%E3%82%92%E5%88%86%E9%87%8E%E5%88%A5%E3%81%AB%E4%B8%A6%E3%81%B9%E3%82%8B%E3%80%82%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%A8%E5%8F%97%E9%A8%93%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)

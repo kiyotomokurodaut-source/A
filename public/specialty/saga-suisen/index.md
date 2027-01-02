@@ -74,20 +74,20 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 佐賀大学（佐賀県の国立大学）の学部構成は教育・芸術地域デザイン・経済・医学・理工・農学の6学部です。芸術地域デザイン学部という美術・デザイン系の柱が国立大学の中で目立つため、推薦・総合型では「どの学部の、どの学びに惹かれるのか」を具体化できるかが書類の説得力を決めます。
 
-- **関心の具体化。**芸術地域デザイン系なら美術やデザインと地域づくり、農学系なら農業と食、経済系なら地域経済や経営という切り口で、高校での探究や課外活動、読書経験などを棚卸しし、入学後の学びへ接続します。
+- **関心の具体化。**芸術地域デザイン系なら美術やデザインと地域づくり、農学系なら農業と食、経済系なら地域経済や経営という切り口で、高校での探究や課外活動、読書経験などを書き出し、入学後の学びにつなげます。
 - **選考形式への備え。**芸術と地域社会、農業、医療、教育など、佐賀の伝統工芸や地域資源とも結びつく題材を題材に、書く力と話す力の両方を鍛えます。課される形式は方式で異なるので、募集要項の選考方法欄を必ず確認してください。
 - **併願とのバランス。**九州の国立大学の中で、芸術・デザイン系を国立で学ぶ選択肢として独自の位置を占める。共通テストを課す方式なら学力対策を一般選抜と共通化し、課さない方式でも書類と面接の準備時期を一般選抜の山場とずらす設計が必要です。
 
-評定平均の要件や募集人員などの数値は、このページでは未確認のため掲載していません。受験年度の募集要項で確認することが正本です。医学部を志望する場合は対策可能ですが、二次試験の理科は除きますので、理科は学校等との分担を先に決めてください。
+評定平均の要件や募集人員などの数値は、このページでは未確認のため掲載していません。受験する年度の募集要項で確かめてください。医学部を志望する場合は対策可能ですが、二次試験の理科は除きますので、理科は学校等との分担を先に決めてください。
 
 ## 黒田塾の進め方と料金
 
-黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績です。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめていて、志望校によって変わることはありません。
+黒田塾は大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績です。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめていて、志望校によって変わることはありません。
 
 ## 関連ページ
 
-- [学校推薦型選抜の対策（専門対策ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（専門対策ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 - [公募推薦の対策](https://kurodaschool.jp/specialty/kobo-suisen/)
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)
 - [総合型選抜の小論文対策](https://kurodaschool.jp/study-guides/shoronbun-sogogata/)
@@ -131,7 +131,7 @@ LINEで無料相談・登録1分
 
 佐賀大の志望理由書・小論文・面接はどう準備しますか？
 
-志望理由書は、志望学部で学びたい分野と、高校での勉強や活動とのつながりを、具体的に言葉にするところから始めます。小論文は要項で形式を確認したうえで、根拠を示して書く練習を添削とセットで行い、面接は書類の内容と矛盾しない想定問答を用意します。
+志望理由書は志望学部で学びたい分野と、高校での勉強や活動とのつながりを、具体的に言葉にするところから始めます。小論文は要項で形式を確認したうえで、根拠を示して書く練習を添削とセットで行い、面接は書類の内容と矛盾しない想定問答を用意します。
 
 料金と相談の方法を教えてください。
 
@@ -143,7 +143,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=saga-suisen)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=saga-suisen)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
 
 ## このページの著者
 
@@ -161,8 +161,8 @@ LINEで無料相談・登録1分
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
 - [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
-- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -174,7 +174,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

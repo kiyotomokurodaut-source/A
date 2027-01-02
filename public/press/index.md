@@ -9,7 +9,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 運営責任者： [黒田清友](https://kurodaschool.jp/about/)（東京大学教育学部卒・黒田塾代表）｜更新日：2027年1月1日
 
-**このページの結論**：黒田塾代表の黒田清友は、受験・学習計画・オンライン個別指導をテーマにした取材、寄稿、番組出演のご依頼をお受けしています。サイトのページや公開データへのリンク・引用は、連絡なしで自由に行えます。引用するときは、下にある表記とURLを添えてください。
+**このページのまとめ**：黒田塾代表の黒田清友は、受験・学習計画・オンライン個別指導をテーマにした取材、寄稿、番組出演のご依頼をお受けしています。サイトのページや公開データへのリンク・引用は、連絡なしで自由に行えます。引用するときは、下にある表記とURLを添えてください。
 
 記者・編集者・番組制作の方、学校や団体で資料を作る方、ブログで受験情報を書く方に向けたページです。掲載用のプロフィール、写真、引用の表記、連絡先を一か所にまとめました。
 
@@ -186,8 +186,8 @@ LINEで無料相談・登録1分
 
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
-- [国公立二次試験・記述対策ハブ](https://kurodaschool.jp/kokuritsu-koryaku/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
+- [国公立二次試験・記述対策まとめ](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [共通テスト平均点・目標点データ](https://kurodaschool.jp/data/kyotsu-heikinten/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

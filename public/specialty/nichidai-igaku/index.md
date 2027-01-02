@@ -27,14 +27,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 4. 黒田塾の日大医対策（英語・数学・小論文・面接）
 
-黒田塾では、東大教育学部卒の代表・黒田清友が学習計画から個別指導・過去問添削・小論文・面接対策まで一貫担当します（入塾金0円・全国オンライン対応／医学部合格実績あり）。**※大学入試の専門の理科（物理・化学・生物）は対象外**なので、英語・数学・小論文・面接をしっかり引き上げることに絞ってサポートします。
+黒田塾では東大教育学部卒の代表・黒田清友が学習計画から個別指導・過去問添削・小論文・面接対策まで一貫担当します（入塾金0円・全国オンライン対応／医学部合格実績あり）。**※大学入試の専門の理科（物理・化学・生物）は対象外**なので、英語・数学・小論文・面接をしっかり引き上げることに絞ってサポートします。
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ)
 
 ## 関連ページ
 
-- [私立医学部 総合対策・難関12校比較ハブ](https://kurodaschool.jp/specialty/shiritsu-igakubu-matome/)
-- [地方国立大学医学部 全33校の入試対策ハブ](https://kurodaschool.jp/specialty/chiho-kokuritsu-igakubu/)
+- [私立医学部 総合対策・難関12校比較まとめ](https://kurodaschool.jp/specialty/shiritsu-igakubu-matome/)
+- [地方国立大学医学部 全33校の入試対策まとめ](https://kurodaschool.jp/specialty/chiho-kokuritsu-igakubu/)
 - [医学部受験の個別指導・対策ガイド](https://kurodaschool.jp/specialty/igakubu-juku/)
 - [黒田塾の料金・コース一覧（入塾金0円）](https://kurodaschool.jp/pricing/)
 

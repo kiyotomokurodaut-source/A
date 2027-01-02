@@ -37,7 +37,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 参考書ルート・進路/大学群比較・学習習慣 [漢文句法を14日で完成させる短期集中プラン](https://kurodaschool.jp/study-guides/kanbun-kuho-14days-plan/)
 - 参考書ルート・進路/大学群比較・学習習慣 [日本史通史の進め方｜暗記で終わらせず得点源にする手順](https://kurodaschool.jp/study-guides/nihonshi-tsushi-route-2027/)
 - 参考書ルート・進路/大学群比較・学習習慣 [世界史通史の進め方｜タテ×ヨコ整理で伸びる勉強法](https://kurodaschool.jp/study-guides/sekaishi-tsushi-route-2027/)
-- 参考書ルート・進路/大学群比較・学習習慣 [国公立と私立どちらを選ぶ？学費・科目・併願の判断軸](https://kurodaschool.jp/study-guides/kokkoritsu-vs-shiritsu-erabikata/)
+- 参考書ルート・進路/大学群比較・学習習慣 [国公立と私立どちらを選ぶ？学費・科目・併願の決め手](https://kurodaschool.jp/study-guides/kokkoritsu-vs-shiritsu-erabikata/)
 - 参考書ルート・進路/大学群比較・学習習慣 [早慶とMARCHの決定的な差｜高3夏までに埋めるべき壁](https://kurodaschool.jp/study-guides/sokei-vs-march-sa-umetaka/)
 - 参考書ルート・進路/大学群比較・学習習慣 [MARCHと関関同立の違い｜入試傾向・併願・対策のコツ](https://kurodaschool.jp/study-guides/march-vs-kankandoritsu-hikaku/)
 - 参考書ルート・進路/大学群比較・学習習慣 [高校の文理選択で後悔しない3基準｜高1・高2向け](https://kurodaschool.jp/study-guides/bunkei-vs-rikei-sentaku-ko1/)
@@ -100,7 +100,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - 受験当日・費用・大学群別攻略・保護者サポート [高2の冬にやっておかないと後悔する受験準備5選](https://kurodaschool.jp/juku/ko2-fuyu-koko-goukaku-check/)
 - 受験当日・費用・大学群別攻略・保護者サポート [志望校・学部が決まらない高1・高2の決め方3ステップ](https://kurodaschool.jp/juku/shinro-shiboko-kimaranai-kotsu/)
 
-## その他の総合ハブ・無料診断ツール
+## その他のまとめページ・無料診断ツール
 
 - [2028年度入試・2027年春スタート完全ガイド（全35本）](https://kurodaschool.jp/study-guides/2028-juken-matome/)
 - [全国232大学・学部別対策 マスター一覧表（206大学に学部ページあり）](https://kurodaschool.jp/specialty/zenkoku-daigaku-ichiran/)
@@ -150,7 +150,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [共通テスト自己採点ミスを防ぐチェックリスト｜2027年入試](https://kurodaschool.jp/study-guides/2027-kyotsu-jikoseiten-check-list/)
 - [私立併願校の受験順と疲労管理｜連続受験で失点しない戦略](https://kurodaschool.jp/study-guides/shiritsu-heigan-shibokou-jyunban/)
 - [無料相談の前に準備する3点｜オンライン個別塾で後悔しない](https://kurodaschool.jp/study-guides/online-kobetsu-juku-muryosodan-yoyaku-mae/)
-- [総合型選抜の志望理由書｜添削で伸びる5つのチェック軸](https://kurodaschool.jp/study-guides/sogo-gata-shiganriyusho-tensaku-point/)
+- [総合型選抜の志望理由書｜添削で伸びる5つのチェックポイント](https://kurodaschool.jp/study-guides/sogo-gata-shiganriyusho-tensaku-point/)
 - [不登校・通信制からの学習リズム作り｜無理のない学習支援](https://kurodaschool.jp/study-guides/toukou-saikai-benkyo-ritumu-shien/)
 - [高1冬〜春の基礎固め｜2028年度入試へ向けた英数優先計画](https://kurodaschool.jp/study-guides/kou1-fuyu-haru-kiso-katame-2028/)
 
@@ -203,7 +203,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [**全国259大学の入試対策一覧｜リアルタイム検索ディレクトリ**](https://kurodaschool.jp/specialty/zenkoku-259-ichiran/)
 - [私立大学の補欠・繰り上げ合格待ちの過ごし方と切替](https://kurodaschool.jp/study-guides/2027-shiritsu-kuriage-goukaku-machikata/)
 - [共通テスト利用方式だけで狙う私立併願の落とし穴](https://kurodaschool.jp/study-guides/2027-kyotsu-riyo-shiritsu-erabi/)
-- [東大教育学部卒の代表が1対1で学習計画を伴走する理由](https://kurodaschool.jp/study-guides/todaisei-1tai1-benkyo-keikaku-shien/)
+- [東大教育学部卒の代表が1対1で学習計画を一緒に進める理由](https://kurodaschool.jp/study-guides/todaisei-1tai1-benkyo-keikaku-shien/)
 - [受験生への保護者様の声かけ｜直前期・新学年のOK/NG例](https://kurodaschool.jp/study-guides/hogosha-muke-juken-koe-kake-ng-ok/)
 - [2028年度入試の年間スケジュール総覧｜高2冬〜2028年3月](https://kurodaschool.jp/study-guides/2028-shiritsu-kokkouritsu-nenkan-schedule/)
 
@@ -214,7 +214,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [地方の進学校から難関大を目指すオンライン1対1戦略](https://kurodaschool.jp/online-juku/chiho-shingakuko-nan-kan-dai-taisaku/)
 - [通塾時間ゼロで勉強時間を増やすオンライン塾活用法](https://kurodaschool.jp/online-juku/tsugaku-jikan-zero-benkyo-zoka/)
 - [近くに個別塾がない地域のオンライン塾の選び方](https://kurodaschool.jp/juku/todofuken-betsu-erabikata-online/)
-- [塾選びでGoogleマップの口コミを見る5つの確認軸](https://kurodaschool.jp/juku/google-map-kuchikomi-miru-point/)
+- [塾選びでGoogleマップの口コミを見る5つの確かめるポイント](https://kurodaschool.jp/juku/google-map-kuchikomi-miru-point/)
 
 ## 総費用シミュレーター＆成約・直前ガイド（Step 131）
 

@@ -72,22 +72,22 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 名城大学の推薦・総合型で差がつく観点
 
-名城大学は名古屋市を拠点とする私立総合大学で、法・経営・経済・外国語・人間・都市情報・理工・農学・薬学・情報工学の10学部という構成です。理工学部の研究力と、都市情報学部というまちづくり系の柱が知られることから、書類と面接では学部の専門への理解と、自分の関心の具体性が評価の土台になります。
+名城大学は名古屋市を拠点とする私立総合大学で、法・経営・経済・外国語・人間・都市情報・理工・農学・薬学・情報工学の10学部という構成です。理工学部の研究力と、都市情報学部のまちづくり分野が知られているので、書類と面接では、学部の専門をどれだけ理解しているかと、自分の関心がどれだけ具体的かが評価の基本になります。
 
 - **専門への関心の示し方。**都市情報系なら都市計画や交通・防災、理工系ならものづくりやエネルギー、農学系なら食料と環境を題材に、高校での学びや活動から入学後のテーマへつなげる一貫した物語を作ります。
 - **書く力・話す力。**都市の課題、科学技術、食と農、薬と医療など、名古屋圏の産業と結びつく題材を題材に、小論文では主張と根拠の分離、面接では書類と矛盾しない説明を徹底します。課される形式は募集要項で確認してください。
 - **併願の位置づけ。**中部圏の私立総合大学として、理工・薬学などの実学系か文系かで併願の組み方が分かれる。専願かどうか、共通テストを課すかどうかで準備の配分が変わるため、条件確認を最初に行います。
 
-評定基準や募集人員などの数値は、受験年度の募集要項で確認することが正本です。このページでは未確認の数値を断定しません。
+評定基準や募集人員などの数値は、受験する年度の募集要項で確かめてください。このページでは未確認の数値を断定しません。
 
 ## 黒田塾の進め方と料金
 
-黒田塾は、大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績です。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめていて、志望校によって変わることはありません。
+黒田塾は大手より親身に寄り添う個人塾として、東大卒の塾長が学習計画から答案添削まで一人で担当します。累計50人以上を指導し、合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数で、明治・法政は推薦入試での合格実績です。料金は [料金・プランのページ](https://kurodaschool.jp/pricing/)にまとめていて、志望校によって変わることはありません。
 
 ## 関連ページ
 
-- [学校推薦型選抜の対策（専門対策ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（専門対策ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 - [公募推薦の対策](https://kurodaschool.jp/specialty/kobo-suisen/)
 - [志望理由書の書き方](https://kurodaschool.jp/study-guides/shibou-riyusho/)
 - [総合型選抜の小論文対策](https://kurodaschool.jp/study-guides/shoronbun-sogogata/)
@@ -131,7 +131,7 @@ LINEで無料相談・登録1分
 
 名城大の志望理由書・小論文・面接はどう準備しますか？
 
-志望理由書は、志望学部で学びたい分野と、高校での勉強や活動とのつながりを、具体的に言葉にするところから始めます。小論文は要項で形式を確認したうえで、根拠を示して書く練習を添削とセットで行い、面接は書類の内容と矛盾しない想定問答を用意します。
+志望理由書は志望学部で学びたい分野と、高校での勉強や活動とのつながりを、具体的に言葉にするところから始めます。小論文は要項で形式を確認したうえで、根拠を示して書く練習を添削とセットで行い、面接は書類の内容と矛盾しない想定問答を用意します。
 
 料金と相談の方法を教えてください。
 
@@ -143,7 +143,7 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-[無料診断で現在地を確認する](https://kurodaschool.jp/shindan/?target=meijo-suisen)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
+[無料診断で今の状況を確かめる](https://kurodaschool.jp/shindan/?target=meijo-suisen)｜ [料金・プランを見る](https://kurodaschool.jp/pricing/)
 
 ## このページの著者
 
@@ -161,8 +161,8 @@ LINEで無料相談・登録1分
 - [総合型選抜の書類の書き方と注意点](https://kurodaschool.jp/study-guides/sogogata-shorui-kakikata/)
 - [推薦・総合型の面接対策の進め方](https://kurodaschool.jp/study-guides/mensetsu-suisen-taisaku/)
 - [評定平均3.5で推薦・総合型は狙えるか](https://kurodaschool.jp/study-guides/hyotei-3-5-suisen/)
-- [学校推薦型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/suisen/)
-- [総合型選抜の対策（ハブ）](https://kurodaschool.jp/specialty/sogogata/)
+- [学校推薦型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/suisen/)
+- [総合型選抜の対策（まとめ）](https://kurodaschool.jp/specialty/sogogata/)
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -172,7 +172,7 @@ LINEで無料相談・登録1分
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
-- [共通テスト全12科目対策ハブ](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全12科目対策まとめ](https://kurodaschool.jp/kyotsu/)
 - [併願戦略・受験校の組み方ガイド](https://kurodaschool.jp/heigan-senryaku/)
 - [とりあえず塾に入る前に確認したいチェックリスト](https://kurodaschool.jp/juku/toriaezu-juku/)
 

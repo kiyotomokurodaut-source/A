@@ -1,17 +1,17 @@
 ---
-title: "2次試験対策｜国公立上位10大学の記述・論述攻略ハブ｜黒田塾"
+title: "2次試験対策｜国公立上位10大学の記述・論述対策まとめ｜黒田塾"
 url: "https://kurodaschool.jp/nijishiken/"
-description: "国公立大学の2次試験対策総合ハブ。東大・京大・一橋・東京科学・阪大・東北・名大・九大・北大・神戸大の英語・数学・国語・社会の記述答案添削と勉強法をまとめています。"
+description: "国公立大学の2次試験対策まとめ。東大・京大・一橋・東京科学・阪大・東北・名大・九大・北大・神戸大の英語・数学・国語・社会の記述答案添削と勉強法をまとめています。"
 updated: "2026-12-31"
 source: "このMarkdownはHTML版から自動生成しています。表示はHTML版が正本です。"
 ---
-# 国公立 2次試験対策ハブ｜東大・京大・一橋・東京科学・旧帝大・神戸大の記述攻略
+# 国公立 2次試験対策まとめ｜東大・京大・一橋・東京科学・旧帝大・神戸大の記述攻略
 
 国公立2次試験は「解ける」だけでなく「採点者に伝わる記述答案を書く」ことで合否が決まります。上位10大学別の対策ページと添削手順をまとめました。
 
-## 難関国公立 上位10大学の2次試験対策ハブ
+## 難関国公立 上位10大学の2次試験対策まとめ
 
-国公立の2次試験は大学ごとに出題形式・字数制限・部分点のつき方が大きく異なります。志望大学の総合ハブと科目別記述対策へ直接移動できます。
+国公立の2次試験は大学ごとに出題形式・字数制限・部分点のつき方が大きく異なります。志望大学のまとめページと、科目別の記述対策へ直接移動できます。
 
 - [東京大学 2次試験対策](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)・ [社会](https://kurodaschool.jp/specialty/todai-shakai/)）
 - [京都大学 2次試験対策](https://kurodaschool.jp/specialty/kyodai/)（[英語](https://kurodaschool.jp/specialty/kyodai-eigo/)・ [数学](https://kurodaschool.jp/specialty/kyodai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/kyodai-kokugo/)・ [社会](https://kurodaschool.jp/specialty/kyodai-shakai/)）
@@ -30,7 +30,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 - [国公立 2次試験対策（大学別・科目別攻略一覧）](https://kurodaschool.jp/kokuritsu-koryaku/)
 - [記述・論述・小論文添削の進め方ガイド](https://kurodaschool.jp/kijutsu/)
-- [共通テスト全科目対策ハブ（英数国社・理科・情報I）](https://kurodaschool.jp/kyotsu/)
+- [共通テスト全科目対策まとめ（英数国社・理科・情報I）](https://kurodaschool.jp/kyotsu/)
 - [2027年共通テスト速報・講評と自己採点後の出願戦略](https://kurodaschool.jp/kyotsu/sokuho-2027/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
 
@@ -59,7 +59,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 共通テストの自己採点後から2次試験直前までの短期対策も相談できますか？
 
-はい、自己採点結果と2次配点比率から逆算した直前40日の優先計画を45分無料面談で整理します。
+はい、自己採点の結果と2次の配点比率から逆算して、直前40日で何を優先するかを45分の無料面談で一緒に決めます。
 
 大学2次試験の理科（物理・化学・生物）も対応していますか？
 
@@ -67,7 +67,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 45分無料相談・学習計画づくり（公式LINE）
 
-東大教育学部卒の代表・黒田清友が1対1で現状を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に黒田が直接返信します。
+東大教育学部卒の代表・黒田清友が、1対1で今の状況をうかがいます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に黒田が直接返信します。
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%9B%BD%E5%85%AC%E7%AB%8B%202%E6%AC%A1%E8%A9%A6%E9%A8%93%E5%AF%BE%E7%AD%96%E3%83%8F%E3%83%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%81%AE2%E6%AC%A1%E8%A8%98%E8%BF%B0%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
