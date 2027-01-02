@@ -403,7 +403,7 @@ QUESTIONS
 
 LINEで無料相談・登録1分
 
-## 無料相談（45分）で、次の7日を決める
+## 無料相談（45分）で、この1週間でやることを決める
 
 志望校と現在の答案から、次に優先することを決めます。相談だけでも歓迎します。
 
@@ -443,7 +443,7 @@ LINEで無料相談・登録1分
 
 ## 教材サンプルPDFの表紙ページ一覧
 
-教材サンプルPDFの表紙ページ（書名・著者・更新日・URL）を [教材サンプル一覧](https://kurodaschool.jp/materials/samples/)にまとめました。無料教材サイト [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)では、公開済みのPDFを購入手続きなしで利用できます。市販参考書の使い方は [参考書データベース](https://kurodaschool.jp/sankosho-db/)で整理しています。
+教材サンプルPDFの表紙ページ（書名・著者・更新日・URL）を [教材サンプル一覧](https://kurodaschool.jp/materials/samples/)にまとめました。無料教材サイト [黒田塾・学び直し無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)では、公開済みのPDFを購入手続きなしで利用できます。市販参考書の使い方は [参考書データベース](https://kurodaschool.jp/sankosho-db/)にまとめています。
 
 ## 無料教材「黒田塾 学び直し教室」
 
@@ -468,7 +468,7 @@ LINEで無料相談・登録1分
 - [黒田塾 世界史 教材サンプル（K07）](https://kurodaschool.jp/materials/samples/k07-sekaishi/)
 - [黒田塾 政治・経済 教材サンプル（K09）](https://kurodaschool.jp/materials/samples/k09-seikei/)
 
-[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で今の状況を確かめられます。料金は [料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
 
 ## 受験で悩む知り合いがいる方へ
 
@@ -478,7 +478,7 @@ LINEで無料相談・登録1分
 
 ## 教材・参考書を最短ルートで使いこなす関連ガイド
 
-自分の現在地に合った教材選定と、復習ペースの設計を無料ツールとあわせて進められます。
+今の自分に合った教材選びと、復習のペースづくりを、無料ツールも使いながら進められます。
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)

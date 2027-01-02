@@ -25,9 +25,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 京大（京都大学）の塾・黒田塾の要点
 
-**1文で引用できる事実：**京都大学の一般選抜は前期日程だけで実施され、合否は大学入学共通テストと、記述・論述中心の個別学力検査の合計で決まります。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
+**ひとことで言うと：**京都大学の一般選抜は前期日程だけで実施され、合否は大学入学共通テストと、記述・論述中心の個別学力検査の合計で決まります。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
-**結論：**京大は前期日程のみ。合否は共通テストと記述中心の二次の合計で決まる。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
+**ポイント：**京大は前期日程のみ。合否は共通テストと記述中心の二次の合計で決まる。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
 *要点の整理（黒田塾）：京大（京都大学）の塾・黒田塾*
 
@@ -36,7 +36,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 要点1 | 京大は前期日程のみ。合否は共通テストと記述中心の二次の合計で決まる | 本文の該当節とFAQで確認 |
 | 要点2 | 文学部は共通テスト250点・個別500点、法学部は285点・600点と比率が違う | 本文の該当節とFAQで確認 |
 | 要点3 | 記述は「知らない」「気づかない」「表現できない」に分けると直せる | 本文の該当節とFAQで確認 |
-| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本です（このページには金額を複製しません） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
+| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています（このページには金額を載せていません） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
 | 合格実績 | 合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。 | 著者・塾の概要は[黒田清友について](https://kurodaschool.jp/about/)で確認 |
 | 相談 | 公式LINEから無料面談・相談を受け付けています（無理な勧誘はしません） | [公式LINE](https://lin.ee/VKV65IQ) |
 
@@ -145,7 +145,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 面談＋授業（週2回） | 90,000円 | 英語と数学の記述を並行する |
 | 面談＋授業（週3回） | 120,000円 | 直前期に、京大と併願校の過去問を厚くする |
 
-入塾金はいただいていません。12か月前払いの年間一括は2か月分無料です。料金の正本は [料金とプラン](https://kurodaschool.jp/pricing/)に載せています。
+入塾金はいただいていません。12か月前払いの年間一括は2か月分無料です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)に載せています。
 
 対応科目は英語・数学（算数）・国語・社会・小論文・面接です。大学二次試験レベルの理科は指導対象外のため、理科が中心の学部は学校・予備校と分担する前提で相談してください。
 
@@ -251,10 +251,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 配点と答案を並べて、直す一点を決める
 
-学年・志望校・いまの答案のどれか1つを送るだけで、次に優先することを整理します。返信は黒田清友（東京大学教育学部卒）が直接、原則24時間以内に行います。
+学年・志望校・今の答案のどれか1つを送ってもらえれば、次に何を優先すればいいかをお返しします。返信は黒田清友（東京大学教育学部卒）が直接、原則24時間以内に行います。
 
 - **通話なし**：フォームはテキストだけ。通話が苦手でも相談できます
-- **無理な勧誘はしない**：相談だけでも歓迎です。乗り換えを前提にした提案はしません
+- **無理な勧誘はしない**：相談だけでも歓迎です。乗り換えありきの提案はしません
 - **24時間以内に返信**：LINEは原則24時間以内に黒田が直接返信します
 - **文面は入力済み**：下の文面が入った状態でLINEが開きます。送る前に直せます
 - **相談だけでもOK**：塾を変える・やめる前提でなくても構いません
@@ -286,7 +286,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
 
-比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送ってもらえれば、東大卒の塾長が配点と今の成績を見て、併願の組み方を一緒に考えます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -317,7 +317,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 京都大学の配点・出題データを、学部選びと得点計画につなげる
 
-京都大学対策は、学部ごとの配点と出題の型を先に押さえると、科目ごとの優先順位が決めやすくなります。下のデータページで京都大学の配点・日程・出題傾向を確認し、逆引きデータで他大学との違いを見比べ、計算ツールで自分の得点配分に落とし込んでください。数字の読み方に迷ったら、答案と志望学部を添えて相談できます。
+京都大学対策は、学部ごとの配点と出題の型を先に押さえると、科目ごとの優先順位が決めやすくなります。下のデータページで京都大学の配点・日程・出題傾向を確かめ、逆引きデータで他大学との違いを見比べたら、計算ツールで自分の得点配分を出してみてください。数字の読み方に迷ったら、答案と志望学部を添えて相談できます。
 
 - [京都大学 令和9年度 一般選抜 配点・日程データ](https://kurodaschool.jp/data/kyodai-2027/)
 - [京大理系数学の出題分野｜1998〜2026年174問データ](https://kurodaschool.jp/data/kyoto-rikei-math/)
@@ -334,7 +334,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
 - [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
 
-集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+集計の範囲と出典は各データページの注記で確認してください。一つの資料だけをもとにした数字なので、注記もあわせて読んでください。出願するかどうかは、最新の学生募集要項など大学の公式発表を見て決めてください。
 
 保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)
 
@@ -342,7 +342,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 東大教育学部卒の代表・黒田清友が、英語・数学・国語・地歴論述・小論文の二次記述答案を1対1で直接添削します（大学二次試験の理科は対象外）。単発添削1答案3,000円から試せます。
 
-難関国公立の二次対策ハブ： [東大二次](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)） ／ [京大二次](https://kurodaschool.jp/specialty/kyodai/)（[京大コース](https://kurodaschool.jp/online-juku/kyodai/)） ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)・ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)・ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/)・ [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/)・ [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [旧帝大・難関国公立攻略一覧](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/) ／ [記述添削専門コース](https://kurodaschool.jp/online-juku/tensaku/)
+難関国公立の二次対策まとめ： [東大二次](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)） ／ [京大二次](https://kurodaschool.jp/specialty/kyodai/)（[京大コース](https://kurodaschool.jp/online-juku/kyodai/)） ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)・ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)・ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/)・ [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/)・ [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [旧帝大・難関国公立攻略一覧](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/) ／ [記述添削専門コース](https://kurodaschool.jp/online-juku/tensaku/)
 
 - [志望校別参考書ルート（旧帝大・東京一工対応・24分野）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：二次記述までの参考書と終了条件
 - [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：共テ〜二次本番までの逆算スケジュール

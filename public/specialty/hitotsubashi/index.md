@@ -205,7 +205,7 @@ xとyが正でも、x−4とy−4は−3まで取れます。負の約数の組�
 
 ## 予備校・学校・他塾とどう組み合わせるか（併用3型）
 
-一橋大学の対策は、黒田塾だけで全部を抱える形に限りません。学校や予備校の講義は知識のインプットに有効なので、すでに通っている場合は、その進度を前提に、答案の添削と週次の計画だけを足す形が組みやすくなります。予備校の講座と重なる部分は削り、不足分だけを設計します。
+一橋大学の対策は、黒田塾だけで全部を抱える形に限りません。学校や予備校の講義は知識を入れるのに役立つので、すでに通っている場合は、その進み方に合わせて、答案の添削と週ごとの計画だけを足す形が取り入れやすいです。予備校の講座と重なる部分は削り、不足分だけを設計します。
 
 | 型 | 向く状況 | 黒田塾が持つもの | 月の費用の目安（税込） |
 | --- | --- | --- | --- |
@@ -256,7 +256,7 @@ xとyが正でも、x−4とy−4は−3まで取れます。負の約数の組�
 
 国公立大学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
 
-関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 **追加・強化した関連ページ：** [東京大学に強い塾](https://kurodaschool.jp/specialty/todai/)・ [共通テスト科目別の対策](https://kurodaschool.jp/kyotsu/)
 
@@ -361,7 +361,7 @@ xとyが正でも、x−4とy−4は−3まで取れます。負の約数の組�
 
 ## 一橋大の推薦・総合型選抜を目指す方へ
 
-一橋大の学校推薦型選抜・総合型選抜は、学部ごとに方式と出願条件が異なります。区分の確認手順、評定の見方、書類・小論文・面接の準備は [一橋大の推薦・総合型対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)で整理しています。一般選抜の対策と合わせて、使える選抜を先に確定させることが配分を決める前提です。
+一橋大の学校推薦型選抜・総合型選抜は、学部ごとに方式と出願条件が異なります。区分の確認手順、評定の見方、書類・小論文・面接の準備は [一橋大の推薦・総合型対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)にまとめています。一般選抜の対策と合わせて、使える選抜を先に確定させることが配分を決める前提です。
 
 ## 大手予備校や映像授業で、一橋の記述対策に不安がある方へ
 
@@ -380,7 +380,7 @@ xとyが正でも、x−4とy−4は−3まで取れます。負の約数の組�
 
 進め方は、(1)公式LINEでの無料相談（45分・原則24時間以内に返信）、(2)答案・模試から失点の内訳を見る学習診断、(3)志望校の配点と残り期間から逆算する一人ひとりの計画作成、(4)授業・面談（月4セット）での添削と計画確認、(5)模試や過去問の結果ごとの振り返りと計画の調整、の5段階です。学校や他の塾の課題がある場合は、その分量も計画に入れます。
 
-相談だけでも歓迎です。無理な勧誘はしません。入塾金はなく、費用は月額のみで始められます。担当と実績の詳細は [講師紹介](https://kurodaschool.jp/about/)、料金の正本は [料金ページ](https://kurodaschool.jp/pricing/)、相談の進み方は [お問い合わせ](https://kurodaschool.jp/contact/?topic=specialty-hitotsubashi&source=site#consultation-flow)で確認できます。
+相談だけでも歓迎です。無理な勧誘はしません。入塾金はなく、費用は月額のみで始められます。担当と実績は [講師紹介](https://kurodaschool.jp/about/)、料金は [料金ページ](https://kurodaschool.jp/pricing/)、相談の流れは [お問い合わせ](https://kurodaschool.jp/contact/?topic=specialty-hitotsubashi&source=site#consultation-flow)にまとめています。
 
 LINEで無料相談・登録1分
 
@@ -405,11 +405,11 @@ LINEで無料相談・登録1分
 - [大阪大学対策](https://kurodaschool.jp/specialty/osaka/)
 - [神戸大学対策](https://kurodaschool.jp/specialty/kobe/)
 
-比較で迷ったら、公式LINEで志望校名を送ってください。東大卒の塾長が配点と現在の成績から、一橋大学を軸にした併願の組み方と科目配分を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+比較で迷ったら、公式LINEで志望校名を送ってください。東大卒の塾長が配点と今の成績を見て、一橋大学を第一志望にした併願の組み方と、科目ごとの時間配分を一緒に考えます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-## 一橋大学の配点から、いま最優先の一手を決める。
+## 一橋大学の配点から、今いちばん先にやることを決めましょう。
 
 公式LINE追加後は「一橋大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 
@@ -435,9 +435,9 @@ LINEで無料相談・登録1分
 
 [無料相談を申し込む（公式LINE）](https://lin.ee/VKV65IQ)／ [料金を確認する](https://kurodaschool.jp/pricing/)
 
-## 相談の前に、現在地を2分で整理できます
+## 相談の前に、2分で今の状況を確かめられます
 
-志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
+志望校と今の理解度がまだはっきりしない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で、困っている教科と次にやることを確かめてから相談することもできます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
 
 ## 保護者の方へ：一橋大学の受験で、ご家庭が確認しておきたい3点
 
@@ -557,7 +557,7 @@ LINEで無料相談・登録1分
 
 ## 一橋大学の配点・出題データを、学部選びと得点計画につなげる
 
-一橋大学対策は、学部ごとの配点と出題の型を先に押さえると、科目ごとの優先順位が決めやすくなります。下のデータページで一橋大学の配点・日程・出題傾向を確認し、逆引きデータで他大学との違いを見比べ、計算ツールで自分の得点配分に落とし込んでください。数字の読み方に迷ったら、答案と志望学部を添えて相談できます。
+一橋大学対策は、学部ごとの配点と出題の型を先に押さえると、科目ごとの優先順位が決めやすくなります。下のデータページで一橋大学の配点・日程・出題傾向を確かめ、逆引きデータで他大学との違いを見比べたら、計算ツールで自分の得点配分を出してみてください。数字の読み方に迷ったら、答案と志望学部を添えて相談できます。
 
 - [一橋大学2027｜前期後期の配点と日程・募集人員](https://kurodaschool.jp/data/hitotsubashi-2027/)
 - [一橋大学数学データ｜2019〜2026年40問の分野別一覧](https://kurodaschool.jp/data/hitotsubashi-math/)
@@ -574,4 +574,4 @@ LINEで無料相談・登録1分
 - [参考書データベース（1冊1URLで使い方を整理）](https://kurodaschool.jp/sankosho-db/)
 - [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
 
-集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+集計の範囲と出典は各データページの注記で確認してください。一つの資料だけをもとにした数字なので、注記もあわせて読んでください。出願するかどうかは、最新の学生募集要項など大学の公式発表を見て決めてください。

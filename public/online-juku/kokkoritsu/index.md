@@ -17,7 +17,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **定義：**国公立大学の一般選抜対策では、共通テストの採用科目と換算点、個別試験の科目と配点をまず整理します。科目・配点・日程などの数値は年度と方式で変わるため、最終確認は各大学・各機関の公式発表で行ってください。
 
-**結論：**国公立大学は、共通テストの得点と大学独自の二次試験の得点を合計して判定する方式が中心です。前期・中期・後期で募集人員と科目が違う大学もあり、志望大学・学部の配点比率を募集要項で確認することが出発点になります。 黒田塾では代表の黒田清友が担当し、契約するプランに応じて学習計画や記述答案の支援を行います。
+**ポイント：**国公立大学は、共通テストの得点と大学独自の二次試験の得点を合計して判定する方式が中心です。前期・中期・後期で募集人員と科目が違う大学もあり、志望大学・学部の配点比率を募集要項で確認することが出発点になります。 黒田塾では代表の黒田清友が担当し、契約するプランに応じて学習計画や記述答案の支援を行います。
 
 *要点の整理（黒田塾）：オンライン塾で国公立大学を目指す*
 
@@ -84,7 +84,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 採用科目の確認から換算点の計算、記述練習、併願候補の整理へ進みます。
 
-国公立大学の学習は、いきなり演習量を増やすのではなく、確認する順番を決めてから進めます。次の3つを週の計画に置いてください。
+国公立大学の勉強は、いきなり演習量を増やさずに、何から確かめるかの順番を決めてから進めます。次の3つを週の計画に置いてください。
 
 ### 共通テストは目標得点から逆算する
 
@@ -126,7 +126,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 学習計画がうまくいかないときは、換算配点、記述の習熟度、出願条件を見直します。
 
-うまく進まないときは、勉強量を増やす前に、失点の理由と計画のずれを確認します。次の3つに当てはまる場合は、週の計画を組み直します。
+うまく進まないときは、勉強量を増やす前に、失点の理由と計画のずれを確認します。次の3つに当てはまるときは、週の計画を見直します。
 
 ### 共通テストの勉強ばかりになる
 
@@ -168,8 +168,8 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 国公立大学の塾を選ぶ前に、募集要項の年度と指導範囲・料金を公式情報で確認してください。
 
-- 募集要項・制度・日程は年度ごとに変わります。志望校・自治体の公式情報を正本として確認してください。
-- 黒田塾の対応科目は英語・数学・国語・社会・小論文・面接と学習計画です。大学二次試験レベルの理科は指導対象外のため、理科は学校・予備校と分担を前提にご相談ください。
+- 募集要項・制度・日程は年度ごとに変わります。志望校や自治体の公式情報で、最新の内容を確かめてください。
+- 黒田塾の対応科目は英語・数学・国語・社会・小論文・面接と学習計画です。大学の二次試験レベルの理科は指導していないので、理科は学校や予備校と分担する形でご相談ください。
 - 料金は月額20,000円（面談のみ）・40,000円（授業のみ・週1回）・55,000円〜120,000円（面談＋授業・週1〜3回）の5プラン（いずれも税込・月4セット）です。入塾金はありません。体験授業は60分3,000円、45分の無料相談はオンラインで受け付けています。
 - 合格・成績向上を保証するものではありません。選んだプランの範囲で、学習計画や答案の改善を支援します。
 
@@ -229,9 +229,9 @@ LINEで45分の無料相談・日程調整制
 - **確認ポイント：**前期・中期・後期の日程と科目を確認する。共通テストと二次の配点比率を書き出す。
 - **担当体制：**東京大学文科二類に入学し教育学部を2026年3月に卒業した黒田清友が、受講プランに含まれる面談・授業・答案添削を一人で担当する。
 
-## 国公立大学の対策を、現在地から組み直す。
+## 国公立大学の対策、今の状況から一緒に考えましょう。
 
-45分の無料相談（オンライン）で、志望校、いまの成績、次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
+45分の無料相談（オンライン）で、志望校と今の成績をうかがって、この1週間でやることを一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -267,15 +267,15 @@ LINEで45分の無料相談・日程調整制
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、契約範囲内の個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
-## 相談の前に、現在地を2分で整理できます
+## 相談の前に、2分で今の状況を確かめられます
 
-志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
+志望校と今の理解度がまだはっきりしない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で、困っている教科と次にやることを確かめてから相談することもできます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
 
 ## 国公立二次試験（東大・京大・一橋・東京科学大・旧帝大）の記述対策・答案添削
 
 東大教育学部卒の代表・黒田清友が、英語・数学・国語・地歴論述・小論文の二次記述答案を1対1で直接添削します（大学二次試験の理科は対象外）。単発添削1答案3,000円から試せます。
 
-難関国公立の二次対策ハブ： [東大二次](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)） ／ [京大二次](https://kurodaschool.jp/specialty/kyodai/)（[京大コース](https://kurodaschool.jp/online-juku/kyodai/)） ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)・ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)・ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/)・ [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/)・ [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [旧帝大・難関国公立攻略一覧](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/) ／ [記述添削専門コース](https://kurodaschool.jp/online-juku/tensaku/)
+難関国公立の二次対策まとめ： [東大二次](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)） ／ [京大二次](https://kurodaschool.jp/specialty/kyodai/)（[京大コース](https://kurodaschool.jp/online-juku/kyodai/)） ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)・ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)・ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/)・ [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/)・ [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [旧帝大・難関国公立攻略一覧](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/) ／ [記述添削専門コース](https://kurodaschool.jp/online-juku/tensaku/)
 
 - [志望校別参考書ルート（旧帝大・東京一工対応・24分野）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：二次記述までの参考書と終了条件
 - [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：共テ〜二次本番までの逆算スケジュール

@@ -43,7 +43,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 2027年2月25日実施の前期日程終了後、東京科学大学の出題傾向・難易度変化と次年度受験生への対策ポイントを本枠へ追記します。
 
-## 関連ページ（大学ハブ・過去問DB・データDB）
+## 関連ページ（大学のまとめ・過去問DB・データDB）
 
 - [東京科学大学 総合対策ハブ（学部別一覧）](https://kurodaschool.jp/specialty/tokyo-kagaku/)
 - [東京科学大学 科目別・学部別対策（tokyo-kagaku-rigakuin）](https://kurodaschool.jp/specialty/tokyo-kagaku-rigakuin/)
@@ -64,7 +64,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 共通テスト自己採点後から2/25前期試験までの短期計画も相談できますか？
 
-はい、45分無料面談（0円）で自己採点結果と2次配点比率から直前40日の優先順位を整理します。
+はい。45分の無料面談（0円）で、自己採点の結果と二次の配点比率をもとに、直前40日で何を優先するかを一緒に決めます。
 
 ## 45分無料相談・2次過去問添削（公式LINE）
 
@@ -80,4 +80,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 無料の診断と教材
 
-[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で今の状況を確かめられます。まずは [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)から始めることもできます。本家の黒田塾では、志望校と今の成績に合わせたオーダーメイド教材を、さらに質を上げて作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。

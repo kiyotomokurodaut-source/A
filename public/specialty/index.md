@@ -102,9 +102,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 LINEで無料相談・登録1分
 
-## 「大学別専門対策データ」の対策を、現在地から組み直す
+## 「大学別専門対策データ」の対策、今の状況から一緒に考えましょう
 
-一般論ではなく、今の答案と志望校の形式から、次に直す一点を決めます。
+一般論ではなく、今の答案と志望校の出題形式を見て、次に直すところを1つ決めます。
 
 - 無理な勧誘はしません（相談だけでも歓迎）
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
@@ -142,9 +142,9 @@ LINEで無料相談・登録1分
 - [併願校の決め方](https://kurodaschool.jp/study-guides/heiganko-kimekata/)
 - [合格発表後の手続きガイド](https://kurodaschool.jp/study-guides/gokaku-happyo-tetsuzuki/)
 
-## 志望校に向けた、いま最優先の一手を決める。
+## 志望校に向けた、今いちばん先にやることを決めましょう。
 
-45分の無料相談（オンライン）で、志望校、いまの成績、次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
+45分の無料相談（オンライン）で、志望校と今の成績をうかがって、この1週間でやることを一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -203,9 +203,9 @@ LINEで無料相談・登録1分
 - **公開データ：** [大学入試・共通テストの一次データ](https://kurodaschool.jp/data/)
 - **料金・相談：** [料金](https://kurodaschool.jp/pricing/)・ [無料の受験戦略診断](https://kurodaschool.jp/contact/)・ [サイトマップ](https://kurodaschool.jp/site-map/)
 
-## 相談の前に、現在地を2分で整理できます
+## 相談の前に、2分で今の状況を確かめられます
 
-志望校と今の理解度が整理できていない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で困っている教科と次の一手を確認してから相談できます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
+志望校と今の理解度がまだはっきりしない場合は、 [2分の簡易AI診断（無料・登録不要）](https://kurodaschool.jp/shindan/)で、困っている教科と次にやることを確かめてから相談することもできます。無料相談は [公式LINE](https://lin.ee/VKV65IQ)または電話（[090-8473-2403](tel:09084732403)）で受け付けています。相談だけでも歓迎で、無理な勧誘はしません。返信は原則24時間以内です。料金は [料金とプラン](https://kurodaschool.jp/pricing/)をご確認ください。
 
 受験の制度や用語の意味は、 [受験用語辞典（72語）](https://kurodaschool.jp/terms/)で確認できます。 [併願](https://kurodaschool.jp/terms/heigan/)・ [学校推薦型選抜](https://kurodaschool.jp/terms/gakko-suisen-gata/)・ [総合型選抜](https://kurodaschool.jp/terms/sogogata-senbatsu/)など。
 
@@ -217,7 +217,7 @@ LINEで無料相談・登録1分
 
 ## 志望校合格に向けた学習計画・関連ガイド
 
-出題傾向に合わせた教材選定と日々の学習スケジュールを、無料ツールとあわせて整理できます。
+出題傾向に合った教材選びと毎日の勉強スケジュールを、無料ツールも使いながら一緒に決められます。
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)

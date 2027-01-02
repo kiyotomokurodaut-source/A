@@ -34,15 +34,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 東大国語の過去問の要点
 
-**1文で引用できる事実：**東大文系の国語は、現代文の記述、古文、漢文を限られた時間で処理し、根拠を示しながら答案を組み立てる科目です。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
+**ひとことで言うと：**東大文系の国語は、現代文の記述、古文、漢文を限られた時間で処理し、根拠を示しながら答案を組み立てる科目です。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
-**結論：**東大文系の国語は、現代文の記述で要素を並べる型と、古文・漢文の土台を分けて仕上げる科目です。読めていても記述の型がないと部分点が積み上がらないため、答案の仕分けから始めます。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
+**ポイント：**東大文系の国語は、現代文の記述で要素を並べる型と、古文・漢文の土台を分けて仕上げる科目です。読めていても記述の型がないと部分点が積み上がらないため、答案の仕分けから始めます。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
 *要点の整理（黒田塾）：東大国語の過去問*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
-| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本です（このページには金額を複製しません） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
+| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています（このページには金額を載せていません） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
 | 合格実績 | 合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。 | 著者・塾の概要は[黒田清友について](https://kurodaschool.jp/about/)で確認 |
 | 相談 | 公式LINEから無料面談・相談を受け付けています（無理な勧誘はしません） | [公式LINE](https://lin.ee/VKV65IQ) |
 
@@ -85,14 +85,14 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 国語全体の土台作りは「 [国語専門対策](https://kurodaschool.jp/specialty/kokugo/)」もあわせてご覧ください。東大文系全体の考え方は「 [東大文系専門対策](https://kurodaschool.jp/specialty/todai-bunkei/)」、二次試験の記述全体については「 [二次試験・記述専門対策](https://kurodaschool.jp/specialty/nijishiken/)」もあわせて確認してください。担当科目は英語・数学（文系）・国語・社会です。
 
-対策は一度決めて終わりではありません。演習の記録と答案の変化を見ながら、面談ごとに「伸びた部分」と「まだ残っている課題」を分け、次の一週間の課題を更新します。模試や学校のテストで結果が動いたときも、計画全体を作り直すのではなく、優先順位の入れ替えで対応します。こうした小さな修正の積み重ねが、直前期に慌てない学習のリズムを作ります。
+対策は一度決めて終わりではありません。演習の記録と答案の変化を見ながら、面談ごとに「伸びた部分」と「まだ残っている課題」を分け、次の一週間の課題を更新します。模試や学校のテストで結果が上下したときも、計画を一から作り直すのではなく、優先順位を入れ替えて対応します。こうした小さな修正の積み重ねが、直前期に慌てない学習のリズムを作ります。
 
 ## 対策の進め方
 
 | 段階 | 主な目的 | 終了条件の例 |
 | --- | --- | --- |
 | 診断 | 志望学部の形式と現在の答案の差を特定 | 学部・方式を確定し、科目ごとの課題を説明できる |
-| 土台と演習 | 科目別の土台作りと形式に沿った演習の反復 | 時間内に、根拠を持って解答できる |
+| 土台と演習 | 科目ごとの基礎づくりと、出題形式に合わせた演習のくり返し | 時間内に、根拠を持って解答できる |
 | 形式への仕上げ | 志望学部の過去問での時間配分の調整 | 失点原因を分類し、次の演習を自分で決められる |
 
 この表の条件を、自分の学年・志望校で確かめる： [自分の条件でLINE相談する](https://line.me/R/oaMessage/%40670gzfpd/?%E6%9D%B1%E5%A4%A7%E6%96%87%E7%B3%BB%E3%81%AE%E5%9B%BD%E8%AA%9E%E5%AF%BE%E7%AD%96%E3%81%AE%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%AD%A6%E5%B9%B4%E3%83%BB%E5%BF%97%E6%9C%9B%E6%A0%A1%E3%83%BB%E4%BB%8A%E3%81%AE%E6%82%A9%E3%81%BF%E3%82%92%E9%80%81%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E8%87%AA%E5%88%86%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%A9%E3%81%86%E9%80%B2%E3%82%81%E3%82%8B%E3%81%8B%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%EF%BC%BB%E3%82%B5%E3%82%A4%E3%83%88%3A/specialty/todai-kokugo/%EF%BC%BD) （無料・勧誘なし・返信は原則24時間以内）
@@ -101,7 +101,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 予備校・学校の勉強とどうつなぐか
 
-大手予備校の集団授業は、科目全体を体系的に学ぶ場として有効です。一方で、志望学部に合わせた科目配分や答案の個別確認は集団授業では扱いにくい部分です。黒田塾では予備校の進度を前提に、不足分と学部の形式への接続だけを設計します。
+大手予備校の集団授業は、科目全体を体系的に学ぶ場として有効です。一方で、志望学部に合わせた科目配分や答案の個別確認は集団授業では扱いにくい部分です。黒田塾では予備校の進み方に合わせて、足りない部分と、学部の出題形式につなぐ部分だけを組み立てます。
 
 例えば、予備校で英語の講座を受けているなら、黒田塾では他の科目の仕上げと計画の管理に絞る、といった分担です。診断で足りている部分と足りていない部分を分け、重複する学習を減らします。
 
@@ -122,9 +122,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 LINEで無料相談・登録1分
 
-## 「東大文系の国語対策」の対策を、現在地から組み直す
+## 「東大文系の国語対策」の対策、今の状況から一緒に考えましょう
 
-一般論ではなく、今の答案と志望校の形式から、次に直す一点を決めます。
+一般論ではなく、今の答案と志望校の出題形式を見て、次に直すところを1つ決めます。
 
 - 無理な勧誘はしません（相談だけでも歓迎）
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
@@ -182,7 +182,7 @@ LINEで無料相談・登録1分
 
 | 分類 | 見分け方 | 直し方 |
 | --- | --- | --- |
-| 知識 | 古文単語・文法・漢文句法が分からず読めない | 単語・文法・句法の土台に戻り、文脈の中で識別できる状態にする |
+| 知識 | 古文単語・文法・漢文句法が分からず読めない | 単語・文法・句法の基礎に戻って、文の中で見分けられるようにする |
 | 方針 | 根拠に戻らず印象で選ぶ／記述の要素を並べる順番がない | 根拠の行を指す手順と、要素リストから組み立てる型を固定する |
 | 計算 | 時間配分の読み違いで最後の大問が手つかずになる | 大問ごとの上限時間を決め、書く順番の基準を持つ |
 | 答案 | 字数・条件の取りこぼし、主語の誤りで減点される | 書き直しで要素の抜けと表現の問題を分けて直す |
@@ -228,13 +228,13 @@ LINEで無料相談・登録1分
 
 [旧帝大の対策をまとめて見る](https://kurodaschool.jp/specialty/kyutei/)
 
-比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送ってもらえれば、東大卒の塾長が配点と今の成績を見て、併願の組み方を一緒に考えます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-## 東大文系国語対策で、いま最優先の一手を決める。
+## 東大文系国語対策で、今いちばん先にやることを決めましょう。
 
-45分で現在地・科目配分・次の7日を整理します。
+45分で、今の成績・科目の時間配分・この1週間でやることを一緒に決めます。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-todai-kokugo-strategy&source=site#consultation-flow)
 
@@ -277,11 +277,11 @@ LINEで無料相談・登録1分
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
-東大受験の塾選びと費用は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)で整理しています。
+東大受験の塾選びと費用は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。
 
 ## 東大国語の過去問の配点確認は、東京大学データと得点配分ツールで
 
-東大国語の過去問の対策では、科目ごとの配点を先に確かめてから演習量を配分するのが近道です。東京大学のデータページと計算ツールを合わせて使うと、目標点の置き方が具体的になります。
+東大国語の過去問の対策では、科目ごとの配点を先に確かめてから、演習にかける時間を振り分けてください。東京大学のデータページと計算ツールを合わせて使うと、目標点の置き方が具体的になります。
 
 - [東京大学 令和9年度 一般選抜 配点・時間割データ](https://kurodaschool.jp/data/todai-2027/)
 - [東大英語データ｜大問構成・形式と検証方法](https://kurodaschool.jp/data/todai-eigo-data/)
@@ -293,7 +293,7 @@ LINEで無料相談・登録1分
 - [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
 - [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
 
-集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+集計の範囲と出典は各データページの注記で確認してください。一つの資料だけをもとにした数字なので、注記もあわせて読んでください。出願するかどうかは、最新の学生募集要項など大学の公式発表を見て決めてください。
 
 保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [東京大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/todai-oya-hantai/)
 
@@ -301,7 +301,7 @@ LINEで無料相談・登録1分
 
 東大教育学部卒の代表・黒田清友が、英語・数学・国語・地歴論述・小論文の二次記述答案を1対1で直接添削します（大学二次試験の理科は対象外）。単発添削1答案3,000円から試せます。
 
-難関国公立の二次対策ハブ： [東大二次](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)） ／ [京大二次](https://kurodaschool.jp/specialty/kyodai/)（[京大コース](https://kurodaschool.jp/online-juku/kyodai/)） ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)・ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)・ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/)・ [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/)・ [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [旧帝大・難関国公立攻略一覧](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/) ／ [記述添削専門コース](https://kurodaschool.jp/online-juku/tensaku/)
+難関国公立の二次対策まとめ： [東大二次](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)） ／ [京大二次](https://kurodaschool.jp/specialty/kyodai/)（[京大コース](https://kurodaschool.jp/online-juku/kyodai/)） ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)・ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)・ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/)・ [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/)・ [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [旧帝大・難関国公立攻略一覧](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/) ／ [記述添削専門コース](https://kurodaschool.jp/online-juku/tensaku/)
 
 - [志望校別参考書ルート（旧帝大・東京一工対応・24分野）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：二次記述までの参考書と終了条件
 - [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：共テ〜二次本番までの逆算スケジュール
@@ -350,4 +350,4 @@ LINEで無料相談・登録1分
 
 - [東京大学 文科 文科国語 現代文（随筆・表現）の記述の対策](https://kurodaschool.jp/kakomon-db/todai-kokugo-gendaibun4/)
 
-[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で今の状況を確かめられます。まずは [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)から始めることもできます。本家の黒田塾では、志望校と今の成績に合わせたオーダーメイド教材を、さらに質を上げて作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に返信します。

@@ -33,15 +33,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 東大文系 英語の要点
 
-**1文で引用できる事実：**英語の形式別対策と並行して、他科目との時間配分を配点換算で決めることが、このページの主眼です。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
+**ひとことで言うと：**英語の形式別対策と並行して、他科目との時間配分を配点換算で決めることが、このページの主眼です。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
-**結論：**東大文系の英語は、要約・英作文・リスニング・長文など複数の形式を制限時間内に処理する総合型です。文科類では地歴の論述も重いため、英語の演習量は他科目の進み具合と合わせて調整します。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
+**ポイント：**東大文系の英語は、要約・英作文・リスニング・長文など複数の形式を制限時間内に処理する総合型です。文科類では地歴の論述も重いため、英語の演習量は他科目の進み具合と合わせて調整します。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
 *要点の整理（黒田塾）：東大文系 英語*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
-| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本です（このページには金額を複製しません） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
+| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています（このページには金額を載せていません） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
 | 合格実績 | 合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。 | 著者・塾の概要は[黒田清友について](https://kurodaschool.jp/about/)で確認 |
 | 相談 | 公式LINEから無料面談・相談を受け付けています（無理な勧誘はしません） | [公式LINE](https://lin.ee/VKV65IQ) |
 
@@ -75,7 +75,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 東大文系 英語 塾の科目別対策は、失点の種類を分けて進める
 
-答案の失点を「知らなかった」「書き切れなかった」「時間が足りなかった」に分けると、次の一手が決まります。
+答案の失点を「知らなかった」「書き切れなかった」「時間が足りなかった」に分けると、次にやることが決まります。
 
 - 科目ごとの目標点を配点換算で書き出し、英語の担当分を決める
 - 形式別失点の大きいものから演習と添削を入れる
@@ -85,7 +85,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 東大文系英語志望の年間計画表
 
-時期ごとに「土台」「形式演習」「時間配分の固定」「二次直前」の役割を分けます。
+時期ごとに「基礎」「形式に合わせた演習」「時間配分を固める」「二次直前」と、やることを分けます。
 
 *東大文系英語志望の年間計画の目安*
 
@@ -96,7 +96,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 高3秋 | 過去問演習と添削の回転を固定し、時間配分を決める | 英作文・要約は書き直しまで含めて回す |
 | 共通テスト後〜二次 | 二次形式に絞った演習と、解く順番の最終確認 | 新しい教材には手を出さず、失点の型を潰す |
 
-開始時期が遅い場合は、土台の範囲を志望校の形式に必要な分へ絞り、過去問演習と添削の回転を優先します。残り期間に合わせた組み直しは無料相談で整理できます。
+始めるのが遅かった場合は、基礎の範囲を志望校の出題形式に必要な分に絞って、過去問演習と添削をどんどん回します。残りの期間に合わせた計画の見直しは、無料相談で一緒に考えられます。
 
 ## 黒田塾の東大文系英語志望対策は、塾長一人が最初から最後まで直接指導する
 
@@ -122,7 +122,7 @@ LINEで無料相談・登録1分
 
 ## 東大文系英語志望の答案と計画を、塾長が直接見る
 
-学年・志望校・模試の結果を送るだけで、学習の優先順位を整理します。
+学年・志望校・模試の結果を送ってもらえれば、何から勉強すればいいかをお返しします。
 
 - 無理な勧誘はしません（相談だけでも歓迎）
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
@@ -192,13 +192,13 @@ LINEで無料相談・登録1分
 
 ## 東大文系英語と大学全体の英語対策の使い分け
 
-このページは東大文系の形式に絞った英語ページです。大学全体に共通する英語の土台と参考書の順番は [東大英語の参考書ルート（大学全体の主受けページ）](https://kurodaschool.jp/specialty/todai-eigo/)に集約しています。学部が未確定の段階では主受けページで土台を作り、学部が決まってからこのページで形式に寄せる順番が無駄がありません。
+このページは東大文系の形式に絞った英語ページです。大学全体に共通する英語の土台と参考書の順番は [東大英語の参考書ルート（大学全体の主受けページ）](https://kurodaschool.jp/specialty/todai-eigo/)に集約しています。学部がまだ決まっていないうちはメインのページで基礎を作り、学部が決まってからこのページで出題形式に合わせる、という順番がいちばん無駄がありません。
 
 LINEで無料相談・登録1分
 
-## 「東大文系 英語対策」の対策を、現在地から組み直す
+## 「東大文系 英語対策」の対策、今の状況から一緒に考えましょう
 
-一般論ではなく、今の答案と志望校の形式から、次に直す一点を決めます。
+一般論ではなく、今の答案と志望校の出題形式を見て、次に直すところを1つ決めます。
 
 - 無理な勧誘はしません（相談だけでも歓迎）
 - 東大教育学部卒の黒田が直接返信（原則24時間以内）
@@ -222,7 +222,7 @@ LINEで無料相談・登録1分
 - [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
 - [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
 
-集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+集計の範囲と出典は各データページの注記で確認してください。一つの資料だけをもとにした数字なので、注記もあわせて読んでください。出願するかどうかは、最新の学生募集要項など大学の公式発表を見て決めてください。
 
 ## よくある質問
 
@@ -242,9 +242,9 @@ LINEで無料相談・登録1分
 
 継続受講は月額20,000円（面談のみ）・40,000円（授業のみ・週1回）・55,000円〜120,000円（面談＋授業・週1〜3回、いずれも税込・月4セット）の5プランで、入塾金はありません。詳しくは料金・プランのページをご覧ください。
 
-## 東大文系英語志望の対策を、現在地から組み直す。
+## 東大文系英語志望の対策、今の状況から一緒に考えましょう。
 
-45分の無料相談（オンライン）で、志望学部の配点と形式、いまの成績、次の7日を整理します。公式LINEで「東大文系英語志望」と送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+45分の無料相談（オンライン）で、志望学部の配点と出題形式、今の成績をうかがって、この1週間でやることを一緒に決めます。公式LINEで「東大文系英語志望」と送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -278,7 +278,7 @@ LINEで無料相談・登録1分
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
-東大受験の塾選びと費用は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)で整理しています。
+東大受験の塾選びと費用は [オンライン塾 東大](https://kurodaschool.jp/online-juku/todai/)にまとめています。
 
 保護者の方へ： [保護者の方へ（確認チェックリスト）](https://kurodaschool.jp/for-parents/)・ [東京大学が第一志望｜親が反対したときの整理](https://kurodaschool.jp/specialty/todai-oya-hantai/)
 
@@ -286,7 +286,7 @@ LINEで無料相談・登録1分
 
 東大教育学部卒の代表・黒田清友が、英語・数学・国語・地歴論述・小論文の二次記述答案を1対1で直接添削します（大学二次試験の理科は対象外）。単発添削1答案3,000円から試せます。
 
-難関国公立の二次対策ハブ： [東大二次](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)） ／ [京大二次](https://kurodaschool.jp/specialty/kyodai/)（[京大コース](https://kurodaschool.jp/online-juku/kyodai/)） ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)・ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)・ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/)・ [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/)・ [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [旧帝大・難関国公立攻略一覧](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/) ／ [記述添削専門コース](https://kurodaschool.jp/online-juku/tensaku/)
+難関国公立の二次対策まとめ： [東大二次](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)） ／ [京大二次](https://kurodaschool.jp/specialty/kyodai/)（[京大コース](https://kurodaschool.jp/online-juku/kyodai/)） ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)・ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)・ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/)・ [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/)・ [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [旧帝大・難関国公立攻略一覧](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/) ／ [記述添削専門コース](https://kurodaschool.jp/online-juku/tensaku/)
 
 - [志望校別参考書ルート（旧帝大・東京一工対応・24分野）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：二次記述までの参考書と終了条件
 - [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：共テ〜二次本番までの逆算スケジュール

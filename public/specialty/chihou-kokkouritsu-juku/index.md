@@ -15,7 +15,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 地方国公立大学の入試は、大学ごとに共通テストと二次試験の配点比率が大きく違い、前期・後期の日程の使い方でも戦略が変わります。
 
-**結論：**地方国公立 塾は、公式の募集要項・本文の手順で確認できる範囲を先に固め、答案と記録で失点の原因を分けてから対策の配分を決めるのが基本です。
+**ポイント：**地方国公立 塾は、公式の募集要項・本文の手順で確認できる範囲を先に固め、答案と記録で失点の原因を分けてから対策の配分を決めるのが基本です。
 
 *地方国公立 塾の要点*
 
@@ -24,9 +24,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 対象 | 地方国公立 塾を目指す受験生と、その保護者 | このページの対象範囲 |
 | 最初に確認すること | 志望校・学部の最新の募集要項（科目・配点・日程）。年度で変わるため公式要項を優先する | 各大学の公式入試情報 |
 | 進め方 | 現状の答案・模試結果から失点の原因を分け、科目ごとの優先順位と週間計画に落とす | 黒田塾の整理（2026年12月時点） |
-| 料金 | 継続受講・単発の料金は料金ページが正本 | [料金ページ](https://kurodaschool.jp/pricing/) |
+| 料金 | 継続受講・単発の料金は料金ページにまとめています | [料金ページ](https://kurodaschool.jp/pricing/) |
 
-条件は年度で変わります。最新の募集要項・公式発表が公表された場合はそちらを優先してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
+条件は年度で変わります。最新の募集要項・公式発表が公表された場合はそちらを優先してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)にまとめています。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
 
 ### 判断するときの確認手順
 
@@ -46,7 +46,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 **45分の無料「受験戦略診断」**
 
-志望校と現在の成績から、方式の確認と次に優先することを整理します。相談だけでも歓迎で、無理な勧誘はしません。
+志望校と今の成績をうかがって、受ける方式の確認と、次に優先することを一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。
 
 [受験戦略診断を申し込む](https://kurodaschool.jp/contact/?topic=specialty-chihou-kokkouritsu-juku-strategy&source=site#consultation-flow)
 
@@ -66,7 +66,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 地元国公立の確認手順：配点・日程・成績開示
 
-確認の正本は志望大学の募集要項です。①共通テストと二次の配点比率、②前期・後期それぞれの試験科目、③二段階選抜の有無、④合格者の成績開示（最高点・最低点・平均点の公表範囲）の順で確認します。成績開示がある大学では、前年の合格者最低点が目標設定の材料になります。
+確かめるときは、志望大学の募集要項を見てください。①共通テストと二次の配点比率、②前期・後期それぞれの試験科目、③二段階選抜の有無、④合格者の成績開示（最高点・最低点・平均点の公表範囲）の順で確認します。成績開示がある大学では、前年の合格者最低点が目標設定の材料になります。
 
 後期日程は募集人員が少なく、倍率や最低点が前期と大きく違う場合があります。後期を「保険」と考えるのではなく、前期の結果が出てから出願を判断できる制度として、共通テストの自己採点後に判断する前提で計画に入れてください。
 
@@ -99,7 +99,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ### 計画と記録が残る
 
-学習計画、面談の内容、添削の指摘はすべて文章で残します。模試の結果に合わせて計画を組み直すときも、過去の記録から判断できます。
+学習計画、面談の内容、添削の指摘はすべて文章で残します。模試の結果に合わせて計画を見直すときも、これまでの記録をもとに判断できます。
 
 指導を担当するのは、東京大学文科二類に現役合格し、同大学教育学部を卒業した黒田清友です。対応科目は英語・数学・国語・社会・小論文・面接で、大学二次試験レベルの理科は指導対象外です。
 
@@ -138,7 +138,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 LINEで無料相談・登録1分
 
-## 無料相談（45分）で、次の7日を決める
+## 無料相談（45分）で、この1週間でやることを決める
 
 志望校と現在の答案から、次に優先することを決めます。相談だけでも歓迎します。
 
@@ -261,7 +261,7 @@ LINEで無料相談・登録1分
 
 国公立大学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
 
-関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 地方国公立を塾なしで進める場合
 
@@ -299,7 +299,7 @@ LINEで無料相談・登録1分
 - [地方国公立 小論文 塾](https://kurodaschool.jp/specialty/chihou-kokkouritsu-shouronbun/)
 - [国公立大学に強い塾（全体）](https://kurodaschool.jp/specialty/kokkouritsu/)
 
-公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+公式LINEで志望校名を送ってもらえれば、東大教育学部卒の塾長が配点と今の成績を見て、進め方を一緒に考えます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [LINEで無料相談する](https://lin.ee/VKV65IQ)
 
@@ -389,9 +389,9 @@ LINEで無料相談・登録1分
 - [宮崎公立大学対策](https://kurodaschool.jp/specialty/miyazaki-koritsu-daigaku/)
 - [名桜大学対策](https://kurodaschool.jp/specialty/meio-daigaku/)
 
-## 地方国公立の対策で、いま最優先の一手を決める。
+## 地方国公立の対策で、今いちばん先にやることを決めましょう。
 
-45分で、志望校の方式・現在の成績・次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
+45分で、志望校の方式・今の成績をうかがって、この1週間でやることを一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-chihou-kokkouritsu-juku-strategy&source=site#consultation-flow)
 

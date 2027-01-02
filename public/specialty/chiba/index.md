@@ -18,7 +18,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 千葉大学対策の結論と要点
 
-**結論：**千葉大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず千葉大学の最新の募集要項・公表情報を正本として確認してください。
+**ポイント：**千葉大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度や方式で変わるので、ここでは数字を言い切りません。千葉大学の最新の募集要項や公表情報で確かめてください。
 
 千葉大学に強い塾とは、志望学部・方式の形式と現在の答案の差を分け、優先順位を決めてから科目配分と演習を組み立てる塾のことです。黒田塾では東京大学教育学部卒の代表・黒田清友が、学習計画から答案添削までを直接担当します。
 
@@ -28,11 +28,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | --- | --- | --- |
 | まず決めること | 志望学部・学科と入試方式（一般・推薦・総合型など）を確定する | 千葉大学の募集要項 |
 | 形式確認 | 科目・配点・記述の有無は学部・方式で異なるため、要項と公表問題で確認する | 募集要項・公表問題 |
-| 学部一覧の見方 | 下の学部別ページで志望学部の入口を確認し、ページがない学部も形式確認から相談できる | このページの学部一覧 |
+| 学部一覧の見方 | 下の学部別ページで志望学部の情報を確かめてください。ページがない学部も、出題形式を確かめるところから相談できます | このページの学部一覧 |
 | 併願 | 同じレベル帯・形式の近い大学を横に並べ、科目の重なりと日程で比較する | 各大学の募集要項 |
 | 指導範囲 | 英語・数学・国語・社会・小論文・面接。医学部など大学二次試験レベルの理科は対象外で、理科基礎までが範囲 | [よくある質問](https://kurodaschool.jp/faq/) |
 | 合格実績 | 累計50人以上を指導。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学への合格を含む） | [黒田塾について](https://kurodaschool.jp/about/) |
-| 料金 | 料金・プランの正本は料金ページです | [料金・プラン](https://kurodaschool.jp/pricing/) |
+| 料金 | 料金・プランは料金ページにまとめています | [料金・プラン](https://kurodaschool.jp/pricing/) |
 
 ### 千葉大学の学部別ページ一覧
 
@@ -46,26 +46,26 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [千葉大学理学部](https://kurodaschool.jp/specialty/chiba-rigaku/)
 - [千葉大学看護学部](https://kurodaschool.jp/specialty/chiba-kango/)
 
-### 方式・科目別の入口
+### 方式別・科目別のページ
 
 - [千葉大学 英語 塾](https://kurodaschool.jp/specialty/chiba-eigo/)
 - [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)
 
 ### 千葉大学と併せて比較したい併願先
 
-併願は偏差値の近さだけで決めず、受験科目の重なり、出題形式、日程を並べて決めます。次は形式・レベル帯が近く、比較の入口になる大学です。
+併願は偏差値の近さだけで決めず、受験科目の重なり、出題形式、日程を並べて決めます。次の大学は出題形式やレベルが近いので、比べるときの参考になります。
 
 - [筑波大学に強い塾](https://kurodaschool.jp/specialty/tsukuba/)
 - [横浜国立大学に強い塾](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)
 - [埼玉大学に強い塾](https://kurodaschool.jp/specialty/saitama/)
 
-条件・配点・日程などの数値は年度・方式で変わるため断定せず、各大学が公開する最新の募集要項・公表情報を正本として確認してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
+条件・配点・日程などの数字は年度や方式で変わるので、ここでは言い切りません。各大学が出している最新の募集要項や公表情報で確かめてください。料金は [料金ページ](https://kurodaschool.jp/pricing/)にまとめています。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
 
 ## 千葉大学対策（要点の整理）
 
 このページは「千葉大学対策」について、進め方と確認先を整理した黒田塾の解説です。
 
-**結論：**千葉大学対策は、公式の募集要項・本文の手順で確認できる範囲を先に固め、答案と記録で失点の原因を分けてから対策の配分を決めるのが基本です。
+**ポイント：**千葉大学対策では、まず公式の募集要項とこのページの手順で確かめられることを押さえ、答案と記録から失点の原因を見分けてから、対策の配分を決めます。
 
 *千葉大学対策の要点*
 
@@ -74,9 +74,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 対象 | 千葉大学対策を目指す受験生と、その保護者 | このページの対象範囲 |
 | 最初に確認すること | 志望校・学部の最新の募集要項（科目・配点・日程）。年度で変わるため公式要項を優先する | 各大学の公式入試情報 |
 | 進め方 | 現状の答案・模試結果から失点の原因を分け、科目ごとの優先順位と週間計画に落とす | 黒田塾の整理（2026年12月時点） |
-| 料金 | 継続受講・単発の料金は料金ページが正本 | [料金ページ](https://kurodaschool.jp/pricing/) |
+| 料金 | 継続受講・単発の料金は料金ページにまとめています | [料金ページ](https://kurodaschool.jp/pricing/) |
 
-条件は年度で変わります。最新の募集要項・公式発表が公表された場合はそちらを優先してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
+条件は年度で変わります。最新の募集要項・公式発表が公表された場合はそちらを優先してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)にまとめています。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
 
 ### 判断するときの確認手順
 
@@ -315,7 +315,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 学校・予備校・他塾とどう組み合わせるか（併用3型）
 
-千葉大学の対策は、黒田塾だけで全部を抱える形に限りません。学校や予備校の講義は知識のインプットに有効なので、すでに通っている場合は、その進度を前提に、答案の添削と週次の計画だけを足す形が組みやすくなります。予備校の講座と重なる部分は削り、不足分だけを設計します。
+千葉大学の対策は、黒田塾だけで全部を抱える形に限りません。学校や予備校の講義は知識を入れるのに役立つので、すでに通っている場合は、その進み方に合わせて、答案の添削と週ごとの計画だけを足す形が取り入れやすいです。予備校の講座と重なる部分は削り、不足分だけを設計します。
 
 | 型 | 組み方 | むいている状況 |
 | --- | --- | --- |
@@ -416,7 +416,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 千葉大の推薦・総合型選抜を目指す方へ
 
-千葉大の学校推薦型選抜・総合型選抜は、学部ごとに方式と出願条件が異なります。区分の確認手順、評定の見方、書類・小論文・面接の準備は [千葉大の推薦・総合型対策](https://kurodaschool.jp/specialty/chiba-suisen/)で整理しています。一般選抜の対策と合わせて、使える選抜を先に確定させることが配分を決める前提です。
+千葉大の学校推薦型選抜・総合型選抜は、学部ごとに方式と出願条件が異なります。区分の確認手順、評定の見方、書類・小論文・面接の準備は [千葉大の推薦・総合型対策](https://kurodaschool.jp/specialty/chiba-suisen/)にまとめています。一般選抜の対策と合わせて、使える選抜を先に確定させることが配分を決める前提です。
 
 千葉大学は学部によって対策が違いますか？
 
@@ -434,13 +434,13 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 はい。オンラインで全国から相談できます。答案の共有方法や通話環境は受講前に確認します。
 
-45分で現在地・科目配分・次の7日を整理します。
+45分で、今の成績・科目の時間配分・この1週間でやることを一緒に決めます。
 
 志望校のグループや科目が近いページもあわせてご覧ください。 [国公立専門対策。共通テストと二次の配点から、逆算して仕上げる。](https://kurodaschool.jp/specialty/kokkouritsu/)・ [横浜国立大学専門対策。共通テストと二次を、配分どおりに両立させる。](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)・ [筑波大学専門対策。学群・学類ごとに違う配分を、先に読み解く。](https://kurodaschool.jp/specialty/tsukuba/)・ [東京都立大学専門対策。学部の配分を確認してから、勉強の順番を決める。](https://kurodaschool.jp/specialty/tokyo-toritsu/)・ [英語専門対策。土台・長文・英作文を分けて、失点を止める。](https://kurodaschool.jp/specialty/eigo/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
 
 LINEで無料相談・登録1分
 
-## 千葉大学の対策を、現在地から組み直す
+## 千葉大学の対策、今の状況から一緒に考えましょう
 
 志望学部の配点と今の答案を並べ、科目ごとの優先順位を決めます。
 
@@ -462,7 +462,7 @@ LINEで無料相談・登録1分
 
 国公立大学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
 
-関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 千葉県から受講する場合の授業・面談・料金は、 [オンライン塾の受講案内（全国47都道府県対応）](https://kurodaschool.jp/online-tutoring/)で確認できます。
 
@@ -490,7 +490,7 @@ LINEで無料相談・登録1分
 
 - [千葉大学 英語 塾](https://kurodaschool.jp/specialty/chiba-eigo/)
 
-公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+公式LINEで志望校名を送ってもらえれば、東大教育学部卒の塾長が配点と今の成績を見て、進め方を一緒に考えます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [LINEで無料相談する](https://lin.ee/VKV65IQ)
 
@@ -592,11 +592,11 @@ LINEで無料相談・登録1分
 - [宇都宮大学対策](https://kurodaschool.jp/specialty/utsunomiya/)
 - [群馬大学対策](https://kurodaschool.jp/specialty/gunma-daigaku/)
 
-比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送っていただければ、東大卒の塾長が配点と現在の成績から併願の組み方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+比較で迷ったら黒田塾に問い合わせてください。公式LINEで志望校名を送ってもらえれば、東大卒の塾長が配点と今の成績を見て、併願の組み方を一緒に考えます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
-## 千葉大学の配点から、いま最優先の一手を決める。
+## 千葉大学の配点から、今いちばん先にやることを決めましょう。
 
 公式LINE追加後は「千葉大学専門志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。
 

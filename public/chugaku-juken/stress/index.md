@@ -48,7 +48,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 体のサインは、塾のある日に集中することがあります。1週間、日付とサインを記録すると、原因が授業・宿題・人間関係のどれなのかが見えてきます。
 
-塾を辞めたいと言われた場合の聞き方は [中学受験の塾を辞めたいと言われたとき](https://kurodaschool.jp/chugaku-juken/yametai/)で整理しています。
+塾を辞めたいと言われた場合の聞き方は [中学受験の塾を辞めたいと言われたとき](https://kurodaschool.jp/chugaku-juken/yametai/)にまとめています。
 
 ## 原因は3層に分かれる
 
@@ -123,7 +123,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 家族の負担は、分担を決めるだけでも軽くなります。「できる人がやる」にすると、同じ人が抱えます。
 
-学年別の役割分担は [中学受験の親のサポート](https://kurodaschool.jp/chugaku-juken/oya-support/)で整理しています。
+学年別の役割分担は [中学受験の親のサポート](https://kurodaschool.jp/chugaku-juken/oya-support/)にまとめています。
 
 このページとあわせて読みたい： [中学受験のオンライン個別指導（全体の設計）](https://kurodaschool.jp/chugaku-juken/)・ [やる気が起きないときの立て直し](https://kurodaschool.jp/study-guides/yaruki-tatenaoshi/)・ [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=chugaku-juken-stress&source=site#consultation-flow)。
 
@@ -179,10 +179,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 今週の予定を、1枚に書き出す
 
-学年・志望校・いまの答案のどれか1つを送るだけで、次に優先することを整理します。返信は黒田清友（東京大学教育学部卒）が直接、原則24時間以内に行います。
+学年・志望校・今の答案のどれか1つを送ってもらえれば、次に何を優先すればいいかをお返しします。返信は黒田清友（東京大学教育学部卒）が直接、原則24時間以内に行います。
 
 - **通話なし**：フォームはテキストだけ。通話が苦手でも相談できます
-- **無理な勧誘はしない**：相談だけでも歓迎です。乗り換えを前提にした提案はしません
+- **無理な勧誘はしない**：相談だけでも歓迎です。乗り換えありきの提案はしません
 - **24時間以内に返信**：LINEは原則24時間以内に黒田が直接返信します
 - **文面は入力済み**：下の文面が入った状態でLINEが開きます。送る前に直せます
 - **相談だけでもOK**：塾を変える・やめる前提でなくても構いません

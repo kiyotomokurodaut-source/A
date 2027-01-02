@@ -86,6 +86,6 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [同志社大学 数学の塾・対策](https://kurodaschool.jp/specialty/doshisha-sugaku/)
 - [同志社大学法学部 英語の塾・対策](https://kurodaschool.jp/specialty/doshisha-hogaku-eigo/)
 
-公式LINEで「同志社大学 英語」と送っていただければ、東大卒の塾長が配点と現在の成績から次の一手を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+公式LINEで「同志社大学 英語」と送ってもらえれば、東大卒の塾長が配点と今の成績を見て、次にやることを一緒に決めます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [LINEで無料相談する](https://lin.ee/VKV65IQ)

@@ -111,7 +111,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 質問は、子どもに1つ書かせてください。親が全部聞くと、入学後の主体性につながりません。
 
-推薦を狙う場合は、説明会で推薦の基準と校内選考の時期も確認してください。 [推薦・特色選抜の対策](https://kurodaschool.jp/koko-juken/suisen/)で整理しています。
+推薦を狙う場合は、説明会で推薦の基準と校内選考の時期も確認してください。 [推薦・特色選抜の対策](https://kurodaschool.jp/koko-juken/suisen/)にまとめています。
 
 ## 決めたあとに、見直す時期
 
@@ -127,7 +127,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 志望校を下げるかどうかは、判定ではなく、解ける問題の範囲と残り時間で決めてください。迷ったときは、1か月だけ失点を減らすことに集中し、そのあとで判断します。
 
-下げる判断は [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)、併願の組み方は [併願パターンの組み方](https://kurodaschool.jp/koko-juken/heigan/)で整理しています。
+下げる判断は [志望校を下げるべきか](https://kurodaschool.jp/study-guides/shiboukou-sageru/)、併願の組み方は [併願パターンの組み方](https://kurodaschool.jp/koko-juken/heigan/)にまとめています。
 
 このページとあわせて読みたい： [学習ガイド一覧](https://kurodaschool.jp/study-guides/)・ [料金とプラン](https://kurodaschool.jp/pricing/)・ [個別指導塾の案内](https://kurodaschool.jp/juku/)・ [通話なしの相談フォーム](https://kurodaschool.jp/contact/?topic=koko-juken-shibouko&source=site#consultation-flow)・ [よくある質問](https://kurodaschool.jp/faq/)。
 
@@ -203,10 +203,10 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 候補を3校に絞ってから、判定を見る
 
-学年・志望校・いまの答案のどれか1つを送るだけで、次に優先することを整理します。返信は黒田清友（東京大学教育学部卒）が直接、原則24時間以内に行います。
+学年・志望校・今の答案のどれか1つを送ってもらえれば、次に何を優先すればいいかをお返しします。返信は黒田清友（東京大学教育学部卒）が直接、原則24時間以内に行います。
 
 - **通話なし**：フォームはテキストだけ。通話が苦手でも相談できます
-- **無理な勧誘はしない**：相談だけでも歓迎です。乗り換えを前提にした提案はしません
+- **無理な勧誘はしない**：相談だけでも歓迎です。乗り換えありきの提案はしません
 - **24時間以内に返信**：LINEは原則24時間以内に黒田が直接返信します
 - **文面は入力済み**：下の文面が入った状態でLINEが開きます。送る前に直せます
 - **相談だけでもOK**：塾を変える・やめる前提でなくても構いません

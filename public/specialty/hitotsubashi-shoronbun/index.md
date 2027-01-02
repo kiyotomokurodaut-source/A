@@ -33,15 +33,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 一橋小論文の方式の要点
 
-**1文で引用できる事実：**一橋大学で小論文が課されるのは、学校推薦型選抜です。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
+**ひとことで言うと：**一橋大学で小論文が課されるのは、学校推薦型選抜です。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
-**結論：**一橋大学の小論文は一般選抜ではなく学校推薦型選抜で課され、共通テストを受けた後に出願して小論文と面接を受けます。小論文は90分で、学部により250点から300点の配点があるため、方式と出願要件の確認が対策の前提です。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
+**ポイント：**一橋大学の小論文は一般選抜ではなく学校推薦型選抜で課され、共通テストを受けた後に出願して小論文と面接を受けます。小論文は90分で、学部により250点から300点の配点があるため、方式と出願要件の確認が対策の前提です。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
 *要点の整理（黒田塾）：一橋小論文の方式*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
-| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本です（このページには金額を複製しません） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
+| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています（このページには金額を載せていません） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
 | 合格実績 | 合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。 | 著者・塾の概要は[黒田清友について](https://kurodaschool.jp/about/)で確認 |
 | 相談 | 公式LINEから無料面談・相談を受け付けています（無理な勧誘はしません） | [公式LINE](https://lin.ee/VKV65IQ) |
 
@@ -105,7 +105,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 秋 | 自己推薦書の軸を決め、小論文の時間計測演習を開始。添削→書き直しで構成の型を固める |
 | 共通テスト後〜試験直前 | 共通テストの得点を確認しつつ、小論文と面接の最終調整。新しい知識を増やすより、書いた答案の再現性を高める |
 
-他の科目の対策と並行するため、小論文の演習時間は週の計画に先に置きます。模試や学校のテストで結果が動いたときも、計画全体を作り直すのではなく、優先順位の入れ替えで対応します。
+他の科目の対策と並行するため、小論文の演習時間は週の計画に先に置きます。模試や学校のテストで結果が上下したときも、計画を一から作り直すのではなく、優先順位を入れ替えて対応します。
 
 ## 黒田塾の進め方と料金
 
@@ -115,7 +115,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 公式LINE追加後は「一橋大学小論文志望」と送ってください。志望校が分かると、最初の返信から的を絞った優先順位をお伝えできます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
-## 参考にした一次情報
+## 参考にした資料
 
 方式・科目・配点・字数・時間は年度ごとに変わるため、次の公式情報で最新の内容を確認してください。
 
@@ -162,7 +162,7 @@ LINEで無料相談・登録1分
 
 一般選抜の前期日程とも併願できるため、小論文・面接の準備と二次科目の演習が競合しない週配分にします。
 
-**やらなくていい教材：**模範解答の暗記と、型だけを覚えて課題文の読み取りを省く練習は今はやらなくてよい。テーマが変われば暗記は使えず、読み違いは構成以前の失点になる。
+**やらなくていい教材：**模範解答の暗記と、型だけを覚えて課題文の読み取りを省く練習は今はやらなくてよい。テーマが変われば暗記は通用せず、読み違えると、構成を考える前に点を落とします。
 
 ### 時間配分表
 
@@ -200,7 +200,7 @@ LINEで無料相談・登録1分
 
 ## 一橋小論文の配点確認は、一橋大学データと得点配分ツールで
 
-一橋小論文の対策では、科目ごとの配点を先に確かめてから演習量を配分するのが近道です。一橋大学のデータページと計算ツールを合わせて使うと、目標点の置き方が具体的になります。
+一橋小論文の対策では、科目ごとの配点を先に確かめてから、演習にかける時間を振り分けてください。一橋大学のデータページと計算ツールを合わせて使うと、目標点の置き方が具体的になります。
 
 - [一橋大学2027｜前期後期の配点と日程・募集人員](https://kurodaschool.jp/data/hitotsubashi-2027/)
 - [一橋大学数学データ｜2019〜2026年40問の分野別一覧](https://kurodaschool.jp/data/hitotsubashi-math/)
@@ -211,7 +211,7 @@ LINEで無料相談・登録1分
 - [過去問目標点計算](https://kurodaschool.jp/tools/kakomon-mokuhyo/)
 - [公式LINEで無料相談する（無理な勧誘はしません・返信は原則24時間以内）](https://lin.ee/VKV65IQ)
 
-集計の範囲と出典は各データページの注記で確認してください。単一出典に基づく集計は、その注記と合わせて読むのが前提です。出願の判断は、最新の学生募集要項など公式発表が正本です。
+集計の範囲と出典は各データページの注記で確認してください。一つの資料だけをもとにした数字なので、注記もあわせて読んでください。出願するかどうかは、最新の学生募集要項など大学の公式発表を見て決めてください。
 
 ## よくある質問
 
@@ -227,7 +227,7 @@ LINEで無料相談・登録1分
 
 志望学部の分野（経営・経済・法・社会など）の基礎概念と、時事の出来事を分析する練習が土台になります。自己推薦書で示す関心と小論文・面接の内容がつながるように、軸を先に決めてから演習に入ることが大切です。
 
-## 一橋大学の小論文対策を、現在地から組み直す。
+## 一橋大学の小論文対策、今の状況から一緒に考えましょう。
 
 45分の無料相談（オンライン）で、志望学部・学科の形式、いまの答案、次の7日を整理します。相談だけでも歓迎で、無理な勧誘はしません。公式LINEには原則24時間以内に返信します。
 
@@ -268,7 +268,7 @@ LINEで無料相談・登録1分
 
 東大教育学部卒の代表・黒田清友が、英語・数学・国語・地歴論述・小論文の二次記述答案を1対1で直接添削します（大学二次試験の理科は対象外）。単発添削1答案3,000円から試せます。
 
-難関国公立の二次対策ハブ： [東大二次](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)） ／ [京大二次](https://kurodaschool.jp/specialty/kyodai/)（[京大コース](https://kurodaschool.jp/online-juku/kyodai/)） ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)・ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)・ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/)・ [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/)・ [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [旧帝大・難関国公立攻略一覧](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/) ／ [記述添削専門コース](https://kurodaschool.jp/online-juku/tensaku/)
+難関国公立の二次対策まとめ： [東大二次](https://kurodaschool.jp/specialty/todai/)（[英語](https://kurodaschool.jp/specialty/todai-eigo/)・ [数学](https://kurodaschool.jp/specialty/todai-sugaku/)・ [国語](https://kurodaschool.jp/specialty/todai-kokugo/)） ／ [京大二次](https://kurodaschool.jp/specialty/kyodai/)（[京大コース](https://kurodaschool.jp/online-juku/kyodai/)） ／ [一橋国語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-kokugo/)・ [一橋社会](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-shakai/)・ [一橋数学](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-sugaku/)・ [一橋英語](https://kurodaschool.jp/kokuritsu-koryaku/hitotsubashi-eigo/) ／ [東京科学大数学](https://kurodaschool.jp/kokuritsu-koryaku/isct-sugaku/)・ [東京科学大英語](https://kurodaschool.jp/kokuritsu-koryaku/isct-eigo/) ／ [旧帝大・難関国公立攻略一覧](https://kurodaschool.jp/kokuritsu-koryaku/) ／ [記述・論述の型（全14テーマ）](https://kurodaschool.jp/kijutsu/) ／ [国公立合格コース](https://kurodaschool.jp/online-juku/kokkoritsu/) ／ [記述添削専門コース](https://kurodaschool.jp/online-juku/tensaku/)
 
 - [志望校別参考書ルート（旧帝大・東京一工対応・24分野）](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)：二次記述までの参考書と終了条件
 - [大学受験の勉強計画表を自動作成（無料ツール）](https://kurodaschool.jp/tools/benkyo-keikaku/)：共テ〜二次本番までの逆算スケジュール

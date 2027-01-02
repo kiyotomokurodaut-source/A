@@ -10,7 +10,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 東京都立大学対策の結論と要点
 
-**結論：**東京都立大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度・方式で変わるため、数値は断定せず東京都立大学の最新の募集要項・公表情報を正本として確認してください。
+**ポイント：**東京都立大学対策は、大学名で一括りにせず、志望学部・学科と入試方式を先に確定し、その科目・配点・形式に合わせて演習の順番を決めることが出発点です。科目や配点、日程は年度や方式で変わるので、ここでは数字を言い切りません。東京都立大学の最新の募集要項や公表情報で確かめてください。
 
 東京都立大学に強い塾とは、志望学部・方式の形式と現在の答案の差を分け、優先順位を決めてから科目配分と演習を組み立てる塾のことです。黒田塾では東京大学教育学部卒の代表・黒田清友が、学習計画から答案添削までを直接担当します。
 
@@ -20,11 +20,11 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | --- | --- | --- |
 | まず決めること | 志望学部・学科と入試方式（一般・推薦・総合型など）を確定する | 東京都立大学の募集要項 |
 | 形式確認 | 科目・配点・記述の有無は学部・方式で異なるため、要項と公表問題で確認する | 募集要項・公表問題 |
-| 学部一覧の見方 | 下の学部別ページで志望学部の入口を確認し、ページがない学部も形式確認から相談できる | このページの学部一覧 |
+| 学部一覧の見方 | 下の学部別ページで志望学部の情報を確かめてください。ページがない学部も、出題形式を確かめるところから相談できます | このページの学部一覧 |
 | 併願 | 同じレベル帯・形式の近い大学を横に並べ、科目の重なりと日程で比較する | 各大学の募集要項 |
 | 指導範囲 | 英語・数学・国語・社会・小論文・面接。医学部など大学二次試験レベルの理科は対象外で、理科基礎までが範囲 | [よくある質問](https://kurodaschool.jp/faq/) |
 | 合格実績 | 累計50人以上を指導。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数（明治・法政は推薦入試での合格、国際校への合格、英語ゼロから外国語大学への合格を含む） | [黒田塾について](https://kurodaschool.jp/about/) |
-| 料金 | 料金・プランの正本は料金ページです | [料金・プラン](https://kurodaschool.jp/pricing/) |
+| 料金 | 料金・プランは料金ページにまとめています | [料金・プラン](https://kurodaschool.jp/pricing/) |
 
 ### 東京都立大学の学部別ページ一覧
 
@@ -36,25 +36,25 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 - [東京都立大学経済経営学部](https://kurodaschool.jp/specialty/tokyo-toritsu-keizai-keiei/)
 - [東京都立大学都市環境学部](https://kurodaschool.jp/specialty/tokyo-toritsu-toshi-kankyo/)
 
-### 方式・科目別の入口
+### 方式別・科目別のページ
 
 - [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)
 
 ### 東京都立大学と併せて比較したい併願先
 
-併願は偏差値の近さだけで決めず、受験科目の重なり、出題形式、日程を並べて決めます。次は形式・レベル帯が近く、比較の入口になる大学です。
+併願は偏差値の近さだけで決めず、受験科目の重なり、出題形式、日程を並べて決めます。次の大学は出題形式やレベルが近いので、比べるときの参考になります。
 
 - [横浜国立大学に強い塾](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)
 - [千葉大学に強い塾](https://kurodaschool.jp/specialty/chiba/)
 - [明治大学に強い塾](https://kurodaschool.jp/specialty/meiji/)
 
-条件・配点・日程などの数値は年度・方式で変わるため断定せず、各大学が公開する最新の募集要項・公表情報を正本として確認してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
+条件・配点・日程などの数字は年度や方式で変わるので、ここでは言い切りません。各大学が出している最新の募集要項や公表情報で確かめてください。料金は [料金ページ](https://kurodaschool.jp/pricing/)にまとめています。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
 
 ## 東京都立大学対策（要点の整理）
 
 このページは「東京都立大学対策」について、進め方と確認先を整理した黒田塾の解説です。
 
-**結論：**東京都立大学対策は、公式の募集要項・本文の手順で確認できる範囲を先に固め、答案と記録で失点の原因を分けてから対策の配分を決めるのが基本です。
+**ポイント：**東京都立大学対策では、まず公式の募集要項とこのページの手順で確かめられることを押さえ、答案と記録から失点の原因を見分けてから、対策の配分を決めます。
 
 *東京都立大学対策の要点*
 
@@ -63,9 +63,9 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 対象 | 東京都立大学対策を目指す受験生と、その保護者 | このページの対象範囲 |
 | 最初に確認すること | 志望校・学部の最新の募集要項（科目・配点・日程）。年度で変わるため公式要項を優先する | 各大学の公式入試情報 |
 | 進め方 | 現状の答案・模試結果から失点の原因を分け、科目ごとの優先順位と週間計画に落とす | 黒田塾の整理（2026年12月時点） |
-| 料金 | 継続受講・単発の料金は料金ページが正本 | [料金ページ](https://kurodaschool.jp/pricing/) |
+| 料金 | 継続受講・単発の料金は料金ページにまとめています | [料金ページ](https://kurodaschool.jp/pricing/) |
 
-条件は年度で変わります。最新の募集要項・公式発表が公表された場合はそちらを優先してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)が正本です。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
+条件は年度で変わります。最新の募集要項・公式発表が公表された場合はそちらを優先してください。料金は [料金ページ](https://kurodaschool.jp/pricing/)にまとめています。執筆・指導は黒田清友（東京大学教育学部卒・黒田塾代表）です。
 
 ### 判断するときの確認手順
 
@@ -87,7 +87,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 | 要点1 | 東京都立大学対策（要点の整理） | 本文の該当節とFAQで確認 |
 | 要点2 | 東京都立大学を目指す受験生の課題 | 本文の該当節とFAQで確認 |
 | 要点3 | 2027年度は、前期と後期で募集人員が分かれる | 本文の該当節とFAQで確認 |
-| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本です | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
+| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
 | 合格実績 | 合格実績は東京大学・早稲田大学・慶應義塾大学・明治大学・法政大学・南山中学・医学部など（明治大学・法政大学は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。 | 著者・塾の概要は[黒田清友について](https://kurodaschool.jp/about/)で確認 |
 | 相談 | 公式LINEから無料面談・相談を受け付けています（無理な勧誘はしません） | [公式LINE](https://lin.ee/VKV65IQ) |
 
@@ -402,7 +402,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 LINEで無料相談・登録1分
 
-## 東京都立大学の対策を、現在地から組み直す
+## 東京都立大学の対策、今の状況から一緒に考えましょう
 
 志望学部の配点と今の答案を並べ、科目ごとの優先順位を決めます。
 
@@ -424,7 +424,7 @@ LINEで無料相談・登録1分
 
 国公立大学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
 
-関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する対策ページは [国公立大学の専門対策](https://kurodaschool.jp/specialty/kokkouritsu/)、 [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## 東京都立大学対策の相談は、公式LINEから
 
@@ -542,7 +542,7 @@ LINEで無料相談・登録1分
 - [千葉大学対策](https://kurodaschool.jp/specialty/chiba/)
 - [国公立大学対策](https://kurodaschool.jp/specialty/kokkouritsu/)
 
-比較で迷ったら、公式LINEで志望校名を送ってください。東大卒の塾長が配点と現在の成績から、東京都立大学を軸にした併願の組み方と科目配分を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+比較で迷ったら、公式LINEで志望校名を送ってください。東大卒の塾長が配点と今の成績を見て、東京都立大学を第一志望にした併願の組み方と、科目ごとの時間配分を一緒に考えます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -550,7 +550,7 @@ LINEで無料相談・登録1分
 
 国公立の併願先や、科目が近いページもあわせてご覧ください。 [国公立専門対策。共通テストと二次の配点から、逆算して仕上げる。](https://kurodaschool.jp/specialty/kokkouritsu/)・ [千葉大学専門対策。学部ごとの配分から、科目の優先順位を決める。](https://kurodaschool.jp/specialty/chiba/)・ [横浜国立大学専門対策。共通テストと二次を、配分どおりに両立させる。](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)・ [筑波大学専門対策。学群・学類ごとに違う配分を、先に読み解く。](https://kurodaschool.jp/specialty/tsukuba/)・ [小論文専門対策。後期の小論文200点を、型から作る。](https://kurodaschool.jp/specialty/shoronbun/)・ [数学専門対策。計算・方針・答案を分けて、自力で解ける形へ。](https://kurodaschool.jp/specialty/sugaku/)
 
-地域・関連の入口ページとして、 [東京都](https://kurodaschool.jp/specialty/tokyo/)もあわせて確認できます。
+地域の関連ページとして、 [東京都](https://kurodaschool.jp/specialty/tokyo/)もあわせて見られます。
 
 ## 東京都立大学専門対策。7学部17学科の配点から、前期と後期の受ける順番を決める。の要点
 
@@ -572,7 +572,7 @@ LINEで無料相談・登録1分
 
 他の大学の方式は [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)から探せます。
 
-どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で現在地から一緒に確認できます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で、今の状況を聞きながら一緒に確かめられます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 ## 穴場の方式：法学部の前期は、共通テストも個別も3教科で受けられる
 
@@ -582,7 +582,7 @@ LINEで無料相談・登録1分
 
 出典：東京都立大学「2027年度入学者選抜の実施教科・科目等について（予告）」（[公式PDF](https://www.tmu.ac.jp/extra/download.html?d=assets%2Ffiles%2Fdownload%2Fentrance%2F2027_ippan_kyouka_kamoku3.pdf)）。他の学部の後期の形はこのページの後期日程の節、他の大学の方式は [大学入試総合マップ](https://kurodaschool.jp/specialty/daigaku-map/)から探せます。
 
-どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で現在地から一緒に確認できます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+どの方式が合うかは、 [公式LINEの無料相談](https://lin.ee/VKV65IQ)（オンライン・45分）で、今の状況を聞きながら一緒に確かめられます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 ## 東京都立大学の科目別対策・共通テスト・記述添削と無料ツール
 

@@ -59,7 +59,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 45分無料相談・学習計画づくり（公式LINE）
 
-現在の状況や志望校に合わせて、東大教育学部卒の代表・黒田清友が1対1で学習方針を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に黒田が直接返信します。
+今の状況や志望校に合わせて、東大教育学部卒の代表・黒田清友が1対1で、勉強の方針を一緒に考えます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に黒田が直接返信します。
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E6%9D%B1%E4%BA%AC%E5%A4%96%E5%9B%BD%E8%AA%9E%E5%A4%A7%E5%AD%A6%E3%81%AE%E4%B8%96%E7%95%8C%E5%8F%B2%E5%AF%BE%E7%AD%96%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E6%9D%B1%E4%BA%AC%E5%A4%96%E5%9B%BD%E8%AA%9E%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AF%BE%E7%AD%96%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
@@ -80,4 +80,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 無料の診断と教材
 
-[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で現在地を確認できます。入口として [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)も使えます。本家・黒田塾では、志望校と現在地に合わせたオーダーメイド教材をさらに高いクオリティで作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)が正本です。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。
+[無料の簡易AI診断](https://kurodaschool.jp/shindan/)で今の状況を確かめられます。まずは [無料教材](https://kuroda-manabinaoshi-free.kghf5vw5p5.chatgpt.site/)から始めることもできます。本家の黒田塾では、志望校と今の成績に合わせたオーダーメイド教材を、さらに質を上げて作ります。料金は [料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています。 [公式LINE](https://lin.ee/VKV65IQ)での相談だけでも歓迎です。無理な勧誘はせず、原則24時間以内に黒田が直接返信します。

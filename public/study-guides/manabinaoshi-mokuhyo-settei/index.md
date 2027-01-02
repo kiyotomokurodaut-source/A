@@ -88,7 +88,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 学び直しの目標を、目的から一緒に決める。
 
-無料相談（オンライン・45分）で、現在の状況と次の進め方を整理します。社会人の学び直し相談も対象です。公式LINEで「社会人の学び直しの目標設定を相談したいです」と送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+無料相談（オンライン・45分）で、今の状況をうかがって、これからの進め方を一緒に考えます。社会人の学び直し相談も対象です。公式LINEで「社会人の学び直しの目標設定を相談したいです」と送ってください。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -122,4 +122,4 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 [公式LINEで45分無料相談を予約する](https://lin.ee/VKV65IQ?text=%E3%80%8C%E5%AD%A6%E3%81%B3%E7%9B%B4%E3%81%97%E3%81%AE%E7%9B%AE%E6%A8%99%E8%A8%AD%E5%AE%9A%EF%BC%9A%E7%A4%BE%E4%BC%9A%E4%BA%BA%E3%81%AF%E3%80%8C%E4%BD%95%E3%81%AE%E3%81%9F%E3%82%81%E3%81%8B%E3%80%8D%E3%81%A7%E9%80%B2%E3%82%81%E6%96%B9%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%E3%80%8D%E3%82%92%E8%AA%AD%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E5%8B%89%E5%BC%B7%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%A8%E5%AD%A6%E7%BF%92%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A645%E5%88%86%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) [料金・プランを確認する](https://kurodaschool.jp/pricing/)
 
-関連ハブ： [大人の学び直し・社会人再受験・高卒認定 総合ハブ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)
+関連ページ： [大人の学び直し・社会人再受験・高卒認定 総合ハブ](https://kurodaschool.jp/manabinaoshi/) ｜ [高卒認定対策](https://kurodaschool.jp/kousotsu-nintei/) ｜ [大学再受験対策](https://kurodaschool.jp/specialty/saijuken/) ｜ [不登校からの学習再開](https://kurodaschool.jp/futoko/)

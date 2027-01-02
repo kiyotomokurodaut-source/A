@@ -26,15 +26,15 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 ## 国公立大学に強い塾・黒田塾の要点
 
-**1文で引用できる事実：**国公立大学の入試対策は、「共通テストと二次試験のどちらに時間を割くか」の配分設計から始まります。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
+**ひとことで言うと：**国公立大学の入試対策は、「共通テストと二次試験のどちらに時間を割くか」の配分設計から始まります。（出典：このページ本文とFAQ。科目・配点・日程は年度と方式で変わるため、最新の学生募集要項など公式発表で確認してください）
 
-**結論：**国公立専門対策。 共通テストと二次の配点から、逆算して仕上げる。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
+**ポイント：**国公立専門対策。 共通テストと二次の配点から、逆算して仕上げる。 黒田塾では東京大学教育学部卒の代表・黒田清友が全回を担当し、知識を定着させ模試で応用できるまで力を広げる「黒田式メソッド」で週の計画と答案添削を見ます。
 
 *要点の整理（黒田塾）：国公立大学に強い塾・黒田塾*
 
 | 項目 | 結論 | 根拠・確認先 |
 | --- | --- | --- |
-| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)が正本です（このページには金額を複製しません） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
+| 料金 | 料金は[料金・プラン](https://kurodaschool.jp/pricing/)のページにまとめています（このページには金額を載せていません） | [/pricing/](https://kurodaschool.jp/pricing/)で確認 |
 | 合格実績 | 合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。 | 著者・塾の概要は[黒田清友について](https://kurodaschool.jp/about/)で確認 |
 | 相談 | 公式LINEから無料面談・相談を受け付けています（無理な勧誘はしません） | [公式LINE](https://lin.ee/VKV65IQ) |
 
@@ -142,7 +142,7 @@ source: "このMarkdownはHTML版から自動生成しています。表示はHT
 
 LINEで無料相談・登録1分
 
-## 国公立大学の対策を、現在地から組み直す
+## 国公立大学の対策、今の状況から一緒に考えましょう
 
 志望学部の配点と今の答案を並べ、科目ごとの優先順位を決めます。
 
@@ -166,7 +166,7 @@ LINEで無料相談・登録1分
 
 国公立大学の対策は、一般選抜だけでなく推薦選抜の受け皿も含めて志望校どうしを並べて比べることが結論です。一般の対策ページと推薦の対策ページを行き来して確認すると、併願設計と準備の優先順位が立てやすくなります。
 
-関連する対策ページは [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。各大学の配点・推薦条件や出願条件は学部・年度で異なるため、募集要項での確認が前提です。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
+関連する対策ページは [千葉大学の専門対策](https://kurodaschool.jp/specialty/chiba/)、 [筑波大学の専門対策](https://kurodaschool.jp/specialty/tsukuba/)、 [横浜国立大学の専門対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu/)、 [東京都立大学の専門対策](https://kurodaschool.jp/specialty/tokyo-toritsu/)、 [埼玉大学の専門対策](https://kurodaschool.jp/specialty/saitama/)、 [一橋大学の専門対策](https://kurodaschool.jp/specialty/hitotsubashi/)、 [東京外国語大学の専門対策](https://kurodaschool.jp/specialty/tokyo-gaigo/)、 [地方国公立大学の対策](https://kurodaschool.jp/specialty/chihou-kokkouritsu-juku/)、 [千葉大学の推薦対策](https://kurodaschool.jp/specialty/chiba-suisen/)、 [筑波大学の推薦対策](https://kurodaschool.jp/specialty/tsukuba-suisen/)、 [横浜国立大学の推薦対策](https://kurodaschool.jp/specialty/yokohama-kokuritsu-suisen/)、 [東京都立大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-toritsu-suisen/)、 [埼玉大学の推薦対策](https://kurodaschool.jp/specialty/saitama-suisen/)、 [一橋大学の推薦対策](https://kurodaschool.jp/specialty/hitotsubashi-suisen/)、 [東京外国語大学の推薦対策](https://kurodaschool.jp/specialty/tokyo-gaigo-suisen/) です。配点や推薦の条件、出願条件は大学・学部・年度によって違うので、必ず募集要項で確かめてください。 進め方に不安がある場合は、相談だけでも歓迎です。無理な勧誘はしません。
 
 ## あわせて読みたい学習ガイド（併願・配点）
 
@@ -188,7 +188,7 @@ LINEで無料相談・登録1分
 - [中国・四国の国公立 塾](https://kurodaschool.jp/specialty/chugoku-shikoku-kokkouritsu-juku/)
 - [九州・沖縄の国公立 塾](https://kurodaschool.jp/specialty/kyushu-okinawa-kokkouritsu-juku/)
 
-公式LINEで志望校名を送っていただければ、東大教育学部卒の塾長が配点と現在の成績から進め方を整理します。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
+公式LINEで志望校名を送ってもらえれば、東大教育学部卒の塾長が配点と今の成績を見て、進め方を一緒に考えます。相談だけでも歓迎で、無理な勧誘はしません。原則24時間以内に返信します。
 
 [LINEで無料相談する](https://lin.ee/VKV65IQ)
 
@@ -238,9 +238,9 @@ LINEで無料相談・登録1分
 
 英語の英作文・要約・和訳、国語の現代文と古文・漢文の記述、数学の答案（方針・場合分け・論証）、地歴の論述を見ます。大学二次試験レベルの物理・化学・生物・地学は対象外です。添削は面談＋授業（週1回）で月4通まで、週2回・週3回は回数無制限、単発添削は1答案3,000円です。
 
-## 国公立対策で、いま最優先の一手を決める。
+## 国公立対策で、今いちばん先にやることを決めましょう。
 
-45分で現在地・科目配分・次の7日を整理します。
+45分で、今の成績・科目の時間配分・この1週間でやることを一緒に決めます。
 
 [無料の受験戦略診断へ](https://kurodaschool.jp/contact/?topic=specialty-kokkouritsu-strategy&source=site#consultation-flow)
 
@@ -287,11 +287,11 @@ LINEで無料相談・登録1分
 
 東京大学文科二類に入学し、東京大学教育学部を卒業。「みんなの学校新聞」で教育コラム【東大卒 黒田塾長と考える 学びの進め方】を連載中。中学受験から大学受験まで、個別授業・学習計画・答案添削を代表一人が担当します。合格実績は東大・早稲田・慶應・明治・法政・医学部・南山中学・難関中学・外国語大学など多数、累計指導人数は50人以上です（明治・法政は推薦入試での合格実績を含みます）。人数・年度の内訳は公表しておらず、合格を保証するものではありません。
 
-## まず簡易AI診断で現在地を確認する（国公立専門対策。共通テストと二次の配点から、逆算して仕上げる。）
+## まず簡易AI診断で今の状況を確かめる（国公立専門対策。共通テストと二次の配点から、逆算して仕上げる。）
 
-志望校と今のつまずきが分かれば、次にやることは絞れます。黒田塾の簡易AI診断は、学年・志望校レベル・困っている教科・1日の学習時間から、今の進め方の弱点と優先順位をその場で整理する無料の診断です。結果を見てから、必要なら公式LINEの無料相談で代表・黒田清友（東京大学教育学部卒）が答案と計画を直接確認します。
+志望校と今のつまずきが分かれば、次にやることは絞れます。黒田塾の簡易AI診断は、学年・志望校のレベル・困っている教科・1日の勉強時間を入れると、今の進め方の弱いところと優先順位がその場で分かる無料の診断です。結果を見てから、必要なら公式LINEの無料相談で代表・黒田清友（東京大学教育学部卒）が答案と計画を直接確認します。
 
-相談だけでも歓迎です。無理な勧誘はしないため、診断結果だけを持ち帰っても構いません。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
+相談だけでも歓迎です。無理な勧誘はしないので、診断結果を見るだけでも大丈夫です。返信は原則24時間以内です。料金は診断では発生せず、継続受講を検討する場合のみ [料金・プラン](https://kurodaschool.jp/pricing/)で確認できます。
 
 [簡易AI診断を受ける（無料）](https://kurodaschool.jp/shindan/) [公式LINEで無料相談を申し込む](https://lin.ee/VKV65IQ)
 
@@ -301,7 +301,7 @@ LINEで無料相談・登録1分
 
 ## 志望校合格に向けた学習計画・関連ガイド
 
-出題傾向に合わせた教材選定と日々の学習スケジュールを、無料ツールとあわせて整理できます。
+出題傾向に合った教材選びと毎日の勉強スケジュールを、無料ツールも使いながら一緒に決められます。
 
 - [レベル別 参考書ルート一覧](https://kurodaschool.jp/daigaku-juken/sankosho-route/level-betsu/)
 - [無料・志望校別 勉強計画自動生成ツール](https://kurodaschool.jp/tools/benkyo-keikaku/)
